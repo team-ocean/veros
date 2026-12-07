@@ -1,0 +1,60 @@
+{
+  "status": "verified",
+  "checks": 69,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "cumulative_native_checkpoint_candidate_admitted": true,
+  "initial_control_gradient": [
+    -1.145029362359579e-17,
+    0.0,
+    0.777747915258177
+  ],
+  "direct_forward_gradient": [
+    -1.1608072152906355e-17,
+    0.0,
+    0.777747915258177
+  ],
+  "maximum_transpose_error": 6.776263578034403e-17,
+  "maximum_control_pullback_error": 2.190088388420719e-17,
+  "cumulative_work_scaled": 137112815.92217052,
+  "objective_scale_J": 1000000.0,
+  "exact_original_forward_states": 37,
+  "fields_per_state": 150,
+  "checkpoint_counts": {
+    "fine": {
+      "forward_steps": 16,
+      "recomputed_steps": 40,
+      "reverse_steps": 16
+    },
+    "coarse": {
+      "forward_steps": 21,
+      "recomputed_steps": 48,
+      "reverse_steps": 21
+    }
+  },
+  "independent_finite_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-saved-v1.json",
+    "sha256": "120d0bded0392961c30547f5c5fa3cd3dea0b84329e28e391331ff9380c6942f"
+  },
+  "boundary_seed_transfer_exact": true,
+  "coarse_result_reused": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v1-cpu/result.json",
+    "sha256": "5369fee5bccbb7dfe5f2177e2c527b2c705e1ac7aa57fa7fad81ad5717722d2c"
+  },
+  "decision": "Admit the tested two-timestep37step native complete-carry cumulative physical-work adjoint against independently verified compensated finite responses. Ordinary-native Taylor failure remains failed; no matched-time/range/source/nonlinear/global adoption.",
+  "scope": "Specific3initial-funding cumulative physical-work objective at(1,1,1),309.375s native V10linearEOS column. Two complete adjoints composed at step16; fourRAMslots per segment. No new37step final208feature random-seed transpose claim.",
+  "original_ordinary_native_Taylor_gate_cleared": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_reverse_saved_v1.py",
+    "sha256": "46b8837c6cf48dbe119f05dc469b6da08c7a95d366fb60f045f7812c28a8339f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-saved-v1-specification.json",
+    "sha256": "f013914f8d3a7f030019519e7d5ed229abe4d865c0ddcb19fddab9666b20b13c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v2-cpu/result.json",
+    "sha256": "405613472e30307b1a4ec24eef25b8c710ade26660d6620ee6ab69d63db37929"
+  },
+  "seconds": 1.7114196970069315
+}

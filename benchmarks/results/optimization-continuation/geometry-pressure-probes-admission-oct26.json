@@ -1,0 +1,33 @@
+{
+  "status": "admission_timeout",
+  "pid": 1081950,
+  "jobs": [
+    {
+      "stem": "geometry-native-step-pressure-lu-reverse-admitted-gpu",
+      "worker": "geometry_native_step_pressure_lu_reverse_admitted_gpu.py",
+      "minimum_available_mib": 4000,
+      "status": "waiting_for_resources",
+      "child_sha256": "91fac7acfb2c6d88bb2de39f753dc2c1410d5e1310b5baa4523fe7a151c7540e"
+    },
+    {
+      "stem": "geometry-native-step-transpose-modes-gpu",
+      "worker": "geometry_native_step_transpose_modes_gpu.py",
+      "minimum_available_mib": 5000,
+      "status": "pending",
+      "child_sha256": "6ea950471be8027a7c1d32fc009dc5985530abe6ef12e2907f9afcdf429b8cd1"
+    }
+  ],
+  "timeout_seconds": 600,
+  "process_memory_mib": 4000,
+  "available_reserve_mib": 1500,
+  "maximum_admission_wait_seconds": 21600,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_geometry_pressure_probes_when_ready_oct26.py",
+    "sha256": "6007b8bc532bdc7781b5089cd2a722239de34f74b6f8e7cab8c23d83bd102c8a"
+  },
+  "scope": "One serial queue replaces the earlier three-mode admission queue. Prioritize the independent pressure-oracle checkpoint reverse. Admit each child only with sufficient available host memory and no numerical GPU job. Permit the desktop portal at <=64 MiB. Preserve numerical gates and all prior failed attempts; modify no unrelated process.",
+  "seconds": 21601.652948378993,
+  "current_job": "geometry-native-step-pressure-lu-reverse-admitted-gpu",
+  "available_mib": 3623.8046875,
+  "gpu_checked": false
+}

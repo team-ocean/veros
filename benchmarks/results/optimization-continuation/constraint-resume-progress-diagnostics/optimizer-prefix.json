@@ -1,0 +1,2928 @@
+{
+  "status": "running",
+  "config": {
+    "setup": "global_4deg",
+    "physics": "default",
+    "mode": "study",
+    "steps": 3600,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "tke_policy": "positive_diffusion",
+    "ram_checkpoints": 84,
+    "disk_checkpoints": 0,
+    "device": "gpu"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_terminal_constraint_resume.py",
+    "sha256": "372c7a73158b8692683b28ad78cdb08dc64beef0e7675ebbd1b3c6c20d6de554"
+  },
+  "entrypoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_terminal_constraint_resume.py",
+    "sha256": "372c7a73158b8692683b28ad78cdb08dc64beef0e7675ebbd1b3c6c20d6de554"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/result.json",
+      "sha256": "60172a637543f33071f34d229aebaef717f7dbf5b80840eb930fe045035ecb7f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-overturning-audit/result.json",
+      "sha256": "1010fac86e8f3a3f15f5d93500d8349ab20b37694a83e69269291f3c09d2aaa7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/constraint-value-gradient-verified/result.json",
+      "sha256": "fac5b2fc7cd1ab4bd72c80180262980989df6712394397c491831e057d823453"
+    }
+  ],
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M .gitignore\n M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n M benchmarks/ad_demos/research_ocean.py\n M benchmarks/ad_demos/responses.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/tutorial/differentiation.rst\n M test/ad_matrix_test.py\n M test/bathymetry_test.py\n M test/checkpointing_test.py\n M test/distributed/integration_kernel.py\n M test/pyom_consistency/advection_test.py\n M test/tdma_ad_test.py\n M veros/backend.py\n M veros/checkpointing.py\n M veros/core/advection.py\n M veros/core/density/gsw.py\n M veros/core/diffusion.py\n M veros/core/eke.py\n M veros/core/external/solvers/scipy_jax.py\n M veros/core/friction.py\n M veros/core/geometry.py\n M veros/core/isoneutral/diffusion.py\n M veros/core/isoneutral/isoneutral.py\n M veros/core/operators.py\n M veros/core/thermodynamics.py\n M veros/core/tke.py\n M veros/diagnostics/cfl_monitor.py\n M veros/diagnostics/energy.py\n M veros/integration.py\n M veros/pyom_compat.py\n M veros/routines.py\n M veros/settings.py\n M veros/setups/global_4deg/global_4deg.py\n?? benchmarks/ad_demos/adjusted_basin.py\n?? benchmarks/ad_demos/adjusted_geometry_reference.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/chaotic_response.py\n?? benchmarks/ad_demos/feasibility.py\n?? benchmarks/ad_demos/finite_response.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/geometry_reference.py\n?? benchmarks/ad_demos/geometry_response.py\n?? benchmarks/ad_demos/geometry_setup.py\n?? benchmarks/ad_demos/grid_reference.py\n?? benchmarks/ad_demos/inverse.py\n?? benchmarks/ad_demos/m1.py\n?? benchmarks/ad_demos/m2.py\n?? benchmarks/ad_demos/observation_evidence.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/statistical_reference.py\n?? benchmarks/ad_demos/tracer_reference.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/chaotic-response-feasibility.md\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? test/ad_baseline_test.py\n?? test/ad_feasibility_test.py\n?? test/ad_finite_test.py\n?? test/ad_provenance_test.py\n?? test/ad_triage_test.py\n?? test/adjusted_geometry_reference_test.py\n?? test/adjustment_stability_test.py\n?? test/adjustment_test.py\n?? test/chaotic_response_test.py\n?? test/closure_fit_refinement_test.py\n?? test/control_objective_test.py\n?? test/cycle_reverse_test.py\n?? test/density_anomaly_test.py\n?? test/distributed/tke_energy_kernel.py\n?? test/distributed/tke_energy_mpi_test.py\n?? test/energy_projection_test.py\n?? test/friction_energy_test.py\n?? test/geometry_reference_initial_test.py\n?? test/geometry_reference_response_test.py\n?? test/geometry_reference_scope_test.py\n?? test/grid_reference_measure_test.py\n?? test/grid_reference_test.py\n?? test/neutral_policy_test.py\n?? test/ocean_adjustment_test.py\n?? test/optimization_progress_test.py\n?? test/partial_energy_test.py\n?? test/partial_friction_test.py\n?? test/partial_neutral_test.py\n?? test/pyom_compat_policy_test.py\n?? test/reference_alignment_verifier_test.py\n?? test/remapping_test.py\n?? test/research_geometry_setup_test.py\n?? test/scipy_jax_residual_test.py\n?? test/statistical_reference_test.py\n?? test/statistical_response_test.py\n?? test/tke_energy_policy_test.py\n?? test/tke_energy_test.py\n?? test/tracer_closure_test.py\n?? test/tracing_thread_context_test.py\n?? test/wet_geometry_test.py\n?? test/wgrid_advection_test.py\n?? test/wgrid_coupled_remapping_test.py\n?? test/wgrid_eke_diffusivity_test.py\n?? test/wgrid_energy_test.py\n?? test/wgrid_geometry_test.py\n?? test/wgrid_partial_coupled_test.py\n?? test/wgrid_public_turbulence_test.py\n?? test/wgrid_remapping_test.py\n?? test/wgrid_transport_test.py\n?? test/wgrid_turbulence_helpers.py\n?? test/wgrid_turbulence_settings_test.py\n?? test/wgrid_wet_geometry_test.py\n?? veros/adjustment.py\n?? veros/core/tke_energy.py\n?? veros/ocean_response.py\n?? veros/remapping.py\n?? veros/statistics.py\n?? veros/wet_geometry.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "ca6dd80606cc6a4d71300e7f76e45ebc3a1741950e617ed6fa4100b840a66030",
+      "veros/ocean_response.py": "02124e3e7e1efe8898e50683d8602c6adb2f2896c202c18fe521f542f196e1c9",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+      "veros/pyom_compat.py": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "a102a620b2f0bc53416ad9911fdae265bd6b5acde69e158e7c1d52ecd9f0712d",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "31eca9fbf5b13d497f2ba0a16bf1fcf6c72df655a5ed83cf25261b3c43600512",
+      "veros/remapping.py": "0e512bb95135632024a2129a0928de3e034b805ee5382b9ca3ca5fd6d5914e37",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ac07213987396a3adf8583d95443e0bba821683270871726d57d4296ca10ca5e",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/tke_energy.py": "4763828ff5a9374ca04f225bc51a6bdde29b2c4b1b098aafa5ac3c6c0febae9d",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+      "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+      "benchmarks/ad_demos/finite_response.py": "efff444b8865732d57b73a38b23c966567d76e09e7a4b267cf61315d3323f7c8",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/geometry_reference.py": "df48d4bb8295a6b37633350144f157dc07efffef612be1aee451137a8cbba142",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "3372f9c0f4175e6a445fc7844ea2c15815cb756222ce4564ff67aab36e76c68c",
+      "benchmarks/ad_demos/grid_reference.py": "f8ccdb0a13b0e158dad0436ad680103469c7f93d4f349440a8a0cc46baee49e5",
+      "benchmarks/ad_demos/inverse.py": "97ada7d3fc84a2159fe53051476f455d0e4f6eb7c29ead681769e18a88bf1436",
+      "benchmarks/ad_demos/m1.py": "bea29b8aaece42f459fc2b9de6cb8711b2d72b051fe089f4aa949173285fa742",
+      "benchmarks/ad_demos/m2.py": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859",
+      "benchmarks/ad_demos/observation_evidence.py": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2",
+      "benchmarks/ad_demos/provenance.py": "daa266f05c2e1b369a8b38180ffaff372f8ab1c2fe8c4f3c28adc8831c3f4edd",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "43ecfebaa83b22b40900ed3fbf8e300023d5a39bd446688af4284818a15da4e9",
+      "benchmarks/ad_demos/triage.py": "d61293c0a8b81a7330bd24707c3e588643aedbccf409fd99a65804f25974cd7a",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "212ecd328a39f347e84d71b55f9503e33122dfc054baac8d09826ecc44a8bf44",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "be453ba526831d0a79465fa5e5316c1c4891b8cdbe8c211712ddf97ff73be6f2",
+      "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "benchmarks/ad_demos/responses.py": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/sources/72a7fec76b5a1084b35e17f54700be88c74a5f5bf8a06d82f1ce536943dd2bf6.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "gpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cuda:0"
+    ],
+    "cpu_affinity": [
+      10,
+      11
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cuda,cpu",
+      "JAX_COMPILATION_CACHE_DIR": ".cache/optimization-debug/resume/jax-gpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "evaluations": [
+    {
+      "controls": [
+        0.09432406383416209,
+        0.03618197128901833,
+        0.22387714139852394,
+        -0.12420803876706857
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6395130320602,
+          "amoc": 14.984803546512373
+        },
+        {
+          "step": 2400,
+          "heat": 1239.728028061229,
+          "amoc": 16.38782048629978
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9404511275065,
+          "amoc": 11.954391495620513
+        }
+      ],
+      "step": 3600,
+      "value": -0.0002487474723551486,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-1-final.npz",
+        "sha256": "314f74dac250e5297b7a111bda795163c61aaf737ea66f7bee5d9970c3c2c462"
+      }
+    },
+    {
+      "controls": [
+        0.09388672263355612,
+        0.03637467793299691,
+        0.2245235377904874,
+        -0.12340825099663286
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6242158688535,
+          "amoc": 14.984924675967347
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7090228290263,
+          "amoc": 16.387734727047594
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9199109856354,
+          "amoc": 11.954140320244006
+        }
+      ],
+      "step": 3600,
+      "value": 2.4279041515029576e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-2-final.npz",
+        "sha256": "4e634840d6541e9583f0f9b07fbfd1de2a35eba6129189f51c7f31e679de646b"
+      }
+    },
+    {
+      "controls": [
+        0.09403854336253586,
+        0.03662036942097019,
+        0.2241725866160038,
+        -0.12384993122978369
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.630610685522,
+          "amoc": 14.984876457614446
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7170844696589,
+          "amoc": 16.38773963707146
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9294495778022,
+          "amoc": 11.954164557947136
+        }
+      ],
+      "step": 3600,
+      "value": -2.1809798978367212e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-3-final.npz",
+        "sha256": "c995fb7e6c1f60d565d11592119eac418efb90c71e23e48671e28423b76047e4"
+      }
+    },
+    {
+      "controls": [
+        0.09393828542461012,
+        0.03645812199852899,
+        0.22440434443526072,
+        -0.12355825861237603
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6264006435672,
+          "amoc": 14.984916671071252
+        },
+        {
+          "step": 2400,
+          "heat": 1239.711775195499,
+          "amoc": 16.387735923215892
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9231847239546,
+          "amoc": 11.954150256390353
+        }
+      ],
+      "step": 3600,
+      "value": -7.508242195086723e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-4-final.npz",
+        "sha256": "aa5ced91a97704569d756e30f2a57daeba1a7b607f3e22b7bb039c1892c5c54e"
+      }
+    },
+    {
+      "controls": [
+        0.0939055537077716,
+        0.0364051522606808,
+        0.22448000758445347,
+        -0.12346303477554016
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6250155388075,
+          "amoc": 14.984923600803933
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7100380253455,
+          "amoc": 16.387735226251625
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9211097988932,
+          "amoc": 11.954142248715982
+        }
+      ],
+      "step": 3600,
+      "value": 4.99432175615766e-07,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-5-final.npz",
+        "sha256": "15d83aa73927492014f572c0ddeff1c6fc3ce08ca613cc09130c273fd62e3e02"
+      }
+    },
+    {
+      "controls": [
+        0.0939845383997847,
+        0.03704708597835279,
+        0.22413624896017306,
+        -0.12382797157539199
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6299011361066,
+          "amoc": 14.984901366237088
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7161408005006,
+          "amoc": 16.387755759848943
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9295074567112,
+          "amoc": 11.95416162992532
+        }
+      ],
+      "step": 3600,
+      "value": -1.888177716224959e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-6-final.npz",
+        "sha256": "6e3c6c4413304b777d6b91504dd030c3af48f252c7f7f8ab420c0c886761e750"
+      }
+    },
+    {
+      "controls": [
+        0.09394181917412056,
+        0.036699893242042654,
+        0.22432217235710405,
+        -0.12363059386701998
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6272806175966,
+          "amoc": 14.984925324019116
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7128253384303,
+          "amoc": 16.387741022182865
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9249015713567,
+          "amoc": 11.954150004744934
+        }
+      ],
+      "step": 3600,
+      "value": -7.256596775917501e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-7-final.npz",
+        "sha256": "f61841a00f735c21bf9451dc34b6d12f1e1a0144d811d82cd2129be84b567e15"
+      }
+    },
+    {
+      "controls": [
+        0.09399025599031766,
+        0.03656515562964639,
+        0.22420487852902338,
+        -0.12384755889087895
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.628824974957,
+          "amoc": 14.984896648231805
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7151814610725,
+          "amoc": 16.387740790983322
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9273829826316,
+          "amoc": 11.954142814659548
+        }
+      ],
+      "step": 3600,
+      "value": -6.651139017321839e-08,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-8-final.npz",
+        "sha256": "840d5fe2d864af3fa248eea79c9c3c8ce2b6756621f73f304ca585d38fbbcdc9"
+      }
+    },
+    {
+      "controls": [
+        0.09396771025024102,
+        0.03672151700531237,
+        0.224222951493876,
+        -0.12378488288433272
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6284029247888,
+          "amoc": 14.984908849796396
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7145882731754,
+          "amoc": 16.387745861291574
+        },
+        {
+          "step": 3600,
+          "heat": 1210.927026450584,
+          "amoc": 11.954143718773302
+        }
+      ],
+      "step": 3600,
+      "value": -9.70625144702808e-07,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-9-final.npz",
+        "sha256": "df747a3b2ae662d4bb94b3956a0f962d98a2aecd1cb42687bc820c6514e30245"
+      }
+    },
+    {
+      "controls": [
+        0.09389344469073196,
+        0.03769253073210016,
+        0.22413898027601994,
+        -0.12370110242772483
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6284322644879,
+          "amoc": 14.984956432771549
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7141474252442,
+          "amoc": 16.38778455034337
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9286292808677,
+          "amoc": 11.954197213434652
+        }
+      ],
+      "step": 3600,
+      "value": -5.446528649422078e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-10-final.npz",
+        "sha256": "2791c555c1b7be7bd0041c72b5e8c098176b97579419bb67e5f0c92551327eca"
+      }
+    },
+    {
+      "controls": [
+        0.09396028369429012,
+        0.03681861837799115,
+        0.2242145543720904,
+        -0.12377650483867193
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6284030625475,
+          "amoc": 14.984914539794344
+        },
+        {
+          "step": 2400,
+          "heat": 1239.714573407581,
+          "amoc": 16.387750410537993
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9271927492032,
+          "amoc": 11.954144631312376
+        }
+      ],
+      "step": 3600,
+      "value": -1.8831642183414488e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-11-final.npz",
+        "sha256": "1b6b6055f5616c4aa1617be88615fecb05eb07817607aaefa34a48f7e438cbdf"
+      }
+    },
+    {
+      "controls": [
+        0.09396408933400588,
+        0.03676886007242326,
+        0.2242188573653455,
+        -0.12378079805662087
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6284040672638,
+          "amoc": 14.984911993421829
+        },
+        {
+          "step": 2400,
+          "heat": 1239.714585422894,
+          "amoc": 16.387747578110158
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9271193625334,
+          "amoc": 11.95414378532648
+        }
+      ],
+      "step": 3600,
+      "value": -1.0371783218943165e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-12-final.npz",
+        "sha256": "2b89f629cd48b1e5370e8d36f5082242aa3d2c02fcb44c99b3bbfd3b90d0c139"
+      }
+    },
+    {
+      "controls": [
+        0.09393960190941156,
+        0.03679740353694032,
+        0.22424263778887704,
+        -0.12374709978987194
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6276118975295,
+          "amoc": 14.984925591462284
+        },
+        {
+          "step": 2400,
+          "heat": 1239.7135392223768,
+          "amoc": 16.38774779308475
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9260484439667,
+          "amoc": 11.954142469006513
+        }
+      ],
+      "step": 3600,
+      "value": 2.7914164490994153e-07,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-13-final.npz",
+        "sha256": "15db55f75f8c69c6ededa9516bbf601b96c053d5b685d3e1d0e5d57c0d0c8547"
+      }
+    },
+    {
+      "controls": [
+        0.09380184230098439,
+        0.0368918380995884,
+        0.22435951203958704,
+        -0.12360341881910289
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6230187578544,
+          "amoc": 14.984998171209686
+        },
+        {
+          "step": 2400,
+          "heat": 1239.708243208475,
+          "amoc": 16.38777443322598
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9207109446818,
+          "amoc": 11.954138766119382
+        }
+      ],
+      "step": 3600,
+      "value": 3.9820287760505835e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-14-final.npz",
+        "sha256": "ed4c206d5ded009f6337f43eebeda33f47894f5fbf2cf567f687833db87c2101"
+      }
+    },
+    {
+      "controls": [
+        0.09318529913229562,
+        0.03691096821751964,
+        0.22489119033864807,
+        -0.12306259100597236
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.601407366828,
+          "amoc": 14.98522830551915
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6827921195343,
+          "amoc": 16.387876265570682
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8934069178829,
+          "amoc": 11.954098610257697
+        }
+      ],
+      "step": 3600,
+      "value": 4.413789046076033e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-15-final.npz",
+        "sha256": "46ce635db0b37731fdeb447aa72a45e3134a12252910c6b7691ad3e43f87ae89"
+      }
+    },
+    {
+      "controls": [
+        0.09384956536163125,
+        0.03628352842455315,
+        0.22441150865544993,
+        -0.12354465325433309
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6228492065784,
+          "amoc": 14.985011208898849
+        },
+        {
+          "step": 2400,
+          "heat": 1239.708465262858,
+          "amoc": 16.387894970563224
+        },
+        {
+          "step": 3600,
+          "heat": 1210.9197086572547,
+          "amoc": 11.954363105054979
+        }
+      ],
+      "step": 3600,
+      "value": -0.00022035690682109532,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-16-final.npz",
+        "sha256": "93ac90ca0025a4b86a3f3a493198808b7a059a14d4a65590f597a85c57e78c2b"
+      }
+    },
+    {
+      "controls": [
+        0.09344323064148127,
+        0.03666733624350699,
+        0.22470493215629286,
+        -0.12324977355078645
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.609721242204,
+          "amoc": 14.98515667971062
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6928218188716,
+          "amoc": 16.38787583975874
+        },
+        {
+          "step": 3600,
+          "heat": 1210.903863024945,
+          "amoc": 11.954252319748633
+        }
+      ],
+      "step": 3600,
+      "value": -0.00010957160047553316,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-17-final.npz",
+        "sha256": "c2f9ceb03d04548e2d1132eb7d7d7c568202e652803981094f79224cb1b222e6"
+      }
+    },
+    {
+      "controls": [
+        0.09326641003692752,
+        0.03683435404241628,
+        0.2248326183180616,
+        -0.12312145370789315
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6040148001048,
+          "amoc": 14.985205805140886
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6858905393954,
+          "amoc": 16.387877864608573
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8965978193041,
+          "amoc": 11.954173385740123
+        }
+      ],
+      "step": 3600,
+      "value": -3.0637591965643196e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-18-final.npz",
+        "sha256": "a0dd0130ba6c1490aa75263fab2fcaad9f812828c6ac6d44b03c826b2e36ce91"
+      }
+    },
+    {
+      "controls": [
+        0.09321428779948147,
+        0.03688358666094757,
+        0.22487025696576943,
+        -0.12308362826703344
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6023382951205,
+          "amoc": 14.985220117041424
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6838991303164,
+          "amoc": 16.387876817061453
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8946210728307,
+          "amoc": 11.954109070288666
+        }
+      ],
+      "step": 3600,
+      "value": 3.3677859491376694e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-19-final.npz",
+        "sha256": "14f6a519f0abfcf73ffeee751772012bcc6e382c366d9ef36c6a4920fee606a2"
+      }
+    },
+    {
+      "controls": [
+        0.09329143084226477,
+        0.03656719500152068,
+        0.22482835719461144,
+        -0.1231662247373597
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6041765241723,
+          "amoc": 14.985206083099646
+        },
+        {
+          "step": 2400,
+          "heat": 1239.686359032177,
+          "amoc": 16.38789851711653
+        },
+        {
+          "step": 3600,
+          "heat": 1210.896593291209,
+          "amoc": 11.95421631249233
+        }
+      ],
+      "step": 3600,
+      "value": -7.356434417182811e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-20-final.npz",
+        "sha256": "30f268dbe9449e2b44f9bf0fd9f63a949b7c525b7f2abc065a8af1bcdc3dc228"
+      }
+    },
+    {
+      "controls": [
+        0.09325162342175759,
+        0.036730459702747846,
+        0.2248499783512247,
+        -0.12312360323439511
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6032278056832,
+          "amoc": 14.985213586541537
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6850698095952,
+          "amoc": 16.387887282415587
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8955591984766,
+          "amoc": 11.9541345335351
+        }
+      ],
+      "step": 3600,
+      "value": 8.214613057333509e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-21-final.npz",
+        "sha256": "a914769cfb373d2e81b5f10b14e63b16a10661e04821b4fd5f4f0948694b508c"
+      }
+    },
+    {
+      "controls": [
+        0.09327066400672773,
+        0.03650978961189891,
+        0.22482817275656442,
+        -0.12320918882225954
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6033791064522,
+          "amoc": 14.985210395770245
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6855280652305,
+          "amoc": 16.387887385591547
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8956721808438,
+          "amoc": 11.954189594914897
+        }
+      ],
+      "step": 3600,
+      "value": -4.684676673960553e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-22-final.npz",
+        "sha256": "60bc87c4aa368d48137c438025a2641f11e2a76beabc59d1c51c9679591d6b19"
+      }
+    },
+    {
+      "controls": [
+        0.09325444436905078,
+        0.03669776644797417,
+        0.22484674775545624,
+        -0.12313628311964028
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6032502579937,
+          "amoc": 14.985213204880383
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6851281285885,
+          "amoc": 16.387887503628683
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8955673463122,
+          "amoc": 11.954135858171206
+        }
+      ],
+      "step": 3600,
+      "value": 6.8899769516406195e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-23-final.npz",
+        "sha256": "1730c75863502dba9bbae0c0a7689c13a5535d02a201ed33c45acb89ab014007"
+      }
+    },
+    {
+      "controls": [
+        0.0932713948930041,
+        0.036491172612411756,
+        0.22480833701291217,
+        -0.1232492286168713
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.603410727677,
+          "amoc": 14.985213789084161
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6856903022417,
+          "amoc": 16.387879459844907
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8958322939616,
+          "amoc": 11.954185767021361
+        }
+      ],
+      "step": 3600,
+      "value": -4.301887320323772e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-24-final.npz",
+        "sha256": "acc0adefcd440d683f209ff595e19eb85e0e755066fe7454a2d078bbb8df1044"
+      }
+    },
+    {
+      "controls": [
+        0.09325750147361427,
+        0.03666050630432171,
+        0.22483982020226428,
+        -0.12315665335692384
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.6032794477997,
+          "amoc": 14.985213507720522
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6852786501056,
+          "amoc": 16.38788785965919
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8956526269264,
+          "amoc": 11.954183872454308
+        }
+      ],
+      "step": 3600,
+      "value": -4.112430615066387e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-25-final.npz",
+        "sha256": "8f626bcc80c64efb42b6f54c1c62441cd7e13c1b8b5c60c6c46a84eba29cb9b6"
+      }
+    },
+    {
+      "controls": [
+        0.09325475007950713,
+        0.036694040433608924,
+        0.22484605500013705,
+        -0.12313832014336863
+      ],
+      "status": "completed",
+      "observations": [
+        {
+          "step": 1200,
+          "heat": 1212.603253177074,
+          "amoc": 14.985213247590316
+        },
+        {
+          "step": 2400,
+          "heat": 1239.6851365096672,
+          "amoc": 16.38788755331883
+        },
+        {
+          "step": 3600,
+          "heat": 1210.8955728590672,
+          "amoc": 11.954135984301242
+        }
+      ],
+      "step": 3600,
+      "value": 6.763846915447402e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/trial-26-final.npz",
+        "sha256": "e7ae7740565501f1f387bac8883da09e703a78889a3b8adbc4647aa4bd0f0e04"
+      }
+    }
+  ],
+  "gradients": [
+    {
+      "controls": [
+        0.09432406383416209,
+        0.03618197128901833,
+        0.22387714139852394,
+        -0.12420803876706857
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-1-physical-cotangent.npz",
+        "sha256": "d18c030e10f49ed64db2253b5078d6e19b0692daafba382b76595fa009f46a6e",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.12583690344545914,
+        -0.08323513317690703,
+        1.2409468382459448,
+        0.5899768562261143,
+        -0.32336766481028034,
+        -0.006616664282426779,
+        3.648638505352247,
+        -2.1014256970065355,
+        -0.8091928253147174,
+        0.029312037713338568,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": -0.0002487474723551486,
+      "gradient": [
+        1.2409468382459448,
+        0.5899768562261143,
+        3.648638505352247,
+        -2.1014256970065355
+      ]
+    },
+    {
+      "controls": [
+        0.09388672263355612,
+        0.03637467793299691,
+        0.2245235377904874,
+        -0.12340825099663286
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-2-physical-cotangent.npz",
+        "sha256": "7a184dc762ae28ec9065356102c2c87ad76347bf77a089d47e81a2a9edea4e01",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.9275445828167936,
+        -0.41891063234742615,
+        1.517427839387096,
+        0.6446114420933053,
+        -0.32587775115540235,
+        -0.007076952460547671,
+        3.919777958061061,
+        -2.2289207325384925,
+        -0.9356486241427863,
+        0.12372719265056904,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 2.4279041515029576e-06,
+      "gradient": [
+        1.517427839387096,
+        0.6446114420933053,
+        3.919777958061061,
+        -2.2289207325384925
+      ]
+    },
+    {
+      "controls": [
+        0.0939055537077716,
+        0.0364051522606808,
+        0.22448000758445347,
+        -0.12346303477554016
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-3-physical-cotangent.npz",
+        "sha256": "916d9ad9d46042545fb3268349be784d91caddd0d61e67459215ca73a1d80efe",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        -0.026347373655945902,
+        -0.02195546395919966,
+        1.19142941541096,
+        0.5778116727149408,
+        -0.3240974702413152,
+        -0.006719315245517174,
+        3.533229391442148,
+        -2.0525668071459364,
+        -0.783295820151893,
+        0.00998357593090284,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 4.99432175615766e-07,
+      "gradient": [
+        1.19142941541096,
+        0.5778116727149408,
+        3.533229391442148,
+        -2.0525668071459364
+      ]
+    },
+    {
+      "controls": [
+        0.09394181917412056,
+        0.036699893242042654,
+        0.22432217235710405,
+        -0.12363059386701998
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-4-physical-cotangent.npz",
+        "sha256": "ecb07c98387b9003e0049d67e9661235c6f0c4a309cff2fc74a7a1165198af4d",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.6645084873946323,
+        -0.3060776841838587,
+        1.4424961775269427,
+        0.6321399756570266,
+        -0.31842482153627805,
+        -0.00830710679315385,
+        3.8851731029620002,
+        -2.2043485308200403,
+        -0.8848250518085973,
+        0.09890566666428625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": -7.256596775917501e-06,
+      "gradient": [
+        1.4424961775269427,
+        0.6321399756570266,
+        3.8851731029620002,
+        -2.2043485308200403
+      ]
+    },
+    {
+      "controls": [
+        0.09399025599031766,
+        0.03656515562964639,
+        0.22420487852902338,
+        -0.12384755889087895
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-5-physical-cotangent.npz",
+        "sha256": "e82e954a7b2c8b806aa598ca69ecd000b74e7443883cef4bcde424efcec40d87",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.8078972590868081,
+        -0.3637596038047748,
+        1.4800343974816492,
+        0.635868669492865,
+        -0.3202883688748132,
+        -0.008275540390866623,
+        3.8922369359356432,
+        -2.17522759566917,
+        -0.9074133929767342,
+        0.1170136168864145,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": -6.651138839686155e-08,
+      "gradient": [
+        1.4800343974816492,
+        0.635868669492865,
+        3.8922369359356432,
+        -2.17522759566917
+      ]
+    },
+    {
+      "controls": [
+        0.09396771025024102,
+        0.03672151700531237,
+        0.224222951493876,
+        -0.12378488288433272
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-6-physical-cotangent.npz",
+        "sha256": "29863fab9c48866f8ad53fe21b24ada1698ba9f64b8598939821bb8daf44e78a",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.4647950478467662,
+        -0.22298702665417577,
+        1.3753329583148233,
+        0.6175418858607564,
+        -0.3180356933966564,
+        -0.008566846657519231,
+        3.768184889369333,
+        -2.149810161668497,
+        -0.8551275945274474,
+        0.07655681713419331,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": -9.706251429264512e-07,
+      "gradient": [
+        1.3753329583148233,
+        0.6175418858607564,
+        3.768184889369333,
+        -2.149810161668497
+      ]
+    },
+    {
+      "controls": [
+        0.09396408933400588,
+        0.03676886007242326,
+        0.2242188573653455,
+        -0.12378079805662087
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-7-physical-cotangent.npz",
+        "sha256": "56d87d62b8df4f4adaa38b5a00c6a89841462fb37ee875eafa3ff5669ff8e82e",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.7472795337322079,
+        -0.34037620636163757,
+        1.4738497212651935,
+        0.6363722883372323,
+        -0.31861846390790305,
+        -0.00863940694484371,
+        3.9315107968014478,
+        -2.2116656627804585,
+        -0.902340385200009,
+        0.1073560561047561,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": -1.0371783201179596e-06,
+      "gradient": [
+        1.4738497212651935,
+        0.6363722883372323,
+        3.9315107968014478,
+        -2.2116656627804585
+      ]
+    },
+    {
+      "controls": [
+        0.09393960190941156,
+        0.03679740353694032,
+        0.22424263778887704,
+        -0.12374709978987194
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-8-physical-cotangent.npz",
+        "sha256": "31fa3fa7548c6a30fe68953e9f831215ff18d4a323bf67a8c50351bb706d24b3",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.5193600538878453,
+        -0.24589004926298716,
+        1.3981007552021367,
+        0.6216577382819065,
+        -0.31727390432027786,
+        -0.008443393150735888,
+        3.8131172760527607,
+        -2.1717456983744623,
+        -0.8646378716371961,
+        0.08317890433120557,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 2.7914164668629837e-07,
+      "gradient": [
+        1.3981007552021367,
+        0.6216577382819065,
+        3.8131172760527607,
+        -2.1717456983744623
+      ]
+    },
+    {
+      "controls": [
+        0.09380184230098439,
+        0.0368918380995884,
+        0.22435951203958704,
+        -0.12360341881910289
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-9-physical-cotangent.npz",
+        "sha256": "69da4024a469ffcb1ecfc95c035c84eeda0af9e122e6e18c7a16d8ecdb99608c",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.40599172930441835,
+        -0.2034738527955609,
+        1.3973984153504686,
+        0.6133165324950652,
+        -0.31867340801759053,
+        -0.008376491363059534,
+        3.7772597987482097,
+        -2.1493818108806133,
+        -0.8589421390469052,
+        0.06760834507522061,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 3.9820287760505835e-06,
+      "gradient": [
+        1.3973984153504686,
+        0.6133165324950652,
+        3.7772597987482097,
+        -2.1493818108806133
+      ]
+    },
+    {
+      "controls": [
+        0.09318529913229562,
+        0.03691096821751964,
+        0.22489119033864807,
+        -0.12306259100597236
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-10-physical-cotangent.npz",
+        "sha256": "cee1dfcb68177a2b0dc95ec24395b78687c3f866fb2b38901f4fbd4ba8e27957",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        1.243151925339013,
+        -0.5209790998073034,
+        2.8455602317074122,
+        1.0258433511914922,
+        -0.32064546743670497,
+        -0.004293338671144628,
+        6.188247963579711,
+        -3.480249052660137,
+        -0.945765536093077,
+        0.11233903584963843,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 4.413789046253669e-05,
+      "gradient": [
+        2.8455602317074122,
+        1.0258433511914922,
+        6.188247963579711,
+        -3.480249052660137
+      ]
+    },
+    {
+      "controls": [
+        0.09321428779948147,
+        0.03688358666094757,
+        0.22487025696576943,
+        -0.12308362826703344
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-11-physical-cotangent.npz",
+        "sha256": "a0671a51640b57ef7730ecfda56f947fe505da903b7cce3cb40422e346caa2f3",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        -1.8721549121665286,
+        0.5804777279121556,
+        -5.363878370125683,
+        -1.288961507949886,
+        -0.34752779457289806,
+        -0.0036492143770262544,
+        -7.380811475126145,
+        4.079628848241876,
+        -0.5343526470053434,
+        -0.009609023863240578,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 3.367785949315305e-05,
+      "gradient": [
+        -5.363878370125683,
+        -1.288961507949886,
+        -7.380811475126145,
+        4.079628848241876
+      ]
+    },
+    {
+      "controls": [
+        0.09325162342175759,
+        0.036730459702747846,
+        0.2248499783512247,
+        -0.12312360323439511
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-12-physical-cotangent.npz",
+        "sha256": "c9e651f344da966604a77aee871004f4b1a5ff14a57335678038081de0df7069",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.6024804710119035,
+        -0.2765554325061523,
+        1.557873775943694,
+        0.6721335779579508,
+        -0.32487174290571347,
+        -0.005419998084774628,
+        4.091267907746005,
+        -2.3328094282510468,
+        -0.8502699170476836,
+        0.07352492910102695,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 8.214613057333509e-06,
+      "gradient": [
+        1.557873775943694,
+        0.6721335779579508,
+        4.091267907746005,
+        -2.3328094282510468
+      ]
+    },
+    {
+      "controls": [
+        0.09325444436905078,
+        0.03669776644797417,
+        0.22484674775545624,
+        -0.12313628311964028
+      ],
+      "status": "completed",
+      "forward_step": 3600,
+      "physical_initial_cotangent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/gradient-13-physical-cotangent.npz",
+        "sha256": "a41253bbfd99b614e3de734e2659ef50fa6fc0e03a407a620d6c52e81601d9cd",
+        "float0_variables": [
+          "tau",
+          "taup1",
+          "taum1",
+          "itt",
+          "kbot",
+          "maskT",
+          "maskU",
+          "maskV",
+          "maskW",
+          "maskZ",
+          "land_map",
+          "isle",
+          "isle_boundary_mask",
+          "line_dir_south_mask",
+          "line_dir_north_mask",
+          "line_dir_east_mask",
+          "line_dir_west_mask"
+        ]
+      },
+      "full_control_gradient": [
+        0.5689114090621443,
+        -0.26187564106619077,
+        1.564578981864583,
+        0.6765973354628619,
+        -0.32196735016502986,
+        -0.006937415313064315,
+        4.111479264899399,
+        -2.3400259966336296,
+        -0.8515705708908579,
+        0.07314841563267387,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkpoint_statistics": {
+        "ram_saves": 3525,
+        "disk_saves": 0,
+        "ram_restores": 3674,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 84,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 5303512032,
+        "peak_disk_bytes": 0,
+        "forward_steps": 3600,
+        "recomputed_steps": 7116,
+        "reverse_steps": 3600,
+        "state_bytes": 63137048,
+        "adjoint_bytes": 62690312,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 63137064,
+          "output_bytes": 63138568,
+          "alias_bytes": 0,
+          "temporary_bytes": 34965480,
+          "generated_code_bytes": 745641
+        },
+        "reverse_memory": {
+          "argument_bytes": 111466248,
+          "output_bytes": 63113756,
+          "alias_bytes": 0,
+          "temporary_bytes": 744606976,
+          "generated_code_bytes": 1031411
+        },
+        "memory_profile_signatures": 2
+      },
+      "ordinary_endpoint_changed_fields": [],
+      "value": 6.8899769516406195e-06,
+      "gradient": [
+        1.564578981864583,
+        0.6765973354628619,
+        4.111479264899399,
+        -2.3400259966336296
+      ]
+    },
+    {
+      "controls": [
+        0.09325475007950713,
+        0.036694040433608924,
+        0.22484605500013705,
+        -0.12313832014336863
+      ],
+      "status": "running",
+      "forward_step": 3600
+    }
+  ],
+  "progress": [
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "value": -1.328238083127573,
+      "gradient": [
+        1.7014218424508296,
+        0.6492987206203835,
+        4.020397856371124,
+        -2.229205437887478
+      ]
+    },
+    {
+      "stage": "feasibility",
+      "start": 0,
+      "iteration": 1,
+      "controls": [
+        0.09243151365599014,
+        0.03527382925529495,
+        0.2184123008720693,
+        -0.12110390717524755
+      ],
+      "control_norm": 0.2686222575521461,
+      "slack_sv": -0.031139153298132882
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09243151365599014,
+        0.03527382925529495,
+        0.2184123008720693,
+        -0.12110390717524755
+      ],
+      "value": -0.031139153298132882,
+      "gradient": [
+        1.3463959942882797,
+        0.6366782775303614,
+        3.8258825203926294,
+        -2.163799648714603
+      ]
+    },
+    {
+      "stage": "feasibility",
+      "start": 0,
+      "iteration": 2,
+      "controls": [
+        0.09418497701322918,
+        0.036102985761639235,
+        0.22339482089054893,
+        -0.1239218608034085
+      ],
+      "control_norm": 0.27465634720790166,
+      "slack_sv": -0.002822128399939672
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09418497701322918,
+        0.036102985761639235,
+        0.22339482089054893,
+        -0.1239218608034085
+      ],
+      "value": -0.0028221283999378954,
+      "gradient": [
+        1.3910141782356185,
+        0.6198702468514472,
+        3.7817069691724474,
+        -2.147271727797774
+      ]
+    },
+    {
+      "stage": "feasibility",
+      "start": 0,
+      "iteration": 3,
+      "controls": [
+        0.0943652386795446,
+        0.03618341794956765,
+        0.2238853570264281,
+        -0.12420036500820356
+      ],
+      "control_norm": 0.2752533773899653,
+      "slack_sv": -0.00022319062443898474
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.0943652386795446,
+        0.03618341794956765,
+        0.2238853570264281,
+        -0.12420036500820356
+      ],
+      "value": -0.00022319062443898474,
+      "gradient": [
+        -0.13962520089387045,
+        0.3063603761726862,
+        1.914068664725467,
+        -1.3687758315119951
+      ]
+    },
+    {
+      "stage": "feasibility",
+      "start": 0,
+      "iteration": 4,
+      "controls": [
+        0.0943652386795446,
+        0.03618341794956765,
+        0.2238853570264281,
+        -0.12420036500820356
+      ],
+      "control_norm": 0.2752533773899653,
+      "slack_sv": -0.00022319062443898474
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 1,
+      "controls": [
+        -0.014743632211534838,
+        0.03234992452337331,
+        0.20211483485553744,
+        -0.14453499304319756
+      ],
+      "control_norm": 0.25100729668703914,
+      "slack_sv": -0.19554162356839022
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09432406383416209,
+        0.03618197128901833,
+        0.22387714139852394,
+        -0.12420803876706857
+      ],
+      "value": -0.0002487474723551486,
+      "gradient": [
+        1.2409468382459448,
+        0.5899768562261143,
+        3.648638505352247,
+        -2.1014256970065355
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 2,
+      "controls": [
+        0.09388672263355612,
+        0.03637467793299691,
+        0.2245235377904874,
+        -0.12340825099663286
+      ],
+      "control_norm": 0.2752784941066118,
+      "slack_sv": 2.4279041515029576e-06
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09388672263355612,
+        0.03637467793299691,
+        0.2245235377904874,
+        -0.12340825099663286
+      ],
+      "value": 2.4279041515029576e-06,
+      "gradient": [
+        1.517427839387096,
+        0.6446114420933053,
+        3.919777958061061,
+        -2.2289207325384925
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 3,
+      "controls": [
+        0.09403854336253586,
+        0.03662036942097019,
+        0.2241725866160038,
+        -0.12384993122978369
+      ],
+      "control_norm": 0.27527523163192097,
+      "slack_sv": -2.1809798978367212e-05
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.0939055537077716,
+        0.0364051522606808,
+        0.22448000758445347,
+        -0.12346303477554016
+      ],
+      "value": 4.99432175615766e-07,
+      "gradient": [
+        1.19142941541096,
+        0.5778116727149408,
+        3.533229391442148,
+        -2.0525668071459364
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 4,
+      "controls": [
+        0.0939845383997847,
+        0.03704708597835279,
+        0.22413624896017306,
+        -0.12382797157539199
+      ],
+      "control_norm": 0.275274417046192,
+      "slack_sv": -1.888177716224959e-05
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09394181917412056,
+        0.036699893242042654,
+        0.22432217235710405,
+        -0.12363059386701998
+      ],
+      "value": -7.256596775917501e-06,
+      "gradient": [
+        1.4424961775269427,
+        0.6321399756570266,
+        3.8851731029620002,
+        -2.2043485308200403
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 5,
+      "controls": [
+        0.09399025599031766,
+        0.03656515562964639,
+        0.22420487852902338,
+        -0.12384755889087895
+      ],
+      "control_norm": 0.27527663218440745,
+      "slack_sv": -6.651139017321839e-08
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09399025599031766,
+        0.03656515562964639,
+        0.22420487852902338,
+        -0.12384755889087895
+      ],
+      "value": -6.651138839686155e-08,
+      "gradient": [
+        1.4800343974816492,
+        0.635868669492865,
+        3.8922369359356432,
+        -2.17522759566917
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 6,
+      "controls": [
+        0.09396771025024102,
+        0.03672151700531237,
+        0.224222951493876,
+        -0.12378488288433272
+      ],
+      "control_norm": 0.27527627865139004,
+      "slack_sv": -9.70625144702808e-07
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09396771025024102,
+        0.03672151700531237,
+        0.224222951493876,
+        -0.12378488288433272
+      ],
+      "value": -9.706251429264512e-07,
+      "gradient": [
+        1.3753329583148233,
+        0.6175418858607564,
+        3.768184889369333,
+        -2.149810161668497
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 7,
+      "controls": [
+        0.09389344469073196,
+        0.03769253073210016,
+        0.22413898027601994,
+        -0.12370110242772483
+      ],
+      "control_norm": 0.27527613599782014,
+      "slack_sv": -5.446528649422078e-05
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09396408933400588,
+        0.03676886007242326,
+        0.2242188573653455,
+        -0.12378079805662087
+      ],
+      "value": -1.0371783201179596e-06,
+      "gradient": [
+        1.4738497212651935,
+        0.6363722883372323,
+        3.9315107968014478,
+        -2.2116656627804585
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 8,
+      "controls": [
+        0.09393960190941156,
+        0.03679740353694032,
+        0.22424263778887704,
+        -0.12374709978987194
+      ],
+      "control_norm": 0.27527586712764557,
+      "slack_sv": 2.7914164490994153e-07
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09393960190941156,
+        0.03679740353694032,
+        0.22424263778887704,
+        -0.12374709978987194
+      ],
+      "value": 2.7914164668629837e-07,
+      "gradient": [
+        1.3981007552021367,
+        0.6216577382819065,
+        3.8131172760527607,
+        -2.1717456983744623
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 9,
+      "controls": [
+        0.09380184230098439,
+        0.0368918380995884,
+        0.22435951203958704,
+        -0.12360341881910289
+      ],
+      "control_norm": 0.2752722091382222,
+      "slack_sv": 3.9820287760505835e-06
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09380184230098439,
+        0.0368918380995884,
+        0.22435951203958704,
+        -0.12360341881910289
+      ],
+      "value": 3.9820287760505835e-06,
+      "gradient": [
+        1.3973984153504686,
+        0.6133165324950652,
+        3.7772597987482097,
+        -2.1493818108806133
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 10,
+      "controls": [
+        0.09318529913229562,
+        0.03691096821751964,
+        0.22489119033864807,
+        -0.12306259100597236
+      ],
+      "control_norm": 0.27525691334854324,
+      "slack_sv": 4.413789046076033e-05
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09318529913229562,
+        0.03691096821751964,
+        0.22489119033864807,
+        -0.12306259100597236
+      ],
+      "value": 4.413789046253669e-05,
+      "gradient": [
+        2.8455602317074122,
+        1.0258433511914922,
+        6.188247963579711,
+        -3.480249052660137
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 11,
+      "controls": [
+        0.09384956536163125,
+        0.03628352842455315,
+        0.22441150865544993,
+        -0.12354465325433309
+      ],
+      "control_norm": 0.27522362165746406,
+      "slack_sv": -0.00022035690682109532
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09321428779948147,
+        0.03688358666094757,
+        0.22487025696576943,
+        -0.12308362826703344
+      ],
+      "value": 3.367785949315305e-05,
+      "gradient": [
+        -5.363878370125683,
+        -1.288961507949886,
+        -7.380811475126145,
+        4.079628848241876
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 12,
+      "controls": [
+        0.09329143084226477,
+        0.03656719500152068,
+        0.22482835719461144,
+        -0.1231662247373597
+      ],
+      "control_norm": 0.2752420024882792,
+      "slack_sv": -7.356434417182811e-05
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09325162342175759,
+        0.036730459702747846,
+        0.2248499783512247,
+        -0.12312360323439511
+      ],
+      "value": 8.214613057333509e-06,
+      "gradient": [
+        1.557873775943694,
+        0.6721335779579508,
+        4.091267907746005,
+        -2.3328094282510468
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 13,
+      "controls": [
+        0.09327066400672773,
+        0.03650978961189891,
+        0.22482817275656442,
+        -0.12320918882225954
+      ],
+      "control_norm": 0.27524642227839363,
+      "slack_sv": -4.684676673960553e-05
+    },
+    {
+      "stage": "evaluation",
+      "controls": [
+        0.09325444436905078,
+        0.03669776644797417,
+        0.22484674775545624,
+        -0.12313628311964028
+      ],
+      "value": 6.8899769516406195e-06,
+      "gradient": [
+        1.564578981864583,
+        0.6765973354628619,
+        4.111479264899399,
+        -2.3400259966336296
+      ]
+    },
+    {
+      "stage": "cost",
+      "start": null,
+      "iteration": 14,
+      "controls": [
+        0.0932713948930041,
+        0.036491172612411756,
+        0.22480833701291217,
+        -0.1232492286168713
+      ],
+      "control_norm": 0.27524592554492144,
+      "slack_sv": -4.301887320323772e-05
+    }
+  ],
+  "checks": [],
+  "completed_case": false,
+  "completed_constrained_optimization": false,
+  "first_trial_only": false,
+  "resume_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-stopped/result.json",
+    "sha256": "62308404ebbbab2e6d625f69e90c0ee25ba48d7031d43bfbebbe6ef5295e7f68"
+  },
+  "replay_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/constraint-prefix-replay.json",
+    "sha256": "98e6106d19ebe1e938fa36c4af7cad6a878b802cf2e537929db4c1499100889b"
+  },
+  "conditioning_limitation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-last-scale/result.json",
+    "sha256": "7742a34036631b6e6d99f55f72788c61e4cabb1ffd027854d1b5ed13cd8d598f"
+  },
+  "original_prefix_replayed": true,
+  "phase": "constraint_optimization",
+  "scope": "Original radius-one SLSQP feasibility restoration and minimum-cost problem, unchanged starts, iteration limits, tolerances, target and KKT checks. Reuse only the verified zero-point constraint gradient. Memoize identical ordinary trials and actual public terminal adjoints; save every necessary physical pullback and ordinary endpoint. This is one stage of the perturbation program, not completion of heat/initial optimization or physical-policy adoption. The supplementary cost-start directional finite differences remain failed; original zero-point acceptance checks, starts, tolerances and final KKT checks are unchanged. This continuation records the original solver's own outcome without certifying the extra conditioning probe.",
+  "metrics": {},
+  "seconds": 10894.769300809,
+  "target_overturning_sv": 11.954142748148158,
+  "first_trial_reuse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-first-trial/result.json",
+    "sha256": "08a46c029f8f0a3fd5f17b5c22f17b11e505fbc1031330d766b9bcd47031ffc5"
+  },
+  "retained_completed_gradients": 3,
+  "retained_completed_trials": 10,
+  "gradient_reuses": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.09243151365599014,
+      0.03527382925529495,
+      0.2184123008720693,
+      -0.12110390717524755
+    ],
+    [
+      0.09418497701322918,
+      0.036102985761639235,
+      0.22339482089054893,
+      -0.1239218608034085
+    ],
+    [
+      0.0943652386795446,
+      0.03618341794956765,
+      0.2238853570264281,
+      -0.12420036500820356
+    ]
+  ]
+}

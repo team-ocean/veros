@@ -1,0 +1,43 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_package_v1.py",
+    "sha256": "a87beca1b8039a82ef95d4a5ca5eebbbba3564066a61f0cd37479364c0cc290e"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "6661cd2268edeb3fcf77384788fd7227afa6ae3bfd273e8d60559766b9a0ef50"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_native_test.py",
+      "sha256": "97a79d735df59c31d396d23ce1036b8b91df3263de4874483111c24db32f2372"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/reference_data/prepared_column_events.json",
+      "sha256": "615935d546840546f4929565859098769d46b135000f9e78110976bfdf05d448"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/README.md",
+      "sha256": "4cc0c45eca8148f076dfd6de3634a69b44ff9b3c8cc452929c38118d62764f00"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "5c0118cc79fb22aa134010fb4f5062caf3b856d9afb80a150bd670e5ed5aeac2"
+    }
+  ],
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+  "old_python": "/tmp/veros-jax062-repro/bin/python",
+  "runtime": "JAX0.6.2/Python3.10andJAX0.11.2/Python3.14;CPUfloat64,sourceparitywithverifiednativekernelbase.",
+  "question": "Doesself-containednativepreparationretainindependentreferencecriteriaandolder/currentbackendcompatibility?",
+  "criteria": "OriginalCN/moment1e-11/1e-16,root1e-13,500epsenergy/source/conservation,FD1e-8+.002norm,transpose1e-5/1e-9,Taylor>=1.8andindependentwork.01J;NumPyskipandstructural/dtypechecks.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "old_JAX_fallback_test_processes": 1,
+    "current_JAX_fallback_test_processes": 1,
+    "current_JAX_compiled_TDMA_test_processes": 1,
+    "NumPy_skip_test_processes": 1
+  },
+  "stop_rule": "Firststyle/compatibility/reference/resourcefailure;repaironlydiagnosedinterface/backendissuewithoutchangingphysics/radii/tolerances. Preserveallsourcesandfailures."
+}

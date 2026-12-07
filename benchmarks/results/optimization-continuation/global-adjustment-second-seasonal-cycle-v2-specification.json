@@ -1,0 +1,188 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "projection_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1.py",
+    "sha256": "cba64dae05f0baa8d42ce63dcd56d62a1d4a10af56ca6fb7f2f8bcb0fec47eca"
+  },
+  "one_step_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_native_diffusivity_v1.py",
+    "sha256": "eb0e8e71a0a2981dee2badd38a987655815744566c27f9958cb09f98ba07a903"
+  },
+  "inventory_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v2.py",
+    "sha256": "e2a4f328ba2e4504f0a676a6f254ad2210d3b7c19917cf3e8c14fed866937eff"
+  },
+  "transport_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_transport_v1.py",
+    "sha256": "f52b2d1fb60c4703eb7f257ed2a988b636eedb8711956f82f52ae9bbf0e1cbe7"
+  },
+  "transport_substeps": 2,
+  "sign_margin_m2_s2": 1e-14,
+  "roundoff_ulps": 64,
+  "allocation_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_advection_work_v1.py",
+    "sha256": "207c96b669bd53be7564f4fe62d23db261b2cce602bfedb080924aad58fadba2"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_second_seasonal_cycle_v2.py",
+    "sha256": "3f24c5a6d6b2026b52da6a39676a858dee9e1baca4d5428a48e1a12f6bbac50e"
+  },
+  "seasonal_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-monthly-deterministic-gpu/result.json",
+    "sha256": "0ca3074398e4c98d26aa0863746388d7efae2b6d2c29d7f8372dfe5d049aca77"
+  },
+  "seasonal_year": 30,
+  "seasonal_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-native-annual-v2/annual-endpoint.npz",
+    "sha256": "86fcafbf58bb40508dba184d5b37f4eaded17f934a59486f1624427237ed80d8"
+  },
+  "forcing_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_forcing_v3.py",
+    "sha256": "c6ae6459e2af0537f251c107073c54d2664b21e98f024d74cf41e72fd1b704a7"
+  },
+  "preceding_fixed_forcing": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-advection-work-crossing-v1-result.json",
+    "sha256": "fd226c47fe8e9f2c241a1d21d91a0bb2c3e5dee7ef71dc8aec2b90c6546bf201"
+  },
+  "question": "On a second 360-step map with the same model and forcing, does the first-year shallow tracer residual shrink and remain at the same sites?",
+  "origin": "Use the archived year-30 state and its own packed controls. Confirm nonnegative EKE in all histories and apply the existing single-start TKE-only projection to its three slots. Use the same verified dynamical source, pressure solver and partial-cell geometry, with the original seasonal case rather than the equilibrium forcing wrapper.",
+  "gate": "Preserve all scoped annual checks. Record separate actual advection, isoneutral and skew diffusion, and vertical mixing contributions each step at the two original worst tracer cells. Recover the unchanged scaled annual residual and compare spatial support if the run reaches the same calendar phase.",
+  "payload_steps": [
+    1,
+    31,
+    91,
+    181,
+    271,
+    360
+  ],
+  "budget": {
+    "timeout_seconds": 240,
+    "memory_mib": 4200,
+    "reserve_mib": 1500,
+    "ordinary_steps": 360,
+    "AD_calls": 0,
+    "step_payload_bytes": 10000000,
+    "endpoint_payload_bytes": 22000000
+  },
+  "frozen_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_transfer_v1.py",
+    "sha256": "3aa48b24c727cfaf32a015021eedd1bb48ee09e1819f9fd96170956a5568d995"
+  },
+  "oracle_failure_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2-result.json",
+    "sha256": "d73262a988b3a269f95a3d6e706195ce7ede215962c473f38b224d13a20e34a3"
+  },
+  "oracle_failure_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2-result.log",
+    "sha256": "4d6a7fb0f1baf94066cf5d14b862c0093ad775e332a10f717b660d8328b2eef7"
+  },
+  "revision": "Import the focal tracer observer in the derived seasonal worker directly instead of inserting it into nested namespaces. The first attempt stopped on a source-format assertion before native setup.",
+  "initial_oracle_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v1-result.json",
+    "sha256": "0d76d52c9473ba4ae454f1eea28734283182ec522ce920bffc175090a3e4369c"
+  },
+  "seasonal_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v3-result.json",
+    "sha256": "9e3ae1703d7d6a259a7d9f47b6c1d9746a1467fd5bf071ebcfe1935ae9ada1e2"
+  },
+  "eke_balance": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-eke-balance-v2-decision.json",
+    "sha256": "ea04b2538e2d1d54e0761ec95261cbfbfebf9973b60056a395618373daa8b40f"
+  },
+  "observed_step": 69,
+  "witness_owned_index": [
+    18,
+    39,
+    13
+  ],
+  "funding_evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-funding-v1-decision.json",
+    "sha256": "08b312c8f31a591e18803892b1db8cbf9b71f96769d8e44d5a6c34493e6e6b37"
+  },
+  "iso_observer_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_observer_v1.py",
+    "sha256": "ee66870541cb812ef812b753081fb53b6dbe9f91ce6af75a784a77eecb672c2d"
+  },
+  "eke_observer_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_eke_observer_v1.py",
+    "sha256": "3bda394c203e995dea63d4765b474aa9a3f87180bb01a4431d9adabf64f49cc6"
+  },
+  "counterpart": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-observer-v1-result.json",
+    "sha256": "8e0e8408a6153def01f9c4a5871ec8e543a23c9457c963789a01ba84619faf2c"
+  },
+  "intervention": "Restore exactly the saved positive revised annual endpoint at the original 360-day calendar phase and pressure gauge. Verify the input TKE projection is a no-op. Leave the model, settings, forcing assets, resource guard and physical gates unchanged.",
+  "matched_intervention": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-check-v1-decision.json",
+    "sha256": "fe70ffe46cec47586e1775a304a45789758aeabc2c18d5947d598b96cab6afd0"
+  },
+  "original_root_residual_threshold": 1e-10,
+  "surface_policy_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_debit_v1.py",
+    "sha256": "b07e13ca09ea5b9e7f364763080a4618bdcdd2f21ee8c8da5dc9821004641318"
+  },
+  "surface_oracle_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_work_capacity_v1.py",
+    "sha256": "8e6fe207a5ecad80bd3d89cdcd321b2c098d3ffcd7f2db5c2b684d59163607e8"
+  },
+  "failure_witness": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-capacity-v1-decision.json",
+    "sha256": "228956e5b4c2b22db0fba4d002f35d6132d84ac5f2076f546ebda517529a27db"
+  },
+  "baseline_annual": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-linked-annual-v1-result.json",
+    "sha256": "ef7ffc08c58c3ee6902229a1d2cae7d0d0586fdcc0bd024c8352fa8c4550a1f2"
+  },
+  "annual_driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_linked_annual_v1.py",
+    "sha256": "4ebe842e788028c5ff828842cc3767f27f0004d90d2ddb75146e6afdc518db58"
+  },
+  "activation_step": 1,
+  "first_attempt_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-second-seasonal-cycle-v1-specification.json",
+    "sha256": "c05a40c8e55d4f4a3be878eded0ad3fcb50114030e8b19113930cc25c2a04c00"
+  },
+  "verified_match": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-match-check-v1-decision.json",
+    "sha256": "f4294f6fcadf5bcdd5cc7da2623fa3266593738062022c4f9c24bd8117645858"
+  },
+  "surface_driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_work_native_v2.py",
+    "sha256": "68e83c286dea7bd4a61165badff1a6e38082b5138e9c86716951af523aad8a17"
+  },
+  "original_seasonal_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-monthly-deterministic-gpu/year-30.npz",
+    "sha256": "f323ffa2ae1ce59bb9bc69e71aee450c2760ad050ab641b3f16c3f9fdf5d7b7a"
+  },
+  "first_revised_cycle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-native-annual-v2-result.json",
+    "sha256": "832730e0ccfb8b8c1150d2b6ae572a656db7bf9e5d5155d29a342a91ab7f4680"
+  },
+  "first_revised_support": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-residual-support-v1-decision.json",
+    "sha256": "2036bb535c0ee0774935df77560dbfc3f6be4d8504cb9076d8a2d0cdfe2f939b"
+  },
+  "diagnostic_owned_indices": {
+    "temp": [
+      70,
+      17,
+      13
+    ],
+    "salt": [
+      77,
+      31,
+      13
+    ]
+  }
+}

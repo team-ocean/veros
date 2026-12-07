@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "question": "What are the actual gradients, tensor contributions and finite response at the unique day15kr1neutral crossing, and is the observed behavior consistent with a smooth steep-taper transition rather than a predicate discontinuity?",
+  "localized_study": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu/result.json",
+    "sha256": "60f156f53353d210c9b7e2be5754b052d2ee858968a8d23bd07b9eaedf5f64db"
+  },
+  "forcing_neutral_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-forcing-neutral-diagnosis.json",
+    "sha256": "67dc1f9a67f9b1d5038930daafb8a20c381628ce3ff35353e8b600154e2e97a8"
+  },
+  "gradient_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_localized_forcing_neutral_diagnosis.py",
+    "sha256": "5e236bd215e3736fe162c6f6fbb1c09b9e9bf4c336fd0c453986ca818a1b63a9"
+  },
+  "quadrature_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "eos_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_neutral_crossing_slice.py",
+    "sha256": "d7e2a1853189a7eccf5e7348907715196620b82bc6718ee84c7fbc1a56de20b9"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_neutral_crossing_slice_guard.py",
+    "sha256": "3f98ab0d4482a7cc1994f7b1e61463bfbaebae22b02c72a350005369d54c1dc5"
+  },
+  "coordinate": 0.05,
+  "epsilon": 0.001,
+  "iso_slopec": 0.001,
+  "iso_dslope": 0.004,
+  "native_primal_rtol": 1e-10,
+  "native_primal_atol": 1e-09,
+  "formal_vertical_limit_factors": [
+    1,
+    0.001,
+    1e-06
+  ],
+  "hypothesis": "A newly stable kr1quadrature may admit a finite orientation response while the baseline nonstable branch has zero local tensor derivative. A stable-to-nonstable crossing with nonzero horizontal gradient instead has a smooth zero limit because tanh taper dominates slope powers. Branch activity alone does not distinguish these cases or prove wrongAD.",
+  "analysis": {
+    "location": "Find changed plus-versus-baseline stable predicates in8saved internalK33lanes atday15, require one unique physical index andkr1only.",
+    "phase": "Incoming day14tracers generate day15tensor outputs. Captured carriedK33/Ai tangents are the correct coefficient derivatives for that step. Captured T/S tangents are day15outputs and cannot supply day14incoming h/v derivatives.",
+    "tensor": "Independently reconstruct8K33terms. Split each finite K33change exactly into (w_changed-w_base)*f_base + w_changed*(f_changed-f_base), where w contains metric/diffusivity/fraction prefactors and f=taper(s)*s\u00b2. Compare with saved native K33 and captured native K33/Ai tangents.",
+    "critical_scale": "Estimate delta_a=-v_base/((v_plus-v_minus)/(2epsilon)) and h at that point from the same secant. Report even curvature. This is a nonlinear conditional secant estimate, not a certified derivative, global radius or physical bound.",
+    "formal_limit": "Evaluate the scalar stable-side orientation for three decreasing negative vertical gradients while holding horizontal gradient at its secant critical estimate. These are algebraic limit samples, not new ocean-control FD scales. Also record stable logistic evaluation of the same tanh expression to expose floating cancellation without adopting another operator.",
+    "propagation": "Reconstruct all30daily SouthernT/S plus/minus/odd profile remainders, validate their group norms against the accepted localized study, and retain their depth structure.",
+    "ablation": "Generate a non-admitted exact step15tensor-entry proposal only. If baseline nonstable, target the changed density-gradient quadrature in pairedAi_ez/Ai_nz andAi_bx/Ai_by entries. Baseline/tangent/coefficient-effect checks would precede any separately admitted model comparison."
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "device": "CPU only, NumPy and standard library; no JAX import",
+    "daily_input_archives": 3,
+    "geometry_archives": 3,
+    "full_primal_tensor_captures": 3,
+    "full_tangent_tensor_captures": 1,
+    "maximum_unique_crossing_points": 1,
+    "maximum_K33_lanes": 8,
+    "new_model_steps": 0,
+    "new_AD_calls": 0
+  },
+  "scope": "Saved-only neutral tensor and physical-profile diagnosis. Exact native tensors and their recorded tangents may expose finite curvature or policy transitions, but finite perturbation disagreement alone does not establish an incorrect local derivative. Incoming gradient tangents are unavailable and are not replaced by output tracer tangents. Formal fixed-gradient limits and secant critical scales are conditional mathematical diagnostics. No new model/AD/ablation, adoption, fit, continuum certificate, causal isolation or original-cell promotion. All original and conditional scientific/numerical failures remain unchanged.",
+  "stopping_rule": "Wait for root serial-slot handoff. Stop on hash, unique-point, native tensor, finite-value, daily norm or resource failure and preserve guard/log. Do not execute the generated predicate-slot proposal or add model/AD calls."
+}

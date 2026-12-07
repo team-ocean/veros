@@ -1,0 +1,74 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "consistent-startup response failure verified",
+      "passed": true
+    },
+    {
+      "name": "frozen coarse tracer map reproduces actual CN fields",
+      "passed": true
+    },
+    {
+      "name": "frozen coarse work reproduces independent physical point within .01J",
+      "passed": true
+    },
+    {
+      "name": "frozen coarse tracer map reproduces actual CN fields",
+      "passed": true
+    },
+    {
+      "name": "frozen coarse work reproduces independent physical point within .01J",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "cases": [
+    {
+      "control": 1.0,
+      "captured_inputs": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-v1-cpu/baseline-coarse-report.json",
+        "sha256": "f99c0828984dfc3d94ddddafbfaa029722ab3ca7ac55c6910a63b2bac9a62293"
+      },
+      "frozen_coarse_work_J": 1686344147698.4243,
+      "frozen_fine_work_J": 1686344281941.5122,
+      "frozen_time_difference_J": 134243.08785557747,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-frozen-tracer-time-v1-cpu/control-1.0.npz",
+        "sha256": "91b9b783c9409fb5a763c93ebdbd372e574d0531263819fb859ba5d43f91ed59"
+      }
+    },
+    {
+      "control": 1.001,
+      "captured_inputs": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-v1-cpu/useful-coarse-report.json",
+        "sha256": "6fdbf407f846d816c4abf1841b604a32a0f6bdb1f9060dabbf1da4ee89cd5487"
+      },
+      "frozen_coarse_work_J": 1686344151516.3242,
+      "frozen_fine_work_J": 1686344285969.744,
+      "frozen_time_difference_J": 134453.41966032982,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-frozen-tracer-time-v1-cpu/control-1.001.npz",
+        "sha256": "9a258b2b17cdecbd2224fd280a6d242520fafb4d92924478003e40718cb724e1"
+      }
+    }
+  ],
+  "seconds": 0.08755622799799312,
+  "stage": "complete",
+  "frozen_tracer_prediction_J": 210.33180475234985,
+  "actual_stratification_component_J": 210.59796579598333,
+  "prediction_error_J": -0.26616104363347404,
+  "original_effect_error_allowance_J": 35.8576027387391,
+  "frozen_tracer_explanation_supported": true,
+  "scope": "Independent frozen-initial velocity and frozen coarse-viscosity tracer submodel. Euler startup then original AB history, with the same central advection, CN mixing, forcing and original time horizon. It predicts only the stratification component of the failed time screen. No evolving coefficient/energy/momentum response, physical bank/root, total response, derivative or continuum certificate follows.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_frozen_tracer_time_v1.py",
+    "sha256": "49abd95223772fce1fbad3338b4787e5a816522f7eee088c2052560f0925b229"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-frozen-tracer-time-v1-specification.json",
+    "sha256": "ea1ba8ec72977c330a66945640d8c9dcefc4308ded1aaf9b837b31487095b9ae"
+  }
+}

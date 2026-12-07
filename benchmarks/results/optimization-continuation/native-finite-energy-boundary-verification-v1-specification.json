@@ -1,0 +1,378 @@
+{
+  "status": "frozen_not_launched",
+  "created_utc": "2026-10-31T00:48:45.192645+00:00",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_verification_v1.py",
+    "sha256": "db8049fec33bbb87bf57e0f91c51aca54da73abc99175254e8ae737b9777cc02"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_verification_v1_guard.py",
+    "sha256": "788a1fdc1b0287e07977b51205238dc6fec5d69dc51a9c10fc452c5f4e5c9daf"
+  },
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/result.json",
+    "sha256": "d704962b378964130766c1e7f770237af135790ddd197b30d9cb8a27b2275b93"
+  },
+  "campaign_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu-guard.json",
+    "sha256": "04b9ccabb185020435309b36ca2b5f5022cd9047e6783e2f11e54fa3b77ae0d9"
+  },
+  "temporal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+    "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+  },
+  "bound_inputs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v2.py",
+      "sha256": "b1480088c34215a6f017fdebd3555aacf1f3f9cc1a096a0168a318667bb3e762"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-specification.json",
+      "sha256": "52354c5df3efa67e69dad3370605575cbc2184e7310919079a9d9a75072a421c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-input.npz",
+      "sha256": "dd3d2aeafe701c2e5e996124a4e8a17cbec4a0aa1d20fba04a030cf5580e9794"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-endpoint.npz",
+      "sha256": "0026da2423acecf67ded5e8c2998164b05bcb4158e4a3b6bdfe498bd1b0b3a3f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-features.npz",
+      "sha256": "4d4d53d38c55214802943e430e9d9053e4f6db8aa5e938c71de899e60d8d2260"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-input.npz",
+      "sha256": "5b47ca05a41547e68f12fe10d16ccc03c318bb5cbcfaf292a3bfa2398f73b00c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-endpoint.npz",
+      "sha256": "f4cd379f25715b0e7d817a1fca0294fca4b382a5528632ebb508e2cc34c0486a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-features.npz",
+      "sha256": "077ead91d791e2bb7078aba1e819b3baadc00258224caeb1c5566849d2b16adb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/inner-limited-input.npz",
+      "sha256": "633627506c5fff4094461e96f9f25f0880d0b6a932b40fab148f451a2bc0c9ea"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/inner-limited-endpoint.npz",
+      "sha256": "4d1cd7c304748bda9e14834e30b6e59139e1cd50e1d72c8e1508199c2d5c36d8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/inner-limited-features.npz",
+      "sha256": "b57d0273ee3cd9782d1df0400deda3d6fa6545126f25c71e6f3cf1b74f20d2b5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/inner-funded-input.npz",
+      "sha256": "756146d97867da78bcd842aa4cd49aa1ee4e915d119e6b17a098a6a9c931faeb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/inner-funded-endpoint.npz",
+      "sha256": "da428a1332c7230197323e2b5da228230d074539863add532b2a4beb3e4edf59"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/inner-funded-features.npz",
+      "sha256": "f070055fb7661d01c40e1ec37c14ee6a6d9c960bf66aac39e7f6fbbdb2737ac7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.001-1-input.npz",
+      "sha256": "674060140ae46dee4867f30830850e52dccf4341eb971cc31d5a86667600ee74"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.001-1-endpoint.npz",
+      "sha256": "a625a0c593a47a00aff8466a6456b63d312c86cc6354f772bd691c151123acb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.001-1-features.npz",
+      "sha256": "12bfc8079789876836b82f136ac69ed1ff663bf9e8f8e6d5ccca87b25c826cac"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.001--1-input.npz",
+      "sha256": "8a02d8a2bbe9ad5bca226a338228a310ed19a5e332b3abf0b4c76159da28a3a1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.001--1-endpoint.npz",
+      "sha256": "f5b5cdde86a6be9017098eed40a6f569d8b218f307d8bc24b4727aa5c42e7b45"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.001--1-features.npz",
+      "sha256": "0bfb9c2d92c1c5a491a5ac7551bba95e67101c24f31f1a7a25d7e270fe1da336"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.0003-1-input.npz",
+      "sha256": "32fe62a1a12881668cb167ee1c0ebfa2afa381a9f3118592641a1c743d8bdf02"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.0003-1-endpoint.npz",
+      "sha256": "694341fc7f1b5792d3eb12b337e6bdbd8b4a89085329269e1fd9b5df29b19f07"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.0003-1-features.npz",
+      "sha256": "3c966d64e72a88a7a28e221a62f9829242344d00fe3ec1bc780f1a76c522d304"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.0003--1-input.npz",
+      "sha256": "fb83860b8ba929427fcdf8a55216c95e84143d8669b4bc20a6054e723370010a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.0003--1-endpoint.npz",
+      "sha256": "106289c4dc9fdd2a2a3b1bd4291a915176bfffd147822b537281883ebe013dab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-FD-0.0003--1-features.npz",
+      "sha256": "53b7fea88ccff4a46e7b52b5fed1e2572a8ba756045a86dc8140ec86320a5d9a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.001-1-input.npz",
+      "sha256": "e9b895717ae26aac71e429ff506bcdf06a41fb84c3d52c97304e56595a8bfebf"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.001-1-endpoint.npz",
+      "sha256": "9068652682c9bd2745f3aa4a5233a1eefee6efe2f1430d9f479a77628bce0528"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.001-1-features.npz",
+      "sha256": "f077f1cdc5e52c54212627ab05e8759d9b968b6f1532f69aefd1c54bc450318b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.001--1-input.npz",
+      "sha256": "dc83402cd1af3aeecb650a9836ef06aef3a22346526e6cbeb7e1481b62b5cdf0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.001--1-endpoint.npz",
+      "sha256": "f5ee3f49c84a57521da9716429d160863ed0eb466e5e469c9702df65fb9c3413"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.001--1-features.npz",
+      "sha256": "3340cf599e34f4c4fa51c2e959457717d798c9e1a36d82f5cfd0f53a95078f24"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.0003-1-input.npz",
+      "sha256": "d68e4976cff881f9a60442bfbf5c1e9c634bad2c097c3df604d525bcd2787a2c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.0003-1-endpoint.npz",
+      "sha256": "ba90602aeb383024b1834d3049071c6235642698ff3b64b9de15f7399c463a19"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.0003-1-features.npz",
+      "sha256": "80b8a28c45657df20f685eb7edf3c6d9d59c476dcb6167f41649b90153374ebd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.0003--1-input.npz",
+      "sha256": "ee78bae84de328e8fbf7fb58b6dec678f40e3d6831eb9ddf8909727e8ebebb38"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.0003--1-endpoint.npz",
+      "sha256": "b7f1e40f638c9b2ec1bfa3137c4c93c73f8ae54d74b0735c1eb0ba05d6a7c841"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-FD-0.0003--1-features.npz",
+      "sha256": "e2dc05f1d6d6ca1875e1b2645cc2e4ba3c68bcae59a59c277fb52ef90b111517"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-JVP.npz",
+      "sha256": "e9137022b399dde6d67bca979f03863863f201eae041c0b8de364bf504ff6555"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-limited-VJP.npz",
+      "sha256": "2ff5acd74554fa0e3f89e02f2b7cedeea57410f8db3992250b91912e4a05e1fe"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-JVP.npz",
+      "sha256": "c7460f7f62fc4d142a0b89cd07bff20405b0caa49565058cc763191941ff3b94"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/outer-funded-VJP.npz",
+      "sha256": "2b15da04f5029a6a5d9d32971ee704160564a13fe0125276ccf758e141cd7e80"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+      "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/original-initial.npz",
+      "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v2_guard.py",
+      "sha256": "42d630cba33ca5bceefb910de33f39b02129e673c52cc904c87a243623dfaa6e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_saved_v1.py",
+      "sha256": "5ea303e3610ce5c267de30bf6f95ed99a5571ab6312e7a0822ea10865b98c4f0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_saved_v1_guard.py",
+      "sha256": "f7a2c7417a22d9fbcc237490f86cc2d1f5f146a78ace7e8ddac0ea8801912270"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/result.json",
+      "sha256": "60688edac1014ddee7a5303282e8fbcb692ffc5876b53218104dc69de8fc5114"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+      "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+      "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+      "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-boundary-proposal-v1.md",
+      "sha256": "41f6dac020c90e5e3002ac059a166758026262775656fe5aaff7365b0fecf3d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+      "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_primal_v1.py",
+      "sha256": "da99a83e7a91b90e0b93078243588a03f20e3ddb07c8020f4064c661de429bcb"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/limited-1-input.npz",
+      "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/limited-1-endpoint.npz",
+      "sha256": "8f853de0574263e138ac08ae5d7ebe2bbe7a0f2d999d9e548cef5b7b23b27d8c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/shear_powered-1-input.npz",
+      "sha256": "3c3d731dd8519b229a960e544e79d2012cbb3dcfdb3237cfa3993fecc8bf2cfa"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/shear_powered-1-endpoint.npz",
+      "sha256": "b5b8dfe6f1b20736b5b75751da1ac43cfc22f520ee9836424b421da88c92af61"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-v1.json",
+      "sha256": "8ff77caf7d8b8d9ac585bcb4acfb75eab887d4d7064c5f025cbbd75eb7204f28"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-v1-guard.json",
+      "sha256": "6f61fc18916732f4f29554cccc103f58f7e8b410405a13fed9b62ce00dbf3f85"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-v1-specification.json",
+      "sha256": "de178138de73ed5e7b726905dd9e5e4b85a102bcbd1646ddfe8cc79d6d72a14a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-specification.json",
+      "sha256": "fe22d2d18950b8807d9a75d41cfea75a64b351794b9e6502570a3bc1a451837b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v1.py",
+      "sha256": "8e131e6094ce01162a13c12104cbb61dc578540ac538abe3093e865745b3d40d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v1_guard.py",
+      "sha256": "4fefa06cd7b1459182591e59788ea6c1f528425801e65498eafbc5de735c8623"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v1-specification.json",
+      "sha256": "92fa67405aea2d8f5d642cd2606e0f68f9aa23cce71d8aafe2add9983fbffc17"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_verification_v1.py",
+      "sha256": "db8049fec33bbb87bf57e0f91c51aca54da73abc99175254e8ae737b9777cc02"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_verification_v1_guard.py",
+      "sha256": "788a1fdc1b0287e07977b51205238dc6fec5d69dc51a9c10fc452c5f4e5c9daf"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/result.json",
+      "sha256": "d704962b378964130766c1e7f770237af135790ddd197b30d9cb8a27b2275b93"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu-guard.json",
+      "sha256": "04b9ccabb185020435309b36ca2b5f5022cd9047e6783e2f11e54fa3b77ae0d9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-verifier-plan-v1.json",
+      "sha256": "18498e6a967555f55ddc0771b99f576f8a85592408b31af398c89df5ca6c9b66"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/sources/486a53e769ebe280991f77458d0355fa5add563842aab0a4e976299236047f3c.zip",
+      "sha256": "0e6aceb289a3e171e320291c161ce7ba4ccd0bb612432da43aab9e71f236cdc7"
+    }
+  ],
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "native_kernel_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "question": "Do complete saved states and products independently verify the frozen hourly boundary crossing and strict-side derivatives under the original physical and numerical criteria?",
+  "method": [
+    "Verify source snapshots, seven original runtime identities, unchanged policy/settings and exact12ordinary+4ADcounts.",
+    "Reconstruct all12initialstates andcompleteendpoints, inputvelocitylogcontrols, phases, independentdenseT/S/friction/actualPE/KE/positivebank/heat equations anduniqueper-columnroot.",
+    "Reconstruct all84features,24FDgroups and2scalar-controltransposes from savedarrays. Independentlyderive strict-side tangents usingdense-system differentiation andimplicitactiveconstraint;noADcall orproducerexecution.",
+    "Reportfundedinequalities asinactive, limitedinterface2asbinding; preservefourgloballytiedcolumns,failedhourlyphysicaladequacy and exactboundarysafety-margin convention."
+  ],
+  "criteria": {
+    "initial": "Alloriginalunshearedinitialfields schema,dtype,shape,bytes exact;settings identical.",
+    "predicted_factors": "rtol1e-8 atol1e-12 against frozenofflinefactors",
+    "primal": "rtol1e-10 atol1e-9 finiteall",
+    "transpose": "rtol1e-5 atol1e-9,normalizedcos(arange84+.5)seed,onescalarcontrolcompletegradient",
+    "FD": "Every6featuregroup andbothouterpoints atlogscales.001,.0003: L2error<=1e-8+2e-3*JVPgroupnorm",
+    "physical": "Inherited independent native/root/bank/energy/positivity/stability gates, including500epsrelativeWbank andbulkstatephysicalenergyrecoverybound;no newrelativeenergyclaimbelowrecoveryfloor."
+  },
+  "analytic_reference_tolerance": "For the independentanalytic84tangent use the same six-group error<=1e-8+2e-3*JVPgroupnorm; itsseedprojection uses the originaltranspose rtol1e-5 atol1e-9. No originalcriteria relaxed.",
+  "continuity_limit": "Limitedfactor includes(1-1e-10), fundedfactor1. Thus exactcontinuityisnotcertified: there is anorder1e-10 safetyfactorgap as idealrootapproaches1 plus finite48stepbracketingquantization. Finite\u00b11%/\u00b1.1%shrinkingjumps andstrict-sideproductpasses do notresolve thisfloor orcreate aunique boundaryderivative.",
+  "stopping": "Stop firstsource/schema/physics/root/product/FDfailure;preservepartialreport. No newmodel,AD,optimizer,thresholdtuning orrerun. Rootserialhandoffrequired.",
+  "scope": "Preserved3600s constrainedresearchdiscretemap only. No physicalturbulencetransition, refinedmapkink, nonlinearEOS/globalclosure, productionadoption orwholegoalcompletion."
+}

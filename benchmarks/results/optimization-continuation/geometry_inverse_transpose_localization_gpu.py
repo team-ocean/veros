@@ -1,0 +1,158 @@
+"""Locate the initial inverse transpose discrepancy in native windows or controls."""
+
+from pathlib import Path
+import ast
+import copy
+import hashlib
+import json
+import os
+import time
+import traceback
+import zipfile
+
+root = Path(__file__).resolve().parent
+parent_path = root / "geometry-trajectory-deterministic-gpu-serial-compile/result.json"
+parent = json.loads(parent_path.read_text())
+assert parent["status"] == "error" and len(parent["checks"]) == 7
+assert [check["name"] for check in parent["checks"] if not check["passed"]] == ["forward/reverse directional derivative"]
+for name, digest in parent["provenance"]["source_sha256"].items():
+    if not name.endswith("/triage.py"):
+        assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == digest, name
+os.environ["XLA_FLAGS"] = parent["config"]["xla_flags"]
+os.environ.update(JAX_PLATFORMS="cuda,cpu", XLA_PYTHON_CLIENT_PREALLOCATE="false",
+                  XLA_PYTHON_CLIENT_MEM_FRACTION="0.90", JAX_COMPILATION_CACHE_DIR=".cache/optimization-debug/resume/jax-gpu")
+from benchmarks.ad_demos.baseline import configure
+configure("gpu")
+import jax
+import jax.numpy as jnp
+import numpy as np
+from benchmarks.ad_demos import finite_response, research
+from benchmarks.ad_demos.__main__ import write_result
+from benchmarks.ad_demos.common import Checks
+from benchmarks.ad_demos.matrix import CASES
+from benchmarks.ad_demos.provenance import collect
+from benchmarks.ad_demos.research_ocean import ResearchOcean
+from benchmarks.ad_demos.responses import Response
+from veros.checkpointing import CheckpointedIntegrator
+
+directory = root / "geometry-inverse-transpose-localization-gpu"
+assert not directory.exists()
+directory.mkdir()
+output = directory / "result.json"
+started = time.perf_counter()
+config = dict(parent["config"], artifact_directory=str(directory))
+report = dict(
+    status="running", config=config,
+    producer=dict(path=str(Path(__file__).resolve()), sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()),
+    parent=dict(path=str(parent_path), sha256=hashlib.sha256(parent_path.read_bytes()).hexdigest()),
+    provenance=collect(config, source_directory=directory / "sources"), tangents=[], windows=[], completed_case=False,
+    scope="Recompute only the failed initial thirty-day inverse JVP/VJP at zero controls. Insert observation-only "
+          "snapshots into the unchanged response-product functions. Save all floating primal/tangent variables "
+          "at boundaries 0/10/20/30, each ten-step checkpoint cotangent and the initial control cotangent. "
+          "Compare replayed physical endpoints. No finite-difference sweep, inverse fitting or case is accepted.",
+)
+
+
+def save():
+    report["seconds"] = time.perf_counter() - started
+    write_result(output, report)
+
+
+def ref(path):
+    return dict(path=str(path), sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+
+
+def write_carries(path, **carries):
+    with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=1) as archive:
+        for prefix, carry in carries.items():
+            for name, value in carry.variables.items():
+                if value.dtype == jax.dtypes.float0 or not np.issubdtype(value.dtype, np.floating):
+                    continue
+                with archive.open(prefix + "_" + name + ".npy", "w", force_zip64=True) as stream:
+                    np.lib.format.write_array(stream, np.asarray(value), allow_pickle=False)
+
+
+def capture_tangent(boundary, carry, tangent):
+    path = directory / f"tangent-{boundary}.npz"
+    write_carries(path, value=carry, tangent=tangent)
+    report["tangents"].append(dict(boundary=int(boundary), arrays=ref(path)))
+    save()
+
+
+def capture_initial_cotangent(adjoint, parameter_gradient):
+    assert report["windows"][-1]["start"] == 0
+    report["initial_cotangent"] = report["windows"][-1]["arrays"]
+    report["initial_parameter_cotangent"] = {name: float(value) for name, value in parameter_gradient.items()}
+    save()
+
+
+save()
+try:
+    ocean = ResearchOcean(config, CASES["geometry_trajectory"])
+    response = Response(ocean, jnp.asarray([12, 13, 14, 15]), config)
+    audit = parent["metrics"]["gradient_audits"][0]
+    direction = jnp.asarray(audit["direction"])
+    tree = ast.parse(Path("benchmarks/ad_demos/research.py").read_text())
+    prefix = copy.deepcopy(next(node for node in tree.body if isinstance(node, ast.FunctionDef) and node.name == "fit_controls"))
+    index = next(index for index, node in enumerate(prefix.body) if isinstance(node, ast.Assign)
+                 and any(isinstance(item, ast.Name) and item.id == "initial_gradient" for target in node.targets for item in ast.walk(target)))
+    prefix.body = prefix.body[:index] + [ast.Return(value=ast.Tuple(elts=[ast.Name(id="loss", ctx=ast.Load()), ast.Name(id="point", ctx=ast.Load())], ctx=ast.Load()))]
+    namespace = dict(vars(research))
+    exec(compile(ast.fix_missing_locations(ast.Module(body=[prefix], type_ignores=[])), "inverse-prefix", "exec"), namespace)
+    loss, point = namespace["fit_controls"](response, Checks(), geometry=True)
+    assert np.array_equal(point, audit["point"])
+    source = ast.parse(Path("benchmarks/ad_demos/finite_response.py").read_text())
+    cls = next(node for node in source.body if isinstance(node, ast.ClassDef) and node.name == "FiniteResponse")
+    methods = {node.name: copy.deepcopy(node) for node in cls.body if isinstance(node, ast.FunctionDef) and node.name in ("jvp", "vjp")}
+    for method in methods.values():
+        method.decorator_list = []
+    phase = next(node for node in methods["jvp"].body if isinstance(node, ast.For))
+    index = next(index for index, node in enumerate(phase.body) if isinstance(node, ast.Assign) and ast.unparse(node) == "previous = 0")
+    phase.body.insert(index + 1, ast.parse("capture_tangent(0, carry, dc)").body[0])
+    boundaries = next(node for node in phase.body if isinstance(node, ast.For))
+    boundaries.body.insert(1, ast.parse("capture_tangent(boundary, carry, dc)").body[0])
+    phase = next(node for node in methods["vjp"].body if isinstance(node, ast.For))
+    index = next(index for index, node in enumerate(phase.body) if isinstance(node, ast.Assign)
+                 and any(isinstance(item, ast.Name) and item.id == "pullback" for target in node.targets for item in ast.walk(target)))
+    phase.body.insert(index, ast.parse("capture_initial_cotangent(adjoint, parameter_gradient)").body[0])
+    namespace = dict(vars(finite_response), capture_tangent=capture_tangent, capture_initial_cotangent=capture_initial_cotangent)
+    exec(compile(ast.fix_missing_locations(ast.Module(body=list(methods.values()), type_ignores=[])), "observed-native-products", "exec"), namespace)
+    finite_response.FiniteResponse.jvp, finite_response.FiniteResponse.vjp = namespace["jvp"], namespace["vjp"]
+    original_checkpoint = CheckpointedIntegrator.value_and_grad
+
+    def checkpoint(self, initial, **kwargs):
+        start = round(float(initial.variables.time) / ocean.dt)
+        end = start + kwargs["n_steps"]
+        result = original_checkpoint(self, initial, **kwargs)
+        path = directory / f"adjoint-{start}-{end}.npz"
+        write_carries(path, gradient=result.gradient, terminal=kwargs["terminal_cotangent"])
+        row = dict(start=start, end=end, arrays=ref(path), endpoint_comparisons=[])
+        tangent = next(item for item in report["tangents"] if item["boundary"] == end)
+        with np.load(tangent["arrays"]["path"]) as ordinary:
+            for name, value in result.final.variables.items():
+                if not np.issubdtype(value.dtype, np.floating):
+                    continue
+                actual, expected = np.asarray(value), ordinary["value_" + name]
+                row["endpoint_comparisons"].append(dict(field=name, bitwise_equal=bool(np.array_equal(actual, expected)),
+                    maximum_relative_error=float(np.max(abs(actual - expected))) / max(1, float(np.max(abs(expected))))))
+        row["parameter_gradient"] = {name: float(value) for name, value in result.parameter_gradient.items()}
+        report["windows"].append(row)
+        save()
+        return result
+
+    CheckpointedIntegrator.value_and_grad = checkpoint
+    report["phase"] = "native_jvp"
+    save()
+    value, tangent = loss.jvp(point, direction)
+    report.update(jvp_value=float(value), jvp=float(tangent))
+    report["phase"] = "native_vjp"
+    save()
+    value, gradient = loss.value_and_grad(point)
+    report.update(vjp_value=float(value), gradient=np.asarray(gradient).tolist(),
+                  adjoint_contraction=float(jnp.vdot(gradient, direction)), direction=np.asarray(direction).tolist(),
+                  status="measured", phase="complete")
+    save()
+except Exception:
+    report.update(status="error", error=traceback.format_exc())
+    save()
+    raise

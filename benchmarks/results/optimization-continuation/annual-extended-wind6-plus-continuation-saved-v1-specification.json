@@ -1,0 +1,31 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently verify the separate +6e-6 day-120 to day-240 wind continuation using saved checkpoint, baseline activity comparison, physical observations, solver samples and cost.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_plus_continuation_saved_v1.py",
+    "sha256": "4e7ca177bbc67798c97ad0e0c2655d13f6d745aacc9f73c618b557970a412356"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_plus_continuation_saved_v1_guard.py",
+    "sha256": "b9d3ad9701d2db83524edaafe827f303ab907b5e2a83b83712b15b30eba08491"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-plus-continuation-v1-cpu/result.json",
+    "sha256": "54dcc3a3f4d9462f164fc4d4115ffe5bdf5ebfe3b7b92c86a3808533bb8b98d2"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-plus-continuation-v1-cpu-guard.json",
+    "sha256": "1b0fd903f15cd61d0a67d64e0dfda8f4354fc65504ac0e27e03b49b86c532e1d"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Exact day-120 restart, full checkpoints and daily observations; independent raw checkpoint projections and selected solver systems; compare convection and ice to the extended baseline. No native \u00b16e-6 trajectory exists. Daily budgets and remaining systems are recorded monitors. Revised scale does not replace original Taylor failure.",
+  "stopping": "Preserve any first failed check, producer result and historical failures; do not rerun native steps merely to fill an unsaved-data gap."
+}

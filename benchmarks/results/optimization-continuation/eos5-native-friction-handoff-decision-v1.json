@@ -1,0 +1,88 @@
+{
+  "status": "native_momentum_stage_separate_work_and_shear_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-decision-v1.json",
+    "sha256": "8d11af09d93d629d58f6a8b21a5139b715e4e0a4dc7cf52c07424d98dd8ba4d0"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "native_handoff": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/separate-friction-work-and-shear.npz",
+    "sha256": "cf4c548aa0a745368e1202029069f7faf719d0c71764b3513babd5c4d574b6e3"
+  },
+  "milestone": "Verify reverse differentiation through upward mixing-threshold crossings.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Reproduce the upward crossings in a saved physical column and verify the mixing calculation independently."
+    },
+    {
+      "done": true,
+      "step": "Check the forward and reverse derivatives through those crossings and retain the downward-crossing regression."
+    },
+    {
+      "done": true,
+      "step": "Save the verified repair in the existing experimental Veros interface."
+    },
+    {
+      "done": false,
+      "here": true,
+      "step": "Verify the published commit on the remote compatibility matrix."
+    }
+  ],
+  "verified": {
+    "native_calls": 1,
+    "mapped_native_work_J": 126418690134788.9,
+    "resolved_kinetic_loss_J": 126418690134788.5,
+    "archived_diagnostic_overcredit_fraction": 0.10190415355457728,
+    "original_checks": "All retained face, mapping, boundary and selected-column independent checks passed."
+  },
+  "interpretation": "One native implicit vertical momentum solve reproduces the archived friction power. The new-stress and midpoint-velocity product gives the exact resolved work after staggered mapping. The old friction diagnostic credits 10.19% more than the resolved kinetic loss over this archived step. The mapped work and squared preceding midpoint shear are saved as separate fields. This verifies a conservative source handoff before the coupled mixing test.",
+  "scope": "One archived momentum friction stage with the original grid and wet masks. Full native timestep and coincident tracer/TKE energy funding remain to be tested.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T01:04:32.281409+00:00",
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-guard.json",
+      "sha256": "da6b877a6adc9498c5206ffea2c74c71be8209f03d6385054acb1bb545d5950d"
+    },
+    "guarded_seconds": 1.0378066069970373,
+    "effort": "Roughly fourteen active minutes since the work cycle began. Older aggregate effort is incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "CI_snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-ci-v3.json",
+      "sha256": "a0509d706de5b3ba9f72f5d9cbc1ce32b4a593882cf8ceea93ef8daea0c4935b"
+    },
+    "success": 13,
+    "running": 3,
+    "candidate": "Keep the separate work-credit calculation in research until it funds a verified coupled step."
+  },
+  "next_bounded_decision": {
+    "question": "Can a staged calculation fund vertical tracer mixing from explicitly owned friction work while carrying preceding shear separately?",
+    "hypothesis": "The selected coastal column can advance one prescribed interval on the measured staggered-face credit, without borrowing the old diagnostic overestimate or reusing work.",
+    "alternative": "Fixed-stage energy or a branch/root gate prevents admissible mixing. Determine the first failure before moving to an embedded rollout.",
+    "inputs": "Use the same archived 98\u00b0E/66\u00b0S positive-energy state and preceding shear. Recompute the next native vertical momentum stage using its declared incoming viscosity and capture the before/after face work. Carry that work once to the tracer-cell TKE calculation. Hold global forcings off in this staged test, preserving the finite local EKE donor and the previously specified clocks.",
+    "method": "First admit the native momentum work with the original face and grid checks. Solve one staged tracer/TKE column with measured friction instead of the collocated M times mean-viscosity surrogate. Check tracer inventory, finite donor, local and total energy work, and independent moments before advancing.",
+    "criteria": "Original positivity/root/moment/inventory/source/work/PE criteria for the scoped column. Keep the previous archive overcredit and global insufficient funding results as separate failures.",
+    "budget": {
+      "timeout_seconds": 90,
+      "process_memory_MiB": 1536,
+      "maximum_native_stages": 1,
+      "maximum_physical_roots": 1,
+      "maximum_root_iterates": 16,
+      "full_law_ODEs": 2,
+      "new_AD": 0
+    },
+    "stop_rule": "Stop at the first source, geometry, physical or independent precision failure. Passing admits a short coupled rollout check, not a global substitution."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

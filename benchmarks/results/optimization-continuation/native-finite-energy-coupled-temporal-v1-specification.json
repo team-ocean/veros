@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "question": "Does coupled-rate mixing satisfy unchanged common-hour allocation and refinement gates across256/512/1024steps?",
+  "hypothesis": "The coupled root/exponential allocation removes the large hourly over-allocation while preserving physical budgets and converging at the original three timestep levels.",
+  "competing": "Root consistency, energy recovery or time refinement fails over the full hour, despite the valid short prefix.",
+  "prediction": "The verified450s prefix leaves1.89%of initial bank. Full-hour allocation should approach the independently verified coupled-hourly near20%mixing/80%heat split; unlike the original hourly62.16%over-allocation, finite-hour refinement should stay within the unchanged1%fine-pair and0.1%recovery gates. Resolved differences must have order>=.8; below-floor order remains unresolved.",
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/result.json",
+    "sha256": "16397752dafdbe6ce19b2f3890e6e7b15d2b4097d87b2fcc55e614512530979e"
+  },
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-saved-v1.json",
+    "sha256": "5c84d095206978612eecdb6ee0f3f2e99311e254f4aa4391951ab87a34164aae"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    }
+  ],
+  "original_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-cpu/initial.npz",
+    "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+  },
+  "temporal_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+    "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+  },
+  "coupled_hourly": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-cpu/result.json",
+    "sha256": "a1742f6233add83819bc3827f7c8ab21f56646fd4cc11d80d8a296136a281d61"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_saved_v1.py",
+    "sha256": "14af9c504cb7b28e7db0744668e9310764fe113a29e23b804e1dc3f412341c10"
+  },
+  "gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "levels": [
+    256,
+    512,
+    1024
+  ],
+  "PE_recovery_bound_J": 464.8836089478129,
+  "gates": {
+    "fine_pair_each_allocation_initial_bank_fraction": 0.01,
+    "independent_recovery_initial_bank_fraction": 0.001,
+    "minimum_order_when_both_differences_above_independent_floor": 0.8,
+    "quantities": [
+      "PE_gain_J",
+      "TKE_heat_J",
+      "BE_heat_J",
+      "remaining_TKE_J"
+    ],
+    "below_floor": "Report unresolved order, never infer a convergence rate.",
+    "hourly": "Preserve and separately compare old3600s allocation to finest; no criterion changed based on outcome."
+  },
+  "runtime": "CPUbinary64, original runtime/version/native-extension/affinity equality against archived original common-hour campaign. First current14.0625s step must replay all145pilotcarryfields bitwise before restoring its verified450s full prefix.",
+  "criteria": "Original pilot per-step dense tracer/root/positive bank/PE-work/inventory criteria; original common-hour fine-pair<=1%initialbank, independent recovery bound<0.1%, order>=.8 only when both differences exceed independent floors. Original hourly failed evidence retained separately. No criteria changes.",
+  "independent_validation": "Reconstruct all1792saved pairs with frozen independent long-double tracer, linearEOS, root, bank and budget algebra, verify every full-carry hash/schema/clocks and original initial variables, and independently reapply original allocation gates. No production assertions alone.",
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 2500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4000,
+    "CPU_cores": 4,
+    "maximum_new_native_steps": 1761,
+    "maximum_column_TS_solve_pairs": 1803264,
+    "maximum_snapshot_bytes": 268435456,
+    "AD_calls": 0
+  },
+  "saved_verification_budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "cost_basis": "Pilot32steps took6.62guarded seconds including2.56sfirststepcompilation. Remaining1760steps at measuredpostcompile rate imply about223s plus setup/compilation;360scap provides bounded margin. Pilot932MiB peak;2500MiBcap and1500MiBreserve. Independent32paircheck took0.42guarded seconds/38.94MiB.",
+  "stopping": "Stop immediately on source/runtime/input/replay/root/physical/resource failure; preserve snapshots/journal/failed report. Do not add levels, physics, controls, AD, horizon or optimizer. Complete fixed three levels then judge unchanged gates; passing still needs independent saved verification and remains restricted to the unsheared linear-EOS tile.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_v1.py",
+    "sha256": "7f9e6a97e248db15557e11937dda56ca697b98d0256df3c1b3966a73f8fa866c"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_v1_guard.py",
+    "sha256": "0effe53604cc892c5d243616b6b5eb0a234c53a77b621718185ea0a879d56ccc"
+  }
+}

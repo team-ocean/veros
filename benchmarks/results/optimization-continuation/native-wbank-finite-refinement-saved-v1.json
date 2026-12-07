@@ -1,0 +1,149 @@
+{
+  "status": "verified",
+  "checks": 241974,
+  "physical_pairs_checked": 1536,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "levels": [
+    {
+      "label": "half-256",
+      "steps": 256,
+      "log_shear_change": 0.005,
+      "allocation": {
+        "PE_gain_J": 560344563322313.0,
+        "TKE_heat_J": 1995682407519730.5,
+        "physical_shear_J": 2334605370214069.0,
+        "BE_heat_J": 0.0,
+        "KE_change_J": -2334605370214029.5,
+        "independent_recovery_bound_J": 1657876.5055390175,
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 106258399371958.38
+      },
+      "maximum_internal_cap_fraction": 0.4344583210167325
+    },
+    {
+      "label": "half-512",
+      "steps": 512,
+      "log_shear_change": 0.005,
+      "allocation": {
+        "PE_gain_J": 560314038042603.7,
+        "TKE_heat_J": 1995576166271419.5,
+        "physical_shear_J": 2334471560649755.5,
+        "BE_heat_J": 0.0,
+        "KE_change_J": -2334471560649901.0,
+        "independent_recovery_bound_J": 3315212.851917657,
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 106261356336251.02
+      },
+      "maximum_internal_cap_fraction": 0.4344632209034437
+    },
+    {
+      "label": "half-1024",
+      "steps": 1024,
+      "log_shear_change": 0.005,
+      "allocation": {
+        "PE_gain_J": 560306408297327.5,
+        "TKE_heat_J": 1995549611581219.8,
+        "physical_shear_J": 2334438115173317.5,
+        "BE_heat_J": 0.0,
+        "KE_change_J": -2334438115173423.5,
+        "independent_recovery_bound_J": 6629884.175249581,
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 106262095295926.34
+      },
+      "maximum_internal_cap_fraction": 0.4344632399311335
+    }
+  ],
+  "reused_verified_pairs": 256,
+  "larger_radius_prediction_failure": {
+    "log_shear_change": 0.01,
+    "predicted_change_per_initial_bank": 0.3262798790130754,
+    "achieved_change_per_initial_bank": 0.36298165612623035,
+    "absolute_remainder_per_initial_bank": 0.03670177711315494,
+    "error_fraction_of_predicted_change": 0.11248556675995379,
+    "direction_passes": true,
+    "finite_budget_passes": false
+  },
+  "original_joint_trial_still_failed": true,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_finite_refinement_saved_v1.py",
+    "sha256": "acc07f034201f1c5f43d46729012d922111703167685d89a16236f6d3ee3a779"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-refinement-saved-v1-specification.json",
+    "sha256": "eff4a34edb3932906fb95b7a5568df01b8a264789a8094a0c73cb8622fb342e9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-refinement-v1-cpu/result.json",
+    "sha256": "7229dc08e7002e33ad06ce293d75802e6b0dad0e4fba231faed81a8063cf39c9"
+  },
+  "prediction": [
+    {
+      "log_shear_change": 0.005,
+      "predicted_change_per_initial_bank": 0.1631399395065377,
+      "achieved_change_per_initial_bank": 0.17269525817982995,
+      "absolute_remainder_per_initial_bank": 0.009555318673292235,
+      "error_fraction_of_predicted_change": 0.0585713020502212,
+      "direction_passes": true,
+      "finite_budget_passes": true
+    }
+  ],
+  "Taylor_order": 1.9414740270560193,
+  "original_temporal_source_gates": [
+    {
+      "quantity": "PE_gain_J",
+      "fine_difference_initial_bank_fraction": 2.328413475399017e-05,
+      "order_resolved": true,
+      "observed_order": 2.0002977172785092,
+      "passed": true
+    },
+    {
+      "quantity": "TKE_heat_J",
+      "fine_difference_initial_bank_fraction": 8.103848327560423e-05,
+      "order_resolved": true,
+      "observed_order": 2.000305399800192,
+      "passed": true
+    },
+    {
+      "quantity": "BE_heat_J",
+      "fine_difference_initial_bank_fraction": 0.0,
+      "order_resolved": false,
+      "observed_order": null,
+      "passed": true
+    },
+    {
+      "quantity": "remaining_TKE_J",
+      "fine_difference_initial_bank_fraction": 2.2551259623050684e-06,
+      "order_resolved": true,
+      "observed_order": 2.0005492775756033,
+      "passed": true
+    },
+    {
+      "quantity": "physical_shear_J",
+      "fine_difference_initial_bank_fraction": 0.00010206749401245116,
+      "order_resolved": true,
+      "observed_order": 2.0002982372319007,
+      "passed": true
+    },
+    {
+      "quantity": "KE_change_J",
+      "fine_difference_initial_bank_fraction": 0.00010206749413299559,
+      "order_resolved": true,
+      "observed_order": 2.000298233533424,
+      "passed": true
+    }
+  ],
+  "original_temporal_source_gates_pass": true,
+  "numerical_effect_error_per_initial_bank": 3.614715033416747e-05,
+  "numerical_effect_budget_passes": true,
+  "smaller_radius_admitted": true,
+  "finite_trial_criteria": {
+    "maximum_prediction_error_fraction": 0.1,
+    "maximum_numerical_error_fraction": 0.01,
+    "minimum_Taylor_order": 1.8,
+    "justification": "Same already-declared10%prediction/1%numerical-effect and Taylor1.8criteria, now checking the missing numerical evidence for the existing+0.005point. No threshold or radius changes; original+0.01andjoint-trial failure retained."
+  },
+  "scope": "Follow-up refinement for the already-declared+0.005logshear trial only. Reuses verified256step data and adds512/1024steps. Original+0.01prediction failure and joint-trial failure remain unchanged. Same10%prediction/1%numerical-effect and original physical/temporal criteria; no new radius, fitting or global adoption.",
+  "decision": "Read smaller_radius_admitted for the separately declared refinement decision. This never relabels the original+0.01or joint-trial failures. Further physical scope remains unresolved.",
+  "seconds": 20.656108135000068
+}

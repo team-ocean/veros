@@ -1,0 +1,354 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_native_v1.py",
+    "sha256": "9cb5e670198edfdff60614d53835dc01eedf3d08b152e57079a518f7630aa82a"
+  },
+  "question": "Does the separate prescribed-salt/heat-cap source sustain a finite annual baseline and all three native forward sensitivities from the original frozen annual preparation?",
+  "hypothesis": "Local regularization remains stable across the annual response. A competing explanation is a new long-horizon physical or numerical failure. Failure localizes the first captured step; success admits independent differences, Taylor and reverse stages only.",
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "source_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1.json",
+    "sha256": "1eca016b8770c29d07065deeb02e93b12e9eaee6343e5949929bd159423cc8a5"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "incoming_frame": {
+    "input_step": 1,
+    "profile_remainder_threshold": 1e-12,
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-1-threshold-1e-12.npz",
+      "sha256": "3405c3eaff1565de0200bb376bda9854eb4a4f0f14abed15259ce56e6a80bb93"
+    },
+    "variable_field_counts": {
+      "baseline": 125,
+      "plus": 125,
+      "minus": 125,
+      "tangent": 125
+    },
+    "diagnostic_fields": {
+      "baseline": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "plus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "minus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "tangent": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      }
+    }
+  },
+  "original_prepared": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/prepared.npz",
+    "sha256": "677fce80e835e85d3eca0b3302edb0d4023801ebaea76c33a076f16d99550476"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "control_indices": [
+    8,
+    9,
+    4
+  ],
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "local_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-decision-v1.json",
+    "sha256": "9c46b98a2a9d341e3101da89da6127575fd6b0dc4aaaa86a6d1a68b749cbfcf0"
+  },
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  },
+  "inventory_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "physics": "Same prescribed-positive-mixing global4deg and nonstable neutral option. Absolute-tracer stepping and all core source remain unchanged. Only three original ice-source assignments are replaced process-locally. This is a separate changed-source case, not original-case repair or physical ice/turbulence adoption.",
+  "preparation": "Archived original360daypreparation and originalcontrols map, with full172baseline incoming frame. No new spin-up or differentiated preparation. New boundary applies during360response steps only. Assert original prepared T/S/velocity/history/geometry/climatology and clock before stepping.",
+  "response": {
+    "steps": 360,
+    "dt_tracer_seconds": 86400,
+    "observation_days": [
+      120,
+      240,
+      360
+    ],
+    "features_per_window": 64,
+    "controls": [
+      "isopycnal_mixing",
+      "vertical_mixing",
+      "wind_mean"
+    ],
+    "column_axes": [
+      "control",
+      "window",
+      "feature"
+    ]
+  },
+  "method": "Unchanged FiniteResponse.jacobian shares one primal linearization across three streamed columns, with its original ordinary primal advance. A process-local wrapper records concrete prepared.step calls; traced calls immediately invoke the unchanged step. Save all153floating control columns at each window. No core edit or performance adoption.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "group_atol": 1e-08,
+    "group_rtol": 0.002,
+    "Taylor_floor": 1e-10,
+    "minimum_Taylor_order": 1.7,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "inventory_eps": 500,
+    "native_source_eps": 128,
+    "native_source_bound": "128eps(binary64) times complete numerator/input magnitudes, including cancellation scales and sensible-stock arithmetic. Salt restoring uses full input magnitudes. These are backward-scaled runtime checks, not new physical noise."
+  },
+  "evidence_scope": "Save controlled baseline and12FDinputs/parameters before stepping. Full172states at0/1/119/120/239/240/359/360; floating three-column tangents at120/240/360. Daily source T/S, actual heat/salt flux, Nsqr, owned predicates and64observations permit independent source/branch/observer checks. All360nativeinventories are runtime monitors; independent complete native budgets can be reconstructed atfour saved adjacent transitions. Extended ordinary references remain required.",
+  "budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "minimum_free_GPU_mib": 6500,
+    "GPU_fraction": 0.45,
+    "maximum_snapshot_bytes": 1073741824,
+    "maximum_ordinary_steps": 360,
+    "maximum_linearization_primal_steps": 360,
+    "maximum_timestep_JVP_products": 1080,
+    "maximum_timestep_or_product_evaluations": 1800,
+    "reverse_calls": 0,
+    "FD_trajectory_calls": 0,
+    "maximum_metadata_bytes": 16777216
+  },
+  "cost_basis": {
+    "original_annual_guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu-guard.json",
+      "sha256": "66bd6d7ea5766fc1281ed85f08ad8a9f567052bd70eedb2a4511dcf4b6eac553"
+    },
+    "original_guarded_seconds": 665.8252466649283,
+    "original_host_peak_mib": 3137.1796875,
+    "local_JVP_guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-jvp-v1-guard.json",
+      "sha256": "ebeb6a367841ceebfdd8773cf811a0e46aa11403013587a1f036c151699374b9"
+    },
+    "local_JVP_guarded_seconds": 100.49995339299494,
+    "reason": "No new360day spin-up, checkpointreverse or ordinaryFDtrajectories. Original annual work includes those stages.900s/4000MiB includes additional daily capture and controlled-input snapshots. This is a new-source case, not an increased cap for an unchanged failure."
+  },
+  "history": "Consulted retained triage long_experiment_history index and ten-year original-default-physics ablation statuses. They do not test this source. Original full-year wind groups pass the extended reference, but original Taylor/revised-branch gates remain failed. Local source/forward/reverse/finite-pair evidence admits this annual test without determining its outcome.",
+  "stop_rule": "Stop on provenance, restore, operator, clock, schema, status, nonfinite, positive-wet-salinity, native source/inventory or resource failure. Preserve completed boundaries and first failure. Native success alone does not clear an annual derivative gate. Independent saved audit, extended ordinary differences, Taylor decisions and full-objective reverse remain required. No fitting, prior/noise change or original-case promotion."
+}

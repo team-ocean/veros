@@ -1,0 +1,72 @@
+{
+  "status": "failed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v1.py",
+    "sha256": "02fe2d729ebd2f9ac9de9af2b817feb4d1f9bc444460858e6510f92cd0936e3c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v1-specification.json",
+    "sha256": "50f8584ac6d365ae5a85cbff42eedcafca5ed3b28a5fa157b2cbd8c4b77d138e"
+  },
+  "levels": [],
+  "native_steps_requested": 0,
+  "native_steps_completed": 0,
+  "maximum_new_column_TS_pairs": 0,
+  "reused_native_steps": 64,
+  "AD_calls": 0,
+  "snapshot_bytes": 0,
+  "timing": {
+    "setup_seconds": 0.0,
+    "lowering_seconds": 0.0,
+    "compilation_seconds": 0.0,
+    "stepping_seconds": 0.0,
+    "snapshot_seconds": 0.0,
+    "independent_validation_seconds": 0.0,
+    "report_IO_seconds": 0.00013671990018337965
+  },
+  "seconds": 2.8837861410574988,
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-pilot-v1-cpu/result.json",
+    "sha256": "b974a28a630e63b7f0d313abd497ca1eb36e2726b1d52ff47c82614ed49e0bbf"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "research_policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+      "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+    },
+    "original_sources": [
+      {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/numerics.py",
+        "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/geometry.py",
+        "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+      }
+    ],
+    "replaced": [
+      "thermodynamics.vertmix_tempsalt",
+      "tke.integrate_tke_kernel",
+      "tke.set_tke_diffusivities"
+    ],
+    "transport_diffusivity": 0.0,
+    "root_iterations": 48,
+    "feasible_margin": 1e-10,
+    "production_sources_changed": false,
+    "scope": "Explicit linear-EOS flat native research tile. Original friction/tracer solves remain called; finite actual flux work and physical new-gradient shear source fund W banks. BE numerical damping remains heat. No original native TKE adoption or global claim."
+  },
+  "error": "AssertionError: ",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v1.py\", line 123, in <module>\n    assert len(list(carry.variables.fields())) == 110\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

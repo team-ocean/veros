@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "question": "Does the localized day15SouthernT/S derivative-discrepancy jump coincide with a newly different ice forcing mask under frozen convection, or with a native neutral quadrature activity change?",
+  "hypothesis": "The original-model ice-mask exclusion does not transfer automatically to different frozen-convection trajectories. Reconstructing actual conditional forcing and native neutral tensors at day14/15 may separate these explanations without another ocean or AD call.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu/result.json",
+    "sha256": "60f156f53353d210c9b7e2be5754b052d2ee858968a8d23bd07b9eaedf5f64db"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu-guard.json",
+    "sha256": "9a506bc3ef75263ff0332192e21795284934257ab95962d04bf69fb82a33514b"
+  },
+  "original_ice_exclusion": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-ice-gate-verification.json",
+    "sha256": "08b029648302e9a4397f75098e1eae42e8ad784172b4515d28d0b211e7277526"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_localized_forcing_neutral_diagnosis.py",
+    "sha256": "5e236bd215e3736fe162c6f6fbb1c09b9e9bf4c336fd0c453986ca818a1b63a9"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_localized_forcing_neutral_diagnosis_guard.py",
+    "sha256": "e2f1c0525fb025975b5e7c351ea68b1b8e5f6d89be4f588f37b049af63f3886a"
+  },
+  "quadrature_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "quadrature_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-quadrature-diagnosis-specification.json",
+    "sha256": "5e95f3a10ac719f0501f85f9739ba959af86ad40d894369edb2612472290b498"
+  },
+  "independent_observer_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+    "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+  },
+  "numerical_sources": {
+    "eos": {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    "neutral": {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    "forcing": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    "research_forcing": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141"
+    },
+    "physical_observer": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/fixed_grid.py",
+      "sha256": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec"
+    },
+    "forcing_calendar": {
+      "path": "/home/dion/codes/veros/veros/tools/setup.py",
+      "sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2"
+    }
+  },
+  "rho_0": 1024.0,
+  "dt_tracer": 86400.0,
+  "depth_edges_m": [
+    0,
+    200,
+    1000,
+    3000,
+    5200
+  ],
+  "native_primal_rtol": 1e-10,
+  "native_primal_atol": 1e-09,
+  "flux_rtol": 1e-12,
+  "flux_atol": 1e-15,
+  "maximum_examples": 8,
+  "phase_conventions": {
+    "forcing": "Reconstruct each path/day from saved incoming tau T/S and saved pre_step_time. Monthly source arrays are read from the three full day15captures and required bitwise equal. Research heat/salt controls must be exactly zero; fixed physical50m restoring conductance is retained.",
+    "native_parity": "At day15require incoming archives to match capturedtaum1T/S and actualoutputK33/Kiso exactly. Reconstructed masked T/S fluxes must agree with actual carried forcing in all three captures.",
+    "neutral": "Reconstruct8internalK33gradients from incomingT/S separately for day14and15. At day15compare carriedAi_bx/Ai_by/K33 with independent NumPy reconstruction using original native primal criteria. Compare actualstable predicates between baseline/plus/minus; do not infer them from Nsqr.",
+    "observer": "Independent long-double cell-by-cell observation quadrature at day14(from incomingday15arrays) andday15(from fullcapturetau). Require agreement with all16recordedphysicalprofiles under original primal criteria."
+  },
+  "force_partition": "For each changed path, subtract its hypothetical flux evaluated with the baseline mask but the same incoming changed tracers from its actual masked flux. This is an algebraic surface-source partition, not a simulated counterfactual or complete prediction of the shallow profile change. Integrate it over each physicalregion and one tracer timestep.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "device": "CPU only, NumPy and standard library; no JAX import",
+    "maximum_daily_archives": 90,
+    "maximum_full_captures": 3,
+    "neutral_reconstruction_days": [
+      14,
+      15
+    ],
+    "maximum_neutral_path_frames": 6,
+    "new_model_steps": 0,
+    "new_AD_calls": 0
+  },
+  "decision_rules": [
+    "Original and conditional model failures remain failed; a finite branch crossing does not establish an incorrect AD implementation.",
+    "If actual conditional ice switching first appears at the jump with verified native masked fluxes, this motivates a separately versioned ice/convection interaction ablation; it does not overwrite the original-model ice exclusion.",
+    "If ice activity remains identical, it is excluded only for these conditional paths. Native quadrature changes remain candidates requiring an independent causal check.",
+    "If no relevant activity differs, inspect the captured day15physicalfield tangent/observation factorization or solve/evaluation error before more unchanged scales.",
+    "Any coefficient/flux/profile parity failure stops interpretation and is preserved; a source/phase reconstruction error must use a new version."
+  ],
+  "scope": "Saved conditional-trajectory attribution only. Exact native forcing/tensor/primal-profile reconstruction gates precede interpretation. The older original-model ice exclusion and all failed original/frozen-convection FD criteria remain unchanged. No new timestep, AD, fit, physical-policy adoption, continuum accuracy, unique causal conclusion or original-matrix promotion.",
+  "stopping_rule": "Do not execute before root releases the serial CPU slot after native energy verification. Stop on source/hash/phase/nativeflux/tensor/observer parity, nonfinite or resource failure and preserve logs/partials. No additional trajectory or AD job is admitted."
+}

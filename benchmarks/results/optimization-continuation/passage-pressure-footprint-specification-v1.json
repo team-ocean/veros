@@ -1,0 +1,78 @@
+{
+  "status": "specified_not_launched",
+  "version": 1,
+  "created_utc": "2026-10-29T11:39:22.351371+00:00",
+  "question": "Is the99%same-field hydrostatic discrepancy an unexpected pressure/wet-geometry inconsistency or the expected mismatch of fine-face and coarse-stencil horizontal footprints?",
+  "hypothesis": "Conservative2:1 tracer-cell averaging and a centered pressure difference commute exactly with the1/4,1/2,1/4 average of three neighboring fine-face gradients. The previous same-x-face pressure discrepancy should therefore equal minus one-quarter the fine force x second difference on the common175m aperture. Competing explanation: pressure geometry or vertical quadrature breaks this identity.",
+  "density_partition": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-density-operator-partition-v3.json",
+    "sha256": "2e201787cd8117b2593083d2755113193a14cdcef4397cf0b633c60e4bdcc471"
+  },
+  "smooth_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/result.json",
+    "sha256": "aaf0a69dc818aec1d7760adb19aea349caa3be5a0ea1321fe913553e7e57ff63"
+  },
+  "axis_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/result.json",
+    "sha256": "117cd0bef3c6a859350869f3eb48f5069da90cb6554f66ab4dbf73313adf2f34"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_footprint_check.py",
+    "sha256": "58ee6ba15d9b64b34d2f8af1dad530ab9e68208f9fca44bd07ea3f3da8323d2d"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_footprint_guard.py",
+    "sha256": "10b620817d98dadfed8e92cd4e025ec0f29a23abd505d786e5b9fa7dad0be698"
+  },
+  "source_dependencies": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_terminal_force_partition.py",
+      "sha256": "c670b1a8ca9b7e26389cf4a337939fea4b1754718ad75fdbb01fe88366692902"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition_v3.py",
+      "sha256": "cb702ae016c7528fd9adba117b9e61b741516d8eeb7b89db8efc95c7003e912a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+      "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    }
+  ],
+  "algebra": "For fine tracer-cell pressure averagesF_j and widthh, C_left=(F_-2+F_-1)/2 and C_right=(F_0+F_1)/2. D_coarse=(C_right-C_left)/(2h)=(D_-1+2D_0+D_1)/4. D_0-D_coarse=-(D_-1-2D_0+D_1)/4. No continuum approximation is used in this identity.",
+  "reference_definition": "Three-face binomial stencil on common physical wet support. Fine faces at57.5,60,62.5km are sampled, but all contributions use only the target aperture40-80km wide and175m deep. Extra depth at the west neighboring Uface is excluded. Both grids have25m whole layers and aligned bottom/topography within each conservatively averaged Tcell.",
+  "physical_interpretation": "This is an algebraic discrete-footprint reference. It is not claimed to be the unique exact coarse Ucontrol-volume average. A dimensionless cubic-pressure example reports separately the cell-average pressure-difference gradient, exact point gradient and exact coarse dual-volume average gradient. Their expected O(dx^2) differences prevent an automatic operator-bug interpretation.",
+  "methods": [
+    "Use exact Fraction arithmetic for pressure polynomials degree0through5 to prove the binomial identity and distinguish point/dual-volume/cell-average gradients.",
+    "Reuse only initial and two saved terminal histories from sharp/smooth h2v2/h4v2, common25m vertical grid. Use verified independent Gaussian pressure quadrature from existing frozen analysis sources.",
+    "Compute coarse pressure gradient on conservatively restricted fine density, then compare against the common-aperture binomial fine-force reference and local curvature identity. Replay the prior same-field RMS, including original ABweights.",
+    "Report initial/terminal curvature and residual separately, with no new ocean, AD, global/energetic adoption, fitting or continuum-convergence claim."
+  ],
+  "acceptance": {
+    "common_vertical_grid": "bitwise",
+    "all_three_faces_wet_on_common_support": true,
+    "all_common_vertical_fractions": 1,
+    "force_commutation_rtol": 1e-10,
+    "force_commutation_atol_m_s2": 1e-12,
+    "previous_same_field_term_replay_rtol": 1e-10,
+    "previous_same_field_term_replay_atol_m_s2": 1e-12,
+    "original_E_W_paired_10percent_transport_gate": "unchanged and failed"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 768,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "admission": "Require new explicit root CPUslot admission after partial_pressure native temporal pilot terminates. Source/spec authoring only before handoff.",
+  "stopping": "Stop at source/hash/wet-support/commutation/replay or resource failure. A passing identity excludes a particular discrete inconsistency on this support; it does not certify continuum flow, all partial geometries or the pressure/enthalpy identity. Preserve all original scientific and implementation failures."
+}

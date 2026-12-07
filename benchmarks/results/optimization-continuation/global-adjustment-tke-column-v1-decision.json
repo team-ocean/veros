@@ -1,0 +1,245 @@
+{
+  "status": "verified_archived_implicit_tke_column_partition",
+  "columns": {
+    "focal": {
+      "horizontal_owned_index": [
+        23,
+        23
+      ],
+      "focal_level": 12,
+      "selected_level": {
+        "occupied_W_thickness_m": 110.0,
+        "incoming_tke_m2_per_s2": -0.015415545203095923,
+        "solution_m2_per_s2": -0.015417845509661734,
+        "inherited_m2_per_s2": -0.01540740005466156,
+        "combined_volume_sources_m2_per_s2": -1.0445546615283333e-05,
+        "surface_flux_response_m2_per_s2": 9.161510985647461e-11,
+        "result_if_only_incoming_TKE_is_clipped_m2_per_s2": -1.0445455000173476e-05
+      },
+      "archived_input_histories_m2_per_s2": [
+        -0.0001578202532308352,
+        -0.00016694562768219357,
+        -0.00019406530378993637,
+        -0.00029738535951403735,
+        -0.0006486466226317592,
+        -0.001167837819449087,
+        -0.002915091145942567,
+        -0.005872179839733309,
+        -0.010193887116217335,
+        -0.014385286316334742,
+        -0.015415545203095923
+      ],
+      "column": {
+        "levels": [
+          12,
+          13,
+          14
+        ],
+        "occupied_W_thickness_m": [
+          110.0,
+          30.0,
+          35.0
+        ],
+        "incoming_tke_m2_per_s2": [
+          -0.015415545203095923,
+          -0.009639013082198073,
+          -4.167650782869591e-06
+        ],
+        "solution_m2_per_s2": [
+          -0.015417845509661734,
+          -0.009627275824410543,
+          -9.237017228643392e-05
+        ],
+        "inherited_m2_per_s2": [
+          -0.01540740005466156,
+          -0.00960021089312398,
+          -6.302570792580691e-05
+        ],
+        "combined_volume_sources_m2_per_s2": [
+          -1.0445546615283333e-05,
+          -2.71303410818456e-05,
+          -3.85412237885206e-05
+        ],
+        "surface_flux_response_m2_per_s2": [
+          9.161510985647461e-11,
+          6.540979528530596e-08,
+          9.196759427893599e-06
+        ],
+        "individual_volume_source_responses_m2_per_s2": {
+          "K_diss_v": [
+            6.326889909082199e-09,
+            2.895394155135265e-07,
+            1.7759119079657471e-09
+          ],
+          "P_diss_v": [
+            -1.2656523629577636e-05,
+            -3.604500565281964e-05,
+            -4.4652986948104174e-05
+          ],
+          "P_diss_adv": [
+            1.260263798793655e-11,
+            8.997816759016771e-09,
+            1.2651125989311286e-06
+          ],
+          "eke_diss_tke": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_diss_iw": [
+            4.37381027310455e-07,
+            2.6821616894215393e-06,
+            4.808478221545347e-06
+          ],
+          "K_diss_bot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "P_diss_nonlin": [
+            1.767256494436777e-06,
+            5.933965649279961e-06,
+            3.6396427199127445e-08
+          ]
+        },
+        "result_if_only_incoming_TKE_is_clipped_m2_per_s2": [
+          -1.0445455000173476e-05,
+          -2.7064931286560296e-05,
+          -2.9344464360627e-05
+        ],
+        "signed_volume_budget_error_m3_per_s2": -2.2985086056692694e-16,
+        "implicit_matrix_condition_number": 1.017517641846426
+      }
+    },
+    "comparison": {
+      "horizontal_owned_index": [
+        33,
+        11
+      ],
+      "focal_level": 12,
+      "selected_level": {
+        "occupied_W_thickness_m": 110.0,
+        "incoming_tke_m2_per_s2": 2.8441151298363805e-07,
+        "solution_m2_per_s2": 2.846248178240714e-07,
+        "inherited_m2_per_s2": 4.366798145576921e-08,
+        "combined_volume_sources_m2_per_s2": 2.4095612505395783e-07,
+        "surface_flux_response_m2_per_s2": 7.113143443574911e-13,
+        "result_if_only_incoming_TKE_is_clipped_m2_per_s2": 2.846248178240714e-07
+      },
+      "archived_input_histories_m2_per_s2": [
+        -7.681888141232746e-06,
+        -5.950931036747364e-06,
+        5.753412153435895e-07,
+        -1.2034054034259937e-07,
+        6.798037222481254e-07,
+        1.1142421653585583e-07,
+        -7.886696718513856e-05,
+        -0.000341814218721593,
+        -0.0007133670617909437,
+        -3.755883592431991e-05,
+        2.8441151298363805e-07
+      ],
+      "column": {
+        "levels": [
+          12,
+          13,
+          14
+        ],
+        "occupied_W_thickness_m": [
+          110.0,
+          30.0,
+          35.0
+        ],
+        "incoming_tke_m2_per_s2": [
+          2.8441151298363805e-07,
+          1.638824788978451e-06,
+          4.814927170170953e-06
+        ],
+        "solution_m2_per_s2": [
+          2.846248178240714e-07,
+          1.6406187694414948e-06,
+          4.819329018791264e-06
+        ],
+        "inherited_m2_per_s2": [
+          4.366798145576921e-08,
+          3.0254830485077864e-07,
+          8.86677323597608e-07
+        ],
+        "combined_volume_sources_m2_per_s2": [
+          2.4095612505395783e-07,
+          1.334762505775251e-06,
+          1.4339575142612588e-06
+        ],
+        "surface_flux_response_m2_per_s2": [
+          7.113143443574911e-13,
+          3.307958815465301e-09,
+          2.4986941809323973e-06
+        ],
+        "individual_volume_source_responses_m2_per_s2": {
+          "K_diss_v": [
+            3.421002659975526e-10,
+            1.13813292794892e-08,
+            1.2929632893284323e-11
+          ],
+          "P_diss_v": [
+            -3.2445304028912023e-07,
+            -2.4989518854197726e-07,
+            -1.8314491397053468e-07
+          ],
+          "P_diss_adv": [
+            1.9519239113810923e-07,
+            2.3453864685736767e-07,
+            2.3457584661810074e-07
+          ],
+          "eke_diss_tke": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_diss_iw": [
+            3.1145652306415194e-07,
+            1.212605897215499e-06,
+            1.3823703613245685e-06
+          ],
+          "K_diss_bot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "P_diss_nonlin": [
+            5.841815087481938e-08,
+            1.2613182096487256e-07,
+            1.4329065623083863e-10
+          ]
+        },
+        "result_if_only_incoming_TKE_is_clipped_m2_per_s2": [
+          2.846248178240714e-07,
+          1.6406187694414948e-06,
+          4.819329018791264e-06
+        ],
+        "signed_volume_budget_error_m3_per_s2": 9.476181097407485e-20,
+        "implicit_matrix_condition_number": 1.2016612904957702
+      }
+    }
+  },
+  "packed_map_replay_bitwise": true,
+  "original_root_accepted": false,
+  "original_physical_gate_passed": false,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-column-v1/native.json",
+    "sha256": "1dbc8a702fd216223213ecb24faa0d8d52e12cfb0cdf4ec09f110adf6d08d8cb"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-column-v1-guard.json",
+    "sha256": "710d0c8f0c128ac52e19db3ba020c121a3e90cc1570cb7a05bdc3876c4a98493"
+  },
+  "ordinary_steps": 1,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_column_v1_verify.py",
+    "sha256": "1c25be1d4e8fdf425d9b9feea232fb4a60ed7c93949cdba55bf918e5dfdecedb"
+  },
+  "guarded_seconds": 49.2276365430007,
+  "host_seconds": 0.8427604409989726
+}

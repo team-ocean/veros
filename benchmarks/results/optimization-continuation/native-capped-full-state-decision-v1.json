@@ -1,0 +1,326 @@
+{
+  "status": "one_complete_native_capped_interval_and_pressure_transport_correction_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-decision-v1.json",
+    "sha256": "4b93c5da7a1d11475fabdc86a4696988862ac10f0cf9f13687523bbea41df94c"
+  },
+  "question": "Can the verified native cappedmeanroot transfer into a complete checkpoint-state interval under unchanged scientific and nativefree-surface criteria?",
+  "native_baseline": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v1-cpu/result.json",
+      "sha256": "9bfbe02098de59b2a3cac97a3d61180c9cd81e937a823613c62a9715be9d2779"
+    },
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v1-specification.json",
+      "sha256": "f0e9e9430e1f0eeda16dd007f83917ed11ce20ac63812c092a7b7604adf13fca"
+    },
+    "source_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-v15-change.json",
+      "sha256": "59510be9a0bb7db0e8f5d0fa9d5ea0e4f46b6c61a83579903a54f827df13ac22"
+    },
+    "scope": "Full64x2x4nativegrid,all512physicalenergy nodes,not a symmetryreduction. OriginalnativeCN/TDMA/tracerAB/source/pressure/continuity paths withtheverifiedcappedconditionalmoments; 18newresearchobserversplus150originalcheckpointfields/flags."
+  },
+  "retained_free_surface_failure": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+      "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+    },
+    "error_m_s": 3.1839137610213234e-17,
+    "unchanged_bound_m_s": 2.786177006052035e-17,
+    "passed_before_failure": "Independentcappedreference,CN/tracers,source,moments,root,strictenergy/backgroundpositivity,500epsilonbank/PE/inventory/globalrecovery,hydrostatic/ABpressureupdateandcontinuity passed."
+  },
+  "pressure_discriminator": {
+    "saved_ambiguous_probe": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-rounding-v1-cpu/result.json",
+      "sha256": "7d7d65334ce5b70233e2cd67e81ddee2f8448c7f2d185df6910f586e88c4d062"
+    },
+    "exact_capture": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v2-cpu/result.json",
+      "sha256": "9e08e6aefaf47547e0bbf6f1f734a2104cdc4e1da1f7019f66719dba0e9f8029"
+    },
+    "original168_fields_bitwise_exact": true,
+    "exact_intermediate_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-capture-saved-v1-cpu/result.json",
+      "sha256": "01ded07847f1f72dc36f1a43e037305b126d1deca5080c5c887ad4696e0b8e08"
+    },
+    "maximum_components_m_s": {
+      "pressure": 3.331769810419048e-23,
+      "forcing": 1.701667635870349e-23,
+      "transport": 2.1609352891956277e-17,
+      "velocity_update": 2.187309176316972e-17,
+      "vertical_velocity": 8.784639687619828e-20
+    },
+    "decomposition_error_m_s": 1.4710456713719254e-20,
+    "inference": "Actualpressureequationresidualisaboutsixordersbelowdominantdepthtransportassembly/velocityupdaterounding. Tighteningpressureiterationisnot the supported remedy. Exactcapturedconsumedtransportsidentifya conservativefloating-pointcorrection."
+  },
+  "correction": {
+    "arithmetic_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-transport-compensation-v1-cpu/result.json",
+      "sha256": "50a0f9af8d51d66a01eaa2ec86e379a1a07caa4fc40c7f0e80c897705d84a49f"
+    },
+    "decimal_cases": 257,
+    "maximum_decimal_weighted_sum_error": 0.0,
+    "retained_closed_face_failure": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-cpu/result.json",
+      "sha256": "231bbb381956107486734e1b4e3b8967af813ee4af7577a72965d5e2f39864b8"
+    },
+    "wet_face_aware_prototype": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v4-cpu/result.json",
+      "sha256": "d2ae2b2ea1ee6d5d4ba2460511fa8d9b7d834cad2ec60d764aa58a1af5387c0e"
+    },
+    "prototype_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v3-cpu/result.json",
+      "sha256": "34484f3eda8482e8f8066b89de0df00e86682490ae855cf3bb02585f425a6f66"
+    },
+    "exact_contribution_native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v5-cpu/result.json",
+      "sha256": "d77f6b718d9e292cfa0aa6cf3e5be7f3ec6facf1d71b7569906bcc99c936916e"
+    },
+    "exact_contribution_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-cpu/result.json",
+      "sha256": "1b643e0046d7e3df9a4bb2b9b14f56dc3005b0bebefd15a55cced976aeee3c2b"
+    },
+    "mechanism": "Carrytheactuallyconsumedroundedprovisionaldepthtransportsfromprepare_forcingtobarotropic_velocity_update. Error-freeproduct/sumaccumulationreconcilesstoredvelocitydepthtransportinthesmallest-magnitudewetlayer; zero/closedfacesarepreserved. Originalpressurematrix/forcing/solve,tolerances,CN/source,cappedenergyandbackgroundphysicsunchanged.",
+    "closure_error_m_s": 8.562192968666489e-20,
+    "unchanged_closure_bound_m_s": 2.7861770060520084e-17,
+    "closed_surface_volume_rate_m3_s": 2.964615358758138e-11,
+    "original_closed_surface_volume_bound_m3_s": 3.1858346309372116e-10,
+    "global_energy_residual_J": 0.8040085949165151,
+    "original_global_recovery_bound_J": 6951.720936138759,
+    "reference_point_work_difference_J": 0.0,
+    "point_work_budget_J": 0.01,
+    "bitwise_unchanged_fields": 171,
+    "complete_fields": 173,
+    "only_changed_original_fields": {
+      "u_maximum_m_s": 1.030534164947472e-15,
+      "w_maximum_m_s": 3.184843881676169e-17
+    }
+  },
+  "scientific_decision": "Onecomplete nativecappedmean-rootinterval nowpasses every declaredoriginalphysical/referenceandnativefree-surfacegate. This removes the complete-primalcaller obstacle; a scoped reference-only/host-orchestration limitation is now overcome. Full-state/nativecirculationderivatives,replay,timeaccuracyandadoptionremainunverified. Proceed to one boundedcomplete nativeJVP beforelarger derivativebatchesor moretime.",
+  "limits": [
+    "StablelinearEOS,fixedsmooth64x2x4domain,oneoriginal0.87890625sinterval andfiniteexistingbackgroundstores. No thermalfeedbackof dissipatedheat,recharge,newsourcephysics oradoptionclaim.",
+    "No nativefullstateadjoint/completeobserverreplay,time-window,annual/inference/globalproof followsfromoneprimalintervalorpublicpressurehelperADtests.",
+    "Originalnativeconditionalnear-linearTaylorfailure remainsfailed,withseparatehigherprecisionrounding evidence. Alluncappedcap/coarsespatial/fundingTaylor/source/hour/geometry/annual/global failuresretained.",
+    "The compensatedtargetusestheactualwet-faceheight. The firstclosed-facecorrectionfailedandisretained; neitheritsfinitevaluesnoritsverifiedmixingbudgetcountasnativeacceptance.",
+    "The bitwise-capture step distinguishesrecordingfromnumericalchange. The finalphysicschangesonlyatthelevelofstoredU/Wrounding; frozen173fieldparityandindependentequationsboundthatclaim."
+  ],
+  "engineering": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-transport-contribution-v1.json",
+    "sha256": "d27c5702f2b2da5e6a5e4d32a0ee6cfdfc09c4797a41259177127afafc5492b4"
+  },
+  "cost": {
+    "guarded_seconds": 65.93566702298267,
+    "peak_process_tree_mib": 1263.8046875,
+    "native_complete_intervals": 5,
+    "full_native_AD_calls": 0,
+    "independent_RK45_integrations": 4,
+    "compiled_arithmetic_decimal_cases": 257,
+    "recorded_decision_cycles": 7,
+    "agent_active_window_minutes": 61.48742106666667,
+    "active_windows": [
+      {
+        "start": "2026-11-14T21:36:27+00:00",
+        "end": "2026-11-14T22:10:47+00:00"
+      },
+      {
+        "start": "2026-11-15T08:08:38+00:00",
+        "end": "2026-11-15T08:35:47.245264+00:00"
+      }
+    ],
+    "idle_interval_excluded": {
+      "start": "2026-11-14T22:10:47+00:00",
+      "end": "2026-11-15T08:08:38+00:00"
+    },
+    "local_engineering_JUnit_seconds": 74.27000000000001,
+    "components": [
+      {
+        "stem": "native-capped-full-primal-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v1-guard.json",
+          "sha256": "13544187a930705973173c7961aa257d4ba850f2e05ce6c6a5671fb25a1b9f8c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1204.953125,
+          "seconds": 12.244910093002545
+        }
+      },
+      {
+        "stem": "native-capped-full-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-guard.json",
+          "sha256": "1d3964252b398a95265df40dda99277e5ca84682c53b92eba969b2156fad5358"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.9609375,
+          "seconds": 0.4136109379978734
+        }
+      },
+      {
+        "stem": "native-capped-pressure-rounding-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-rounding-v1-guard.json",
+          "sha256": "46f416cfbe561d3b31516d0610212003c851cba228977984e567de0b7cd537ff"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 8.62890625,
+          "seconds": 0.20670560900180135
+        }
+      },
+      {
+        "stem": "native-capped-full-primal-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v2-guard.json",
+          "sha256": "865655c152a94be212fa72c4857824fcde8b5586abfbc31a9282990f820a5c01"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1217.2734375,
+          "seconds": 12.232008291997772
+        }
+      },
+      {
+        "stem": "native-capped-pressure-capture-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-capture-saved-v1-guard.json",
+          "sha256": "cbc0d0a65776e3bbff2c6118afa84a521ea1ac91288992b5f3e5c18a75d3d168"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 7.6328125,
+          "seconds": 0.20602099899406312
+        }
+      },
+      {
+        "stem": "native-transport-compensation-probe-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-transport-compensation-probe-v1-guard.json",
+          "sha256": "bcf0ff2600e3db8f8ba719b12f6bed91c58bef282845d3e0ff79d573c804da26"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1024,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 648.046875,
+          "seconds": 1.2396184590033954
+        }
+      },
+      {
+        "stem": "native-capped-full-primal-v3",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v3-guard.json",
+          "sha256": "2302bf2462ecc5916bdef814ee6d1ea5c7d99ab37ab5d979616844df417d02a0"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1262.6796875,
+          "seconds": 12.858881097999983
+        }
+      },
+      {
+        "stem": "native-capped-full-saved-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-guard.json",
+          "sha256": "a3571ee6132ef3281b50b3e7a7e99d02fbf0f43e60dce36e8242420bafa5de5c"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.37890625,
+          "seconds": 0.41406016900145914
+        }
+      },
+      {
+        "stem": "native-capped-full-primal-v4",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v4-guard.json",
+          "sha256": "ea411bf6be9dce89fa3096a7507afc8a93a0cb85025b4b981bee02cfb2e699a3"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1263.8046875,
+          "seconds": 12.647953418992984
+        }
+      },
+      {
+        "stem": "native-capped-full-saved-v3",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v3-guard.json",
+          "sha256": "6ef2a661e88f626ed845dab7c862909b4c7a53a31765a3f2c8c7ce07ecdcebe0"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.76953125,
+          "seconds": 0.41274590700049885
+        }
+      },
+      {
+        "stem": "native-capped-full-primal-v5",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v5-guard.json",
+          "sha256": "6104be7a0d28b4883f49299d1dffc0c729a72b556dc42fc1a98ffce533b59e48"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1241.96484375,
+          "seconds": 12.645224620995577
+        }
+      },
+      {
+        "stem": "native-capped-full-saved-v4",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-guard.json",
+          "sha256": "2c16e292701c875f11d3e86be7affa1586ceeef3d3c635d90e3e45e5deea768e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.66796875,
+          "seconds": 0.4139274189947173
+        }
+      }
+    ],
+    "interpretation": "Scientificguardedworkers includesretainedfailure/audits/discriminators/correctionsandexactextractiontest. LocalengineeringJUnitresultsrecordseparateverificationtime; earlierunrecorded/handle-lostengineeringtestoutcomesarenotcountedaspasses. A stalledformatterwasstoppedbeforeformattingserially; its overnightwalltimeisnotagentactiveeffortorsimulationruntime."
+  },
+  "ledger_reassessment": "D4gainsoneindependentlyverifiedcompletecappednativeprimalstepandaseparablepublicpressureprecisionfix. Existing scopedcoupledcirculationsensitivityremainsareferencetargetfornativefullstateAD. OriginalD5/I2/I5/A1/G2/G3/G4/globalrequirementsunchanged; no parked investigation reopened.",
+  "next_action": "One complete native64x2x4circulation JVP,not a longertrajectory or more unchangedprimalruns. Use the exact173-field baseline from native-capped-full-primal-v5,public92e1ac32pressure code via its frozenbridge,V15cappednativecaller and current originalconditionalprimitive. Freeze source/runtime/control/observer specification beforework. Perturb every incomingU/W historyslot by the same original smoothcirculationmode with exactcyclicfaces; holdE/backgroundstores,tracers,forcingandold tendenciesfixed. Capture complete primaland floating-point tangent carry,integer/statushandling,and actualroot/RK diagnostics. Use normal/default compilation,with no global optimization-level-zero override or new ADdetach. Require baselineprimal parity atoriginaltolerances,finitecompletefloatingtangents, originalcirculation directionand reference10group coefficient/moment/tracer/source/Nmid/friction-stage sensitivities and physicalmixing-workgradient. Compare against frozenindependent64cellreference,not finalpressure-adjustedUagainst friction-onlyreference. Maximum1native/JVPrequest,0VJP,120s4000MiB,serializedwithliveness/reservechecks. Stop firstunsupported/nonfinite/primal/reference/linear-rootmiss; isolate the exactcaller/implicit-solve dependencybeforecompleteVJPororiginalsignednativeFD/replay/moretime. Keep originalnear-linearconditionalnativeTaylorfailure and fulloriginal plan criteria. CheckPR887headCIseparatelywithout unchangedscience reruns.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_prior_evidence": "unchanged and retained"
+  },
+  "recorded_utc": "2026-11-15T08:35:47.245264+00:00"
+}

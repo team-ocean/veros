@@ -1,0 +1,43 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_candidate_forward_saved_v1.py",
+    "sha256": "12bade5a4452a7285eaafec8325605578da8249932cddcdde8cc4df235b5881b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v1-cpu/result.json",
+    "sha256": "6f07ead09f8008690247624f29ae5407ccef2dba95a3644209ecd2517dacdacc"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v1-guard.json",
+    "sha256": "ca40f771aa4ae3cca4694a3b74b72594e1fc52cd05c42b8417afc799397818df"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Do full candidate funding products and positive physical-work Taylor gate pass unchanged scientific criteria?",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 407,
+    "reused_reference_pairs": 74,
+    "total_physical_pair_reconstructions": 481
+  },
+  "criteria_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-specification.json",
+    "sha256": "9959527534ab5d9e2b8bd3a7614c7c61a999a7c1e4eff3efa980c1ef365cd1b4"
+  },
+  "decision_rule": "Independent37step phase-aware physical/observer reconstruction, exact saved baseline/finite-point reuse, original groupedFD and cumulative gates, positive target Taylor order>=1.8at0.001/0.0003. Reverse forbidden on failed physical/forward/prediction/Taylor gate. Preserve direct longdouble physical-work totals and small differences for precision diagnosis."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "-m",
+    "pytest",
+    "test/ad_triage_test.py",
+    "-q"
+  ],
+  "returncode": 0,
+  "stdout": "..........................................                               [100%]\n42 passed in 1.13s\n",
+  "stderr": "",
+  "sources": {
+    "benchmarks/ad_demos/triage.py": "93d36673b4404304f0f7dc29f29c68dde9b5580816b9e0e461d5b108e09fca9b",
+    "test/ad_triage_test.py": "7b4b8721c1d9b5b3c88e1bf95f6aed6a4527d763ed53114f001e539596d4ce41"
+  },
+  "scope": "Inventory and evidence-scope regressions after registering native salinity localization and suffix diagnostics. No numerical acceptance is inferred from these tests."
+}

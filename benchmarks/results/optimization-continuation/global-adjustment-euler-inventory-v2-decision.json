@@ -1,0 +1,44 @@
+{
+  "status": "measured_euler_and_history_inventories",
+  "inventory_checks": {
+    "current_tendency": {
+      "net_j": -0.00014537572860717773,
+      "gross_j": 37042843501602.555,
+      "roundoff_limit_j": 0.5264104672392386,
+      "passes": true
+    },
+    "saved_tendency": {
+      "net_j": 0.0002766847610473633,
+      "gross_j": 104062711570606.44,
+      "roundoff_limit_j": 1.4788200753998586,
+      "passes": true
+    },
+    "euler_endpoints": {
+      "net_j": 0.029681682586669922,
+      "gross_j": 37042843501602.516,
+      "roundoff_limit_j": 197.3007309868065,
+      "passes": true
+    },
+    "adams_bashforth_endpoints": {
+      "net_j": 0.13790500164031982,
+      "gross_j": 77329779191527.88,
+      "roundoff_limit_j": 197.37725296332547,
+      "passes": true
+    }
+  },
+  "minimum_euler_wet_m2_s2": 4.594059866322202e-11,
+  "minimum_adams_bashforth_wet_m2_s2": -1.723347826923769e-05,
+  "euler_negative_levels": 0,
+  "adams_bashforth_negative_levels": 943,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "host_seconds": 0.15990664600394666,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-inventory-v2-specification.json",
+    "sha256": "3bf7ea1463f604323f4da65bb0b248f6b4e7aaaf670f2eb4a14599799b834a42"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v2.py",
+    "sha256": "e2a4f328ba2e4504f0a676a6f254ad2210d3b7c19917cf3e8c14fed866937eff"
+  }
+}

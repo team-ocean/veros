@@ -1,0 +1,14 @@
+{
+  "status": "verified",
+  "checks": 180,
+  "physical_endpoints": 9,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/result.json",
+    "sha256": "8aaf32b1449d6dacb6a04a7dedea40dcd1432060115f5e5a2009cd5fa0a6dc90"
+  },
+  "decision": "Two local native JVPs, complete VJP and original-scale finite differences pass with independent reconstruction of nine unsheared stable linear-EOS physical endpoints. V1 admission and V2 tdma-batching failures remain preserved. No global uniqueness, shear, transport, nonlinear-EOS or production-support claim follows.",
+  "seconds": 0.12493458995595574
+}

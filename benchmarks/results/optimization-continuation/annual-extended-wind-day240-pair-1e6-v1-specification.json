@@ -1,0 +1,84 @@
+{
+  "status": "prepared_not_run",
+  "question": "Do the first eight original wind profile groups through day 240 pass at the original \u00b11e-6 scale using verified extended ordinary responses?",
+  "hypothesis": "The first-time group agreement persists at the second observation time under the original temporal covariance.",
+  "competing_explanation": "Later groups fail or saved branch/precision comparability is insufficient.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day240_pair_1e6_v1.py",
+    "sha256": "84396fcd020a0fa663b748fb7f7916a381d478c3c6e3c3159e7855ccc18debd8"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day240_pair_1e6_v1_guard.py",
+    "sha256": "09007c012213af48ef636e64610c831889432bd5f36827e6b49f5d808805929f"
+  },
+  "native_product": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-gpu/JVP-2.npz",
+    "sha256": "be9632d3821778016c2ee79120c6b5cc76f0995df28754ebb1b4d5d074ae296e"
+  },
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criterion": "Original whitened group error <=1e-8+0.002 times native JVP norm. Solve the first 120 rows of the original lower-triangular covariance factor, retaining cross-time coupling. Eight groups at one scale do not establish the full annual derivative or Taylor gate.",
+  "stopping": "Preserve failures, original physics/noise/priors and every original binary64 result; no automatic fit.",
+  "plus": [
+    {
+      "day": 120,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-prefix-v1-cpu/result.json",
+        "sha256": "fb8300e5cb9a139f072b746ae05db844a28788f879e2f7edaf0b6c70c76b9a5d"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-prefix-saved-v1.json",
+        "sha256": "30c0f6e8435d45e9ab9f646f37433e76a446fcbb8d7917de1493ba2a4928fbc8"
+      }
+    },
+    {
+      "day": 240,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-continuation-v1-cpu/result.json",
+        "sha256": "6492a27f482caefb65a6d7990dc3b0904b6d003ed1c039c2c43272aae87c7a70"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-continuation-saved-v1.json",
+        "sha256": "596a8ed45fe23214a1f71054fe2de5f50d12e732f524826430064f30dbd2122d"
+      }
+    }
+  ],
+  "minus": [
+    {
+      "day": 120,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/result.json",
+        "sha256": "a1ba33f2632269cd123236ca6dd86344aea7b18b537ff46b0f3aef2e141651f0"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-saved-v1.json",
+        "sha256": "5ebcdfcd0a1e70843f8f623ce28f11104d75a42bb5823fd395e7a858cb437d52"
+      }
+    },
+    {
+      "day": 240,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-continuation-v1-cpu/result.json",
+        "sha256": "304434d2a9bf63d1cfa52158a0d06c1f09a325c76c787c3459b2c81ddbf22339"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-continuation-saved-v1.json",
+        "sha256": "f51da75284568a47bdf10d87511b5b3e6a6c043f72daedca5ce178e0adb24936"
+      }
+    }
+  ],
+  "adjacent_scale": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day240-pair-saved-v1.json",
+    "sha256": "332e12901fa4b0d55c7991dacc7109c6ec31f61993ac50d6bf7b251f2222ef2c"
+  }
+}

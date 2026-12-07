@@ -1,0 +1,115 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "same admitted independent reference and reusable signed path",
+      "passed": true
+    },
+    {
+      "name": "actual eastern receiver in the second interval",
+      "passed": true
+    },
+    {
+      "name": "original independent work variation precision",
+      "passed": true
+    },
+    {
+      "name": "original differentiated residual bound",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation end",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation mean",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation heat",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation N",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation Nold",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation Nnew",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation Q",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation work",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation cn_delta",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation cn_high",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation cn_low",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation input_mu",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation input_kh",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation phase_fractions",
+      "passed": true
+    },
+    {
+      "name": "independent inherited tracer variation incoming_energy",
+      "passed": true
+    },
+    {
+      "name": "original independent differentiated energy bank",
+      "passed": true
+    }
+  ],
+  "physical_roots": 0,
+  "momentum_stages": 0,
+  "seconds": 5.998104060010519,
+  "tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-tracer-tangent-v1-cpu/common-east-corrected-tangent.npz",
+    "sha256": "0c9e6c4029ae115be21bbe15408cdbb8c6932fcd66ae50193fe8a45181593718"
+  },
+  "reusable_tracer_tangent_verified": true,
+  "side": "east",
+  "window": 2,
+  "new_roots": 0,
+  "full_column_tangent_calls": 1,
+  "independent_work_error_J": -3.623431179946265e-09,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_tracer_tangent_v1.py",
+    "sha256": "a487ea457e67ffca11130ffaae89da91dec03e42d94a22b4eda8d7bcca2a1c39"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-tracer-tangent-v1-specification.json",
+    "sha256": "8b363bad22a4fd54d074abe6a4eaca12e47567970e2c5fc35f94f9c12061939a"
+  }
+}

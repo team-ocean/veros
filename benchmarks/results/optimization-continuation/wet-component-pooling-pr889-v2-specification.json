@@ -1,0 +1,15 @@
+{
+  "extends": "wet-component-pooling-pr889-specification.json",
+  "base": "ef5d321de86ff15c9f0066d74704c1c8ef4fee34",
+  "candidate": "75f39caf12f9602305eba84814b3db62f05e8613",
+  "previous_candidate": "2994a16232ccc250ed2555f712bbf3990951b71b",
+  "previous_guard": "wet-component-pooling-pr889-guard.json",
+  "change": "Move the unchanged connected_components helper from the downstream response branch into the geometry patch. Preserve the original component policy, tolerances and tests.",
+  "verification": "Run all nine component checks. The eight compatible default tests already passed on the first candidate; the only change from that candidate is the helper absent from the default path. Replay PR #890 and its saved checkpoint follow-ups in a separate local worktree to confirm stack compatibility.",
+  "budget": {
+    "timeout_seconds": 150,
+    "process_memory_mib": 3584,
+    "reserve_mib": 1500,
+    "maximum_regression_invocations": 1
+  }
+}

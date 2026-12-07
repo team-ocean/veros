@@ -1,0 +1,23 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+consistent-pressure-fixed-annual-gpu 1 0.03612307462222345 [0.036123060453974176, 0.03612308319134172, 0.03612319687817944]
+consistent-pressure-fixed-annual-gpu 7 0.24543848805947616 [0.24543846848246173, 0.24543847606158425, 0.24543851395719685]
+consistent-pressure-fixed-annual-gpu 30 0.9195828357773412 [0.9195837719744303, 0.9195830064830564, 0.9195846359943971]
+consistent-pressure-fixed-annual-gpu 90 2.409855007185799 [2.409860212537751, 2.409855369478464, 2.409855483165302]
+consistent-pressure-fixed-annual-gpu 120 2.6948346725585877 [2.694838110528508, 2.694835075089941, 2.6948348477162654]
+consistent-pressure-fixed-annual-gpu 240 2.8026528886626507 [2.8026575023432083, 2.802655785671959, 2.8026531708746916]
+consistent-pressure-fixed-annual-gpu 360 3.779568112270808 [3.779564792694145, 3.7795647358507267, 3.779567919082183]

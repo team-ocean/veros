@@ -1,0 +1,557 @@
+{
+  "version": 4,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v4.py",
+    "sha256": "7d69cbf38947c4e643a70ab70a27139ccac7840bfeecd0b10f0b14d80e53e304"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/result.json",
+    "sha256": "3e08cd95b5bdd2b73382c78619f51aff195c0a0c53eb7de06b85842a273b2cc1"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-guard.json",
+    "sha256": "79f7d25e2465f3d7de3aeb6894bcd62f19a81c1a5f1986522a4fb6828865421d"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "bound_inputs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_v3.py",
+      "sha256": "89cdde1482b582531a335135da9a7ee61cd6831dfb154f148297e2e6b8568c41"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+      "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+      "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+      "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+      "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-v1-cpu/fixed-reference-normalization.npz",
+      "sha256": "552b56d0b03a9d5e764f05e8a363d12d763e65509bf846cf08bccbd8074a981c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v2.json",
+      "sha256": "bc718778c29fddd72665d3ddd1c9d54c989266322a4e06ab520c3405ba0491c2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-v1-cpu/result.json",
+      "sha256": "c2de80058f0f7eeb537e90889b86316960001b9490a8eced9d516a2265a5e13d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+      "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-probe-v1-cpu/result.json",
+      "sha256": "3a465cde8ca05cf400888eb5895fe5d738e6ecdfecc212ddb1ecd1c557bce04e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/fixed-reference-normalization.npz",
+      "sha256": "4c58c12137964f1cde852e9efa0d5a30d0ffdea3ffd1d749bb78446dd32c7d90"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+      "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-initial.npz",
+      "sha256": "8ab15cce2ddd842f1cb5cc3e35f5d4c4a0ce3263d4e8917e1cd5c45b7b3bf167"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-endpoint.npz",
+      "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-baseline.npz",
+      "sha256": "94177b07a1235f956b1dc02d0e4091550d4a1594c6f0bb00c2625080af5e04a9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-JVP-0.npz",
+      "sha256": "091dd0f32c71a846c5f98512e3491ed8b7c29db214faec5ab9a3290fa9fc0001"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-VJP.npz",
+      "sha256": "a034090b097c8e7fd43a89086bbb648caf2bf0993707485d5c2cb44b646ccc8b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-complete-carry-gradient.npz",
+      "sha256": "ac5772e36c7e9994de20f0f1fcecc5b03bb865f59827adee552c50ef595afafd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-reverse-endpoint.npz",
+      "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.001--1.npz",
+      "sha256": "af665cfdd049a7717858b0eb7c21bd70bdf30d5fa61c8fbe38ff019f16802cc6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.001--1-initial.npz",
+      "sha256": "29f3a411c283d17ed24bf12d3bbe1d16394034bea8618105477ce564482324c3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.001--1-endpoint.npz",
+      "sha256": "d9fd94bcffa2784891199dfa98f5a209ac795156425ec01a2162421c7ae4b1ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.001-1.npz",
+      "sha256": "ab7e8a8ca70bca94cdf553862e364aafb0752c924dfdec12ae75a8f68d79a03e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.001-1-initial.npz",
+      "sha256": "fe66a195c19d3136b8533eb5be77219e8cf818290f767e40d8c4a11f0b7ef44a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.001-1-endpoint.npz",
+      "sha256": "f90a3bf56bd98ddcd55f103e26e9183b3b511d5c537b9cb1c7bc74942b668be0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.0003--1.npz",
+      "sha256": "95f6ee23308934155102c5f4429ae01f0405a99e1653d5b841af48508b0a6e31"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.0003--1-initial.npz",
+      "sha256": "02d54115e2c57504ff7569de7cc5306b6702e5658324a014cfda8d043c334431"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.0003--1-endpoint.npz",
+      "sha256": "ec9c6b0bcb92635dfda190603f8ecb8d20988cdede583216e43bf5c8a215c270"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.0003-1.npz",
+      "sha256": "2ff8a843c0af56675f33bb1df51eff883fae08f2655698918693fe3d079527dc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.0003-1-initial.npz",
+      "sha256": "35f680f5a2fcd624f822d990920ddd1e795be3670aae546d32ccdba55b7fde59"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/positive-control-FD-0-0.0003-1-endpoint.npz",
+      "sha256": "441b8ba6d465efa47a8ac8b620aa01d9e4bd5fdea55b4afe4d812af3e3bad7a2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-initial.npz",
+      "sha256": "a2439ab3a49a3edf3c0d46d76cb7027787cd68a6af6863db9754d0cb34c1647c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-endpoint.npz",
+      "sha256": "86d33d3b8f4470cf849cf6c52794900ccb7282ff35d195cf0003b2b12512a23b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-baseline.npz",
+      "sha256": "55d579208eaa22fd01efbbbe5dc007345faf6fbfa45eb2fc21b6dbc768e18320"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-JVP-0.npz",
+      "sha256": "c0478f4ae6afac9bb24b64eb043c77c53962adb430850c15542741459d1a5d76"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-JVP-1.npz",
+      "sha256": "4a0e55f03f7f9684b83dac17ba9550241ba173f821a2af4d9d3894de14966512"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-JVP-2.npz",
+      "sha256": "bb6e4012ec3f9061dabe3448e565868a7e47361cfc9eef9f7277c372f2693cea"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-VJP.npz",
+      "sha256": "c6d0cddee56c19707d6e020321c87aa395d61fc7227fbce986a4d8b5cbbd5ea7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-complete-carry-gradient.npz",
+      "sha256": "6031433661bed9122dfa0da234a1e99674defa71bdca698c004a196130ae3dc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-reverse-endpoint.npz",
+      "sha256": "86d33d3b8f4470cf849cf6c52794900ccb7282ff35d195cf0003b2b12512a23b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-0-0.001-1.npz",
+      "sha256": "20855b49eb3c62da141ec7e6883294ff1d813e81708434f02161bc112567ed3f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-0-0.001-1-initial.npz",
+      "sha256": "e22970cb08a6115f0210e40acfa83de9ab935fe112f9fd8578d95c5e832b8e1c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-0-0.001-1-endpoint.npz",
+      "sha256": "b65fbb7c8b4dd80fbf3401f7ffbc91323243373d80027631c97168dd48803826"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-0-0.0003-1.npz",
+      "sha256": "ba697bf4abd0cf8c3d71ef181057a4ec3a1bfa48f927d00bc39d7ac0c78c907e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-0-0.0003-1-initial.npz",
+      "sha256": "186ea8cf9dc1d943830831aa0ab53e1d0f47069e4a5d601520a5f46ae1a326f6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-0-0.0003-1-endpoint.npz",
+      "sha256": "587bef3ccdaee62a4dc4a07ab56b16fb8b94b72ceaa4035fd3a853e4de81bb01"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-1-0.001-1.npz",
+      "sha256": "b5333ee5e397c7e150fe2a706313c2e3771c599c9ed912fbeb021f7a9494bef5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-1-0.001-1-initial.npz",
+      "sha256": "699f47c7282c636d1ca78944c578a5680399aab5ffb473db12f3a4e0a9fddeec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-1-0.001-1-endpoint.npz",
+      "sha256": "5dfdc6df70bd83aceb05ba1f168c7fdc5314d5164460c56eae50bc8a656d3ce9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-1-0.0003-1.npz",
+      "sha256": "1f20c9a1c6ad8a8518b034a00e662a227d54c59cc8d3a70f9f2105d8f2c931a1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-1-0.0003-1-initial.npz",
+      "sha256": "605f037bad19769a40fbd3cb13f9de52a6f022c5da3c29d9b7e10fadc2e644f4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-1-0.0003-1-endpoint.npz",
+      "sha256": "089aac686d862b0722b42525fc0148dad3d071924b7d604c01846bb93d6911d2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-2-0.001-1.npz",
+      "sha256": "9612d64a9e63da378ecc3e15fc84dcba00a3d9ee8ef4d76a6f1fcd6c461e2e6c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-2-0.001-1-initial.npz",
+      "sha256": "f7b48ea5184bd54cc46eb71010b719260071416ecff6ce840dd42cfcd122422d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-2-0.001-1-endpoint.npz",
+      "sha256": "1928c6a41ad79b8038aa6bfb87b0990976d462efe3d3a39df7f0db813015bb0e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-2-0.0003-1.npz",
+      "sha256": "4ce219960ed77995caa3d4c0b178f836a41fead408db2c955d8dd52257268178"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-2-0.0003-1-initial.npz",
+      "sha256": "3e0d83b66033507b752f6b7eb5c5acb4340f44d2ac7ac0b5e6a0c1c96da1328a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-0-FD-2-0.0003-1-endpoint.npz",
+      "sha256": "5810e8c130499f32626e31b8e93e74c1e24b0b6d3b44dc428b0909813e2a2865"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-initial.npz",
+      "sha256": "258f51ee5a2a396dfc2a82e128da1c1ac61312cdec3f2456f5ddb2cd15d30d49"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-endpoint.npz",
+      "sha256": "002113eab0a09e6c72e951a729d951e7683e8065e45326bd316441cfc6dbafba"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-baseline.npz",
+      "sha256": "31236820cfcd26be7c9d53ab3566f9485bb2cb23502550b95b293e3bc6b56e44"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-JVP-0.npz",
+      "sha256": "bcfbbb61cb9937ef0d89f481d043c90543c85a7fa889b4946367cc961d0e4973"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-JVP-1.npz",
+      "sha256": "4a56f37c798274b31f339bd6c062bbad86ed9ff89a2df6ffb059a9202bb3b5fa"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-JVP-2.npz",
+      "sha256": "6e32b6a5e97620209782d3c3fc6d036f82a52d7d98fa528431f39f0ffefd60a0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-VJP.npz",
+      "sha256": "87f0c26dbb6b464cb091adbb9eee107dfed9f6e92f7b7bb88a0f496758666fd9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-complete-carry-gradient.npz",
+      "sha256": "33d5307e8eba9369581915329eee8e2f01b1e92ad7377cf88b40a22e759fe212"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-reverse-endpoint.npz",
+      "sha256": "002113eab0a09e6c72e951a729d951e7683e8065e45326bd316441cfc6dbafba"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-0-0.001-1.npz",
+      "sha256": "fbfcc183950493ec6a8aa8c796ba7391db819332dcc4752148f93425e6c8b95a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-0-0.001-1-initial.npz",
+      "sha256": "753b2303f588ece7eafc80a0d33d9eb52d7bf82245b2a27aa7a9feac02a379df"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-0-0.001-1-endpoint.npz",
+      "sha256": "acb56b290ef4a11e30ef87488b5f971380bd2e56fcfcc2889bee71fe24ca7623"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-0-0.0003-1.npz",
+      "sha256": "2dd9b5466de5d9fa769c17cbfa93eee334508f4ecb8873e7afedafbbec858a8f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-0-0.0003-1-initial.npz",
+      "sha256": "79c3fb087f4483c9497c98e789d8beb45f4ecc6fcd1fa8a0ff21e7438cded9c9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-0-0.0003-1-endpoint.npz",
+      "sha256": "e554aeefe4e67f10de88d89cdb312f3b3130f593bac8cbe3525bafa00f17842d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-1-0.001-1.npz",
+      "sha256": "b461414284967c3b4cefa73f737d0f4f9da82b976e84a2ba2d5264d524cf9cb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-1-0.001-1-initial.npz",
+      "sha256": "fc34312baba8e4a92276a645a4b5e2ff1193ac87921cee6ece199471622606d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-1-0.001-1-endpoint.npz",
+      "sha256": "764115d8b17cda6ce97a0f5c697d97fcd2146d8bf6e6e153636ed57093785267"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-1-0.0003-1.npz",
+      "sha256": "68836b2f18c89a193be488ff81298a54e22304b4064071f5b2c194fcb507ef89"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-1-0.0003-1-initial.npz",
+      "sha256": "d6174441d6593420634febc633433cc2b1a082b06abb09f244e2f4b45ab9106a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-1-0.0003-1-endpoint.npz",
+      "sha256": "63b5e0185fcfaed8a7c2219662a1ddeefa88dda24697dc943df783e7401dde09"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-2-0.001-1.npz",
+      "sha256": "b40cb638792403c5d84753832565d13eabe4fbd25c5e12ffab85e0bef5529bb3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-2-0.001-1-initial.npz",
+      "sha256": "5798af4f5fd118295c934177e90d3a8d256e7542f7e2e50a5b4a4bbcb928b154"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-2-0.001-1-endpoint.npz",
+      "sha256": "00862bc69c34a4f1fbbc4b1684523471e3702f3f4d50c195e018bbcc8ba07666"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-2-0.0003-1.npz",
+      "sha256": "9c51776bc23fe8b1231c97427d723ab011b594ad80bbc5979f6dfb8959411b75"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-2-0.0003-1-initial.npz",
+      "sha256": "c919eb6675fbeb0a9a8dbb47d6bfe8c911d56fe49ff3e8f436e81eec85901211"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-1-FD-2-0.0003-1-endpoint.npz",
+      "sha256": "db509587ee24a5b3bb99fdffb04dc4f9b0da0c19c319fe31897e47bc514b6c26"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-initial.npz",
+      "sha256": "118020fd01562abade5f92988ebc98f28dea456b3c055ed2415628824bfb5879"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-endpoint.npz",
+      "sha256": "05855099adf4e1aa83120b00ebabac61f5a02c3b06b9b68674682fae2ef166b3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-baseline.npz",
+      "sha256": "cf28547ee65a3939cde369a883628b3a8e4768cd0a271e78e2e7fae8291dad8c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-JVP-0.npz",
+      "sha256": "0a91baee01d15dea67195b45f55f441ce00091ee6f4a768ddb703db30a7d0a41"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-JVP-1.npz",
+      "sha256": "148b9228242acd1806bcce99668bf27d8e3b6dd5e6fa55db1951c33b15134b1c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-JVP-2.npz",
+      "sha256": "7ec9ef90dd1be0a0c2f9c7ad0e6d9a659dbfdf5e5225c7c770da020b86e3ece6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-VJP.npz",
+      "sha256": "ce3826cff3bbe2dba4eef3575d5a5c1fcd6060f3ede45545dbc9140248181c45"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-complete-carry-gradient.npz",
+      "sha256": "7156bd165f5816c88218cf8cf200a497263f1129623098818d645650fcb0b83e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-reverse-endpoint.npz",
+      "sha256": "05855099adf4e1aa83120b00ebabac61f5a02c3b06b9b68674682fae2ef166b3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-0-0.001-1.npz",
+      "sha256": "7071354aff5787777e3353e1e7c469c7a1a8c3272024dcb270c390bc8cb34bc6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-0-0.001-1-initial.npz",
+      "sha256": "42c6357afbdf72213e5fe3b33cba14a0b9a5656b5ad4db1fb1891e69d95fd19e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-0-0.001-1-endpoint.npz",
+      "sha256": "4cdcf09710e0c2a37568c87e6f4daf36c141d2124224c17c7416433e0769c280"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-0-0.0003-1.npz",
+      "sha256": "f9b0f4f80e1e1f1b89b260354ebbc7b889c1c8c9e8ff10e92c8eca42a65691ad"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-0-0.0003-1-initial.npz",
+      "sha256": "68779d703da1ac1c5f986f58878b0729c6ed2d9346065809b8d41422004c1639"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-0-0.0003-1-endpoint.npz",
+      "sha256": "fdebf0b035127836edb5edcac2f549bad3ead5656febed7bf001db2c8132d792"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-1-0.001-1.npz",
+      "sha256": "e6ce7bb8f20c1add270889dc096984c569692b6c1d1d66de7b17b13fa4a5596e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-1-0.001-1-initial.npz",
+      "sha256": "f2bd8662c942e01f1f37a1f1099a6c861251711b6d907a9d517b2e7f9dcd0d54"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-1-0.001-1-endpoint.npz",
+      "sha256": "70a46fcfb31d7bf13f8cc3a4ecb4ce28d68f3b04a1d8244dbb6831abd108b533"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-1-0.0003-1.npz",
+      "sha256": "886adbaaa32220d0e89ff34efc9879b2f1c0a9b62a24f2b53ce35c7c173bb612"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-1-0.0003-1-initial.npz",
+      "sha256": "2a4cac7ce8ecda5fd17d80b86b1bd5b585b84d693508be97594c2e34d91d1da1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-1-0.0003-1-endpoint.npz",
+      "sha256": "c61df0b056b03f001b4d3a0557840185eb903e5b463298f19ec102f4968222a5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-2-0.001-1.npz",
+      "sha256": "dd5f50a48406fadb94ccb77ff345cd54d8af9d6f4280a6a923d5fc0a8276f380"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-2-0.001-1-initial.npz",
+      "sha256": "7b17cc7bb98267af9fafee9e4c247db85228ee04a195085ca25be8d3fb821cc6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-2-0.001-1-endpoint.npz",
+      "sha256": "5ebf3ea9c60200ad666448c8a65f84c2f97f07a47a4e59d772b7b7dae41c008e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-2-0.0003-1.npz",
+      "sha256": "3207b469ba1aba1913880506c4a24d28875fbc2c0e91aa66003aa253257a862c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-2-0.0003-1-initial.npz",
+      "sha256": "c27ef235412fb97a806e29af3aead7ae5988d39ff5c642ae504124753606a6e0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/empty-interface-2-FD-2-0.0003-1-endpoint.npz",
+      "sha256": "57e1cc9f339d73915d324af787937a37e8473aee90aa9e80bef16b6c127bcbfb"
+    }
+  ],
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Does the relative-bracket conservative precision candidate pass all unchanged native mixed-zero physical, finite-response and checkpoint gates?",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "independent_validation": "Onlythreeauditorchanges: declare per-interfacebankpattern, allowthephysicallyrequiredzero-workbranch atuniqueemptybank, andrequirepositivebackgroundworkonlyforfundedcases. AllotherdenseCN/spectral/source/energy/inventorychecks restoredbyte-identical tooriginalauditor. Independentlyreconstructlinearcontrols,208features, all26physicalpairs and15groupFD/8allocationchecks, complete150fieldcheckpointandcarrypullbacks. Independently restore the V6wholemodule AST after removing only the declared adaptive selection and two metadatafields; verify all physical and implicitderivative equations otherwiseidentical. Preserve V6failure andalloriginal tolerances. The only additional metadatafield is the declared8epsroundoffreserve. Independently verify the exactselectbody andrestore the wholeV6module AST; do not alter physicalauditorchecks or original numericalcriteria.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "physical_pairs": 26
+  },
+  "cost_basis": "Prior17pair fullnativeproductauditusedsmall saved2x2x4states;26pairswithunchangedcolumnsolves andno modelcompilation.60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance, positivecontrol, physical, checkpoint or observer mismatch; retainfailure. DerivativeFDfailureisrecordedmeasuredscientificoutcome. No originalcriterionrelaxation, fullFrechet/hour/globaladoption or repeatednativebatch.",
+  "precision_source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+    "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+  },
+  "retained_V6_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1.json",
+    "sha256": "3e999b09e4942a75f1cd0489adb88785d3a1022fde1af00ca268f3a9fc951be4"
+  },
+  "retained_V7_physical_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v3.json",
+    "sha256": "ceefc98604fc07384ce4c7b1d86646cada736d706b5b583267593c0083bfcb1c"
+  }
+}

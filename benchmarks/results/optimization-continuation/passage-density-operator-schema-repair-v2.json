@@ -1,0 +1,28 @@
+{
+  "status": "verified_schema_only_repair",
+  "created_utc": "2026-10-29T11:31:59.206489+00:00",
+  "original_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition.py",
+    "sha256": "394ef82b33b1383131ca253bb242297f58ef87820d973f4c7ef13f928858c384"
+  },
+  "corrected_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition_v2.py",
+    "sha256": "0c042c988890d8f740efb685398662c64c1d52bea14a1226ada5cfe295e7deb7"
+  },
+  "retained_failed_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-density-operator-partition-v1.json",
+    "sha256": "a8973d9ef6361948526d4e503f5957db5be15cac3b193829d1b73e4931f4ede5"
+  },
+  "retained_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-density-operator-partition-v1-guard.json",
+    "sha256": "684127eb8adc869ad0d7cdb5b0ba350af30aae44c5682814120ea1be13a8d34d"
+  },
+  "permitted_changes": [
+    "Versioned specification/output references and report version",
+    "Select existing smooth_report/axis_report keys explicitly rather than nonexistent sharp_report"
+  ],
+  "exact_source_restoration_verified": true,
+  "numerical_analysis_expressions_unchanged": true,
+  "model_calls": 0,
+  "AD_calls": 0
+}

@@ -1,0 +1,105 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "accepted actualpositiveenergy root",
+      "passed": true
+    },
+    {
+      "name": "frozen nativeconstitutivebody",
+      "passed": true
+    },
+    {
+      "name": "exact acceptedpositiveendpoint andgeneratedfrictionsource",
+      "passed": true
+    },
+    {
+      "name": "independent80digit nativeRiPr reconstruction",
+      "passed": true
+    },
+    {
+      "name": "independent nativeheatfloor/profile ownership withupdatedhistory",
+      "passed": true
+    },
+    {
+      "name": "captured energy rangefreeoflength/capbranches",
+      "passed": true
+    }
+  ],
+  "native_model_steps": 0,
+  "ODE_integrations": 0,
+  "roots": 0,
+  "AD_calls": 0,
+  "seconds": 0.017609604983590543,
+  "native_generated_source_Prandtl_branches_verified": true,
+  "endpoint_Pr10_nodes": 13,
+  "endpoint_intermediate_nodes": 1,
+  "endpoint_Pr1_nodes": 0,
+  "endpoint_Pr_minimum": 5.082408747741143,
+  "endpoint_Pr_maximum": 10.0,
+  "maximum_updated_to_zero_history_heatdiffusivity_ratio": 1.0,
+  "Pr10_only_entire_captured_range": false,
+  "range_branches": [
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ],
+    [
+      "intermediate",
+      "Pr10"
+    ],
+    [
+      "Pr10"
+    ]
+  ],
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-history-v1-cpu/history-branches.npz",
+    "sha256": "7a3c1f4208f2eab90aa1247881e942317950dba75d5e91affb82e5f1b97daf1c"
+  },
+  "accepted_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-cpu/accepted-root.npz",
+    "sha256": "4864e2f5ba87d7ae483a5d221759dbe7bb952bd4f88f7d278c5f530ed0b86e0b"
+  },
+  "source_phase": "Generated priorK_diss_v=M*meanphysicalviscosity fromacceptedstep;endpointTKE/Nnew usedwithout reset. Nativekernel isexecuted as1Dconstitutivebody;horizontalboundaryidentity isvalidonlyfor this closure calculation.",
+  "scope": "Savedstate source-history/coefficienteligibility,zero newtrajectory/root/ODE/AD. No time-refinement or nativeglobalmodelclaim. IntermediatePr makes turbulentthermalcoefficient constant(previoussource/(6.6N))while rawviscosity islinear inE;Pr1/Pr10 branches arelinear. Same native law canbe represented by additional exactevents,notbykeepingPr10frozen.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prandtl_history_v1.py",
+    "sha256": "549afdd27381dabcb0ee2a536374cf284a8173a7e15c349796e61b8ad5aa4f4d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-history-v1-specification.json",
+    "sha256": "81b8546c64fb992cae815d1371cac3209de1bc100b022fd8ab475536015f771c"
+  }
+}

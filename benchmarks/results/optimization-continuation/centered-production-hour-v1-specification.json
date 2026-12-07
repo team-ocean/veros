@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "question": "Does the separately verified midpoint mean-energy column pass original full-hour temporal/source allocation criteria?",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_hour_v1.py",
+    "sha256": "e7a7379592bd2aafba3161fae4b0a22323b14253578e483273454819120cdd89"
+  },
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-v1.json",
+    "sha256": "e0e4510212c5d73ddbffc6d1668b7b592e2445f0e7226ebfad38489056b657cf"
+  },
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-saved-v1.json",
+    "sha256": "6c53e657e5485b1a37386d8d1834742cc4621f0a3fd7c5f4957deab47a16ed3c"
+  },
+  "levels": [
+    256,
+    512,
+    1024
+  ],
+  "physics": "Exactly the verified midpoint column. No parameter, initial-state or acceptance changes. CN midpoint kinetic identity has no backward-Euler numerical heat; original BE policy and its failures remain preserved.",
+  "response": "Full-hour PE gain, TKE heat, remaining TKE, physical shear and KE change, plus original numerical heat slot0 for this integrator.",
+  "controls": "Same saved initial state; no perturbations/fitting.",
+  "observations": "Every physical column state and five auxiliary arrays saved at every step, including separately reported3600scomparison.",
+  "unchanged_criteria": {
+    "fine_difference_initial_bank_fraction": 0.01,
+    "resolved_minimum_order": 0.8,
+    "recovery_bound_maximum_bank_fraction": 0.001,
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "root_residual": 1e-10
+  },
+  "independent_checks": "Reuse frozen independent midpoint audit with longdouble dense solves and exact matrix exponentials for all1793pairs. Reuse unchanged original gates and added source/KE gates. Audit every constitutive cap and full-hour endpoint/telescoping energy.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_new_column_steps": 1792,
+    "reused_pilot_steps": 1,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on physical/root/cap or resource failure. Passing original column gates admits only smallest separately specified native momentum/source binding. A column result establishes no native carry or derivative support."
+}

@@ -1,0 +1,122 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "original selected original log turbulence control",
+      "passed": true
+    },
+    {
+      "name": "apply the original negative control only in the western incoming turbulence",
+      "passed": true
+    },
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "retain the admitted initial native state",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same rhs",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same delta",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same width",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same coefficient",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same forcing",
+      "passed": true
+    },
+    {
+      "name": "the live signed turbulence reads the paired donor rate once",
+      "passed": true
+    },
+    {
+      "name": "independent native turbulence budget for the signed second opening",
+      "passed": true
+    },
+    {
+      "name": "the measured signed donor retains finite positive stock",
+      "passed": true
+    },
+    {
+      "name": "the live signed turbulence reads the paired donor rate once",
+      "passed": true
+    },
+    {
+      "name": "independent native turbulence budget for the signed second opening",
+      "passed": true
+    },
+    {
+      "name": "the measured signed donor retains finite positive stock",
+      "passed": true
+    },
+    {
+      "name": "native eddy update is unchanged in every exterior column",
+      "passed": true
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 22.376234133000253,
+  "control": 0.001,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-first-sources-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "662e68dfbab0d1ce367c9284a6f5eefa46fbd1c2997131b60194f939c1045bc4"
+  },
+  "controlled_turbulence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-first-sources-v1-cpu/signed-opening-turbulence.npy",
+    "sha256": "4dab3a35a3d68dcf7eb5023d05ed4b4c262f38339026e2c09abad912251383a4"
+  },
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "uncompensated_paired_error_J": -0.00969669222831726,
+      "legacy_debit_qualifies": true,
+      "native_turbulent_budget_error_J": -0.0001691281795501709
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "uncompensated_paired_error_J": -0.0025480985641479492,
+      "legacy_debit_qualifies": true,
+      "native_turbulent_budget_error_J": -1.0460615158081055e-05
+    }
+  ],
+  "first_common_native_sources_measured": true,
+  "complete_paired_compensated_transfer_accepted": false,
+  "raw_paired_debit_passed": true,
+  "scope": "Measure both physical eddy systems and TKE sources at the original selected original opening. Ordinary stock work is explicitly reported. This preview retains the legacy vertical evolution and does not admit a corrected signed step.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_large_positive_first_sources_v1.py",
+    "sha256": "f16375674c293f6374c128d636edfc07a2f2b697c3cb19a9c6ab4f3fb450af51"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-first-sources-v1-specification.json",
+    "sha256": "fbebfef8cf591f113ed7fc1d7c570dc7ec5de85e2fde40e8851d489e7c7c46fe"
+  }
+}

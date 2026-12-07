@@ -1,0 +1,104 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "same original coastal pair and preceding shear",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "original independently verified momentum tangent for this quarter",
+      "passed": true
+    },
+    {
+      "name": "same original resolved momentum calculation in west",
+      "passed": true
+    },
+    {
+      "name": "independent layer friction and squared-shear directions in west",
+      "passed": true
+    },
+    {
+      "name": "original independent work precision for west",
+      "passed": true
+    },
+    {
+      "name": "same original resolved momentum calculation in east",
+      "passed": true
+    },
+    {
+      "name": "independent layer friction and squared-shear directions in east",
+      "passed": true
+    },
+    {
+      "name": "original independent work precision for east",
+      "passed": true
+    },
+    {
+      "name": "same carried staggered velocities and independent tangent",
+      "passed": true
+    },
+    {
+      "name": "same carried staggered velocities and independent tangent",
+      "passed": true
+    },
+    {
+      "name": "same carried staggered velocities and independent tangent",
+      "passed": true
+    },
+    {
+      "name": "same carried staggered velocities and independent tangent",
+      "passed": true
+    },
+    {
+      "name": "same carried staggered velocities and independent tangent",
+      "passed": true
+    }
+  ],
+  "physical_roots": 0,
+  "momentum_stages": 0,
+  "seconds": 1.1178747879748698,
+  "mechanical_carry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-momentum-tangent-v1-cpu/common-momentum-and-work-tangent.npz",
+    "sha256": "fffdccbd543bca316703117189063e582090f7ab407d82f8a2c8c88a052e38af"
+  },
+  "reusable_momentum_tangent_verified": true,
+  "independent_work_errors_J": {
+    "west": -2.584686399684387e-10,
+    "east": 1.5536269171504917e-10
+  },
+  "tangent_calls": 1,
+  "no_new_outer_roots": true,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_momentum_tangent_v1.py",
+    "sha256": "6ec689f7baa27697a16d05032018335df1efb137e3cda5debbd1578579a393d3"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-momentum-tangent-v1-specification.json",
+    "sha256": "188986e6c6ab66c95e1a5c4b6e4628cfb3f82e8dd55d02deb448891939fa8949"
+  }
+}

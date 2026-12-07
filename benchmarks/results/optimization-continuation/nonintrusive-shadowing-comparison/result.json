@@ -1,0 +1,1180 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive_shadowing_comparison.py",
+    "sha256": "c4bbdf7e364d1479a90c3abac3cd7e0f2d9977ec0a357669feaebea092559576"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic-full-response/result.json",
+      "sha256": "5ffbe0b999acf54a200b91e1b0263700eb23c53c1faac9a98454c56f74c7eba9"
+    }
+  ],
+  "source_sha256": {
+    "benchmarks/ad_demos/nonintrusive_shadowing.py": "6cd88b9d30707772e98897f208709bb94d454e36f29206a2270d3e170edca63c",
+    "test/nonintrusive_shadowing_test.py": "ebb7eec90b04da9ef543c257833b3a58a14c029804ea0a0141d03df7ea1adef6"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "samples": [
+    {
+      "identity": "cat-seed12-n2048-s4",
+      "length": 2048,
+      "segment_length": 4,
+      "tangent_response": [
+        [
+          -0.5107130464908182,
+          8.012813271705782e-05
+        ],
+        [
+          3.651213089181218e-05,
+          -0.4956949876472886
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.5106536443471448,
+          6.783914276828794e-05
+        ],
+        [
+          3.325128668410551e-05,
+          -0.4956939336685356
+        ]
+      ],
+      "boundary_term": [
+        [
+          -5.9402143672138055e-05,
+          1.2288989948780271e-05
+        ],
+        [
+          3.2608442077060872e-06,
+          -1.053978751799005e-06
+        ]
+      ],
+      "seconds": 0.24119430800055852,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed12-n2048-s4.npz",
+        "sha256": "961ed8f63481827a320b2d6f641d2c74f5e88bf189881cff9a3df4f1c884e626"
+      },
+      "nilss": {
+        "recurrence_residual": 2.7755575615628914e-15,
+        "reduced_system_residual": 1.4210854715202004e-14,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 1025,
+        "stored_local_bytes": 98304
+      },
+      "nilsas": {
+        "recurrence_residual": 3.9968028886505635e-14,
+        "reduced_system_residual": 2.2737367544323206e-13,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 1025,
+        "stored_local_bytes": 98304
+      }
+    },
+    {
+      "identity": "cat-seed12-n2048-s8",
+      "length": 2048,
+      "segment_length": 8,
+      "tangent_response": [
+        [
+          -0.5107130464908187,
+          8.012813271729436e-05
+        ],
+        [
+          3.651213089278045e-05,
+          -0.49569498764728814
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.5106536443471454,
+          6.783914276872948e-05
+        ],
+        [
+          3.325128668416942e-05,
+          -0.4956939336685356
+        ]
+      ],
+      "boundary_term": [
+        [
+          -5.94021436721377e-05,
+          1.2288989948779596e-05
+        ],
+        [
+          3.2608442077191116e-06,
+          -1.0539787518006402e-06
+        ]
+      ],
+      "seconds": 0.0772254499970586,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed12-n2048-s8.npz",
+        "sha256": "a426ff2ac156341528b27607a46bc5224674dcbba98369bced1dc5cb35e0b68d"
+      },
+      "nilss": {
+        "recurrence_residual": 8.743006318923108e-14,
+        "reduced_system_residual": 1.4551915228366852e-11,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 513,
+        "stored_local_bytes": 98304
+      },
+      "nilsas": {
+        "recurrence_residual": 1.6280310433103296e-12,
+        "reduced_system_residual": 2.3283064365386963e-10,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 513,
+        "stored_local_bytes": 98304
+      }
+    },
+    {
+      "identity": "cat-seed12-n8192-s4",
+      "length": 8192,
+      "segment_length": 4,
+      "tangent_response": [
+        [
+          -0.5066311251821355,
+          2.855702483908985e-05
+        ],
+        [
+          1.5555494540640318e-05,
+          -0.5009958914993975
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.5066171659277056,
+          2.345849867978861e-05
+        ],
+        [
+          1.2355703944109844e-05,
+          -0.5009994659934249
+        ]
+      ],
+      "boundary_term": [
+        [
+          -1.395925442970927e-05,
+          5.098526159302695e-06
+        ],
+        [
+          3.19979059652341e-06,
+          3.57449402956503e-06
+        ]
+      ],
+      "seconds": 0.41446082900074543,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed12-n8192-s4.npz",
+        "sha256": "143c865e4dc5dfe1c83f5e9937cfabbed26dcca6496352354890f2a2ca93ddae"
+      },
+      "nilss": {
+        "recurrence_residual": 3.011479954295737e-15,
+        "reduced_system_residual": 1.4210854715202004e-14,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 4097,
+        "stored_local_bytes": 393216
+      },
+      "nilsas": {
+        "recurrence_residual": 4.8405723873656825e-14,
+        "reduced_system_residual": 2.2737367544323206e-13,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 4097,
+        "stored_local_bytes": 393216
+      }
+    },
+    {
+      "identity": "cat-seed12-n8192-s8",
+      "length": 8192,
+      "segment_length": 8,
+      "tangent_response": [
+        [
+          -0.5066311251821359,
+          2.8557024838971616e-05
+        ],
+        [
+          1.555549454078479e-05,
+          -0.5009958914993974
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.5066171659277056,
+          2.3458498679903095e-05
+        ],
+        [
+          1.2355703944074442e-05,
+          -0.5009994659934246
+        ]
+      ],
+      "boundary_term": [
+        [
+          -1.395925442970675e-05,
+          5.098526159306209e-06
+        ],
+        [
+          3.1997905965310393e-06,
+          3.5744940295709875e-06
+        ]
+      ],
+      "seconds": 0.2939944440004183,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed12-n8192-s8.npz",
+        "sha256": "7017941988a5ed93a0250a8220fdb2af028d5fee4f219dcb45d32ddcfda94b5b"
+      },
+      "nilss": {
+        "recurrence_residual": 1.0366707492437399e-13,
+        "reduced_system_residual": 2.9103830456733704e-11,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 393216
+      },
+      "nilsas": {
+        "recurrence_residual": 1.9326762412674725e-12,
+        "reduced_system_residual": 4.656612873077393e-10,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 393216
+      }
+    },
+    {
+      "identity": "cat-seed37-n2048-s4",
+      "length": 2048,
+      "segment_length": 4,
+      "tangent_response": [
+        [
+          -0.48789294243825965,
+          -0.00011586163886336197
+        ],
+        [
+          -0.00017810776835754346,
+          -0.4967571900530925
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.48789985688887477,
+          -5.6170493445064756e-05
+        ],
+        [
+          -0.0001424750919130261,
+          -0.49676543317188554
+        ]
+      ],
+      "boundary_term": [
+        [
+          6.914450614761747e-06,
+          -5.9691145418301405e-05
+        ],
+        [
+          -3.5632676444524364e-05,
+          8.24311879357433e-06
+        ]
+      ],
+      "seconds": 0.09536857099737972,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed37-n2048-s4.npz",
+        "sha256": "680c1131dc7388129f989202f848b662aa7926d1fcd4dcefeed442b07a707470"
+      },
+      "nilss": {
+        "recurrence_residual": 2.609024107869118e-15,
+        "reduced_system_residual": 1.4210854715202004e-14,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 1025,
+        "stored_local_bytes": 98304
+      },
+      "nilsas": {
+        "recurrence_residual": 4.907185768843192e-14,
+        "reduced_system_residual": 3.410605131648481e-13,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 1025,
+        "stored_local_bytes": 98304
+      }
+    },
+    {
+      "identity": "cat-seed37-n2048-s8",
+      "length": 2048,
+      "segment_length": 8,
+      "tangent_response": [
+        [
+          -0.48789294243825926,
+          -0.00011586163886308474
+        ],
+        [
+          -0.0001781077683579392,
+          -0.4967571900530916
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.4878998568888737,
+          -5.6170493445102784e-05
+        ],
+        [
+          -0.00014247509191308742,
+          -0.49676543317188576
+        ]
+      ],
+      "boundary_term": [
+        [
+          6.914450614763421e-06,
+          -5.969114541833472e-05
+        ],
+        [
+          -3.5632676444526465e-05,
+          8.243118793588163e-06
+        ]
+      ],
+      "seconds": 0.0724269229976926,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed37-n2048-s8.npz",
+        "sha256": "277b154233294017db9bf4c895583b319fe5b9c485574c3a117520d1b7c9d2b1"
+      },
+      "nilss": {
+        "recurrence_residual": 9.420242363944453e-14,
+        "reduced_system_residual": 2.9103830456733704e-11,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 513,
+        "stored_local_bytes": 98304
+      },
+      "nilsas": {
+        "recurrence_residual": 2.7711166694643907e-12,
+        "reduced_system_residual": 4.656612873077393e-10,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 513,
+        "stored_local_bytes": 98304
+      }
+    },
+    {
+      "identity": "cat-seed37-n8192-s4",
+      "length": 8192,
+      "segment_length": 4,
+      "tangent_response": [
+        [
+          -0.4999400813585801,
+          -4.934084282515206e-05
+        ],
+        [
+          -4.1472906225852123e-05,
+          -0.4962158830150381
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.4999385677978696,
+          -4.032337271494422e-05
+        ],
+        [
+          -3.446782225551645e-05,
+          -0.49621514991214516
+        ]
+      ],
+      "boundary_term": [
+        [
+          -1.5135607112329752e-06,
+          -9.017470110210836e-06
+        ],
+        [
+          -7.005083970345398e-06,
+          -7.331028936556001e-07
+        ]
+      ],
+      "seconds": 0.40820575800171355,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed37-n8192-s4.npz",
+        "sha256": "934122ffbe66e438b1853b32ccb9bf88e0b6f8f06214d14130740568c32b1bc2"
+      },
+      "nilss": {
+        "recurrence_residual": 3.0531133177191805e-15,
+        "reduced_system_residual": 1.4210854715202004e-14,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 4097,
+        "stored_local_bytes": 393216
+      },
+      "nilsas": {
+        "recurrence_residual": 4.907185768843192e-14,
+        "reduced_system_residual": 3.410605131648481e-13,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 4097,
+        "stored_local_bytes": 393216
+      }
+    },
+    {
+      "identity": "cat-seed37-n8192-s8",
+      "length": 8192,
+      "segment_length": 8,
+      "tangent_response": [
+        [
+          -0.49994008135857976,
+          -4.934084282494796e-05
+        ],
+        [
+          -4.1472906225431785e-05,
+          -0.49621588301503805
+        ]
+      ],
+      "adjoint_response": [
+        [
+          -0.4999385677978682,
+          -4.032337271502076e-05
+        ],
+        [
+          -3.4467822255627593e-05,
+          -0.49621514991214444
+        ]
+      ],
+      "boundary_term": [
+        [
+          -1.5135607112372443e-06,
+          -9.017470110200808e-06
+        ],
+        [
+          -7.005083970344134e-06,
+          -7.33102893659595e-07
+        ]
+      ],
+      "seconds": 0.2837081270045019,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/cat-seed37-n8192-s8.npz",
+        "sha256": "4cc98ed771cefdb8d1d71b08765d250403f12212ce4738360f7062e717811968"
+      },
+      "nilss": {
+        "recurrence_residual": 1.0302869668521453e-13,
+        "reduced_system_residual": 2.9103830456733704e-11,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 393216
+      },
+      "nilsas": {
+        "recurrence_residual": 2.7711166694643907e-12,
+        "reduced_system_residual": 4.656612873077393e-10,
+        "qr_log_growth": [
+          0.9624236501192072
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 2,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 393216
+      }
+    },
+    {
+      "identity": "expanding-seed12",
+      "length": 8192,
+      "segment_length": 8,
+      "tangent_response": [
+        [
+          0.2499830527528243,
+          -0.0026394293390667673,
+          0.007573935530279091
+        ],
+        [
+          0.23708391544928958,
+          0.4998849542235972,
+          -0.005251057417119791
+        ],
+        [
+          0.26452561475326314,
+          0.4743153782755756,
+          0.9997345886105279
+        ]
+      ],
+      "adjoint_response": [
+        [
+          0.24997834503002098,
+          -0.0026330321055470494,
+          0.007563552787043359
+        ],
+        [
+          0.23709670991632903,
+          0.4998871749508692,
+          -0.005244084293165862
+        ],
+        [
+          0.2644840837803206,
+          0.47432932452348436,
+          0.9996890319154336
+        ]
+      ],
+      "boundary_term": [
+        [
+          4.7077228041598825e-06,
+          -6.397233519693577e-06,
+          1.0382743235781376e-05
+        ],
+        [
+          -1.2794467039387477e-05,
+          -2.220727270655721e-06,
+          -6.973123953863091e-06
+        ],
+        [
+          4.1530972943124704e-05,
+          -1.3946247907725376e-05,
+          4.555669509605756e-05
+        ]
+      ],
+      "seconds": 0.2545294610026758,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/expanding-seed12.npz",
+        "sha256": "52f1634b02248eb990d7d2322a52a9a5657103567ab1449fe12f46f53ceb5916"
+      },
+      "nilss": {
+        "recurrence_residual": 7.507883204027621e-15,
+        "reduced_system_residual": 4.547473508864641e-13,
+        "qr_log_growth": [
+          0.6931471805599453
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 1,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 262144
+      },
+      "nilsas": {
+        "recurrence_residual": 1.532107773982716e-12,
+        "reduced_system_residual": 1.1641532182693481e-10,
+        "qr_log_growth": [
+          0.6931471805599453
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 1,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 262144
+      }
+    },
+    {
+      "identity": "expanding-seed37",
+      "length": 8192,
+      "segment_length": 8,
+      "tangent_response": [
+        [
+          0.2513611721560593,
+          -9.22864769054158e-06,
+          0.002136110615925441
+        ],
+        [
+          0.24920599249132913,
+          0.5027621598287761,
+          1.5841340573185904e-05
+        ],
+        [
+          0.24800404955529062,
+          0.49841994607740625,
+          1.0053957554910766
+        ]
+      ],
+      "adjoint_response": [
+        [
+          0.2513758464315114,
+          -2.7306355083890526e-06,
+          0.0021326601797134635
+        ],
+        [
+          0.24921898851569438,
+          0.5027400999120626,
+          -1.683751141340862e-05
+        ],
+        [
+          0.24799024781044193,
+          0.4983545883734343,
+          1.0053359030694855
+        ]
+      ],
+      "boundary_term": [
+        [
+          -1.4674275451902033e-05,
+          -6.498012182158857e-06,
+          3.450436212018502e-06
+        ],
+        [
+          -1.2996024364317986e-05,
+          2.2059916714263832e-05,
+          3.2678851986599754e-05
+        ],
+        [
+          1.3801744848074307e-05,
+          6.535770397319848e-05,
+          5.985242159186958e-05
+        ]
+      ],
+      "seconds": 0.2832933470053831,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/expanding-seed37.npz",
+        "sha256": "44748eba47cf3969a4f40426fbaa53d9d010cc7957d5a15e2ce95c34ce332fb0"
+      },
+      "nilss": {
+        "recurrence_residual": 7.230327447871332e-15,
+        "reduced_system_residual": 6.821210263296962e-13,
+        "qr_log_growth": [
+          0.6931471805599453
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 1,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 262144
+      },
+      "nilsas": {
+        "recurrence_residual": 1.893596390800667e-12,
+        "reduced_system_residual": 1.1641532182693481e-10,
+        "qr_log_growth": [
+          0.6931471805599453
+        ],
+        "homogeneous_modes": 1,
+        "state_dimension": 1,
+        "reduced_unknowns": 2049,
+        "stored_local_bytes": 262144
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s4"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s4"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s4"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s4",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s4"
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s8"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s8"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s8"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s8",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n2048-s8"
+      }
+    },
+    {
+      "name": "segment-length independence",
+      "passed": true,
+      "detail": {
+        "seed": 12,
+        "length": 2048
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s4"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s4"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s4"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s4",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s4"
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s8"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s8"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s8"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s8",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed12-n8192-s8"
+      }
+    },
+    {
+      "name": "segment-length independence",
+      "passed": true,
+      "detail": {
+        "seed": 12,
+        "length": 8192
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s4"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s4"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s4"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s4",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s4"
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s8"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s8"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s8"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s8",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n2048-s8"
+      }
+    },
+    {
+      "name": "segment-length independence",
+      "passed": true,
+      "detail": {
+        "seed": 37,
+        "length": 2048
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s4"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s4"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s4"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s4",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s4"
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s8"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s8"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s8"
+      }
+    },
+    {
+      "name": "known conjugacy response",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s8",
+        "exact": [
+          [
+            -0.5,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "one unstable mode in two-dimensional map",
+      "passed": true,
+      "detail": {
+        "identity": "cat-seed37-n8192-s8"
+      }
+    },
+    {
+      "name": "segment-length independence",
+      "passed": true,
+      "detail": {
+        "seed": 37,
+        "length": 8192
+      }
+    },
+    {
+      "name": "independent invariant forward samples",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.03,
+        "mean": [
+          -0.501990060143384,
+          -0.500809068041261
+        ],
+        "standard_error": [
+          0.0009936072111093677,
+          0.000903489884887006
+        ],
+        "scope": "Known invariant pushforward samples, not an ocean forward ensemble"
+      }
+    },
+    {
+      "name": "independent invariant forward samples",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.01,
+        "mean": [
+          -0.5020403325727145,
+          -0.5008591424400918
+        ],
+        "standard_error": [
+          0.000993733268235071,
+          0.0009036053748106034
+        ],
+        "scope": "Known invariant pushforward samples, not an ocean forward ensemble"
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "expanding-seed12"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "expanding-seed12"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "expanding-seed12"
+      }
+    },
+    {
+      "name": "both shadowing candidates omit nonzero invariant response",
+      "passed": true,
+      "detail": {
+        "seed": 12,
+        "full": -0.5,
+        "scope": "Noninvertible stress test; no diffeomorphism theorem assumed"
+      }
+    },
+    {
+      "name": "native forward/backward equations",
+      "passed": true,
+      "detail": {
+        "identity": "expanding-seed37"
+      }
+    },
+    {
+      "name": "independent finite-window boundary identity",
+      "passed": true,
+      "detail": {
+        "identity": "expanding-seed37"
+      }
+    },
+    {
+      "name": "changed segment numerical solve",
+      "passed": true,
+      "detail": {
+        "identity": "expanding-seed37"
+      }
+    },
+    {
+      "name": "both shadowing candidates omit nonzero invariant response",
+      "passed": true,
+      "detail": {
+        "seed": 37,
+        "full": -0.5,
+        "scope": "Noninvertible stress test; no diffeomorphism theorem assumed"
+      }
+    }
+  ],
+  "ocean_steps": 0,
+  "completed_ocean_case": false,
+  "references": [
+    "https://arxiv.org/html/1611.00880v5",
+    "https://arxiv.org/html/1801.08674#A2"
+  ],
+  "scope": "Research NILSS/NILSAS comparison for discrete maps without neutral directions. A conjugated invertible cat map has a known nonzero full response and one unstable mode out of two state directions. A separate noninvertible expanding-map stress test reuses validated density and forward-ensemble evidence to expose missing unstable response. No ocean estimator, neutral-mode treatment or ocean stationarity is established.",
+  "seconds": 2.5659372610025457,
+  "decision": "Neither bare shadowing candidate is accepted as a full-response ocean estimator. Reduced tangent and independent backward-adjoint prototypes pass the reference-map gates; the separate expanding-map bias remains. Ocean stationary sampling and a validated missing-response contribution remain prerequisites."
+}

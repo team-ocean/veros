@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+      "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_capped_saved_reference_v1.py",
+      "sha256": "77a74d5db692026f5459bb9508151109b2392fe13eea775f565ca3211b1d0a0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_symmetric_saved_reference_v1.py",
+      "sha256": "c3ef7b1a50d472dbb466cabd341169c1278a89dea11dc9ad769190be717975b2"
+    }
+  ],
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+    "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "iteration_relative_tolerance": 1e-13,
+  "point_work_J": 0.01,
+  "meridional_domain_m": 200000.0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_control_row_reference_v1.py",
+    "sha256": "797a228878f7f66b7deab3845bf8d329f3da7b8b878dc5f3fc2e39dd9ad1c6bc"
+  },
+  "parent_driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_row_reference_v1.py",
+    "sha256": "0140d55d546ecf824b28c3ae21942499a0af263ae06b6e885234e83ec4da12b5"
+  },
+  "accepted_control": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-saved-v1-cpu/result.json",
+    "sha256": "da153ff6f334547beb559ee4a55a6ef8817c3f6f84ba475dce36291c744774f4"
+  },
+  "coarse_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/result.json",
+    "sha256": "9529c5764b74c00b5d143e5dd21b9edfeb9c384ac4a1333f816aca2a7654acc4"
+  },
+  "finer_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-v1-cpu/result.json",
+    "sha256": "4b8f897bc18f3e8792bf70c45f79f1c86669c7e80d34103fc93199504fcdc7bf"
+  },
+  "priority_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-decision-v1.json",
+    "sha256": "452666d926fb976e378956351663e24837b4b5333cb30523ae405091cb623da4"
+  },
+  "effect_budget_J": 21.407770437178744,
+  "question": "Does the new meridional-amplitude useful effect survive the already prescribed fixed-domain two-to-four-row sine continuation?",
+  "hypothesis": "Preserved source mode energy and consistent meridional transport keep the effect shift below the frozen1percentnumericaluseful-effectbudget.",
+  "alternative": "Two-row meridional source/transport feedback is underresolved and exceeds the control-specific numerical budget.",
+  "physics": "Original64x2and64x4x4oneHlinearEOSfinitebankmap,same200kmmeridionaldomain,sameprescribed sine continuation. Only newlambdaVpositive1.001point at fine grid is missing.",
+  "response": "Positive meridional mixing-work change,coarse and fine,with both baselines and coarse positive physically accepted.",
+  "independent_checks": "Original physical/root/local-globalenergy/inventory/cap/positivity checks and independent DOP853/RK45moments1e-11/1e-16with.01Jpointwork. Saved mode-energy,inventories,sharedface,nestedcontinuity and conservative transport checked for new input.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1024,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "local_roots": 1,
+    "conditional_integrations": 33,
+    "maximum_fixed_point_iterations": 32
+  },
+  "cost_basis": "Prior two1024nodefinerroots including dual integrators3.73s193MiB. One missingpositive uses the accepted finebaseline coefficient as initialguess,bounded60s1024MiB.",
+  "stop_rule": "Stop first source,input,root,physical,moment,precision or resource miss. No second finer root or repeated baseline. Scientific screen failure stops native expansion. No new resolution,radius,tolerance,ADorlongerrollout."
+}

@@ -1,0 +1,46 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v1.py",
+    "sha256": "e00e5704d9a49c3933f630f16ab36f6e5c628a08ac1514aa68a9df1140f16884"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-products-v1-cpu/result.json",
+    "sha256": "af146ad1671a9416585d71ef91b05bbce9048bb053af14408bb0b2a1e6a884b9"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-products-v1-guard.json",
+    "sha256": "1d6d1c40f3a5ffe351af0fd6e0b859132d4c30f43a9b28f42690015e7ceec52e"
+  },
+  "reference_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "transport_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_screen_v1.py",
+    "sha256": "2f56185dd6b9b194a52c125e976474e4108b100af109c07841bc5dff1bede02c"
+  },
+  "physical_pair_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v4.py",
+    "sha256": "dcaa77a97ca2284b8b6b14e7a77e2e986bcee881418b8ce50ca591bcff874132"
+  },
+  "observer_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_products_saved_v1.py",
+    "sha256": "c5b4bbb7bd3a59e984403fbac08d6368de980e4f7342460bff016c627907db59"
+  },
+  "oracle_adaptations": {
+    "removed_exact_spans": [
+      "old=read(original['initial']);",
+      "    check(a.keys()==old.keys() and all(np.array_equal(a[n],old[n]) for n in a),'exact original two-point input')\n",
+      ";target=next(row for row in reference['solutions'] if row['label']==entry['label'] and row['mode']=='native_upwind')",
+      "    check(np.allclose(k,target['viscosity'],rtol=crit['native_equation_rtol'],atol=crit['native_equation_atol']),'native coupled root matches independent solved reference')\n"
+    ],
+    "reason": "Outer analytic initial control replaces archived two-point identity/root checks for four new rays. All independent native/ODE/physical/root checks retained. Observer physical import and its derivative include donor-face Qadvection and its analytic fixed-donor directional derivative."
+  },
+  "budget": {
+    "maximum_new_native_steps": 0,
+    "maximum_AD_calls": 0,
+    "maximum_seconds": 30,
+    "maximum_memory_mib": 500
+  },
+  "criteria": "All original physical/FD/transpose/Taylor/useful-point criteria, unchanged radii. Exact150fieldcheckpoint. No time/spatial/longer/adoption promotion."
+}

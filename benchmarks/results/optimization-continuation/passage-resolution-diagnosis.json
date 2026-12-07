@@ -1,0 +1,307 @@
+{
+  "status": "reconstructed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_resolution_diagnosis.py",
+    "sha256": "e52ac26ebb896a3c828731dd704b71274721b184877c912514b0fb5b5010b090"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/result.json",
+      "sha256": "ca87d2cb32ae298cbd9f674b0e8de5d5020727cbfcf08da7fd55ee579f453d82"
+    }
+  ],
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_response.py",
+      "sha256": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+    }
+  ],
+  "model_calls": 0,
+  "derivative_products": 0,
+  "original_criteria_changed": false,
+  "runs": [
+    {
+      "label": "coarse-baseline",
+      "refinement": 1,
+      "dx_m": 10000.0,
+      "dt_seconds": 300.0,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/coarse-baseline-initial.npz",
+        "sha256": "93cdc54eacc5376f05bfd33eaeabfa636106c04a04388f8cb96b33d85fd94bdc"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/coarse-baseline-endpoint.npz",
+        "sha256": "544d021c94ff4da2876d092863ad898a16732670b990b8612a160fbb8264e628"
+      },
+      "initial_fractional_cells": 4,
+      "endpoint_eastward_sv": 0.1872058500505651,
+      "endpoint_westward_sv": 0.1834802202867462,
+      "endpoint_paired_exchange_sv": 0.1834802202867462,
+      "endpoint_paired_exchange_times_dx_sv_m": 1834.802202867462,
+      "endpoint_max_u_m_s": 0.10194164531043652,
+      "endpoint_max_u_times_dx_over_elapsed_m2_s2": 0.07079280924335869,
+      "startup_maximum_component_times_dx_over_dt_m2_s2": 0.2055773276967326,
+      "startup_eastward_exchange_sv": 0.018878621983493896,
+      "startup_eastward_exchange_times_dx_over_dt_sv_m_s": 0.6292873994497965,
+      "sum_sampled_maximum_velocity_component_times_dt_m": 766.9283611543971,
+      "physical_section": {
+        "height_m": -100,
+        "northing_m": 60000,
+        "x_m": [
+          45000.0,
+          55000.0,
+          65000.0,
+          75000.0,
+          85000.0
+        ],
+        "initial_anomaly_k": [
+          -0.5,
+          -0.5,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "endpoint_anomaly_k": [
+          -0.49998198887640655,
+          -0.4964416698945957,
+          -0.00481564512466548,
+          0.4916847791280379,
+          0.4999666078373366
+        ],
+        "interpretation": "Interpolated center values, not a conservative reference projection or pure diffusion diagnostic."
+      }
+    },
+    {
+      "label": "coarse-half-dt",
+      "refinement": 1,
+      "dx_m": 10000.0,
+      "dt_seconds": 150.0,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/coarse-half-dt-initial.npz",
+        "sha256": "93cdc54eacc5376f05bfd33eaeabfa636106c04a04388f8cb96b33d85fd94bdc"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/coarse-half-dt-endpoint.npz",
+        "sha256": "e8904fa60803e5e627bfec9a2f3195d51dd67473afed25ca5365e09e19edcc29"
+      },
+      "initial_fractional_cells": 4,
+      "endpoint_eastward_sv": 0.18903654677095164,
+      "endpoint_westward_sv": 0.17843857387562428,
+      "endpoint_paired_exchange_sv": 0.17843857387562428,
+      "endpoint_paired_exchange_times_dx_sv_m": 1784.3857387562427,
+      "endpoint_max_u_m_s": 0.10235905174367924,
+      "endpoint_max_u_times_dx_over_elapsed_m2_s2": 0.07108267482199947,
+      "startup_maximum_component_times_dx_over_dt_m2_s2": 0.21656446227927917,
+      "startup_eastward_exchange_sv": 0.010656775601864477,
+      "startup_eastward_exchange_times_dx_over_dt_sv_m_s": 0.7104517067909651,
+      "sum_sampled_maximum_velocity_component_times_dt_m": 749.4277463055175,
+      "physical_section": {
+        "height_m": -100,
+        "northing_m": 60000,
+        "x_m": [
+          45000.0,
+          55000.0,
+          65000.0,
+          75000.0,
+          85000.0
+        ],
+        "initial_anomaly_k": [
+          -0.5,
+          -0.5,
+          0.0,
+          0.5,
+          0.5
+        ],
+        "endpoint_anomaly_k": [
+          -0.49998433532142883,
+          -0.49644906717252724,
+          -0.004694041571751129,
+          0.49181444729027035,
+          0.4999699423918056
+        ],
+        "interpretation": "Interpolated center values, not a conservative reference projection or pure diffusion diagnostic."
+      }
+    },
+    {
+      "label": "refined-2",
+      "refinement": 2,
+      "dx_m": 5000.0,
+      "dt_seconds": 150.0,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/refined-2-initial.npz",
+        "sha256": "0d9e4898f549ae8579cfb39294800496314d9cb2b67c10dc2d02aac36a9dfe7a"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/refined-2-endpoint.npz",
+        "sha256": "0478ff92f487918713a802d48fecd41eb8d60ef6d5083cb155a095a86799ca9f"
+      },
+      "initial_fractional_cells": 0,
+      "endpoint_eastward_sv": 0.35145331258313867,
+      "endpoint_westward_sv": 0.335789238229875,
+      "endpoint_paired_exchange_sv": 0.335789238229875,
+      "endpoint_paired_exchange_times_dx_sv_m": 1678.946191149375,
+      "endpoint_max_u_m_s": 0.17514369397729415,
+      "endpoint_max_u_times_dx_over_elapsed_m2_s2": 0.06081378263100491,
+      "startup_maximum_component_times_dx_over_dt_m2_s2": 0.16716434327095728,
+      "startup_eastward_exchange_sv": 0.01477683193163406,
+      "startup_eastward_exchange_times_dx_over_dt_sv_m_s": 0.492561064387802,
+      "sum_sampled_maximum_velocity_component_times_dt_m": 1316.138905957563,
+      "physical_section": {
+        "height_m": -100,
+        "northing_m": 60000,
+        "x_m": [
+          47500.0,
+          52500.0,
+          57500.0,
+          62500.0,
+          67500.0,
+          72500.0,
+          77500.0,
+          82500.0
+        ],
+        "initial_anomaly_k": [
+          -0.5,
+          -0.5,
+          -0.5,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "endpoint_anomaly_k": [
+          -0.49998921742307445,
+          -0.4997187909211629,
+          -0.4812063365263377,
+          -0.0384246871562226,
+          0.018925978883860495,
+          0.4623962831997339,
+          0.4995451031587379,
+          0.49998254058754377
+        ],
+        "interpretation": "Interpolated center values, not a conservative reference projection or pure diffusion diagnostic."
+      }
+    },
+    {
+      "label": "refined-4",
+      "refinement": 4,
+      "dx_m": 2500.0,
+      "dt_seconds": 75.0,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/refined-4-initial.npz",
+        "sha256": "019fc7fb0bad7899ce4bc274b030390e6ae2475ca1a34934109dc484a248de6c"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-v2-gpu/refined-4-endpoint.npz",
+        "sha256": "bce4c05e1f4b05d4f6af30aa358eb3acfcfce5763f13ff908d04e7b3f24aebca"
+      },
+      "initial_fractional_cells": 0,
+      "endpoint_eastward_sv": 0.6053193299163536,
+      "endpoint_westward_sv": 0.5926682908757662,
+      "endpoint_paired_exchange_sv": 0.5926682908757662,
+      "endpoint_paired_exchange_times_dx_sv_m": 1481.6707271894156,
+      "endpoint_max_u_m_s": 0.3789112740628634,
+      "endpoint_max_u_times_dx_over_elapsed_m2_s2": 0.06578320730258046,
+      "startup_maximum_component_times_dx_over_dt_m2_s2": 0.16346931858144645,
+      "startup_eastward_exchange_sv": 0.012907065221694321,
+      "startup_eastward_exchange_times_dx_over_dt_sv_m_s": 0.4302355073898107,
+      "sum_sampled_maximum_velocity_component_times_dt_m": 2760.3823154937554,
+      "physical_section": {
+        "height_m": -100,
+        "northing_m": 60000,
+        "x_m": [
+          46250.0,
+          48750.0,
+          51250.0,
+          53750.0,
+          56250.0,
+          58750.0,
+          61250.0,
+          63750.0,
+          66250.0,
+          68750.0,
+          71250.0,
+          73750.0,
+          76250.0,
+          78750.0,
+          81250.0,
+          83750.0
+        ],
+        "initial_anomaly_k": [
+          -0.5000000000000018,
+          -0.5000000000000018,
+          -0.5000000000000018,
+          -0.5000000000000018,
+          -0.5000000000000018,
+          -0.5000000000000018,
+          -1.7763568394002505e-15,
+          -1.7763568394002505e-15,
+          -1.7763568394002505e-15,
+          -1.7763568394002505e-15,
+          0.4999999999999982,
+          0.4999999999999982,
+          0.4999999999999982,
+          0.4999999999999982,
+          0.4999999999999982,
+          0.4999999999999982
+        ],
+        "endpoint_anomaly_k": [
+          -0.49998319121209,
+          -0.4999853539018524,
+          -0.49997785526972294,
+          -0.49958106893241805,
+          -0.4941226812819153,
+          -0.3921102716736904,
+          -0.1572191343214122,
+          -0.004241026421984984,
+          0.0010428624740352888,
+          0.11509547217984739,
+          0.3505816587248791,
+          0.49350854935910604,
+          0.4995808928153913,
+          0.49996255241027754,
+          0.49998009080975514,
+          0.499979843570749
+        ],
+        "interpretation": "Interpolated center values, not a conservative reference projection or pure diffusion diagnostic."
+      }
+    }
+  ],
+  "approximate_physical_scales": {
+    "assumptions": "Linear EOS and imposed 0.002 K/m stratification; constant-N rigid-boundary first-mode estimate c=N*H/pi. These are scale estimates, not eigenmodes of the ridge geometry.",
+    "beta_temperature_per_k": 0.000167,
+    "buoyancy_frequency_s_inverse": 0.0018101215428804774,
+    "constant_N_modes": [
+      {
+        "depth_m": 175.0,
+        "approximate_first_mode_speed_m_s": 0.10083142690129467,
+        "approximate_four_hour_propagation_m": 1451.9725473786432
+      },
+      {
+        "depth_m": 800.0,
+        "approximate_first_mode_speed_m_s": 0.46094366583448987,
+        "approximate_four_hour_propagation_m": 6637.588788016654
+      }
+    ],
+    "half_kelvin_interface_pressure_jump_at_100m_m2_s2": 0.0819135,
+    "reduced_gravity_half_kelvin_m_s2": 0.000819135,
+    "reduced_gravity_175m_speed_m_s": 0.3786140845240705
+  },
+  "interpretation": [
+    "The original 2x and 4x realizations contain whole cells yet fail their spatial-refinement comparison. A coarse partial-cell rest defect cannot by itself account for that fine-pair failure.",
+    "At four hours max u times dx divided by elapsed time is approximately constant across spatial grids, while paired exchange rises approximately with inverse dx. This is consistent with acceleration across an unresolved sharp initial pressure front; it does not identify a unique cause.",
+    "The exact initial reservoir/ridge temperature steps remain apparent in saved physical-section profiles, with increasing endpoint modification in cells adjacent to both interfaces. Advection, vertical displacement and numerical mixing all contribute to these temperature changes, so they cannot be labeled numerical diffusion alone.",
+    "Time halving on the coarse grid has much smaller effect than the spatial comparisons. Horizontal, vertical and bathymetric-resolution effects are confounded by the coupled spatial refinement."
+  ],
+  "conditional_next_experiment": {
+    "admission": "Only if the separately verified pressure candidate retains the spatial failure.",
+    "hypothesis": "Unresolved horizontal step adjustment rather than partial hydrostatic imbalance controls the remaining refinement dependence.",
+    "discriminating_comparison": "Separate horizontal refinement from vertical refinement at a common timestep and fixed physical initial field; compare initial face pressure forces and four-hour transport. A separately versioned smooth-front physical initial condition can test front-width resolution, with its own inventory checks, but cannot promote the original discontinuous-front criteria.",
+    "resource_rule": "Specify dimensions, measured cost, call and memory caps before any run. This report admits no new experiment or optimization."
+  },
+  "scope": "Saved-array and sample-history diagnosis only. No corrected trajectory, continuum transport, useful design optimum or original matrix completion is established."
+}

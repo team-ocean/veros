@@ -1,0 +1,53 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v13.py",
+    "sha256": "f80b2c6ec79e41725e3d3d60051685e62c8d581d8a46bb579ad55932dcaa9369"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v14.py",
+    "sha256": "0d8adede8221c1cb1d69aba4e40cf1be2a966327f5114d3c4ec7af87379ca801"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_advected_wbank_moments_v1.py",
+    "sha256": "e0b8bc9227911c7a742d554b2c0005741e4cb7fc4c3c6077fa2a221795f4f2ac"
+  },
+  "changes": [
+    {
+      "original": "\"\"\"Finite-background candidate with periodic background-bank continuation copies.\"\"\"",
+      "variant": "\"\"\"Finite-background candidate with joint conservative TKE advection moments.\"\"\""
+    },
+    {
+      "original": "from coupled_wbank_moments_v1 import coupled_energy",
+      "variant": "from coupled_advected_wbank_moments_v1 import coupled_energy,transport_generator"
+    },
+    {
+      "original": "        pre_temp,pre_salt,npre=predicted_tracers(state)\n        nominal=vs.kappaM",
+      "variant": "        pre_temp,pre_salt,npre=predicted_tracers(state)\n        advection_matrix=transport_generator(state)\n        nominal=vs.kappaM"
+    },
+    {
+      "original": "_,mean=coupled_energy(vs.tke[...,vs.tau],production,loss,kappa,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom)",
+      "variant": "_,mean=coupled_energy(vs.tke[...,vs.tau],production,loss,kappa,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom,advection_matrix)"
+    },
+    {
+      "original": "endpoint,mean=coupled_energy(vs.tke[...,vs.tau],vs.K_diss_v,loss,vs.kappaM,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom)",
+      "variant": "endpoint,mean=coupled_energy(vs.tke[...,vs.tau],vs.K_diss_v,loss,vs.kappaM,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom,transport_generator(state))"
+    },
+    {
+      "original": "primitive=reference(Path(__file__).with_name('coupled_wbank_moments_v1.py'))",
+      "variant": "primitive=reference(Path(__file__).with_name('coupled_advected_wbank_moments_v1.py'))"
+    },
+    {
+      "original": "physical_shear=physical_shear,",
+      "variant": "physical_shear=physical_shear,transport_generator=transport_generator,"
+    },
+    {
+      "original": "research periodic-bank variant",
+      "variant": "research joint conservative-advection variant"
+    },
+    {
+      "original": "root_variable='All four absolute mean Wviscosities, including the coefficient used by the surface transport link; no incoming-energy division.',",
+      "variant": "root_variable='Joint sixteen absolute mean Wviscosities, including surface transport links; no incoming-energy division.',\n        transport_convention='The replacement energy kernel includes the native upwind spatial TKE generator on incoming Wgrid velocity, coupled to source/loss/vertical transport through exact joint moments. Native explicit-advection switches remain off because that original kernel is replaced. Exact transport timing is a separately scoped research formulation.',"
+    }
+  ],
+  "scope": "Research-only native implementation of the independently verified first-interval joint upwind-generator reference. Original CN/source/rates/background/root solver/criteria retained; no default or prior-version claim."
+}

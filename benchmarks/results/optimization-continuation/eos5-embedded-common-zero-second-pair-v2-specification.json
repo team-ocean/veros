@@ -1,0 +1,40 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_second_pair_v2.py",
+    "sha256": "35fc706a8c2310a3d98946a23fb9c3ff5f4e11faccee35288298ddddef777f18"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_common_zero_pair_recovery.py",
+      "sha256": "35fc706a8c2310a3d98946a23fb9c3ff5f4e11faccee35288298ddddef777f18"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-pair-v1-specification.json",
+      "sha256": "774346c3f41aa7e9df4a902762c84e003684ed38a946ce108ad1e09371830cef"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_zero_pair_recovery.py",
+      "sha256": "10e122971d4d4f86179c8d6f30861bf9cf40a13e2ac3b860c0b991d6af0081d8"
+    }
+  ],
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-pair-v2-sources.zip",
+    "sha256": "8734991d43bbb7db87ab96e141a45bf4bbe5cfcbfd1d9fe4d3a7522fcc30d417"
+  },
+  "previous_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-pair-v1-cpu/result.json",
+    "sha256": "dbd5874df0975b32940947f4d09eaffc5c312a59a53de88cd11314840e3f5fee"
+  },
+  "baseline_pair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-transport-funded-pair-v1-cpu/result.json",
+    "sha256": "fde7ed1e6df16ea5b410e22add11484c7a0a7e4276c02755289b196037d622b4"
+  },
+  "question": "Did both retained independently audited columns reproduce the second zero-control work?",
+  "method": "Verify the saved physical audits and complete the work comparison that stopped in reporting.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_mib": 128,
+    "native_steps": 0,
+    "new_physical_column_roots": 0
+  }
+}

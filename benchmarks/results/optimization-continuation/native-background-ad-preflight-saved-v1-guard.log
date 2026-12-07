@@ -1,0 +1,4 @@
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_ad_preflight_saved_v1.py", line 86
+    expected_boundary=abs(LD(settings['grav'])*LD(a0['zt'][-1])*(-LD(constants['rho0'])*LD(constants['betaT'])*a0['forc_temp_surface'][2:4,2:4].astype(LD))
+                         ^
+SyntaxError: '(' was never closed

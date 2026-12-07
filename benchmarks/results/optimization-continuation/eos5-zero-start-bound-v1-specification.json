@@ -1,0 +1,40 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_zero_start_bound_v1.py",
+    "sha256": "89d1d82a61e1806fa15caf969abf36e831b50a523b32db7fde7c0dcd44366ce6"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prognostic_column_v1.py",
+      "sha256": "d61aedfcaec34037abcb599b57c8080ea2a4299b1f1bebe96081d12080ae99fe"
+    }
+  ],
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-prognostic-v1-cpu/result.json",
+    "sha256": "829f53d618f5b13a645f2ed31e1834337759149d22bd9806dddee37bf5f5fab4"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-energy-response-decision-v1.json",
+    "sha256": "3bf5c6db8faefa8f6c8f39f61baa7032e1318a028cd9c0526c367669f8f4b3a4"
+  },
+  "question": "Can the minimum-length startup difference be bounded within original accuracy for the saved zero-start actual column?",
+  "hypothesis": "The minimum-length regime contains such little energy that a uniform defect bound fits original physical/moment/work tolerances.",
+  "alternative": "A rigorous uniform bound cannot establish required accuracy,so explicitminimum-lengthphysics remains necessary.",
+  "physics": "Same acceptedfresh98E/2SzeroTKE/history,CNmeans,N/M/Q,finiteEKE,1800s/86400sclocks. No newstate,source/root/integration or alterednativeconstitutiveformula.",
+  "method": "80digitMetzleraffinecomparison,exactcubicmaximumbelowE*=N*ell_min^2/2,one14x14matrixexponentialforend/meanerrorbounds. Bootstrapfloor/heat/geometricconstraintsusingequilibrium+uniformerrorbound. Comparewithsavedfull-native-lawDOP853/RK45moments.",
+  "criteria": "Originalmoment1e-11/1e-16,independentwork.01J,localbank500eps. Boundsmustfitallthree before nativeadvancement. Existingfiniteenergy/root/sourcecriteriaremainunchangedandarenotclaimedbythisboundalone.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "MP_matrix_exponentials": 1,
+    "new_roots": 0,
+    "new_ODE_integrations": 0,
+    "new_native_steps": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "Firstprovenance/domain/reference/resourcefailurestops. Accuracyboundmissisretainednegative;no positiveenergyseed,changedmxlmin,supply,clock,criterionorcap. No additionalboundcampaignortrajectorywithoutadecisivenewhypothesis."
+}

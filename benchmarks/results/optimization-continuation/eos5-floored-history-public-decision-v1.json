@@ -1,0 +1,134 @@
+{
+  "status": "explicit_floored_history_interface_saved_and_proposed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-candidate-decision-v1.json",
+    "sha256": "4ef1a1984897a1b73efdfb53a9f4c93d7c61e4331595311899612d3162028b2d"
+  },
+  "completed_milestone": {
+    "text": "Make the tested alternative friction-history convention reproducible through the experimental Veros interface.",
+    "checklist": [
+      {
+        "text": "Verify physical predictions in the fresh and active columns.",
+        "done": true
+      },
+      {
+        "text": "Expose the tested alternative while retaining existing calculations.",
+        "done": true
+      },
+      {
+        "text": "Reproduce independent physical and derivative fixtures on supported JAX versions.",
+        "done": true
+      },
+      {
+        "text": "Save a focused commit and update the draft PR.",
+        "done": true
+      }
+    ]
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/result.json",
+    "sha256": "1c497adba23292cc733ef0bf0109f6cde0e97accc35c8a4936d02833d10b819c"
+  },
+  "verified": {
+    "supported_variants": [
+      "JAX0.6.2pure-JAXTDMA",
+      "JAX0.11.2pure-JAXTDMA",
+      "JAX0.11.2compiledTDMA"
+    ],
+    "independent_actual_columns": [
+      "active170E54Spositivehistory",
+      "fresh98E2Spositivehistory"
+    ],
+    "incoming_energy_work_precision_J": 0.01,
+    "independent_moment_precision": "1e-11relative/1e-16absolute",
+    "analytic_below_floor_intermediate_Pr_forward_reverse": true,
+    "default_native_base_and_negative_outputs_bitwise_identical": true,
+    "original_propagation_ASTs": {
+      "_propagate": "40088f9a858dc7e5609e1b006696ccc70b53d4cf4998211a5a7c6e686e3e0adb",
+      "_propagate_fixed": "d152c9b983952c20cc2d2279169d02c425321e97b5332672fe197430c0bb7656"
+    },
+    "original_current_public_composition_fixtures_pass": true,
+    "Black": "23.10.1,120columns,repositorytargets",
+    "flake8": "passed,jobs1",
+    "whitespace": "passed"
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "commit": "e4bc54fbbdcb623f06efa9c53d69956831eb44c7",
+    "commit_url": "https://github.com/team-ocean/veros/commit/e4bc54fbbdcb623f06efa9c53d69956831eb44c7",
+    "files": 4,
+    "worktree_clean": true,
+    "CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-floored-history-ci-v1.json",
+      "sha256": "fd77b2d01cce222b4dc91d3015d63181ab62deb14ac08f70d0cc381203b70164"
+    },
+    "CI_status": "16new-headchecksqueued/runningasof14:49UTC;full-CIpending.",
+    "superseded_CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-floored-history-superseded-ci-v1.json",
+      "sha256": "b4ee196076a9c0d7409dc2c842e0cce5b45a2b7b6f99dfba657065a13cf83d40"
+    },
+    "description": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-events.md",
+      "sha256": "7f402640fee3428d29c003c34d32cb6518d5a4045ca9cc07c3fe961cbb681f91"
+    },
+    "review": "Four-filechangescope.Sharedprivateconstantselectorremovesduplicateevent/reversealgorithms;existingpublicsignatures/defaultbranchalgebraretained.Allprivatecallersgrepped;nounused/newgenericconfiguration. Newidentifier/prose/stale-callerreviewpassed:zeroem-dash/semicolon/process-leakhits,newdocstringsoneline,mechanismexplainedinREADME.No nontrivialcleanupneeded.",
+    "merge": false,
+    "terminal_superseded_CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-floored-history-superseded-ci-v2.json",
+      "sha256": "f37bda3ce1ad0cd74afc0f0d8d4d98169abcac14ae4a834298df625bb2b9d544"
+    }
+  },
+  "interpretation": "ThealternativeRiusingmax(mu_floor,raw)tointerpretstoredfrictionpowerisnowanexplicitforward/reverseexperimentalinterface. Independentactual-columnmoments/energyvariationsandanalyticintermediate-Prbelow-floorbranchpassonallsupportedruntimes.Existingnativeoutputsarebitwiseidenticalatretainedbase/negativeinputs,withallcurrentpubliccompositionfixturespassing.Thisisnewreusableexperimentalcapability;thenativephysicalconventionandallhistoricalfailuresarepreserved.",
+  "scope": "Preparedpositive-energy,free-length,uncapped,interval-certifiedcolumnmoments. Actualfreshpositive-historyandactive-columnphysicsvalidatedinparentrecords. Zero-energy startupremainsaseparateforwardphysicalsolve;no wholeVerosstep,global,longerhorizonorfullphysical-adoptionclaim.",
+  "cost": {
+    "recorded_UTC": "2026-11-17T14:52:38.156208+00:00",
+    "guard": {
+      "timeout_seconds": 120,
+      "process_memory_mib": 1536,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1001.671875,
+      "seconds": 56.11040706699714
+    },
+    "total_guarded_seconds": 56.11040706699714,
+    "effort": "Approximately17recordedactive minutesbetweenprecedingmilestonepublicationandthisrecord,includingpackaging/compatibility/review/PRupdate;elapsedwallsecondsarealso retained.Theprecedingscienceused40.46guardedsecondsandabout20active minutes.Olderaggregateeffortincomplete.No failednumericworkerthisactivation.",
+    "packaging_elapsed_wall_seconds": 1018.172626
+  },
+  "milestone": "Establish what shear the friction-history diagnostic represents before considering broader physical adoption.",
+  "checklist": [
+    {
+      "text": "Save the tested history-convention comparison as a reproducible experiment.",
+      "done": true
+    },
+    {
+      "text": "Compare inferred shear with the shear that generated the stored friction.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Determine whether any mismatch changes the thermal mixing law.",
+      "done": false
+    },
+    {
+      "text": "Decide which physical interpretation the tested formulation supports.",
+      "done": false
+    }
+  ],
+  "change_reason": "TheexperimentalAPIpublicationmilestoneiscomplete.Thephysical-policyledgerstillrequiresjustifiedsourceinterpretationbeforebroaderadoption.Thefloorcorrectionrecovershistoricalshearwhenthepastviscositywasconstant;underactiveviscositythedenominatoristhecurrentcoefficient,whichmaydifferfromthemeanusedtoproducethepreviousfriction. Existingavailablepowerandtime-responsechecksdonotsettlethatinterpretation.",
+  "next_bounded_decision": {
+    "question": "Doesthetestedcurrent-viscosityhistorydiagnosticrecovertheearliershearthatgeneratedthefriction,anddoPrandtlclampsmakeanydifferenceirrelevanttomixing?",
+    "hypothesis": "Atthesavedactive-columnstate,theusedviscositymightmatchthehistoricalmean,orPrandtlclampscouldmakethermalmixingidenticaldespiteasheardiagnosticdifference.",
+    "alternative": "ThecurrentnormalizerrescaleshistoricalfrictionwithadifferentcoefficientandchangesmixingwherePrandtlisunclamped.Thislimitsaphysicalinterpretationevenwhilethedeclarednumericalmodelpassessensitivity/timechecks.",
+    "method": "ReuseprecedingacceptedCNinput/incrementandmeanviscosityfromtheexistingtemporalrecord. ReconstructmidpointkinematicshearindependentlyandverifyM*meanviscosityrecoversthecapturedsourcewithinoriginal500eps. Compare native/candidatecurrentRiwithhistorical-shearRiatthenewcandidateacceptedinitialstate,retainingN/powers/history. Use80digitbinaryscalararithmeticplusseparatelongdoublelineage;nonewroot/trajectory/AD.",
+    "budget": "15s512MiB,onearchived14-nodecase,atmost14scalarcomparisons,zero newphysicalstates/CN/EOS/root/trajectory/AD/pressureintegrals.",
+    "criteria": "Original500epssourcelineageand1e-11/1e-16independentformulaprecision;reportresolvedlawdifferencewithoutinventingaphysicalacceptancethreshold.Pointagreementneedsintervalevidencebeforeextendingit.",
+    "if_mixing_changes": "Recordthelagged-surrogateinterpretationandadmitonefixed-statehistorical-shearconditionalcomparisonbeforeanybroaderphysical-policyrecommendation;do not erase currentcandidatephysical/numericalevidence.",
+    "if_no_change": "Documentwhichclampsorlineageidentitysupportreusingthetestedphysicalinterpretation;retainlocal/globalscopeanddo notnewlydeclarefullphysicaladoption.",
+    "stop_rule": "Firstprovenance/source-lineage/formula/resourcefailurestops.No broadenedstate,source,criterionorcap. Thisisaphysical-interpretationdecision,not anautomaticmandatetoreplacethetestedlaw."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria_and_native_failures": "unchanged"
+  }
+}

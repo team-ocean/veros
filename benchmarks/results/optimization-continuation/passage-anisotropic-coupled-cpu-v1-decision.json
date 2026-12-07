@@ -1,0 +1,39 @@
+{
+  "status": "verified_scoped_native_coupled_comparison",
+  "endpoint_relative_errors": {
+    "60000": {
+      "eastward": 0.004790312445799218,
+      "westward": 0.004174899253419496,
+      "paired": 0.004174899253419496
+    },
+    "65000": {
+      "eastward": 0.004959618752246814,
+      "westward": 0.00434129558805777,
+      "paired": 0.00434129558805777
+    },
+    "70000": {
+      "eastward": 0.003188405099466395,
+      "westward": 0.004678893450690118,
+      "paired": 0.004678893450690118
+    }
+  },
+  "anisotropic_three_section_passes": true,
+  "original_coupled_gate_passes": false,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-coupled-cpu-v1/result.json",
+    "sha256": "a54dc1250fde9d3fa6925ec83cafad12c4b04c6ae3ff5c65b5affeb590f3af28"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_coupled_cpu_v1_verify.py",
+    "sha256": "a8a7aab3aad19c50cf98d6c906d7677fd4df6c40550c317fd632dc3d2157f505"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-coupled-cpu-v1-guard.json",
+    "sha256": "f6b01648e5902a982f28996fed769d9134ddf5cdf85bb4ff00a657c82c6c2318"
+  },
+  "ordinary_steps": 384,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "guarded_seconds": 28.70920151500104,
+  "host_seconds": 0.05810108900004707
+}

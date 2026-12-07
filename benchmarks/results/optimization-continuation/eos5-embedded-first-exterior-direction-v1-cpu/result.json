@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "stage": "inputs",
+  "checks": [
+    {
+      "name": "matching signed work and independent donor change",
+      "passed": true
+    },
+    {
+      "name": "accepted zero-control first step",
+      "passed": true
+    }
+  ],
+  "physical_roots": 0,
+  "full_coupled_products": 0,
+  "seconds": 0.010502873999939766,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_exterior_direction_v1.py\", line 125, in <module>\n    scope = run()\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_exterior_direction_v1.py\", line 120, in run\n    exec(compile(ast.Module(body=setup + trial.body[:stop], type_ignores=[]), str(source), \"exec\"), scope)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_forced_tangent_v1.py\", line 117, in <module>\n    columns, faces, settings, dt, tr, solve = replay_opening(zero_spec, scope)\n                                              ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_forced_tangent_v1.py\", line 72, in replay_opening\n    exec(compile(ast.Module(body=functions + trial.body[:stop], type_ignores=[]), str(producer), \"exec\"), namespace)\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_first_pair_v1.py\", line 429, in <module>\n    sys.path.insert(0, SPEC[\"worktree\"])\n    ^^^\nNameError: name 'sys' is not defined. Did you forget to import 'sys'?\n",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-exterior-direction-v1-specification.json",
+    "sha256": "96d8a72078342386e7c15b3bbc43f95dd091ff4322eaf234bd940c41a9cdd474"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_exterior_direction_v1.py",
+    "sha256": "5313a5987194258386287c299ed49d4aaf129f2e7673437f5ae1e75478faac18"
+  }
+}

@@ -1,0 +1,3809 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_inverse_transpose_contractions.py",
+    "sha256": "0bb1ab56375c0c7924409c639f10304eeb7c9462daa11debe5d939ab445f0210"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+    "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+  },
+  "windows": [
+    {
+      "start": 20,
+      "end": 30,
+      "initial": {
+        "value": -0.9203592123079926,
+        "absolute_product_sum": 51.582657532808675,
+        "cancellation_ratio": 56.04622286927994,
+        "terms": [
+          {
+            "field": "time",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "zt",
+            "value": 0.013210060900130126,
+            "absolute_product_sum": 0.01325500599116333
+          },
+          {
+            "field": "zw",
+            "value": -2.3539168726285974e-05,
+            "absolute_product_sum": 3.1812234500195656e-05
+          },
+          {
+            "field": "dzt",
+            "value": 0.025083374265143156,
+            "absolute_product_sum": 0.0377089735415833
+          },
+          {
+            "field": "dzw",
+            "value": 0.01630512656862732,
+            "absolute_product_sum": 0.020788435780066013
+          },
+          {
+            "field": "cost",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "cosu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tantr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "coriolis_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ht",
+            "value": -1.2625092065154157e-08,
+            "absolute_product_sum": 5.387900995423575e-07
+          },
+          {
+            "field": "hfacT",
+            "value": -0.0007154850166454031,
+            "absolute_product_sum": 0.024075124797209788
+          },
+          {
+            "field": "hfacU",
+            "value": -0.00022687725413154968,
+            "absolute_product_sum": 0.003565406579141086
+          },
+          {
+            "field": "hfacV",
+            "value": 0.00033128723802652995,
+            "absolute_product_sum": 0.005319386761262626
+          },
+          {
+            "field": "hu",
+            "value": -0.00019470833873028325,
+            "absolute_product_sum": 0.009641078838298301
+          },
+          {
+            "field": "hv",
+            "value": 0.0006050809283048032,
+            "absolute_product_sum": 0.011306870108486522
+          },
+          {
+            "field": "hur",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hvr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "beta",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "rho",
+            "value": 0.029477106645746043,
+            "absolute_product_sum": 0.32900547711229283
+          },
+          {
+            "field": "prho",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "int_drhodT",
+            "value": -1.3397701944241664e-05,
+            "absolute_product_sum": 8.632241326169856e-05
+          },
+          {
+            "field": "int_drhodS",
+            "value": 2.9143565549406795e-08,
+            "absolute_product_sum": 2.481598041989717e-05
+          },
+          {
+            "field": "Nsqr",
+            "value": -0.00014639272423653995,
+            "absolute_product_sum": 0.0004910843257002514
+          },
+          {
+            "field": "Hd",
+            "value": -6.914001071199093e-07,
+            "absolute_product_sum": 5.712931284611406e-05
+          },
+          {
+            "field": "dHd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "temp",
+            "value": 0.030086445109818477,
+            "absolute_product_sum": 8.618832729354574
+          },
+          {
+            "field": "dtemp",
+            "value": -0.010340566958568047,
+            "absolute_product_sum": 0.24599832125716264
+          },
+          {
+            "field": "salt",
+            "value": -0.7375999217130205,
+            "absolute_product_sum": 12.347680365195625
+          },
+          {
+            "field": "dsalt",
+            "value": 0.006404781835525357,
+            "absolute_product_sum": 0.07486283254749387
+          },
+          {
+            "field": "dtemp_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_temp_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_salt_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u",
+            "value": 0.06252033153265957,
+            "absolute_product_sum": 4.223883720279362
+          },
+          {
+            "field": "v",
+            "value": -0.5608866183310847,
+            "absolute_product_sum": 17.669025075072923
+          },
+          {
+            "field": "w",
+            "value": 0.19935245179304115,
+            "absolute_product_sum": 7.357391253534469
+          },
+          {
+            "field": "du",
+            "value": -0.009364333517829893,
+            "absolute_product_sum": 0.2685503257258916
+          },
+          {
+            "field": "dv",
+            "value": 0.002055484502373386,
+            "absolute_product_sum": 0.1492224272401035
+          },
+          {
+            "field": "du_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "p_hydro",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaM",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaH",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_rho_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ssh",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "psi",
+            "value": 0.0289858971218334,
+            "absolute_product_sum": 0.0866547493141477
+          },
+          {
+            "field": "K_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_v",
+            "value": 3.84846326088872e-05,
+            "absolute_product_sum": 6.328190879284457e-05
+          },
+          {
+            "field": "K_diss_bot",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_h",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_nonlin",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_skew",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_sources",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "w_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_11",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_22",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_33",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_ez",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_nz",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_bx",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_by",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B1_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B2_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke",
+            "value": -0.01596526782430769,
+            "absolute_product_sum": 0.07362817320324391
+          },
+          {
+            "field": "sqrttke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtke",
+            "value": -4.083735897072727e-05,
+            "absolute_product_sum": 8.910617637172207e-05
+          },
+          {
+            "field": "Prandtlnumber",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "mxl",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_tke_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_diss",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_surf_corr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke",
+            "value": 0.0007263506863413136,
+            "absolute_product_sum": 0.011361414890539032
+          },
+          {
+            "field": "deke",
+            "value": -2.285527834268037e-05,
+            "absolute_product_sum": 5.629454164544709e-05
+          },
+          {
+            "field": "sqrteke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rossby",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rhines",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_len",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_iw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sss_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sst_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnec",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnet",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_scale",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_state",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          }
+        ]
+      },
+      "terminal": {
+        "value": -0.9196902862139612,
+        "absolute_product_sum": 8.722759824747685,
+        "cancellation_ratio": 9.484453576927724,
+        "terms": [
+          {
+            "field": "time",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "zt",
+            "value": 5.594317789802751e-05,
+            "absolute_product_sum": 5.594317789802751e-05
+          },
+          {
+            "field": "zw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dzt",
+            "value": 0.020785915896266164,
+            "absolute_product_sum": 0.02445703856260478
+          },
+          {
+            "field": "dzw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "cost",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "cosu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tantr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "coriolis_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ht",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hfacT",
+            "value": -0.0007671589515516023,
+            "absolute_product_sum": 0.024076685415586992
+          },
+          {
+            "field": "hfacU",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hfacV",
+            "value": -0.00021859832028246184,
+            "absolute_product_sum": 0.0004990060640807868
+          },
+          {
+            "field": "hu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hur",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hvr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "beta",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "rho",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "prho",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "int_drhodT",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "int_drhodS",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Nsqr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Hd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dHd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "temp",
+            "value": -0.2206124524452089,
+            "absolute_product_sum": 3.720102228983529
+          },
+          {
+            "field": "dtemp",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "salt",
+            "value": -0.5339838583279503,
+            "absolute_product_sum": 0.5422102300347315
+          },
+          {
+            "field": "dsalt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_temp_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_salt_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v",
+            "value": -0.19222034205242322,
+            "absolute_product_sum": 4.381682805593132
+          },
+          {
+            "field": "w",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "p_hydro",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaM",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaH",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_rho_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ssh",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "psi",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_bot",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_h",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_nonlin",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_skew",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_sources",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "w_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_11",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_22",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_33",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_ez",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_nz",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_bx",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_by",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B1_gm",
+            "value": 0.007270264809291112,
+            "absolute_product_sum": 0.02967588691612258
+          },
+          {
+            "field": "B2_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sqrttke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Prandtlnumber",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "mxl",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_tke_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_diss",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_surf_corr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "deke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sqrteke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rossby",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rhines",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_len",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_iw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sss_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sst_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnec",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnet",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_scale",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_state",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          }
+        ]
+      },
+      "difference": -0.0006689260940313524,
+      "transpose_matches": false,
+      "endpoint_bitwise_equal": true,
+      "endpoint_maximum_relative_error": 0.0
+    },
+    {
+      "start": 10,
+      "end": 20,
+      "initial": {
+        "value": -1.2767045739949807,
+        "absolute_product_sum": 113.66021943190206,
+        "cancellation_ratio": 89.02624910024714,
+        "terms": [
+          {
+            "field": "time",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "zt",
+            "value": -0.02763338172233698,
+            "absolute_product_sum": 0.02773148326304054
+          },
+          {
+            "field": "zw",
+            "value": -8.77246619275285e-06,
+            "absolute_product_sum": 0.00023488236278224552
+          },
+          {
+            "field": "dzt",
+            "value": -0.002052413589225264,
+            "absolute_product_sum": 0.04777590663805577
+          },
+          {
+            "field": "dzw",
+            "value": -0.033347110082270544,
+            "absolute_product_sum": 0.042359302624092654
+          },
+          {
+            "field": "cost",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "cosu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tantr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "coriolis_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ht",
+            "value": 6.400379868739454e-07,
+            "absolute_product_sum": 6.744775489488948e-07
+          },
+          {
+            "field": "hfacT",
+            "value": 0.0006963310851583123,
+            "absolute_product_sum": 0.048980619200335244
+          },
+          {
+            "field": "hfacU",
+            "value": 0.0036900709115174433,
+            "absolute_product_sum": 0.044408304743947684
+          },
+          {
+            "field": "hfacV",
+            "value": -0.0018487002033428317,
+            "absolute_product_sum": 0.05120869558499565
+          },
+          {
+            "field": "hu",
+            "value": 0.014149979578344334,
+            "absolute_product_sum": 0.13709733446471617
+          },
+          {
+            "field": "hv",
+            "value": -0.0012565204291251828,
+            "absolute_product_sum": 0.12448537343594866
+          },
+          {
+            "field": "hur",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hvr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "beta",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "rho",
+            "value": -0.0031034938089885182,
+            "absolute_product_sum": 1.2358203655176332
+          },
+          {
+            "field": "prho",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "int_drhodT",
+            "value": -0.0006647530318641358,
+            "absolute_product_sum": 0.0009383214763103788
+          },
+          {
+            "field": "int_drhodS",
+            "value": 0.0005240751818626172,
+            "absolute_product_sum": 0.0007086797665581371
+          },
+          {
+            "field": "Nsqr",
+            "value": 0.0005193143020316001,
+            "absolute_product_sum": 0.002429845866502574
+          },
+          {
+            "field": "Hd",
+            "value": -6.175164644138221e-06,
+            "absolute_product_sum": 0.0001315493002440648
+          },
+          {
+            "field": "dHd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "temp",
+            "value": 0.015286127786911035,
+            "absolute_product_sum": 11.835228065178656
+          },
+          {
+            "field": "dtemp",
+            "value": 0.00033763692097254274,
+            "absolute_product_sum": 0.9364347846781413
+          },
+          {
+            "field": "salt",
+            "value": -1.4588498168040802,
+            "absolute_product_sum": 28.595542188156994
+          },
+          {
+            "field": "dsalt",
+            "value": -0.006363741047350575,
+            "absolute_product_sum": 0.26559987105419935
+          },
+          {
+            "field": "dtemp_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_temp_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_salt_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u",
+            "value": -0.47857244336497523,
+            "absolute_product_sum": 13.119071719816331
+          },
+          {
+            "field": "v",
+            "value": 0.27890677200700215,
+            "absolute_product_sum": 28.563603772281205
+          },
+          {
+            "field": "w",
+            "value": 0.5356795925027724,
+            "absolute_product_sum": 26.45522365756461
+          },
+          {
+            "field": "du",
+            "value": -0.011943643661456766,
+            "absolute_product_sum": 0.5880653063467599
+          },
+          {
+            "field": "dv",
+            "value": -0.00959996554108739,
+            "absolute_product_sum": 0.5999341034556517
+          },
+          {
+            "field": "du_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "p_hydro",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaM",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaH",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_rho_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ssh",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "psi",
+            "value": -0.20532695529407985,
+            "absolute_product_sum": 0.581564228726949
+          },
+          {
+            "field": "K_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_v",
+            "value": 9.194907014264784e-05,
+            "absolute_product_sum": 0.00010075323679332783
+          },
+          {
+            "field": "K_diss_bot",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_h",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_nonlin",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_skew",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_sources",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "w_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_11",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_22",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_33",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_ez",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_nz",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_bx",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_by",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B1_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B2_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke",
+            "value": 0.02653407842804856,
+            "absolute_product_sum": 0.19177488508564475
+          },
+          {
+            "field": "sqrttke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtke",
+            "value": 2.4595605150389195e-05,
+            "absolute_product_sum": 0.0003049647721333558
+          },
+          {
+            "field": "Prandtlnumber",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "mxl",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_tke_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_diss",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_surf_corr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke",
+            "value": 0.08649336225122461,
+            "absolute_product_sum": 0.16223742508741668
+          },
+          {
+            "field": "deke",
+            "value": 0.0009387865469139426,
+            "absolute_product_sum": 0.001222367737869553
+          },
+          {
+            "field": "sqrteke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rossby",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rhines",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_len",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_iw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sss_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sst_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnec",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnet",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_scale",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_state",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          }
+        ]
+      },
+      "terminal": {
+        "value": -1.2756988267496303,
+        "absolute_product_sum": 61.46885137068159,
+        "cancellation_ratio": 48.184453949290585,
+        "terms": [
+          {
+            "field": "time",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "zt",
+            "value": 0.013165672609880415,
+            "absolute_product_sum": 0.01321061770091362
+          },
+          {
+            "field": "zw",
+            "value": -2.3539168726285974e-05,
+            "absolute_product_sum": 3.1812234500195656e-05
+          },
+          {
+            "field": "dzt",
+            "value": -0.03772544838475315,
+            "absolute_product_sum": 0.07071205825849529
+          },
+          {
+            "field": "dzw",
+            "value": 0.01630512656862732,
+            "absolute_product_sum": 0.020788435780066013
+          },
+          {
+            "field": "cost",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "cosu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tantr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "coriolis_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ht",
+            "value": -1.2625092065154157e-08,
+            "absolute_product_sum": 5.387900995423575e-07
+          },
+          {
+            "field": "hfacT",
+            "value": 0.000742942977187739,
+            "absolute_product_sum": 0.048895136913987045
+          },
+          {
+            "field": "hfacU",
+            "value": -0.00022687725413154968,
+            "absolute_product_sum": 0.003565406579141086
+          },
+          {
+            "field": "hfacV",
+            "value": 0.002011217874353292,
+            "absolute_product_sum": 0.006486940814099248
+          },
+          {
+            "field": "hu",
+            "value": -0.00019470833873028325,
+            "absolute_product_sum": 0.009641078838298301
+          },
+          {
+            "field": "hv",
+            "value": 0.0006050809283048032,
+            "absolute_product_sum": 0.011306870108486522
+          },
+          {
+            "field": "hur",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hvr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "beta",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "rho",
+            "value": 0.029477106645746043,
+            "absolute_product_sum": 0.32900547711229283
+          },
+          {
+            "field": "prho",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "int_drhodT",
+            "value": -1.3397701944241664e-05,
+            "absolute_product_sum": 8.632241326169856e-05
+          },
+          {
+            "field": "int_drhodS",
+            "value": 2.9143565549406795e-08,
+            "absolute_product_sum": 2.481598041989717e-05
+          },
+          {
+            "field": "Nsqr",
+            "value": -0.00014639272423653995,
+            "absolute_product_sum": 0.0004910843257002514
+          },
+          {
+            "field": "Hd",
+            "value": -6.914001071199093e-07,
+            "absolute_product_sum": 5.712931284611406e-05
+          },
+          {
+            "field": "dHd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "temp",
+            "value": -0.1934231487896905,
+            "absolute_product_sum": 15.190789142890054
+          },
+          {
+            "field": "dtemp",
+            "value": -0.010340566958568047,
+            "absolute_product_sum": 0.24599832125716264
+          },
+          {
+            "field": "salt",
+            "value": -1.2700805122938537,
+            "absolute_product_sum": 12.66685312748402
+          },
+          {
+            "field": "dsalt",
+            "value": 0.006404781835525357,
+            "absolute_product_sum": 0.07486283254749387
+          },
+          {
+            "field": "dtemp_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_temp_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_salt_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u",
+            "value": 0.06252033153265957,
+            "absolute_product_sum": 4.223883720279362
+          },
+          {
+            "field": "v",
+            "value": 0.01006844038769785,
+            "absolute_product_sum": 20.14953596973449
+          },
+          {
+            "field": "w",
+            "value": 0.19935245179304115,
+            "absolute_product_sum": 7.357391253534469
+          },
+          {
+            "field": "du",
+            "value": -0.009364333517829893,
+            "absolute_product_sum": 0.2685503257258916
+          },
+          {
+            "field": "dv",
+            "value": 0.002055484502373386,
+            "absolute_product_sum": 0.1492224272401035
+          },
+          {
+            "field": "du_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "p_hydro",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaM",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaH",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_rho_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ssh",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "psi",
+            "value": 0.0289858971218334,
+            "absolute_product_sum": 0.0866547493141477
+          },
+          {
+            "field": "K_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_v",
+            "value": 3.84846326088872e-05,
+            "absolute_product_sum": 6.328190879284457e-05
+          },
+          {
+            "field": "K_diss_bot",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_h",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_nonlin",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_skew",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_sources",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "w_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_11",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_22",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_33",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_ez",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_nz",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_bx",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_by",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B1_gm",
+            "value": -0.110589636370092,
+            "absolute_product_sum": 0.45560750479119466
+          },
+          {
+            "field": "B2_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke",
+            "value": -0.01596526782430769,
+            "absolute_product_sum": 0.07362817320324391
+          },
+          {
+            "field": "sqrttke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtke",
+            "value": -4.083735897072727e-05,
+            "absolute_product_sum": 8.910617637172207e-05
+          },
+          {
+            "field": "Prandtlnumber",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "mxl",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_tke_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_diss",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_surf_corr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke",
+            "value": 0.0007263506863413136,
+            "absolute_product_sum": 0.011361414890539032
+          },
+          {
+            "field": "deke",
+            "value": -2.285527834268037e-05,
+            "absolute_product_sum": 5.629454164544709e-05
+          },
+          {
+            "field": "sqrteke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rossby",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rhines",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_len",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_iw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sss_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sst_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnec",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnet",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_scale",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_state",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          }
+        ]
+      },
+      "difference": -0.001005747245350408,
+      "transpose_matches": false,
+      "endpoint_bitwise_equal": true,
+      "endpoint_maximum_relative_error": 0.0
+    },
+    {
+      "start": 0,
+      "end": 10,
+      "initial": {
+        "value": -2.522961086641201,
+        "absolute_product_sum": 29.947637770553882,
+        "cancellation_ratio": 11.87003554241217,
+        "terms": [
+          {
+            "field": "time",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "zt",
+            "value": -0.02688139002991413,
+            "absolute_product_sum": 0.02688139002991413
+          },
+          {
+            "field": "zw",
+            "value": -1.9447180635942912e-05,
+            "absolute_product_sum": 0.0005167316119512868
+          },
+          {
+            "field": "dzt",
+            "value": -0.02945625500480523,
+            "absolute_product_sum": 0.07186246282492695
+          },
+          {
+            "field": "dzw",
+            "value": -0.06313660581667352,
+            "absolute_product_sum": 0.066171312138281
+          },
+          {
+            "field": "cost",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "cosu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tantr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "coriolis_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ht",
+            "value": 1.3925754710352936e-06,
+            "absolute_product_sum": 1.4239206717240435e-06
+          },
+          {
+            "field": "hfacT",
+            "value": -9.400515074183528e-05,
+            "absolute_product_sum": 0.06765556034595133
+          },
+          {
+            "field": "hfacU",
+            "value": 0.0041520918008167065,
+            "absolute_product_sum": 0.06108656042258633
+          },
+          {
+            "field": "hfacV",
+            "value": -0.0023823639146620243,
+            "absolute_product_sum": 0.06562355271880621
+          },
+          {
+            "field": "hu",
+            "value": 0.019743755519033995,
+            "absolute_product_sum": 0.1902806573131618
+          },
+          {
+            "field": "hv",
+            "value": 0.005904374891309315,
+            "absolute_product_sum": 0.16892347987100426
+          },
+          {
+            "field": "hur",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hvr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "beta",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "rho",
+            "value": -0.05878428989834052,
+            "absolute_product_sum": 1.9967714692767913
+          },
+          {
+            "field": "prho",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "int_drhodT",
+            "value": -3.34823220059763e-05,
+            "absolute_product_sum": 0.0001999511869977549
+          },
+          {
+            "field": "int_drhodS",
+            "value": 3.0708299719332033e-05,
+            "absolute_product_sum": 0.000256433288033972
+          },
+          {
+            "field": "Nsqr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Hd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dHd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "temp",
+            "value": -0.6640118606099131,
+            "absolute_product_sum": 4.96121617295645
+          },
+          {
+            "field": "dtemp",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "salt",
+            "value": -1.7079937097998588,
+            "absolute_product_sum": 22.270190612648356
+          },
+          {
+            "field": "dsalt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_temp_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_salt_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "w",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "p_hydro",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaM",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaH",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_rho_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ssh",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "psi",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_bot",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_h",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_nonlin",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_skew",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_sources",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "w_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_11",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_22",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_33",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_ez",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_nz",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_bx",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_by",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B1_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B2_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sqrttke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Prandtlnumber",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "mxl",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_tke_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_diss",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_surf_corr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "deke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sqrteke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rossby",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rhines",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_len",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_iw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sss_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sst_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnec",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnet",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_scale",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_state",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          }
+        ]
+      },
+      "terminal": {
+        "value": -2.521136863129514,
+        "absolute_product_sum": 114.78479804509595,
+        "cancellation_ratio": 45.5289832629762,
+        "terms": [
+          {
+            "field": "time",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dxu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dyu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "zt",
+            "value": -0.02882152244237937,
+            "absolute_product_sum": 0.02891962398308293
+          },
+          {
+            "field": "zw",
+            "value": -8.77246619275285e-06,
+            "absolute_product_sum": 0.00023488236278224552
+          },
+          {
+            "field": "dzt",
+            "value": -0.0022401423819930493,
+            "absolute_product_sum": 0.04602002581336206
+          },
+          {
+            "field": "dzw",
+            "value": -0.033347110082270544,
+            "absolute_product_sum": 0.042359302624092654
+          },
+          {
+            "field": "cost",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "cosu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tantr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "coriolis_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ht",
+            "value": 6.400379868739454e-07,
+            "absolute_product_sum": 6.744775489488948e-07
+          },
+          {
+            "field": "hfacT",
+            "value": -0.0003558677220795871,
+            "absolute_product_sum": 0.06708932495167745
+          },
+          {
+            "field": "hfacU",
+            "value": 0.0036900709115174433,
+            "absolute_product_sum": 0.044408304743947684
+          },
+          {
+            "field": "hfacV",
+            "value": -0.0015273964447445583,
+            "absolute_product_sum": 0.051349107507067934
+          },
+          {
+            "field": "hu",
+            "value": 0.014149979578344334,
+            "absolute_product_sum": 0.13709733446471617
+          },
+          {
+            "field": "hv",
+            "value": -0.0012565204291251828,
+            "absolute_product_sum": 0.12448537343594866
+          },
+          {
+            "field": "hur",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "hvr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "beta",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_t",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_u",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "area_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "rho",
+            "value": -0.0031034938089885182,
+            "absolute_product_sum": 1.2358203655176332
+          },
+          {
+            "field": "prho",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "int_drhodT",
+            "value": -0.0006647530318641358,
+            "absolute_product_sum": 0.0009383214763103788
+          },
+          {
+            "field": "int_drhodS",
+            "value": 0.0005240751818626172,
+            "absolute_product_sum": 0.0007086797665581371
+          },
+          {
+            "field": "Nsqr",
+            "value": 0.0005193143020316001,
+            "absolute_product_sum": 0.002429845866502574
+          },
+          {
+            "field": "Hd",
+            "value": -6.175164644138221e-06,
+            "absolute_product_sum": 0.0001315493002440648
+          },
+          {
+            "field": "dHd",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "temp",
+            "value": -0.5916039463014836,
+            "absolute_product_sum": 12.434341219507864
+          },
+          {
+            "field": "dtemp",
+            "value": 0.00033763692097254274,
+            "absolute_product_sum": 0.9364347846781413
+          },
+          {
+            "field": "salt",
+            "value": -2.0000485040740563,
+            "absolute_product_sum": 28.867253110434145
+          },
+          {
+            "field": "dsalt",
+            "value": -0.006363741047350575,
+            "absolute_product_sum": 0.26559987105419935
+          },
+          {
+            "field": "dtemp_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_vmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtemp_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dsalt_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_temp_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_salt_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u",
+            "value": -0.47857244336497523,
+            "absolute_product_sum": 13.119071719816331
+          },
+          {
+            "field": "v",
+            "value": 0.19453419937011382,
+            "absolute_product_sum": 28.783919652473827
+          },
+          {
+            "field": "w",
+            "value": 0.5356795925027724,
+            "absolute_product_sum": 26.45522365756461
+          },
+          {
+            "field": "du",
+            "value": -0.011943643661456766,
+            "absolute_product_sum": 0.5880653063467599
+          },
+          {
+            "field": "dv",
+            "value": -0.00959996554108739,
+            "absolute_product_sum": 0.5999341034556517
+          },
+          {
+            "field": "du_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_cor",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_mix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "du_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dv_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "p_hydro",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaM",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "kappaH",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "surface_tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_rho_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "ssh",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "psi",
+            "value": -0.20532695529407985,
+            "absolute_product_sum": 0.581564228726949
+          },
+          {
+            "field": "K_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_v",
+            "value": 9.194907014264784e-05,
+            "absolute_product_sum": 0.00010075323679332783
+          },
+          {
+            "field": "K_diss_bot",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_h",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_diss_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_v",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_nonlin",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_iso",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_skew",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_hmix",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_adv",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "P_diss_sources",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "u_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "v_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "w_wgrid",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "xu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yt",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "yu",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_11",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_22",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "K_33",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_ez",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_nz",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_bx",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "Ai_by",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "B1_gm",
+            "value": -0.009864190577824188,
+            "absolute_product_sum": 0.015757278826140895
+          },
+          {
+            "field": "B2_gm",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke",
+            "value": 0.02653407842804856,
+            "absolute_product_sum": 0.19177488508564475
+          },
+          {
+            "field": "sqrttke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "dtke",
+            "value": 2.4595605150389195e-05,
+            "absolute_product_sum": 0.0003049647721333558
+          },
+          {
+            "field": "Prandtlnumber",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "mxl",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "forc_tke_surface",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_diss",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tke_surf_corr",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke",
+            "value": 0.08649336225122461,
+            "absolute_product_sum": 0.16223742508741668
+          },
+          {
+            "field": "deke",
+            "value": 0.0009387865469139426,
+            "absolute_product_sum": 0.001222367737869553
+          },
+          {
+            "field": "sqrteke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rossby",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "L_rhines",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_len",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_iw",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "eke_diss_tke",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sss_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "sst_clim",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnec",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "qnet",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "taux",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "tauy",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_wind_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_mean",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_seasonal",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_heat_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_salt_input",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_scale",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          },
+          {
+            "field": "research_closure_state",
+            "value": 0.0,
+            "absolute_product_sum": 0.0
+          }
+        ]
+      },
+      "difference": -0.0018242235116869843,
+      "transpose_matches": false,
+      "endpoint_bitwise_equal": true,
+      "endpoint_maximum_relative_error": 0.0
+    }
+  ],
+  "initial_control_jvp_contraction": -2.522961086641201,
+  "control_vjp_contraction": -2.5229610866411996,
+  "control_pullback_difference": 1.3322676295501878e-15,
+  "control_pullback_matches": true,
+  "loss_jvp": -2.5194621897901315,
+  "loss_vjp": -2.5229610866411996,
+  "longdouble_epsilon": 1.0842021724855044e-19,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Independent extended-precision contractions of saved float64 physical tangents and cotangents. Check each ten-step native map and the initial control pullback separately. Runtime parameter directions vanish for these geometry-only controls. Report cancellation ratios; this is not arbitrary-precision dynamics, a proof of a unique cause, or a complete inverse/case acceptance."
+}

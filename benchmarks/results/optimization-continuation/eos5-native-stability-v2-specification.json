@@ -1,0 +1,48 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_stability_v2.py",
+    "sha256": "b9bb5f3e2ef60c2b7b5b777f3eb5b0dced767a62a7ee3fcaa96aa1303be8aeec"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_stability_v2.py",
+      "sha256": "8da152280deb3bcc035f7bc125d84d5fe5f8552a02793d2c4baa90771a594c14"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "native_CN": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-cpu/result.json",
+    "sha256": "1eac81c3dc89c42cd8424affa1eff9da857d7304aa36e01d197018da8ff1ae90"
+  },
+  "question": "Can an equivalentpath-densitydifferential avoid the diagnosednativeEOSsubtractionerror?",
+  "hypothesis": "Integrating rho_T*dT+rho_S*dS atcommonpressure avoidsnear-equaldensitysubtractionandretainsoriginalworkprecision.",
+  "alternative": "Quadrature/EOSderivativearithmeticstillmissesoriginal.01J;diagnosethesamepointwithoutautomaticquadratureincrease.",
+  "physics": "SameacceptedoldcarryandnativeCNendpoint,inputmeanthermalcoefficientand900s/43200sclocks. No ordinaryphysicalstate/controlchange.",
+  "criteria": "StrictpositiveNsqr;originalindependentpointwork.01J. Roundedendpointdiagnosticretainedbutprimaryuseshigh/lowcorrections. No coupledroot/parameterderivativeorfullphysicalgateclaim.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "native_EOS_compilations": 1,
+    "native_EOS_evaluations": 1,
+    "path_JVPs": 2,
+    "MP_density_evaluations": 0,
+    "reused_MP_density_evaluations": 52,
+    "CN": 0,
+    "event_integrations": 0,
+    "root": 0,
+    "full_native_steps": 0
+  },
+  "stop_rule": "Firststrictpositivity/work/resourcefailure;no originalprecision/physics/pointchangeorautomaticquadratureincrease. Ifpass,composenativepreparedN/M/Q/fractionwithacceptedeventmapbeforecoupledderivatives.",
+  "failed_direct": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v1-cpu/result.json",
+    "sha256": "bb2e6e294583897ca41c9d0fd647b9746ce0d82cd5c58444a34865f5bf0d8462"
+  },
+  "method": "Fixed8pointGaussLegendrealongverticaltemperature/salinityintervals. Differenceincludescarriedhigh/lowparts. NativeEOSlawunchanged;reference80digitdirectdensitydifferencereused. No adaptiveorderselection."
+}

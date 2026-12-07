@@ -1,0 +1,201 @@
+{
+  "status": "verified",
+  "checks": 120,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "local_roots": 4,
+  "residual_evaluations": 118,
+  "solutions": [
+    {
+      "nx": 2,
+      "control": 1.0,
+      "label": "baseline",
+      "solver_success": true,
+      "root_residual": 2.6406717754849713e-16,
+      "ODE_root_residual": 2.529295926453419e-15,
+      "physical_bank_relative_error": 4.59346762415681e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 1.4828572273254395,
+      "original_global_recovery_bound_J": 6954.449924205878,
+      "mixing_work_J": 1686471467481.7046,
+      "ODE_work_discrepancy_J": 1.621160114377198e-05,
+      "source_J": 5730004244458.727,
+      "upwind_exchange_J": 12603205568.293674,
+      "centered_exchange_J": 691200000.0000023,
+      "upwind_diffusive_exchange_J": 12394405568.293674,
+      "initial_energy_J": 983040000000000.2,
+      "initial_circulation_mode_kinetic_energy_J": 24576000000000.117,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 4.647613353546103e-06,
+      "viscosity": [
+        [
+          0.2227801312744281,
+          2.5661135325271202e-05,
+          0.725399958277102,
+          0.08992600180202225
+        ],
+        [
+          1.1036606738233652,
+          0.0006045371253239072,
+          3.5996147808625354,
+          0.44992017702432374
+        ]
+      ]
+    },
+    {
+      "nx": 2,
+      "control": 1.001,
+      "label": "useful",
+      "solver_success": true,
+      "root_residual": 3.9609834759197883e-16,
+      "ODE_root_residual": 2.4021843309936014e-15,
+      "physical_bank_relative_error": 2.914302222450397e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 5.882469654083252,
+      "original_global_recovery_bound_J": 6954.460844709895,
+      "mixing_work_J": 1686471476178.6333,
+      "ODE_work_discrepancy_J": 1.327407136123161e-05,
+      "source_J": 5730014256782.321,
+      "upwind_exchange_J": 12604098368.293674,
+      "centered_exchange_J": 691891199.9999999,
+      "upwind_diffusive_exchange_J": 12395089568.293673,
+      "initial_energy_J": 983040000000000.2,
+      "initial_circulation_mode_kinetic_energy_J": 24625176576000.11,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 4.647641779656514e-06,
+      "viscosity": [
+        [
+          0.2227801366967803,
+          2.5661292022156968e-05,
+          0.7253999684080812,
+          0.08992600193798807
+        ],
+        [
+          1.103660675610535,
+          0.0006045410052739193,
+          3.599614793301452,
+          0.4499201772645754
+        ]
+      ]
+    },
+    {
+      "nx": 4,
+      "control": 1.0,
+      "label": "baseline",
+      "solver_success": true,
+      "root_residual": 1.7896072655129593e-16,
+      "ODE_root_residual": 8.959952885531706e-16,
+      "physical_bank_relative_error": 1.3111022642645998e-16,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 4.583430290222168,
+      "original_global_recovery_bound_J": 6951.721092653017,
+      "mixing_work_J": 1686468088511.5352,
+      "ODE_work_discrepancy_J": 0.0004338452190285681,
+      "source_J": 5726871336238.257,
+      "upwind_exchange_J": 12718405568.293676,
+      "centered_exchange_J": 11991205568.293674,
+      "upwind_diffusive_exchange_J": 12394405568.293674,
+      "initial_energy_J": 983040000000000.4,
+      "initial_circulation_mode_kinetic_energy_J": 12288000000000.059,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 4.508816317546598e-06,
+      "viscosity": [
+        [
+          0.22202349670553437,
+          2.5019298354465783e-05,
+          0.7233107707861601,
+          0.08992333729727786
+        ],
+        [
+          1.1046054734793935,
+          0.0006058324602156423,
+          3.602056588911434,
+          0.4499178112240595
+        ],
+        [
+          1.10441576587464,
+          0.0006056509355173037,
+          3.601697940234885,
+          0.4499232648038767
+        ],
+        [
+          0.22183151729884804,
+          2.492256165183065e-05,
+          0.7229496192795166,
+          0.08992851959818768
+        ]
+      ]
+    },
+    {
+      "nx": 4,
+      "control": 1.001,
+      "label": "useful",
+      "solver_success": true,
+      "root_residual": 3.5791910418962934e-16,
+      "ODE_root_residual": 2.3802914128626974e-15,
+      "physical_bank_relative_error": 7.87436538626353e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": -3.4976816177368164,
+      "original_global_recovery_bound_J": 6951.726552908709,
+      "mixing_work_J": 1686468092495.8018,
+      "ODE_work_discrepancy_J": 0.0004089255335431482,
+      "source_J": 5726876375221.735,
+      "upwind_exchange_J": 12719413568.293674,
+      "centered_exchange_J": 11991486368.293673,
+      "upwind_diffusive_exchange_J": 12395089568.293673,
+      "initial_energy_J": 983040000000000.4,
+      "initial_circulation_mode_kinetic_energy_J": 12312588288000.055,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 4.508834628332264e-06,
+      "viscosity": [
+        [
+          0.22202357619228927,
+          2.5019497637788977e-05,
+          0.7233109769933556,
+          0.08992333751794157
+        ],
+        [
+          1.1046055481765467,
+          0.0006058364361076866,
+          3.6020567961820134,
+          0.4499178114164216
+        ],
+        [
+          1.1044156902963589,
+          0.0006056547245127541,
+          3.601697746010334,
+          0.44992326509013375
+        ],
+        [
+          0.2218314442270715,
+          2.4922665026947115e-05,
+          0.7229494214919292,
+          0.0899285196477449
+        ]
+      ]
+    }
+  ],
+  "spatial_screen_passed": false,
+  "first_interval_responses_J": {
+    "2": 8696.9287109375,
+    "4": 3984.2666015625
+  },
+  "response_shift_J": -4712.662109375,
+  "spatial_shift_fraction_of_frozen_prediction": 0.5421720639367916,
+  "maximum_spatial_response_fraction": 0.01,
+  "decision": "The coarse response fails the paired spatial screen for a nonnegative smooth continuation reproducing its exact original averages. Park spatial interpretation before longer native work.",
+  "scope": "Four local reference roots,2and4periodic xcells, same domain/ydepth, one original first-interval horizon and circulation control. Exactly empty original energy level retained. A positive squared-sine horizontal field matches the actual1to5cell-averagecontrast; one continuation is not uniquely identified by2cells. Incoming velocity is a fixed smooth face harmonic, so resolved kinetic-energy quadrature is allowed to expose aliasing; no control renormalization. No native finer grid, derivative, continuum, long-horizon or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py",
+    "sha256": "460c9759e7c7ba072fd2cb12608e7a7bce1b4a0fc16aad79f76851da2756fea5"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-reference-v1-specification.json",
+    "sha256": "f6c2087e104128db704e9990253722bafa8bdb12ab1ca3720c1decb4e1106637"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "seconds": 0.14098685499629937
+}

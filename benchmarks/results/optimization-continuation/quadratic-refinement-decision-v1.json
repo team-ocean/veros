@@ -1,0 +1,55 @@
+{
+  "status": "quadratic_native_meridional_spatial_and_uniform_time_screens_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-decision-v1.json",
+    "sha256": "e9818dd705f3eee3b0d22df10f02a7448de102145294e462b752d4977af89d63"
+  },
+  "question": "Does the verified nonlinear useful meridional response remain resolved under the prescribed spatial and temporal refinements?",
+  "spatial_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-meridional-reference-v1-cpu/result.json",
+    "sha256": "448a719d13cbb08ada9b536c858e68c1a7e65b8aa66f7497a5c9b6de933d8a28"
+  },
+  "spatial_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-meridional-pair-v1-cpu/result.json",
+    "sha256": "05fe0909c303fd4ce8e7317c9c0738a2849b80054bfbbb6a0bc193984f89339a"
+  },
+  "temporal_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/result.json",
+    "sha256": "fe99a35cf024051b78794d79bcb32c2096a7c81493871381c1790fae7af18623"
+  },
+  "verified": {
+    "coarse_effect_J": 2038.4177514314651,
+    "fine_spatial_effect_J": 2032.187079668045,
+    "spatial_shift_J": -6.230671763420105,
+    "native_reference_spatial_error_J": 0.00010013580322265625,
+    "fine_temporal_effect_J": 2038.6597561836243,
+    "temporal_shift_J": 0.24200475215911865,
+    "independent_saved_audit_spatial_effect_J": "2032.187255859375",
+    "independent_saved_audit_temporal_effect_J": "2038.6596679687500",
+    "frozen_effect_budget_J": 20.373741152299484,
+    "spatial_point_allowance_J": 0.04,
+    "temporal_point_allowance_J": 0.06,
+    "spatial": "Original64x2x4to64x4x4fixed200kmdomain,sineVcontinuation,preserved modeenergy/inventories/sharedface/closedwalls/nestedcontinuity.",
+    "time": "OriginalH=.87890625swithone startup interval versus two .439453125sintervals,original startup AB_eps=-.5then.1,exact176fieldhistoryandclocktransfer.",
+    "original_physical_audits": 6,
+    "all_original_numeric_criteria": true
+  },
+  "cost": {
+    "guarded_seconds": 83.928506175027,
+    "peak_process_tree_MiB": 1741.62890625,
+    "new_reference_roots": 2,
+    "new_reference_conditional_integrations": 10,
+    "new_native_intervals": 6,
+    "new_native_RK45audits": 6,
+    "AD_calls": 0
+  },
+  "interpretation": "The useful nonlinear meridional prediction now passes its own prescribed spatial and matched-duration uniform-time screens. These clear the declared numerical prerequisites for that short zero-forcing composition,without establishing a continuum bound or a longer usable horizon.",
+  "scope": "Temperature-quadraticpressure-independentEOS2,zero forcing,oneH,one control and prescribed continuations only. No finer derivative transfer,otherforcing/generalEOS,inference,global or adoption claim.",
+  "next_physical_question": "Resolve signed nonlinear surface boundary work before extending physical scope or horizon.",
+  "surface_decision": "benchmarks/results/optimization-continuation/quadratic-surface-decision-v1.json",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102
+  }
+}

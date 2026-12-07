@@ -1,0 +1,98 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_fresh_history_v3.py",
+    "sha256": "e9351dbbfb8dc46a4c88e4086a59e8b661dd41951cb732abe5cd0937dfc065e9"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_startup.py",
+      "sha256": "937d2f76be641081fc2ad9d3f3bbe2727d4e3907a20b2470206588a96f2cc533"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "5c0118cc79fb22aa134010fb4f5062caf3b856d9afb80a150bd670e5ed5aeac2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_zero_start_bounds_v2.py",
+      "sha256": "2eafdb2d52a7b59b848b76e140be7ee7a767efc68c1f6804f5a40bd0d0af1b9f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_physical_column_audit_v2.py",
+      "sha256": "24aa66c39e644c086129219396a2cf95bc2c133d9e3adf6e77cfb5cf41fd8bd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_reference_v3.py",
+      "sha256": "3bc36371a325812c999b257243c0cc15a02be4df9a8dc68664d4e11ac54f43ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "coarse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/result.json",
+    "sha256": "c050c2ecdea7047bcc5009b1c1a0dcbcc3d4cecd709d661625f5ced2f79421ca"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-decision-v1.json",
+    "sha256": "6cd5e20bd9edb6df73e51103474fe82846a180eb9f3c45bdba8b31566a7b0165"
+  },
+  "question": "Does the native zero-start column advance through generated source history at adequate matched-time physical accuracy?",
+  "physics": "Unchangedcapturedfinitepower/zeroinitialTKEandhistory,exactpairedCNcarryandstores/updatedgeneratedMmeanmu,1800s/86400stotalhorizon;twohalves900s/43200s. Firsthalfboundedstartup,secondpublishedpositivehistoryeventkernel.",
+  "root_method": "Logfixed-point mean updates,max16requestsperhalf/32totalincludingtwoconsecutiveeligiblework/rootchecks. Initialcoarseacceptedmeans,thenprecedinghalfmeans;noalternate starts/newAD.",
+  "criteria": "Originalroot1e-13,moments1e-11/1e-16,500epssource/bank,strictnonnegative,inventory1e-12,PE464.8836089478129J,work.01J. Firsthalfindependentminimumlengthbound. Separatefresh-casepairedallocationbudget1%eachnonzero coarsephysicalallocationwith3PEallowance;historicalcriteriaunchanged.",
+  "allocation_budgets_J": {
+    "mixing_work_J": 1040840620.0799403,
+    "dissipation_J": 729518038.9516082,
+    "friction_credit_J": 22074391.339910015,
+    "finite_enthalpy_change_J": 771391160.9432434,
+    "nonlinear_pressure_conversion_J": 269449459.1366973,
+    "physical_TKE_final_J": 102175780.13595097
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 87,
+    "process_memory_MiB": 1536,
+    "native_program_definitions": 2,
+    "native_conditionals": 32,
+    "physical_roots": 2,
+    "MP_bound_matrix_exponentials": 1,
+    "MP_event_matrix_exponentials": 58,
+    "MP_CN_solves": 8,
+    "pressure_integrals": 56,
+    "MP_work_density_evaluations": 104,
+    "new_AD": 0
+  },
+  "planning_cap_correction": "The prior next-action sketch counted one matrix reference per half and wrote3total. The event reference actually needs one exponential per segment. Beforelaunch this frozen specification counts1bound+1emptyhalf+atmost57positiveeventsegments=59;the90s1536MiBresourcecapsand32modelcallcapareunchanged. No failed run or scientific criterion is being rescued.",
+  "stop_rule": "Firstnativeadmission/root/physical/precision/time/resourcefailurestops. Preserveacceptedfirsthalfandfailedinput. Nativeuncertifiedbranchisnotphysicalnegativity. Noautomaticrefinement,historyfreeze,seed,supply,radius,toleranceorbudgetchange.",
+  "runtime_configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "interrupted_bootstrap": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v1-guard.json",
+    "sha256": "d7603b4f957982807dcd0da480b4717764c48b045f91f765b621fa2801236ce2"
+  },
+  "original_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v1-specification.json",
+    "sha256": "d3744b8b78188b41a7884e08f71546f30b2d43e8faf0557524c2fb17c33dce51"
+  },
+  "repair": "Certificateupperstateaddspropagatedallowancefornear-cancellingsupplied/consumedpower. Firstacceptedhalfstate/rootandits80digitboundare reused. Onecertificate-revalidationcallmustpreserveeveryphysicaloutputbitwisebeforecontinuingfirsthalfauditandsecondhalfroot. Aggregate32call/2root/MPcapsunchanged;remaining87secondguardkeepsoriginal90total. Source,physics,tolerancesandphysicalstatesunchanged.",
+  "partial_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/result.json",
+    "sha256": "bf7939b49d6fc885ef3615df67816d5ce83e980e90ba28c49b871fec3f7d3a75"
+  },
+  "repair_validation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-roundoff-fix-v1-cpu/result.json",
+    "sha256": "754db5385a38a2d89584400c29089ea6067a6fbc42e2f77dc5d5a81bbff54e3f"
+  },
+  "original_failure_regression": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-roundoff-v1-cpu/result.json",
+    "sha256": "289d027fc8ef751150c7453435635ca924430cfb2dc7f66536e6601c0e697a28"
+  }
+}

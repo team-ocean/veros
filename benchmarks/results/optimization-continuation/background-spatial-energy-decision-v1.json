@@ -1,0 +1,216 @@
+{
+  "status": "one_step_spatial_energy_primal_and_products_verified_active_flow_coupling_next",
+  "question": "Does V10staggered stress/TKE accounting and sensitivity survive a nonuniform physical energy field?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-matched-time-decision-v1.json",
+    "sha256": "32fbb406e5bf81ad321c12d4c24e7ce554928fcc86fc26b5045a3f5d98ac79dd"
+  },
+  "primal": {
+    "measurement": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/result.json",
+      "sha256": "1e82d1850d2ea5093a62c56ffbbeeeb8f05238199615a18280709acf9acba1e3"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-saved-v1.json",
+      "sha256": "6e8f9324e32ec9d8ea09bd10c2f09d5c10a1e00309ce74e232feeb5957ce5bee"
+    },
+    "configuration": "Existing2x2x4linearEOS tile, x-column3initial physicalTKE\u00d75all histories, unchanged T/S/U/V/background funds/forcing/geometry, one0.87890625s step.",
+    "nonlocal_witness": {
+      "kappaM": 0.00454088016349008,
+      "K_diss_v": 0.0011487162416363352
+    },
+    "stress_mapping_relative_error": 1.7091177843167799e-16,
+    "global_KE_stress_residual_J": -5.256296157836914,
+    "global_energy_residual_J": -4.632177381077781,
+    "original_global_recovery_bound_J": 6948.992400798009,
+    "maximum_physical_bank_relative_error": 3.6617911083125856e-16,
+    "maximum_root_residual": 3.6766255992758013e-16,
+    "maximum_internal_cap_fraction": 0.8734987085829035,
+    "audit_transform": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-pair-audit-v1-transform.json",
+      "sha256": "694e6cc5cf0ecb9c2643ca91d16dd12a5362eff922bcdeb198df0e48b8ec7904"
+    },
+    "accounting": "Actual native U/Vface kinetic volumes and T/Wvolumes. Stress/source and whole-energy close globally; no homogeneous per-column kinetic assumption. All other original CN/root/cap/spectral Wmoments/background/PE/tracer equations and thresholds retained."
+  },
+  "products": {
+    "measurement": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-v1-cpu/result.json",
+      "sha256": "f4a1264ace4455234a40a42e37e13da560875d52ee6d456d1506955086c8ef98"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-saved-v1.json",
+      "sha256": "31c9852f7e9605f9a9d60e71f0b3943fd5d38d4545a1801ef6c2aa06709cb5c5"
+    },
+    "point": [
+      1,
+      5
+    ],
+    "controls": "Two normalized initial TKEcolumn factors; axes(1,0),(0,1), and initial-total-energy-preserving transfer(1,-1). All histories/periodic halos included.",
+    "ordinary_physical_pairs": 13,
+    "original_FD_scales": [
+      0.001,
+      0.0003
+    ],
+    "feature_groups_checked": 90,
+    "energy_allocation_checks": 48,
+    "complete_carry_fields": 150,
+    "checkpoint_replay": "Exact150field one-step endpoint",
+    "maximum_transpose_error": 1.2794210135780304e-12,
+    "maximum_analytic_observer_absolute_error": 1.0203393685515039e-11,
+    "Taylor_orders": [
+      {
+        "direction": 0,
+        "sign": -1,
+        "order": 1.999754689845132,
+        "passed": true
+      },
+      {
+        "direction": 0,
+        "sign": 1,
+        "order": 1.999647401361231,
+        "passed": true
+      },
+      {
+        "direction": 1,
+        "sign": -1,
+        "order": 1.9997137645704766,
+        "passed": true
+      },
+      {
+        "direction": 1,
+        "sign": 1,
+        "order": 1.9997966414136732,
+        "passed": true
+      },
+      {
+        "direction": 2,
+        "sign": -1,
+        "order": 1.9997868871870883,
+        "passed": true
+      },
+      {
+        "direction": 2,
+        "sign": 1,
+        "order": 1.9998294430438424,
+        "passed": true
+      }
+    ],
+    "worst_positive_useful_prediction_error_fraction": 0.00025000701217357915,
+    "initial_total_physical_energy_derivatives_J": [
+      163840000000000.03,
+      163840000000000.03,
+      0.0
+    ],
+    "tangent_and_cotangent_all_floating_fields_finite": true
+  },
+  "scientific_decision": "The physical column law supports this nonuniform native stress coupling and its one-step spatial energy sensitivities at the original finite scales/tolerances. The conservative control adds zero total initial energy, yet its mixing-work response and full-carry transpose are resolved. Extend to the first explicit pressure/advection/history composition before longer runs, not another homogeneous precision sweep.",
+  "limits": [
+    "One initial-value mixing step with negligible additional resolved stage work and diagnosed w=0; active baroclinic pressure/tracer advection remains unverified.",
+    "The energy-preserving control redistributes initial TKE. Horizontal TKEadvection remains disabled; no simulated horizontal energy-transport claim.",
+    "Spatial products validate only the two column-factor directions and their conservative combination, with the fixed full208feature cotangent; not arbitrary initial-field/fullJacobian support.",
+    "The original ordinary-native37stepbackground-funding Taylor order0.283remains failed. These larger physical-initial-energy responses pass ordinary native Taylor independently; no transfer of scope.",
+    "Homogeneous matched-time/cumulative reverse evidence remains scoped separately. Spatial multi-step/time/range/source/heat-feedback/nonlinear/global adoption remain open; no original case or physical default promoted."
+  ],
+  "ledger_reassessment": "This advances the replacement-study coupled-column prerequisite beyond homogeneous tiles while retaining its source/adoption limits. The next actionable dependency is composition with explicit resolved flow and tracer prediction, before any longer/global or inference run. Original D5annual/geometry failures, I2/I5and G2/G3/G4decisions stay unchanged.",
+  "cost": {
+    "guarded_seconds": 72.20423106904491,
+    "peak_process_tree_mib": 2375.11328125,
+    "native_product_requests": 17,
+    "model_JVP_calls": 3,
+    "complete_checkpoint_reverse_calls": 1,
+    "ordinary_FD_steps": 12,
+    "primal_step": 1,
+    "checkpoint_forward_steps": 1,
+    "checkpoint_recomputed_steps": 1,
+    "control_AD_calls": 3,
+    "observer_AD_calls": 3,
+    "control_VJP_calls": 1,
+    "independent_physical_pair_audits_including_reused_baseline": 14,
+    "components": [
+      {
+        "stem": "native-background-spatial-primal-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/result.json",
+          "sha256": "1e82d1850d2ea5093a62c56ffbbeeeb8f05238199615a18280709acf9acba1e3"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-guard.json",
+          "sha256": "dbc0df457f80e0ac74490eda03c51220f6b8e6bfb7d4595828090a6d7af56a72"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1097.265625,
+          "seconds": 9.63485706501524
+        }
+      },
+      {
+        "stem": "native-background-spatial-primal-saved-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-saved-v1.json",
+          "sha256": "6e8f9324e32ec9d8ea09bd10c2f09d5c10a1e00309ce74e232feeb5957ce5bee"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-saved-v1-guard.json",
+          "sha256": "0667425a72ad78d0aae5ea246f632b398514e0d0bf08f4609e5705fe7e4cec6c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 72.45703125,
+          "seconds": 0.4169658390164841
+        }
+      },
+      {
+        "stem": "native-background-spatial-products-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-v1-cpu/result.json",
+          "sha256": "f4a1264ace4455234a40a42e37e13da560875d52ee6d456d1506955086c8ef98"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-v1-guard.json",
+          "sha256": "04a6d87d985a9ebc8ac3bb83a6a308d1e835c35ab63d2598752911fbf999f970"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2375.11328125,
+          "seconds": 61.318417103990214
+        }
+      },
+      {
+        "stem": "native-background-spatial-products-saved-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-saved-v1.json",
+          "sha256": "31c9852f7e9605f9a9d60e71f0b3943fd5d38d4545a1801ef6c2aa06709cb5c5"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-saved-v1-guard.json",
+          "sha256": "61d201be15ffeb5ae22e54a75fad97f71b1166a58521600d9c253ab141bcc8f7"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 91.359375,
+          "seconds": 0.8339910610229708
+        }
+      }
+    ]
+  },
+  "next_action": "Test the first pressure/advection/history coupling using at most two additional native steps from the saved nonuniform spatial endpoint, same0.87890625s/physics/controls, before any longer rollout. Freeze a separate physical specification/cap90s3000MiB and reuse completed step1. Save full states/stage diagnostics; stop at first independently verified discrepancy. Reconstruct friction-stage velocities from incoming U/Vand du_mix/dv_mix and verify staggered dense CN; separate later resolved pressure/advection kinetic work from stress loss. Reconstruct pre-vertical-mixing T/Sfrom endpoint and dtemp_vmix/dsalt_vmix, and independently verify the native explicit predictor/history update. Compare the stratification/work used by the implicit root/background trial with the actual pre/post-mixing buoyancy work; do not assume that CNon old tracers equals CNafter active advection. Validate exact conditional Wmoments, physical/background budgets and global KE/PE/heat/surface ledgers with explicit stage contributions and original tolerances. Leading risk: V10background trial uses incoming tracers while actual vertmix uses predicted tracers, and full endpoint velocities include a later pressure stage. If a mismatch is resolved, isolate/repair that composition before further steps or products. If additional stages remain inactive/below the accounting resolution, do not keep stepping blindly; define a separately versioned resolved pressure/transport fixture. No new radius, source law, core/default change or physical adoption.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_scientific_criteria": "unchanged",
+    "all102_core_plan_hashes_exact": true,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all_prior_work_and_evidence": "retained"
+  }
+}

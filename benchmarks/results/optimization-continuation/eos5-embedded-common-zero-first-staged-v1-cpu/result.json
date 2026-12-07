@@ -1,0 +1,17 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_first_staged_v1.py\", line 121, in <module>\n    ocean = ResearchOcean(config, CASES[\"perturbation_trajectory\"])\n  File \"/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/research_ocean.py\", line 170, in __init__\n    self.sim.setup()\n    ~~~~~~~~~~~~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_first_staged_v1.py\", line 102, in restore_archive\n    state.dimensions[\"isle\"] = archive[\"isle\"].size\n    ~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/state.py\", line 153, in __setitem__\n    raise RuntimeError(\"Cannot overwrite existing values\")\nRuntimeError: Cannot overwrite existing values\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_first_staged_v1.py",
+    "sha256": "d194e6b45e0cc65f3ac7b265b6f3f84400e3f308072bd60377be20381c0954fa"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-first-staged-v1-specification.json",
+    "sha256": "7f0c10a580665d972f398daa540c7d7732738b127a18f998d606c2913a57a672"
+  },
+  "seconds": 3.5943848039896693
+}

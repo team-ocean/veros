@@ -1,0 +1,87 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_companion_correction.py",
+    "sha256": "7e9aec6950ee111f886b19cf0596424e79c9a9ebc8dc0b55360bad910be06c21"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-companion-correction/correction.npz",
+    "sha256": "22ddafaf7c0f97c06897c43f8037c2fb75a47cbd319956e568964db70980390c"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 255,
+  "seconds": 15.885668528004317,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "layout_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "preconditioner_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_companion_preconditioner.py",
+    "sha256": "b77f5156305e5bdfe63c4e2c840bc6d2a91a63efe4a2a81a7fcda624f392ed7c"
+  },
+  "preconditioner_metrics": {
+    "interior_block_condition": 11534.120716527768,
+    "unmatched_block_condition": 2438.3078572761615,
+    "coupled_velocity_cells": 2280,
+    "unmatched_u_cells": 120,
+    "unmatched_v_cells": 152
+  },
+  "one_direction_original_equation_residual": 0.9999975569976519,
+  "correction": {
+    "inner_info": 4,
+    "original_projected_equation_residual": 1.3541442872838156,
+    "orthogonality": 7.293734199353092e-19,
+    "operator_calls": 125,
+    "iterations": [
+      {
+        "iteration": 1,
+        "seconds": 0.013108984989230521,
+        "operator_calls": 2
+      },
+      {
+        "iteration": 2,
+        "seconds": 0.494886617991142,
+        "operator_calls": 33
+      },
+      {
+        "iteration": 3,
+        "seconds": 0.9628833569877315,
+        "operator_calls": 64
+      },
+      {
+        "iteration": 4,
+        "seconds": 1.4370933229947696,
+        "operator_calls": 95
+      }
+    ],
+    "seconds": 1.9085968969884561
+  },
+  "scope": "One projected original-equation Jacobi-Davidson correction with a new local Coriolis/drag/history/restoring preconditioner, bounded to four outer LGMRES iterations. Every native product uses the revalidated frozen physical map. Passing one candidate would not certify dominant-spectrum coverage."
+}

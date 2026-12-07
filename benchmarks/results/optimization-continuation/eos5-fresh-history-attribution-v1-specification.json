@@ -1,0 +1,64 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_fresh_history_attribution_v1.py",
+    "sha256": "9c2ad48b97a7de2a1686d5325c6f507d8fed7d14202bec8b149d342001a86752"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "runtime_configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "5c0118cc79fb22aa134010fb4f5062caf3b856d9afb80a150bd670e5ed5aeac2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_physical_column_audit_v2.py",
+      "sha256": "24aa66c39e644c086129219396a2cf95bc2c133d9e3adf6e77cfb5cf41fd8bd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_reference_v3.py",
+      "sha256": "3bc36371a325812c999b257243c0cc15a02be4df9a8dc68664d4e11ac54f43ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "native_history": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v3-cpu/result.json",
+    "sha256": "059fdebfd135282bc3ed28b56d0a6fda35415ea79dd6cafa1f86e256561b7227"
+  },
+  "question": "How much of the fresh-column time discrepancy comes from updating the lagged constitutive source history?",
+  "hypothesis": "The first generated source-history update changes the native Prandtl branch enough to dominate the time discrepancy.",
+  "alternative": "State/preparation/time placement remains materially inaccurate even when that constitutive-history change is removed.",
+  "physics": "Diagnosticsecond-halfonly:incomingpairedfields,TKE,EKE,power/clocksheldexactly;previoussourceinputsetbacktocoarseinitialzero. Energysourcesarestillwithdrawnfromthe same currentphysicalstores;no newenergyorforcing. Nativefailure remainsnegative.",
+  "method": "One root,startactualnativefineacceptedmeans,logfixedpointupdates,max16requestswithtighterworkcheck. Independentphysicalreconstructionthencompareallallocationstoalreadyfrozenfresh-casebudgets.",
+  "criteria": "Originalroot1e-13,moments1e-11/1e-16,500epssource/bank,strictnonnegative,inventory1e-12,PE464.8836089478129J,work.01J. Firsthalfindependentminimumlengthbound. Separatefresh-casepairedallocationbudget1%eachnonzero coarsephysicalallocationwith3PEallowance;historicalcriteriaunchanged.",
+  "allocation_budgets_J": {
+    "mixing_work_J": 1040840620.0799403,
+    "dissipation_J": 729518038.9516082,
+    "friction_credit_J": 22074391.339910015,
+    "finite_enthalpy_change_J": 771391160.9432434,
+    "nonlinear_pressure_conversion_J": 269449459.1366973,
+    "physical_TKE_final_J": 102175780.13595097
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "native_conditionals": 16,
+    "new_roots": 1,
+    "new_AD": 0,
+    "MP_event_exponentials": 57,
+    "MP_CN_solves": 4,
+    "pressure_integrals": 28,
+    "MP_work_density_evaluations": 52
+  },
+  "stop_rule": "Firstdiagnosticadmission/root/physical/precision/resourcefailure stops. No newradius/resolution/historypolicyadoptionorcapchange. Ifcounterfactualfitswhileactualnativefails,examinehistoryinitialization/stageplacementnext;otherwiseusealreadycapturedpreparationdifferences. Reportcontributionsratherthanpromotingthealteredhistoryasaphysicalsolution."
+}

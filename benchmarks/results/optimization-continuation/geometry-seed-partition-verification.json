@@ -1,0 +1,401 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_seed_partition_verification.py",
+    "sha256": "1cc8fad10e1efd7056c25ef9dd2273fcedb736ab3d6d2e9d0adb314c1ec5ac35"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-seed-partition-gpu/result.json",
+      "sha256": "524c9b844dc9e97e5e7198fc2d685e03804359299e13a7f7b4f90ebfcb7728b7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-seed-partition-gpu-guard.json",
+      "sha256": "1f33371f18bcf79b9d5e0eb13397cf4cace617c57c2d20b0798bdb5a8f993a73"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-mixing-reduction-gpu/result.json",
+      "sha256": "4a44c4012f43380d9645413cb351d9ec83ca5613ad5a95f17a198f4da7d28287"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-mixing-reduction-gpu-guard.json",
+      "sha256": "596ec25218dc3497d88be7717c1fff5ee471c28e2bab1332114cabc389fc236a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-numpy-history-metadata-isolated-v2-probe/result.json",
+      "sha256": "0a117998568f592b1fccdbedccb53f4e26799f4f763f811c0d7998b899a1daa0"
+    }
+  ],
+  "trials": [
+    {
+      "group": "full",
+      "native_jvp": -2.5353567590306003,
+      "native_adjoint": -2.5354200107695535,
+      "passes": false,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": -578.3457056542838,
+          "finite_difference": -578.1336038241226,
+          "passes": false
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": -578.3457056542838,
+          "finite_difference": -578.1336038106513,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": -22.304755182892375,
+          "finite_difference": -22.79437781219726,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": -22.304755182892375,
+          "finite_difference": -22.79437781228727,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "group": "tracers",
+      "native_jvp": -2.5989165419094773,
+      "native_adjoint": -2.598974225953062,
+      "passes": false,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": -602.306354226541,
+          "finite_difference": -602.0913322980788,
+          "passes": false
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": -602.306354226541,
+          "finite_difference": -602.0913322963407,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": -21.871767922830387,
+          "finite_difference": -22.144508668033414,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": -21.871767922830387,
+          "finite_difference": -22.14450866792412,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "group": "density",
+      "native_jvp": 0.040272537670874804,
+      "native_adjoint": 0.04026414979275066,
+      "passes": false,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": 26.102699591373682,
+          "finite_difference": 26.10208661894408,
+          "passes": false
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": 26.102699591373682,
+          "finite_difference": 26.102086632539862,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": -0.2689879495222192,
+          "finite_difference": -0.2691423391962736,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": -0.2689879495222192,
+          "finite_difference": -0.2691423391944853,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "group": "stability",
+      "native_jvp": 1.2456178024616657e-05,
+      "native_adjoint": 1.3840598137831487e-05,
+      "passes": false,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": -2.1410999839606184,
+          "finite_difference": -2.140734353553365,
+          "passes": false
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": -2.1410999839606184,
+          "finite_difference": -2.1407343555489398,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": -0.17525864115226997,
+          "finite_difference": -0.4052488089429926,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": -0.17525864115226997,
+          "finite_difference": -0.4052488089936509,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "group": "enthalpy",
+      "native_jvp": -6.743513879084983e-06,
+      "native_adjoint": -6.743634700945226e-06,
+      "passes": true,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": -1.1855976153348265e-12,
+          "finite_difference": -1.3504850040535055e-11,
+          "passes": true
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": -1.1855976153348265e-12,
+          "finite_difference": -1.5991924602428994e-11,
+          "passes": true
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": -1.5710435195561778e-19,
+          "finite_difference": -1.557047918510498e-19,
+          "passes": true
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": -1.5710435195561778e-19,
+          "finite_difference": -1.5570479720417868e-19,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "group": "density_integrals",
+      "native_jvp": 6.102340002033696e-05,
+      "native_adjoint": 6.1023505231641444e-05,
+      "passes": true,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": 0.002536611823865483,
+          "finite_difference": 0.002536574364747286,
+          "passes": false
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": 0.002536611823865483,
+          "finite_difference": 0.0025365743529120973,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": -2.6995010534440702e-05,
+          "finite_difference": -2.6907642937482528e-05,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": -2.6995010534440702e-05,
+          "finite_difference": -2.690760879852388e-05,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "group": "tke",
+      "native_jvp": -7.546815368195861e-05,
+      "native_adjoint": -7.546680904627343e-05,
+      "passes": true,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": -0.0033385054264527788,
+          "finite_difference": -0.00333925821859832,
+          "passes": false
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": -0.0033385054264527788,
+          "finite_difference": -0.0033392580712180426,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": 0.0024845329623833664,
+          "finite_difference": 0.002412411233331218,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": 0.0024845329623833664,
+          "finite_difference": 0.0024124110486961536,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "group": "eke",
+      "native_jvp": -5.62934194656504e-07,
+      "native_adjoint": 8.714994530722703e-07,
+      "passes": false,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": -0.00014914155208641363,
+          "finite_difference": -0.002821107567170362,
+          "passes": false
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": -0.00014914155208641363,
+          "finite_difference": -0.0028211075671646132,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": 0.008801792660649364,
+          "finite_difference": 0.022136500385026976,
+          "passes": false
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": 0.008801792660649364,
+          "finite_difference": 0.022136500385090997,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "group": "remaining",
+      "native_jvp": 0.023296540231712834,
+      "native_adjoint": 0.023296540231683035,
+      "passes": true,
+      "histories": [
+        {
+          "field": "dtemp",
+          "epsilon": 3e-08,
+          "adjoint": 0.0,
+          "finite_difference": 0.0,
+          "passes": true
+        },
+        {
+          "field": "dtemp",
+          "epsilon": 1e-08,
+          "adjoint": 0.0,
+          "finite_difference": 0.0,
+          "passes": true
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 3e-08,
+          "adjoint": 0.0,
+          "finite_difference": 0.0,
+          "passes": true
+        },
+        {
+          "field": "dsalt",
+          "epsilon": 1e-08,
+          "adjoint": 0.0,
+          "finite_difference": 0.0,
+          "passes": true
+        }
+      ]
+    }
+  ],
+  "history_partition_additivity": true,
+  "original_full_gradient_bitwise": true,
+  "reported_reverse_cache_size": 0,
+  "single_executable_identity_verified": false,
+  "mixing_reduction": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "dense_transpose": -602.09133229843,
+      "reduced_native_adjoint": -602.09133229843,
+      "full_native_adjoint": -602.306354226541,
+      "independent_differences": [
+        -602.0913322980788,
+        -602.0913322963407
+      ],
+      "reduced_matches_dense": true,
+      "dense_matches_differences": true
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "dense_transpose": -22.144508668192515,
+      "reduced_native_adjoint": -22.144508668192515,
+      "full_native_adjoint": -21.871767922830387,
+      "independent_differences": [
+        -22.144508668033414,
+        -22.14450866792412
+      ],
+      "reduced_matches_dense": true,
+      "dense_matches_differences": true
+    }
+  ],
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 5.472504425037187,
+  "scope": "Multiple full-state seed groups fail, including direct tracer outputs. The independent two-stage mixing column transpose matches the saved ordinary differences and the reduced GPU reverse, while excluding the full-graph history gradients. This narrows the execution context but does not identify a unique primitive or compiler transformation. The partition producer reports a zero JIT cache size, so one executable identity is not established by that counter."
+}

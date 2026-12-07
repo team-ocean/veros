@@ -1,0 +1,119 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-tracer-tangent-decision-v1.json",
+    "sha256": "0187f98c0ae7ecdd4f2e422596387e9fc81a9cf326406ffbe5e7d4ccf50a2773"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-momentum-tangent-v1-cpu/result.json",
+    "sha256": "dd67ad8905271fab4cf07c821309ff05e84a645a15ffa2f42609e696bd7e5c7c"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-momentum-tangent-v1-guard.json",
+    "sha256": "0f6c568834039354cabe5691dac787d33d317734f0867ae989ee8aae6bfb5ae3"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-momentum-tangent-v1-specification.json",
+    "sha256": "188986e6c6ab66c95e1a5c4b6e4628cfb3f82e8dd55d02deb448891939fa8949"
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "The reusable shared momentum calculation differentiates both the inherited velocity and the evolving viscosity. On the actual first quarter of the second corrected interval, the velocity, distributed work and squared shear agree with the independent physical directions. The provisional viscosity history and coupled derivatives still have to be composed in the reusable path.",
+  "engineering": {
+    "head": "70175948ede996d44e1e52102f99320a2a578b50",
+    "prior": {
+      "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+      "regression": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+        "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+      },
+      "prior": {
+        "prior": {
+          "prior": {
+            "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+            "branch": "codex/prepared-column-viscosity-windows",
+            "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+            "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+            "related_PR": "https://github.com/team-ocean/veros/pull/910",
+            "draft": {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+              "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+            },
+            "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+          },
+          "branch": "codex/prepared-column-prospective",
+          "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+          "local_pr_draft": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+            "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+          },
+          "regression_attempts": [
+            {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+              "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+            },
+            {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+              "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+            },
+            {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+              "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+            }
+          ],
+          "focused_regressions_verified": false,
+          "focused_regression_guard": null,
+          "forward_candidate_saved": true,
+          "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+        },
+        "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+        "focused_tests_verified": true,
+        "regression": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+          "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+        },
+        "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+      },
+      "local_only": true
+    },
+    "local_pr_draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-momentum.md",
+      "sha256": "60f7b1763768e7def8321c8220544a4156b745a4869c18b6b4ad9fade2532e29"
+    },
+    "local_only": true
+  },
+  "costs": {
+    "recorded_UTC": "2026-11-25T15:19:30.176154+00:00",
+    "guarded_seconds": 1.4552066449832637,
+    "note": "Active effort was incompletely recorded."
+  },
+  "next_bounded_decision": {
+    "question": "Do the shared momentum, forecast viscosity and implicit tracer derivatives combine into the verified mixing response on the reusable first corrected interval?",
+    "method": "Use the accepted native forward stages and their actual carries. Propagate through the three causal forecasts, quadrature of provisional viscosity, eight final momentum work increments and the corrected tracer solve. Compare the independent response and every inherited field.",
+    "stop_rule": "A changed branch, physical work, or derivative discrepancy stops before the second interval."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

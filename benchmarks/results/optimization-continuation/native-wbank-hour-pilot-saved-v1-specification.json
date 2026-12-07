@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_hour_saved_v1.py",
+    "sha256": "20a329b26b3b592647d619b548a05597eb4dbef891032b6976128148f8e33a54"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/result.json",
+    "sha256": "a769b2335fcaf6a322830ec8d6e7fbb1031b931b444f316dddca5a4614181ca2"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-guard.json",
+    "sha256": "4d3d44414bec81ff5c1368ceb213b0373b5195a9f4f1c8f679b4a7165f608536"
+  },
+  "output_file": "native-wbank-hour-pilot-saved-v1.json",
+  "question": "Independently verify the17pair full-carry prefix and reconstruct the predeclared measured timing admission.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "Calibrated spectral/native source/root/CN/transport/PE/bank audit for all17pairs, full initial/runtime/clock/provenance and exact journal chain, allocations and unchanged physical criteria; reconstruct forecast from measured16newcycles and setup time."
+}

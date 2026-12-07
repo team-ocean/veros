@@ -1,0 +1,22 @@
+{
+  "producer": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prefix_candidate_buoyancy_roundoff_v1.py",
+    "sha256": "18f9305beffdc950a18be0f124517e70ee591dba619d8fff5d59b881b4181bad"
+  },
+  "raw": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v1-cpu/result.json",
+    "sha256": "6f07ead09f8008690247624f29ae5407ccef2dba95a3644209ecd2517dacdacc"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "question": "How much of the observed buoyancy derivative error is associated with constant-salinity drift versus temperature and EOS arithmetic?",
+  "budget": {
+    "timeout_seconds": 60,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "repository_mutations": 0
+  },
+  "decision_rule": "LinearEOS algebraic error decomposition only; signed projections are not causal. Constant-salt invariant violation can motivate a targeted arithmetic repair. Original scientific criteria and failure remain unchanged."
+}

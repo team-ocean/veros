@@ -1,0 +1,265 @@
+{
+  "status": "verified",
+  "checks": 319500,
+  "levels": [
+    {
+      "steps": 256,
+      "allocation": {
+        "initial_bank_J": 327680000000000.0,
+        "actual_mixing_work_J": 839755031339779.6,
+        "PE_gain_J": 839755031339330.0,
+        "TKE_heat_J": 2971910609689212.0,
+        "remaining_TKE_J": 22567496445705.758,
+        "BE_heat_J": 0.0,
+        "physical_shear_J": 3506553137474696.5,
+        "KE_change_J": -3506553137474714.5,
+        "independent_recovery_bound_J": 1563347.7600249134,
+        "PE_recovery_bound_J": 119010.2038906401
+      },
+      "maximum_root_residual": 2.618303416738535e-15,
+      "maximum_bank_relative_error": 2.0530725939760326e-16,
+      "maximum_PE_work_error_J": 103.03515625,
+      "maximum_relative_buoyancy_change": 0.20592758019294802,
+      "maximum_internal_length_cap_fraction": 0.46056917567995825,
+      "input_maximum_internal_length_cap_fraction": 0.46056917567995825,
+      "column_maximum_absolute_errors": {
+        "temp": 4.671818487622659e-13,
+        "salt": 2.913225216616411e-13,
+        "u": 1.2434497875801753e-13,
+        "v": 0.0,
+        "tke": 1.702804564018834e-14,
+        "Nsqr": 5.673087867530402e-17
+      },
+      "maximum_trajectory_relative_buoyancy_change": 0.20592758019294802,
+      "internal_cap_steps": 0,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-256/steps.jsonl",
+        "sha256": "9b0d658645fe951af1607ca8380d68bb690fa67a69fc7f409eca48670d79a695"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-256/initial.npz",
+        "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-256/step-0256.npz",
+        "sha256": "adc3344304f11cf0506ec83c44da8083400f0623d2e8dc3970ec68e9e38a9694"
+      }
+    },
+    {
+      "steps": 512,
+      "allocation": {
+        "initial_bank_J": 327680000000000.0,
+        "actual_mixing_work_J": 839758797115738.4,
+        "PE_gain_J": 839758797115333.6,
+        "TKE_heat_J": 2971923789905067.5,
+        "remaining_TKE_J": 22563102388207.15,
+        "BE_heat_J": 0.0,
+        "physical_shear_J": 3506565689409012.0,
+        "KE_change_J": -3506565689408938.5,
+        "independent_recovery_bound_J": 3125879.400915253,
+        "PE_recovery_bound_J": 238020.4077812802
+      },
+      "maximum_root_residual": 2.6351893725118335e-15,
+      "maximum_bank_relative_error": 1.615802302832324e-16,
+      "maximum_PE_work_error_J": 108.2666015625,
+      "maximum_relative_buoyancy_change": 0.20592859031040103,
+      "maximum_internal_length_cap_fraction": 0.4605696513977735,
+      "input_maximum_internal_length_cap_fraction": 0.4605696513977735,
+      "column_maximum_absolute_errors": {
+        "temp": 1.1017853296380054e-12,
+        "salt": 4.689582056016661e-13,
+        "u": 3.388400671155978e-13,
+        "v": 0.0,
+        "tke": 2.7689656123541795e-14,
+        "Nsqr": 1.4609624274242172e-16
+      },
+      "maximum_trajectory_relative_buoyancy_change": 0.20592859031040103,
+      "internal_cap_steps": 0,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-512/steps.jsonl",
+        "sha256": "92e768a5176ef742be084f68ffe6911e3fec87ea566c5e34d9f9eb3f6f8ddf99"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-512/initial.npz",
+        "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-512/step-0512.npz",
+        "sha256": "f6d7df8cf655e00f93bb72c811912fa597822a7fd6322a9f92ab95922ebd4ab9"
+      }
+    },
+    {
+      "steps": 1024,
+      "allocation": {
+        "initial_bank_J": 327680000000000.0,
+        "actual_mixing_work_J": 839759738614859.6,
+        "PE_gain_J": 839759738615141.1,
+        "TKE_heat_J": 2971927085151992.0,
+        "remaining_TKE_J": 22562003704523.062,
+        "BE_heat_J": 0.0,
+        "physical_shear_J": 3506568827471374.0,
+        "KE_change_J": -3506568827471145.5,
+        "independent_recovery_bound_J": 6250944.495156328,
+        "PE_recovery_bound_J": 476040.8155625604
+      },
+      "maximum_root_residual": 2.5628242041156247e-15,
+      "maximum_bank_relative_error": 1.6807865559212418e-16,
+      "maximum_PE_work_error_J": 116.3260498046875,
+      "maximum_relative_buoyancy_change": 0.20592884293714186,
+      "maximum_internal_length_cap_fraction": 0.46056957070752885,
+      "input_maximum_internal_length_cap_fraction": 0.46056957070752885,
+      "column_maximum_absolute_errors": {
+        "temp": 8.006928453596629e-13,
+        "salt": 3.410605131648481e-13,
+        "u": 2.3581137043038325e-13,
+        "v": 0.0,
+        "tke": 2.4476948246032748e-14,
+        "Nsqr": 7.540626109636683e-17
+      },
+      "maximum_trajectory_relative_buoyancy_change": 0.20592884293714186,
+      "internal_cap_steps": 0,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-1024/steps.jsonl",
+        "sha256": "f9b34daacbf28339bca2e2b2ce9aab97c968cc9805afb4e739db7447f3b5c8c2"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-1024/initial.npz",
+        "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/steps-1024/step-1024.npz",
+        "sha256": "da817c14ae2cea083cbe6d3a5c61ca28e53cd892f2caed0fc941c4b7ea48c7a5"
+      }
+    }
+  ],
+  "physical_pairs_checked": 1792,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "hourly_physical": {
+    "initial_bank_J": 327680000000000.0,
+    "remaining_TKE_J": 104700989991620.69,
+    "PE_gain_J": 721039268488262.0,
+    "TKE_heat_J": 2556405439708906.0,
+    "physical_shear_J": 3054465698188790.0,
+    "actual_mixing_work_J": 721039268488264.2,
+    "KE_change_J": -3054465698188781.5,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 7062.087241197667,
+    "maximum_bank_relative_error": 5.419042688530783e-16,
+    "maximum_root_residual": 5.430995672442132e-16,
+    "maximum_internal_cap_fraction": 0.3906404981299302,
+    "energy_residual_J": 7.0,
+    "endpoint_gradient_clock_credit_error_J": -415103060861895.2,
+    "endpoint_gradient_clock_error_recovery_ratio": 58779089904.2331,
+    "momentum_CFL": 0.10916624589715045
+  },
+  "hourly_pairs_checked": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_hour_saved_v1.py",
+    "sha256": "ef7c5d4572b14f6e3c4da51d0d1417b8ad9e2265c682547098a2ff97263d5311"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-saved-v1-specification.json",
+    "sha256": "0ae0a772c8d4bc91f1ffc0321335f83f47774d638713a52df732fa4d1f5306b2"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/result.json",
+    "sha256": "7d619bfce1579da7b48f1c5f61897f206a2607659c605ded855cf0334f7c90fe"
+  },
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 3765776003.625,
+        "fine_difference_J": 941499807.5,
+        "fine_difference_initial_bank_fraction": 2.873229393005371e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": true,
+        "observed_order": 1.9999144829540678,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 13180215855.5,
+        "fine_difference_J": 3295246924.5,
+        "fine_difference_initial_bank_fraction": 1.0056295545959472e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": true,
+        "observed_order": 1.9999155172604197,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 4394057498.609375,
+        "fine_difference_J": 1098683684.0859375,
+        "fine_difference_initial_bank_fraction": 3.3529165163755417e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": true,
+        "observed_order": 1.9997776605711683,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -0.3623061222133762,
+      "TKE_heat_J": -1.2680714277437928,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": 0.25066829311248057
+    },
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "column_hourly_comparison": {
+    "PE_gain_J": -0.36230612221314773,
+    "TKE_heat_J": -1.2680714277465865,
+    "BE_heat_J": 0.0,
+    "remaining_TKE_J": 0.25066829311243577
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-guard.json",
+    "sha256": "ec542a8e8aaf0fa8c3716594ba794b347337c1f12a442ea2f39f6f4b49aad825"
+  },
+  "source_transfer_gates": {
+    "passed": true,
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_J": 3138062362.0,
+        "fine_difference_initial_bank_fraction": 9.576606329345702e-06,
+        "observed_order": 1.9999637797349414,
+        "passed": true
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_J": 3138062207.0,
+        "fine_difference_initial_bank_fraction": 9.576605856323243e-06,
+        "observed_order": 1.9999638404779214,
+        "passed": true
+      }
+    ]
+  },
+  "scope": "Independent native midpoint one-hour homogeneous linear-EOS reconstruction of all1792fine pairs plus one reused coarse pair. Original allocation and added source gates retained. CN kinetic identity has zero BE numerical heat. No native derivative, nonlinear-EOS, bank-transport or default/global adoption claim.",
+  "decision": "Read independently reconstructed original native-hour and source gates; admit separately specified sensitivity preflight only if both pass. Preserve coarse time/old solver and all earlier physics failures.",
+  "seconds": 25.69878416499705
+}

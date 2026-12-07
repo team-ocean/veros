@@ -1,0 +1,210 @@
+{
+  "version": 4,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_exact_depletion_products_saved_v1.py",
+    "sha256": "24b258e382cb8ce9bf8ad5a872f7df74596afbbb2f1500f7db1c445bb2ba7139"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/result.json",
+    "sha256": "04ab8149f736f81a6e1a2b894e9d0614aeda39d411e1ca226cd5ad073d272c52"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-guard.json",
+    "sha256": "8814d2f9dc4a3664309d20cc2add547a54f49f898c7a48dc8a5afe01f4a3a760"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Do local inward funding products and checkpoint contraction across observed exact-zero depletion pass every original gate?",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "independent_validation": "Onlythreeauditorchanges: declare per-interfacebankpattern, allowthephysicallyrequiredzero-workbranch atuniqueemptybank, andrequirepositivebackgroundworkonlyforfundedcases. AllotherdenseCN/spectral/source/energy/inventorychecks restoredbyte-identical tooriginalauditor. Independentlyreconstructlinearcontrols,208features, all26physicalpairs and15groupFD/8allocationchecks, complete150fieldcheckpointandcarrypullbacks. Independently restore the V6wholemodule AST after removing only the declared adaptive selection and two metadatafields; verify all physical and implicitderivative equations otherwiseidentical. Preserve V6failure andalloriginal tolerances. The only additional metadatafield is the declared8epsroundoffreserve. Independently verify the exactselectbody andrestore the wholeV6module AST; do not alter physicalauditorchecks or original numericalcriteria.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "physical_pairs": 14
+  },
+  "cost_basis": "Prior17pair fullnativeproductauditusedsmall saved2x2x4states;26pairswithunchangedcolumnsolves andno modelcompilation.60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance, positivecontrol, physical, checkpoint or observer mismatch; retainfailure. DerivativeFDfailureisrecordedmeasuredscientificoutcome. No originalcriterionrelaxation, fullFrechet/hour/globaladoption or repeatednativebatch.",
+  "precision_source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+    "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+  },
+  "retained_V6_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1.json",
+    "sha256": "3e999b09e4942a75f1cd0489adb88785d3a1022fde1af00ca268f3a9fc951be4"
+  },
+  "retained_V7_physical_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v3.json",
+    "sha256": "ceefc98604fc07384ce4c7b1d86646cada736d706b5b583267593c0083bfcb1c"
+  },
+  "bound_inputs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-initial.npz",
+      "sha256": "f5cc42998717326787f2d4702351d25d4d34ac2a88af977f47e9f80b8643064b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-middle.npz",
+      "sha256": "de3744ee5157f2868fca72b03c4b38aa29e29560082f112664bd793de784fde2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-endpoint.npz",
+      "sha256": "95519fbae0dad9835280d6cfb52f4b3222aeaa22f2193cf149ba0c21ea646e01"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-baseline.npz",
+      "sha256": "c2af17bc45a70c3e381c2fb9eb23e3dd4650b7a4ec5216308ae480894c1faab0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-JVP-0.npz",
+      "sha256": "2c81357c9a9163f9660bc27bd42c6a2ab747f02e10fbf7fffa67d91f0ea5fc65"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-JVP-1.npz",
+      "sha256": "e5ba812bd0e0fd0efb66a116cb1d7b255d79a8c2a97ae25e8a058723bd6e8a0d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-JVP-2.npz",
+      "sha256": "a895f7c22da22409540432003012405e5a6e4c7d598dc9788bde5d6d3d953c0d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-VJP.npz",
+      "sha256": "cab12a4110f5d477e869e60b3d3e6cc2ca2bf7b34b311b9de1fd760e5e3e1020"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-complete-carry-gradient.npz",
+      "sha256": "e024f897826f9155aceb9a2a7d487fc54d971da378196362c7fc041679103d79"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-reverse-endpoint.npz",
+      "sha256": "95519fbae0dad9835280d6cfb52f4b3222aeaa22f2193cf149ba0c21ea646e01"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.001-1-initial.npz",
+      "sha256": "e92ee854c8464db2a7661405386a483d41dac62f99f514d0811acd451dbe3377"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.001-1-middle.npz",
+      "sha256": "4dfb60e0a1527b73cd0d19954fed3bd6104d1d461f5d415b9ed45288c8b65799"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.001-1-endpoint.npz",
+      "sha256": "223c7c3abd391ea0cdb93a15d539d1c9cb9f21f892149592a7c425aa9aff9a05"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.001-1.npz",
+      "sha256": "fa1d6335c1eaa8dc72bae318ecd0b378099c3363c6a859191596f0f36cf4bfb1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.0003-1-initial.npz",
+      "sha256": "414c47ababe2a722420cbda6983e0a66bb3c994bfbf57ae1862143c758d60fc7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.0003-1-middle.npz",
+      "sha256": "5a89bca6794b37076a74d21d0286e711874b2e077419ab2840af73415ba644d7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.0003-1-endpoint.npz",
+      "sha256": "67357cb0ccb1b65f0a44f8daf05816f6c7682102e2825c3b20659835d03bc45a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-0-0.0003-1.npz",
+      "sha256": "f7aff5c6386bda9ec88608b8c46e24b651b875663d5b05e877356a8a4d0ca8d7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.001-1-initial.npz",
+      "sha256": "4a448d5d8c2a1d89a36a229dbbfc58fe23b98d3f4fda0e5fe028447d566fd0ad"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.001-1-middle.npz",
+      "sha256": "28dfdc1291aa725700eae480db8016b6e62cde1e78d0ad2e2d89abd7e678e37f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.001-1-endpoint.npz",
+      "sha256": "44699031c90de842e7c6940e5a1b30f527e3ebff6b8a0ef7c42b6b86e7884675"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.001-1.npz",
+      "sha256": "f5b0229e9919f164716234de47d9408cd6cebc270396bef455a0d3362a4ee987"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.0003-1-initial.npz",
+      "sha256": "020e504b023394fa2bf114f84921e6603899ff84db9a9bce331862fc903e75aa"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.0003-1-middle.npz",
+      "sha256": "800494e4dee7e99de67c6d02677f6e32c32d5db842300c889a742715633f87f8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.0003-1-endpoint.npz",
+      "sha256": "4a2b4b4232621edcfb5471273fe4de1e3f3d96341f8c140187b8688f6870c504"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-1-0.0003-1.npz",
+      "sha256": "03d59833e88163f5c329e8018f82e141693b33512435e8f782e09b1d1f269e81"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.001-1-initial.npz",
+      "sha256": "b54726d2e5c76f6f766e9652bc1895b58eba5e4cfa7352aad9efda464c1806fb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.001-1-middle.npz",
+      "sha256": "91ba8ea2c26eb7d83c910d32b2ea33c0543612aa82ba2511ceaf821620be62b0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.001-1-endpoint.npz",
+      "sha256": "49e430d2e35a01046f01320cc1366affd53d6dee7c844bbb1d103c36b8bfc2ac"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.001-1.npz",
+      "sha256": "7fd944ee6352231628a2ad17d558669138a1a10f0c173e4fee93ba8b4fec6b2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.0003-1-initial.npz",
+      "sha256": "157603c3dc9d2576116d680a2203cf09365b78e05e3fa3e2ab41c9709fc3231a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.0003-1-middle.npz",
+      "sha256": "56c56d15165aa007ce6de008750cfa5633647f746dad506e1c9894026ebb77e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.0003-1-endpoint.npz",
+      "sha256": "1ffbde7abd321a09fb1b0c8df8ee9252bec1e51a161a2f92e4bea774ee362119"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/exact-depletion-two-step-FD-2-0.0003-1.npz",
+      "sha256": "38fd23c0178309d2095ac886db7ce54899fcdf4bbdd6f30fd1e9db5fb9fe8646"
+    }
+  ],
+  "scope": "Local two-step map from retainedstep20; prior trajectory fixed. PE derivative spans local window. Other flux derivatives are final-step rates/integrals; final reservoirs at endpoint. Both physical steps independently reconstructed. No cumulative heat/work or prior20step derivative admission."
+}

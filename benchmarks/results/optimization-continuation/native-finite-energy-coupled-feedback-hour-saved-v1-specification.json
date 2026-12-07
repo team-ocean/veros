@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "question": "Independently verify full-hour allocation, resolved orders and appreciable stratification feedback from all saved strong-case states.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/result.json",
+    "sha256": "8c6b61ba5c2e8be6d3be6ce411aec10c0ecb3207adf346a2d5d2fbb102b9909d"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu-guard.json",
+    "sha256": "51f5f8b24ac5e349105bf03faddc17677cb5b6975321fe835d8a4658aae42f76"
+  },
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria": "Reconstruct1792fine pairs plus1hourly pair with unchanged dense tracer/root/energy/PE/inventory criteria. Verify full145field schemas, clocks, initial-state differences only in TKE, internal length margins, independently measured>=1%N2response, original fine-pair<=1%bank/recovery<0.1%bank and resolved order>=.8. Keep hourly error a separate quantitative comparison.",
+  "stopping": "Stop and preserve first failure; no rerun, changed scale, tolerance or production claim. Success is limited to this positive-energy unsheared linear-EOS tile and horizon.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_hour_saved_v1.py",
+    "sha256": "9f39aebca52059d13cac313b8e40f28816af63912d7eae8ccce34b0e063173ee"
+  }
+}

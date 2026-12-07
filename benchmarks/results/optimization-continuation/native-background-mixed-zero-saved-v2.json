@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "checks": 4,
+  "physical_pairs": 0,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v2.py\", line 127, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v2.py\", line 73, in run\n    check(ast.dump(ast.Module(body=new_select.body,type_ignores=[]))==ast.dump(ast.parse(source_change['changed_selection']['variant'])),'exact declared adaptive selection')\n                                                                               ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/ast.py\", line 46, in parse\n    return compile(source, filename, mode, flags,\n                   _feature_version=feature_version, optimize=optimize)\n  File \"<unknown>\", line 1\n    lower,upper=jax.lax.fori_loop(0,48,bisect,(zero,one))\nIndentationError: unexpected indent\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v2.py",
+    "sha256": "ef7a9da5f6593752373dad404e16f3b5112b36c40fe118b12d1717c236d6219d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v2-specification.json",
+    "sha256": "0caf98a90b26cd94d29c092d0953901504828768f2577d31fb90208f0ffd0635"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v2-cpu/result.json",
+    "sha256": "31ccbf72d0021e9dedd9b6f063b07d2af171560347b3e6821bf599e5987dfe69"
+  },
+  "seconds": 0.028678964998107404,
+  "scope": "Three unique depletedinternalbackgroundbank cases andcanonicalpositivecontrol on one full native150field14.0625sV6step. Independent26physicalpairs,208features, physicalallocations andcompletecheckpointcotangents. No fullFrechetgradient, hour/globalor backgroundsourceinterpretation claim."
+}

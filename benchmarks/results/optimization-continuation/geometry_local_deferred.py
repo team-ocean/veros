@@ -1,0 +1,85 @@
+"""Run the complete local geometry program with deferred control pullbacks."""
+
+from pathlib import Path
+import hashlib
+import json
+import time
+import traceback
+
+from benchmarks.ad_demos.baseline import configure
+
+configure("cpu")
+
+import jax
+
+from benchmarks.ad_demos.__main__ import write_result
+from benchmarks.ad_demos.common import Checks
+from benchmarks.ad_demos.provenance import collect
+from benchmarks.ad_demos.research import run
+from veros.checkpointing import CheckpointedIntegrator
+
+root = Path(__file__).parent
+directory = root / "geometry-local-deferred"
+assert not directory.exists()
+directory.mkdir()
+output = directory / "result.json"
+started = time.perf_counter()
+verification = root / "deferred-control-pullback-native-verification.json"
+native = json.loads(verification.read_text())
+assert native["status"] == "passed" and native["pytest_exit_code"] == 0
+config = dict(
+    setup="global_4deg", mode="study", physics="default", device="cpu", steps=1,
+    spinup_steps=0, neutral_policy="nonstable", ram_checkpoints=4, disk_checkpoints=0,
+    artifact_directory=str(directory),
+)
+report = dict(
+    status="running", phase="setup", demo="geometry_local", config=config,
+    producer=dict(path=str(Path(__file__).resolve()), sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()),
+    provenance=collect(config, source_directory=directory / "sources"), checkpoint_events=[],
+    scope="Complete original local geometry case with the declared twelve-step preparation, four forcing "
+    "phases, inverse fit, independent grid-error optimization, bounded depth design and discrete realization. "
+    "Control pullbacks are created after checkpoint gradients rather than kept live through their execution. "
+    "All scientific and numerical gates remain active.",
+)
+assert native["provenance"]["source_sha256"]["benchmarks/ad_demos/finite_response.py"] == (
+    report["provenance"]["source_sha256"]["benchmarks/ad_demos/finite_response.py"]
+)
+report["native_pullback_verification"] = dict(
+    path=str(verification.resolve()), sha256=hashlib.sha256(verification.read_bytes()).hexdigest()
+)
+
+
+def save():
+    report["seconds"] = time.perf_counter() - started
+    write_result(output, report)
+
+
+checks = Checks(on_update=save)
+report.update(checks=checks.items, metrics=checks.metrics)
+save()
+original = CheckpointedIntegrator.value_and_grad
+
+
+def measured_checkpoint(self, *args, **kwargs):
+    event = dict(index=len(report["checkpoint_events"]), status="running", steps=kwargs.get("n_steps"))
+    report["checkpoint_events"].append(event)
+    report["phase"] = "checkpoint_gradient"
+    save()
+    begin = time.perf_counter()
+    result = original(self, *args, **kwargs)
+    jax.block_until_ready((result.gradient, result.parameter_gradient))
+    event.update(status="complete", seconds=time.perf_counter() - begin)
+    report["phase"] = "checkpoint_complete"
+    save()
+    return result
+
+
+CheckpointedIntegrator.value_and_grad = measured_checkpoint
+try:
+    run("geometry_local", config, checks)
+    report.update(status="passed" if all(check["passed"] for check in checks.items) else "failed", completed_case=True)
+    report["phase"] = "complete"
+except Exception as error:
+    report.update(status="error", error=f"{type(error).__name__}: {error}", traceback=traceback.format_exc())
+save()
+print(dict(status=report["status"], seconds=report["seconds"], checks=len(checks.items), error=report.get("error")))

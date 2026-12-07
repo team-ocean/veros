@@ -1,0 +1,24 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_row_reference_saved_v2.py",
+    "sha256": "3512061238971ab378b70428fa6f35bafd377fef6edd976e41368ba4516276b5"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-v1-cpu/result.json",
+    "sha256": "4b8f897bc18f3e8792bf70c45f79f1c86669c7e80d34103fc93199504fcdc7bf"
+  },
+  "question": "Does retained physical evidence independently recover the meridional refinement decision?",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Stop on the first saved-array physical or decision discrepancy; do not repeat an ODE or change criteria.",
+  "retained_verifier_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-saved-v1-cpu/result.json",
+    "sha256": "495756e5c6a5c6439ba85e0e0895f4782d92a23ee8a11f2895dda60fda99c264"
+  },
+  "correction": "Compare the unchanged JSON float budget with its original float64 representation. The prior verifier compared it for exact equality with a differently rounded longdouble decimal literal. All physical and saved response checks already passed. No model,reference root,field,gate or numerical criterion changed."
+}

@@ -1,0 +1,55 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "new2Dreverseandoriginalfiniteprerequisites",
+      "passed": true
+    },
+    {
+      "name": "all164finite input cotangents and raw capture",
+      "passed": true
+    },
+    {
+      "name": "actual176fieldbitwiseinitialandcheckpointreplay",
+      "passed": true
+    },
+    {
+      "name": "one forward,recomputeandreverse",
+      "passed": true
+    },
+    {
+      "name": "original nonlinear meridional forward/reverse contraction",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "one new complete-inputreverse request",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.15628513498813845,
+  "physical_work_derivative_J": 2037374.1131412606,
+  "forward_work_derivative_J": 2037374.1131412606,
+  "forward_reverse_absolute_error_J": 4.7066350816749036e-11,
+  "complete_input_fields": 164,
+  "complete_replayed_fields": 176,
+  "quadratic_heated_reverse_and_replay_verified": true,
+  "scope": "Accepted positiveheatforcingquadraticEOS2oneHcase with the centered-boundary policy. Fresh164finite raw inputcotangents,176fieldbitwise replay and original meridional contraction against forward and both actual signed radii. No cross-forcinggradient reuse,heat-forcing derivative,arbitrary-input/error-diagnostic precision,time/spatial,longer-horizon,inference or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_heated_reverse_saved_v1.py",
+    "sha256": "9de8783b42d53350024ebb64cf25658b6cd062e3b86df30455386938f9b7e34c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-reverse-saved-v1-specification.json",
+    "sha256": "b93f8bb709c32e42e33cfc9d482943d68cff634b1417cc1a516930ba84c15f12"
+  }
+}

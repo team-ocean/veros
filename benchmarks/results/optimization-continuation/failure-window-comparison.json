@@ -1,0 +1,707 @@
+{
+  "status": "measured",
+  "parents": [
+    {
+      "path": "benchmarks/results/optimization-continuation/failure-window/products.json",
+      "sha256": "af52debe1920e65ea7a528e7e7cc7b24a1b51904e617e6d988de1e2017652f59"
+    },
+    {
+      "path": "benchmarks/results/optimization-m1/derivative-path/long-native-gpu.json",
+      "sha256": "fe49a538b03cd81c6e51ce7b3f79d07560445f7cf10f9e0f38ecb25172a1bff6"
+    }
+  ],
+  "scope": "Historical GPU source and current CPU source are distinct and identified. Full-cell arithmetic changes and device arithmetic can both contribute; this is not an isolated hardware experiment or a ten-year acceptance.",
+  "measurements": [
+    {
+      "day": 1,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 0.03612307466907617,
+          "gpu_ad": 0.03612307466907616,
+          "ad_relative_difference": 1.9209034578242582e-16,
+          "primal_absolute_difference": 2.2737367544323206e-13,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 0.03612307182265794,
+              "gpu": 0.03612307182265795,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 6.938893903907228e-18
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 0.03612304529572914,
+              "gpu": 0.03612308319134172,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 3.789561257849794e-08
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 0.03612308319134172,
+              "gpu": 0.036122969504504,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.1368683772161603e-07
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.0,
+          "gpu_ad": -0.0,
+          "ad_relative_difference": 0.0,
+          "primal_absolute_difference": 1.1546319456101628e-13,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 0.0,
+              "gpu": 0.0,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 0.0,
+              "gpu": 0.0,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 0.0,
+              "gpu": 0.0,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 120,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 2.660336401808825,
+          "gpu_ad": 2.6603364018151177,
+          "ad_relative_difference": 2.3653941280872612e-12,
+          "primal_absolute_difference": 4.092726157978177e-12,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 2.6603378159961717,
+              "gpu": 2.6603364062793844,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.4097167873039496e-06
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 2.660337637886793,
+              "gpu": 2.6603387368595577,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.098972764790318e-06
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 2.6603404421621235,
+              "gpu": 2.660333734638698,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 6.707523425575346e-06
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.11541446198230755,
+          "gpu_ad": -0.1154144618667562,
+          "ad_relative_difference": 1.0011860236967959e-09,
+          "primal_absolute_difference": 1.0645706538525701e-11,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.11541045266127979,
+              "gpu": -0.1154125591540378,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 2.106492758002787e-06
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.11541228328582065,
+              "gpu": -0.1154186337615215,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 6.350475700855895e-06
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.11540064370763048,
+              "gpu": -0.11541184985475184,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.120614712135648e-05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 240,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 2.7630020153421926,
+          "gpu_ad": 2.76300201614878,
+          "ad_relative_difference": 2.9192423203575134e-10,
+          "primal_absolute_difference": 1.7962520360015333e-11,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 2.7630024987956854,
+              "gpu": 2.76299967936211,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 2.8194335754960775e-06
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 2.763004241993864,
+              "gpu": 2.763004279889477,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 3.789561286993148e-08
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 2.7630153454083484,
+              "gpu": 2.7629973828879884,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.7962520360015333e-05
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.08622627429733346,
+          "gpu_ad": -0.0862262741786736,
+          "ad_relative_difference": 1.3761450402767669e-09,
+          "primal_absolute_difference": 3.217692778889614e-11,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.08622658373980129,
+              "gpu": -0.08622134757274579,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 5.236167055500118e-06
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.08623096843981178,
+              "gpu": -0.08621870861702519,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.2259822786589436e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.08620005687021148,
+              "gpu": -0.08618985347652597,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.0203393685515039e-05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 360,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 3.9821519214996206,
+          "gpu_ad": 3.9821524591481317,
+          "ad_relative_difference": 1.3501456540182632e-07,
+          "primal_absolute_difference": 2.0058905647601932e-09,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 3.982270538926968,
+              "gpu": 3.9822991993787578,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 2.86604517896194e-05
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 3.9821631692878627,
+              "gpu": 3.9819883568270598,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.00017481246080297552
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 3.98181271066278,
+              "gpu": 3.98226927700307,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.00045656634029001
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.26393749404601247,
+          "gpu_ad": -0.26393604055875114,
+          "ad_relative_difference": 5.506937415544316e-06,
+          "primal_absolute_difference": 6.684462761086252e-09,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.2637563195406755,
+              "gpu": -0.26365824368213,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 9.807585854554324e-05
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.26435511853624877,
+              "gpu": -0.2642559984167292,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 9.9120119519569e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.2651206862935851,
+              "gpu": -0.2631420006338203,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.0019786856597647784
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 480,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 4.701844314091872,
+          "gpu_ad": 4.701846361873373,
+          "ad_relative_difference": 4.3552728759566394e-07,
+          "primal_absolute_difference": 1.0433950592414476e-08,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 4.6910104288144785,
+              "gpu": 4.691310448379227,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.0003000195647482329
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 4.700765430243337,
+              "gpu": 4.700724465086144,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 4.09651571926517e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 4.699034207078512,
+              "gpu": 4.704187858806108,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.005153651727596298
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.265642510965216,
+          "gpu_ad": -0.2656428877637898,
+          "ad_relative_difference": 1.4184422983268158e-06,
+          "primal_absolute_difference": 2.0868249350769474e-09,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.26499389100820275,
+              "gpu": -0.2650254495861759,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 3.155857797315642e-05
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.26556660219038497,
+              "gpu": -0.26557072037765767,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 4.118187272694751e-06
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.2650314456786873,
+              "gpu": -0.26538024755495826,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0003488018762709544
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 600,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 4.428752591264139,
+          "gpu_ad": 4.42875489160853,
+          "ad_relative_difference": 5.19411356386048e-07,
+          "primal_absolute_difference": 1.2169266483397223e-08,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 4.402520517032825,
+              "gpu": 4.402873844355781,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.00035332732295589864
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 4.42692028930954,
+              "gpu": 4.426906987949526,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 1.3301360013429075e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 4.425369752425468,
+              "gpu": 4.431463594301022,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.006093841875554062
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.24980616809333336,
+          "gpu_ad": -0.249805990311657,
+          "ad_relative_difference": 7.116784894046539e-07,
+          "primal_absolute_difference": 1.334115040663164e-10,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.24986393203363375,
+              "gpu": -0.24986990556641328,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 5.973532779535162e-06
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.24972203564270026,
+              "gpu": -0.249778581225731,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 5.654558303072599e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.249749458447468,
+              "gpu": -0.25006553272532983,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.00031607427786184417
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 720,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 4.813410926851921,
+          "gpu_ad": 4.813413283341844,
+          "ad_relative_difference": 4.895675767153871e-07,
+          "primal_absolute_difference": 1.3011685950914398e-08,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 4.800124440862418,
+              "gpu": 4.800918270575494,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.0007938297130758443
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 4.808056890700148,
+              "gpu": 4.808011794921185,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 4.509577896261163e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 4.80920061818324,
+              "gpu": 4.815432930627139,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.006232312443898991
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.3823179367082104,
+          "gpu_ad": -0.38231794489073545,
+          "ad_relative_difference": 2.1402409515155645e-08,
+          "primal_absolute_difference": 1.0464020760991843e-09,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.38153493626680296,
+              "gpu": -0.3818221674833921,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0002872312165891344
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.3815036772418049,
+              "gpu": -0.3815382700148954,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 3.459277309048048e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.38179599570753453,
+              "gpu": -0.3824423622234008,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0006463665158662479
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 840,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 5.4087723928756235,
+          "gpu_ad": 5.408774906139072,
+          "ad_relative_difference": 4.6466430205522456e-07,
+          "primal_absolute_difference": 1.4783154256292619e-08,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 5.416182284534442,
+              "gpu": 5.416675662672787,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0004933781383451574
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 5.401552546876094,
+              "gpu": 5.401335139746759,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0002174071293357116
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 5.404035164247034,
+              "gpu": 5.4115516832098365,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.007516518962802365
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.3765680041280075,
+          "gpu_ad": -0.3765681572802136,
+          "ad_relative_difference": 4.067053079521464e-07,
+          "primal_absolute_difference": 2.582041247478628e-10,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.3773682092145236,
+              "gpu": -0.377091912007188,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.00027629720733557406
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.3772589600714582,
+              "gpu": -0.3774605167687165,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.00020155669725829828
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.37699154553649805,
+              "gpu": -0.3770666641145226,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 7.511857802455779e-05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 960,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 4.931536443129087,
+          "gpu_ad": 4.931538771636819,
+          "ad_relative_difference": 4.721667900582537e-07,
+          "primal_absolute_difference": 1.4246097634895705e-08,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 4.940713552059605,
+              "gpu": 4.941150791637483,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.00043723957787822343
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 4.923303057087954,
+              "gpu": 4.9230347940465435,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0002682630414101439
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 4.926760198031843,
+              "gpu": 4.93426750836079,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0075073103289469145
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.3309951113398027,
+          "gpu_ad": -0.33099534694008437,
+          "ad_relative_difference": 7.117938410604778e-07,
+          "primal_absolute_difference": 6.516813755297335e-10,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.33080757777526054,
+              "gpu": -0.33083390711396987,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 2.6329338709329964e-05
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.33088134424967086,
+              "gpu": -0.330972970511804,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 9.162626213315983e-05
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.33084138451044964,
+              "gpu": -0.33131226473415154,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.0004708802237018972
+            }
+          ]
+        }
+      }
+    },
+    {
+      "day": 1080,
+      "outputs": {
+        "heat": {
+          "cpu_ad": 5.1191183602097174,
+          "gpu_ad": 5.119120756758481,
+          "ad_relative_difference": 4.6815654478930775e-07,
+          "primal_absolute_difference": 1.7788352124625817e-08,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": 5.120088826515711,
+              "gpu": 5.120206265019078,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.00011743850336731754
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": 5.111510101111586,
+              "gpu": 5.1087454266962595,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.0027646744153262404
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": 5.114723080623662,
+              "gpu": 5.117299565426947,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.002576484803284984
+            }
+          ]
+        },
+        "amoc": {
+          "cpu_ad": -0.45757036111936406,
+          "gpu_ad": -0.45757027868910044,
+          "ad_relative_difference": 1.8014773381130604e-07,
+          "primal_absolute_difference": 4.915301943242412e-09,
+          "differences": [
+            {
+              "epsilon": 1e-05,
+              "cpu": -0.4569548348598573,
+              "gpu": -0.4574209881980095,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": true,
+              "cross_device_derivative_difference": 0.00046615333815225313
+            },
+            {
+              "epsilon": 3e-06,
+              "cpu": -0.45714144203401474,
+              "gpu": -0.46042267450493074,
+              "cpu_matches_ad": true,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.0032812324709159957
+            },
+            {
+              "epsilon": 1e-06,
+              "cpu": -0.4557820254547096,
+              "gpu": -0.4666081396820232,
+              "cpu_matches_ad": false,
+              "gpu_matches_ad": false,
+              "cross_device_derivative_difference": 0.01082611422731361
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "interpretation": "At day 1080, CPU heat and AMOC each match at least two tested differences; historical GPU AMOC matches only one. Their AD products agree much more closely than the small-epsilon differences. The sparse historical loss is not a device-independent causal bracket. The retained CPU restart states support local error-transport tests without another 960-day prefix."
+}

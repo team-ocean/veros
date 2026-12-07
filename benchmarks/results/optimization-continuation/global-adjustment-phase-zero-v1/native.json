@@ -1,0 +1,136 @@
+{
+  "status": "reproduced_original_phase_zero_mapping",
+  "new_ocean_steps": 1,
+  "new_ocean_products": 0,
+  "archive_fields": [
+    {
+      "field": "dHd",
+      "coordinates": 162000,
+      "scale": 1.1574074074074073e-05,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "temp",
+      "coordinates": 162000,
+      "scale": 1,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "dtemp",
+      "coordinates": 162000,
+      "scale": 1.1574074074074073e-05,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "salt",
+      "coordinates": 162000,
+      "scale": 0.1,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "dsalt",
+      "coordinates": 162000,
+      "scale": 1.1574074074074074e-06,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "u",
+      "coordinates": 162000,
+      "scale": 0.1,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "v",
+      "coordinates": 162000,
+      "scale": 0.1,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "w",
+      "coordinates": 162000,
+      "scale": 0.01,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "du",
+      "coordinates": 162000,
+      "scale": 5.555555555555556e-05,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "dv",
+      "coordinates": 162000,
+      "scale": 5.555555555555556e-05,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "psi",
+      "coordinates": 10800,
+      "scale": 4,
+      "mask_dims": 2,
+      "history": true
+    },
+    {
+      "field": "K_diss_v",
+      "coordinates": 54000,
+      "scale": 1.1574074074074074e-08,
+      "mask_dims": 3,
+      "history": false
+    },
+    {
+      "field": "tke",
+      "coordinates": 162000,
+      "scale": 0.001,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "dtke",
+      "coordinates": 162000,
+      "scale": 1.1574074074074074e-08,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "eke",
+      "coordinates": 162000,
+      "scale": 0.001,
+      "mask_dims": 3,
+      "history": true
+    },
+    {
+      "field": "deke",
+      "coordinates": 162000,
+      "scale": 1.1574074074074074e-08,
+      "mask_dims": 3,
+      "history": true
+    }
+  ],
+  "clocks": {
+    "time": 0,
+    "itt": 3,
+    "tau": 0,
+    "taum1": 1,
+    "taup1": 2
+  },
+  "root_residual": 0.41863090159755245,
+  "state_coordinates": 2332800,
+  "settings": {
+    "grav": 9.81,
+    "rho_0": 1024.0
+  },
+  "payload_sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd",
+  "specification_sha256": "fce5d75aca40177a5336ebb43d071fa8ff8681c9836a4af5772a0640e936fdde",
+  "producer_sha256": "c515c008bd93d8c816a8943fbc00403dbf00e5f8619506d9df7499438ee7abeb",
+  "seconds": 74.27825445198687
+}

@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_boundary_v1.py",
+    "sha256": "a3bc6ba2e8d1f90e0cc69ef22259b626026246bc59adb7141bffe49d497b2284"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "prerequisite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-saved-v1.json",
+    "sha256": "9644cc67e4a65cdfe0039d36714dd6f3f1f085b9fe040b2ca575d369d3d4a875"
+  },
+  "question": "At exactly zero background funds, do native V6suboperator JVPs match admissible rightdirections, and is that cone derivative additive?",
+  "hypothesis": "The max-deficit implicitroot at the zero-bank tie may average active constraints rather than the physical minimum funding ratios. Compare A=(1,0,1),B=(0,1,0),A+B against analytic cone derivative min(Bref*p_i/(dt*kappaBG*Nmid_i)), dense CN and one-sided originalscale perturbations.",
+  "alternative": "Its products already match independent implicit linearized CN and original-scale ordinary differences.",
+  "controls": [
+    "log_background_funds",
+    "log_frozen_physical_diffusivity",
+    "log_signed_temperature_flux_amplitude"
+  ],
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "feature_groups": [
+    [
+      "factor",
+      0,
+      4
+    ],
+    [
+      "temperature",
+      4,
+      20
+    ],
+    [
+      "salinity",
+      20,
+      36
+    ],
+    [
+      "stratification",
+      36,
+      52
+    ],
+    [
+      "background_debit",
+      52,
+      68
+    ],
+    [
+      "background_remaining",
+      68,
+      84
+    ]
+  ],
+  "normalization": "Fixed positive incoming Nsqr for stratification, fixed scalar initial bank amplitude for debit/remaining, physical temperature/salinity and dimensionless selected factor. No division by an empty bank.",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "primal_rtol": 1e-12,
+    "primal_atol": 1e-11,
+    "factor_spacing": 3.552713678800501e-15,
+    "bank_eps_multiplier": 500
+  },
+  "independent_validation": "NumPy long-double dense CN, analytic implicit active-constraint linearization and Brent ordinary roots for every saved perturbation. Verify ample/active branch identity, actual features, all grouped products and transpose independently.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "operator_evaluations": 10,
+    "AD_calls": 3,
+    "new_model_steps": 0
+  },
+  "stop_rule": "Stop on provenance, operator exception, nonfinite result or resource cap; preserve all failures. Scientific product-gate failures are recorded measured outcomes, not driver exceptions.",
+  "decision_rule": "If V5 matches independent products, admit native composition preflight. If sensitivity is suppressed, retain that failure and add a separate scalar-implicit-root policy version with unchanged primal search, then repeat the identical preflight.",
+  "scope": "Frozen actualnative background suboperator, physicaldiffusivity held as input, zero initialbackground, saved limitedheating state, threeadmissible funding directions. Not fullcoupled timestep or globaladoption.",
+  "retained_loader_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v1-cpu/result.json",
+    "sha256": "c7154d0f5ac7521b838d3a1c33dd93f9536aed70650dd6cebe9cfe0b606108ab"
+  },
+  "repair": "Add scalar implicit constraint differentiation on smooth active/ample branches, with unchanged48step feasible primal search and all physics/controls/observations/criteria. New policy version preserves V5.",
+  "retained_V5_product_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-saved-v1.json",
+    "sha256": "07317161a17c4c1b5376638d49de7104f347cc5fa258be43c6b832b9730cd7be"
+  },
+  "decision": "If rightproducts disagree but analytic derivatives are nonadditive, record noFrechet derivative at this boundary and scope or guard it; do not invent a linear adjoint. If analytic map is additive and mismatch persists, repair the product rule. Preserve positivebranch, hour, finitepoint and original failure evidence."
+}

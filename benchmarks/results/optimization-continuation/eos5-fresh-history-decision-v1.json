@@ -1,0 +1,265 @@
+{
+  "status": "native_fresh_history_time_accuracy_failed_and_attributed_candidate_not_yet_native_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-decision-v1.json",
+    "sha256": "6cd5e20bd9edb6df73e51103474fe82846a180eb9f3c45bdba8b31566a7b0165"
+  },
+  "native_time_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v3-cpu/result.json",
+    "sha256": "059fdebfd135282bc3ed28b56d0a6fda35415ea79dd6cafa1f86e256561b7227"
+  },
+  "attribution": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/result.json",
+    "sha256": "fcf1722e9fad892a566cd01613df3bb5934887d9e0aee5223b4d3da2627a5c54"
+  },
+  "normalization_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floor-history-normalization-v1-cpu/result.json",
+    "sha256": "3927772a28497943d3b8d0999d2d47c185881844b9bcb2d44815aecef09c9346"
+  },
+  "milestone": "Advance the freshly initialized actual column through its first source-history update, with nonnegative energy and the original physical accuracy requirements met.",
+  "checklist": [
+    {
+      "text": "Retain the physical zero-start reference and captured source budget.",
+      "done": true
+    },
+    {
+      "text": "Verify native startup from exactly zero energy.",
+      "done": true
+    },
+    {
+      "text": "Save the bounded startup calculation and independent checks.",
+      "done": true
+    },
+    {
+      "text": "Advance through the first generated source-history update.",
+      "done": true
+    },
+    {
+      "text": "Verify the matched-time physical calculation.",
+      "done": false,
+      "here": true
+    }
+  ],
+  "milestone_met": false,
+  "verified": {
+    "native_physical_half_steps": 2,
+    "native_mean_residuals": [
+      2.2204460492503136e-16,
+      2.2204460492503136e-16
+    ],
+    "native_time_allocations": [
+      {
+        "observation": "mixing_work_J",
+        "coarse_J": 104084062007.99403,
+        "fine_J": 105949679160.67429,
+        "difference_J": 1865617152.680252,
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 1040840620.0799403,
+        "passed": false
+      },
+      {
+        "observation": "dissipation_J",
+        "coarse_J": 72951803895.16081,
+        "fine_J": 71257258304.55014,
+        "difference_J": -1694545590.610672,
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 729518038.9516082,
+        "passed": false
+      },
+      {
+        "observation": "friction_credit_J",
+        "coarse_J": 2207439133.9910016,
+        "fine_J": 2207439118.5158124,
+        "difference_J": -15.475189208984375,
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 22074391.339910015,
+        "passed": true
+      },
+      {
+        "observation": "finite_enthalpy_change_J",
+        "coarse_J": 77139116094.32434,
+        "fine_J": 78732051176.37236,
+        "difference_J": 1592935082.0480194,
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 771391160.9432434,
+        "passed": false
+      },
+      {
+        "observation": "nonlinear_pressure_conversion_J",
+        "coarse_J": -26944945913.66973,
+        "fine_J": -27217627984.30192,
+        "difference_J": -272682070.6321907,
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 269449459.1366973,
+        "passed": false
+      },
+      {
+        "observation": "physical_TKE_final_J",
+        "coarse_J": 10217578013.595097,
+        "fine_J": 10046506436.050442,
+        "difference_J": -171071577.54465485,
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 102175780.13595097,
+        "passed": false
+      }
+    ],
+    "mixing_relative_time_error": 0.017924138592294428,
+    "history_attribution": [
+      {
+        "observation": "mixing_work_J",
+        "coarse_J": 104084062007.99403,
+        "native_fine_J": 105949679160.67429,
+        "counterfactual_fine_J": 104084066377.75919,
+        "native_error_J": 1865617152.680252,
+        "counterfactual_error_J": 4369.765151977539,
+        "history_contribution_J": 1865612782.9151,
+        "share_of_resolved_native_discrepancy": 0.9999976577374701,
+        "budget_J": 1040840620.0799403,
+        "allowance_J": 1394.6508268434386,
+        "counterfactual_within_same_screen": true
+      },
+      {
+        "observation": "dissipation_J",
+        "coarse_J": 72951803895.16081,
+        "native_fine_J": 71257258304.55014,
+        "counterfactual_fine_J": 72951806229.31523,
+        "native_error_J": -1694545590.610672,
+        "counterfactual_error_J": 2334.1544189453125,
+        "history_contribution_J": -1694547924.765091,
+        "share_of_resolved_native_discrepancy": 1.0000013774515315,
+        "budget_J": 729518038.9516082,
+        "allowance_J": 1394.6508268434386,
+        "counterfactual_within_same_screen": true
+      },
+      {
+        "observation": "friction_credit_J",
+        "coarse_J": 2207439133.9910016,
+        "native_fine_J": 2207439118.5158124,
+        "counterfactual_fine_J": 2207439118.5158124,
+        "native_error_J": -15.475189208984375,
+        "counterfactual_error_J": -15.475189208984375,
+        "history_contribution_J": 0.0,
+        "share_of_resolved_native_discrepancy": null,
+        "budget_J": 22074391.339910015,
+        "allowance_J": 1394.6508268434386,
+        "counterfactual_within_same_screen": true
+      },
+      {
+        "observation": "finite_enthalpy_change_J",
+        "coarse_J": 77139116094.32434,
+        "native_fine_J": 78732051176.37236,
+        "counterfactual_fine_J": 77139119728.23279,
+        "native_error_J": 1592935082.0480194,
+        "counterfactual_error_J": 3633.908447265625,
+        "history_contribution_J": 1592931448.1395721,
+        "share_of_resolved_native_discrepancy": 0.9999977187341228,
+        "budget_J": 771391160.9432434,
+        "allowance_J": 1394.6508268434386,
+        "counterfactual_within_same_screen": true
+      },
+      {
+        "observation": "nonlinear_pressure_conversion_J",
+        "coarse_J": -26944945913.66973,
+        "native_fine_J": -27217627984.30192,
+        "counterfactual_fine_J": -26944946649.52641,
+        "native_error_J": -272682070.6321907,
+        "counterfactual_error_J": -735.8566780090332,
+        "history_contribution_J": -272681334.7755127,
+        "share_of_resolved_native_discrepancy": 0.9999973014115805,
+        "budget_J": 269449459.1366973,
+        "allowance_J": 1394.6508268434386,
+        "counterfactual_within_same_screen": true
+      },
+      {
+        "observation": "physical_TKE_final_J",
+        "coarse_J": 10217578013.595097,
+        "native_fine_J": 10046506436.050442,
+        "counterfactual_fine_J": 10217571294.200516,
+        "native_error_J": -171071577.54465485,
+        "counterfactual_error_J": -6719.394580841064,
+        "history_contribution_J": -171064858.150074,
+        "share_of_resolved_native_discrepancy": 0.9999607217360283,
+        "budget_J": 102175780.13595097,
+        "allowance_J": 1394.6508268434386,
+        "counterfactual_within_same_screen": true
+      }
+    ],
+    "candidate_floor_branch_identity": true,
+    "candidate_native_implementation_verified": false
+  },
+  "interpretation": "Bothnativephysicalhalvespassoriginalcheckswithactualgeneratedsourcehistory, butmatched-timeenergyallocationfailsdeclared1%screen. Aone-rootdiagnosticchangingonlyconstitutivehistoryexplainsmorethan99.99%ofmixingdiscrepancy;sourcewithdrawalunchanged. NativepowerhistoryisgeneratedwithphysicalfloorviscosityyetRichardsonnormalizationusesrawbelow-floorviscosity. Physicalfloor-normalizationrecoverskinematicshearinthecheckedregime. AseparatecandidatehasprovenPr10branchidentitytotheindependentlyauditedcounterfactualpairwhilekeepingactualhistory;directnativecandidateimplementationremainsrequired.",
+  "scope": "Sameactualfresh98E/2Scolumn,total1800s/86400s. Originalnativeformula/timefailure/casesretained. Referencecandidatechangesconstitutivediagnostic,notcriteria,power,historyinputsorhorizon. No defaultnativepolicy/fullVeros/globalinitialization,long-term,inferenceorbroadercontrolclaim.",
+  "repair": {
+    "bootstrap_failure": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v1-guard.json",
+      "sha256": "d7603b4f957982807dcd0da480b4717764c48b045f91f765b621fa2801236ce2"
+    },
+    "first_conservative_bound_failure": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/result.json",
+      "sha256": "bf7939b49d6fc885ef3615df67816d5ce83e980e90ba28c49b871fec3f7d3a75"
+    },
+    "regression": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-roundoff-v1-cpu/result.json",
+      "sha256": "289d027fc8ef751150c7453435635ca924430cfb2dc7f66536e6601c0e697a28"
+    },
+    "validation": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-roundoff-fix-v1-cpu/result.json",
+      "sha256": "754db5385a38a2d89584400c29089ea6067a6fbc42e2f77dc5d5a81bbff54e3f"
+    },
+    "physical_state_preserved_bitwise": true,
+    "accepted_first_half_and_independent_bound_reused": true,
+    "description": "Addpropagatedsource-roundoffallowancetoequilibriumuppercertificate. Physicalforcing/moments and alltolerancesunchanged. No completedrootrepeated;onerevalidationcallincludedinoriginal32cap."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "a5fa19e570f66933e1e3db821bf8bebb24404a97",
+    "base": "codex/ad-numerical-reliability",
+    "draft": true,
+    "publication": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-startup-roundoff-ci-v2.json",
+      "sha256": "d724920af28b58734b634044a2b0ab0e7e338781b6c4155a85c396c9bc8e58c8"
+    },
+    "sources": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-roundoff-public-sources-v1.zip",
+      "sha256": "f3483114c329b1ab3f9ac1f5be950a089770cafc7fc5757308bd1195548f5e9a"
+    },
+    "review": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/startup-roundoff-fix-review.json",
+      "sha256": "0a4488f57b1d1f3afbee849975cb66e078b23083a9a4615fe27986d5c4045ab3"
+    },
+    "local": "7startupchecks pass on JAX0.6.2fallback and0.11.2fallback/compiled;7 NumPyskips. Originalphysicalfieldsbitwiseunchangedatfailed-boundpoint. ExactBlack23.10.1/120targets,flake8/whitespacepass.",
+    "remote": "14successes,2JAXjobsinprogressatrecordedhead;no failures. Previousenergyheadc63all16successretained. Superseded37whole-suiteconfirmedliveandcancelled. No merge.",
+    "candidate": "Newfloor-normalizedconstitutivecandidateisresearch-only;notincludedinthisengineeringcommit."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-17T12:54:33.528670+00:00",
+    "resumption_UTC": "2026-11-17 12:11:52 UTC",
+    "guard_seconds": {
+      "eos5-startup-package-v1": 7.6896336659556255,
+      "eos5-fresh-history-v1": 0.20724596502259374,
+      "eos5-fresh-history-v2": 1.872459716978483,
+      "eos5-startup-roundoff-v1": 2.714752216008492,
+      "eos5-startup-roundoff-fix-v1": 9.989037070015911,
+      "eos5-fresh-history-v3": 7.4808256680262275,
+      "eos5-fresh-history-attribution-v1": 4.363235416007228,
+      "eos5-floor-history-normalization-v1": 0.20625354698859155
+    },
+    "history_aggregate_guard_seconds": 9.560531350027304,
+    "active_effort": "About41recordedminutessinceresumption,plusatleast15recordedminutesbeforegap;exactlargeraggregateeffortincomplete. Longresumptiongapexcluded.",
+    "native_time_call_cap_correction": "Beforelaunch,independentexponentialcountcorrectedfromoneperhalfsketchtoonepereventsegment;native/time/memorycapsunchanged. Versionedspecificationsretainthiscorrection."
+  },
+  "next_bounded_decision": {
+    "question": "Does a direct native implementation of the explicitly separate floor-normalized history candidate reproduce the independently proved physical pair?",
+    "required_outcome": "Keep the milestone/checklist stable;originalnativefresh-historytimefailure remainsnegative. CandidatechangesonlythedeclaredPrandtlhistorynormalizerandretainsactualnonzerohistory,notafrozenhistorysurrogate.",
+    "candidate_formula": "Ri=N/max(previous/max(mu_floor,raw_viscosity),1e-12). In the provenfloorregime,physicalviscosityisconstantandPr(N,previous/mu_floor)isconstant. NativeimplementationmustcalculatePrfromactualhistory,notprescribe10.",
+    "method": "Implementanexperimentalpositive-floor-historymomentcomponentinthesavedresearchpipeline. Evaluateoneconditionalatthereusedcounterfactualacceptedmeansandactualnativeincominghistory. Confirmroot1e-13,source/energy/moment/workcriteriaandphysicalCN/N/M/Qlineage. Anindependent80digitcandidatefloor-lawpropagationchecksnewmoments. Reuseexistingpressure/CNreferencesonlywithbitwiseinput/carrylineageandboundedobserverdifferences.",
+    "budget": "20s1536MiB,onenativeconditional/program,oneMPmatrixexponential,zero newroot/AD/pressureintegrals. No public/defaultconstitutivelawchangeuntilscientificscopeandvalidationareclear.",
+    "stop_rule": "Firstcandidateadmission/root/lineage/physical/precision/resourcefailurestops. Do not forcePr10,freezehistory,addenergy,retargetoriginalcase,changecriterionorcap. Ifpasses,claimonlythisseparatecandidatepair;broadercontrol/AD/fullVeros/globalphysicalpolicyremainsopen."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_criteria_and_failures": "retained"
+  }
+}

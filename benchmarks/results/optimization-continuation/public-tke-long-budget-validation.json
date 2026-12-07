@@ -1,0 +1,445 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_long_budget_validation.py",
+    "sha256": "24e231ce7e9112b4a00d6e234efa1540513356b49bc52ff275807362a4256243"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/result.json",
+      "sha256": "60172a637543f33071f34d229aebaef717f7dbf5b80840eb930fe045035ecb7f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-accepted-point/result.json",
+      "sha256": "3dc907c4d34c58474db84fee7afdd1980cc5029f47f05c47fb2771be46a32795"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-heat-second-step/result.json",
+      "sha256": "af0581e7768c0aebaa377e4e9d733646b388dce85ea6c356ec33b3dd42c65c42"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-radial-witness/result.json",
+      "sha256": "978df20a5644d4175413679c3ca88b2bf9a6df8d82adf5502f5e8ef045ed1266"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-stock-budget-verification.json",
+      "sha256": "12b8d6faf18ee58a8fc83c1dff7059055543cc9c764b27229279cfcd85c293b6"
+    }
+  ],
+  "budget_function_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive_tke_stock_budget_verification.py",
+    "sha256": "dc258c47e07896d6474173ddb1b3888b3aa1406f0e30daee84a217528c3102ce"
+  },
+  "budget_function_ast_sha256": "967213ed0572b41924881050f5e1dacd3cad590abffc61a17443cc5482cff3d7",
+  "samples": [
+    {
+      "label": "zero",
+      "step": 1200,
+      "controls": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/state-1200-base.npz",
+        "sha256": "3535416f59db31e3ec847d55cba23bcc7a7359450709cc1437274cb1ac4adbd4",
+        "label": "state-1200-base"
+      },
+      "budgets": {
+        "tke": {
+          "rate": -62878675.608396895,
+          "sources_minus_sinks": -62878675.60839677,
+          "residual": -1.2665987014770508e-07,
+          "relative_residual": 2.0143533387460656e-15,
+          "passed": true
+        },
+        "eke": {
+          "rate": -6049346.203100814,
+          "sources_minus_sinks": -6049346.203101039,
+          "residual": 2.253800630569458e-07,
+          "relative_residual": 3.725692917714159e-14,
+          "passed": true
+        }
+      },
+      "energy_signs": {
+        "tke": {
+          "minimum": -0.015919383356363875,
+          "negative_volume_fraction": 0.5970632402080864,
+          "signed_mean": -0.0001190154386331447
+        },
+        "eke": {
+          "minimum": 6.901212999441246e-06,
+          "negative_volume_fraction": 0.0,
+          "signed_mean": 0.001072109118104554
+        }
+      }
+    },
+    {
+      "label": "zero",
+      "step": 2400,
+      "controls": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/state-2400-base.npz",
+        "sha256": "a09a1121d5830a7250802688fa5818a48b8c5d6c2f0b41a67377806c03084a2a",
+        "label": "state-2400-base"
+      },
+      "budgets": {
+        "tke": {
+          "rate": -42563753.281445764,
+          "sources_minus_sinks": -42563753.28144574,
+          "residual": -2.2351741790771484e-08,
+          "relative_residual": 5.251355923189926e-16,
+          "passed": true
+        },
+        "eke": {
+          "rate": -3361545.662354408,
+          "sources_minus_sinks": -3361545.6623544693,
+          "residual": 6.146728992462158e-08,
+          "relative_residual": 1.8285424652410972e-14,
+          "passed": true
+        }
+      },
+      "energy_signs": {
+        "tke": {
+          "minimum": -0.023917080946314027,
+          "negative_volume_fraction": 0.6184315058900904,
+          "signed_mean": -0.0002049283243112208
+        },
+        "eke": {
+          "minimum": 4.641994203980872e-06,
+          "negative_volume_fraction": 0.0,
+          "signed_mean": 0.0011183088612685375
+        }
+      }
+    },
+    {
+      "label": "zero",
+      "step": 3600,
+      "controls": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/state-3600-base.npz",
+        "sha256": "8e2352cd893dcce74dc395008c3a308288b26bf0a989fa51dfa53384cec00934",
+        "label": "state-3600-base"
+      },
+      "budgets": {
+        "tke": {
+          "rate": -18886002.821775597,
+          "sources_minus_sinks": -18886002.821775913,
+          "residual": 3.166496753692627e-07,
+          "relative_residual": 1.6766368106445462e-14,
+          "passed": true
+        },
+        "eke": {
+          "rate": 2466664.632812931,
+          "sources_minus_sinks": 2466664.632812977,
+          "residual": -4.563480615615845e-08,
+          "relative_residual": 1.850061234474208e-14,
+          "passed": true
+        }
+      },
+      "energy_signs": {
+        "tke": {
+          "minimum": -0.027575494091029995,
+          "negative_volume_fraction": 0.6380817281124198,
+          "signed_mean": -0.00029026358330572964
+        },
+        "eke": {
+          "minimum": 3.7273075708283512e-06,
+          "negative_volume_fraction": 0.0,
+          "signed_mean": 0.0010679527947389765
+        }
+      }
+    },
+    {
+      "label": "heat_accepted_one",
+      "step": 3600,
+      "controls": [
+        0.9837342383957616,
+        0.1217550076535104,
+        -0.06566290747422367,
+        -0.11459078890223237
+      ],
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-accepted-point/state-3600-base.npz",
+        "sha256": "d14ada97e03cb5d5236f6e185f34e717da9db79fde78d9373a06d2dd154f77e0",
+        "label": "state-3600-base"
+      },
+      "budgets": {
+        "tke": {
+          "rate": -14291737.176281653,
+          "sources_minus_sinks": -14291737.176281929,
+          "residual": 2.7567148208618164e-07,
+          "relative_residual": 1.9288871512672123e-14,
+          "passed": true
+        },
+        "eke": {
+          "rate": 2928318.332016037,
+          "sources_minus_sinks": 2928318.332015753,
+          "residual": 2.8405338525772095e-07,
+          "relative_residual": 9.700222211229368e-14,
+          "passed": true
+        }
+      },
+      "energy_signs": {
+        "tke": {
+          "minimum": -0.02721074179169009,
+          "negative_volume_fraction": 0.6411210509841472,
+          "signed_mean": -0.0002903403400906444
+        },
+        "eke": {
+          "minimum": 3.751523659293647e-06,
+          "negative_volume_fraction": 0.0,
+          "signed_mean": 0.0010637365498003325
+        }
+      }
+    },
+    {
+      "label": "heat_accepted_two",
+      "step": 3600,
+      "controls": [
+        0.9814752319313472,
+        0.12985979441747822,
+        0.0027097631552243473,
+        -0.14083841834812277
+      ],
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-heat-second-step/trial-1-3600.npz",
+        "sha256": "c23308c146490a554f10890af9b6a45d106cc726694552a4243206f5f18dcf9f"
+      },
+      "budgets": {
+        "tke": {
+          "rate": -15159792.833697561,
+          "sources_minus_sinks": -15159792.83369708,
+          "residual": -4.805624485015869e-07,
+          "relative_residual": 3.1699803141991546e-14,
+          "passed": true
+        },
+        "eke": {
+          "rate": 3181358.2872324437,
+          "sources_minus_sinks": 3181358.2872321606,
+          "residual": 2.8312206268310547e-07,
+          "relative_residual": 8.899408275369122e-14,
+          "passed": true
+        }
+      },
+      "energy_signs": {
+        "tke": {
+          "minimum": -0.027266738727043282,
+          "negative_volume_fraction": 0.6419084994617871,
+          "signed_mean": -0.0002906540754276192
+        },
+        "eke": {
+          "minimum": 3.700522330370743e-06,
+          "negative_volume_fraction": 0.0,
+          "signed_mean": 0.0010619406381094363
+        }
+      }
+    },
+    {
+      "label": "amoc_feasible_witness",
+      "step": 3600,
+      "controls": [
+        0.09705308933878966,
+        0.0370375207180597,
+        0.22933291591567279,
+        -0.12715910253400994
+      ],
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-radial-witness/ordinary-endpoint.npz",
+        "sha256": "85981e2e8afd3a3ecbb283d626efa3c26ca5700d460fb4750acf44e5d692a9c5"
+      },
+      "budgets": {
+        "tke": {
+          "rate": -18035089.132357445,
+          "sources_minus_sinks": -18035089.13235712,
+          "residual": -3.241002559661865e-07,
+          "relative_residual": 1.7970538076504752e-14,
+          "passed": true
+        },
+        "eke": {
+          "rate": 3594908.86466555,
+          "sources_minus_sinks": 3594908.864665389,
+          "residual": 1.6111880540847778e-07,
+          "relative_residual": 4.481860638863994e-14,
+          "passed": true
+        }
+      },
+      "energy_signs": {
+        "tke": {
+          "minimum": -0.02772345082582972,
+          "negative_volume_fraction": 0.6403124396897336,
+          "signed_mean": -0.0002915457046733261
+        },
+        "eke": {
+          "minimum": 3.5832708886362805e-06,
+          "negative_volume_fraction": 0.0,
+          "signed_mean": 0.0010611045236762918
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "zero tke budget",
+      "step": 1200,
+      "passed": true,
+      "detail": {
+        "rate": -62878675.608396895,
+        "sources_minus_sinks": -62878675.60839677,
+        "residual": -1.2665987014770508e-07,
+        "relative_residual": 2.0143533387460656e-15,
+        "passed": true
+      }
+    },
+    {
+      "name": "zero eke budget",
+      "step": 1200,
+      "passed": true,
+      "detail": {
+        "rate": -6049346.203100814,
+        "sources_minus_sinks": -6049346.203101039,
+        "residual": 2.253800630569458e-07,
+        "relative_residual": 3.725692917714159e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "zero tke budget",
+      "step": 2400,
+      "passed": true,
+      "detail": {
+        "rate": -42563753.281445764,
+        "sources_minus_sinks": -42563753.28144574,
+        "residual": -2.2351741790771484e-08,
+        "relative_residual": 5.251355923189926e-16,
+        "passed": true
+      }
+    },
+    {
+      "name": "zero eke budget",
+      "step": 2400,
+      "passed": true,
+      "detail": {
+        "rate": -3361545.662354408,
+        "sources_minus_sinks": -3361545.6623544693,
+        "residual": 6.146728992462158e-08,
+        "relative_residual": 1.8285424652410972e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "zero tke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": -18886002.821775597,
+        "sources_minus_sinks": -18886002.821775913,
+        "residual": 3.166496753692627e-07,
+        "relative_residual": 1.6766368106445462e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "zero eke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": 2466664.632812931,
+        "sources_minus_sinks": 2466664.632812977,
+        "residual": -4.563480615615845e-08,
+        "relative_residual": 1.850061234474208e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "heat_accepted_one tke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": -14291737.176281653,
+        "sources_minus_sinks": -14291737.176281929,
+        "residual": 2.7567148208618164e-07,
+        "relative_residual": 1.9288871512672123e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "heat_accepted_one eke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": 2928318.332016037,
+        "sources_minus_sinks": 2928318.332015753,
+        "residual": 2.8405338525772095e-07,
+        "relative_residual": 9.700222211229368e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "heat_accepted_two tke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": -15159792.833697561,
+        "sources_minus_sinks": -15159792.83369708,
+        "residual": -4.805624485015869e-07,
+        "relative_residual": 3.1699803141991546e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "heat_accepted_two eke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": 3181358.2872324437,
+        "sources_minus_sinks": 3181358.2872321606,
+        "residual": 2.8312206268310547e-07,
+        "relative_residual": 8.899408275369122e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "amoc_feasible_witness tke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": -18035089.132357445,
+        "sources_minus_sinks": -18035089.13235712,
+        "residual": -3.241002559661865e-07,
+        "relative_residual": 1.7970538076504752e-14,
+        "passed": true
+      }
+    },
+    {
+      "name": "amoc_feasible_witness eke budget",
+      "step": 3600,
+      "passed": true,
+      "detail": {
+        "rate": 3594908.86466555,
+        "sources_minus_sinks": 3594908.864665389,
+        "residual": 1.6111880540847778e-07,
+        "relative_residual": 4.481860638863994e-14,
+        "passed": true
+      }
+    }
+  ],
+  "ocean_steps": 0,
+  "adopted": false,
+  "completed_case": false,
+  "scope": "Independent source-minus-sink TKE/EKE closure at retained ten-year baseline and ordinary optimization/witness endpoints, using the exact previously verified NumPy reconstruction. Report energy signs separately. This does not verify total ocean energy closure, full TKE positivity, a physical adoption decision or completion of any optimization program.",
+  "all_sampled_turbulence_budgets_pass": true,
+  "full_tke_positivity": false,
+  "seconds": 1.9185809940099716
+}

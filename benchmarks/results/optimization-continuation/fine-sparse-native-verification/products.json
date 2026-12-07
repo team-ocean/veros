@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_sparse_native_verification.py",
+    "sha256": "31b47f4e3c4d0e9fdfaf2c4e459661b29eb3ae83ebbe7fcc6de766fd59ceaeeb"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-native-verification/verified.npz",
+    "sha256": "9e0c5dcd04ef058bb1e2d4fbe6fb2e63f43f4b419219456848c1dc30018a2ab1"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 40,
+  "seconds": 15.550009026002954,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "matrix_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/products.json",
+    "sha256": "1f1bd0c3be531eed9025cf446e735f464919298df1066b515bb52ba15305a749"
+  },
+  "inverse_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-inverse/products.json",
+    "sha256": "3f254e43d9de0fe2a18a058239f30b17daad0c05868c9e46a8885a5012ddefce"
+  },
+  "coordinate_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_sparse_coordinates.py",
+    "sha256": "34164c21c1d0fc2585ebb72ca6769b22cd78eeb04d1f7eeef0a3dbec00adb8e4"
+  },
+  "eigenpairs": [
+    {
+      "real": 0.9982546811077045,
+      "imag": 0.0,
+      "modulus": 0.9982546811077045,
+      "original_full_state_residual": 5.596003980489971e-14,
+      "resolved": true
+    },
+    {
+      "real": 0.9982423051281105,
+      "imag": 2.057568162229098e-05,
+      "modulus": 0.9982423053401626,
+      "original_full_state_residual": 6.16320819991607e-14,
+      "resolved": true
+    },
+    {
+      "real": 0.9982423051281105,
+      "imag": -2.057568162229098e-05,
+      "modulus": 0.9982423053401626,
+      "original_full_state_residual": 6.16320819991607e-14,
+      "resolved": true
+    },
+    {
+      "real": 0.9982390634846674,
+      "imag": 0.0,
+      "modulus": 0.9982390634846674,
+      "original_full_state_residual": 6.203622281475457e-14,
+      "resolved": true
+    },
+    {
+      "real": 0.9982222059170309,
+      "imag": 4.092428796913442e-05,
+      "modulus": 0.998222206755921,
+      "original_full_state_residual": 2.9309891158596165e-13,
+      "resolved": true
+    },
+    {
+      "real": 0.9982222059170309,
+      "imag": -4.092428796913442e-05,
+      "modulus": 0.998222206755921,
+      "original_full_state_residual": 2.9309891158596165e-13,
+      "resolved": true
+    },
+    {
+      "real": 0.9982265758527912,
+      "imag": 2.061681746618949e-05,
+      "modulus": 0.9982265760656953,
+      "original_full_state_residual": 1.671300664532811e-13,
+      "resolved": true
+    },
+    {
+      "real": 0.9982265758527912,
+      "imag": -2.061681746618949e-05,
+      "modulus": 0.9982265760656953,
+      "original_full_state_residual": 1.671300664532811e-13,
+      "resolved": true
+    }
+  ],
+  "new_shifted_solve_attempts": 1,
+  "full_inverse_original_equation_residual": 2.6285595169841243e-10,
+  "scope": "Eight shift-invert modes lifted and independently checked against the original frozen 76032-coordinate Jacobian. A full arbitrary-RHS (I-A) inverse is also checked using the three-step history decomposition and the exact retained-coordinate inverse. The eight nearest-shift modes do not establish largest-modulus coverage or complete reference stability."
+}

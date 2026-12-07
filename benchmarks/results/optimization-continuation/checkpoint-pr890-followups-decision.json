@@ -1,0 +1,33 @@
+{
+  "status": "verified_local_followup",
+  "base": "c1494e56cd4f8888f29141f6c78c55242d836f4e",
+  "head": "f69ab3ac2891ea2a7bd8992ea0c07f91a13ee811",
+  "zero_window_commit": "b7cc496e8782a301186d7b3ed407815d3a194fc2",
+  "branch": "codex/checkpoint-followups-pr890",
+  "target_pr": "https://github.com/team-ocean/veros/pull/890",
+  "local_patch": {
+    "path": "checkpoint-pr890-followups.patch",
+    "sha256": "c5fc29233032ef982ee6a8bd3fa0f24e7d98a26e1962ed22801b4f9ce44bdc07"
+  },
+  "draft": "pr-checkpoint-followups-pr890.md",
+  "terminal_seed_evidence": "checkpoint-terminal-seed-decision-v1.json",
+  "zero_window": {
+    "specification": "checkpoint-zero-window-v1-specification.json",
+    "baseline_log": "checkpoint-zero-window-v1-baseline-guard.log",
+    "baseline_guard": "checkpoint-zero-window-v1-baseline-guard.json",
+    "fixed_log": "checkpoint-zero-window-v1-fixed-guard.log",
+    "fixed_guard": "checkpoint-zero-window-v1-fixed-guard.json",
+    "fixed_pytest_cases_passed": 29,
+    "fixed_native_ocean_cases_deselected": 2
+  },
+  "combined": {
+    "log": "checkpoint-pr890-followups-review-guard.log",
+    "guard": "checkpoint-pr890-followups-review-guard.json",
+    "pytest_cases_passed": 5,
+    "mpi_cpu_ranks": [1, 2, 4]
+  },
+  "guarded_seconds_total_for_both_followups": 138.22,
+  "peak_process_tree_mib": 3687.24,
+  "ocean_simulations": 0,
+  "publication": "local"
+}

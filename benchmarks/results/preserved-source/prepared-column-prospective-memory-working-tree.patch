@@ -1,0 +1,16 @@
+diff --git a/benchmarks/ad_demos/prepared_pair.py b/benchmarks/ad_demos/prepared_pair.py
+index 195dc10c8069acdad3467abcba6ca3f8007646bf..ccf941725e7097a60d8c337895cfef58c9755341 100644
+--- a/benchmarks/ad_demos/prepared_pair.py
++++ b/benchmarks/ad_demos/prepared_pair.py
+@@ -322,7 +322,11 @@ def _solve_column(col, clocks, settings, friction, work, i, guess):
+             )
+         previous = L(out["work"]) if eligible else None
+         if matrix is None:
++            # The forward executable and the Jacobian are both large for many phases.
++            # Only the forward executable is needed after forming the matrix.
++            evaluate_jit.clear_cache()
+             matrix = np.column_stack([residual_product(q, seed) for seed in np.eye(len(q))])
++            residual_product.clear_cache()
+         q = q - np.linalg.solve(matrix, out["residual"])
+     raise ValueError("the physical column did not converge in sixteen iterations")
+ 

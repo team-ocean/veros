@@ -1,0 +1,190 @@
+{
+  "status": "two_interval_heated_quadratic_wind_source_physical_composition_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-decision-v1.json",
+    "sha256": "122605bbb500e29fd3c0565fd7efb419bbf921db6e836629645770270be545a6"
+  },
+  "experiment": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/result.json",
+    "sha256": "7ff371850b2c0e30ea462216b8aab81e5ab4453138b8d58f82fbcec2d1f75b86"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-guard.json",
+    "sha256": "7ea22789d1b7597c023e03d07bd733fd5a9755361c5747235afad18448738b23"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-specification.json",
+    "sha256": "e1d925c64a1bcfeb1d51425a86b66e175f81233532e388c14011479702210407"
+  },
+  "verified": {
+    "intervals": [
+      {
+        "label": "zero-second",
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/zero-second-report.json",
+          "sha256": "51ab522a0f53dcdfa9c817bca9877f22f75982ab00ffe1cf40dec502563c21da"
+        },
+        "mechanical": {
+          "wind_work_J": 0.0,
+          "other_explicit_work_J": -1331805.835557413,
+          "pressure_work_J": -3.815096569766047,
+          "actual_extra_KE_J": -1331809.9662975483,
+          "friction_KE_change_J": -4926528207448.239,
+          "incoming_KE_J": 2.8230269674887944e+16,
+          "final_KE_J": 2.822534314534869e+16,
+          "mechanical_partition_error_J": -0.3156435654617778,
+          "original_component_bound_J": 6268.379076887586,
+          "momentum_increment_maximum_error": 1.0415961644242168e-15,
+          "stored_friction_credit_J": 4926528207448.488,
+          "friction_credit_error_J": 0.24896574020385742,
+          "physical_TKE_change_J": -4795324140280.779,
+          "physical_TKE_initial_J": 978215847728950.9,
+          "physical_TKE_final_J": 973420523588670.1,
+          "dissipated_TKE_J": 7772617356516.125
+        },
+        "audit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/zero-second-audit/result.json",
+          "sha256": "4a5748582b481a2a8e15445ff0f7e9c88c2562e3d87bf5f0e26ab0d9bf588c81"
+        },
+        "audit_specification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/zero-second-audit-specification.json",
+          "sha256": "db76367198567293bbaf2fb77563aaef8388725bc4f3c9bfdefdc33d205076ea"
+        },
+        "mixing_work_J": 1949234991213.1184,
+        "background_limited_columns": 128,
+        "minimum_physical_background": 6.72084247699335e-24,
+        "global_energy_residual_J": 1.766178490379467,
+        "original_global_bound_J": 7610.024179181155
+      },
+      {
+        "label": "wind-first",
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-first-report.json",
+          "sha256": "dea4dba9aad3193676e9b37249c7c975f5cb36d28527366eb890a62e8416b6d7"
+        },
+        "mechanical": {
+          "wind_work_J": 9830400000000.002,
+          "other_explicit_work_J": 786473.5031223155,
+          "pressure_work_J": -0.4239675512403198,
+          "actual_extra_KE_J": 9830400786472.705,
+          "friction_KE_change_J": -4952155923931.346,
+          "incoming_KE_J": 2.8235221830025404e+16,
+          "final_KE_J": 2.8240100074887944e+16,
+          "mechanical_partition_error_J": -0.3774144994345545,
+          "original_component_bound_J": 6271.6614636774975,
+          "momentum_increment_maximum_error": 1.1527620384369335e-15,
+          "stored_friction_credit_J": 4952155923930.575,
+          "friction_credit_error_J": -0.7698674201965332,
+          "physical_TKE_change_J": -4824152271049.44,
+          "physical_TKE_initial_J": 983040000000000.4,
+          "physical_TKE_final_J": 978215847728950.9,
+          "dissipated_TKE_J": 7816093543799.459
+        },
+        "audit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-first-audit/result.json",
+          "sha256": "f1050d251b371c10f024b6ee05c307af8e703ca1406a4d1a5841c6e31104d8a8"
+        },
+        "audit_specification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-first-audit-specification.json",
+          "sha256": "e072add2d5d0e817c239accfc33a731ed81c6508754eac1de699e1a7dc0577ac"
+        },
+        "mixing_work_J": 1960214651180.5625,
+        "background_limited_columns": 0,
+        "minimum_physical_background": 3.5723898533005163e-09,
+        "global_energy_residual_J": -0.947769690502215,
+        "original_global_bound_J": 7612.1262068396145
+      },
+      {
+        "label": "wind-second",
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-second-report.json",
+          "sha256": "5e8dcb3806a92705bc4fb788e8fd80a0182fe1245b15e92d95e56e96a2d434b9"
+        },
+        "mechanical": {
+          "wind_work_J": 9832669295066.475,
+          "other_explicit_work_J": -1334612.703597042,
+          "pressure_work_J": -3.8158048533787494,
+          "actual_extra_KE_J": 9832667960449.924,
+          "friction_KE_change_J": -4929701458752.96,
+          "incoming_KE_J": 2.8240100074887944e+16,
+          "final_KE_J": 2.824500304138964e+16,
+          "mechanical_partition_error_J": -0.03045810520231501,
+          "original_component_bound_J": 6272.745155340822,
+          "momentum_increment_maximum_error": 1.2131984489995685e-15,
+          "stored_friction_credit_J": 4929701458752.427,
+          "friction_credit_error_J": -0.5325336456298828,
+          "physical_TKE_change_J": -4792167788998.203,
+          "physical_TKE_initial_J": 978215847728950.9,
+          "physical_TKE_final_J": 973423679939952.6,
+          "dissipated_TKE_J": 7772630501220.883
+        },
+        "audit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-second-audit/result.json",
+          "sha256": "eeb53d4ca2cd178ca542249ea46182cfa17bc2125e88e9ea815599a1672f86a3"
+        },
+        "audit_specification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-second-audit-specification.json",
+          "sha256": "8044918edbffe9c66c4f0de7b12ebcc998204e6f7e11938ca55cb4d36806ee7c"
+        },
+        "mixing_work_J": 1949238746529.7834,
+        "background_limited_columns": 128,
+        "minimum_physical_background": 6.2878651251101244e-24,
+        "global_energy_residual_J": 0.8074089917473244,
+        "original_global_bound_J": 7612.207319183999
+      }
+    ],
+    "second_interval_effect": {
+      "mixing_work_J": 3755316.6650390625,
+      "friction_credit_J": 3173251303.9384766,
+      "TKE_change_J": 3156351282.576172,
+      "dissipation_J": 13144704.7578125
+    },
+    "marginal_source_allocation_residual_J": -0.060546875,
+    "initial_wind_stage_friction_source_thermodynamics": "Matches the accepted zero-wind first interval within original equation criteria;physical TKE unchanged by adding wind in that interval.",
+    "finite_background": "All128columns limit at second interval,factor0.5558to0.5569;strict nonnegative stores and periodic ownership retained.",
+    "original_criteria": "All original full nonlinearRK45equations,root,moments,source,bank,inventory,conversion,signedboundary,pressure,continuity,freesurfaceand.01Jpointwork pass.",
+    "new_native_intervals": 3,
+    "independent_RK45_audits": 3,
+    "AD_calls": 0
+  },
+  "interpretation": "External wind changes resolved velocity after stored friction credit. Subsequent friction transfer increases by3.17325billionJ;3.75532millionJgoes to extra mixing,13.1447millionJto extra dissipation and3.15635billionJremainsphysicalTKE. This verifies actual two-stage ownership through finite-background limitation without direct windTKEinjection or backgroundrecharge.",
+  "scope": "Two original.87890625sintervals,heated64x2x4EOS2researchfixture,constant123.778995Paamplifiedmechanismstress. No wind derivative,space/time accuracy of the wind effect,representative source/initialization,broaderEOS/global,long-term,inference or adoption claim.",
+  "cost": {
+    "guarded_seconds": 38.21529855101835,
+    "peak_process_tree_MiB": 1668.52734375,
+    "wind_line_cycles": 2,
+    "wind_line_guarded_seconds": 43.39229303202592,
+    "followup_window_start_utc": "2026-11-16T15:49:11+00:00",
+    "recorded_utc": "2026-11-16T16:17:20.394973+00:00",
+    "followup_window_minutes": 28.156582883333332,
+    "window_includes_prior_result_publication_and_PRclosure": true,
+    "combined_pre_gap_active_effort": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "At the retained ten-year global endpoint, do negative-energy regions coincide primarily with stable unfunded vertical-mixing demand or other captured source/sink terms?",
+    "hypothesis": "Stable vertical mixing is the dominant positive debit in regions already without physical TKE;the finite consuming-flux formulation addresses a major native demand there.",
+    "alternative": "Nonlinear/advection terms or other source branches dominate,or the saved capture cannot identify their stage ownership.",
+    "evidence": "Default step3600saved state and immutable archived native source from the accepted TKEadmissibility reconstruction and full long-budget report. Preserve incoming/endpoint history;reconstruct the exact EKE/cabbeling/source flags. No clipped or repaired initial state.",
+    "discriminator": "Partition endpoint negative-energy deficit by actual incoming stability and incoming energy sign. In each group independently sum captured signed native source terms,positive demand and supply,including boundary terms separately. Identify the largest positive debit and its share;this is a snapshot prioritization,not a historical cause or proposed global initialization.",
+    "budget": "30s512MiB,zero native timesteps,roots orAD;one already captured default endpoint. No extra trajectory or policy sweep.",
+    "if_stable_vertical_demand_dominates": "Select one captured stable column and specify a separate positive-initialization/source-limited column experiment before any global implementation. Do not treat negative incoming energy as a valid replacement initial condition.",
+    "otherwise": "Address the identified source ownership/physics or missing stage evidence first;park repeated synthetic fixture extensions.",
+    "stop_rule": "Stop on hash/branch/phase/quadrature mismatch or missing terms;retain original failures and criteria. No global preparation,wind derivative,bank recharge or invented physical supply."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "terminal_CI": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v7.json",
+      "sha256": "2ece5d9b0c3262ec74c7ec5fdc62cd08e9692d18cc770bab33195236668ad20a"
+    },
+    "state": "All16checks pass;open/non-draft/unmerged. Description updated using pr-description skill.",
+    "new_production_increment": "None from this physical composition. Research-only physics needs representative source/initialization and broader closure checks before publication as a supported formulation."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

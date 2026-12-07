@@ -1,0 +1,4861 @@
+{
+  "status": "measured_native_annual",
+  "stage": "native_annual_complete",
+  "ordinary_steps": 360,
+  "timestep_JVP_products": 1080,
+  "checkpoint_sweeps": 0,
+  "control_VJP_products": 0,
+  "responses": [],
+  "reverse": [],
+  "snapshot_bytes": 635532679,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_native_v1.py",
+    "sha256": "9cb5e670198edfdff60614d53835dc01eedf3d08b152e57079a518f7630aa82a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-specification.json",
+    "sha256": "f1efa1681cae23fe76a6c5faab9ad6ee674fe6cb3df6a9f2cad848a064b2a2c4"
+  },
+  "seconds": 213.3086021919953,
+  "device_memory": {
+    "num_allocs": 599783,
+    "bytes_in_use": 133550848,
+    "peak_bytes_in_use": 728904448,
+    "largest_alloc_size": 184733952,
+    "bytes_limit": 5618270208,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 536870912,
+    "pool_bytes": 1071644672,
+    "peak_pool_bytes": 1071644672
+  },
+  "runtime": {
+    "versions": {
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "device_kinds": [
+      "NVIDIA GeForce RTX 3060"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+      "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+    },
+    "source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/prescribed_salt_forcing_kernel.py",
+      "sha256": "7fd469c3e9e7e99f7cbc7a8892c099883630607a69e03aa773f8b2e97d9b3570"
+    },
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    "changed": "Only ice-source assignments; prescribed salt restoring is independent of thermal cooling gate.",
+    "scope": "Process-local research policy. No latent-heat/ice/freshwater reservoir. Heat capacity kinks remain; zero research heat/salt control fields required in this pilot."
+  },
+  "incoming_cast": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/incoming-native-float64.npz",
+    "sha256": "0cd84964394a2b730eb2582a5319bbb9b953a4b8d170f65c1a6da43f4a1a4da8"
+  },
+  "operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/exact-native-pressure-operator.npz",
+    "sha256": "0227009bbf939715f3e1fba40eb545e9b0e65e1ffa3d57b1d4e8cb9e77debdcb"
+  },
+  "settings": {
+    "identifier": "global_4deg",
+    "description": "My global 4 degree setup",
+    "nx": 90,
+    "ny": 40,
+    "nz": 15,
+    "dt_mom": 1800.0,
+    "dt_tracer": 86400.0,
+    "runlen": 0.0,
+    "AB_eps": 0.1,
+    "x_origin": 4.0,
+    "y_origin": -76.0,
+    "pi": 3.141592653589793,
+    "radius": 6370000.0,
+    "degtom": 111177.4733520388,
+    "omega": 7.292123516990375e-05,
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "coord_degree": true,
+    "enable_cyclic_x": true,
+    "enable_partial_cells": false,
+    "eq_of_state_type": 5,
+    "enable_implicit_vert_friction": true,
+    "enable_explicit_vert_friction": false,
+    "enable_hor_friction": true,
+    "enable_hor_diffusion": false,
+    "enable_biharmonic_friction": false,
+    "enable_biharmonic_mixing": false,
+    "enable_hor_friction_cos_scaling": true,
+    "enable_ray_friction": false,
+    "enable_bottom_friction": false,
+    "enable_bottom_friction_var": false,
+    "enable_quadratic_bottom_friction": false,
+    "enable_tempsalt_sources": false,
+    "enable_momentum_sources": false,
+    "enable_superbee_advection": false,
+    "enable_conserve_energy": true,
+    "enable_store_bottom_friction_tke": false,
+    "enable_store_cabbeling_heat": false,
+    "enable_noslip_lateral": false,
+    "enable_streamfunction": true,
+    "A_h": 1758977.8451616622,
+    "K_h": 0.0,
+    "r_ray": 0.0,
+    "r_bot": 0.0,
+    "r_quad_bot": 0.0,
+    "hor_friction_cosPower": 1.0,
+    "A_hbi": 0.0,
+    "K_hbi": 0.0,
+    "biharmonic_friction_cosPower": 0.0,
+    "kappaH_0": 1e-05,
+    "kappaM_0": 0.0,
+    "enable_neutral_diffusion": true,
+    "enable_neutral_nonstable_zero_slope": true,
+    "enable_skew_diffusion": true,
+    "enable_TEM_friction": false,
+    "K_iso_0": 1000.0,
+    "K_iso_steep": 1000.0,
+    "K_gm_0": 0.0,
+    "iso_dslope": 0.004,
+    "iso_slopec": 0.001,
+    "enable_idemix": false,
+    "tau_v": 172800.0,
+    "tau_h": 1296000.0,
+    "gamma": 1.57,
+    "jstar": 5.0,
+    "mu0": 0.3333333333333333,
+    "enable_idemix_hor_diffusion": true,
+    "enable_eke_diss_bottom": false,
+    "enable_eke_diss_surfbot": true,
+    "eke_diss_surfbot_frac": 0.2,
+    "enable_idemix_superbee_advection": true,
+    "enable_idemix_upwind_advection": false,
+    "enable_tke": false,
+    "enable_tke_positive_diffusion": false,
+    "c_k": 0.1,
+    "c_eps": 0.7,
+    "alpha_tke": 30.0,
+    "mxl_min": 1e-08,
+    "kappaM_min": 0.0002,
+    "kappaM_max": 100.0,
+    "tke_mxl_choice": 2,
+    "enable_tke_superbee_advection": true,
+    "enable_tke_upwind_advection": false,
+    "enable_tke_hor_diffusion": false,
+    "K_h_tke": 2000.0,
+    "enable_eke": false,
+    "eke_lmin": 100.0,
+    "eke_c_k": 0.4,
+    "eke_cross": 2.0,
+    "eke_crhin": 1.0,
+    "eke_c_eps": 0.5,
+    "eke_k_max": 10000.0,
+    "alpha_eke": 1.0,
+    "enable_eke_superbee_advection": true,
+    "enable_eke_upwind_advection": false,
+    "enable_eke_isopycnal_diffusion": false,
+    "restart_input_filename": null,
+    "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+    "restart_frequency": 0.0,
+    "kappaH_min": 2e-05,
+    "enable_kappaH_profile": true,
+    "enable_Prandtl_tke": true,
+    "Prandtl_tke0": 10.0
+  },
+  "config": {
+    "setup": "global_4deg",
+    "physics": "fixed",
+    "mode": "study",
+    "steps": 360,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 16,
+    "disk_checkpoints": 0,
+    "device": "gpu",
+    "reverse_backend_optimization_level": 0,
+    "checkpoint_storage": "device",
+    "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu"
+  },
+  "control_names": [
+    "isopycnal_mixing",
+    "vertical_mixing",
+    "wind_mean"
+  ],
+  "wind_pattern": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/wind-pattern.npz",
+    "sha256": "d9cfb5356950a878e49824978ef2a432c5d8ca2c10ddf467f7d6351bc72d1176"
+  },
+  "baseline_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/controlled-baseline-initial.npz",
+    "sha256": "0cd84964394a2b730eb2582a5319bbb9b953a4b8d170f65c1a6da43f4a1a4da8"
+  },
+  "baseline_parameters": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/controlled-baseline-parameters.npz",
+    "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+  },
+  "local_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-decision-v1.json",
+    "sha256": "9c46b98a2a9d341e3101da89da6127575fd6b0dc4aaaa86a6d1a68b749cbfcf0"
+  },
+  "FD_inputs": [
+    {
+      "control": 0,
+      "control_name": "isopycnal_mixing",
+      "epsilon": 3e-06,
+      "sign": 1,
+      "controls": [
+        3e-06,
+        0.0,
+        0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-0-3e-06-1.npz",
+        "sha256": "0cd84964394a2b730eb2582a5319bbb9b953a4b8d170f65c1a6da43f4a1a4da8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-0-3e-06-1.npz",
+        "sha256": "2123f765d9580ca11249393232dbdab499fa9056eba12dcdb15c1380216edeff"
+      }
+    },
+    {
+      "control": 0,
+      "control_name": "isopycnal_mixing",
+      "epsilon": 3e-06,
+      "sign": -1,
+      "controls": [
+        -3e-06,
+        -0.0,
+        -0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-0-3e-06--1.npz",
+        "sha256": "78744aa4a08ab192730decffbc6e172c9fe0860f6f80517f4a820306c3c9e1d8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-0-3e-06--1.npz",
+        "sha256": "e4ee669710fe7f1a6d4fa8c5da47b10298baba58ea28423ece2b55a37030f117"
+      }
+    },
+    {
+      "control": 0,
+      "control_name": "isopycnal_mixing",
+      "epsilon": 1e-06,
+      "sign": 1,
+      "controls": [
+        1e-06,
+        0.0,
+        0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-0-1e-06-1.npz",
+        "sha256": "0cd84964394a2b730eb2582a5319bbb9b953a4b8d170f65c1a6da43f4a1a4da8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-0-1e-06-1.npz",
+        "sha256": "753f1cb8e07a549e6a8b8332dca95ea949b8648b14fc65da9779f67c6db17b0e"
+      }
+    },
+    {
+      "control": 0,
+      "control_name": "isopycnal_mixing",
+      "epsilon": 1e-06,
+      "sign": -1,
+      "controls": [
+        -1e-06,
+        -0.0,
+        -0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-0-1e-06--1.npz",
+        "sha256": "78744aa4a08ab192730decffbc6e172c9fe0860f6f80517f4a820306c3c9e1d8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-0-1e-06--1.npz",
+        "sha256": "c02b63e6dea800ba96ba5bf561431581fc01eb1e98c0a5bbd50e3387e1f35906"
+      }
+    },
+    {
+      "control": 1,
+      "control_name": "vertical_mixing",
+      "epsilon": 3e-06,
+      "sign": 1,
+      "controls": [
+        0.0,
+        3e-06,
+        0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-1-3e-06-1.npz",
+        "sha256": "0cd84964394a2b730eb2582a5319bbb9b953a4b8d170f65c1a6da43f4a1a4da8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-1-3e-06-1.npz",
+        "sha256": "9c4ded70745bf5e66540c10bd549b7e7e664ac953571d6138066f00510634447"
+      }
+    },
+    {
+      "control": 1,
+      "control_name": "vertical_mixing",
+      "epsilon": 3e-06,
+      "sign": -1,
+      "controls": [
+        -0.0,
+        -3e-06,
+        -0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-1-3e-06--1.npz",
+        "sha256": "78744aa4a08ab192730decffbc6e172c9fe0860f6f80517f4a820306c3c9e1d8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-1-3e-06--1.npz",
+        "sha256": "9932b200145884d388dffdc602f4957b47fa8edc5811442f3bab13022cd5e496"
+      }
+    },
+    {
+      "control": 1,
+      "control_name": "vertical_mixing",
+      "epsilon": 1e-06,
+      "sign": 1,
+      "controls": [
+        0.0,
+        1e-06,
+        0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-1-1e-06-1.npz",
+        "sha256": "0cd84964394a2b730eb2582a5319bbb9b953a4b8d170f65c1a6da43f4a1a4da8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-1-1e-06-1.npz",
+        "sha256": "e9c6a64aeda32f14e91ad2fe1f17fbc8fa7dde18c1ca14860d14a407c185f699"
+      }
+    },
+    {
+      "control": 1,
+      "control_name": "vertical_mixing",
+      "epsilon": 1e-06,
+      "sign": -1,
+      "controls": [
+        -0.0,
+        -1e-06,
+        -0.0
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-1-1e-06--1.npz",
+        "sha256": "78744aa4a08ab192730decffbc6e172c9fe0860f6f80517f4a820306c3c9e1d8"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-1-1e-06--1.npz",
+        "sha256": "261b869b3bdc1a6c87a46c855cf82026ff1d631716132c3ccab9107f786de23b"
+      }
+    },
+    {
+      "control": 2,
+      "control_name": "wind_mean",
+      "epsilon": 3e-06,
+      "sign": 1,
+      "controls": [
+        0.0,
+        0.0,
+        3e-06
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-2-3e-06-1.npz",
+        "sha256": "b18dfc29208a4ad9b076782e423fba6cecc6aa892576525f5aafcc59640b64d9"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-2-3e-06-1.npz",
+        "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+      }
+    },
+    {
+      "control": 2,
+      "control_name": "wind_mean",
+      "epsilon": 3e-06,
+      "sign": -1,
+      "controls": [
+        -0.0,
+        -0.0,
+        -3e-06
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-2-3e-06--1.npz",
+        "sha256": "0b104ab5bfbc82299db280756301dbaa46bff879467dc80542e208d7b1fbe039"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-2-3e-06--1.npz",
+        "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+      }
+    },
+    {
+      "control": 2,
+      "control_name": "wind_mean",
+      "epsilon": 1e-06,
+      "sign": 1,
+      "controls": [
+        0.0,
+        0.0,
+        1e-06
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-2-1e-06-1.npz",
+        "sha256": "c45401f47a041d773f20dfe78d6d30095bf8519052922d8f0805fcdee4b6cef2"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-2-1e-06-1.npz",
+        "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+      }
+    },
+    {
+      "control": 2,
+      "control_name": "wind_mean",
+      "epsilon": 1e-06,
+      "sign": -1,
+      "controls": [
+        -0.0,
+        -0.0,
+        -1e-06
+      ],
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-2-1e-06--1.npz",
+        "sha256": "b6dc17c23b8049b8abcc0ea942547cee33d8cfb6b3707a92cf5af6af0954c997"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-2-1e-06--1.npz",
+        "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+      }
+    }
+  ],
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  },
+  "covariance": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/fixed-covariance.npz",
+    "sha256": "00892454820870d2c0990325aacf48060cd8566fa4ba3bd7df90acb1edc6b809"
+  },
+  "linearization_primal_steps": 360,
+  "checkpoints": [
+    {
+      "day": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/checkpoint-1.npz",
+        "sha256": "cab19b067cc346858d0f06150bb2555ffb282aa0b058110efd1aca310cd3476a"
+      }
+    },
+    {
+      "day": 119,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/checkpoint-119.npz",
+        "sha256": "17d23f8a6bc6434b7b762cf70008906298929a1f22ca80c77bc60b71712a5a1c"
+      }
+    },
+    {
+      "day": 120,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/checkpoint-120.npz",
+        "sha256": "a3172e739f74af81c5480c7b5cae482068d6f9267a95d37e812502c496a145c2"
+      }
+    },
+    {
+      "day": 239,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/checkpoint-239.npz",
+        "sha256": "00e4b0e2eb9dee53b9942edb7b2574e2383b4bb00c59964ae47658eb7cf5e03c"
+      }
+    },
+    {
+      "day": 240,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/checkpoint-240.npz",
+        "sha256": "de23e4261d197a397e4ea15a922c749825bfa9dc01b9f9ed799105743b2522c9"
+      }
+    },
+    {
+      "day": 359,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/checkpoint-359.npz",
+        "sha256": "fad4b37cffdbcc868c9efda30a5557b539e5e0419b3feed1c3fa0453e624a3e6"
+      }
+    },
+    {
+      "day": 360,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/checkpoint-360.npz",
+        "sha256": "7e6efd1d8706a9d80c5b2c9e4539ecf4135718a842bb7819982f595f584fae64"
+      }
+    }
+  ],
+  "tangent_boundaries": [
+    {
+      "day": 120,
+      "columns": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/control-columns-120.npz",
+        "sha256": "ffd4e2a1b21b01e46547ad05ce79722c28689cd95b1c077830762f4e15a21ed6"
+      }
+    },
+    {
+      "day": 240,
+      "columns": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/control-columns-240.npz",
+        "sha256": "37f8c3d73e6ab91e7f6fe2ba7cc4d401927dc26be169565922a38d2dcde66ee6"
+      }
+    },
+    {
+      "day": 360,
+      "columns": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/control-columns-360.npz",
+        "sha256": "2cb8000ae89b7e6d83f55cb69206564a37f428075705741bac84ff5019f1c8b1"
+      }
+    }
+  ],
+  "daily_checks": [
+    {
+      "day": 1,
+      "source_checks": {
+        "cooling_cells": 815,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 11,
+        "old_ice_cells": 11,
+        "maximum_heat_source_error_fraction": 0.0002021043052059731,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.477675186869735
+    },
+    {
+      "day": 2,
+      "source_checks": {
+        "cooling_cells": 813,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.0003823949018912683,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.484893957508067
+    },
+    {
+      "day": 3,
+      "source_checks": {
+        "cooling_cells": 807,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.0003402324864328945,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.49185637598303
+    },
+    {
+      "day": 4,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00039706054643110427,
+        "maximum_salt_source_error_fraction": 0.0038390435734268016
+      },
+      "minimum_wet_salinity": 29.49856647711183
+    },
+    {
+      "day": 5,
+      "source_checks": {
+        "cooling_cells": 803,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0003465570856593388,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.505031783522348
+    },
+    {
+      "day": 6,
+      "source_checks": {
+        "cooling_cells": 798,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00021631601477128555,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.51125938591353
+    },
+    {
+      "day": 7,
+      "source_checks": {
+        "cooling_cells": 791,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00044249353670889686,
+        "maximum_salt_source_error_fraction": 0.0038527307250079256
+      },
+      "minimum_wet_salinity": 29.517256092235442
+    },
+    {
+      "day": 8,
+      "source_checks": {
+        "cooling_cells": 786,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00036763094805299324,
+        "maximum_salt_source_error_fraction": 0.007279371784752472
+      },
+      "minimum_wet_salinity": 29.5230285723171
+    },
+    {
+      "day": 9,
+      "source_checks": {
+        "cooling_cells": 784,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.00035932285484113194,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.528583457479563
+    },
+    {
+      "day": 10,
+      "source_checks": {
+        "cooling_cells": 785,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.0003625685358308839,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.533927422968468
+    },
+    {
+      "day": 11,
+      "source_checks": {
+        "cooling_cells": 779,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.00020070681573733796,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.539067253144882
+    },
+    {
+      "day": 12,
+      "source_checks": {
+        "cooling_cells": 778,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.00020138360980143297,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.544009888497403
+    },
+    {
+      "day": 13,
+      "source_checks": {
+        "cooling_cells": 777,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.00038713801089301927,
+        "maximum_salt_source_error_fraction": 0.003888974119048163
+      },
+      "minimum_wet_salinity": 29.54876245426574
+    },
+    {
+      "day": 14,
+      "source_checks": {
+        "cooling_cells": 778,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0003159933394358205,
+        "maximum_salt_source_error_fraction": 0.003885969328085798
+      },
+      "minimum_wet_salinity": 29.55333227097142
+    },
+    {
+      "day": 15,
+      "source_checks": {
+        "cooling_cells": 776,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0002919641703283446,
+        "maximum_salt_source_error_fraction": 0.007223275417564247
+      },
+      "minimum_wet_salinity": 29.557726847616095
+    },
+    {
+      "day": 16,
+      "source_checks": {
+        "cooling_cells": 775,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0005675165423005461,
+        "maximum_salt_source_error_fraction": 0.0019209927115563764
+      },
+      "minimum_wet_salinity": 29.561953858743937
+    },
+    {
+      "day": 17,
+      "source_checks": {
+        "cooling_cells": 775,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.00020483741529285724,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.566021106960534
+    },
+    {
+      "day": 18,
+      "source_checks": {
+        "cooling_cells": 773,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0002989910118220614,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.569936472848163
+    },
+    {
+      "day": 19,
+      "source_checks": {
+        "cooling_cells": 774,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.00039170886555534604,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.573707854506832
+    },
+    {
+      "day": 20,
+      "source_checks": {
+        "cooling_cells": 773,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0003038244752658331,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.577343099175483
+    },
+    {
+      "day": 21,
+      "source_checks": {
+        "cooling_cells": 773,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0002061615879358722,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.580849929541102
+    },
+    {
+      "day": 22,
+      "source_checks": {
+        "cooling_cells": 772,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0004011779734336959,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.58423586742134
+    },
+    {
+      "day": 23,
+      "source_checks": {
+        "cooling_cells": 766,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.00040432021113135915,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.587508157506093
+    },
+    {
+      "day": 24,
+      "source_checks": {
+        "cooling_cells": 762,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.00040746014911125563,
+        "maximum_salt_source_error_fraction": 0.0038135990039773744
+      },
+      "minimum_wet_salinity": 29.590673693765133
+    },
+    {
+      "day": 25,
+      "source_checks": {
+        "cooling_cells": 759,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0004105558768273424,
+        "maximum_salt_source_error_fraction": 0.003468724194659311
+      },
+      "minimum_wet_salinity": 29.593738950974902
+    },
+    {
+      "day": 26,
+      "source_checks": {
+        "cooling_cells": 758,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0004129579983270383,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.596709923593842
+    },
+    {
+      "day": 27,
+      "source_checks": {
+        "cooling_cells": 763,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.00026891884638745414,
+        "maximum_salt_source_error_fraction": 0.00383309540320155
+      },
+      "minimum_wet_salinity": 29.599592073928523
+    },
+    {
+      "day": 28,
+      "source_checks": {
+        "cooling_cells": 767,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0005260781780815752,
+        "maximum_salt_source_error_fraction": 0.003645149108044634
+      },
+      "minimum_wet_salinity": 29.602390291194578
+    },
+    {
+      "day": 29,
+      "source_checks": {
+        "cooling_cells": 769,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0005609237756130189,
+        "maximum_salt_source_error_fraction": 0.003829992648365145
+      },
+      "minimum_wet_salinity": 29.60510886269686
+    },
+    {
+      "day": 30,
+      "source_checks": {
+        "cooling_cells": 775,
+        "capacity_limited_cells": 18,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0004260829927611256,
+        "maximum_salt_source_error_fraction": 0.0038144182657196893
+      },
+      "minimum_wet_salinity": 29.607751457947543
+    },
+    {
+      "day": 31,
+      "source_checks": {
+        "cooling_cells": 780,
+        "capacity_limited_cells": 18,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00022860634096549736,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.610321126122653
+    },
+    {
+      "day": 32,
+      "source_checks": {
+        "cooling_cells": 782,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00020472045696391783,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.612808263570315
+    },
+    {
+      "day": 33,
+      "source_checks": {
+        "cooling_cells": 788,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00042795978769505735,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.615213679250846
+    },
+    {
+      "day": 34,
+      "source_checks": {
+        "cooling_cells": 797,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0005230750990890382,
+        "maximum_salt_source_error_fraction": 0.003888629978697145
+      },
+      "minimum_wet_salinity": 29.61754160050771
+    },
+    {
+      "day": 35,
+      "source_checks": {
+        "cooling_cells": 801,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00017993091076300168,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.619795355468078
+    },
+    {
+      "day": 36,
+      "source_checks": {
+        "cooling_cells": 789,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00019953862321724737,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.62197847753698
+    },
+    {
+      "day": 37,
+      "source_checks": {
+        "cooling_cells": 793,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0004189513525142033,
+        "maximum_salt_source_error_fraction": 0.003887695838850975
+      },
+      "minimum_wet_salinity": 29.624094642084078
+    },
+    {
+      "day": 38,
+      "source_checks": {
+        "cooling_cells": 795,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00041699377241022736,
+        "maximum_salt_source_error_fraction": 0.007277545247176265
+      },
+      "minimum_wet_salinity": 29.626147620444605
+    },
+    {
+      "day": 39,
+      "source_checks": {
+        "cooling_cells": 802,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0004151552857230468,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.628141243047125
+    },
+    {
+      "day": 40,
+      "source_checks": {
+        "cooling_cells": 809,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00041344049377057776,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.630079359298207
+    },
+    {
+      "day": 41,
+      "source_checks": {
+        "cooling_cells": 809,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00020757325383795514,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.6319657951805
+    },
+    {
+      "day": 42,
+      "source_checks": {
+        "cooling_cells": 820,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00020902056542631417,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.63380431008701
+    },
+    {
+      "day": 43,
+      "source_checks": {
+        "cooling_cells": 826,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.000420806807100983,
+        "maximum_salt_source_error_fraction": 0.003889001664122987
+      },
+      "minimum_wet_salinity": 29.635598554228025
+    },
+    {
+      "day": 44,
+      "source_checks": {
+        "cooling_cells": 837,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00042343692090833864,
+        "maximum_salt_source_error_fraction": 0.0038846545873196543
+      },
+      "minimum_wet_salinity": 29.63735202784386
+    },
+    {
+      "day": 45,
+      "source_checks": {
+        "cooling_cells": 844,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00036896683846770177,
+        "maximum_salt_source_error_fraction": 0.007285306364018543
+      },
+      "minimum_wet_salinity": 29.6390680433391
+    },
+    {
+      "day": 46,
+      "source_checks": {
+        "cooling_cells": 858,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00023860404716968792,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.640749691313484
+    },
+    {
+      "day": 47,
+      "source_checks": {
+        "cooling_cells": 861,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00021251994072987685,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.642399811309268
+    },
+    {
+      "day": 48,
+      "source_checks": {
+        "cooling_cells": 880,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00021280744105949166,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.64402096792725
+    },
+    {
+      "day": 49,
+      "source_checks": {
+        "cooling_cells": 888,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00021274078739444796,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.64561543278885
+    },
+    {
+      "day": 50,
+      "source_checks": {
+        "cooling_cells": 909,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0002020409767785263,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.64718517264492
+    },
+    {
+      "day": 51,
+      "source_checks": {
+        "cooling_cells": 930,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00020195793019295576,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.648731843757304
+    },
+    {
+      "day": 52,
+      "source_checks": {
+        "cooling_cells": 941,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00022217278891504188,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.650256792511545
+    },
+    {
+      "day": 53,
+      "source_checks": {
+        "cooling_cells": 958,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0002184480402472087,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.651761062062295
+    },
+    {
+      "day": 54,
+      "source_checks": {
+        "cooling_cells": 968,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00027705858129474243,
+        "maximum_salt_source_error_fraction": 0.003801957150577153
+      },
+      "minimum_wet_salinity": 29.653245404669992
+    },
+    {
+      "day": 55,
+      "source_checks": {
+        "cooling_cells": 977,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00022500968084714006,
+        "maximum_salt_source_error_fraction": 0.003482012024294415
+      },
+      "minimum_wet_salinity": 29.654710299261996
+    },
+    {
+      "day": 56,
+      "source_checks": {
+        "cooling_cells": 986,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0003357266704201768,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.656155973644974
+    },
+    {
+      "day": 57,
+      "source_checks": {
+        "cooling_cells": 993,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0003257994290185921,
+        "maximum_salt_source_error_fraction": 0.003827708389970426
+      },
+      "minimum_wet_salinity": 29.657582430710008
+    },
+    {
+      "day": 58,
+      "source_checks": {
+        "cooling_cells": 1004,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.000398384729609474,
+        "maximum_salt_source_error_fraction": 0.0036468326730281784
+      },
+      "minimum_wet_salinity": 29.658989477907785
+    },
+    {
+      "day": 59,
+      "source_checks": {
+        "cooling_cells": 1025,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00040196064829256317,
+        "maximum_salt_source_error_fraction": 0.0037866820798673605
+      },
+      "minimum_wet_salinity": 29.66037675922941
+    },
+    {
+      "day": 60,
+      "source_checks": {
+        "cooling_cells": 1045,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0003961545600650247,
+        "maximum_salt_source_error_fraction": 0.0038355467299852645
+      },
+      "minimum_wet_salinity": 29.661743788907405
+    },
+    {
+      "day": 61,
+      "source_checks": {
+        "cooling_cells": 1056,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00018897718199614166,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.66308998605072
+    },
+    {
+      "day": 62,
+      "source_checks": {
+        "cooling_cells": 1074,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0001626193250184268,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.66471707899255
+    },
+    {
+      "day": 63,
+      "source_checks": {
+        "cooling_cells": 1087,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00018884553692609458,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.66663073896659
+    },
+    {
+      "day": 64,
+      "source_checks": {
+        "cooling_cells": 1094,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0002090827185986682,
+        "maximum_salt_source_error_fraction": 0.003887159594769386
+      },
+      "minimum_wet_salinity": 29.66882198664656
+    },
+    {
+      "day": 65,
+      "source_checks": {
+        "cooling_cells": 1110,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00017381218697554032,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.67128359819536
+    },
+    {
+      "day": 66,
+      "source_checks": {
+        "cooling_cells": 1128,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.00020913303042458824,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.674007760810383
+    },
+    {
+      "day": 67,
+      "source_checks": {
+        "cooling_cells": 1148,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00020916759369977802,
+        "maximum_salt_source_error_fraction": 0.0038647707876825555
+      },
+      "minimum_wet_salinity": 29.67698591276116
+    },
+    {
+      "day": 68,
+      "source_checks": {
+        "cooling_cells": 1164,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00023741332998928477,
+        "maximum_salt_source_error_fraction": 0.0072102891730406295
+      },
+      "minimum_wet_salinity": 29.680208779477585
+    },
+    {
+      "day": 69,
+      "source_checks": {
+        "cooling_cells": 1200,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00019148155738321393,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.683666418806972
+    },
+    {
+      "day": 70,
+      "source_checks": {
+        "cooling_cells": 1220,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00019501663809015575,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.687348284998787
+    },
+    {
+      "day": 71,
+      "source_checks": {
+        "cooling_cells": 1236,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00019474133814811783,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.691243311250904
+    },
+    {
+      "day": 72,
+      "source_checks": {
+        "cooling_cells": 1252,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00018431047022340294,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.695340008075647
+    },
+    {
+      "day": 73,
+      "source_checks": {
+        "cooling_cells": 1276,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0002092765745755016,
+        "maximum_salt_source_error_fraction": 0.0038964252089271493
+      },
+      "minimum_wet_salinity": 29.699626574557204
+    },
+    {
+      "day": 74,
+      "source_checks": {
+        "cooling_cells": 1291,
+        "capacity_limited_cells": 11,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00022177701144668452,
+        "maximum_salt_source_error_fraction": 0.0038978248544276717
+      },
+      "minimum_wet_salinity": 29.704091019475005
+    },
+    {
+      "day": 75,
+      "source_checks": {
+        "cooling_cells": 1308,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0002146719276000193,
+        "maximum_salt_source_error_fraction": 0.007318608494158847
+      },
+      "minimum_wet_salinity": 29.708721289239094
+    },
+    {
+      "day": 76,
+      "source_checks": {
+        "cooling_cells": 1310,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00022717600011590338,
+        "maximum_salt_source_error_fraction": 0.001954571120530878
+      },
+      "minimum_wet_salinity": 29.713505399627802
+    },
+    {
+      "day": 77,
+      "source_checks": {
+        "cooling_cells": 1328,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00010930845410966536,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.71843156842128
+    },
+    {
+      "day": 78,
+      "source_checks": {
+        "cooling_cells": 1332,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00019434976804353542,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.723488346169113
+    },
+    {
+      "day": 79,
+      "source_checks": {
+        "cooling_cells": 1334,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00011007628027134344,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.72866474250142
+    },
+    {
+      "day": 80,
+      "source_checks": {
+        "cooling_cells": 1340,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00012524207341552503,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.733950345579
+    },
+    {
+      "day": 81,
+      "source_checks": {
+        "cooling_cells": 1347,
+        "capacity_limited_cells": 9,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00021741931809213404,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.73933543247044
+    },
+    {
+      "day": 82,
+      "source_checks": {
+        "cooling_cells": 1356,
+        "capacity_limited_cells": 8,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00021269727660145203,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.744811068438942
+    },
+    {
+      "day": 83,
+      "source_checks": {
+        "cooling_cells": 1361,
+        "capacity_limited_cells": 8,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00020825190129527166,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.750369193318953
+    },
+    {
+      "day": 84,
+      "source_checks": {
+        "cooling_cells": 1364,
+        "capacity_limited_cells": 8,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00038657843685652345,
+        "maximum_salt_source_error_fraction": 0.00381935141295913
+      },
+      "minimum_wet_salinity": 29.75600269336608
+    },
+    {
+      "day": 85,
+      "source_checks": {
+        "cooling_cells": 1370,
+        "capacity_limited_cells": 8,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00036042391858954337,
+        "maximum_salt_source_error_fraction": 0.0034750628082877294
+      },
+      "minimum_wet_salinity": 29.761705457178227
+    },
+    {
+      "day": 86,
+      "source_checks": {
+        "cooling_cells": 1369,
+        "capacity_limited_cells": 8,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0002846980139512372,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.767472414519215
+    },
+    {
+      "day": 87,
+      "source_checks": {
+        "cooling_cells": 1370,
+        "capacity_limited_cells": 7,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0004378989773984537,
+        "maximum_salt_source_error_fraction": 0.0038651065549754247
+      },
+      "minimum_wet_salinity": 29.773299557133427
+    },
+    {
+      "day": 88,
+      "source_checks": {
+        "cooling_cells": 1373,
+        "capacity_limited_cells": 7,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0004775526571918677,
+        "maximum_salt_source_error_fraction": 0.0036121216200930054
+      },
+      "minimum_wet_salinity": 29.779183940927442
+    },
+    {
+      "day": 89,
+      "source_checks": {
+        "cooling_cells": 1372,
+        "capacity_limited_cells": 6,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00032832386752739226,
+        "maximum_salt_source_error_fraction": 0.003865910276167049
+      },
+      "minimum_wet_salinity": 29.785123669213053
+    },
+    {
+      "day": 90,
+      "source_checks": {
+        "cooling_cells": 1373,
+        "capacity_limited_cells": 6,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0003569488754026704,
+        "maximum_salt_source_error_fraction": 0.003798117698638856
+      },
+      "minimum_wet_salinity": 29.791117857056594
+    },
+    {
+      "day": 91,
+      "source_checks": {
+        "cooling_cells": 1373,
+        "capacity_limited_cells": 6,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00016470741673304788,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.797166577156045
+    },
+    {
+      "day": 92,
+      "source_checks": {
+        "cooling_cells": 1369,
+        "capacity_limited_cells": 6,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00018326050205728017,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.802967694141433
+    },
+    {
+      "day": 93,
+      "source_checks": {
+        "cooling_cells": 1368,
+        "capacity_limited_cells": 4,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00019266629168428423,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.80849808754402
+    },
+    {
+      "day": 94,
+      "source_checks": {
+        "cooling_cells": 1369,
+        "capacity_limited_cells": 4,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00030894266904343587,
+        "maximum_salt_source_error_fraction": 0.0038450555988369223
+      },
+      "minimum_wet_salinity": 29.81376320948362
+    },
+    {
+      "day": 95,
+      "source_checks": {
+        "cooling_cells": 1375,
+        "capacity_limited_cells": 4,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00019095869974129683,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.81876563802214
+    },
+    {
+      "day": 96,
+      "source_checks": {
+        "cooling_cells": 1376,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00018680040147231735,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.823509281425768
+    },
+    {
+      "day": 97,
+      "source_checks": {
+        "cooling_cells": 1377,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00022136603261218197,
+        "maximum_salt_source_error_fraction": 0.003896021631608505
+      },
+      "minimum_wet_salinity": 29.827999722704988
+    },
+    {
+      "day": 98,
+      "source_checks": {
+        "cooling_cells": 1373,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00026112951795432345,
+        "maximum_salt_source_error_fraction": 0.007157915228232515
+      },
+      "minimum_wet_salinity": 29.8322441893204
+    },
+    {
+      "day": 99,
+      "source_checks": {
+        "cooling_cells": 1376,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0002019949273936905,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.836251494340377
+    },
+    {
+      "day": 100,
+      "source_checks": {
+        "cooling_cells": 1368,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0001953195872239652,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.84003193979248
+    },
+    {
+      "day": 101,
+      "source_checks": {
+        "cooling_cells": 1361,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021587870364891284,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.843597181034205
+    },
+    {
+      "day": 102,
+      "source_checks": {
+        "cooling_cells": 1354,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002095871902945107,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.846960055457235
+    },
+    {
+      "day": 103,
+      "source_checks": {
+        "cooling_cells": 1353,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021660659571778166,
+        "maximum_salt_source_error_fraction": 0.003903176964915634
+      },
+      "minimum_wet_salinity": 29.850134379794692
+    },
+    {
+      "day": 104,
+      "source_checks": {
+        "cooling_cells": 1354,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.000431847958411496,
+        "maximum_salt_source_error_fraction": 0.0038748506441503463
+      },
+      "minimum_wet_salinity": 29.85313472111956
+    },
+    {
+      "day": 105,
+      "source_checks": {
+        "cooling_cells": 1351,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021754455692570032,
+        "maximum_salt_source_error_fraction": 0.007237284011617507
+      },
+      "minimum_wet_salinity": 29.855976147365816
+    },
+    {
+      "day": 106,
+      "source_checks": {
+        "cooling_cells": 1348,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00046605947508956546,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.858673963814805
+    },
+    {
+      "day": 107,
+      "source_checks": {
+        "cooling_cells": 1350,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021688817700555855,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.861243442435885
+    },
+    {
+      "day": 108,
+      "source_checks": {
+        "cooling_cells": 1347,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021383646209134914,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.863699551227622
+    },
+    {
+      "day": 109,
+      "source_checks": {
+        "cooling_cells": 1349,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00020562284752363445,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.866056690753584
+    },
+    {
+      "day": 110,
+      "source_checks": {
+        "cooling_cells": 1346,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00020803792176631833,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.868328444893546
+    },
+    {
+      "day": 111,
+      "source_checks": {
+        "cooling_cells": 1347,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00020653493707454667,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.8705273524332
+    },
+    {
+      "day": 112,
+      "source_checks": {
+        "cooling_cells": 1354,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002204560633114916,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.872664705501567
+    },
+    {
+      "day": 113,
+      "source_checks": {
+        "cooling_cells": 1360,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021637795704453636,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.87475038005247
+    },
+    {
+      "day": 114,
+      "source_checks": {
+        "cooling_cells": 1361,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004031258304800531,
+        "maximum_salt_source_error_fraction": 0.003809780624651195
+      },
+      "minimum_wet_salinity": 29.87679270260373
+    },
+    {
+      "day": 115,
+      "source_checks": {
+        "cooling_cells": 1366,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0003899252261155764,
+        "maximum_salt_source_error_fraction": 0.0034701986722612873
+      },
+      "minimum_wet_salinity": 29.87879835633186
+    },
+    {
+      "day": 116,
+      "source_checks": {
+        "cooling_cells": 1367,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00043121105448466735,
+        "maximum_salt_source_error_fraction": 0.00202342624914521
+      },
+      "minimum_wet_salinity": 29.880772328415325
+    },
+    {
+      "day": 117,
+      "source_checks": {
+        "cooling_cells": 1374,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.000419592419396775,
+        "maximum_salt_source_error_fraction": 0.003844218752943013
+      },
+      "minimum_wet_salinity": 29.88271789927421
+    },
+    {
+      "day": 118,
+      "source_checks": {
+        "cooling_cells": 1373,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004032092583538246,
+        "maximum_salt_source_error_fraction": 0.0036542015287435517
+      },
+      "minimum_wet_salinity": 29.884636673118287
+    },
+    {
+      "day": 119,
+      "source_checks": {
+        "cooling_cells": 1375,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00035833667986375384,
+        "maximum_salt_source_error_fraction": 0.003821919604145753
+      },
+      "minimum_wet_salinity": 29.886528648036876
+    },
+    {
+      "day": 120,
+      "source_checks": {
+        "cooling_cells": 1375,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004249656764386544,
+        "maximum_salt_source_error_fraction": 0.0037854904625218865
+      },
+      "minimum_wet_salinity": 29.888392322786196
+    },
+    {
+      "day": 121,
+      "source_checks": {
+        "cooling_cells": 1378,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002168480562324422,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.89022483648921
+    },
+    {
+      "day": 122,
+      "source_checks": {
+        "cooling_cells": 1382,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021772610255218157,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.89203926117596
+    },
+    {
+      "day": 123,
+      "source_checks": {
+        "cooling_cells": 1384,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021938838733908279,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.8938426596637
+    },
+    {
+      "day": 124,
+      "source_checks": {
+        "cooling_cells": 1389,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00034905224612457355,
+        "maximum_salt_source_error_fraction": 0.0038172175322043317
+      },
+      "minimum_wet_salinity": 29.895632423566976
+    },
+    {
+      "day": 125,
+      "source_checks": {
+        "cooling_cells": 1396,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00022041330804033316,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.897405949104392
+    },
+    {
+      "day": 126,
+      "source_checks": {
+        "cooling_cells": 1399,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021631882447158842,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.899160015389892
+    },
+    {
+      "day": 127,
+      "source_checks": {
+        "cooling_cells": 1400,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0003860117988747274,
+        "maximum_salt_source_error_fraction": 0.0038863109248569653
+      },
+      "minimum_wet_salinity": 29.900890672543795
+    },
+    {
+      "day": 128,
+      "source_checks": {
+        "cooling_cells": 1400,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00039836369021945504,
+        "maximum_salt_source_error_fraction": 0.007234882210557539
+      },
+      "minimum_wet_salinity": 29.902593365000776
+    },
+    {
+      "day": 129,
+      "source_checks": {
+        "cooling_cells": 1404,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021666193723531897,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.90426306479443
+    },
+    {
+      "day": 130,
+      "source_checks": {
+        "cooling_cells": 1410,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002195327925421112,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.905894410861567
+    },
+    {
+      "day": 131,
+      "source_checks": {
+        "cooling_cells": 1418,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002172008656093955,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.907481853193755
+    },
+    {
+      "day": 132,
+      "source_checks": {
+        "cooling_cells": 1420,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021928125906521372,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.90901979878364
+    },
+    {
+      "day": 133,
+      "source_checks": {
+        "cooling_cells": 1423,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002973825072495673,
+        "maximum_salt_source_error_fraction": 0.003883092457682408
+      },
+      "minimum_wet_salinity": 29.910502756297223
+    },
+    {
+      "day": 134,
+      "source_checks": {
+        "cooling_cells": 1427,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00043244139852545525,
+        "maximum_salt_source_error_fraction": 0.003885604161631891
+      },
+      "minimum_wet_salinity": 29.91192547653106
+    },
+    {
+      "day": 135,
+      "source_checks": {
+        "cooling_cells": 1432,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004417516337941744,
+        "maximum_salt_source_error_fraction": 0.007263415281894991
+      },
+      "minimum_wet_salinity": 29.913283085867103
+    },
+    {
+      "day": 136,
+      "source_checks": {
+        "cooling_cells": 1436,
+        "capacity_limited_cells": 3,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004266983450305363,
+        "maximum_salt_source_error_fraction": 0.001961714284066965
+      },
+      "minimum_wet_salinity": 29.91457121012667
+    },
+    {
+      "day": 137,
+      "source_checks": {
+        "cooling_cells": 1436,
+        "capacity_limited_cells": 4,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00022134617821753256,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.91578608644562
+    },
+    {
+      "day": 138,
+      "source_checks": {
+        "cooling_cells": 1438,
+        "capacity_limited_cells": 4,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00020728859094750135,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.916924661044057
+    },
+    {
+      "day": 139,
+      "source_checks": {
+        "cooling_cells": 1446,
+        "capacity_limited_cells": 5,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00020460254672400474,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.917984671043044
+    },
+    {
+      "day": 140,
+      "source_checks": {
+        "cooling_cells": 1448,
+        "capacity_limited_cells": 5,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00021432477834813218,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.918964708787883
+    },
+    {
+      "day": 141,
+      "source_checks": {
+        "cooling_cells": 1456,
+        "capacity_limited_cells": 5,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00020916465493653477,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.919864267469716
+    },
+    {
+      "day": 142,
+      "source_checks": {
+        "cooling_cells": 1460,
+        "capacity_limited_cells": 6,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00021458225930911398,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.92068376719339
+    },
+    {
+      "day": 143,
+      "source_checks": {
+        "cooling_cells": 1463,
+        "capacity_limited_cells": 7,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00022164830339893376,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.921424561016767
+    },
+    {
+      "day": 144,
+      "source_checks": {
+        "cooling_cells": 1467,
+        "capacity_limited_cells": 8,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0004395652739414737,
+        "maximum_salt_source_error_fraction": 0.0038110344582382278
+      },
+      "minimum_wet_salinity": 29.922088920879716
+    },
+    {
+      "day": 145,
+      "source_checks": {
+        "cooling_cells": 1468,
+        "capacity_limited_cells": 9,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0004490542578652575,
+        "maximum_salt_source_error_fraction": 0.003479200712829974
+      },
+      "minimum_wet_salinity": 29.92268000374552
+    },
+    {
+      "day": 146,
+      "source_checks": {
+        "cooling_cells": 1470,
+        "capacity_limited_cells": 9,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.000443539612873676,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.923201798685326
+    },
+    {
+      "day": 147,
+      "source_checks": {
+        "cooling_cells": 1471,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0006587918517764415,
+        "maximum_salt_source_error_fraction": 0.0038197646226473003
+      },
+      "minimum_wet_salinity": 29.92365905603986
+    },
+    {
+      "day": 148,
+      "source_checks": {
+        "cooling_cells": 1471,
+        "capacity_limited_cells": 11,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0003855234129312974,
+        "maximum_salt_source_error_fraction": 0.0036372920815362737
+      },
+      "minimum_wet_salinity": 29.924057200182165
+    },
+    {
+      "day": 149,
+      "source_checks": {
+        "cooling_cells": 1476,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00037540528675328864,
+        "maximum_salt_source_error_fraction": 0.0037887394930631703
+      },
+      "minimum_wet_salinity": 29.924402227771157
+    },
+    {
+      "day": 150,
+      "source_checks": {
+        "cooling_cells": 1478,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0006472455570035491,
+        "maximum_salt_source_error_fraction": 0.003785147708054323
+      },
+      "minimum_wet_salinity": 29.924700593717382
+    },
+    {
+      "day": 151,
+      "source_checks": {
+        "cooling_cells": 1479,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0002070757925500028,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.924959087370386
+    },
+    {
+      "day": 152,
+      "source_checks": {
+        "cooling_cells": 1480,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00021250461215984674,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.925197744665226
+    },
+    {
+      "day": 153,
+      "source_checks": {
+        "cooling_cells": 1483,
+        "capacity_limited_cells": 18,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.00020947555754506595,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.925409683148704
+    },
+    {
+      "day": 154,
+      "source_checks": {
+        "cooling_cells": 1481,
+        "capacity_limited_cells": 19,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.0002196522046705969,
+        "maximum_salt_source_error_fraction": 0.0038959915075492237
+      },
+      "minimum_wet_salinity": 29.925597101518818
+    },
+    {
+      "day": 155,
+      "source_checks": {
+        "cooling_cells": 1487,
+        "capacity_limited_cells": 21,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.00021694396438140667,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.925761367752656
+    },
+    {
+      "day": 156,
+      "source_checks": {
+        "cooling_cells": 1488,
+        "capacity_limited_cells": 24,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.0001984456553280851,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.925903658961936
+    },
+    {
+      "day": 157,
+      "source_checks": {
+        "cooling_cells": 1487,
+        "capacity_limited_cells": 25,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.00037510906579647996,
+        "maximum_salt_source_error_fraction": 0.0038910235535110824
+      },
+      "minimum_wet_salinity": 29.926025188459835
+    },
+    {
+      "day": 158,
+      "source_checks": {
+        "cooling_cells": 1492,
+        "capacity_limited_cells": 24,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.0003335998001955093,
+        "maximum_salt_source_error_fraction": 0.007308132582687269
+      },
+      "minimum_wet_salinity": 29.92612720400684
+    },
+    {
+      "day": 159,
+      "source_checks": {
+        "cooling_cells": 1495,
+        "capacity_limited_cells": 24,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.00019642882605000445,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.9262109808409
+    },
+    {
+      "day": 160,
+      "source_checks": {
+        "cooling_cells": 1496,
+        "capacity_limited_cells": 24,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.00019510109744248885,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926277814320443
+    },
+    {
+      "day": 161,
+      "source_checks": {
+        "cooling_cells": 1496,
+        "capacity_limited_cells": 26,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.00019297577876875214,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926329010300602
+    },
+    {
+      "day": 162,
+      "source_checks": {
+        "cooling_cells": 1498,
+        "capacity_limited_cells": 27,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.0001912146980965114,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926365873283014
+    },
+    {
+      "day": 163,
+      "source_checks": {
+        "cooling_cells": 1492,
+        "capacity_limited_cells": 29,
+        "empty_capacity_cells": 10,
+        "old_ice_cells": 10,
+        "maximum_heat_source_error_fraction": 0.00025720731919801846,
+        "maximum_salt_source_error_fraction": 0.0038872670153165634
+      },
+      "minimum_wet_salinity": 29.9263896925801
+    },
+    {
+      "day": 164,
+      "source_checks": {
+        "cooling_cells": 1491,
+        "capacity_limited_cells": 29,
+        "empty_capacity_cells": 12,
+        "old_ice_cells": 12,
+        "maximum_heat_source_error_fraction": 0.000328739240071371,
+        "maximum_salt_source_error_fraction": 0.003899698170343541
+      },
+      "minimum_wet_salinity": 29.926401726790477
+    },
+    {
+      "day": 165,
+      "source_checks": {
+        "cooling_cells": 1494,
+        "capacity_limited_cells": 28,
+        "empty_capacity_cells": 12,
+        "old_ice_cells": 12,
+        "maximum_heat_source_error_fraction": 0.0003116248409508943,
+        "maximum_salt_source_error_fraction": 0.007319876217593792
+      },
+      "minimum_wet_salinity": 29.926403186942476
+    },
+    {
+      "day": 166,
+      "source_checks": {
+        "cooling_cells": 1491,
+        "capacity_limited_cells": 29,
+        "empty_capacity_cells": 12,
+        "old_ice_cells": 12,
+        "maximum_heat_source_error_fraction": 0.00031419929772875656,
+        "maximum_salt_source_error_fraction": 0.001955506447928484
+      },
+      "minimum_wet_salinity": 29.926395218714873
+    },
+    {
+      "day": 167,
+      "source_checks": {
+        "cooling_cells": 1489,
+        "capacity_limited_cells": 31,
+        "empty_capacity_cells": 14,
+        "old_ice_cells": 14,
+        "maximum_heat_source_error_fraction": 0.00019911274783856347,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926378884185695
+    },
+    {
+      "day": 168,
+      "source_checks": {
+        "cooling_cells": 1485,
+        "capacity_limited_cells": 29,
+        "empty_capacity_cells": 13,
+        "old_ice_cells": 13,
+        "maximum_heat_source_error_fraction": 0.00021731840374152408,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926355143589475
+    },
+    {
+      "day": 169,
+      "source_checks": {
+        "cooling_cells": 1482,
+        "capacity_limited_cells": 29,
+        "empty_capacity_cells": 13,
+        "old_ice_cells": 13,
+        "maximum_heat_source_error_fraction": 0.00021074612623870289,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.92632483758032
+    },
+    {
+      "day": 170,
+      "source_checks": {
+        "cooling_cells": 1486,
+        "capacity_limited_cells": 31,
+        "empty_capacity_cells": 12,
+        "old_ice_cells": 12,
+        "maximum_heat_source_error_fraction": 0.0001799254860771704,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926288670501975
+    },
+    {
+      "day": 171,
+      "source_checks": {
+        "cooling_cells": 1485,
+        "capacity_limited_cells": 32,
+        "empty_capacity_cells": 14,
+        "old_ice_cells": 14,
+        "maximum_heat_source_error_fraction": 0.00021017045725634355,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.92624719515691
+    },
+    {
+      "day": 172,
+      "source_checks": {
+        "cooling_cells": 1488,
+        "capacity_limited_cells": 34,
+        "empty_capacity_cells": 15,
+        "old_ice_cells": 15,
+        "maximum_heat_source_error_fraction": 0.0001929378678959295,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926200799543892
+    },
+    {
+      "day": 173,
+      "source_checks": {
+        "cooling_cells": 1484,
+        "capacity_limited_cells": 35,
+        "empty_capacity_cells": 16,
+        "old_ice_cells": 16,
+        "maximum_heat_source_error_fraction": 0.00021117722443146877,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.926149695998543
+    },
+    {
+      "day": 174,
+      "source_checks": {
+        "cooling_cells": 1482,
+        "capacity_limited_cells": 36,
+        "empty_capacity_cells": 17,
+        "old_ice_cells": 17,
+        "maximum_heat_source_error_fraction": 0.0004309177288606638,
+        "maximum_salt_source_error_fraction": 0.0038438528762034132
+      },
+      "minimum_wet_salinity": 29.926093913124777
+    },
+    {
+      "day": 175,
+      "source_checks": {
+        "cooling_cells": 1480,
+        "capacity_limited_cells": 35,
+        "empty_capacity_cells": 16,
+        "old_ice_cells": 16,
+        "maximum_heat_source_error_fraction": 0.0002764184546962103,
+        "maximum_salt_source_error_fraction": 0.0034820077383887447
+      },
+      "minimum_wet_salinity": 29.92603329084704
+    },
+    {
+      "day": 176,
+      "source_checks": {
+        "cooling_cells": 1478,
+        "capacity_limited_cells": 36,
+        "empty_capacity_cells": 17,
+        "old_ice_cells": 17,
+        "maximum_heat_source_error_fraction": 0.0004217013692716252,
+        "maximum_salt_source_error_fraction": 0.002092952083603617
+      },
+      "minimum_wet_salinity": 29.925967478846268
+    },
+    {
+      "day": 177,
+      "source_checks": {
+        "cooling_cells": 1475,
+        "capacity_limited_cells": 39,
+        "empty_capacity_cells": 17,
+        "old_ice_cells": 17,
+        "maximum_heat_source_error_fraction": 0.00031967618051392815,
+        "maximum_salt_source_error_fraction": 0.0038609412084617827
+      },
+      "minimum_wet_salinity": 29.925895938566892
+    },
+    {
+      "day": 178,
+      "source_checks": {
+        "cooling_cells": 1476,
+        "capacity_limited_cells": 40,
+        "empty_capacity_cells": 18,
+        "old_ice_cells": 18,
+        "maximum_heat_source_error_fraction": 0.0006176614304041708,
+        "maximum_salt_source_error_fraction": 0.003694895813566399
+      },
+      "minimum_wet_salinity": 29.925817948900942
+    },
+    {
+      "day": 179,
+      "source_checks": {
+        "cooling_cells": 1474,
+        "capacity_limited_cells": 42,
+        "empty_capacity_cells": 18,
+        "old_ice_cells": 18,
+        "maximum_heat_source_error_fraction": 0.0003865665673772578,
+        "maximum_salt_source_error_fraction": 0.00384499554070677
+      },
+      "minimum_wet_salinity": 29.925732615568894
+    },
+    {
+      "day": 180,
+      "source_checks": {
+        "cooling_cells": 1465,
+        "capacity_limited_cells": 45,
+        "empty_capacity_cells": 18,
+        "old_ice_cells": 18,
+        "maximum_heat_source_error_fraction": 0.000402970744138034,
+        "maximum_salt_source_error_fraction": 0.0037953896554841823
+      },
+      "minimum_wet_salinity": 29.92563888412915
+    },
+    {
+      "day": 181,
+      "source_checks": {
+        "cooling_cells": 1461,
+        "capacity_limited_cells": 44,
+        "empty_capacity_cells": 18,
+        "old_ice_cells": 18,
+        "maximum_heat_source_error_fraction": 0.00020720520416614324,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.92553555645963
+    },
+    {
+      "day": 182,
+      "source_checks": {
+        "cooling_cells": 1459,
+        "capacity_limited_cells": 49,
+        "empty_capacity_cells": 20,
+        "old_ice_cells": 20,
+        "maximum_heat_source_error_fraction": 0.00021007488716562764,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.925216530387914
+    },
+    {
+      "day": 183,
+      "source_checks": {
+        "cooling_cells": 1454,
+        "capacity_limited_cells": 53,
+        "empty_capacity_cells": 23,
+        "old_ice_cells": 23,
+        "maximum_heat_source_error_fraction": 0.0002206308460835316,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.924697543060862
+    },
+    {
+      "day": 184,
+      "source_checks": {
+        "cooling_cells": 1457,
+        "capacity_limited_cells": 53,
+        "empty_capacity_cells": 25,
+        "old_ice_cells": 25,
+        "maximum_heat_source_error_fraction": 0.00021465918019911026,
+        "maximum_salt_source_error_fraction": 0.00387823878553936
+      },
+      "minimum_wet_salinity": 29.923986769739304
+    },
+    {
+      "day": 185,
+      "source_checks": {
+        "cooling_cells": 1454,
+        "capacity_limited_cells": 55,
+        "empty_capacity_cells": 25,
+        "old_ice_cells": 25,
+        "maximum_heat_source_error_fraction": 0.0002130849929976165,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.923092791343212
+    },
+    {
+      "day": 186,
+      "source_checks": {
+        "cooling_cells": 1450,
+        "capacity_limited_cells": 55,
+        "empty_capacity_cells": 25,
+        "old_ice_cells": 25,
+        "maximum_heat_source_error_fraction": 0.0002077590286105612,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.922023856948083
+    },
+    {
+      "day": 187,
+      "source_checks": {
+        "cooling_cells": 1448,
+        "capacity_limited_cells": 57,
+        "empty_capacity_cells": 26,
+        "old_ice_cells": 26,
+        "maximum_heat_source_error_fraction": 0.0003318410243518297,
+        "maximum_salt_source_error_fraction": 0.003876974238792943
+      },
+      "minimum_wet_salinity": 29.920787772691575
+    },
+    {
+      "day": 188,
+      "source_checks": {
+        "cooling_cells": 1444,
+        "capacity_limited_cells": 58,
+        "empty_capacity_cells": 26,
+        "old_ice_cells": 26,
+        "maximum_heat_source_error_fraction": 0.00021794519241267711,
+        "maximum_salt_source_error_fraction": 0.007271510302136571
+      },
+      "minimum_wet_salinity": 29.919391892885486
+    },
+    {
+      "day": 189,
+      "source_checks": {
+        "cooling_cells": 1442,
+        "capacity_limited_cells": 59,
+        "empty_capacity_cells": 26,
+        "old_ice_cells": 26,
+        "maximum_heat_source_error_fraction": 0.00019668670858920866,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.917843118776307
+    },
+    {
+      "day": 190,
+      "source_checks": {
+        "cooling_cells": 1438,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00021474523256316994,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.91614789987701
+    },
+    {
+      "day": 191,
+      "source_checks": {
+        "cooling_cells": 1434,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00021322623296725617,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.914312238940145
+    },
+    {
+      "day": 192,
+      "source_checks": {
+        "cooling_cells": 1427,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00021188778779306438,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.912341701032375
+    },
+    {
+      "day": 193,
+      "source_checks": {
+        "cooling_cells": 1425,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.0003392911645546738,
+        "maximum_salt_source_error_fraction": 0.0038848290010266282
+      },
+      "minimum_wet_salinity": 29.910241426983173
+    },
+    {
+      "day": 194,
+      "source_checks": {
+        "cooling_cells": 1422,
+        "capacity_limited_cells": 62,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.0004149717504474203,
+        "maximum_salt_source_error_fraction": 0.0038933567713636476
+      },
+      "minimum_wet_salinity": 29.90801615135923
+    },
+    {
+      "day": 195,
+      "source_checks": {
+        "cooling_cells": 1419,
+        "capacity_limited_cells": 62,
+        "empty_capacity_cells": 29,
+        "old_ice_cells": 29,
+        "maximum_heat_source_error_fraction": 0.00030313579421334223,
+        "maximum_salt_source_error_fraction": 0.0073697236192877035
+      },
+      "minimum_wet_salinity": 29.905670224988047
+    },
+    {
+      "day": 196,
+      "source_checks": {
+        "cooling_cells": 1412,
+        "capacity_limited_cells": 63,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.0003785584960499686,
+        "maximum_salt_source_error_fraction": 0.001979104004130327
+      },
+      "minimum_wet_salinity": 29.903207641922833
+    },
+    {
+      "day": 197,
+      "source_checks": {
+        "cooling_cells": 1409,
+        "capacity_limited_cells": 64,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00020785629116758445,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.900632070609657
+    },
+    {
+      "day": 198,
+      "source_checks": {
+        "cooling_cells": 1403,
+        "capacity_limited_cells": 65,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.0002117906605372823,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.89794688889111
+    },
+    {
+      "day": 199,
+      "source_checks": {
+        "cooling_cells": 1399,
+        "capacity_limited_cells": 67,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00021362499688168212,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.895155222360746
+    },
+    {
+      "day": 200,
+      "source_checks": {
+        "cooling_cells": 1395,
+        "capacity_limited_cells": 67,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00021538536553293043,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.89225998547277
+    },
+    {
+      "day": 201,
+      "source_checks": {
+        "cooling_cells": 1390,
+        "capacity_limited_cells": 66,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00018393557242374795,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.889263924713905
+    },
+    {
+      "day": 202,
+      "source_checks": {
+        "cooling_cells": 1384,
+        "capacity_limited_cells": 69,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00022064927999931468,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.88616966306206
+    },
+    {
+      "day": 203,
+      "source_checks": {
+        "cooling_cells": 1378,
+        "capacity_limited_cells": 68,
+        "empty_capacity_cells": 29,
+        "old_ice_cells": 29,
+        "maximum_heat_source_error_fraction": 0.00014932936949760327,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.882979744890378
+    },
+    {
+      "day": 204,
+      "source_checks": {
+        "cooling_cells": 1369,
+        "capacity_limited_cells": 69,
+        "empty_capacity_cells": 30,
+        "old_ice_cells": 30,
+        "maximum_heat_source_error_fraction": 0.0003876390377860106,
+        "maximum_salt_source_error_fraction": 0.0038292153312527505
+      },
+      "minimum_wet_salinity": 29.879696680428864
+    },
+    {
+      "day": 205,
+      "source_checks": {
+        "cooling_cells": 1358,
+        "capacity_limited_cells": 69,
+        "empty_capacity_cells": 30,
+        "old_ice_cells": 30,
+        "maximum_heat_source_error_fraction": 0.0004285514053035675,
+        "maximum_salt_source_error_fraction": 0.0034834839945867262
+      },
+      "minimum_wet_salinity": 29.876322988868907
+    },
+    {
+      "day": 206,
+      "source_checks": {
+        "cooling_cells": 1346,
+        "capacity_limited_cells": 70,
+        "empty_capacity_cells": 30,
+        "old_ice_cells": 30,
+        "maximum_heat_source_error_fraction": 0.0002888681928769604,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.87286123919134
+    },
+    {
+      "day": 207,
+      "source_checks": {
+        "cooling_cells": 1343,
+        "capacity_limited_cells": 68,
+        "empty_capacity_cells": 30,
+        "old_ice_cells": 30,
+        "maximum_heat_source_error_fraction": 0.0002968566104865778,
+        "maximum_salt_source_error_fraction": 0.0038542242417666985
+      },
+      "minimum_wet_salinity": 29.869314087816324
+    },
+    {
+      "day": 208,
+      "source_checks": {
+        "cooling_cells": 1336,
+        "capacity_limited_cells": 65,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00030787676832860956,
+        "maximum_salt_source_error_fraction": 0.0036506550746002097
+      },
+      "minimum_wet_salinity": 29.865684312214178
+    },
+    {
+      "day": 209,
+      "source_checks": {
+        "cooling_cells": 1330,
+        "capacity_limited_cells": 65,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.0004015227421013597,
+        "maximum_salt_source_error_fraction": 0.0037827019207341663
+      },
+      "minimum_wet_salinity": 29.86197483968021
+    },
+    {
+      "day": 210,
+      "source_checks": {
+        "cooling_cells": 1320,
+        "capacity_limited_cells": 64,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00048053817999349507,
+        "maximum_salt_source_error_fraction": 0.003777487627131076
+      },
+      "minimum_wet_salinity": 29.858188770563217
+    },
+    {
+      "day": 211,
+      "source_checks": {
+        "cooling_cells": 1311,
+        "capacity_limited_cells": 62,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.0001749384189183276,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.854329395345587
+    },
+    {
+      "day": 212,
+      "source_checks": {
+        "cooling_cells": 1303,
+        "capacity_limited_cells": 62,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.0001463985146246803,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.850687417833267
+    },
+    {
+      "day": 213,
+      "source_checks": {
+        "cooling_cells": 1293,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00014995946511794437,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.84724001924739
+    },
+    {
+      "day": 214,
+      "source_checks": {
+        "cooling_cells": 1290,
+        "capacity_limited_cells": 59,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00032962015729897694,
+        "maximum_salt_source_error_fraction": 0.003917785533622624
+      },
+      "minimum_wet_salinity": 29.843980587989737
+    },
+    {
+      "day": 215,
+      "source_checks": {
+        "cooling_cells": 1278,
+        "capacity_limited_cells": 59,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00010884972676594384,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.840900087667162
+    },
+    {
+      "day": 216,
+      "source_checks": {
+        "cooling_cells": 1270,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00014710494311260747,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.837990481508502
+    },
+    {
+      "day": 217,
+      "source_checks": {
+        "cooling_cells": 1266,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.000224832711867646,
+        "maximum_salt_source_error_fraction": 0.0038745199259862763
+      },
+      "minimum_wet_salinity": 29.835244392485578
+    },
+    {
+      "day": 218,
+      "source_checks": {
+        "cooling_cells": 1260,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.0002494527927633871,
+        "maximum_salt_source_error_fraction": 0.007282991942578995
+      },
+      "minimum_wet_salinity": 29.81273632264239
+    },
+    {
+      "day": 219,
+      "source_checks": {
+        "cooling_cells": 1253,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00015473077783119906,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.78491213101657
+    },
+    {
+      "day": 220,
+      "source_checks": {
+        "cooling_cells": 1239,
+        "capacity_limited_cells": 61,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.0001554811418990064,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.75605279589672
+    },
+    {
+      "day": 221,
+      "source_checks": {
+        "cooling_cells": 1227,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00012138766502510776,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.72611950321632
+    },
+    {
+      "day": 222,
+      "source_checks": {
+        "cooling_cells": 1213,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.00012517391922070063,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.695081766629716
+    },
+    {
+      "day": 223,
+      "source_checks": {
+        "cooling_cells": 1208,
+        "capacity_limited_cells": 62,
+        "empty_capacity_cells": 28,
+        "old_ice_cells": 28,
+        "maximum_heat_source_error_fraction": 0.0002683833531706527,
+        "maximum_salt_source_error_fraction": 0.0038795878849510225
+      },
+      "minimum_wet_salinity": 29.66291888418702
+    },
+    {
+      "day": 224,
+      "source_checks": {
+        "cooling_cells": 1203,
+        "capacity_limited_cells": 63,
+        "empty_capacity_cells": 30,
+        "old_ice_cells": 30,
+        "maximum_heat_source_error_fraction": 0.00021376387163030185,
+        "maximum_salt_source_error_fraction": 0.003883726481681062
+      },
+      "minimum_wet_salinity": 29.629621158137223
+    },
+    {
+      "day": 225,
+      "source_checks": {
+        "cooling_cells": 1201,
+        "capacity_limited_cells": 64,
+        "empty_capacity_cells": 31,
+        "old_ice_cells": 31,
+        "maximum_heat_source_error_fraction": 0.0002182474675067087,
+        "maximum_salt_source_error_fraction": 0.007308872806446067
+      },
+      "minimum_wet_salinity": 29.595190841293924
+    },
+    {
+      "day": 226,
+      "source_checks": {
+        "cooling_cells": 1201,
+        "capacity_limited_cells": 64,
+        "empty_capacity_cells": 31,
+        "old_ice_cells": 31,
+        "maximum_heat_source_error_fraction": 0.00023070934879646033,
+        "maximum_salt_source_error_fraction": 0.0019517706081054293
+      },
+      "minimum_wet_salinity": 29.559642780788806
+    },
+    {
+      "day": 227,
+      "source_checks": {
+        "cooling_cells": 1206,
+        "capacity_limited_cells": 63,
+        "empty_capacity_cells": 31,
+        "old_ice_cells": 31,
+        "maximum_heat_source_error_fraction": 0.0001312944660718013,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.52300473865071
+    },
+    {
+      "day": 228,
+      "source_checks": {
+        "cooling_cells": 1194,
+        "capacity_limited_cells": 62,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.0001324720883674144,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.48531737819669
+    },
+    {
+      "day": 229,
+      "source_checks": {
+        "cooling_cells": 1194,
+        "capacity_limited_cells": 61,
+        "empty_capacity_cells": 33,
+        "old_ice_cells": 33,
+        "maximum_heat_source_error_fraction": 0.00013366678402678038,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.44663391536102
+    },
+    {
+      "day": 230,
+      "source_checks": {
+        "cooling_cells": 1184,
+        "capacity_limited_cells": 61,
+        "empty_capacity_cells": 33,
+        "old_ice_cells": 33,
+        "maximum_heat_source_error_fraction": 0.0001064049464437984,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.407019444430258
+    },
+    {
+      "day": 231,
+      "source_checks": {
+        "cooling_cells": 1167,
+        "capacity_limited_cells": 60,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.0001084917761632128,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.36654995778296
+    },
+    {
+      "day": 232,
+      "source_checks": {
+        "cooling_cells": 1167,
+        "capacity_limited_cells": 59,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.00010929783458531678,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.32531108872971
+    },
+    {
+      "day": 233,
+      "source_checks": {
+        "cooling_cells": 1156,
+        "capacity_limited_cells": 58,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.00011025058811516496,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.28339661500717
+    },
+    {
+      "day": 234,
+      "source_checks": {
+        "cooling_cells": 1133,
+        "capacity_limited_cells": 57,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.00020733075608853486,
+        "maximum_salt_source_error_fraction": 0.003827707331927307
+      },
+      "minimum_wet_salinity": 29.240906767531644
+    },
+    {
+      "day": 235,
+      "source_checks": {
+        "cooling_cells": 1120,
+        "capacity_limited_cells": 56,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.00020834786997806035,
+        "maximum_salt_source_error_fraction": 0.003474285484740403
+      },
+      "minimum_wet_salinity": 29.197946394357
+    },
+    {
+      "day": 236,
+      "source_checks": {
+        "cooling_cells": 1101,
+        "capacity_limited_cells": 56,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.00035721133675594693,
+        "maximum_salt_source_error_fraction": 0.002155654864271512
+      },
+      "minimum_wet_salinity": 29.15462303318583
+    },
+    {
+      "day": 237,
+      "source_checks": {
+        "cooling_cells": 1084,
+        "capacity_limited_cells": 55,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.0002095626245677198,
+        "maximum_salt_source_error_fraction": 0.003808928286016871
+      },
+      "minimum_wet_salinity": 29.111044947127212
+    },
+    {
+      "day": 238,
+      "source_checks": {
+        "cooling_cells": 1069,
+        "capacity_limited_cells": 55,
+        "empty_capacity_cells": 32,
+        "old_ice_cells": 32,
+        "maximum_heat_source_error_fraction": 0.00020377444315101577,
+        "maximum_salt_source_error_fraction": 0.0036300806868731147
+      },
+      "minimum_wet_salinity": 29.06731917766717
+    },
+    {
+      "day": 239,
+      "source_checks": {
+        "cooling_cells": 1064,
+        "capacity_limited_cells": 52,
+        "empty_capacity_cells": 31,
+        "old_ice_cells": 31,
+        "maximum_heat_source_error_fraction": 0.0001976141572240267,
+        "maximum_salt_source_error_fraction": 0.0038287408836031405
+      },
+      "minimum_wet_salinity": 29.02354966611913
+    },
+    {
+      "day": 240,
+      "source_checks": {
+        "cooling_cells": 1047,
+        "capacity_limited_cells": 50,
+        "empty_capacity_cells": 29,
+        "old_ice_cells": 29,
+        "maximum_heat_source_error_fraction": 0.00024325478214959128,
+        "maximum_salt_source_error_fraction": 0.003791755719318753
+      },
+      "minimum_wet_salinity": 28.979835490362788
+    },
+    {
+      "day": 241,
+      "source_checks": {
+        "cooling_cells": 1038,
+        "capacity_limited_cells": 45,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 0.00010731724990802653,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.936269257763925
+    },
+    {
+      "day": 242,
+      "source_checks": {
+        "cooling_cells": 1019,
+        "capacity_limited_cells": 44,
+        "empty_capacity_cells": 27,
+        "old_ice_cells": 27,
+        "maximum_heat_source_error_fraction": 9.66090342435605e-05,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.898317634418245
+    },
+    {
+      "day": 243,
+      "source_checks": {
+        "cooling_cells": 1006,
+        "capacity_limited_cells": 43,
+        "empty_capacity_cells": 26,
+        "old_ice_cells": 26,
+        "maximum_heat_source_error_fraction": 0.00010665069982056439,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.866041741718472
+    },
+    {
+      "day": 244,
+      "source_checks": {
+        "cooling_cells": 992,
+        "capacity_limited_cells": 41,
+        "empty_capacity_cells": 26,
+        "old_ice_cells": 26,
+        "maximum_heat_source_error_fraction": 0.0001668463430941733,
+        "maximum_salt_source_error_fraction": 0.003906664209790772
+      },
+      "minimum_wet_salinity": 28.839388339413183
+    },
+    {
+      "day": 245,
+      "source_checks": {
+        "cooling_cells": 976,
+        "capacity_limited_cells": 40,
+        "empty_capacity_cells": 24,
+        "old_ice_cells": 24,
+        "maximum_heat_source_error_fraction": 0.00010983687871147841,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.818301669046733
+    },
+    {
+      "day": 246,
+      "source_checks": {
+        "cooling_cells": 965,
+        "capacity_limited_cells": 39,
+        "empty_capacity_cells": 24,
+        "old_ice_cells": 24,
+        "maximum_heat_source_error_fraction": 9.188314096624966e-05,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.802714491407595
+    },
+    {
+      "day": 247,
+      "source_checks": {
+        "cooling_cells": 952,
+        "capacity_limited_cells": 34,
+        "empty_capacity_cells": 21,
+        "old_ice_cells": 21,
+        "maximum_heat_source_error_fraction": 0.00020073296339416635,
+        "maximum_salt_source_error_fraction": 0.003902044596425221
+      },
+      "minimum_wet_salinity": 28.79254376696402
+    },
+    {
+      "day": 248,
+      "source_checks": {
+        "cooling_cells": 946,
+        "capacity_limited_cells": 33,
+        "empty_capacity_cells": 19,
+        "old_ice_cells": 19,
+        "maximum_heat_source_error_fraction": 0.000212362292879561,
+        "maximum_salt_source_error_fraction": 0.007268733551105871
+      },
+      "minimum_wet_salinity": 28.78768955052609
+    },
+    {
+      "day": 249,
+      "source_checks": {
+        "cooling_cells": 936,
+        "capacity_limited_cells": 32,
+        "empty_capacity_cells": 18,
+        "old_ice_cells": 18,
+        "maximum_heat_source_error_fraction": 0.0001083188599528906,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.788034532731317
+    },
+    {
+      "day": 250,
+      "source_checks": {
+        "cooling_cells": 939,
+        "capacity_limited_cells": 30,
+        "empty_capacity_cells": 15,
+        "old_ice_cells": 15,
+        "maximum_heat_source_error_fraction": 8.728928828775639e-05,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.793444145290394
+    },
+    {
+      "day": 251,
+      "source_checks": {
+        "cooling_cells": 937,
+        "capacity_limited_cells": 28,
+        "empty_capacity_cells": 13,
+        "old_ice_cells": 13,
+        "maximum_heat_source_error_fraction": 0.00011109042690897327,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.80376719677195
+    },
+    {
+      "day": 252,
+      "source_checks": {
+        "cooling_cells": 956,
+        "capacity_limited_cells": 25,
+        "empty_capacity_cells": 12,
+        "old_ice_cells": 12,
+        "maximum_heat_source_error_fraction": 7.842983821053495e-05,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.8188369785585
+    },
+    {
+      "day": 253,
+      "source_checks": {
+        "cooling_cells": 949,
+        "capacity_limited_cells": 23,
+        "empty_capacity_cells": 11,
+        "old_ice_cells": 11,
+        "maximum_heat_source_error_fraction": 0.00023417097226604083,
+        "maximum_salt_source_error_fraction": 0.0038888021504157643
+      },
+      "minimum_wet_salinity": 28.838472776555594
+    },
+    {
+      "day": 254,
+      "source_checks": {
+        "cooling_cells": 954,
+        "capacity_limited_cells": 21,
+        "empty_capacity_cells": 10,
+        "old_ice_cells": 10,
+        "maximum_heat_source_error_fraction": 0.00021994297835411773,
+        "maximum_salt_source_error_fraction": 0.0038828527462317617
+      },
+      "minimum_wet_salinity": 28.862481724227802
+    },
+    {
+      "day": 255,
+      "source_checks": {
+        "cooling_cells": 950,
+        "capacity_limited_cells": 20,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.00022613017074004933,
+        "maximum_salt_source_error_fraction": 0.007267420160270563
+      },
+      "minimum_wet_salinity": 28.89066093414193
+    },
+    {
+      "day": 256,
+      "source_checks": {
+        "cooling_cells": 944,
+        "capacity_limited_cells": 18,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.00019452903057973377,
+        "maximum_salt_source_error_fraction": 0.001959242451926408
+      },
+      "minimum_wet_salinity": 28.922799847526836
+    },
+    {
+      "day": 257,
+      "source_checks": {
+        "cooling_cells": 941,
+        "capacity_limited_cells": 18,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.00010606524992407317,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.95868274361715
+    },
+    {
+      "day": 258,
+      "source_checks": {
+        "cooling_cells": 937,
+        "capacity_limited_cells": 17,
+        "empty_capacity_cells": 9,
+        "old_ice_cells": 9,
+        "maximum_heat_source_error_fraction": 0.0001048666496126898,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 28.998091352202046
+    },
+    {
+      "day": 259,
+      "source_checks": {
+        "cooling_cells": 938,
+        "capacity_limited_cells": 16,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.00010057942105294701,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.040807513630092
+    },
+    {
+      "day": 260,
+      "source_checks": {
+        "cooling_cells": 932,
+        "capacity_limited_cells": 15,
+        "empty_capacity_cells": 8,
+        "old_ice_cells": 8,
+        "maximum_heat_source_error_fraction": 0.000181214175913643,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.086615830605833
+    },
+    {
+      "day": 261,
+      "source_checks": {
+        "cooling_cells": 917,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00011891845523197044,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.135306255783878
+    },
+    {
+      "day": 262,
+      "source_checks": {
+        "cooling_cells": 909,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00018971494327371636,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.186676558926465
+    },
+    {
+      "day": 263,
+      "source_checks": {
+        "cooling_cells": 910,
+        "capacity_limited_cells": 7,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0001944517148687682,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.24053461782794
+    },
+    {
+      "day": 264,
+      "source_checks": {
+        "cooling_cells": 911,
+        "capacity_limited_cells": 5,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.00043673300886670297,
+        "maximum_salt_source_error_fraction": 0.003822117255942243
+      },
+      "minimum_wet_salinity": 29.2967004789015
+    },
+    {
+      "day": 265,
+      "source_checks": {
+        "cooling_cells": 904,
+        "capacity_limited_cells": 3,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0004101273480413533,
+        "maximum_salt_source_error_fraction": 0.0034724845437070946
+      },
+      "minimum_wet_salinity": 29.355008136750506
+    },
+    {
+      "day": 266,
+      "source_checks": {
+        "cooling_cells": 899,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00030314070460603294,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.415306987529842
+    },
+    {
+      "day": 267,
+      "source_checks": {
+        "cooling_cells": 899,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0004349460010706721,
+        "maximum_salt_source_error_fraction": 0.003823729337551042
+      },
+      "minimum_wet_salinity": 29.47746291855911
+    },
+    {
+      "day": 268,
+      "source_checks": {
+        "cooling_cells": 898,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0004089736669037867,
+        "maximum_salt_source_error_fraction": 0.003623254733127664
+      },
+      "minimum_wet_salinity": 29.54135900637986
+    },
+    {
+      "day": 269,
+      "source_checks": {
+        "cooling_cells": 906,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00031520036622188985,
+        "maximum_salt_source_error_fraction": 0.003811629474744522
+      },
+      "minimum_wet_salinity": 29.60689580694424
+    },
+    {
+      "day": 270,
+      "source_checks": {
+        "cooling_cells": 904,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.00040757293388142047,
+        "maximum_salt_source_error_fraction": 0.003842420549328619
+      },
+      "minimum_wet_salinity": 29.673991234397054
+    },
+    {
+      "day": 271,
+      "source_checks": {
+        "cooling_cells": 903,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00018580733800191762,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.696410031537123
+    },
+    {
+      "day": 272,
+      "source_checks": {
+        "cooling_cells": 892,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00021547572503072477,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.691033341802726
+    },
+    {
+      "day": 273,
+      "source_checks": {
+        "cooling_cells": 892,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00018601435671695732,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.685016696228995
+    },
+    {
+      "day": 274,
+      "source_checks": {
+        "cooling_cells": 891,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00021689394717082158,
+        "maximum_salt_source_error_fraction": 0.0038694573047475703
+      },
+      "minimum_wet_salinity": 29.678380301329017
+    },
+    {
+      "day": 275,
+      "source_checks": {
+        "cooling_cells": 891,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00020743565272835662,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.67114028144097
+    },
+    {
+      "day": 276,
+      "source_checks": {
+        "cooling_cells": 876,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00018772670021298594,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.663313151449085
+    },
+    {
+      "day": 277,
+      "source_checks": {
+        "cooling_cells": 871,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00041712642246560355,
+        "maximum_salt_source_error_fraction": 0.003871583361352475
+      },
+      "minimum_wet_salinity": 29.65491581189844
+    },
+    {
+      "day": 278,
+      "source_checks": {
+        "cooling_cells": 867,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00020457845758215892,
+        "maximum_salt_source_error_fraction": 0.007208833359094647
+      },
+      "minimum_wet_salinity": 29.645965530941748
+    },
+    {
+      "day": 279,
+      "source_checks": {
+        "cooling_cells": 866,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0001612649913156151,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.63647993003861
+    },
+    {
+      "day": 280,
+      "source_checks": {
+        "cooling_cells": 871,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002085942218422892,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.62647695155551
+    },
+    {
+      "day": 281,
+      "source_checks": {
+        "cooling_cells": 869,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00017721264812083998,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.61597480975441
+    },
+    {
+      "day": 282,
+      "source_checks": {
+        "cooling_cells": 872,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00018973989689846044,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.604991927847966
+    },
+    {
+      "day": 283,
+      "source_checks": {
+        "cooling_cells": 869,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021516474400441518,
+        "maximum_salt_source_error_fraction": 0.0038868319197562285
+      },
+      "minimum_wet_salinity": 29.593546863692374
+    },
+    {
+      "day": 284,
+      "source_checks": {
+        "cooling_cells": 866,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0003100543508015898,
+        "maximum_salt_source_error_fraction": 0.0038908788508621797
+      },
+      "minimum_wet_salinity": 29.581658226713028
+    },
+    {
+      "day": 285,
+      "source_checks": {
+        "cooling_cells": 865,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002701002201232526,
+        "maximum_salt_source_error_fraction": 0.007289830570436221
+      },
+      "minimum_wet_salinity": 29.56934458864549
+    },
+    {
+      "day": 286,
+      "source_checks": {
+        "cooling_cells": 864,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00035349582937588714,
+        "maximum_salt_source_error_fraction": 0.0019624985725582847
+      },
+      "minimum_wet_salinity": 29.55662439061012
+    },
+    {
+      "day": 287,
+      "source_checks": {
+        "cooling_cells": 868,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0001946707307805971,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.54351584892777
+    },
+    {
+      "day": 288,
+      "source_checks": {
+        "cooling_cells": 869,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00019798853910871567,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.530036861928792
+    },
+    {
+      "day": 289,
+      "source_checks": {
+        "cooling_cells": 867,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00020153611717703646,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.516204919814236
+    },
+    {
+      "day": 290,
+      "source_checks": {
+        "cooling_cells": 865,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021100542480766211,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.502037019401445
+    },
+    {
+      "day": 291,
+      "source_checks": {
+        "cooling_cells": 863,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00017731064601835233,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.487549585334037
+    },
+    {
+      "day": 292,
+      "source_checks": {
+        "cooling_cells": 863,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021322587362210138,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.47275839906579
+    },
+    {
+      "day": 293,
+      "source_checks": {
+        "cooling_cells": 860,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00019422945153147952,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.457678536647627
+    },
+    {
+      "day": 294,
+      "source_checks": {
+        "cooling_cells": 859,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004392401079797933,
+        "maximum_salt_source_error_fraction": 0.0038112022557544355
+      },
+      "minimum_wet_salinity": 29.442324316064933
+    },
+    {
+      "day": 295,
+      "source_checks": {
+        "cooling_cells": 857,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.000409964937689954,
+        "maximum_salt_source_error_fraction": 0.003469484696484478
+      },
+      "minimum_wet_salinity": 29.426709254597647
+    },
+    {
+      "day": 296,
+      "source_checks": {
+        "cooling_cells": 857,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0003591355596468678,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.410846036414693
+    },
+    {
+      "day": 297,
+      "source_checks": {
+        "cooling_cells": 857,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00042186959652345407,
+        "maximum_salt_source_error_fraction": 0.003779922097724741
+      },
+      "minimum_wet_salinity": 29.39474649037511
+    },
+    {
+      "day": 298,
+      "source_checks": {
+        "cooling_cells": 859,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.000325286170000952,
+        "maximum_salt_source_error_fraction": 0.003676385685814888
+      },
+      "minimum_wet_salinity": 29.37842157779541
+    },
+    {
+      "day": 299,
+      "source_checks": {
+        "cooling_cells": 856,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004386403232681249,
+        "maximum_salt_source_error_fraction": 0.003874927798583245
+      },
+      "minimum_wet_salinity": 29.361881389761113
+    },
+    {
+      "day": 300,
+      "source_checks": {
+        "cooling_cells": 856,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00044140872018300764,
+        "maximum_salt_source_error_fraction": 0.0037864784896166023
+      },
+      "minimum_wet_salinity": 29.34513515341217
+    },
+    {
+      "day": 301,
+      "source_checks": {
+        "cooling_cells": 850,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00020550953625443226,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.328191246518063
+    },
+    {
+      "day": 302,
+      "source_checks": {
+        "cooling_cells": 841,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00020874193740126937,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.31264025520055
+    },
+    {
+      "day": 303,
+      "source_checks": {
+        "cooling_cells": 825,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.000206747810637686,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.298454175826745
+    },
+    {
+      "day": 304,
+      "source_checks": {
+        "cooling_cells": 814,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004018340891597309,
+        "maximum_salt_source_error_fraction": 0.0038838882665266404
+      },
+      "minimum_wet_salinity": 29.28558981153175
+    },
+    {
+      "day": 305,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021759309728420953,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.274006645290886
+    },
+    {
+      "day": 306,
+      "source_checks": {
+        "cooling_cells": 797,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021730591050136776,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.263663947067993
+    },
+    {
+      "day": 307,
+      "source_checks": {
+        "cooling_cells": 792,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0004349123509542527,
+        "maximum_salt_source_error_fraction": 0.0038832184210590994
+      },
+      "minimum_wet_salinity": 29.254520562077044
+    },
+    {
+      "day": 308,
+      "source_checks": {
+        "cooling_cells": 792,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00031666740016312884,
+        "maximum_salt_source_error_fraction": 0.007282708720576397
+      },
+      "minimum_wet_salinity": 29.24653489264923
+    },
+    {
+      "day": 309,
+      "source_checks": {
+        "cooling_cells": 793,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00019976028887558984,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.23966491072044
+    },
+    {
+      "day": 310,
+      "source_checks": {
+        "cooling_cells": 792,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002192791343880484,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.233868222386906
+    },
+    {
+      "day": 311,
+      "source_checks": {
+        "cooling_cells": 794,
+        "capacity_limited_cells": 0,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0002106651361943597,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.229102183879462
+    },
+    {
+      "day": 312,
+      "source_checks": {
+        "cooling_cells": 792,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00021679281891375587,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.225324064261883
+    },
+    {
+      "day": 313,
+      "source_checks": {
+        "cooling_cells": 789,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.00044780483370091543,
+        "maximum_salt_source_error_fraction": 0.003903704639924033
+      },
+      "minimum_wet_salinity": 29.222491248785825
+    },
+    {
+      "day": 314,
+      "source_checks": {
+        "cooling_cells": 790,
+        "capacity_limited_cells": 1,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0005189361358327947,
+        "maximum_salt_source_error_fraction": 0.0038977473561970163
+      },
+      "minimum_wet_salinity": 29.22056147554102
+    },
+    {
+      "day": 315,
+      "source_checks": {
+        "cooling_cells": 791,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 0,
+        "old_ice_cells": 0,
+        "maximum_heat_source_error_fraction": 0.0003709210014387637,
+        "maximum_salt_source_error_fraction": 0.0072836878099853475
+      },
+      "minimum_wet_salinity": 29.219493096942227
+    },
+    {
+      "day": 316,
+      "source_checks": {
+        "cooling_cells": 790,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0005473720501887591,
+        "maximum_salt_source_error_fraction": 0.00195788795311215
+      },
+      "minimum_wet_salinity": 29.219245356756378
+    },
+    {
+      "day": 317,
+      "source_checks": {
+        "cooling_cells": 791,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00021279659155830363,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.21977867282648
+    },
+    {
+      "day": 318,
+      "source_checks": {
+        "cooling_cells": 793,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00021689036587400516,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.22105491541718
+    },
+    {
+      "day": 319,
+      "source_checks": {
+        "cooling_cells": 795,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00022405903052450193,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.223037671207525
+    },
+    {
+      "day": 320,
+      "source_checks": {
+        "cooling_cells": 799,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00022039155147359296,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.22569248339293
+    },
+    {
+      "day": 321,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00021639059970231838,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.228987059125767
+    },
+    {
+      "day": 322,
+      "source_checks": {
+        "cooling_cells": 808,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00021945084404513817,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.232891436601538
+    },
+    {
+      "day": 323,
+      "source_checks": {
+        "cooling_cells": 813,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0002873098665879761,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.237378105453455
+    },
+    {
+      "day": 324,
+      "source_checks": {
+        "cooling_cells": 812,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0006294726373145084,
+        "maximum_salt_source_error_fraction": 0.0037782228953560136
+      },
+      "minimum_wet_salinity": 29.24242207570887
+    },
+    {
+      "day": 325,
+      "source_checks": {
+        "cooling_cells": 814,
+        "capacity_limited_cells": 2,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00047442568217237306,
+        "maximum_salt_source_error_fraction": 0.003466659941358523
+      },
+      "minimum_wet_salinity": 29.24800089233086
+    },
+    {
+      "day": 326,
+      "source_checks": {
+        "cooling_cells": 817,
+        "capacity_limited_cells": 3,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0004406715538652747,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.254094594255598
+    },
+    {
+      "day": 327,
+      "source_checks": {
+        "cooling_cells": 820,
+        "capacity_limited_cells": 5,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0005928872550710364,
+        "maximum_salt_source_error_fraction": 0.0038066903887174586
+      },
+      "minimum_wet_salinity": 29.260685618770875
+    },
+    {
+      "day": 328,
+      "source_checks": {
+        "cooling_cells": 824,
+        "capacity_limited_cells": 5,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0005498232828218262,
+        "maximum_salt_source_error_fraction": 0.0036677074771044546
+      },
+      "minimum_wet_salinity": 29.267758653992217
+    },
+    {
+      "day": 329,
+      "source_checks": {
+        "cooling_cells": 827,
+        "capacity_limited_cells": 5,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0006715612344385516,
+        "maximum_salt_source_error_fraction": 0.003804375310624705
+      },
+      "minimum_wet_salinity": 29.275300444007435
+    },
+    {
+      "day": 330,
+      "source_checks": {
+        "cooling_cells": 828,
+        "capacity_limited_cells": 6,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.0006432116211375416,
+        "maximum_salt_source_error_fraction": 0.0038171297715784243
+      },
+      "minimum_wet_salinity": 29.28329955290914
+    },
+    {
+      "day": 331,
+      "source_checks": {
+        "cooling_cells": 826,
+        "capacity_limited_cells": 6,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00033020333354222893,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.29174609535411
+    },
+    {
+      "day": 332,
+      "source_checks": {
+        "cooling_cells": 826,
+        "capacity_limited_cells": 7,
+        "empty_capacity_cells": 1,
+        "old_ice_cells": 1,
+        "maximum_heat_source_error_fraction": 0.00034390581997457607,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.30004299753989
+    },
+    {
+      "day": 333,
+      "source_checks": {
+        "cooling_cells": 820,
+        "capacity_limited_cells": 9,
+        "empty_capacity_cells": 2,
+        "old_ice_cells": 2,
+        "maximum_heat_source_error_fraction": 0.0003585103160473848,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.30820513038776
+    },
+    {
+      "day": 334,
+      "source_checks": {
+        "cooling_cells": 816,
+        "capacity_limited_cells": 9,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0003740583612244164,
+        "maximum_salt_source_error_fraction": 0.003868841073925169
+      },
+      "minimum_wet_salinity": 29.316249090529848
+    },
+    {
+      "day": 335,
+      "source_checks": {
+        "cooling_cells": 818,
+        "capacity_limited_cells": 9,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.00036203932814447777,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.32419145432822
+    },
+    {
+      "day": 336,
+      "source_checks": {
+        "cooling_cells": 814,
+        "capacity_limited_cells": 10,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0004083659539216009,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.332048947723848
+    },
+    {
+      "day": 337,
+      "source_checks": {
+        "cooling_cells": 813,
+        "capacity_limited_cells": 11,
+        "empty_capacity_cells": 3,
+        "old_ice_cells": 3,
+        "maximum_heat_source_error_fraction": 0.0005155250555917521,
+        "maximum_salt_source_error_fraction": 0.003912611109238002
+      },
+      "minimum_wet_salinity": 29.33983801460144
+    },
+    {
+      "day": 338,
+      "source_checks": {
+        "cooling_cells": 811,
+        "capacity_limited_cells": 11,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00039777751363043043,
+        "maximum_salt_source_error_fraction": 0.0072767886715401344
+      },
+      "minimum_wet_salinity": 29.34757440175219
+    },
+    {
+      "day": 339,
+      "source_checks": {
+        "cooling_cells": 812,
+        "capacity_limited_cells": 11,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0003637135170359635,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.3552727990798
+    },
+    {
+      "day": 340,
+      "source_checks": {
+        "cooling_cells": 812,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0003672850999461843,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.362946526924194
+    },
+    {
+      "day": 341,
+      "source_checks": {
+        "cooling_cells": 813,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00024176158202026903,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.370607278321934
+    },
+    {
+      "day": 342,
+      "source_checks": {
+        "cooling_cells": 815,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0002471329822026492,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.378264922462137
+    },
+    {
+      "day": 343,
+      "source_checks": {
+        "cooling_cells": 809,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0006618075689391946,
+        "maximum_salt_source_error_fraction": 0.003988986359257503
+      },
+      "minimum_wet_salinity": 29.38592737304256
+    },
+    {
+      "day": 344,
+      "source_checks": {
+        "cooling_cells": 806,
+        "capacity_limited_cells": 11,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00047291722545506916,
+        "maximum_salt_source_error_fraction": 0.003906484388810538
+      },
+      "minimum_wet_salinity": 29.39360052277533
+    },
+    {
+      "day": 345,
+      "source_checks": {
+        "cooling_cells": 807,
+        "capacity_limited_cells": 11,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0005703817729073562,
+        "maximum_salt_source_error_fraction": 0.007236052967216075
+      },
+      "minimum_wet_salinity": 29.40128824290165
+    },
+    {
+      "day": 346,
+      "source_checks": {
+        "cooling_cells": 806,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0006175451544512816,
+        "maximum_salt_source_error_fraction": 0.002061189826153991
+      },
+      "minimum_wet_salinity": 29.408992444341113
+    },
+    {
+      "day": 347,
+      "source_checks": {
+        "cooling_cells": 805,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00020940688968330395,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.416713195118213
+    },
+    {
+      "day": 348,
+      "source_checks": {
+        "cooling_cells": 808,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0002506624804235088,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.424448887054403
+    },
+    {
+      "day": 349,
+      "source_checks": {
+        "cooling_cells": 808,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00020120327395932493,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.43219644344129
+    },
+    {
+      "day": 350,
+      "source_checks": {
+        "cooling_cells": 806,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0002058409996756035,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.43995155855107
+    },
+    {
+      "day": 351,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.0002737340706465684,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.44770895939772
+    },
+    {
+      "day": 352,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00028585397498206256,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.455462680118625
+    },
+    {
+      "day": 353,
+      "source_checks": {
+        "cooling_cells": 803,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0002115902443837473,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.463206339662797
+    },
+    {
+      "day": 354,
+      "source_checks": {
+        "cooling_cells": 802,
+        "capacity_limited_cells": 14,
+        "empty_capacity_cells": 7,
+        "old_ice_cells": 7,
+        "maximum_heat_source_error_fraction": 0.0006763814752212025,
+        "maximum_salt_source_error_fraction": 0.003818739333290733
+      },
+      "minimum_wet_salinity": 29.470933414092958
+    },
+    {
+      "day": 355,
+      "source_checks": {
+        "cooling_cells": 802,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00041751174122907304,
+        "maximum_salt_source_error_fraction": 0.003489782498891398
+      },
+      "minimum_wet_salinity": 29.47863749567216
+    },
+    {
+      "day": 356,
+      "source_checks": {
+        "cooling_cells": 803,
+        "capacity_limited_cells": 13,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.00037821795674542114,
+        "maximum_salt_source_error_fraction": 0.0
+      },
+      "minimum_wet_salinity": 29.486312531941717
+    },
+    {
+      "day": 357,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 6,
+        "old_ice_cells": 6,
+        "maximum_heat_source_error_fraction": 0.0007642444381893753,
+        "maximum_salt_source_error_fraction": 0.00377570095593128
+      },
+      "minimum_wet_salinity": 29.49395303914061
+    },
+    {
+      "day": 358,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 5,
+        "old_ice_cells": 5,
+        "maximum_heat_source_error_fraction": 0.00041870665326556976,
+        "maximum_salt_source_error_fraction": 0.003650269280407968
+      },
+      "minimum_wet_salinity": 29.501554285506224
+    },
+    {
+      "day": 359,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.0008117650739603606,
+        "maximum_salt_source_error_fraction": 0.003771300544204699
+      },
+      "minimum_wet_salinity": 29.50911244118156
+    },
+    {
+      "day": 360,
+      "source_checks": {
+        "cooling_cells": 804,
+        "capacity_limited_cells": 12,
+        "empty_capacity_cells": 4,
+        "old_ice_cells": 4,
+        "maximum_heat_source_error_fraction": 0.000792684601097967,
+        "maximum_salt_source_error_fraction": 0.0038116408834037137
+      },
+      "minimum_wet_salinity": 29.516624692595666
+    }
+  ],
+  "snapshot_scope": "Full172states at0/1/119/120/239/240/359/360; all153floatingcolumns at120/240/360; daily source frames/Nsqr/predicates/observations. All360nativeinventory checks are runtime monitors, independently recomputable atfour fullstate transitions.",
+  "last_day": 360,
+  "annual_matrix_seconds": 164.93150720099948,
+  "products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/annual-linearization.npz",
+    "sha256": "b26d92c2bcc07324d19c8bda5d133aa53d04a912bc092e7090481b8f69bb2e7d"
+  },
+  "journal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/daily-journal.jsonl",
+    "sha256": "05c487240b692effa522db1561b21f3096fe72046a4f6ba5e2e1d783f62fbccb"
+  },
+  "maximum_timestep_or_product_evaluations": 1800,
+  "decision": "Native changed-source annual baseline and all three forward columns measured at original120/240/360 windows from original frozen annual preparation. Daily native source/primal/physical monitors retained. Independent saved projection/source/checkpoint audit and extended ordinary differences/Taylor/reverse remain required. No fitting or original annual gate clearance."
+}

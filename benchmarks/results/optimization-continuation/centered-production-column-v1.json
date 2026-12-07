@@ -1,0 +1,58 @@
+{
+  "status": "measured",
+  "pilot": [
+    {
+      "label": "sheared",
+      "anchor_seconds": 0,
+      "dt_seconds": 14.0625
+    },
+    {
+      "label": "sheared",
+      "anchor_seconds": 0,
+      "dt_seconds": 7.03125
+    },
+    {
+      "label": "sheared",
+      "anchor_seconds": 1800,
+      "dt_seconds": 14.0625
+    },
+    {
+      "label": "sheared",
+      "anchor_seconds": 1800,
+      "dt_seconds": 7.03125
+    },
+    {
+      "label": "sheared",
+      "anchor_seconds": 3600,
+      "dt_seconds": 14.0625
+    },
+    {
+      "label": "sheared",
+      "anchor_seconds": 3600,
+      "dt_seconds": 7.03125
+    },
+    {
+      "label": "zero_source",
+      "anchor_seconds": 0,
+      "dt_seconds": 14.0625
+    }
+  ],
+  "levels": [],
+  "column_steps": 7,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "pilot_trajectory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-v1-pilot.npz",
+    "sha256": "9a392fd6e34753ba79b8a74f3b28f7da1ccd09889cbceefea7270db2ed71933c"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_v1.py",
+    "sha256": "0908c550d4c45e819b3c73b896afb55e300931079250462710f754b8112d08e5"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-v1-specification.json",
+    "sha256": "8a3050042a92bbc58adf0122966a03527bc2572e0685001a106ed086907f48c6"
+  },
+  "decision": "Six midpoint mechanism pilots and zero-source control complete; independent energy, local-error and source checks must admit any full-hour trajectory.",
+  "seconds": 0.02072910199058242
+}

@@ -1,0 +1,180 @@
+{
+  "status": "verified",
+  "stage": "complete diagnostic with original gates reported",
+  "checks": [
+    {
+      "name": "independently verified second momentum and surface directions",
+      "passed": true
+    },
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "carry the original selected original control to its second opening",
+      "passed": true
+    },
+    {
+      "name": "start from the independently accepted first signed native state",
+      "passed": true
+    },
+    {
+      "name": "retained state exactly reproduces the verified tracer and equation-of-state carry",
+      "passed": true
+    },
+    {
+      "name": "full native input direction shapes",
+      "passed": true
+    },
+    {
+      "name": "original second prevertical temp",
+      "passed": true
+    },
+    {
+      "name": "absolute enthalpy storage leaves tracer temp and its derivative unchanged",
+      "passed": true
+    },
+    {
+      "name": "original second prevertical salt",
+      "passed": true
+    },
+    {
+      "name": "absolute enthalpy storage leaves tracer salt and its derivative unchanged",
+      "passed": true
+    },
+    {
+      "name": "finite native tracer and energy directions",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at 0",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at 0.001",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at -0.001",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at -0.0003",
+      "passed": true
+    },
+    {
+      "name": "original zero advective work (29, 5)",
+      "passed": true
+    },
+    {
+      "name": "original zero advective work (30, 5)",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "tracer_products": 2,
+  "seconds": 27.899848770000972,
+  "accepted_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-first-live-v2-cpu/accepted-signed-state.npz",
+    "sha256": "c3109c39d7c5379834854a0a10b09030434eb3b64c461da56e0ee604dfcf2101"
+  },
+  "directions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-tracer-opening-direction-v2-cpu/second-tracer-and-energy-directions.npz",
+    "sha256": "6d01a6aef268112e21b13f8857b69283f33144f26ec9142378051b5c3a3f3773"
+  },
+  "enthalpy_reconstruction_comparison": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-tracer-opening-direction-v2-cpu/advective-enthalpy-baselines-and-directions.npz",
+    "sha256": "b97c127e3dd3f37c273452fef2ae3905ca7d58844e219a5e03dfc29cf1f3f31b"
+  },
+  "second_tracer_pressure_direction_verified": false,
+  "second_advective_work_direction_verified": true,
+  "second_tracer_and_advective_work_direction_verified": false,
+  "enthalpy_absolute_storage_immaterial_to_zero_advective_work": false,
+  "enthalpy_absolute_storage_immaterial_to_advective_direction": true,
+  "complete_second_opening_verified": false,
+  "two_step_mixing_tangent_accepted": false,
+  "comparisons": {
+    "(29, 5)": {
+      "enthalpy_storage_effect_on_zero_advective_work_J": -0.14194926586096007,
+      "scales": {
+        "0.001": {
+          "tracer_pressure_work_J": 103471201.28937204,
+          "tracer_pressure_error_J": 7504.94009160317,
+          "tracer_limit_J": 206942.4125787441,
+          "original_tracer_check_passed": true,
+          "observed_minus_predicted_normalized_by_local_spacing": [
+            595.3238187461416,
+            0.8800927303211964
+          ],
+          "original_advective_check_passed": true,
+          "advective_energy_work_J": 0.02275278507802679,
+          "advective_energy_error_J": 0.0011561803272000244,
+          "enthalpy_baseline_effect_on_signed_advective_work_J": -1.202314653241543e-09
+        },
+        "0.0003": {
+          "tracer_pressure_work_J": 31041118.02503248,
+          "tracer_pressure_error_J": 2493.729866766147,
+          "tracer_limit_J": 62082.24605006496,
+          "original_tracer_check_passed": true,
+          "observed_minus_predicted_normalized_by_local_spacing": [
+            16.678234121544925,
+            1.388489453090258
+          ],
+          "original_advective_check_passed": true,
+          "advective_energy_work_J": 0.00472375333604906,
+          "advective_energy_error_J": 0.002448936285518985,
+          "enthalpy_baseline_effect_on_signed_advective_work_J": -3.606943959724629e-10
+        }
+      }
+    },
+    "(30, 5)": {
+      "enthalpy_storage_effect_on_zero_advective_work_J": -0.11407145412874747,
+      "scales": {
+        "0.001": {
+          "tracer_pressure_work_J": 1059937.7669649464,
+          "tracer_pressure_error_J": 1423.9519907784456,
+          "tracer_limit_J": 2119.8855339298925,
+          "original_tracer_check_passed": true,
+          "observed_minus_predicted_normalized_by_local_spacing": [
+            6.042536201816997,
+            0.6530822025569971
+          ],
+          "original_advective_check_passed": true,
+          "advective_energy_work_J": 0.01828430223705159,
+          "advective_energy_error_J": 0.0009291148521186568,
+          "enthalpy_baseline_effect_on_signed_advective_work_J": -9.661887293584345e-10
+        },
+        "0.0003": {
+          "tracer_pressure_work_J": 312528.7418148498,
+          "tracer_pressure_error_J": 5879.773843963858,
+          "tracer_limit_J": 625.0674836296995,
+          "original_tracer_check_passed": false,
+          "observed_minus_predicted_normalized_by_local_spacing": [
+            1.6543451830728717,
+            0.8531758142887736
+          ],
+          "original_advective_check_passed": true,
+          "advective_energy_work_J": 0.0037960422600314086,
+          "advective_energy_error_J": 0.0019679828667196653,
+          "enthalpy_baseline_effect_on_signed_advective_work_J": -2.8985661880753034e-10
+        }
+      }
+    }
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-tracer-opening-direction-v2-specification.json",
+    "sha256": "2e586679155f31c9a7e667d02dc3ebf2ff4294ca7951cafc91d7da3be2b1bc6c"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v2.py",
+    "sha256": "7968e6fc9154d3cb238d985f0757de5b8d05fc52f4b915f19144d7515c1ea2b0"
+  }
+}

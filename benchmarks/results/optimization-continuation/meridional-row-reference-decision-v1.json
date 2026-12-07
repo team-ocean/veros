@@ -1,0 +1,99 @@
+{
+  "status": "fixed_domain_meridional_reference_screen_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-decision-v1.json",
+    "sha256": "d2231e01ad4ec9a3f87461b1ece15b965d954f40b14bf3f47eb8907c254ae033"
+  },
+  "question": "Is the one-interval zonal mixing response stable under a fixed-domain two-to-four-row meridional continuation?",
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-v1-cpu/result.json",
+    "sha256": "4b8f897bc18f3e8792bf70c45f79f1c86669c7e80d34103fc93199504fcdc7bf"
+  },
+  "saved_physical_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-saved-v2-cpu/result.json",
+    "sha256": "3a17f44c03a22eef6a926bc7d0d6f2559891ca70e82dc363d3cc821a8353fb5a"
+  },
+  "verified": {
+    "coarse_effect_J": 4003.5335414409637,
+    "fine_effect_J": 4005.2975165843964,
+    "effect_shift_J": 1.7639751434326172,
+    "unchanged_effect_budget_J": 35.8576027387391,
+    "point_precision_allowance_J": 0.04,
+    "domain_m": [
+      200000,
+      200000
+    ],
+    "grid_comparison": [
+      [
+        64,
+        2,
+        4
+      ],
+      [
+        64,
+        4,
+        4
+      ]
+    ],
+    "horizon_s": 0.87890625,
+    "zonal_controls": [
+      1.0,
+      1.001
+    ],
+    "meridional_control": "Fixed sine north-face profile matching the original internal face and closed walls.",
+    "initial_invariants": [
+      "total area",
+      "TKE",
+      "background bank",
+      "temperature inventory",
+      "salt inventory",
+      "zonal mode KE",
+      "meridional mode KE",
+      "nested cell-average continuity"
+    ],
+    "independent_integrators": [
+      "DOP853",
+      "RK45"
+    ],
+    "moment_rtol": 1e-11,
+    "moment_atol": 1e-16,
+    "point_work_J": 0.01,
+    "all_original_physical_criteria": true
+  },
+  "retained_verifier_failure": {
+    "result": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-saved-v1-cpu/result.json",
+      "sha256": "495756e5c6a5c6439ba85e0e0895f4782d92a23ee8a11f2895dda60fda99c264"
+    },
+    "cause": "The unchanged JSON float64 budget was compared for exact equality with a longdouble decimal literal with different rounding. Every physical and saved-response assertion passed first.",
+    "correction": "The new verifier uses the original float64 budget representation. No root,field,ODE,physical check or acceptance threshold changed."
+  },
+  "cost": {
+    "guarded_seconds": 4.141681487002643,
+    "peak_process_tree_MiB": 192.83984375,
+    "observed_work_window_start_utc": "2026-11-16T07:48:22+00:00",
+    "recorded_utc": "2026-11-16T08:06:16.296455+00:00",
+    "observed_work_window_minutes": 17.904940916666664,
+    "cycles": 1,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "new_finer_roots": 2,
+    "new_conditional_integrations": 10,
+    "coarse_integrations_reused": true
+  },
+  "interpretation": "The explicitly chosen smooth meridional continuation passes the original paired useful-effect budget. Independent reference energy,inventory,cap,positivity and moment checks pass; saved-array reconstruction also verifies continuity and meridional mechanical-energy credit. This removes a reference-screen prerequisite to a native four-row experiment.",
+  "scope": "One short horizon,one zonal control,one prescribed meridional continuation. No native Ny4 validation,derivative transfer,unique meridional continuum interpretation,annual response,inference or physical-adoption claim. Original two-row and zeroVfour-interval scopes and all failures remain unchanged.",
+  "next_bounded_decision": "Generalize only the research caller dimensions to Ny4,dy50000,and1024energy nodes. Construct complete native inputs matching the retained finer reference arrays and original settings except ny. Run baseline and positive-control intervals,only proceeding to the second if the first passes independent full physical and .01Jpoint-work checks. Compare the resulting native paired response with the retained scalar reference and unchanged35.857603Jbudget. Maximum120s2500MiB,two native intervals,two independent RK45audits,zero AD. Stop on the first dimension,input,physical,work or resource miss. No longer rollout.",
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/887",
+    "commit": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "existing_CI": "Latest observed exact-head14success2JAXrunning,no failure. Poll existing jobs133154695448and133154695377; actual failure takes priority,no unchanged rerun or merge.",
+    "new_production_increment": "None. Dimension-generalized reference helpers and retained study drivers remain research evidence."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

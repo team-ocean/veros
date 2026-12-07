@@ -1,0 +1,7 @@
+{
+  "status": "interrupted",
+  "returncode": 143,
+  "complete_suite_result": false,
+  "command": "PYTHONPATH=. JAX_PLATFORMS=cpu OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 env/veros-verification/bin/python -m pytest -q -p no:pytest_forked --backend jax test/passage_pressure_test.py",
+  "resolution": "Host resource-guarded suite passes unchanged five analytical/product tests. No numerical tolerance change."
+}

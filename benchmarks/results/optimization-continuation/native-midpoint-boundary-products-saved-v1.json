@@ -1,0 +1,143 @@
+{
+  "status": "verified",
+  "checks": 757,
+  "physical_FD_pairs": 2,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "FD": [
+    {
+      "epsilon": 0.001,
+      "errors": [
+        1.1878199255877883e-08,
+        1.4210854715202004e-11,
+        0.004508938974737135,
+        8.142403292430809e-07,
+        1.7537112972576598e-09,
+        0.0,
+        2.85933075840066e-07,
+        2.6349590788383396e-08,
+        1.0756042052385944e-07
+      ],
+      "norms": [
+        0.025442671715712704,
+        0.0,
+        121930.02216779599,
+        3.4527020385894533,
+        0.005597485464662312,
+        0.0,
+        0.404094176311394,
+        0.09470904636574493,
+        0.3906707798169842
+      ],
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "physical": {
+        "initial_bank_J": 327680000000.0,
+        "remaining_TKE_J": 319235900057.39856,
+        "PE_gain_J": 8359903593.021937,
+        "TKE_heat_J": 32646974626.040894,
+        "physical_shear_J": 32562778297.608482,
+        "actual_mixing_work_J": 8359903614.169013,
+        "KE_change_J": -32562778290.378216,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6730.340736838611,
+        "maximum_bank_relative_error": 1.2109333473887452e-16,
+        "maximum_root_residual": 2.503490844751354e-16,
+        "maximum_internal_cap_fraction": 0.012382635859942067,
+        "energy_residual_J": -13.91680908203125,
+        "endpoint_gradient_clock_credit_error_J": -20773.158712092863,
+        "endpoint_gradient_clock_error_recovery_ratio": 3.0864943580628394,
+        "momentum_CFL": 0.0004764973124478632
+      }
+    },
+    {
+      "epsilon": 0.0003,
+      "errors": [
+        3.5684171856863127e-09,
+        8.204640795236541e-11,
+        0.0013526822416646592,
+        2.4427217987662523e-07,
+        5.284244456793684e-10,
+        0.0,
+        8.577996131065731e-08,
+        7.904880923014168e-09,
+        3.226813905339042e-08
+      ],
+      "norms": [
+        0.025442671715712704,
+        0.0,
+        121930.02216779599,
+        3.4527020385894533,
+        0.005597485464662312,
+        0.0,
+        0.404094176311394,
+        0.09470904636574493,
+        0.3906707798169842
+      ],
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "physical": {
+        "initial_bank_J": 98304000000.0,
+        "remaining_TKE_J": 95770771836.27852,
+        "PE_gain_J": 2507971450.099191,
+        "TKE_heat_J": 9794093732.978577,
+        "physical_shear_J": 9768836983.425905,
+        "actual_mixing_work_J": 2507971414.1688123,
+        "KE_change_J": -9768836979.644552,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6730.287924194444,
+        "maximum_bank_relative_error": 6.717791266909496e-17,
+        "maximum_root_residual": 1.6550854776229393e-16,
+        "maximum_internal_cap_fraction": 0.00678224753942385,
+        "energy_residual_J": 39.71173095703125,
+        "endpoint_gradient_clock_credit_error_J": -1869.585174249553,
+        "endpoint_gradient_clock_error_recovery_ratio": 0.2777868042656326,
+        "momentum_CFL": 0.00047649752941978307
+      }
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_boundary_products_saved_v1.py",
+    "sha256": "6e931587f59d137541056674e3403091864dc78edb3998c38fa7f9d6f5a9e4e9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-saved-v1-specification.json",
+    "sha256": "8b3d317f2247e261f4e93b830c004d66e92a4452c81e69786e5105600dd3feaf"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-v1-cpu/result.json",
+    "sha256": "7f1837ebd8f2b797445850fd3170608b373a88edeb7d8f2c4317ee90b5ba9036"
+  },
+  "physical_features": 140,
+  "one_sided_group_checks": 18,
+  "maximum_absolute_analytic_JVP_error": 5.066169705969514e-12,
+  "transpose_absolute_error": 8.557599073810707e-13,
+  "allocation_derivatives_per_original_bank": {
+    "initial_TKE": 1.0,
+    "physical_shear": 0.09937376384395825,
+    "PE_work": 0.025512405960716883,
+    "TKE_heat": 0.09963067941770971,
+    "remaining_TKE": 0.9742306784655317
+  },
+  "scope": "One14.0625s native V3step, one nonnegative initial-energy amplitude and140physical features with fixed positive-reference coefficient normalization. Original numerical budgets retained. This is a physical right derivative, not a full-carry Frechet derivative of square-root diagnostics. No signed deficit, transported-bank, nonlinear-EOS or V3full-hour claim.",
+  "decision": "Native physical zero-bank right derivative and cotangent contraction agree with independent scalar moments/dense-CN limit and both ordinary one-sided scales. The next unresolved physical coupling is conservative native TKE transport into an initially empty bank.",
+  "seconds": 0.09771857099258341
+}

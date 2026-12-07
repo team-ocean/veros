@@ -1,0 +1,223 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "reuse the captured native state from the independently accepted replay",
+      "passed": true
+    },
+    {
+      "name": "retain the first prefix stop failure",
+      "passed": true
+    },
+    {
+      "name": "retained state exactly reproduces the verified tracer and equation-of-state carry",
+      "passed": true
+    },
+    {
+      "name": "reuse the verified material combined momentum response",
+      "passed": true
+    },
+    {
+      "name": "retain the original five wet face supports",
+      "passed": true
+    },
+    {
+      "name": "the momentum prefix advances no timestep",
+      "passed": true
+    },
+    {
+      "name": "the momentum prefix advances no timestep",
+      "passed": true
+    },
+    {
+      "name": "the momentum prefix advances no timestep",
+      "passed": true
+    },
+    {
+      "name": "the momentum prefix advances no timestep",
+      "passed": true
+    },
+    {
+      "name": "the momentum prefix advances no timestep",
+      "passed": true
+    },
+    {
+      "name": "fixed-friction zero perturbation reproduces the observed kinetic energy",
+      "passed": true
+    },
+    {
+      "name": "independent radii resolve retained momentum work",
+      "passed": true
+    },
+    {
+      "name": "fixed-friction zero perturbation reproduces the observed kinetic energy",
+      "passed": true
+    },
+    {
+      "name": "independent radii resolve retained momentum work",
+      "passed": true
+    },
+    {
+      "name": "fixed-friction zero perturbation reproduces the observed kinetic energy",
+      "passed": true
+    },
+    {
+      "name": "independent radii resolve retained momentum work",
+      "passed": true
+    },
+    {
+      "name": "fixed-friction zero perturbation reproduces the observed kinetic energy",
+      "passed": true
+    },
+    {
+      "name": "independent radii resolve retained momentum work",
+      "passed": true
+    },
+    {
+      "name": "fixed-friction zero perturbation reproduces the observed kinetic energy",
+      "passed": true
+    },
+    {
+      "name": "independent radii resolve retained momentum work",
+      "passed": true
+    },
+    {
+      "name": "separate retained momentum from the replaced friction at the original work precision",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 13.419777204020647,
+  "accepted_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-v1-cpu/accepted-state.npz",
+    "sha256": "e63babd8c568872a0bfbca74bc15e526f5ba1dbf9bc3fc2e3f4a69ca85515c6f"
+  },
+  "momentum_profiles": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-momentum-isolation-v2-cpu/fixed-friction-momentum.npz",
+    "sha256": "d440a72841a4595c44761c0af013c58eac57ba948b152e00a6e8267afd0a0ac6"
+  },
+  "native_openings": 5,
+  "faces": [
+    {
+      "face": [
+        "u",
+        28,
+        5
+      ],
+      "fixed_friction_work_J": [
+        -0.006532482637303044,
+        -0.0065324834798678915
+      ],
+      "ordinary_work_J": [
+        -0.006532995612220531,
+        -0.006532996526251553
+      ],
+      "isolated_friction_work_J": [
+        -5.130487472657805e-07,
+        -5.130464553505572e-07
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "face": [
+        "u",
+        29,
+        5
+      ],
+      "fixed_friction_work_J": [
+        -0.03633986264357513,
+        -0.03633986156624129
+      ],
+      "ordinary_work_J": [
+        -0.03634563080465576,
+        -0.03634562972652173
+      ],
+      "isolated_friction_work_J": [
+        -5.768161038093996e-06,
+        -5.7681615684983785e-06
+      ],
+      "classification": "material after friction is held"
+    },
+    {
+      "face": [
+        "u",
+        30,
+        5
+      ],
+      "fixed_friction_work_J": [
+        0.04725332349610676,
+        0.04725332336438806
+      ],
+      "ordinary_work_J": [
+        0.04725288097285712,
+        0.04725288082158718
+      ],
+      "isolated_friction_work_J": [
+        -4.4252241632951005e-07,
+        -4.425429369882351e-07
+      ],
+      "classification": "material after friction is held"
+    },
+    {
+      "face": [
+        "v",
+        29,
+        5
+      ],
+      "fixed_friction_work_J": [
+        0.0031649247932974502,
+        0.0031649246722339013
+      ],
+      "ordinary_work_J": [
+        0.0031606549651906975,
+        0.0031606547294221452
+      ],
+      "isolated_friction_work_J": [
+        -4.269940889512922e-06,
+        -4.269941082634012e-06
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "face": [
+        "v",
+        30,
+        5
+      ],
+      "fixed_friction_work_J": [
+        -0.0004153835702021142,
+        -0.000415383582482207
+      ],
+      "ordinary_work_J": [
+        -0.00041538579042925975,
+        -0.00041538580048943585
+      ],
+      "isolated_friction_work_J": [
+        -2.2199972048192164e-09,
+        -2.218007228851798e-09
+      ],
+      "classification": "resolved below work floor"
+    }
+  ],
+  "momentum_isolation_verified": true,
+  "requires_retained_momentum": true,
+  "scope": "Independent native momentum prefixes at the accepted second opening, with the five participating friction tendencies and isolated updates held at their measured values. The surviving response includes any active hydrostatic and native pressure effects. This is conditional on held friction and advances no corrected step.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_momentum_isolation_v2.py",
+    "sha256": "755c49a4f996da465a65ce67938c9d925fb6cd6c74d1a6c72093eb537f1bad6b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-momentum-isolation-v2-specification.json",
+    "sha256": "45f6f4cbfead7229ebecf6a18c793ac4562444b66fe19b0762113e660d0421c4"
+  }
+}

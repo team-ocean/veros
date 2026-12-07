@@ -1,0 +1,20 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_saved_v1.py",
+    "sha256": "4d82d0b3028608d800bf82f68fe3399143dfdd9df8e6e238d02954d293ebceb7"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v2-cpu/result.json",
+    "sha256": "e7b8f3c9ce2023937dec1072fbe6d2decc68028ec626fdd73933307ccae8655d"
+  },
+  "question": "Does independent saved-array work and conservative fine-cell coarsening verify the changed-map paired spatial decision and predict a bounded first bank limitation test?",
+  "criteria": "Original500epsilon bank,root1e-10,pointwork .01Jand35.8576Jpaired allowance; conserved32input reconstructed independently by averaging neighboring actual64cells. Frozen-debit estimate is prospective only.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "stop_rule": "Saved arrays only. Stop first unchanged criterion failure; no new resolution or longer integration."
+}

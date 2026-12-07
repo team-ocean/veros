@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_midpoint_verification.py",
+    "sha256": "b54ea3a5abe8bab46203cfebd2467baf1cc273c97e4d112150c66210b0151e81"
+  },
+  "origin": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-midpoint-origin-probe/products.json",
+    "sha256": "f5a0bbb0f1c7837e1a3b25687ec3b49d080906f93ef4fe8cbde995d893cb1482"
+  },
+  "later": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-midpoint-probe/products.json",
+    "sha256": "484e30bebc0751ea33852b01d4ea03d4fc51f77eb828d28ad7122167f3ccd900"
+  },
+  "frozen_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-global-frontier/products.json",
+    "sha256": "09a2f726f21772974ae0e048b650803391f5e85ffa04667e799431c66a0a9994"
+  },
+  "early_surface_branches": [
+    {
+      "epsilon": 1e-05,
+      "crossing_points": [
+        {
+          "index": [
+            60,
+            11,
+            14
+          ],
+          "base": 1.3542290723360036e-23,
+          "plus": 1.3542290723360036e-23,
+          "minus": -1.1982139606847677e-23,
+          "tangent": 0.0,
+          "incoming_secant": 1.2762215165103856e-18
+        }
+      ]
+    },
+    {
+      "epsilon": 3e-06,
+      "crossing_points": []
+    },
+    {
+      "epsilon": 1e-06,
+      "crossing_points": []
+    }
+  ],
+  "verified": [
+    "Frozen physical source archives and complete saved input hashes",
+    "Native replay of saved primal and tangent endpoints",
+    "Independent day-two TKE positivity crossings and zero incoming tangent at the crossed cell",
+    "Independent day-four accumulated TKE finite differences",
+    "Local tangent scale sweep versus actual incoming secants"
+  ],
+  "finding": "The day-three-to-four local TKE secant error is small compared with its transported incoming mismatch. On day two, the 1e-5 actual pair straddles zero in one surface cell at about 1e-23 while its control tangent there is zero. A direct one-step perturbation along the accumulated tangent has no TKE sign crossings and agrees locally within 2e-5 at three scales. These measurements are consistent with strong amplification of tiny numerical state differences; they neither establish a unique ten-year cause nor validate a remedy.",
+  "ten_year_derivative_verified": false,
+  "matrix_cases_cleared": 0,
+  "new_ocean_operator_calls": 0
+}

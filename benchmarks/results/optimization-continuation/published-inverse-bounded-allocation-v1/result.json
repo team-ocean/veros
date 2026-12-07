@@ -1,0 +1,70 @@
+{
+  "status": "verified_frozen_allocation_capture",
+  "new_ocean_steps": 85,
+  "new_ocean_products": 0,
+  "isolated_allocation_calls": 5,
+  "paths": {
+    "base": {
+      "day": 17,
+      "replay_day": 10,
+      "power": -4490981649.2716255,
+      "array": {
+        "path": "published-inverse-bounded-allocation-v1/base.npz",
+        "sha256": "931290d6f4146cb8d2c7cbee25f783b36f05cf4d56ddfd203d9c166f05c4f44f"
+      }
+    },
+    "-1e-05": {
+      "day": 17,
+      "replay_day": 10,
+      "power": -4500810143.354938,
+      "array": {
+        "path": "published-inverse-bounded-allocation-v1/-1e-05.npz",
+        "sha256": "929f3705b2dcadf49d669051ccb75019e8f54f608d8b0606286213b09cebb8d8"
+      }
+    },
+    "1e-05": {
+      "day": 17,
+      "replay_day": 10,
+      "power": -4481145848.060842,
+      "array": {
+        "path": "published-inverse-bounded-allocation-v1/1e-05.npz",
+        "sha256": "46308563fe0c67b41066031db47afcc3defd60a3b6e79505eb7221c17282652e"
+      }
+    },
+    "-3e-06": {
+      "day": 17,
+      "replay_day": 10,
+      "power": -4493925949.882471,
+      "array": {
+        "path": "published-inverse-bounded-allocation-v1/-3e-06.npz",
+        "sha256": "98ba4c585d0bbce4fa18e0749ecd85cb5f03ee5777b26f313829412e58413ccd"
+      }
+    },
+    "3e-06": {
+      "day": 17,
+      "replay_day": 10,
+      "power": -4488031779.358664,
+      "array": {
+        "path": "published-inverse-bounded-allocation-v1/3e-06.npz",
+        "sha256": "1b78441e19358bb8364e7bb96e955b7c2fa6924a535754b8ebcd7c6719eb6668"
+      }
+    }
+  },
+  "target": {
+    "owned_x": 84,
+    "owned_y": 25,
+    "lon": -22.0,
+    "lat": 22.0,
+    "signed_contribution_k": 0.01623612148469552
+  },
+  "level": 4,
+  "dt": 1800.0,
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "platform": "cuda"
+  },
+  "seconds": 126.88479851900047,
+  "producer_sha256": "47f2f361655533b0b074c14e0728e67f5425da5c7c1c941840dd52bb3021817d"
+}

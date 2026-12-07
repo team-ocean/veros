@@ -1,0 +1,99 @@
+{
+  "question": "Does the independently differentiated second opening supply the observed eddy work and carry the explicit turbulence changes?",
+  "method": "Take one native explicit W-grid transport product. Reconstruct the original compensated wet eddy solve independently and differentiate its viscosity, loss and forcing. Combine the explicit stock updates and compare physical work with both archived signed scales.",
+  "criteria": "Original 0.01 J work and stock reconstruction at zero. At each original scale compare integrated absolute work error of the independent energy direction with 0.01 J plus the original 0.2 percent centered tolerance.",
+  "stop_rule": "Stop on unaccounted energy transport, numerical branch failure, or mismatch of the original signed work before proceeding to the second forced mixing.",
+  "budget": {
+    "timeout_seconds": 140,
+    "process_memory_mib": 1750,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "transport_products": 1
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_energy_direction_v1.py",
+    "sha256": "0f81df3ed7be5af8bc9d94f80d81701609eeb968e6e4d64aa1882cce6c9149e8"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-pressure-tracers-decision-v1.json",
+    "sha256": "3ed304e0b1caf9182eb11e328bac10a4645d5d40af8c8efc145420374e095408"
+  },
+  "first_seed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-prognostic-direction-v1.json",
+    "sha256": "0f9f1a8fbec361ae01a0daa7b143d6ed90a6a226cc1f1eb6501b254a2b982ec3"
+  },
+  "zero_second_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/result.json",
+    "sha256": "93ba6302bdbfe3457f2e59bd496e4d516b09e65ae6e898fc7ec1fd98f0506c61"
+  },
+  "opening_setup_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_momentum_opening_direction_v1.py",
+    "sha256": "9c5baf1093a10f90b0cbda66f69ececc3d4c8c6b910c5d33cfbb3cd0daa0ffa0"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/advection.py",
+      "sha256": "ac07213987396a3adf8583d95443e0bba821683270871726d57d4296ca10ca5e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/eke.py",
+      "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    }
+  ],
+  "controls": {
+    "0": {
+      "eddy": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-eddy-v1-cpu/result.json",
+        "sha256": "0986510ccd31c41dacc46c180d0a9372d5ad71dd049d57f01552a3727cb50dd1"
+      },
+      "live": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-live-v1-cpu/result.json",
+        "sha256": "f338b659155db5115ffdda3a366d06da2b29ee6a74bf05cc676b1bc21f02f89f"
+      }
+    },
+    "0.001": {
+      "eddy": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-second-eddy-v1-cpu/result.json",
+        "sha256": "393ca5851be97703cd244725410eda168717c3a3c9e7aede339abefc623de5e6"
+      },
+      "live": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-second-live-v1-cpu/result.json",
+        "sha256": "3b1b316fac656f8861b78a4e7298c1a720d83841db69f7cc16af975f66aa3038"
+      }
+    },
+    "-0.001": {
+      "eddy": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-eddy-v1-cpu/result.json",
+        "sha256": "9de0efa14320f3d0817d4bd2e483f63067fd0883a17a609d2aecd6f68d19fdcb"
+      },
+      "live": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-live-v1-cpu/result.json",
+        "sha256": "8684cd9667be678351926bdca34f04b9ada18a17c00d946418d7689e281090ed"
+      }
+    },
+    "0.0003": {
+      "eddy": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-second-eddy-v1-cpu/result.json",
+        "sha256": "2e3b219732acf8941b793256a22fe1b125489e2fdaf0a9cce5c79b1ac82037aa"
+      },
+      "live": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-second-live-v1-cpu/result.json",
+        "sha256": "0f7f29dcab4b0a8efe018132bccfac04948e722893efb7e004f981cf6519adde"
+      }
+    },
+    "-0.0003": {
+      "eddy": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-eddy-v1-cpu/result.json",
+        "sha256": "a658025b643d78e53e68e0b5469c803a68f355c5aedce094b32b75fe88a932d1"
+      },
+      "live": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-live-v1-cpu/result.json",
+        "sha256": "e87e244d18ab0b46cb093bc324119de72f99b9f9133e5c9b9068a18e2b38908d"
+      }
+    }
+  }
+}

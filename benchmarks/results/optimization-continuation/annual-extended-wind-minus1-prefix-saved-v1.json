@@ -1,0 +1,1506 @@
+{
+  "status": "verified",
+  "checks": 4181,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "checkpoints": [
+    {
+      "step": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/initial-firststep-carry.npz",
+        "sha256": "7d138c25a41b55d5b7238a75fb13bcbae4d64c175b89f853bfc5e0ed02bc865a"
+      },
+      "physical_inventory": {
+        "temp": {
+          "weighted_total_longdouble": "4.806619371589822882000000e+18",
+          "delta_from_initial_longdouble": "0.000000000000000000000000e+00"
+        },
+        "salt": {
+          "weighted_total_longdouble": "4.610469676695183150400000e+19",
+          "delta_from_initial_longdouble": "0.000000000000000000000000e+00"
+        }
+      },
+      "observation_maximum_difference": null
+    },
+    {
+      "step": 30,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/checkpoint-030.npz",
+        "sha256": "5521020e34901195af44efb69e63bbdce083a8750da431f8954ab6e99206df6b"
+      },
+      "physical_inventory": {
+        "temp": {
+          "weighted_total_longdouble": "4.810115402569620908000000e+18",
+          "delta_from_initial_longdouble": "3.496030979798026100830078e+15"
+        },
+        "salt": {
+          "weighted_total_longdouble": "4.610490471323853808000000e+19",
+          "delta_from_initial_longdouble": "2.079462867065742365112305e+14"
+        }
+      },
+      "observation_maximum_difference": null
+    },
+    {
+      "step": 60,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/checkpoint-060.npz",
+        "sha256": "5e3970f2eaae96bde26806bc270d91e1373789e2f5c404e00561ec796f888b1e"
+      },
+      "physical_inventory": {
+        "temp": {
+          "weighted_total_longdouble": "4.812144894135837243000000e+18",
+          "delta_from_initial_longdouble": "5.525522546014361155273438e+15"
+        },
+        "salt": {
+          "weighted_total_longdouble": "4.610501935036993634000000e+19",
+          "delta_from_initial_longdouble": "3.225834181048370223388672e+14"
+        }
+      },
+      "observation_maximum_difference": null
+    },
+    {
+      "step": 90,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/checkpoint-090.npz",
+        "sha256": "6f20a05c2f916e1418a079beba253888c38f33080a94d99e403e7d0101eb8ae9"
+      },
+      "physical_inventory": {
+        "temp": {
+          "weighted_total_longdouble": "4.811995915393690470000000e+18",
+          "delta_from_initial_longdouble": "5.376543803867587905273438e+15"
+        },
+        "salt": {
+          "weighted_total_longdouble": "4.610517422647317073600000e+19",
+          "delta_from_initial_longdouble": "4.774595213392297880249023e+14"
+        }
+      },
+      "observation_maximum_difference": null
+    },
+    {
+      "step": 120,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/checkpoint-120.npz",
+        "sha256": "5bfac25bc7f3f9b59037803908e3acfce130cca6cee4bd50f227e80582ac6163"
+      },
+      "physical_inventory": {
+        "temp": {
+          "weighted_total_longdouble": "4.809388725637485541000000e+18",
+          "delta_from_initial_longdouble": "2.769354047662659434814453e+15"
+        },
+        "salt": {
+          "weighted_total_longdouble": "4.610527907558159468400000e+19",
+          "delta_from_initial_longdouble": "5.823086297631773932495117e+14"
+        }
+      },
+      "observation_maximum_difference": 5.090206034452649e-12
+    }
+  ],
+  "daily": [
+    {
+      "step": 2,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 3,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 4,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 5,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 6,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 7,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 8,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 9,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 10,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 11,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 12,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 13,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 14,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 15,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 16,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 17,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 18,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 19,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 20,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 21,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 22,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 23,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 24,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 25,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 26,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 27,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 28,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 29,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 30,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 31,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 32,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 33,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 34,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 35,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 36,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 37,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 38,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 39,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 40,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 41,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 42,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 43,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 44,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 45,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 46,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 47,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 48,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 49,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 50,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 51,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 52,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 53,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 54,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 55,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 56,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 57,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 58,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 59,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 60,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 61,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 62,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 63,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 64,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 65,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 66,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 67,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 68,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 69,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 70,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 71,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 72,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 73,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 74,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 75,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 76,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 77,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 78,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 79,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 80,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 81,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 82,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 83,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 84,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 85,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 86,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 87,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 88,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 89,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 90,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 91,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 92,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 93,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 94,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 95,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 96,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 97,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 98,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 99,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 100,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 101,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 102,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 103,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 104,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 105,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 106,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 107,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 108,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 109,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 110,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 111,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 112,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 113,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 114,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 115,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 116,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 117,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 118,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 119,
+      "original_observation_maximum_difference": null
+    },
+    {
+      "step": 120,
+      "original_observation_maximum_difference": 5.090206034452649e-12
+    }
+  ],
+  "linear_samples": [
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-00.npz",
+        "sha256": "1ee1bb31910a0704b06030fa8883bb867cc00a928a656bbee7ec4c166bfb158d"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-01.npz",
+        "sha256": "dfbb026419bf3ce5c3c8f6a945d76568cca10e9a1be0ec86f7ce501cc48ab601"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-02.npz",
+        "sha256": "0711d5b72dbc9e392569a190a540fb9e49bb850054ab82eb5e751a390b9a2cec"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-03.npz",
+        "sha256": "7b4c288da60547135fee2bf5b5bad2040ce9af90432343b203e28a55e8670c9b"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-04.npz",
+        "sha256": "14e95c88cc6b22d12d509ee1e8b44f08bab953014b3ac5587d872970a3104b2a"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-05.npz",
+        "sha256": "1547d282debaf2569d37597bf36ebed4cec88f461b3e81153c13b5ea39d085b4"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "pressure",
+      "error": 1.1307148323803497e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-06.npz",
+        "sha256": "9c21fb88395d1d5013b9c3bd77feca0d26b77439c1f4eaab582aad797d5be6ed"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "island",
+      "error": 9.467363062204616e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-07.npz",
+        "sha256": "483515780009b96fee03c128b94cc5300fbed8a086d36646859c7fe51afbfd92"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 7.286345439814059e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-08.npz",
+        "sha256": "8be6c75461aa5a64d7b3aabeecf74767675b2ba6e1f7241e77ae2303e37087e3"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 9.142105193080781e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-09.npz",
+        "sha256": "980ff15f40c5dcca366781700d8251c740002912a30402b9cdc5c4ffe3ccf36e"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 8.722032907508386e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-10.npz",
+        "sha256": "5b49a3f30246731da93d70f529468984b0c565421c7c35a8dbea3bdee2e4fe0f"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 5.05943763278221e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-11.npz",
+        "sha256": "51ca4e2e5974b3fb48de6a46dba35ff7fb80bccadfb32e06bde24192a75eb44d"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 4.9849794594565536e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-12.npz",
+        "sha256": "96de7bd25aeee3430127aba3ccf5cc8f9bdee659f5a8c02e6a16559b16ad97ca"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 5.018335909975071e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-13.npz",
+        "sha256": "4e01b5061a7a892751f9297695649bbee02d7466d3a11e5dbd47de878e2ee35f"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 5.1731039069519686e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-14.npz",
+        "sha256": "fe1ca35cfba430d3890cb8bb1eee0e3bb8419ed1cde1cac9f04cd5c140064af4"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 8.080722275686032e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-15.npz",
+        "sha256": "91c8dbce2d21fff60f02dea4d1f606ab534bde0924df8ec3266a793736d5dab0"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 5.4059474630337755e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-16.npz",
+        "sha256": "0f347f56f8cae5b5aeca9c2fbea9ff33805a117f54013bfccf45e05f6aa2d6a4"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 1.0008682229079377e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-17.npz",
+        "sha256": "25735cadcd92813d59a2f4249a66deac733da39f5fbd1908658c35a64f1b4b88"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 5.010359843537382e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-18.npz",
+        "sha256": "149ce36f1a79bd9d358f5aaeb5d93a8aa153b03b4221cf46a33ce9aef9aa31bf"
+      }
+    },
+    {
+      "step": 2,
+      "kind": "TDMA",
+      "error": 4.9654402361345367e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-002-19.npz",
+        "sha256": "66f944ce3b6da365567b0915e560215c8d7c7c430aca2fcc2771b22fcf306e56"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-00.npz",
+        "sha256": "9c75c85fd2e327802353a3701f03200eade3fb5c93f816dbf071a971683e26e4"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-01.npz",
+        "sha256": "57bef1e6eda2f27b47d26bf32d674e8245372cb56386e284d3d1920512831080"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-02.npz",
+        "sha256": "408dd2594c3d91346bfcf3ab6270e8be66733f5f7b2ee2f4380a03992d412f08"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-03.npz",
+        "sha256": "85515ef607f25a6c7910fce01b9364bbfd92faa8813bed553956a28696073f5e"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-04.npz",
+        "sha256": "cf4882c7f4c5496521d57d90acc0c8ce880ef656fd158f6d8961d6144e716b60"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-05.npz",
+        "sha256": "462ea4b873b41c2f4db56e7a464ada7ee57a0cb84005b5642002d52b05517417"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "pressure",
+      "error": 9.780342425283727e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-06.npz",
+        "sha256": "58b59733711a736f8ef708c4d078c2f7ff6a39a67823a389d83841d3eaac063f"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "island",
+      "error": 6.183555487152981e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-07.npz",
+        "sha256": "b8374802a92ad72c2e0266ab651299f807f56976fd7e56a1c10fd003f439f6f5"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 5.291715210671083e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-08.npz",
+        "sha256": "1b83e86be1bc63cc0caef688a53f696d3764a0bbada3f7bd75b433d354d4433e"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 4.9341074189987405e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-09.npz",
+        "sha256": "d64bdd4ec72eef27372dea0cf5e6e5c511239b399b6545cb35670c43d7cb13f1"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 4.9983002112921496e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-10.npz",
+        "sha256": "2517f95783a0a82e307abbf7c9d10a7019df424dabe0d9f680c60aa77fee3cfe"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 9.993484463756903e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-11.npz",
+        "sha256": "5630b7402da44b417ccfb3b18b6c2521cd1f8204b2a4b3ea36eca73281e4764f"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 5.000162299999428e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-12.npz",
+        "sha256": "c5e50f87930261304f24f72c0617209a8b33bbb72a30c530b38f63b5eac73a29"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 4.965741962860544e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-13.npz",
+        "sha256": "b70bd5174f389eeea28b111dbfad4994fef1cdc320b7980cdb2d3ef525b15ee2"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 5.291777223142705e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-14.npz",
+        "sha256": "06dffd27af8c5f1906955d213ddcba61227c9f3b6267742aa3d3af7c12c346a3"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 5.680402724936725e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-15.npz",
+        "sha256": "ff7f0833fe349eec543f4fbc9dd662873c0b8ca488c2ece2cb6ce923982a4a96"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 5.391207147447613e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-16.npz",
+        "sha256": "94ad3f7827495d77f1f163217ff2205dac214457564f586ef5c8808dc73772c0"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 5.103144016868483e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-17.npz",
+        "sha256": "fbe27e98b28b51df6fbec7b3574bd1a58799fc7782affa2a65db31b87b12044f"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 5.0193157332657263e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-18.npz",
+        "sha256": "023736c9f0bbb278da0d2c1aa4768df3b2f5f148613f6763e1e80d1127c78ac3"
+      }
+    },
+    {
+      "step": 30,
+      "kind": "TDMA",
+      "error": 9.940567772480636e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-030-19.npz",
+        "sha256": "7747d9eaf5dd60aeb46ba02f5e270ef98b262037c816d526283ac2ec76f0421c"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-00.npz",
+        "sha256": "920dd8d6004a5db552ae3a172a5c8d21fafc00ead3313fb8481bf3d3f7e79d5c"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-01.npz",
+        "sha256": "8d56e2805ef2ac764dca5ad5ecdbeac7b5085b7efcf735b64341b2a98842db02"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-02.npz",
+        "sha256": "a78e0fbe19a55f138d4c70d738d836a269a975ddbf52d76242ea518801379586"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-03.npz",
+        "sha256": "ab6e55f490b11d7eed96b02993fec4d41f939971d4103647699cf0deced69c21"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-04.npz",
+        "sha256": "4ed0222d735c01e0961b4fb69193e63994a1016cec7c31256aab177d9c1c534e"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-05.npz",
+        "sha256": "7356eb523d45784c12aadf4d946c812185d7752a86bd86a02c7eda33e1b142e9"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "pressure",
+      "error": 1.1701045227218487e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-06.npz",
+        "sha256": "e4b7b14a59f32da5904e0d2136af6e1a3e7439a9f6f6d9bcd1a4805117a45f59"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "island",
+      "error": 8.529660503419865e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-07.npz",
+        "sha256": "4e461871e5dce405a7da712318bf0dc3d6576dd443ec572d209717e190d2f60a"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 9.787662420424658e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-08.npz",
+        "sha256": "7207cf6a52cfc50ea6dbedf23ad10d2fa75145d50eb7499007053d0f1e7b5ee9"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 9.137482946013691e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-09.npz",
+        "sha256": "dcbdb6a191194ab864334e4e94111e7c578b9be2841486350864b0e55a20a512"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 1.0116423552304492e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-10.npz",
+        "sha256": "3750040a1daa2312be010a12234d0beb3544549523d4aa63cd29c99bd04f3bd9"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 5.033797221788522e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-11.npz",
+        "sha256": "0d4ff0b7bd1d392891a41a0c2a55720ebf87379b4a6a114815b68e27ec61d594"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 5.103134371458305e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-12.npz",
+        "sha256": "4ce2264212d8b54061ae8ca811c813f4642637a509e0cadbf75bcce913139f81"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 4.965954054590944e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-13.npz",
+        "sha256": "42aa52bc9a693f058853745fc8a3d5ade77863c6177a7afa07f0c22158337cce"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 4.986730190828067e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-14.npz",
+        "sha256": "db54acb09de429320d45ed2be581c9453a8ccd7bd51a1c446cb9a97a42ac4c37"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 5.113018815964658e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-15.npz",
+        "sha256": "20066ae5a4a560c8f30400fefafff0de6a308e4c446d205f6e1a58f2bba7945d"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 1.0626122568224458e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-16.npz",
+        "sha256": "7657248170e2d338afba9a876d68c8db18d41c335ce5b9be71834631c2abc3d9"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 1.007459598127373e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-17.npz",
+        "sha256": "8fdc6ee57fc32f6c266afde92d61040564ceb01a9803f782b11b3cc7bc43fae8"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 5.0179228822188343e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-18.npz",
+        "sha256": "43c001dba7b0ca0bebddd2ba5ca8ae880c574680bed9b554dd4c07358c35c37a"
+      }
+    },
+    {
+      "step": 60,
+      "kind": "TDMA",
+      "error": 4.999168407321071e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-060-19.npz",
+        "sha256": "f13c9a798fb9a99def3d8fb85645d840b42cd08e26622c14f37f7073a9597a86"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-00.npz",
+        "sha256": "61598f175695d9ec4cfbc35be040b5ba070c166bac42b41d03616000153c4353"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-01.npz",
+        "sha256": "d5823683f2e71bb97fc715b5dc6830159c2ec2a97b13cc3e55f8d5f127c52c3d"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-02.npz",
+        "sha256": "afacd550a98b29aa2e4dcfd9238eabed0d511dd9b4efb2a094b02097d0274719"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-03.npz",
+        "sha256": "59076a71c5c04820a6092cd8d66ca418b310fdaf422e281fd239e4874c5285a2"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-04.npz",
+        "sha256": "df757c89c6ea6ef41c6c529e3d45ba66e74944b0516d076a61c4c39b2376415f"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-05.npz",
+        "sha256": "4dcb0595d08ac96db53b46bfcca2c6e45dbb27b6997d5586cef4b8237986e9fd"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "pressure",
+      "error": 1.0058623994746105e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-06.npz",
+        "sha256": "cbb1c87f2389843f68465397741e47f649f09ed3ae59aa4fc1cae738648e049a"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "island",
+      "error": 6.47659743506177e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-07.npz",
+        "sha256": "fd8184f741b51e262f62bcded083b15540e66299b49a65a2e30068bc043d149c"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 4.963815216386384e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-08.npz",
+        "sha256": "1974a2ccd075417411b273393c265e13167d22e0c4efc0cb2f49600df8eb49a7"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 9.099069192168568e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-09.npz",
+        "sha256": "131a93bf2144cd24ed1158e3e184d999f777ea7dc173de20879c2d7853b9adeb"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 9.404540407135658e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-10.npz",
+        "sha256": "51313fb4ae57be62cb178041a4b9cb002ca22c4669fdd44e432a104192882fca"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 5.0362421453511617e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-11.npz",
+        "sha256": "f504e32d30550cdc6eaa878ca6c82cc9a4912f9a12c0062ebd4e19aafb4f0159"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 5.096910437039713e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-12.npz",
+        "sha256": "040ece6c94ee78a5ea83e92d2a01f7af915f67c297c84d435a8e94854b2f08ee"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 5.0111338904768895e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-13.npz",
+        "sha256": "a14aa06e11b32cb776d06c77803e71a538ce1c8ed36b2b598bc1e67a42b54843"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 5.679245857020372e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-14.npz",
+        "sha256": "76ef887c74300865c1becea1110ca3df00e8ef16b8166aba417c89392704c302"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 4.946435051467218e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-15.npz",
+        "sha256": "fd37556add73bcf990f1bc210a6a24911874512ac1264a439ccd221bccb0424d"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 5.395075461804851e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-16.npz",
+        "sha256": "7238b95ddb9bc5c62a5fd538507dbd146cf194f58325e49c286c9fc303580142"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 5.0395302733683444e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-17.npz",
+        "sha256": "827124344ebab2de07b4a9cf97712db0681ceddd31fdf718e0b585287655ccfc"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 9.995566344412782e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-18.npz",
+        "sha256": "7f5876065a872e67b386e5a2bce46715bdde4c3fc1e4b49cb841f4c27eecc372"
+      }
+    },
+    {
+      "step": 90,
+      "kind": "TDMA",
+      "error": 4.9678935281735705e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-090-19.npz",
+        "sha256": "5431fb16fc0db21081beeed1d1540ffcd3c14c3e108fcf8e8b0c979db8d7cee3"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-00.npz",
+        "sha256": "9027ec1e7eb7c58e269025f6d2f3a6f24c9770a6adca13ccade4379c59b03b29"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-01.npz",
+        "sha256": "c7aafd4520f1bc54eb23573842e0c4e2b09c523bbb17c66b242eef6a3eb5aadb"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-02.npz",
+        "sha256": "a998d5219e5661f1b2b7e7c6ade1dd05b51e950f76a0ec97bded0f99c0d14478"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-03.npz",
+        "sha256": "82e7a13a7bec2c52ebf327bc2defb288f3473bc512ded618dcf98216dd8c550a"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-04.npz",
+        "sha256": "80f557bd24ccbe2b97bb7a4c582d046e96edc98b8ce5044d966b469873ace13d"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-05.npz",
+        "sha256": "d0dc2e58f4a5de50ee35eaab10f0f996b13ca8a3d3d9fb10244c7bb977d8dc71"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "pressure",
+      "error": 1.0558807824143279e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-06.npz",
+        "sha256": "0ab4f911c5335221a84a2c08098beb92a9d9aadf54ccca045be295bc250071da"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "island",
+      "error": 6.260447121457885e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-07.npz",
+        "sha256": "1054ff03d41b285e2974f4b3b4d31a1bd91743dd1f26b7f938f016e1e0f41b76"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 6.00436345305942e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-08.npz",
+        "sha256": "1c2fec4310b15cc35e88777177d76345a4401d804321f7be33bc01b914911c58"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 5.316930300655802e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-09.npz",
+        "sha256": "8d43a04a07306bff50c3696a303c3fc5bca5c293dcbac4d8ee9f9022552824cb"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 5.497317018325571e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-10.npz",
+        "sha256": "6cc4722e582b1bd6bf6a0e401ced068678cb4f44832eab1c8b6f32484f9c8669"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 5.038435500386697e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-11.npz",
+        "sha256": "1ebd59f3aa6e332a9f485e945faca20953d496585a03f052a56d2458646df7c7"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 5.000134466850235e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-12.npz",
+        "sha256": "ded4ea39074df98d6df30a674d589caad41783e09b84b42b42391ee8f9b6624b"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 4.965881017924169e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-13.npz",
+        "sha256": "642e15f7501e89003ae0529912cb619e66f2d163b8987ea297501d29fd5912da"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 5.3114446014904346e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-14.npz",
+        "sha256": "474c99b50260b26e12c203fd3796b116c99ad09cb25c521cc98bada09c28567f"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 5.205285736183744e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-15.npz",
+        "sha256": "2c9c859a354e0807863784737207d15e66479cfc121236116e0d53fdd0bb58ca"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 6.59593915676728e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-16.npz",
+        "sha256": "7b48877502121b4dda9efd1c6e75547ca857ea68a6fc0d5c52d6900c0db83567"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 1.00010542953198e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-17.npz",
+        "sha256": "4240cab8f3d6465c18d1cffd6cfe6f3e07174d77842ef265bb2436af47f989db"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 5.001091648905744e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-18.npz",
+        "sha256": "f0fbd77ff6a949f16495aa6ea487f53054c73c605074584a76be6d13d7c6950b"
+      }
+    },
+    {
+      "step": 120,
+      "kind": "TDMA",
+      "error": 4.9641615384718294e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/linear-120-19.npz",
+        "sha256": "ac312648d923dae1c50002e937fe0bed11b18c4b15e18cc4a49cee83999c5fe2"
+      }
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_minus1_prefix_saved_v1.py",
+    "sha256": "fe20b28c8ac59aff35285eb0e4bf330dd4fed1fff1fe2fb56250dd9cde81c29f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-saved-v1-specification.json",
+    "sha256": "09765c1601d2e5f294c2ae6fc8ba8f4b5ee6643a7af6a76fe307d11cbdcd254d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/result.json",
+    "sha256": "a1ba33f2632269cd123236ca6dd86344aea7b18b537ff46b0f3aef2e141651f0"
+  },
+  "cost": {
+    "guard_seconds": 202.01110770308878,
+    "peak_sampled_mib": 472.23046875,
+    "native_seconds": 191.67324610368814,
+    "average_native_step_seconds": 1.6106995470898162,
+    "saved_npz_bytes": 114463158
+  },
+  "coverage": {
+    "raw": "Restored first step and four complete checkpoints, 119 saved daily observation vectors, selected solver systems and raw checkpoint projections.",
+    "runtime_only": "Daily tracer budget and solver monitors are source-audited records; missing raw daily states prevent independent full budget reconstruction.",
+    "branches": "Saved daily convection and ice are compared on owned wet support against the original native perturbed path; raw checkpoints independently reconstruct subsequent predicates.",
+    "replay": "Original native -1e-6 day120 observation tolerance only; no native full-state replay or full-year derivative claim."
+  },
+  "decision": "Saved -1e-6 wind prefix verified within recorded scope. Branch differences are measured; no remaining wind path, full-year derivative or fitting is admitted.",
+  "seconds": 3.484050201950595
+}

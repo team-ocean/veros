@@ -1,0 +1,235 @@
+{
+  "status": "verified",
+  "rows": [
+    {
+      "label": "baseline-1",
+      "seconds": [
+        0.13289241500024218,
+        0.15976025300005858
+      ],
+      "maximum_absolute_errors": {
+        "temp": 3.552713678800501e-15,
+        "salt": 7.105427357601002e-15,
+        "u": 4.440892098500626e-16,
+        "v": 0.0,
+        "tke": 2.0816681711721685e-17,
+        "Nsqr": 2.6834003769016235e-18,
+        "background": 5.418033012222331e-23,
+        "kappa": 1.0824674490095276e-15,
+        "total": 1.0824674490095276e-15,
+        "extra": 4.235164736271502e-22,
+        "production": 9.486769009248164e-19
+      },
+      "root_residual": "1.921604179815173982557346276297953466282133311999846071372821546969905E-40",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-v1-cpu/baseline-input.npz",
+        "sha256": "8ab15cce2ddd842f1cb5cc3e35f5d4c4a0ce3263d4e8917e1cd5c45b7b3bf167"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-v1-cpu/baseline-endpoint.npz",
+        "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+      }
+    },
+    {
+      "label": "baseline-93",
+      "seconds": [
+        0.13559185399935814,
+        0.1682110539986752
+      ],
+      "maximum_absolute_errors": {
+        "temp": 3.552713678800501e-15,
+        "salt": 7.105427357601002e-15,
+        "u": 4.440892098500626e-16,
+        "v": 0.0,
+        "tke": 5.204170427930421e-18,
+        "Nsqr": 1.3823577699190182e-18,
+        "background": 0.0,
+        "kappa": 4.163336342344337e-16,
+        "total": 4.163336342344337e-16,
+        "extra": 0.0,
+        "production": 2.236166980751353e-19
+      },
+      "root_residual": "1.431998270060147765814350638249075958737222483680091166634450977672394E-40",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-v1-cpu/steps-256/step-0092.npz",
+        "sha256": "631346ef72547ed618952818838f497941e88e20a5c481d8e0db1979ada50259"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-v1-cpu/steps-256/step-0093.npz",
+        "sha256": "3399e618ede1599d4570a2bd57dcbcf5287909ecf383554e776a21e20e40c251"
+      }
+    },
+    {
+      "label": "baseline-256",
+      "seconds": [
+        0.13678825199895073,
+        0.1728928079992329
+      ],
+      "maximum_absolute_errors": {
+        "temp": 1.7763568394002505e-15,
+        "salt": 7.105427357601002e-15,
+        "u": 4.440892098500626e-16,
+        "v": 0.0,
+        "tke": 1.0408340855860843e-17,
+        "Nsqr": 6.505213034913027e-19,
+        "background": 0.0,
+        "kappa": 3.885780586188048e-16,
+        "total": 3.885780586188048e-16,
+        "extra": 0.0,
+        "production": 2.439454888092385e-19
+      },
+      "root_residual": "1.253288071988108701997484767868827852634294134501085075468008256105467E-43",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-v1-cpu/steps-256/step-0255.npz",
+        "sha256": "3b2d6b04b34c7f9b34d47496cd6fe3f5668454ce649eb5d56a91a79dc99496f5"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-v1-cpu/steps-256/step-0256.npz",
+        "sha256": "414cd3dcf279c122a7121f2cbf154fc19d8c07e81c290db8cbb8397a2f0a5396"
+      }
+    },
+    {
+      "label": "0.001-1",
+      "seconds": [
+        0.1404359089992795,
+        0.15986636399975396
+      ],
+      "maximum_absolute_errors": {
+        "temp": 3.552713678800501e-15,
+        "salt": 7.105427357601002e-15,
+        "u": 4.440892098500626e-16,
+        "v": 0.0,
+        "tke": 2.7755575615628914e-17,
+        "Nsqr": 5.963111948670274e-19,
+        "background": 1.2181571461927176e-23,
+        "kappa": 7.771561172376096e-16,
+        "total": 6.661338147750939e-16,
+        "extra": 0.0,
+        "production": 5.421010862427522e-19
+      },
+      "root_residual": "1.921604175787588636797440426559214650573529947551007148401241912456287E-40",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.001-1/initial.npz",
+        "sha256": "fd7b033fcd3574cbff421bfa0f9a038c00518e0eafc5e363ac9a5199a6ea94ae"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.001-1/step-0001.npz",
+        "sha256": "ae95bff10a884eca2ace371006369f4b87417bee4e43821db4652b8c83fe0d9a"
+      }
+    },
+    {
+      "label": "0.001--1",
+      "seconds": [
+        0.13358719800089602,
+        0.16054946599979303
+      ],
+      "maximum_absolute_errors": {
+        "temp": 8.881784197001252e-16,
+        "salt": 7.105427357601002e-15,
+        "u": 4.440892098500626e-16,
+        "v": 0.0,
+        "tke": 1.3877787807814457e-17,
+        "Nsqr": 1.3552527156068805e-18,
+        "background": 2.771055052052643e-23,
+        "kappa": 5.273559366969494e-16,
+        "total": 5.273559366969494e-16,
+        "extra": 4.235164736271502e-22,
+        "production": 5.421010862427522e-19
+      },
+      "root_residual": "1.921604183810556195404005590158763799002365575604099386921055572236078E-40",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.001--1/initial.npz",
+        "sha256": "b77507bc90c69bce95fcd4bc7b35f4db26fbea04feb10b605541ef6924a50414"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.001--1/step-0001.npz",
+        "sha256": "5e2e6e5954bd36fc50aa8e996a0b1c8fab9945f86ce003bc16ec3a63b2bea4d5"
+      }
+    },
+    {
+      "label": "0.0003-1",
+      "seconds": [
+        0.13186361599946395,
+        0.15985795899905497
+      ],
+      "maximum_absolute_errors": {
+        "temp": 3.552713678800501e-15,
+        "salt": 7.105427357601002e-15,
+        "u": 4.440892098500626e-16,
+        "v": 0.0,
+        "tke": 1.3877787807814457e-17,
+        "Nsqr": 1.3010426069826053e-18,
+        "background": 2.68833699079734e-23,
+        "kappa": 5.551115123125783e-16,
+        "total": 5.551115123125783e-16,
+        "extra": 4.235164736271502e-22,
+        "production": 6.505213034913027e-19
+      },
+      "root_residual": "1.921604178149651382101515896692605112713600559649321133726017311617069E-40",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.0003-1/initial.npz",
+        "sha256": "76515d620d9750f884c033f7f9adba4ebd375c360168e2b1dace0d31f4ef4a4c"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.0003-1/step-0001.npz",
+        "sha256": "9c880931d3c284b10c55b4a167702c957082ca1d04b9cf8d05e0215128b78434"
+      }
+    },
+    {
+      "label": "0.0003--1",
+      "seconds": [
+        0.13276883000071393,
+        0.1598128120003821
+      ],
+      "maximum_absolute_errors": {
+        "temp": 7.105427357601002e-15,
+        "salt": 0.0,
+        "u": 4.440892098500626e-16,
+        "v": 0.0,
+        "tke": 1.3877787807814457e-17,
+        "Nsqr": 1.0842021724855044e-19,
+        "background": 1.8056593244579793e-24,
+        "kappa": 1.1102230246251565e-16,
+        "total": 1.1102230246251565e-16,
+        "extra": 0.0,
+        "production": 1.0842021724855044e-19
+      },
+      "root_residual": "1.921604181022648528947329269192572868133225586107397651267316211069061E-40",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.0003--1/initial.npz",
+        "sha256": "b2aac91460b43be2313971bbcc3b60c0b367a38ef8a1c947f314bbf44484668e"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/FD-3-0.0003--1/step-0001.npz",
+        "sha256": "18430a10d25f4c3b8706f56643c82e06a18e2617314c8d8add779a2db5e18796"
+      }
+    }
+  ],
+  "native_steps": 0,
+  "AD_calls": 0,
+  "reduced_column_steps": 14,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_preflight_v1.py",
+    "sha256": "041733e63ea45cc5d5047eb8c7309214992b6063ce846a34e0f16e3fdd824b03"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-preflight-v1-specification.json",
+    "sha256": "59c8fcf86a7791bab65643a9644306f2a08270621e4155d9e0c80835a1cf7ac6"
+  },
+  "hour_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-saved-v1.json",
+    "sha256": "5ced00b2af7c149ee76758a1929c2cc8be4822b328d3743e7263a278d31e063d"
+  },
+  "settings": {
+    "dt": "14.0625",
+    "c_k": "0.1000000000000000055511151231257827021181583404541015625",
+    "c_eps": "0.6999999999999999555910790149937383830547332763671875",
+    "alpha": "1",
+    "grav": "9.8100000000000004973799150320701301097869873046875",
+    "betaT": "0.0001669999999999999935017258589908806243329308927059173583984375",
+    "betaS": "0.000779999999999999985879350905548790251486934721469879150390625",
+    "surface_flux": "0.000100000000000000004792173602385929598312941379845142364501953125"
+  },
+  "scope": "Independent homogeneous reduced V6 linearEOS column, same CN tracer/momentum equations, midpoint squared-gradient source, allfour physical moment root32iterations, finitebackground48bisections, transport, exact forced moments. 50/70digits against seven saved150field native transitions; no fullnative replay or gate promotion.",
+  "seconds": 2.2410843130001012
+}

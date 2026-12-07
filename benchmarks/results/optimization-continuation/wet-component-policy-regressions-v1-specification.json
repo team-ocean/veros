@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_policy_regressions_v1.py",
+    "sha256": "ca1e854e95720fab1854f940a4af2c4fa8d3b088f32659d0bfd85f0dce5b8339"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "44ee264b1f93d035cbedf3f1e1ba1ec292d62dc3ce0883d047877d52fb8afe59"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/wet_geometry_test.py",
+      "sha256": "9f4401cc87a4ef69d7cfc84b4208697f6fb0c49571bbaea7783524210e38e0b5"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/remapping_test.py",
+      "sha256": "6e74b7c57e374075d2b138b605512f00be2ff0657d3d798a5e5e3dc4a20924cc"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/wgrid_remapping_test.py",
+      "sha256": "e05ade0da02e76da8581967db92bd069d883da1850338efaa2fb75cafc2881c7"
+    }
+  ],
+  "question": "Do existing domain-pooling, vertical-remapping, wet-geometry product/checkpoint and W-grid history regressions remain valid with the explicit component option?",
+  "criteria": "All unchanged existing test criteria. No blanket new support claim or scientific gate promotion. Focused new8tests alreadypassed in32.52guardeds/1446.89MiB and are not repeated.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3500,
+    "reserve_mib": 1500,
+    "maximum_tests": 64,
+    "maximum_timestep_or_product_evaluations": 128,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Compatible focused8tests withgeometryJVP/VJP,rest3steps andW-energyfixtures measured32.52s/1446.89MiB.180s/3500MiB admits existing coupled trajectory/checkpoint cases and compilation retention, without long-ocean integration.",
+  "stop_rule": "Stop atfailed tests/resources. Preservefailurebeforetargetedfix. Afterpassingmove toindependentcomponent-remapmeasurements;do not repeatunchanged tests."
+}

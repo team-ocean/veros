@@ -1,0 +1,83 @@
+{
+  "status": "measured",
+  "checks": [
+    {
+      "name": "identical original physical RHS",
+      "passed": true
+    },
+    {
+      "name": "identical original physical RHS",
+      "passed": true
+    },
+    {
+      "name": "same positive complete one-step primal",
+      "passed": true
+    },
+    {
+      "name": "same positive complete one-step primal",
+      "passed": true
+    },
+    {
+      "name": "original moment primal parity between stage implementations",
+      "passed": true
+    }
+  ],
+  "native_RK_reverse_calls": 2,
+  "AD_calls": 2,
+  "native_ocean_steps": 0,
+  "cases": [
+    {
+      "label": "rolled",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-one-rk-reverse-v1-cpu/rolled-reverse.npz",
+        "sha256": "7ba2e85fc1996844770a1f3b3df55b85944c44f1a081a6bea7de148684ebd19e"
+      },
+      "nonfinite_counts": {
+        "energy": 0,
+        "production": 0,
+        "transport": 0,
+        "nmid": 0,
+        "limits": 0,
+        "parameters": 0,
+        "dt_seconds": 0
+      },
+      "primal_finite": true
+    },
+    {
+      "label": "unrolled",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-one-rk-reverse-v1-cpu/unrolled-reverse.npz",
+        "sha256": "c097310293160bc0a3d0e93e43644dae8056efa870951011daa4be59c64012db"
+      },
+      "nonfinite_counts": {
+        "energy": 0,
+        "production": 0,
+        "transport": 0,
+        "nmid": 0,
+        "limits": 0,
+        "parameters": 0,
+        "dt_seconds": 0
+      },
+      "primal_finite": true
+    }
+  ],
+  "seconds": 2.0501580299969646,
+  "stage": "complete",
+  "primal_bitwise_exact": true,
+  "primal_maximum_absolute_differences": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "decision": "One-step complete reverses captured with identical physical equations and seed; stage-loop distinction now testable without longer integration or outputprojection.",
+  "scope": "Single h=originaldt/32DOP853step,originaldtpartialmomentnormalizer,rolledvsstatic12stages. Complete7inputcotangents/4momentoutputsanddiagnostics,reverseoption0. Diagnostic only,no integratedreverse/physicaladoptionclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_one_rk_reverse_v1.py",
+    "sha256": "7cddb7186194ed13922112405e566ab220d68312d81fcd7fdc18fb80c6322a7b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-one-rk-reverse-v1-specification.json",
+    "sha256": "c174090e49e7f6ccfdfcf6636ab187cea538bcc2d92d5bf1b52bc42d242ca3c6"
+  }
+}

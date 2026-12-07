@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_shear_v1.py",
+    "sha256": "539a3485096f602d65bae871892b1e2c6816b6ae23ba523e2948a92fed9ba9b7"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-verification-v1.json",
+    "sha256": "3f943a2a773aeb00af5286d702f2c4e73c050327e6de9c3d220eb82af306a60e"
+  },
+  "question": "Does net storage or depth-mean flow account for the prescribed-density32%spatial paired-transport mismatch?",
+  "hypothesis": "A substantial vertically sheared discrepancy remains after depth-mean removal, as in the earlier coupled diagnosis.",
+  "alternative": "The prescribed-density mismatch is carried by barotropic adjustment; depth-mean removal reduces the separate spatial diagnostic below10%.",
+  "physics": "Exactly retained192steps at75s on horizontal2x/4x, vertical2x, prescribed externaldensity; full native velocities alreadyarchived. No physics or geometry changes. Area-preserving fine-to-coarseyrestriction, commonverticalgrids.",
+  "response": "Exact paired=(gross-|net|)/2; separate pairedtransport after eachydepthmeanremoval. Orthogonal faceareaweighted squaredvelocity mismatch partitions depthmean and verticalshear components.",
+  "criteria": "Reuse original10%screen as a separately labelled projection diagnostic, not a replacement original response. Originalfailureremains. Input-sum identities rtol1e-12/atol1e-12, exactendvelocityarrays and originalsampletransport agreement. Report all192steps, terminaldecision.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_velocity_steps_per_grid": 192
+  },
+  "cost_basis": "Only saveduarchive scans on24x24x32/48x48x32grids. No ocean worker, plots or fullsnapshotproducts.60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance, facearea/coordinate or projectionidentity failure. Ifdepthmeanremovalpasses10%,focusbarotropic/free-surfaceadjustment;otherwise retain verticalmomentum/geometry adequacy as necessary and choose an independently specified force discriminator before any newintegration. No automaticfinerladder or criterionchange."
+}

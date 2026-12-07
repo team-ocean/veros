@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-26T21:45:09.215357+00:00",
+  "hypothesis": "Materializing the four TDMA transpose-solve operands removes the full-graph reverse discrepancy while preserving the primal equations and compiler optimization settings.",
+  "why_new": "The full-state tracer seed partition fails two independent history differences; the frozen native two-mixing-solve reduction matches dense transposes and those differences exactly. This excludes that reduced composition and motivates a controlled execution boundary at the transpose primitive rather than a physical formula change.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_step_transpose_barrier_v2_gpu.py",
+    "sha256": "8d14952d6254a9db1aa73d35cba9e89da58c5f53361da23e6bf750a1fd506cf3"
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "full_native_contraction": true,
+    "all_21_active_input_rays": true,
+    "independent_history_and_salt_entry_references": true,
+    "primal_matvec_and_forward_solve_unchanged_by_ast": true
+  },
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_native_reverse_calls": 1,
+    "prior_native_reverse_seconds": 43.1,
+    "prior_native_reverse_peak_mib": 1902
+  },
+  "stopping_rule": "Stop at incompatible source, resource guard or completed native comparison. Retain failing comparisons without tolerance change. If the barrier passes, verify its exact AST and checkpoint composition before adoption. If it fails, reject this local workaround and inspect a narrower compiled arithmetic distinction.",
+  "completed_capability": false,
+  "prior_override_error": {
+    "path": "benchmarks/results/optimization-continuation/geometry-native-step-transpose-barrier-gpu/result.json",
+    "sha256": "f4ece4acb8d49a47a1d0b2b2cea0267ab23f14b6832d772f7189aa269ce86cb6",
+    "reason": "Generated assignment bound the closed-over diagonal b as a local, so tracing raised UnboundLocalError before the gradient. Use a distinct diagonal local."
+  }
+}

@@ -1,0 +1,97 @@
+EEEEEEEEEE                                                               [100%]
+==================================== ERRORS ====================================
+________ ERROR at setup of test_actual_column_values_and_native_history ________
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 51
+  def test_actual_column_values_and_native_history(case):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:51
+___ ERROR at setup of test_rising_energies_can_remain_inside_their_branches ____
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 64
+  def test_rising_energies_can_remain_inside_their_branches(case):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:64
+_ ERROR at setup of test_full_input_derivatives_against_independent_variation __
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 101
+  def test_full_input_derivatives_against_independent_variation(case, derivatives):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:101
+_ ERROR at setup of test_original_signed_finite_scales_and_second_order_error __
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 116
+  def test_original_signed_finite_scales_and_second_order_error(case, derivatives):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:116
+______ ERROR at setup of test_rejects_outside_physical_input_domain[6--1] ______
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 152
+  @pytest.mark.parametrize("index,factor", [(6, -1), (4, -1), (9, -1)])
+  def test_rejects_outside_physical_input_domain(case, index, factor):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:152
+______ ERROR at setup of test_rejects_outside_physical_input_domain[4--1] ______
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 152
+  @pytest.mark.parametrize("index,factor", [(6, -1), (4, -1), (9, -1)])
+  def test_rejects_outside_physical_input_domain(case, index, factor):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:152
+______ ERROR at setup of test_rejects_outside_physical_input_domain[9--1] ______
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 152
+  @pytest.mark.parametrize("index,factor", [(6, -1), (4, -1), (9, -1)])
+  def test_rejects_outside_physical_input_domain(case, index, factor):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:152
+_____________ ERROR at setup of test_rejects_non_metzler_transport _____________
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 162
+  def test_rejects_non_metzler_transport(case):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:162
+____________ ERROR at setup of test_reverse_rejects_invalid_column _____________
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 169
+  def test_reverse_rejects_invalid_column(case):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:169
+___________________ ERROR at setup of test_requires_float64 ____________________
+file /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py, line 186
+  def test_requires_float64(case):
+E       fixture 'jax_backend' not found
+>       available fixtures: cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, case, cov, derivatives, doctest_namespace, monkeypatch, no_cover, platformdirs_isolated, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, set_random_seed, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_events_test.py:186
+=========================== short test summary info ============================
+ERROR test/prepared_column_events_test.py::test_actual_column_values_and_native_history
+ERROR test/prepared_column_events_test.py::test_rising_energies_can_remain_inside_their_branches
+ERROR test/prepared_column_events_test.py::test_full_input_derivatives_against_independent_variation
+ERROR test/prepared_column_events_test.py::test_original_signed_finite_scales_and_second_order_error
+ERROR test/prepared_column_events_test.py::test_rejects_outside_physical_input_domain[6--1]
+ERROR test/prepared_column_events_test.py::test_rejects_outside_physical_input_domain[4--1]
+ERROR test/prepared_column_events_test.py::test_rejects_outside_physical_input_domain[9--1]
+ERROR test/prepared_column_events_test.py::test_rejects_non_metzler_transport
+ERROR test/prepared_column_events_test.py::test_reverse_rejects_invalid_column
+ERROR test/prepared_column_events_test.py::test_requires_float64
+10 errors in 3.38s

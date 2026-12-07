@@ -1,0 +1,213 @@
+{
+  "status": "measured",
+  "seconds": 1.0829173639976943,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/late_tke_branch_audit.py",
+    "sha256": "c174aa305584d6fa61d9cc93276678316a24af29ba64f64b57cd84fd54b316c4"
+  },
+  "parent": {
+    "path": "benchmarks/results/optimization-m1/derivative-path/long-native-gpu.json",
+    "sha256": "fe49a538b03cd81c6e51ce7b3f79d07560445f7cf10f9e0f38ecb25172a1bff6"
+  },
+  "snapshots": {
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-base.npz": "f91a93f50e9b83d9f6510071e1b4369df4d14f9c7650b552bb6a4176ba67de1a",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-plus-0.npz": "111a8d27f8e21ac28cf4f480ae5f83c194da0d331cd7f4d32ac0ff0947aa7c83",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-minus-0.npz": "29bc590af52ddeb5f9c7e8679e417f50aeab3b791f7ea806cf2d0807c1319318",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-plus-1.npz": "bde8e1c18eaec1b345af7ae4c950642251f57ec7a3cd5a2b019ff18f726e0512",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-minus-1.npz": "9500afd5da13cc64000e6a755197650c424d232b7af4714775179f854615230d",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-plus-2.npz": "fda9da91564f76edac0a42616da8d07448df1efa57752669b42e6a1a22479a90",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-minus-2.npz": "272d4501ba4089ecd1b2b2161a26554addb5d7da6a94d92ece50d55e75a36d27",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-plus-3.npz": "567138f61c619c67c3a98547027f3c3fb81380ece3ea1e38aac3829e7d41f909",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-1200-minus-3.npz": "5a35d4a244570e3d03193153d84f5ee2898295e4a15103227f646b0cefc18af9",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-base.npz": "98ba484afed82dfe1c8900e8044d5774cf1264f6dc4ea7f3f36f7d24a4758c7b",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-plus-0.npz": "0cf2445392bbfb21543cd2bda39a0a2f5b359e3da54dc8f01105a806c077ab25",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-minus-0.npz": "3b4b099295a72133eb37d5acace5d4c024ee9d20262d160efeff624801c5497b",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-plus-1.npz": "1df82fad82c233b5560e79dcce564e3456121f3457fa72dfd06545d9ece6bcc2",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-minus-1.npz": "1d3396d99925ce55a6df45ac3cda644559fc48054be43dcd20e5723e2f93b9ee",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-plus-2.npz": "0392540d5c49865f542e2a93b2f191fb1198766ddaa13a258bc066d305a31b36",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-minus-2.npz": "27c4d07b7b12808c2ab3aee4da16e9bb1c1915f95ce865c6ada33c9bfb0cab89",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-plus-3.npz": "d457582e66dcc584d3241859963aea3934bfa431c1a73976afbd9c65c352424c",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-2400-minus-3.npz": "806f44ba1f26715d329b97d174e33f6980deb294dcf0941401a4c283e030cc1d",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-base.npz": "08341b749fdf61cacfc0e403cdc791bcb99db8ee275d0ba013b3f3b6c66dfd51",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-plus-0.npz": "7c285347ce896ba0132a7fbc85c9b625bc5548a886d67718f312b43c2a4eaff8",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-minus-0.npz": "59ae18181a872d87c401be34b6893aa793d932cde90d0b764364cf8fc45aec0d",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-plus-1.npz": "538c955ce109642054899371ed66ffd6641d4954ed0ec6b31413a003f3c85631",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-minus-1.npz": "6135b00ba094a264391fe1530f1910c6b7af2742778394ac9f29683a46dca098",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-plus-2.npz": "835c0ac578c00f7b34070ff9c6b7812fe5bbb0717ed8b9d375721e600d49c71f",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-minus-2.npz": "79326282c55018e34263fed0b7df151c0a87ef8b5f2432062df95c31c8f4542e",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-plus-3.npz": "ad07e8c6c0c148cbaed7294ec0f6fb5469ef078112035e7519fcfe75f9ea781d",
+    "benchmarks/results/optimization-m1/derivative-path/native-gpu-state-3600-minus-3.npz": "3dd99245e161c306e5df82c1f0301deb3a9503f6fe9270b03b353f80ee8428ff"
+  },
+  "measurements": [
+    {
+      "day": 1200,
+      "epsilon": 1e-05,
+      "positivity_crossings": 0,
+      "positive_base": 15957,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 1.2192344988566138e-05,
+        "q01": 0.10214407160142133,
+        "q50": 33.73575446416961
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 1200,
+      "epsilon": 3e-06,
+      "positivity_crossings": 0,
+      "positive_base": 15957,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 1.2192344988566138e-05,
+        "q01": 0.10214407160142133,
+        "q50": 33.73575446416961
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 1200,
+      "epsilon": 1e-06,
+      "positivity_crossings": 0,
+      "positive_base": 15957,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 1.2192344988566138e-05,
+        "q01": 0.10214407160142133,
+        "q50": 33.73575446416961
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 1200,
+      "epsilon": 3e-07,
+      "positivity_crossings": 0,
+      "positive_base": 15957,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 1.2192344988566138e-05,
+        "q01": 0.10214407160142133,
+        "q50": 33.73575446416961
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 2400,
+      "epsilon": 1e-05,
+      "positivity_crossings": 0,
+      "positive_base": 15911,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 4.7131748078251844e-05,
+        "q01": 0.18021565553164817,
+        "q50": 34.9757326040164
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 2400,
+      "epsilon": 3e-06,
+      "positivity_crossings": 0,
+      "positive_base": 15911,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 4.7131748078251844e-05,
+        "q01": 0.18021565553164817,
+        "q50": 34.9757326040164
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 2400,
+      "epsilon": 1e-06,
+      "positivity_crossings": 0,
+      "positive_base": 15911,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 4.7131748078251844e-05,
+        "q01": 0.18021565553164817,
+        "q50": 34.9757326040164
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 2400,
+      "epsilon": 3e-07,
+      "positivity_crossings": 0,
+      "positive_base": 15911,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 4.7131748078251844e-05,
+        "q01": 0.18021565553164817,
+        "q50": 34.9757326040164
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 3600,
+      "epsilon": 1e-05,
+      "positivity_crossings": 1,
+      "positive_base": 15106,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 9.281176309168558e-06,
+        "q01": 0.025291276006265375,
+        "q50": 15.519498093703282
+      },
+      "tangent_prediction_crossings": 1,
+      "crossing_energy_max": 2.584437642139284e-07
+    },
+    {
+      "day": 3600,
+      "epsilon": 3e-06,
+      "positivity_crossings": 1,
+      "positive_base": 15106,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 9.281176309168558e-06,
+        "q01": 0.025291276006265375,
+        "q50": 15.519498093703282
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 5.499172481442494e-08
+    },
+    {
+      "day": 3600,
+      "epsilon": 1e-06,
+      "positivity_crossings": 0,
+      "positive_base": 15106,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 9.281176309168558e-06,
+        "q01": 0.025291276006265375,
+        "q50": 15.519498093703282
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 0.0
+    },
+    {
+      "day": 3600,
+      "epsilon": 3e-07,
+      "positivity_crossings": 1,
+      "positive_base": 15106,
+      "wet_points": 28497,
+      "first_order_crossing_radii": {
+        "minimum": 9.281176309168558e-06,
+        "q01": 0.025291276006265375,
+        "q50": 15.519498093703282
+      },
+      "tangent_prediction_crossings": 0,
+      "crossing_energy_max": 5.4991588353013615e-08
+    }
+  ],
+  "new_ocean_operator_calls": 0,
+  "scope": "Signed TKE comparisons at three historical GPU checkpoints. First-order radii use the recorded accumulated tangent and are local predictions, not global differentiability radii. Observed branch crossings do not prove their contribution to the ten-year scalar discrepancy."
+}

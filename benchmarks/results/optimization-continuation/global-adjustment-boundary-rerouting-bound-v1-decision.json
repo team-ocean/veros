@@ -1,0 +1,117 @@
+{
+  "status": "verified_frozen_boundary_rerouting_bound",
+  "original_certified_columns": 37,
+  "still_certified_columns": 12,
+  "still_certified_with_wider_margins": 12,
+  "guaranteed_residual_energy_j": 1008654588967.4338,
+  "still_certified": [
+    {
+      "owned_index": [
+        14,
+        26
+      ],
+      "revised_rhs_upper_bound_j": -23998505210.42217,
+      "zero_incoming_tke": true
+    },
+    {
+      "owned_index": [
+        23,
+        22
+      ],
+      "revised_rhs_upper_bound_j": -45056346935.53752,
+      "zero_incoming_tke": true
+    },
+    {
+      "owned_index": [
+        24,
+        20
+      ],
+      "revised_rhs_upper_bound_j": -95551419965.5257,
+      "zero_incoming_tke": true
+    },
+    {
+      "owned_index": [
+        33,
+        19
+      ],
+      "revised_rhs_upper_bound_j": -154090870130.7151,
+      "zero_incoming_tke": true
+    },
+    {
+      "owned_index": [
+        43,
+        18
+      ],
+      "revised_rhs_upper_bound_j": -159699915327.4997,
+      "zero_incoming_tke": true
+    },
+    {
+      "owned_index": [
+        60,
+        12
+      ],
+      "revised_rhs_upper_bound_j": -53496734181.000275,
+      "zero_incoming_tke": false
+    },
+    {
+      "owned_index": [
+        61,
+        12
+      ],
+      "revised_rhs_upper_bound_j": -80506985949.89375,
+      "zero_incoming_tke": false
+    },
+    {
+      "owned_index": [
+        62,
+        23
+      ],
+      "revised_rhs_upper_bound_j": -101908148414.74077,
+      "zero_incoming_tke": false
+    },
+    {
+      "owned_index": [
+        63,
+        24
+      ],
+      "revised_rhs_upper_bound_j": -3419270922.0731006,
+      "zero_incoming_tke": true
+    },
+    {
+      "owned_index": [
+        64,
+        24
+      ],
+      "revised_rhs_upper_bound_j": -55450959771.01691,
+      "zero_incoming_tke": true
+    },
+    {
+      "owned_index": [
+        67,
+        11
+      ],
+      "revised_rhs_upper_bound_j": -81345663124.04716,
+      "zero_incoming_tke": false
+    },
+    {
+      "owned_index": [
+        68,
+        12
+      ],
+      "revised_rhs_upper_bound_j": -154129769034.96173,
+      "zero_incoming_tke": false
+    }
+  ],
+  "scope": "The original certified columns at fixed phase-zero state and coefficients. Rerouting transfers only the archived signed surface tracer work out of TKE. A negative upper bound certifies remaining shortage. A nonnegative upper bound leaves feasibility unresolved.",
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-boundary-rerouting-bound-v1-specification.json",
+    "sha256": "c5046a9d36b6acc456d02c0c96a7b5b4bec0c447a75c7cec88a92908cc2eda37"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_rerouting_bound_v1.py",
+    "sha256": "2988032ef24cca57834323e7e7baa03edec93c8394f891fa57dc6fce0b22cf62"
+  },
+  "host_seconds": 0.4061279680026928
+}

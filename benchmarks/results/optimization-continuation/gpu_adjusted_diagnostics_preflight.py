@@ -1,0 +1,69 @@
+"""Check ordinary native adjusted diagnostics in the GPU callback context."""
+
+from pathlib import Path
+import hashlib
+import importlib.util
+import json
+import os
+import time
+import traceback
+
+os.environ["JAX_PLATFORMS"] = "cuda,cpu"
+os.environ["XLA_PYTHON_CLIENT_PREALLOCATE"] = "false"
+os.environ["JAX_COMPILATION_CACHE_DIR"] = str(Path(".cache/optimization-debug/resume/jax-gpu").resolve())
+from benchmarks.ad_demos.baseline import configure
+
+configure("gpu")
+import jax
+import jax.numpy as jnp
+import numpy as np
+from benchmarks.ad_demos.provenance import collect
+from benchmarks.ad_demos.__main__ import write_result
+
+root = Path(__file__).resolve().parent
+output = root / "gpu-adjusted-diagnostics-preflight.json"
+assert not output.exists()
+started = time.perf_counter()
+fixture = Path("test/adjusted_geometry_reference_test.py")
+spec = importlib.util.spec_from_file_location("native_adjusted_fixture", fixture)
+module = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(module)
+report = dict(
+    status="running",
+    producer=dict(path=str(Path(__file__).resolve()), sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()),
+    fixture=dict(path=str(fixture.resolve()), sha256=hashlib.sha256(fixture.read_bytes()).hexdigest()),
+    provenance=collect(dict(setup="adjusted_basin", device="gpu"), source_directory=root / (output.stem + "-sources")),
+    scope="Tiny native partial-cell equilibrium with ordinary public full-state, stability and sensitivity "
+    "diagnostics. This tests callback device placement, not a complete geometry or global adjusted case.",
+)
+
+
+def save():
+    report["seconds"] = time.perf_counter() - started
+    write_result(output, report)
+
+
+save()
+try:
+    ocean = module.owner()
+    assert all(device.platform == "gpu" for device in ocean.initial.variables.temp.devices())
+    report["phase"] = "equilibrium_diagnostics"
+    save()
+    result = ocean.prepared.equilibrium_response(
+        ocean.initial,
+        observe=lambda carry: jnp.mean(carry.variables.temp[2:-2, 2:-2, :, carry.variables.tau]),
+        tolerance=1e-9,
+        ram_checkpoints=4,
+    )
+    diagnostics = {name: float(result[name]) for name in ("residual", "spectral_radius", "stability_residual", "sensitivity_residual")}
+    assert np.isfinite(list(diagnostics.values())).all()
+    assert result["residual_kind"] == "full_state" and diagnostics["residual"] < 1e-9
+    margin = 1 - diagnostics["spectral_radius"]
+    assert margin > 0 and diagnostics["stability_residual"] < min(1e-5, margin)
+    assert diagnostics["sensitivity_residual"] < 1e-5
+    assert np.isfinite(result["observations"]).all()
+    report.update(status="passed", diagnostics=diagnostics, phase="complete")
+except Exception as error:
+    report.update(status="error", error=f"{type(error).__name__}: {error}", traceback=traceback.format_exc())
+save()
+print(dict(status=report["status"], seconds=report["seconds"], error=report.get("error")))

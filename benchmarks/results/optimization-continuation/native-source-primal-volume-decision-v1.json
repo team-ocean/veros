@@ -1,0 +1,83 @@
+{
+  "status": "viscosity_source_native_baseline_physically_verified_first_time_stopped_on_genuine_continuity_volume_roundoff",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-production-clock-mechanism-decision-v1.json",
+    "sha256": "819678cadb7aaefd15239c4e5300266c516c1207dbb870961ca7f55e04a6f50c"
+  },
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-v19-change.json",
+    "sha256": "f54724f048864aa84e416a5e93939ad52ad188d394134d275b300860f791ad3e"
+  },
+  "native_baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-primal-v1-cpu/result.json",
+    "sha256": "e24f700d5575c73a52e86563b020b44074715e8759a4f5983e23635c3f1cd9dd"
+  },
+  "physical_baseline_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-primal-v1-cpu/audit/result.json",
+    "sha256": "bff2d00974859e8cd6ef8b2e09cc5b4db004acd76b9be0a754bab63b43f05ad6"
+  },
+  "stopped_first_time_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/result.json",
+    "sha256": "706f5ab07d9fba7b48083e90032ebb23dd8d6da410898a698b6aea73827481a8"
+  },
+  "failing_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/baseline-fine0-report.json",
+    "sha256": "4da720ff7e77b56b07b1d654b2dfcb91495551c71c5ef0a8229226349e2c09a9"
+  },
+  "failing_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/baseline-fine0-audit/result.json",
+    "sha256": "c3c00ea9ccfc910b93c5c6e310477664fc573b9dab8d64ff683166ac6a84bb54"
+  },
+  "independent_saved_volume": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-volume-saved-v1-cpu/result.json",
+    "sha256": "8dcdcba8e020bb3e3b3c26f02fcbed53a4300d14877ff826ee3c799b702439d9"
+  },
+  "stored_volume": {
+    "rate_m3_s": 1.9587636894413674e-10,
+    "original_bound_m3_s": 9.955749961953288e-11,
+    "error_to_bound": 1.9674697505732293,
+    "passed": false
+  },
+  "eighty_digit_stored_rate_m3_s": "1.95876369052556953409549578282167203724384307861328125000000E-10",
+  "high_precision_face_prefix_volume": {
+    "rate_m3_s": 8.208711488322251e-15,
+    "original_bound_m3_s": 9.955749961952298e-11,
+    "error_to_bound": 8.245196514268969e-05,
+    "passed": true
+  },
+  "maximum_reference_change_m_s": 6.982231550560107e-20,
+  "original_local_continuity_bound_m_s": 2.785989555926729e-17,
+  "scientific_decision": "Viscosity-following production recouples to original physical CNsource/work budgets in one exact baseline native interval. The first changed half-step then passes mixing/source/root/moments/local continuity but fails unchanged global surface-volume precision by a factor1.9675. Eighty-digit summation proves the stored defect. Mathematically equivalent face-prefix continuity at high precision passes the original bound and free-surface equation,changing Wby at most6.98e-20m/s. Native64bit remedy and changed-map time acceptance remain open.",
+  "limits": [
+    "First time batch stopped after1of5planned new native intervals; no useful-effect or timestep decision. Failed record remains failed.",
+    "High-precision prefix calculation is a reference mechanism,not an implemented native fix or production robustness guarantee.",
+    "One V19baseline physical pass does not transfer prior V17/V18derivative,finite/reverse/time/spatial acceptance to the changed formulation.",
+    "Old whole-window48.1589Jtime failure against35.8576Jremains. No relaxed continuity budget,mean-volume correction,source recharge or input change.",
+    "Original35cases,102hashes,plan/criteria and all older failures remain; normalized RK diagnostic precision unsupported."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T19:57:00.418186+00:00",
+    "active_window_minutes": 10.619277983333335,
+    "decision_stages": 3,
+    "guarded_seconds": 36.06029907500488,
+    "new_native_model_steps": 2,
+    "new_reference_RK45_integrations": 2,
+    "new_AD_calls": 0,
+    "maximum_sampled_process_tree_MiB": 1381.75390625
+  },
+  "engineering": {
+    "source_research_patch": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/viscosity-following-source.patch",
+      "sha256": "438ce19f9ec144c5bce9d39f9aeeb455d9e8c8c8fb611c4fabafd213dd503e34"
+    },
+    "new_commit_or_PR": false,
+    "assessment": "Source-time fix saved as a focused research patch with full baseline physical regression. New continuity counterexample and independent equivalent remedy are saved. A native64bit implementation plus backend/masked-topology regression is the smallest missing increment before considering a focused production commit and update of relevant existing numerical-reliability PR887.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887"
+  },
+  "next_action": "Test a native64bit continuity remedy on saved velocities before another full model step. Implement compensated thickness-weighted cumulative U/Vface transports using error-free two-product/two-sum with compiler barriers,then horizontal differencing of the high/low prefix pairs and a final Wrounding. This is mathematically the original wet-cell continuity equation; no velocity,pressure,volume correction,mean subtraction or tolerance change. Compare NumPy and JAX64 against the saved80digit reference on the failing V19half-step and accepted V18/V19endpoints, requiring original500epsilonglobal volume/local continuity/free-surface bounds and finite matched outputs. Max60s3000MiB,no full model/ODE/AD. Stop first failure or topology ambiguity. If this passes,one new complete V19half-step at the exact failed input with the changed continuity kernel,one independent physical audit,120s4000MiB,capture176fields before checks. Only then finish a fully matched changed-map first-interval paired-time comparison; do not reuse old-kernel checkpoints as changed outputs. Broader masked/partial-cell/backend regression is required before a focused production commit/update to existing numerical-reliability PR887; preserve its exact current public code until then. Old source/time/continuity failures remain frozen.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102
+  }
+}

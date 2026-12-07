@@ -1,0 +1,60 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_friction_handoff_v1.py",
+    "sha256": "6f52a7a8bde1d3cdfb544062940ba05bc5d049ec6ac52a34efc26887ac952cdc"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    }
+  ],
+  "archive_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "staggered_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-v2-cpu/result.json",
+    "sha256": "871d3842049cf36b0ed7abc5e67307270e9fdb984cffadc8e1f18a351ff5ca99"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-decision-v1.json",
+    "sha256": "8d11af09d93d629d58f6a8b21a5139b715e4e0a4dc7cf52c07424d98dd8ba4d0"
+  },
+  "question": "Can one native staggered friction solve hand off separate, conservative friction work and preceding shear?",
+  "hypothesis": "The local face midpoint dotted with new implicit stresses is consistent with resolved work under the native area mapping.",
+  "alternative": "Boundary or grid details invalidate the handoff and need to be isolated before a coupled test.",
+  "criteria": "Original 500 eps face/global energy balance and agreement with separately reconstructed 80-digit selected-column work and shear. Old diagnostic retained and compared.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_friction_stage_calls": 1,
+    "new_full_steps": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "First mismatch stops. A pass admits designing the next staged mixing test. Full archived state and native code are untouched.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-sources.zip",
+    "sha256": "2f83626586c5c9934056dc55c04a79f61044a09992c63d03bc4aeb3225123a96"
+  }
+}

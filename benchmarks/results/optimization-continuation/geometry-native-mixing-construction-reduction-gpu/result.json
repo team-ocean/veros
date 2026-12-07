@@ -1,0 +1,74 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_native_mixing_construction_reduction_gpu.py",
+    "sha256": "36a9489f862c4cccf684218411d9f34ebcf81d4a98657e9af89ce0c1d4b82794"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-jvp-gpu/result.json",
+      "sha256": "ca5dfc4b5611cbdfbfac3c89e499c90cb692b73430d7848e6b1c72697217ee8c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-seed-partition-gpu/result.json",
+      "sha256": "524c9b844dc9e97e5e7198fc2d685e03804359299e13a7f7b4f90ebfcb7728b7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-numpy-history-metadata-isolated-v2-probe/result.json",
+      "sha256": "0a117998568f592b1fccdbedccb53f4e26799f4f763f811c0d7998b899a1daa0"
+    }
+  ],
+  "input_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-mixing-construction-reduction-gpu/mixing-inputs.npz",
+    "sha256": "837759ecfb40760d573743730ff4deea646502b3e38fdfb3ccb9071413a53bfc"
+  },
+  "xla_flags": " --xla_gpu_deterministic_ops=true --xla_gpu_force_compilation_parallelism=1",
+  "samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "dense_transpose": -602.09133229843,
+      "reduced_native_adjoint": -602.0913322984298,
+      "full_native_adjoint": -602.306354226541,
+      "independent_differences": [
+        -602.0913322980788,
+        -602.0913322963407
+      ],
+      "reduced_matches_dense": true,
+      "dense_matches_differences": true
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "dense_transpose": -22.144508668192515,
+      "reduced_native_adjoint": -22.144508668192515,
+      "full_native_adjoint": -21.871767922830387,
+      "independent_differences": [
+        -22.144508668033414,
+        -22.14450866792412
+      ],
+      "reduced_matches_dense": true,
+      "dense_matches_differences": true
+    }
+  ],
+  "all_reduced_transposes_match": true,
+  "all_dense_transposes_match_fd": true,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 1.514798348012846,
+  "scope": "Native Redi and vertical diffusivities with differentiated diagonal construction, occupied thickness and spacing, full native column shape and both tracer solves. Independent dense transposes reconstruct the two failed history samples. This tests the reduced composition and does not certify the full ocean reverse."
+}

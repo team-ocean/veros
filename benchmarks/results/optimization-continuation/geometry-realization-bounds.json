@@ -1,0 +1,16 @@
+{
+  "status": "measured",
+  "seconds": 0.00014951499906601384,
+  "source_sha256": {
+    "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+    "benchmarks/ad_demos/research_ocean.py": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3",
+    "veros/wet_geometry.py": "6559e184021323e95d3189b269f1c33d38adefbf3e6a6e3fa3d9567cf92f1b15"
+  },
+  "configuration": "adjusted_basin geometry controls, original four uniform 500-m levels and individual design coordinates in [-1,1]",
+  "minimum_top_layer_lower_bound_m": 370.40911034085894,
+  "minimum_first_rounding_threshold_m": 185.20455517042947,
+  "maximum_admissible_opening_m": 164.87212707001282,
+  "all_realizations_closed": true,
+  "derivation": "For every vertical-width exponent in [-a,a], the normalized top width is at least (D/n)*exp(-2a). The maximum opening is opening_scale*exp(opening_log_amplitude). If that opening is below half the smallest possible top layer, nearest-interface realization always chooses zero.",
+  "scope": "The four-level adjusted basin study geometry. This does not cover the global grid or prove failure of a transport check that might be insensitive to a closed passage. It excludes demonstrating an actually open discrete passage within these study coordinates."
+}

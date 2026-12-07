@@ -1,0 +1,179 @@
+[1796484370.867224] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867258] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867264] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867268] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867272] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867276] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867280] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867283] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867287] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796484370.867291] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+Initializing streamfunction method
+Computing ILU preconditioner...
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+ Solving for boundary contribution by island 6
+ Solving for boundary contribution by island 7
+ Solving for boundary contribution by island 8
+ Solving for boundary contribution by island 9
+ Solving for boundary contribution by island 10
+ Solving for boundary contribution by island 11
+ Solving for boundary contribution by island 12
+ Solving for boundary contribution by island 13
+ Solving for boundary contribution by island 14
+ Solving for boundary contribution by island 15
+ Solving for boundary contribution by island 16
+ Solving for boundary contribution by island 17
+ Solving for boundary contribution by island 18
+ Solving for boundary contribution by island 19
+ Solving for boundary contribution by island 20
+ Solving for boundary contribution by island 21
+ Solving for boundary contribution by island 22
+ Solving for boundary contribution by island 23
+ Solving for boundary contribution by island 24
+ Solving for boundary contribution by island 25
+ Solving for boundary contribution by island 26
+ Solving for boundary contribution by island 27
+ Solving for boundary contribution by island 28
+ Solving for boundary contribution by island 29
+ Solving for boundary contribution by island 30
+ Solving for boundary contribution by island 31
+ Solving for boundary contribution by island 32
+ Solving for boundary contribution by island 33
+ Solving for boundary contribution by island 34
+ Solving for boundary contribution by island 35
+ Solving for boundary contribution by island 36
+ Solving for boundary contribution by island 37
+ Solving for boundary contribution by island 38
+ Solving for boundary contribution by island 39
+ Solving for boundary contribution by island 40
+ Solving for boundary contribution by island 41
+ Solving for boundary contribution by island 42
+ Solving for boundary contribution by island 43
+ Solving for boundary contribution by island 44
+ Solving for boundary contribution by island 45
+ Solving for boundary contribution by island 46
+ Solving for boundary contribution by island 47
+ Writing output for diagnostic "cfl_monitor" every 1.0 days
+ Running diagnostic "energy" every 15.2 days
+ Writing output for diagnostic "energy" every 1.0 years
+ Running diagnostic "overturning" every 15.2 days
+ Writing output for diagnostic "overturning" every 1.0 years
+ Writing output for diagnostic "snapshot" every 15.2 days
+Diffusion grid factor delta_iso1 = 0.02813956288777501
+ Maximal hor. CFL number = 0.003190163690621646
+ Maximal ver. CFL number = 0.0
+ Maximal hor. CFL number on w grid = 0.0047357557301873545
+ Maximal ver. CFL number on w grid = 0.06072153701283001
+ Writing snapshot at 0.00 seconds
+1 [0, 0, 0] 25.924201863002963
+2 [0, 0, 0] 8.78698499299935
+3 [0, 0, 0] 8.600926095998148
+4 [0, 0, 0] 8.418098730995553
+5 [0, 0, 0] 8.51774542799103
+6 [0, 0, 0] 8.514140954997856
+7 [0, 0, 0] 8.525614468002459
+8 [0, 0, 0] 8.403701591989375
+9 [0, 0, 0] 8.318812840996543
+10 [0, 0, 0] 8.216371123999124
+11 [0, 0, 0] 8.836896044012974
+12 [0, 0, 0] 8.795177930995123
+13 [0, 0, 0] 8.514437991005252
+14 [0, 0, 0] 8.4423747779947
+15 [0, 0, 0] 8.461987286005751
+16 [0, 0, 0] 8.549658143005217
+17 [0, 0, 0] 8.425648253003601
+18 [0, 0, 0] 8.37130040601187
+19 [0, 0, 0] 8.40062931299326
+20 [0, 0, 0] 8.44445420599368
+21 [0, 0, 0] 8.34023280099791
+22 [0, 0, 0] 8.336866270998144
+23 [0, 0, 0] 8.4043793919991
+24 [0, 0, 0] 8.403234573008376
+25 [0, 0, 0] 8.265963778001606
+26 [0, 0, 0] 8.406098295003176
+27 [0, 0, 0] 8.469540706006228
+28 [0, 0, 0] 8.401961638999637
+29 [0, 0, 0] 8.437554431002354
+30 [0, 0, 0] 8.316305478001595
+31 [0, 0, 0] 8.422764634000487
+32 [0, 0, 0] 8.310193956989679
+33 [0, 0, 0] 8.723114043008536
+34 [0, 0, 0] 8.451822254995932
+35 [0, 0, 0] 8.519195725995814
+36 [0, 0, 0] 8.451097213997855
+37 [0, 0, 0] 8.27367489800963
+38 [0, 0, 0] 8.327681783994194
+39 [0, 0, 0] 8.32917941499909
+40 [0, 0, 0] 8.410902785006328
+41 [0, 0, 0] 8.321521156001836
+42 [0, 0, 0] 8.499249904998578
+43 [0, 0, 0] 8.465508970999508
+44 [0, 0, 0] 8.612405983993085
+45 [0, 0, 0] 8.447734461995424
+46 [0, 0, 0] 8.315388340997742
+47 [0, 0, 0] 8.468145539998659
+48 [0, 0, 0] 8.4784036380006
+ Maximal hor. CFL number = 0.03319964594614764
+ Maximal ver. CFL number = 0.6924047146239746
+ Maximal hor. CFL number on w grid = 0.04962393679079463
+ Maximal ver. CFL number on w grid = 0.6777520290939638
+49 [0, 0, 0] 9.006334981007967
+50 [0, 0, 0] 8.563342388995807
+51 [0, 0, 0] 8.32017589500174
+52 [0, 0, 0] 8.547994381005992
+53 [0, 0, 0] 8.608683938000468
+54 [0, 0, 0] 8.609315499998047
+55 [0, 0, 0] 8.449086287000682
+56 [0, 0, 0] 8.440903608003282
+57 [0, 0, 0] 8.351052665995667
+58 [0, 0, 0] 8.581684808988939
+59 [0, 0, 0] 8.650295134997577
+60 [0, 0, 0] 8.60689159600588
+61 [0, 0, 0] 8.431815086994902
+62 [0, 0, 0] 8.334165005988325
+63 [0, 0, 0] 8.450318993011024
+64 [0, 0, 0] 8.634779818006791
+65 [0, 0, 0] 8.522639401999186
+66 [0, 0, 0] 8.395578822004609
+67 [0, 0, 0] 8.439469308010302
+68 [0, 0, 0] 8.418908524996368
+69 [0, 0, 0] 8.368206913000904
+70 [0, 0, 0] 8.585147039993899
+71 [0, 0, 0] 8.525730916997418
+72 [0, 0, 0] 8.657798638989334
+73 [0, 0, 0] 8.50142542598769
+74 [0, 0, 0] 8.509696230990812
+75 [0, 0, 0] 8.55590029200539
+76 [0, 0, 0] 8.588336382003035
+77 [0, 0, 0] 8.326673243995174
+78 [0, 0, 0] 8.500927979010157
+79 [0, 0, 0] 8.504591514007188
+80 [0, 0, 0] 8.466946688000462
+81 [0, 0, 0] 8.43122679599037
+82 [0, 0, 0] 8.487192038999638
+83 [0, 0, 0] 8.418626508995658
+84 [0, 0, 0] 8.348099073002231
+85 [0, 0, 0] 8.388995439003338
+86 [0, 0, 0] 8.29455233400222
+87 [0, 0, 0] 8.35250781600189
+88 [0, 0, 0] 8.385345551010687
+89 [0, 0, 0] 8.257220693994896
+90 [0, 0, 0] 8.272062328993343
+91 [0, 0, 0] 8.335778468011995
+92 [0, 0, 0] 8.431973006998305
+93 [0, 0, 0] 8.440874834006536
+94 [0, 0, 0] 8.5154671069904
+95 [0, 0, 0] 8.567413039010717
+96 [0, 0, 0] 8.310661620998872

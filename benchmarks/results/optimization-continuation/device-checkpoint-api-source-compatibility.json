@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device_checkpoint_api_source_compatibility.py",
+    "sha256": "1f6cb564a12b4ebaf1dd4b3b129fe34662e17b808c45db4d375a6c19d1ce0430"
+  },
+  "baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-checkpoint-api-before.json",
+    "sha256": "0e027a425394868aa8d88ecae28ddeeb7d78f86d889c1e7dbd9c0fefeeaf8a60"
+  },
+  "changes": [
+    {
+      "path": "veros/checkpointing.py",
+      "before_sha256": "d35c8f273c138349aa5b68e52bfcd110ba3f77f79427b3999bedcafdf5857cac",
+      "after_sha256": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198",
+      "default_checkpoint_arithmetic_ast_restored_exactly": true
+    },
+    {
+      "path": "benchmarks/ad_demos/finite_response.py",
+      "before_sha256": "01634eed145334c78564349702e9d31d503fc54f28c471f98a6283ededf92003",
+      "after_sha256": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f",
+      "default_checkpoint_arithmetic_ast_restored_exactly": true
+    },
+    {
+      "path": "benchmarks/ad_demos/__main__.py",
+      "before_sha256": "eb48b79f933de346e1521f29ff0c2bf7c3d156045d3149d4cf15519bece974d9",
+      "after_sha256": "2e8a4c6ebac3bb4a8ec198be94aa80772ad44b38b5a63049db2644aa7bf20fcb",
+      "default_checkpoint_arithmetic_ast_restored_exactly": true
+    },
+    {
+      "path": "benchmarks/ad_demos/native_reverse_regression.py",
+      "before_sha256": "93886678361fbce1a2342864d2f70c7cf2c40262baf893d7b2927bfb38c2d147",
+      "after_sha256": "62f3bb80b2a4bbf786ddb843e9178beebe63a45da4246e92055807b2595caa9c",
+      "independent_oracle_and_derivative_checks_ast_unchanged": true,
+      "validation_extension": "Use public value_and_grad with one step, the same terminal cotangent, and selectable checkpoint storage."
+    }
+  ],
+  "device_copy_matches_validated_prototype": true,
+  "default_ram_location_changed": false,
+  "default_compilation_policy_changed": false,
+  "gpu_launcher_includes_cpu_backend_for_callbacks": true,
+  "scope": "Default checkpoint arithmetic is restored exactly after removing the enumerated placement API and metadata additions. The device branch uses the same nonaliasing copy as the validated prototype. GPU workers now retain the CPU backend required by solver callbacks. Native runtime acceptance remains a separate gate."
+}

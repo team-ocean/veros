@@ -1,0 +1,94 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive_shadowing_verification.py",
+    "sha256": "c7439a71d0a8bafb5be70ddc2ea5a8ae0740cdb419d26d8dd1b5a3e8d7958f47"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/result.json",
+    "sha256": "4b4fbf878e5366a3201217a564b273d8d367a60b9f6ea9965613e77a87424c48"
+  },
+  "measured_source_snapshots": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/sources/benchmarks/ad_demos/nonintrusive_shadowing.py",
+      "sha256": "6cd88b9d30707772e98897f208709bb94d454e36f29206a2270d3e170edca63c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/sources/test/nonintrusive_shadowing_test.py",
+      "sha256": "ebb7eec90b04da9ef543c257833b3a58a14c029804ea0a0141d03df7ea1adef6"
+    }
+  ],
+  "current_test_source_sha256": "55d2cd4d8d0de34be56913c82bdd54a122a16bd71d517c182371b54ed5dece1a",
+  "equations": [
+    {
+      "identity": "cat-seed12-n2048-s4",
+      "forward_residual": 2.7755575615628914e-15,
+      "reverse_residual": 3.9968028886505635e-14
+    },
+    {
+      "identity": "cat-seed12-n2048-s8",
+      "forward_residual": 8.743006318923108e-14,
+      "reverse_residual": 1.6280310433103296e-12
+    },
+    {
+      "identity": "cat-seed12-n8192-s4",
+      "forward_residual": 3.011479954295737e-15,
+      "reverse_residual": 4.8405723873656825e-14
+    },
+    {
+      "identity": "cat-seed12-n8192-s8",
+      "forward_residual": 1.0366707492437399e-13,
+      "reverse_residual": 1.9326762412674725e-12
+    },
+    {
+      "identity": "cat-seed37-n2048-s4",
+      "forward_residual": 2.609024107869118e-15,
+      "reverse_residual": 4.907185768843192e-14
+    },
+    {
+      "identity": "cat-seed37-n2048-s8",
+      "forward_residual": 9.420242363944453e-14,
+      "reverse_residual": 2.7711166694643907e-12
+    },
+    {
+      "identity": "cat-seed37-n8192-s4",
+      "forward_residual": 3.0531133177191805e-15,
+      "reverse_residual": 4.907185768843192e-14
+    },
+    {
+      "identity": "cat-seed37-n8192-s8",
+      "forward_residual": 1.0302869668521453e-13,
+      "reverse_residual": 2.7711166694643907e-12
+    },
+    {
+      "identity": "expanding-seed12",
+      "forward_residual": 7.507883204027621e-15,
+      "reverse_residual": 1.532107773982716e-12
+    },
+    {
+      "identity": "expanding-seed37",
+      "forward_residual": 7.230327447871332e-15,
+      "reverse_residual": 1.893596390800667e-12
+    }
+  ],
+  "regressions": {
+    "command": [
+      "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "-m",
+      "pytest",
+      "test/nonintrusive_shadowing_test.py",
+      "test/ad_triage_test.py",
+      "-q"
+    ],
+    "returncode": 0,
+    "log": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-verification-tests.log",
+      "sha256": "42ce3a430ba0d830dcd4f6e0fc62d62bdaf319a162de6032e5136fbf54994191"
+    }
+  },
+  "native_jvp_vjp_callbacks_verified": true,
+  "seconds": 1.9782492049998837,
+  "ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Reconstruct both native recurrences and finite-window boundary identities from every saved array. Preserve the exact measured tests before the additional native JAX JVP/VJP callback regression. Run fifty reference and inventory regressions. Does not verify an ocean estimator or apply a diffeomorphism theorem to the noninvertible stress test."
+}

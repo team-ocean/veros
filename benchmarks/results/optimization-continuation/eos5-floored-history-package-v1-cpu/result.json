@@ -1,0 +1,154 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "flake8",
+        "--jobs",
+        "1",
+        "benchmarks/ad_demos/prepared_column_events.py",
+        "test/prepared_column_floored_history_test.py"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-0.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "python": "/tmp/veros-jax062-repro/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_events_test.py",
+        "test/prepared_column_floored_history_test.py",
+        "--backend",
+        "jax"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-1.log",
+        "sha256": "46111ff0b47302c949cff30ef87c5bbdb0c15bc476c5640a56ffaf290739a068"
+      }
+    },
+    {
+      "python": "/tmp/veros-jax062-repro/bin/python",
+      "command": [
+        "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_compare_native_history_defaults_v1.py",
+        "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/floored-history-native-before.py"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-2.log",
+        "sha256": "bdbe7df66053e6a26abaa025bf180c1785a8268608eb370e46e9b9e398dd0cbc"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_events_test.py",
+        "test/prepared_column_floored_history_test.py",
+        "--backend",
+        "jax"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-3.log",
+        "sha256": "132032926e91851833015135a0eac33cff5c44e54c3daf44c790db982afc66b7"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_compare_native_history_defaults_v1.py",
+        "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/floored-history-native-before.py"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-4.log",
+        "sha256": "bdbe7df66053e6a26abaa025bf180c1785a8268608eb370e46e9b9e398dd0cbc"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_events_test.py",
+        "test/prepared_column_floored_history_test.py",
+        "test/prepared_column_native_test.py",
+        "test/prepared_column_response_test.py",
+        "test/prepared_column_energy_test.py",
+        "test/prepared_column_startup_test.py",
+        "--backend",
+        "jax"
+      ],
+      "special_TDMA": "1",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-5.log",
+        "sha256": "58fa2d38a3f8ed4a21df0c6dbb96fddcedbaf304aed2660ef88358d1b4c39a57"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_compare_native_history_defaults_v1.py",
+        "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/floored-history-native-before.py"
+      ],
+      "special_TDMA": "1",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-6.log",
+        "sha256": "bdbe7df66053e6a26abaa025bf180c1785a8268608eb370e46e9b9e398dd0cbc"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_events_test.py",
+        "test/prepared_column_floored_history_test.py",
+        "test/prepared_column_native_test.py",
+        "test/prepared_column_response_test.py",
+        "test/prepared_column_energy_test.py",
+        "test/prepared_column_startup_test.py",
+        "--backend",
+        "numpy"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-cpu/check-7.log",
+        "sha256": "2912eeb2d17d43ff0b52166a9c20096b094c9ce46cbfe9d8bd1e8393bfe12d62"
+      }
+    }
+  ],
+  "stage": "complete",
+  "seconds": 55.94962939398829,
+  "public_floored_history_candidate_verified": true,
+  "default_native_outputs_bitwise_preserved": true,
+  "scope": "Explicitexperimentalhistory-conventionchoicewithsamecertifiedeventalgorithm. Actualactive/fresh-positivecolumnindependentmoments,incoming-energyvariationandanalyticbelow-floorintermediate-Prforward/reversederivativespassonold/currentJAXvariants. Existingnativeoutputsbitwiseunchangedatthesavedbase/negativepoint;allcurrentpubliccompositionfixturespass. Notdefaultphysicsadoption,wholeVerosstep/globalorbroaderphysicalsupport.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_floored_history_package_v1.py",
+    "sha256": "a67f09593c5da18fe867a8e125fba70bab6fd63d4c76576461319fb3866ffa1e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-package-v1-specification.json",
+    "sha256": "7ce0f7814615688e58895e8b183b69f4e467fb7970cad8954ce36de30b424562"
+  }
+}

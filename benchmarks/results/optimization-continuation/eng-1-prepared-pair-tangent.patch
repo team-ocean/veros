@@ -1,0 +1,51 @@
+From cb015c08a6188d4b78b1de3ab3b617371bf2bb54 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Dion=20H=C3=A4fner?= <mail@dionhaefner.de>
+Date: Sun, 29 Nov 2026 10:37:42 +0100
+Subject: [PATCH] test: check the paired mixing-work tangent
+
+Compare the first-interval work response in both columns with the independent reconstruction for the archived initial state. Keep the original 0.01 J work tolerance.
+---
+ test/prepared_pair_test.py | 30 ++++++++++++++++++++++++++++++
+ 1 file changed, 30 insertions(+)
+
+diff --git a/test/prepared_pair_test.py b/test/prepared_pair_test.py
+index 1ad0aac112b6aa4858a5ca1cb093ca7fc938a84f..c7ac4f0cac75301e4b413359cbe91e88917d4f36 100644
+--- a/test/prepared_pair_test.py
++++ b/test/prepared_pair_test.py
+@@ -76,3 +76,33 @@ def test_prospective_advance_preserves_independent_work(prepared_pair):
+         assert np.all(schedule >= 0)
+         np.testing.assert_array_equal(column.energy, step["output"]["end"])
+         np.testing.assert_array_equal(column.preceding_shear, step["inputs"]["outgoing_shear"])
++
++
++def test_prospective_tangent_matches_independent_work_response(prepared_pair):
++    from benchmarks.ad_demos.prepared_pair import ColumnDirection, solve_prospective, solve_prospective_tangent
++
++    columns, faces, data = prepared_pair
++    step = solve_prospective(columns, faces, data["settings"], *data["clocks"])
++    direction = tuple(
++        ColumnDirection(
++            high=np.zeros_like(column.high),
++            low=np.zeros_like(column.low),
++            energy=column.energy if i == 0 else np.zeros_like(column.energy),
++            stratification=np.zeros_like(column.stratification),
++            preceding_shear=np.zeros_like(column.preceding_shear),
++        )
++        for i, column in enumerate(columns)
++    )
++    response = solve_prospective_tangent(
++        columns,
++        faces,
++        data["settings"],
++        *data["clocks"],
++        step,
++        column=direction,
++        velocity=tuple(np.zeros_like(face.velocity) for face in faces),
++    )
++    # Independently reconstructed first-interval mixing work slopes in joules
++    # per unit change in log initial western-column turbulent energy.
++    expected = [96593374381.00005, 91520024.68173193]
++    np.testing.assert_allclose([column["work"] for column in response["corrected"]], expected, rtol=0, atol=0.01)
+-- 
+2.53.0
+

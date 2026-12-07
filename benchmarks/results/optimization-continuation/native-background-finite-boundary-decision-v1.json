@@ -1,0 +1,551 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_finite_boundary_decision_v1.py",
+    "sha256": "5536347291e4c36ac702168378855a49ad8af5ece6d9539bd5f3464ba9d3037b"
+  },
+  "finite_point_admitted": true,
+  "scientific_decision": "The separately declared nativeV6+0.005logshear point with fixedbackground funds passes original finiteprediction, numericaleffect, Taylor and physical/time/source criteria. It is one useful finite response within the stable homogeneous linearEOS tile, not a fitted/global policy.",
+  "finite": {
+    "log_shear_change": 0.005,
+    "target": "physical_work_J",
+    "predicted_change_J": 53455223725578.94,
+    "achieved_change_J": 56586227272978.5,
+    "prediction_error_fraction": 0.05857245240377407,
+    "maximum_prediction_error_fraction": 0.1,
+    "numerical_contamination_fraction_of_prediction": 0.00022156082014759604,
+    "maximum_numerical_contamination_fraction": 0.01,
+    "Taylor_orders": [
+      {
+        "first": 0.0003,
+        "second": 0.001,
+        "order": 1.9969551921294353,
+        "passed": true
+      },
+      {
+        "first": 0.001,
+        "second": 0.005,
+        "order": 1.9843710749774013,
+        "passed": true
+      }
+    ],
+    "all_predictions": [
+      {
+        "quantity": "PE_gain_J",
+        "predicted_change_per_initial_bank": 0.16313239662355508,
+        "achieved_change_per_initial_bank": 0.1726874611576204,
+        "remainder_per_initial_bank": 0.009555064534065327,
+        "error_fraction_of_prediction": 0.058572452387336826
+      },
+      {
+        "quantity": "physical_shear_J",
+        "predicted_change_per_initial_bank": 0.7806573029960255,
+        "achieved_change_per_initial_bank": 0.8220279053131949,
+        "remainder_per_initial_bank": 0.041370602317169373,
+        "error_fraction_of_prediction": 0.05299457541535354
+      },
+      {
+        "quantity": "heat_J",
+        "predicted_change_per_initial_bank": 0.5710809228381402,
+        "achieved_change_per_initial_bank": 0.6045268817672248,
+        "remainder_per_initial_bank": 0.03344595892908466,
+        "error_fraction_of_prediction": 0.05856605883955286
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "predicted_change_per_initial_bank": 0.04644398353441464,
+        "achieved_change_per_initial_bank": 0.04481356238575672,
+        "remainder_per_initial_bank": 0.001630421148657913,
+        "error_fraction_of_prediction": 0.035105109953580606
+      },
+      {
+        "quantity": "physical_work_J",
+        "predicted_change_per_initial_bank": 0.16313239662347084,
+        "achieved_change_per_initial_bank": 0.17268746116021266,
+        "remainder_per_initial_bank": 0.009555064536741839,
+        "error_fraction_of_prediction": 0.05857245240377407
+      },
+      {
+        "quantity": "background_work_J",
+        "predicted_change_per_initial_bank": 8.426026989736637e-14,
+        "achieved_change_per_initial_bank": 8.47233171271e-14,
+        "remainder_per_initial_bank": 4.630472297336368e-16,
+        "error_fraction_of_prediction": 0.005495439669225529
+      },
+      {
+        "quantity": "remaining_background_J",
+        "predicted_change_per_initial_bank": -8.426026989736637e-14,
+        "achieved_change_per_initial_bank": -8.472331711004697e-14,
+        "remainder_per_initial_bank": 4.630472126806111e-16,
+        "error_fraction_of_prediction": 0.005495439466840399
+      }
+    ],
+    "temporal_gates": {
+      "initial_bank_J": 327680000000000.06,
+      "comparisons": [
+        {
+          "quantity": "PE_gain_J",
+          "coarse_difference_J": 30514424846.5625,
+          "fine_difference_J": 7626991402.1875,
+          "fine_difference_initial_bank_fraction": 2.3275730597496028e-05,
+          "fine_pair_passed": true,
+          "coarse_recovery_floor_J": 4972934.454717075,
+          "fine_recovery_floor_J": 9944786.832959397,
+          "order_resolved": true,
+          "observed_order": 2.000305419382141,
+          "order_passed": true
+        },
+        {
+          "quantity": "TKE_heat_J",
+          "coarse_difference_J": 106203114286.75,
+          "fine_difference_J": 26544991390.25,
+          "fine_difference_initial_bank_fraction": 8.100888485794066e-05,
+          "fine_pair_passed": true,
+          "coarse_recovery_floor_J": 4972934.454717075,
+          "fine_recovery_floor_J": 9944786.832959397,
+          "order_resolved": true,
+          "observed_order": 2.0003144935274375,
+          "order_passed": true
+        },
+        {
+          "quantity": "BE_heat_J",
+          "coarse_difference_J": 0.0,
+          "fine_difference_J": 0.0,
+          "fine_difference_initial_bank_fraction": 0.0,
+          "fine_pair_passed": true,
+          "coarse_recovery_floor_J": 4972934.454717075,
+          "fine_recovery_floor_J": 9944786.832959397,
+          "order_resolved": false,
+          "observed_order": null,
+          "order_passed": true
+        },
+        {
+          "quantity": "remaining_TKE_J",
+          "coarse_difference_J": 2957448402.359375,
+          "fine_difference_J": 739082438.15625,
+          "fine_difference_initial_bank_fraction": 2.2555006047248835e-06,
+          "fine_pair_passed": true,
+          "coarse_recovery_floor_J": 4972934.454717075,
+          "fine_recovery_floor_J": 9944786.832959397,
+          "order_resolved": true,
+          "observed_order": 2.000545800130214,
+          "order_passed": true
+        }
+      ],
+      "independent_recovery_passed": true,
+      "fine_pair_passed": true,
+      "resolved_orders_passed": true,
+      "passed": true,
+      "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+    },
+    "source_gates": {
+      "comparisons": [
+        {
+          "quantity": "physical_shear_J",
+          "fine_difference_J": 33432887145.5,
+          "fine_difference_initial_bank_fraction": 0.00010202907454071043,
+          "order_resolved": true,
+          "observed_order": 2.0003075913169006,
+          "passed": true
+        },
+        {
+          "quantity": "KE_change_J",
+          "fine_difference_J": 33432887441.0,
+          "fine_difference_initial_bank_fraction": 0.00010202907544250486,
+          "order_resolved": true,
+          "observed_order": 2.0003075785762783,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "background_gates": {
+      "comparisons": [
+        {
+          "quantity": "background_work_J",
+          "coarse_difference_J": 28275.350174456835,
+          "fine_difference_J": 14402.468608371913,
+          "fine_difference_initial_background_fraction": 0.00017581138437953997,
+          "order_resolved": true,
+          "observed_order": 0.9732287779782356,
+          "passed": true
+        },
+        {
+          "quantity": "remaining_background_J",
+          "coarse_difference_J": 28275.35017444752,
+          "fine_difference_J": 14402.46860838309,
+          "fine_difference_initial_background_fraction": 0.0001758113843796764,
+          "order_resolved": true,
+          "observed_order": 0.973228777976641,
+          "passed": true
+        }
+      ],
+      "independent_recovery_passes": true,
+      "passed": true,
+      "scope": "Additional explicitly scoped1%own-background-bank and resolved-order0.8screen. Original physical-bank temporal/source gates remain separate and unchanged."
+    },
+    "maximum_internal_cap_fraction": 0.43446326486828446
+  },
+  "boundary": {
+    "full_Frechet_derivative_supported": false,
+    "actual_JVP_matches_physical_right_directions": false,
+    "right_derivative_additivity_defect": 0.2897494700803994,
+    "directions": [
+      {
+        "direction": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "JVP_factor": [
+          0.12409132237426841,
+          0.12409132237426841,
+          0.12409132237426841,
+          0.12409132237426841
+        ],
+        "independent_right_factor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "JVP_errors": [
+          0.24818264474853682,
+          1.9935836591093913e-07,
+          2.8192092848121776e-22,
+          4.633990845275137e-08,
+          2.355770774482021,
+          2.355770774482021
+        ],
+        "JVP_groups_pass": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "ordinary_right_FD": [
+          {
+            "epsilon": 0.001,
+            "errors": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "groups_pass": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "epsilon": 0.0003,
+            "errors": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "groups_pass": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "minimum_JVP_remaining_derivative": -0.5726183954597863
+      },
+      {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "JVP_factor": [
+          0.062045661187134206,
+          0.062045661187134206,
+          0.062045661187134206,
+          0.062045661187134206
+        ],
+        "independent_right_factor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "JVP_errors": [
+          0.12409132237426841,
+          9.967918295546956e-08,
+          1.4096046424060888e-22,
+          2.3169954226375686e-08,
+          1.1778853872410104,
+          1.1778853872410104
+        ],
+        "JVP_groups_pass": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "ordinary_right_FD": [
+          {
+            "epsilon": 0.001,
+            "errors": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "groups_pass": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "epsilon": 0.0003,
+            "errors": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "groups_pass": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "minimum_JVP_remaining_derivative": -0.4282710934374974
+      },
+      {
+        "direction": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "JVP_factor": [
+          0.18613698356140265,
+          0.18613698356140265,
+          0.18613698356140265,
+          0.18613698356140265
+        ],
+        "independent_right_factor": [
+          0.1448747350401997,
+          0.1448747350401997,
+          0.1448747350401997,
+          0.1448747350401997
+        ],
+        "JVP_errors": [
+          0.0825244970424059,
+          6.628968312716141e-08,
+          2.212722326516634e-18,
+          1.54087230443779e-08,
+          0.7833295454978546,
+          0.7833295454978547
+        ],
+        "JVP_groups_pass": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "ordinary_right_FD": [
+          {
+            "epsilon": 0.001,
+            "errors": [
+              2.8611466223581877e-12,
+              6.8302582375101126e-12,
+              1.4210856155041529e-11,
+              1.1419060446981325e-11,
+              4.1343598889525796e-11,
+              4.134372999126633e-11
+            ],
+            "groups_pass": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          },
+          {
+            "epsilon": 0.0003,
+            "errors": [
+              9.966542565201242e-12,
+              6.933519304939066e-12,
+              6.699061281930369e-11,
+              6.58332133680608e-11,
+              9.823040313596089e-11,
+              9.823048883107878e-11
+            ],
+            "groups_pass": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          }
+        ],
+        "minimum_JVP_remaining_derivative": -0.2848132803124924
+      }
+    ],
+    "decision": "At exactzero funds the physical funding-cone derivative is a minimum of capacity ratios, not additive. Native linear JVPs cannot represent all physical right directions and can predict negative bank increments. Exclude this corner from ordinary gradient/adjoint claims. Park full-Frechet implementation; reopen with a strictlypositive smoothfunding family or an explicitly chosen one-sided direction. No linear customrule can remove this mathematical obstruction."
+  },
+  "preserved": "Nativebinary64 weak-background FDfailures, original V4+0.01/jointfinite failure, signed/coarse/global/matrix and all transient/audit failures remain. Core/V4/V5/V6and original acceptancecriteria unchanged. No allinput/boundary/global/nonlinear adoption or fitting claim.",
+  "cost": {
+    "guarded_seconds": 142.25089273300182,
+    "maximum_sampled_process_tree_mib": 1214.8671875,
+    "new_native_steps": 1792,
+    "reused_verified_Taylor_pairs": 512,
+    "boundary_operator_evaluations": 10,
+    "boundary_AD_calls": 3,
+    "other_AD_calls": 0,
+    "stages": {
+      "native-background-finite-v1-guard.json": {
+        "timeout_seconds": 300,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1214.8671875,
+        "seconds": 109.775203221001
+      },
+      "native-background-finite-saved-v1-guard.json": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 105.171875,
+        "seconds": 29.983382391001214
+      },
+      "background-limiter-boundary-v1-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 698.21484375,
+        "seconds": 2.0776552019997325
+      },
+      "background-limiter-boundary-saved-v1-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 74.91796875,
+        "seconds": 0.41465191899987985
+      }
+    }
+  },
+  "next_commitment": "I2 annual finite-response ice-branch mechanism",
+  "next_action": {
+    "question": "What separates the baseline and failed-6e-6wind trajectories at the day172ice threshold, and is the crossing explained by preceding thermal tendency/forcing rather than an unidentified neutral branch?",
+    "baseline_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v1.json",
+      "sha256": "5c8d0cf775b4342e472c29c01e2410b2ec6915fc269a8e433bd2b29d770a3846"
+    },
+    "baseline_report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v1-cpu/result.json",
+      "sha256": "8a5a9e3c65f18864286b35ea9a6fd97631bfac332526f4e3a69b5f985a67ffd1"
+    },
+    "baseline_day150": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v1-cpu/checkpoint-150.npz",
+      "sha256": "cc424d317e26d5848373c90069cd3ceca4c19e6f72ee2ec1ff9951bf69de1582"
+    },
+    "negative_failure_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-branch-failure-saved-v1.json",
+      "sha256": "999fe833c930f7bd4b01153ae38fbc54ff3dad8c2fe0dde5f5efc9e0d55dc2eb"
+    },
+    "negative_failure": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/result.json",
+      "sha256": "8908f463b5ec0a926b722fb139567585261fb1545cf94034d950fa361b57d53b"
+    },
+    "work": "Replay only21unperturbed baseline days from verified full172field day150carry to prestep172, using exact frozen63mantissabit private reference/runtime. Capture daily local surfaceT, ice margin, unmasked/masked surfaceheat and relevant thermal tendencies around [14,6]. Reuse failed negativeprestep172carry and existing predicates; do not continue the rejected perturbation. Compare actual scalar threshold and source budgets independently. Verify replay predicates/source/runtime and preserve original annualTaylor and branch failures.",
+    "cost_basis": {
+      "recorded_average_native_step_seconds": 1.6875628982806423,
+      "baseline_native_calls": 21,
+      "twofold_step_cost_seconds": 70.87764172778698
+    },
+    "stop": "Freeze measuredcost specification before numerical work; stop on source/runtime/predicate/clock/replay mismatch. No new windradius or criterion relaxation."
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-specification.json",
+      "sha256": "9959527534ab5d9e2b8bd3a7614c7c61a999a7c1e4eff3efa980c1ef365cd1b4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-cpu/result.json",
+      "sha256": "794f7640ad00859b785eab78c366ab96d6e3c871ee729478c77bcf698aadeba3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-saved-v1.json",
+      "sha256": "fd0db7c4cdefc776e59a35c48ebbad0981465df25772592119e9970c68533e96"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-v1-specification.json",
+      "sha256": "7b6469fd8ca1f0a7338a230ce634714a119e54d768e1135b8d9d1de614d44dee"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-v1-cpu/result.json",
+      "sha256": "015a72e4091ce84b7dc7e39d5d628e4162720e3cdabaeb219f261e7451df0700"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-saved-v1.json",
+      "sha256": "16dc8e4e88824a38d76044d6081908fce8970d9e07dbf7fdfdcf3e83f4448776"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-guard.json",
+      "sha256": "7e4423189a552fa7cf722a71842d6a5a58c324401638ef9a5a45e2ce88c87323"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-saved-v1-guard.json",
+      "sha256": "8cc7c47dcfcea6fa9ec3fc61d935c13fabc369dff78b2e43b1526cc7ce847993"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-v1-guard.json",
+      "sha256": "27ad833296bdbf8cc4d3bf905f20f3d6dd4699b7470769f98bd38d726191a329"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-saved-v1-guard.json",
+      "sha256": "e35dfd36fe82ff9f198b8876cb0752aa2ee3fc3fa97067d96f72e613aea3daa5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-precision-decision-v1.json",
+      "sha256": "0ade22ade65459182ca2363f3af83fd4d71748aaa836d6cb476bf0683eab7a4c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v1.json",
+      "sha256": "5c8d0cf775b4342e472c29c01e2410b2ec6915fc269a8e433bd2b29d770a3846"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-branch-failure-saved-v1.json",
+      "sha256": "999fe833c930f7bd4b01153ae38fbc54ff3dad8c2fe0dde5f5efc9e0d55dc2eb"
+    }
+  ],
+  "goal_state": "active and incomplete"
+}

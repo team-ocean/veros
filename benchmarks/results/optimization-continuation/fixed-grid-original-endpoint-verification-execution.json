@@ -1,0 +1,41 @@
+{
+  "status": "verified",
+  "exit_status": 0,
+  "resource_budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 163.0859375,
+    "seconds": 0.804920248920098
+  },
+  "producer_seconds": 0.5264570530271158,
+  "complete_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-verification-guard.log",
+    "sha256": "4e3ca79e0e38fc00e28200aa9280f356940c422b89f314651e8ee011874e39b9"
+  },
+  "artifacts": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-verification.json",
+      "sha256": "223892f39031b8385b2b9fd15854542b947cd193f1b7a753b33c8997733759f3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-verification-guard.json",
+      "sha256": "4e32a4794c2da2881242d8bca99dc6f84782b1e092e589988bc2c4596fd00262"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-verification-specification.json",
+      "sha256": "d991b3ff6949ad40286935f0ac5ce3aac1eea09c09e536a6951cdcb2862b5f95"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_endpoint_verification.py",
+      "sha256": "6d768489b74a4ca1d9b291cccd2036c44bf4c6a549fab64da50554dd5b3f5553"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_endpoint_verification_guard.py",
+      "sha256": "e46cd85f4a9bdfb53fe5d5254b122cfb1a838e0ba7819d8f35c9bca390e7d592"
+    }
+  ],
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "scope": "Finite endpoint target and physical verification; no candidate derivatives or optimizer admission."
+}

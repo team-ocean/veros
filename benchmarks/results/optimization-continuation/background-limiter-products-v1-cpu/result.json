@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "cases": [],
+  "operator_evaluations": 0,
+  "AD_calls": 0,
+  "new_model_steps": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_products_v1.py",
+    "sha256": "4a236f408ee91ad5ba21201ecd40f49f850b9de3344833e03649aa51c5462e96"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v1-specification.json",
+    "sha256": "8f663c7bab4a8ed4dc32b8e75a8c38951d974a9e47647c630d5d39288812175e"
+  },
+  "seconds": 0.005156117000296945,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_products_v1.py\", line 62, in <module>\n    module.install()\n    ~~~~~~~~~~~~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v5.py\", line 72, in install\n    @veros_kernel\n     ^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 290, in veros_kernel\n    return inner_decorator(function)\n  File \"/home/dion/codes/veros/veros/routines.py\", line 285, in inner_decorator\n    kernel = VerosKernel(function, static_args=static_args)\n  File \"/home/dion/codes/veros/veros/routines.py\", line 302, in __init__\n    self.name = _get_func_name(function)\n                ~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 118, in _get_func_name\n    return f\"{inspect.getmodule(function).__name__}:{function.__qualname__}\"\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute '__name__'. Did you mean: '__ne__'?\n"
+}

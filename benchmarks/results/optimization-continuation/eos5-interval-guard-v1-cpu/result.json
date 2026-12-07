@@ -1,0 +1,81 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "continuous branch certificate",
+      "passed": true
+    },
+    {
+      "name": "original independent80digitmoments",
+      "passed": true
+    },
+    {
+      "name": "original mapping/eventaccuracy",
+      "passed": true
+    }
+  ],
+  "prepared_integrations": 1,
+  "MP_references": 1,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "ODE_integrations": 0,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "seconds": 0.4434848809905816,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-interval-guard-v1-cpu/fields.npz",
+    "sha256": "cc5b836880be9a8b46f512e098726f42ca0168330bd7670a0d5d949ada335797"
+  },
+  "all_decreasing": false,
+  "segments": 4,
+  "stage_minimum": 2.7967057519048565e-08,
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-interval-guard-v1-cpu/reference.npz",
+    "sha256": "7f89ffd1b4c216629a0d8bd6a91090c2804995ed970ec57ce307fdd304888ed3"
+  },
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 1.6054196803748463e-19,
+      "maximum_original_tolerance_fraction": 0.0008288359441147269
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 5.486524054550783e-20,
+      "maximum_original_tolerance_fraction": 0.0002772483672597769
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 4.9087513044715485e-17,
+      "maximum_original_tolerance_fraction": 0.0005616996411312565
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 4.8870672610218384e-18,
+      "maximum_original_tolerance_fraction": 0.0005535179484958855
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 1.541812195506592e-23,
+      "maximum_original_tolerance_fraction": 1.5406078336273077e-07
+    }
+  ],
+  "relative_mapping_error": 5.623431203162495e-15,
+  "maximum_event_gap": 6.117959926580978e-15,
+  "same_failed_negative_ray_verified": true,
+  "scope": "One unchangedoriginalnegative.001incominglogenergy point;continuousaffine-cellboundspermitmixedsignenergy derivativeswhen no upwardeventoccurs. Originalmoment/mapping/eventcriteria. Roundoffexpandedeligibilityboundsarepracticalfloat64bounds,notgeneralvalidatedintervalarithmeticproof. Nophysics/radius/tolerancechange.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_interval_guard_v1.py",
+    "sha256": "4ef06de2fde263d02e81dde3efff701ff4b75675febfc188d4720c1de2517cc9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-interval-guard-v1-specification.json",
+    "sha256": "9c8bc501fb600d7a801683c075a8ce67462e62ba1ce6e04e02c35e342338d9d1"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "status": "source_clock_diagnostic_explains_first_time_defect_and_native_viscosity_source_mechanism_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-time-failure-decision-v1.json",
+    "sha256": "8a5af2782b0980c17f2c5ad07d697c2c845b3d53225299d90b6d712531fd9876"
+  },
+  "energy_advection_clock": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-energy-advection-clock-v1-cpu/result.json",
+    "sha256": "dff1999a67180a25665f8ce5b9c6bdc49c6fd75c2da223878a468d11fcebaa78"
+  },
+  "shear_production_clock": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-shear-production-clock-v1-cpu/result.json",
+    "sha256": "eef63e42c1c022b8f5268f234d9bf555801d0f023a2281001b4b93c397e2af65"
+  },
+  "native_mechanism": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/result.json",
+    "sha256": "ad9e800d432c45717616c9962a2da318e2283cfae97dd01ef3af471b9f454807"
+  },
+  "original_first_block_defect_J": -15.7254638671875,
+  "direct_advection_correction_J": 0.004296779632568359,
+  "direct_production_correction_J": -15.657740592956543,
+  "fraction_first_defect_accounted": 0.9956934005379474,
+  "remaining_first_defect_J": -0.06772327423095703,
+  "conservative_four_point_work_budget_J": 0.04,
+  "mechanism": {
+    "primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v4.py",
+      "sha256": "f9600a169f80eb174f99ca1309ce65b955b74d8bbd2c8205a4989dc57de7fb94"
+    },
+    "original": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v3.py",
+      "sha256": "062babd421d15baabb676fafc65af3643a757f35bd1562b37ea58404b94be515"
+    },
+    "change": "ODEproduction now equals a nonnegative source matrix applied to instantaneous capped viscosity instead of constant precomputed production. All other primitive equations/adaptive dependencies unchanged.",
+    "physical_identity": "For a fixed CNmidpoint shear,the face-to-TKE source is a positive linear map on viscosity. Its time integral is the same map on integrated viscosity. At a recoupled mean-viscosity root this equals stored midpoint friction work exactly within original floating tolerances.",
+    "samples": [
+      {
+        "control": 1.0,
+        "native_moments": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.0-native.npz",
+          "sha256": "66157eec0e9d0ed8e3b598a731733b04c826a46ca4f2f1c20bc255eb4ab2ece8"
+        },
+        "production_operator": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.0-production-operator.npz",
+          "sha256": "3b74a1e855e4998e3330813a391e1d99dcb1bac205445dde9beb3c8b0cdedf0b"
+        },
+        "native_work_J": 1686346364991.9307,
+        "local_energy_error_to_bound": 0.004464280243918876,
+        "mean_viscosity_shift_fraction": 0.0013864962448016025,
+        "mean_source_difference_from_old_CN": 5.9862071003260445e-09,
+        "physical_CN_recoupling_required": true
+      },
+      {
+        "control": 1.001,
+        "native_moments": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.001-native.npz",
+          "sha256": "9da2ee4a29ec4f051fc84695c9c99a227b0b461d50f6935ed87f72c0b6508991"
+        },
+        "production_operator": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.001-production-operator.npz",
+          "sha256": "a854b8fb859655f59c179c88e78411c1bbf9aea0f9fcd3b99061581f6154c563"
+        },
+        "native_work_J": 1686346368980.2207,
+        "local_energy_error_to_bound": 0.004791373528092166,
+        "mean_viscosity_shift_fraction": 0.0013865718283939958,
+        "mean_source_difference_from_old_CN": 5.986207072039591e-09,
+        "physical_CN_recoupling_required": true
+      }
+    ],
+    "native_model_steps": 0
+  },
+  "scientific_decision": "The direct energy-advection correction is below conservative point-work precision and negligible beside15.73J. Replacing only the source clock with saved fine production accounts for99.57%of that first-block discrepancy under fixed other rates. A viscosity-following source kernel independently verifies original moment/energy/work precision,justifying one full CNrecoupling experiment. These diagnostics do not establish an actual native time repair.",
+  "limits": [
+    "Original whole-window time failure48.158865Jagainst35.857603J remains failed.",
+    "Hybrids hold other rates fixed; coefficient feedback and complete nonlinear causal attribution remain separate.",
+    "New kernel mean viscosity changes,so existing CNvelocity/background/tracer/root and derivative acceptance cannot be reused for a changed map.",
+    "No new full-model physical,paired-time,derivative,spatial,long-horizon,inference or adoption claim. Normalized RK diagnostic accuracy remains unsupported.",
+    "Original35cases,102hashes,plan/criteria and all prior failures retained."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T19:46:23.261507+00:00",
+    "active_window_minutes": 8.329402566666667,
+    "decision_stages": 3,
+    "guarded_seconds": 12.883385540000745,
+    "new_native_model_steps": 0,
+    "new_native_primitive_calls": 2,
+    "new_AD_calls": 0,
+    "independent_ODE_integrations": 20,
+    "maximum_sampled_process_tree_MiB": 725.79296875
+  },
+  "engineering": {
+    "new_commit_or_PR": false,
+    "assessment": "Changed capped-source primitive saved as a frozen research variant with two native and four independent mechanism paths. Full CNsource recoupling and physical regression are the smallest missing checks; no supported production selector/interface exists yet."
+  },
+  "next_action": "Recouple one baseline native first interval with viscosity-following production as a separately versioned research map, keeping every original physical criterion. New full-moment wrapper uses the tested conditional primitivev4, a positive source operator assembled by vmapping the existing native face-to-TKE source on viscosity basis vectors, and original transport/stratification/geometry. In the existing mean-viscosity root, each trial CNmidpoint velocity defines the source operator; integrated production becomes the operator times mean viscosity,matching stored physical midpoint friction source at root. Recompute the same operator from captured friction-stage velocities in the later energy update; no extra state reset or source credit. Preserve32fixedpoint/16tangent iterations and8epsilonactive bank guard,pressure code,all176fields,inputs/timestep. One new ordinary baseline first step,one operator evaluation,one independentRK45audit,120s4000MiB. Independent oracle must use separate NumPy face mapping and evolving-viscosity production, original CN/background/tracer/root/moment/bank/global/pressure/continuity/.01Jwork checks. Stop first physical/root/mapping mismatch. If it passes, specify the changed first-interval paired-time baseline/useful comparison before new derivatives or longer window. Old source/time formulations and their failures remain frozen; no production adoption or old derivative reuse.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102
+  }
+}

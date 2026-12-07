@@ -1,0 +1,30 @@
+{
+  "status": "running",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint_bulk_production_verification_verified.py",
+    "sha256": "7da12824e379c330917645363caefa33da4b6f4cacad51a9e74f7f581175fb62"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-transfer-pilot-gpu/result.json",
+      "sha256": "8cea1af745b2f66c973be0ce4283ea379cd2a15336e87bee3af51d2c68e64f89"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-native-adjoint-gpu/result.json",
+      "sha256": "a238431f1956c2dd370991ccb8e31a8ae8facf951687d1a9e656b76b92daee41"
+    }
+  ],
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.028738930996041745,
+  "only_two_transfer_assignments_changed": true,
+  "production_class_matches_native_prototype": true,
+  "before_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-production-verification-verified/checkpointing-before.py",
+    "sha256": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc"
+  },
+  "after_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-production-verification-verified/checkpointing-after.py",
+    "sha256": "0282b57e14cce0a21759abe5b22d1b97843fd13ade6f8958a0f7f07d3384b9bf"
+  }
+}

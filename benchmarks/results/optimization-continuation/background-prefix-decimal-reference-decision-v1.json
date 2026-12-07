@@ -1,0 +1,254 @@
+{
+  "status": "verified_mathematical_response_native_numerical_resolution_limit",
+  "question": "Does the weak funding-response Taylor failure reflect incorrect coupled sensitivities or native numerical resolution at the required horizon?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-prefix-precision-decision-v1.json",
+    "sha256": "a96f06a20d08263aa3c0e95335488aef0369a71ddd056aac4b2f3a7faee0bde4"
+  },
+  "local_reference": {
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-v1.json",
+      "sha256": "7aece2fde7a4bf0299cb3c30f2e2c78ac08214d3a4ea06e3f210183c36d53363"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-saved-v1.json",
+      "sha256": "93d64a6d12b345c51e7f8c98e52c7e6f41b6c714deae038a5359e2b21b861349"
+    },
+    "precision_digits": [
+      70,
+      90
+    ],
+    "root_solves": 22,
+    "native_derivative_relative_discrepancy": 4.752616961324776e-16,
+    "Taylor_orders": [
+      {
+        "family": "ideal",
+        "sign": -1,
+        "order": 2.0000000000104166,
+        "passes_original_order": true
+      },
+      {
+        "family": "ideal",
+        "sign": 1,
+        "order": 1.9999999999895837,
+        "passes_original_order": true
+      },
+      {
+        "family": "actual_input",
+        "sign": -1,
+        "order": 1.9833279955251322,
+        "passes_original_order": true
+      },
+      {
+        "family": "actual_input",
+        "sign": 1,
+        "order": 2.038295462470024,
+        "passes_original_order": true
+      }
+    ],
+    "maximum_reference_step_work_difference_J": 3.473661978922594e-56,
+    "maximum_native_response_error_J": 0.00010792833445480118,
+    "maximum_resolved_curvature_J": 7.342690005836692e-12,
+    "native_error_to_curvature_ratio": 14698745.877738146
+  },
+  "full_reference": {
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-history-v1.json",
+      "sha256": "ffc5010acccdc35a6cac20b0fc4ce1b9bfe2fcad6c0ed7f02e1cb65ae05f69c6"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-history-saved-v1.json",
+      "sha256": "9bcbb686d7f786387e9cc944479eeaf8769cc772713b076e528951c286fa6d08"
+    },
+    "horizon_seconds": 309.375,
+    "physical_steps": 37,
+    "schedule": "16steps0.87890625s then21steps14.0625s",
+    "precision_digits": [
+      70,
+      90
+    ],
+    "reference_root_solves": 814,
+    "mathematical_controls": "Only limiting initial bank, other funds fixed. Original0.001/0.0003radii, both ideal exact increments and actual stored binary64initial funds. Native3control/final208feature comparisons retain their separate source scope.",
+    "native_baseline_profiles_pass": true,
+    "native_derivative_relative_discrepancy": 7.896824733668562e-15,
+    "reference_derivative_J_decimal": "777747.915258170832281924572248516460050797117200536423282654131606482152745",
+    "Taylor_orders": [
+      {
+        "family": "ideal",
+        "sign": -1,
+        "order": 1.9999999999955398,
+        "passes_original_order": true
+      },
+      {
+        "family": "ideal",
+        "sign": 1,
+        "order": 2.0000000000044604,
+        "passes_original_order": true
+      },
+      {
+        "family": "actual_input",
+        "sign": -1,
+        "order": 2.0182996456258344,
+        "passes_original_order": true
+      },
+      {
+        "family": "actual_input",
+        "sign": 1,
+        "order": 1.9579150544552475,
+        "passes_original_order": true
+      }
+    ],
+    "maximum_reference_step_work_difference_J": 3.4717957012428776e-50,
+    "maximum_native_response_error_J": 0.17643789193843426,
+    "maximum_resolved_curvature_J": 4.549112039741751e-09,
+    "native_error_to_curvature_ratio": 38785127.82209921,
+    "native_field_Taylor_orders": [
+      {
+        "sign": -1,
+        "order": -0.38929792379367034,
+        "passes_original_order": false
+      },
+      {
+        "sign": 1,
+        "order": 0.2837552923812877,
+        "passes_original_order": false
+      }
+    ],
+    "response_error_partition": [
+      {
+        "epsilon": 0.001,
+        "sign": -1,
+        "native_field_change_J_decimal": "-777.637498180368945763934465859688436131388471291219178382243532707125520256691",
+        "reference_change_J_decimal": "-777.747915253621720242182821386641782865952100492851710101001980275664262890964",
+        "native_response_error_J_decimal": "0.110417073252774478248355526953346734563629201632531718758447568538742634273",
+        "reference_remainder_J_decimal": "4.549112039741750861874677184845016707684713181652151330817889854036E-9",
+        "native_field_remainder_J_decimal": "0.110417077801886517990106388828023919408645909317244900410598899356632488309",
+        "carried_state_and_stored_coefficient_response_error_J_decimal": "0.111870014519063891393711355121041836443384258443707266720726303447778870729",
+        "within_step_assembly_tracer_EOS_response_error_J_decimal": "-0.001452941266289413145355828167695101879755056811175547962278734909036236456"
+      },
+      {
+        "epsilon": 0.001,
+        "sign": 1,
+        "native_field_change_J_decimal": "777.878244716954044596038724594559613411422338887370752670449958905439771165819",
+        "reference_change_J_decimal": "777.747915262553705783321136311261839135900156416810955640198253110966842787229",
+        "native_response_error_J_decimal": "0.130329454400338812717588283297774275522182470559797030251705794472928378590",
+        "reference_remainder_J_decimal": "4.382873501396564062745379085103039216274532357544121504484690042229E-9",
+        "native_field_remainder_J_decimal": "0.130329458783212314114152346043153360625221686834329387795827298957618420819",
+        "carried_state_and_stored_coefficient_response_error_J_decimal": "0.127594207214650637223945414272993868731804853003647456327393988831342769078",
+        "within_step_assembly_tracer_EOS_response_error_J_decimal": "0.002735247185688175493642869024780406790377617556149573924311805641585609512"
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": -1,
+        "native_field_change_J_decimal": "-233.500812468989185669249909333599056865112126996125343859362108064662389783972",
+        "reference_change_J_decimal": "-233.324374577050751412340152855505347000433070001175732367138960789081420397894",
+        "native_response_error_J_decimal": "-0.176437891938434256909756478093709864679056994949611492223147275580969386078",
+        "reference_remainder_J_decimal": "4.00498272237218819049591014806065158985194617657278692863225425606E-10",
+        "native_field_remainder_J_decimal": "0.176437891537935984672537659044118849872991835964416874565868582717743960472",
+        "carried_state_and_stored_coefficient_response_error_J_decimal": "-0.169831955406167799119207898590392890485839189177081770743790979656616808703",
+        "within_step_assembly_tracer_EOS_response_error_J_decimal": "-0.006605936532266457790548579503316974193217805772529721479356295924352577375"
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": 1,
+        "native_field_change_J_decimal": "233.231761358218306918914996575661234178770611571714995978611368263767194847901",
+        "reference_change_J_decimal": "233.324374577866210194988017734525983008361827854614372657873807845705164369549",
+        "native_response_error_J_decimal": "-0.092613219647903276073021158864748829591216282899376679262439581937969521648",
+        "reference_remainder_J_decimal": "4.14960510410646059971044993122692694453445673077568363760518546049E-10",
+        "native_field_remainder_J_decimal": "0.092613219232942765662375098893703836468523588445931006184871218177450975599",
+        "carried_state_and_stored_coefficient_response_error_J_decimal": "-0.088457765386825308845152934882886928881937516864858895694059896072462009099",
+        "within_step_assembly_tracer_EOS_response_error_J_decimal": "-0.004155454261077967227868223981861900709278766034517783568379685865507512549"
+      }
+    ]
+  },
+  "independence": "70digit4x4phi-series moments cross-checked against90digit9component augmented direct exponential action. CN/root residual structure is shared and frozen; baseline native physical profiles and saved AD independently compared. Full reference realizes ideal active equality with recorded<1e-55constraint correction; it does not reproduce finite bisection reserves or all150carry/gauge fields.",
+  "scientific_decision": "Underlying coupled physical-column response and saved AD agree; reference original-radius Taylor orders pass1.8through the full selected horizon. Native field/solver/assembly response errors overwhelm that curvature. Stop ordinary binary64small-radius reruns and preserve failed native gate. Reopen with a compensated finite-response execution path or genuinely higher-precision state/coefficient representation.",
+  "native_gate": {
+    "original_minimum_Taylor_order": 1.8,
+    "official_full_candidate_positive_order": 0.28347797498801586,
+    "full37step_native_Taylor_gate_cleared": false,
+    "segmented_reverse_admitted": false,
+    "finite_point_or_scheme_admitted": false
+  },
+  "limits": [
+    "The high-precision physical-column reference is the underlying ideal-constraint mathematical map; it cannot replace the failed native full-window test.",
+    "Reference controls cover physical mixing-work response of the limiting initial bank; they do not newly validate full150field/gauge response or all208features at high precision.",
+    "Error partition separates carried-state/stored-coefficient and within-step assembly/tracer/EOS contributions along an explicit accounting path; it is not unique causal attribution or an a priori error certificate.",
+    "V10paired finer-time reference, remaining time/range gates, physical funding-source interpretation and nonlinear/hour/global adoption remain open.",
+    "Original all-zero/multiple-empty exclusions and I2/G2/G3/G4decisions remain unchanged."
+  ],
+  "ledger_reassessment": "D4/D5precision prerequisite narrowed to finite-response representation; no new physical/sampling hypothesis justifies unchanged annual/global/passage reruns. Select a compensated arithmetic mechanism before further native integration.",
+  "cost": {
+    "guarded_seconds": 20.56152197899064,
+    "peak_process_tree_mib": 54.40234375,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "total_reference_step_solves": 836,
+    "components": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-v1-guard.json",
+          "sha256": "87bffc9be7ccce7d47af99a3974f4355ed7eb43287f42bc0372f729dd1db045a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 40.15625,
+          "seconds": 0.624124933994608
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-saved-v1-guard.json",
+          "sha256": "323a59d45d16c689e8620fb71de3ef65c512c7f149e6b825f09ac5a3908fbc9c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 40.83203125,
+          "seconds": 0.6237914910016116
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-history-v1-guard.json",
+          "sha256": "10130accdbe74f90f7f57861d07dcce66e74fe7b751958b06255eeb8d655bb90"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 51.6171875,
+          "seconds": 11.422043583996128
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-history-saved-v1-guard.json",
+          "sha256": "a35215a6afa0256ab13d042d0a0e6939588875a296411caed3d64156067276e9"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 54.40234375,
+          "seconds": 7.891561969998293
+        }
+      }
+    ]
+  },
+  "next_action": "Prototype compensated finite-response primitives at the verified first limiting substep. Hold V10native baseline fixed; represent tracer/energy/coefficient/fraction changes separately. Evaluate CN changes with the linear-system difference identity and finite TKE endpoint/mean changes with an augmented block propagator, using validated high-precision baseline/perturbed coefficients first. Compare original0.001/0.0003response/work contrasts with70/90digit reference below the resolved curvature and verify zero-perturbation/constant-salt/physical budgets. Only after primitive success build the coupled increment root and full37step response. No ordinary binary64Taylor rerun or threshold/radius change.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all102_core_plan_hashes_exact": true,
+    "all_prior_work_evidence_failures": "retained"
+  }
+}

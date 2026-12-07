@@ -1,0 +1,7 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+{"status": "failed", "stage": "admission", "native_steps": 0, "seconds": 3.9730485399486497, "error": "CompiledCompatibilityError: Cannot trace the model step; forcing, hooks, and diagnostics must use JAX operations"}

@@ -1,0 +1,33 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v1.py",
+    "sha256": "9933f6d61d5d88a80ca2d460899d5f85087ba9a77bdfac6e633e6dcf8cbc712e"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+    "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+  },
+  "changes": [
+    {
+      "original": "return dt*extra*.5*(data['npre']+n),extra",
+      "variant": "return np.longdouble(dt)*extra.astype(np.longdouble)*(.5*(data['npre']+n)).astype(np.longdouble),extra"
+    }
+  ],
+  "original_auditor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v1.py",
+    "sha256": "6839bde167e377827df44769ecd679e530632591f4db17dbf1c93dc4f48f4c6e"
+  },
+  "variant_auditor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v2.py",
+    "sha256": "67883983fbbcc3c979bab6747e2caa07f3efeac86a7184b2cd2e0e26fd1f6614"
+  },
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-cpu/interval-3-audit/result.json",
+    "sha256": "84234431cc47a2235981dec02acb2d1ea071265c4a9a267a91551ae332b4d26f"
+  },
+  "retained_native_run": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-cpu/result.json",
+    "sha256": "294f76e833593f77cf6dd8bc12824623247f13ce3fdd9d7978a8ac8bb752a00d"
+  },
+  "scope": "Independent selector bisection now checks the same longdouble debit arithmetic used by its physical validator. Candidate coefficients/CN physics/native snapshots and all scientific thresholds unchanged. Original double selection admitted48sub-ULPnegative stores (minimum-1.735e-25) while native stores remained nonnegative and bank identity met original4.716e-22bound. No native rerun, clipping,safety factor or tolerance change."
+}

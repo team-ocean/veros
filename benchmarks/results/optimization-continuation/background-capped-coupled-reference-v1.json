@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "checks": 1,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "local_roots": 0,
+  "moment_solves": 0,
+  "solutions": [],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v1.py\", line 42, in <module>\n    coarse=source8['solutions'][0];data=fixture(a,base,8,1.,s);k=np.array(coarse['viscosity']);v=moments(data,s,k,limits);check(v['cap_active_sample_count']==0,'saved8cellpoint remains upper-cap inactive')\n                                        ~~~~~~~^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py\", line 37, in fixture\n    npre=stratification(pre['temp'],pre['salt'],d,s['grav']);volume=np.broadcast_to(dx*cross*width,(nx,4)).copy();up=np.zeros((nx*4,nx*4));center=np.zeros_like(up)\n         ^^^^^^^^^^^^^^\nNameError: name 'stratification' is not defined\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v1.py",
+    "sha256": "f6a4a536f6c9ed2d22cea07db000e4bf6cf834213622691afa14a6c479e51c43"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v1-specification.json",
+    "sha256": "f06cc838a8d5a807cf12a719a2b7494b78df2b2cda634ade26e141683b94475a"
+  },
+  "seconds": 0.027486653998494148
+}

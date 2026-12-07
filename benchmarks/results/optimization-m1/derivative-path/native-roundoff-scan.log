@@ -1,0 +1,53 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{'step': 1, 'small_surface_count': 81, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.514088333876007e-16, 'minimum_nonzero_tke': 1.4200142803809213e-27}
+{'step': 2, 'small_surface_count': 77, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 7.380706289195071e-17, 'minimum_nonzero_tke': 2.8767947038073654e-28}
+{'step': 3, 'small_surface_count': 74, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 7.407133717149406e-17, 'minimum_nonzero_tke': 4.557659622434262e-28}
+{'step': 4, 'small_surface_count': 69, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.4425309904919636e-16, 'minimum_nonzero_tke': 2.6650663332088526e-26}
+{'step': 5, 'small_surface_count': 68, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.4368389290864148e-16, 'minimum_nonzero_tke': 4.221862050583105e-27}
+{'step': 6, 'small_surface_count': 70, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.6821396706112601e-16, 'minimum_nonzero_tke': 9.661880606269117e-27}
+{'step': 7, 'small_surface_count': 80, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.1394964832822652e-16, 'minimum_nonzero_tke': 1.154268915563065e-27}
+{'step': 120, 'small_surface_count': 44, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.0524214963045231e-16, 'minimum_nonzero_tke': 1.461407356205273e-24}
+{'step': 240, 'small_surface_count': 36, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.682681771697503e-16, 'minimum_nonzero_tke': 9.474304557526733e-25}
+{'step': 360, 'small_surface_count': 69, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 8.210120951146482e-17, 'minimum_nonzero_tke': 2.304118455375567e-28}
+{'step': 480, 'small_surface_count': 50, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.0882679306323251e-16, 'minimum_nonzero_tke': 1.3458383210650203e-22}
+{'step': 600, 'small_surface_count': 39, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.432773170939594e-16, 'minimum_nonzero_tke': 6.356060466643317e-26}
+{'step': 720, 'small_surface_count': 70, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 6.914499355026305e-17, 'minimum_nonzero_tke': 5.776341769110756e-27}
+{'step': 840, 'small_surface_count': 56, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 9.606031248221569e-17, 'minimum_nonzero_tke': 2.964200131250745e-24}
+{'step': 960, 'small_surface_count': 31, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.4078365209724275e-16, 'minimum_nonzero_tke': 5.950633782719876e-27}
+{'step': 1080, 'small_surface_count': 67, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.6609977282477928e-16, 'minimum_nonzero_tke': 2.193749844938644e-28}
+{'step': 1200, 'small_surface_count': 49, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.0083080204115191e-16, 'minimum_nonzero_tke': 2.531937269299456e-24}
+{'step': 1320, 'small_surface_count': 36, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.729573515657501e-16, 'minimum_nonzero_tke': 7.240467603112613e-25}
+{'step': 1440, 'small_surface_count': 67, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 4.790818349670323e-17, 'minimum_nonzero_tke': 4.0203770562002044e-28}
+{'step': 1560, 'small_surface_count': 48, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 2.240503789441295e-16, 'minimum_nonzero_tke': 8.112407979707973e-24}
+{'step': 1680, 'small_surface_count': 36, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 6.686816898804349e-16, 'minimum_nonzero_tke': 1.5969725532661243e-25}
+{'step': 1800, 'small_surface_count': 69, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 8.039359108980015e-17, 'minimum_nonzero_tke': 2.3507558288289185e-28}
+{'step': 1920, 'small_surface_count': 52, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 4.881620281615984e-17, 'minimum_nonzero_tke': 6.831101958080203e-23}
+{'step': 2040, 'small_surface_count': 33, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 6.031958786623104e-16, 'minimum_nonzero_tke': 5.946298296112308e-26}
+{'step': 2160, 'small_surface_count': 71, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 4.765610649160035e-16, 'minimum_nonzero_tke': 3.4865327560614526e-28}
+{'step': 2280, 'small_surface_count': 59, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 5.953625179661026e-17, 'minimum_nonzero_tke': 5.801469287917506e-24}
+{'step': 2400, 'small_surface_count': 31, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 2.7668839441830073e-16, 'minimum_nonzero_tke': 5.021895539780075e-26}
+{'step': 2520, 'small_surface_count': 71, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 9.871660780480518e-17, 'minimum_nonzero_tke': 4.758881879430019e-28}
+{'step': 2640, 'small_surface_count': 59, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 2.406386721831577e-16, 'minimum_nonzero_tke': 8.439873083792636e-25}
+{'step': 2760, 'small_surface_count': 32, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 3.6152721441529145e-16, 'minimum_nonzero_tke': 1.0453264553802264e-25}
+{'step': 2880, 'small_surface_count': 69, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 2.4456348404755524e-15, 'minimum_nonzero_tke': 3.5273473725558854e-28}
+{'step': 3000, 'small_surface_count': 61, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 7.657177843178875e-17, 'minimum_nonzero_tke': 2.286557401581774e-24}
+{'step': 3120, 'small_surface_count': 32, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.6929274822274909e-15, 'minimum_nonzero_tke': 1.4229408381488219e-24}
+{'step': 3240, 'small_surface_count': 74, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.5063362883427356e-15, 'minimum_nonzero_tke': 2.6209587011336503e-28}
+{'step': 3360, 'small_surface_count': 59, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 1.1329912702473521e-16, 'minimum_nonzero_tke': 1.4220312122468773e-24}
+{'step': 3480, 'small_surface_count': 35, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 4.350090166554965e-16, 'minimum_nonzero_tke': 4.331689644484296e-26}
+{'step': 3600, 'small_surface_count': 72, 'small_interior_count': 0, 'primal_positive_sign_disagreements': 0, 'primal_tke_max_error': 9.340401715962621e-17, 'minimum_nonzero_tke': 8.016749375184521e-29}

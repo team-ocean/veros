@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-10-27T07:08:35.059654+00:00",
+  "user_request": "Use GPU memory for the experiments to reduce host RAM pressure.",
+  "hypothesis": "The current public reverse-only compiler option and independent device checkpoint copies preserve the native thirty-day scientific-objective composition and all window gradients under a larger sixteen-slot schedule.",
+  "prior_evidence": [
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-selective-composition-verification.json",
+      "sha256": "ad6abfc100c95f30b3011b4186b749a7969555220dca21b2d91bf34eb0b33c89"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/checkpoint-device-memory-verification.json",
+      "sha256": "2b6aeefd4189ea710e40603b28d7f6fac7b54b67d8bacac3af17016c38fdb499"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-reverse-api-source-compatibility.json",
+      "sha256": "20cd3f8f6a50c4acdf081cb53f043db917e551b04eefcfebba9c16b68527e0cb"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-api-regressions-guard.json",
+      "sha256": "6c835b7cf6cea3f5da6b092349f51eba9b3fa536f062d844f3ae57e1ca9259ca"
+    }
+  ],
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_inverse_device_checkpoint_composition_gpu.py",
+    "sha256": "2e5e0008bfe21f33e4e1d855363f2e66da4cc38128ae0cfcb6b12e7185668f5c"
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "three_native_ten_step_windows": true,
+    "original_zero_control_inverse_transpose": true,
+    "all_original_boundary_primals_and_tangents_bitwise": true,
+    "all_host_reference_window_cotangents_and_gradients_bitwise": true,
+    "public_reverse_compiler_option": {
+      "xla_backend_optimization_level": 0
+    },
+    "logical_checkpoint_capacity": 16,
+    "checkpoint_location": "gpu",
+    "ordinary_tangent_global_XLA_flags_unchanged": true
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "admission_free_gpu_mib": 6000,
+    "device_active_byte_cap_at_window_boundaries": 6442450944,
+    "maximum_complete_JVP_calls": 1,
+    "maximum_complete_VJP_calls": 1,
+    "maximum_window_adjoints": 3,
+    "measured_selective_host_seconds": 163.88,
+    "measured_selective_host_peak_mib": 3085
+  },
+  "stopping_rule": "Run serially after public API regressions. Stop at failed source/API prerequisites, host guard, failed numerical gates or device cap checked at checkpoint-window boundaries. Preserve failures. This validates the thirty-day workflow and storage implementation, not a full annual inference or a completed geometry optimization.",
+  "completed_capability": false
+}

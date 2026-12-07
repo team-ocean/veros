@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "question": "At day15, does the preserved profile secant discrepancy arise mainly in the fixed physical observation map or in state evolution before that map?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu/result.json",
+    "sha256": "60f156f53353d210c9b7e2be5754b052d2ee858968a8d23bd07b9eaedf5f64db"
+  },
+  "crossing_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-neutral-crossing-slice.json",
+    "sha256": "7ef6884e5c8f467be68407506831c10d4425a6c649982b9798bd3e14713e4078"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_observer_secant_split.py",
+    "sha256": "5aab3924b5296ae6310cb451fbc01ed85d3082e9e1b66420f24288ce0d07d5e2"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_observer_secant_split_guard.py",
+    "sha256": "020870404b7effcce9bc6c5c61797c0ddb22dee28eb4606ae74610333e8e0620"
+  },
+  "branch_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "numerical_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/fixed_grid.py",
+      "sha256": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b"
+    }
+  ],
+  "day": 15,
+  "epsilon": 0.001,
+  "depth_edges_m": [
+    0,
+    200,
+    1000,
+    3000,
+    5200
+  ],
+  "definitions": {
+    "H": "Exact fixed_grid.observe with only captured temp[...,tau], salt[...,tau], dzt, hfacT as floating inputs; fixed saved physical areas and depth intervals. All other native carry inputs are irrelevant to this observation function.",
+    "C": "(H(plus)-H(minus))/(2epsilon), from saved full day15primal carries.",
+    "S": "DH(baseline)[(input_plus-input_minus)/(2epsilon)], one CPU JAX observer JVP.",
+    "T": "DH(baseline)[captured native floating carry tangent restricted to the complete H input set], second CPU JAX observer JVP.",
+    "identity": "C-T=(C-S)+(S-T). C-S is finite observation nonlinearity/reconstruction contribution. S-T is observed projection of state/geometry secant versus native tangent discrepancy. Neither alone proves wrongAD.",
+    "geometry": "Hold physical regions/depths fixed. Include dzt and hfacT as separate dynamic inputs, with exact source normalization and reconstruction."
+  },
+  "primal_rtol": 1e-10,
+  "primal_atol": 1e-09,
+  "product_rtol": 1e-05,
+  "product_atol": 1e-09,
+  "split_identity_atol": 1e-12,
+  "partition_identity_atol": 1e-12,
+  "complex_amplitude": 1e-30,
+  "branch_margin_thresholds": [
+    0,
+    1e-12,
+    1e-10,
+    1e-08
+  ],
+  "maximum_examples": 8,
+  "independent_oracle": "NumPy cellwise conservative quadratic integral with complex directional perturbations on frozen real branches. T/S same-sign Bernstein mean/min decisions and geometric clip decisions are fixed at baseline; half weights at exact min/clip ties. Verify its S and T against both CPU JVPs at unchanged product tolerances. Five local observer-only complex evaluations total: S,T,tracer-field difference,dzt difference,hfacT difference. Do not interpret this as a unique differentiability certificate at a true branch kink.",
+  "raw_support": "Within the fixed Southern physical region and each fixed depth bin, report physical-volume-weighted native cell-average secant-minus-tangent RMS, cells accounting for99%weighted squared discrepancy, and top8support locations. These are raw moving-cell quantities, not an independently verified physical-coordinate ocean derivative.",
+  "criteria": "Both CPU embedded baseline primals and plus/minus observer values agree with savedGPUprofiles at original primal tolerance. CPU T agrees with savedGPUprofile tangent at original product tolerance. Strict algebraic split and independent partition identities hold within1e-12absolute. Retain all branch margins and any failed oracle check; no tolerance relaxation.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "device": "CPU only, JAX_PLATFORMS=cpu; no GPU client",
+    "full_primal_archives": 3,
+    "full_tangent_archives": 1,
+    "geometry_archives": 3,
+    "observer_JVP_products": 2,
+    "ordinary_observer_values": 4,
+    "complex_directional_observer_evaluations": 5,
+    "new_model_steps": 0,
+    "ocean_AD_calls": 0,
+    "new_ocean_control_scales": 0
+  },
+  "scope": "Saved day15observer/state discrepancy factorization. Two local CPU observer products do not evaluate or differentiate an ocean timestep. The captured carry tensor/tracer tangent is the accepted native day15output tangent. Exact region/depth coordinates remain fixed, geometry derivatives remain included. A state secant error can reflect smooth curvature, branch transitions, or an incorrect derivative and needs further discrimination. A reconstructed-observer error is separate. No physical adoption, fit, causal proof, continuum claim or original-cell promotion; all original and conditional failures remain failed.",
+  "stopping_rule": "Wait for root serial CPU-slot release. Stop on source/hash/field-slot/finite-value, original CPU-GPU value/product, independent-oracle, strict split/partition or resource failure. Preserve partial measured values and failed checks. No ocean timestep, additional observer JVP, oceanAD or model ablation is authorized."
+}

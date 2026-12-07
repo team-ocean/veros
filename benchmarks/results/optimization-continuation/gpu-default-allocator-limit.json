@@ -1,0 +1,23 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_default_allocator_limit.py",
+    "sha256": "34fb7740a2dc9ec4310a50876440703f667fabdd05bc31ddda68a3dde5122467"
+  },
+  "device": "cuda:0",
+  "jax_version": "0.11.2",
+  "allocator_statistics": {
+    "num_allocs": 3,
+    "bytes_in_use": 256,
+    "peak_bytes_in_use": 512,
+    "largest_alloc_size": 256,
+    "bytes_limit": 9363783680,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 2096896,
+    "pool_bytes": 2097152,
+    "peak_pool_bytes": 2097152
+  },
+  "new_ocean_steps": 0,
+  "scope": "Fresh process with preallocation disabled and no explicit memory fraction. This measures the current default allocator budget, not the exact earlier failed process or physical VRAM capacity."
+}

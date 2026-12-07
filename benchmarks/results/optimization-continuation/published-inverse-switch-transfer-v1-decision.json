@@ -1,0 +1,85 @@
+{
+  "status": "independently_verified_inverse_switch_transfer",
+  "day20": {
+    "passes": true,
+    "north_temperature_level": 4,
+    "jump_k": -3.2177274422034996e-07,
+    "holdouts": {
+      "du_recipient_on": {
+        "observed_change_k": -5.17952720817394e-10,
+        "predicted_change_k": -5.179517552253531e-10,
+        "error_k": 9.65592040970402e-16,
+        "error_fraction_of_trained_jump": 3.0008509369244917e-09
+      },
+      "du_recipient_off": {
+        "observed_change_k": -3.224054050414774e-07,
+        "predicted_change_k": -3.224057963656254e-07,
+        "error_k": -3.913241480362128e-13,
+        "error_fraction_of_trained_jump": 1.216150699725624e-06
+      },
+      "dv_recipient_on": {
+        "observed_change_k": 1.3705415569803537e-10,
+        "predicted_change_k": 1.3705399638000886e-10,
+        "error_k": -1.5931802651572834e-16,
+        "error_fraction_of_trained_jump": 4.951259215622917e-10
+      },
+      "dv_recipient_off": {
+        "observed_change_k": -3.216044536348897e-07,
+        "predicted_change_k": -3.2160523378032995e-07,
+        "error_k": -7.801454402405934e-13,
+        "error_fraction_of_trained_jump": 2.4245230655905086e-06
+      }
+    }
+  },
+  "day30": {
+    "holdouts": {
+      "du_recipient_on": {
+        "predicted_loss_change": 2.1773462470973129e-07,
+        "measured_loss_change": 2.1773430584031617e-07,
+        "error_fraction_of_trained_loss_jump": 8.067283420867426e-08,
+        "whitened_response_error_fraction_of_trained_jump": 2.0341356835455623e-07,
+        "passes": true
+      },
+      "du_recipient_off": {
+        "predicted_loss_change": 4.21874333853062e-06,
+        "measured_loss_change": 4.2187402407037076e-06,
+        "error_fraction_of_trained_loss_jump": 7.837392519353041e-07,
+        "whitened_response_error_fraction_of_trained_jump": 1.602741339000691e-06,
+        "passes": true
+      },
+      "dv_recipient_on": {
+        "predicted_loss_change": -4.273513221197226e-08,
+        "measured_loss_change": -4.273519793112143e-08,
+        "error_fraction_of_trained_loss_jump": 1.6626712294858794e-08,
+        "whitened_response_error_fraction_of_trained_jump": 3.7236996799249625e-08,
+        "passes": true
+      },
+      "dv_recipient_off": {
+        "predicted_loss_change": 3.900389884252848e-06,
+        "measured_loss_change": 3.9003823104582494e-06,
+        "error_fraction_of_trained_loss_jump": 1.9161432453528593e-06,
+        "whitened_response_error_fraction_of_trained_jump": 2.728777059196101e-06,
+        "passes": true
+      }
+    },
+    "passes": true,
+    "training_jump": 3.952624427412569e-06,
+    "original_zero_control_scale_count": 96
+  },
+  "guarded_seconds": 47.7762118059909,
+  "linked_cache_and_pressure_seconds": 742.9733462829499,
+  "native_steps": 160,
+  "native_products": 0,
+  "sampled_peak_process_tree_mib": 1530.48046875,
+  "sources": {
+    "published-inverse-switch-transfer-v1-specification.json": "b17fbdeb22d57ccc9f75871f374a20b4607701d8df55ae501f538b12ad18c37f",
+    "published-inverse-switch-transfer-v1/native.json": "bf31fcbf4b0607be5dce6dc0e5c9647becac826a1651a19d27524122464271ca",
+    "published-inverse-switch-transfer-v1-guard.json": "5dc6612aed8dc3f74c479e244383568117f7dba7f2554065613d50b5b04a1b6a",
+    "published-anchor-pressure-crossing-v1-decision.json": "6f838f5bca9f9347066a841d5dbcf5a90301bcdebd127fbf7db8ee9f4f2c497c",
+    "published-inverse-loss-partition-v1.json": "28b1974b14864445c7766a91afb29a20aa1098ff54b5c8637d59e40b3ddc540f",
+    "published-inverse-switch-transfer-v1/observations.npz": "3aba9d9ac0682db350086ad6723203c6b79406105eedd3249874cfc8ac5cdd73"
+  },
+  "verifier_sha256": "4cdf590027de9e1a29ab76ef3b31b0f83a04978e62dd97c14822739f53ae04be",
+  "seconds": 0.1860916130244732,
+  "scope": "Held-out momentum perturbations on the fixed positive geometry path. Observation and loss weights are the original ones. No new geometry derivative or fit is admitted."
+}

@@ -1,0 +1,164 @@
+{
+  "status": "separate_native_physical_floor_history_candidate_passes_scoped_physical_pair",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-decision-v1.json",
+    "sha256": "6c63e53d83eaa7bc3f741fd0a16f07149e82e45591536bda9ea89a35e5508f74"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v3-cpu/result.json",
+    "sha256": "a57c9a21d0e330fa79ac87e63d5dafc89fc75ecd4362d69fe9036bbbf911fb55"
+  },
+  "native_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_physical_floor_history_v1.py",
+    "sha256": "6735642af7817a85fc45e9736e91438e7c543eabc2c69acaccf4f09752a068ca"
+  },
+  "previous_milestone": {
+    "text": "Advance the freshly initialized actual column through its first source-history update, with nonnegative energy and the original physical accuracy requirements met.",
+    "completed_in_scope": true,
+    "checklist": [
+      {
+        "text": "Retain the physical zero-start reference and captured source budget.",
+        "done": true
+      },
+      {
+        "text": "Verify native startup from exactly zero energy.",
+        "done": true
+      },
+      {
+        "text": "Save the bounded startup calculation and independent checks.",
+        "done": true
+      },
+      {
+        "text": "Advance through the first generated source-history update.",
+        "done": true
+      },
+      {
+        "text": "Verify the matched-time physical calculation.",
+        "done": true
+      }
+    ],
+    "scope": "Only explicitcandidateRi=N/max(previous/max(mu_floor,raw),1e-12). Defaultnativeformulaandtimefailureunchanged."
+  },
+  "milestone": "Predict a finite change in the freshly initialized column\u2019s mixing from changed initial circulation, carrying source history with the candidate normalization and retaining physical and numerical accuracy.",
+  "checklist": [
+    {
+      "text": "Verify the candidate physical pair with generated history.",
+      "done": true
+    },
+    {
+      "text": "Check the local circulation response and solved mixing adjustment.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Propagate the response through both halves and check its adjoint.",
+      "done": false
+    },
+    {
+      "text": "Verify original signed physical trials and finite prediction.",
+      "done": false
+    },
+    {
+      "text": "Check the physical response at matched time.",
+      "done": false
+    }
+  ],
+  "verified": {
+    "actual_history_retained": true,
+    "root_residual": 2.2204460492503128e-16,
+    "independent_work_error_J": 1.2514958110644038e-07,
+    "source_recovery_error_J": -7.930417509571601e-08,
+    "global_energy_error_J": 7.253711868507808e-05,
+    "time_allocations": [
+      {
+        "observation": "mixing_work_J",
+        "candidate_fine_J": 104084066377.75919,
+        "coarse_J": 104084062007.99403,
+        "difference_J": 4369.765151977539,
+        "budget_J": 1040840620.0799403,
+        "allowance_J": 1394.6508268434386,
+        "passed": true
+      },
+      {
+        "observation": "dissipation_J",
+        "candidate_fine_J": 72951806229.31523,
+        "coarse_J": 72951803895.16081,
+        "difference_J": 2334.1544189453125,
+        "budget_J": 729518038.9516082,
+        "allowance_J": 1394.6508268434386,
+        "passed": true
+      },
+      {
+        "observation": "friction_credit_J",
+        "candidate_fine_J": 2207439118.515812,
+        "coarse_J": 2207439133.9910016,
+        "difference_J": -15.475189685821533,
+        "budget_J": 22074391.339910015,
+        "allowance_J": 1394.6508268434386,
+        "passed": true
+      },
+      {
+        "observation": "finite_enthalpy_change_J",
+        "candidate_fine_J": 77139119728.23279,
+        "coarse_J": 77139116094.32434,
+        "difference_J": 3633.908447265625,
+        "budget_J": 771391160.9432434,
+        "allowance_J": 1394.6508268434386,
+        "passed": true
+      },
+      {
+        "observation": "nonlinear_pressure_conversion_J",
+        "candidate_fine_J": -26944946649.52641,
+        "coarse_J": -26944945913.66973,
+        "difference_J": -735.8566780090332,
+        "budget_J": 269449459.1366973,
+        "allowance_J": 1394.6508268434386,
+        "passed": true
+      },
+      {
+        "observation": "physical_TKE_final_J",
+        "candidate_fine_J": 10217571294.200516,
+        "coarse_J": 10217578013.595097,
+        "difference_J": -6719.394580841064,
+        "budget_J": 102175780.13595097,
+        "allowance_J": 1394.6508268434386,
+        "passed": true
+      }
+    ],
+    "native_conditionals_total": 1,
+    "MP_candidate_exponentials_total": 1
+  },
+  "interpretation": "Direct native computation of the explicitly separate physical-viscosity history normalizer passes the checked actual freshcolumn root, independentcandidatePr/moments/intervalbarriers, originalsource/bank/energy/workcriteria and the same1%pairedallocationscreens. Actualgeneratedhistoryandpowersareheld. Thisreaches the localphysicalstartup/historymilestonefor thecandidate;itdoesnotpromote thedefaultnativeformulaorbroaderphysics.",
+  "reference_lineage": "All actual CNinput/increment/high-lowcarry dependenciesoftheMPpressureandCNoraclesarebitwiseidentical. Rounding-levelN/M/Qchanges receiveindependentcandidatepropagationandexplicitcorrectionstowork,source,conversionandglobalenergy. Broadall-diagnosticbitwisecheckfailureandreportingvariablefailurearepreserved;cachednativecalculationwasnotrepeated.",
+  "scope": "Onefresh98E/2Sfloor-viscosity/below-background/stablefree-lengthpositive-historyinterval,withalreadyverifiedzero-startcoarse/firsthalf. No nativewhole-stateAD,finitecirculationprediction,broaderPr/activeviscosity/fullVerosstep/globaladoptionclaim.",
+  "engineering": {
+    "existing_PR": "https://github.com/team-ocean/veros/pull/910",
+    "existing_head": "a5fa19e570f66933e1e3db821bf8bebb24404a97",
+    "candidate_increment": "Researchprototypeonly. Beforeaddingthecandidatevarianttothepublicexample,verifylocalproducts/implicitresponseandfinitephysicalprediction. Existingboundrepairalready saved;nonewpublic/defaultphysicschange.",
+    "CI": "Lastrecordedexistinghead14successes/2JAXjobsrunning;notrepollingunchangedCIonlyforreport. No merge."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-17T13:18:29.820881+00:00",
+    "activation_start_UTC": "2026-11-17 12:55:43 UTC",
+    "guarded_seconds": [
+      1.8705025350209326,
+      1.0357632460072637,
+      0.2073403160320595
+    ],
+    "effort": "Approximately23recordedminutes to decision publication,includingpre-runquotecorrection and boundedreference/reportingrepairs. One nativeevaluationonly;largeraggregateeffortincomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Is the local circulation-driven mixing response independently accurate and sufficiently well conditioned for finite prediction?",
+    "control": "Uniform log amplitude of the captured incoming U/V velocities,originalsigned.001/.0003radii retained for later finitephysicaltrials. InitialT/S/TKE/EKE,availableEKEpower,historyandclocksfixed. Any changedresolvedKE ispartofthedeclaredinitialconditioncontrol andfrictionwithdrawalremainscountedonce.",
+    "first_step": "At the accepted coarsezero-startphysicalpoint,holdmeanviscosityatitsstrictlyactivefloor,whosephysicalresponseisexactlyzero. Linearize13thermalmean-equations andthelogvelocitycontrol. Atmost14nativeJVPs(onebasisperthermalmean plusonecirculationpartial),nonewphysicalroot.",
+    "independent": "One80digit29x29augmentedaffinevariationalexponentialforvelocity/sourcepartial:fixedmeanCNvelocityscaleslinearly,Mpartial=2M,Npartial=0;differentiatetheuniquesource-limitedbackgroundfraction. Comparemoments/workatretainedcriteria. Estimateinverse-residualconditioning andsolvedworkresponse. Fullreverse/two-halfcarry/physicalFDremainlatergates.",
+    "budget": "30s1536MiB,oneJVPprogram/14products,oneMPaugmentedexponential,zero newroots/pressureintegrals. Existingbaselinephysicaloraclesreusedonlywithactualdependenciesverified.",
+    "stop_rule": "Firstdomain/root/product/independentprecision/resourcefailure stops. Do not enlargecontrol,changeobservation/toleranceorchooseeasierstate. Ifresponseisunresolvedordoesnotadmitstableinversion,parkthiscontrolbeforemorephysicaltrials. Ifpasses,nextcompletehistory-carryresponseandadjointbeforefinitepredictionclaim."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria_and_native_failures": "unchanged"
+  }
+}

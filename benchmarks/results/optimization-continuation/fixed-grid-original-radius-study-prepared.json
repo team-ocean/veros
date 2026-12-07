@@ -1,0 +1,30 @@
+{
+  "status": "prepared_unrun",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_study.py",
+    "sha256": "46f28286fc0e3e502a6420022b739a13299043bdc0a6653702c2c044ee5b59ff"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_study_guard.py",
+    "sha256": "1f201eead827c06692f0bd866982357e40ae57a3ac1053a6501a0e56d1951476"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-specification.json",
+    "sha256": "b990c44f31ada82ca9241e5d9118bd65d59c5bf934696e995ed7729f0bfc13c4"
+  },
+  "static_validation": "Both producer/guard parse with stdlib AST. No imports/evaluation of numerical producers or numerical/model/AD calls.",
+  "resource_admission": "Await root source/spec inspection and explicit serialGPUadmission; root zero-model GPUoperatorrecovery currently owns slot.",
+  "ordinary_steps_planned": 150,
+  "ordinary_responses_planned": 5,
+  "FD_scales": [
+    1e-06,
+    3e-07
+  ],
+  "new_AD_calls_planned": 0,
+  "original_failed_scales_preserved": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "new_model_steps_executed": 0
+}

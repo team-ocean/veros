@@ -1,0 +1,23 @@
+{
+  "setup": "adjusted_basin",
+  "physics": "fixed",
+  "results": [
+    {
+      "case": "closure_local",
+      "path": "benchmarks/results/optimization-m2/current-verification/closure_local.json",
+      "status": "failed",
+      "failed_checks": [
+        "reference-tendency fit reduced by 90%",
+        "withheld reference tendencies improve",
+        "tendency-trained closure transfers to circulation"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 7200.0,
+        "process_memory_mib": 5000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 2997.96484375,
+        "seconds": 175.57423472599476
+      }
+    }
+  ]
+}

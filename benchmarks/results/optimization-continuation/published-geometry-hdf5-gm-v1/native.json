@@ -1,0 +1,77 @@
+{
+  "status": "measured_derived_gm_histories",
+  "inputs": [
+    "tau",
+    "taum1",
+    "temp",
+    "salt",
+    "eke",
+    "Nsqr",
+    "coriolis_t",
+    "beta",
+    "maskT",
+    "maskU",
+    "maskV",
+    "maskW",
+    "hfacU",
+    "hfacV",
+    "ht",
+    "dxt",
+    "dxu",
+    "dyt",
+    "dyu",
+    "dzt",
+    "dzw",
+    "zt",
+    "cost"
+  ],
+  "lanes": {
+    "current": {
+      "slot": 2,
+      "comparisons": {
+        "K_gm": {
+          "max_absolute": 882.4344037892679,
+          "relative_l2": 0.13715722488403526,
+          "bitwise": false
+        },
+        "Ai_nz": {
+          "max_absolute": 0.0008093102476542896,
+          "relative_l2": 0.09219302777765678,
+          "bitwise": false
+        },
+        "B1_gm": {
+          "max_absolute": 0.5109041784618129,
+          "relative_l2": 0.1337991701167908,
+          "bitwise": false
+        }
+      }
+    },
+    "previous": {
+      "slot": 1,
+      "comparisons": {
+        "K_gm": {
+          "max_absolute": 1.8189894035458565e-12,
+          "relative_l2": 1.233065191610659e-16,
+          "bitwise": false
+        },
+        "Ai_nz": {
+          "max_absolute": 1.273395451584225e-16,
+          "relative_l2": 6.078840172276878e-15,
+          "bitwise": false
+        },
+        "B1_gm": {
+          "max_absolute": 1.942890293094024e-14,
+          "relative_l2": 2.819507277451419e-15,
+          "bitwise": false
+        }
+      }
+    }
+  },
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "compiled_diagnostic_calls": 2,
+  "payload_sha256": "21038f14c205078b1cd6ffef9c7c03766df4ca98fdff07bcff6d9496623403fe",
+  "specification_sha256": "c6d0464d3fc2790990c2367eb4cc85de26ab9b4199bf457a2e92995263a92baa",
+  "producer_sha256": "9fa7f607a6af79cb4cc6c3c3151f8961293df34499bd1e5f96ef08f94e9c81e0",
+  "seconds": 1.1668927549617365
+}

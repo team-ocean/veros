@@ -1,0 +1,7 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+{"status": "failed", "stage": "complete-native-JVP", "native_evaluations": 1, "AD_calls": 1, "complete_native_circulation_JVP_verified": null, "physical_work_derivative_J": null, "implicit_tangent_residual": null, "seconds": 21.084389887008, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_jvp_v1.py\", line 42, in <module>\n    rtol,atol=(1e-11,1e-16) if name in moment_fields else (SPEC['physical_criteria']['native_equation_rtol'],SPEC['physical_criteria']['native_equation_atol']);check(np.allclose(actual,reference_endpoint[name],rtol=rtol,atol=atol),'original native primal parity '+name)\n                                                                                                                                                                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_jvp_v1.py\", line 21, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: original native primal parity research_capped_trace\n"}

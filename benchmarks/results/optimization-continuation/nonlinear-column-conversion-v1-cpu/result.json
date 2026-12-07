@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "accepted captured physical column source",
+      "passed": true
+    },
+    {
+      "name": "stable constant-salinity captured column and physical mixing coefficient",
+      "passed": false
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "cases": [],
+  "seconds": 0.036808003002079204,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear_column_conversion_v1.py\", line 31, in <module>\n    checked(SPEC['producer']);accepted=load(SPEC['accepted_native']);audit=load(SPEC['accepted_audit']);a,b=arrays(accepted['initial']),arrays(accepted['endpoint']);s=accepted['settings'];check(audit['complete_native_capped_primal_verified'],'accepted captured physical column source');r=(slice(2,-2),slice(2,-2));energy=a['tke'][r][...,int(a['tau'])];ij=np.unravel_index(np.argmax(np.sum(energy,axis=-1)),energy.shape[:2]);index=(ij[0]+2,ij[1]+2);old=b['research_capped_premix_temp'][index];salt=b['research_capped_premix_salt'][index];k=b['kappaH'][index];h=a['dzt'];d=a['dzw'];z=a['zt'];dt=s['dt_mom'];area=a['area_t'][index];rho=s['rho_0'];g=s['grav'];check(np.all(salt==35) and np.all(np.diff(old)>0) and np.all(k>=0) and k[-1]==0,'stable constant-salinity captured column and physical mixing coefficient')\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear_column_conversion_v1.py\", line 15, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: stable constant-salinity captured column and physical mixing coefficient\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear_column_conversion_v1.py",
+    "sha256": "75b6c38652f9949ef976e0b056a3f80bbf198d8751906da05e7787ac1981791a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v1-specification.json",
+    "sha256": "69f0c9f4323b852c32414aa6c6f83cd6a62767843bb11031d2cfc60c9d629d8a"
+  }
+}

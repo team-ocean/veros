@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v1.py", line 99, in <module>
+    main()
+    ~~~~^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v1.py", line 94, in main
+    json.dump(report, out, indent=2)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 181, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "/usr/lib/python3.14/json/encoder.py", line 444, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.14/json/encoder.py", line 413, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.14/json/encoder.py", line 413, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.14/json/encoder.py", line 413, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.14/json/encoder.py", line 451, in _iterencode
+    newobj = _default(o)
+  File "/usr/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable
+when serializing dict item 'passes'
+when serializing dict item 'current_tendency'
+when serializing dict item 'inventory_checks'

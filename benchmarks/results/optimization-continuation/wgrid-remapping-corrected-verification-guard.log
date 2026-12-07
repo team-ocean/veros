@@ -1,0 +1,20 @@
+....F.........F.....                                                     [100%]
+=================================== FAILURES ===================================
+______ test_constant_energies_dilute_with_changed_covered_w_volume[False] ______
+test/wgrid_remapping_test.py:138: in test_constant_energies_dilute_with_changed_covered_w_volume
+    assert np.max(abs(old_depth - new_depth)) > 0.1
+E   assert np.float64(0.0) > 0.1
+E    +  where np.float64(0.0) = <function max at 0x7da54ddd2cb0>(array([[0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0... 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.]]))
+E    +    where <function max at 0x7da54ddd2cb0> = np.max
+E    +    and   array([[0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0... 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.]]) = abs((array([[  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.],\n       [  0.,   0... 0.,   0.,   0.],\n       [  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.]]) - array([[  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.],\n       [  0.,   0... 0.,   0.,   0.],\n       [  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.]])))
+______ test_constant_energies_dilute_with_changed_covered_w_volume[True] _______
+test/wgrid_remapping_test.py:138: in test_constant_energies_dilute_with_changed_covered_w_volume
+    assert np.max(abs(old_depth - new_depth)) > 0.1
+E   assert np.float64(0.0) > 0.1
+E    +  where np.float64(0.0) = <function max at 0x7da54ddd2cb0>(array([[0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0... 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.]]))
+E    +    where <function max at 0x7da54ddd2cb0> = np.max
+E    +    and   array([[0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0... 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.],\n       [0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.]]) = abs((array([[  0.,   0., 210.,  90., 390., 330., 210.,  90., 390., 330., 210.,\n         90.,   0.,   0.],\n       [  0.,   0...30.,   0.,   0.],\n       [  0.,   0., 330., 210.,  90., 390., 330., 210.,  90., 390., 330.,\n        210.,   0.,   0.]]) - array([[  0.,   0., 210.,  90., 390., 330., 210.,  90., 390., 330., 210.,\n         90.,   0.,   0.],\n       [  0.,   0...30.,   0.,   0.],\n       [  0.,   0., 330., 210.,  90., 390., 330., 210.,  90., 390., 330.,\n        210.,   0.,   0.]])))
+=========================== short test summary info ============================
+FAILED test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[False]
+FAILED test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[True]
+2 failed, 18 passed in 34.66s

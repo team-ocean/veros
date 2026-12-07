@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_flux_covariance_v1.py",
+    "sha256": "fced52b9bdfe2879cad06b22501ee96ce9f981ea9b9455c5e2d63222f683d44c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "footprint_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-footprint-v1.json",
+    "sha256": "8ea1acd53ba4ec7f69815d59bb0df2803c6ee0cf7f81c7cc60a43d6209675cf0"
+  },
+  "continuity_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_directional_advection_v2.py",
+    "sha256": "13d26241c54549f180770e5dbe86c0d8eee9fa9ddf47e22f27ce9ded3fdeb7fb"
+  },
+  "decision_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-decision-v1.json",
+    "sha256": "0a1ee385b201f5c32741c1bc622445840dcdaf14c9b93adcc518a78c6ed55c93"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    }
+  ],
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "question": "Does the remaining common-footprint zonal/vertical advection difference equal expected nonlinear flux variance/covariance and interpolation terms at every saved input?",
+  "hypothesis": "Exact squared/bilinear flux identities account for the remainder, supporting expected discretization on this inspected support.",
+  "alternative": "An unexplained residual identifies an implementation, reconstruction or support-mapping inconsistency requiring a concrete fix.",
+  "physics": "Same192saved fine velocity inputs and exactnormal1/4,1/2,1/4footprint/transverserestriction. UniformCartesianmetrics andfullyoccupiedsharedwetlayersmustverify. ReconstructonlyWfrompriorvalidatedcontinuity. Independentlyderive zonalE[(m0\u00b2+m1\u00b2)/2]-c\u00b2=Var_y(M)+E_y[D\u00b2]+(E_y[M]-c)(E_y[M]+c). VerticalE[ab]-a0b0=Cov(a,b)+(Ea-a0)Eb+a0(Eb-b0). ApplyfluxdivergenceandoriginalABweights; comparearchive, do not call nativeadvectionorpreviousdirectionalfunction.",
+  "response": "All192pointwise zonal/vertical ABremainders, cumulative velocity identities, and signed projections ofsix analytic terms. Meridional remainder is explicitly outsidethis two-direction identity. No causal/continuum inference from projections.",
+  "criteria": "Original1e-10/1e-12force/identitytolerances;1e-10/1e-11cumulativevelocity and1e-8projectionclosure. Strictmetric/sharedslabprerequisites. Original10%passagecriterion unchanged.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_inputs": 192,
+    "maximum_archive_bytes": 20000000
+  },
+  "cost_basis": "Prior192stepfootprintcalculation4.563guardeds/191.05MiB. Newproductidentities needonevelocityscanandno modelkernels/solves;retain60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance/runtime/support or flux/ABidentity failure. A match excludes unexplained algebraic remainder on this support, not generalaccuracy; a failure requires resolvingdefectbeforemoreoceansteps. No automaticfinerladder, originalcriterionchange or physicalfluxremoval."
+}

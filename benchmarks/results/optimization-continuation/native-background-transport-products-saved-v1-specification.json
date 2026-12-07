@@ -1,0 +1,50 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_products_saved_v1.py",
+    "sha256": "c5b4bbb7bd3a59e984403fbac08d6368de980e4f7342460bff016c627907db59"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v3-cpu/result.json",
+    "sha256": "30214d1c5cc9b8676c3071e7c10b9a80603419b0297f3b8de5b4d592cf65fbc9"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v3-guard.json",
+    "sha256": "88a9224abdc03687d5eeee88ee77142302b22c4a84a939969d9b481abfc18963"
+  },
+  "independent_observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_candidate_forward_saved_v2.py",
+    "sha256": "111f8415cd8f42aa027c6d0574a6986f97e69ae5ffc4c53bd25a62154a60bd0c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Do five independent circulation physical pairs and actual mixing-stage208observations validate the V12circulation sensitivity at original FD/Taylor/prediction/transpose criteria?",
+  "criteria": "All original physical/source/global energy/CN/root/cap/PE/inventory, groupedFD1e-8+0.002relative, transpose1e-5/1e-9, Taylor1.8and10percent useful prediction. Initial-energy derivative explicitly included; conservative exchange must add zero total initial energy.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Five actual physical pairs then independent observer/control/FD/allocation/Taylor/complete reverse. Stop any physical or derivative mismatch; verified Taylor/prediction miss retained as science, no circulation product admission.",
+  "retained_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v1-guard.json",
+    "sha256": "db5a9fd9932274af52ed8c7ac322bafa4a46d6880e0d77ca088c05a8abb9ffda"
+  },
+  "stage_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_saved_v3.py",
+    "sha256": "bc349d896e80c5f3d98886716308bca4722d2abfac191a3fed054a3fdeb3513e"
+  },
+  "stage_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v3-specification.json",
+    "sha256": "98f7ea0f3e4ccc41a14a34e20eaa6e152ad0d0e98b23b4e3f67051aa56993c49"
+  },
+  "independent_reuse": "ASTreuse of stage audit with explicit pair selection, actual circulation amplitude and completed6evaluation parent count. Independent analytic observer formulas changed only to reconstruct actual pre-mixing stratification. All model/criteria unchanged."
+}

@@ -1,0 +1,125 @@
+{
+  "status": "verified",
+  "checks": 44,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "columns": [
+    {
+      "i": 2,
+      "j": 2,
+      "actual_root_residual": 3.26248851840689e-11,
+      "root_trial_residual": 2.252176914463534e-12,
+      "original_physical_bank_relative_error": 5.8990930215117755e-12,
+      "friction_source_endpoint_error": 4.838532189927608e-13,
+      "native_stage_endpoint_error": 4.8734887653223424e-17,
+      "periodic_source_endpoint_error": 4.838532189927608e-13,
+      "tracer_target_shift": 5.231817583328802e-16,
+      "native_source_target_shift": 2.1862443508520573e-12,
+      "original_physical_bank_specific_error": 4.855694768328501e-13,
+      "native_source_bank_specific_error": 4.781063706491505e-16,
+      "cap": 0.39534157691521293
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "actual_root_residual": 3.26248851840689e-11,
+      "root_trial_residual": 2.252176914463534e-12,
+      "original_physical_bank_relative_error": 5.8990930215117755e-12,
+      "friction_source_endpoint_error": 4.838532189927608e-13,
+      "native_stage_endpoint_error": 4.8734887653223424e-17,
+      "periodic_source_endpoint_error": 4.838532189927608e-13,
+      "tracer_target_shift": 5.231817583328802e-16,
+      "native_source_target_shift": 2.1862443508520573e-12,
+      "original_physical_bank_specific_error": 4.855694768328501e-13,
+      "native_source_bank_specific_error": 4.781063706491505e-16,
+      "cap": 0.39534157691521293
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "actual_root_residual": 1.4581050121315687e-16,
+      "root_trial_residual": 5.309065728809785e-13,
+      "original_physical_bank_relative_error": 6.176489583196068e-17,
+      "friction_source_endpoint_error": 2.4074709240040626e-16,
+      "native_stage_endpoint_error": 2.4074709240040626e-16,
+      "periodic_source_endpoint_error": 2.4074709240040626e-16,
+      "tracer_target_shift": 1.5031378919339033e-15,
+      "native_source_target_shift": 0.0,
+      "original_physical_bank_specific_error": 2.4666658215229294e-17,
+      "native_source_bank_specific_error": 2.4666658215229294e-17,
+      "cap": 0.8727573866774506
+    },
+    {
+      "i": 3,
+      "j": 3,
+      "actual_root_residual": 1.4581050121315687e-16,
+      "root_trial_residual": 5.309065728809785e-13,
+      "original_physical_bank_relative_error": 6.176489583196068e-17,
+      "friction_source_endpoint_error": 2.4074709240040626e-16,
+      "native_stage_endpoint_error": 2.4074709240040626e-16,
+      "periodic_source_endpoint_error": 2.4074709240040626e-16,
+      "tracer_target_shift": 1.5031378919339033e-15,
+      "native_source_target_shift": 0.0,
+      "original_physical_bank_specific_error": 2.4666658215229294e-17,
+      "native_source_bank_specific_error": 2.4666658215229294e-17,
+      "cap": 0.8727573866774506
+    }
+  ],
+  "stage_composition_admitted": false,
+  "gates": {
+    "original_root": true,
+    "original_physical_bank": false,
+    "original_spectral_friction_source": false,
+    "actual_source_spectral_replay": true,
+    "background_bank": true,
+    "tracer_mixing_PE": true,
+    "inactive_caps": true,
+    "mechanical_source_credit": false,
+    "positive_reservoirs": true
+  },
+  "predictor_maximum_errors": {
+    "temp": 5.421010862427522e-20,
+    "salt": 0.0
+  },
+  "momentum_update_maximum_errors": {
+    "u": 1.472346550235315e-16,
+    "v": 0.0
+  },
+  "energy_J": {
+    "source_pre": 5709131117901.68,
+    "source_native": 5709131117054.446,
+    "source_periodic": 5709131117901.68,
+    "mix_PE": 1682437223617.458,
+    "adv_PE": 0.0,
+    "boundary": 471821760.0,
+    "work_reported": 1681965401856.718,
+    "work_true": 1681965401856.718,
+    "heat": 6551126037079.971,
+    "delta_E": -2523932019349.561,
+    "delta_B": -28302531.881965272,
+    "bank_defect": 846.4334870318052
+  },
+  "extra_resolved_kinetic_work_J": 0.11674015111458047,
+  "friction_kinetic_change_J": -5709131117904.803,
+  "friction_stress_residual_J": -3.1231188774108887,
+  "native_extra_TKE_source_J": -847.2333207130432,
+  "mechanical_source_credit_bound_J": 0.6338408817698403,
+  "periodic_extra_TKE_source_J": 0.0,
+  "global_energy_residual_J": -848.6999268813524,
+  "decomposition_residual_J": 5.787201948659337e-06,
+  "decision": "Stop continuation. Saved stage decomposition identifies mismatched source/stratification before any more products or trajectory.",
+  "scope": "One saved active-pressure continuation; independent ABhistory/denseCN/hydrostatic-update and conditional spectral moments. Actual TKEsource reconstructed before late cyclic velocity exchange; original physical thresholds retained. No default/global or further-stage claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_stage_saved_v2.py",
+    "sha256": "f0ff559b5612c9a062f9e1b27dd7f08189501ce8afd4fa4f9b2a67303a50a67f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v2-specification.json",
+    "sha256": "7d62a3f426f126aa6d544cd010e556ecf128c0418606fdd6434ded5415127aa8"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-forward-v1-cpu/result.json",
+    "sha256": "9e67414753bab57952afb9bc5b4ea04e6ddb21a4ba630a66d22cc40a55a47575"
+  },
+  "seconds": 0.07426385598955676
+}

@@ -1,0 +1,34 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_reverse_interface_v1.py",
+    "sha256": "a2656a8a5109c5cd59703f21e3b2905266ddf9e373d6fbb3821052239a67a9e2"
+  },
+  "kernel": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py",
+    "sha256": "ebf6a4589c72fba139659e668a057eebfa7e1432e025cf084a7a2fd429871cd7"
+  },
+  "accepted_derivative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/result.json",
+    "sha256": "8f82e66e545e6bc109824f22b3892c02dfa45df30cbe3eb6399a1135743f2b58"
+  },
+  "compiled_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/result.json",
+    "sha256": "0540a6269e0d8bf77278bfee057567f4a0e6c08089bff33560360244e24b880c"
+  },
+  "question": "Can the nativecompiledcomponent expose reverse derivatives for allpreparedinputs?",
+  "hypothesis": "Dynamic event/series loops may prevent ordinaryJAXreverse although forwardderivatives pass.",
+  "alternative": "Reverse interface compiles;then independentfullinput directional/transposeverification becomes next.",
+  "physics": "Exactsameacceptedpreparedstate;no finiteperturbation ornewmodeltrajectory.",
+  "criteria": "Interface discriminatoronly;finite reverse for all16preparedarguments is prerequisite,not derivativeacceptance. Originalscientificgates unchanged.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "reverse_attempts": 1,
+    "compiled_reverse_evaluations": 1,
+    "CN": 0,
+    "EOS": 0,
+    "root": 0,
+    "native_steps": 0
+  },
+  "stop_rule": "Stopfirstreverse/backend/finite/resourcefailure. Preservefailure;do notrerununchanged. Ifdynamicloopsfail,chooseareverse-safecontinuous-eventlinearization beforecoupledreverseclaims. Ifavailable,independentfullinputverificationneededbeforeuse."
+}

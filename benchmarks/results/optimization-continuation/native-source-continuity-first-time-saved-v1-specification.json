@@ -1,0 +1,22 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_continuity_first_time_saved_v1.py",
+    "sha256": "b67dfcfe85ed43c95285cadb486bd7787a2da4a58db40668d91fa87566bb66c6"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/result.json",
+    "sha256": "6eb5044027941558003fe5efde0eaa87e652c7cba1d805a2f37b881a0ad5ddd3"
+  },
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-verification-v1-cpu/result.json",
+    "sha256": "731130e74bdb86f762313a3e8ca5e2b95f74a460d7d197102bb8b3fddbbfe65a"
+  },
+  "horizon_seconds": 0.87890625,
+  "effect_shift_limit_J": 35.8576027387391,
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500
+  },
+  "question": "Does saved physical cumulative work independently confirm the changed source+continuity first-interval timestep decision?",
+  "scope": "OneHversus twohalfsteps,originalcontrols1/1.001,original35.8576027387391Jbudget and.01Jpoint-work precision. Saved arrays only,no native/ODE/ADcalls."
+}

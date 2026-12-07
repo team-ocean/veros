@@ -1,0 +1,35 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_heated_control_saved_v1.py",
+    "sha256": "db51153179f6e03df87f8d04f9d2c93988533a8990b0dca733fa51242e625a2f"
+  },
+  "accepted_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v3-cpu/result.json",
+    "sha256": "c8444b7b57de01ff5a77445ee1e90dcbf443333c9d4961fd7049695cfe93c2b3"
+  },
+  "physical_saved_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_horizon_finite_verification_v1.py",
+    "sha256": "28d075a8403a5e5f4de4c170354e636793e744074e530fc8fe44dbe00b9a1ffa"
+  },
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "question": "Do the saved heated-case meridional sensitivity and actual useful response pass original physicalfieldFD/Taylor/prediction criteria?",
+  "physics": "Same accepted meridional_structural_v1withfixedaddedV,originalUcontrolandactualWcontinuity. OneH=.87890625s. Original\u00b1.001/\u00b1.0003radii and unchangedphysical/FD/Taylor/useful criteria.",
+  "response": "All163physicalfloatingendpointfields and actualmixing-workeffect. Full164tangent plus actualADprimalvolume/free-surface checked from savedarrays.",
+  "independent_checks": "Saved longdoubleworkandactualvolume/free-surface calculations extracted from frozen proven helper; all accepted NumPyCN/RK45physicalaudits retained. No native/AD/ODEcall.",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Saved arrays only. Stop first source/input/physical/work/FD/Taylor/volume/decision mismatch. No rerun,new radius or criterion change. No derivativeaccuracyclaimforcontrolV."
+}

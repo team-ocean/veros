@@ -1,0 +1,70 @@
+{
+  "verified": true,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-withheld-branch-diagnosis-v1-specification.json",
+    "sha256": "1dfe3078af3ee6445caf2bfd71b6f19ad97e798e077e28afe11197e28470031d"
+  },
+  "original_branch_transfers": false,
+  "columns": {
+    "west": {
+      "negative_wet_interfaces": [
+        13
+      ],
+      "minimum_native_opening_N2_per_s2": -3.08927133901378e-09,
+      "maximum_inverted_density_difference_kg_per_m3": 9.67404847446517e-06,
+      "minimum_archived_N2_per_s2": 8.545697872825797e-08,
+      "conditional_native_cap": {
+        "0": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "-0.001": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "0.001": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "-0.0003": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "0.0003": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        }
+      }
+    },
+    "east": {
+      "negative_wet_interfaces": [],
+      "minimum_native_opening_N2_per_s2": 1.9001254186959129e-07,
+      "maximum_inverted_density_difference_kg_per_m3": 0.0,
+      "minimum_archived_N2_per_s2": 5.2377882587910464e-08,
+      "conditional_native_cap": {
+        "0": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "-0.001": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "0.001": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "-0.0003": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        },
+        "0.0003": {
+          "any_native_depth_clipping": true,
+          "surface_depth_clipping": true
+        }
+      }
+    }
+  },
+  "scope": "Exact fixed-pressure density contrasts at the measured zero opening and a separate reconstruction of the native choice-2 length limiter. Signed targets vary only incoming turbulence while holding the measured opening tracers fixed. No signed withheld opening or mixing response is claimed.",
+  "seconds": 0.0560746580013074
+}

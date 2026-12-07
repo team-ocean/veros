@@ -1,0 +1,34 @@
+{
+  "status": "independently_verified_storage_conditioned_transport",
+  "clocks_verified": 192,
+  "outcomes": {
+    "storage_only": {
+      "defined_steps": 164,
+      "simultaneous_passing_steps": 92,
+      "hourly_comparisons_passed": 2,
+      "endpoint_passes": false
+    },
+    "same_field_shear_and_storage": {
+      "defined_steps": 164,
+      "simultaneous_passing_steps": 161,
+      "hourly_comparisons_passed": 4,
+      "endpoint_passes": true
+    },
+    "normal_footprint_shear_and_storage": {
+      "defined_steps": 164,
+      "simultaneous_passing_steps": 156,
+      "hourly_comparisons_passed": 4,
+      "endpoint_passes": false
+    }
+  },
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "primary_guarded_seconds": 0.4023632319876924,
+  "seconds": 0.173513265006477,
+  "sources": {
+    "passage-transport-storage-v1-specification.json": "464684ae5b0788ce4d0ccf02178bbcace4e1a988bc23bbbfd75c666015169782",
+    "passage-transport-storage-v1-decision.json": "ccd3e8de7506347619de73fc8972cb26fdf7358e462c6058a8676d16785443bb",
+    "passage-transport-storage-v1-guard.json": "563b5c71a75de0c1561c7c679bacc46c96c567032666826183fcf500fca1454c"
+  },
+  "verifier_sha256": "178930395a3f6db694374ecccbb2039d29a1422c1d51b57b4982ee2499641a36"
+}

@@ -1,0 +1,52 @@
+{
+  "status": "running",
+  "new_ocean_steps": 6,
+  "scales": [
+    {
+      "scale": 0.0003,
+      "plus_delta": -0.0007606774992702417,
+      "minus_delta": 0.0007607062920425782,
+      "centered": -2.535639652188033,
+      "matches_jvp": true,
+      "matches_vjp": true
+    }
+  ],
+  "producer_sha256": "09d868e785b65e94f15e3e38f378bca18a3b538a45ccd5f81f0f4c5d005c2ce6",
+  "phase": "ordinary_differences",
+  "seconds": 219.5641537200063,
+  "archived_input_floating_matches": 119,
+  "input_floating_count": 124,
+  "reverse_cache_hit": {
+    "key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6",
+    "load_seconds": 9.524374370004807,
+    "cached_compile_seconds": 172
+  },
+  "bitwise_replay_fields": 137,
+  "vjp": -2.535644328315811,
+  "active_input_fields": [
+    "zt",
+    "zw",
+    "dzt",
+    "dzw",
+    "ht",
+    "hfacT",
+    "hfacU",
+    "hfacV",
+    "hu",
+    "hv",
+    "hur",
+    "hvr",
+    "rho",
+    "int_drhodT",
+    "int_drhodS",
+    "Nsqr",
+    "Hd",
+    "temp",
+    "salt",
+    "kappaH",
+    "L_rossby"
+  ],
+  "jvp": -2.5356443283157866,
+  "tangent_primal_bitwise_fields": 137,
+  "transpose_matches": true
+}

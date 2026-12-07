@@ -1,0 +1,694 @@
+{
+  "status": "verified_archived_surface_work_coverage",
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "scope": "The archived 4\u00b0 phase-zero boundary work and wind input. Coverage measures only the surface terms. Other TKE sources, fluxes, and damping enter the full column balance.",
+  "diagnosed_columns": {
+    "all_wet": {
+      "columns": 2320,
+      "restored_donor_columns": 1,
+      "boundary_debit_exceeds_wind": 633,
+      "sign_indeterminate": 0,
+      "heating_and_freshening_both_debit": 737,
+      "net_boundary_debit_w": -247753905400.37067
+    },
+    "certified": {
+      "columns": 37,
+      "restored_donor_columns": 0,
+      "boundary_debit_exceeds_wind": 36,
+      "sign_indeterminate": 0,
+      "heating_and_freshening_both_debit": 28,
+      "net_boundary_debit_w": 5525013453.605378
+    },
+    "certified_zero_stock": {
+      "columns": 31,
+      "restored_donor_columns": 0,
+      "boundary_debit_exceeds_wind": 30,
+      "sign_indeterminate": 0,
+      "heating_and_freshening_both_debit": 26,
+      "net_boundary_debit_w": 5145232342.884981
+    }
+  },
+  "certified_columns": [
+    {
+      "owned_index": [
+        2,
+        19
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0013991349621387756,
+      "salt_w_m2": 7.301710862290084e-07,
+      "wind_w_m2": 0.00012342864761796782,
+      "net_boundary_debit_w_m2": 0.0012764364856070367,
+      "native_net_boundary_debit_w_m2": 0.0012764364856094257,
+      "padded_sign_interval_w_m2": [
+        0.0012764364827872064,
+        0.001276436488429256
+      ]
+    },
+    {
+      "owned_index": [
+        2,
+        20
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0016662042020576643,
+      "salt_w_m2": 0.0006162435528094971,
+      "wind_w_m2": 7.100628076954111e-05,
+      "net_boundary_debit_w_m2": 0.0022114414740976203,
+      "native_net_boundary_debit_w_m2": 0.00221144147408987,
+      "padded_sign_interval_w_m2": [
+        0.0022114414695048744,
+        0.002211441478682616
+      ]
+    },
+    {
+      "owned_index": [
+        14,
+        26
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.00010157422063812977,
+      "salt_w_m2": -3.9664163324399074e-05,
+      "wind_w_m2": 0.00010536207586776847,
+      "net_boundary_debit_w_m2": -4.345201855403777e-05,
+      "native_net_boundary_debit_w_m2": -4.3452018554413624e-05,
+      "padded_sign_interval_w_m2": [
+        -4.3452018856990395e-05,
+        -4.3452018251461e-05
+      ]
+    },
+    {
+      "owned_index": [
+        15,
+        26
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0002962654515777374,
+      "salt_w_m2": -7.658468198924193e-05,
+      "wind_w_m2": 0.00016720933243150643,
+      "net_boundary_debit_w_m2": 5.247143715698908e-05,
+      "native_net_boundary_debit_w_m2": 5.247143715567411e-05,
+      "padded_sign_interval_w_m2": [
+        5.247143638987384e-05,
+        5.2471437922789346e-05
+      ]
+    },
+    {
+      "owned_index": [
+        23,
+        22
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.00036700785805442366,
+      "salt_w_m2": 0.0007093083518854188,
+      "wind_w_m2": 0.00029007531977695057,
+      "net_boundary_debit_w_m2": 0.0007862408901628918,
+      "native_net_boundary_debit_w_m2": 0.0007862408901633621,
+      "padded_sign_interval_w_m2": [
+        0.0007862408879901594,
+        0.0007862408923360945
+      ]
+    },
+    {
+      "owned_index": [
+        23,
+        23
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0005649915471873633,
+      "salt_w_m2": 0.0003251567861198861,
+      "wind_w_m2": 0.00018423975907380294,
+      "net_boundary_debit_w_m2": 0.0007059085742334464,
+      "native_net_boundary_debit_w_m2": 0.0007059085742344579,
+      "padded_sign_interval_w_m2": [
+        0.0007059085724330497,
+        0.0007059085760348546
+      ]
+    },
+    {
+      "owned_index": [
+        23,
+        24
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.00028529354267213346,
+      "salt_w_m2": 0.0001632151983450275,
+      "wind_w_m2": 0.00011361441379663033,
+      "net_boundary_debit_w_m2": 0.00033489432722053064,
+      "native_net_boundary_debit_w_m2": 0.0003348943272216563,
+      "padded_sign_interval_w_m2": [
+        0.0003348943263034132,
+        0.00033489432813877377
+      ]
+    },
+    {
+      "owned_index": [
+        24,
+        20
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0006986532465608667,
+      "salt_w_m2": 5.190113793948916e-06,
+      "wind_w_m2": 1.2169196733523188e-05,
+      "net_boundary_debit_w_m2": 0.0006916741636212925,
+      "native_net_boundary_debit_w_m2": 0.0006916741636228663,
+      "padded_sign_interval_w_m2": [
+        0.0006916741621935058,
+        0.000691674165050653
+      ]
+    },
+    {
+      "owned_index": [
+        28,
+        21
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0019020496278175456,
+      "salt_w_m2": 0.0004196528575928984,
+      "wind_w_m2": 0.0003480318805290226,
+      "net_boundary_debit_w_m2": 0.0019736706048814217,
+      "native_net_boundary_debit_w_m2": 0.001973670604873082,
+      "padded_sign_interval_w_m2": [
+        0.001973670600209577,
+        0.0019736706095449265
+      ]
+    },
+    {
+      "owned_index": [
+        29,
+        22
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0016016101714637766,
+      "salt_w_m2": 0.0004302522682407379,
+      "wind_w_m2": 0.0006752013142996707,
+      "net_boundary_debit_w_m2": 0.001356661125404844,
+      "native_net_boundary_debit_w_m2": 0.001356661125401858,
+      "padded_sign_interval_w_m2": [
+        0.0013566611213180332,
+        0.0013566611294886688
+      ]
+    },
+    {
+      "owned_index": [
+        30,
+        16
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0009873609331742213,
+      "salt_w_m2": 3.643777772971151e-06,
+      "wind_w_m2": 0.00036542890729433493,
+      "net_boundary_debit_w_m2": 0.0006255758036528577,
+      "native_net_boundary_debit_w_m2": 0.0006255758036534258,
+      "padded_sign_interval_w_m2": [
+        0.0006255758016507482,
+        0.0006255758056555352
+      ]
+    },
+    {
+      "owned_index": [
+        32,
+        19
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0014467519846576623,
+      "salt_w_m2": 0.00037139597721957794,
+      "wind_w_m2": 6.614404418657307e-05,
+      "net_boundary_debit_w_m2": 0.0017520039176906672,
+      "native_net_boundary_debit_w_m2": 0.00175200391769213,
+      "padded_sign_interval_w_m2": [
+        0.0017520039140342713,
+        0.001752003921348526
+      ]
+    },
+    {
+      "owned_index": [
+        33,
+        19
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0003355553372985649,
+      "salt_w_m2": -0.00012714314736003043,
+      "wind_w_m2": 6.401122916149236e-05,
+      "net_boundary_debit_w_m2": 0.0001444009607770421,
+      "native_net_boundary_debit_w_m2": 0.0001444009607775209,
+      "padded_sign_interval_w_m2": [
+        0.00014440095983154515,
+        0.00014440096172301786
+      ]
+    },
+    {
+      "owned_index": [
+        36,
+        16
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0006156947786886173,
+      "salt_w_m2": 0.00024329454358657014,
+      "wind_w_m2": 2.1441116442103915e-05,
+      "net_boundary_debit_w_m2": 0.0008375482058330837,
+      "native_net_boundary_debit_w_m2": 0.0008375482058319096,
+      "padded_sign_interval_w_m2": [
+        0.0008375482040938309,
+        0.0008375482075711623
+      ]
+    },
+    {
+      "owned_index": [
+        36,
+        17
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.001262019166584514,
+      "salt_w_m2": 0.0005477069813577437,
+      "wind_w_m2": 0.00010877226791799032,
+      "net_boundary_debit_w_m2": 0.0017009538800242673,
+      "native_net_boundary_debit_w_m2": 0.0017009538800251674,
+      "padded_sign_interval_w_m2": [
+        0.001700953876384715,
+        0.0017009538836647196
+      ]
+    },
+    {
+      "owned_index": [
+        43,
+        18
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0004918486415064423,
+      "salt_w_m2": -1.927442361624655e-05,
+      "wind_w_m2": 8.706408115494296e-05,
+      "net_boundary_debit_w_m2": 0.0003855101367352527,
+      "native_net_boundary_debit_w_m2": 0.00038551013673493624,
+      "padded_sign_interval_w_m2": [
+        0.0003855101356925901,
+        0.00038551013777759883
+      ]
+    },
+    {
+      "owned_index": [
+        43,
+        19
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0006257774729922423,
+      "salt_w_m2": 9.142155781491793e-05,
+      "wind_w_m2": 5.355814007776243e-05,
+      "net_boundary_debit_w_m2": 0.0006636408907293977,
+      "native_net_boundary_debit_w_m2": 0.0006636408907285984,
+      "padded_sign_interval_w_m2": [
+        0.0006636408892741003,
+        0.0006636408921838958
+      ]
+    },
+    {
+      "owned_index": [
+        48,
+        20
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0009304795983373275,
+      "salt_w_m2": 1.4574781876198805e-05,
+      "wind_w_m2": 0.0002373127937133114,
+      "net_boundary_debit_w_m2": 0.0007077415865002149,
+      "native_net_boundary_debit_w_m2": 0.000707741586499783,
+      "padded_sign_interval_w_m2": [
+        0.0007077415845895742,
+        0.0007077415884104237
+      ]
+    },
+    {
+      "owned_index": [
+        49,
+        20
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0011896343181801627,
+      "salt_w_m2": -3.565197908286961e-05,
+      "wind_w_m2": 0.00024449241190143393,
+      "net_boundary_debit_w_m2": 0.0009094899271958592,
+      "native_net_boundary_debit_w_m2": 0.0009094899271951133,
+      "padded_sign_interval_w_m2": [
+        0.0009094899247244407,
+        0.0009094899296665319
+      ]
+    },
+    {
+      "owned_index": [
+        50,
+        19
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0007503169858598457,
+      "salt_w_m2": 9.744604062496585e-05,
+      "wind_w_m2": 0.00015010432092175835,
+      "net_boundary_debit_w_m2": 0.0006976587055630533,
+      "native_net_boundary_debit_w_m2": 0.0006976587055636433,
+      "padded_sign_interval_w_m2": [
+        0.0006976587038474273,
+        0.0006976587072792693
+      ]
+    },
+    {
+      "owned_index": [
+        51,
+        19
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0011653750140558283,
+      "salt_w_m2": 0.00019563258915023546,
+      "wind_w_m2": 0.0001852884942196757,
+      "net_boundary_debit_w_m2": 0.001175719108986388,
+      "native_net_boundary_debit_w_m2": 0.0011757191089841765,
+      "padded_sign_interval_w_m2": [
+        0.0011757191062420614,
+        0.0011757191117285032
+      ]
+    },
+    {
+      "owned_index": [
+        59,
+        21
+      ],
+      "zero_incoming_tke": false,
+      "used_donor": false,
+      "heat_w_m2": 0.001060698547879813,
+      "salt_w_m2": 0.00011441210778974084,
+      "wind_w_m2": 0.0002986346260896351,
+      "net_boundary_debit_w_m2": 0.0008764760295799188,
+      "native_net_boundary_debit_w_m2": 0.0008764760295825352,
+      "padded_sign_interval_w_m2": [
+        0.0008764760272095975,
+        0.0008764760319528564
+      ]
+    },
+    {
+      "owned_index": [
+        60,
+        12
+      ],
+      "zero_incoming_tke": false,
+      "used_donor": false,
+      "heat_w_m2": 0.0006776232991386751,
+      "salt_w_m2": -0.0003455480060036489,
+      "wind_w_m2": 5.624156093717731e-05,
+      "net_boundary_debit_w_m2": 0.0002758337321978489,
+      "native_net_boundary_debit_w_m2": 0.00027583373219981696,
+      "padded_sign_interval_w_m2": [
+        0.0002758337301314063,
+        0.00027583373426625957
+      ]
+    },
+    {
+      "owned_index": [
+        60,
+        21
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0013636640658453295,
+      "salt_w_m2": 3.371132367901083e-05,
+      "wind_w_m2": 0.00024162152073529665,
+      "net_boundary_debit_w_m2": 0.0011557538687890436,
+      "native_net_boundary_debit_w_m2": 0.0011557538687950503,
+      "padded_sign_interval_w_m2": [
+        0.0011557538659741928,
+        0.001155753871609901
+      ]
+    },
+    {
+      "owned_index": [
+        61,
+        12
+      ],
+      "zero_incoming_tke": false,
+      "used_donor": false,
+      "heat_w_m2": 0.0006590488063957251,
+      "salt_w_m2": -0.00037137610099585494,
+      "wind_w_m2": 6.378281220983425e-05,
+      "net_boundary_debit_w_m2": 0.00022388989319003594,
+      "native_net_boundary_debit_w_m2": 0.0002238898931927125,
+      "padded_sign_interval_w_m2": [
+        0.00022388989110908614,
+        0.00022388989527366232
+      ]
+    },
+    {
+      "owned_index": [
+        61,
+        21
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0013800829234682495,
+      "salt_w_m2": 0.0003447195528725062,
+      "wind_w_m2": 0.0002018620680941465,
+      "net_boundary_debit_w_m2": 0.001522940408246609,
+      "native_net_boundary_debit_w_m2": 0.0015229404082415974,
+      "padded_sign_interval_w_m2": [
+        0.0015229404047718924,
+        0.001522940411716314
+      ]
+    },
+    {
+      "owned_index": [
+        61,
+        22
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.00013861162284151783,
+      "salt_w_m2": 0.00039009808837271596,
+      "wind_w_m2": 0.0004176280058654037,
+      "net_boundary_debit_w_m2": 0.00011108170534883009,
+      "native_net_boundary_debit_w_m2": 0.00011108170534892517,
+      "padded_sign_interval_w_m2": [
+        0.00011108170427131067,
+        0.00011108170642644459
+      ]
+    },
+    {
+      "owned_index": [
+        62,
+        21
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0011773038419732775,
+      "salt_w_m2": 0.00025394435496296915,
+      "wind_w_m2": 0.00018520554658235072,
+      "net_boundary_debit_w_m2": 0.0012460426503538961,
+      "native_net_boundary_debit_w_m2": 0.0012460426503481895,
+      "padded_sign_interval_w_m2": [
+        0.0012460426474655932,
+        0.0012460426532364924
+      ]
+    },
+    {
+      "owned_index": [
+        62,
+        22
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0002585216448784014,
+      "salt_w_m2": 0.0002504598900840448,
+      "wind_w_m2": 0.00033165982818944583,
+      "net_boundary_debit_w_m2": 0.0001773217067730004,
+      "native_net_boundary_debit_w_m2": 0.00017732170677278117,
+      "padded_sign_interval_w_m2": [
+        0.0001773217057347181,
+        0.00017732170781106348
+      ]
+    },
+    {
+      "owned_index": [
+        62,
+        23
+      ],
+      "zero_incoming_tke": false,
+      "used_donor": false,
+      "heat_w_m2": 0.0005083275447963306,
+      "salt_w_m2": 9.178833443360307e-05,
+      "wind_w_m2": 0.00035360569798861,
+      "net_boundary_debit_w_m2": 0.0002465101812413237,
+      "native_net_boundary_debit_w_m2": 0.00024651018124181905,
+      "padded_sign_interval_w_m2": [
+        0.0002465101800209919,
+        0.0002465101824621508
+      ]
+    },
+    {
+      "owned_index": [
+        63,
+        22
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.00028445060274372093,
+      "salt_w_m2": 0.00017241093297247075,
+      "wind_w_m2": 0.00025909717630105114,
+      "net_boundary_debit_w_m2": 0.00019776435941514057,
+      "native_net_boundary_debit_w_m2": 0.0001977643594161615,
+      "padded_sign_interval_w_m2": [
+        0.0001977643584813175,
+        0.00019776436034998456
+      ]
+    },
+    {
+      "owned_index": [
+        63,
+        23
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0009498667391709716,
+      "salt_w_m2": 0.00018555253859260952,
+      "wind_w_m2": 0.0001693006423974124,
+      "net_boundary_debit_w_m2": 0.0009661186353661687,
+      "native_net_boundary_debit_w_m2": 0.0009661186353667895,
+      "padded_sign_interval_w_m2": [
+        0.0009661186330752301,
+        0.0009661186376577281
+      ]
+    },
+    {
+      "owned_index": [
+        63,
+        24
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0006958147947678179,
+      "salt_w_m2": 0.00011163332285132936,
+      "wind_w_m2": 0.00012192153435491752,
+      "net_boundary_debit_w_m2": 0.0006855265832642297,
+      "native_net_boundary_debit_w_m2": 0.0006855265832624193,
+      "padded_sign_interval_w_m2": [
+        0.000685526581627423,
+        0.0006855265848992259
+      ]
+    },
+    {
+      "owned_index": [
+        63,
+        25
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0007649525168521566,
+      "salt_w_m2": 3.230891960842781e-05,
+      "wind_w_m2": 0.00017995054079022007,
+      "net_boundary_debit_w_m2": 0.0006173108956703643,
+      "native_net_boundary_debit_w_m2": 0.0006173108956694872,
+      "padded_sign_interval_w_m2": [
+        0.0006173108940548644,
+        0.0006173108972849871
+      ]
+    },
+    {
+      "owned_index": [
+        64,
+        24
+      ],
+      "zero_incoming_tke": true,
+      "used_donor": false,
+      "heat_w_m2": 0.0006116668026078722,
+      "salt_w_m2": 0.00014255914182421554,
+      "wind_w_m2": 3.2951131544054393e-05,
+      "net_boundary_debit_w_m2": 0.0007212748128880333,
+      "native_net_boundary_debit_w_m2": 0.0007212748128887964,
+      "padded_sign_interval_w_m2": [
+        0.0007212748113594814,
+        0.0007212748144173483
+      ]
+    },
+    {
+      "owned_index": [
+        67,
+        11
+      ],
+      "zero_incoming_tke": false,
+      "used_donor": false,
+      "heat_w_m2": 0.0007640775282553135,
+      "salt_w_m2": -0.0002595430371169744,
+      "wind_w_m2": 0.00016972625730920094,
+      "net_boundary_debit_w_m2": 0.0003348082338291381,
+      "native_net_boundary_debit_w_m2": 0.00033480823382788985,
+      "padded_sign_interval_w_m2": [
+        0.0003348082317605487,
+        0.00033480823589647924
+      ]
+    },
+    {
+      "owned_index": [
+        68,
+        12
+      ],
+      "zero_incoming_tke": false,
+      "used_donor": false,
+      "heat_w_m2": 0.0005321292421469781,
+      "salt_w_m2": -0.00030398359861204564,
+      "wind_w_m2": 0.00011366521808813321,
+      "net_boundary_debit_w_m2": 0.00011448042544679929,
+      "native_net_boundary_debit_w_m2": 0.0001144804254451593,
+      "padded_sign_interval_w_m2": [
+        0.00011448042375283362,
+        0.00011448042713912497
+      ]
+    }
+  ],
+  "heat_and_salt_control_maxima": {
+    "heat": 0.0,
+    "salt": 0.0
+  },
+  "native_forcing_payload": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-boundary-coverage-v2-native.npz",
+    "sha256": "a8231102ba284a45cb984e0f4d50da53e05dd59d7716e2fadf66368c50ac9b8f"
+  },
+  "retained_component_disagreements": {
+    "heat": {
+      "prior_tolerance_misses": 4,
+      "maximum_absolute_difference_w_m2": 1.2370380327725305e-12
+    },
+    "salt": {
+      "prior_tolerance_misses": 0,
+      "maximum_absolute_difference_w_m2": 9.478962753606268e-15
+    },
+    "signed_sum": {
+      "prior_tolerance_misses": 3,
+      "maximum_absolute_difference_w_m2": 1.2322710126605463e-12
+    }
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-boundary-coverage-v3-specification.json",
+    "sha256": "0a3ae55b62c2ea553cb57f9b80baabcd08fa968a5494ac1d0413a0d4b2a7bc32"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_coverage_v3.py",
+    "sha256": "8a96456d1fa39a130a910dc51f29f1673ed1618af30df33a1850f8efe4024220"
+  },
+  "host_seconds": 0.21766011101135518
+}

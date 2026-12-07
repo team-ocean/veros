@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [
+    {
+      "name": "use the measured second opening and independent amplified feedback",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 0.24531665901304223,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_surface_feedback_v1.py\", line 83, in <module>\n    index = int(phase // month)\n                ~~~~~~^^~~~~~~\nTypeError: unsupported operand type(s) for //: 'mpf' and 'int'\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_surface_feedback_v1.py",
+    "sha256": "892e41133cf46348857acee81e2cc8e89a5e415114872775c1e239661c330696"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v1-specification.json",
+    "sha256": "b556efb3abef17b2aa31c5aa3b3aca809f9dbe974e976f2154faee99379bd7ab"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "scope": "Bounds for the recorded local Gaussian model with unit control prior and unit covariance in normalized T/S observation coordinates; no claim about a global nonlinear posterior.",
+  "parent_case": {
+    "path": "benchmarks/results/optimization-m2/current-verification/observation_equilibrium.json",
+    "sha256": "bdd05bebafadba35a5dd220cb8f09323fe49008de7e8d449a3fc79cfbf1eca9e"
+  },
+  "probe_source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-m2/current-verification/observation-equilibrium-information-bound.py",
+  "probe_source_sha256": "949a205c0e5e059a2de2db9aea588418462d35ce03250eac0b66bae2e0ba243b",
+  "candidate_count": 16,
+  "selected_count": 12,
+  "largest_candidate_jacobian_singular_value": 0.4871120166194836,
+  "initial_transport_variance": 0.002231520707028589,
+  "selected_transport_variance": 0.0018602162853575287,
+  "selected_variance_reduction": 0.16639075788164015,
+  "all_candidates_variance_lower_bound": 0.0018035724360154954,
+  "maximum_variance_reduction_upper_bound": 0.1917742773639478,
+  "required_variance_reduction": 0.2,
+  "excludes_original_threshold": true,
+  "certificate": "For every candidate subset, J_subset.T@J_subset <= J_all.T@J_all <= s_max**2*I; hence its posterior covariance is at least I/(1+s_max**2).",
+  "precision_scenario": {
+    "observation_standard_error_multiplier": 0.5,
+    "fisher_information_multiplier": 4,
+    "variance_reduction_lower_bound_at_original_selected_locations": 0.42249310298053083,
+    "cost_assumptions": null,
+    "certificate": "For eigenvalues lambda <= s_max**2, 4*lambda/(1+4*lambda) >= [4*(1+s_max**2)/(1+4*s_max**2)]*lambda/(1+lambda)."
+  },
+  "checks": [
+    {
+      "name": "all-candidate information bound excludes twenty-percent target",
+      "passed": true
+    },
+    {
+      "name": "half-error local Gaussian positive scenario exceeds target",
+      "passed": true
+    }
+  ]
+}

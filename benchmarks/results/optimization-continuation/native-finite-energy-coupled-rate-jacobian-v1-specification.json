@@ -1,0 +1,33 @@
+{
+  "status": "prepared_not_run",
+  "question": "Is the verified saved frozen-rate root locally differentiable with a nonsingular coupled implicit-tracer Jacobian?",
+  "hypothesis": "The candidate has a locally well-conditioned root, enabling a later separately specified native implicit-product experiment.",
+  "competing_explanation": "A singular Jacobian, mismatched derivative, or zero/nonphysical rate prevents local derivative admission.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_jacobian_v1.py",
+    "sha256": "53b43e2e262e9ef66764dd744b4e009016d357ceb141742304db5323cf238c21"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_jacobian_v1_guard.py",
+    "sha256": "8dcbba68c77c9cb906c968c9429a8f4fda7485673c0534409dbc7bacabfd489a"
+  },
+  "root_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-verification-v1.json",
+    "sha256": "18bfa36893f30e2d0ce1d5bd1716910e56a9eeb4ea1091db0fe314af73e2da99"
+  },
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+    "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criterion": "Analytic implicit-tracer Jacobian agrees with centered algebraic finite differences at 1e-5 within absolute 1e-8; residual <=1e-10 and smallest singular value >1e-8. Report local contraction norm without using it as a global certificate.",
+  "scope": "Saved data and dense column algebra only. No global uniqueness, native JAX derivative, physical-policy adoption or ocean run follows.",
+  "stopping": "Preserve any failed test; no automatic native candidate run."
+}

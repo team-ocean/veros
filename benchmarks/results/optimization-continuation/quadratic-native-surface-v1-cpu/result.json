@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "stage": "independent-signed-heat-0.0001",
+  "checks": [
+    {
+      "name": "accepted nonlinear zero-forcing primal",
+      "passed": true
+    },
+    {
+      "name": "unchanged nonlinear native settings",
+      "passed": true
+    },
+    {
+      "name": "only prescribed heat-forcing array changes in complete176fieldinput",
+      "passed": true
+    },
+    {
+      "name": "original signed-forcing native root,RK and strict stores",
+      "passed": true
+    },
+    {
+      "name": "all original independent signed-boundary nonlinear physical gates",
+      "passed": false
+    }
+  ],
+  "native_evaluations": 1,
+  "operator_evaluations": 1,
+  "reference_RK45_integrations": 1,
+  "component_kernel_evaluations": 0,
+  "AD_calls": 0,
+  "snapshot_bytes": 320104,
+  "timing": {
+    "snapshot_seconds": 0.029053445003228262
+  },
+  "cases": [
+    {
+      "heat_forcing_K_m_s": 0.0001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v1-cpu/case-0-report.json",
+        "sha256": "95204dd14644c2da498470fe2f07fd897a40b40c8340430a86504fdf292ddc7d"
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v1-cpu/case-0-audit/result.json",
+        "sha256": "2aa08a92ab4cc9842939a42ac928274f57d8912939dda3125b94bbe62097ca51"
+      },
+      "audit_specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v1-cpu/case-0-audit-specification.json",
+        "sha256": "7aa5818e5735514aaafd14f8c2141df72294701a7faacb58abf71e695d087189"
+      }
+    }
+  ],
+  "seconds": 14.36916020399076,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_surface_v1.py\", line 31, in <module>\n    audit_spec=load(SPEC['audit_template']);audit_spec.update(producer=SPEC['audit_producer'],primary_specification=ref(SP),native=ref(rp),physical_oracle=SPEC['physical_helper']);ap=OUT/('case-'+str(ci)+'-audit-specification.json');ap.write_text(json.dumps(audit_spec,indent=2)+'\\n');ao=OUT/('case-'+str(ci)+'-audit');report.update(stage='independent-signed-heat-'+str(forcing));report['reference_RK45_integrations']+=1;save();completed=subprocess.run([sys.executable,checked(SPEC['audit_producer']),str(ap),str(ao)],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True);(OUT/('case-'+str(ci)+'-audit.log')).write_text(completed.stdout);audit=json.loads((ao/'result.json').read_text());case.update(audit=ref(ao/'result.json'),audit_specification=ref(ap));save();check(completed.returncode==0 and audit['complete_native_capped_primal_verified'],'all original independent signed-boundary nonlinear physical gates')\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_surface_v1.py\", line 22, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: all original independent signed-boundary nonlinear physical gates\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_surface_v1.py",
+    "sha256": "9f89286c02775e19fdd7c668216f999a07cfcf348834d7e306aac0e2337af3f2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v1-specification.json",
+    "sha256": "83a25ed9b25667f7fd6ca22c9ec2c3c4d7cda5bb217b6b644e4c6c18b46c844e"
+  }
+}

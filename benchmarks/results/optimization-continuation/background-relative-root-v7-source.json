@@ -1,0 +1,17 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v7.py",
+    "sha256": "d22bc62afb6984bef258203778b112ffdc3de30afc4f3a2e908ac29991a383d4"
+  },
+  "changed_selection": {
+    "original": "            lower,_=jax.lax.fori_loop(0,48,bisect,(zero,one))\n            return npx.where(funded,1.,lower)",
+    "variant": "            lower,upper=jax.lax.fori_loop(0,48,bisect,(zero,one))\n            work=trial(lower)[0]\n            relative_slack=npx.where(available>0,(available-work)/npx.where(available>0,available,1.),0.)\n            unresolved=(~funded)&(npx.min(relative_slack[...,:-1],axis=-1)>500*npx.finfo(available.dtype).eps)\n            # Preserve resolved columns and refine active-bank exhaustion where needed.\n            refined,_=jax.lax.cond(npx.any(unresolved),\n                lambda bounds:jax.lax.fori_loop(0,16,bisect,bounds),lambda bounds:bounds,(lower,upper))\n            lower=npx.where(unresolved,refined,lower)\n            return npx.where(funded,1.,lower)"
+  },
+  "other_physics_and_implicit_derivative_functions_AST_identical": true,
+  "reason": "V6absolute48bitfactor bracket leaves limiting-bank relative slack2.48e-12to4.55e-11 at the original inward finite-difference funds, above500eps=1.11e-13. Refine only columns failing that exact relative exhaustion criterion; preserve resolved/ample/empty columns.",
+  "scope": "Separate researchV7numericalprecision candidate. No core/defaultphysics change, relaxedcriterion or all-zero differentiability claim."
+}

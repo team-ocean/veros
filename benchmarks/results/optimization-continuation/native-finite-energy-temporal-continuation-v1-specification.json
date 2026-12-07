@@ -1,0 +1,109 @@
+{
+  "status": "specified",
+  "question": "Does the unchanged native finite-energy allocation converge over the prescribed common hour?",
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-pilot-v1-cpu/result.json",
+    "sha256": "b974a28a630e63b7f0d313abd497ca1eb36e2726b1d52ff47c82614ed49e0bbf"
+  },
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-pilot-v1-verification.json",
+    "sha256": "7ed139a66f144bebf5799edb50c33f924b1ef0f75e38dd94925cfcedda470812"
+  },
+  "pilot_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_pilot_v1.py",
+    "sha256": "87546e7f1223cd793320633c8dd6f82181d3bec8c77631c641efb9431b0bfb4f"
+  },
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/result.json",
+    "sha256": "60688edac1014ddee7a5303282e8fbcb692ffc5876b53218104dc69de8fc5114"
+  },
+  "physical_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "saved_accounting": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "proposal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-boundary-proposal-v1.md",
+    "sha256": "41f6dac020c90e5e3002ac059a166758026262775656fe5aaff7365b0fecf3d1"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v1.py",
+    "sha256": "02fe2d729ebd2f9ac9de9af2b817feb4d1f9bc444460858e6510f92cd0936e3c"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v1_guard.py",
+    "sha256": "ed1735c61a11022e7f3ea7c250a32beb8f73ffb935f25d85de4af7856d4dea02"
+  },
+  "saved_verifier": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v1_verification.py",
+    "sha256": "b5ff038c8dc308f7e146d6cdad006ebd01c615e684945c189e28ee9c09780dc9"
+  },
+  "levels": [
+    {
+      "steps": 256,
+      "dt_seconds": 14.0625
+    },
+    {
+      "steps": 512,
+      "dt_seconds": 7.03125
+    },
+    {
+      "steps": 1024,
+      "dt_seconds": 3.515625
+    }
+  ],
+  "initial": "All110 original limited-1 variable arrays bitwise exact. Only dt_mom,dt_tracer,runlen settings differ. Same initial diagnostics/schema. No shear, no transport, Pr1 and original policy.",
+  "reuse": "Hash-check all64 pilot input/endpoints, exact restoration of all110 variables,33 diagnostic arrays and2 failure flags, source/runtime/version/native extension/affinity compatibility; resume at900s/itt64 without rerunning prefix. Fresh original input for both finer levels.",
+  "costs": {
+    "measured_pilot_guard_seconds": 11.236931973020546,
+    "measured_pilot_peak_mib": 942.26171875,
+    "linear_remaining_estimate_seconds": 59.18785572471097,
+    "caveat": "Estimate excludes growing cumulative report rewrite; continuation uses append-only per-step JSONL, compact progress and measures report IO. Additional two level setups/compilations plus >2x linear margin admitted by root."
+  },
+  "gates": {
+    "fine_pair_each_allocation_initial_bank_fraction": 0.01,
+    "independent_recovery_initial_bank_fraction": 0.001,
+    "minimum_order_when_both_differences_above_independent_floor": 0.8,
+    "quantities": [
+      "PE_gain_J",
+      "TKE_heat_J",
+      "BE_heat_J",
+      "remaining_TKE_J"
+    ],
+    "below_floor": "Report unresolved order, never infer a convergence rate.",
+    "hourly": "Preserve and separately compare old3600s allocation to finest; no criterion changed based on outcome."
+  },
+  "recording": "All complete native carries and per-step independent dense tracer/friction/root/bank/PE/KE/heat/inventory checks, old-state dimensionless rates dt*(gamma+nominalMix/E+physicalShear/E), limited/funded schedule, cumulative allocations, timing by component. No AD.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3000,
+    "maximum_new_native_steps": 1728,
+    "maximum_new_column_TS_pairs": 345600,
+    "combined_native_steps": 1792,
+    "combined_maximum_column_TS_pairs": 358400,
+    "CPU_cores": 4,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 134217728
+  },
+  "saved_verification_budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0
+  },
+  "stopping": "Stop at source/input/native/status/physical/resource failure, retain every completed snapshot and journal entry; no replacement dt, physics retuning, extra trajectory or automatic boundary/AD/production stage. Numerical slot and launch require root handoff.",
+  "saved_verification_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v1_verification_guard.py",
+    "sha256": "27298f206de0df25ee1367c90a92d0ce9bc4859eb47ff986e8433058f98e1d9e"
+  }
+}

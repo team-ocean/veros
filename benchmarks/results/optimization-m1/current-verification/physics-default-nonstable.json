@@ -1,0 +1,1082 @@
+{
+  "config": {
+    "lane": "physics",
+    "setup": "global_4deg",
+    "physics": "default",
+    "neutral_policy": "nonstable",
+    "mode": "smoke",
+    "steps": 360,
+    "spinup_steps": 360,
+    "ram_checkpoints": 4,
+    "disk_checkpoints": 0,
+    "device": "cpu"
+  },
+  "measured_utc": "2026-10-13T09:05:16.865728+00:00",
+  "status": "passed",
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M .gitignore\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n M benchmarks/ad_demos/research_ocean.py\n M benchmarks/ad_demos/responses.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M test/checkpointing_test.py\n M veros/checkpointing.py\n M veros/core/isoneutral/isoneutral.py\n M veros/core/thermodynamics.py\n M veros/integration.py\n M veros/settings.py\n M veros/setups/global_4deg/global_4deg.py\n?? benchmarks/ad_demos/adjusted_basin.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/feasibility.py\n?? benchmarks/ad_demos/finite_response.py\n?? benchmarks/ad_demos/inverse.py\n?? benchmarks/ad_demos/m1.py\n?? benchmarks/ad_demos/m2.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/ad_demos/tracer_reference.py\n?? benchmarks/results/\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? test/ad_baseline_test.py\n?? test/ad_feasibility_test.py\n?? test/ad_finite_test.py\n?? test/adjustment_test.py\n?? test/neutral_policy_test.py\n?? test/ocean_adjustment_test.py\n?? test/tracer_closure_test.py\n?? veros/adjustment.py\n?? veros/ocean_response.py",
+    "source_sha256": {
+      "benchmarks/ad_demos/adjusted_basin.py": "77c6c91a7a08e6eed99ed78928b5d4df0c4f48c50836f59f308e8efef336f174",
+      "benchmarks/ad_demos/baseline.py": "182c48715103aacc570a0ffc5ee9dc70993c32860d13ed8d15c885a8454264ba",
+      "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+      "benchmarks/ad_demos/finite_response.py": "c23d11a20536230cc10aa53f0507ba3c374b57e4201780c1b7306fbeab2abfcb",
+      "benchmarks/ad_demos/inverse.py": "3b306aebfc3f37ebab207c4026ca2fca66ce866ebf2c2943bfd3cc89f16848d8",
+      "benchmarks/ad_demos/m1.py": "6489a81cdd25693044127d313a01affecc505afe5ad07ac6470dddbd0896d1ce",
+      "benchmarks/ad_demos/m2.py": "700050d6a613db57a6706b30eacc2083bf65464d5043f33cb7b5831e2a6c8af0",
+      "benchmarks/ad_demos/provenance.py": "903afc0a1e670dd41fad3f9773b79a947f1f6e4b4822dfa5ffcd4fb679d2a80b",
+      "benchmarks/ad_demos/tracer_reference.py": "f4332bb6c82c75e0860a46ea9b401eef0ebbb2d777c43541c0e100e5e611903a",
+      "veros/adjustment.py": "678948e4701c06e8bd46fcd19e9703f474e6f97ee323323b7265c47f64fbff7e",
+      "veros/ocean_response.py": "c095523e9dd09423d2b0c08bd611e8e5ad656edd3e83dbf30dba0870fb229bf1",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "a036919113e97891e70f6bef8241bf4e08fa95f24868a16bb4a46f72dab577b3",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "75144d8a55101b20fa70412b255f1d37d77f27cbab370d64682c6defa084813e",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "e4743f7ec1fa75416cbe68d13c78d7518d3cfe804b0ab23f678c88c2137bedfc",
+      "benchmarks/ad_demos/research_ocean.py": "b34c0fb9a6ac03b9af207bd1017a2cd305bc3bbbd20044f6fcb92313833a05a3",
+      "benchmarks/ad_demos/responses.py": "bbbefb884306d8a8f762545482a6365ce4bb0aec7b3cdbde37f937f7559526dd",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/backend.py": "9ac0a9be4ff53e005e34d4a030643dcca0faacb81aa19c6c6422e24c6b446d68",
+      "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/advection.py": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/diffusion.py": "db559408c67530b64227ed23e7247986408397480cd34af4d1d8453452ce16eb",
+      "veros/core/eke.py": "03c0661740b2854283e9f3c3a32c2b10ada50bb2ee2de2de572cabd5baecdbc7",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/friction.py": "b4c66a6f8713b7f17b9e7729a707c55d670d673ee4f8d3ac3ef454edbb8989b9",
+      "veros/core/geometry.py": "40b4b23c5b744863a947b3888114a0ad6294c2e666a629516c1c9412308dd77e",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "bd3030ffaf10982a06923c54d61a6d58c15aac8df1f2138c40a2a62b3c54dc81",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/isoneutral/isoneutral.py": "dae1e51771c0b2a98e32b967deb4d7b5724ff70c330139070fb6a3f8ad7372b7",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/operators.py": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/thermodynamics.py": "0a0b807270c50e976b220cf9d2e3123da85a7320d0923fc4c5ab1e756de7b561",
+      "veros/core/tke.py": "4bd74df44aacbc49f67b66f187550d22496121df747ad25ec5fdde58b47ef319",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/diagnostics/cfl_monitor.py": "34602d9e089074e1a6c4a2b86f1ef48b39cfde42141436f48df6f591dd7fd50c",
+      "veros/diagnostics/energy.py": "02ab85d92134af9b6f74b9e7e8d24a6e12683266c8038b4fa65e1fad3b595881",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/integration.py": "cb5cfb468f971df3e4f6304b8d651b2ce0b1f3acb86b2588242a3bc0b29d3829",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/pyom_compat.py": "43a7efb31a9ac2bdda94315e17014f38ef3a3458ab2b743a08203266d979057a",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/routines.py": "0902a625bf11d2921c155f82007fcf91b43ff38f83cc408ed66834a80dd13454",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/settings.py": "261322da68429621c7a05e84abb18fd2b465440c8c2ae7b11a54391d128d2eab",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    "source_snapshot": "benchmarks/results/optimization-m1/current-verification/sources/2c95ba50af560687788347d81ec482d7c89887bb385192c802e18acb96da2518.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/tmp/veros-m1-assets",
+      "JAX_PLATFORMS": "cpu",
+      "JAX_COMPILATION_CACHE_DIR": "/tmp/veros-m1-jax-cache",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/tmp/veros-m1-assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/tmp/veros-m1-assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "seconds": 85.34958693300723,
+  "checks": [
+    {
+      "name": "tracer inventory budget 1",
+      "passed": true,
+      "detail": {
+        "inventory_change": [
+          152652382502912.0,
+          6071575347200.0
+        ],
+        "integrated_surface_input": [
+          152652382502518.7,
+          6071575347622.979
+        ],
+        "residual": [
+          393.3125,
+          -422.978515625
+        ],
+        "scale": [
+          152652382502518.7,
+          6071575347622.979
+        ]
+      }
+    },
+    {
+      "name": "finite energy bookkeeping 1",
+      "passed": true,
+      "detail": {
+        "k_m": 161412059395351.47,
+        "Hd_m": -2.8411908792692336e+20,
+        "eke_m": 1521943138302935.8,
+        "iw_m": 0.0,
+        "tke_m": -16712092501779.238,
+        "dk_m": 48496776.289993584,
+        "dHd_m": 12007126.539318025,
+        "deke_m": 15261405.082856271,
+        "diw_m": 0.0,
+        "dtke_m": 54359708.58784873,
+        "dE_tot_m": 130125016.5000166,
+        "wind_m": 970334013.3429972,
+        "dHd_sources_m": 0.0,
+        "iw_forc_m": 0.0,
+        "tke_forc_m": 420543892.0798533,
+        "ke_diss_m": 864352946.5932893,
+        "Hd_diss_m": -71271602.63781407,
+        "eke_diss_m": 1119054574.2337632,
+        "iw_diss_m": 1119054574.2337632,
+        "tke_diss_m": 1389054220.2777517,
+        "adv_diss_m": 9049269.79077104,
+        "ke_hd_m": 70249349.27888966,
+        "ke_eke_m": 799890388.291086,
+        "hd_eke_m": 215824159.38012475,
+        "ke_tke_m": 64462558.3022033,
+        "ke_iw_m": 0.0,
+        "tke_hd_m": -240623010.95293072,
+        "eke_tke_m": 0.0,
+        "eke_iw_m": 1119054574.2337632,
+        "cabb_m": -129541900.92673674,
+        "cabb_iso_m": -96070454.21062002
+      }
+    },
+    {
+      "name": "finite temp field 1",
+      "passed": true,
+      "detail": {
+        "minimum": -1.9525818296432862,
+        "maximum": 31.126286962078645
+      }
+    },
+    {
+      "name": "finite salt field 1",
+      "passed": true,
+      "detail": {
+        "minimum": 0.0,
+        "maximum": 37.373620095042966
+      }
+    },
+    {
+      "name": "finite u field 1",
+      "passed": true,
+      "detail": {
+        "minimum": -0.2020182033119258,
+        "maximum": 0.13331046267777324
+      }
+    },
+    {
+      "name": "finite v field 1",
+      "passed": true,
+      "detail": {
+        "minimum": -0.14731047927492788,
+        "maximum": 0.11906528042409346
+      }
+    },
+    {
+      "name": "finite tke field 1",
+      "passed": true,
+      "detail": {
+        "minimum": -0.003471336432231789,
+        "maximum": 0.0007047538155214863
+      }
+    },
+    {
+      "name": "finite eke field 1",
+      "passed": true,
+      "detail": {
+        "minimum": 0.0,
+        "maximum": 0.06062785780298752
+      }
+    },
+    {
+      "name": "finite rho field 1",
+      "passed": true,
+      "detail": {
+        "minimum": -3.258350256313406,
+        "maximum": 25.764622402300574
+      }
+    },
+    {
+      "name": "finite Nsqr field 1",
+      "passed": true,
+      "detail": {
+        "minimum": -2.5176809194631387e-05,
+        "maximum": 0.001045405139175663
+      }
+    },
+    {
+      "name": "finite kappaH field 1",
+      "passed": true,
+      "detail": {
+        "minimum": 3.0462809824520265e-05,
+        "maximum": 1.650724062213531
+      }
+    },
+    {
+      "name": "tracer inventory budget 30",
+      "passed": true,
+      "detail": {
+        "inventory_change": [
+          4054332586476544.0,
+          129863412736000.0
+        ],
+        "integrated_surface_input": [
+          4054332586473404.0,
+          129863412719114.11
+        ],
+        "residual": [
+          3140.0,
+          16885.890625
+        ],
+        "scale": [
+          4054332586473404.0,
+          129863412719114.11
+        ]
+      }
+    },
+    {
+      "name": "finite energy bookkeeping 30",
+      "passed": true,
+      "detail": {
+        "k_m": 160434273716033.2,
+        "Hd_m": -2.841189333714412e+20,
+        "eke_m": 1504804386946124.0,
+        "iw_m": 0.0,
+        "tke_m": -18721438059360.434,
+        "dk_m": 29247893.682239354,
+        "dHd_m": 44057259.65038073,
+        "deke_m": 15604752.491667254,
+        "diw_m": 0.0,
+        "dtke_m": 81675922.33145514,
+        "dE_tot_m": 170585828.15574247,
+        "wind_m": 974558226.7379587,
+        "dHd_sources_m": 0.0,
+        "iw_forc_m": 0.0,
+        "tke_forc_m": 387925312.1483048,
+        "ke_diss_m": 847469628.9273119,
+        "Hd_diss_m": -75599543.62384555,
+        "eke_diss_m": 1108749356.9515486,
+        "iw_diss_m": 1108749356.9515486,
+        "tke_diss_m": 1359222688.9643826,
+        "adv_diss_m": 9106364.776537806,
+        "ke_hd_m": 106354597.16352367,
+        "ke_eke_m": 784458477.9296274,
+        "hd_eke_m": 220887512.89846689,
+        "ke_tke_m": 63011150.99768448,
+        "ke_iw_m": 0.0,
+        "tke_hd_m": -240897676.02732646,
+        "eke_tke_m": 0.0,
+        "eke_iw_m": 1108749356.9515486,
+        "cabb_m": -130394088.38845885,
+        "cabb_iso_m": -95609706.7527051
+      }
+    },
+    {
+      "name": "finite temp field 30",
+      "passed": true,
+      "detail": {
+        "minimum": -1.885895723582233,
+        "maximum": 31.303815618353838
+      }
+    },
+    {
+      "name": "finite salt field 30",
+      "passed": true,
+      "detail": {
+        "minimum": 0.0,
+        "maximum": 37.32953363560266
+      }
+    },
+    {
+      "name": "finite u field 30",
+      "passed": true,
+      "detail": {
+        "minimum": -0.19397724309796932,
+        "maximum": 0.13132874755147977
+      }
+    },
+    {
+      "name": "finite v field 30",
+      "passed": true,
+      "detail": {
+        "minimum": -0.14828430616025684,
+        "maximum": 0.12782164448694538
+      }
+    },
+    {
+      "name": "finite tke field 30",
+      "passed": true,
+      "detail": {
+        "minimum": -0.0035738897543247045,
+        "maximum": 0.0007289977489270387
+      }
+    },
+    {
+      "name": "finite eke field 30",
+      "passed": true,
+      "detail": {
+        "minimum": 0.0,
+        "maximum": 0.0613372392700352
+      }
+    },
+    {
+      "name": "finite rho field 30",
+      "passed": true,
+      "detail": {
+        "minimum": -3.33907924594439,
+        "maximum": 25.76454054548867
+      }
+    },
+    {
+      "name": "finite Nsqr field 30",
+      "passed": true,
+      "detail": {
+        "minimum": -2.8662353639595127e-05,
+        "maximum": 0.0010134143343308382
+      }
+    },
+    {
+      "name": "finite kappaH field 30",
+      "passed": true,
+      "detail": {
+        "minimum": 3.0462809824520265e-05,
+        "maximum": 4.106584374489978
+      }
+    },
+    {
+      "name": "tracer inventory budget 360",
+      "passed": true,
+      "detail": {
+        "inventory_change": [
+          1.0585770094823424e+16,
+          403544143634432.0
+        ],
+        "integrated_surface_input": [
+          1.0585770094788088e+16,
+          403544143417532.25
+        ],
+        "residual": [
+          35336.0,
+          216899.75
+        ],
+        "scale": [
+          1.0585770094788088e+16,
+          403544143417532.25
+        ]
+      }
+    },
+    {
+      "name": "finite energy bookkeeping 360",
+      "passed": true,
+      "detail": {
+        "k_m": 162843543101659.3,
+        "Hd_m": -2.8411344305357403e+20,
+        "eke_m": 1395434789350114.5,
+        "iw_m": 0.0,
+        "tke_m": -49056808185785.5,
+        "dk_m": -5184302.870782226,
+        "dHd_m": 132393558.25981545,
+        "deke_m": -536868.821419605,
+        "diw_m": 0.0,
+        "dtke_m": 48110538.56353794,
+        "dE_tot_m": 174782925.13115156,
+        "wind_m": 1018479876.402622,
+        "dHd_sources_m": 0.0,
+        "iw_forc_m": 0.0,
+        "tke_forc_m": 425400564.4410997,
+        "ke_diss_m": 835636756.0316117,
+        "Hd_diss_m": -69246862.71623445,
+        "eke_diss_m": 1052861067.173028,
+        "iw_diss_m": 1052861067.173028,
+        "tke_diss_m": 1352787603.4499931,
+        "adv_diss_m": 5877887.843625052,
+        "ke_hd_m": 192814219.05164528,
+        "ke_eke_m": 760816520.5016222,
+        "hd_eke_m": 206160904.198956,
+        "ke_tke_m": 74820235.52998948,
+        "ke_iw_m": 0.0,
+        "tke_hd_m": -223176931.91368988,
+        "eke_tke_m": 0.0,
+        "eke_iw_m": 1052861067.173028,
+        "cabb_m": -126989290.69001368,
+        "cabb_iso_m": -86262890.4309683
+      }
+    },
+    {
+      "name": "finite temp field 360",
+      "passed": true,
+      "detail": {
+        "minimum": -2.7821015043757846,
+        "maximum": 31.02186366541214
+      }
+    },
+    {
+      "name": "finite salt field 360",
+      "passed": true,
+      "detail": {
+        "minimum": 0.0,
+        "maximum": 37.36022311199997
+      }
+    },
+    {
+      "name": "finite u field 360",
+      "passed": true,
+      "detail": {
+        "minimum": -0.21292494531978398,
+        "maximum": 0.12995039384538173
+      }
+    },
+    {
+      "name": "finite v field 360",
+      "passed": true,
+      "detail": {
+        "minimum": -0.15445245808892616,
+        "maximum": 0.12675911610918758
+      }
+    },
+    {
+      "name": "finite tke field 360",
+      "passed": true,
+      "detail": {
+        "minimum": -0.005547462041913409,
+        "maximum": 0.0012442335527032484
+      }
+    },
+    {
+      "name": "finite eke field 360",
+      "passed": true,
+      "detail": {
+        "minimum": 0.0,
+        "maximum": 0.06659453745418475
+      }
+    },
+    {
+      "name": "finite rho field 360",
+      "passed": true,
+      "detail": {
+        "minimum": -3.230755944335556,
+        "maximum": 25.763000819488752
+      }
+    },
+    {
+      "name": "finite Nsqr field 360",
+      "passed": true,
+      "detail": {
+        "minimum": -5.094605349025372e-05,
+        "maximum": 0.0009887369060035576
+      }
+    },
+    {
+      "name": "finite kappaH field 360",
+      "passed": true,
+      "detail": {
+        "minimum": 3.0462809824520265e-05,
+        "maximum": 2.1486920452023117
+      }
+    }
+  ],
+  "metrics": {
+    "forward_records": [
+      {
+        "step": 1,
+        "observations": [
+          36.55483351920921,
+          39.682955925943126,
+          44.30657282359307,
+          51.53556178664446,
+          59.791164228123996,
+          72.22685901826914,
+          85.43182620477775,
+          104.34716011741806,
+          135.17299108262705,
+          179.44244166882532,
+          231.4710454845336,
+          275.64292405853024,
+          305.1987295316485,
+          326.42688817395765,
+          321.7448309321627,
+          1744.5713679596975,
+          1745.1967449803299,
+          1746.0680273791518,
+          1747.2796405115237,
+          1748.4188615547296,
+          1750.2137379647234,
+          1752.6703114343668,
+          1756.1381471531372,
+          1758.3231952064764,
+          1766.314638212966,
+          1780.4824414316122,
+          1794.6601700200927,
+          1803.191525804086,
+          1799.9163952540669,
+          1790.5592724935414,
+          4.457878786659531,
+          7.186420259172402,
+          14.444326795407042,
+          22.116242038098804,
+          29.131463520247475,
+          37.03906826190503,
+          43.30315434803415,
+          52.704323807931246,
+          71.52885987355421,
+          95.25672163005939,
+          118.47367467288417,
+          142.3223955297648,
+          155.61864235668537,
+          171.71464489963867,
+          224.40997856277784,
+          1735.351781879815,
+          1735.3728139945663,
+          1735.8616788686936,
+          1736.2322082906444,
+          1736.3136577628281,
+          1734.882090530219,
+          1731.9214976050293,
+          1727.0961895281534,
+          1723.977351321131,
+          1724.5902074391092,
+          1726.8334285177452,
+          1728.9618479028939,
+          1728.5403387952235,
+          1726.7368343224723,
+          1722.365865201566,
+          1196.8222370615626,
+          8.677343731615098,
+          152.75621465022368,
+          13.918549219729968
+        ],
+        "energy": {
+          "k_m": 161412059395351.47,
+          "Hd_m": -2.8411908792692336e+20,
+          "eke_m": 1521943138302935.8,
+          "iw_m": 0.0,
+          "tke_m": -16712092501779.238,
+          "dk_m": 48496776.289993584,
+          "dHd_m": 12007126.539318025,
+          "deke_m": 15261405.082856271,
+          "diw_m": 0.0,
+          "dtke_m": 54359708.58784873,
+          "dE_tot_m": 130125016.5000166,
+          "wind_m": 970334013.3429972,
+          "dHd_sources_m": 0.0,
+          "iw_forc_m": 0.0,
+          "tke_forc_m": 420543892.0798533,
+          "ke_diss_m": 864352946.5932893,
+          "Hd_diss_m": -71271602.63781407,
+          "eke_diss_m": 1119054574.2337632,
+          "iw_diss_m": 1119054574.2337632,
+          "tke_diss_m": 1389054220.2777517,
+          "adv_diss_m": 9049269.79077104,
+          "ke_hd_m": 70249349.27888966,
+          "ke_eke_m": 799890388.291086,
+          "hd_eke_m": 215824159.38012475,
+          "ke_tke_m": 64462558.3022033,
+          "ke_iw_m": 0.0,
+          "tke_hd_m": -240623010.95293072,
+          "eke_tke_m": 0.0,
+          "eke_iw_m": 1119054574.2337632,
+          "cabb_m": -129541900.92673674,
+          "cabb_iso_m": -96070454.21062002
+        },
+        "tracer_range": {
+          "temp": [
+            -1.9544616071280037,
+            31.126286962078645
+          ],
+          "salt": [
+            0.0,
+            37.37553173972063
+          ]
+        },
+        "unstable_wet_faces": 1066
+      },
+      {
+        "step": 30,
+        "observations": [
+          36.56619504776543,
+          39.69359483913186,
+          44.323212894974105,
+          51.558490647635956,
+          59.832360558599035,
+          72.29170702554455,
+          85.51351523272119,
+          104.4553333275778,
+          135.19726486121021,
+          179.58403735511573,
+          231.42191336334764,
+          275.67387852181,
+          303.10026639927514,
+          318.7873668579556,
+          313.89523765283315,
+          1744.5785620721483,
+          1745.1962557989716,
+          1746.070894459553,
+          1747.2814796461716,
+          1748.423338376163,
+          1750.2196182871412,
+          1752.6732812439618,
+          1756.1397839825477,
+          1758.3196148912052,
+          1766.3371520170788,
+          1780.4595744392948,
+          1794.8290300521546,
+          1802.610142822487,
+          1800.0271567434559,
+          1792.7240197487115,
+          4.464495349356233,
+          7.192027748540364,
+          14.45381851965713,
+          22.120285335212913,
+          29.13335162690869,
+          37.036741241543346,
+          43.29602110537744,
+          52.69711094014305,
+          71.50356062148784,
+          95.3351869603456,
+          118.57868330295287,
+          142.6928070554616,
+          156.4245577779814,
+          176.26839284877818,
+          240.09740801912116,
+          1735.3585581153045,
+          1735.3773606115772,
+          1735.8638067910572,
+          1736.2303175479578,
+          1736.3151158392309,
+          1734.8865244175631,
+          1731.92834377604,
+          1727.1029064439695,
+          1723.9876833509447,
+          1724.6041806097185,
+          1726.863821394657,
+          1729.0411082811318,
+          1728.7513671585593,
+          1727.1963323807363,
+          1722.2853444086152,
+          1190.462848704321,
+          8.410775141460451,
+          152.44162478045735,
+          14.594193112632059
+        ],
+        "energy": {
+          "k_m": 160434273716033.2,
+          "Hd_m": -2.841189333714412e+20,
+          "eke_m": 1504804386946124.0,
+          "iw_m": 0.0,
+          "tke_m": -18721438059360.434,
+          "dk_m": 29247893.682239354,
+          "dHd_m": 44057259.65038073,
+          "deke_m": 15604752.491667254,
+          "diw_m": 0.0,
+          "dtke_m": 81675922.33145514,
+          "dE_tot_m": 170585828.15574247,
+          "wind_m": 974558226.7379587,
+          "dHd_sources_m": 0.0,
+          "iw_forc_m": 0.0,
+          "tke_forc_m": 387925312.1483048,
+          "ke_diss_m": 847469628.9273119,
+          "Hd_diss_m": -75599543.62384555,
+          "eke_diss_m": 1108749356.9515486,
+          "iw_diss_m": 1108749356.9515486,
+          "tke_diss_m": 1359222688.9643826,
+          "adv_diss_m": 9106364.776537806,
+          "ke_hd_m": 106354597.16352367,
+          "ke_eke_m": 784458477.9296274,
+          "hd_eke_m": 220887512.89846689,
+          "ke_tke_m": 63011150.99768448,
+          "ke_iw_m": 0.0,
+          "tke_hd_m": -240897676.02732646,
+          "eke_tke_m": 0.0,
+          "eke_iw_m": 1108749356.9515486,
+          "cabb_m": -130394088.38845885,
+          "cabb_iso_m": -95609706.7527051
+        },
+        "tracer_range": {
+          "temp": [
+            -1.885895723582233,
+            31.303815618353838
+          ],
+          "salt": [
+            0.0,
+            37.331232140168254
+          ]
+        },
+        "unstable_wet_faces": 1268
+      },
+      {
+        "step": 360,
+        "observations": [
+          36.686395159182766,
+          39.787533246558425,
+          44.50083244294041,
+          51.83119643828105,
+          60.16709000311076,
+          72.84908215731689,
+          86.01962164027799,
+          105.01494769663013,
+          135.09394232364738,
+          180.2808749357323,
+          230.77077317241353,
+          279.72147241516046,
+          310.23077206872574,
+          332.2826440168898,
+          326.848698345554,
+          1744.64410343103,
+          1745.194311041234,
+          1746.0882666757282,
+          1747.294099080351,
+          1748.445273838376,
+          1750.2853594332478,
+          1752.7431924980544,
+          1756.0927825254143,
+          1758.1282688239135,
+          1766.3023591706597,
+          1779.7969877300375,
+          1796.0479121440653,
+          1804.7706895518918,
+          1800.712654653913,
+          1791.6497408918053,
+          4.5175618814904555,
+          7.251537325599544,
+          14.618646251935715,
+          22.222435749574448,
+          29.17595778068934,
+          37.02452500469828,
+          43.245941254445604,
+          52.74453073890431,
+          71.58384882169366,
+          96.4271768642951,
+          120.03197098335129,
+          144.2657335228656,
+          157.27243598376975,
+          171.9440352729389,
+          223.85134273184002,
+          1735.4013855551816,
+          1735.3927513889162,
+          1735.889869731637,
+          1736.2299770748584,
+          1736.332670133833,
+          1734.9235122095145,
+          1731.975993528484,
+          1727.169458685051,
+          1724.1110061879745,
+          1724.800312845545,
+          1727.2516946357764,
+          1729.5126864012964,
+          1729.503312342866,
+          1727.5192302529226,
+          1722.451939871454,
+          1206.7225860792973,
+          9.794494288336448,
+          150.81419267087088,
+          17.7383893789444
+        ],
+        "energy": {
+          "k_m": 162843543101659.3,
+          "Hd_m": -2.8411344305357403e+20,
+          "eke_m": 1395434789350114.5,
+          "iw_m": 0.0,
+          "tke_m": -49056808185785.5,
+          "dk_m": -5184302.870782226,
+          "dHd_m": 132393558.25981545,
+          "deke_m": -536868.821419605,
+          "diw_m": 0.0,
+          "dtke_m": 48110538.56353794,
+          "dE_tot_m": 174782925.13115156,
+          "wind_m": 1018479876.402622,
+          "dHd_sources_m": 0.0,
+          "iw_forc_m": 0.0,
+          "tke_forc_m": 425400564.4410997,
+          "ke_diss_m": 835636756.0316117,
+          "Hd_diss_m": -69246862.71623445,
+          "eke_diss_m": 1052861067.173028,
+          "iw_diss_m": 1052861067.173028,
+          "tke_diss_m": 1352787603.4499931,
+          "adv_diss_m": 5877887.843625052,
+          "ke_hd_m": 192814219.05164528,
+          "ke_eke_m": 760816520.5016222,
+          "hd_eke_m": 206160904.198956,
+          "ke_tke_m": 74820235.52998948,
+          "ke_iw_m": 0.0,
+          "tke_hd_m": -223176931.91368988,
+          "eke_tke_m": 0.0,
+          "eke_iw_m": 1052861067.173028,
+          "cabb_m": -126989290.69001368,
+          "cabb_iso_m": -86262890.4309683
+        },
+        "tracer_range": {
+          "temp": [
+            -2.7821015043757846,
+            31.02186366541214
+          ],
+          "salt": [
+            0.0,
+            37.3698870600747
+          ]
+        },
+        "unstable_wet_faces": 1132
+      }
+    ],
+    "settings": {
+      "identifier": "global_4deg",
+      "description": "My global 4 degree setup",
+      "nx": 90,
+      "ny": 40,
+      "nz": 15,
+      "dt_mom": 1800.0,
+      "dt_tracer": 86400.0,
+      "runlen": 0.0,
+      "AB_eps": 0.1,
+      "x_origin": 4.0,
+      "y_origin": -76.0,
+      "pi": 3.141592653589793,
+      "radius": 6370000.0,
+      "degtom": 111177.4733520388,
+      "omega": 7.292123516990375e-05,
+      "rho_0": 1024.0,
+      "grav": 9.81,
+      "coord_degree": true,
+      "enable_cyclic_x": true,
+      "enable_partial_cells": false,
+      "eq_of_state_type": 5,
+      "enable_implicit_vert_friction": true,
+      "enable_explicit_vert_friction": false,
+      "enable_hor_friction": true,
+      "enable_hor_diffusion": false,
+      "enable_biharmonic_friction": false,
+      "enable_biharmonic_mixing": false,
+      "enable_hor_friction_cos_scaling": true,
+      "enable_ray_friction": false,
+      "enable_bottom_friction": false,
+      "enable_bottom_friction_var": false,
+      "enable_quadratic_bottom_friction": false,
+      "enable_tempsalt_sources": false,
+      "enable_momentum_sources": false,
+      "enable_superbee_advection": false,
+      "enable_conserve_energy": true,
+      "enable_store_bottom_friction_tke": false,
+      "enable_store_cabbeling_heat": false,
+      "enable_noslip_lateral": false,
+      "enable_streamfunction": true,
+      "A_h": 1758977.8451616622,
+      "K_h": 0.0,
+      "r_ray": 0.0,
+      "r_bot": 0.0,
+      "r_quad_bot": 0.0,
+      "hor_friction_cosPower": 1.0,
+      "A_hbi": 0.0,
+      "K_hbi": 0.0,
+      "biharmonic_friction_cosPower": 0.0,
+      "kappaH_0": 0.0,
+      "kappaM_0": 0.0,
+      "enable_neutral_diffusion": true,
+      "enable_neutral_nonstable_zero_slope": true,
+      "enable_skew_diffusion": true,
+      "enable_TEM_friction": false,
+      "K_iso_0": 1000.0,
+      "K_iso_steep": 1000.0,
+      "K_gm_0": 0.0,
+      "iso_dslope": 0.004,
+      "iso_slopec": 0.001,
+      "enable_idemix": false,
+      "tau_v": 172800.0,
+      "tau_h": 1296000.0,
+      "gamma": 1.57,
+      "jstar": 5.0,
+      "mu0": 0.3333333333333333,
+      "enable_idemix_hor_diffusion": true,
+      "enable_eke_diss_bottom": false,
+      "enable_eke_diss_surfbot": true,
+      "eke_diss_surfbot_frac": 0.2,
+      "enable_idemix_superbee_advection": true,
+      "enable_idemix_upwind_advection": false,
+      "enable_tke": true,
+      "c_k": 0.1,
+      "c_eps": 0.7,
+      "alpha_tke": 30.0,
+      "mxl_min": 1e-08,
+      "kappaM_min": 0.0002,
+      "kappaM_max": 100.0,
+      "tke_mxl_choice": 2,
+      "enable_tke_superbee_advection": true,
+      "enable_tke_upwind_advection": false,
+      "enable_tke_hor_diffusion": false,
+      "K_h_tke": 2000.0,
+      "enable_eke": true,
+      "eke_lmin": 100.0,
+      "eke_c_k": 0.4,
+      "eke_cross": 2.0,
+      "eke_crhin": 1.0,
+      "eke_c_eps": 0.5,
+      "eke_k_max": 10000.0,
+      "alpha_eke": 1.0,
+      "enable_eke_superbee_advection": true,
+      "enable_eke_upwind_advection": false,
+      "enable_eke_isopycnal_diffusion": false,
+      "restart_input_filename": null,
+      "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+      "restart_frequency": 0.0,
+      "kappaH_min": 2e-05,
+      "enable_kappaH_profile": true,
+      "enable_Prandtl_tke": true,
+      "Prandtl_tke0": 10.0
+    },
+    "initial_inventory": [
+      4.813898360074864e+18,
+      4.610369569095752e+19
+    ],
+    "policy": "nonstable",
+    "scope": "surface tracer budgets and resolved forward circulation; isolated neutral/skew energy exchange has separate regression coverage",
+    "fields": "benchmarks/results/optimization-m1/current-verification/physics-default-nonstable.npz",
+    "fields_sha256": "cd344d061ccb0d58cf1ce7a8fcd51b4a7fd42121359cd3566f4ec122b314b1c5"
+  },
+  "resource_budget": {
+    "timeout_seconds": 7200,
+    "process_memory_mib": 8500,
+    "available_reserve_mib": 1200,
+    "sampled_peak_process_tree_mib": 1846.4609375,
+    "seconds": 87.76415443999576
+  }
+}

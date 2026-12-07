@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_boundary_decision_v1.py",
+    "sha256": "37c5804aed2c54589b0b316ed3794f46b74e85a6b7e7fcf67fb3ff7e3568ddce"
+  },
+  "zero_bank_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-v1-cpu/result.json",
+    "sha256": "d4ff1bc0a33638b5aeabb67c61b1d6bdb8b4fb170c7f200f406dee49f6c0cc52"
+  },
+  "zero_bank_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-saved-v1.json",
+    "sha256": "942dd410e30d3a304a939a1b3b1979746124eef1bcc9957706d606c81822a46f"
+  },
+  "physical_products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-v1-cpu/result.json",
+    "sha256": "7f1837ebd8f2b797445850fd3170608b373a88edeb7d8f2c4317ee90b5ba9036"
+  },
+  "physical_product_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-saved-v1.json",
+    "sha256": "e0dc06a6b326f0a7425f852c4e92963429cc0f327c60886c0cbdcc8bc2ce9c74"
+  },
+  "prior_finite_shear_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-decision-v2.json",
+    "sha256": "de5dcff63f9bcdc6a5a3d97db5fca1c27c5ae54cd4869d5369f523b8d566083f"
+  },
+  "candidate_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v3.py",
+    "sha256": "bf363d1ccac2ab81396afda4f1bb1658cd466548a42833f80e32d19de47f5780"
+  },
+  "finding": "The current normalized midpoint root has0/0 at all-zero incoming TKE. A separately versioned absolute mean-viscosity root preserves the original positive-bank step and has an exact finite absorbing all-zero-bank state. Its physical right derivative agrees with the independent scalar-moment/dense-CN limit and both declared ordinary positive perturbations.",
+  "fine_step_feedback_gain": [
+    0.059643599670014466,
+    0.059643599670014466,
+    0.04829140969172291,
+    0.0
+  ],
+  "strict_side_limit_checks": [
+    {
+      "policy_version": 2,
+      "energy_scale": 0.0001,
+      "maximum_absolute_ratio_error": 2.837555134155116e-08
+    },
+    {
+      "policy_version": 2,
+      "energy_scale": 1e-06,
+      "maximum_absolute_ratio_error": 2.83757768258959e-10
+    },
+    {
+      "policy_version": 3,
+      "energy_scale": 0.0001,
+      "maximum_absolute_ratio_error": 2.837555134155116e-08
+    },
+    {
+      "policy_version": 3,
+      "energy_scale": 1e-06,
+      "maximum_absolute_ratio_error": 2.83757768258959e-10
+    }
+  ],
+  "full_carry_positive_parity": [
+    {
+      "label": "V2/V3 epsilon0.0001",
+      "fields": 145,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "label": "V2/V3 epsilon1e-06",
+      "fields": 145,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "label": "original positive-bank endpoint",
+      "fields": 145,
+      "maximum_absolute_error": 5.551115123125783e-17
+    }
+  ],
+  "coarse_limit": {
+    "dt_seconds": 3600.0,
+    "feedback_gain": [
+      1.0446415106668876,
+      1.0446415106668876,
+      0.7009396423971098,
+      0.0
+    ],
+    "critical_dt_seconds": [
+      1628.6682487838739,
+      1628.6682487838739,
+      null,
+      null
+    ],
+    "interpretation": "At the saved initial N/shear, the frozen infinitesimal mean-energy equation loses an admissible positive-side solution near1628.67s at two interfaces. This discrete-clock obstruction does not uniquely attribute the earlier finite-bank coarse-hour failure or invalidate its separately verified root."
+  },
+  "physical_products_summary": {
+    "features": 140,
+    "controls": 1,
+    "one_sided_scales": [
+      0.001,
+      0.0003
+    ],
+    "group_checks": 18,
+    "maximum_absolute_analytic_JVP_error": 5.066169705969514e-12,
+    "transpose_absolute_error": 8.557599073810707e-13,
+    "allocation_derivatives_per_original_bank": {
+      "initial_TKE": 1.0,
+      "physical_shear": 0.09937376384395825,
+      "PE_work": 0.025512405960716883,
+      "TKE_heat": 0.09963067941770971,
+      "remaining_TKE": 0.9742306784655317
+    }
+  },
+  "scope": "One14.0625sstep of the homogeneous stable uncapped linear-EOS tile, simultaneous all-zero TKE and its fixed-profile positive ray. Native physical right products use absolute coefficients with fixed positive-reference normalization. This is not a full-carry Frechet derivative of square-root diagnostics or support for arbitrary mixed zero patterns, signed deficits, transported banks, nonlinear EOS, V3full-hour products or global adoption. Existing V2full-hour evidence remains scoped to V2.",
+  "next_action": "Test the missing native vertical TKE transport coupling before further homogeneous horizons. Start with the actual W-grid diffusion stencil: link conductance alpha_tke*(kappaM_i+kappaM_i+1)/(2*dzt_i+1), W widths including the half surface cell, and a saved stratified/sheared column with one empty interior bank and conserved initial total energy. First construct an independent frozen-coefficient four-bank generator with source/loss and quantify imported energy, positivity and complete budget. Use it to decide whether coupled mean-energy matrix moments can fund the consuming native flux; preserve the scalar no-transport control. Freeze the new physics/specification and a discriminating prediction before any native transport run. Original temporal/source and derivative gates still apply before horizon expansion.",
+  "preserved": "Implementation plan, original scientific criteria,35case classifications and all historical failures unchanged. Normalized-root nonfinite endpoint saved as a negative control. No default native source file changed. Coarse/BE/source-order/signed/grid/annual/solver/loader/counter failures and earlier positive-bank finite/AD evidence remain.",
+  "costs": {
+    "native_zero_and_positive_cases": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-v1-guard.json",
+        "sha256": "78efb6ec2242e6e2c4fd84df66ae6b139556d8c716c6e0ab834ea0ec3a8049f8"
+      },
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1028.4453125,
+        "seconds": 10.355896381981438
+      }
+    },
+    "independent_limit": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-saved-v1-guard.json",
+        "sha256": "af21262d49bb581f582e060f7dddf0cf6bd15807afd18032e7d8d69557dc781c"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 86.9296875,
+        "seconds": 0.6224036900093779
+      }
+    },
+    "native_physical_products": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-v1-guard.json",
+        "sha256": "b1c86ce9b0d63620d9663ad6bec41824b0320a05c324974220cd61626a36400b"
+      },
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1276.03125,
+        "seconds": 18.25447442798759
+      }
+    },
+    "independent_physical_products": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-saved-v1-guard.json",
+        "sha256": "e1cfdea8237f708958c152c963c174ab5166d1df3855ff61d6b94e71e51f698b"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 64.09375,
+        "seconds": 0.4137700120045338
+      }
+    }
+  },
+  "total_guarded_seconds": 29.64654451198294,
+  "maximum_sampled_process_tree_mib": 1276.03125,
+  "total_timestep_or_product_evaluations": 12,
+  "ordinary_native_steps": 10,
+  "AD_calls": 2,
+  "independently_audited_positive_pairs": 7,
+  "independently_verified_exact_zero_pairs": 1,
+  "retained_invalid_pairs": 1,
+  "decision": "Local simultaneous-zero-bank physical repair and right products verified. Proceed to a separately specified native-stencil bank-transport discriminator. Goal remains active and incomplete."
+}

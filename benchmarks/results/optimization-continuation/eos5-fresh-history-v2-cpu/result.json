@@ -1,0 +1,201 @@
+{
+  "status": "failed",
+  "stage": "half-1-independent-physical-audit",
+  "checks": [
+    {
+      "name": "verifiedcoarsezerostart",
+      "passed": true
+    },
+    {
+      "name": "independentarchivedEOS",
+      "passed": true
+    },
+    {
+      "name": "finiteunchangedpoweravailable 1",
+      "passed": true
+    },
+    {
+      "name": "totalconditionalcallcap",
+      "passed": true
+    },
+    {
+      "name": "totalconditionalcallcap",
+      "passed": true
+    },
+    {
+      "name": "totalconditionalcallcap",
+      "passed": true
+    },
+    {
+      "name": "totalconditionalcallcap",
+      "passed": true
+    },
+    {
+      "name": "stablepositivebackgroundandfraction",
+      "passed": true
+    },
+    {
+      "name": "sameconstitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "nonnegativefiniteEKEpower",
+      "passed": true
+    },
+    {
+      "name": "exactbinaryzeroenergysupport",
+      "passed": true
+    },
+    {
+      "name": "strictlystableMetzlercomparison",
+      "passed": true
+    },
+    {
+      "name": "bootstrapfloor/background/geometricdomain",
+      "passed": true
+    },
+    {
+      "name": "nativehalfstartupboundsconservative",
+      "passed": false
+    }
+  ],
+  "halves": [
+    {
+      "phase": 1,
+      "mode": "empty-start",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-initial.npz",
+        "sha256": "83420e39274b89b97dc1e1922e3f971714f13e0fb00d0a5a7734a42c26a860ff"
+      },
+      "inputs": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-inputs.npz",
+        "sha256": "1084bbfa07a7f8c8bd58f8f67465fe588ae337f40a825326751cf8e1e4fe6d7e"
+      },
+      "trials": [
+        {
+          "request": 1,
+          "root_residual": 0.23005387729558482,
+          "work_consistency_gap_J": 2118294552.9967446,
+          "native_status": 0,
+          "point": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-request-1.npz",
+            "sha256": "26c25c85aa80f1f887c8a5a3b9d5bf5323bccbe6fceb632b378ec848e789abca"
+          },
+          "event": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-event-1.npz",
+            "sha256": "552c61615f9e931a761e38c208f6c138e2982d6155ee5773850757bb3792367e"
+          },
+          "trace": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-trace-1.npz",
+            "sha256": "026955d99acc933d545c587c15562951404a4fba7a65b6b68d5562e11a6e9a97"
+          }
+        },
+        {
+          "request": 2,
+          "root_residual": 6.735385853837367e-08,
+          "work_consistency_gap_J": 583.6793767884374,
+          "native_status": 0,
+          "point": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-request-2.npz",
+            "sha256": "b24bad969d6fdfa5eb5f10515b5b94738db11ad195bad18c124fbf239a67f031"
+          },
+          "event": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-event-2.npz",
+            "sha256": "9ccdb7a8b1a6c6bd115dfeb7bc02329ff61ef2490f9a85be971fd955f25e32d9"
+          },
+          "trace": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-trace-2.npz",
+            "sha256": "206e5db1f4a9252d92d5e8431b860e44b9c8fcb93f5a929770e43596b2f334a3"
+          }
+        },
+        {
+          "request": 3,
+          "root_residual": 7.860379014346418e-14,
+          "work_consistency_gap_J": 0.0006384067237377167,
+          "native_status": 0,
+          "point": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-request-3.npz",
+            "sha256": "120b206c82a89398897f46534d3f340f0a6ebd2d579829b2503a752d4e04bfd4"
+          },
+          "event": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-event-3.npz",
+            "sha256": "76c6749bed7057b270dd7b46b3d0c7d2b8e3a62ae9dd9d8556381ffe967ac1e2"
+          },
+          "trace": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-trace-3.npz",
+            "sha256": "4423518b277a7f8e106f9178fb6f0c6c539edd107476c0b84ff5a833a2491e8b"
+          }
+        },
+        {
+          "request": 4,
+          "root_residual": 2.2204460492503136e-16,
+          "work_consistency_gap_J": 5.412846803665161e-06,
+          "native_status": 0,
+          "point": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-request-4.npz",
+            "sha256": "c797ef9f542dd433938236a0ef3b2e7d11db46ee6301b6248b629bd5168bc7fd"
+          },
+          "event": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-event-4.npz",
+            "sha256": "76c6749bed7057b270dd7b46b3d0c7d2b8e3a62ae9dd9d8556381ffe967ac1e2"
+          },
+          "trace": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-trace-4.npz",
+            "sha256": "4423518b277a7f8e106f9178fb6f0c6c539edd107476c0b84ff5a833a2491e8b"
+          }
+        }
+      ],
+      "accepted": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-request-4.npz",
+        "sha256": "c797ef9f542dd433938236a0ef3b2e7d11db46ee6301b6248b629bd5168bc7fd"
+      },
+      "accepted_trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-trace-4.npz",
+        "sha256": "4423518b277a7f8e106f9178fb6f0c6c539edd107476c0b84ff5a833a2491e8b"
+      },
+      "accepted_event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-event-4.npz",
+        "sha256": "76c6749bed7057b270dd7b46b3d0c7d2b8e3a62ae9dd9d8556381ffe967ac1e2"
+      },
+      "root_residual": 2.2204460492503136e-16,
+      "tighter_work_change_J": 0.0,
+      "native_conditionals": 4,
+      "independent_startup_bound": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-cpu/half-1-80digit-startup-bounds.npz",
+        "sha256": "528670ee5845d1238ef2b6fbcb7b853d51edc6750bc58b344ddfd1f45e722a08"
+      }
+    }
+  ],
+  "native_conditionals": 4,
+  "physical_roots": 1,
+  "MP_matrix_exponentials": 1,
+  "MP_event_references": 0,
+  "MP_event_exponentials": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "new_AD": 0,
+  "seconds": 1.1046827069949359,
+  "minimum_length_m": 1e-08,
+  "maximum_startup_threshold_specific_energy": 2.996751187310183e-20,
+  "maximum_rawviscosity_to_floor": 0.017921713318573954,
+  "maximum_length_to_minimum_layer": 0.005439426706368331,
+  "maximum_energy_end_error_bound": 4.439128538148249e-21,
+  "maximum_energy_mean_error_bound": 4.032257526448968e-21,
+  "maximum_kh_mean_error_bound": 5.9583055319139336e-21,
+  "maximum_heat_mean_error_bound": 1.0266056158038502e-22,
+  "independent_work_error_bound_J": 0.00216160166504736,
+  "original_work_precision_J": 0.01,
+  "local_bank_defect_bound": 2.365917738927449e-19,
+  "original_local_bank_bound": 2.5936375856942097e-19,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_fresh_history_v2.py\", line 61, in <module>\n    shadow=dict(N=out['N'],M=out['M'],Q=out['Q'],fraction=out['fraction'],h=host['h'],bg=host['bg'],EKE_debit=debit);proof=startup_bounds(shadow,s,profile,report,check);entry['independent_startup_bound']=snapshot('half-1-80digit-startup-bounds',{k:np.asarray([str(x) for x in proof[k]]) for k in ('end_error','mean_error','kh_error','heat_error','bank_error','upper')});check(all(exact(event[a][j])>=proof[b][j] for a,b in (('upper_energy','upper'),('end_error','end_error'),('mean_error','mean_error'),('kh_error','kh_error'),('heat_error','heat_error'),('bank_defect_bound','bank_error')) for j in range(n)) and exact(event['work_error_bound_J'])>=proof['work_error'],'nativehalfstartupboundsconservative')\n                                                                                                                                                                                                                                                                                                                                                                                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_fresh_history_v2.py\", line 26, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: nativehalfstartupboundsconservative\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_fresh_history_v2.py",
+    "sha256": "68f909f2c3a50f4cb2e611a098998a8135cb7888ede67c95e61fa246b1ba7863"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v2-specification.json",
+    "sha256": "ae71eb154a444215906c6d725a456f4103318932b65e305103f21735ead0a3f8"
+  },
+  "scope": "Sameactualfreshzerocolumn/matched1800s86400shorizon,two900s43200shalves,physicalcarry/EKE/generatedsourcehistoryadvanced. Nativeuncertifiedadmissionisnotaphysicalnegativeenergyclaim. No automaticrefinement/historyfreeze/seed/supply/tolerance/capchange. Successfulpairedscreenisnotcontinuumbound/globaladoption."
+}

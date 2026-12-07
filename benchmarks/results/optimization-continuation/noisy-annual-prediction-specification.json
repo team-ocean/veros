@@ -1,0 +1,134 @@
+{
+  "created_utc": "2026-10-27T08:27:39.498515+00:00",
+  "stage": "preflight_before_inference",
+  "question": "How much ambiguity remains in withheld annual transports and days 390/420/450/480 predictions after fitting correlated noisy T/S profiles with three mixing/wind controls?",
+  "hypothesis": "Removing the inadmissible prognostic turbulent-energy reservoir may permit a numerically verified annual inference path. This is a separate externally sustained prescribed-positive-mixing experiment, with no claim of turbulence-policy adoption or real-ocean adequacy.",
+  "configuration": {
+    "setup": "global_4deg",
+    "physics": "fixed",
+    "mode": "study",
+    "steps": 360,
+    "spinup_steps": 360,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 16,
+    "disk_checkpoints": 0,
+    "device": "gpu",
+    "reverse_backend_optimization_level": 0,
+    "checkpoint_storage": "device"
+  },
+  "physical_scope": {
+    "prescribed_background_vertical_diffusivity_m2_s": 1e-05,
+    "isopycnal_diffusivity_m2_s": 1000,
+    "TKE_EKE_IDEMIX": false,
+    "mixing_energy": "Externally prescribed transport coefficients; no prognostic turbulence energy or claim of a closed mechanical energy budget.",
+    "preparation": "Fresh 360-day zero-control preparation, frozen for all controls. Inference does not differentiate equilibration.",
+    "neutral_policy": "Explicit existing nonstable-zero-slope research option; no default change."
+  },
+  "inference": {
+    "controls": [
+      "log_isopycnal_mixing",
+      "log_vertical_mixing",
+      "southern_wind_mean"
+    ],
+    "indices": [
+      8,
+      9,
+      4
+    ],
+    "truth": [
+      0.15,
+      0.275,
+      0.4
+    ],
+    "prior_mean": [
+      0,
+      0,
+      0
+    ],
+    "prior_standard_deviations": [
+      0.3,
+      0.3,
+      0.35
+    ],
+    "admissible_control_norm": 1,
+    "profile_days": [
+      120,
+      240,
+      360
+    ],
+    "profiles": [
+      "North_Atlantic_T",
+      "North_Atlantic_S",
+      "Southern_Ocean_T",
+      "Southern_Ocean_S"
+    ],
+    "profile_levels": 15,
+    "errors": {
+      "temperature_K": 0.05,
+      "salinity_g_kg": 0.02,
+      "depth_exponential_correlation_m": 400,
+      "time_exponential_correlation_days": 120,
+      "cross_region_and_cross_tracer_correlation": 0
+    },
+    "noise_seed": 271027,
+    "data_fit_region": "whitened squared residual <= chi2 0.95 quantile with 180 degrees of freedom; report prior penalty separately",
+    "withheld": "All heat/ACC/AMOC transports at training dates and all profile/transport values at days 390,420,450,480, from independent ordinary integrations.",
+    "uncertainty_checks": "Full nonlinear plus/minus posterior/prior directions and alternative admissible fits inside the data-fit region; compare predictions without refitting withheld data."
+  },
+  "numerical_criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "FD_scales": [
+      0.003,
+      0.001,
+      0.0003,
+      0.0001
+    ],
+    "FD_group_rtol": 0.002,
+    "FD_group_atol": 1e-08,
+    "FD_required": "Each of all 12 whitened profile groups in every one of three Jacobian columns passes two adjacent configured scales. Stop fitting admission on failure.",
+    "linear_RMS_error_in_noise_units": 0.25,
+    "linear_screen": "Report errors at all six prior-axis finite changes. A failed local linear screen requires nonlinear forward uncertainty checks, never smaller prior/noise to manufacture agreement."
+  },
+  "budget": {
+    "preflight_timeout_seconds": 1200,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 10000,
+    "JAX_allocator_fraction": 0.8,
+    "maximum_ordinary_response_calls": 32,
+    "annual_matrix_tangent_calls": 1,
+    "annual_checkpoint_VJP_calls": 1,
+    "previous_annual_calibration_seconds": 1153.33,
+    "previous_annual_peak_host_mib": 3455.72,
+    "previous_public_30day_host_mib": 3702.58,
+    "inference_budget": "Specify separately after preflight timings, derivative checks and finite-scale diagnostics."
+  },
+  "parents": [
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-physics-screen.json",
+      "sha256": "32092085bee1d4b03303428c70f61db27b2ace47336890c27704f2a3a4300f98"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json",
+      "sha256": "ff4bcbc9e00e65734435697ebc9577a8a2acc23784a75984eff7976d315d92d8"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/observation-profile-scale-verification.json",
+      "sha256": "a21430e75b3d097f7de5d15d354c5dc44e038fd63cd73b2e37b3f6399438f64d"
+    },
+    {
+      "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/calibration_trajectory.json",
+      "sha256": "f26e2e49abe80f04c0f059f626d9bf47b35badc474ca98fd042e161f9217f60c"
+    }
+  ],
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/noisy_annual_preflight.py",
+    "sha256": "87cc9b24ae5715ff3d8066f3cb74d58277a67e6467750fe96104dfac442ef66c"
+  },
+  "stopping_rule": "Run no overlapping ocean jobs. Stop on native failure, numerical prerequisite failure or resource cap. Preserve all failures, sources and arrays. No physics, criterion, error, prior or FD-scale changes during the run. No noisy fitting before preflight passes.",
+  "original_matrix_classifications_changed": false
+}

@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_hour_decision_v1.py",
+    "sha256": "6789a5a5898743dc04fd16735e6edeb6fbec2d786f33705c622dbc2e3f92bfba"
+  },
+  "native_hour": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/result.json",
+    "sha256": "7d619bfce1579da7b48f1c5f61897f206a2607659c605ded855cf0334f7c90fe"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-saved-v1.json",
+    "sha256": "89c074052d52e53f397fbc563b6c596b598c8d590dd46bc53d59f6f46d31add4"
+  },
+  "previous_coarse_solver_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-coarse-decision-v1.json",
+    "sha256": "f87c622472fe0be13fd668bfa53e7365c757ee9a4918adf1c1acc14f423d9c2d"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v2.py",
+    "sha256": "5f71da55f6bf7ae24ae1a050301fb0edf7ee5654694dfb0b505149a86fdbbc5b"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_rule_v1.py",
+    "sha256": "954185825fb70d4f766654d78bdacdaced990f4dde4e84e9b1c72bd03e7b9cc0"
+  },
+  "finding": "The native midpoint formulation passes unchanged original-resolution common-hour temporal and added shear/KE transfer gates. Independent reconstruction verifies all1792fine pairs and the reused coarse pair, complete145field captures, equations/source/energy recovery and every physical column trajectory.",
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 3765776003.625,
+        "fine_difference_J": 941499807.5,
+        "fine_difference_initial_bank_fraction": 2.873229393005371e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": true,
+        "observed_order": 1.9999144829540678,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 13180215855.5,
+        "fine_difference_J": 3295246924.5,
+        "fine_difference_initial_bank_fraction": 1.0056295545959472e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": true,
+        "observed_order": 1.9999155172604197,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 4394057498.609375,
+        "fine_difference_J": 1098683684.0859375,
+        "fine_difference_initial_bank_fraction": 3.3529165163755417e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940167,
+        "fine_recovery_floor_J": 9376823.896071581,
+        "order_resolved": true,
+        "observed_order": 1.9997776605711683,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -0.3623061222133762,
+      "TKE_heat_J": -1.2680714277437928,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": 0.25066829311248057
+    },
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "source_transfer_gates": {
+    "passed": true,
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_J": 3138062362.0,
+        "fine_difference_initial_bank_fraction": 9.576606329345702e-06,
+        "observed_order": 1.9999637797349414,
+        "passed": true
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_J": 3138062207.0,
+        "fine_difference_initial_bank_fraction": 9.576605856323243e-06,
+        "observed_order": 1.9999638404779214,
+        "passed": true
+      }
+    ]
+  },
+  "physical_summary": {
+    "maximum_relative_buoyancy_change": 0.20592884293714186,
+    "maximum_internal_cap_fraction": 0.4605696513977735,
+    "internal_cap_steps": 0,
+    "maximum_root_residual": 2.6351893725118335e-15,
+    "maximum_bank_relative_error": 2.0530725939760326e-16,
+    "maximum_PE_work_error_J": 116.3260498046875
+  },
+  "maximum_column_trajectory_absolute_errors": {
+    "temp": 1.1017853296380054e-12,
+    "salt": 4.689582056016661e-13,
+    "u": 3.388400671155978e-13,
+    "v": 0.0,
+    "tke": 2.7689656123541795e-14,
+    "Nsqr": 1.4609624274242172e-16
+  },
+  "interpretation": "The column screen carries into native staging over an appreciable20.59%stratification change. Resolved allocation/source orders are near two, and no internal mixing-length cap engages. Conservative source timing and native complete-carry evolution are now supported at the prescribed refined hour; this does not establish native derivatives or calibrated/global physical adequacy.",
+  "scope": "Separate process-local homogeneous flat uncapped stable linear-EOS2x2x4positive-bank tile atPr1. Native masked CN solves, midpoint rates/work/source and exact constant-production moments. All original parameters/resolutions/physical tolerances and scientific gates retained. CN kinetic work has zero BE numerical heat. No default native source files changed.",
+  "next_action": "Run a separately specified one-step native JVP/VJP and finite-difference preflight at14.0625s. Retain original initial logTKE/logstratification controls and1e-3/3e-4scales, extend to log initial shear and momentum outputs to exercise source coupling. Preserve T/S/TKE and the tracer coefficient normalized by incoming nominal viscosity; current kappaM is a time-mean coefficient and is not the incoming denominator. Save all145fields for independent FD physics before complete-hour checkpoint sensitivity admission. Reuse existing native coupled derivative/preflight helpers and original group/transpose criteria.",
+  "preserved": "Native3600scomparison is converged but still differs36.23%/126.81%bank in PE/heat versus finest. Preserve earlier coarse32iteration/loader failures, original BE/source-order/signed/hourly/grid/annual failures, original bounded sink-only semantics and all35matrix outcomes. Existing unsheared full-hour AD retains scope.",
+  "costs": {
+    "native_hour": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-guard.json",
+        "sha256": "ec542a8e8aaf0fa8c3716594ba794b347337c1f12a442ea2f39f6f4b49aad825"
+      },
+      "resource_budget": {
+        "timeout_seconds": 300,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1128.12109375,
+        "seconds": 70.72773578899796
+      }
+    },
+    "independent_saved_reconstruction": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-saved-v1-guard.json",
+        "sha256": "91ee82dd5e8c0fb7796b43076bef4800e9384f0618c9dcd41ccdaa3eb3938acc"
+      },
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 79.6875,
+        "seconds": 25.883693786978256
+      }
+    }
+  },
+  "total_guarded_seconds": 96.61142957597622,
+  "maximum_sampled_process_tree_mib": 1128.12109375,
+  "new_native_steps": 1791,
+  "reused_native_steps": 2,
+  "AD_calls": 0,
+  "saved_native_fields_per_carry": 145,
+  "snapshot_bytes": 59691519,
+  "decision": "Native refined-hour temporal/source gate success verified. Proceed to smallest scoped sensitivity preflight; no native shear-policy derivative, default/global adoption or goal-completion claim. Goal remains active and incomplete."
+}

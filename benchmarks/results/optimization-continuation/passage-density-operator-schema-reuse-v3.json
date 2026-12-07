@@ -1,0 +1,34 @@
+{
+  "status": "verified_schema_and_evidence_reuse_change",
+  "created_utc": "2026-10-29T11:33:07.609140+00:00",
+  "original_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition.py",
+    "sha256": "394ef82b33b1383131ca253bb242297f58ef87820d973f4c7ef13f928858c384"
+  },
+  "prepared_unlaunched_v2_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition_v2.py",
+    "sha256": "0c042c988890d8f740efb685398662c64c1d52bea14a1226ada5cfe295e7deb7"
+  },
+  "new_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition_v3.py",
+    "sha256": "cb702ae016c7528fd9adba117b9e61b741516d8eeb7b89db8efc95c7003e912a"
+  },
+  "retained_failed_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-density-operator-partition-v1.json",
+    "sha256": "a8973d9ef6361948526d4e503f5957db5be15cac3b193829d1b73e4931f4ede5"
+  },
+  "retained_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-density-operator-partition-v1-guard.json",
+    "sha256": "684127eb8adc869ad0d7cdb5b0ba350af30aae44c5682814120ea1be13a8d34d"
+  },
+  "prepared_v2_not_executed": true,
+  "changes": [
+    "Explicit existing smooth_report/axis_report key selection",
+    "Copy hash-bound completed smooth family and passed prerequisite checks from failedV1 without recomputing it",
+    "Compute only missing sharp family with identical numerical expressions",
+    "Versioned source/spec/guard/output identity"
+  ],
+  "all_prior_failure_records_preserved": true,
+  "new_model_calls": 0,
+  "new_AD_calls": 0
+}

@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_activity_verification.py",
+    "sha256": "5038ceba6d1034e2a7692a21c103e6c7ecfe074868e69cfd0f653b841f8ca5f2"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu/result.json",
+      "sha256": "4b0a63f180f4e47e65d81587ebbac8b72d71b08e2f26123dec5d7a431a6a2052"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu-guard.json",
+      "sha256": "552f175b3c061e5536a360702b442bd99b3eef2b62064ab6fbccfa652f3c9983"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-minus-continuation-gpu/result.json",
+      "sha256": "6e9f388698944f5e9acde19dd6b75d0654f0a9772c6fc4c454a25afb2aae15bb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-minus-continuation-gpu-guard.json",
+      "sha256": "13aa13608ae573c026b9f15b7d0208bad6412b272495079eb81aa366c87c6132"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/result.json",
+      "sha256": "d5c44ce1fea700138724a97555f378c43873553bdd57b1362066bc69f2d7fcc1"
+    }
+  ],
+  "coverage": [
+    {
+      "label": "baseline",
+      "all360_predicates_identical": true,
+      "all_original_observations_bitwise": true,
+      "coefficient_fields_bitwise": false,
+      "maximum_reported_coefficient_absolute_error": 8.239936510889834e-18,
+      "minimum_reconstructed_stable_vertical": 1.0623568711018194e-12
+    },
+    {
+      "label": "plus",
+      "all360_predicates_identical": true,
+      "all_original_observations_bitwise": true,
+      "coefficient_fields_bitwise": false,
+      "maximum_reported_coefficient_absolute_error": 7.37257477290143e-18,
+      "minimum_reconstructed_stable_vertical": 1.0644399195131791e-12
+    },
+    {
+      "label": "minus",
+      "all360_predicates_identical": true,
+      "all_original_observations_bitwise": true,
+      "coefficient_fields_bitwise": false,
+      "maximum_reported_coefficient_absolute_error": 7.37257477290143e-18,
+      "minimum_reconstructed_stable_vertical": 1.060164596435335e-12
+    }
+  ],
+  "verified_complete_native_response_steps": 1080,
+  "partial_last_reported_steps": 960,
+  "partial_exact_final_prefix_length_recorded": false,
+  "precision_samples": [
+    {
+      "relative_step": 1,
+      "maximum_coefficient_difference": 2.6672114596972257e-16,
+      "reported_relevant_predicate_sign_differences": 0
+    },
+    {
+      "relative_step": 120,
+      "maximum_coefficient_difference": 2.7613612893669093e-16,
+      "reported_relevant_predicate_sign_differences": 0
+    },
+    {
+      "relative_step": 240,
+      "maximum_coefficient_difference": 8.889210558366304e-16,
+      "reported_relevant_predicate_sign_differences": 0
+    },
+    {
+      "relative_step": 254,
+      "maximum_coefficient_difference": 2.4261585884028606e-16,
+      "reported_relevant_predicate_sign_differences": 0
+    },
+    {
+      "relative_step": 360,
+      "maximum_coefficient_difference": 9.316157515429834e-16,
+      "reported_relevant_predicate_sign_differences": 0
+    }
+  ],
+  "decision": "Separate neutral-source reconstruction preserves both original tiny annual responses and finds no changed predicates. Reported standalone/native coefficient differences are tiny but not bitwise, so this does not uniquely expose an original compiled intermediate. Five archived NumPy extended-arithmetic samples also retain predicate signs and tiny coefficient differences; no full annual error bound is established. Localize per-step tangent/ordinary defects next.",
+  "annual_admission_promoted": false,
+  "original_failure_preserved": true,
+  "new_ocean_steps": 0
+}

@@ -1,0 +1,179 @@
+{
+  "status": "verified_inherited_eke_signs_and_screen",
+  "records": [
+    {
+      "iteration": 0,
+      "negative_eke_levels_by_slot": [
+        15,
+        18,
+        21
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        -0.004702611039225385,
+        -0.005642116728532948,
+        -0.006650354931642294
+      ],
+      "zero_tke_columns_after_projection": 172
+    },
+    {
+      "iteration": 1,
+      "negative_eke_levels_by_slot": [
+        14,
+        15,
+        18
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        -0.003830789763173865,
+        -0.004702611039225385,
+        -0.005642116728532948
+      ],
+      "zero_tke_columns_after_projection": 162
+    },
+    {
+      "iteration": 4,
+      "negative_eke_levels_by_slot": [
+        7,
+        11,
+        14
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        -0.001591915150317155,
+        -0.0022798661434639237,
+        -0.003024441950271915
+      ],
+      "zero_tke_columns_after_projection": 143
+    },
+    {
+      "iteration": 16,
+      "negative_eke_levels_by_slot": [
+        5,
+        3,
+        3
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        -0.00018653779829998373,
+        -5.8767050263817205e-05,
+        -9.407720400547701e-05
+      ],
+      "zero_tke_columns_after_projection": 153
+    },
+    {
+      "iteration": 64,
+      "negative_eke_levels_by_slot": [
+        3,
+        3,
+        3
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        -0.000451870204961205,
+        -0.0005214878765242598,
+        -0.0005723355799787854
+      ],
+      "zero_tke_columns_after_projection": 17
+    },
+    {
+      "iteration": 128,
+      "negative_eke_levels_by_slot": [
+        1,
+        1,
+        1
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        -9.995991474484623e-07,
+        -1.0226353137211584e-06,
+        -1.0447645201959219e-06
+      ],
+      "zero_tke_columns_after_projection": 24
+    },
+    {
+      "iteration": 360,
+      "negative_eke_levels_by_slot": [
+        0,
+        0,
+        0
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        2.134289852930021e-06,
+        2.1415362903714895e-06,
+        2.1492863253297967e-06
+      ],
+      "zero_tke_columns_after_projection": 82
+    },
+    {
+      "iteration": 720,
+      "negative_eke_levels_by_slot": [
+        0,
+        0,
+        0
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        3.5719017080259458e-06,
+        3.591598390360959e-06,
+        3.6114733171908464e-06
+      ],
+      "zero_tke_columns_after_projection": 45
+    },
+    {
+      "iteration": 1440,
+      "negative_eke_levels_by_slot": [
+        0,
+        0,
+        0
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        1.0765044405528891e-06,
+        1.0750741870905368e-06,
+        1.0736443419755477e-06
+      ],
+      "zero_tke_columns_after_projection": 41
+    },
+    {
+      "iteration": 2880,
+      "negative_eke_levels_by_slot": [
+        0,
+        0,
+        0
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        4.937523164008042e-07,
+        4.940896998348542e-07,
+        4.944301564367687e-07
+      ],
+      "zero_tke_columns_after_projection": 39
+    },
+    {
+      "iteration": 3600,
+      "negative_eke_levels_by_slot": [
+        0,
+        0,
+        0
+      ],
+      "minimum_eke_by_slot_m2_s2": [
+        4.2224299037403683e-07,
+        4.2230341011478403e-07,
+        4.2236362155659936e-07
+      ],
+      "zero_tke_columns_after_projection": 35
+    }
+  ],
+  "earliest_nonnegative_eke_iteration": 360,
+  "original_withheld_endpoint": {
+    "incoming_negative_levels": 15,
+    "final_negative_levels": 14,
+    "inherited_negative_locations": 14,
+    "newly_negative_locations": 0,
+    "incoming_negative_eke_inventory_j": -42858249591771.17,
+    "final_negative_eke_inventory_j": -30282465389288.37
+  },
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "host_seconds": 0.8904970839939779,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-eke-admission-v1-specification.json",
+    "sha256": "68e13f3a0d166900b7ac2e2e436fa128ca98c410384a0b3904f880aa2ed9a4c7"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_eke_admission_v1.py",
+    "sha256": "d7534e1c893ddb823df01df5247e6540220f90f1f4bb4ab350753b1a50db54ab"
+  }
+}

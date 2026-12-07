@@ -1,0 +1,129 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "original matched physical and signed finite prerequisites",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "exact176field adjoint phase connection",
+      "passed": true
+    },
+    {
+      "name": "exact164field downstream gradient connection",
+      "passed": true
+    },
+    {
+      "name": "linear auxiliary objective value excluded from physical work",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "exact176field adjoint phase connection",
+      "passed": true
+    },
+    {
+      "name": "exact164field downstream gradient connection",
+      "passed": true
+    },
+    {
+      "name": "linear auxiliary objective value excluded from physical work",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "complete initial circulation seed contraction",
+      "passed": true
+    },
+    {
+      "name": "original cumulative forward reverse contraction",
+      "passed": true
+    },
+    {
+      "name": "original cumulative signed work differences at both radii",
+      "passed": true
+    },
+    {
+      "name": "original cumulative signed work differences at both radii",
+      "passed": true
+    },
+    {
+      "name": "three original driver reverse requests",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.3421967230096925,
+  "cumulative_reverse_derivative_J": 36489035.13839979,
+  "cumulative_forward_derivative_J": 36489035.138399914,
+  "transpose_absolute_error_J": 1.2908276403322816e-07,
+  "physical_cumulative_baseline_work_J": 5045165763111.168,
+  "per_phase_contractions_J": [
+    36489035.13839979,
+    32481725.91174345,
+    20379136.084020656
+  ],
+  "initial_gradient": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-phase1-v1-cpu/complete-input-gradient.npz",
+    "sha256": "0d8353d390473180b71d7f95274d8cb713a243d86b1d05cbac20f1ad69396064"
+  },
+  "complete_floating_gradient_fields": 164,
+  "complete_replayed_fields": 176,
+  "complete_cumulative_native_work_reverse_and_replay_verified": true,
+  "scope": "Explicit V17ample two-phase prefix plus repaired V18active third interval. Complete initial164floating physical cumulative-work cotangents are finite; exact176field replay and164field cotangent transfer link every phase. Original circulation contraction matches staged forward derivative and original actual signed work differences. Auxiliary adjoint-objective scalar values are excluded from physical cumulative work. No arbitrary-input derivative accuracy, normalized adaptive diagnostic accuracy, whole-window paired time/spatial accuracy, longer-horizon, inference or production adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_cumulative_work_vjp_verification_v1.py",
+    "sha256": "52dfc4a236e4f5065dd6d069748d392ae2cd667a74b12c1ffc49b1f4a04ef92b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-verification-v1-specification.json",
+    "sha256": "27eec44cf78a600ff1566e9a093e6bd587cb09d3b502f24a2fcfa294343f6d90"
+  }
+}

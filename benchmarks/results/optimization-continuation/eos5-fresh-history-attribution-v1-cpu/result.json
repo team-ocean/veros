@@ -1,0 +1,389 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "retainednativepairedtimefailure",
+      "passed": true
+    },
+    {
+      "name": "onlyconstitutivehistorychangedatfixedincomingstate",
+      "passed": true
+    },
+    {
+      "name": "diagnosticnativeeventadmission 1",
+      "passed": true
+    },
+    {
+      "name": "diagnosticnativeeventadmission 2",
+      "passed": true
+    },
+    {
+      "name": "diagnosticnativeeventadmission 3",
+      "passed": true
+    },
+    {
+      "name": "diagnosticnativeeventadmission 4",
+      "passed": true
+    },
+    {
+      "name": "diagnosticnativeeventadmission 5",
+      "passed": true
+    },
+    {
+      "name": "archivedphysicalEOS",
+      "passed": true
+    },
+    {
+      "name": "diagnosticeventreferencecap",
+      "passed": true
+    },
+    {
+      "name": "strictfiniteEKEdonor history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "finitedonoridentity history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "originalindependentmoments/mapping/events history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "originalbank/transport/backgroundgates history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory history-counterfactual T",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory history-counterfactual S",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory history-counterfactual U",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory history-counterfactual V",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedKE/sourceonce history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "originalfinitePE/conversion/globalenergy history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "originalindependentphysical/observerworkprecision history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "completephysicalcarry/history/clocks history-counterfactual",
+      "passed": true
+    },
+    {
+      "name": "boundedhistoryattribution",
+      "passed": true
+    }
+  ],
+  "trials": [
+    {
+      "request": 1,
+      "root_residual": 0.18758581445490397,
+      "work_gap_J": 1865613223.6738088,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/request-1.npz",
+        "sha256": "d59ea8fa47a4bac889d3c0adacd9a75219b7526217ff20924ef0036fc081e5cf"
+      },
+      "trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/trace-1.npz",
+        "sha256": "5057eb88be84a2393719f05b38e86b36736955d438586d262058d65202a3567f"
+      }
+    },
+    {
+      "request": 2,
+      "root_residual": 2.1045488545979682e-07,
+      "work_gap_J": 922.7172860391438,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/request-2.npz",
+        "sha256": "1053bf5d18b149c068ce41cec80eec2a65a0bd59ca5c43ab55f9b10cf1276196"
+      },
+      "trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/trace-2.npz",
+        "sha256": "21fca8fa0722d9a6f686aab81a0d298633b37d9b486b6b7b17bfef6ab15304f4"
+      }
+    },
+    {
+      "request": 3,
+      "root_residual": 2.284838984678833e-13,
+      "work_gap_J": 0.0013606995344161987,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/request-3.npz",
+        "sha256": "9efecac697a5fb168017ef2a97ee6246475eadd132b092b5572b6770238852a0"
+      },
+      "trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/trace-3.npz",
+        "sha256": "d583c111513680f2fd0ab67c0919ec24662742f8a6265316981cfb94180e4e8a"
+      }
+    },
+    {
+      "request": 4,
+      "root_residual": 2.2204460492503136e-16,
+      "work_gap_J": 1.9408762454986572e-06,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/request-4.npz",
+        "sha256": "22d569eae52d353e3d97b87c6f3702393109adcbdbba4366cc14e69a2e13c853"
+      },
+      "trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/trace-4.npz",
+        "sha256": "20a17f169ddbccd5310224c735099211c10b1f918c358c59942ccc6dddeaeea5"
+      }
+    },
+    {
+      "request": 5,
+      "root_residual": 2.2204460492503128e-16,
+      "work_gap_J": 1.564621925354004e-06,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/request-5.npz",
+        "sha256": "05a9caf362c0521f579e48a96eeaab7d3fde745d67dadceeb8ceefdeb08f9e17"
+      },
+      "trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/trace-5.npz",
+        "sha256": "d583c111513680f2fd0ab67c0919ec24662742f8a6265316981cfb94180e4e8a"
+      }
+    }
+  ],
+  "native_conditionals": 5,
+  "new_roots": 1,
+  "MP_event_references": 1,
+  "MP_event_exponentials": 1,
+  "MP_CN_solves": 4,
+  "pressure_integrals": 28,
+  "MP_work_density_evaluations": 52,
+  "new_AD": 0,
+  "seconds": 3.5592627479927614,
+  "native_incoming": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v3-cpu/half-2-initial.npz",
+    "sha256": "5f9ee433f4dbfe8bbd94ceef4c1148e911597b24a07b32803022d579f05f2892"
+  },
+  "diagnostic_inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/counterfactual-inputs.npz",
+    "sha256": "60c6bc14cdfe4f7e10382fdb9e1a480ecf39b9e52f67b1f01fe08cfd57be89a3"
+  },
+  "history_change": {
+    "original": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/native-lagged-history.npz",
+      "sha256": "8bb03310a2b8af378f2fa90f3d58009eed99a3547aae4dcd29a23aa67edabc95"
+    },
+    "counterfactual": "Exactlyzero,thecoarseinitialhistory. Thisisadiagnosticconstitutiveinput,notanewnativeinitializationoradoptedtimepolicy."
+  },
+  "accepted": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/request-5.npz",
+    "sha256": "05a9caf362c0521f579e48a96eeaab7d3fde745d67dadceeb8ceefdeb08f9e17"
+  },
+  "accepted_trace": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/trace-5.npz",
+    "sha256": "d583c111513680f2fd0ab67c0919ec24662742f8a6265316981cfb94180e4e8a"
+  },
+  "root_residual": 2.2204460492503128e-16,
+  "tighter_work_change_J": 0.0,
+  "physical": {
+    "accepted": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/request-5.npz",
+      "sha256": "05a9caf362c0521f579e48a96eeaab7d3fde745d67dadceeb8ceefdeb08f9e17"
+    },
+    "accepted_trace": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/trace-5.npz",
+      "sha256": "d583c111513680f2fd0ab67c0919ec24662742f8a6265316981cfb94180e4e8a"
+    },
+    "independent_moments": [
+      {
+        "moment": "end",
+        "passed": true,
+        "maximum_absolute_error": 3.948614288417435e-22,
+        "maximum_original_tolerance_fraction": 3.865824985052535e-06
+      },
+      {
+        "moment": "mean",
+        "passed": true,
+        "maximum_absolute_error": 3.4699973884990284e-22,
+        "maximum_original_tolerance_fraction": 3.3972432152427033e-06
+      },
+      {
+        "moment": "mean_mu",
+        "passed": true,
+        "maximum_absolute_error": 2.710505431213761e-20,
+        "maximum_original_tolerance_fraction": 1.2907168720065527e-05
+      },
+      {
+        "moment": "mean_kh",
+        "passed": true,
+        "maximum_absolute_error": 2.976391099148613e-22,
+        "maximum_original_tolerance_fraction": 2.871641018310865e-06
+      },
+      {
+        "moment": "heat",
+        "passed": true,
+        "maximum_absolute_error": 4.2455813504470456e-24,
+        "maximum_original_tolerance_fraction": 4.244479865222948e-08
+      }
+    ],
+    "relative_mapping_error": 1.9686860327963415e-15,
+    "event_gap": 0.0,
+    "event_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/beta-history-counterfactual-80digit-moments.npz",
+      "sha256": "094a81057935e130e0de5e9ada18c56d9cf2b6f218e9b8e9c7948f63f8c4db6c"
+    },
+    "local_bank_error": 4.216759967642197e-21,
+    "local_bank_bound": 2.831394891877722e-19,
+    "transport_error_J": 1.0877556633204222e-09,
+    "transport_bound_J": 1.3455647760705176e-06,
+    "minimum_zeroenergy_support": 1.1988713607096327e-26,
+    "CN_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/beta-history-counterfactual-80digit-CN.npz",
+      "sha256": "6d6f39d27f4add5669b7fea910f87021da13521cf01d4776a81fca68e95494b4"
+    },
+    "CN_checks": [
+      {
+        "field": "T",
+        "maximum_absolute_error": 8.912768741561506e-22,
+        "passed": true,
+        "inventory_relative_error": 2.5688299202669375e-24
+      },
+      {
+        "field": "S",
+        "maximum_absolute_error": 1.262081589146411e-22,
+        "passed": true,
+        "inventory_relative_error": 7.460356989036854e-26
+      },
+      {
+        "field": "U",
+        "maximum_absolute_error": 0.0,
+        "passed": true,
+        "inventory_relative_error": 0.0
+      },
+      {
+        "field": "V",
+        "maximum_absolute_error": 2.5387916353215642e-22,
+        "passed": true,
+        "inventory_relative_error": 8.793084936222017e-21
+      }
+    ],
+    "source_error_J": 7.066410034894943e-08,
+    "source_bound_J": 1.5344237353106565,
+    "independent_source_error_J": 1.2249412470169973e-07,
+    "mixing_work_J": 54160320149.49864,
+    "CN_mixing_work_J": 54160320149.49864,
+    "dissipation_J": 38780598588.67716,
+    "friction_credit_J": 1103559513.5424762,
+    "finite_enthalpy_change_J": 40133796351.41139,
+    "nonlinear_pressure_conversion_J": -14026523798.087254,
+    "physical_TKE_final_J": 10217571294.200516,
+    "finite_energy_error_J": -7.292472126003339e-06,
+    "carry_energy_error_J": 3.67749119816343e-06,
+    "total_energy_error_J": 7.225780964088066e-05,
+    "independent_work_error_J": -7.68920090524419e-07,
+    "independent_observer_work_error_J": 1.2514958110644038e-07,
+    "endpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/beta-history-counterfactual-carry.npz",
+      "sha256": "4aa6f251032b9152f3aaa22a52bb6e8b0dcf2cc34a3f26fb215d8282e4432c94"
+    }
+  },
+  "attribution": [
+    {
+      "observation": "mixing_work_J",
+      "coarse_J": 104084062007.99403,
+      "native_fine_J": 105949679160.67429,
+      "counterfactual_fine_J": 104084066377.75919,
+      "native_error_J": 1865617152.680252,
+      "counterfactual_error_J": 4369.765151977539,
+      "history_contribution_J": 1865612782.9151,
+      "share_of_resolved_native_discrepancy": 0.9999976577374701,
+      "budget_J": 1040840620.0799403,
+      "allowance_J": 1394.6508268434386,
+      "counterfactual_within_same_screen": true
+    },
+    {
+      "observation": "dissipation_J",
+      "coarse_J": 72951803895.16081,
+      "native_fine_J": 71257258304.55014,
+      "counterfactual_fine_J": 72951806229.31523,
+      "native_error_J": -1694545590.610672,
+      "counterfactual_error_J": 2334.1544189453125,
+      "history_contribution_J": -1694547924.765091,
+      "share_of_resolved_native_discrepancy": 1.0000013774515315,
+      "budget_J": 729518038.9516082,
+      "allowance_J": 1394.6508268434386,
+      "counterfactual_within_same_screen": true
+    },
+    {
+      "observation": "friction_credit_J",
+      "coarse_J": 2207439133.9910016,
+      "native_fine_J": 2207439118.5158124,
+      "counterfactual_fine_J": 2207439118.5158124,
+      "native_error_J": -15.475189208984375,
+      "counterfactual_error_J": -15.475189208984375,
+      "history_contribution_J": 0.0,
+      "share_of_resolved_native_discrepancy": null,
+      "budget_J": 22074391.339910015,
+      "allowance_J": 1394.6508268434386,
+      "counterfactual_within_same_screen": true
+    },
+    {
+      "observation": "finite_enthalpy_change_J",
+      "coarse_J": 77139116094.32434,
+      "native_fine_J": 78732051176.37236,
+      "counterfactual_fine_J": 77139119728.23279,
+      "native_error_J": 1592935082.0480194,
+      "counterfactual_error_J": 3633.908447265625,
+      "history_contribution_J": 1592931448.1395721,
+      "share_of_resolved_native_discrepancy": 0.9999977187341228,
+      "budget_J": 771391160.9432434,
+      "allowance_J": 1394.6508268434386,
+      "counterfactual_within_same_screen": true
+    },
+    {
+      "observation": "nonlinear_pressure_conversion_J",
+      "coarse_J": -26944945913.66973,
+      "native_fine_J": -27217627984.30192,
+      "counterfactual_fine_J": -26944946649.52641,
+      "native_error_J": -272682070.6321907,
+      "counterfactual_error_J": -735.8566780090332,
+      "history_contribution_J": -272681334.7755127,
+      "share_of_resolved_native_discrepancy": 0.9999973014115805,
+      "budget_J": 269449459.1366973,
+      "allowance_J": 1394.6508268434386,
+      "counterfactual_within_same_screen": true
+    },
+    {
+      "observation": "physical_TKE_final_J",
+      "coarse_J": 10217578013.595097,
+      "native_fine_J": 10046506436.050442,
+      "counterfactual_fine_J": 10217571294.200516,
+      "native_error_J": -171071577.54465485,
+      "counterfactual_error_J": -6719.394580841064,
+      "history_contribution_J": -171064858.150074,
+      "share_of_resolved_native_discrepancy": 0.9999607217360283,
+      "budget_J": 102175780.13595097,
+      "allowance_J": 1394.6508268434386,
+      "counterfactual_within_same_screen": true
+    }
+  ],
+  "history_attribution_verified": true,
+  "counterfactual_within_same_screens": true,
+  "original_native_time_failure_retained": true,
+  "scope": "One diagnostic second-half root withonlylaggedsourcehistoryset tocoarseinitialzero. Physicalstate,powers,times andoriginalphysicalchecksheld. Thisattributestheobservedtimeerror;itdoesnotadopthistoryfreezingorclearoriginalnativefailure. No furtherresolution,newforcing,energyseed,derivative/fullglobalclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_fresh_history_attribution_v1.py",
+    "sha256": "9c2ad48b97a7de2a1686d5325c6f507d8fed7d14202bec8b149d342001a86752"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-specification.json",
+    "sha256": "78b69e85127d731ab687c176e190b5cdf3cafc571f42f3a4616660657ff2f52d"
+  }
+}

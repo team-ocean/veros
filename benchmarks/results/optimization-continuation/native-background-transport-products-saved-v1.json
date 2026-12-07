@@ -1,0 +1,289 @@
+{
+  "status": "verified",
+  "checks": 526,
+  "physical_pairs": 5,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "transport_products_admitted": true,
+  "physical": [
+    {
+      "controls": [
+        1.0
+      ],
+      "gates": {
+        "original_root": true,
+        "original_physical_bank": true,
+        "original_spectral_friction_source": true,
+        "actual_source_spectral_replay": true,
+        "background_bank": true,
+        "tracer_mixing_PE": true,
+        "inactive_caps": true,
+        "mechanical_source_credit": true,
+        "positive_reservoirs": true,
+        "global_stage_energy": true,
+        "global_CN_kinetic_source": true,
+        "direct_face_to_W_source": true
+      },
+      "maximum_root_residual": 1.8358316440787646e-16,
+      "maximum_physical_bank_relative_error": 1.3868108915087623e-16,
+      "global_residual_J": 6.018076935884885,
+      "global_bound_J": 6954.449924103644
+    },
+    {
+      "controls": [
+        0.999
+      ],
+      "gates": {
+        "original_root": true,
+        "original_physical_bank": true,
+        "original_spectral_friction_source": true,
+        "actual_source_spectral_replay": true,
+        "background_bank": true,
+        "tracer_mixing_PE": true,
+        "inactive_caps": true,
+        "mechanical_source_credit": true,
+        "positive_reservoirs": true,
+        "global_stage_energy": true,
+        "global_CN_kinetic_source": true,
+        "direct_face_to_W_source": true
+      },
+      "maximum_root_residual": 2.1649831462450492e-16,
+      "maximum_physical_bank_relative_error": 2.470152426295398e-16,
+      "global_residual_J": 5.910302578891808,
+      "global_bound_J": 6954.439014514778
+    },
+    {
+      "controls": [
+        1.001
+      ],
+      "gates": {
+        "original_root": true,
+        "original_physical_bank": true,
+        "original_spectral_friction_source": true,
+        "actual_source_spectral_replay": true,
+        "background_bank": true,
+        "tracer_mixing_PE": true,
+        "inactive_caps": true,
+        "mechanical_source_credit": true,
+        "positive_reservoirs": true,
+        "global_stage_energy": true,
+        "global_CN_kinetic_source": true,
+        "direct_face_to_W_source": true
+      },
+      "maximum_root_residual": 2.531214200639904e-16,
+      "maximum_physical_bank_relative_error": 1.8421336031309115e-16,
+      "global_residual_J": -3.4368308539045223,
+      "global_bound_J": 6954.460844607553
+    },
+    {
+      "controls": [
+        0.9997
+      ],
+      "gates": {
+        "original_root": true,
+        "original_physical_bank": true,
+        "original_spectral_friction_source": true,
+        "actual_source_spectral_replay": true,
+        "background_bank": true,
+        "tracer_mixing_PE": true,
+        "inactive_caps": true,
+        "mechanical_source_credit": true,
+        "positive_reservoirs": true,
+        "global_stage_energy": true,
+        "global_CN_kinetic_source": true,
+        "direct_face_to_W_source": true
+      },
+      "maximum_root_residual": 2.6426263768166678e-16,
+      "maximum_physical_bank_relative_error": 2.0165819856189475e-16,
+      "global_residual_J": 0.5678754050711954,
+      "global_bound_J": 6954.446650080904
+    },
+    {
+      "controls": [
+        1.0003
+      ],
+      "gates": {
+        "original_root": true,
+        "original_physical_bank": true,
+        "original_spectral_friction_source": true,
+        "actual_source_spectral_replay": true,
+        "background_bank": true,
+        "tracer_mixing_PE": true,
+        "inactive_caps": true,
+        "mechanical_source_credit": true,
+        "positive_reservoirs": true,
+        "global_stage_energy": true,
+        "global_CN_kinetic_source": true,
+        "direct_face_to_W_source": true
+      },
+      "maximum_root_residual": 2.612070925894807e-16,
+      "maximum_physical_bank_relative_error": 1.96504870163039e-16,
+      "global_residual_J": 2.1337815999252516,
+      "global_bound_J": 6954.453199108736
+    }
+  ],
+  "feature_group_checks": 30,
+  "allocation_checks": 16,
+  "FD": [
+    {
+      "epsilon": 0.001,
+      "feature_group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feature_group_error_to_tolerance": [
+        4.72103881079714e-05,
+        1.3871817111770948e-11,
+        1.1224745270938878e-05,
+        1.2878167120808121e-05,
+        2.36367639777813e-09,
+        0.0,
+        3.5237289101941384e-08,
+        3.3509917524961463e-07,
+        1.7015733683447e-06,
+        3.4277297830616784e-07,
+        1.2664484618830763e-05,
+        0.0,
+        1.0007258145201078e-05,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "epsilon": 0.0003,
+      "feature_group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feature_group_error_to_tolerance": [
+        9.636481617164623e-05,
+        1.3871817111770948e-11,
+        3.280489689874051e-05,
+        4.815914467834629e-05,
+        6.625094924294996e-09,
+        0.0,
+        3.6652198730350094e-07,
+        2.352709969359547e-06,
+        7.238583488279926e-06,
+        1.0807455812828228e-06,
+        3.0436168242927305e-05,
+        0.0,
+        3.315231932247382e-05,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "Taylor_trials": [
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "physical_work_change_J": -8933.65848827362,
+      "predicted_change_J": -8938.398001400668,
+      "remainder_J": 4.739513127047229,
+      "prediction_error_fraction": 0.0005302418986382724
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "physical_work_change_J": 8943.136909842491,
+      "predicted_change_J": 8938.398001400668,
+      "remainder_J": 4.738908441823315,
+      "prediction_error_fraction": 0.000530174248347491
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "physical_work_change_J": -2681.093349814415,
+      "predicted_change_J": -2681.5194004202003,
+      "remainder_J": 0.42605060578537235,
+      "prediction_error_fraction": 0.00015888402885267554
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "physical_work_change_J": 2681.946078181267,
+      "predicted_change_J": 2681.5194004202003,
+      "remainder_J": 0.4266777610664343,
+      "prediction_error_fraction": 0.00015911790942089508
+    }
+  ],
+  "Taylor_orders": [
+    {
+      "sign": -1,
+      "order": 2.0009850328903434,
+      "passed": true
+    },
+    {
+      "sign": 1,
+      "order": 1.9996573199798218,
+      "passed": true
+    }
+  ],
+  "maximum_transpose_error": 1.1628474875721717e-15,
+  "maximum_analytic_observer_absolute_error": 1.3032110113275763e-16,
+  "physical_work_derivative_J": 8938398.001400668,
+  "directional_physical_energy_residual_J": 7.630924301338382e-07,
+  "decision": "One-step circulation response passes original physical/derivative/finite criteria.",
+  "scope": "V12stable linear-EOS2x2x4tile; one0.87890625s step and normalized circulation strength at1. Corrected208observer import and complete carry reverse. No longer-time, nonlinear, source-model or global adoption.",
+  "original_ordinary_native_Taylor_gate_cleared": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_products_saved_v1.py",
+    "sha256": "c5b4bbb7bd3a59e984403fbac08d6368de980e4f7342460bff016c627907db59"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-saved-v1-specification.json",
+    "sha256": "e16fb020ed695a2d7400176f52d4857208576efbf4b9227fc11320ab7a333e01"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v3-cpu/result.json",
+    "sha256": "30214d1c5cc9b8676c3071e7c10b9a80603419b0297f3b8de5b4d592cf65fbc9"
+  },
+  "seconds": 0.5187502980006684
+}

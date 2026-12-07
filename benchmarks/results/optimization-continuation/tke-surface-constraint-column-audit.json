@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke_surface_constraint_column_audit.py",
+    "sha256": "bf0dcf9039a3a46e4deb7171b5ca22cc2831c62aa39e12c97a1a7192355bd5f3"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-damping-audit.json",
+    "sha256": "05383b487b3301513c9032e50e321950af1c75c9ab4cad8021404144c20b5027"
+  },
+  "new_ocean_evaluations": 0,
+  "scope": "Independent source and energy reconstruction of one saved full-cell column. The experimental constraint changes the correction discretization; it does not enforce interior TKE positivity.",
+  "native_dissipation_max_error": 4.1359030627651384e-25,
+  "native_surface_correction": 1.725621333297454e-06,
+  "experimental_surface_correction": 3.499294210636436e-06,
+  "native_below_surface_energy": -0.0001281495929828046,
+  "experimental_below_surface_energy": -0.00012751840986242438,
+  "experimental_energy_balance_error": 8.673617379884035e-19,
+  "column_energy_change_vs_native_clipping": 1.8952510237452296e-05,
+  "seconds": 1.0256224909971934
+}

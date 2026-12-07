@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "stop_reason": null,
+  "resource_budget": {
+    "timeout_seconds": 420,
+    "process_memory_mib": 1536,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1047.40625,
+    "worker_lifetime_peak_rss_MiB": 1050.24609375,
+    "seconds": 400.58134841918945
+  },
+  "reattached_monitor": {
+    "pid": 173926,
+    "create_time": 1795596594.9,
+    "reattached_after_seconds": 177.09863901138306,
+    "note": "The console supervisor exited while this verified worker remained live. The worker deadline was preserved. Full process-tree measurements and host-reserve observations are unavailable for the gap. The lifetime peak is the worker process RSS only."
+  }
+}

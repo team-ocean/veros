@@ -1,0 +1,6949 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/refined_initial_product_verification.py",
+    "sha256": "4d8cb30cb0edfaa9cc6eac96dd8e107c5542d79f3101e50c46bb51e0319af0a4"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-refined-initial-product-resume-gpu/result.json",
+    "sha256": "84b7b61783f47efd5437beca07ed762999c82f6b688001a41b12bf81d925f7be"
+  },
+  "floating_fields": [
+    "time",
+    "dxt",
+    "dxu",
+    "dyt",
+    "dyu",
+    "zt",
+    "zw",
+    "dzt",
+    "dzw",
+    "cost",
+    "cosu",
+    "tantr",
+    "coriolis_t",
+    "ht",
+    "hfacT",
+    "hfacU",
+    "hfacV",
+    "hu",
+    "hv",
+    "hur",
+    "hvr",
+    "beta",
+    "area_t",
+    "area_u",
+    "area_v",
+    "rho",
+    "prho",
+    "int_drhodT",
+    "int_drhodS",
+    "Nsqr",
+    "Hd",
+    "dHd",
+    "temp",
+    "dtemp",
+    "salt",
+    "dsalt",
+    "dtemp_vmix",
+    "dtemp_hmix",
+    "dsalt_vmix",
+    "dsalt_hmix",
+    "dtemp_iso",
+    "dsalt_iso",
+    "forc_temp_surface",
+    "forc_salt_surface",
+    "u",
+    "v",
+    "w",
+    "du",
+    "dv",
+    "du_cor",
+    "dv_cor",
+    "du_mix",
+    "dv_mix",
+    "du_adv",
+    "dv_adv",
+    "p_hydro",
+    "kappaM",
+    "kappaH",
+    "surface_taux",
+    "surface_tauy",
+    "forc_rho_surface",
+    "ssh",
+    "psi",
+    "K_gm",
+    "K_iso",
+    "K_diss_v",
+    "K_diss_bot",
+    "K_diss_h",
+    "K_diss_gm",
+    "P_diss_v",
+    "P_diss_nonlin",
+    "P_diss_iso",
+    "P_diss_skew",
+    "P_diss_hmix",
+    "P_diss_adv",
+    "P_diss_sources",
+    "u_wgrid",
+    "v_wgrid",
+    "w_wgrid",
+    "xt",
+    "xu",
+    "yt",
+    "yu",
+    "K_11",
+    "K_22",
+    "K_33",
+    "Ai_ez",
+    "Ai_nz",
+    "Ai_bx",
+    "Ai_by",
+    "B1_gm",
+    "B2_gm",
+    "tke",
+    "sqrttke",
+    "dtke",
+    "Prandtlnumber",
+    "mxl",
+    "forc_tke_surface",
+    "tke_diss",
+    "tke_surf_corr",
+    "eke",
+    "deke",
+    "sqrteke",
+    "L_rossby",
+    "L_rhines",
+    "eke_len",
+    "eke_diss_iw",
+    "eke_diss_tke",
+    "sss_clim",
+    "sst_clim",
+    "qnec",
+    "qnet",
+    "taux",
+    "tauy",
+    "research_heat_mean",
+    "research_heat_seasonal",
+    "research_wind_mean",
+    "research_wind_seasonal",
+    "research_salt_mean",
+    "research_salt_seasonal",
+    "research_heat_input",
+    "research_salt_input",
+    "research_closure_scale",
+    "research_closure_state",
+    "geometry_surface_ratio"
+  ],
+  "samples": [
+    {
+      "epsilon": 0.01,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 0.0010918647970791727,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 5.243362416528296e-06,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 5.327897958157504e-06,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 5.273246664931589e-06,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 0.0011093049658133295,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 0.0011094535629822433,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 3.320732588635958e-08,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 3.1983877870635495e-08,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 0.027400729588372374,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 3.000958628336206,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.700024388444115,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 7.566006932023912e-06,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.21259699473802976,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 0.3744142388401333,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 0.0013914584068903681,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 6037.383539249432,
+          "tangent_norm": 0.0,
+          "passed": false
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 68207.97175999462,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 1.3461098019584838e-07,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.003,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 9.827456226497285e-05,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 4.719156198110673e-07,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 4.795236436123752e-07,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 4.7460511717740105e-07,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 9.984406479170385e-05,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 9.985739701730465e-05,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 2.9886509748960146e-09,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 2.878540961959182e-09,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 0.01135158993403441,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 1.8761549562801194,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.4409658878157899,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 1.9589312363841826e-06,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.15089262962861003,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 0.11921753140047214,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 0.00012523340650796416,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 12000.0,
+          "tangent_norm": 0.0,
+          "passed": false
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 74246.08703140753,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 1.211498906750208e-08,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.001,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 1.094414078557839e-05,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 5.2496734567189724e-08,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 5.334280281617388e-08,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 5.2797343063775936e-08,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 1.1118473395324483e-05,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 1.1119917552748446e-05,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 3.320410155200014e-10,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 3.19807790788077e-10,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 0.005510363622236652,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 1.2665375698626957,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.2985580663519476,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 3.4989385369931376e-07,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.10619867932000149,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 0.039116165663906924,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 1.391527661784337e-05,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 20124.611797498106,
+          "tangent_norm": 0.0,
+          "passed": false
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 69986.21622002566,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 1.3458257286380615e-09,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.0003,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 1.0153850322959622e-06,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 4.798407586203487e-09,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 4.869092092697556e-09,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 4.826589857990416e-09,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 1.0281048302398542e-06,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 1.0301178519714813e-06,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 2.9797049769744544e-11,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 2.869927183808827e-11,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 5.933193116996322e-05,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 0.0060809709008324084,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.0013953667919446129,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 1.6977505034792493e-08,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.00036819276706887103,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 0.0015061317680232864,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 1.3222246005295338e-06,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 30000.000000000004,
+          "tangent_norm": 0.0,
+          "passed": false
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 18252.990308523666,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 1.212127620497938e-10,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.0001,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 6.088003243876898e-07,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 1.907089989164003e-09,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 1.8488912107505246e-09,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 1.8391374491151415e-09,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 5.849939258742561e-07,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 5.804967368975417e-07,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 3.210419133341083e-12,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 3.0922097404078994e-12,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 8.894956166489531e-07,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 0.0022411709120540553,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.00019299369274114716,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 5.239225640260263e-10,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.00014552413736754302,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 1.180029421328729e-06,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 1.1843224662490031e-06,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 90000.0,
+          "tangent_norm": 0.0,
+          "passed": false
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 30204.149797706854,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 1.056049692138572e-11,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 3e-05,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 1.1728183826717075e-06,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 3.839027976454405e-09,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 3.756873297141483e-09,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 3.734907000188129e-09,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 1.1317119975506448e-06,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 1.1229836948935592e-06,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 5.661523057457426e-13,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 5.493589025755472e-13,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 3.905899050233231e-06,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 0.007443912333623684,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.0006428554943862692,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 1.7902124592478879e-09,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.00048434945415453686,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 2.2966285701954764e-06,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 5.608519559643305e-06,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 300000.0,
+          "tangent_norm": 0.0,
+          "passed": false
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 45391.41609395146,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 6.8329786273579884e-12,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 1e-05,
+      "all_fields_passed": true,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 1.0861872553335782e-05,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 3.253760201616603e-08,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 3.132240177684499e-08,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 3.1010657977870724e-08,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 1.0420854529212024e-05,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 1.0309705593645058e-05,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 4.038704420855221e-12,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 3.910396747231385e-12,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 8.959594155711542e-06,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 0.022339410943126324,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.001962271485677575,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 5.086525138932531e-09,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.0014477109223722704,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 3.539758246425672e-06,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 1.2161851863245118e-05,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 42.53088246445674,
+          "tangent_norm": 255737.76161937814,
+          "passed": true
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 3.2738256550146616e-11,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 3e-06,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 1.9013227931987367e-05,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 5.666258547855512e-08,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 5.3905983137196737e-08,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 5.32729945985934e-08,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 1.801184703198383e-05,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 1.7788727475328993e-05,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 3.2112194541891567e-12,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 3.210375267004776e-12,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 2.7419316523634115e-05,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 0.07406182646236815,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.006372442201075952,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 1.6704962516153553e-08,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.004814577238995564,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 8.077569938460724e-06,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 3.6449249520174036e-05,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 593.3229693082856,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 2.5336732711878085e-11,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 1e-06,
+      "all_fields_passed": false,
+      "fields": [
+        {
+          "field": "time",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dxu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dyu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "zw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dzw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cost",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "cosu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tantr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "coriolis_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ht",
+          "error": 7.802609012933958e-05,
+          "tangent_norm": 10112.260018151612,
+          "passed": true
+        },
+        {
+          "field": "hfacT",
+          "error": 2.5791339376629264e-07,
+          "tangent_norm": 42.502083182922235,
+          "passed": true
+        },
+        {
+          "field": "hfacU",
+          "error": 2.570793321525148e-07,
+          "tangent_norm": 43.33178242416588,
+          "passed": true
+        },
+        {
+          "field": "hfacV",
+          "error": 2.576852318041183e-07,
+          "tangent_norm": 43.273558642298575,
+          "passed": true
+        },
+        {
+          "field": "hu",
+          "error": 7.718778499146393e-05,
+          "tangent_norm": 10258.38446467292,
+          "passed": true
+        },
+        {
+          "field": "hv",
+          "error": 7.715344017281124e-05,
+          "tangent_norm": 10259.496877764617,
+          "passed": true
+        },
+        {
+          "field": "hur",
+          "error": 2.902744622956212e-11,
+          "tangent_norm": 0.03816819729705038,
+          "passed": true
+        },
+        {
+          "field": "hvr",
+          "error": 2.8131474107377387e-11,
+          "tangent_norm": 0.03679454169146916,
+          "passed": true
+        },
+        {
+          "field": "beta",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_t",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "area_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "rho",
+          "error": 8.893636389612953e-05,
+          "tangent_norm": 783.1742834607179,
+          "passed": true
+        },
+        {
+          "field": "prho",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "int_drhodT",
+          "error": 0.22366133786436201,
+          "tangent_norm": 3221.5802960666233,
+          "passed": true
+        },
+        {
+          "field": "int_drhodS",
+          "error": 0.019500736802947477,
+          "tangent_norm": 1235.2881348017672,
+          "passed": true
+        },
+        {
+          "field": "Nsqr",
+          "error": 5.250357743908949e-08,
+          "tangent_norm": 0.0203573441332796,
+          "passed": true
+        },
+        {
+          "field": "Hd",
+          "error": 0.01451086399882351,
+          "tangent_norm": 8237.467045577383,
+          "passed": true
+        },
+        {
+          "field": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "temp",
+          "error": 2.936435162869217e-05,
+          "tangent_norm": 302.95696373796864,
+          "passed": true
+        },
+        {
+          "field": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "salt",
+          "error": 0.00011941512196929294,
+          "tangent_norm": 1044.629557853906,
+          "passed": true
+        },
+        {
+          "field": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtemp_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dsalt_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_cor",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_mix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "du_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dv_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "p_hydro",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaM",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "kappaH",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "surface_tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "ssh",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_bot",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_h",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_diss_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_iso",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_skew",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_adv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "P_diss_sources",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "u_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "v_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "w_wgrid",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "xu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "yu",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_11",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_22",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "K_33",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_ez",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_nz",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_bx",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Ai_by",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B1_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "B2_gm",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrttke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "Prandtlnumber",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "mxl",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "forc_tke_surface",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_diss",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tke_surf_corr",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sqrteke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "L_rossby",
+          "error": 786.3956521705409,
+          "tangent_norm": 255737.76161937814,
+          "passed": false
+        },
+        {
+          "field": "L_rhines",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_len",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_iw",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "eke_diss_tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sss_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "sst_clim",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnec",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "qnet",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "taux",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "tauy",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_mean",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_heat_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_salt_input",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_scale",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "research_closure_state",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "field": "geometry_surface_ratio",
+          "error": 2.337153248710422e-10,
+          "tangent_norm": 0.36123585166413,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "refined_initial_product_verified": false,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 10.222915088990703,
+  "scope": "Independently reconstruct each field's paired secant, tangent error, finite-value checks and two-scale decision from preserved arrays, with source and producer binding. No model execution, endpoint projection, thirty-day response, adjoint or case acceptance is performed."
+}

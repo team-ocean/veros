@@ -1,0 +1,46 @@
+{
+  "status": "verified_matched_eke_linked_diffusivity",
+  "rollout_status": "completed_seasonal_transfer",
+  "step": 69,
+  "subsequent_steps": 4,
+  "witness": {
+    "owned_index": [
+      18,
+      39,
+      13
+    ],
+    "diffusivity_m2_s": 0.4198788849839531,
+    "incoming_eke_m2_s2": 4.979591004962878e-06,
+    "raw_eke_m2_s2": 7.521980717693208e-06,
+    "final_eke_m2_s2": 7.524856888464666e-06,
+    "native_charge_m2_s2": -9.710193283870353e-07,
+    "finite_charge_m2_s2": -9.711661874795375e-07
+  },
+  "stage_negative_levels": {
+    "incoming": 0,
+    "rhs": 0,
+    "implicit": 0,
+    "after_horizontal": 0,
+    "final": 0
+  },
+  "maximum_prefix_minimum_energy_difference_m2_s2": 1.467823394296977e-17,
+  "maximum_incoming_eke_difference_m2_s2": 6.096260649068874e-13,
+  "maximum_pre_isoneutral_tracer_differences": {
+    "temperature": 1.585941100668009e-11,
+    "salinity": 5.9543481256696396e-12
+  },
+  "global_finite_isoneutral_enthalpy_change_j": -6248099320885445.0,
+  "original_global_finite_isoneutral_enthalpy_change_j": -6247992098998721.0,
+  "global_finite_enthalpy_closure_defect_j": 397.09296468808316,
+  "host_seconds": 0.5413686279935064,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-check-v1-specification.json",
+    "sha256": "fee447977e6ee4b9e2e47f8594861155ec8dcdcee87302507358d3ea22926629"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_linked_check_v1.py",
+    "sha256": "98cc6f128b2167be31c64d458b066b86a3db522b9940323961ab7977fb20eab7"
+  }
+}

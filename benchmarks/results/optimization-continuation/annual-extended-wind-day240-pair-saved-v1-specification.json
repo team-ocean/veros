@@ -1,0 +1,29 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct original \u00b13e-6 wind group comparisons through day 240, including temporal covariance.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day240_pair_saved_v1.py",
+    "sha256": "e2d23752746427384ee1a51bd9c7bcfec6369e2423591f02457f82dd51b9a850"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day240_pair_saved_v1_guard.py",
+    "sha256": "b541f38b210bc08ae15271d93f3aae252fa5a3c6fb336f92e0f4f2bd38c397ff"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day240-pair-v1.json",
+    "sha256": "7c6b66527e607686687c76484715e0d16d853c5c1f5adbc97232c2e6d64b7053"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day240-pair-v1-specification.json",
+    "sha256": "a63f722d67d62ada33c428e3ec77d4e94cc9421acb2324d0dcbe392af07d937f"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Independent float64 triangular solve after longdouble subtraction; eight groups at one original scale, not the full annual gate."
+}

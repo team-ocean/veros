@@ -1,0 +1,34 @@
+{
+  "status": "prepared_unrun",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_v2.py",
+    "sha256": "ba377670afe54870d097698d10fa0258f4824caf3c525faaccacad8f0bebfc55"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_v2_guard.py",
+    "sha256": "68f6571ab059e488bd0c1b22b8eae136284808d73fd3930fbf963721debe8750"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-specification.json",
+    "sha256": "358d353afc2160490323095305786122155bfc7d6cd2c8fa0ac5267270b42f20"
+  },
+  "preserved_v1": {
+    "producer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic.py",
+      "sha256": "d0d9ce47c7f23cf22ae11cd668c2e09934644fb15a3e6ab152c280ff9a58efa8"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_guard.py",
+      "sha256": "4f947ddb8cc00aed3934723441112ec518f30fa2bbc6a9c200db561401d76fe9"
+    },
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-specification.json",
+      "sha256": "4132f457286682e8ed95d11b6c434004ebb88554c0dd6a61ea660622cb78e310"
+    },
+    "status": "Frozen and unrun; preserved unchanged."
+  },
+  "static_validation": "AST parsing passes. Removing exactly the two new resource-check call sites (six response invocations plus one final invocation) and restoring versioned paths yields byte-identical V1 producer source.",
+  "numerical_criteria_unchanged": true,
+  "budget_unchanged": true,
+  "new_model_steps_executed": 0
+}

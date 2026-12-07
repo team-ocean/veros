@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_tke_eke_support_verification.py",
+    "sha256": "96e9e4913a851f78a9a501051c524776e90e37e7bb1065b97c8849c89076f761"
+  },
+  "native_wet_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-wet-energy-corrected-verification.json",
+    "sha256": "d40af14d82d5d253c8e8443951d29a337144cdbb285c7cb1d7a6604eeb4a9b8e"
+  },
+  "public_setups": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-public-turbulence-verification.json",
+    "sha256": "7f627a5bdc9ee28b48780f6b73c80802fed21d228405890114051ccc4a524e6f"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-turbulence-policy-verification.json",
+    "sha256": "19db2e3792508213b1df02a6199ed03870960c122029d74e6305767e7776b82f"
+  },
+  "global_primal_probe": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-turbulence-probe.json",
+    "sha256": "2a2845e82b4daab5772659441a20924e44eafed7ee4a40a29a0466fc21cead7d"
+  },
+  "reused_coupled_derivatives": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-partial-coupled-corrected-verification.json",
+      "sha256": "251b5258d8b397ed08b8b9c4f6cdb3f5f21f997f583307291cf3785db213fbe4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-turbulence-settings-verification.json",
+      "sha256": "6ed12a675baaa625a823213b390268d3acc3e524b9650a8cddf25cb9e7de32a5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-wet-energy-corrected-verification.json",
+      "sha256": "d40af14d82d5d253c8e8443951d29a337144cdbb285c7cb1d7a6604eeb4a9b8e"
+    }
+  ],
+  "reuse": "All native physical sources and binary extensions match across the guard change. The only production edit removes TKE/EKE from the unsupported tuple. Archived test ASTs match after replacing their former rejection expectation by a positive compatibility call and removing unused pytest imports. Public combined setup matches every initialized variable, setting, and two-step forward field of the allocated preflight, retaining its finite-difference and checkpoint evidence.",
+  "verified": {
+    "newly_wet_coupled_cases": 2,
+    "fresh_public_cases": 4,
+    "policy_and_inventory_tests": 48,
+    "global_default_preparation_steps": 12,
+    "global_default_response_steps": 1
+  },
+  "partial_cell_tke_eke_support": true,
+  "supported_configuration": "Serial JAX with surface pressure and the variable-coefficient scipy_jax solver. TKE-only, EKE-only, and combined configurations, occupied-W source/diffusion/advection, stratification quadrature, energy/history and lagged-work remapping, new-wet pooling and discrete forward realizations have their scoped verification records.",
+  "removed_guards": [
+    "enable_eke",
+    "enable_tke"
+  ],
+  "remaining_unsupported_physics": [
+    "enable_streamfunction",
+    "enable_idemix",
+    "enable_TEM_friction",
+    "enable_biharmonic_friction",
+    "enable_biharmonic_mixing"
+  ],
+  "global_scope": "Stock 90x40x15 default geometry physics and neutral policy run 13 native days without numerical failure; measured CFL values are below one. No global geometry derivative, independent reference, optimization or full-horizon acceptance is inferred.",
+  "missing_global_geometry_interfaces": [
+    "grid_reference_error",
+    "wet_geometry_channel",
+    "rebuild_wet_forcing"
+  ],
+  "geometry_matrix_cases_cleared": 0,
+  "complete_geometry_milestone": false,
+  "remaining": [
+    "Setup-specific channel and forcing definitions",
+    "Independent response-specific grid_reference_error provider and common-measure policy",
+    "All five complete geometry matrix programs with original derivative, reference and realization gates"
+  ],
+  "retained_harness_error": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-wet-energy-verification-guard.json",
+    "sha256": "ce087ebb432d66d2adf99c9b348d5c52c8cd70d3f2e0f8c0d0635be660ad5905"
+  },
+  "new_ocean_operator_calls": 0
+}

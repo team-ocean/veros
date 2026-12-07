@@ -1,0 +1,495 @@
+{
+  "status": "reconciled",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal_campaign_oct28_29_v2_reconciliation.py",
+    "sha256": "8f1865d9081ec06c70a1ed526ac8689235ff0a4b7ba7194f6043bac622a2b56c"
+  },
+  "initial_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-29-reconciliation-initial-attempt.json",
+    "sha256": "b644c33acfeb5a8eb79e3067f859170e5a588b0d90d7ade31b56444a82eaf18f"
+  },
+  "previous_campaign": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct27-v2-reconciliation.json",
+    "sha256": "651d7408ed6cf425e12986412bc5f2dd4218641854fe80c5fc7ce14cdba4707c"
+  },
+  "prior_index_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/prior-veros-experiment-evidence.json",
+    "sha256": "24eaae8d331101102850d1de52ac250031ce8d0c61d8b0639a734e43f08c1404"
+  },
+  "prior_paper_references_verified": 171,
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-verification.json",
+      "sha256": "dd57a6dfdf35dec52dfc04e4a9788a09dc08463258d70a4b2f77157bc94e1402",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-verification.json",
+      "sha256": "719d33d1f2c280320e35e6971136e8466f37723ac93f0cc0c12deda8c676a3d0",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-verification.json",
+      "sha256": "75806b8d01c17bda85536c7afcf2204cdf0a295f7a3cd7bdcb58b3308b7879b7",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-verification.json",
+      "sha256": "4099665df22503d3c71a1391987e696b83db687115347bd7153cd7bf1262e99b",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-mid-verification.json",
+      "sha256": "640403462272647cbac86f87473a2b067238fd2006025b6692ee5da493270642",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-verification.json",
+      "sha256": "4a0929bf24fbde785aabb7fe9dc49741af40f0d64d1d00dc475397317534c84f",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/result.json",
+      "sha256": "cdbfe196cddde4030f697a90a1b21755de968f914ae77b3ecf108e7ffb110d59",
+      "report_status": "reconstructed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-salt-advection-verification.json",
+      "sha256": "05ac34206824b6cab68fc83cab3d8a51727f4ee4b66c71db4ca0b7089ed550ac",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu/result.json",
+      "sha256": "9198583ffca3be18b2247be9db944903939c75a9c49f8827c818076dbc6b6f12",
+      "report_status": "measured"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+      "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578",
+      "report_status": "passed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+      "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71",
+      "report_status": "verified_completed_slice"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-corner-v1-verification.json",
+      "sha256": "94b0d20b178d1221040c9125d514e5a2f6ddf8fafa5083e4b37630a251fc216a",
+      "report_status": "verified"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-timescales-v1.json",
+      "sha256": "7f17b3450fd576a58f1f247e7fbbac89abb38d85f08141a51237ca91cf29181f",
+      "report_status": "diagnosed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis.json",
+      "sha256": "660827dd5113242271392751d045c44630e24c04616521d70614bb9f6461558c",
+      "report_status": "verified"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-terminal-force-partition-v2.json",
+      "sha256": "993fe6ac2568314a5b488680760c1a9e34c1ead83cee2deff6834b2a7055f63c",
+      "report_status": "verified"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-activity-diagnosis-v2.json",
+      "sha256": "40871db6bcd56949a0ddcb82e77e474401d737450419842026e2fc9f652f64e9",
+      "report_status": "measured"
+    }
+  ],
+  "original_inventory_counts": {
+    "all_checks_passed": 18,
+    "checks_failed": 12,
+    "incomplete": 1,
+    "unverified_configuration": 4
+  },
+  "draft_classification_counts": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "original_matrix_outcomes_unchanged": true,
+  "ledger_commitments": 44,
+  "workers": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-cpu-guard.json",
+        "sha256": "368fc2553bfd551a01b791fad987413c9bb8bf1070e048695c5970de05d346f6"
+      },
+      "budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 2500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1055.21484375,
+        "seconds": 13.646964261075482
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-v2-cpu-guard.json",
+        "sha256": "ea9ba370ee63feaae4f61069e977aedae16c42ebd127f3e8d75b3f32ae872f70"
+      },
+      "budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 2500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1099.51953125,
+        "seconds": 12.646955666015856
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu-guard.json",
+        "sha256": "c5e32b98dbf8886b6a5262bab0eecbac3c97b2c34d6a35562aa0cc72c720d0be"
+      },
+      "budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1573.1640625,
+        "seconds": 146.4846113830572
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-gpu-guard.json",
+        "sha256": "d385e1b72749d0d978f164df5e2f463b515d02bd2a04b0550831d6ab1ffff261"
+      },
+      "budget": {
+        "timeout_seconds": 480,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1432.2265625,
+        "seconds": 153.1872706930153
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-gpu-guard.json",
+        "sha256": "65323dd37beee3f39323e0e747bcdd0d581660212e9c9806d0962b68301d541d"
+      },
+      "budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1362.390625,
+        "seconds": 48.59379715309478
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-mid-gpu-guard.json",
+        "sha256": "d91b86e48756f20d3c6a5a2913d5eb6aae1bb2cd0666b29a27fcbc8104e172c0"
+      },
+      "budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1367.0390625,
+        "seconds": 69.15666026400868
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu-guard.json",
+        "sha256": "932d2674e4ead7f9795f6520a37ad2700551e418b289069a78830ae6a08b4b65"
+      },
+      "budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1638.4296875,
+        "seconds": 55.89602870203089
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-gpu-guard.json",
+        "sha256": "410d74b45f2e4b0954401dbc9e4445f0cd7d2514acb526baa118a9e9f8301945"
+      },
+      "budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1367.26953125,
+        "seconds": 54.62253705598414
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction-guard.json",
+        "sha256": "cbdad0ee3d959d1c42707bebc99b7e378319c642491d1b97e952d68e810150f7"
+      },
+      "budget": {
+        "timeout_seconds": 45,
+        "process_memory_mib": 1200,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 817.12109375,
+        "seconds": 1.4659449310274795
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-salt-advection-gpu-guard.json",
+        "sha256": "cb36e6d2ec96b5582a8cfd41b928fbf393b2a2e35dacf45a0ee2bf71a02b8ec5"
+      },
+      "budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1589.609375,
+        "seconds": 144.17906377406325
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu-guard.json",
+        "sha256": "b960c093207877e75b0489a64aadc804c4ca5e0048c78701c718244c3e0b5b90"
+      },
+      "budget": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 800,
+        "reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 173.9296875,
+        "seconds": 2.3076143469661474
+      },
+      "guard_status": "passed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu-guard.json",
+        "sha256": "6feded98a0d38e70acb5b8da6627cce7602af67968b8a183af009f4f198706ea"
+      },
+      "budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1034.87109375,
+        "seconds": 31.10883452394046
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu-guard.json",
+        "sha256": "b3e3f7e7b1cb51ec49960f3d0151d22e062eb4ad0a4da99a50c0bee155d198aa"
+      },
+      "budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 2000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1352.078125,
+        "seconds": 22.67600810294971
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification-guard.json",
+        "sha256": "edc7cee47f96d09d9c5aba3762277f0de322e8a79de3ed6110d8347799502b47"
+      },
+      "budget": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 800,
+        "reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 83.24609375,
+        "seconds": 1.0033840880496427
+      },
+      "guard_status": "passed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-corner-v1-cpu-guard.json",
+        "sha256": "54c6ede6efb999a2e90391d3f53bfc9d0b30e9f9b6af42c0ab638f09f716a17b"
+      },
+      "budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 949.77734375,
+        "seconds": 6.621908102068119
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-corner-timescales-v1-guard.json",
+        "sha256": "5f28acd2d0fa1873590b17606ba52c9edc0cf3c1677ba5e23ffc58c524937705"
+      },
+      "budget": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 800,
+        "reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 80.4140625,
+        "seconds": 0.6021776989800856
+      },
+      "guard_status": "passed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis-guard.json",
+        "sha256": "1bbfc1f8d2fc268aa6742cce34bf8dc8bdf69b34a8114c4c8e2763670de53fae"
+      },
+      "budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 768,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 49.65625,
+        "seconds": 0.4039957949426025
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-terminal-force-partition-v2-guard.json",
+        "sha256": "5592a6a871517ac577035cab7c712e69ab748601a322ec2aa9edcb73f003ec80"
+      },
+      "budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 768,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 52.25,
+        "seconds": 0.602577600046061
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-activity-diagnosis-guard.json",
+        "sha256": "c03ef1b2d59d3c77ea4821c28f2ddff1f1eaa29324fd63da925a25e0c3b5bda0"
+      },
+      "budget": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 400,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1.61328125,
+        "seconds": 0.20152603602036834
+      },
+      "guard_status": "error",
+      "returncode": 1
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-activity-diagnosis-v2-guard.json",
+        "sha256": "56338cc7c1d94eb533c29f9dcb784ac9da89fcd0cef034907a5fa10fb53eda4d"
+      },
+      "budget": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 400,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 53.0546875,
+        "seconds": 0.6035215880256146
+      },
+      "guard_status": "guard_completed",
+      "returncode": 0
+    }
+  ],
+  "new_guarded_worker_seconds": 766.0113817653619,
+  "maximum_sampled_worker_RSS_mib": 1638.4296875,
+  "cost_scope": "Only these additional terminal guards, including failed source/driver admissions. Excludes previous audits, historical80.05h, unguarded saved-array analysis and agent reasoning. Neither GPU-hours nor total project elapsed time. Later queued studies need a new slice.",
+  "documents": [
+    {
+      "observed_path": "/home/dion/codes/veros/doc/design/optimization-implementation-plan.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__design__optimization-implementation-plan.md",
+        "sha256": "20756ccbaefbc9e74f140673e66bec44dd34be6fbf19e938a36317676f6fc175"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/design/optimization-completion-gates.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__design__optimization-completion-gates.md",
+        "sha256": "3dd085950ca791fb06825f11259c5fe54ab730343ba3cafb722c34ed54a78caf"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/design/optimization-goal-ledger.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__design__optimization-goal-ledger.md",
+        "sha256": "751f9b78cd2abd0c544cd5ea61295b95613e91f19b4647137a28ee6a6739a11f"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/design/optimization-capabilities.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__design__optimization-capabilities.md",
+        "sha256": "8b1bf6379ab7f0cd13f37c3004aa90f7deac8f534fafed3c6a7a8f03d9111c81"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/design/optimization-handoff.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__design__optimization-handoff.md",
+        "sha256": "44db23dab46bf10372806a8885c9a8036911790b7a61ba5b8d200b7bdcc55c04"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/design/neutral-tke-formulation-decision.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__design__neutral-tke-formulation-decision.md",
+        "sha256": "72fb7b817aa3c1d11b99f2c2622114fe8709e526c3181e178dba5bc13447f460"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/design/optimization-continuation.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__design__optimization-continuation.md",
+        "sha256": "cbf562c7dc212e24939cf56f0790eb1ab6b375e2f89f2ba62f640bfa810c451d"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/paper/veros-experiments.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__paper__veros-experiments.md",
+        "sha256": "9a0789eb86ac773c051d86687ee593cb3b7c1974d91ca83762d44f6b704baa2d"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/paper/differentiable-ocean.md",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__paper__differentiable-ocean.md",
+        "sha256": "81662216c7579de65bf2bf73e921c75e1182c61542e681cac4ffd7933796e401"
+      }
+    },
+    {
+      "observed_path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+      "archive": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct28-archives/doc__paper__veros-experiment-evidence.json",
+        "sha256": "1aee5a6d1287a682b3d3237e0ac1a10f2cfc11ce40a950b5ad328a81006410fd"
+      }
+    }
+  ],
+  "goal_complete": false,
+  "decision": "Continue unresolved numerical and physical gates. Successful narrow prerequisites and completed negative hypotheses do not complete the implementation/research plan."
+}

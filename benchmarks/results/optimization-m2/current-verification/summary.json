@@ -1,0 +1,32 @@
+{
+  "setup": "adjusted_basin",
+  "physics": "fixed",
+  "results": [
+    {
+      "case": "sensitivity_equilibrium",
+      "path": "benchmarks/results/optimization-m2/current-verification/sensitivity_equilibrium.json",
+      "status": "resource_stop",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 14400.0,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1987.1640625,
+        "seconds": 1837.5563663649955
+      }
+    },
+    {
+      "case": "sensitivity_seasonal",
+      "path": "benchmarks/results/optimization-m2/current-verification/sensitivity_seasonal.json",
+      "status": "resource_stop",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 14400.0,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1612.73828125,
+        "seconds": 52.42294620300527
+      }
+    }
+  ]
+}

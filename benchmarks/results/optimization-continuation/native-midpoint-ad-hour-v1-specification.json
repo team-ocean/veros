@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "question": "Do exact native256step midpoint-hour tangent/checkpoint-adjoint sensitivities match original-scale finite differences through shear and stratification feedback?",
+  "hypothesis": "Verified local products compose correctly through the hour. Alternative: checkpoint/control/observer or accumulated native derivative error breaks full-response agreement.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_hour_v1.py",
+    "sha256": "7dbf0d89242034847cc0b830d0c07e425b54f332d6172ae06d7e48dde8efe273"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v2.py",
+    "sha256": "5f71da55f6bf7ae24ae1a050301fb0edf7ee5654694dfb0b505149a86fdbbc5b"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_rule_v1.py",
+    "sha256": "954185825fb70d4f766654d78bdacdaced990f4dde4e84e9b1c72bd03e7b9cc0"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_saved_v1.py",
+    "sha256": "2cbc275c14db95922db5f434d98ef005ed84e880e45f54f8b543aab1df600540"
+  },
+  "column_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_saved_v1.py",
+    "sha256": "c7bf525751fb351403a039a6aebb3706ab8a940507980ac5d5b5d14f880e3d6f"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "response_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_preflight_v1.py",
+    "sha256": "4fb03b5f8fc202568aff11da3ee936e37c80c27b96e42c3ae4b45664aeee358a"
+  },
+  "control_family_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_preflight_saved_v1.py",
+    "sha256": "1f9462dc2749223e79db9d083659e966c88100a93c9d856b33bf84e0073adf85"
+  },
+  "preflight_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-preflight-saved-v1.json",
+    "sha256": "09a5c08385dd79372d05e6d3e55d3ad96022a7f13b0fbf6e26517ae750124473"
+  },
+  "physics_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-saved-v1.json",
+    "sha256": "89c074052d52e53f397fbc563b6c596b598c8d590dd46bc53d59f6f46d31add4"
+  },
+  "original_checkpoint_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-saved-v1.json",
+    "sha256": "a6400a00f8565ca407d81cb00e31441ab13e61ba51812d8db21e0cbcf2fa720a"
+  },
+  "original_criteria": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-preflight-v1-specification.json",
+    "sha256": "fd8bf0337eff1d25d2f9b1d22c31cbe9f461bf96d5f782b6a33fb2b704a7117b"
+  },
+  "dt_seconds": 14.0625,
+  "steps": 256,
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "PE_recovery_bound_J": 464.8836089478129,
+  "checkpoint_counts": {
+    "1": {
+      "forward_steps": 1,
+      "recomputed_steps": 1,
+      "reverse_steps": 1
+    },
+    "256": {
+      "forward_steps": 256,
+      "recomputed_steps": 636,
+      "reverse_steps": 256
+    }
+  },
+  "reverse_compiler_options": {
+    "xla_backend_optimization_level": 0
+  },
+  "controls": [
+    "log initial TKE",
+    "log centered initial temperature stratification",
+    "log initial zonal shear"
+  ],
+  "features": {
+    "total": 92,
+    "groups": [
+      {
+        "name": "temperature",
+        "start": 0,
+        "stop": 16
+      },
+      {
+        "name": "salt_minus35",
+        "start": 16,
+        "stop": 32
+      },
+      {
+        "name": "TKE_over1e-6",
+        "start": 32,
+        "stop": 48
+      },
+      {
+        "name": "tracer_coefficient_over_incoming_nominal",
+        "start": 48,
+        "stop": 60
+      },
+      {
+        "name": "zonal_velocity",
+        "start": 60,
+        "stop": 76
+      },
+      {
+        "name": "meridional_velocity",
+        "start": 76,
+        "stop": 92
+      }
+    ]
+  },
+  "physics": "Exactly the already verified homogeneous uncapped positive-bank midpoint native policy. No parameter/timestep/model changes. Full145field carry, binomial16RAM schedule. Existing scoped reverse compiler setting retained and independently validated.",
+  "response": "Exact one-hour discrete native map,92physical terminal features. Three full-state directions, complete-carry checkpoint VJP contractions, every intermediate observer product and12ordinary FDtrajectories. Retain initial-energy/stratification semantics and incoming nominal normalization; add shear/U/Vfrom verified preflight.",
+  "unchanged_criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "FD_steps": [
+      0.001,
+      0.0003
+    ],
+    "FD_group_atol": 1e-08,
+    "FD_group_rtol": 0.002,
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "bank_relative_roundoff_eps": 500,
+    "root_residual": 1e-10
+  },
+  "independent_checks": "Raw canonical/checkpoint endpoint145field replay; reconstruct all256observer derivatives from saved full-state tangents, complete-carry adjoint contractions and authoritative schedule counts; native LD dense/source/matrix-exponential audit for all3072ordinary FDpairs; both original FDscales and36feature-group decisions. Derived PE/source/heat sensitivities also compare with independently reconstructed trajectory allocations under original FDcriterion.",
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_canonical_steps": 256,
+    "maximum_timestep_JVP_products": 768,
+    "maximum_ordinary_FD_steps": 3072,
+    "maximum_ordinary_FD_responses": 12,
+    "maximum_checkpoint_sweeps": 2,
+    "maximum_control_JVP_products": 3,
+    "maximum_terminal_JVP_products": 3,
+    "maximum_control_VJP_products": 2,
+    "maximum_snapshot_bytes": 268435456,
+    "maximum_timestep_or_product_evaluations": 5247,
+    "conservative_column_TS_pair_bound": 21491712
+  },
+  "cost_basis": "Prior two-control native coupled complete-hour ADbatch127.70s, snapshot82.86MB and guardpeak1937MiB. Current three-control midpoint preflight23.07s/1387.66MiB. Retain360s/3000MiBcap for3072FDsteps and third tangent; static timestep/product count5247includes reverse-primal recomputations.",
+  "stop_rule": "Stop/preserve first checkpoint firststep admission, canonical/product/nonfinite, physical, FD or resource failure. Do not drop a control, shorten horizon, change FD scales or relax acceptance to obtain a pass. Full-hour derivative success remains scoped to this discrete fixture; no optimizer/global/default adoption."
+}

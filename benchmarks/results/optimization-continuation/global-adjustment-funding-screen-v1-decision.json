@@ -1,0 +1,138 @@
+{
+  "status": "verified_frozen_global_funding_admission_screen",
+  "columns": {
+    "focal": {
+      "levels": [
+        12,
+        13,
+        14
+      ],
+      "wet_W_widths_m": [
+        110.0,
+        30.0,
+        35.0
+      ],
+      "input_Nsqr_s_minus_2": [
+        0.00022910382074007533,
+        0.0006571344045012339,
+        0.0006571344045012339
+      ],
+      "incoming_tke_m2_per_s2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "net_rhs_m2_per_s2": [
+        -1.0422144565901662e-05,
+        -2.713399024075701e-05,
+        -2.9358532336169814e-05
+      ],
+      "volume_conversion_debit_m2_per_s2": [
+        1.262371900544114e-05,
+        3.610331180932742e-05,
+        4.470611048981221e-05
+      ],
+      "other_sources_including_surface_m2_per_s2": [
+        2.2015744395394773e-06,
+        8.969321568570408e-06,
+        1.5347578153642393e-05
+      ],
+      "mechanical_surface_source_m2_per_s2": 9.25311289991198e-06,
+      "net_rhs_equivalent_J": -587136212886.6981,
+      "conversion_debit_equivalent_J": 793148040817.3878,
+      "minimum_funding_deficit_equivalent_J": 587136212886.6981,
+      "maximum_retained_conversion_fraction_same_matrix": 0.17469794187694682,
+      "minimum_tke_if_only_surface_rhs_is_floored_m2_per_s2": -2.6857397280355298e-05,
+      "minimum_tke_if_entire_conversion_debit_is_reassigned_m2_per_s2": 2.211068629404158e-06
+    },
+    "comparison": {
+      "levels": [
+        12,
+        13,
+        14
+      ],
+      "wet_W_widths_m": [
+        110.0,
+        30.0,
+        35.0
+      ],
+      "input_Nsqr_s_minus_2": [
+        3.8404401358397994e-05,
+        2.468075530056613e-05,
+        2.468075530056613e-05
+      ],
+      "incoming_tke_m2_per_s2": [
+        2.8441151298363805e-07,
+        1.638824788978451e-06,
+        4.814927170170953e-06
+      ],
+      "net_rhs_m2_per_s2": [
+        1.8542389251886427e-06,
+        8.886475013994365e-06,
+        2.617044383418463e-05
+      ],
+      "volume_conversion_debit_m2_per_s2": [
+        2.1159795814457783e-06,
+        1.3560879501445141e-06,
+        9.933759621400759e-07
+      ],
+      "other_sources_including_surface_m2_per_s2": [
+        3.685806993650783e-06,
+        8.603738175160428e-06,
+        2.2348892626153755e-05
+      ],
+      "mechanical_surface_source_m2_per_s2": 1.3573909617404789e-05,
+      "net_rhs_equivalent_J": 232785428333.26117,
+      "conversion_debit_equivalent_J": 51745481986.971245,
+      "minimum_funding_deficit_equivalent_J": 0.0,
+      "maximum_retained_conversion_fraction_same_matrix": 1.0,
+      "minimum_tke_if_only_surface_rhs_is_floored_m2_per_s2": 2.8462481782407144e-07,
+      "minimum_tke_if_entire_conversion_debit_is_reassigned_m2_per_s2": 6.090778581131917e-07
+    }
+  },
+  "focal_fixed_source_positivity_feasible": false,
+  "kernel_only_positive_diffusion_on_same_focal_rhs": {
+    "positive_part_activates": false,
+    "raw_interior_tke_m2_per_s2": [
+      -1.0422144565901662e-05,
+      -2.713399024075701e-05
+    ]
+  },
+  "candidate_transfer": [
+    {
+      "program": "ENG-1 paired shear",
+      "matching": "staggered friction work is explicit",
+      "gap": "requires positive turbulence and complete wet columns"
+    },
+    {
+      "program": "EOS5 fresh startup",
+      "matching": "actual nonlinear EOS, same two clocks, exactly zero incoming TKE",
+      "gap": "different captured source profile and 14 wet levels; no verification at this source deficit"
+    },
+    {
+      "program": "V5 finite background bank",
+      "matching": "exhausted turbulence and a separate background debit",
+      "gap": "linear EOS in the validated fixture; no background-work reservoir or recharge declared in this global map"
+    },
+    {
+      "program": "V4 transported turbulence bank",
+      "matching": "stable stratification and imported energy for a previously empty interface",
+      "gap": "validated linear EOS and within-column transport; no matching funded donor or nonlinear global application"
+    }
+  ],
+  "scope": "Frozen native implicit source ledger. Energy-equivalent values use occupied W-cell volumes and reference density. They are not an independent finite potential-energy budget. Retaining a fraction of a diagnosed debit is an algebraic witness, not a closure or a transfer of work.",
+  "original_root_accepted": false,
+  "global_policy_admitted": false,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-funding-screen-v1-specification.json",
+    "sha256": "0be90c6a1cf88e1f08ee437a85b84ff806d0e6e57a409cde5f524597274c46ca"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_funding_screen_v1.py",
+    "sha256": "2fbd4f4cfbec88bccbb6642ab6c9477f53ba28e5ea1f7df19fc65dec2beeee53"
+  },
+  "host_seconds": 0.07880346700039809
+}

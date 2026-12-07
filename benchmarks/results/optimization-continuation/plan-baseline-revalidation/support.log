@@ -1,0 +1,19 @@
+..F............................................................          [100%]
+=================================== FAILURES ===================================
+_ test_checklist_covers_missing_apis_and_hidden_physics_without_changing_failures _
+
+    def test_checklist_covers_missing_apis_and_hidden_physics_without_changing_failures():
+        results = [
+            dict(demo=name, status="smoke_failed", checks=[dict(name="scientific failure", passed=False)]) for name in CASES
+        ]
+        rows = checklist(results)
+        assert {row["case"] for row in rows} == set(CASES)
+        assert all(row["failed_checks"] == ["scientific failure"] for row in rows)
+        geometry = next(row for row in rows if row["case"] == "geometry_seasonal")
+>       assert "with_vertical_grid" in geometry["missing_capabilities"]
+E       AssertionError: assert 'with_vertical_grid' in {}
+
+test/ad_baseline_test.py:61: AssertionError
+=========================== short test summary info ============================
+FAILED test/ad_baseline_test.py::test_checklist_covers_missing_apis_and_hidden_physics_without_changing_failures
+1 failed, 62 passed in 25.72s

@@ -1,0 +1,223 @@
+{
+  "status": "reconstructed_passing_coverage",
+  "cases": [
+    {
+      "nodeid": "test/wet_geometry_test.py::test_opening_preserves_signed_histories_and_nonnegative_tracers",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wet_geometry_test.py::test_channel_rest_and_discrete_realization_match_independent_setup[False]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wet_geometry_test.py::test_channel_rest_and_discrete_realization_match_independent_setup[True]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wet_geometry_test.py::test_nonuniform_realization_keeps_selected_whole_layers_and_advances[0]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wet_geometry_test.py::test_nonuniform_realization_keeps_selected_whole_layers_and_advances[2]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wet_geometry_test.py::test_nonuniform_realization_keeps_selected_whole_layers_and_advances[15]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wet_geometry_test.py::test_opening_geometry_products_and_checkpoint_chain",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wet_geometry_test.py::test_new_wet_forcing_and_channel_declarations_require_repreparation",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_moving_levels_preserve_each_history_inventory_and_constant_fields",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_remap_jvp_vjp_and_finite_differences_at_coincident_interfaces",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_conservative_projection_between_different_vertical_level_counts",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_volume_change_retains_column_inventories_and_has_resolved_products",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_bathymetry_inventory_policy_trajectory_and_checkpoint_pullback",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_vertical_grid_operator_budgets_derivatives_rest_and_replay",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_positive_widths_with_negative_staggered_spacing_are_rejected[False]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_positive_widths_with_negative_staggered_spacing_are_rejected[True]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_vertical_restoring_targets_follow_physical_coordinates_and_hook_changes_require_reprepare",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_nonbinary_coincident_faces_preserve_constant_field_shape_derivative[False]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/remapping_test.py::test_nonbinary_coincident_faces_preserve_constant_field_shape_derivative[True]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[False-levels]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[False-bed]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[False-opening]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[False-removal]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[False]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[False-levels]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[False-bed]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[False-opening]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_identity_and_rebuilt_diffusivities[False]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_idemix_energy_remap_remains_guarded[False]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-levels]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-bed]",
+      "outcome": "passed",
+      "evidence": "ordered terminal progress"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-opening]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-removal]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[True]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-levels]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-bed]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-opening]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_energy_remap_identity_and_rebuilt_diffusivities[True]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    },
+    {
+      "nodeid": "test/wgrid_remapping_test.py::test_idemix_energy_remap_remains_guarded[True]",
+      "outcome": "passed",
+      "evidence": "incremental result and JUnit"
+    }
+  ],
+  "reported_prefix_passes": 31,
+  "clean_tail_passes": 8,
+  "collection": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-collection-v1.json",
+    "sha256": "afd33f097caeb5f02fda2c2e0de812a533d2f69a8001acacc3a72b2baedb7b24"
+  },
+  "original_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regressions-v1-guard.json",
+    "sha256": "fbab3190cc9651a6a7e00c84c83432c24afaf0f794bbfc878e97dea660169326"
+  },
+  "original_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regressions-v1-guard.log",
+    "sha256": "f4e8f0dcbe65877f5b96a002f94389d042a967540a9f9606f2e17f49cf4e3e90"
+  },
+  "tail_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-tail-v1/result.json",
+    "sha256": "1a8724555db5c79dcfe72ed327ec046581eccd0bfb546e5c3d439d6f1dde1064"
+  },
+  "tail_JUnit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-tail-v1/junit.xml",
+    "sha256": "a2a7d00ad64710a012ccce72700e93269f4dd76556b8907c1a16c9422088e059"
+  },
+  "scope": "First31passes reconstructed from pytestterminal dots in frozen collection order, followed by8cleanJUnitresults. This is combinedcoverage, not a clean completion of the original bounded batch. Its timeout remains preserved."
+}

@@ -1,0 +1,91 @@
+...........................FF.......F..................................  [100%]
+=================================== FAILURES ===================================
+_____ test_profile_products_on_an_understood_stable_recurrence[products0] ______
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x72cc00291350>
+products = ('checkpoint', 'tangent', 'finite_difference')
+
+    @pytest.mark.parametrize("products", [("checkpoint", "tangent", "finite_difference"), ("finite_difference",)])
+    def test_profile_products_on_an_understood_stable_recurrence(monkeypatch, products):
+        from collections import namedtuple
+        from types import SimpleNamespace
+        import jax
+        import jax.numpy as jnp
+        from veros import runtime_settings
+        from veros.integration import IntegrationState
+        from benchmarks.ad_demos.baseline import profile
+        from benchmarks.ad_demos import research_ocean
+    
+>       runtime_settings.mpi_comm = None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/ad_baseline_test.py:137: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = RuntimeSettings(num_proc=(1, 1), mpi_comm=None, hdf5_gzip_compression=True, loglevel='warning', force_overwrite=False,...sc_options='', linear_solver='scipy_jax', float_type='float64', log_all_processes=False, pyom_compatibility_mode=False)
+attr = 'mpi_comm', val = None
+
+    def __setattr__(self, attr, val):
+        if getattr(self, "__locked__", False):
+>           raise RuntimeError("Runtime settings cannot be modified after import of core modules")
+E           RuntimeError: Runtime settings cannot be modified after import of core modules
+
+veros/runtime.py:147: RuntimeError
+_____ test_profile_products_on_an_understood_stable_recurrence[products1] ______
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x72cca01eed50>
+products = ('finite_difference',)
+
+    @pytest.mark.parametrize("products", [("checkpoint", "tangent", "finite_difference"), ("finite_difference",)])
+    def test_profile_products_on_an_understood_stable_recurrence(monkeypatch, products):
+        from collections import namedtuple
+        from types import SimpleNamespace
+        import jax
+        import jax.numpy as jnp
+        from veros import runtime_settings
+        from veros.integration import IntegrationState
+        from benchmarks.ad_demos.baseline import profile
+        from benchmarks.ad_demos import research_ocean
+    
+>       runtime_settings.mpi_comm = None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/ad_baseline_test.py:137: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = RuntimeSettings(num_proc=(1, 1), mpi_comm=None, hdf5_gzip_compression=True, loglevel='warning', force_overwrite=False,...sc_options='', linear_solver='scipy_jax', float_type='float64', log_all_processes=False, pyom_compatibility_mode=False)
+attr = 'mpi_comm', val = None
+
+    def __setattr__(self, attr, val):
+        if getattr(self, "__locked__", False):
+>           raise RuntimeError("Runtime settings cannot be modified after import of core modules")
+E           RuntimeError: Runtime settings cannot be modified after import of core modules
+
+veros/runtime.py:147: RuntimeError
+____________ test_gradient_harness_rejects_consistent_but_wrong_ad _____________
+
+    def test_gradient_harness_rejects_consistent_but_wrong_ad():
+        jax = pytest.importorskip("jax")
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.common import gradient_checks
+    
+        @jax.custom_jvp
+        def objective(z):
+            return jnp.sum(z)
+    
+        @objective.defjvp
+        def wrong_derivative(primals, tangents):
+            return objective(primals[0]), 2 * jnp.sum(tangents[0])
+    
+        checks = Checks()
+        gradient_checks(objective, jnp.array([0.3, 0.2]), checks)
+        outcomes = {item["name"]: item["passed"] for item in checks.items}
+>       assert outcomes["forward/reverse directional derivative"]
+E       assert False
+
+test/ad_demo_test.py:99: AssertionError
+=========================== short test summary info ============================
+FAILED test/ad_baseline_test.py::test_profile_products_on_an_understood_stable_recurrence[products0]
+FAILED test/ad_baseline_test.py::test_profile_products_on_an_understood_stable_recurrence[products1]
+FAILED test/ad_demo_test.py::test_gradient_harness_rejects_consistent_but_wrong_ad
+3 failed, 68 passed in 444.08s (0:07:24)

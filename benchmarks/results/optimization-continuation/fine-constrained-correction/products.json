@@ -1,0 +1,144 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_constrained_correction.py",
+    "sha256": "a253cc11e5271acc832dcdf69639aa91ce9596df641bed6962f5b6e93640b8b7"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-constrained-correction/correction.npz",
+    "sha256": "d73785b89efcc274b8e9405d4704fdffc19862a61a3101721c5c83058ddda729"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 261,
+  "seconds": 16.566020389989717,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "saved_native_kinematic_residual": 3.3133316379504e-17,
+  "layout_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "preconditioner_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_projected_preconditioner.py",
+    "sha256": "0706d641954f5740b64e7446bc952e7df2b3d5b9c0961f7105d39761d3d3ff48"
+  },
+  "preconditioner_metrics": {
+    "interior_block_condition": 11534.120716527768,
+    "unmatched_block_condition": 2438.3078572761615,
+    "coupled_velocity_cells": 2280,
+    "unmatched_u_cells": 120,
+    "unmatched_v_cells": 152,
+    "sparse_unknowns": 5152,
+    "sparse_nonzeros": 42720,
+    "factor_nonzeros": 1351314,
+    "model": "staggered Coriolis, Rayleigh, free surface, diagnosed vertical velocity, tracer restoring and histories",
+    "projected_inverse_denominator_real": -2989.433608238148,
+    "projected_inverse_denominator_imag": -184.74129819889438
+  },
+  "one_direction_original_equation_residual": 0.9997803294525366,
+  "correction": {
+    "inner_info": 4,
+    "original_projected_equation_residual": 332.3526629854991,
+    "orthogonality": 7.195899793644686e-18,
+    "operator_calls": 128,
+    "iterations": [
+      {
+        "iteration": 1,
+        "seconds": 0.011359264011844061,
+        "operator_calls": 2,
+        "original_residual": 1.0
+      },
+      {
+        "iteration": 2,
+        "seconds": 0.6144876680045854,
+        "operator_calls": 34,
+        "original_residual": 471.1842260525925
+      },
+      {
+        "iteration": 3,
+        "seconds": 1.2198265199986054,
+        "operator_calls": 66,
+        "original_residual": 422.90127301872116
+      },
+      {
+        "iteration": 4,
+        "seconds": 1.8373770790058188,
+        "operator_calls": 98,
+        "original_residual": 345.0877136992338
+      }
+    ],
+    "seconds": 2.4438179889984895
+  },
+  "defect_fields": [
+    {
+      "name": "dHd",
+      "norm": 0.012835081006376124
+    },
+    {
+      "name": "temp",
+      "norm": 0.0005118759923958791
+    },
+    {
+      "name": "dtemp",
+      "norm": 0.00030821848655059676
+    },
+    {
+      "name": "salt",
+      "norm": 0.00013277136517694056
+    },
+    {
+      "name": "dsalt",
+      "norm": 7.97223434186718e-05
+    },
+    {
+      "name": "u",
+      "norm": 8.800361819349824e-05
+    },
+    {
+      "name": "v",
+      "norm": 8.81185697298834e-05
+    },
+    {
+      "name": "w",
+      "norm": 7.518724901261724e-06
+    },
+    {
+      "name": "du",
+      "norm": 8.315182512159913e-05
+    },
+    {
+      "name": "dv",
+      "norm": 0.00010122647306050095
+    },
+    {
+      "name": "psi",
+      "norm": 0.0001976177311022038
+    }
+  ],
+  "scope": "One projected original-equation Jacobi-Davidson correction with a new constrained inverse of the staggered Coriolis/drag/history/restoring/free-surface/vertical-continuity model, bounded to four outer LGMRES iterations. Every native product uses the revalidated frozen physical map. Passing one candidate would not certify dominant-spectrum coverage."
+}

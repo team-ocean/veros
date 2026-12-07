@@ -1,0 +1,55 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_historical_shear_interval_v1.py",
+    "sha256": "389beb5e53bed778519aadaae289b502b33d9383877304048cbd0e8ae82b07a8"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_piecewise_v1.py",
+      "sha256": "978691524ff40dbeacb92dff18ee0133837c23dc6653548d235e8f487affb2e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-public-decision-v1.json",
+    "sha256": "39d9b9bc39d8ada7d4e206f71dad0fb7c5f3f3ba7619d2ebd26b178d99af05e3"
+  },
+  "candidate_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-candidate-root-v1-cpu/result.json",
+    "sha256": "98bcbd9c85d54094d2762937d069a63aa1e025d27711544d194d9f08d3eed5c2"
+  },
+  "temporal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/result.json",
+    "sha256": "e6a4288da61820b630f778642c575bddb786fcef8cdce8fd23ea0916513fc5ae"
+  },
+  "question": "DoestheinitialPrandtl-clampagreementpersistatthesavedacceptedintervalendpoints?",
+  "hypothesis": "Clampsmaykeephistorical-shearandcurrent-viscositythermalratesequivalentthroughthesavedphysicalstep.",
+  "alternative": "AtleastonearchivedlaterstatehasunclampedPrandtloradifferentrate,soinitialagreementcannotjustifythehistorical-shearinterpretation.",
+  "physics": "Oneunchangedactual170E54S14-levelactivecolumn,currentcandidateacceptedinitialstate.N/source/backgroundfractionandallcapturedpowersheldfixed. ReconstructprecedingCNmidpointU/Vshearfromsavedvelocityandincrements;comparehistorical/native/currentphysicalviscosityRi.",
+  "criteria": "Original500epssourcelineage,independentlongdouble/80digitshearformula1e-11/1e-16.Resolvedrelative1e-13mixingnonidentityisadiagnostic,notanewphysicalacceptancethreshold.No pointagreementpromotionwithoutintervalevidence.",
+  "independent_checks": "Exactbinary80digitsfromprecedingCNincrementsversusindependentlongdoublevelocitymidpointdifferences,storedM,applied/meanviscosityandsourceownership.",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "accepted_segments": 3,
+    "endpoint_node_pairs": 56,
+    "new_roots": 0,
+    "new_trajectories": 0,
+    "new_AD": 0,
+    "new_native_calls": 0,
+    "new_pressure_integrals": 0
+  },
+  "stop_rule": "Firstsaved-interval/provenance/independentformulaprecision/resourcefailurestops. A resolvedlatermismatchadmitsonefixed-statehistorical-shearconditional. No point-agreementasintervalproof,nolonger/newtrajectoryorchangedcriterion/cap.",
+  "initial_interpretation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-historical-shear-interpretation-v1-cpu/result.json",
+    "sha256": "029f6589999fd723880c2bd0833b4cbf9b8b2a6227e4d0b924622937e25ec480"
+  },
+  "method": "Compareallfourarchivedenergy-pathendpoints(3segments),14nodeseach,retainingpreparedN,powers,backgroundfractionandactualfrictionhistory. Reusethe80digitprecedingshearandalllineagechecks;no repeatCN/sourceaudit."
+}

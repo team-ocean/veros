@@ -1,0 +1,43 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_cumulative_work_vjp_verification_v1.py",
+    "sha256": "7c8c1987b8a080d9c2200a481998b909805f160b226207466ab2d646c471445c"
+  },
+  "phases": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-work-vjp-phase1-v1-cpu/result.json",
+      "sha256": "ed6ece55273af1d4a2672e2a5a53a5bac16aa1c119fc1a7ea22077e56c13fae1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-work-vjp-phase2-v1-cpu/result.json",
+      "sha256": "0fa00c59dc9a7638cb92ea258425235bb2cf6d2142ed9e756854490bfc72e310"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-active-work-vjp-v1-cpu/result.json",
+      "sha256": "1e6d560806512926ba98edfcb225e06cd453ffe346c2d03f121424041037a7ab"
+    }
+  ],
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-finite-verification-v1-cpu/result.json",
+    "sha256": "d5e734075d5ab4b2d7f5ee0f13c8978aaef5538d1aa63b5b2de90e03f87df93d"
+  },
+  "jvp": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-jvp-v1-cpu/result.json",
+    "sha256": "deb894456a42e59d2a97fb7c3e860e21612e2631250c5719083f7e7d1a1169f6"
+  },
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "physical_work_value_J": 0.01
+  },
+  "question": "Do all three full-input reverse phases form an exact replay and cotangent chain for the changed-source original cumulative response?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Saved verification only. Original transpose and both original signed FD tolerances. No model rerun,criterion/source/control change or arbitrary-input claim."
+}

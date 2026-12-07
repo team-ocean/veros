@@ -1,0 +1,34 @@
+{
+  "status": "verified_local_followup",
+  "commitments": ["G4", "M5"],
+  "target_pr": "https://github.com/team-ocean/veros/pull/889",
+  "verified_public_head": "ef5d321de86ff15c9f0066d74704c1c8ef4fee34",
+  "head": "75f39caf12f9602305eba84814b3db62f05e8613",
+  "branch": "codex/component-local-wet-pooling-v2",
+  "patch": {
+    "path": "wet-component-pooling-pr889.patch",
+    "sha256": "0a804ca7800a9f081203d50914da31fa8fe2bfcff0af06ec7af9b6e0c7acac95"
+  },
+  "draft": "pr-component-local-wet-pooling-pr889.md",
+  "baseline": {
+    "guard": "wet-component-pooling-pr889-guard.json",
+    "log": "wet-component-pooling-pr889-guard.log",
+    "domain_cases_passed": 8,
+    "component_cases_failed": 9,
+    "failure": "Missing connected_components helper on the geometry PR base. The helper was introduced by the downstream adjusted response PR."
+  },
+  "fixed": {
+    "specification": "wet-component-pooling-pr889-v2-specification.json",
+    "guard": "wet-component-pooling-pr889-v2-guard.json",
+    "log": "wet-component-pooling-pr889-v2-guard.log",
+    "component_cases_passed": 9,
+    "only_change_from_first_candidate": "The downstream wet-face connected_components helper, with its source exactly equal to the published downstream code. The default path does not call it."
+  },
+  "restack": {
+    "head": "40c12053d4577a611e30cfa898573f9d807103e2",
+    "status": "Clean local rebase of the published #890 commits and both checkpoint follow-ups. The shared geometry helper is identical across the restack."
+  },
+  "total_guarded_seconds": 252.63,
+  "peak_process_tree_mib": 2953.85,
+  "publication": "local"
+}

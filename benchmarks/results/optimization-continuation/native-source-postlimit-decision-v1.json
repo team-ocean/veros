@@ -1,0 +1,120 @@
+{
+  "status": "first_postlimit_physical_prediction_and_complete_reverse_verified_refinement_open",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-decision-v1.json",
+    "sha256": "1101ad0edc0646297a3cd572604af87b756be94e5d02595a062c3085aa1b9f92"
+  },
+  "question": "Does the checked original circulation response remain energy-feasible and differentiable immediately after the first limiting background debit?",
+  "map": "Frozen V19instantaneous-viscosity source/probe7compensated continuity,original64x2x4flatlinearEOSfield and controls. Exactly one fourthHinterval,full horizon3.515625s. No ordinary or differentiated history reset.",
+  "physical_trajectories": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-finite-v1-cpu/result.json",
+    "sha256": "875a65b5d4331c7b8dd38b94b6b58cdc43fc059d4ce3d41dd5784d786c00e77a"
+  },
+  "staged_tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-jvp-v2-cpu/result.json",
+    "sha256": "f2db96812cf8afa8f2117f6d019ef3776a99254890b5d9f2da36c06832967784"
+  },
+  "saved_prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-saved-v1-cpu/result.json",
+    "sha256": "ef8884c2062c07beb7221fa00d9a4894e8931ebcda3d782c9de4adb73275597b"
+  },
+  "saved_complete_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-vjp-saved-v1-cpu/result.json",
+    "sha256": "382f2ea551d6c4e1f5f9e6492aa211d125a5a396c5a1d8b59261a525c39d109e"
+  },
+  "verified": {
+    "original_control_points": [
+      1.0,
+      0.999,
+      0.9997,
+      1.0003,
+      1.001
+    ],
+    "new_independent_physical_intervals": 5,
+    "strict_nonnegative_stores": true,
+    "minimum_remaining_background": 4.267480712091654e-39,
+    "background_energy_unit": "m2 s-2",
+    "minimum_funding_fraction": 5.49304335903573e-16,
+    "physical_FD_fields": 163,
+    "signed_radii": [
+      0.001,
+      0.0003
+    ],
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 1.9999703718852955,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9999839599378515,
+        "passed": true
+      }
+    ],
+    "gradient_J_per_control": 65238520.29969322,
+    "useful_point": {
+      "control": 1.001,
+      "epsilon": 0.001,
+      "sign": 1,
+      "actual_work_change_J": 65274.274919986725,
+      "predicted_change_J": 65238.52029969321,
+      "remainder_J": 35.75462029350828,
+      "prediction_error_fraction": 0.0005480599518391655,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-finite-v1-cpu/case-4-interval-4-report.json",
+        "sha256": "43de06cb1d4aac55790933790150ba53c463a2f58ea1a8f2a0c0881147dcfb01"
+      }
+    },
+    "complete_input_cotangents": 164,
+    "bitwise_replay_fields_per_phase": 176,
+    "exact_transferred_cotangent_fields": 164,
+    "cumulative_reverse_derivative_J": 65238520.299693085,
+    "forward_reverse_error_J_per_control": 1.3610406313091516e-07,
+    "checkpoint_steps": {
+      "forward": 4,
+      "recompute": 4,
+      "reverse": 4
+    },
+    "auxiliary_scalars_excluded_from_physical_work": true,
+    "independent_checks": "All original source/CN/root/moment/energy-background/tracer/momentum/pressure/continuity/free-surface/global-volume/work equations. Exact differentiated primal/164tangent carry,independent complex source/tracer/funding and local/global energy-bank directional identities. No old-map derivative acceptance reused."
+  },
+  "retained_precompute_failure": {
+    "result": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-jvp-v1-cpu/result.json",
+      "sha256": "fcfaf301595512f1153280a18763627c095f8426e094527ddd153548a49f24ca"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-jvp-v1-guard.json",
+      "sha256": "b20e2a2eae13e1ff184f3e5bdbfa852605a55be818cb7af0f1127a6d4d00750b"
+    },
+    "cause": "Wrong previous-result prerequisite key. Zero native/ADrequests and no setup or snapshots before failure. Corrected only that key in a new version after checking all prior-result schema accesses.",
+    "no_native_rerun": true
+  },
+  "cost": {
+    "recorded_utc": "2026-11-16T01:30:39.306934+00:00",
+    "activation_start_utc": "2026-11-16T01:11:35+00:00",
+    "active_minutes": 19.071782233333334,
+    "guarded_seconds": 422.31139533704845,
+    "work_stages": 9,
+    "scientific_questions": 2,
+    "peak_process_tree_MiB": 3281.3125,
+    "new_ordinary_steps": 5,
+    "new_model_JVP_steps": 1,
+    "seed_transfer_constructions": 1,
+    "new_full_input_reverse_requests": 4,
+    "new_independent_RK45_audits": 5,
+    "saved_verifications_native_calls": 0,
+    "prior_three_interval_states_and_products_reused": true
+  },
+  "scope": "Four-interval physical and original circulation derivative/finite/reverse evidence only. Three-interval time/spatial success remains separately scoped. Four-interval paired refinement remains open. Arbitrary near-zero-bank input derivative precision,normalizedRKerror diagnostic precision,continuum,inference,annual and adoption are not established. Original coarse spatial,old time,uncapped/adoption and long-term failures retained.",
+  "next_question": "Do original paired time/spatial budgets still pass at4Hafter bank depletion? Reuse both accepted64four-step physical trajectories. Only two additional half-steps per control are missing from accepted six-half-step prefixes,and one128fourth interval per control from accepted128three-step prefixes: six new ordinary intervals total. Preregister separate bounded batches with original physical audits and unchanged35.8576027387391Jeffect budget. No fifth coarse interval or additional grid doubling. If a refinement fails,stop extension and diagnose saved mechanism. If both pass,park this short-window extension and review ledger priorities before another horizon.",
+  "engineering": "No new production increment. Experimental source/funding and research-only drivers remain separate. Human-authored continuity26ea2512remains in PR887. Latest exact-headCI14success/twoJAXrunning,no merge.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan": "unchanged",
+    "scientific_criteria": "unchanged"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_matched_time_saved_v1.py",
+    "sha256": "30bfd784e2efd7af8b6d2cc5b0dede81a453c22b638bcb4d4541ba8db8da543d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-matched-time-v1-cpu/result.json",
+    "sha256": "926492e78331797cc3b79d0a939c8f22af398e7b5d23dbf558fbbc713f346673"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-matched-time-v1-guard.json",
+    "sha256": "90b7181eb57052117e6e512ecc5b36787dbc3884409f231aed3a580c67a2c0f4"
+  },
+  "reference_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_funded_reference_v1.py",
+    "sha256": "24b7fed148508af4f1825814de7b6410ad5deccf160ec48ae7d9629c3cf5e796"
+  },
+  "transport_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_screen_v1.py",
+    "sha256": "2f56185dd6b9b194a52c125e976474e4108b100af109c07841bc5dff1bede02c"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_continuation_saved_v1.py",
+    "sha256": "2deaec9241bfbcdb128e27245adbda9ba655ba30807ea5a10874aebc6194e868"
+  },
+  "observer_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v2.py",
+    "sha256": "994d37a01c64df7bd2fcdb4f94662b5bd62a1182ae00aac30706c3d670ea5dd2"
+  },
+  "budget": {
+    "maximum_new_native_steps": 0,
+    "maximum_AD_calls": 0,
+    "maximum_seconds": 30,
+    "maximum_memory_mib": 500
+  },
+  "criteria": "All original physical criteria and12fine pairs; exact same150fieldcoarse/fineinputs, original1percentnumericaland10percentusefulpredictionlimits. No threshold/radius changes. Negative screen remains verified negative science."
+}

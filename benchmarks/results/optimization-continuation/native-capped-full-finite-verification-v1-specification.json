@@ -1,0 +1,65 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_finite_verification_v1.py",
+    "sha256": "c08d9d8217737348913820c50b61b3a1b1a04fa0cc02d5e0f8a017f1a4040be0"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-v1-cpu/result.json",
+    "sha256": "b9f97042fe5500766278e2e31579f5d1015dfaee050c0d32a29d4922783037d3"
+  },
+  "baseline_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v6-cpu/result.json",
+    "sha256": "d02d39d9114a609f5ba28c47a9df321625fa6571f29880ec920144097427886c"
+  },
+  "baseline_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v5-cpu/result.json",
+    "sha256": "e90eb37142ea5f399c0b771dec80c17c5646c8235b6a50c847931ac46b68beca"
+  },
+  "native_JVP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-jvp-v2-cpu/result.json",
+    "sha256": "9d53c6eb2d8d83d50ba8d4265bf1845c9d5fafba8dc386bc3c4f16b2be596727"
+  },
+  "native_adjoint_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-work-vjp-saved-v1.json",
+    "sha256": "bcace53c8c118d7ea7929e8d7df93ce7d1d854e65c6085cc83ebd8fc207b89b2"
+  },
+  "physical_audits": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-saved-v1-0-cpu/result.json",
+      "sha256": "8675394ab6546e592b949fd4e5a7311cc2117b157d19ffc50425d9fbfa4d3b43"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-saved-v1-1-cpu/result.json",
+      "sha256": "03a273933cac779b69c9b2f1de9ee6c55a6f7c583a69f5f4b5d20bcac1145b01"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-saved-v1-2-cpu/result.json",
+      "sha256": "5b0a490fe8b88c6b7025f3ccbb1fd43bf4cc577b112d4050ca78d064bd38865c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-saved-v1-3-cpu/result.json",
+      "sha256": "43e90ad852ee9b339c5ef20eec4bd130dd619c1363153980e53670981f4522ed"
+    }
+  ],
+  "question": "Do the actualnativeoriginalsignedcirculationchanges agreewiththe completephysicaltangentandoriginalfinite prediction criteria?",
+  "hypothesis": "The verified localnativeadjoint/JVP remainsusefulat originalradii andall160physicalfloatingcarryfields agree.",
+  "alternative": "Nativefiniteinputs/unresolvedcurvatureorphysicsblocktheprediction despite locallycorrectgradients.",
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "observations": "160physicalfloatingcarryfieldsplus5non-errortracecolumns,andphysicalmixingwork. Allraw173fieldsremaincaptured; normalizedRKerror-estimatediagnosticFDprecisionisreportedbutnotpromotedasphysicalaccuracy. Originalstrictgenericprimalcomparisonfailurepreserved.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "stop_rule": "Stop first prerequisite/physical-FD/energy/Taylor/useful-predictionmiss. Originalradii/normbounds/thresholdsunchanged. No newnativecalls,renormalizedcontrol,discardedphysicalfieldorlongerhorizon."
+}

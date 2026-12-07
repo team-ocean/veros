@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_preflight_v1.py",
+    "sha256": "6a0098de83fce93bd2d0e96173455eaa550795a16dbd0bc0b23c05240431d61f"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "crossing_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v2.json",
+    "sha256": "504bb2ad88ee945be9a181c29d2c585b19636df0c53675c9147b55a5f029a283"
+  },
+  "question": "Does separately prescribed unmasked salinityrestoring remove the jointthermal saltjump while retaining sensibleheat bounds, and what global source change does it impose?",
+  "relative_heat_probe_scales": [
+    0.001,
+    0.0003
+  ],
+  "physics": "New researchboundary condition, same nativefreezingthreshold/climatologies/restoringtimescale, retained coolingcap, salinityreturned rawindependent of thermal gate. Explicit imposedclimatological source, not seaice/freshwater reservoir. Fixedzero researchheat/salt controls and no partialcells.",
+  "independent_checks": "80digit exact-energy oracle on14scalar cases; sensibleheat stock/sign bounds; shrinking cold heat-sign probes; quantify fullfrozen global heat/salt source differences.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "decision": "Pass admits only smallest actualcoupled product/reference test with existingannual controlfamily and original numericalcriteria. No originalannualcase promotion, sourceadoption, noise/prior or tolerance change."
+}

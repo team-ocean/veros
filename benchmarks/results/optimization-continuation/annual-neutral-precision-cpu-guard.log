@@ -1,0 +1,163 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_precision_probe.py",
+    "sha256": "adc0a880802edd2606f822855dfa2c56812e4896c01d6c86e01804734e5c5014"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-specification.json",
+    "sha256": "14f80ece3c5d7c1649b7f26767f266537257d7f6dc8b636d4315559fcf9291c8"
+  },
+  "partial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu/result.json",
+    "sha256": "4b0a63f180f4e47e65d81587ebbac8b72d71b08e2f26123dec5d7a431a6a2052"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu/neutral_input_observer.py",
+      "sha256": "c985a84f8842388b784596ef6e76f9c64b84becb432673d76fd1923483d2f991"
+    }
+  ],
+  "mantissa_bits": {
+    "double": 52,
+    "extended": 63
+  },
+  "frames": [
+    {
+      "relative_step": 1,
+      "input_iteration": 360,
+      "double_vs_extended_sign_differences": 0,
+      "relevant_sign_differences": 0,
+      "numpy_double_vs_reconstructed_JAX_sign_differences": 0,
+      "numpy_extended_vs_reconstructed_JAX_sign_differences": 0,
+      "maximum_absolute_horizontal_gradient_difference": 5.140100326404514e-20,
+      "maximum_absolute_vertical_gradient_difference": 5.104423828061755e-16,
+      "minimum_extended_stable_vertical": 1.0803028423923854e-11,
+      "maximum_absolute_coefficient_differences": {
+        "Ai_ez": 1.9839769496895739e-16,
+        "Ai_nz": 1.3183750186657964e-16,
+        "Ai_bx": 1.9839769496895739e-16,
+        "Ai_by": 1.3183750186657964e-16,
+        "K_11": 0.0,
+        "K_22": 0.0,
+        "K_33": 2.6672114596972257e-16
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/step-000.npz",
+        "sha256": "9803783c8d87ac9a69411706d38f1ef2712d079bfacdb80a74c2ddca8d3cbe8f"
+      }
+    },
+    {
+      "relative_step": 120,
+      "input_iteration": 479,
+      "double_vs_extended_sign_differences": 0,
+      "relevant_sign_differences": 0,
+      "numpy_double_vs_reconstructed_JAX_sign_differences": 0,
+      "numpy_extended_vs_reconstructed_JAX_sign_differences": 0,
+      "maximum_absolute_horizontal_gradient_difference": 3.6731782281029747e-20,
+      "maximum_absolute_vertical_gradient_difference": 7.275470915828197e-16,
+      "minimum_extended_stable_vertical": 7.337890577254566e-11,
+      "maximum_absolute_coefficient_differences": {
+        "Ai_ez": 1.6984990531962929e-16,
+        "Ai_nz": 9.144964745251452e-17,
+        "Ai_bx": 1.6984990531962929e-16,
+        "Ai_by": 9.144964745251452e-17,
+        "K_11": 0.0,
+        "K_22": 0.0,
+        "K_33": 2.7613612893669093e-16
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/step-119.npz",
+        "sha256": "6d9e343214426f4ce3d867d1372723c819bb08a0ed808c9864f92984880260cf"
+      }
+    },
+    {
+      "relative_step": 240,
+      "input_iteration": 599,
+      "double_vs_extended_sign_differences": 0,
+      "relevant_sign_differences": 0,
+      "numpy_double_vs_reconstructed_JAX_sign_differences": 0,
+      "numpy_extended_vs_reconstructed_JAX_sign_differences": 0,
+      "maximum_absolute_horizontal_gradient_difference": 2.699007620699274e-20,
+      "maximum_absolute_vertical_gradient_difference": 6.915922370377692e-16,
+      "minimum_extended_stable_vertical": 7.316294403286249e-10,
+      "maximum_absolute_coefficient_differences": {
+        "Ai_ez": 8.889210558366304e-16,
+        "Ai_nz": 3.61959810023322e-16,
+        "Ai_bx": 8.889210558366304e-16,
+        "Ai_by": 3.61959810023322e-16,
+        "K_11": 0.0,
+        "K_22": 0.0,
+        "K_33": 8.874696648815102e-16
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/step-239.npz",
+        "sha256": "3e89a8d7a689ed1fde1e4a26d6f89a86fd777cff04955b0b33735e545a60e31c"
+      }
+    },
+    {
+      "relative_step": 254,
+      "input_iteration": 613,
+      "double_vs_extended_sign_differences": 0,
+      "relevant_sign_differences": 0,
+      "numpy_double_vs_reconstructed_JAX_sign_differences": 0,
+      "numpy_extended_vs_reconstructed_JAX_sign_differences": 0,
+      "maximum_absolute_horizontal_gradient_difference": 3.053247718025108e-20,
+      "maximum_absolute_vertical_gradient_difference": 6.843348587456943e-16,
+      "minimum_extended_stable_vertical": 1.0623568709941082e-12,
+      "maximum_absolute_coefficient_differences": {
+        "Ai_ez": 1.674805953474814e-16,
+        "Ai_nz": 9.741212412647435e-17,
+        "Ai_bx": 1.674805953474814e-16,
+        "Ai_by": 9.741212412647435e-17,
+        "K_11": 0.0,
+        "K_22": 0.0,
+        "K_33": 2.4261585884028606e-16
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/step-253.npz",
+        "sha256": "683b710d8976000494f92b755c1ed3b172190124f0cc74fa71d7dbfe98954814"
+      }
+    },
+    {
+      "relative_step": 360,
+      "input_iteration": 719,
+      "double_vs_extended_sign_differences": 0,
+      "relevant_sign_differences": 0,
+      "numpy_double_vs_reconstructed_JAX_sign_differences": 0,
+      "numpy_extended_vs_reconstructed_JAX_sign_differences": 0,
+      "maximum_absolute_horizontal_gradient_difference": 3.307233525109515e-20,
+      "maximum_absolute_vertical_gradient_difference": 8.389082072242371e-16,
+      "minimum_extended_stable_vertical": 2.757580029332665e-09,
+      "maximum_absolute_coefficient_differences": {
+        "Ai_ez": 9.316157515429834e-16,
+        "Ai_nz": 3.0241328795222627e-16,
+        "Ai_bx": 9.316157515429834e-16,
+        "Ai_by": 3.0241328795222627e-16,
+        "K_11": 0.0,
+        "K_22": 0.0,
+        "K_33": 2.8360706541059226e-16
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/step-359.npz",
+        "sha256": "8eff03e11982d25dc7f60c6d234301515b651617154f788533f198642db59ec1"
+      }
+    }
+  ],
+  "new_ocean_steps": 0,
+  "AD_calls": 0,
+  "seconds": 3.395051811938174,
+  "decision": "Independent NumPy arithmetic compares neutral conditioning at selected archived baseline inputs only. Sign/coefficient differences are numerical diagnostics, not a resolved annual error bound, remedy, inference admission or physical-model adoption."
+}

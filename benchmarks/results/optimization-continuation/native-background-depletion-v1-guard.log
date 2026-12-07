@@ -1,0 +1,7 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+{"status": "failed", "stage": "level-4", "new_native_steps": 0, "reused_native_steps": 0, "seconds": 3.0439698130003308, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_v1.py\", line 84, in <module>\n    carry=restore(first['initial'],prepared.pack(model.state),first['schema']);settings=dict(model.state.settings.items())\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py\", line 75, in restore\n    variables.update({name: jnp.asarray(saved[name]) for name in schema[\"variables\"]})\n                            ^^^\nNameError: name 'jnp' is not defined. Did you mean: 'np'?\n"}

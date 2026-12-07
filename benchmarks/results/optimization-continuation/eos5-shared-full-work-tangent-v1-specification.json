@@ -1,0 +1,106 @@
+{
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "bilateral": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-bilateral-v1-cpu/result.json",
+    "sha256": "a90d0f6ef793697dd142019fcacd13a1bd4b7539b8cac161db704fde0e390141"
+  },
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "initial_stage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0-half-1-momentum/result.json",
+    "sha256": "efccb71f4e4fc503e3cf8269c154332d1c4aab93e140fb1a7e6eda961d71f925"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_linear_momentum_v1.py",
+      "sha256": "0a19c91b285392997811e4551c4fc12f6ef662521c9b5e58cded8dc2eec1f89c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_early_work_tangent_v1.py",
+      "sha256": "93c5d8cca0cf01645bf11036f9bd9759f358cc432d981955d5ea4328d89bf4bd"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_full_work_tangent.py",
+      "sha256": "e94730cc61bb250ec5b330eb9728d862307c97f71972c97731320ee99835bed0"
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-bilateral-predictor-decision-v1.json",
+    "sha256": "3390445e8f29efa9ac0ff73de7343aeae945cbb1cfe0a837f28c75c6afee3520"
+  },
+  "early_work": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-early-work-tangent-v1-cpu/result.json",
+    "sha256": "1702ba4f753ef9b2a1ee857eeec9ef8feb5bc3d6ad9c6c0408fc844d6ec9f1c6"
+  },
+  "midpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-midpoint-tangent-v1-cpu/result.json",
+    "sha256": "7054bad1277af76b7abae7ef43d96d1b01e8ece838b31eca81c3d767c0bc2288"
+  },
+  "full_momentum": {
+    "0.0": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-momentum/result.json",
+      "sha256": "b3c1ae8c8cb7934059c2ca887c4772f8d84e28191ced4c6d877651487a3233ad"
+    },
+    "0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-momentum/result.json",
+      "sha256": "8475ad4728c6fe4b512cea378f85cad9a39fe52307f4ed76c7aeb90899d0a501"
+    },
+    "-0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-full-corrected/result.json",
+      "sha256": "9c81f6c02cb0bfa317216e19ba4be0606c427e4416695eb432ff52fad1972d4b"
+    }
+  },
+  "causal_first_half": {
+    "0.0": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0-half-1-momentum/result.json",
+      "sha256": "efccb71f4e4fc503e3cf8269c154332d1c4aab93e140fb1a7e6eda961d71f925"
+    },
+    "0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-1-momentum/result.json",
+      "sha256": "3bec0478803d94566a7c48e644bcdc1dc479b1e7535a6b9e6b475e84d22a350e"
+    },
+    "-0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-1-momentum/result.json",
+      "sha256": "a3b2353942a3906be24a21c56af85497333dcf6497135d7de5c45f76e5888ce2"
+    }
+  },
+  "question": "Does the full momentum calculation transmit the verified midpoint variation to both work schedules?",
+  "physics": "Apply the arithmetic mean of archived initial viscosity and measured causal midpoint viscosity on both live columns for 900 seconds. Hold other columns and original face velocities fixed. Differentiate native vertical friction work; the later rate supplies exactly the remaining credit.",
+  "controls": "Linear product at beta=0 and the two already measured signed stages \u00b10.001. No new nonlinear trajectories.",
+  "criteria": "Original 1e-11 relative and 1e-16 absolute layer checks against 80-digit independent variation. Retained 0.01 J absolute work accuracy and original signed 1e-8 + 0.002 times norm. Exact nonnegative phase sources and exact wet geometry and allocation.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_group_products": 1,
+    "independent_wet_face_systems": 5,
+    "new_tracer_roots": 0,
+    "new_controls": 0
+  },
+  "stop_rule": "First miss stops before differentiation of the accepted tracer corrector. Passing supplies both verified phase-rate derivatives.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_full_work_tangent_v1.py",
+    "sha256": "002caefb7d913532fdcae80290bfd960619653e6e120eacc4c2d218f71c269f5"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-full-work-tangent-v1-sources.zip",
+    "sha256": "71af8bad59f9297a2909b372801962e066a2a23f4334e281add4e176064ae563"
+  }
+}

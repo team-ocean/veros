@@ -1,0 +1,197 @@
+{
+  "status": "running",
+  "stage": "independent native boundary balances",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "independently admitted replacement and conservative eddy transfer",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/velocity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/viscosity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/S",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_S",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure and other momentum terms are active",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "the measured opening TKE and native explicit transport are retained exactly",
+      "passed": true
+    },
+    {
+      "name": "independent embedded turbulent stock with corrected work and native explicit transport",
+      "passed": true
+    },
+    {
+      "name": "the embedded pair keeps positive turbulence and nonnegative eddies",
+      "passed": true
+    },
+    {
+      "name": "the host EKE state contains one paired debit",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "the measured opening TKE and native explicit transport are retained exactly",
+      "passed": true
+    },
+    {
+      "name": "independent embedded turbulent stock with corrected work and native explicit transport",
+      "passed": true
+    },
+    {
+      "name": "the embedded pair keeps positive turbulence and nonnegative eddies",
+      "passed": true
+    },
+    {
+      "name": "the host EKE state contains one paired debit",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 19.295816646015737,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "5b31f89675c334816c07024f3d990abfb0d975d6edb5bfd407a5cc4f660d8a6e"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "current": null,
+  "results": [
+    {
+      "case": "sensitivity_seasonal",
+      "status": "passed",
+      "path": "benchmarks/results/optimization-m2/current-verification/sensitivity_seasonal.json",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 5333.81640625,
+        "seconds": 1872.2965425809962
+      }
+    },
+    {
+      "case": "estimation_seasonal",
+      "status": "passed",
+      "path": "benchmarks/results/optimization-m2/current-verification/estimation_seasonal.json",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 5586.0390625,
+        "seconds": 1969.187233470002
+      }
+    }
+  ]
+}

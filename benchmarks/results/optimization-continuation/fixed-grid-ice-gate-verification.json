@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_ice_gate_verification.py",
+    "sha256": "b8cc09d0b8f3f10765269b76a70a18cb2402de2aaa39285051119af5cf9974d2"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-ice-gate-probe-gpu/result.json",
+      "sha256": "6c95fed17860972ca73f4e34501155c7dd1292e6021a02d089bd60a1a20706ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-ice-gate-probe-gpu-guard.json",
+      "sha256": "494d48fef90bfd25b9500c0fbb5cdb08fc3f387f59d4beb8e543009a1272c11f"
+    }
+  ],
+  "samples": [
+    {
+      "coordinate": 0.05,
+      "active_ice_cell_steps": 235,
+      "changed_ice_cell_steps": 0,
+      "reconstructed_heat_flux_relative_error": 9.41027393183761e-16,
+      "reconstructed_salt_flux_relative_error": 3.8866585218218275e-16
+    },
+    {
+      "coordinate": 0.051000000000000004,
+      "active_ice_cell_steps": 235,
+      "changed_ice_cell_steps": 0,
+      "reconstructed_heat_flux_relative_error": 8.939827787153032e-16,
+      "reconstructed_salt_flux_relative_error": 3.8866666150632376e-16
+    },
+    {
+      "coordinate": 0.049,
+      "active_ice_cell_steps": 235,
+      "changed_ice_cell_steps": 0,
+      "reconstructed_heat_flux_relative_error": 9.410202820759634e-16,
+      "reconstructed_salt_flux_relative_error": 3.8866504335589744e-16
+    }
+  ],
+  "ice_switching_excluded_for_tested_pair": true,
+  "conditional_model_executed": false,
+  "physical_change_adopted": false,
+  "original_grid_admission_passes": false,
+  "resource_budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1287.7109375,
+    "seconds": 22.771468208986335
+  },
+  "seconds": 0.09466180391609669,
+  "new_ocean_steps": 0,
+  "scope": "Independent NumPy forcing-law reconstruction confirms identical full-domain masks over all thirty steps for alpha=0.05 and alpha +/-0.001. All replayed profiles are bitwise identical to the failed admission. Ice switching cannot explain that tested finite-difference failure. No conclusion about other scales or ice configurations, no frozen-mask experiment and no grid fitting follows."
+}

@@ -1,0 +1,379 @@
+{
+  "version": "funding-hybrid-v1",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_hybrid_v1.py",
+    "sha256": "61a3eb77f5a9b5c3f8860b54bd47631cd9c8dadf8a1de721ec4e3ccc63a6bcfb"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+    "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-implicit-primal-saved-v1.json",
+    "sha256": "898e799b9ab346ab1b7c0ae185c2b96b13f47da9285f6f5c1b11c827a9036f7f"
+  },
+  "limiter_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-saved-v2.json",
+    "sha256": "4298ed60d3b89d936456fd2d5901086c97048176a45a57da6ba1c2ccf7d1e7d5"
+  },
+  "physical_normalization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-v1-cpu/fixed-reference-normalization.npz",
+    "sha256": "552b56d0b03a9d5e764f05e8a363d12d763e65509bf846cf08bccbd8074a981c"
+  },
+  "control_family_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_preflight_saved_v1.py",
+    "sha256": "1f9462dc2749223e79db9d083659e966c88100a93c9d856b33bf84e0073adf85"
+  },
+  "question": "Does replacing only the first coarse interval with its fine two-step carry remove the physical mixing-effect discrepancy?",
+  "hypothesis": "Initial background-expenditure timing dominates the later funding response error.",
+  "alternative": "Later physical integration contributes materially even with the fine initial interval.",
+  "dt_seconds": 14.0625,
+  "background_reference": 1e-08,
+  "control_columns": [
+    "normalized_background_bank_0",
+    "normalized_background_bank_1",
+    "normalized_background_bank_2"
+  ],
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "feature_groups": [
+    [
+      "temperature",
+      0,
+      16
+    ],
+    [
+      "salinity",
+      16,
+      32
+    ],
+    [
+      "physical_TKE",
+      32,
+      48
+    ],
+    [
+      "total_diffusivity",
+      48,
+      60
+    ],
+    [
+      "u",
+      60,
+      76
+    ],
+    [
+      "v",
+      76,
+      92
+    ],
+    [
+      "shear_source",
+      92,
+      108
+    ],
+    [
+      "total_work",
+      108,
+      124
+    ],
+    [
+      "heat",
+      124,
+      140
+    ],
+    [
+      "physical_import",
+      140,
+      156
+    ],
+    [
+      "background_remaining",
+      156,
+      172
+    ],
+    [
+      "background_diffusivity",
+      172,
+      184
+    ],
+    [
+      "background_work",
+      184,
+      200
+    ],
+    [
+      "background_factor",
+      200,
+      204
+    ],
+    [
+      "boundary_PE_flux",
+      204,
+      208
+    ]
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "normalization": "Existing fixed positive physical E/coefficient references, fixed positive background amplitude1e-8and absolute prescribed boundary PE flux. No incoming empty-interface division.",
+  "independent_validation": "Independent150field controls and208features, denseCN/spectral physical-bank audit extended only to declared mixedpatterns/zero-workbranch, fullcarrycheckpoint replay/cotangents and linearfundingpullback, all26ordinary physicalpairs and originalFDscales. Positivecanonical150fieldprimal and common-fund derivative replay unchanged.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 2000,
+    "available_reserve_mib": 1500,
+    "native_evaluations": 42,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 33554432,
+    "maximum_saved_bytes": 33554432,
+    "ordinary_physical_pairs": 42
+  },
+  "reverse": {
+    "schedule": "one-step binomial1RAM",
+    "compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "required_statistics": {
+      "forward_steps": 1,
+      "recomputed_steps": 1,
+      "reverse_steps": 1
+    }
+  },
+  "stop_rule": "Stop on source/runtime/full-carry/time mismatch or resources. Independent all42physical-pair audits required before causal interpretation. Original target and1percent criterion retained.",
+  "scope": "Full150field fine first-interval carries, then unchanged coarse physics/settings for21steps, same final physical time. Initialiteration2, finaliteration23. No history editing, adopted variable-step integrator, horizon extension or useful-point admission.",
+  "mixed_suboperator_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v2.json",
+    "sha256": "bc718778c29fddd72665d3ddd1c9d54c989266322a4e06ab520c3405ba0491c2"
+  },
+  "positive_control_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-v1-cpu/result.json",
+    "sha256": "c2de80058f0f7eeb537e90889b86316960001b9490a8eced9d516a2265a5e13d"
+  },
+  "cases": [
+    {
+      "label": "positive-control",
+      "point": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "directions": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "zero_interface": null,
+      "central": true
+    },
+    {
+      "label": "empty-interface-0",
+      "point": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "directions": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "zero_interface": 0,
+      "central": false
+    },
+    {
+      "label": "empty-interface-1",
+      "point": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "directions": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "zero_interface": 1,
+      "central": false
+    },
+    {
+      "label": "empty-interface-2",
+      "point": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "directions": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "zero_interface": 2,
+      "central": false
+    }
+  ],
+  "cost_basis": "Same ordinary kernel previously9.4s1093MiB.42new ordinary steps,60s2000MiB cap.",
+  "precision_probe": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-probe-v1-cpu/result.json",
+    "sha256": "3a465cde8ca05cf400888eb5895fe5d738e6ecdfecc212ddb1ecd1c557bce04e"
+  },
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+    "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+  },
+  "retained_V6_measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/result.json",
+    "sha256": "252a2f9b9e3463897b37e5567e5e1a78b8cbcf17b4a2021adedbc8846b74ab04"
+  },
+  "retained_V6_physical_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1.json",
+    "sha256": "3e999b09e4942a75f1cd0489adb88785d3a1022fde1af00ca268f3a9fc951be4"
+  },
+  "retained_V7_measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v2-cpu/result.json",
+    "sha256": "31ccbf72d0021e9dedd9b6f063b07d2af171560347b3e6821bf599e5987dfe69"
+  },
+  "retained_V7_physical_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v3.json",
+    "sha256": "ceefc98604fc07384ce4c7b1d86646cada736d706b5b583267593c0083bfcb1c"
+  },
+  "one_step_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/result.json",
+    "sha256": "3e08cd95b5bdd2b73382c78619f51aff195c0a0c53eb7de06b85842a273b2cc1"
+  },
+  "one_step_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v4.json",
+    "sha256": "154f401d5d06353fc8d708e8c7fdfe6a79e837ac519e703e52075d2a7e725080"
+  },
+  "expected_active_interface": 2,
+  "fine_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-cpu/result.json",
+    "sha256": "40baea4f1abb73b263206da23ade499eca696cf2dae56fc6e1bad6adb2ac50ba"
+  },
+  "fine_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-saved-v1.json",
+    "sha256": "5ffdd899311d618268bfc8c9bd639c9b27cc2d2a1910ac30a1ac00a3c667b521"
+  },
+  "budget_decomposition": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-budget-v1.json",
+    "sha256": "f1844f69de0d0bad1cff643f22f6dbef43333cfee094d3ebc97a88427b35fb49"
+  },
+  "coarse_history": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-v1-cpu/result.json",
+    "sha256": "800270abb4084315efb9036c4f6991e4b6c80bd641066b7e919d3f904fd73493"
+  },
+  "history_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-saved-v1.json",
+    "sha256": "17d65b81ba0ec4f55695d6801674406971746ed4608a91f0fb4715e91eac840d"
+  },
+  "target": "physical_work_J",
+  "funding_increment": 0.001,
+  "n_steps": 21,
+  "first_interval_seconds": 14.0625,
+  "horizon_seconds": 309.375,
+  "classification": "Let threshold=.01*verified coarse predicted743.103526J. Initial-interval timing dominates if hybrid effect is within threshold of full fine effect. Later integration dominates if within threshold of full coarse effect. Otherwise classify mixed; retain signed terms and do not force attribution."
+}

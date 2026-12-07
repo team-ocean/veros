@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/provenance_verification.py", line 13, in <module>
+    provenance = collect(dict(setup="forward_gradient_test", device="cpu"), source_directory=path.parent / "sources")
+  File "/home/dion/codes/veros/benchmarks/ad_demos/provenance.py", line 135, in collect
+    for path in sorted((package / "core/special").glob("*.so"))
+                        ~~~~~~~~^~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'str' and 'str'

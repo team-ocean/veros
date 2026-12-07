@@ -1,0 +1,288 @@
+{
+  "status": "failed",
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition.py",
+    "sha256": "394ef82b33b1383131ca253bb242297f58ef87820d973f4c7ef13f928858c384"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-density-operator-partition-specification-v1.json",
+    "sha256": "a98fd3e42e942011f3bf5cba58a84fdcdff0a6009413fe291a7dd223855ef9e0"
+  },
+  "checks": [
+    {
+      "name": "smooth common vertical widths",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common vertical tops",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common physical face area",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth initial exact density/operator partition",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common vertical widths",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common vertical tops",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common physical face area",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth preceding_terminal_input exact density/operator partition",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common vertical widths",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common vertical tops",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common physical face area",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth last_terminal_input exact density/operator partition",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth AB density/operator partition",
+      "passed": true,
+      "maximum_absolute_difference": 8.271806125530277e-25
+    },
+    {
+      "name": "smooth full prior hydrostatic difference replay",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth vertical_shear prior hydrostatic difference replay",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "families": [
+    {
+      "family": "smooth",
+      "records": [
+        {
+          "record": "initial",
+          "coarse_source": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h2-initial.npz",
+            "sha256": "d38e942c7c65818a1d74bf94ac73ac0dd8eb70f6d655c437b3275e9f378c92e9"
+          },
+          "fine_source": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h4-initial.npz",
+            "sha256": "353ba45192d0d665738f7a415ba31ec452b399ef27f6f1dd431ebc00632d4670"
+          },
+          "source_slots": [
+            1,
+            1
+          ],
+          "relative_density_inventory_restriction_error": 0.0,
+          "projections": [
+            {
+              "mode": "full",
+              "total_weighted_RMS_m_s2": 9.636152816770881e-08,
+              "components": [
+                {
+                  "component": "represented_density_state",
+                  "weighted_RMS_m_s2": 9.894975978396379e-23,
+                  "signed_projection_fraction": -6.484213148019441e-16
+                },
+                {
+                  "component": "same_restricted_field_operator",
+                  "weighted_RMS_m_s2": 9.636152816770887e-08,
+                  "signed_projection_fraction": 1.0000000000000007
+                }
+              ]
+            },
+            {
+              "mode": "vertical_shear",
+              "total_weighted_RMS_m_s2": 4.78087062835691e-08,
+              "components": [
+                {
+                  "component": "represented_density_state",
+                  "weighted_RMS_m_s2": 9.346143680537365e-23,
+                  "signed_projection_fraction": -1.4447071781968636e-15
+                },
+                {
+                  "component": "same_restricted_field_operator",
+                  "weighted_RMS_m_s2": 4.780870628356917e-08,
+                  "signed_projection_fraction": 1.0000000000000016
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "record": "preceding_terminal_input",
+          "coarse_source": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h2-endpoint.npz",
+            "sha256": "db8cb94dab43a3af8927d7bdfec21f675f7c74a4052a639ae82e56c11402a9cb"
+          },
+          "fine_source": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h4-endpoint.npz",
+            "sha256": "bee3736853b7e04ab6ad116ea8b66ad9ef4295aab81c37d74d4d9b6095d9abf9"
+          },
+          "source_slots": [
+            2,
+            2
+          ],
+          "relative_density_inventory_restriction_error": 0.0,
+          "projections": [
+            {
+              "mode": "full",
+              "total_weighted_RMS_m_s2": 2.4918764525987332e-06,
+              "components": [
+                {
+                  "component": "represented_density_state",
+                  "weighted_RMS_m_s2": 1.2414536578343793e-07,
+                  "signed_projection_fraction": -0.02818422173593224
+                },
+                {
+                  "component": "same_restricted_field_operator",
+                  "weighted_RMS_m_s2": 2.5641523472321006e-06,
+                  "signed_projection_fraction": 1.0281842217359323
+                }
+              ]
+            },
+            {
+              "mode": "vertical_shear",
+              "total_weighted_RMS_m_s2": 1.7908937158747473e-06,
+              "components": [
+                {
+                  "component": "represented_density_state",
+                  "weighted_RMS_m_s2": 3.497590664674609e-08,
+                  "signed_projection_fraction": 0.009678223337294099
+                },
+                {
+                  "component": "same_restricted_field_operator",
+                  "weighted_RMS_m_s2": 1.7738212081122754e-06,
+                  "signed_projection_fraction": 0.9903217766627059
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "record": "last_terminal_input",
+          "coarse_source": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h2-endpoint.npz",
+            "sha256": "db8cb94dab43a3af8927d7bdfec21f675f7c74a4052a639ae82e56c11402a9cb"
+          },
+          "fine_source": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h4-endpoint.npz",
+            "sha256": "bee3736853b7e04ab6ad116ea8b66ad9ef4295aab81c37d74d4d9b6095d9abf9"
+          },
+          "source_slots": [
+            0,
+            0
+          ],
+          "relative_density_inventory_restriction_error": 0.0,
+          "projections": [
+            {
+              "mode": "full",
+              "total_weighted_RMS_m_s2": 2.501931575469985e-06,
+              "components": [
+                {
+                  "component": "represented_density_state",
+                  "weighted_RMS_m_s2": 1.1748815742951756e-07,
+                  "signed_projection_fraction": -0.02612153198784999
+                },
+                {
+                  "component": "same_restricted_field_operator",
+                  "weighted_RMS_m_s2": 2.5691416810562074e-06,
+                  "signed_projection_fraction": 1.02612153198785
+                }
+              ]
+            },
+            {
+              "mode": "vertical_shear",
+              "total_weighted_RMS_m_s2": 1.796150500625868e-06,
+              "components": [
+                {
+                  "component": "represented_density_state",
+                  "weighted_RMS_m_s2": 3.435570898694852e-08,
+                  "signed_projection_fraction": 0.009873158286250473
+                },
+                {
+                  "component": "same_restricted_field_operator",
+                  "weighted_RMS_m_s2": 1.778660233346948e-06,
+                  "signed_projection_fraction": 0.9901268417137495
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "AB_terminal_hydrostatic_partition": [
+        {
+          "mode": "full",
+          "total_weighted_RMS_m_s2": 2.5079663176666946e-06,
+          "components": [
+            {
+              "component": "represented_density_state",
+              "weighted_RMS_m_s2": 1.1350511649988246e-07,
+              "signed_projection_fraction": -0.02488959514554666
+            },
+            {
+              "component": "same_restricted_field_operator",
+              "weighted_RMS_m_s2": 2.572136144268934e-06,
+              "signed_projection_fraction": 1.0248895951455466
+            }
+          ]
+        },
+        {
+          "mode": "vertical_shear",
+          "total_weighted_RMS_m_s2": 1.7993047274741597e-06,
+          "components": [
+            {
+              "component": "represented_density_state",
+              "weighted_RMS_m_s2": 3.399557205421827e-08,
+              "signed_projection_fraction": 0.009989702163516115
+            },
+            {
+              "component": "same_restricted_field_operator",
+              "weighted_RMS_m_s2": 1.781563899955241e-06,
+              "signed_projection_fraction": 0.9900102978364839
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "original_failures_retained": true,
+  "original_smooth_transport_gate_passes": false,
+  "seconds": 0.1418305980041623,
+  "error": "KeyError: 'sharp_report'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_density_operator_partition.py\", line 93, in main\n    original = json.loads(checked(spec[family + \"_report\"]).read_text())\n                                  ~~~~^^^^^^^^^^^^^^^^^^^^\nKeyError: 'sharp_report'\n"
+}

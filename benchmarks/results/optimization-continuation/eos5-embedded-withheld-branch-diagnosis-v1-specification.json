@@ -1,0 +1,42 @@
+{
+  "question": "Is the withheld failure a true fixed-pressure density inversion or an overly conservative cutoff in the length rule?",
+  "method": "Recompute the measured prevertical pressure-density contrasts in high precision. Independently reconstruct native choice-2 limiting and validate it against the retained original limiter. Screen its activity at both original scales with the measured tracers held fixed.",
+  "criteria": "Native archived length reconstruction within the existing 500-epsilon roundoff envelope. Diagnose the sign and the native limiter without modifying the original stable/free-length admission.",
+  "budget": {
+    "timeout_seconds": 25,
+    "native_steps": 0,
+    "products": 0
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_withheld_branch_diagnosis_v1.py",
+    "sha256": "8c2a963bb3766c3160a147647ee2a216f9eda7bd3343c1b495121162f5a305c3"
+  },
+  "opening_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-withheld-native-opening-v1-cpu/result.json",
+    "sha256": "05009d85d6b2b3e58f6ba1df06eafb34cfcaa2e1834dad20dcf59b32789419b6"
+  },
+  "equation_of_state": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "reference_arithmetic": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+    "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+  },
+  "native_turbulence": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/tke.py",
+    "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+  },
+  "settings": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "controls": [
+    "0",
+    "-0.001",
+    "0.001",
+    "-0.0003",
+    "0.0003"
+  ]
+}

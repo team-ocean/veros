@@ -1,0 +1,20 @@
+{
+  "extends": "published-reverse-v1-specification.json",
+  "extends_sha256": "f68166938545848d0cfbb84287c2ccdb16f454855f1eba661a38fd51b2c75001",
+  "initial_timeout": "published-reverse-v1-default-guard.json",
+  "initial_timeout_sha256": "a114f2b66ac6c7346a83a7bcbf1c1492e9d04705feefbfb8c2bc3f8136f7573e",
+  "cost_basis": "The first candidate reached reverse setup at 62.79 s and stopped at 150.52 guarded seconds. The archived default response took 197.79 s. The retry avoids recompiling the ordinary forward map and reports the preparation, ordinary and reverse stages separately.",
+  "method_change": "Use the same checkpoint-driver forward executable to obtain the ordinary state and to replay it. Verify one forward signature and bitwise values across all replayed carry variables. Use process-tree and allocator measurements in place of a second XLA memory-analysis compile. Save the independent dense results and ordinary hashes before reverse.",
+  "producer_sha256": "93f34240c6131a0ef94199576d90fbce9bb5b228c80246794e701313b80fd57d",
+  "budget": {
+    "timeout_seconds_per_run": 225,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "max_native_steps_per_worker": 3,
+    "max_reverse_calls_per_worker": 1,
+    "max_workers": 1
+  },
+  "stop": "One staged default worker. Stop on timeout, source mismatch or replay failure. If a completed sample fails, retain it and review a separately bounded opt0 follow-up only with current measured stage costs."
+}

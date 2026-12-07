@@ -1,0 +1,58 @@
+{
+  "question": "Does the selected shared velocity face transfer a resolvable, independently predictable work response from western incoming TKE to the eastern column?",
+  "hypothesis": "The western TKE perturbation changes physical viscosity on a shared active interface. The resulting change in momentum work assigned east agrees with independent variational and finite checks.",
+  "alternative": "The viscosity floor, small response, or loss of signed Taylor scaling blocks useful cross-column predictions at this face. Retain the failure before running more coupled roots.",
+  "inputs": "Same exact archived initial pair, native applied midpoint stress calculation, nine shared interfaces and verified prior work. Change only western incoming positive TKE uniformly by exp(beta). Use the original signed perturbations \u00b10.001 and \u00b10.0003.",
+  "method": "Differentiate the shared native tridiagonal momentum solve and its assigned eastern work in one control direction. Compare to an independent high-precision state variation and to signed physical face solves. Freeze eastern water, all exterior sources, masks and the clock.",
+  "criteria": "Retain original 500 eps physical source check, 0.01 J independent work-derivative precision, centered difference 1e-8+0.002 norm, resolved Taylor order at least 1.8 and useful prediction error within 10%.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "original_scale_pairs": 2,
+    "physical_face_solves": 5,
+    "native_directional_products": 1,
+    "independent_high_precision_variations": 1,
+    "full_column_roots": 0
+  },
+  "stop_rule": "First source or derivative miss stops and determines the next analysis. A resolved pass admits the complete mixing-response check without adding intervals prematurely.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_work_response_v1.py",
+    "sha256": "90289448462b3086e95824142d6dfa3a6e7d80bd33494a3f87d40365d106ab80"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-two-interval-decision-v1.json",
+    "sha256": "b4f7e0eda63d73d961411fc305a241decac3f4e9cefdfe1591629b4dc9f90853"
+  },
+  "first_stage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v1-cpu/result.json",
+    "sha256": "4386763e8226e286e7dba99a5fcb2f4a4b33103ba7173f8be960355aa313d7f2"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "momentum_seconds": 900.0,
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    }
+  ],
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-response-v1-sources.zip",
+    "sha256": "691675ebd7019ec100917ce4537aab150c33f57160322d0cfe31461b79d904f0"
+  }
+}

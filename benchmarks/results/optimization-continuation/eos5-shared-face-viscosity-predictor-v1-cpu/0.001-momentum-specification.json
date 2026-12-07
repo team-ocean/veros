@@ -1,0 +1,78 @@
+{
+  "archive_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_viscosity_predictor_momentum_v1.py",
+    "sha256": "6f32f0dd5d13755dde28550287c0e729d7007b755bacd59cfd9c1b058f761a27"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-decision-v1.json",
+    "sha256": "23cae33cd5f52f6c118aa5519bddef718ba9c9420ca5ca658506abe683d89098"
+  },
+  "prior_handoff": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "question": "Can the physical loss at the shared wet velocity face be allocated once across both tracer cells including their boundary contributions?",
+  "physics": "Same native incoming viscosities and archived time levels. One implicit staggered momentum stage at the unchanged 900 s clock. Allocate the shared face once and book the other half of each exterior face to the outside of the patch.",
+  "criteria": "Original 500 eps face, column and global energy balances; stable positive physical domain in both tracer columns. No change in wetness or clock.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_friction_stage_calls": 1,
+    "new_full_steps": 0
+  },
+  "stop_rule": "First geometry, domain, lineage or credit miss stops. A pass supplies fixed physical sources to the two staged tracer and turbulence solves.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v1-sources.zip",
+    "sha256": "826005a606ed0bf7b957bba6c6d4065bd5584b7dffee6f026c72ce3b467798de"
+  },
+  "pair_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-decision-v1.json",
+    "sha256": "23cae33cd5f52f6c118aa5519bddef718ba9c9420ca5ca658506abe683d89098"
+  },
+  "out": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-momentum",
+  "dt_mom": 900.0,
+  "dt_tracer": 43200.0,
+  "beta": 0.001,
+  "predictor_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-1-momentum/result.json",
+    "sha256": "3bec0478803d94566a7c48e644bcdc1dc479b1e7535a6b9e6b475e84d22a350e"
+  },
+  "predictor_midpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-2-momentum/result.json",
+    "sha256": "fb9be02b3fe66eb5ceeea6a830ea84a47bebc4c811a7de89b52f9f7c08005f63"
+  }
+}

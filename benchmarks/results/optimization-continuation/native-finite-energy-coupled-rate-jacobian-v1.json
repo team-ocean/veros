@@ -1,0 +1,37 @@
+{
+  "status": "measured",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "root": [
+    0.03410180427399441,
+    0.03410179463710725,
+    0.02784400426192524
+  ],
+  "jacobian": [
+    [
+      0.9999993720188479,
+      3.7678873920792764e-07,
+      4.890290616593207e-13
+    ],
+    [
+      1.2559601570288537e-07,
+      0.9999996703094206,
+      2.884188517991753e-07
+    ],
+    [
+      4.3469226268075134e-14,
+      7.691179321717165e-08,
+      0.9999997383407117
+    ]
+  ],
+  "finite_difference_error": 3.2611703954712126e-12,
+  "singular_values": [
+    0.999999943428473,
+    0.9999996250725649,
+    0.999999212167969
+  ],
+  "local_fixed_point_infinity_norm": 1.0047703803162825e-06,
+  "decision": "The independently derived implicit-tracer Jacobian is finite and locally nonsingular at the saved root. This is local algebraic evidence only: it does not prove global uniqueness, validate native JAX products or adopt the experimental policy.",
+  "seconds": 0.02276817592792213
+}

@@ -1,0 +1,23 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_local_saved_v1.py",
+    "sha256": "2747ef6b4a34eb1cdfa597ced503f2c8d70d90bdce52189b92539579c8cccb01"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-v1.json",
+    "sha256": "7aece2fde7a4bf0299cb3c30f2e2c78ac08214d3a4ea06e3f210183c36d53363"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-v1-guard.json",
+    "sha256": "87bffc9be7ccce7d47af99a3974f4355ed7eb43287f42bc0372f729dd1db045a"
+  },
+  "question": "Does an independent90digit augmented propagator reproduce local coupled-reference curvature, and where does native response precision fail?",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "reference_root_replays": 11
+  },
+  "criteria": "Different exact-moment calculation:9component augmented matrix-vector exponential rather than4x4phi-series. Require all reference physical work values within1e-28J, coefficients/fraction within1e-40, derivative within1e-20J per normalized fund, localTaylor>=1.8. Native field/coefficient/assembly error decomposition only; original full37step native gate cannot be cleared by this reference."
+}

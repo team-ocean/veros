@@ -1,0 +1,48 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_clock_v1.py",
+    "sha256": "ef3be5d988a6b69fc24c1754b009c34ba797be8340713d95e786ba7cd61b9ec2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-clock-v1-specification.json",
+    "sha256": "05d847b99e04bbe1b3da66d1cb7806dd2e4c611fb68dbd0476d67396dd251d8a"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-hour-saved-v1.json",
+    "sha256": "1c17f480bd46f753dce8d057689fb7e57d2827f63c9817480f8a65cbbf942aec"
+  },
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "initial_bank_J": 327680000000000.0,
+  "current_minus_exact_frozen_J": {
+    "remaining_bank_J": -1101182377268.9326,
+    "mixing_work_J": -433807535151.7294,
+    "heat_J": 1534989912420.6619
+  },
+  "current_minus_exact_initial_bank_fraction": {
+    "remaining_bank_J": -0.0033605419228177873,
+    "mixing_work_J": -0.0013238755345206584,
+    "heat_J": 0.0046844174573384455
+  },
+  "maximum_relative_local_bank_difference": 0.0033746196277957517,
+  "actual_factor_one_column": [
+    0.9461635511563267,
+    0.946149448290784,
+    0.9343408687092788
+  ],
+  "exact_continuous_production_mean_factor_one_column": [
+    1.0043569669530765,
+    1.0044835687968523,
+    0.9812413672248308
+  ],
+  "continuous_mean_factor_above_incoming_nominal_count": 8,
+  "exact_energy_relative_residual": 1.5387097254034632e-20,
+  "scope": "Frozen actual shear source, incoming viscosity/dissipation and updated buoyancy from one saved native step. This independently isolates local source-placement error; it is not an alternative native trajectory or a global cause decomposition. The exact mean factor uses incoming-energy normalization and can exceed1under production; it must not be silently substituted into the original sink-only factor criterion.",
+  "decision": "Source-placement discrepancy is resolved. Before another hour or finer level, formulate and verify the exact constant-production mean-energy rule as a separately versioned scalar/column policy, preserving old failed gates. Full native momentum feedback and unchanged time-refinement gates remain required after any reformulation.",
+  "seconds": 0.02189163699222263
+}

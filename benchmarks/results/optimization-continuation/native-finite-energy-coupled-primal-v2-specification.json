@@ -1,0 +1,108 @@
+{
+  "status": "prepared_not_run",
+  "question": "Does a process-local coupled-rate policy reproduce the independently checked saved root and energy budgets in one actual unsheared native step?",
+  "hypothesis": "A 32-iteration coupled fixed point around the locally nonsingular saved root can match the original tracer solve and conserve finite W-bank energy while avoiding the old hourly allocation bias.",
+  "competing_explanation": "Native trace/solver compilation, initial parity, root convergence, physical budget, positivity or cost fails; preserve the failure and do not infer a supported policy.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_primal_v2.py",
+    "sha256": "a1a6477916df59e24af390168e3a98f9881f73794f684e9a36d3bb27aaf43938"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_primal_v2_guard.py",
+    "sha256": "5f172b52ffe2088de65a1fd61a55ea003874e80bffcf94f3bbf98a68b3c78a5c"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v2.py",
+    "sha256": "33d326184121bb2ec615c114d8e846a53830fdc9671d1d66836434fd93bde9ea"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    }
+  ],
+  "saved_root_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-verification-v1.json",
+    "sha256": "18bfa36893f30e2d0ce1d5bd1716910e56a9eeb4ea1091db0fe314af73e2da99"
+  },
+  "saved_jacobian_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-jacobian-saved-v1.json",
+    "sha256": "3540981442ca8b44270b49d17fa4d807e9e6e2a8a44c9da220f1a967785fed12"
+  },
+  "primal_reference_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+    "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+  },
+  "recorded_settings": [
+    "rho_0",
+    "grav",
+    "dt_mom",
+    "dt_tracer",
+    "eq_of_state_type",
+    "enable_partial_cells",
+    "enable_tke",
+    "enable_conserve_energy",
+    "c_eps",
+    "kappaH_min",
+    "enable_kappaH_profile",
+    "enable_Prandtl_tke",
+    "Prandtl_tke0"
+  ],
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 2000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3500,
+    "CPU_cores": 4,
+    "maximum_native_steps": 1,
+    "AD_calls": 0,
+    "maximum_column_TS_solve_pairs": 512
+  },
+  "method": "Process-local replacement of the native vertical tracer and TKE integration callbacks for the flat, stable, unsheared, linear-EOS 2\u00d72\u00d74 tile only. The coupled implicit root uses a fixed 32-step iteration and an implicit tangent solver; this primal stage performs no AD. Source and original 98-field input must match exactly.",
+  "criterion": "Every native endpoint field finite, original one-hour duration, positive W-bank and energy sinks, per-W bank residual <=500 binary64 eps, conserved heat/salt <=1e-12 relative, independently reconstructed PE work within the inherited original recovery bound, and all bank allocations within 1e-8 of initial bank from the independently verified saved candidate. Reconstruct the actual factor against the saved root at rtol 1e-8/atol 1e-11.",
+  "scope": "One native primal step only; no tracer-product, JAX derivative, time-refinement, active-boundary, shear, bank transport, nonlinear EOS, global policy or production support claim. Four saved root initializations do not prove global uniqueness.",
+  "stopping": "Stop at first source, initial state, compilation, native status, finite, root, physical, budget or resource failure; retain all diagnostics and original hourly-policy failures. Independent saved verification is required before any further candidate stage.",
+  "prior_attempt": {
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v1-specification.json",
+      "sha256": "92864361e1b5613933d1f93d62929fa7c45282eab71d2c20340768960d14368a"
+    },
+    "result": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v1-cpu/result.json",
+      "sha256": "4a0463d48fdc5e5f649f67474665fe3590d5a7b23f1532b475bd538ce0523731"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v1-cpu-guard.json",
+      "sha256": "e8f5da439d77662e9ac7e20a9a1621c2aafd8a9ebebea807a85afc851b1b716e"
+    }
+  },
+  "revision": "V1 stopped during tracing before any native step because an already interface-sized rate was sliced again. V2 removes that extra slice; no scientific criterion or physical scope changes."
+}

@@ -1,0 +1,23 @@
+{
+  "commitment": "G3 / M3",
+  "question": "Do the same-field advection terms that dominate the archived shear discrepancy also account for the original eastward, westward and paired transport metrics in the fixed-density diagnostic?",
+  "momentum_decision": {
+    "path": "passage-directional-advection-decision-v1.json",
+    "sha256": "0a1ee385b201f5c32741c1bc622445840dcdaf14c9b93adcc518a78c6ed55c93"
+  },
+  "density_verification": {
+    "path": "passage-prescribed-density-verification-v1.json",
+    "sha256": "3f943a2a773aeb00af5286d702f2c4e73c050327e6de9c3d220eb82af306a60e"
+  },
+  "producer_sha256": "92aed5a462a532b00da01186918653ec09c976b01abb47561841ec347acf0365",
+  "method": "Reproduce the original coarse and fine transports from the ending velocities and occupied face areas. Conservatively restrict the fine flux density and account separately for sign cancellation. Decompose the common-grid velocity difference into the exact depth-mean change and the archived shear budgets. Integrate each component against the transport derivatives along the straight segment between the two common-grid velocities. Reconstruct the original three differences and independently measure diagnostic coarse endpoint replacements with same-field shear, depth mean, and both together.",
+  "decision": "If same-field shear alone closes the three diagnostic transport errors within the unchanged 10% comparison scale, prioritize its physical-resolution interpretation. If the combined replacement is required, retain the separate role of depth-mean flow or storage. If neither suffices, use the exact additive transport attribution to identify omitted terms. The diagnostic substitutions do not clear a coupled gate or select a finer native grid.",
+  "scope": "Fixed externally prescribed density, 192-step endpoint and one coincident passage face. The transport attribution integrates a straight interpolation of velocities and uses information from both saved trajectories. It is an exact diagnostic partition, with no causal forecast, physical intervention, new model calls, or change to the original coupled spatial gate.",
+  "budget": {
+    "timeout_seconds": 45,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0
+  }
+}

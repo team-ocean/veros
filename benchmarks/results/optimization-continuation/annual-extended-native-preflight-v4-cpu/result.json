@@ -1,0 +1,5670 @@
+{
+  "status": "measured",
+  "model_calls": 5,
+  "AD_calls": 0,
+  "cases": [
+    {
+      "label": "binary64-baseline",
+      "source_label": "baseline",
+      "dtype": "float64",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/binary64-baseline-input.npz",
+        "sha256": "63ee99123205d80476a7f7c8117f73c63c32ff87c56a7db1b7c71b7000f626b6"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/binary64-baseline-endpoint.npz",
+        "sha256": "d0063170c0a6fdc2906bc63209747b5c161c0c474a50bef920dd688b92dee3e2"
+      },
+      "observations": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/binary64-baseline-observations.npz",
+        "sha256": "5fc17c4ec73cab6dbca92808cfae277bf7fe546219201cf44b4d844d6183c72f"
+      },
+      "setup_seconds": 0.7418509629787877,
+      "native_step_seconds": 0.6037341329501942,
+      "physical_inventory": {
+        "temp": {
+          "change": 81613374013576.86,
+          "surface": 81613374013121.3,
+          "retained_AB_advection": -0.0029571354389190674,
+          "residual": 455.56316831707954,
+          "recovery_bound": 1073605.3509009178
+        },
+        "salt": {
+          "change": 516257224678.7082,
+          "surface": 516257222954.177,
+          "retained_AB_advection": 0.04192968481220305,
+          "residual": 1724.489281512564,
+          "recovery_bound": 10237399.796035748
+        }
+      },
+      "absolute_time": 52704000.0,
+      "iteration": 610,
+      "timers": {
+        "diagnostics": 0.005032461020164192,
+        "main": 0.5899874550523236,
+        "forcing": 0.0007921450305730104,
+        "eke": 0.0007889800472185016,
+        "tke": 0.0010893400758504868,
+        "momentum": 0.12663927196990699,
+        "friction": 0.06118255609180778,
+        "pressure": 0.026533202966675162,
+        "thermodynamics": 0.45758456201292574,
+        "isoneutral": 0.2692870000610128,
+        "vmix": 0.02443867304828018,
+        "eq_of_state": 0.1298361560329795,
+        "idemix": 4.899920895695686e-07,
+        "boundary_exchange": 0.0030743710231035948,
+        "plugins": 1.9640428945422173e-06
+      },
+      "archived_endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/baseline.npz",
+        "sha256": "843bf5476d2cf9d7dca7638089b408b8dbd9be721485f223ec8af5428374aa8d"
+      },
+      "native_field_differences": [
+        {
+          "field": "tau",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taup1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taum1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "time",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "itt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cost",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cosu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tantr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "coriolis_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kbot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "ht",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hur",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hvr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "beta",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_u",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskT",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskU",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskV",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskW",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskZ",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "rho",
+          "maximum_difference": 1.6431300764452317e-13,
+          "norm": 2.6953109676991984e-12,
+          "relative_norm": 8.005816078861673e-16
+        },
+        {
+          "field": "prho",
+          "maximum_difference": 1.6475709685437323e-13,
+          "norm": 2.6898701274413333e-12,
+          "relative_norm": 4.9188470366029255e-15
+        },
+        {
+          "field": "int_drhodT",
+          "maximum_difference": 3.749960342247505e-09,
+          "norm": 5.264539065864854e-08,
+          "relative_norm": 7.968934259998272e-13
+        },
+        {
+          "field": "int_drhodS",
+          "maximum_difference": 4.0336090023629367e-10,
+          "norm": 5.274356895853308e-09,
+          "relative_norm": 6.6501265481490054e-15
+        },
+        {
+          "field": "Nsqr",
+          "maximum_difference": 1.7111759600431375e-17,
+          "norm": 2.4770402210173127e-16,
+          "relative_norm": 6.021354727206656e-15
+        },
+        {
+          "field": "Hd",
+          "maximum_difference": 1.964508555829525e-10,
+          "norm": 3.2725269296110033e-09,
+          "relative_norm": 5.425491485993717e-14
+        },
+        {
+          "field": "dHd",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "temp",
+          "maximum_difference": 1.1723955140041653e-13,
+          "norm": 1.0602421411952728e-12,
+          "relative_norm": 3.9242706215359977e-16
+        },
+        {
+          "field": "dtemp",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "salt",
+          "maximum_difference": 2.2026824808563106e-13,
+          "norm": 3.5858498517272222e-12,
+          "relative_norm": 3.453680851723993e-16
+        },
+        {
+          "field": "dsalt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dtemp_vmix",
+          "maximum_difference": 1.3569401640564887e-18,
+          "norm": 1.2152511652487812e-17,
+          "relative_norm": 1.1782267918511181e-12
+        },
+        {
+          "field": "dtemp_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dsalt_vmix",
+          "maximum_difference": 2.5494004263904832e-18,
+          "norm": 4.0076964472573325e-17,
+          "relative_norm": 2.0743899040472777e-11
+        },
+        {
+          "field": "dsalt_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dtemp_iso",
+          "maximum_difference": 8.232969995770912e-20,
+          "norm": 1.5851439539066443e-18,
+          "relative_norm": 4.488701709974962e-13
+        },
+        {
+          "field": "dsalt_iso",
+          "maximum_difference": 1.644947909735202e-19,
+          "norm": 7.934228105804947e-18,
+          "relative_norm": 1.3233147725246322e-11
+        },
+        {
+          "field": "forc_temp_surface",
+          "maximum_difference": 6.776263578034403e-21,
+          "norm": 4.8631092265722914e-20,
+          "relative_norm": 1.0148656535801042e-16
+        },
+        {
+          "field": "forc_salt_surface",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "u",
+          "maximum_difference": 5.321264262558856e-16,
+          "norm": 2.0925509666826777e-15,
+          "relative_norm": 2.7681945567394244e-16
+        },
+        {
+          "field": "v",
+          "maximum_difference": 6.036837696399289e-16,
+          "norm": 2.805123038646109e-15,
+          "relative_norm": 6.648849334188016e-16
+        },
+        {
+          "field": "w",
+          "maximum_difference": 3.551715026955688e-18,
+          "norm": 1.3896936278589248e-17,
+          "relative_norm": 1.0975398397031932e-14
+        },
+        {
+          "field": "du",
+          "maximum_difference": 3.2441361879839703e-19,
+          "norm": 7.252459396276732e-19,
+          "relative_norm": 1.960217203675733e-15
+        },
+        {
+          "field": "dv",
+          "maximum_difference": 2.5538043359717155e-19,
+          "norm": 5.340429972464995e-19,
+          "relative_norm": 4.944944698257087e-16
+        },
+        {
+          "field": "du_cor",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dv_cor",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "du_mix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dv_mix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "du_adv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dv_adv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "p_hydro",
+          "maximum_difference": 1.1368683772161603e-13,
+          "norm": 2.1494023760117387e-13,
+          "relative_norm": 6.2729548381619644e-18
+        },
+        {
+          "field": "kappaM",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kappaH",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "surface_taux",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "surface_tauy",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "forc_rho_surface",
+          "maximum_difference": 3.3610267347050637e-18,
+          "norm": 8.298551947970403e-18,
+          "relative_norm": 1.563625362124807e-15
+        },
+        {
+          "field": "psi",
+          "maximum_difference": 2.9802322387695312e-08,
+          "norm": 1.8797999192562425e-07,
+          "relative_norm": 3.203154802451043e-17
+        },
+        {
+          "field": "dpsi",
+          "maximum_difference": 5.5431215173484816e-12,
+          "norm": 2.944965694008275e-11,
+          "relative_norm": 1.820015150774852e-14
+        },
+        {
+          "field": "land_map",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dpsin",
+          "maximum_difference": 5.897504706808832e-13,
+          "norm": 7.235095082991772e-13,
+          "relative_norm": 6.84040844211914e-15
+        },
+        {
+          "field": "line_psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle_boundary_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_south_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_north_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_east_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_west_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_bot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_h",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_v",
+          "maximum_difference": 7.374308543465341e-18,
+          "norm": 5.873130865598721e-17,
+          "relative_norm": 4.791128723317461e-11
+        },
+        {
+          "field": "P_diss_nonlin",
+          "maximum_difference": 7.810432697193872e-18,
+          "norm": 4.725530684202163e-17,
+          "relative_norm": 5.079248518047643e-10
+        },
+        {
+          "field": "P_diss_iso",
+          "maximum_difference": 1.1739967638811984e-20,
+          "norm": 4.7081053477583103e-20,
+          "relative_norm": 6.951650001665106e-13
+        },
+        {
+          "field": "P_diss_skew",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_adv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_sources",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "u_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "v_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "w_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_11",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_22",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_33",
+          "maximum_difference": 7.762887554996212e-17,
+          "norm": 3.224142829462729e-16,
+          "relative_norm": 2.9908385419577743e-15
+        },
+        {
+          "field": "Ai_ez",
+          "maximum_difference": 3.4357658869422357e-18,
+          "norm": 1.6840766134810066e-17,
+          "relative_norm": 3.031669313920154e-16
+        },
+        {
+          "field": "Ai_nz",
+          "maximum_difference": 4.1082047297832235e-18,
+          "norm": 2.310038448172703e-17,
+          "relative_norm": 2.8753554366925525e-16
+        },
+        {
+          "field": "Ai_bx",
+          "maximum_difference": 3.4357658869422357e-18,
+          "norm": 1.681964496855409e-17,
+          "relative_norm": 3.060850463872905e-16
+        },
+        {
+          "field": "Ai_by",
+          "maximum_difference": 4.1082047297832235e-18,
+          "norm": 2.310038448172703e-17,
+          "relative_norm": 2.8753554366925525e-16
+        },
+        {
+          "field": "B1_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "B2_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sss_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sst_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnec",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnet",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taux",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tauy",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_scale",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_state",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_averages_average_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_k_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dE_tot_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dk_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_deke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_diw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dtke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_adv_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_wind_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_sources_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_hd_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_iso_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_sigma",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_zarea",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_trans",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_tempm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vtemp1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_saltm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vsalt1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failure_code",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failed_iteration",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        }
+      ]
+    },
+    {
+      "label": "extended-baseline",
+      "source_label": "baseline",
+      "dtype": "float128",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-baseline-input.npz",
+        "sha256": "a5d5caef04467083632bc20181095d155169bf35700845916a9b62885d11d2b2"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-baseline-endpoint.npz",
+        "sha256": "cd91671053633c4c788f7900080af6f635e77334f69da01109b4fd8bc40383d3"
+      },
+      "observations": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-baseline-observations.npz",
+        "sha256": "710f8d066eb878d7d783770b202364cf044956c7e9e3bb99ad3933e99b9c76c9"
+      },
+      "setup_seconds": 0.34058822109363973,
+      "native_step_seconds": 1.683384879026562,
+      "physical_inventory": {
+        "temp": {
+          "change": 81613374013121.4,
+          "surface": 81613374013121.61,
+          "retained_AB_advection": 0.00020116567611694336,
+          "residual": -0.19450658559799194,
+          "recovery_bound": 524.2213627445886
+        },
+        "salt": {
+          "change": 516257222953.85504,
+          "surface": 516257222955.17566,
+          "retained_AB_advection": 0.014483300037682056,
+          "residual": -1.3350868495181203,
+          "recovery_bound": 4998.73036915808
+        }
+      },
+      "absolute_time": 52704000.0,
+      "iteration": 610,
+      "timers": {
+        "diagnostics": 0.009079801035113633,
+        "main": 1.6741254749940708,
+        "forcing": 0.009935407084412873,
+        "eke": 0.0014302779454737902,
+        "tke": 0.002073149080388248,
+        "momentum": 0.2930990429595113,
+        "friction": 0.15073117602150887,
+        "pressure": 0.05598799593281001,
+        "thermodynamics": 1.361869866028428,
+        "isoneutral": 0.7561339699896052,
+        "vmix": 0.07478270505089313,
+        "eq_of_state": 0.44673941598739475,
+        "idemix": 4.799803718924522e-07,
+        "boundary_exchange": 0.005690522026270628,
+        "plugins": 2.004089765250683e-06
+      },
+      "archived_endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/baseline.npz",
+        "sha256": "843bf5476d2cf9d7dca7638089b408b8dbd9be721485f223ec8af5428374aa8d"
+      },
+      "native_field_differences": [
+        {
+          "field": "tau",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taup1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taum1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "time",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "itt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cost",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cosu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tantr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "coriolis_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kbot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "ht",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hur",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hvr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "beta",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_u",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskT",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskU",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskV",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskW",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskZ",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "rho",
+          "maximum_difference": 1.9706220162618582e-13,
+          "norm": 3.276155298589556e-12,
+          "relative_norm": 9.731083752716453e-16
+        },
+        {
+          "field": "prho",
+          "maximum_difference": 1.9771901130227754e-13,
+          "norm": 3.2570145362161626e-12,
+          "relative_norm": 5.955959039137268e-15
+        },
+        {
+          "field": "int_drhodT",
+          "maximum_difference": 3.6136546532894442e-09,
+          "norm": 1.284625840838617e-07,
+          "relative_norm": 1.9445384954430382e-12
+        },
+        {
+          "field": "int_drhodS",
+          "maximum_difference": 3.6835623440367726e-10,
+          "norm": 9.611063651786618e-09,
+          "relative_norm": 1.2118025156194081e-14
+        },
+        {
+          "field": "Nsqr",
+          "maximum_difference": 1.7791867500072475e-17,
+          "norm": 2.793559481226502e-16,
+          "relative_norm": 6.790770874567323e-15
+        },
+        {
+          "field": "Hd",
+          "maximum_difference": 1.7998758039539098e-10,
+          "norm": 5.1641912119778545e-09,
+          "relative_norm": 8.561663832040608e-14
+        },
+        {
+          "field": "dHd",
+          "maximum_difference": 6.192274065571965e-21,
+          "norm": 5.173358032705758e-20,
+          "relative_norm": 4.654122796670101e-16
+        },
+        {
+          "field": "temp",
+          "maximum_difference": 1.6142989722744971e-13,
+          "norm": 2.0899638046803162e-12,
+          "relative_norm": 7.735575903004986e-16
+        },
+        {
+          "field": "dtemp",
+          "maximum_difference": 3.0000806841532622e-21,
+          "norm": 1.9791645144592074e-20,
+          "relative_norm": 1.1509463187852258e-15
+        },
+        {
+          "field": "salt",
+          "maximum_difference": 2.397422538269467e-13,
+          "norm": 4.671507504550682e-12,
+          "relative_norm": 4.49932280610698e-16
+        },
+        {
+          "field": "dsalt",
+          "maximum_difference": 9.416624093303667e-21,
+          "norm": 7.678843677978132e-20,
+          "relative_norm": 2.5882282055896537e-14
+        },
+        {
+          "field": "dtemp_vmix",
+          "maximum_difference": 1.8616755155648654e-18,
+          "norm": 2.3526368220279077e-17,
+          "relative_norm": 2.2809603598621455e-12
+        },
+        {
+          "field": "dtemp_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dsalt_vmix",
+          "maximum_difference": 2.8873106638414645e-18,
+          "norm": 5.180340369669811e-17,
+          "relative_norm": 2.681352219109722e-11
+        },
+        {
+          "field": "dsalt_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dtemp_iso",
+          "maximum_difference": 1.0424574688972502e-19,
+          "norm": 2.1046375174462846e-18,
+          "relative_norm": 5.95976788111635e-13
+        },
+        {
+          "field": "dsalt_iso",
+          "maximum_difference": 1.9563829028231406e-19,
+          "norm": 9.111985614395485e-18,
+          "relative_norm": 1.519747732200871e-11
+        },
+        {
+          "field": "forc_temp_surface",
+          "maximum_difference": 7.284400628325728e-20,
+          "norm": 7.563041107777297e-19,
+          "relative_norm": 1.5783052157164013e-15
+        },
+        {
+          "field": "forc_salt_surface",
+          "maximum_difference": 1.1018293913390095e-19,
+          "norm": 2.766414679290098e-18,
+          "relative_norm": 4.021227051930424e-16
+        },
+        {
+          "field": "u",
+          "maximum_difference": 2.6042697119361795e-15,
+          "norm": 3.5024179780582104e-14,
+          "relative_norm": 4.633279923239873e-15
+        },
+        {
+          "field": "v",
+          "maximum_difference": 1.26671691443248e-15,
+          "norm": 2.3005899690904018e-14,
+          "relative_norm": 5.452978665637814e-15
+        },
+        {
+          "field": "w",
+          "maximum_difference": 3.0539510283409313e-17,
+          "norm": 3.514128768150856e-16,
+          "relative_norm": 2.775357278449149e-13
+        },
+        {
+          "field": "du",
+          "maximum_difference": 1.0470888143728434e-18,
+          "norm": 1.2527789467738372e-17,
+          "relative_norm": 3.3860497655864964e-14
+        },
+        {
+          "field": "dv",
+          "maximum_difference": 5.818342933764306e-19,
+          "norm": 8.032776696724838e-18,
+          "relative_norm": 7.437909820661528e-15
+        },
+        {
+          "field": "du_cor",
+          "maximum_difference": 1.7428695506492293e-21,
+          "norm": 1.47625954399794e-20,
+          "relative_norm": 9.114807862145355e-17
+        },
+        {
+          "field": "dv_cor",
+          "maximum_difference": 4.212003679120017e-21,
+          "norm": 4.821761716248441e-20,
+          "relative_norm": 1.2561461017525972e-16
+        },
+        {
+          "field": "du_mix",
+          "maximum_difference": 4.011825970882184e-22,
+          "norm": 3.356336383281164e-21,
+          "relative_norm": 1.4642364128785419e-16
+        },
+        {
+          "field": "dv_mix",
+          "maximum_difference": 3.9539233280034723e-22,
+          "norm": 3.166785539198769e-21,
+          "relative_norm": 1.5541897638637983e-16
+        },
+        {
+          "field": "du_adv",
+          "maximum_difference": 6.682391503206705e-23,
+          "norm": 2.1425013652940775e-22,
+          "relative_norm": 7.317951762674211e-16
+        },
+        {
+          "field": "dv_adv",
+          "maximum_difference": 1.4495855558851642e-23,
+          "norm": 8.418918620082237e-23,
+          "relative_norm": 4.00114172463065e-16
+        },
+        {
+          "field": "p_hydro",
+          "maximum_difference": 2.0022872249114698e-13,
+          "norm": 2.974899534089927e-12,
+          "relative_norm": 8.682139106983691e-17
+        },
+        {
+          "field": "kappaM",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kappaH",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "surface_taux",
+          "maximum_difference": 6.659711844492211e-17,
+          "norm": 4.925302213076413e-16,
+          "relative_norm": 8.437899717696312e-17
+        },
+        {
+          "field": "surface_tauy",
+          "maximum_difference": 6.659711844492211e-17,
+          "norm": 2.447893753600598e-16,
+          "relative_norm": 8.596959117081366e-17
+        },
+        {
+          "field": "forc_rho_surface",
+          "maximum_difference": 3.866864222893491e-18,
+          "norm": 1.4123380652110552e-17,
+          "relative_norm": 2.6611481527188507e-15
+        },
+        {
+          "field": "psi",
+          "maximum_difference": 2.0668630895670503e-07,
+          "norm": 1.7327766340841378e-06,
+          "relative_norm": 2.9526290219427174e-16
+        },
+        {
+          "field": "dpsi",
+          "maximum_difference": 7.220407258201611e-11,
+          "norm": 5.952670846300384e-10,
+          "relative_norm": 3.678803848168703e-13
+        },
+        {
+          "field": "land_map",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dpsin",
+          "maximum_difference": 1.7078942426973498e-12,
+          "norm": 1.8412562291479283e-12,
+          "relative_norm": 1.7408125960329228e-14
+        },
+        {
+          "field": "line_psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle_boundary_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_south_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_north_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_east_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_west_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_bot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_h",
+          "maximum_difference": 5.418033012222331e-23,
+          "norm": 2.276877013147912e-22,
+          "relative_norm": 1.1259337840285996e-16
+        },
+        {
+          "field": "K_diss_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_v",
+          "maximum_difference": 7.940016122003851e-18,
+          "norm": 5.414464827058274e-17,
+          "relative_norm": 4.416962357549388e-11
+        },
+        {
+          "field": "P_diss_nonlin",
+          "maximum_difference": 7.809768654531131e-18,
+          "norm": 4.678985628616801e-17,
+          "relative_norm": 5.029219448213276e-10
+        },
+        {
+          "field": "P_diss_iso",
+          "maximum_difference": 1.0890695083893325e-20,
+          "norm": 5.812783139443425e-20,
+          "relative_norm": 8.582737839592016e-13
+        },
+        {
+          "field": "P_diss_skew",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_adv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_sources",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "u_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "v_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "w_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_11",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_22",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_33",
+          "maximum_difference": 4.1354668407973024e-16,
+          "norm": 8.62587321183218e-16,
+          "relative_norm": 8.001690813520149e-15
+        },
+        {
+          "field": "Ai_ez",
+          "maximum_difference": 2.1925424016875923e-16,
+          "norm": 5.271680024953765e-16,
+          "relative_norm": 9.490061459509965e-15
+        },
+        {
+          "field": "Ai_nz",
+          "maximum_difference": 2.026955136735461e-16,
+          "norm": 4.667807467543189e-16,
+          "relative_norm": 5.810122160456343e-15
+        },
+        {
+          "field": "Ai_bx",
+          "maximum_difference": 2.1925424016875923e-16,
+          "norm": 5.2582087179778e-16,
+          "relative_norm": 9.568924090641183e-15
+        },
+        {
+          "field": "Ai_by",
+          "maximum_difference": 2.026955136735461e-16,
+          "norm": 4.667807467543189e-16,
+          "relative_norm": 5.810122160456343e-15
+        },
+        {
+          "field": "B1_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "B2_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sss_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sst_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnec",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnet",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taux",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tauy",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_scale",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_state",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_averages_average_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_k_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dE_tot_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dk_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_deke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_diw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dtke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_adv_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_wind_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_sources_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_hd_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_iso_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_sigma",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_zarea",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_trans",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_tempm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vtemp1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_saltm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vsalt1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failure_code",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failed_iteration",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        }
+      ]
+    },
+    {
+      "label": "extended-actual-vertical-plus",
+      "source_label": "plus",
+      "dtype": "float128",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-actual-vertical-plus-input.npz",
+        "sha256": "36121b102e343491899809f68008223b5c9b547d6d239c915fa6df189cba4efd"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-actual-vertical-plus-endpoint.npz",
+        "sha256": "c0cf330f02ef280028c4773a93b5735fe2e776daec5abfbcb4e6db4956587491"
+      },
+      "observations": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-actual-vertical-plus-observations.npz",
+        "sha256": "807fe85fea87b6232f34555df522b2f0ebd4cdd1834e9efefa7f87b9f6ba2a2d"
+      },
+      "setup_seconds": 0.32484432798810303,
+      "native_step_seconds": 1.5961334320018068,
+      "physical_inventory": {
+        "temp": {
+          "change": 81613390442930.9,
+          "surface": 81613390442930.75,
+          "retained_AB_advection": -0.0013823853805661201,
+          "residual": 0.16515496838837862,
+          "recovery_bound": 524.221363164314
+        },
+        "salt": {
+          "change": 516255562707.7483,
+          "surface": 516255562706.4941,
+          "retained_AB_advection": 0.0066148932091891766,
+          "residual": 1.247545123565942,
+          "recovery_bound": 4998.730369119188
+        }
+      },
+      "absolute_time": 52704000.0,
+      "iteration": 610,
+      "timers": {
+        "diagnostics": 0.008863320923410356,
+        "main": 1.5871047480031848,
+        "forcing": 0.0015339549863711,
+        "eke": 0.0009594529401510954,
+        "tke": 0.001791653921827674,
+        "momentum": 0.2774992720223963,
+        "friction": 0.14010644902009517,
+        "pressure": 0.05493284191470593,
+        "thermodynamics": 1.299870789051056,
+        "isoneutral": 0.6963924220763147,
+        "vmix": 0.06956473109312356,
+        "eq_of_state": 0.4565641429508105,
+        "idemix": 4.5099295675754547e-07,
+        "boundary_exchange": 0.005429364973679185,
+        "plugins": 9.819632396101952e-07
+      },
+      "archived_endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/actual-plus.npz",
+        "sha256": "eb4ea8b9ad0c636843c24e9ed04cc388b42be98cba019cfefedc239ffa2d2a1f"
+      },
+      "native_field_differences": [
+        {
+          "field": "tau",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taup1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taum1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "time",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "itt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cost",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cosu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tantr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "coriolis_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kbot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "ht",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hur",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hvr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "beta",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_u",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskT",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskU",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskV",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskW",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskZ",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "rho",
+          "maximum_difference": 6.89691359578859e-14,
+          "norm": 1.715145637835642e-12,
+          "relative_norm": 5.094455033323653e-16
+        },
+        {
+          "field": "prho",
+          "maximum_difference": 6.961770569746673e-14,
+          "norm": 1.6723426994418725e-12,
+          "relative_norm": 3.0581394440429643e-15
+        },
+        {
+          "field": "int_drhodT",
+          "maximum_difference": 3.616606042422532e-09,
+          "norm": 1.2870588852633333e-07,
+          "relative_norm": 1.9482213954221227e-12
+        },
+        {
+          "field": "int_drhodS",
+          "maximum_difference": 3.4081537592101085e-10,
+          "norm": 9.643409140357516e-09,
+          "relative_norm": 1.2158807681252745e-14
+        },
+        {
+          "field": "Nsqr",
+          "maximum_difference": 1.3077090209752927e-17,
+          "norm": 2.3462533335305183e-16,
+          "relative_norm": 5.703429630155865e-15
+        },
+        {
+          "field": "Hd",
+          "maximum_difference": 1.7842438637671876e-10,
+          "norm": 5.206595048839936e-09,
+          "relative_norm": 8.63196475266539e-14
+        },
+        {
+          "field": "dHd",
+          "maximum_difference": 5.437885346923604e-21,
+          "norm": 5.2096696705125284e-20,
+          "relative_norm": 4.686789958523646e-16
+        },
+        {
+          "field": "temp",
+          "maximum_difference": 4.599792768900102e-14,
+          "norm": 7.020265314439819e-13,
+          "relative_norm": 2.598408404981479e-16
+        },
+        {
+          "field": "dtemp",
+          "maximum_difference": 1.9033942882728012e-21,
+          "norm": 1.859210194734802e-20,
+          "relative_norm": 1.0811891392725546e-15
+        },
+        {
+          "field": "salt",
+          "maximum_difference": 8.178527299840255e-14,
+          "norm": 2.082385145758595e-12,
+          "relative_norm": 2.0056315800838797e-16
+        },
+        {
+          "field": "dsalt",
+          "maximum_difference": 1.2804342292014592e-20,
+          "norm": 7.602779529817241e-20,
+          "relative_norm": 2.5625900999153003e-14
+        },
+        {
+          "field": "dtemp_vmix",
+          "maximum_difference": 5.400848528866998e-19,
+          "norm": 7.663265180304578e-18,
+          "relative_norm": 7.429792953749547e-13
+        },
+        {
+          "field": "dtemp_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dsalt_vmix",
+          "maximum_difference": 9.454645257298953e-19,
+          "norm": 2.1223449824618993e-17,
+          "relative_norm": 1.0985290772843713e-11
+        },
+        {
+          "field": "dsalt_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dtemp_iso",
+          "maximum_difference": 1.2558229725709784e-19,
+          "norm": 2.108447529649331e-18,
+          "relative_norm": 5.970537088271242e-13
+        },
+        {
+          "field": "dsalt_iso",
+          "maximum_difference": 1.8885196324357708e-19,
+          "norm": 9.056278591281871e-18,
+          "relative_norm": 1.510455348567507e-11
+        },
+        {
+          "field": "forc_temp_surface",
+          "maximum_difference": 7.309670996039223e-20,
+          "norm": 7.559469036610104e-19,
+          "relative_norm": 1.5775597828045253e-15
+        },
+        {
+          "field": "forc_salt_surface",
+          "maximum_difference": 1.1055268886771215e-19,
+          "norm": 2.772127898914332e-18,
+          "relative_norm": 4.0295317190626664e-16
+        },
+        {
+          "field": "u",
+          "maximum_difference": 2.8486565049109375e-15,
+          "norm": 3.3924002143616635e-14,
+          "relative_norm": 4.487739595716102e-15
+        },
+        {
+          "field": "v",
+          "maximum_difference": 1.143096373308096e-15,
+          "norm": 2.2414198495449214e-14,
+          "relative_norm": 5.312730563750876e-15
+        },
+        {
+          "field": "w",
+          "maximum_difference": 2.9230083787328177e-17,
+          "norm": 3.3341548359255034e-16,
+          "relative_norm": 2.63321908437818e-13
+        },
+        {
+          "field": "du",
+          "maximum_difference": 1.3861816190956977e-18,
+          "norm": 1.195897097451164e-17,
+          "relative_norm": 3.2323077498500495e-14
+        },
+        {
+          "field": "dv",
+          "maximum_difference": 5.488978742397356e-19,
+          "norm": 7.896459891415432e-18,
+          "relative_norm": 7.311687955850266e-15
+        },
+        {
+          "field": "du_cor",
+          "maximum_difference": 1.858674836406653e-21,
+          "norm": 1.5067466105417603e-20,
+          "relative_norm": 9.303042895483373e-17
+        },
+        {
+          "field": "dv_cor",
+          "maximum_difference": 5.3915632326206344e-21,
+          "norm": 4.6934761804855957e-20,
+          "relative_norm": 1.2227256670529713e-16
+        },
+        {
+          "field": "du_mix",
+          "maximum_difference": 4.167956311501568e-22,
+          "norm": 3.3858522090872946e-21,
+          "relative_norm": 1.4771130015926688e-16
+        },
+        {
+          "field": "dv_mix",
+          "maximum_difference": 6.001195344072216e-22,
+          "norm": 3.1017100142254185e-21,
+          "relative_norm": 1.522252109235641e-16
+        },
+        {
+          "field": "du_adv",
+          "maximum_difference": 7.326526093489698e-23,
+          "norm": 2.203414659456815e-22,
+          "relative_norm": 7.526007901402431e-16
+        },
+        {
+          "field": "dv_adv",
+          "maximum_difference": 1.346591876099509e-23,
+          "norm": 8.395523260729793e-23,
+          "relative_norm": 3.9900229461724317e-16
+        },
+        {
+          "field": "p_hydro",
+          "maximum_difference": 1.5537571229629066e-13,
+          "norm": 2.91774238165846e-12,
+          "relative_norm": 8.515327979113825e-17
+        },
+        {
+          "field": "kappaM",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kappaH",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "surface_taux",
+          "maximum_difference": 6.659711844492211e-17,
+          "norm": 4.925302213076413e-16,
+          "relative_norm": 8.437899717696312e-17
+        },
+        {
+          "field": "surface_tauy",
+          "maximum_difference": 6.659711844492211e-17,
+          "norm": 2.447893753600598e-16,
+          "relative_norm": 8.596959117081366e-17
+        },
+        {
+          "field": "forc_rho_surface",
+          "maximum_difference": 4.3797956120151735e-18,
+          "norm": 1.6260412979501365e-17,
+          "relative_norm": 3.0638109262058782e-15
+        },
+        {
+          "field": "psi",
+          "maximum_difference": 1.4143006410449743e-07,
+          "norm": 1.533233767137946e-06,
+          "relative_norm": 2.612610552097918e-16
+        },
+        {
+          "field": "dpsi",
+          "maximum_difference": 5.4340242375272574e-11,
+          "norm": 5.171151516931153e-10,
+          "relative_norm": 3.1958179166114046e-13
+        },
+        {
+          "field": "land_map",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dpsin",
+          "maximum_difference": 8.148618932390939e-12,
+          "norm": 1.0703776635477466e-11,
+          "relative_norm": 1.0119867498004006e-13
+        },
+        {
+          "field": "line_psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle_boundary_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_south_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_north_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_east_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_west_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_bot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_h",
+          "maximum_difference": 6.068145274900726e-23,
+          "norm": 2.429838572635483e-22,
+          "relative_norm": 1.2015744941573e-16
+        },
+        {
+          "field": "K_diss_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_v",
+          "maximum_difference": 5.465850085845841e-18,
+          "norm": 5.104985973917865e-17,
+          "relative_norm": 4.1644984142917706e-11
+        },
+        {
+          "field": "P_diss_nonlin",
+          "maximum_difference": 6.357761148547535e-18,
+          "norm": 4.5782793398869245e-17,
+          "relative_norm": 4.920973321338134e-10
+        },
+        {
+          "field": "P_diss_iso",
+          "maximum_difference": 1.0601036971528694e-20,
+          "norm": 5.536489485520812e-20,
+          "relative_norm": 8.174775646517204e-13
+        },
+        {
+          "field": "P_diss_skew",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_adv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_sources",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "u_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "v_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "w_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_11",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_22",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_33",
+          "maximum_difference": 4.858255936557158e-16,
+          "norm": 8.990314010690671e-16,
+          "relative_norm": 8.339759976722062e-15
+        },
+        {
+          "field": "Ai_ez",
+          "maximum_difference": 5.82378111689625e-16,
+          "norm": 7.720296485026751e-16,
+          "relative_norm": 1.3898052810163802e-14
+        },
+        {
+          "field": "Ai_nz",
+          "maximum_difference": 4.4315405900651427e-16,
+          "norm": 6.233169666876229e-16,
+          "relative_norm": 7.75856273802244e-15
+        },
+        {
+          "field": "Ai_bx",
+          "maximum_difference": 5.82378111689625e-16,
+          "norm": 7.709267728321818e-16,
+          "relative_norm": 1.4029377866514727e-14
+        },
+        {
+          "field": "Ai_by",
+          "maximum_difference": 4.4315405900651427e-16,
+          "norm": 6.233169666876229e-16,
+          "relative_norm": 7.75856273802244e-15
+        },
+        {
+          "field": "B1_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "B2_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sss_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sst_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnec",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnet",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taux",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tauy",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_scale",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_state",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_averages_average_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_k_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dE_tot_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dk_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_deke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_diw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dtke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_adv_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_wind_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_sources_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_hd_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_iso_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_sigma",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_zarea",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_trans",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_tempm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vtemp1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_saltm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vsalt1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failure_code",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failed_iteration",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        }
+      ]
+    },
+    {
+      "label": "extended-actual-vertical-minus",
+      "source_label": "minus",
+      "dtype": "float128",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-actual-vertical-minus-input.npz",
+        "sha256": "d0ce4d897f20ef461fb93a419b01c2192ea230a6b3c6f82dfa7da1e6fffc27bd"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-actual-vertical-minus-endpoint.npz",
+        "sha256": "0dfb078023705d7ba9d97854ef387be28ddf9658dd0b934adf305f0be52669a5"
+      },
+      "observations": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-actual-vertical-minus-observations.npz",
+        "sha256": "c897201e8e226610cc68143680363f4d310e570a8fa9b80f3fcfa76f986f5d95"
+      },
+      "setup_seconds": 0.3394841430708766,
+      "native_step_seconds": 1.6695333499228582,
+      "physical_inventory": {
+        "temp": {
+          "change": 81613357583714.83,
+          "surface": 81613357583714.83,
+          "retained_AB_advection": -0.00202045775949955,
+          "residual": 0.0106340441852808,
+          "recovery_bound": 524.221362324849
+        },
+        "salt": {
+          "change": 516258884790.8128,
+          "surface": 516258884790.80176,
+          "retained_AB_advection": -0.02377691853325814,
+          "residual": 0.034828245523385704,
+          "recovery_bound": 4998.730369196852
+        }
+      },
+      "absolute_time": 52704000.0,
+      "iteration": 610,
+      "timers": {
+        "diagnostics": 0.009774933103471994,
+        "main": 1.6595887559233233,
+        "forcing": 0.0015382119454443455,
+        "eke": 0.0009001700673252344,
+        "tke": 0.0018576589645817876,
+        "momentum": 0.29942602408118546,
+        "friction": 0.14807022002059966,
+        "pressure": 0.06518512102775276,
+        "thermodynamics": 1.34865258296486,
+        "isoneutral": 0.7266214060364291,
+        "vmix": 0.07334717898629606,
+        "eq_of_state": 0.46244519704487175,
+        "idemix": 4.7101639211177826e-07,
+        "boundary_exchange": 0.007192485965788364,
+        "plugins": 1.1730007827281952e-06
+      },
+      "archived_endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/actual-minus.npz",
+        "sha256": "90695e7548848f60d376ffce90c0e9c7ba2fdc1f637a57f216851ba885026d5f"
+      },
+      "native_field_differences": [
+        {
+          "field": "tau",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taup1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taum1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "time",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "itt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dxu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dyu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "zw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dzw",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cost",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "cosu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tantr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "coriolis_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kbot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "ht",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hur",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "hvr",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "beta",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_t",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_u",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "area_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskT",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskU",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskV",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskW",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "maskZ",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "rho",
+          "maximum_difference": 1.4848864325622824e-13,
+          "norm": 2.9626043189064952e-12,
+          "relative_norm": 8.799750965464106e-16
+        },
+        {
+          "field": "prho",
+          "maximum_difference": 1.4839865447591194e-13,
+          "norm": 2.9387607468814397e-12,
+          "relative_norm": 5.373982347799774e-15
+        },
+        {
+          "field": "int_drhodT",
+          "maximum_difference": 3.5034647405396413e-09,
+          "norm": 1.2771333070720282e-07,
+          "relative_norm": 1.9331970450282893e-12
+        },
+        {
+          "field": "int_drhodS",
+          "maximum_difference": 3.796392089583378e-10,
+          "norm": 9.496876773599897e-09,
+          "relative_norm": 1.1974053634150917e-14
+        },
+        {
+          "field": "Nsqr",
+          "maximum_difference": 1.5338621856807606e-17,
+          "norm": 2.919076818151605e-16,
+          "relative_norm": 7.095886298713953e-15
+        },
+        {
+          "field": "Hd",
+          "maximum_difference": 1.8415136082694517e-10,
+          "norm": 5.1708165019687675e-09,
+          "relative_norm": 8.572647837722164e-14
+        },
+        {
+          "field": "dHd",
+          "maximum_difference": 6.613308997361456e-21,
+          "norm": 5.2211718174180364e-20,
+          "relative_norm": 4.697137627797647e-16
+        },
+        {
+          "field": "temp",
+          "maximum_difference": 1.2993252307413883e-13,
+          "norm": 1.7717691470782348e-12,
+          "relative_norm": 6.557843106431926e-16
+        },
+        {
+          "field": "dtemp",
+          "maximum_difference": 1.9000338670343046e-21,
+          "norm": 1.941861657070018e-20,
+          "relative_norm": 1.1292535102197296e-15
+        },
+        {
+          "field": "salt",
+          "maximum_difference": 1.9244328353096307e-13,
+          "norm": 4.133735525782159e-12,
+          "relative_norm": 3.981372288671762e-16
+        },
+        {
+          "field": "dsalt",
+          "maximum_difference": 1.0534145100862807e-20,
+          "norm": 7.730285004340205e-20,
+          "relative_norm": 2.6055669512645385e-14
+        },
+        {
+          "field": "dtemp_vmix",
+          "maximum_difference": 1.5200113320098525e-18,
+          "norm": 1.9967069794943334e-17,
+          "relative_norm": 1.9358743895135563e-12
+        },
+        {
+          "field": "dtemp_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dsalt_vmix",
+          "maximum_difference": 2.2118527627401353e-18,
+          "norm": 4.563165150306262e-17,
+          "relative_norm": 2.3619013266374928e-11
+        },
+        {
+          "field": "dsalt_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dtemp_iso",
+          "maximum_difference": 3.271275983881835e-19,
+          "norm": 2.1531105805709703e-18,
+          "relative_norm": 6.09705063268925e-13
+        },
+        {
+          "field": "dsalt_iso",
+          "maximum_difference": 1.9937301851669318e-19,
+          "norm": 9.081225358749584e-18,
+          "relative_norm": 1.51461862224014e-11
+        },
+        {
+          "field": "forc_temp_surface",
+          "maximum_difference": 7.347018200695992e-20,
+          "norm": 7.554424328251609e-19,
+          "relative_norm": 1.5765069990173296e-15
+        },
+        {
+          "field": "forc_salt_surface",
+          "maximum_difference": 1.1087859802905804e-19,
+          "norm": 2.7650185682479516e-18,
+          "relative_norm": 4.019197681826903e-16
+        },
+        {
+          "field": "u",
+          "maximum_difference": 2.2703057966574902e-15,
+          "norm": 3.4845592408014886e-14,
+          "relative_norm": 4.6096549400494365e-15
+        },
+        {
+          "field": "v",
+          "maximum_difference": 1.2236857878273894e-15,
+          "norm": 2.300146020232924e-14,
+          "relative_norm": 5.4519263845141186e-15
+        },
+        {
+          "field": "w",
+          "maximum_difference": 2.2509243998671818e-17,
+          "norm": 3.4251902289744555e-16,
+          "relative_norm": 2.705116178727618e-13
+        },
+        {
+          "field": "du",
+          "maximum_difference": 1.0777338268904929e-18,
+          "norm": 1.2359849435255419e-17,
+          "relative_norm": 3.3406584031813065e-14
+        },
+        {
+          "field": "dv",
+          "maximum_difference": 5.787100322028178e-19,
+          "norm": 8.079706598203896e-18,
+          "relative_norm": 7.481364324179532e-15
+        },
+        {
+          "field": "du_cor",
+          "maximum_difference": 2.058025364031933e-21,
+          "norm": 1.531667173534829e-20,
+          "relative_norm": 9.456908875847219e-17
+        },
+        {
+          "field": "dv_cor",
+          "maximum_difference": 3.713213769750541e-21,
+          "norm": 4.7153436567090984e-20,
+          "relative_norm": 1.2284224933258342e-16
+        },
+        {
+          "field": "du_mix",
+          "maximum_difference": 3.7988269631497796e-22,
+          "norm": 3.3544099022360208e-21,
+          "relative_norm": 1.463395960814776e-16
+        },
+        {
+          "field": "dv_mix",
+          "maximum_difference": 3.433833517860756e-22,
+          "norm": 3.084670013798238e-21,
+          "relative_norm": 1.5138892385056367e-16
+        },
+        {
+          "field": "du_adv",
+          "maximum_difference": 6.064267865779384e-23,
+          "norm": 2.0790517506196446e-22,
+          "relative_norm": 7.101232539413267e-16
+        },
+        {
+          "field": "dv_adv",
+          "maximum_difference": 1.2923081484007165e-23,
+          "norm": 8.301482483570961e-23,
+          "relative_norm": 3.945329487473945e-16
+        },
+        {
+          "field": "p_hydro",
+          "maximum_difference": 2.0272672429655358e-13,
+          "norm": 3.0185760883813634e-12,
+          "relative_norm": 8.809607585793887e-17
+        },
+        {
+          "field": "kappaM",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "kappaH",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "surface_taux",
+          "maximum_difference": 6.659711844492211e-17,
+          "norm": 4.925302213076413e-16,
+          "relative_norm": 8.437899717696312e-17
+        },
+        {
+          "field": "surface_tauy",
+          "maximum_difference": 6.659711844492211e-17,
+          "norm": 2.447893753600598e-16,
+          "relative_norm": 8.596959117081366e-17
+        },
+        {
+          "field": "forc_rho_surface",
+          "maximum_difference": 4.990876943899948e-18,
+          "norm": 1.6547225764628102e-17,
+          "relative_norm": 3.1178526138241633e-15
+        },
+        {
+          "field": "psi",
+          "maximum_difference": 1.907901605591178e-07,
+          "norm": 1.83029869694992e-06,
+          "relative_norm": 3.1188053582313894e-16
+        },
+        {
+          "field": "dpsi",
+          "maximum_difference": 5.526167674504978e-11,
+          "norm": 5.376811861891216e-10,
+          "relative_norm": 3.322917835562583e-13
+        },
+        {
+          "field": "land_map",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "dpsin",
+          "maximum_difference": 1.4849940721539667e-11,
+          "norm": 1.668459663095951e-11,
+          "relative_norm": 1.5774423845631456e-13
+        },
+        {
+          "field": "line_psin",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "isle_boundary_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_south_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_north_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_east_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "line_dir_west_mask",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_bot",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_diss_h",
+          "maximum_difference": 5.0923306460295766e-23,
+          "norm": 2.4627404463074065e-22,
+          "relative_norm": 1.2178447263601349e-16
+        },
+        {
+          "field": "K_diss_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_v",
+          "maximum_difference": 5.898578210795444e-18,
+          "norm": 5.40911746984883e-17,
+          "relative_norm": 4.4126002758285766e-11
+        },
+        {
+          "field": "P_diss_nonlin",
+          "maximum_difference": 9.592941779195788e-18,
+          "norm": 4.7716433462337566e-17,
+          "relative_norm": 5.128814620824842e-10
+        },
+        {
+          "field": "P_diss_iso",
+          "maximum_difference": 1.1862835766647807e-20,
+          "norm": 5.456395826512016e-20,
+          "relative_norm": 8.056528659385825e-13
+        },
+        {
+          "field": "P_diss_skew",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_hmix",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_adv",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "P_diss_sources",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "u_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "v_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "w_wgrid",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "xu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yt",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "yu",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_11",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_22",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "K_33",
+          "maximum_difference": 4.180636990292006e-16,
+          "norm": 1.0062585722522777e-15,
+          "relative_norm": 9.334440550239814e-15
+        },
+        {
+          "field": "Ai_ez",
+          "maximum_difference": 7.623239879960355e-16,
+          "norm": 1.0966776144829462e-15,
+          "relative_norm": 1.9742355414427943e-14
+        },
+        {
+          "field": "Ai_nz",
+          "maximum_difference": 2.269006448116402e-16,
+          "norm": 4.948871867148139e-16,
+          "relative_norm": 6.159969194136752e-15
+        },
+        {
+          "field": "Ai_bx",
+          "maximum_difference": 7.623239879960355e-16,
+          "norm": 1.0961589221723656e-15,
+          "relative_norm": 1.9947975017811225e-14
+        },
+        {
+          "field": "Ai_by",
+          "maximum_difference": 2.269006448116402e-16,
+          "norm": 4.948871867148139e-16,
+          "relative_norm": 6.159969194136752e-15
+        },
+        {
+          "field": "B1_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "B2_gm",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sss_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "sst_clim",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnec",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "qnet",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "taux",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "tauy",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_wind_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_mean",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_seasonal",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_heat_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_salt_input",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_scale",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "research_closure_state",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_averages_average_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_k_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dE_tot_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dk_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_deke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_diw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dtke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_Hd_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_adv_diss_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_wind_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_dHd_sources_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_iw_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_forc_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_tke_hd_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_ke_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_hd_eke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_tke_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_eke_iw_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_energy_cabb_iso_m",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_nitts",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_sigma",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_zarea",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_trans",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_vsf_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_iso",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_overturning_bolus_depth",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_tempm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vtemp1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_saltm1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "diagnostic_tracer_monitor_vsalt1",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failure_code",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        },
+        {
+          "field": "carry_failed_iteration",
+          "maximum_difference": 0.0,
+          "norm": 0.0,
+          "relative_norm": 0.0
+        }
+      ]
+    },
+    {
+      "label": "extended-baseline-next-step",
+      "source_label": null,
+      "dtype": "float128",
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-baseline-next-step-input.npz",
+        "sha256": "cd91671053633c4c788f7900080af6f635e77334f69da01109b4fd8bc40383d3"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-baseline-next-step-endpoint.npz",
+        "sha256": "a2a7636d2006d01fdba419ae7afc483ff988e03de24e03e1f2b164c2fcf071e5"
+      },
+      "observations": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/extended-baseline-next-step-observations.npz",
+        "sha256": "37d6df0655cc5b56e6348d58b695e28db62087b9fc16d59f7a1c26c32f698fa7"
+      },
+      "setup_seconds": 4.369067028164864e-06,
+      "native_step_seconds": 1.6404681169660762,
+      "physical_inventory": {
+        "temp": {
+          "change": 83621539757655.75,
+          "surface": 83621539757655.94,
+          "retained_AB_advection": 0.0010422896593809128,
+          "residual": -0.18935863487422466,
+          "recovery_bound": 524.229213994873
+        },
+        "salt": {
+          "change": 1457079568329.9636,
+          "surface": 1457079568331.2917,
+          "retained_AB_advection": -0.00016690464690327644,
+          "residual": -1.3279511812143028,
+          "recovery_bound": 4998.730527134963
+        }
+      },
+      "absolute_time": 52790400.0,
+      "iteration": 611,
+      "timers": {
+        "diagnostics": 0.01906682609114796,
+        "main": 3.3044462229590863,
+        "forcing": 0.011499259038828313,
+        "eke": 0.00226976303383708,
+        "tke": 0.004017303232103586,
+        "momentum": 0.58404500503093,
+        "friction": 0.2945694560185075,
+        "pressure": 0.11209414596669376,
+        "thermodynamics": 2.691516287974082,
+        "isoneutral": 1.4809931889176369,
+        "vmix": 0.14505695400293916,
+        "eq_of_state": 0.8995547259692103,
+        "idemix": 8.710194379091263e-07,
+        "boundary_exchange": 0.011053923051804304,
+        "plugins": 2.6350608095526695e-06
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "binary64-baseline original observation primal criterion",
+      "passed": true,
+      "detail": {
+        "maximum_difference": 1.0686562745831907e-11,
+        "rtol": 1e-10,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "masked constant-tracer Thomas control",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "extended-baseline original observation primal criterion",
+      "passed": true,
+      "detail": {
+        "maximum_difference": 1.368238855548043e-12,
+        "rtol": 1e-10,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "extended-actual-vertical-plus original observation primal criterion",
+      "passed": true,
+      "detail": {
+        "maximum_difference": 7.2730710343194e-13,
+        "rtol": 1e-10,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "extended-actual-vertical-minus original observation primal criterion",
+      "passed": true,
+      "detail": {
+        "maximum_difference": 1.4545031845614176e-12,
+        "rtol": 1e-10,
+        "atol": 1e-09
+      }
+    }
+  ],
+  "source_variants": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/ordinary_callbacks_0.py",
+      "sha256": "03cdde2de672950670532b553b935ccc457daae87510310b1e4d6f10a34cb9ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/reference_island_kernel.py",
+      "sha256": "0fe516c168accbaaf33fedb74454d636f686869fed4e72cdc357ac8b01e0a655"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/ordinary_callbacks_1.py",
+      "sha256": "03cdde2de672950670532b553b935ccc457daae87510310b1e4d6f10a34cb9ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/ordinary_callbacks_2.py",
+      "sha256": "03cdde2de672950670532b553b935ccc457daae87510310b1e4d6f10a34cb9ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/ordinary_callbacks_3.py",
+      "sha256": "03cdde2de672950670532b553b935ccc457daae87510310b1e4d6f10a34cb9ec"
+    }
+  ],
+  "timing": {
+    "solver_setup_seconds": 0.03161381499376148
+  },
+  "snapshot_bytes": 204182909,
+  "production_sources_changed": false,
+  "seconds": 17.342765102977864,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_v4.py",
+    "sha256": "b5cbebef33c02600b40f471eb78bcf369e9b373622ada99f4bf2dd24d9b07783"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-specification.json",
+    "sha256": "493258dac9fef44c99fc662acd3ad97965b0ff15f98d56ee52d948b39afca6f1"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+    "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+  },
+  "source_hashes": {
+    "veros/runtime.py": {
+      "path": "/home/dion/codes/veros/veros/runtime.py",
+      "sha256": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f"
+    },
+    "veros/backend.py": {
+      "path": "/home/dion/codes/veros/veros/backend.py",
+      "sha256": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3"
+    },
+    "veros/state.py": {
+      "path": "/home/dion/codes/veros/veros/state.py",
+      "sha256": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e"
+    },
+    "veros/variables.py": {
+      "path": "/home/dion/codes/veros/veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+    },
+    "veros/routines.py": {
+      "path": "/home/dion/codes/veros/veros/routines.py",
+      "sha256": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f"
+    },
+    "veros/veros.py": {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    "veros/integration.py": {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394"
+    },
+    "veros/core/operators.py": {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    "veros/core/utilities.py": {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    "veros/core/external/solve_stream.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_stream.py",
+      "sha256": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6"
+    },
+    "veros/core/external/solvers/__init__.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/__init__.py",
+      "sha256": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781"
+    },
+    "veros/core/external/solvers/scipy.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy.py",
+      "sha256": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868"
+    },
+    "veros/core/external/solvers/scipy_jax.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py",
+      "sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917"
+    },
+    "veros/core/external/poisson_matrix.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/poisson_matrix.py",
+      "sha256": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917"
+    },
+    "veros/core/external/streamfunction_init.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/streamfunction_init.py",
+      "sha256": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac"
+    },
+    "veros/core/external/line_integrals.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/line_integrals.py",
+      "sha256": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362"
+    },
+    "veros/core/thermodynamics.py": {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    "veros/core/isoneutral/diffusion.py": {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/diffusion.py",
+      "sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f"
+    },
+    "veros/core/isoneutral/isoneutral.py": {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    "veros/core/friction.py": {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    "veros/core/density/gsw.py": {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    "veros/setups/global_4deg/global_4deg.py": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    "veros/diagnostics/base.py": {
+      "path": "/home/dion/codes/veros/veros/diagnostics/base.py",
+      "sha256": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09"
+    },
+    "veros/tools/setup.py": {
+      "path": "/home/dion/codes/veros/veros/tools/setup.py",
+      "sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2"
+    },
+    "benchmarks/ad_demos/research_ocean.py": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141"
+    },
+    "benchmarks/ad_demos/finite_response.py": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/finite_response.py",
+      "sha256": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f"
+    },
+    "benchmarks/ad_demos/responses.py": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/responses.py",
+      "sha256": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a"
+    }
+  },
+  "input": {
+    "input_step": 250,
+    "profile_remainder_threshold": 1e-09,
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-250-threshold-1e-09.npz",
+      "sha256": "9822328e8d31c9fac43a0e6750be86dea28518d243ec67bbdb5a4f4765a5b8da"
+    },
+    "variable_field_counts": {
+      "baseline": 125,
+      "plus": 125,
+      "minus": 125,
+      "tangent": 125
+    },
+    "diagnostic_fields": {
+      "baseline": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "plus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "minus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "tangent": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      }
+    }
+  },
+  "input_control": "Original vertical-mixing actual pair; no wind perturbation or annual FD is evaluated.",
+  "precision": {
+    "float64_bits": 52,
+    "longdouble_bits": 63,
+    "longdouble_itemsize": 16,
+    "runtime_bypass": "Private reference dtype slot before each native allocation; no public setting support changed."
+  },
+  "operator_lineage": {
+    "fixed": "Exact complete original native GPUA64,offsets,mask,rhs_scale recovered by source-identical fixedgeometry constructor without model/AD/solve; rawartifact only.",
+    "GPU_diagonals_offsets_bitwise_original": true,
+    "GPU_mask_bitwise_original_complete_input": true,
+    "row_scale_verified": true,
+    "recovery": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+      "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+    },
+    "saved_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-saved-v3.json",
+      "sha256": "d768a7b46b60135da286b14995d9de3aec0b967d2fab62f79b92fe1c3c927311"
+    },
+    "preserved_failures": [
+      "V1lockedmetadata factory",
+      "V2JSONsettings ndarray serialization"
+    ],
+    "CPU_operator_used": false,
+    "CPU_fallback_allowed": false
+  },
+  "stage": "five_call_feasibility_complete",
+  "solvers": {
+    "records": [
+      {
+        "kind": "pressure",
+        "corrections": 0,
+        "componentwise_backward_error": 5.569893158867733e-16,
+        "relative_residual": 1.2509947140893798e-15,
+        "wider": false
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "pressure",
+        "corrections": 1,
+        "componentwise_backward_error": 1.2827254818715438e-19,
+        "relative_residual": 5.327483411406166e-19,
+        "wider": true
+      },
+      {
+        "kind": "island",
+        "size": 5
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.0400610992359853e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.111756984169105e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.136663300172378e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.1018741689052438e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "pressure",
+        "corrections": 1,
+        "componentwise_backward_error": 8.863821089284922e-20,
+        "relative_residual": 5.219617631158081e-19,
+        "wider": true
+      },
+      {
+        "kind": "island",
+        "size": 5
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.0746255223018089e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.1689676091192594e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.0437674440293327e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.1253255445734712e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "pressure",
+        "corrections": 1,
+        "componentwise_backward_error": 9.994595533434693e-20,
+        "relative_residual": 5.451480619158041e-19,
+        "wider": true
+      },
+      {
+        "kind": "island",
+        "size": 5
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.0954131715947158e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.121367716931784e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.0501338806933465e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.1164769656510801e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 0.0,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "pressure",
+        "corrections": 1,
+        "componentwise_backward_error": 8.897301104154193e-20,
+        "relative_residual": 5.346944290074424e-19,
+        "wider": true
+      },
+      {
+        "kind": "island",
+        "size": 5
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.1032954749908154e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.1751492900631054e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.154433450609019e-19,
+        "minimum_pivot": 1.0
+      },
+      {
+        "kind": "TDMA",
+        "componentwise_backward_error": 1.1427770749165058e-19,
+        "minimum_pivot": 1.0
+      }
+    ],
+    "timing": {
+      "TDMA_seconds": 0.376576817012392,
+      "island_seconds": 0.0005766750546172261,
+      "pressure_seconds": 0.02297110389918089,
+      "factorization_seconds": 0.009272077004425228
+    }
+  },
+  "linear_system_samples": [
+    {
+      "kind": "pressure",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-0.npz",
+        "sha256": "ab5f19db72bdb962abc5f7abb61b5a62e5c9cc2b6e4d1398b953e90880fe55f7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-1.npz",
+        "sha256": "a705ecc873e0bc38c29ffe9e44bdcca94449408be2f144183f00df82b2f091d5"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-2.npz",
+        "sha256": "8b76452b5c4b98fef2e3bf3c6a2fd002e2611fe55e489b0a297877a4047a19b6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-3.npz",
+        "sha256": "8b76452b5c4b98fef2e3bf3c6a2fd002e2611fe55e489b0a297877a4047a19b6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-4.npz",
+        "sha256": "c95b9e5aa891f1d15532cec8f5ba976c01ddaf2824fd2a9c0100610a5ffade61"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-5.npz",
+        "sha256": "67e148f2e66c56881f5c308334dbcb59f9d718de657b281f48b6dbc851d4df8f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-6.npz",
+        "sha256": "9f2ad9963a29f90949bd3ce06d15eb5894170f8d18029d980ae82f6e99ff4012"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-7.npz",
+        "sha256": "bacaeeb0f16657aadb81366276f98fb61b2a61b7a48bb0362a27acf6613478cc"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-8.npz",
+        "sha256": "5151b00370053fbb4c3cc4f9b0f9e02fe0cb0c553fb40a026ab2527175ac08fa"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-9.npz",
+        "sha256": "d482582865caec130237cd3631749a74bb491a078fe3f267a3310073430a2c87"
+      }
+    },
+    {
+      "kind": "pressure",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-10.npz",
+        "sha256": "660ec9dac3d8fde202a81984ae189628802b64ae6109c492c8b636324dbbf91d"
+      }
+    },
+    {
+      "kind": "island",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-11.npz",
+        "sha256": "548410193bc4dc21eb673835929c6348260a7889df325b81e4a8b25e13937993"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-12.npz",
+        "sha256": "353a66d16e5f6631fea4023adeb4444a5ce240afd2f8f2828513fdee7f46af5b"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-13.npz",
+        "sha256": "71004cfb19eff0ecff3f8c9ab83fa0eb50c8fe6c039284da85290f4877039d86"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-14.npz",
+        "sha256": "1c1cd7042c6f3d534d8abf190d6b8e19bb0d7de993268f515e663db035e101fa"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-15.npz",
+        "sha256": "e97adabcb531b29aecde8875b45a2002f69f8ba3dc29eca8580db3357b47ef78"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-16.npz",
+        "sha256": "0bb00127c13c41dac5464bf9996ef716bf79706c64febc06afa4279555ab6587"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-17.npz",
+        "sha256": "464723d165d3cbaa4b4ce49e411104ac3aef13997e098f9d41c239e926088b7f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-18.npz",
+        "sha256": "3d59a6230b77355c5d31007736375b01293f24e5c73d0854f3e3883c0add61eb"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-19.npz",
+        "sha256": "bf25529a3fc8a439ff389a7f74e7b2c5f1c3797e544ef288cb542cd6327f928b"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-20.npz",
+        "sha256": "896ea853b25269d555c2ee39ad5dd068cd6eb972d82fa416d64f0b75f98b8744"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-21.npz",
+        "sha256": "70918d997ede6bc3f0fe0983dfa400b5220a5c1fdc30bf3aff2a293280e5c67a"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-22.npz",
+        "sha256": "09f0c1a01819039a3a9c1b1ed726ddbccdcfae910a00f41c08cd4aa177ee38d9"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-23.npz",
+        "sha256": "f2000a6efb2e6e8fcef855b93bc97a1d0bd57d303a9b4000d35c08b962a7e0f0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-24.npz",
+        "sha256": "75d62e4375e9c0b736896378ac39fc41ec3690371bf97d1912645565f908707d"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-25.npz",
+        "sha256": "271bff07d594962cb89082899e2b05fc637855c38e607fd5b365cff40792ed93"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-26.npz",
+        "sha256": "b53ad6440a72e5212ee638f5fbf39b84e1aacb6a7d313dd340a5707c37636889"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-27.npz",
+        "sha256": "c493ba55d4be59c98e9b0d6141d220779e5c5fc4f998fd8895c337933611e8d4"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-28.npz",
+        "sha256": "a99b5003edef5003bbccbce8661bddab8270d96671cac55602860247faa42267"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-29.npz",
+        "sha256": "659001e58692dd2e4cb6290defecd00d5d59e87d29b777e237a417d63301daf7"
+      }
+    },
+    {
+      "kind": "pressure",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-30.npz",
+        "sha256": "14edfdae1acb64a4cacfd838f1dc1fc8d951f7d04846d1445370851b85e9dbf7"
+      }
+    },
+    {
+      "kind": "island",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-31.npz",
+        "sha256": "40680f4d819b2962c13e7afb20549ed4ee2697918d7e9f0c74df96faf6b8ae2a"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-32.npz",
+        "sha256": "bc01aa081d43f5e548b3b45e40841208c1f7c1acbf7853b350911ed69e111755"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-33.npz",
+        "sha256": "994f2bd2f514ea0031519de5b1f6a184b7d9f32988d545a47b7ef41f701bfa7b"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-34.npz",
+        "sha256": "57b6c8b47278cd5fde1348a53c5f215b8876ba66a87c0c146542403271d751db"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-35.npz",
+        "sha256": "a1a2267a5f793d2e37784e39ad37ac912641021d043584b035b89c9cdd9697b4"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-36.npz",
+        "sha256": "2200e7bdca93749796efdbceaa3acc4ca6f45a9c674ff4aa589433c8d113426f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-37.npz",
+        "sha256": "77cd590dfcaf3ee1253052caf52f7603aed6b1b9ebc165b418bbaa8b446f7b94"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-38.npz",
+        "sha256": "89d7bd4ce4c947fdd61e66067f7023432ac3a7494c473c6ccd2db94346045c62"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-39.npz",
+        "sha256": "d5e904a90d3a85e2e618161cf85668b3a039b7968d71f0d000055c9731797efc"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-40.npz",
+        "sha256": "c562a874ff6e66c7fc17b207f22f548e62f578bd4c5bdc5a6244f346e5b4b79a"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-41.npz",
+        "sha256": "bd6291bd85409ffab0fdbc428f5e783b29ce7cf0b55943ae6c91b7baf64934db"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-42.npz",
+        "sha256": "2a3e913b4436832fb73a1ac227cfc69b88201dc237db189e62b676ba149de267"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-43.npz",
+        "sha256": "e80925686ab848877ece57ed54e41d28694164ca8e8e0f8b1214e0ba5da5f094"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-44.npz",
+        "sha256": "d4d77a9891ab8f9bab74f518a6e19f9b064d041a36ba63036dea4cfff278374e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-45.npz",
+        "sha256": "3c9064f943ba6009f0d75fc6f47ad5a073fc9578d487313bfb11053c8694270d"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-46.npz",
+        "sha256": "a95225a862d8fd46b4dd643ebf9c016f1c6b3a1337ad1b6b6a1848537d92813e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-47.npz",
+        "sha256": "345db98b851a4c2e38382084b4b0281f17b8a92d585a8827396c9d10a0ebfa23"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-48.npz",
+        "sha256": "1b1dfd355624b15cb37c6f57a4f781890d763e0dd8abf8e088aee4bd3638930a"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-49.npz",
+        "sha256": "59036e22e0606ec8b60cfeecfd99d2ade0afa37c168f12039e708171843fb108"
+      }
+    },
+    {
+      "kind": "pressure",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-50.npz",
+        "sha256": "70bdee7c7cb5d9abde9e0f20c07f25c06b1f496b198745fd7f2a15341043b779"
+      }
+    },
+    {
+      "kind": "island",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-51.npz",
+        "sha256": "f8b383dacf88fa96b1243eb94bf73f027d64cd7ebc73571d9a073d6e5f1e5f8f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-52.npz",
+        "sha256": "9fbb6daed5fd49bd7b15c082d9dd20c1820106f477bf78339b28f518786e5ad8"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-53.npz",
+        "sha256": "7b7e1679adada84d3062b094a55796dd1b747fff50e5e76c739868d105ae1dd9"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-54.npz",
+        "sha256": "21ecdba58eb230b2c71267341ec27e592e0b176bcd44990d5062c6b1b96cf56e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-55.npz",
+        "sha256": "f9e84057ad950126164ca7e5b8e25058c2f9a0e114d6e0d68dd7162ab1d1c3b3"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-56.npz",
+        "sha256": "f4dd62c5265bae725c0968ad1e465819ef3876d8bf760d591ae00c6772248530"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-57.npz",
+        "sha256": "25074cad894584cb9b87665104d86501fccdbd80e0ab775654cababd3bed8370"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-58.npz",
+        "sha256": "38998b19d8f77f9d7a4f2fdde79fe91b639422450c86cfc222791c8850a34ef8"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-59.npz",
+        "sha256": "10a6bef4873a618713c55d007374c1facca69f8bdea667ef018e14af5fce11eb"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-60.npz",
+        "sha256": "7926a8877fd7599e827e35f97bc67621d7ff51077aceb519a9f968137ce792b2"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-61.npz",
+        "sha256": "987d8bdc5446c92e5ff6c2cab2dba1307051ba4600e7626e802e91b9dcfa11ee"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-62.npz",
+        "sha256": "0f46abbdc454295c78e1d172393bce737d8161741870f10b21a4b69a007d59d6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-63.npz",
+        "sha256": "250f227cc2b26948f5ebf42aa93fac5ac26d4e25c27ffc114e36dd0372b989e0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-64.npz",
+        "sha256": "24e7738a810fd809196899c6b9475862f5b58a13b68b882f215bf9b916f4a31d"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-65.npz",
+        "sha256": "5d5c459ae366657851037b2044299fe5761bc949c66fe50460b3c8aad2d7d363"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-66.npz",
+        "sha256": "992607ee60972370e193b2690b1194b672dd4cc12443eebedc1fa7f980022573"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-67.npz",
+        "sha256": "2524d252418c4954d88bee912a98b5a30cd67e068e4ebfdab3c3e1d0b4293ee7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-68.npz",
+        "sha256": "bf3a232e750f4239a6ba2f149e4025a720010e2315c417a15bc3b7d8de773713"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-69.npz",
+        "sha256": "c9a0689bfd1e028e082c70a734889ad6f831a4cf1bc4a566c103795ae80993ef"
+      }
+    },
+    {
+      "kind": "pressure",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-70.npz",
+        "sha256": "e6a9e668fd8f7ae90839896430472d95e9913b4dd5799849aebd3aee3a4b8248"
+      }
+    },
+    {
+      "kind": "island",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-71.npz",
+        "sha256": "12814971696b667548c4186673dcf055a186a9cf61b176a2fa52b9b457df4869"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-72.npz",
+        "sha256": "a462228edb4f8f32d86381e796701af8469ce33a3cdb27d7ab26591a0b93b0d5"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-73.npz",
+        "sha256": "d96e1df829913b919d793470dcb8a0c2d5d9b7da9b07d48dd1fbed8beb9bd101"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-74.npz",
+        "sha256": "397e9034facfdeb8c664e50cda11e3ff05cbd4a25f87ff826e816c1e5c0af83f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-75.npz",
+        "sha256": "c57840b9ebd70510436cffd14924fa6892225d4c8d632c4bf4df46ccd37a26e7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-76.npz",
+        "sha256": "c0da528a11356a72cfc4e7ee63d88f3cc7c29ff540b9cb258be65d0fa878c609"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-77.npz",
+        "sha256": "45ca27d22d157393df8795b70570355bfc9cfb64b07caf34dd603aa3ef7de318"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-78.npz",
+        "sha256": "ad92d38c5c61cc9131ee21c0e682d84275ea401ec64a147dc0c2a1d8636c7225"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-79.npz",
+        "sha256": "69cdf79a7d95bf1aa063457f37547556caabcecd7eac64968cf3437891a8604d"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-80.npz",
+        "sha256": "78607f3122b3ac03ced30b9b8bc387ff22d6e523f7c997f8ab7b0c745a7e447a"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-81.npz",
+        "sha256": "13d98243d03602217d86734d9862df5799e963d27b599658aed6fb5e2cbb6ab3"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-82.npz",
+        "sha256": "10de039f2508a25dffc3ae3062b250baffdd14905af6d5e80942ba7a2c44d9a0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/linear-sample-83.npz",
+        "sha256": "ecacfeca8903f123168e9883c1c0633aee3168f038d7f9c78289d6ec5693486e"
+      }
+    }
+  ],
+  "cost_basis": {
+    "maximum_extended_native_step_seconds": 1.683384879026562,
+    "mean_extended_native_step_seconds": 1.6473799444793258,
+    "annual_ordinary_steps": 1800,
+    "provisional_native_only_annual_seconds": 3030.0927822478116,
+    "caveat": "Short frozen-step costs do not bound later annual branches, refinement or I/O. Fresh annual budget and admission required."
+  },
+  "decision": "Only five-call ordinary extended-reference source/solver/carry/primal feasibility is measured. Preserved input perturbations are vertical mixing. Original wind twelve-group/Taylor/native-product failures remain unresolved; no annual or AD stage admitted."
+}

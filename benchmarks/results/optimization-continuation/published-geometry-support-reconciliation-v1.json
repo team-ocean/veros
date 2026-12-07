@@ -1,0 +1,144 @@
+{
+  "status": "verified_published_geometry_support_reconciliation",
+  "scope": "Subsequent published typed-CUDA evidence supports one geometry direction on a one-step replay. The original nonstable thirty-day inverse loss has disjoint allowable derivative intervals at the two tested fallback radii. Matched budgets trace the dominant local gap to a TKE allocation switch. Frozen allocation and column comparisons retain distinct physical and numerical prerequisites. All original case records, classifications and acceptance decisions retain their scope.",
+  "documents": [
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/published-geometry-support-reconciliation-v1-archives/veros-experiment-evidence.json",
+        "sha256": "d9dc02a9334e6f4caf14c5c25460ce7f6b90ff24b4d1dc46770524121bd2cb9d"
+      },
+      "current": {
+        "path": "doc/paper/veros-experiment-evidence.json",
+        "sha256": "94f66549b42f6ef5dfc31039600f3e8b57e7ba6fe1959e80ac24c3f4f7135aa9"
+      }
+    },
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/published-geometry-support-reconciliation-v1-archives/veros-experiments.md",
+        "sha256": "4968b467f9b50a73b4856c9d8a7ec2db9125e6a8a2f2e986e091937793bf19d1"
+      },
+      "current": {
+        "path": "doc/paper/veros-experiments.md",
+        "sha256": "43e49b68ba6a5ada08887f3feb1eaaa1ff43f608555e04de023ad61169e20906"
+      }
+    },
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/published-geometry-support-reconciliation-v1-archives/MATRIX.md",
+        "sha256": "dcb56ed822b206dd647a74150fd76cda42b4723229661d76d750e0835808611f"
+      },
+      "current": {
+        "path": "benchmarks/ad_demos/MATRIX.md",
+        "sha256": "a65eaf6053aee696c263a935c5f1ef234e04fcf7525e9e9cced11fd8e1f2254f"
+      }
+    }
+  ],
+  "supporting_evidence_added": 22,
+  "selected_reports_verified": 35,
+  "commitments_preserved": 44,
+  "original_inventory_counts": {
+    "all_checks_passed": 18,
+    "checks_failed": 12,
+    "incomplete": 1,
+    "unverified_configuration": 4
+  },
+  "draft_classification_counts": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "guards": [
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-directional-v1-guard.json",
+        "sha256": "a3c4e98e62083971c21a1001dcc04816d9400169950d6b427e0867235e442ff7"
+      },
+      "status": "resource_stop",
+      "seconds": 225.47045684800105
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-directional-ordinary-v1-guard.json",
+        "sha256": "c4bef8bdc22e49cfe89c99b58e6f11aa1762b97852b77115b751b2831460f5b9"
+      },
+      "status": "guard_completed",
+      "seconds": 96.29846539199934
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-ordinary-v1-guard.json",
+        "sha256": "70b12defd40943de49f01eb981dcecc6b22114d44d505210eebfc6dd362279b8"
+      },
+      "status": "guard_completed",
+      "seconds": 148.59273474899965
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-weights-v1-guard.json",
+        "sha256": "8867a992dbe16819f38495ccf78cc3c2e29b6ada521bd9cec1d3282f3c2eb48e"
+      },
+      "status": "guard_completed",
+      "seconds": 98.51298687000235
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-layer-budget-v1-guard.json",
+        "sha256": "8a1f6c967b29ba613c409f10bf2ddb7959d765493efd32d4845be993242ca2f4"
+      },
+      "status": "guard_completed",
+      "seconds": 126.94244859099854
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-vertical-column-v1-guard.json",
+        "sha256": "4cbd4e337e6d3e0a3640fee9a27ca80432b08068d6a6c43b2bb17791c0516b04"
+      },
+      "status": "guard_completed",
+      "seconds": 129.61224356800085
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-tke-source-v1-guard.json",
+        "sha256": "f6d03d04df44a637511ce4d95d558c3ac6a5f53ecc9e7d12de3b3edaa24f8cc6"
+      },
+      "status": "guard_completed",
+      "seconds": 128.8234837400014
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-bounded-allocation-v1-guard.json",
+        "sha256": "d0c5bf12ef3e09f4dc98f5d99f77c14b05ded5a4276650b87f04698a864f62e1"
+      },
+      "status": "guard_completed",
+      "seconds": 129.68527442799677
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-allocation-zero-v1-guard.json",
+        "sha256": "a17a072ba0d13b1067e90f5fd9302e546f4f79628cd9e2a9b1f664c96a1d9354"
+      },
+      "status": "guard_completed",
+      "seconds": 3.613937490998069
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-optional-column-v1-guard.json",
+        "sha256": "4b957c552e7bf46915556e349223c47951c35dbaa107083d10d36caf36e9d8a4"
+      },
+      "status": "guard_completed",
+      "seconds": 1.4076824369840324
+    }
+  ],
+  "guarded_seconds": 1088.959714113982,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "specification": {
+    "path": "benchmarks/results/optimization-continuation/published-geometry-support-reconciliation-v1-specification.json",
+    "sha256": "b244dc07a44efe05bc5fb8d843514c7e9a4a99b66948c471e7505a187b98bf0b"
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/published_geometry_support_reconciliation_v1.py",
+    "sha256": "313f497a60452bc8446e5d52e22baba6ae15dc701c293ec321a8e6b4056ddf56"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "failed",
+  "exit_code": 1,
+  "passed": 18,
+  "failed": 3,
+  "seconds": 1.41,
+  "log": {
+    "path": "benchmarks/results/optimization-continuation/passage-response-geometry-tests.log",
+    "sha256": "27700ebdf7fb695675e815c583b4d92c221191817ff442b0ad27769ccfec5509"
+  },
+  "source_snapshot": {
+    "path": "benchmarks/results/optimization-continuation/passage-response-initial-test-sources.zip",
+    "sha256": "43858528f619926af47bdbc40e9e18b269215a17706c03dd4960bbd5fe09e913"
+  },
+  "cause": "The new full partial-cell simulation was selected with the unsupported NumPy backend. The existing serial-JAX-only guard rejected setup before any new model dynamics.",
+  "handling": "Retain the guard and all tests/criteria; select the supported serial JAX backend and scipy_jax solver for the new simulation tests. The eighteen original NumPy passage regressions passed."
+}

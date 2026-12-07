@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "checks": 7,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-jacobian-v1.json",
+    "sha256": "c86b0b33d885ab75a8eecffe9fdde48741a56641ba2644bd70d3b83f74650d26"
+  },
+  "independent_maximum_error": 5.733954093408417e-16,
+  "minimum_singular_value": 0.9999992121679687,
+  "decision": "Independent longdouble finite differences and pivoted column solves verify local nonsingularity at this saved root. This is not global uniqueness or a native JAX derivative or adoption claim.",
+  "seconds": 0.02177114796359092
+}

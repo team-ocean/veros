@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_directional_advection_v1.py",
+    "sha256": "db83b48cb40a3b7125ba2483d263d255eef48278a5a03c8e1ce1d4fa4d9c62a6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "parent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-verification-v1.json",
+    "sha256": "3f943a2a773aeb00af5286d702f2c4e73c050327e6de9c3d220eb82af306a60e"
+  },
+  "decision_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-decision-v2.json",
+    "sha256": "3e86f0867d9a1d8f85ca3882a43eacabc7a44067a38b79ac12edee3ba2fa6261"
+  },
+  "terminal_force_fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-force-v1-fields.npz",
+    "sha256": "ebb59f34ea0a4dc29db97e9cbca457fcb16e23338935f7e51dfe440f3cfb13f8"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "a2f3f684dc819b484681401c39313589e1c1b3588c4468ec2512555d5c16d01d"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_terminal_force_partition.py",
+      "sha256": "c670b1a8ca9b7e26389cf4a337939fea4b1754718ad75fdbb01fe88366692902"
+    }
+  ],
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "question": "Which directional momentum-advection fluxes accumulate into the four-hour vertical-shear mismatch in the retained prescribed-density trajectories?",
+  "hypothesis": "A dominant directional advective contribution accounts for most of the full-window discrepancy.",
+  "alternative": "Large opposing directional contributions cancel, so an endpoint or single-flux explanation is insufficient.",
+  "physics": "Exactly two saved192step75s trajectories. Independently reconstruct W from occupied continuity; split C-grid zonal momentum divergence into x/y/z fluxes. Dense32level implicit friction solves use the native constantkappaM_0installed before every momentumstep (initialallocatedkappaMzero; first/endfields0.001). Fixedhydrostaticforce and originalABstartuphistory. No model or kernel evaluations.",
+  "response": "Per-step and cumulative depth-mean-removed zonalmomentum closure, all192ABweighted directional contributions and commonfacearea projections onto actualterminal shear discrepancy. Signed projections may cancel; actualtrajectory accounting is not unique causal attribution.",
+  "criteria": "Nativefirst/endWandterminaltwoforcehistories and all384shearaccelerations: originalrtol1e-10/atol1e-12. Densefriction residualrtol1e-12/atol1e-14. Cumulativevelocityclosure rtol1e-10/atol1e-11. Original10%passagecriteria unchanged. Source/runtime/constantcoefficient prerequisites strict.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_steps_per_grid": 192,
+    "maximum_archive_bytes": 40000000
+  },
+  "cost_basis": "Savedfullvelocityscans measured0.828guardeds/249MiB; add continuity, tiny densecolumnsolves and directionalfluxes over384steps.60s/1000MiBcap, no ocean compilation.",
+  "stop_rule": "Stop on provenance/runtime, W, terminalforce, densefriction or perstep/cumulativebudget mismatch. Only if all close, use directional magnitudes/cancellations to choose a staticoperator or controlledphysics discriminator; do not delete a physical flux or adopt advection-free ocean physics."
+}

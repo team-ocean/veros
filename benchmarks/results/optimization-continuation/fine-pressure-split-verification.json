@@ -1,0 +1,228 @@
+{
+  "status": "passed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-pressure-split-gate/products.json",
+    "sha256": "8bdc138c9a955617de42184ab2b1c860c7cd3d59c4ddf10c08f044a433afdce5"
+  },
+  "primal_max_difference": 0.0,
+  "split_checks": [
+    {
+      "trial": 0,
+      "relative_split_residual": 2.8242477413278316e-16,
+      "local_pressure_output_maximum": 3.7041666511861135e-17
+    },
+    {
+      "trial": 1,
+      "relative_split_residual": 2.760579034978058e-16,
+      "local_pressure_output_maximum": 2.4522933905757326e-17
+    }
+  ],
+  "physical_support_checks": [
+    {
+      "name": "temp",
+      "slot": 0,
+      "column": 1360,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 0.9818857569798074,
+      "nonzero_rows": 43
+    },
+    {
+      "name": "temp",
+      "slot": 0,
+      "column": 0,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 0.9845127265917742,
+      "nonzero_rows": 26
+    },
+    {
+      "name": "salt",
+      "slot": 0,
+      "column": 6480,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 0.9815700300113199,
+      "nonzero_rows": 43
+    },
+    {
+      "name": "salt",
+      "slot": 0,
+      "column": 5120,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 0.9844480905711493,
+      "nonzero_rows": 26
+    },
+    {
+      "name": "u",
+      "slot": 0,
+      "column": 11600,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 60.47768063964022,
+      "nonzero_rows": 169
+    },
+    {
+      "name": "u",
+      "slot": 0,
+      "column": 10240,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 60.47128410544104,
+      "nonzero_rows": 119
+    },
+    {
+      "name": "v",
+      "slot": 0,
+      "column": 13936,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 60.47889909529411,
+      "nonzero_rows": 169
+    },
+    {
+      "name": "v",
+      "slot": 0,
+      "column": 12640,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 60.47128410544104,
+      "nonzero_rows": 119
+    },
+    {
+      "name": "du",
+      "slot": 1,
+      "column": 16432,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "du",
+      "slot": 1,
+      "column": 15072,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "dv",
+      "slot": 1,
+      "column": 18768,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "dv",
+      "slot": 1,
+      "column": 17472,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "dtemp",
+      "slot": 1,
+      "column": 3920,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.599998754741701,
+      "nonzero_rows": 3
+    },
+    {
+      "name": "dtemp",
+      "slot": 1,
+      "column": 2560,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.5999989155407027,
+      "nonzero_rows": 3
+    },
+    {
+      "name": "dsalt",
+      "slot": 1,
+      "column": 9040,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.5999987547417008,
+      "nonzero_rows": 3
+    },
+    {
+      "name": "dsalt",
+      "slot": 1,
+      "column": 7680,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.5999989155407027,
+      "nonzero_rows": 3
+    }
+  ],
+  "pressure_roundoff_check": {
+    "name": "psi",
+    "slot": 0,
+    "column": 20074,
+    "location": [
+      10,
+      12
+    ],
+    "radius": 10,
+    "max_value": 2.333727447401124e-19,
+    "nonzero_rows": 320
+  },
+  "new_ocean_operator_calls": 0,
+  "scope": "The original probe stops on a relative support threshold for a pressure column whose entire response is 2.34e-19. All recorded native split and physical/history support checks pass. This verifier applies the originally declared absolute 1e-13 pressure-zero check to that raw response, without rerunning a model or changing any scientific gate. The original failed guard and producer are preserved; a second pressure-edge impulse was not run."
+}

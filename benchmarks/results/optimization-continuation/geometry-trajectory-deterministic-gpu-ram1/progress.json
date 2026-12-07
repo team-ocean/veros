@@ -1,0 +1,28 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_trajectory_deterministic_gpu_ram1.py",
+    "sha256": "49910c7937aa88a8cd24748a86b615f0dd81a3b981271e8b7f16c6ab81417734"
+  },
+  "events": [
+    {
+      "phase": "launch",
+      "seconds": 7.165595889091492e-05,
+      "rss_mib": 181.22265625,
+      "available_mib": 5596.625
+    },
+    {
+      "phase": "response_vjp_start",
+      "seconds": 37.02306509698974,
+      "rss_mib": 1381.69921875,
+      "available_mib": 4549.97265625
+    },
+    {
+      "phase": "checkpoint_start",
+      "seconds": 56.72045330097899,
+      "rss_mib": 1299.08203125,
+      "available_mib": 4593.95703125,
+      "n_steps": 10,
+      "schedule": "<veros.checkpointing.BinomialSchedule object at 0x71826b88f380>"
+    }
+  ]
+}

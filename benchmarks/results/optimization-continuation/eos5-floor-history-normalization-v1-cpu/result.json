@@ -1,0 +1,69 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verifiednativefailureandhistoryattribution",
+      "passed": true
+    },
+    {
+      "name": "independenthistoricalshearpowerlineage",
+      "passed": true
+    },
+    {
+      "name": "physicalviscosityrecovershistoricalshear",
+      "passed": true
+    },
+    {
+      "name": "normalizationmatcheskinematicshearinthisfloorregime",
+      "passed": true
+    },
+    {
+      "name": "stablecandidatefloorcomparison",
+      "passed": true
+    },
+    {
+      "name": "nativerawcoefficientandlaggedstageorder",
+      "passed": true
+    }
+  ],
+  "new_roots": 0,
+  "new_integrations": 0,
+  "new_native_evaluations": 0,
+  "new_AD": 0,
+  "MP_linear_solves": 1,
+  "seconds": 0.03692802198929712,
+  "maximum_native_raw_to_floor": 0.0164415581132081,
+  "native_Prandtl_minimum": 1.5487797028878991,
+  "native_Prandtl_maximum": 10.0,
+  "floor_normalized_Prandtl_minimum": 10.0,
+  "floor_normalized_Prandtl_maximum": 10.0,
+  "shear_Prandtl_minimum": 10.0,
+  "shear_Prandtl_maximum": 10.0,
+  "maximum_shear_Ri_consistency_error": 8.247980076703243e-11,
+  "diagnostic_fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floor-history-normalization-v1-cpu/history-normalization.npz",
+    "sha256": "4c10876bdcf4d0c2a7ea2c03e30352d1adcaf178a453ea4bcf9f429234bb9f71"
+  },
+  "candidate_floor_normalized_branch_identity_verified": true,
+  "candidate_minimum_Prandtl": 10.0,
+  "candidate_maximum_raw_to_floor": 0.017922558971456747,
+  "candidate_minimum_energy_to_minlength_threshold": 186759022.02986068,
+  "candidate_root_residual": 2.2204460492503128e-16,
+  "candidate_interval": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floor-history-normalization-v1-cpu/80digit-candidate-interval.npz",
+    "sha256": "68195868af740b210a809890ec4ada0bfc98164491f946bfa056afe79ef144f4"
+  },
+  "native_stage_order_verified": true,
+  "floor_history_normalization_diagnosed": true,
+  "candidate_pair_matches_validated_counterfactual": true,
+  "interpretation": "Historicalpowerwasgeneratedwithfloorviscosity. Dividingbyrawbelow-floorviscositydoesnotrecoverthesquaredshearthatgeneratedit;physicalfloor-normalizationdoessointhisregime. ThecandidatePrandtlbranchisidentically10overthevalidatedcounterfactualsecond-halfinterval,sothealreadyindependentlyauditedrootandpairedbudgetsarealsovaluesforthisseparatelydefinedcandidatewithactualnonzerohistoryretained.",
+  "scope": "Diagnosticandonebranch-identityproof,notapatchtodefaultnativephysics. CandidateusesRi=N/max(previous/max(mu_floor,raw),1e-12)andretainsactualgeneratedhistory. Oldnativeformula/fresh-historytimefailureandallpriorcasesremainunchanged. No newnativeimplementation,AD,globaladoptionorlong-termclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_floor_history_normalization_v1.py",
+    "sha256": "f3c2d35e8ea6b48ef294a38217fee15f125bbe03dcc4f51843a37d66acdcded0"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floor-history-normalization-v1-specification.json",
+    "sha256": "b90acd43a0fc55ae223cdcd34a1ace594a4f05eada674d6db7204e0247a1c128"
+  }
+}

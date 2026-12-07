@@ -1,0 +1,219 @@
+{
+  "status": "frozen_not_launched",
+  "version": "passage_prescribed_density_v1",
+  "created_utc": "2026-10-30T07:42:20.669845+00:00",
+  "proposal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-proposal-v1.json",
+    "sha256": "466a0f20d03c343e2b1fa2add7f0379f22ace59e19df1dee915d2ef97e96a890"
+  },
+  "source_preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-source-preparation-v1.json",
+    "sha256": "b13cd081c9179f0f4fd6bbc1ab0affbb3fcf42431d61be0766573131eb79625b"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_v1.py",
+    "sha256": "c9e9cdcba64b7f07f700429167a1783afd7ffcba5fdbfdb934e4c6cf41b9400a"
+  },
+  "runtime_adapter": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_runtime_v1.py",
+    "sha256": "c4bcb7547bdcbac4d771effde6ec90a6927f7b767c63937bf690d7ae868bbfa8"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_v1_guard.py",
+    "sha256": "01a802ae8d7a2aa5b0e87ee141bed3a2ec1b1bfca241674ec9717f3e9dc27869"
+  },
+  "coupled_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/result.json",
+    "sha256": "aaf0a69dc818aec1d7760adb19aea349caa3be5a0ea1321fe913553e7e57ff63"
+  },
+  "coupled_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-verification.json",
+    "sha256": "7cf7f264f5ec26d3b6ec037ff4a4f52e0318a695423def7acffad21da4be5bac"
+  },
+  "factory_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/independent_resolution_setup.py",
+    "sha256": "7b1dbf8b92f38b8c40009ea623f4e5bdb2960e83ce27746d74a4d2c2194cadd9"
+  },
+  "smooth_initialization_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front.py",
+    "sha256": "6bd8f321b004122a4775063903282488925a267b8fd544fb428d6afccb7c40be"
+  },
+  "pressure_installer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+    "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+  },
+  "pressure_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+    "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+  },
+  "question": "Does suppressing evolving density feedback in the pressure force remove the measured horizontal passage-transport mismatch while retaining native momentum, friction and free-surface dynamics?",
+  "hypothesis": "Density evolution near the ridge generates spatial curvature in the pressure force that the two horizontal stencils resolve differently. Prescribing each grid realization of the same initial physical density field should reduce that feedback-driven transport mismatch.",
+  "competing_hypothesis": "Static prescribed-pressure forcing, native momentum transport, geometry or free-surface adjustment is sufficient to retain the mismatch. Small initial-force discretization differences may be dynamically amplified even without density feedback.",
+  "physical_specification": {
+    "domain_m": [
+      120000,
+      120000,
+      800
+    ],
+    "horizontal_refinements": [
+      2,
+      4
+    ],
+    "vertical_refinement": 2,
+    "vertical_spacing_m": 25,
+    "dt_seconds": 75,
+    "horizon_seconds": 14400,
+    "forced_steps_per_grid": 192,
+    "ridge_x_m": [
+      60000,
+      70000
+    ],
+    "aperture_y_m": [
+      40000,
+      80000
+    ],
+    "sill_depth_m": 175,
+    "entrance_area_m2": 7000000.0,
+    "excavation_volume_m3": 70000000000.0,
+    "initial_temperature": "Same exact physical cell averages of10+A(x)+0.002z, with the existing compact C2 front A transitioning from\u22120.5 to+0.5 over45\u201385km. Initialize all histories exactly as the smooth-front study.",
+    "initial_salinity_g_kg": 35,
+    "initial_momentum": "Zero velocity and surface pressure, exactly the saved smooth initial carry.",
+    "equation_of_state": 1,
+    "prognostic_TKE_EKE_IDEMIX": false,
+    "kappaM_background_m2_s": 0.001,
+    "kappaH_background_m2_s": 0.0001,
+    "energy_conservation_enabled": false
+  },
+  "intervention": {
+    "type": "Externally prescribed density anomaly in the pressure-force calculation only.",
+    "external_array": "Before variable initialization register one process-local floating3D carry variable passage_pressure_density_fixed with dimensions(xt,yt,zt). After restoring the verified native initial carry, fill it with an independent bitwise copy of the initial native rho[...,tau], including halo/dry values. This array is a dynamic executable input, not a compile-time closed-over constant.",
+    "pressure_argument": "In the already specified experimental shared-face prepare_forcing variant, replace only the density argument vs.rho[...,vs.tau] to face_average_pressure by vs.passage_pressure_density_fixed. Preserve the common-face quadrature, both pressure jumps, native Adams-Bashforth update, pressure solve, free-surface storage, native momentum advection and native friction.",
+    "source_audit": "Archive exact setup metadata addition and process-local pressure expression. Restoring the added variable declaration and this single pressure-input argument must restore the corresponding prior ASTs exactly. Do not modify production files or any other expression.",
+    "other_fields": "Retain the existing native tracer, EOS, mixing and diagnostic updates. The prescribed pressure density is an external forcing field; it need not agree with the evolving T/S-derived native rho. Check the fixed-kappaM nonprognostic-TKE scope so no additional density-dependent momentum coefficient is introduced.",
+    "invariance": "Neither timestep nor forcing/after-timestep hooks may write passage_pressure_density_fixed after initialization. Bind its exact values at every actual pressure input through the audited single argument and a bitwise pre-step check. Check the resulting complete p_hydro array remains bitwise fixed at every step. No diagnostic observer may alter kernel arithmetic."
+  },
+  "first_step_momentum_fields": [
+    "u",
+    "v",
+    "w",
+    "psi",
+    "p_hydro",
+    "du",
+    "dv",
+    "du_cor",
+    "dv_cor",
+    "du_mix",
+    "dv_mix",
+    "du_adv",
+    "dv_adv",
+    "surface_taux",
+    "surface_tauy"
+  ],
+  "first_step_parity_scope": "Bitwise dtype/shape/raw-byte parity for the15declared complete momentum/force/history arrays between fresh coupled and prescribed first steps on the same augmented carry context. First-step controls are freshly computed because complete historical first-step momenta were not archived; no archived full-first-step replay is claimed.",
+  "independent_archived_checks": "All93original initialized fields match the saved smooth carry bitwise. The fresh coupled standalone initial p_hydro/du/dv/forcing must match archived raw force arrays bitwise, and its first-step5transport/storage values must match the saved first sample bitwise. Prescribed standalone rawforces match that coupled reference separately.",
+  "fixed_pressure_checks": "Every actual dynamic external-density field before/after384prescribed steps has the exact initial raw bytes/hash. The pressure AST argument is exactly this field. Every native output p_hydro must equal the fresh admitted coupled native first-step p_hydro bitwise; this native reference is separate from standalone raw-force context. No observer/callback is inserted into pressure or the timestep.",
+  "external_work_convention": "Signed midpoint work(J)=rho0*dt*body_weight*sum(U_volume*u_mid*b_u+V_volume*v_mid*b_v), using occupied U/Vvolumes and native initial first-step du/dv pressure-force history after verified zero velocity/wind/Coriolis. body_weight=1.5+AB_eps atstep1 (zero original tendencies),1afterward. u_mid/v_mid average actual pre/post velocities. Archive fixed forces/volumes and stream every native post-step U/Vvelocity so an independent saved-array verifier can reconstruct the complete ledger. This diagnostic is external supplied/withdrawn body-force work, not total energy closure, a tracer/EOS-consistent pressure field, or energetic adoption.",
+  "native_and_scientific_gates": {
+    "first_step": "Exact byte parity as above; stop immediately on any failure, no tolerances relaxed.",
+    "per_step": "Native status finite; CFL<=0.5; tracer inventory relative drift<=1e-12; abs(net+weststorage)<=1e-5*max(E,W,abs(storage),1e-6Sv). Fixed density/nativep_hydro checks exact. Preserve startup input-pressure convention.",
+    "spatial": "AllE/W/paired endpoint relative differences<=0.10, h4denominators. Failure is a completed separate diagnostic outcome; original coupled23.72% and all earlier failures remain unchanged.",
+    "original_matrix_completion": false,
+    "physical_adoption": false
+  },
+  "evidence_reuse": {
+    "initial_states": "Restore all saved initial fields from the h2v2/h4v2 smooth-front snapshots after exact source/runtime/geometry compatibility checks. Adding the external variable must leave every original initialized field bitwise equal.",
+    "coupled_trajectories": "Reuse both full192-step coupled smooth trajectories and their failed10% outcome. Do not repeat them.",
+    "first_step_reference": "The archived smooth report saves every transport sample and initial hydrostatic forces, but not complete first-step momentum arrays. Execute exactly one source-compatible coupled native step per grid from the saved initial state, with the added external variable unused by pressure. Archive its native momenta and forces, and require its saved first-step transport to replay the original bitwise.",
+    "forced_first_step": "Compare the new prescribed-density first step with that coupled reference before continuation. Reuse the accepted prescribed-density first step as step1 of its192-step trajectory; add only191 further steps per grid."
+  },
+  "steps_accounting": "Exactly2fresh coupled first-step controls plus2prescribed192-step trajectories=386ordinary steps. Each prescribed first step is checked and reused, followed by191additional steps. No duplicate prescribed first steps, full coupled reruns, tangent/adjoint/checkpoint products or optimizer.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 7000,
+    "maximum_active_GPU_bytes": 2147483648,
+    "new_setups": 2,
+    "coupled_reference_steps": 2,
+    "prescribed_density_steps": 384,
+    "maximum_ordinary_steps": 386,
+    "standalone_initial_pressure_evaluations": 4,
+    "AD_calls": 0,
+    "checkpoint_calls": 0,
+    "optimization_calls": 0,
+    "new_resolution_levels": 0,
+    "new_front_widths": 0,
+    "minimum_free_disk_bytes": 1073741824,
+    "maximum_raw_velocity_archive_bytes": 342884352
+  },
+  "resource_basis": {
+    "measured_prior_two_grid_smooth_guard": {
+      "timeout_seconds": 180,
+      "process_memory_mib": 4000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1096.02734375,
+      "seconds": 24.315419667982496
+    },
+    "justification": "The same two grids completed384 native steps in24.315guarded seconds at1096.03MiB host. This proposal adds two coupled one-step references and two executable variants plus the384-step diagnostic. The180s/4000MiB cap allows compilation and validation overhead without increasing spatial extent. Check live host/GPU resources before admission; prior allocator/field payload alone is not a peak-memory guarantee."
+  },
+  "disk_basis": "Streaming full native float64 U/Vvelocities for192steps on28x28x32 and52x52x32 augmented grids has342884352raw bytes before compression. No full trajectory is retained in host RAM. Require1GiB free disk for velocities, endpoint controls and source snapshots; record compressed files and hashes.",
+  "runtime_identity": "Require prior versions/runtime/Python/executable/platform/devices/native-extension hashes exactly, in addition to unchanged veros numerical sources and fixed passage modules. Same float64 serialJAXGPU/deterministic flags and TDMA; metadata evidence-index changes do not imply numerical compatibility.",
+  "independent_validation": "A separately run saved-array verifier must check AST transformations, all initial/first-step byte gates, fixed density/pressure input hashes, endpoint transports/volume/storage and the complete external-work ledger from streamed U/Varrays. No new model calls are required for verification.",
+  "admission": "Prepared only. Root must prioritize this experiment and explicitly hand off serial numerical resources before any launch. Do not overlap energy/G2/native or saved-array numerical workers. Use PYTHONPATH=. env/veros-verification/bin/python benchmarks/results/optimization-continuation/passage_prescribed_density_v1_guard.py.",
+  "stopping": "Stop at any source, bitwise first-step, fixed-input, native/CFL/storage/inventory or resource prerequisite failure. Preserve partial results. After the two admitted trajectories decide whether density feedback is a sufficient discriminator. No automatic resolution ladder, wider-front tuning, inverse fit, energetic adoption or optimizer.",
+  "source_dependencies": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_runtime_v1.py",
+      "sha256": "c4bcb7547bdcbac4d771effde6ec90a6927f7b767c63937bf690d7ae868bbfa8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_response.py",
+      "sha256": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+      "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+      "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front.py",
+      "sha256": "6bd8f321b004122a4775063903282488925a267b8fd544fb428d6afccb7c40be"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/state.py",
+      "sha256": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    }
+  ]
+}

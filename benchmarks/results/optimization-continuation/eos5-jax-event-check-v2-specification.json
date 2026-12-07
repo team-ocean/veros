@@ -1,0 +1,79 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_check_v2.py",
+    "sha256": "91b8295e5d1b9bc525e9857b0557299e7739a5d48de3b4dcf71fbebee92cf1fd"
+  },
+  "kernel": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v1.py",
+    "sha256": "5f70bf7d853ced71674ae91b271ea12685b1fac461972483420eae1c971c8b22"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-float64-event-v1-cpu/result.json",
+    "sha256": "85335f6f2934fedcfe37afcb639c2b63459936b0346e5371b09a33c3a1f38476"
+  },
+  "temporal_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/result.json",
+    "sha256": "e6a4288da61820b630f778642c575bddb786fcef8cdce8fd23ea0916513fc5ae"
+  },
+  "point": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-2-request-34.npz",
+    "sha256": "9be9595dd0cac2925ac9a982b26e06599f115da7e4241d9fcdaafff626aac728"
+  },
+  "initial_carry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-1-carry.npz",
+    "sha256": "a1843aec9dc6792817660e3a9b6411f3a85654af5bb606f2b5865ef63fb4e650"
+  },
+  "independent_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-2-80digit-moments.npz",
+    "sha256": "cf4697b5d5a8e6ef9e82aa6c3b85c4a4e674bffb44f7d89536a4cce8ab76eae5"
+  },
+  "coarse_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v4-cpu/result.json",
+    "sha256": "0e1ada588d2028c36e354b79e8aabfc7bdb63dfbefc104ea792c2ce22fb7b278"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "reference_dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "question": "Does one compilednativeJAXfloat64event component meet the originalactualhistory-aware moment/mappingcriteria?",
+  "hypothesis": "The validatedfloat64algorithmportswithout lostprecision orbranchsemantics.",
+  "alternative": "XLAarithmetic,event/matrixcontrolflow orbackendprecision breaks originalgates;stopandusecaptures tochooseonefix.",
+  "physics": "ExactlyacceptedpreparedN/M/Q/fraction andactualpositiveenergy/generatedsource;eventkernelonlycastfloat64. Sourcepowerpreparationreused tobitwisechecksource0;no newmodel/EOS/CNstep. NativePr1/intermediate/Pr10 retained.",
+  "controls": "Representationprecision only,no physicalparameter/forcing/energychange.",
+  "observations": "No inference.",
+  "response": "CompiledCPUprimalcomponentversusunchangedsaved80digitmoments/events;compile/run costsrecordedseparately.",
+  "independent_checks": "Same acceptedpreparedinputs andpoint,strictcompiledstatus/positivity,allfloat64outputs,originalmoment1e-11/1e-16andmapping/event1e-13gates againstsavedoracle. No newmodel/root/AD.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "JAX_compilations": 1,
+    "JAX_primal_evaluations": 1,
+    "CN_solves": 0,
+    "EOS_calls": 0,
+    "root_evaluations": 0,
+    "ODE_integrations": 0,
+    "full_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stopfirstcompiledstatus/source/precision/reference/resource miss. No tolerance/physicschange,additionalpoint orwhole root. PasssupportsoneJAXprimalcomponentonly;derivativesandcoupledEOS/carry remainseparate.",
+  "runtime_correction": {
+    "failed_guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v1-guard.json",
+      "sha256": "fa3ff4e9e92ca31b6a701e13300ed873ff9caf42e6c33d3f0474fa3a5f022cc8"
+    },
+    "failed_result": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v1-cpu/result.json",
+      "sha256": "e538dd1fc914bab14e8c12c3f39e782f8f57a9a964b228ce3a827f5404ec6685"
+    },
+    "diagnostic": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/jax-default-backend-diagnostic-v1.json",
+      "sha256": "9146c717468e12c376287f68a79304b4976bcbde16c18f589d1057f52486e814"
+    },
+    "change": "SetJAX_PLATFORMS=cpu beforeimport;recordruntimebeforegate. No compilation/primalmodelworkoccurred infailedattempt,physics/accuracyunchanged."
+  },
+  "remaining_guard_seconds": 88
+}

@@ -1,0 +1,140 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-forecast-tangent-decision-v1.json",
+    "sha256": "0b136874b1f93a5d30d8f98dd6ab70055572f4c10e619910513faf1c029148f4"
+  },
+  "opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-decision-v1.json",
+    "sha256": "8764e01e6e3a82c9e9f274e1d4284277aa2dca5217287b75076cb59d2741025e"
+  },
+  "results": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-viscosity-work-tangent-v1-cpu/result.json",
+      "sha256": "7373eb43ca6b4a23c0d64ee3e067cbdb97f79d87398c35a18ee6ef9d013f3453"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-corrected-tangent-v1-cpu/result.json",
+      "sha256": "822f8ae264685cd0f850845c3d9154bfe2bfe43d366f9c822b862067ebd3a4ec"
+    }
+  ],
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "The analytic direction for original positive western turbulence reaches both complete corrected coarse intervals. Native staggered work, finite tracer transport, and continuous turbulence agree with independent physical variations. Positive one-sided density work agrees in both columns individually and together. Original opposite-sign, centered and Taylor tests, and reusable coupled integration, remain open.",
+  "work_sensitivity": [
+    {
+      "side": "west",
+      "slope_J": [
+        "96593374381.00005",
+        "21665119986.382008",
+        "118258494367.382058"
+      ],
+      "positive_secant_bounds_J": [
+        [
+          "96642167421.55381758428674451889983718557935808232978902147856212866872628859",
+          "96642167421.55381758428674451889983718557935808232978954925337284231404735808"
+        ],
+        [
+          "21675838257.29859937710620906354566540521439477682427187353706766448233208324",
+          "21675838257.29859937710620906354566540521439477682427226306579651331892555176"
+        ]
+      ]
+    },
+    {
+      "side": "east",
+      "slope_J": [
+        "91520024.68173195",
+        "9032232.365371723",
+        "100552257.047103673"
+      ],
+      "positive_secant_bounds_J": [
+        [
+          "91566127.16121523129362921513918742759989707721116304924061179437533855407",
+          "91566127.16121523129362921513918742759989707721116343670596628702075698377"
+        ],
+        [
+          "9036841.12429722857849382983211613802710618184629791733449180367273688498",
+          "9036841.12429722857849382983211613802710618184629821415035838883124778018"
+        ]
+      ]
+    }
+  ],
+  "two_interval_total_slope_J": "118359046624.4291612716049671173095703125",
+  "two_interval_total_independent_positive_secant_bounds_J": [
+    "118418608647.13792942126507662741680615642075611821152186159073339119913381087998",
+    "118418608647.1379294212650766274168061564207561182115234631754940314849776737899"
+  ],
+  "archived_physical_witnesses": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/result.json",
+      "sha256": "0c248f0d57cf40642767780daafbf517d094cb0f3d5791856ad7e9f180410980"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/result.json",
+      "sha256": "2d03f8f7053055cdd28fdef17e1e52720d9be2e66418fdb4d35eef49584a02ab"
+    }
+  ],
+  "costs": {
+    "recorded_UTC": "2026-11-25T08:47:54.661131+00:00",
+    "active_minutes": 3.6,
+    "guarded_seconds": 26.286392801994225,
+    "guards": {
+      "eos5-shared-pair-second-viscosity-work-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 801.734375,
+        "seconds": 8.967501344974153
+      },
+      "eos5-shared-pair-second-corrected-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1016.10546875,
+        "seconds": 17.318891457020072
+      }
+    },
+    "note": "Earlier cumulative effort remains incomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Does the original negative perturbation pass the matched-clock physics and centered work comparison through both corrected intervals?",
+    "method": "Run only the original negative 0.001 perturbation over both original clocks. Keep the archived baseline and positive data fixed, use independent pressure and work checks, and freeze the response budgets before the fine calculation. Compare the resulting first and cumulative signed response against the unchanged gates.",
+    "stop_rule": "First original physical, time or centered accuracy failure stops before new small-radius runs."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+    "branch": "codex/prepared-column-viscosity-windows",
+    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+    },
+    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

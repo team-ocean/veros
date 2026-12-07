@@ -1,0 +1,677 @@
+{
+  "status": "verified",
+  "checks": 2873,
+  "levels": [
+    {
+      "steps": 256,
+      "completed_steps": 17,
+      "allocation": {
+        "PE_gain_J": 114478499879077.2,
+        "actual_mixing_work_J": 114478499878783.25,
+        "TKE_heat_J": 429023716622485.44,
+        "physical_shear_J": 389277239050074.75,
+        "KE_change_J": -389277239050063.25,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 114379.29507797811,
+        "net_transport_J": 4.842877388000488e-08,
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 173455022548806.28,
+        "per_interface_import_J": [
+          -407341141348.4176,
+          2324907347393.542,
+          -3184221541642.73,
+          1266655335597.6052
+        ]
+      },
+      "stratification_change": 0.05673247554100391,
+      "maximum_internal_cap_fraction": 0.41944742308905403,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/empty-coupled/initial.npz",
+        "sha256": "67c851936a2aa25b1a726fe4aaf6e591e9c0a6aa372eaf0b5fd015460440c65c"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0017.npz",
+        "sha256": "dfad398f2bb3eac27d9e08084b5c314068a2fda211a6d77ec43f665155989789"
+      },
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/steps.jsonl",
+        "sha256": "692eb7513bed148087f0711631c0188a77405c5a43955d0288e89ebb2a76d8b5"
+      }
+    }
+  ],
+  "new_pairs_audited": 17,
+  "reused_verified_pairs": 0,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "prefix_rows": [
+    {
+      "step": 1,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/empty-coupled/initial.npz",
+        "sha256": "67c851936a2aa25b1a726fe4aaf6e591e9c0a6aa372eaf0b5fd015460440c65c"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/empty-coupled/endpoint.npz",
+        "sha256": "49dec392db101f4b7e6ae24b1fff0bf8546c15e6638a21ff7ee15eed5d00b8f3"
+      },
+      "physical": {
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 314510777481808.56,
+        "PE_gain_J": 8841199050410.256,
+        "TKE_heat_J": 34336367554251.992,
+        "physical_shear_J": 30008344086472.605,
+        "actual_mixing_work_J": 8841199050412.041,
+        "KE_change_J": -30008344086462.883,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6805.374891523888,
+        "maximum_bank_relative_error": 2.890878000927658e-16,
+        "maximum_root_residual": 2.0304631346587842e-16,
+        "maximum_internal_cap_fraction": 0.3918052454899186,
+        "energy_residual_J": 7.8671875,
+        "endpoint_gradient_clock_credit_error_J": -80293140448.70815,
+        "endpoint_gradient_clock_error_recovery_ratio": 11798488.948597593,
+        "momentum_CFL": 0.0004761880501388416,
+        "net_transport_J": 1.4901161193847656e-08,
+        "per_interface_import_J": [
+          -21415821761.146862,
+          221056819115.669,
+          -330769242400.7033,
+          131128245046.18114
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/empty-coupled/endpoint.npz",
+        "sha256": "49dec392db101f4b7e6ae24b1fff0bf8546c15e6638a21ff7ee15eed5d00b8f3"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0002.npz",
+        "sha256": "4104f49844ee942006ff57a812140263101642c85017b11cdfe3c42afde30685"
+      },
+      "physical": {
+        "initial_bank_J": 314510777481808.56,
+        "remaining_TKE_J": 302023585694295.5,
+        "PE_gain_J": 8524201119292.131,
+        "TKE_heat_J": 32885788767241.793,
+        "physical_shear_J": 28922798098962.055,
+        "actual_mixing_work_J": 8524201119233.289,
+        "KE_change_J": -28922798098961.125,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6793.739079280547,
+        "maximum_bank_relative_error": 3.272026458837688e-17,
+        "maximum_root_residual": 2.4188360822695957e-16,
+        "maximum_internal_cap_fraction": 0.39407019588172526,
+        "energy_residual_J": 59.73046875,
+        "endpoint_gradient_clock_credit_error_J": -74966137414.93756,
+        "endpoint_gradient_clock_error_recovery_ratio": 11034591.78224378,
+        "momentum_CFL": 0.00047587641854085044,
+        "net_transport_J": 1.4901161193847656e-08,
+        "per_interface_import_J": [
+          -21807339557.780525,
+          206148884978.58908,
+          -305614397541.243,
+          121272852120.43445
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0002.npz",
+        "sha256": "4104f49844ee942006ff57a812140263101642c85017b11cdfe3c42afde30685"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0003.npz",
+        "sha256": "235c46531e8a4bfcba45a15c942853239c8d8f8e420c43da9dadd708bc3784f2"
+      },
+      "physical": {
+        "initial_bank_J": 302023585694295.5,
+        "remaining_TKE_J": 290174644791429.6,
+        "PE_gain_J": 8219260196190.426,
+        "TKE_heat_J": 31512525362240.375,
+        "physical_shear_J": 27882844655520.48,
+        "actual_mixing_work_J": 8219260196145.984,
+        "KE_change_J": -27882844655518.918,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6782.569858784074,
+        "maximum_bank_relative_error": 2.889938908627358e-17,
+        "maximum_root_residual": 1.8019744681726163e-16,
+        "maximum_internal_cap_fraction": 0.3962697160433264,
+        "energy_residual_J": 46.0,
+        "endpoint_gradient_clock_credit_error_J": -70063140949.65434,
+        "endpoint_gradient_clock_error_recovery_ratio": 10329881.211457912,
+        "momentum_CFL": 0.00047556285120730284,
+        "net_transport_J": 2.9802322387695312e-08,
+        "per_interface_import_J": [
+          -22186733654.493427,
+          192340173403.4425,
+          -282246195964.8077,
+          112092756215.85861
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0003.npz",
+        "sha256": "235c46531e8a4bfcba45a15c942853239c8d8f8e420c43da9dadd708bc3784f2"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0004.npz",
+        "sha256": "598fbfafacb5c8ef85d39c9bdd87a92752075aca9cafd62fbe50e82ecccbd8a7"
+      },
+      "physical": {
+        "initial_bank_J": 290174644791429.6,
+        "remaining_TKE_J": 278923720503720.1,
+        "PE_gain_J": 7925977862483.574,
+        "TKE_heat_J": 30211468585377.133,
+        "physical_shear_J": 26886522160088.37,
+        "actual_mixing_work_J": 7925977862420.821,
+        "KE_change_J": -26886522160087.207,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6771.844534636279,
+        "maximum_bank_relative_error": 1.348306464846569e-16,
+        "maximum_root_residual": 8.333445112114698e-17,
+        "maximum_internal_cap_fraction": 0.3984022888512868,
+        "energy_residual_J": 63.9765625,
+        "endpoint_gradient_clock_credit_error_J": -65551078171.21386,
+        "endpoint_gradient_clock_error_recovery_ratio": 9679944.339527674,
+        "momentum_CFL": 0.0004752474742329844,
+        "net_transport_J": -7.450580596923828e-09,
+        "per_interface_import_J": [
+          -22553231322.37529,
+          179556927857.21533,
+          -260555747271.7153,
+          103552050736.87526
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0004.npz",
+        "sha256": "598fbfafacb5c8ef85d39c9bdd87a92752075aca9cafd62fbe50e82ecccbd8a7"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0005.npz",
+        "sha256": "e20b3397d9f0b9fdcde25f5a21520a9db73b8daf2aec8109d25f77298f5ebe6b"
+      },
+      "physical": {
+        "initial_bank_J": 278923720503720.1,
+        "remaining_TKE_J": 268233770075278.38,
+        "PE_gain_J": 7643960466559.795,
+        "TKE_heat_J": 28977931442666.418,
+        "physical_shear_J": 25931941480754.176,
+        "actual_mixing_work_J": 7643960466529.512,
+        "KE_change_J": -25931941480752.586,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6761.541730259532,
+        "maximum_bank_relative_error": 2.0441455161058242e-16,
+        "maximum_root_residual": 2.39281443969061e-16,
+        "maximum_internal_cap_fraction": 0.4004664468050064,
+        "energy_residual_J": 31.91796875,
+        "endpoint_gradient_clock_credit_error_J": -61399152367.48858,
+        "endpoint_gradient_clock_error_recovery_ratio": 9080643.855633182,
+        "momentum_CFL": 0.0004749304160016308,
+        "net_transport_J": 1.4901161193847656e-08,
+        "per_interface_import_J": [
+          -22906066569.05497,
+          167729184407.40698,
+          -240437977309.36826,
+          95614859471.01624
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0005.npz",
+        "sha256": "e20b3397d9f0b9fdcde25f5a21520a9db73b8daf2aec8109d25f77298f5ebe6b"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0006.npz",
+        "sha256": "5eb2b6d4902bb079681abe3b259fb240d1fac92a9c45430843601fb4ec130728"
+      },
+      "physical": {
+        "initial_bank_J": 268233770075278.38,
+        "remaining_TKE_J": 258070628713490.44,
+        "PE_gain_J": 7372820128093.047,
+        "TKE_heat_J": 27807606506519.473,
+        "physical_shear_J": 25017285272791.527,
+        "actual_mixing_work_J": 7372820128059.968,
+        "KE_change_J": -25017285272788.652,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6751.641291943586,
+        "maximum_bank_relative_error": 2.2210782403052995e-16,
+        "maximum_root_residual": 1.9340921135459996e-16,
+        "maximum_internal_cap_fraction": 0.4024607755137834,
+        "energy_residual_J": 35.94140625,
+        "endpoint_gradient_clock_credit_error_J": -57578720969.59854,
+        "endpoint_gradient_clock_error_recovery_ratio": 8528107.237910358,
+        "momentum_CFL": 0.00047461180696610836,
+        "net_transport_J": 0.0,
+        "per_interface_import_J": [
+          -23244486129.79828,
+          156790721536.18423,
+          -221792025576.17163,
+          88245790169.78568
+        ]
+      }
+    },
+    {
+      "step": 7,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0006.npz",
+        "sha256": "5eb2b6d4902bb079681abe3b259fb240d1fac92a9c45430843601fb4ec130728"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0007.npz",
+        "sha256": "92cefdf7b3bb46d722aa69759e99948d53f43e7ecd9d3e8ad239a8510ff05567"
+      },
+      "physical": {
+        "initial_bank_J": 258070628713490.44,
+        "remaining_TKE_J": 248402731587744.9,
+        "PE_gain_J": 7112175587901.015,
+        "TKE_heat_J": 26696528536314.117,
+        "physical_shear_J": 24140806998432.645,
+        "actual_mixing_work_J": 7112175587864.104,
+        "KE_change_J": -24140806998437.09,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6742.12420179879,
+        "maximum_bank_relative_error": 1.4151112520104155e-16,
+        "maximum_root_residual": 1.5837122524819393e-16,
+        "maximum_internal_cap_fraction": 0.4043839170279268,
+        "energy_residual_J": 32.5234375,
+        "endpoint_gradient_clock_credit_error_J": -54063175264.20141,
+        "endpoint_gradient_clock_error_recovery_ratio": 8018715.414613309,
+        "momentum_CFL": 0.00047429177942201597,
+        "net_transport_J": -1.4901161193847656e-08,
+        "per_interface_import_J": [
+          -23567755103.81781,
+          146678986383.87283,
+          -204521506446.01083,
+          81410275165.95583
+        ]
+      }
+    },
+    {
+      "step": 8,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0007.npz",
+        "sha256": "92cefdf7b3bb46d722aa69759e99948d53f43e7ecd9d3e8ad239a8510ff05567"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0008.npz",
+        "sha256": "5c5d560cbd777247db189ff7ec5c1e428470633ebf5d9058f919ccb5127c7c41"
+      },
+      "physical": {
+        "initial_bank_J": 248402731587744.9,
+        "remaining_TKE_J": 239200867045191.34,
+        "PE_gain_J": 6861652921427.273,
+        "TKE_heat_J": 25641041320463.73,
+        "physical_shear_J": 23300829699312.25,
+        "actual_mixing_work_J": 6861652921402.0625,
+        "KE_change_J": -23300829699307.91,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6732.972498619422,
+        "maximum_bank_relative_error": 1.3315907580916354e-16,
+        "maximum_root_residual": 1.124907816917843e-16,
+        "maximum_internal_cap_fraction": 0.40623457300377414,
+        "energy_residual_J": 29.54296875,
+        "endpoint_gradient_clock_credit_error_J": -50827822781.48516,
+        "endpoint_gradient_clock_error_recovery_ratio": 7549091.102318815,
+        "momentum_CFL": 0.0004739704672756393,
+        "net_transport_J": 1.4901161193847656e-08,
+        "per_interface_import_J": [
+          -23875162239.827236,
+          137335002147.06299,
+          -188534661624.26025,
+          75074821717.0245
+        ]
+      }
+    },
+    {
+      "step": 9,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0008.npz",
+        "sha256": "5c5d560cbd777247db189ff7ec5c1e428470633ebf5d9058f919ccb5127c7c41"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0009.npz",
+        "sha256": "e99af9b4665bcf04c9b1a80463d74f410468e21dc39c4e2aa470992c3c2b7973"
+      },
+      "physical": {
+        "initial_bank_J": 239200867045191.34,
+        "remaining_TKE_J": 230437957260148.72,
+        "PE_gain_J": 6620886130416.797,
+        "TKE_heat_J": 24637768223856.53,
+        "physical_shear_J": 22495744569260.07,
+        "actual_mixing_work_J": 6620886130446.1455,
+        "KE_change_J": -22495744569256.03,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6724.169205784096,
+        "maximum_bank_relative_error": 2.4491981317413205e-17,
+        "maximum_root_residual": 2.2938202275914256e-16,
+        "maximum_internal_cap_fraction": 0.4080115076930003,
+        "energy_residual_J": -25.3125,
+        "endpoint_gradient_clock_credit_error_J": -47849773073.58523,
+        "endpoint_gradient_clock_error_recovery_ratio": 7116087.000372491,
+        "momentum_CFL": 0.00047364800580721535,
+        "net_transport_J": -2.2351741790771484e-08,
+        "per_interface_import_J": [
+          -24166024871.487988,
+          128703260714.62297,
+          -173744426220.86847,
+          69207190377.73349
+        ]
+      }
+    },
+    {
+      "step": 10,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0009.npz",
+        "sha256": "e99af9b4665bcf04c9b1a80463d74f410468e21dc39c4e2aa470992c3c2b7973"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0010.npz",
+        "sha256": "8cf42da2f5b79274d058ffbc4c4d0db41d8d0e04be8d51ec27f48df77da530cd"
+      },
+      "physical": {
+        "initial_bank_J": 230437957260148.72,
+        "remaining_TKE_J": 222088863010763.8,
+        "PE_gain_J": 6389517626681.169,
+        "TKE_heat_J": 23683585990737.633,
+        "physical_shear_J": 21724009368065.89,
+        "actual_mixing_work_J": 6389517626713.21,
+        "KE_change_J": -21724009368071.17,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6715.698265427499,
+        "maximum_bank_relative_error": 1.2535523325919463e-16,
+        "maximum_root_residual": 1.87849408026063e-16,
+        "maximum_internal_cap_fraction": 0.40971355074726784,
+        "energy_residual_J": -37.2734375,
+        "endpoint_gradient_clock_credit_error_J": -45107827413.08008,
+        "endpoint_gradient_clock_error_recovery_ratio": 6716773.9868980935,
+        "momentum_CFL": 0.0004733245314304839,
+        "net_transport_J": 0.0,
+        "per_interface_import_J": [
+          -24439693500.78383,
+          120731604053.4727,
+          -160068426729.83603,
+          63776516177.14716
+        ]
+      }
+    },
+    {
+      "step": 11,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0010.npz",
+        "sha256": "8cf42da2f5b79274d058ffbc4c4d0db41d8d0e04be8d51ec27f48df77da530cd"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0011.npz",
+        "sha256": "5bcb8a976b97fb1cc61379f2a80ac9e5d71a34557b2eb49acafff48d6e46fbad"
+      },
+      "physical": {
+        "initial_bank_J": 222088863010763.8,
+        "remaining_TKE_J": 214130209691496.84,
+        "PE_gain_J": 6167198619522.771,
+        "TKE_heat_J": 22775601410494.836,
+        "physical_shear_J": 20984146710805.875,
+        "actual_mixing_work_J": 6167198619577.984,
+        "KE_change_J": -20984146710797.066,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6707.544478211155,
+        "maximum_bank_relative_error": 8.430448250190283e-17,
+        "maximum_root_residual": 2.316450740757718e-16,
+        "maximum_internal_cap_fraction": 0.41133959982996854,
+        "energy_residual_J": -46.4140625,
+        "endpoint_gradient_clock_credit_error_J": -42582372788.357025,
+        "endpoint_gradient_clock_error_recovery_ratio": 6348429.432958957,
+        "momentum_CFL": 0.000473000181449517,
+        "net_transport_J": -7.450580596923828e-09,
+        "per_interface_import_J": [
+          -24695556025.47429,
+          113371097348.78996,
+          -147428925857.85056,
+          58753384534.53488
+        ]
+      }
+    },
+    {
+      "step": 12,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0011.npz",
+        "sha256": "5bcb8a976b97fb1cc61379f2a80ac9e5d71a34557b2eb49acafff48d6e46fbad"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0012.npz",
+        "sha256": "07c1e8137e7ee7d2ef85942bbc497c575ce222a14ffe555088e10df4ec2ea6a9"
+      },
+      "physical": {
+        "initial_bank_J": 214130209691496.84,
+        "remaining_TKE_J": 206540232031293.53,
+        "PE_gain_J": 5953589418790.15,
+        "TKE_heat_J": 21911130503599.316,
+        "physical_shear_J": 20274742262154.89,
+        "actual_mixing_work_J": 5953589418758.896,
+        "KE_change_J": -20274742262160.11,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6699.693448102114,
+        "maximum_bank_relative_error": 9.970599500603088e-17,
+        "maximum_root_residual": 1.932305176223748e-16,
+        "maximum_internal_cap_fraction": 0.4128886230275663,
+        "energy_residual_J": 26.03515625,
+        "endpoint_gradient_clock_credit_error_J": -40255280446.900276,
+        "endpoint_gradient_clock_error_recovery_ratio": 6008525.727144094,
+        "momentum_CFL": 0.00047267509381382247,
+        "net_transport_J": 0.0,
+        "per_interface_import_J": [
+          -24933041605.57638,
+          106575896454.61484,
+          -135752726404.98424,
+          54109871555.945786
+        ]
+      }
+    },
+    {
+      "step": 13,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0012.npz",
+        "sha256": "07c1e8137e7ee7d2ef85942bbc497c575ce222a14ffe555088e10df4ec2ea6a9"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0013.npz",
+        "sha256": "f0510633d04c37ba5e09c197a734e675707cc317ab32e23a07ca5757f0ecec91"
+      },
+      "physical": {
+        "initial_bank_J": 206540232031293.53,
+        "remaining_TKE_J": 199298635302053.66,
+        "PE_gain_J": 5748359661771.079,
+        "TKE_heat_J": 21087679928183.855,
+        "physical_shear_J": 19594442860686.8,
+        "actual_mixing_work_J": 5748359661742.876,
+        "KE_change_J": -19594442860692.727,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6692.131531639468,
+        "maximum_bank_relative_error": 1.6781209847236193e-16,
+        "maximum_root_residual": 2.4910063276839876e-16,
+        "maximum_internal_cap_fraction": 0.41435966105392735,
+        "energy_residual_J": 22.32421875,
+        "endpoint_gradient_clock_credit_error_J": -38109809134.93415,
+        "endpoint_gradient_clock_error_recovery_ratio": 5694719.082366548,
+        "momentum_CFL": 0.00047234940687271965,
+        "net_transport_J": 3.725290298461914e-09,
+        "per_interface_import_J": [
+          -25151624163.256157,
+          100303111815.13142,
+          -124971044152.8234,
+          49819556500.94812
+        ]
+      }
+    },
+    {
+      "step": 14,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0013.npz",
+        "sha256": "f0510633d04c37ba5e09c197a734e675707cc317ab32e23a07ca5757f0ecec91"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0014.npz",
+        "sha256": "2e18bca299316f65247500d822d7ee90b3e20dd4cd71e207d2116877342f482f"
+      },
+      "physical": {
+        "initial_bank_J": 199298635302053.66,
+        "remaining_TKE_J": 192386471076408.97,
+        "PE_gain_J": 5551188474712.593,
+        "TKE_heat_J": 20302930345310.85,
+        "physical_shear_J": 18941954594376.71,
+        "actual_mixing_work_J": 5551188474710.553,
+        "KE_change_J": -18941954594379.418,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6684.845791230416,
+        "maximum_bank_relative_error": 8.125054739392216e-17,
+        "maximum_root_residual": 1.5609380860058313e-16,
+        "maximum_internal_cap_fraction": 0.41575182924188314,
+        "energy_residual_J": -0.6484375,
+        "endpoint_gradient_clock_credit_error_J": -36130513098.780556,
+        "endpoint_gradient_clock_error_recovery_ratio": 5404838.679476907,
+        "momentum_CFL": 0.00047202325912997574,
+        "net_transport_J": 7.450580596923828e-09,
+        "per_interface_import_J": [
+          -25350825510.51112,
+          94512670669.20082,
+          -115019357868.6012,
+          45857512709.91149
+        ]
+      }
+    },
+    {
+      "step": 15,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0014.npz",
+        "sha256": "2e18bca299316f65247500d822d7ee90b3e20dd4cd71e207d2116877342f482f"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0015.npz",
+        "sha256": "d24c5037b8aa409480c8b39d5e406cf98b9d4ef8b2b798f5ef6178e60f1dc8cf"
+      },
+      "physical": {
+        "initial_bank_J": 192386471076408.97,
+        "remaining_TKE_J": 185786025833204.44,
+        "PE_gain_J": 5361764574857.863,
+        "TKE_heat_J": 19554721513654.4,
+        "physical_shear_J": 18316040845273.29,
+        "actual_mixing_work_J": 5361764574823.41,
+        "KE_change_J": -18316040845275.082,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6677.823952071542,
+        "maximum_bank_relative_error": 3.915575716357232e-17,
+        "maximum_root_residual": 2.6434496825838555e-16,
+        "maximum_internal_cap_fraction": 0.4170643193172129,
+        "energy_residual_J": 32.6484375,
+        "endpoint_gradient_clock_credit_error_J": -34303154846.908073,
+        "endpoint_gradient_clock_error_recovery_ratio": 5136876.187978393,
+        "momentum_CFL": 0.00047169678899967865,
+        "net_transport_J": 7.450580596923828e-09,
+        "per_interface_import_J": [
+          -25530218099.537434,
+          89167179046.27852,
+          -105837243014.1384,
+          42200282067.397316
+        ]
+      }
+    },
+    {
+      "step": 16,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0015.npz",
+        "sha256": "d24c5037b8aa409480c8b39d5e406cf98b9d4ef8b2b798f5ef6178e60f1dc8cf"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0016.npz",
+        "sha256": "b3b9ebb30f038bbc9b66fa04534858f078da319da851d43801196d1f5b07e55b"
+      },
+      "physical": {
+        "initial_bank_J": 185786025833204.44,
+        "remaining_TKE_J": 179480720918044.84,
+        "PE_gain_J": 5179786320952.907,
+        "TKE_heat_J": 18841038912759.555,
+        "physical_shear_J": 17715520318528.465,
+        "actual_mixing_work_J": 5179786320928.535,
+        "KE_change_J": -17715520318533.34,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6671.054362338371,
+        "maximum_bank_relative_error": 1.2665922323859672e-16,
+        "maximum_root_residual": 1.1232257355270914e-16,
+        "maximum_internal_cap_fraction": 0.4182964009512231,
+        "energy_residual_J": 19.5234375,
+        "endpoint_gradient_clock_credit_error_J": -32614622618.848785,
+        "endpoint_gradient_clock_error_recovery_ratio": 4888975.692204755,
+        "momentum_CFL": 0.00047137013456430385,
+        "net_transport_J": -3.725290298461914e-09,
+        "per_interface_import_J": [
+          -25689427391.637,
+          84231784796.32484,
+          -97368194496.28683,
+          38825837091.59898
+        ]
+      }
+    },
+    {
+      "step": 17,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0016.npz",
+        "sha256": "b3b9ebb30f038bbc9b66fa04534858f078da319da851d43801196d1f5b07e55b"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/steps-256/step-0017.npz",
+        "sha256": "dfad398f2bb3eac27d9e08084b5c314068a2fda211a6d77ec43f665155989789"
+      },
+      "physical": {
+        "initial_bank_J": 179480720918044.84,
+        "remaining_TKE_J": 173455022548806.28,
+        "PE_gain_J": 5004961719014.359,
+        "TKE_heat_J": 18160001718813.438,
+        "physical_shear_J": 17139265068588.668,
+        "actual_mixing_work_J": 5004961719013.855,
+        "KE_change_J": -17139265068581.926,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6664.525956327332,
+        "maximum_bank_relative_error": 2.9509141408582427e-16,
+        "maximum_root_residual": 1.0758665005120783e-16,
+        "maximum_internal_cap_fraction": 0.41944742308905403,
+        "energy_residual_J": 7.3125,
+        "endpoint_gradient_clock_credit_error_J": -31052852466.411144,
+        "endpoint_gradient_clock_error_recovery_ratio": 4659424.041544833,
+        "momentum_CFL": 0.0004710434333359044,
+        "net_transport_J": -3.725290298461914e-09,
+        "per_interface_import_J": [
+          -25828133841.858994,
+          79674042665.66315,
+          -89559442763.06046,
+          35713533939.25631
+        ]
+      }
+    }
+  ],
+  "projected_remaining_guarded_seconds": 167.58228436237187,
+  "whole_batch_admitted": true,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_hour_saved_v1.py",
+    "sha256": "20a329b26b3b592647d619b548a05597eb4dbef891032b6976128148f8e33a54"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-saved-v1-specification.json",
+    "sha256": "cfcf85f99f058bc39af50fde71e985c7d6beaeabcaf24ca660c1692a34a41de4"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-cpu/result.json",
+    "sha256": "a769b2335fcaf6a322830ec8d6e7fbb1031b931b444f316dddca5a4614181ca2"
+  },
+  "scope": "Exact native V4mixed-empty transported-bank response, homogeneous stable uncapped linear-EOS tile. Original physical/temporal/source criteria retained. Spectral oracle independently calibrated on saved Radau states. No transported-bank AD or global adoption.",
+  "decision": "Read whole_batch_admitted for pilot mode or common_hour_accuracy_passes for hour mode. A verified failed accuracy gate remains failed; passing admits only separately specified transported-bank physical products.",
+  "seconds": 0.2538222649891395
+}

@@ -1,0 +1,23 @@
+{
+  "commitment": "G3",
+  "anchor_depth_m": 195,
+  "target_depth_m": 175,
+  "method": "Use the already verified ordinary endpoints to quantify a useful 20 m change. Compare the frozen raw paired tangent and the minimum of the two separately linearized directional transports. Compare the predicted change against both the same partial grid and the independent same-grid whole-cell change. This tests a forecast between two admissible endpoint geometries across a topology boundary.",
+  "physical_response": "The same minimum of eastward and westward transports at four hours. Compare all three declared sections separately.",
+  "relative_change_tolerance": 0.2,
+  "absolute_sv": 1e-06,
+  "independent_finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-uniform-depth-changes-cpu-v1-decision.json",
+    "sha256": "3798cac374a8ffa0652e42aad6b2f38f36b32476ebf949161e789a26f139ef73"
+  },
+  "native_finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-finite-cpu-v1-decision.json",
+    "sha256": "ff4e09f13851c27489459b067873b92cedcb66d4f0a44319d67cc32ac69161cb"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_195_useful_prediction_v1.py",
+    "sha256": "6aebd2a79ec82fe6bc9814fd02313ae1c657cb47b1efe1a040b75dfacefd0ef0"
+  },
+  "max_new_ordinary_steps": 0,
+  "max_new_AD_calls": 0
+}

@@ -1,0 +1,19 @@
+{
+  "status": "replaced_waiting_queue",
+  "previous_pid": 1044831,
+  "previous_command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_geometry_step_transpose_when_ready_oct26.py"
+  ],
+  "previous_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-step-transpose-admission-oct26.json",
+    "sha256": "d31fe8a5170d6a4a593782eed5b84c5023f3aa33cc10576f6344d2d9782e162d"
+  },
+  "previous_child_started": false,
+  "new_pid": 1081950,
+  "new_runner": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_geometry_pressure_probes_when_ready_oct26.py",
+    "sha256": "6007b8bc532bdc7781b5089cd2a722239de34f74b6f8e7cab8c23d83bd102c8a"
+  },
+  "scope": "Terminate only the confirmed idle admission process owned by this investigation, preserving its last report. Replace it with one serial queue so pressure-oracle and original transpose probes cannot race each other."
+}

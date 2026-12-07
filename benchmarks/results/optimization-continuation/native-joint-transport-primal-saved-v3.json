@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "checks": 26,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "cases": [],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v3.py\", line 165, in <module>\n    try:run()\n        ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v3.py\", line 161, in run\n    for entry in raw['cases']:result['cases'].append(pair(entry,raw,primary,next(q for q in screen['cases'] if q['label']==entry['label']),reference))\n                                                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v3.py\", line 39, in pair\n    check(np.allclose(v[n],b[n][r][:,:,:,t1],rtol=crit['native_equation_rtol'],atol=crit['native_equation_atol']),'independent dense CNtracer equation')\n                      ^\nUnboundLocalError: cannot access local variable 'v' where it is not associated with a value\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v3.py",
+    "sha256": "a141b7dda6372b631cb4ec75e45583d959c9c52f78ab0f23f57d807a47b7cbec"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-saved-v3-specification.json",
+    "sha256": "b87f04291c6ab44c2eb6f1cbb33178f9b5d10a695d44eaf0f5554d4a0a6a72f5"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "seconds": 0.03742297700227937
+}

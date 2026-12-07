@@ -1,0 +1,223 @@
+{
+  "status": "failed",
+  "stage": "reconstruct and differentiate native outside-column turbulence",
+  "checks": [
+    {
+      "name": "matching signed work and independent donor change",
+      "passed": true
+    },
+    {
+      "name": "accepted zero-control first step",
+      "passed": true
+    },
+    {
+      "name": "same admitted surface and conservative eddy inputs",
+      "passed": true
+    },
+    {
+      "name": "same original selected original turbulence control",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "the prospective opening uses the exact live original turbulence perturbation",
+      "passed": true
+    },
+    {
+      "name": "the prospective opening uses the exact live original turbulence perturbation",
+      "passed": true
+    },
+    {
+      "name": "same original forced column prerequisites",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "one accepted ten-root advance",
+      "passed": true
+    },
+    {
+      "name": "same independently checked west inputs",
+      "passed": true
+    },
+    {
+      "name": "same independently checked west output",
+      "passed": true
+    },
+    {
+      "name": "same independently checked west event",
+      "passed": true
+    },
+    {
+      "name": "same independently checked east inputs",
+      "passed": true
+    },
+    {
+      "name": "same independently checked east output",
+      "passed": true
+    },
+    {
+      "name": "same independently checked east event",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first west donor stock at 0.001",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first west donor stock at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first east donor stock at 0.001",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first east donor stock at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "admitted exterior native TKE branch",
+      "passed": true
+    },
+    {
+      "name": "unchanged independent west derivative",
+      "passed": true
+    },
+    {
+      "name": "unchanged independent east derivative",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared-face direction 0",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared-face direction 1",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared-face direction 2",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared-face direction 3",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared-face direction 4",
+      "passed": true
+    },
+    {
+      "name": "verified live first-step source at 0",
+      "passed": true
+    },
+    {
+      "name": "verified live first-step source at -0.0003",
+      "passed": true
+    },
+    {
+      "name": "verified live first-step source at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "verified live first-step source at -0.001",
+      "passed": true
+    },
+    {
+      "name": "verified live first-step source at 0.001",
+      "passed": true
+    },
+    {
+      "name": "differentiable native surface clamp at (28, 5)",
+      "passed": true
+    },
+    {
+      "name": "original native turbulence opening and carry at (28, 5)",
+      "passed": false
+    }
+  ],
+  "physical_roots": 10,
+  "full_coupled_products": 1,
+  "seconds": 64.26313985500019,
+  "columns": [],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_exterior_direction_v2.py\", line 187, in <module>\n    wet, weights, direction, baseline_error = exterior_solve(cell, i, current, state, owner_direction[cell],\n                                              ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                                                            explicit, settings)\n                                                            ^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_exterior_direction_v2.py\", line 108, in exterior_solve\n    check(error <= L(\".01\"), f\"original native turbulence opening and carry at {cell}\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_forced_tangent_v1.py\", line 58, in check\n    assert value, name\n           ^^^^^\nAssertionError: original native turbulence opening and carry at (28, 5)\n",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-exterior-direction-v2-specification.json",
+    "sha256": "6f158b856cb6cb6ba9eac0f03bdf596b8827230ec8fb26f61b769b447212ccce"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_exterior_direction_v2.py",
+    "sha256": "dca9a90bd822e3bc5d2b076041dbc6dbcd9e93a98aadc29f929ff70b61a7a8ad"
+  }
+}

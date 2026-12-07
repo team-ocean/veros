@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_zero_bank_saved_v1.py",
+    "sha256": "44c181fcd0dc84ec7cef9980e83d52202905cfe55d04ccc9a3266e9f968719fc"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-v1-cpu/result.json",
+    "sha256": "d4ff1bc0a33638b5aeabb67c61b1d6bdb8b4fb170c7f200f406dee49f6c0cc52"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-v1-guard.json",
+    "sha256": "78efb6ec2242e6e2c4fd84df66ae6b139556d8c716c6e0ab834ea0ec3a8049f8"
+  },
+  "question": "Independently verify the fine-step zero-bank repair, strict-positive limit and full-carry parity; distinguish the original coarse-step feedback obstruction.",
+  "independent_calculation": "Matrix-exponential response moments for the infinitesimal root from saved N/shear; original frozen dense-CN/source/bank/PE/heat checks for five strictly positive pairs; exact zero-flux/zero-energy native identity with no division by a bank; full145field input/runtime/parity checks. No native reruns or AD.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop at any lineage/control/runtime/equation/source/root/budget/zero-identity/parity/limit failure and preserve the failure. Passing this one-step boundary test does not promote the V3candidate to full-hour or default/global support."
+}

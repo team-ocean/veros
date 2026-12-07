@@ -1,0 +1,76 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "second": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/result.json",
+    "sha256": "2d03f8f7053055cdd28fdef17e1e52720d9be2e66418fdb4d35eef49584a02ab"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_momentum_tangent_v1.py",
+    "sha256": "6ec689f7baa27697a16d05032018335df1efb137e3cda5debbd1578579a393d3"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-momentum",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_signed_v2.py",
+      "sha256": "256115f2450c3ed225c4a341316233f239798a5f98029765345778400e097637"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_prepared_pair_momentum_tangent_v1.py",
+      "sha256": "7e65fb5d43b48404ef1f149f9f6ceaebeee5e042de2929437ea6a4e3181c8ed5"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-momentum/benchmarks/ad_demos/prepared_pair.py",
+      "sha256": "a4bd394a804e59afc58ecb760184a9d93d63f706be2c119a28bcaa2e16c4fa69"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-momentum/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "a4b593059264ff1884c8fd867abfb0e083a990582aeb9235d25b05ca0990d2cf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-momentum/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-momentum/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  ],
+  "previous_interval": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-decision-v1.json",
+    "sha256": "8764e01e6e3a82c9e9f274e1d4284277aa2dca5217287b75076cb59d2741025e"
+  },
+  "first_quarter": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/result.json",
+    "sha256": "f828f273d60d206ed9b1e3e8e2f310f35600abed8407f40ea4012db5dbf4dd34"
+  },
+  "question": "Does the reusable staggered step produce the independently verified change in velocities, friction work and shear from an inherited state?",
+  "method": "Reconstruct the actual beginning of the second interval, including carried face velocities. Differentiate the native staggered solve and shared work allocation with the verified incoming velocity and viscosity variations. Compare every retained direction and work at the original tolerance. No new physical tracer roots.",
+  "criteria": "Original 1e-11 relative plus 1e-16 absolute layer and moment tolerance, original .01 J independent work, exact base momentum step.",
+  "budget": {
+    "timeout_seconds": 45,
+    "process_memory_mib": 1200,
+    "reserve_miB": 1500,
+    "new_roots": 0,
+    "native_products": 5
+  },
+  "stop_rule": "A failure in momentum, shear or work stops before composing the trajectory derivative.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-momentum-tangent-v1-sources.zip",
+    "sha256": "87621432f4e1e19932dd73db0cf618c8cfcf859f42e462dad97225ad4be0bd22"
+  }
+}

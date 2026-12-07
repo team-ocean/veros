@@ -1,0 +1,77 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "frozen80digitdependency",
+      "passed": true
+    },
+    {
+      "name": "acceptedreversecase",
+      "passed": true
+    },
+    {
+      "name": "originalindependentfullinputtangentmoments",
+      "passed": true
+    },
+    {
+      "name": "originalindependentfullinputreverseworkprecision",
+      "passed": true
+    }
+  ],
+  "MP_variational_references": 1,
+  "JAX_calls": 0,
+  "AD_calls": 0,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "native_steps": 0,
+  "seconds": 2.115467406983953,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fullinput-reference-v1-cpu/reference.npz",
+    "sha256": "c1ccef43c327b3dfc23e309ae536af3109d67e085cb7c780ea26112ff73b27d8"
+  },
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 7.06952662124083e-20,
+      "maximum_original_tolerance_fraction": 0.0003760587487971775
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 2.67063227771756e-20,
+      "maximum_original_tolerance_fraction": 0.0001369614285293692
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 1.3507685002536726e-17,
+      "maximum_original_tolerance_fraction": 0.0002491117575322025
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 1.459188717502223e-18,
+      "maximum_original_tolerance_fraction": 0.0002647131479185372
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 3.3908971026421347e-23,
+      "maximum_original_tolerance_fraction": 3.3877596459892735e-07
+    }
+  ],
+  "independent_work_J": 380120189793.8489,
+  "reverse_work_error_J": 0.00042425581301921853,
+  "independent_fullinput_variation_verified": true,
+  "scope": "Oneunchangedmixedpreparedinputdirection. Independent80digitaugmentedlinearvariationalequationswithmanualnativecoefficientchainrules;noJAX/ADorfinitedifferenceoracle. Endpointandfourmomentfamilyderivativespassoriginalmomentcriteria;reverseworkwithin.01J. Observedraw>epsilonbranchesonly,eventsassumedcontinuous/transverseaspreviouslychecked. Nocoupledroot/EOS/carry/globalorinferenceclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_fullinput_reference_v1.py",
+    "sha256": "57bce50d3fb63876c0ec39684da5c22690eb13915c93c216901b679f8495b37a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fullinput-reference-v1-specification.json",
+    "sha256": "a4ed6e01146ef3e24a7417b77714603292e5956efe2e6e48b0da345896280c05"
+  }
+}

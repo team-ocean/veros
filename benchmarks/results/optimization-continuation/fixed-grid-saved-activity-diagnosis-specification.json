@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "question": "Do exactly-zero or near-zero owned internal input Nsqr values distinguish baseline-on-convection-branch effects from the remaining frozen-convection derivative discrepancy?",
+  "hypothesis": "Original differences contain binary convective activity changes and one-sided response jumps. The remaining frozen-convection Southern Ocean shallow-profile discrepancy may reflect another branch, a shared omitted derivative, or numerical evaluation error. Input Nsqr alone cannot identify native neutral orientation activity.",
+  "competing_explanations": [
+    "Finite changes cross convective and/or separate neutral branches.",
+    "A geometry or observation dependency is absent from both AD products.",
+    "Primal arithmetic or iterative-solve errors are amplified over thirty days.",
+    "Reference target defects affect the score but cannot alone explain target-independent profile derivative failures."
+  ],
+  "activity": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/result.json",
+    "sha256": "7ee3a335af647cb95d0a3cadfe8132eb36e8be27617f9b41a9a1af965d55d448"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "conditional": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu/result.json",
+    "sha256": "2b33105d2a3156df53380939b3d48587483148f085de828e3ee9fd0669885150"
+  },
+  "verifications": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-verification.json",
+      "sha256": "393aaf39824d17d7796b11b621f84fba0ef654c5d49590ec75aaf720f8344ad9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-verification.json",
+      "sha256": "70b47666ba0f16530bccf1210bb56d4d2786c999255d0cea878de77a9b3ef13e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-verification.json",
+      "sha256": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_activity_diagnosis.py",
+    "sha256": "f9876e04affb9df1947d4e903c6d629cffa881bb8e2c631d2c53b02a339a0aea"
+  },
+  "coordinate": 0.05,
+  "coordinate_epsilon": 0.001,
+  "near_zero_thresholds_s2": [
+    0,
+    1e-14,
+    1e-12,
+    1e-10,
+    1e-08
+  ],
+  "maximum_examples": 16,
+  "eligibility": "Owned horizontal interior, wet W interfaces, omit copied top Nsqr entry and all dry/halo points.",
+  "sources": "Verify immutable input hashes and common source maps. Current source changes are reported without pretending this is current-source numerical execution.",
+  "scope": "Saved-array diagnosis only. Input Nsqr uses a finite nonlinear density difference at one pressure; neutral drdz uses incoming tau tracer gradients and local EOS derivatives at several quadrature positions. Its separate branch cannot be reconstructed from Nsqr alone. Neutral_pre is called after advection but reads tau, while advection writes taup1. No full-path neutral schedule is inferred. Original and conditional failures remain failed, with no physical adoption, optimization, continuum or original-cell promotion.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 400,
+    "available_reserve_mib": 1500,
+    "device": "CPU only, NumPy and standard library; no JAX import",
+    "maximum_saved_Nsqr_archives": 3,
+    "maximum_array_shape": [
+      30,
+      94,
+      44,
+      15
+    ],
+    "maximum_examples_per_class": 16,
+    "new_model_steps": 0,
+    "new_AD_calls": 0
+  },
+  "stopping_rule": "Execute only after root releases the numerical CPU slot. Stop on hash, shape, finite-value or resource failure. Do not launch model/AD work. Results choose the next bounded study without changing any acceptance criterion."
+}

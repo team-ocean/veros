@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v1.py",
+    "sha256": "c24c8984cefe76d3cd1d3f379b48ab3ce6c2be87182a8c55c0746b38f22ae8ce"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-weak-response-v1-cpu/result.json",
+    "sha256": "b1eb6b6e4fc61b08345eb4304d1fe02f74044fa7a69423c9c541b2d0a067943e"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-weak-response-v1-guard.json",
+    "sha256": "f14053e9491c53bf260dff6dff374bbb62ce2e99256065d3cd79dac584fe1c87"
+  },
+  "budget": {
+    "timeout_seconds": 40,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "model_steps": 0,
+    "AD_calls": 0
+  },
+  "scope": "Independent512pair physical audit, original frozen Jacobian/observer scales, separately declared numerical precision discriminator; original failure retained."
+}

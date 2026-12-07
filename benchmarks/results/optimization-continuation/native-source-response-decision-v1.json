@@ -1,0 +1,80 @@
+{
+  "status": "changed_source_cumulative_prediction_verified_reverse_and_spatial_open",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-time-decision-v1.json",
+    "sha256": "9af31e13855cf806a482b4568e83160cecf00c60b68674310b6930704fbff332"
+  },
+  "question": "Can the time-accurate source formulation predict the original circulation changes through the first funding limit?",
+  "map": "Frozen V19instantaneous-viscosity production/probe7compensated continuity,original64x2x4initial field and control,threeHsteps through2.63671875s.",
+  "tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-jvp-v1-cpu/result.json",
+    "sha256": "deb894456a42e59d2a97fb7c3e860e21612e2631250c5719083f7e7d1a1169f6"
+  },
+  "finite_trajectories": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-finite-v1-cpu/result.json",
+    "sha256": "774b47aa2f50a1aa932415db3a2c696dae0f164eacaee19c6a11b550049068be"
+  },
+  "saved_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-finite-verification-v1-cpu/result.json",
+    "sha256": "d5e734075d5ab4b2d7f5ee0f13c8978aaef5538d1aa63b5b2de90e03f87df93d"
+  },
+  "verified": {
+    "complete_carry_fields": 176,
+    "floating_tangents": 164,
+    "physical_FD_fields": 163,
+    "original_signed_radii": [
+      0.001,
+      0.0003
+    ],
+    "gradient_J_per_control": 36425383.501513846,
+    "useful_point": {
+      "control": 1.001,
+      "epsilon": 0.001,
+      "sign": 1,
+      "actual_work_change_J": 36445.3722486496,
+      "predicted_change_J": 36425.38350151385,
+      "remainder_J": 19.988747135753744,
+      "prediction_error_fraction": 0.0005487587285092828,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/useful-coarse-3-report.json",
+        "sha256": "53a3829108c0da4f54c1acb1be73696722b49fc0ef1d3ad9524ddeb40f8ec383"
+      }
+    },
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 1.9998952021742045,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9998472238770428,
+        "passed": true
+      }
+    ],
+    "independent_checks": "Complex CNfriction/source,tracer and funding derivatives,implicit root,local/global energy and background balances. Saved actual ADprimal/ordinary volume and free-surface checks pass original bounds. All ordinary intervals retain independent physical audits."
+  },
+  "cost": {
+    "recorded_utc": "2026-11-16T00:41:48.768265+00:00",
+    "activation_start_utc": "2026-11-16T00:20:19+00:00",
+    "active_minutes": 21.49613775,
+    "guarded_seconds": 91.8342799639795,
+    "peak_MiB": 2235.19921875,
+    "new_model_JVP_steps": 3,
+    "initial_seed_transfers": 3,
+    "new_ordinary_steps": 9,
+    "new_independent_RK45_audits": 9,
+    "reused_positive_ordinary_steps": 3,
+    "saved_verification_native_calls": 0
+  },
+  "engineering": "Separable continuity correction already human-authored in26ea2512/PR887. No new production change justified by research-only response evidence. Existing exact-headCI14success/2pending remains pending.",
+  "next_question": "Does one complete-input active-phase reverse replay all176fields bitwise and contract with the propagated164field direction within original transpose and actual signed-difference bounds? Prepared native-source-active-work-vjp-v1 has one180s6000MiBrequest. Whole-window reverse composition follows only after active phase passes.",
+  "retained_scope": "The previous map time failure,original inactive-cap/adoption and long-term failures remain. No old derivative acceptance transferred. NormalizedRKerror diagnostic precision unsupported. Whole-window reverse/replay and spatial gates open. No other-control,inference,annual or adoption claim.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan": "unchanged",
+    "criteria": "unchanged"
+  }
+}

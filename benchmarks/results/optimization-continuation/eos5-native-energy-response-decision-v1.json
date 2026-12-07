@@ -1,0 +1,247 @@
+{
+  "status": "native_actual_column_energy_response_and_focused_public_example_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-response-package-decision-v1.json",
+    "sha256": "42c6e0d6b366621b16f899db12fc92c12d3e0d05b1f855b49f3d019844abda07"
+  },
+  "native_energy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-enthalpy-v1-cpu/result.json",
+    "sha256": "720070538d0232ba852c1785d5a3e77cb41cfcdc235108711ae30518ab315f94"
+  },
+  "complete_adjoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/result.json",
+    "sha256": "66ab98f0a8aa4f6f07762ece8fc67d803379c19317b9a430ff27a0518c267b0a"
+  },
+  "package": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-package-v1-cpu/result.json",
+    "sha256": "955af9a5d5542e8c4d7fc20bea5f286addccd248d524a13b92f36589a09f569c"
+  },
+  "milestone": "Make the verified self-consistent column response reproducible through a focused, tested Veros example.",
+  "checklist": [
+    {
+      "text": "Retain independent finite physical and matched-time evidence.",
+      "done": true
+    },
+    {
+      "text": "Package the mean solve and local physical response.",
+      "done": true
+    },
+    {
+      "text": "Compare the public interface with the independent physical references.",
+      "done": true
+    },
+    {
+      "text": "Save a focused commit and update the existing draft PR.",
+      "done": true,
+      "here": true
+    }
+  ],
+  "milestone_state": "Tested native short-column example now includes finite enthalpy/conversion and complete implicit energy adjoints. Published;required full remote CI remains pending.",
+  "verified": {
+    "prediction": [
+      {
+        "observer": "finite_enthalpy",
+        "achieved_J": 402664945.6982422,
+        "predicted_J": 402463680.10025585,
+        "relative_error": 0.0004998339193329159
+      },
+      {
+        "observer": "flux_enthalpy",
+        "achieved_J": 402664945.69873047,
+        "predicted_J": 402463680.1002558,
+        "relative_error": 0.0004998339205450856
+      },
+      {
+        "observer": "conversion",
+        "achieved_J": -59848342.78125,
+        "predicted_J": -59818434.5014234,
+        "relative_error": 0.0004997344694391294
+      },
+      {
+        "observer": "mixing_work",
+        "achieved_J": 462513288.47998047,
+        "predicted_J": 462282114.6016792,
+        "relative_error": 0.0004998210517604961
+      }
+    ],
+    "independent_energy_variation_errors_J": {
+      "finite_enthalpy": 0.038398965111206815,
+      "flux_enthalpy": 0.038337929954956815,
+      "conversion": 0.038887246361206815,
+      "mixing_work": -0.00054931640625
+    },
+    "complete_energy_adjoints": [
+      {
+        "observer": "finite_enthalpy",
+        "adjoint_backward_error": 5.779108558139554e-17,
+        "direct_J": 402463680100.25574,
+        "reverse_J": 402463680100.2557,
+        "reverse_vs_forward_J": -0.00016412138938903809,
+        "reverse_vs_independent_J": 0.038234829902648926,
+        "direct_reverse_error_J": 1.722574234008789e-05,
+        "bound_J": 464.8836089478129,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/finite_enthalpy-adjoint.npz",
+          "sha256": "8e8f188049e1bc8a3b7213b0c1e6685e5aab407b96cdcefc2697ac3e312909f5"
+        }
+      },
+      {
+        "observer": "flux_enthalpy",
+        "adjoint_backward_error": 5.779108558139558e-17,
+        "direct_J": 402463680100.2557,
+        "reverse_J": 402463680100.2556,
+        "reverse_vs_forward_J": -0.0001672506332397461,
+        "reverse_vs_independent_J": 0.03817066550254822,
+        "direct_reverse_error_J": 1.7195940017700195e-05,
+        "bound_J": 464.8836089478129,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/flux_enthalpy-adjoint.npz",
+          "sha256": "645cb0511a1447ae14491b88ea2854b328edcf7bc844f86189e45f12da65343e"
+        }
+      },
+      {
+        "observer": "conversion",
+        "adjoint_backward_error": 6.600197846192129e-17,
+        "direct_J": -59818434501.4236,
+        "reverse_J": -59818434501.423584,
+        "reverse_vs_forward_J": -0.0001866072416305542,
+        "reverse_vs_independent_J": 0.038700640201568604,
+        "direct_reverse_error_J": -9.715557098388672e-06,
+        "bound_J": 464.8836089478129,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/conversion-adjoint.npz",
+          "sha256": "7bf846e3a98eda93787d585cba2ab70ab73cae93b542e525aed2e6b04c43be44"
+        }
+      },
+      {
+        "observer": "mixing_work",
+        "adjoint_backward_error": 5.582438496001805e-17,
+        "direct_J": 462282114601.6792,
+        "reverse_J": 462282114601.6792,
+        "reverse_vs_forward_J": 2.86102294921875e-05,
+        "reverse_vs_independent_J": -0.0005207061767578125,
+        "direct_reverse_error_J": 9.834766387939453e-07,
+        "bound_J": 0.01,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/mixing_work-adjoint.npz",
+          "sha256": "16b9e6d8240e367a291a412cf7e945e2d0b241085bd64464a95324979c51da08"
+        }
+      }
+    ],
+    "matched_time_energy_responses": [
+      {
+        "observer": "finite_enthalpy",
+        "beta": 0.001,
+        "fine_change_J": 402664278.0979004,
+        "coarse_change_J": 402664944.61865234,
+        "shift_J": -666.520751953125,
+        "conservative_allowance_J": 2789.301653686877,
+        "budget_J": 4024636.8010025583,
+        "passed": true
+      },
+      {
+        "observer": "finite_enthalpy",
+        "beta": -0.001,
+        "fine_change_J": -402261883.8444824,
+        "coarse_change_J": -402262549.6940918,
+        "shift_J": 665.849609375,
+        "conservative_allowance_J": 2789.301653686877,
+        "budget_J": 4024636.8010025583,
+        "passed": true
+      },
+      {
+        "observer": "conversion",
+        "beta": 0.001,
+        "fine_change_J": -59848544.652648926,
+        "coarse_change_J": -59848343.860839844,
+        "shift_J": -200.79180908203125,
+        "conservative_allowance_J": 2789.301653686877,
+        "budget_J": 598184.3450142341,
+        "passed": true
+      },
+      {
+        "observer": "conversion",
+        "beta": -0.001,
+        "fine_change_J": 59788746.88635254,
+        "coarse_change_J": 59788545.072052,
+        "shift_J": 201.81430053710938,
+        "conservative_allowance_J": 2789.301653686877,
+        "budget_J": 598184.3450142341,
+        "passed": true
+      },
+      {
+        "observer": "mixing_work",
+        "beta": 0.001,
+        "fine_change_J": 462512822.7504883,
+        "coarse_change_J": 462513288.4802246,
+        "shift_J": -465.729736328125,
+        "conservative_allowance_J": 2789.301653686877,
+        "budget_J": 4622821.146016792,
+        "passed": true
+      },
+      {
+        "observer": "mixing_work",
+        "beta": -0.001,
+        "fine_change_J": -462050630.73168945,
+        "coarse_change_J": -462051094.765625,
+        "shift_J": 464.033935546875,
+        "conservative_allowance_J": 2789.301653686877,
+        "budget_J": 4622821.146016792,
+        "passed": true
+      }
+    ],
+    "independent_linearized_global_energy_error_J": -0.03364179920239334
+  },
+  "criteria": "Originalphysical/root/energy/work/FD/Taylor/predictioncriteriaretained. Newenergy-observervariationprecisionusesexplicit464.8836089478129Jceilingandnewmatchedtimeenergyresponsebudgetsuse1%ofcoarsepredictionswith6PEallowance;historicalcriteria/casesunchanged.",
+  "scope": "Oneexistingactualcolumn,oneincomingenergycontrol,originalsigned.001/.0003physicaltrialsandshortmatchedtimehistories. FullimplicitenergyadjointsverifiedthroughnativeCN/EOSpreparation. Not a fullVerostimestep,whole-stateorbroadercontrol response,continuumbound,long-term/global/source-initializationadoptionclaim.",
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "c63b288cac431595a544320a477cd174d8b1b33a",
+    "base": "codex/ad-numerical-reliability",
+    "draft": true,
+    "publication": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-energy-publication-v1.json",
+      "sha256": "fc2def27200f64fa610288251f927cd1c6307d10523b96d5348cfd7512dae08b"
+    },
+    "public_sources": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-energy-response-public-sources-v1.zip",
+      "sha256": "4c3c9457d73390ceae9b9b6049805e7aac62cfe16ea54dce1e60ef46f959f5a2"
+    },
+    "review": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/prepared-energy-package-review.json",
+      "sha256": "8bea7b6fed95a9547f4cb541824eb76783a1698f62abbc62839ce6a3830fade8"
+    },
+    "local": "3energytests pass on JAX0.6.2fallback and0.11.2fallback/compiled;3NumPyskips. Priorfixturesectionsunchanged. ExactBlack23.10.1/120targetversions,flake8andwhitespacepass.",
+    "cleanup": "Finalprivatequadraturenamesandmoduleprosearealpha-equivalenttovalidatedmodule. Original/finalsourcesretained.",
+    "remote": "Latestrecordedexacthead:6successes,10live,no failures;pre-commit/documentation pass. FullCIpending. Supersededwhole-suiteworkflowconfirmedliveandcancelledafterreplacementstarted.",
+    "merged": false
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-17T01:42:41.562869+00:00",
+    "activation_start_UTC": "2026-11-17 01:21:15 UTC",
+    "decision_cycles": 3,
+    "guarded_seconds": [
+      6.019124537997413,
+      2.698402840993367,
+      13.751778909994755
+    ],
+    "effort": "Approximately21recordedminutesforthisactivation;largeraggregateactiverecordincomplete. No physicalroot/integrationrerun."
+  },
+  "next_bounded_decision": {
+    "question": "Can the existing physically verified fresh-zero actual-column reference be advanced natively without changing its energy supply or original criteria?",
+    "physical_motivation": "The delivered column starts with positive turbulent energy. A representative admissible fresh initialization must also handle initially empty stores. A separate98E/2Sactual-profile zero-TKE reference already passes physical/source/energy gates;it must not be confused with repairing the signed historical global snapshot.",
+    "first_discriminator": "Use that existing accepted zero-start reference to quantify the native minimum-mixing-length startup contribution and identify the exact event-domain obstruction. Freeze a small analytical bound/independent saved-reference comparison before work. If the omitted startup contribution cannot meet original moment/bank/energy/work criteria,stop extending the free-length event representation and choose an exact minimum-length treatment. Do not rerun the positive-column campaign.",
+    "reuse": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-prognostic-decision-v1.json",
+      "sha256": "5390611dec0622e622c01529af2dfca594cb0590065aaede8374601ccb4b0f72"
+    },
+    "preserve": "No clipping signedhistoricalTKE,positiveenergyseed,extraEKEtransfer,changedclock,forcing,criterion,rootcaporglobalrun. The existingnegative full-floor-power bound remains negative.",
+    "engineering": "First inspect exact-head PR910 CI and repair concrete failures. No merge;no repeated passing numerical checks."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_criteria_and_failures": "retained"
+  }
+}

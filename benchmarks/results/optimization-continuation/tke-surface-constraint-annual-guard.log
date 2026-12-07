@@ -1,0 +1,23 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+surface-constraint-annual 1 0.03612307466907617 [0.03612307182265794, 0.03612304529572914, 0.03612308319134172]
+surface-constraint-annual 7 0.2454061910141019 [0.24540619278923256, 0.24540615110405875, 0.24540611320844619]
+surface-constraint-annual 30 0.9699363853760216 [0.9699364454718306, 0.9699359300914996, 0.9699359679871122]
+surface-constraint-annual 90 2.3719612844825684 [2.371960863456479, 2.3719610074598068, 2.3719594537396915]
+surface-constraint-annual 120 2.660325373090162 [2.6603252990753385, 2.6603265723679215, 2.6603244123180048]
+surface-constraint-annual 240 2.762962170340875 [2.762964049907168, 2.7629652474085256, 2.7629719170363387]
+surface-constraint-annual 360 3.9865776743355155 [3.986588512816524, 3.986589755792617, 3.9865859662313596]

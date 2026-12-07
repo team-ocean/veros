@@ -1,0 +1,20 @@
+{
+  "status": "resource_stop",
+  "stop_reason": "timeout",
+  "returncode": -15,
+  "resource_budget": {
+    "timeout_seconds": 225,
+    "process_memory_mib": 4096,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1977.39453125,
+    "seconds": 225.6143757330001
+  },
+  "lane": "default",
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/published_reverse_v2.py",
+    "--output",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/published-reverse-v2-default/result.json"
+  ],
+  "admission_free_gpu_mib": 9038
+}

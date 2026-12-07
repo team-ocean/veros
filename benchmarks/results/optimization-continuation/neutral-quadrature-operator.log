@@ -1,0 +1,11 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 3.333333333333333
+{'iso': True, 'partial_candidate': False, 'coordinates': 320, 'seconds': 0.346721584000079, 'conservation_relative_residual': 4.666241571145971e-18, 'skew_symmetry_relative_defect': 2.0, 'symmetry_relative_defect': 3.7375702178677694e-17, 'largest_variance_production_eigenvalue': -9.690501394124876e-22}
+{'iso': True, 'partial_candidate': True, 'coordinates': 320, 'seconds': 0.22653668299972196, 'conservation_relative_residual': 5.001448024639507e-18, 'skew_symmetry_relative_defect': 2.0, 'symmetry_relative_defect': 3.688495393759892e-17, 'largest_variance_production_eigenvalue': 6.944148316966179e-22}
+{'iso': False, 'partial_candidate': False, 'coordinates': 320, 'seconds': 0.18943015999957424, 'conservation_relative_residual': 4.895820980348011e-18, 'skew_symmetry_relative_defect': 9.31236885486341e-17, 'symmetry_relative_defect': 2.0, 'largest_variance_production_eigenvalue': 1.2318078645906836e-24}
+{'iso': False, 'partial_candidate': True, 'coordinates': 320, 'seconds': 0.1939864050000324, 'conservation_relative_residual': 4.2212089999716824e-18, 'skew_symmetry_relative_defect': 1.5309838597000707e-16, 'symmetry_relative_defect': 2.0, 'largest_variance_production_eigenvalue': 2.7563680092784757e-24}

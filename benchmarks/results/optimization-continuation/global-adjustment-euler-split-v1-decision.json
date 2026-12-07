@@ -1,0 +1,55 @@
+{
+  "status": "verified_split_tke_transport_failure",
+  "observations": [
+    {
+      "step": 1,
+      "old_plus_flux_minimum": 0.0,
+      "old_plus_flux_negative_levels": 0,
+      "actual_negative_levels": 0
+    },
+    {
+      "step": 2,
+      "old_plus_flux_minimum": 4.595181064460316e-11,
+      "old_plus_flux_negative_levels": 0,
+      "actual_negative_levels": 1
+    }
+  ],
+  "witnesses": [
+    {
+      "step": 2,
+      "owned_index": [
+        68,
+        22,
+        13
+      ],
+      "incoming_m2_s2": 3.9148277446634825e-05,
+      "local_source_increments_m2_s2": {
+        "P_diss_v": -2.8933804911417428e-05,
+        "P_diss_nonlin": 6.9587551292629965e-06,
+        "P_diss_adv": 6.984853632376708e-07,
+        "K_diss_v": 4.889068376112086e-07,
+        "K_diss_bot": 0.0,
+        "eke_diss_iw": 3.8804847780281046e-05,
+        "eke_diss_tke": 0.0,
+        "surface_wind": 0.0
+      },
+      "implicit_diffusion_increment_m2_s2": 1.0063022128546596e-08,
+      "implicit_damping_increment_m2_s2": -5.504594374220049e-05,
+      "solved_inventory_m2_s2": 2.1295869255383735e-06,
+      "old_state_transport_increment_m2_s2": -2.186459238353613e-06,
+      "old_stock_plus_transport_m2_s2": 3.696181820828121e-05,
+      "actual_final_m2_s2": -5.687231281523926e-08
+    }
+  ],
+  "host_seconds": 0.08899495600780938,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-split-v1-specification.json",
+    "sha256": "2eca0fda2c357a8df102aed0e01e5a9675cb079f89e32a43362eb67a8e9e257e"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_split_v1.py",
+    "sha256": "604782203e77c656ffd8d71cb93d3d329fc10117876bd506be3fa4ed90174ae0"
+  }
+}

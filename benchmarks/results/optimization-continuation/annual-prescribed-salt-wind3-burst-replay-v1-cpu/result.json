@@ -1,0 +1,90 @@
+{
+  "status": "failed",
+  "stage": "ordinary_burst_replay",
+  "native_calls_requested": 1,
+  "native_calls_completed": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "saved_bytes": 72056097,
+  "checks": 117,
+  "cases": [
+    {
+      "label": "baseline",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/result.json",
+        "sha256": "1d0161ad2760cc227a110094359bf4aa63980a5782c3e718f79c68ed248f839e"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-saved-v1.json",
+        "sha256": "7121e1576dfb4ba4aba7b57f0e357cea392bf06b9f4aecbcb8b2152ce88d661c"
+      },
+      "restart": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-240.npz",
+        "sha256": "55726bfd38619d1678fa3c834960c9275e18c87837543f481d236ed73c06d2d2"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-cpu/baseline-initial.npz",
+        "sha256": "55726bfd38619d1678fa3c834960c9275e18c87837543f481d236ed73c06d2d2"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/controlled-baseline-parameters.npz",
+        "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+      },
+      "days": [],
+      "checkpoints": []
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_burst_replay_v1.py",
+    "sha256": "845902003ef3ca1948380b1bcb08cb3bbb16c5a01858f8a38a11397ea7e3e9c6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-specification.json",
+    "sha256": "dc0b484e3b612e62cf97bfeb02b66dad48d3ef7aab7b806a16a5f2cfa3ac54b1"
+  },
+  "seconds": 3.0348840890001156,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+      "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+    },
+    "source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-cpu/prescribed_salt_forcing_kernel.py",
+      "sha256": "7fd469c3e9e7e99f7cbc7a8892c099883630607a69e03aa773f8b2e97d9b3570"
+    },
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    "changed": "Only ice-source assignments; prescribed salt restoring is independent of thermal cooling gate.",
+    "scope": "Process-local research policy. No latent-heat/ice/freshwater reservoir. Heat capacity kinks remain; zero research heat/salt control fields required in this pilot."
+  },
+  "runtime": {
+    "versions": {
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "mantissa_bits": 63,
+    "itemsize": 16,
+    "CPU_affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "current_case": "baseline",
+  "last_day": 240,
+  "error": "AttributeError: 'NoneType' object has no attribute 'temp'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_burst_replay_v1.py\", line 149, in <module>\n    model.step(state)\n    ~~~~~~~~~~^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 237, in __call__\n    out = self.function(*args, **kwargs)\n  File \"/home/dion/codes/veros/veros/veros.py\", line 331, in step\n    self._step_dynamics(state)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 237, in __call__\n    out = self.function(*args, **kwargs)\n  File \"/home/dion/codes/veros/veros/veros.py\", line 279, in _step_dynamics\n    thermodynamics.thermodynamics(state)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 237, in __call__\n    out = self.function(*args, **kwargs)\n  File \"/home/dion/codes/veros/veros/core/thermodynamics.py\", line 435, in thermodynamics\n    vs.update(isoneutral.isoneutral_diffusion(state, tr=vs.temp, istemp=True))\n              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_burst_replay_v1.py\", line 91, in wrapped\n    stage_arrays[label] = np.asarray(value.temp[...,int(state.variables.taup1)]).copy()\n                                     ^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'temp'\n",
+  "failed_current": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-cpu/failed-current.npz",
+    "sha256": "f3c626ca5892730bcf154f7433ba88121e13388a84a5be8b08a7933153dbacf0"
+  },
+  "failed_before": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-cpu/failed-before.npz",
+    "sha256": "55726bfd38619d1678fa3c834960c9275e18c87837543f481d236ed73c06d2d2"
+  }
+}

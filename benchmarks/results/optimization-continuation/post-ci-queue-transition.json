@@ -1,0 +1,16 @@
+{
+  "status": "superseded_idle_dispatcher",
+  "pid": 453254,
+  "created": 1792618937.3,
+  "command": [
+    "env/veros-verification/bin/python",
+    "benchmarks/results/optimization-continuation/run_post_ci_stages.py"
+  ],
+  "previous_report": {
+    "path": "benchmarks/results/optimization-continuation/post-ci-stages-before-heat-deferral.json",
+    "sha256": "53097ea5a94d3ae8814811d20feaa5b2a831708e48db378b12782df794eec7df"
+  },
+  "numerical_workers_interrupted": 0,
+  "next_queue": "final-verification-stages.json",
+  "reason": "Insert an independent audit of the newly completed fine pullback before starting the unchanged remaining heat stage; preserve the completed steps and use an adaptive resource-admission plan."
+}

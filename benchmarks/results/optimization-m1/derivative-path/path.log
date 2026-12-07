@@ -1,0 +1,50 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Measured step 1 heat derivative 0.03612307466907617 0.03612307182265794
+Measured step 7 heat derivative 0.24540619101461067 0.2454061814205488
+Measured step 30 heat derivative 0.9699364592657782 0.9699365477899845
+Measured step 90 heat derivative 2.371960425255702 2.3719604882899143
+Measured step 120 heat derivative 2.6603364021396443 2.660336895132786
+Measured step 240 heat derivative 2.763002014897556 2.7630004524326064
+Measured step 360 heat derivative 3.9821520976067943 3.982309021921537
+Measured step 480 heat derivative 4.7018460183059645 4.691583262683706
+Measured step 600 heat derivative 4.428754546434182 4.403195828217576
+Measured step 720 heat derivative 4.813413749157176 4.801249576757981
+Measured step 840 heat derivative 5.408774977606695 5.41708076298164
+Measured step 960 heat derivative 4.9315387741883825 4.941540669278765
+Measured step 1080 heat derivative 5.119119319494458 5.120701484884193
+Measured step 1200 heat derivative 6.241697896072938 6.240461232209781
+Measured step 1320 heat derivative 5.560388088657229 5.528141332433733
+Measured step 1440 heat derivative 5.518389160082615 5.475066518556559
+Measured step 1560 heat derivative 5.71333661991989 5.685954124601266
+Measured step 1680 heat derivative 5.196008847213373 5.156124359473323
+Measured step 1800 heat derivative 5.254145899607139 5.227239068972266
+Measured step 1920 heat derivative 5.585187118128141 5.565067829138569
+Measured step 2040 heat derivative 5.056739002887453 5.03603746437875
+Measured step 2160 heat derivative 5.1386172590592825 5.1242003451079645
+Measured step 2280 heat derivative 5.3782560911459845 5.374946863412332
+Measured step 2400 heat derivative 4.728987848901246 4.733621017294353
+Measured step 2520 heat derivative 4.865251874685293 4.881972711245907
+Measured step 2640 heat derivative 5.178926072463356 5.20226620892572
+Measured step 2760 heat derivative 4.6070030456370565 4.639888345536746
+Measured step 2880 heat derivative 4.713615954592009 4.753183884531608
+Measured step 3000 heat derivative 5.034596435505531 5.0834469902838455
+Measured step 3120 heat derivative 4.563479823138646 4.600139004651282
+Measured step 3240 heat derivative 4.6124690446179395 4.648791048111888
+Measured step 3360 heat derivative 4.836929367191762 4.874636442764312
+Measured step 3480 heat derivative 4.133523662156073 4.177363041435455
+Measured step 3600 heat derivative 3.909994104615086 4.103346020656317

@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "independent-physical-audit", "staged_funded_mixing_verified": null, "root_iterates": 9, "local_allocated_loss_J": 63239985018.86449, "physical_roots": 1, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_funded_mixing_v1.py\", line 415, in <module>\n    carry = audit_candidate(\n        entry,\n    ...<14 lines>...\n        label,\n    )\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_column_audit_v1.py\", line 26, in audit_column\n    [[binary_mpf(a) + binary_mpf(b) for a, b in zip(host[\"high\"][i], host[\"low\"][i])] for i in range(4)],\n                                                    ~~~~~~~~~~~~^^^\nIndexError: index 2 is out of bounds for axis 0 with size 2\n"}

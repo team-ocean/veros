@@ -1,0 +1,290 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/constraint_cost_start_observation_precision.py",
+    "sha256": "35bc7ca6bcefc94a05fab3c759bb846ce360ca4778db109c5826fc9e6c7067d7"
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-last-scale/result.json",
+      "sha256": "7742a34036631b6e6d99f55f72788c61e4cabb1ffd027854d1b5ed13cd8d598f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-tangent/result.json",
+      "sha256": "97466685f89673b0d957d19274ff23d05991cbde15e0cf08ed93f9240ea974d9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-tangent/base-final.npz",
+      "sha256": "86418f22274254f5f1929ec28d6a8f14dc1608b23753cc8425c0702aea0b5170"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-tangent/tangent-final.npz",
+      "sha256": "8881cdc2fb89c2c72863e8c342ea6511d0f9400bcda49f04cbabeba548a06da2"
+    },
+    {
+      "epsilon": 1e-05,
+      "sign": "plus",
+      "controls": [
+        0.09436706442140295,
+        0.03618706943328435,
+        0.22389083425200315,
+        -0.12419306204077016
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/1e-05-plus-final.npz",
+      "sha256": "79fba2ef83001729827c191c08346e78caba0508ae03166d0b6225f6f4151dc9"
+    },
+    {
+      "epsilon": 1e-05,
+      "sign": "minus",
+      "controls": [
+        0.09436341293768626,
+        0.03617976646585095,
+        0.22387987980085303,
+        -0.12420766797563695
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/1e-05-minus-final.npz",
+      "sha256": "50c11cce9d9ec151fc5974bdb51940a9ec875140f3b3fdb9b428f309b0c34dd3"
+    },
+    {
+      "epsilon": 3e-06,
+      "sign": "plus",
+      "controls": [
+        0.09436578640210211,
+        0.036184513394682656,
+        0.2238870001941006,
+        -0.12419817411797354
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/3e-06-plus-final.npz",
+      "sha256": "4c9838de54138a044d83dbee87d5597309db3b77d954b3d4f6e4832faea1a6e0"
+    },
+    {
+      "epsilon": 3e-06,
+      "sign": "minus",
+      "controls": [
+        0.0943646909569871,
+        0.03618232250445264,
+        0.22388371385875558,
+        -0.12420255589843357
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/3e-06-minus-final.npz",
+      "sha256": "e3db41893e413f54aa28fd97ac90787936d8fdf817ea8080fb3b93b11c9d0a06"
+    },
+    {
+      "epsilon": 1e-07,
+      "sign": "plus",
+      "controls": [
+        0.09436525693696318,
+        0.03618345446440482,
+        0.22388541179868385,
+        -0.12420029197852922
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/1e-07-plus-final.npz",
+      "sha256": "04d74b9066bcf7ad9ab8d15aa16f9f386d5d7844554f33aaa2f4cfd483c8988c"
+    },
+    {
+      "epsilon": 1e-07,
+      "sign": "minus",
+      "controls": [
+        0.09436522042212603,
+        0.03618338143473048,
+        0.22388530225417233,
+        -0.12420043803787789
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/1e-07-minus-final.npz",
+      "sha256": "da593495960e5a505e44fc644895e8c0a0614cc5090877ddebf90d7673ae368e"
+    },
+    {
+      "epsilon": 3e-08,
+      "sign": "plus",
+      "controls": [
+        0.09436524415677018,
+        0.0361834289040188,
+        0.2238853734581048,
+        -0.12420034309930125
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/3e-08-plus-final.npz",
+      "sha256": "037ddc569ed893c13456ce8a078524ce37026180b1018f80303e2d85aed48f1c"
+    },
+    {
+      "epsilon": 3e-08,
+      "sign": "minus",
+      "controls": [
+        0.09436523320231903,
+        0.0361834069951165,
+        0.22388534059475138,
+        -0.12420038691710586
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-plateau/3e-08-minus-final.npz",
+      "sha256": "51c23c69e33c9d0bad7d94a579529e337ef2d6c550e4e0f1c42173aff9d431b1"
+    },
+    {
+      "epsilon": 1e-08,
+      "sign": "plus",
+      "controls": [
+        0.09436524050528647,
+        0.03618342160105137,
+        0.22388536250365365,
+        -0.12420035770523612
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-finer/1e-08-plus-final.npz",
+      "sha256": "2ab01e484d2b8819411e29d458fb611081f197d53081d07127c638f46c1bb642"
+    },
+    {
+      "epsilon": 1e-08,
+      "sign": "minus",
+      "controls": [
+        0.09436523685380274,
+        0.03618341429808393,
+        0.22388535154920253,
+        -0.124200372311171
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-finer/1e-08-minus-final.npz",
+      "sha256": "89a3f12e45e0e06329dfc328490be0c08e017394196a5d7a0dfcd907fa192f1e"
+    },
+    {
+      "epsilon": 3e-09,
+      "sign": "plus",
+      "controls": [
+        0.09436523922726717,
+        0.036183419045012766,
+        0.22388535866959577,
+        -0.12420036281731332
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-finer/3e-09-plus-final.npz",
+      "sha256": "5681baa95e5a97c558b15728e69a55eb31c75ce3fc4b97312f80ba36672fe627"
+    },
+    {
+      "epsilon": 3e-09,
+      "sign": "minus",
+      "controls": [
+        0.09436523813182204,
+        0.03618341685412253,
+        0.2238853553832604,
+        -0.12420036719909379
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-finer/3e-09-minus-final.npz",
+      "sha256": "4b5787d0795f4c96afd4b3c6592eeeccdee77d5808093cf2e5f3ce4d0a953392"
+    },
+    {
+      "epsilon": 5e-09,
+      "sign": "plus",
+      "controls": [
+        0.09436523959241554,
+        0.036183419775309505,
+        0.22388535976504087,
+        -0.12420036135671984
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-bracket/5e-09-plus-final.npz",
+      "sha256": "ee99e657f8ae4dd2ef0e18894c7147b174e1f0a64ba6cc7a3d1789077f6ff910"
+    },
+    {
+      "epsilon": 5e-09,
+      "sign": "minus",
+      "controls": [
+        0.09436523776667367,
+        0.03618341612382579,
+        0.2238853542878153,
+        -0.12420036865968727
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-bracket/5e-09-minus-final.npz",
+      "sha256": "a115d6667051344a00efd6df0281bc265b2ee166bb105573b51fc2e7012eac4b"
+    },
+    {
+      "epsilon": 1e-09,
+      "sign": "plus",
+      "controls": [
+        0.0943652388621188,
+        0.03618341831471602,
+        0.22388535757415065,
+        -0.12420036427790682
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-last-scale/1e-09-plus-final.npz",
+      "sha256": "641c9c4291a9a41c28a4500522166f6b749757a511ffba888b8b116fbe00a9f0"
+    },
+    {
+      "epsilon": 1e-09,
+      "sign": "minus",
+      "controls": [
+        0.09436523849697041,
+        0.03618341758441928,
+        0.22388535647870553,
+        -0.1242003657385003
+      ],
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-last-scale/1e-09-minus-final.npz",
+      "sha256": "47a4beb14ae5d0f7b19296b0833a27e940f08189e64e05e4db56d7ffdc87dd2f"
+    }
+  ],
+  "base_amoc": 11.954365938772597,
+  "tangent_amoc": -0.13514111595644396,
+  "tangent_signed_component_sums": [
+    -0.14525175900650805,
+    0.010110643050064087
+  ],
+  "tangent_absolute_transport_sum": 1.9807280190264926,
+  "cancellation_factor": 14.65673866171774,
+  "accumulator_mantissa_bits": 63,
+  "measurements": [
+    {
+      "epsilon": 1e-05,
+      "native": 0.6351245660063398,
+      "paired": 0.6351245660846867,
+      "native_matched": false,
+      "paired_matched": false
+    },
+    {
+      "epsilon": 3e-06,
+      "native": 0.5843230000598018,
+      "paired": 0.5843230002463735,
+      "native_matched": false,
+      "paired_matched": false
+    },
+    {
+      "epsilon": 1e-07,
+      "native": 0.14357927291541728,
+      "paired": 0.1435792710326097,
+      "native_matched": false,
+      "paired_matched": false
+    },
+    {
+      "epsilon": 3e-08,
+      "native": 0.13311331296487577,
+      "paired": 0.13311331638969895,
+      "native_matched": false,
+      "paired_matched": false
+    },
+    {
+      "epsilon": 1e-08,
+      "native": 0.13467840176417667,
+      "paired": 0.1346784252658795,
+      "native_matched": false,
+      "paired_matched": false
+    },
+    {
+      "epsilon": 3e-09,
+      "native": 0.13501821882755394,
+      "paired": 0.13501815302434428,
+      "native_matched": true,
+      "paired_matched": true
+    },
+    {
+      "epsilon": 5e-09,
+      "native": 0.13286012290336657,
+      "paired": 0.13285980077389148,
+      "native_matched": false,
+      "paired_matched": false
+    },
+    {
+      "epsilon": 1e-09,
+      "native": 0.12376855096363214,
+      "paired": 0.12376999136984215,
+      "native_matched": false,
+      "paired_matched": false
+    }
+  ],
+  "native_matches": 1,
+  "paired_matches": 1,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Independent linear AMOC reconstruction at fixed geometry. Subtract endpoint v and GM streamfunction fields before reducing with extended-precision accumulation. This diagnoses observation-reduction error without changing the production objective, its gates, or the preserved native failures.",
+  "seconds": 0.33946384100272553
+}

@@ -1,0 +1,465 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure_training_identity.py",
+    "sha256": "acdbbb8064aa77a418095c11eb1d6a1ab6f6f2484f27d851c839f349848d8a93"
+  },
+  "sources": {
+    "trajectory": {
+      "case": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/result.json",
+        "sha256": "7d5d796b5b88b67872e5b4297cb9b22e03f062f2e544645400594127d9c55f52"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/closure_trajectory-reference.npz",
+        "sha256": "7d68f9da61ea9d0fbfe58d694b5bd9228287a44ede00df0426b9835d28ed4e60"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "mode": "study",
+        "physics": "fixed",
+        "device": "cpu",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "artifact_directory": "benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined"
+      }
+    },
+    "seasonal": {
+      "case": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-seasonal-aligned-current/result.json",
+        "sha256": "8e606e2cac319091abbf2e4b11b3ee7bad3655b08939ffbe92b6c46339008abe"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-seasonal-aligned-current/closure_seasonal-reference.npz",
+        "sha256": "7d68f9da61ea9d0fbfe58d694b5bd9228287a44ede00df0426b9835d28ed4e60"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "physics": "fixed",
+        "mode": "study",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "device": "cpu",
+        "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-seasonal-aligned-current"
+      }
+    },
+    "statistics_shifted": {
+      "case": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-closure/result.json",
+        "sha256": "e44f62549194a7c48ff98adb9ccd346c78891c6008e9d7d616465ecc2856818c"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-closure/closure_statistics-reference.npz",
+        "sha256": "1597cd0f73c78320d0ed40be98a6793d7f5ab348e47aa813d6cf494a5db3e0a6"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "physics": "fixed",
+        "mode": "study",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "device": "cpu",
+        "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-closure"
+      }
+    }
+  },
+  "comparisons": {
+    "seasonal": {
+      "identical_key_set": true,
+      "arrays": {
+        "coarse_dxt": {
+          "shape": [
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "coarse_dyt": {
+          "shape": [
+            10
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "coarse_volume": {
+          "shape": [
+            8,
+            10,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "coarse_xt": {
+          "shape": [
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "coarse_xu": {
+          "shape": [
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "coarse_yt": {
+          "shape": [
+            10
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "coarse_yu": {
+          "shape": [
+            10
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_basin_salinity_target": {
+          "shape": [
+            16,
+            20,
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_basin_temperature_target": {
+          "shape": [
+            16,
+            20,
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_dxt": {
+          "shape": [
+            16
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_dyt": {
+          "shape": [
+            20
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_volume": {
+          "shape": [
+            16,
+            20,
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_xt": {
+          "shape": [
+            16
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_xu": {
+          "shape": [
+            16
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_yt": {
+          "shape": [
+            20
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_yu": {
+          "shape": [
+            20
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_zt": {
+          "shape": [
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "heldout_coarse_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "heldout_projected_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "heldout_tracers": {
+          "shape": [
+            8,
+            2,
+            8,
+            10,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "heldout_vertical_correction": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "train_coarse_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "train_projected_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "train_tracers": {
+          "shape": [
+            8,
+            2,
+            8,
+            10,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "train_vertical_correction": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "training_normalization": {
+          "shape": [
+            2
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        }
+      }
+    },
+    "statistics_shifted": {
+      "identical_key_set": false,
+      "arrays": {
+        "coarse_volume": {
+          "shape": [
+            8,
+            10,
+            4
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_basin_salinity_target": {
+          "shape": [
+            16,
+            20,
+            8
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 0.0007845909572807841
+        },
+        "fine_basin_temperature_target": {
+          "shape": [
+            16,
+            20,
+            8
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 0.027439535158677586
+        },
+        "fine_volume": {
+          "shape": [
+            16,
+            20,
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "fine_xt": {
+          "shape": [
+            16
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 10000.0
+        },
+        "fine_yt": {
+          "shape": [
+            20
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 10000.0
+        },
+        "fine_zt": {
+          "shape": [
+            8
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        },
+        "heldout_coarse_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 2.829742984171867e-13
+        },
+        "heldout_projected_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 2.9581575843808176e-13
+        },
+        "heldout_tracers": {
+          "shape": [
+            8,
+            2,
+            8,
+            10,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 0.02068120055022238
+        },
+        "heldout_vertical_correction": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 4.133399740736691e-13
+        },
+        "train_coarse_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 3.9597825871763577e-13
+        },
+        "train_projected_vertical_tendency": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 3.926694022541199e-13
+        },
+        "train_tracers": {
+          "shape": [
+            8,
+            2,
+            8,
+            10,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 0.02303798261091039
+        },
+        "train_vertical_correction": {
+          "shape": [
+            8,
+            2,
+            12,
+            14,
+            4
+          ],
+          "identical": false,
+          "maximum_absolute_difference": 4.407125939218364e-13
+        },
+        "training_normalization": {
+          "shape": [
+            2
+          ],
+          "identical": true,
+          "maximum_absolute_difference": 0.0
+        }
+      }
+    }
+  },
+  "new_ocean_operator_calls": 0,
+  "new_fits": 0,
+  "seconds": 0.025852062000012666,
+  "scope": "Array identity on retained datasets only. Identical training arrays permit reuse of fit investigations, not response-specific circulation targets or current-source acceptance. The statistical dataset still has its recorded shifted physical-domain scope."
+}

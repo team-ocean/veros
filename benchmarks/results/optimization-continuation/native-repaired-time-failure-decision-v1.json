@@ -1,0 +1,79 @@
+{
+  "status": "whole_window_paired_time_accuracy_failed_physical_trajectories_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-reverse-decision-v1.json",
+    "sha256": "78029c74a5c9e744146c226717fb3f6949081523b524c9ee1c7b9b0340ffe4da"
+  },
+  "question": "Does the original useful response through the first energy limit retain the fixed paired-time budget?",
+  "independent_funding_precision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/independent-background-bracket-precision-v2-cpu/result.json",
+    "sha256": "a11302b9027e73b222ce8ee421ec6dd556e54fa22a1468ef6ab11f838b8967b4"
+  },
+  "retained_scalar_extraction_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/independent-background-bracket-precision-v1-cpu/result.json",
+    "sha256": "19b39a2ac41ec4fda13c8ea51c58960cc0db9994a4aba84a79a9de7a905fcb34"
+  },
+  "precision_repair": {
+    "reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v3.py",
+      "sha256": "b4aae9781f590e2aef84f08ad816808251573361fa6e31f813eb023ad2dd1254"
+    },
+    "audit": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v3.py",
+      "sha256": "c4f08276c8ca3be16ec4942b577b6409ecdfa1836836008cd6b5fb0ed4c16f34"
+    },
+    "max80digit_relative_error": 1.267169992534519e-15,
+    "original_relative_bound": 1.1102230246251565e-13,
+    "maximum_old_near_empty_relative_error": 6.0894001385142154e-05,
+    "change": "Independent reference uses a tight verified infeasible bracket before its existing64bisections. No native source or physical criterion change. Twelve eighty-digit saved ample,active and near-empty roots verify; shape extraction failure retained."
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-v1-cpu/result.json",
+    "sha256": "783a51d26b43eae3229efafdaa163469b46e3ae39affdb3432283ffff979cb43"
+  },
+  "saved_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-saved-v1-cpu/result.json",
+    "sha256": "9573d77e7a9758b3af35baa7be6d365a4696336f33d7dde0ac7c4167c1bf005f"
+  },
+  "horizon_seconds": 2.63671875,
+  "coarse_effect_J": 36509.0565867424,
+  "fine_effect_J": 36460.89772129059,
+  "effect_shift_J": -48.158865451812744,
+  "original_effect_shift_limit_J": 35.8576027387391,
+  "paired_time_screen_passed": false,
+  "all12fine_intervals_physically_verified": true,
+  "new_half_steps": 8,
+  "reused_half_steps": 4,
+  "minimum_funding_fraction": 1.0844183225062985e-15,
+  "original_point_precision_sum_J": 0.18,
+  "scientific_decision": "The original cumulative discrete forward/reverse,finite-prediction and physical checks remain verified. Whole-window paired time accuracy fails: halving the step changes the useful effect by48.158865J against35.857603J. All fine intervals retain original independent physical gates and strict nonnegative stores, including funding fractions around1e-15. This is a numerical-accuracy failure, not an invalid-energy or derivative failure.",
+  "limits": [
+    "No original time-gate pass,continuum,whole-window spatial,inference,long-term or adoption claim.",
+    "Reference precision repair changes only independent funding arithmetic; twelve scalar fixtures do not certify all-input robustness.",
+    "A local clock attribution remains unresolved. No unchanged failed time rerun or larger-effect budget substitution.",
+    "Normalized RK diagnostic accuracy remains unsupported; original35cases,102hashes,plan/criteria and all prior failures retained."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T19:38:03.497353+00:00",
+    "activation_start_utc": "2026-11-15T19:27:37+00:00",
+    "active_window_minutes": 10.44162255,
+    "decision_stages": 3,
+    "guarded_seconds": 25.72829646000173,
+    "new_native_ordinary_intervals": 8,
+    "new_reference_RK45_integrations": 8,
+    "new_AD_calls": 0,
+    "high_precision_scalar_cases": 12,
+    "maximum_sampled_process_tree_MiB": 1400.7421875
+  },
+  "engineering": {
+    "new_commit_or_PR": false,
+    "reference_fix_saved": true,
+    "assessment": "Tight-bracket independent numerical oracle saved with eighty-digit checks. Research-only reference has no supported production integration point. Existing active-roundoff patch remains separate; no production change or addition to pressure PR."
+  },
+  "next_action": "Test whether freezing turbulence-energy advection on incoming velocity explains the first-block time defect. Saved first coarse interval and two accepted fine intervals begin at identical176field input for controls1and1.001. Keep coarse production,midpoint stratification,vertical-diffusion matrix,initial energy and all constitutive parameters fixed; replace only its advection generator in two half-time pieces by each saved fine incoming advection generator. Independent RK45 and DOP853 integrate actual capped energy/viscosity/heat moments, maximum8piece integrations,30s1500MiB,no CNroot/native/AD. Compare method values at original1e-11/1e-16moments and.01Jpoint-work bounds. Quantify the isolated useful-effect correction against the observed first-block15.7256Jdefect and original full-window35.8576Jbudget. This diagnostic hybrid is not a physically validated new model or complete causal attribution. A material same-direction correction justifies a separately specified native midpoint-velocity transport repair; a negligible/opposite effect excludes this leading mechanism and redirects the single next test to source or stratification clocks. Stop any integration/precision failure; do not rerun the unchanged time experiment or retarget its budget.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-10-26T20:08:38.873833+00:00",
+  "paper_evidence": {
+    "path": "doc/paper/veros-experiment-evidence.json",
+    "sha256": "74d52165480fbef727c61e06fb529e20b2c1c6930a8f4efa883dfbc9971f2ba7"
+  },
+  "paper_report_hashes_verified": 107,
+  "case_count": 35,
+  "draft_classifications": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "capability_audit": {
+    "path": "benchmarks/results/optimization-triage/assessment-passage-native-oct26.json",
+    "sha256": "448f4b2efb58e55879215592a1168d9451a5e0ac0065b14cd9eb10b7194bd460"
+  },
+  "passage_proof": {
+    "path": "benchmarks/results/optimization-continuation/passage-native-verification.json",
+    "sha256": "f51b2ffc6c761429c140b447461a08044c0c0dfea52fc5184b09a0394b7d9671"
+  },
+  "targeted_tests": {
+    "path": "benchmarks/results/optimization-continuation/passage-support-regressions-host.log",
+    "sha256": "e8da17dd4d690b462bdceff1eadb477a417fcb27931974f07253aa18ff6a48f7"
+  },
+  "targeted_test_count": 60,
+  "ordinary_worker_steps": 272,
+  "additional_regression_steps": 32,
+  "derivative_products": 0,
+  "original_passage_failed_checks": [
+    "depth=300 contrast=0 step=16 resting velocities"
+  ],
+  "original_matrix_completion_changed": false,
+  "native_reverse_composition_launched": false,
+  "noisy_prediction_pilot_complete": false,
+  "changed_sources": [
+    {
+      "path": "benchmarks/ad_demos/passage.py",
+      "sha256": "ce1e90257ec6dc8f60181b8e02712fcceef48c8a33be94bb9a3b747c036a6aca"
+    },
+    {
+      "path": "benchmarks/ad_demos/passage_preflight.py",
+      "sha256": "e21dbbfdbd4c5c13e901bf6165768511ee87310b4353938bdb4392f3e791ace1"
+    },
+    {
+      "path": "benchmarks/ad_demos/passage_forward.py",
+      "sha256": "fef9fc1fae1700772c9b74b4b5a5a119d13529dd2ab4ed036e949697bde90a8c"
+    },
+    {
+      "path": "benchmarks/ad_demos/passage_rest_diagnosis.py",
+      "sha256": "bd23d148a56e830df24479e31b7ab02a39cdc0a99593cb3828cdba5947311163"
+    },
+    {
+      "path": "benchmarks/ad_demos/triage.py",
+      "sha256": "dbb97fdf7f477de47dee11c60d63f91f38ff3de3c10078b5d9666967dcc21ad1"
+    },
+    {
+      "path": "test/passage_preflight_test.py",
+      "sha256": "bb69af89bdf3a227bc302a8c92e242b1b31db01252f823303926369ca5a1e8b3"
+    },
+    {
+      "path": "test/passage_forward_test.py",
+      "sha256": "0abb70f86cc1693b932bbc420d2802e0ae0d37f9154a6b589f4b7b74e7f1a7fe"
+    }
+  ],
+  "scope": "Verified separate idealized geometry/ordinary-response progress with a retained failed original program and a controlled physical diagnosis. The full active goal remains incomplete."
+}

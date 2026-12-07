@@ -1,0 +1,93 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v4.py",
+    "sha256": "992795b9e909827b54dccd648180e885bad0827945ac40ec3865e933e1ebe5e3"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v2-cpu/case-0-report.json",
+    "sha256": "639af6820613694b115c7ed8b3d54107f4c1dc29d29d032f82d1f061e8880cbe"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+    "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+  },
+  "question": "Does the viscosity-following source recouple to native CNwork and all original physical equations?",
+  "hypothesis": "Existing8epsilonreserve on all active fractions removes the fused debit overdraft within unchanged500epsilonfeasibility/bank tolerance and preserves the physical work/root/stage equations.",
+  "alternative": "A repaired physical/reference/selector/work mismatch blocks reuse of the new policy.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_RK45_integrations": 1,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Exactly parent original physical/moment/root/source/energy/background/inventory/PE/global/pressure/continuity/free-surface criteria, plus new exact staged tracer and diagnostic equations. No tolerance changes.",
+  "stop_rule": "One changed-source saved physical interval and one independent RK45audit; no native/AD rerun. Preserve old strict negativity failure; no new finite-response or derivative claim.",
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+    "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+  },
+  "retained_closed_face_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-cpu/result.json",
+    "sha256": "231bbb381956107486734e1b4e3b8967af813ee4af7577a72965d5e2f39864b8"
+  },
+  "change": "Independent NumPy source stencil follows instantaneous viscosity using separately computed CNmidpoint velocities; all other reference and physical criteria retained.",
+  "prototype_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v3-cpu/result.json",
+    "sha256": "34484f3eda8482e8f8066b89de0df00e86682490ae855cf3bb02585f425a6f66"
+  },
+  "retained_primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-cpu/result.json",
+    "sha256": "1b643e0046d7e3df9a4bb2b9b14f56dc3005b0bebefd15a55cced976aeee3c2b"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-v1-cpu/result.json",
+    "sha256": "b9f97042fe5500766278e2e31579f5d1015dfaee050c0d32a29d4922783037d3"
+  },
+  "control": 0.999,
+  "epsilon": 0.001,
+  "sign": -1,
+  "primary_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v2-specification.json",
+    "sha256": "a6e559f1880c8b0c01efc2434de82b7b16846ef068fc585f6731b4032b6a56c3"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_active_background_repair_saved_v1.py",
+      "sha256": "6d19b34b0f19283a14ed24b55d6c5b765148c13c42d7652b66059a20c6a25b7f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v18.py",
+      "sha256": "77dc54716cdffe21f42fc192472224a2094b8fb462f7e90d6fa622595f494333"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+      "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    }
+  ],
+  "retained_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v5-cpu/result.json",
+    "sha256": "e90eb37142ea5f399c0b771dec80c17c5646c8235b6a50c847931ac46b68beca"
+  },
+  "case_identity": "Actual constitutive length<=geometric cap retained. Active cap count is recorded and may become zero as the trajectory evolves; initial active-regime identity is not assumed for a later state. Background may exhaust to zero; original nonnegative lower bound retained.",
+  "selector_arithmetic_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-background-oracle-v2-change.json",
+    "sha256": "6d0ce1c1cf744a0da5cc7c19e2c3eca1d8c8bdb7ff7ffe587a502893cfb6109c"
+  }
+}

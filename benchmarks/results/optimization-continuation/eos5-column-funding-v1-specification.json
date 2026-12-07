@@ -1,0 +1,51 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_funding_v1.py",
+    "sha256": "46fb7c5d53eb6b2f2f7b51876f8feacbf3b933a65138c576857ee0f8f3511f50"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-increment-decision-v1.json",
+    "sha256": "afed88476df82f5a54ac78112545e2db3dcd902abb0c3d4a4fa9e18c8a68633f"
+  },
+  "increment_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-increment-v1-cpu/result.json",
+    "sha256": "25eaf9973311ef1ffceeb1bb20651fb7b2f9865cea136fa9488935f6ce4c93fd"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+    "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+  },
+  "reference_dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "energy_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_energy_v2.py",
+    "sha256": "b1f72b5a95da04def6aa66d1625919d18a7f51d8ff060c887865eb050ccdaa58"
+  },
+  "stable_density_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "question": "How do separate physicalsource and tracer clocks constrain actualcolumn energyfunding?",
+  "hypothesis": "Same finite1800sresolvedfriction/EKEcredit supports a substantiallysmaller heatprofilefraction at86400stracerclock than matched1800s.",
+  "alternative": "Both clocks are controlled by source-starved interface topology,or source/donor/precision compatibility fails before a physicalclock conclusion.",
+  "physics": "Distinct fresh14wetlevel98E/2Sflatcolumncopy of capturedT/S/U/V,metrics,heat/viscosityprofiles andnonnegativeEKE. InitialphysicalTKE/backgroundzero,not clippingorcontinuingoriginalsignedstate. FixedviscosityCNmechanicalsource for1800s. Frozen capturedEKEratefor1800s boundedbyincomingnonnegativeEKE,debit exactly;nativeEKEdynamicsnotrun. Closedtracerboundary,no surfaceTKE/correction,noadvection or heatdissipation. EOS5pressureconversionseparateheat.",
+  "response": "Two selected feasible commonfloorprofilefractions and complete finiteKE/EKE/TKE/enthalpyconversion budgets;no proofglobalrootuniqueness/maximality.",
+  "controls": "Consumerclock86400sversus1800s;identicalinitialprofilesand1800ssourcebudget.",
+  "observations": "No observationalinference.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "criteria": "Originalnativeequation1e-12/1e-11,inventory1e-12,localbank500eps,strictnonnegative,positive8epsreserve,rootbracket1e-13,finiteenergy464.8836Jandpointwork.01J;unchanged.",
+  "independent_checks": "80digitmomentumCNandselectedtracerCN,finiteKEwithdrawalversusinterface source;finiteEKEdonor debit;independentdensitypressureintegral and buoyancywork;actualpathconversion andtotalbudget. Reuseacceptedincrementmethod,recordallcasefieldsbeforechecks.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "increment_column_solves": 270,
+    "high_precision_column_solves": 6,
+    "pressure_integrals": 56,
+    "funding_roots": 2
+  },
+  "stop_rule": "Stop first negative/missingdonor,source/reference/originalphysical/precision miss. No source/forcing/tolerancechange,clipping,extra clocks or globalrun. Record selectedboundaryscopewithoutclaimingglobalmaximality;quantify clockversusstarvedinterfaces before next source/transport decision."
+}

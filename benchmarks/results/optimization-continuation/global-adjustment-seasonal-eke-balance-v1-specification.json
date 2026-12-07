@@ -1,0 +1,18 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_eke_balance_v1.py",
+    "sha256": "40d2cf6751b67b936400bc12fb437dc095cc4ec7a0d25f0429d33f11fbd9ebef"
+  },
+  "baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v3-result.json",
+    "sha256": "9e3ae1703d7d6a259a7d9f47b6c1d9746a1467fd5bf071ebcfe1935ae9ada1e2"
+  },
+  "observed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-eke-observer-v1-result.json",
+    "sha256": "c8907da8632a616e71ac70777a7e0918276425b8f6fcecc09cc314fee77a8f89"
+  },
+  "host_timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "On the matched seasonal failure, identify which part of the EKE update first creates negative energy and independently close the signed source, occupied-volume implicit solve and transport comparisons."
+}

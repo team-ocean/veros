@@ -1,0 +1,23 @@
+[
+  {
+    "producer": "observation_trajectory_finite_update_smaller_scales",
+    "result_path": "observation-trajectory-finite-update-smaller-scales/result.json",
+    "timeout": 600,
+    "memory": 3000,
+    "minimum_available_mib": 4500
+  },
+  {
+    "producer": "global_equilibrium_polynomial_refinement_gpu",
+    "result_path": "global-equilibrium-polynomial-refinement-gpu/result.json",
+    "timeout": 300,
+    "memory": 5000,
+    "minimum_available_mib": 5300
+  },
+  {
+    "producer": "global_annual_forward_reproducibility_gpu",
+    "result_path": "global-annual-forward-reproducibility-gpu/result.json",
+    "timeout": 300,
+    "memory": 4000,
+    "minimum_available_mib": 5000
+  }
+]

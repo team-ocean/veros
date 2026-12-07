@@ -1,0 +1,46 @@
+{
+  "status": "prepared_not_admitted",
+  "question": "Recover missing originalGPUmask/rhs_scale from native fixedgeometry constructor without a timestep/AD/linear solve.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v1.py",
+    "sha256": "f228b7e02451ab50a528e518b297acacfe8bf2cde0e57ebaaf8252c4436cee7e"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v1_guard.py",
+    "sha256": "78450839d30ef78d6dcdd6122b67d984fb7a492ff1b4b061b8b11be1aa633902"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v1.py",
+    "sha256": "96a2df9a44bd6f874303468f6175435af70b1cb51b3ba6224dda1f0e463c82f9"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "GPU_diagonal_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-gpu/pressure-0.npz",
+    "sha256": "f63a16cf7a0fbc6952b3e4a07d48714490d4eca3f950c21a5595b9b5419f7209"
+  },
+  "CPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-cpu/CPU-pressure-operator.npz",
+    "sha256": "e38fdae10a498a3a45ee45ffdbe7eadc545c32e40b33f6e4d001101f8b178688"
+  },
+  "scope": "Reuse source-audited statefactory only under original JAXGPUfloat64. Restore allbaseline input/diagnostic/parameter/flagfields from day250 losslessly, then call only JAXSciPySolver.__init__: assemble_poisson_matrix,jacobi_preconditioner,_set_coefficients. No solver.solve,ResearchOceanconstructor,setup,assetload,prepare_integrator or timestep. Generated ordinary callbacks are constructed but not called.",
+  "acceptance": "Allproductionverosbytes originalannual; restoredinputs lossless. All GPUdiags/offsets bitwise archivedGPU-LUoracle; boundary_mask bitwise restoredisle_boundary_mask, allcoefffinite. Archive fulltuple (diags,offsets,mask,rhs_scale), sourcehashes/context. Failedbitwiseconstructorcontext is preserved, CPUroutequalification remains.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_steps": 0,
+    "AD_calls": 0,
+    "pressure_solves": 0,
+    "asset_reads": 0
+  },
+  "stopping": "No execution admitted byspec. Rootserialhandoff required. Stopanysource/input/constructor/bitwise/nonfinite/resourcefailure; retainoutputs/report/log. No fullmodel/ADfollowup.",
+  "next": "Ifverified, laterreferenceversion can bind recovered fulloriginalGPUoperator hash. Do not overwrite prepared CPUcomposition or priorfailures."
+}

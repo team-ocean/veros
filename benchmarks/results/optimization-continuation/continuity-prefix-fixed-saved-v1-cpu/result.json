@@ -1,0 +1,149 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "backend": "numpy",
+      "returncode": 0,
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/numpy.json",
+        "sha256": "e7d5657a76aa2e6054dcfd37523cdf23e29dded98407d4533f51de0d679ad381"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/numpy.log",
+        "sha256": "3e2aac26df904b5b86fa59ba5305376552c25ecebb3007c71c0446cf5de40b72"
+      },
+      "result": {
+        "status": "verified",
+        "backend": "numpy",
+        "cases": [
+          {
+            "label": "failed-source-half",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/numpy-failed-source-half.npz",
+              "sha256": "20fe41bee3b94b94e09d0bd2a8bf60110e7894c6e1ea1184aa2b718d7eaba325"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": 8.208711488322251e-15,
+            "original_volume_bound_m3_s": 9.955749961952298e-11
+          },
+          {
+            "label": "accepted-source-full",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/numpy-accepted-source-full.npz",
+              "sha256": "0f25b00793fcb802ad30dc205a674f2e608053fe7f958a393f021c4abd8e6d1f"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": 1.9567680809018384e-15,
+            "original_volume_bound_m3_s": 1.991146644403327e-10
+          },
+          {
+            "label": "accepted-active-third",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/numpy-accepted-active-third.npz",
+              "sha256": "2e0371a4c5e232a0ece1197f7e9be9f9e85555cd8523fd24abbd2a2dc198a0b7"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": 6.204758928873844e-14,
+            "original_volume_bound_m3_s": 5.971436699853893e-10
+          },
+          {
+            "label": "accepted-original-first",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/numpy-accepted-original-first.npz",
+              "sha256": "9a71d6fc19a5b60a7e4a4c6ed9b80e5ebc5cf26eb4feaf0aead351c5d2f02427"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": -7.875644580934704e-15,
+            "original_volume_bound_m3_s": 1.9911466443544693e-10
+          }
+        ],
+        "production_saved_outputs_bitwise_preserved": true,
+        "module_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/veros/core/transport.py",
+        "seconds": 0.06271530399681069
+      }
+    },
+    {
+      "backend": "jax",
+      "returncode": 0,
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/jax.json",
+        "sha256": "bbe59a4484bcda289ac4fa259aa9fe9b3b23f8634e56a055237ad7585b2c4056"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/jax.log",
+        "sha256": "36b1205d7465eee16340656e723915aa19decbdd72f1f92b41de4f83d58e3c29"
+      },
+      "result": {
+        "status": "verified",
+        "backend": "jax",
+        "cases": [
+          {
+            "label": "failed-source-half",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/jax-failed-source-half.npz",
+              "sha256": "20fe41bee3b94b94e09d0bd2a8bf60110e7894c6e1ea1184aa2b718d7eaba325"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": 8.208711488322251e-15,
+            "original_volume_bound_m3_s": 9.955749961952298e-11
+          },
+          {
+            "label": "accepted-source-full",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/jax-accepted-source-full.npz",
+              "sha256": "0f25b00793fcb802ad30dc205a674f2e608053fe7f958a393f021c4abd8e6d1f"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": 1.9567680809018384e-15,
+            "original_volume_bound_m3_s": 1.991146644403327e-10
+          },
+          {
+            "label": "accepted-active-third",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/jax-accepted-active-third.npz",
+              "sha256": "2e0371a4c5e232a0ece1197f7e9be9f9e85555cd8523fd24abbd2a2dc198a0b7"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": 6.204758928873844e-14,
+            "original_volume_bound_m3_s": 5.971436699853893e-10
+          },
+          {
+            "label": "accepted-original-first",
+            "arrays": {
+              "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/jax-accepted-original-first.npz",
+              "sha256": "9a71d6fc19a5b60a7e4a4c6ed9b80e5ebc5cf26eb4feaf0aead351c5d2f02427"
+            },
+            "bitwise_preserved": true,
+            "maximum_difference": 0.0,
+            "surface_rate_m3_s": -7.875644580934704e-15,
+            "original_volume_bound_m3_s": 1.9911466443544693e-10
+          }
+        ],
+        "production_saved_outputs_bitwise_preserved": true,
+        "module_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/veros/core/transport.py",
+        "seconds": 0.5491728940105531
+      }
+    }
+  ],
+  "native_model_steps": 0,
+  "ODE_integrations": 0,
+  "AD_calls": 0,
+  "seconds": 1.992228297982365,
+  "actual_production_saved_continuity_verified": true,
+  "scope": "Actual production transport module on four retained512wet-node states in separate NumPy/JAXprocesses. Outputs are bitwise identical to the independently validated research remedy and satisfy original global volume bounds. Input fields,pressure arithmetic and scientific evidence unchanged;continuity accumulation ordering is corrected. No full-model rerun or changed-map derivative claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_prefix_fixed_saved_v1.py",
+    "sha256": "fe21eceaa86f6de6353b5303013303bef6aa5f885049b66fe0a04449b773f542"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-specification.json",
+    "sha256": "169bcb392bf15b356680ba87c97b8cb8bf2a0032c9c133cea0551ba8952b7568"
+  }
+}

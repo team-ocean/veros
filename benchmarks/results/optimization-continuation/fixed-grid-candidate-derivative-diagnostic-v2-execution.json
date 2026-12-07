@@ -1,0 +1,85 @@
+{
+  "status": "completed_negative_diagnostic_pending_independent_verification",
+  "primary_status": "failed_at_original_FD_gate",
+  "exit_status": 0,
+  "session_id": 90803,
+  "resource_budget": {
+    "timeout_seconds": 420,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3258.91015625,
+    "seconds": 65.30088871298358
+  },
+  "producer_seconds": 63.27211291203275,
+  "complete_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu-guard.log",
+    "sha256": "2b6134214c5370a2b5fddf026eea848d40de3fad31dde8eb101caec5166dd4ed"
+  },
+  "artifacts": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu/result.json",
+      "sha256": "184cf6ffbbe3ce1153df7f0102979dc931e7c4bfb3f2d9544c814890abedff2a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-specification.json",
+      "sha256": "358d353afc2160490323095305786122155bfc7d6cd2c8fa0ac5267270b42f20"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_v2.py",
+      "sha256": "ba377670afe54870d097698d10fa0258f4824caf3c525faaccacad8f0bebfc55"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_v2_guard.py",
+      "sha256": "68f6571ab059e488bd0c1b22b8eae136284808d73fd3930fbf963721debe8750"
+    }
+  ],
+  "timestep_JVP_products": 30,
+  "canonical_ordinary_advances": 30,
+  "ordinary_FD_steps": 180,
+  "checkpoint_sweeps": 1,
+  "checkpoint_counts": {
+    "ram_storage_device": "cuda:0",
+    "ram_storage_platform": "gpu",
+    "ram_saves": 29,
+    "disk_saves": 0,
+    "ram_restores": 31,
+    "disk_restores": 0,
+    "disk_bytes_written": 0,
+    "disk_bytes_read": 0,
+    "peak_ram_checkpoints": 16,
+    "peak_disk_checkpoints": 0,
+    "peak_ram_bytes": 860098304,
+    "peak_disk_bytes": 0,
+    "forward_steps": 30,
+    "recomputed_steps": 46,
+    "reverse_steps": 30,
+    "state_bytes": 53756144,
+    "adjoint_bytes": 53392152,
+    "parameter_bytes": 0,
+    "forward_signatures": 2,
+    "reverse_signatures": 0,
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "ranks": 1,
+    "input_peak_ram_bytes": 0,
+    "input_peak_disk_bytes": 0,
+    "forward_memory": {
+      "argument_bytes": 53756144,
+      "output_bytes": 53757504,
+      "alias_bytes": 0,
+      "temporary_bytes": 23846216,
+      "generated_code_bytes": 4920
+    },
+    "reverse_memory": {
+      "argument_bytes": 93266848,
+      "output_bytes": 53720270,
+      "alias_bytes": 0,
+      "temporary_bytes": 620443720,
+      "generated_code_bytes": 19586
+    },
+    "memory_profile_signatures": 2
+  },
+  "optimizer_calls": 0,
+  "finite_5percent_endpoint_result_retained": true
+}

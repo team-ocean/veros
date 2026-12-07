@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned_equilibrium_progress.py",
+    "sha256": "d7473be4b548765a1171f8612f612eadfd24a49672421a9f9008d0324fc4dfbb"
+  },
+  "experiments": [
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-preflight.json",
+        "sha256": "ffd7d26f5952082c544fe1a8d1fcf586234d905cb71f81adea6f653a1d8cf75b"
+      },
+      "residual": 0.000441068059154226,
+      "state_gate_passed": false
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-relaxation.json",
+        "sha256": "f14e6044c83d2c10a6ba55c7d39d62cca9f8c640fe2598e7f93ed1ad6215c2c3"
+      },
+      "residual": 1.8554396652437077e-07,
+      "state_gate_passed": false
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-root.json",
+        "sha256": "37dd5162b8b45e0d87620a602488ea395b1233a0925674a2aa63093417354f0b"
+      },
+      "residual": 1.228206425452072e-11,
+      "state_gate_passed": false
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-correction.json",
+        "sha256": "59390cba3bf80b9c9fd0572e0abe8c6b10c06c637774322f9a3a5b8b3d074664"
+      },
+      "residual": 1.1008589873018337e-12,
+      "state_gate_passed": false
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-fresh-inverse.json",
+        "sha256": "84444cff2aca51c36abaa9a785714bf077968295dcc8de7d82343d168df350f1"
+      },
+      "residual": 1.1008589873018337e-12,
+      "state_gate_passed": false
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-history.json",
+        "sha256": "3a719b87c8e2008d152cc1e169cdc18381376b4e9c958eac09da00360f9c06ac"
+      },
+      "residual": 1.1008589873018337e-12,
+      "state_gate_passed": false
+    }
+  ],
+  "state_gate": {
+    "tolerance": 1e-12,
+    "best_native_residual": 1.1008589873018337e-12,
+    "passed": false,
+    "verified_state": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-correction-stage-3.npz",
+      "sha256": "fd7f2baa2f0e25bc8d0dc93f4b1d402f1ed55c1c3a87810a457c87fe6d32e73d"
+    },
+    "fresh_inverse_linear_residual": 9.939114809886083e-13
+  },
+  "corrected_operator": {
+    "evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-sparse-verified/products.json",
+      "sha256": "286c5b14447ad372354be266a96a648efa662d479683acba523405c3abaf01e1"
+    },
+    "verified": true,
+    "dimension": 20224,
+    "maximum_native_product_error": 4.06441778778079e-14,
+    "transpose_error": 5.93117573520845e-16
+  },
+  "excluded_export": {
+    "evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-relaxed-state.npz",
+      "sha256": "a353bb58972d0e21d16a12bc2e80966159f891d1c03c358d51f58e198124fe5d"
+    },
+    "reason": "The unused relaxation export mapped_state precedes its final relaxation. Subsequent work uses the separately saved per-stage states; this export is not a residual certificate.",
+    "exported_residual": 0.02869480543834152,
+    "reported_current_residual": 1.8554396652437077e-07
+  },
+  "stability_verified": false,
+  "implicit_sensitivity_verified": false,
+  "closure_case_completed": false,
+  "next_gate": "Resolve the full native nonlinear state residual before the fresh dominant-spectrum or implicit-sensitivity certification. Inspect numerical resolution and constrained/history consistency rather than repeat the exhausted line search.",
+  "new_ocean_operator_calls": 0,
+  "scope": "Verified experiment lineage and retained unresolved gates; no corrected equilibrium closure acceptance or impossibility claim."
+}

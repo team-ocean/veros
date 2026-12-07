@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "admission", "native_steps": 0, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_first_staged_v1.py\", line 121, in <module>\n    ocean = ResearchOcean(config, CASES[\"perturbation_trajectory\"])\n  File \"/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/research_ocean.py\", line 170, in __init__\n    self.sim.setup()\n    ~~~~~~~~~~~~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_first_staged_v1.py\", line 102, in restore_archive\n    state.dimensions[\"isle\"] = archive[\"isle\"].size\n    ~~~~~~~~~~~~~~~~^^^^^^^^\n  File \"/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/state.py\", line 153, in __setitem__\n    raise RuntimeError(\"Cannot overwrite existing values\")\nRuntimeError: Cannot overwrite existing values\n"}

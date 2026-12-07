@@ -1,0 +1,102 @@
+{
+  "status": "measured",
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "cases": [
+    {
+      "provisional": "native-expression-float64",
+      "transport_reduction": "exact-longdouble",
+      "pressure_equation_defect": 2.160933186993649e-17,
+      "velocity_reconstruction_defect": 2.1878642878292844e-17,
+      "corrected_surface_error": 2.1607455190997065e-17,
+      "original_bound_passed": true,
+      "maximum_velocity_change": 5.926249074805767e-16
+    },
+    {
+      "provisional": "native-expression-float64",
+      "transport_reduction": "float64-numpy",
+      "pressure_equation_defect": 3.637970093284781e-17,
+      "velocity_reconstruction_defect": 2.1878642878292844e-17,
+      "corrected_surface_error": 3.638045502591401e-17,
+      "original_bound_passed": false,
+      "maximum_velocity_change": 1.1410143663237449e-15
+    },
+    {
+      "provisional": "native-expression-float64",
+      "transport_reduction": "float64-balanced",
+      "pressure_equation_defect": 3.637970093284781e-17,
+      "velocity_reconstruction_defect": 2.1878642878292844e-17,
+      "corrected_surface_error": 3.638045502591401e-17,
+      "original_bound_passed": false,
+      "maximum_velocity_change": 1.1410143663237449e-15
+    },
+    {
+      "provisional": "native-expression-longdouble",
+      "transport_reduction": "exact-longdouble",
+      "pressure_equation_defect": 3.763204292745277e-17,
+      "velocity_reconstruction_defect": 3.510512160097332e-17,
+      "corrected_surface_error": 3.7633535901216724e-17,
+      "original_bound_passed": false,
+      "maximum_velocity_change": 7.632241193211708e-16
+    },
+    {
+      "provisional": "native-expression-longdouble",
+      "transport_reduction": "float64-numpy",
+      "pressure_equation_defect": 3.637970093284781e-17,
+      "velocity_reconstruction_defect": 3.510512160097332e-17,
+      "corrected_surface_error": 3.638045502591401e-17,
+      "original_bound_passed": false,
+      "maximum_velocity_change": 1.1410143663237449e-15
+    },
+    {
+      "provisional": "native-expression-longdouble",
+      "transport_reduction": "float64-balanced",
+      "pressure_equation_defect": 3.637970093284781e-17,
+      "velocity_reconstruction_defect": 3.510512160097332e-17,
+      "corrected_surface_error": 3.638045502591401e-17,
+      "original_bound_passed": false,
+      "maximum_velocity_change": 1.1410143663237449e-15
+    },
+    {
+      "provisional": "saved-friction-plus-explicit-float64",
+      "transport_reduction": "exact-longdouble",
+      "pressure_equation_defect": 2.160933186993649e-17,
+      "velocity_reconstruction_defect": 2.187309176316972e-17,
+      "corrected_surface_error": 2.1607455190997065e-17,
+      "original_bound_passed": true,
+      "maximum_velocity_change": 5.926249074805767e-16
+    },
+    {
+      "provisional": "saved-friction-plus-explicit-float64",
+      "transport_reduction": "float64-numpy",
+      "pressure_equation_defect": 3.637970093284781e-17,
+      "velocity_reconstruction_defect": 2.187309176316972e-17,
+      "corrected_surface_error": 3.638045502591401e-17,
+      "original_bound_passed": false,
+      "maximum_velocity_change": 1.1410143663237449e-15
+    },
+    {
+      "provisional": "saved-friction-plus-explicit-float64",
+      "transport_reduction": "float64-balanced",
+      "pressure_equation_defect": 3.637970093284781e-17,
+      "velocity_reconstruction_defect": 2.187309176316972e-17,
+      "corrected_surface_error": 3.638045502591401e-17,
+      "original_bound_passed": false,
+      "maximum_velocity_change": 1.1410143663237449e-15
+    }
+  ],
+  "saved_surface_error": 3.1839137610213234e-17,
+  "original_surface_bound": 2.786177006052035e-17,
+  "vertical_velocity_rounding": 8.784639687619828e-20,
+  "surface_scale": 1.1580215776735427e-07,
+  "scope": "Saved-field floating-point arithmetic discriminator only. Reconstructed provisional fields/reduction trees are labelled hypotheses; no claim they reproduce the fused native compiler intermediates exactly. A diagnostic corrected velocity is not a new native run or physical acceptance. If a transport/reconstruction candidate predicts the unchanged gate, verify exact native intermediates before a timestep fix.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_pressure_rounding_v1.py",
+    "sha256": "f1f1234be616af1e63fa67d92b00b2a41837b55d18ed204e9f1c5d9adea4fbad"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-rounding-v1-specification.json",
+    "sha256": "3648e5a9cddd36dee11e55a56314e73a0909f8ae23aa5493324ee9fa5b3f3a44"
+  },
+  "seconds": 0.044094554003095254
+}

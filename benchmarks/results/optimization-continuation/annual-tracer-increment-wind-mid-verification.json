@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_tracer_increment_wind_mid_verification.py",
+    "sha256": "e51fbc449c16ffad7a6df496fc5a43f3c771ce9281de5fc1f2d2a761f19838b0"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-mid-gpu/result.json",
+    "sha256": "2e1647ac8b6717d53a9a0cdad65e457009033c8690bdb777f65cd57363b38a80"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-mid-gpu-guard.json",
+    "sha256": "d91b86e48756f20d3c6a5a2913d5eb6aae1bb2cd0666b29a27fcbc8104e172c0"
+  },
+  "candidate_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/result.json",
+    "sha256": "cc34445e9f7e82cd2eed7f5e31f548391d0ba1adf6df94c5336b50700376d515"
+  },
+  "samples": [
+    {
+      "control": 2,
+      "epsilon": 0.0003,
+      "passing_groups": 3,
+      "remainder_norm": 0.23297948088175638,
+      "order": null,
+      "adjacent_pair_resolved": false,
+      "positive_remainder": 0.0007251063336869999,
+      "negative_remainder": 0.23297948088175638,
+      "positive_change_norm": 0.0017755993566218407,
+      "negative_change_norm": 0.232352492003618
+    },
+    {
+      "control": 2,
+      "epsilon": 0.0001,
+      "passing_groups": 8,
+      "remainder_norm": 6.66653086057322e-05,
+      "order": 7.42666092595579,
+      "adjacent_pair_resolved": false,
+      "positive_remainder": 6.657194729251055e-07,
+      "negative_remainder": 6.66653086057322e-05,
+      "positive_change_norm": 0.0006407200032565569,
+      "negative_change_norm": 0.0006413332501399523
+    }
+  ],
+  "wind_group_diagnostics": [
+    {
+      "epsilon": 0.0003,
+      "first_two_group_derivative_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05
+      ],
+      "first_two_group_errors": [
+        6.217464744331823e-09,
+        4.860736876103247e-09
+      ],
+      "first_two_group_error_times_epsilon": [
+        1.8652394232995468e-12,
+        1.4582210628309739e-12
+      ],
+      "first_two_fixed_thresholds": [
+        7.18305084755137e-08,
+        3.425530086916567e-08
+      ]
+    },
+    {
+      "epsilon": 0.0001,
+      "first_two_group_derivative_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05
+      ],
+      "first_two_group_errors": [
+        8.977382447028504e-09,
+        6.592862019329584e-09
+      ],
+      "first_two_group_error_times_epsilon": [
+        8.977382447028504e-13,
+        6.592862019329585e-13
+      ],
+      "first_two_fixed_thresholds": [
+        7.18305084755137e-08,
+        3.425530086916567e-08
+      ]
+    }
+  ],
+  "activity": [
+    {
+      "label": "branch-replay-plus",
+      "changed_wet_internal_convection_steps": 27,
+      "first_changed_step": 47
+    },
+    {
+      "label": "branch-replay-minus",
+      "changed_wet_internal_convection_steps": 55,
+      "first_changed_step": 52
+    },
+    {
+      "label": "control-2-plus-0.0003",
+      "changed_wet_internal_convection_steps": 19,
+      "first_changed_step": 72
+    },
+    {
+      "label": "control-2-minus-0.0003",
+      "changed_wet_internal_convection_steps": 43,
+      "first_changed_step": 199
+    },
+    {
+      "label": "control-2-plus-0.0001",
+      "changed_wet_internal_convection_steps": 1,
+      "first_changed_step": 254
+    },
+    {
+      "label": "control-2-minus-0.0001",
+      "changed_wet_internal_convection_steps": 1,
+      "first_changed_step": 227
+    }
+  ],
+  "source_predicate_ice_pair_differences": {
+    "branch-replay-plus versus branch-replay-minus": 108,
+    "control-2-plus-0.0003 versus control-2-minus-0.0003": 91,
+    "control-2-plus-0.0001 versus control-2-minus-0.0001": 23
+  },
+  "isopycnal_gate_passed": true,
+  "original_large_wind_gate_passed": false,
+  "original_criteria_preserved": true,
+  "new_ocean_steps": 0,
+  "decision": "The remaining original0.0003/0.0001 wind pair also fails; all original scales are preserved. Early NorthAtlantic weak groups resolve at these scales, while later SouthernOcean groups fail with observed convective activity changes. A local conditioning/branch-radius and affine-observation arithmetic investigation is justified before further finite tests. No prior/fit/native reverse admission follows."
+}

@@ -1,0 +1,123 @@
+{
+  "status": "verified_initial_interval_timing_localization",
+  "question": "Is the failed physical mixing-effect resolution screen caused mainly by initial funding expenditure or later integration?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-depletion-history-decision-v1.json",
+    "sha256": "45b3bedbaa3e670396c878c3f26ff6b8dabdb1238fe796376d0a61df501a2d93"
+  },
+  "saved_budget": {
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-budget-v1-specification.json",
+      "sha256": "8f63a8d1b40a9d6c9206e8e1654e8b33a2d73280558c05b181aa44b2821b9188"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-budget-v1.json",
+      "sha256": "f1844f69de0d0bad1cff643f22f6dbef43333cfee094d3ebc97a88427b35fb49"
+    },
+    "first_matched_interval_gap_J": -8.470189094543457,
+    "final_gap_J": 25.233184814453125,
+    "signed_final_contributors_J": {
+      "shear": 164.10015869140625,
+      "heat": -88.46539306640625,
+      "physical_reservoir": -50.10746765136719,
+      "net_transport": -7.039488991722465e-08,
+      "budget_residual": -0.294189453125
+    },
+    "maximum_identity_residual_J": 8.398882346227765e-05,
+    "scope": "Physical source/heat/TKE identity, not total PE-recovery subtraction. Signed terms localize algebra only."
+  },
+  "matched_time_intervention": {
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-v1-specification.json",
+      "sha256": "8adce49bd19314d852fe17221cc11492ae8ed64b6c0cc4366191df403d147dd6"
+    },
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-v1-cpu/result.json",
+      "sha256": "57be5a8fdf8735f7938b9d27a689f130b9798573dbfd2f1c0c1850d90449b0ce"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-saved-v1.json",
+      "sha256": "ee436ae8834950bb3c842b7f954586fc0011957622f09b855765748feddf53e6"
+    },
+    "prefix": "Use retained two7.03125ssteps through14.0625s, complete150field carry unchanged.",
+    "remainder": "21native14.0625ssteps, finalphysicaltime309.375s anditeration23.",
+    "coarse_effect_J": 742.518424987793,
+    "full_half_timestep_effect_J": 767.7516098022461,
+    "fine_prefix_coarse_remainder_effect_J": 768.4894256591797,
+    "initial_interval_contribution_J": 25.97100067138672,
+    "later_integration_contribution_J": -0.7378158569335938,
+    "threshold_J": 7.431035261598602,
+    "classification": "initial_interval_timing_dominates_at_tested_tolerance",
+    "new_physical_pairs": 42,
+    "reused_prefix_pairs": 4
+  },
+  "decision": "At this original funding point and one-halving comparison, refining only the first interval reproduces the full fine effect within0.74J, well inside the original7.43J tolerance. Initial funding-expenditure timing dominates this tested discrepancy; later interval refinement contributes\u22120.74J along the chosen intervention path.",
+  "limits": [
+    "No interaction-free causal attribution beyond this matched-time path and point.",
+    "Neither the full half-step reference nor selective-prefix scheme has a finest-time reference or full finite-point/Taylor/range admission.",
+    "Original coarse+0.001physical mixing point remains unadmitted at the1percent contamination screen.",
+    "Full22step discrete products remain verified in prior scope; no new AD/core/default/source-interpretation/hour/global claim."
+  ],
+  "cost": {
+    "guarded_seconds": 12.696345260977978,
+    "peak_process_tree_mib": 1064.45703125,
+    "new_native_steps": 42,
+    "AD_calls": 0,
+    "new_independent_physical_pairs": 42,
+    "reused_prefix_pairs": 4,
+    "components": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-budget-v1-guard.json",
+          "sha256": "191d3479c94b542b2ff6bbda918c5bbe994e9e408f8538b1b33b4c6be086c8ac"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 41.19140625,
+          "seconds": 1.245782304002205
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-v1-guard.json",
+          "sha256": "cb3cd0574a5368ba1adbabee0d8230606ab176d73f6704bd89c7adb069590a7c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 2000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1064.45703125,
+          "seconds": 10.204391270992346
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-saved-v1-guard.json",
+          "sha256": "92613df2fa79985f6e849c3133e5e2d11e22d419f574ca5dc6efd3897aeeff01"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 88.14453125,
+          "seconds": 1.2461716859834269
+        }
+      }
+    ]
+  },
+  "next_action": "Freeze a matched first-interval quarter-timestep test:4steps of3.515625s through14.0625s, then21unchanged14.0625ssteps to309.375s on baseline and existing+0.001limiting-fund point. Use original physical_work_J target,10percent prediction and1percent numerical-contamination screens; independently audit all50physical pairs. Compare2-to4initial subdivisions to determine whether selective initial refinement is approaching a resolved effect. No full finest-reference, useful-point or scheme admission from the existing one-halving comparison.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all102_core_plan_hashes_exact": true,
+    "all_prior_work_evidence_and_failures": "retained",
+    "I2_G2_G3_G4": "unchanged"
+  }
+}

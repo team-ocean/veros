@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_precision_local_v1.py",
+    "sha256": "3fa5378bc2ab4b361f988d3715d15ac1f7d512364ceee741666314bbfb11aec4"
+  },
+  "parent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-saved-v1.json",
+    "sha256": "5ced00b2af7c149ee76758a1929c2cc8be4822b328d3743e7263a278d31e063d"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "spectral_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+    "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+  },
+  "steps": [
+    93,
+    256
+  ],
+  "epsilon": [
+    0.001,
+    0.0003
+  ],
+  "precisions": [
+    50,
+    70
+  ],
+  "physics": "UnchangedV6 frozen measured moment inputs from already independently audited150field states.",
+  "question": "Does replacing only the final forced moment arithmetic remove at least90percent of weak-background physicalTKE FDdisagreement?",
+  "decision": "Ifyes repair final moment arithmetic; ifno localize error in incoming state/coefficient/source or tangent. Original four-control gate and both failedscales unchanged.",
+  "independent_checks": [
+    "50vs70digit endpoint convergence below1e-40",
+    "Independent weighted spectral endpoint within original1e-11relative+1e-16absolute",
+    "Original saved numerical error replay"
+  ],
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  }
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="40" time="1.351" timestamp="2026-10-20T21:00:36.787476+02:00" hostname="Ahab"><testcase classname="test.ad_triage_test" name="test_observation_inventory_requires_verified_completion_and_retains_target_failure[True]" time="0.477"><failure message="ValueError: too many values to unpack (expected 1, got 3)">tmp_path = PosixPath('/tmp/pytest-of-dion/pytest-30/test_observation_inventory_req0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x72df4b280180&gt;
+verified = True
+
+    @pytest.mark.parametrize("verified", [True, False])
+    def test_observation_inventory_requires_verified_completion_and_retains_target_failure(tmp_path, monkeypatch, verified):
+        from benchmarks.ad_demos import observation_evidence, triage
+        from benchmarks.ad_demos.matrix import CASES
+    
+        monkeypatch.setattr(triage, "CASES", {"observation_statistics": CASES["observation_statistics"]})
+        directory = tmp_path / "optimization-continuation"
+        parent = directory / "statistics-observation/result.json"
+        parent.parent.mkdir(parents=True)
+        original = dict(
+            demo="observation_statistics",
+            status="error",
+            config=dict(setup="adjusted_basin", mode="study"),
+            checks=[dict(name="future-transport variance reduced by 20%", passed=False)],
+        )
+        parent.write_text(json.dumps(original))
+        child = directory / "statistics-observation-ensemble-completion/result.json"
+        child.parent.mkdir()
+        child.write_text(
+            json.dumps(
+                dict(
+                    original,
+                    status="failed",
+                    completed_case=True,
+                    parents=[dict(path=str(parent), sha256=hashlib.sha256(parent.read_bytes()).hexdigest())],
+                )
+            )
+        )
+        monkeypatch.setattr(
+            observation_evidence, "verify_observation_completion", lambda *args: dict(valid=verified, evidence=[])
+        )
+&gt;       (row,) = inventory(tmp_path)
+        ^^^^^^
+E       ValueError: too many values to unpack (expected 1, got 3)
+
+test/ad_triage_test.py:55: ValueError</failure></testcase><testcase classname="test.ad_triage_test" name="test_observation_inventory_requires_verified_completion_and_retains_target_failure[False]" time="0.006"><failure message="ValueError: too many values to unpack (expected 1, got 3)">tmp_path = PosixPath('/tmp/pytest-of-dion/pytest-30/test_observation_inventory_req1')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x72df4b280050&gt;
+verified = False
+
+    @pytest.mark.parametrize("verified", [True, False])
+    def test_observation_inventory_requires_verified_completion_and_retains_target_failure(tmp_path, monkeypatch, verified):
+        from benchmarks.ad_demos import observation_evidence, triage
+        from benchmarks.ad_demos.matrix import CASES
+    
+        monkeypatch.setattr(triage, "CASES", {"observation_statistics": CASES["observation_statistics"]})
+        directory = tmp_path / "optimization-continuation"
+        parent = directory / "statistics-observation/result.json"
+        parent.parent.mkdir(parents=True)
+        original = dict(
+            demo="observation_statistics",
+            status="error",
+            config=dict(setup="adjusted_basin", mode="study"),
+            checks=[dict(name="future-transport variance reduced by 20%", passed=False)],
+        )
+        parent.write_text(json.dumps(original))
+        child = directory / "statistics-observation-ensemble-completion/result.json"
+        child.parent.mkdir()
+        child.write_text(
+            json.dumps(
+                dict(
+                    original,
+                    status="failed",
+                    completed_case=True,
+                    parents=[dict(path=str(parent), sha256=hashlib.sha256(parent.read_bytes()).hexdigest())],
+                )
+            )
+        )
+        monkeypatch.setattr(
+            observation_evidence, "verify_observation_completion", lambda *args: dict(valid=verified, evidence=[])
+        )
+&gt;       (row,) = inventory(tmp_path)
+        ^^^^^^
+E       ValueError: too many values to unpack (expected 1, got 3)
+
+test/ad_triage_test.py:55: ValueError</failure></testcase><testcase classname="test.ad_triage_test" name="test_observation_completion_does_not_accept_a_running_report" time="0.001" /><testcase classname="test.ad_triage_test" name="test_long_experiment_history_preserves_failures_and_incomplete_formats" time="0.001" /><testcase classname="test.ad_triage_test" name="test_worker_cost_counts_thin_guard_failures_and_deduplicates_copied_budgets" time="0.001" /><testcase classname="test.ad_triage_test" name="test_derivative_frontier_retains_recovery_and_distinguishes_outputs" time="0.000" /><testcase classname="test.ad_triage_test" name="test_phase_drift_removes_fixed_seasonal_signal" time="0.000" /><testcase classname="test.ad_triage_test" name="test_statistics_inventory_preserves_scope_and_incomplete_runs[passed-True-adjusted_basin-all_checks_passed]" time="0.006" /><testcase classname="test.ad_triage_test" name="test_statistics_inventory_preserves_scope_and_incomplete_runs[failed-False-adjusted_basin-checks_failed]" time="0.006" /><testcase classname="test.ad_triage_test" name="test_statistics_inventory_preserves_scope_and_incomplete_runs[resource_stop-True-adjusted_basin-incomplete]" time="0.005" /><testcase classname="test.ad_triage_test" name="test_statistics_inventory_preserves_scope_and_incomplete_runs[passed-True-global_4deg-incomplete]" time="0.007" /><testcase classname="test.ad_triage_test" name="test_continuation_requires_unchanged_parent_and_passing_checks[False-False-False]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_continuation_requires_unchanged_parent_and_passing_checks[True-False-False]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_continuation_requires_unchanged_parent_and_passing_checks[False-True-False]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_continuation_requires_unchanged_parent_and_passing_checks[False-False-True]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[None]" time="0.061" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[parent]" time="0.010" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[physics]" time="0.009" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[runtime]" time="0.066" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[budget]" time="0.068" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[gate]" time="0.088" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[archive]" time="0.009" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[final]" time="0.059" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[prefix]" time="0.055" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[scope]" time="0.009" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[missing_budget]" time="0.061" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_valid]" time="0.068" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_hash]" time="0.010" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_history]" time="0.012" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_reused_check]" time="0.015" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_gradient]" time="0.024" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_verification]" time="0.009" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_pilot_scope]" time="0.009" /><testcase classname="test.ad_triage_test" name="test_statistical_continuation_requires_original_program_budgets_and_final_gates[checkpoint_pilot_runtime]" time="0.009" /><testcase classname="test.ad_triage_test" name="test_closure_relaxations_distinguish_shared_and_positive_transport" time="0.002" /><testcase classname="test.ad_triage_test" name="test_statistical_exclusion_requires_bound_source_and_final_case_lineage[None]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_statistical_exclusion_requires_bound_source_and_final_case_lineage[source]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_statistical_exclusion_requires_bound_source_and_final_case_lineage[proof]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_statistical_exclusion_requires_bound_source_and_final_case_lineage[threshold]" time="0.001" /><testcase classname="test.ad_triage_test" name="test_statistical_exclusion_requires_bound_source_and_final_case_lineage[parent]" time="0.001" /></testsuite></testsuites>

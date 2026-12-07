@@ -1,0 +1,15 @@
+{
+  "status": "stopped_at_archived_source_pattern_check",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_funding_coverage_v1.py",
+    "sha256": "5cd9c614b7973aeadc4dfa9ae4941fa967bdb043a4f0e61cfbe1201dcadef8e3"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-funding-coverage-v1-specification.json",
+    "sha256": "f5e902421a12a05ee363404df0136f2df98c1ec30a06ab59c28a16a0331c25e0"
+  },
+  "failed_literal": "vs.mxl = npx.maximum(mxl, settings.mxl_min)",
+  "archived_literal": "vs.mxl = npx.maximum(vs.mxl, settings.mxl_min)",
+  "ordinary_steps": 0,
+  "AD_calls": 0
+}

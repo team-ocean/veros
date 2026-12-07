@@ -1,0 +1,403 @@
+{
+  "status": "verified",
+  "native_roots": 0,
+  "ODEs": 24,
+  "observations": {
+    "0.0": {
+      "retained": {
+        "phases": [
+          {
+            "maximum_tolerance_factor": 1.8781924594177026,
+            "fields": {
+              "end": 4.519894172167473e-05,
+              "mean": 2.2214676229940308e-05,
+              "mean_mu": 1.8781924594177026,
+              "mean_kh": 7.779370531420897e-05,
+              "heat": 3.2898924257339433e-07
+            },
+            "method": "DOP853",
+            "nfev": 350,
+            "minimum_stage_energy": 1.4891254936021543e-07
+          },
+          {
+            "maximum_tolerance_factor": 0.00010071183322728127,
+            "fields": {
+              "end": 1.1546637839735291e-05,
+              "mean": 4.939041175679291e-05,
+              "mean_mu": 0.00010071183322728127,
+              "mean_kh": 7.258385060007851e-05,
+              "heat": 1.9765495819627708e-07
+            },
+            "method": "DOP853",
+            "nfev": 122,
+            "minimum_stage_energy": 6.289288508430705e-08
+          },
+          {
+            "maximum_tolerance_factor": 0.01911472625570177,
+            "fields": {
+              "end": 0.005653113201596489,
+              "mean": 0.0017987028749102904,
+              "mean_mu": 0.0039112059211615265,
+              "mean_kh": 0.01911472625570177,
+              "heat": 5.947009121911097e-06
+            },
+            "method": "DOP853",
+            "nfev": 410,
+            "minimum_stage_energy": 2.6572347465852937e-08
+          },
+          {
+            "maximum_tolerance_factor": 0.008548208190069202,
+            "fields": {
+              "end": 0.002333150671094792,
+              "mean": 0.0037475763557471152,
+              "mean_mu": 0.008548208190069202,
+              "mean_kh": 0.006170316119212044,
+              "heat": 1.1779923031565652e-05
+            },
+            "method": "DOP853",
+            "nfev": 386,
+            "minimum_stage_energy": 1.1235933073986936e-08
+          }
+        ],
+        "passed": false
+      },
+      "localized_DOP853": {
+        "phases": [
+          {
+            "maximum_tolerance_factor": 7.67674511314651e-05,
+            "fields": {
+              "end": 3.615915337733979e-05,
+              "mean": 3.253417846767644e-05,
+              "mean_mu": 7.67674511314651e-05,
+              "mean_kh": 4.915985539524677e-05,
+              "heat": 3.2898924257339433e-07
+            },
+            "method": "DOP853",
+            "nfev": 801,
+            "minimum_stage_energy": 1.4891254933051137e-07,
+            "independent_crossings": [
+              0.4082882052112886
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 7.193702373377233e-05,
+            "fields": {
+              "end": 2.1496173933708706e-05,
+              "mean": 6.089423404662268e-05,
+              "mean_mu": 7.193702373377233e-05,
+              "mean_kh": 5.80670804800628e-05,
+              "heat": 1.9765495819627708e-07
+            },
+            "method": "DOP853",
+            "nfev": 520,
+            "minimum_stage_energy": 6.2892885084307e-08,
+            "independent_crossings": []
+          },
+          {
+            "maximum_tolerance_factor": 0.004331577451934836,
+            "fields": {
+              "end": 0.001320016280575922,
+              "mean": 0.00044030747458742467,
+              "mean_mu": 0.0009568186159065146,
+              "mean_kh": 0.004331577451934836,
+              "heat": 1.3380770524299968e-06
+            },
+            "method": "DOP853",
+            "nfev": 717,
+            "minimum_stage_energy": 2.65723474863972e-08,
+            "independent_crossings": [
+              0.7150454342216335
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 0.0019670070458870986,
+            "fields": {
+              "end": 0.000495361076665575,
+              "mean": 0.0008588195815254202,
+              "mean_mu": 0.0019670070458870986,
+              "mean_kh": 0.001404339372793744,
+              "heat": 2.7095475135719035e-06
+            },
+            "method": "DOP853",
+            "nfev": 741,
+            "minimum_stage_energy": 1.1235933086487942e-08,
+            "independent_crossings": [
+              0.7022105753383215
+            ]
+          }
+        ],
+        "passed": true
+      },
+      "localized_RK45": {
+        "phases": [
+          {
+            "maximum_tolerance_factor": 0.0002771427048959521,
+            "fields": {
+              "end": 0.00014742583677648002,
+              "mean": 0.00014809784153293557,
+              "mean_mu": 0.0002771427048959521,
+              "mean_kh": 0.00022641532497396087,
+              "heat": 6.271969383029851e-07
+            },
+            "method": "RK45",
+            "nfev": 1602,
+            "minimum_stage_energy": 1.489125464631599e-07,
+            "independent_crossings": [
+              0.4082882052112916
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 0.00014577778796626882,
+            "fields": {
+              "end": 0.00014577778796626882,
+              "mean": 1.1197203288923672e-05,
+              "mean_mu": 5.7549618987017845e-05,
+              "mean_kh": 3.5466914798631e-05,
+              "heat": 6.58849860654257e-08
+            },
+            "method": "RK45",
+            "nfev": 1408,
+            "minimum_stage_energy": 6.289287916562484e-08,
+            "independent_crossings": []
+          },
+          {
+            "maximum_tolerance_factor": 0.00010031955395925584,
+            "fields": {
+              "end": 8.608801829842848e-05,
+              "mean": 1.8736488280315857e-05,
+              "mean_mu": 8.940577366253611e-05,
+              "mean_kh": 0.00010031955395925584,
+              "heat": 8.25973489154319e-08
+            },
+            "method": "RK45",
+            "nfev": 1440,
+            "minimum_stage_energy": 2.6572346279070498e-08,
+            "independent_crossings": [
+              0.71504543421281
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 0.000262554194370955,
+            "fields": {
+              "end": 0.0001040258260997701,
+              "mean": 2.927794027927543e-05,
+              "mean_mu": 6.715911869679569e-05,
+              "mean_kh": 0.000262554194370955,
+              "heat": 8.260815590158243e-08
+            },
+            "method": "RK45",
+            "nfev": 1362,
+            "minimum_stage_energy": 1.1235932951276419e-08,
+            "independent_crossings": [
+              0.7022105753411885
+            ]
+          }
+        ],
+        "passed": true
+      }
+    },
+    "0.001": {
+      "retained": {
+        "phases": [
+          {
+            "maximum_tolerance_factor": 2.561365172122427,
+            "fields": {
+              "end": 6.32376701116337e-05,
+              "mean": 3.1004351324964526e-05,
+              "mean_mu": 2.561365172122427,
+              "mean_kh": 7.629076784219303e-05,
+              "heat": 1.6505151978038804e-07
+            },
+            "method": "DOP853",
+            "nfev": 3134,
+            "minimum_stage_energy": 1.4906153377674892e-07
+          },
+          {
+            "maximum_tolerance_factor": 0.000296864880561508,
+            "fields": {
+              "end": 9.668349858411714e-05,
+              "mean": 7.897892190780453e-05,
+              "mean_mu": 0.000296864880561508,
+              "mean_kh": 4.425265442219182e-05,
+              "heat": 5.270780042891341e-07
+            },
+            "method": "DOP853",
+            "nfev": 3074,
+            "minimum_stage_energy": 6.295580263421876e-08
+          },
+          {
+            "maximum_tolerance_factor": 0.003805974713049915,
+            "fields": {
+              "end": 0.00110951723229412,
+              "mean": 0.0003559618916565065,
+              "mean_mu": 0.0007216724740030345,
+              "mean_kh": 0.003805974713049915,
+              "heat": 1.10680415713612e-06
+            },
+            "method": "DOP853",
+            "nfev": 3218,
+            "minimum_stage_energy": 2.6598922712119045e-08
+          },
+          {
+            "maximum_tolerance_factor": 0.005003502879648955,
+            "fields": {
+              "end": 0.00045076761471284543,
+              "mean": 0.0007026439484131467,
+              "mean_mu": 0.0016175855061821562,
+              "mean_kh": 0.005003502879648955,
+              "heat": 2.230419945002573e-06
+            },
+            "method": "DOP853",
+            "nfev": 3242,
+            "minimum_stage_energy": 1.1247161456957415e-08
+          }
+        ],
+        "passed": false
+      },
+      "localized_DOP853": {
+        "phases": [
+          {
+            "maximum_tolerance_factor": 0.0001023164796400072,
+            "fields": {
+              "end": 3.784514728499499e-05,
+              "mean": 2.960626096310796e-05,
+              "mean_mu": 0.0001023164796400072,
+              "mean_kh": 4.359472448125318e-05,
+              "heat": 2.640824316486209e-07
+            },
+            "method": "DOP853",
+            "nfev": 765,
+            "minimum_stage_energy": 1.49061533750024e-07,
+            "independent_crossings": [
+              0.4172438568152245
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 0.00012533545892672992,
+            "fields": {
+              "end": 5.371305476895399e-05,
+              "mean": 5.218427840772575e-05,
+              "mean_mu": 0.00012533545892672992,
+              "mean_kh": 9.139556403546309e-05,
+              "heat": 3.294237526807088e-07
+            },
+            "method": "DOP853",
+            "nfev": 520,
+            "minimum_stage_energy": 6.295580263417412e-08,
+            "independent_crossings": []
+          },
+          {
+            "maximum_tolerance_factor": 0.0047738734547303025,
+            "fields": {
+              "end": 0.0014442853627277276,
+              "mean": 0.0004871057464773288,
+              "mean_mu": 0.0010909002513999557,
+              "mean_kh": 0.0047738734547303025,
+              "heat": 1.5693491780288271e-06
+            },
+            "method": "DOP853",
+            "nfev": 729,
+            "minimum_stage_energy": 2.659892271209436e-08,
+            "independent_crossings": [
+              0.7168709088534493
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 0.002169035110562519,
+            "fields": {
+              "end": 0.0005448839298726757,
+              "mean": 0.000956376485340132,
+              "mean_mu": 0.002169035110562519,
+              "mean_kh": 0.0015973363531565437,
+              "heat": 2.9243283723367067e-06
+            },
+            "method": "DOP853",
+            "nfev": 741,
+            "minimum_stage_energy": 1.1247161456955763e-08,
+            "independent_crossings": [
+              0.7059454811978778
+            ]
+          }
+        ],
+        "passed": true
+      },
+      "localized_RK45": {
+        "phases": [
+          {
+            "maximum_tolerance_factor": 0.00029822786913746873,
+            "fields": {
+              "end": 0.000180133154038589,
+              "mean": 0.00014062973957476292,
+              "mean_mu": 0.00029822786913746873,
+              "mean_kh": 0.0002488912827502193,
+              "heat": 5.611751672533193e-07
+            },
+            "method": "RK45",
+            "nfev": 1602,
+            "minimum_stage_energy": 1.4906152669655608e-07,
+            "independent_crossings": [
+              0.4172438568152257
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 0.00011842891550723103,
+            "fields": {
+              "end": 0.00011842891550723103,
+              "mean": 1.6791726276870972e-05,
+              "mean_mu": 7.190729069305023e-05,
+              "mean_kh": 3.298431787250317e-05,
+              "heat": 6.606124348158363e-08
+            },
+            "method": "RK45",
+            "nfev": 1408,
+            "minimum_stage_energy": 6.295579651979893e-08,
+            "independent_crossings": []
+          },
+          {
+            "maximum_tolerance_factor": 0.0006233924098960792,
+            "fields": {
+              "end": 6.695362608671494e-05,
+              "mean": 3.454663743796122e-05,
+              "mean_mu": 0.0001006984847446103,
+              "mean_kh": 0.0006233924098960792,
+              "heat": 1.3188576410008315e-07
+            },
+            "method": "RK45",
+            "nfev": 1476,
+            "minimum_stage_energy": 2.659891850040732e-08,
+            "independent_crossings": [
+              0.7168709088699028
+            ]
+          },
+          {
+            "maximum_tolerance_factor": 0.004921478242277665,
+            "fields": {
+              "end": 0.00042500478034695604,
+              "mean": 0.00012245260273770404,
+              "mean_mu": 0.0004699388482853879,
+              "mean_kh": 0.004921478242277665,
+              "heat": 2.969170663302636e-07
+            },
+            "method": "RK45",
+            "nfev": 1368,
+            "minimum_stage_energy": 1.1247160675742343e-08,
+            "independent_crossings": [
+              0.705945481198817
+            ]
+          }
+        ],
+        "passed": true
+      }
+    }
+  },
+  "crossing_aware_independent_check_verified": true,
+  "scope": "Both retained failure cases. Independent crossing discovery and moment integration. Original accuracy and total RHS cap.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_localized_probe_v1.py",
+    "sha256": "a6939eb33b81a4f1676c64b01e2caaab2ac736977f00116b4a25ed8f8621fed9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-localized-probe-v1-specification.json",
+    "sha256": "faae0503fc6cfd7a282b3bd7d9e73140c7b836ae86ba2149bb2f6fd63e86bafd"
+  }
+}

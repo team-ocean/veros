@@ -1,0 +1,175 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "one completed ordinary step",
+      "passed": true
+    },
+    {
+      "name": "frozen producer/spec",
+      "passed": true
+    },
+    {
+      "name": "clean terminal guard",
+      "passed": true
+    },
+    {
+      "name": "same runtime",
+      "passed": true
+    },
+    {
+      "name": "all full-carry fields",
+      "passed": true
+    },
+    {
+      "name": "only positive initial energy changed",
+      "passed": true
+    },
+    {
+      "name": "all finite endpoint fields",
+      "passed": true
+    },
+    {
+      "name": "exact clocks/status",
+      "passed": true
+    },
+    {
+      "name": "unchanged physical geometry",
+      "passed": true
+    },
+    {
+      "name": "frozen oracle functions",
+      "passed": true
+    },
+    {
+      "name": "frozen oracle functions",
+      "passed": true
+    },
+    {
+      "name": "positive banks",
+      "passed": true
+    },
+    {
+      "name": "unsheared homogeneous tile",
+      "passed": true
+    },
+    {
+      "name": "independent sqrt energy",
+      "passed": true
+    },
+    {
+      "name": "independent mixing length",
+      "passed": true
+    },
+    {
+      "name": "independent nominal viscosity",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer temp",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer salt",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer temp",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer salt",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer temp",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer salt",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer temp",
+      "passed": true
+    },
+    {
+      "name": "independent dense tracer salt",
+      "passed": true
+    },
+    {
+      "name": "independent buoyancy",
+      "passed": true
+    },
+    {
+      "name": "coupled root residual and strict factors",
+      "passed": true
+    },
+    {
+      "name": "independent exponential bank update",
+      "passed": true
+    },
+    {
+      "name": "independent dissipation rate",
+      "passed": true
+    },
+    {
+      "name": "per-bank nonnegative budget",
+      "passed": true
+    },
+    {
+      "name": "independent potential energy work",
+      "passed": true
+    },
+    {
+      "name": "tracer inventory temp",
+      "passed": true
+    },
+    {
+      "name": "tracer inventory salt",
+      "passed": true
+    },
+    {
+      "name": "no new internal mixing-length cap",
+      "passed": true
+    },
+    {
+      "name": "resolved stable stratification feedback",
+      "passed": true
+    }
+  ],
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_preflight_saved_v1.py",
+    "sha256": "88850c1c25513256fd2af588460d33d0ebc4c8916e0daed5c30ab4d748e47d1d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-v1-specification.json",
+    "sha256": "ae71c233e5dd34e6b7354af0a958af3839a677090eaf3403db34bfe360b22071"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-v1-cpu/result.json",
+    "sha256": "577a56efd171c1cdd1b0aef96907d13bb8728aa4cc6b2ae7bb2662390c0f4834"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-v1-cpu-guard.json",
+    "sha256": "a7fe33c74c8701129261e2665221fdf206198322435026e4d2fe3ae29d81d546"
+  },
+  "physical": {
+    "root_maximum_error": 1.5628774316378546e-16,
+    "bank_relative_error": 1.7355705089240614e-17,
+    "PE_work_error_J": 49.241212368011475,
+    "work_J": 7913027598249.577,
+    "heat_J": 31101067989083.2,
+    "remaining_bank_J": 288665904412667.25,
+    "initial_bank_J": 327680000000000.0,
+    "PE_gain_J": 7913027598298.818
+  },
+  "maximum_relative_buoyancy_change": 0.0012190080034684193,
+  "initial_internal_length_maximum_cap_fraction": 0.3906404981299302,
+  "minimum_initial_internal_length_margin_m": 24.374380074802794,
+  "full_hour_accuracy_established": false,
+  "decision": "One-step physical/root/feedback preflight passes. Admit only a separately specified full-hour comparison under unchanged original allocation gates; no full-hour accuracy, derivative or adoption claim.",
+  "seconds": 0.05492018999939319
+}

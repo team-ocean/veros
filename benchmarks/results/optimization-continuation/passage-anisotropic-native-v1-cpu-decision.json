@@ -1,0 +1,36 @@
+{
+  "status": "verified_native_cpu_preflight",
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/result.json",
+    "sha256": "ea7aa411c4d5f2745b7737a9407b1e8544eb39911ea9c685a6c1d6bb425f4ff3"
+  },
+  "guarded_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu-guard.json",
+    "sha256": "17dad0edd938df81e36c4d3d9b7c5fe3d7608624dcc0b99cc80d288119a5adce"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_v1_verify.py",
+    "sha256": "ae924ca011f3e5292c5c5615cec250d129119091380d9a1809e068e0ba0d9541"
+  },
+  "independently_reconstructed_max_abs_errors_sv": [
+    2.1675573120237546e-18,
+    0.0,
+    2.1675573120237546e-18,
+    0.0,
+    8.888763748486628e-18
+  ],
+  "independently_reconstructed_max_storage_residual_sv": 3.2645318943209066e-15,
+  "first_flow_sv": [
+    0.015461111201458953,
+    0.0,
+    0.015461111201458953,
+    0.0,
+    -0.015461111201462218
+  ],
+  "original_coupled_gate_passes": false,
+  "four_hour_comparison_run": false,
+  "coupled_steps": 1,
+  "prescribed_steps": 1,
+  "guard_seconds": 15.660704332000023,
+  "host_seconds": 0.0070333379990188405
+}

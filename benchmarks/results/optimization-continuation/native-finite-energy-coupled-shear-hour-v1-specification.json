@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "question": "Does shear-funded coupled mixing satisfy unchanged common-hour allocation gates once momentum/source feedback evolve?",
+  "hypothesis": "The validated source-funded composition remains physically conservative and temporally adequate across the original256/512/1024step common-hour comparison.",
+  "competing": "Source-integration ordering and evolving shear/cap feedback leave allocation or source-transfer differences above the original1%bank accuracy screen.",
+  "prediction": "The firststep produces10%of initial bank. A conditional frozen-coefficient calculation predicts lower-interface net growth rates0.000338/0.000486/0.000563s^-1at14.0625/7.03125/3.515625s (continuous0.000641s^-1), so momentum/cap feedback and time ordering can materially change the hour. The declared three levels distinguish passing refinement from an inadequately resolved source clock. A failure triggers method reformulation, not an automatic finer ladder.",
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-saved-v1.json",
+    "sha256": "eed285504669b0b502222d476173146289ef016f9128f827a1fcd1f90ac36526"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_policy_v1.py",
+    "sha256": "424d61f85927253f8c4c16a0f2b74d4c4cb96d1143023340412fdc5291e21b40"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    }
+  ],
+  "original_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/predicted_shear-initial.npz",
+    "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+  },
+  "temporal_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+    "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_saved_v1.py",
+    "sha256": "dc14e139b1f4ddf389521327ba9c560412318bbe119a25c5bb355feaa67cc1bc"
+  },
+  "gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "levels": [
+    256,
+    512,
+    1024
+  ],
+  "PE_recovery_bound_J": 464.8836089478129,
+  "gates": {
+    "fine_pair_each_allocation_initial_bank_fraction": 0.01,
+    "independent_recovery_initial_bank_fraction": 0.001,
+    "minimum_order_when_both_differences_above_independent_floor": 0.8,
+    "quantities": [
+      "PE_gain_J",
+      "TKE_heat_J",
+      "BE_heat_J",
+      "remaining_TKE_J"
+    ],
+    "below_floor": "Report unresolved order, never infer a convergence rate.",
+    "hourly": "Preserve and separately compare old3600s allocation to finest; no criterion changed based on outcome."
+  },
+  "runtime": "Original CPUbinary64runtime/versions/extensions/affinity; same original settings except dt. All145fullcarry fields exact to preflight initial; original98variables differ only by tke*1e4. Restore verified firststep completely; no other prefix rerun.",
+  "criteria": "All original dense/native/source/root/positivebank/PE/inventory/complete-energy criteria remain. Original4allocation fine-pair<=1%initialbank, total recovery<0.1%bank, resolved order>=.8 remain mandatory. Apply the same1%/.8screen separately to physical shear work and KEtransfer; this adds source validation without waiving original gates. Native mixing-length caps are explicitly allowed and must be reconstructed and recorded; no ADboundary claim. Keep hourly comparison quantitative and separate.",
+  "independent_validation": "Reconstruct1792fine pairs plus1hourly pair from complete carries and credited-source arrays using frozen independent dense staggered momentum/tracer/source/root/KE-PE-TKE-heat algebra, verify all clocks/schema/geometry and compare allocations with endpoint energies. Independently reapply original and added source gates. Preserve all target misses.",
+  "budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_new_native_steps": 1792,
+    "maximum_column_TS_solve_pairs": 1835008,
+    "maximum_snapshot_bytes": 268435456,
+    "AD_calls": 0
+  },
+  "saved_verification_budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "cost_basis": "Measured2case shear preflight10.66s/1018.09MiB. Previous1792newstep full-hour study89.97s/1069.88MiB. Allow240s/3000MiBfor new source diagnostic and momentum/energy checks; reuse the validated first14.0625sstep.",
+  "stopping": "Stop/preserve first source/runtime/input/native/root/physical/resource failure; otherwise complete three frozen levels and one hourly control, then record all numerical/scientific gate failures. No extra levels, AD, new physics, optimizer or adoption follow automatically.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_hour_v1.py",
+    "sha256": "a85d965596873b17a7dc55451a9d4974369ca8a05be16028242e6f21885bcd2f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_hour_v1_guard.py",
+    "sha256": "27785c8dffeda7a34036972d528a6ae3c414e4a29427b2b4e8bbd4a2cebe0ae7"
+  },
+  "energy_multiplier": 10000.0,
+  "preflight_dt_seconds": 14.0625,
+  "status": "frozen_before_run",
+  "shear_amplitude": 2.823689614268343
+}

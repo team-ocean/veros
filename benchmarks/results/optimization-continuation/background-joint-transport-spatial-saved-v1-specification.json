@@ -1,0 +1,26 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_saved_v1.py",
+    "sha256": "4deedac7ac5b03bf442664c084ae38ef4a34339dc4c703f60a1c89ff5f44a616"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-reference-v1.json",
+    "sha256": "db0224da8f68093802d641e0bde50c1e1f9a70d3f1c58219136b1aa7c5918f97"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-reference-v1-guard.json",
+    "sha256": "060d0e9afa6ecac813559f119c8cf645cacc9bcab6a6d889853402dff0de578c"
+  },
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_oracle_v1.py",
+    "sha256": "5c1b016954940d43ef4bbb26ce07f43bbeae1ddb5f64c423f276fbf72e750729"
+  },
+  "budget": {
+    "maximum_new_roots": 0,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 30,
+    "process_memory_mib": 500
+  },
+  "criteria": "Original physical/root/bank/cap/inventory/PE/global criteria, independently reconstructed smooth averages/fluxes and ODEroot, <=.01Jper-pointwork discrepancy and <=.02Jresponse. Preserve spatial negative result."
+}

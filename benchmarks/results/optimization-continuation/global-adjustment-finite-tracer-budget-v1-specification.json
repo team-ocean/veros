@@ -1,0 +1,42 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "projected_replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1-decision.json",
+    "sha256": "f7661318b450038b3fcb7c418db2ee3af3cc02767cfa55be71a4ff1bb589e008"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_finite_tracer_budget_v1.py",
+    "sha256": "9ee6681d24532f94c0a6afc7fd42d59ffa5510be0aa0bbda6d7fb67398e16244"
+  },
+  "candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1-result.json",
+    "sha256": "2616127c639577bf5d72fc9f2f8beb3c5b42fde1e66bcf059e925a5a75b6c199"
+  },
+  "work_witness": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-interior-source-balance-v1-decision.json",
+    "sha256": "145a4a82bea4fbdca0e671b4c845534b4ecb85003cf7a3e7b9fb849bc895cf26"
+  },
+  "eos_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_work_v3.py",
+    "sha256": "1dbb0b45dfeeced612fc358ee96a67d09f58fb769f5c85d65ac15edc50e8480a"
+  },
+  "sign_margin_m2_s2": 1e-14,
+  "tracer_cell_residual_tolerance": 1e-07,
+  "enthalpy_absolute_tolerance_j": 3000,
+  "enthalpy_relative_tolerance": 1e-07,
+  "host_timeout_seconds": 60,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "interpretation": "The tracer cell tolerance bounds a worst-scale cross-device temperature endpoint difference times the maximum occupied thickness. The finite enthalpy tolerance tests pressure quadrature and partition against the magnitudes of interior and surface exchanges on each column. These diagnostic criteria are separate from the original adjustment gates."
+}

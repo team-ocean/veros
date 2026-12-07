@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_saved_v1.py",
+    "sha256": "1dacafbe67a561c0a8eb47428ebbed0a09e902925fcf2f15a8f324937a0c572b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v2-cpu/result.json",
+    "sha256": "183cc3ea90d947729d719662e34ba013e0467c4663e05b303e8b4a93c3fb948b"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v2-guard.json",
+    "sha256": "fe8fca140871b6b9b6a448684f4fcf6715e698efb1e441914c63801df7aaaa9f"
+  },
+  "question": "Independently reconstruct all28complete native pairs and physical/background/source refinement decisions through finite-background depletion.",
+  "criteria": "Frozen parent original physical and temporal/source gates; separate scoped own-background1%/order0.8/recovery0.1%screen. Generalized phase assertions do not change any physical equation or threshold.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on any provenance, journal/control, physical/native/bank/source/energy/branch mismatch. Record verified negative refinement gates without changing them."
+}

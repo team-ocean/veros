@@ -1,0 +1,367 @@
+{
+  "verified": true,
+  "original_two_step_rollout_verified": true,
+  "two_step_mixing_tangent_accepted": true,
+  "broad_native_state_derivative_verified": false,
+  "physical_policy_adopted": false,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-pressure-tracers-decision-v1.json",
+    "sha256": "3ed304e0b1caf9182eb11e328bac10a4645d5d40af8c8efc145420374e095408"
+  },
+  "original_signed_work": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-signed-observations-v1.json",
+    "sha256": "a8590b8e2c5981b525950db25daf810c16723535a3abff18bb99158aab516171"
+  },
+  "completed_milestone": "Verify a short embedded Veros rollout.",
+  "completed_checklist": [
+    {
+      "step": "Measure the native momentum, tracer, and turbulence boundaries in one ordinary step.",
+      "done": true,
+      "here": false
+    },
+    {
+      "step": "Close the eddy-to-turbulence energy transfer at the native clocks.",
+      "done": true,
+      "here": false
+    },
+    {
+      "step": "Verify the corrected vertical solve with the measured surface fluxes and retained turbulence sources.",
+      "done": true,
+      "here": false
+    },
+    {
+      "step": "Run one embedded step, then a short rollout with independent energy and response checks.",
+      "done": true,
+      "here": false
+    }
+  ],
+  "milestone": "Decide whether the energy-balanced mixing response transfers to a withheld native state.",
+  "checklist": [
+    {
+      "step": "Verify physical budgets and mixing sensitivities in the original two-step rollout.",
+      "done": true
+    },
+    {
+      "step": "Check the prespecified withheld state after its actual native opening.",
+      "done": false,
+      "here": true
+    },
+    {
+      "step": "Compare signed mixing work with an independent derivative on that state.",
+      "done": false
+    },
+    {
+      "step": "Decide the scope for transfer from the unchanged energy and response checks.",
+      "done": false
+    }
+  ],
+  "guarded_runs": {
+    "energy_supply": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-energy-direction-v1-cpu/result.json",
+        "sha256": "299d5c618e38afc913fba46a8a930355ee5b3ab269ce04c30e6ed95d48909bf1"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-energy-direction-v1-specification.json",
+        "sha256": "c122e3d72cc0c5544c4db1a15f952e4b51d79c0790db068db6827e5d29022031"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-energy-direction-v1-guard.json",
+        "sha256": "7b5d5cb5c0e3932d0efcd789a48e1c5fd405e19c4ee744da55b9f79fa91ba6f2"
+      }
+    },
+    "second_work_and_total": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-forced-tangent-v1-cpu/result.json",
+        "sha256": "40b724500cedbddcd2c800d617f96c34e40f74f74451df258638ac18b617fc37"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-forced-tangent-v1-specification.json",
+        "sha256": "4a28df61e76f59d8f0f7630993397a4ec33d681599b0f07a8dc938c599d09306"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-forced-tangent-v1-guard.json",
+        "sha256": "d17710e0a31e0420ea050d0d7bfbe0a77efc75ab86b937c756eb17ef70197784"
+      }
+    }
+  },
+  "original_response_checks": {
+    "west": {
+      "first": {
+        "slope_J": "118810075984.0431976318359375",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0001902054199423429129038278451287661149457242696413881418586794016729538681602",
+          "-1": "1.9998030800510098462528688492580212382004481494410076175687492323906317569022109"
+        }
+      },
+      "second": {
+        "slope_J": "10451407177.5817432403564453125",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0007995403501247203102008752720666288768412111398453846626967982708983446420999",
+          "-1": "2.0001846122775422913637112805151261709222565250480957841710662359932731937055294"
+        }
+      },
+      "cumulative": {
+        "slope_J": "129261483161.6249408721923828125",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0002386888214012714126469585769902696998930205070245628244248032078395503499513",
+          "-1": "1.9998334427477199653111950023359418751120284633743215352068692730549387194946833"
+        }
+      }
+    },
+    "east": {
+      "first": {
+        "slope_J": "95593411.43995560705661773681640625",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "1.9960043371198695275991980083447063199961003140497962215252348996547269193311479",
+          "-1": "1.9956070023119418046492041240206289008460339411195118306873457156050262010747103"
+        }
+      },
+      "second": {
+        "slope_J": "22431557.6595266796648502349853515625",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0081004738735881223289006302366010464344968477632913952996658051855415387873759",
+          "-1": "1.9239584503866874219156093513872920219553742311751227836685644442099978809207285"
+        }
+      },
+      "cumulative": {
+        "slope_J": "118024969.0994822867214679718017578125",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "1.9982279033240629516763266059567685443829557176080396978010778818135392557798636",
+          "-1": "1.9817384445939081974228989405967660486891687869133633491369392854300164546966240"
+        }
+      }
+    }
+  },
+  "Taylor_order_lower_bounds": [
+    "1.9239584503866874219156093513872920219553742311751227836685644442099978809207285",
+    "2.0081004738735881223289006302366010464344968477632913952996658051855415387873759"
+  ],
+  "original_binary64_tracer_intermediate_failure_retained": true,
+  "withheld_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-withheld-opening-screen-v1.json",
+    "sha256": "44f9052b432b6af7abcdde2103ccff4f8a8ea05e20e51820a17393201ace7bd8"
+  },
+  "scope": "The original compensated coastal pair at the actual two native openings has a verified positive and negative response for both original scales of western initial turbulence. Both columns pass the original work and Taylor criteria for each of the two intervals and their sum. The baseline and all four signed trajectories pass the original independent native energy checks. The binary64 tracer comparison remains in the record. This verifies one control and mixing-work observables at one state. The withheld state fails the archived free-mixing-length admission even though it is positive and stably stratified.",
+  "cost": {
+    "recorded_UTC": "2026-11-28T07:22:05.253783+00:00",
+    "guarded_seconds": 102.94510326601448,
+    "by_run_guarded_seconds": {
+      "energy_supply": 19.151700917005655,
+      "second_work_and_total": 83.79340234900883
+    },
+    "offline_screen_seconds": 0.09755251799651887,
+    "active_effort_records_complete": false
+  },
+  "engineering": {
+    "prior": {
+      "prior": {
+        "prior": {
+          "prior": {
+            "parent": {
+              "commit": "5dad1d2cb94aa6c1182b01f082df6eccecb48ae0",
+              "local_pr_draft": {
+                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-native-forcing.md",
+                "sha256": "ace882def0fe2c4c39210d9b7bb3ca05e6718c5735a7369434b5c7df8c5bd3b0"
+              },
+              "focused_regressions": {
+                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-native-forcing-regressions-v1.json",
+                "sha256": "213d914eb1aa727d24cd18e7654c8e1efa0b5faecbd49d56c75119d380f50a17"
+              },
+              "prior": {
+                "prior": {
+                  "commit": "26922bf4d78bf56fd712244d482926222e298601",
+                  "local_only": true,
+                  "prior": {
+                    "commit": "26922bf4d78bf56fd712244d482926222e298601",
+                    "prior": {
+                      "head": "70175948ede996d44e1e52102f99320a2a578b50",
+                      "prior": {
+                        "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+                        "regression": {
+                          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+                          "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+                        },
+                        "prior": {
+                          "prior": {
+                            "prior": {
+                              "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+                              "branch": "codex/prepared-column-viscosity-windows",
+                              "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+                              "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+                              "related_PR": "https://github.com/team-ocean/veros/pull/910",
+                              "draft": {
+                                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+                                "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+                              },
+                              "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+                            },
+                            "branch": "codex/prepared-column-prospective",
+                            "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                            "local_pr_draft": {
+                              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+                              "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+                            },
+                            "regression_attempts": [
+                              {
+                                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+                                "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+                              },
+                              {
+                                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+                                "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+                              },
+                              {
+                                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+                                "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+                              }
+                            ],
+                            "focused_regressions_verified": false,
+                            "focused_regression_guard": null,
+                            "forward_candidate_saved": true,
+                            "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+                          },
+                          "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                          "focused_tests_verified": true,
+                          "regression": {
+                            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+                            "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+                          },
+                          "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+                        },
+                        "local_only": true
+                      },
+                      "local_pr_draft": {
+                        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-momentum.md",
+                        "sha256": "60f7b1763768e7def8321c8220544a4156b745a4869c18b6b4ad9fade2532e29"
+                      },
+                      "local_only": true
+                    },
+                    "local_only": true
+                  },
+                  "local_pr_draft": {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-coupled-typed.md",
+                    "sha256": "b9e2d1fd90cfa04806eac7cb75b23197ab1ea358aeb4db26957d95f3fb3b6d60"
+                  }
+                },
+                "disposition": "The local eddy intervention is research evidence. No isolated change to Veros is ready until the corrected vertical calculation uses the same debit."
+              },
+              "local_only": true
+            },
+            "replay_runner": {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/run_embedded_common_control.py",
+              "sha256": "1466e6cec4c8a6613e219ee5218677d6108753c9352b19ea2f1bda74630f10f8"
+            },
+            "shared_first_builder": {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_common_first_control.py",
+              "sha256": "128022031562df49a16be814e5d7b1c447444787e97fa703f5cbb6cf7584c7f2"
+            },
+            "local_only": true
+          },
+          "prepared_pair_draft_pr": "https://github.com/team-ocean/veros/pull/919",
+          "prepared_pair_published_head": "846c25493301c53ddc7716f5c9d0793dff495655",
+          "protected_snapshot_verifier": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/freeze_campaign_sources.py",
+            "sha256": "8619559191925fd6493d9d418b007cc45daf241a61a50d6fdfff7a516c0a00f2"
+          },
+          "guarded_shared_runner": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/run_embedded_common_control_v2.py",
+            "sha256": "c5f266d469aef2ae36c663e35ac49605345873034e968201f98bb88b3007c876"
+          }
+        },
+        "eddy_direction_patch": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-first-tangent-v1/prepared-pair-eddy-tangent.patch",
+          "sha256": "2842c1ce46eb21ec395b747b9d40f683f542a07020006365b268ab400ff3a316"
+        },
+        "tested_against": "5dad1d2cb",
+        "portability_condition": "Test the stock-limited debit branch and review on the intended native forcing base before public review."
+      },
+      "tested_combined_patch": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-first-exterior-v1/prepared-pair-shared-work-tangent.patch",
+        "sha256": "560095d702f3fea0d018ae5fd0806545ea8d11b0003fb278e0dc5d9ae68c5440"
+      }
+    },
+    "complete_tested_research_patch": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-second-tangent-v1/prepared-pair-two-step-forcing-tangent.patch",
+      "sha256": "d75098654b8761dfd7cd730f9d71a1ff63988887a0bde95f2858bbfb87a63b1d"
+    },
+    "portability_condition": "Check the intended forcing base and the stock-limited case before public review."
+  },
+  "next_bounded_decision": {
+    "question": "Does the prespecified withheld state enter the unchanged validated free-length branch after native tracer transport?",
+    "method": "Measure one native prevertical opening at the same coastal pair and original geometry, forcing policy and clocks. The archived branch screen fails with a free mixing length exceeding the existing depth bound. Evaluate the actual wet prevertical stratification and branch on that state before any signed transfer rollout.",
+    "stop_rule": "Stop if the actual opening fails the existing branch or energy admission. Keep that as a transfer limit and do not reopen unchanged longer integrations."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

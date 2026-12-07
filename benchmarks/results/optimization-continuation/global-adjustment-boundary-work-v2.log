@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_work_v2.py", line 214, in <module>
+    main()
+    ~~~~^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_work_v2.py", line 178, in main
+    np.testing.assert_allclose(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        heat_work + salt_work, native, rtol=spec["relative_tolerance"], atol=spec["absolute_tolerance_w_m2"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=2e-09, atol=1e-14
+
+Mismatched elements: 1 / 1 (100%)
+Max absolute difference among violations: 0.00013006
+Max relative difference among violations: 0.14611353
+ ACTUAL: array(0.00102)
+ DESIRED: array(0.00089)

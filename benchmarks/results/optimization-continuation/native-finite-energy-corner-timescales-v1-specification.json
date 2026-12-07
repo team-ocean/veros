@@ -1,0 +1,30 @@
+{
+  "status": "specified",
+  "corner": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-corner-v1-cpu/result.json",
+    "sha256": "f6c15b2d881d508bd4735300a3d53627249326f0ccc7d9e8d43ff7cbce52bfff"
+  },
+  "prior_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_corner_timescales_v1.py",
+    "sha256": "e4ab6354fbf6725fc50b5fa4cb2f869c58cc3841678fae007ab3d9cfc1e03bce"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_corner_timescales_v1_guard.py",
+    "sha256": "0c6b94d0cab22f0a88c6ee6c422a45ea47e97ec00272299f6eac167059a0a654"
+  },
+  "scope": "Reuse only pure independentauditfunctionAST from the frozen saved-verifier; execute onlymissingcornerphysicalaudit, then old-coefficienttimescales from4previouslyverifiedprimalsteps. No producer/model/AD import or execution.",
+  "corner_criteria": "All prior physical/root/bank/dense/inventorybounds unchanged. Preserve exactzero projectionfailure and strictproductevidence. Record actualtinybank magnitude against absolutePErecoverybound; no unearned relativeaccuracy or boundaryderivativeclaim.",
+  "temporal_selection": "For the preservedlimited-1initialstate, select initialdt*(gamma+nominalmixingloss/E+resolvedsheargrowth/E)<=0.25, power-of-two stepcount ceiling, and2x/4x refinements over exactly3600seconds. No modeloutcome-based dtselection. Proposed nativecap2048steps and409600columnTSpairs; if exceeded thediagnosticdoesnotadmitthatcampaign.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_steps": 0,
+    "AD_calls": 0
+  },
+  "stopping": "Stop hash/independentcriterion/resourcefailure, preserveallreports. No native temporal response performed by this saveddiagnosis."
+}

@@ -1,0 +1,206 @@
+{
+  "status": "verified_one_radius",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "groups": [
+    {
+      "day": 120,
+      "group": 0,
+      "kind": "whitened_profile",
+      "native_norm": 3.091461111750731e-05,
+      "reference_error": 7.142260156778417e-10,
+      "limit": 7.182922223501462e-08,
+      "budget_fraction": 0.009943390634817114,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 1,
+      "kind": "whitened_profile",
+      "native_norm": 1.2127759641118637e-05,
+      "reference_error": 7.625621445122066e-10,
+      "limit": 3.4255519282237276e-08,
+      "budget_fraction": 0.022261000869066454,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 2,
+      "kind": "whitened_profile",
+      "native_norm": 5.127997083846769,
+      "reference_error": 4.845862132061348e-11,
+      "limit": 0.010256004167693539,
+      "budget_fraction": 4.724902654901249e-09,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 3,
+      "kind": "whitened_profile",
+      "native_norm": 0.5232021071702975,
+      "reference_error": 8.756886338067439e-10,
+      "limit": 0.0010464142143405948,
+      "budget_fraction": 8.36847036102778e-07,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 4,
+      "kind": "separate_scalar",
+      "native_norm": 2.731327529145126,
+      "reference_error": 9.511357147731649e-10,
+      "limit": 0.005462665058290252,
+      "budget_fraction": 1.741156934616926e-07,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 0,
+      "kind": "whitened_profile",
+      "native_norm": 0.001306758536820436,
+      "reference_error": 2.189040254242653e-10,
+      "limit": 2.623517073640872e-06,
+      "budget_fraction": 8.343914648913418e-05,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 1,
+      "kind": "whitened_profile",
+      "native_norm": 0.00043409979735181393,
+      "reference_error": 6.111027265927126e-10,
+      "limit": 8.781995947036279e-07,
+      "budget_fraction": 0.0006958585841740746,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 2,
+      "kind": "whitened_profile",
+      "native_norm": 1.9055203504129261,
+      "reference_error": 2.0396400547050807e-08,
+      "limit": 0.0038110507008258525,
+      "budget_fraction": 5.351910050063338e-06,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 3,
+      "kind": "whitened_profile",
+      "native_norm": 0.24194049050861616,
+      "reference_error": 2.981654425127794e-09,
+      "limit": 0.0004838909810172323,
+      "budget_fraction": 6.161830953864402e-06,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 4,
+      "kind": "separate_scalar",
+      "native_norm": 2.9105511889930136,
+      "reference_error": 1.8389662004067447e-09,
+      "limit": 0.005821112377986027,
+      "budget_fraction": 3.1591319338916205e-07,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 0,
+      "kind": "whitened_profile",
+      "native_norm": 0.01208315987891851,
+      "reference_error": 1.792106834944158e-09,
+      "limit": 2.4176319757837023e-05,
+      "budget_fraction": 7.412653592005982e-05,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 1,
+      "kind": "whitened_profile",
+      "native_norm": 0.0031767270606871526,
+      "reference_error": 1.2822526016575386e-09,
+      "limit": 6.363454121374306e-06,
+      "budget_fraction": 0.00020150260804907203,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 2,
+      "kind": "whitened_profile",
+      "native_norm": 3.7413427632789737,
+      "reference_error": 1.0068787007627882e-07,
+      "limit": 0.0074826955265579476,
+      "budget_fraction": 1.3456096097845025e-05,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 3,
+      "kind": "whitened_profile",
+      "native_norm": 0.5118598081912917,
+      "reference_error": 1.233548370924407e-08,
+      "limit": 0.0010237296163825833,
+      "budget_fraction": 1.2049552451976843e-05,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 4,
+      "kind": "separate_scalar",
+      "native_norm": 3.013585144398224,
+      "reference_error": 1.2790424112027536e-09,
+      "limit": 0.006027180288796449,
+      "budget_fraction": 2.122124028014039e-07,
+      "passed": true
+    }
+  ],
+  "branches": {
+    "plus": {
+      "cooling": 0,
+      "capacity_limited": 0,
+      "empty_capacity": 0,
+      "old_ice": 0,
+      "eligible": 0,
+      "convection": 0
+    },
+    "minus": {
+      "cooling": 0,
+      "capacity_limited": 0,
+      "empty_capacity": 0,
+      "old_ice": 0,
+      "eligible": 0,
+      "convection": 0
+    }
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-saved-v2-specification.json",
+    "sha256": "e8ba33797da3899f57810073b1a92f374b4c873138162ea829a516da9e73edcd"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_year_saved_v2.py",
+    "sha256": "fcfdff6ab03d05c18f0f97378487f2cafc3138dafe2613aaa61a3b70abeb9604"
+  },
+  "all_fifteen_groups_pass": true,
+  "epsilon": 3e-06,
+  "verified_days": [
+    120,
+    240,
+    360
+  ],
+  "reference_values": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-reference-values-v2.npz",
+    "sha256": "af2a2b5622561f12e1f3c8d92b1e2024ec5fc7b021c69603fd6580bc853b969d"
+  },
+  "one_radius_Taylor_profile_remainders": [
+    "1.986842915594142128e-10",
+    "1.980774625420408456e-10"
+  ],
+  "neutral_branch_identity_verified": false,
+  "two_radius_Taylor_verified": null,
+  "fitting_admitted": false,
+  "branch_scope": "Six captured source/convection predicates versus native baseline on owned support; independent ordinary baseline has the same captured bits. Full neutral branch identity remains unverified. No original-case branch promotion.",
+  "scope": "Independent ordinary central difference versus the saved native column for wind only at one original radius. All twelve original profile groups use the unchanged complete 180x180 covariance; three four-feature scalar groups remain separate. Taylor remainders at this radius are diagnostics only. All other controls, original second radius, full-objective reverse and useful finite changes remain required. No model, physics or inference adoption.",
+  "next_action": "If every group passes, compute the original \u00b11e-6 wind pair and evaluate the unchanged two-radius annual group and Taylor criteria. Otherwise localize the first failed window before further integration.",
+  "seconds": 0.04451867600437254
+}

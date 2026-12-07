@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "checks": 7,
+  "physical_pairs_checked": 0,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "FD": [],
+  "error": "AssertionError: identical source archive bytes at distinct experiment paths",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v2.py\", line 186, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v2.py\", line 133, in run\n    check(ref(parent['provenance']['source_snapshot'])['sha256']==ref(original['provenance']['source_snapshot'])['sha256'],'identical source archive bytes at distinct experiment paths')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v2.py\", line 33, in check\n    result['checks']+=1;assert bool(value),name\n                               ~~~~^^^^^^^\nAssertionError: identical source archive bytes at distinct experiment paths\n",
+  "seconds": 0.032937794998360914
+}

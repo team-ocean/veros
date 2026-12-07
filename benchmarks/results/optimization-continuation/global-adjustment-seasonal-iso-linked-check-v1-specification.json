@@ -1,0 +1,20 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_linked_check_v1.py",
+    "sha256": "98cc6f128b2167be31c64d458b066b86a3db522b9940323961ab7977fb20eab7"
+  },
+  "experiment": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1-result.json",
+    "sha256": "e2604902a3a86628221f736818fae9cbdba3670211e0cd425121d095a70fd7ea"
+  },
+  "original_finite_balance": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-balance-v1-decision.json",
+    "sha256": "fdf7a8f81e1d2c825edc1ea129a583cf80e54555bfdf16a6d3b4eff5cf1085c1"
+  },
+  "cross_program_energy_tolerance_m2_s2": 1e-10,
+  "cross_program_tracer_tolerance": 1e-08,
+  "host_timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "On the previously failing seasonal step, verify the baseline match before the neutral update, independently reconstruct the revised signed work and EKE solution, and measure how much the constitutive choice changes the local and global flux budgets."
+}

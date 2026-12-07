@@ -1,0 +1,9 @@
+{
+  "status": "failed_reference_comparison",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_eos_derivative_decimal_verification.py",
+    "sha256": "2d5ef655a565932c276e27cabb5472abe80829b13f51295728c8d5cbcf5ba076"
+  },
+  "error": "The Decimal reference recomputed scalar coefficient arithmetic at70digits while the NumPy producer retained Python binary64-folded scalar coefficients. The derivative comparison therefore used different polynomial constants.",
+  "new_ocean_steps": 0
+}

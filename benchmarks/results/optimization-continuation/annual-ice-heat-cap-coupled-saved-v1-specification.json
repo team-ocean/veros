@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_coupled_saved_v1.py",
+    "sha256": "b53ca361121ac9e7938979a912a5f199741bac7de9065be5c4cb418ebe0490b5"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/result.json",
+    "sha256": "da0c890acc84eed835e2e4b28a81043c14ef341e4ee293644dfde930abae3123"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-guard.json",
+    "sha256": "269b757d1a37f86dbd94e2153e9de60fe056dbd8b3f7612d949a6b685ba32a22"
+  },
+  "question": "Do the two changed-policy coupledsteps preserve global heat/salt inventories, local thermalbalance and source/solver correctness while keeping local pairseparation within10times its incoming value?",
+  "criteria": "Original500longdoubleeps inventories/localbudgets,128longdoubleeps source/linearresidual checks, unchanged source/runtime/restoration/172carry/clock.10fold localresponse bound is a separately declared mechanism discriminator, not annual acceptance.",
+  "coverage": "Independent fullsourcewithdrawal, bothglobalinventories, fullobservationprojection, localstagedT, all40selected linear systems. Fullunsaved TDMA residuals/pivots were asserted in frozenproducer but shared lists were cleared afterward; no per-system monitor values retained. Scope remains explicit.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  }
+}

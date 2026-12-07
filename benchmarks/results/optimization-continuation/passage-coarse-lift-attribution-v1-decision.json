@@ -1,0 +1,29 @@
+{
+  "status": "verified_coarse_lift_error_partition",
+  "coarse_steps": 192,
+  "maximum_equal_face_residual_m_per_s": 0.0,
+  "maximum_quadratic_acceleration_residual_m_per_s2": 3.2709644118446122e-24,
+  "full_history": {
+    "unresolved_error_projection": 1.027669916666317,
+    "coarse_state_error_projection": -0.027669916666317122,
+    "unresolved_relative_to_fine": 1.005923604462012,
+    "coarse_state_relative_to_fine": 0.02787378770187508,
+    "quadratic_mode_relative_to_fine": 0.06718786084513655,
+    "same_coarse_state_worst_case_lower_bound_relative_to_fine": 0.9404682089144001
+  },
+  "endpoint": {
+    "unresolved_error_projection": 1.0357889988098148,
+    "coarse_state_error_projection": -0.03578899880981473,
+    "unresolved_relative_to_fine": 1.0156192942541233,
+    "coarse_state_relative_to_fine": 0.03510597664652633,
+    "quadratic_mode_relative_to_fine": 0.08239616832683831,
+    "same_coarse_state_worst_case_lower_bound_relative_to_fine": 0.9334821456564197
+  },
+  "payload_sha256": "703b4e9df9ab1ba0b6b158bfbeee9c63a2c909df054ff2bd55c75d83a0629bda",
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "specification_sha256": "e0754f39ecb944d02596a8e8cabf36323fad5d27b5c0080e73c543118a7e95c7",
+  "producer_sha256": "982542e153bedebb858a434da7bd3e9a958f24f5a5f99e5ece901dbb1117acc3",
+  "scope": "Fixed-density passage, archived 192-step argument sequence, and one coincident face. The mirrored field is a continuity-consistent diagnostic construction, not a second model trajectory or a pressure/energy-consistent solution. No fine values are reintroduced to the frozen coarse prediction. No model or AD calls, tolerance change, or coupled spatial promotion.",
+  "seconds": 12.646144293015823
+}

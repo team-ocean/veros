@@ -1,0 +1,76 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_general_continuity_v1.py",
+    "sha256": "1fb29f72629de660dc497fba9449fc17583818a9c0d67d7e90efa59576e7bffe"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/compensated_face_prefix_v3.py",
+    "sha256": "e8d53ae6034afcc8940faaa1c54b2247fd6c01795013bbeb755d3508c1c8a5ae"
+  },
+  "saved_validation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/result.json",
+    "sha256": "622b7b0dfbbc3647fcfa52c8bab3046e4e35f8a60bfdf8c375e9ebf66b304718"
+  },
+  "manufactured_cases": [
+    [
+      false,
+      "full",
+      false
+    ],
+    [
+      true,
+      "full",
+      false
+    ],
+    [
+      false,
+      "stepped",
+      false
+    ],
+    [
+      true,
+      "stepped",
+      false
+    ],
+    [
+      true,
+      "full",
+      true
+    ],
+    [
+      false,
+      "stepped",
+      true
+    ],
+    [
+      true,
+      "partial",
+      false
+    ],
+    [
+      false,
+      "partial",
+      true
+    ]
+  ],
+  "question": "Can the compensated continuity increment retain original full/partial-cell equations,closed-volume precision and velocity derivatives across supported geometry?",
+  "hypothesis": "Cell-specific face prefixes preserve the full-cell wet mask equation,while fractional face prefixes followed by the Wmask preserve the partial-cell equation.",
+  "alternative": "Topology,metric or ADroundoff invalidates a general production increment.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 3000,
+    "total_cases": 12,
+    "AD_calls": 16,
+    "native_model_steps": 0,
+    "ODE_integrations": 0
+  },
+  "criteria": {
+    "local_volume_relative_eps": 500,
+    "JVP_rtol": 1e-10,
+    "JVP_atol": 1e-12,
+    "transpose_rtol": 1e-10,
+    "transpose_atol": 1e-12
+  },
+  "stop_rule": "Capture arrays before checks. Stop first equation,NumPy/JAX,conservation or derivative failure. No scientific source/input/control/tolerance change; prior kernels and failures retained.",
+  "scope": "General arithmetic prototype before isolated production integration. Four fully wet scientific outputs must stay bitwise identical."
+}

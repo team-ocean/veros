@@ -1,0 +1,18 @@
+{
+  "archive": {
+    "path": "benchmarks/results/optimization-continuation/device-checkpoint-api-before.zip",
+    "sha256": "3d343d4ca05fba04b844a459e0e90f536ce8fe5636222ff6c44f22c22d1de3bb"
+  },
+  "sources": {
+    "veros/checkpointing.py": "d35c8f273c138349aa5b68e52bfcd110ba3f77f79427b3999bedcafdf5857cac",
+    "benchmarks/ad_demos/finite_response.py": "01634eed145334c78564349702e9d31d503fc54f28c471f98a6283ededf92003",
+    "benchmarks/ad_demos/__main__.py": "eb48b79f933de346e1521f29ff0c2bf7c3d156045d3149d4cf15519bece974d9",
+    "benchmarks/ad_demos/native_reverse_regression.py": "93886678361fbce1a2342864d2f70c7cf2c40262baf893d7b2927bfb38c2d147",
+    "test/native_reverse_regression_test.py": "ce6ed03a684fe1507a2bfeefe92388a479ee21bf92347a7c7af4b869b741f768",
+    "test/checkpointing_test.py": "2df864892fd98f9f1ba681095d49c5b37403043018b153ea86bc691e21fd40c7"
+  },
+  "parent_acceptance": {
+    "path": "benchmarks/results/optimization-continuation/native-reverse-api-acceptance.json",
+    "sha256": "0b68ea08aabaa2b6811fd4a4b380dc14bb4403bdd130711921752261ac0af0cd"
+  }
+}

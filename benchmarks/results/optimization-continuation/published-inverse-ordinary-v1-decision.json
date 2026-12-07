@@ -1,0 +1,91 @@
+{
+  "status": "two_radius_derivative_excluded",
+  "public_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "neutral_policy": "nonstable",
+  "days": [
+    10,
+    20,
+    30
+  ],
+  "saved_native_steps": 180,
+  "native_product_calls": 0,
+  "guarded_seconds": 148.59273474899965,
+  "peak_process_mib": 2292.59375,
+  "comparisons": [
+    {
+      "radius": 1e-05,
+      "public_difference": -3.068576766475001,
+      "oracle_difference": -3.06857676605149,
+      "loss_evaluation_error_bound": 4.235110526162877e-10,
+      "allowable_derivative": [
+        -3.0747262289328665,
+        -3.062451852769462
+      ]
+    },
+    {
+      "radius": 3e-06,
+      "public_difference": -2.874975417350004,
+      "oracle_difference": -2.874975417503843,
+      "loss_evaluation_error_bound": 2.6589425828939714e-09,
+      "allowable_derivative": [
+        -2.8807369011523085,
+        -2.869236933483038
+      ]
+    }
+  ],
+  "conservative_derivative_interval": [
+    -2.8807369049727143,
+    -3.062451850926111
+  ],
+  "signed_derivative_contributions_by_radius": [
+    {
+      "10": {
+        "north_temperature": -0.6088399680389774,
+        "north_salinity": -0.5416922187926514,
+        "atlantic_heat_transport": -0.05441149961921092,
+        "overturning": -0.04131117892699786
+      },
+      "20": {
+        "north_temperature": -0.3780027845803632,
+        "north_salinity": -0.5315510518366333,
+        "atlantic_heat_transport": 0.11583633658717614,
+        "overturning": -0.042417545174152825
+      },
+      "30": {
+        "north_temperature": -0.2782108784356455,
+        "north_salinity": -0.5328774912389578,
+        "atlantic_heat_transport": -0.1408214467440918,
+        "overturning": -0.0342770392509685
+      }
+    },
+    {
+      "10": {
+        "north_temperature": -0.6027379548513769,
+        "north_salinity": -0.5406713376384326,
+        "atlantic_heat_transport": -0.05450270161519417,
+        "overturning": -0.041317751316886295
+      },
+      "20": {
+        "north_temperature": -0.235727128628331,
+        "north_salinity": -0.5312231562151923,
+        "atlantic_heat_transport": 0.12184124053054136,
+        "overturning": -0.04242997911415786
+      },
+      "30": {
+        "north_temperature": -0.2329338874047019,
+        "north_salinity": -0.5332609545828482,
+        "atlantic_heat_transport": -0.1476908027154123,
+        "overturning": -0.03432100395183416
+      }
+    }
+  ],
+  "maximum_observation_oracle_discrepancy": 6.467049118441537e-13,
+  "scope": "Original thirty-day geometry inverse loss at two historical fallback radii on the pinned published source. The complete historical gradient ladder, adjusted response, and fit are separate gates.",
+  "sources": {
+    "published-inverse-ordinary-v1-specification.json": "b5aec749f652ef209bd74b029dfcf5e66c007574929afcacdeb75cb78c629efc",
+    "published-inverse-ordinary-v1/result.json": "0e3d60b103ff28c894ed641b911e43ac556adfa11c5571cc45880b26c974035a",
+    "published-inverse-ordinary-v1-guard.json": "70b12defd40943de49f01eb981dcecc6b22114d44d505210eebfc6dd362279b8",
+    "geometry-trajectory-gradient-start-resume/result.json": "9ec3f56a717ecdb1e8a398d904ae897f0bc664e4f34284120685390d0bf02d90",
+    "geometry-inverse-public-device-checkpoint-composition-gpu/result.json": "c3bc10a00da6405f66dcffd86d4d93ff7e805a64a69063ef9d80f90027f23abe"
+  }
+}

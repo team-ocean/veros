@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "independent forced pair checks", "physical_roots": 10, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_second_pair_v1.py\", line 637, in <module>\n    effects[negative[\"side\"]] = effect\n            ^^^^^^^^\nNameError: name 'negative' is not defined\n"}

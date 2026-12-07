@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_pooling_saved_v1.py",
+    "sha256": "fa50e097e1aac9ba3df59f65e799fa420643bafdf9cd4de2c9a117382b284748"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-cpu/result.json",
+    "sha256": "6ee44d6161043346f91748969f01892b789cf1519a27f6af5d87f25cedecd75c"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-guard.json",
+    "sha256": "6eada6866cde3db2c5c7b6dd25c3a492ae5e67a03e99a3a4d37f9c1efa94c3b3"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-source-archive.json",
+    "sha256": "370859ab4ba369d82afb66a38456a555779672cfe014c5f39bf9dd55cdd510d4"
+  },
+  "question": "Independently verify global conservation and the disconnected-basin counterexample from saved arrays.",
+  "criteria": "Original inventory1e-12rtol/1e-3atol, extended independent sums, union-find connectivity and exact75m rational dilution factors320/321onT and80/81onU. No retrospective change to original passage acceptance.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "stop_rule": "Stop on archive, topology, geometry, inventory, factor or classification mismatch. A verifiedcounterexample admits an explicitlyselectedcomponent-scoped policy or scope restriction, preserving documenteddomainpoolingdefault."
+}

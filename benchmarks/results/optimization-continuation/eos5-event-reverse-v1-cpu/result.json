@@ -1,0 +1,213 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "accepted originalforward/finite case",
+      "passed": true
+    },
+    {
+      "name": "CPUfloat64reverse runtime",
+      "passed": true
+    },
+    {
+      "name": "all16preparedinputgradientsfinite",
+      "passed": true
+    },
+    {
+      "name": "originalmomentprecisionofreverseprimal",
+      "passed": true
+    },
+    {
+      "name": "originalindependentenergyworkprecision",
+      "passed": true
+    },
+    {
+      "name": "originalfullinputtransposecriterion",
+      "passed": true
+    },
+    {
+      "name": "unchangedforwardobserver",
+      "passed": true
+    },
+    {
+      "name": "originalfullinputtwo-radiusfinite-differencecriterion",
+      "passed": true
+    },
+    {
+      "name": "originalfullinputTaylorcriterion",
+      "passed": true
+    },
+    {
+      "name": "inactivegeometry/capeligibilityhaszerophysicalderivative",
+      "passed": true
+    }
+  ],
+  "reverse_evaluations": 1,
+  "fullinput_JVP_evaluations": 1,
+  "ordinary_integrations": 4,
+  "MP_references": 0,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "native_steps": 0,
+  "seconds": 5.051658244017744,
+  "reverse_compilation_seconds": 1.7345921630039811,
+  "reverse_execution_seconds": 0.018173969991039485,
+  "reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/reverse.npz",
+    "sha256": "12707880e5eb0c4fa2627cd1a8a2b241928838746111c3fd37d64aacd0fbd019"
+  },
+  "replayed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/fixed-segment-primal.npz",
+    "sha256": "3e82215c795d9e33f51b38bc28fb3f113ef9a6d67ad8ba888e5fa65838f773b0"
+  },
+  "energy_reverse_work_J": 462246587708.4039,
+  "energy_forward_reverse_error_J": 1.7881393432617188e-07,
+  "energy_independent_work_error_J": 0.0001843236148890122,
+  "forward_compilation_seconds": 1.1537666760268621,
+  "tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/fullinput-tangent.npz",
+    "sha256": "9d11e6734c85ec5da4119fdde6a5fe2baeaf11a5c381009b002881993bfa6ac6"
+  },
+  "transpose": {
+    "forward_J": 380120189793.84894,
+    "reverse_J": 380120189793.8493,
+    "absolute_error_J": 0.0003515183925628662,
+    "original_bound_J": 3801201.8979384936
+  },
+  "ordinary_cases": [
+    {
+      "alpha": 0.001,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/ordinary-0.001.npz",
+        "sha256": "3e078554d9a9b4e8e2f7ad51b1ecc712ce357d60000b0851be94162a26e1d5f8"
+      }
+    },
+    {
+      "alpha": -0.001,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/ordinary--0.001.npz",
+        "sha256": "489e30daa4d909729a2a3868aee9fbf17c524c644ca64e1457e51d75574b9fe4"
+      }
+    },
+    {
+      "alpha": 0.0003,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/ordinary-0.0003.npz",
+        "sha256": "37be1619011aa8b7c52bc5c53cad3dffda942333e88c7053cfa9ed8e452f6a7f"
+      }
+    },
+    {
+      "alpha": -0.0003,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/ordinary--0.0003.npz",
+        "sha256": "e861d812a6a279ced95d458d9524b28efcbd1bc34cc93a67e1140b00e4702dbc"
+      }
+    }
+  ],
+  "original_finite_difference_comparisons": [
+    {
+      "radius": 0.001,
+      "moment": "end",
+      "error": 1.2351595745816683e-12,
+      "bound": 2.7597990440869737e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "mean",
+      "error": 1.4609496778842952e-12,
+      "bound": 2.8998312245916587e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "mean_mu",
+      "error": 3.753559513128811e-09,
+      "bound": 1.0834678819136533e-05,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "mean_kh",
+      "error": 3.2569118300733446e-11,
+      "bound": 1.0924678819136535e-06,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "heat",
+      "error": 1.4670332250537521e-15,
+      "bound": 1.0019946997916513e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "end",
+      "error": 1.1128209763183392e-13,
+      "bound": 2.7597990440869737e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "mean",
+      "error": 1.315348553004598e-13,
+      "bound": 2.8998312245916587e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "mean_mu",
+      "error": 2.9363913210678216e-11,
+      "bound": 1.0834678819136533e-05,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "mean_kh",
+      "error": 2.9358852588617923e-12,
+      "bound": 1.0924678819136535e-06,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "heat",
+      "error": 1.3205939472025822e-16,
+      "bound": 1.0019946997916513e-08,
+      "passed": true
+    }
+  ],
+  "original_Taylor_comparisons": [
+    {
+      "sign": 1,
+      "remainders_J": [
+        45548.40677947286,
+        4099.452624006968
+      ],
+      "roundoff_floor_J": 0.1452720347023325,
+      "order": 1.9999805465585794,
+      "passed": true
+    },
+    {
+      "sign": -1,
+      "remainders_J": [
+        45551.484056050744,
+        4099.536017255086
+      ],
+      "roundoff_floor_J": 0.1452720347023325,
+      "order": 2.000019763364568,
+      "passed": true
+    }
+  ],
+  "continuous_event_reverse_interface_verified": true,
+  "scope": "All16preparedinputgradientsfinite;onefixedfullinputdirectionpassesforward/reversecriterion,independentordinaryFDandTaylor;incomingenergyprojectionmatchesreused80digitreferencewithin.01J. Internalfixedeventtimesvalidbecausephysicalflowandintegrandscontinuousattransverseevents;finaltimedependenceretained. No independent80digitfullinputtangent,fullcoupledroot/EOS/carry/nativeVerostep/globalorinferenceclaim. Fixedscaledseriesuses39termsand16doublingsteps,overflowreturnsnonfiniteandmustberejected.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_reverse_v1.py",
+    "sha256": "461b079d08f74e4870a695441535bc23a44ad38db7380ee6fd9dddc1ec57e82f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-specification.json",
+    "sha256": "83f6ae84b6932baef368cc4a08aba5a3ef22f583e1ec724b461c9b22db3a0010"
+  }
+}

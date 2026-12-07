@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/result.json",
+    "sha256": "a531a66f13e5fd6cafc1f8d52edefab34e46f4bc1553f2a9f79045ac7d0aed53"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-guard.json",
+    "sha256": "e2952455cff7c891aa63f897d43d7406aba473c782a78d1dd0789afd69771cf3"
+  },
+  "question": "Does exact baseline/negative comparison verify a temperature-threshold crossing with finite cooling-force jump, and which saved thermal terms accompany it?",
+  "criteria": "Original physicalinventory500eps, exact source/runtime/172carry/clock/archivedreplay, independently recomputed surfaceforcing within128longdoubleeps, local stagedTbalance500longdoubleeps. No windscale or originalTaylor/branch criterion changes.",
+  "independent_checks": "Reconstruct all21daily T/S inventories, complete surfaceheat/saltforcing, ownedwetice/eligibility, regionalT/Sprofiles, and final local stagedthermalbudgets for baseline and savedfailednegative state. Preserve source-runtime monitor scope for fullconvection/transport replay. Compare scalar rawcooling and actual threshold; isolated dt*flux/h is diagnostic only.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "prior_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v1.json",
+    "sha256": "89fbe81de11c03e3e39b57ddeeed3704004072704ee4c11e89fe222f33a7545e"
+  },
+  "change": "Restore the exact original binary64 salinity-restoring reciprocal1/(30*86400) before promotion to longdouble, matching frozen source constant semantics. Same128longdoubleeps forcing criterion and all original criteria. Preserve zero-day audit failure; no native rerun."
+}

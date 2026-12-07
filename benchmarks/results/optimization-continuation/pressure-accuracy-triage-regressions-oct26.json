@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "-m",
+    "pytest",
+    "test/ad_triage_test.py",
+    "-q"
+  ],
+  "returncode": 0,
+  "stdout": "..........................................                               [100%]\n42 passed in 1.12s\n",
+  "stderr": "",
+  "sources": {
+    "benchmarks/ad_demos/triage.py": "6868026a962c67b9d1c4f58bd42fd5267453c8511f1629c63072e3734e83b495",
+    "test/ad_triage_test.py": "7b4b8721c1d9b5b3c88e1bf95f6aed6a4527d763ed53114f001e539596d4ce41"
+  },
+  "scope": "Focused inventory and evidence-scope regressions after registering pressure diagnostic artifacts. No new numerical solver acceptance."
+}

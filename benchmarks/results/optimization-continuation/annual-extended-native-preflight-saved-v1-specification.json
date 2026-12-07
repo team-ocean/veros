@@ -1,0 +1,38 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct saved five-call native ordinary extended-reference input/carry/projection/budget/solver evidence without importing or executing its producer/helper/model.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1_guard.py",
+    "sha256": "3b9b1a6e475ea607fd772c1717f82cb95115c2c3cb843c016ff7cd36a08b5fa9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/result.json",
+    "sha256": "39a8733a3c0e01f8b73a422f36ca1c7813ef99aa95f7ce00d61eb58436836f5d"
+  },
+  "graph": "Require parentmeasured5calls0AD; source/spec/helper/exactGPUoperator savedverification/originalannualnativebytehashes. Originalday250inputs are vertical\u00b11e-6, notwind. No constructor/model/AD/GPU/projectionprovider import.",
+  "complete_payload": "Deriveexactschemas from originalsnapshot prefixes, excludeparameterfields only; all125nativevariables +diagnostics+2flags, expected172carryarrays, originalparameterlineage remains in source/spec/frozenframe. Losslessbeforecast roundtrip, allfloat64shadow/allfloat128extendedfloatingpayloads, allnativeendpointintegers/masks exact, finiteallarrays, clock/iteration/time-indexrotation andcompleteLDbasecarryreuse.",
+  "projection": "Independentphysical60profiles plusheat/meridionalheattransport/ACC/AMOC from rawfields, exactoriginalmask/scale geometry andGMvelocity contribution. Fouroriginalnativeendpointobservationcomparisons rtol1e-10 atol1e-9. Deriveeveryfielddifference without inventedperfieldreplaytol.",
+  "predicates": "Independentlyreconstruct originalmonthlyphaseweights, rawheatfluxicepredicate, eligibility andconvection sign from eachsavedinput; requirebitwisestoredpredicates. Archiveanyfailure; noannualbranchclaim.",
+  "physical": "IndependentT/S integrateddelta vs actualsurfaceflux +retainedABcurrent/previousadvection,500eps(inputdtype)bulk-recoverybounds; raw inventoryresiduals reported. OriginalnonlinearEOSphysicaladequacy/energy claims unchanged.",
+  "solvers": {
+    "pressure": "All5fullstoredsystems, independentlyindexedexactGPUA64stencil,source-precision128epsbackwardandrelativegates plusoriginalnativephysicalresidual; compare residualarchivewithin128epsLDactionsarithmetic,linkactualnativeinteriordpsi.",
+    "island": "All4fullstoredsmallmatrix/rhs/solution systems, independentrowproducts128epsLDbackward gate.",
+    "TDMA": "All75selectedwetprofiles(3per25calls inclconstant/singlewet/drycontrol) independentmatrixresidual128epsLD. Producer25fullsystemmonitors/pivotchecks retained andexplicitlyseparate; fullunsavedTDMAcoefficients not independently reconstructed.",
+    "dtype": "Allsamples longdouble andallfloatingcarryfields expectedprecision. Unsavedscratchdtype assertionssource/runtime-only; no blanketintermediateidentity."
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "admission": "Source/spec/guardfrozenforrootinspection; no executionwhile rootendpointGPUguard37125active. Awaitexplicitserialhandoff.",
+  "stopping": "Stopfirsthash/source/schema/dtype/finite/input/nativeinteger/clock/projection/predicate/budget/linearresidual/resourcefailure. Preservefailedcheck andallolderfailedartifacts; no ocean/ADrerunorannualpromotion."
+}

@@ -1,0 +1,85 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_reverse_capture_v1.py",
+    "sha256": "052e1eb1ff1e57009d3ac8377a4e06793fd6af7d2377139833ca93a1593270fa"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+    "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+  },
+  "event_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v2-cpu/result.json",
+    "sha256": "ed21cda1a30b219fa93226acc5a5c9db5acef9098f06c9d1efcf254fb4e9351b"
+  },
+  "baseline_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-cpu/result.json",
+    "sha256": "74a5f99b9762e96c4180cd02108719f181b4c532a626c9c7f79e5734b6c6fee6"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+    "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+  },
+  "native_configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "unperturbed_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/spatial-initial.npz",
+    "sha256": "3f9953e3b052147a73eb175af59e357f9b319f9c1d224005af0680f27d8b9749"
+  },
+  "fixture_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py",
+    "sha256": "460c9759e7c7ba072fd2cb12608e7a7bce1b4a0fc16aad79f76851da2756fea5"
+  },
+  "direction_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_reference_sensitivity_v2.py",
+    "sha256": "6f1250b085ffd1cee8371a28af56549e1b137c74d18bf71ad0bd720a51972f66"
+  },
+  "scalar_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v2.json",
+    "sha256": "929103eb8c331ae837f3e4c4a23286ddb663166d59e10b66d5ee242f1487d25c"
+  },
+  "maximum_RK_trials": 512,
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "finite_criteria": {
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "reverse_compiler_options": {
+    "xla_backend_optimization_level": 0
+  },
+  "question": "Which complete-input cotangents are nonfinite in the already failed native conditional VJP?",
+  "physics": "Same native moment algorithm/physical inputs.64cellreference root induces total source/operator/Nmidtangent withEoldfixed; scalar calibration changes onlypeakEoldmultiplicatively. Coupled outerroot is not native-differentiated here. Finite native conditional inputs follow declared linear rays, not rerun full nonlinear ocean states. All physical/adaptive numerical operations differentiated, no product after first failure. Existing reverse compiler workaround declared explicitly.",
+  "budget": {
+    "native_conditional_calls": 1,
+    "AD_calls": 1,
+    "native_ocean_steps": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 3000
+  },
+  "independent_check": "Native JVPagainst saved complex implicit moment derivatives and exact autonomous-flow caprelease derivatives; completeinputVJPseedcontracts with the same directions; original grouped FD/Taylor/usefulprediction on four moments, original500epsenergybank/positivityallordinarypoints. Native realprimals comparedto savedbaseline/event. No fullstate gate claim.",
+  "stop_rule": "Capture only this one same reverse. No downstream products or contraction/sensitivity claim; preserve both finite or nonfinite evidence.",
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-ULP-guard-v2-change.json",
+    "sha256": "64a0de5c8a7cfa884d14543c01aca65da2b692a7771f5e4bd58c87abb279ac30"
+  },
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v1-cpu/result.json",
+    "sha256": "418aad848b3297cdeb76a2f68c3ebcfda5d5644b34599842523493937fe7bd7f"
+  },
+  "implementation_correction": "Only the machine-precision minimum-step guard is detached because it feeds Boolean validity/status,never any RKphysical or adaptive numeric update. Originalprimal/error/physical/ADcriteria unchanged; savedbaselineand eventprimalsrechecked by products.",
+  "retained_products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v2-cpu/result.json",
+    "sha256": "c9b26f29485706d0b607a63a77bf32f57d49264460ec0a87c8c775b932e5d5fd"
+  },
+  "scope": "Read out the same compiled reverse outputs before the original finite check; exactseed/input/outputsignature/compileroption preserved. No new JVP/FDor physicalchange. Reuse saved forwardproduct."
+}

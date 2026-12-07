@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "question": "Does the remaining leading local error come mainly from frozen incoming buoyancy-dependent rates or backward-Euler updated-gradient work?",
+  "hypothesis": "Backward-Euler new-gradient work dominates the remaining bank defect. Alternative: incoming constitutive-rate timing dominates, so rate centering could suffice.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_local_defect_v1.py",
+    "sha256": "d3e939bf95fd7a5429e0855b1c2cd72e2492d0afb752bfdeac2e2eb78da572fb"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1.json",
+    "sha256": "5af31a90fc8de0ed5fbe77bf7137754772e637fad3d44b68c866e434a1be7a5f"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-saved-v2.json",
+    "sha256": "8196f2658ebb69ec0144f722f5e85ad086ea97caaeafd2a4f36527931e3fe1ee"
+  },
+  "trajectory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-steps-1024.npz",
+    "sha256": "68c569a4bc6c838fcd7d8fa408b6514a0e01474722b11c906706dad9ee144f7c"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "anchor_seconds": [
+    0,
+    1800,
+    3600
+  ],
+  "local_dt_seconds": [
+    14.0625,
+    7.03125
+  ],
+  "maximum_relative_leading_defect_error": 0.3,
+  "physics": "Same uncapped homogeneous column and constitutive functions. Continuous reference uses instantaneous nu=c_k sqrt(2/N) E, gamma=c_eps sqrt(N/2), no external sources, exact linear-EOS N. No native model or acceptance criterion changes.",
+  "response": "Local endpoint bank defects and integrated physical shear, buoyancy work and dissipation heat. Transfer array rows are production, work, heat; columns are four W levels.",
+  "controls": "No parameter perturbations; three saved anchors and two original local timesteps only.",
+  "observations": "Two independent solve_ivp algorithms DOP853 and Radau, tight scalar/field tolerances, analytic leading dt^2 defects and complex-step constitutive directional derivatives.",
+  "independent_checks": "Compare continuous references; defect norm must exceed100 times their difference. Per-interface energy identities and uncapped smooth scope required. Leading dt^2 bank prediction must agree within30% at each declared local step; this validates local attribution only, not full-hour acceptance.",
+  "unchanged_acceptance": "Original one-hour1%bank refinement and .8resolved-order gates and all native equation/source/budget gates retained; no full-hour or native call in this test.",
+  "next_actions": "If leading decomposition verifies and gradient-work terms dominate, design a separately versioned conservative time-centered momentum/tracer/energy column. If rate terms dominate, test rate centering first. If unresolved, correct the local model/decomposition before more integrations.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_column_steps": 6,
+    "maximum_continuous_solves": 12,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on cap activity, reference mismatch or failed leading error accounting. Do not perform another full-hour ladder or native binding from local attribution alone."
+}

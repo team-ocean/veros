@@ -1,0 +1,31 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "accepted signed physical and variational evidence",
+      "passed": true
+    }
+  ],
+  "native_primal_phases": 0,
+  "forward_products": 0,
+  "reverse_work_products": 0,
+  "roots": 0,
+  "columns": {
+    "west": {
+      "controls": {}
+    }
+  },
+  "stage": "replay",
+  "side": "west",
+  "beta": "0.0",
+  "seconds": 0.7060787090013037,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_preceding_shear_reuse_v1.py\", line 234, in <module>\n    state, trace = jax.jit(evaluate)(q0, zero)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_preceding_shear_reuse_v1.py\", line 136, in evaluate\n    cn = _increments(\n        inputs[\"high\"],\n    ...<4 lines>...\n        jnp.repeat(inputs[\"dt_tracer\"], 2),\n    )\n  File \"/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear/benchmarks/ad_demos/prepared_column_native.py\", line 33, in _increments\n    delta = solve_tridiagonal_jax(a, b, c, rhs[:, None, :], mask, edge)[:, 0, :]\n            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear/veros/routines.py\", line 383, in __call__\n    out = self.function(*args)\n  File \"/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear/veros/core/operators.py\", line 143, in solve_tridiagonal_jax\n    raise RuntimeError(\"Could not use custom TDMA implementation\")\nRuntimeError: Could not use custom TDMA implementation\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_preceding_shear_reuse_v1.py",
+    "sha256": "9942b1664a951267b8794901434edf8e7ed195cf41921c5ad2e572dce2db456d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-preceding-shear-reuse-v1-specification.json",
+    "sha256": "7114de153ac4387bd37327afb2fd9c0dd840f712dfb33e6233163cf5939e6a8a"
+  }
+}

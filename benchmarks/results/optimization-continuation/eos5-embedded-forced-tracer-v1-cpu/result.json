@@ -1,0 +1,95 @@
+{
+  "status": "failed",
+  "stage": "forced tracer root west",
+  "checks": [
+    {
+      "name": "same admitted surface and conservative eddy inputs",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "original branch and implicit root criteria",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent pressure-density mixing work",
+      "passed": true
+    },
+    {
+      "name": "original independent continuous forced turbulence moments DOP853",
+      "passed": true
+    }
+  ],
+  "physical_roots": 1,
+  "momentum_stages": 0,
+  "seconds": 3.7182696480012964,
+  "columns": [],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_forced_tracer_v1.py\", line 399, in <module>\n    audit=audit_forced(result, col, observed, i, settings),\n          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_forced_tracer_v1.py\", line 240, in audit_forced\n    independent_tke, _ = localized_ode(physical, state, solver, 6000, lagged_shear=host[\"preceding_shear\"])\n                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_crossing_aware_ode_v1.py\", line 58, in integrate\n    values, stats = audited(host, out, method, max_rhs, lagged_shear=lagged_shear)\n                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py\", line 16, in integrate\n    solution=solve_ivp(rhs,(0.,1.),initial.ravel(),method=method,rtol=2.3e-14,atol=2e-15)\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_crossing_aware_ode_v1.py\", line 43, in partitioned\n    last_result = solve_ivp(rhs, (left, right), initial, **options)\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/integrate/_ivp/ivp.py\", line 660, in solve_ivp\n    message = solver.step()\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/integrate/_ivp/base.py\", line 201, in step\n    success, message = self._step_impl()\n                       ~~~~~~~~~~~~~~~^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/integrate/_ivp/rk.py\", line 144, in _step_impl\n    y_new, f_new = rk_step(self.fun, t, y, self.f, h, self.A,\n                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                           self.B, self.C, self.K)\n                           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/integrate/_ivp/rk.py\", line 64, in rk_step\n    K[s] = fun(t + c * h, y + dy)\n           ~~~^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/integrate/_ivp/base.py\", line 158, in fun\n    return self.fun_single(t, y)\n           ~~~~~~~~~~~~~~~^^^^^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/integrate/_ivp/base.py\", line 24, in fun_wrapped\n    return np.asarray(fun(t, y), dtype=dtype)\n                      ~~~^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py\", line 11, in rhs\n    calls+=1;assert calls<=max_rhs,'full-lawRHSbudget';E=y.reshape(5,n)[0]*scales[0];minimum=min(minimum,float(np.min(E)));assert np.all(E>=0),'strictfull-lawstagepositivity'\n                    ^^^^^^^^^^^^^^\nAssertionError: full-lawRHSbudget\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_forced_tracer_v1.py",
+    "sha256": "9c97fda5efeeaa6741e29fd7ee42de4f8e8856399f249a7fb98f6cf38418e316"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v1-specification.json",
+    "sha256": "7eda1416c4f7b53b33f6e2c39cb3d7bba28aeb7d6a9165ab43fada71501f1851"
+  }
+}

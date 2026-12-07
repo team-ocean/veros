@@ -1,0 +1,106 @@
+{
+  "status": "failed",
+  "stage": "JVP-0",
+  "evaluations": [],
+  "products": [],
+  "checks": [
+    {
+      "name": "verified native coupled primal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version jax",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version jaxlib",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version numpy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version scipy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact candidate policy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "controlled zero input replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled primal endpoint replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite stable baseline",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "native_evaluations": 2,
+  "AD_calls": 1,
+  "production_sources_changed": false,
+  "seconds": 7.43174085393548,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v2.py",
+      "sha256": "33d326184121bb2ec615c114d8e846a53830fdc9671d1d66836434fd93bde9ea"
+    },
+    "original_sources": [
+      {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      }
+    ],
+    "fixed_point_iterations": 32,
+    "production_sources_changed": false,
+    "scope": "Unsheared stable flat linear-EOS native research tile only; root residual and physical budgets must be verified independently."
+  },
+  "settings": {
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "dt_mom": 3600.0,
+    "dt_tracer": 3600.0,
+    "eq_of_state_type": 1,
+    "enable_partial_cells": false,
+    "enable_tke": true,
+    "enable_conserve_energy": true,
+    "c_eps": 0.7,
+    "kappaH_min": 0.0,
+    "enable_kappaH_profile": false,
+    "enable_Prandtl_tke": false,
+    "Prandtl_tke0": 1.0
+  },
+  "conservative_column_TS_pair_bound": 2048,
+  "baseline_input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v2-cpu/baseline-input.npz",
+    "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+  },
+  "baseline_endpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v2-cpu/baseline-endpoint.npz",
+    "sha256": "319c92fe9540220b26cc32cf6865bf6c3275c38f011c8ddbf4e1c78f8c72053f"
+  },
+  "baseline_features": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v2-cpu/baseline-features.npz",
+    "sha256": "638a222fe5e7df7d041daa4aae65186151fb5b252402a0f300eeef49881d5a95"
+  },
+  "error": "NotImplementedError: Batching rule for 'tdma' not implemented",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/veros/core/special/tdma_.py\", line 62, in solve\n    solution = _tdma(a, b, c, rhs, interior_mask, edge_mask, device=device)\n  File \"/home/dion/codes/veros/veros/core/special/tdma_.py\", line 87, in _tdma\n    return tdma_p.bind(a, b, c, d, system_depths)\njax._src.source_info_util.JaxStackTraceBeforeTransformation: NotImplementedError: Batching rule for 'tdma' not implemented\n\nThe preceding stack trace is the source of the JAX operation that, once transformed by JAX, triggered the following exception.\n\n--------------------\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_derivatives_v2.py\", line 61, in <module>\n    request('JVP-'+str(index),ad=True);primal,tangent=jax.jvp(response,(point,),(jnp.eye(2)[index],));primal,tangent=np.asarray(primal),np.asarray(tangent);columns.append(tangent)\n                                                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_derivatives_v2.py\", line 51, in response\n    endpoint,_=prepared.step(controlled(z));return features(endpoint)\n               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/integration.py\", line 738, in step\n    return self._compiled_step(carry, self.validate_parameters(parameters), self.validate_step_inputs(step_inputs))\n           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nNotImplementedError: Batching rule for 'tdma' not implemented\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n"
+}

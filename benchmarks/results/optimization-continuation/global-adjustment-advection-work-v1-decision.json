@@ -1,0 +1,49 @@
+{
+  "status": "verified_frozen_advection_work_attribution",
+  "allocation_outcomes": {
+    "archived": {
+      "negative_levels": 696,
+      "negative_columns": 515,
+      "negative_columns_with_zero_incoming_tke": 0,
+      "minimum_rhs_m2_s2": -3.9369702525633164e-07,
+      "minimum_raw_tke_m2_s2": -2.9619778184516616e-07,
+      "minimum_surface_raw_tke_m2_s2": 3.0657437535024475e-07,
+      "minimum_rhs_integral_on_wet_columns_m3_s2": 0.0001821316725144239
+    },
+    "debit_removed": {
+      "negative_levels": 0,
+      "negative_columns": 0,
+      "negative_columns_with_zero_incoming_tke": 0,
+      "minimum_rhs_m2_s2": 3.4558958902530256e-10,
+      "minimum_raw_tke_m2_s2": 3.4565362342095363e-10,
+      "minimum_surface_raw_tke_m2_s2": 3.3535741461601895e-07,
+      "minimum_rhs_integral_on_wet_columns_m3_s2": 0.00021142612911920526
+    },
+    "bounded_allocation": {
+      "negative_levels": 0,
+      "negative_columns": 0,
+      "negative_columns_with_zero_incoming_tke": 0,
+      "minimum_rhs_m2_s2": 3.4558958902530256e-10,
+      "minimum_raw_tke_m2_s2": 3.4565362342095316e-10,
+      "minimum_surface_raw_tke_m2_s2": 1.4921430467422557e-07,
+      "minimum_rhs_integral_on_wet_columns_m3_s2": 0.00016219162195854628
+    }
+  },
+  "signed_work_power_w": 118105229411.7117,
+  "relative_work_defect": 3.6172512729165247e-16,
+  "bounded_surface_rate_m2_s3": 6.898351968215895e-10,
+  "archived_surface_fraction": 0.026297834562850314,
+  "bounded_surface_fraction": 0.07245456499801016,
+  "host_seconds": 0.041432971993344836,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "scope": "The captured tracer fields, global numerical advection work, vertical coefficients and other source terms are held fixed. This is a conservative redistribution comparison, without a new native integration or a change to the original gates.",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-advection-work-v1-specification.json",
+    "sha256": "6e3740ee1aee5051b19ae3b0e2288eb7741258526d2dc9b4fa1acb21069816a1"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_advection_work_v1.py",
+    "sha256": "207c96b669bd53be7564f4fe62d23db261b2cce602bfedb080924aad58fadba2"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_forced_pair_v2.py",
+    "sha256": "5309eeacdfd0336fb7f8c2377215c31ddced3f42076bd26c1f60c307f17269cc"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_coupled_tangent_v2.py",
+      "sha256": "6bdcf7db99af08d071cab32725e59e7329594b464d0fa52043c03fc6da6ddb2e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_forced_tracer_body_v2.py",
+      "sha256": "bd2c869954e4573533587089a50898f211f1e3463fb9e5de3f503d58db9f2f66"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_forced_tracer_v2.py",
+      "sha256": "18457a054fde937e42ee5a46d4bf22130d751f74547f0c63c49142f4cfaa6611"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/benchmarks/ad_demos/prepared_pair.py",
+      "sha256": "edb3a9f6b7015441637c188c4d2fd9a96acccfde3a43ce1b792f2c39e57368f3"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "a4b593059264ff1884c8fd867abfb0e083a990582aeb9235d25b05ca0990d2cf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "bae4bceca711dc183dea26e2fd5ea43266cd0e8fcf532d72c7500db2982cc15c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_crossing_aware_ode_v1.py",
+      "sha256": "8f8d3f9cccbbe91be66f7b1af0cba670a967477d0184d808b833273484ccf93c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_forced_tracer_v2.py",
+      "sha256": "487072d5ffe52b33f4df0551dd4c9fa1199677fbd6a11f0705bf08a5c0dfb97e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_face_work_observer.py",
+      "sha256": "e2d45a87544fe5dde447e08424577d807f75b1274d7677de5833973026fbb2ba"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_forced_pair_v2.py",
+      "sha256": "6c3787f6b5c81a8e4978eb1d30bd842f65db727cda83b947652c7a050222561f"
+    }
+  ],
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "paired_boundary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-cpu/result.json",
+    "sha256": "9d891034244cc5e34860d4af9eb406cf1744856954ecc97ba11b5aa5fdf0e476"
+  },
+  "exchange": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-cpu/result.json",
+    "sha256": "206ab8f7c60534a9cf4e78f7dabd924375b8cf6f1a60e2474a1f798e92114bb6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-decision-v1.json",
+    "sha256": "07d874900a0fdfbc6d9aa788236df9a9d18e57b4b6bc5fa15ccbd50d49532054"
+  },
+  "previous_failed_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v1-cpu/result.json",
+    "sha256": "e5919a1a3e9c97003bf87bad6f4160d4fda905c34658dbf4e30b5c04e01c2d6f"
+  },
+  "western_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v1-cpu/west-root.npz",
+    "sha256": "24d73cae307c7092f90ccb644e0a493a39caa8c3a20e01038dc7579afd6ed33f"
+  },
+  "western_input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v1-cpu/west-inputs.npz",
+    "sha256": "e02d5aad70e8a430ff7fc6d16cb17515320405473003db756b1ce5d7046815c4"
+  },
+  "question": "Can the corrected pair generate its own friction work while conserving all measured surface and eddy inputs at the native clocks?",
+  "method": "Use the captured actual prevertical tracer and momentum boundary with the paired eddy debit and explicit surface forcing. Generate the original prospective work forecast and correction. Compare all eight final turbulence phases independently, along with forced tracer inventory, pressure-energy work and telescoping kinetic loss on the actual faces. Capture the independently reconciled work credit of every owner, including the exterior neighbors.",
+  "criteria": "Original .01 J kinetic, pressure-density and donor work precision, 1e-13 nonlinear residual, 16 trial cap, original independent forced branch and finite pressure-energy allowance, positive energy with retained explicit transport.",
+  "budget": {
+    "timeout_seconds": 140,
+    "process_memory_mib": 1536,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "physical_roots": 10,
+    "momentum_stages": 12,
+    "independent_turbulence_phases": 32
+  },
+  "stop_rule": "Reject on the first changed physical or thermodynamic limit before replacing native fields in a live step.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-pair-v2-sources.zip",
+    "sha256": "811cb00caee3f5ffbcac11b64a5756e878d968b1d96c8b5e57baaff2db0b9016"
+  },
+  "previous_audit_arithmetic_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-pair-v1-cpu/result.json",
+    "sha256": "302ac3df0d3a8927ec137fed211795eb135a7c5a739be6e7d06224b1d3e0ea03"
+  },
+  "fixed_friction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v2-cpu/result.json",
+    "sha256": "4610caa7491f023406ae39aa765480c2eae96a1ea1bec4c318963bd7ea753c47"
+  }
+}

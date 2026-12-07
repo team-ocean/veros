@@ -1,0 +1,29 @@
+{
+  "commitment": "M1 / D2",
+  "published_research_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "target_pr": "https://github.com/team-ocean/veros/pull/895",
+  "hypothesis": "The current published stack still fails at least one of the archived full-state reverse regression samples under default GPU compilation. The opposite result would narrow the need for the legacy compiler workaround to other verified builds or compositions.",
+  "changed_sources": "The published stack uses a typed tridiagonal FFI and updated pressure and momentum transport arithmetic. Compare current ordinary maps and their own derivative oracle. This comparison cannot attribute the outcome to a single source change.",
+  "reference": "native-reverse-api-acceptance.json",
+  "reference_sha256": "0b68ea08aabaa2b6811fd4a4b380dc14bb4403bdd130711921752261ac0af0cd",
+  "producer_sha256": "8a7dae07acb7db8d59f2ff9dd4520b3c9423d83d8cf4b4bd9e379e9f4a2a5549",
+  "inputs": {
+    "global_4deg/ecmwf_4deg_monthly_nc4.nc": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+    "global_4deg/forcing_4deg_global_open_itf.nc": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d"
+  },
+  "gpu_extension_sha256": "546e51b5ba9091ece05bdb81ec062786cd342725613b16b6a307dda5fe38453c",
+  "build_log": "published-reverse-build-v1.log",
+  "runtime": {"python": "3.14.4", "jax": "0.11.2", "numpy": "2.5.3", "platform": "cuda"},
+  "experiment": "Selected historical global 4-degree initial condition at zero control, spinup zero, nonstable neutral policy, original terminal sine/cosine seeds and full floating carry gradient. Two independent column transposes use the actual current Redi and vertical mixing coefficients. Require bitwise same-build replay and the historical per-sample rtol 1e-5 and atol 1e-9. No acceptance change to the original case.",
+  "stopping": "One default run. If it completes with exact replay and a failed historical sample, allow one same-build reverse-only optimization-level-zero control. Stop on source, memory, replay, oracle setup, or other preflight failure. A scoped pass does not certify an optimizer, longer horizon or unique compiler cause.",
+  "budget": {
+    "timeout_seconds_per_run": 150,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "max_native_steps_per_worker": 3,
+    "max_reverse_calls_per_worker": 1,
+    "max_workers": 2
+  }
+}

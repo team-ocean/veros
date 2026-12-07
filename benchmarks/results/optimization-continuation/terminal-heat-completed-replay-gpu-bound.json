@@ -1,0 +1,680 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/terminal_heat_completed_replay_gpu_bound.py",
+    "sha256": "91f8812657fed060678b1625decfec1faa7c4f2f284e18ffee22ab4e7fc3fca4"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/result.json",
+      "sha256": "60172a637543f33071f34d229aebaef717f7dbf5b80840eb930fe045035ecb7f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-heat-first-step/result.json",
+      "sha256": "c0f6c49e45fcef2735084426e44c0f89d91c84eabbef7e5e5960acaf7dca6771"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-heat-second-step/result.json",
+      "sha256": "af0581e7768c0aebaa377e4e9d733646b388dce85ea6c356ec33b3dd42c65c42"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-heat-optimization/result.json",
+      "sha256": "ee6e9c5485ae70f84623b3d1c8eb8f1c3433ad35508ca6715ff3e7f9076c88ee"
+    }
+  ],
+  "source_sha256": {
+    "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707"
+  },
+  "original_six_iteration_progress_replayed": true,
+  "full_eight_iteration_composition_verified": true,
+  "controls": [
+    0.9818358887708976,
+    0.1309582282923463,
+    0.015793491301445917,
+    -0.13637740134092186
+  ],
+  "optimizer": {
+    "method": "normalized gradient descent with finite backtracking",
+    "stopping": "iteration_limit",
+    "max_iterations": 8,
+    "accepted_iterations": 8,
+    "accepted_steps": [
+      1.0,
+      1.0,
+      1.0,
+      0.3,
+      0.03,
+      0.01,
+      0.1,
+      0.1
+    ],
+    "gradient_norm": 35.37885459973166,
+    "projected_gradient_norm": 0.015904321136277585,
+    "gradient_tolerance": 1e-12,
+    "radius": 1,
+    "control_norm": 1.0
+  },
+  "requested": [
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9814752319313472,
+        0.12985979441747822,
+        0.0027097631552243473,
+        -0.14083841834812277
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9815547940390403,
+        0.13090015589333787,
+        0.01367239172635932,
+        -0.1386665107030467
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9815547940390403,
+        0.13090015589333787,
+        0.01367239172635932,
+        -0.1386665107030467
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818989084411649,
+        0.13124617252091977,
+        0.01699125167812578,
+        -0.1355000854873107
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9817162109805787,
+        0.1310602015051731,
+        0.015204204669333587,
+        -0.1372054548468546
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9817162109805787,
+        0.1310602015051731,
+        0.015204204669333587,
+        -0.1372054548468546
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9821989733383248,
+        0.13050802729370772,
+        0.02046614810390556,
+        -0.13354388180232948
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9819441018210147,
+        0.13080603143131794,
+        0.0176328579456838,
+        -0.13551621807288317
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818070247648611,
+        0.1309602134408398,
+        0.016160955407526222,
+        -0.13654014844805415
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.981745453619525,
+        0.13102818627626114,
+        0.015510737349673042,
+        -0.1369923199504845
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.981745453619525,
+        0.13102818627626114,
+        0.015510737349673042,
+        -0.1369923199504845
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.984372942429794,
+        0.12807270713199692,
+        -0.005965166158149495,
+        -0.12071333270478814
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9830485210391323,
+        0.12967634571272116,
+        0.005601278304370602,
+        -0.12949237941564953
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9822772241795331,
+        0.1304981888549635,
+        0.011607853114198756,
+        -0.13404079718430834
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9819184323043153,
+        0.1308587445619565,
+        0.014260440954656494,
+        -0.13604712821843418
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818045303739092,
+        0.1309706258301171,
+        0.015085735128777564,
+        -0.1366710646133969
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9818045303739092,
+        0.1309706258301171,
+        0.015085735128777564,
+        -0.1366710646133969
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.981669757392195,
+        0.13094564059394828,
+        0.015878672218460923,
+        -0.13757032528699034
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9817425051287928,
+        0.1309591178840716,
+        0.015451708745733988,
+        -0.13708613264406105
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9817801325494407,
+        0.13096609724792513,
+        0.015229907072429652,
+        -0.1368345812775954
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9817801325494407,
+        0.13096609724792513,
+        0.015229907072429652,
+        -0.1368345812775954
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9820803563468107,
+        0.13092195907761764,
+        0.018329537105070768,
+        -0.13431918097767628
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9819206523005045,
+        0.13094598665479978,
+        0.01666053255588758,
+        -0.13567390250046926
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818358887708976,
+        0.1309582282923463,
+        0.015793491301445917,
+        -0.13637740134092186
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818358887708976,
+        0.1309582282923463,
+        0.015793491301445917,
+        -0.13637740134092186
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9818358887708976,
+        0.1309582282923463,
+        0.015793491301445917,
+        -0.13637740134092186
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9837342383957616,
+        0.1217550076535104,
+        -0.06566290747422367,
+        -0.11459078890223237
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9837342383957616,
+        0.1217550076535104,
+        -0.06566290747422367,
+        -0.11459078890223237
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9814752319313472,
+        0.12985979441747822,
+        0.0027097631552243473,
+        -0.14083841834812277
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9814752319313472,
+        0.12985979441747822,
+        0.0027097631552243473,
+        -0.14083841834812277
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9815547940390403,
+        0.13090015589333787,
+        0.01367239172635932,
+        -0.1386665107030467
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9815547940390403,
+        0.13090015589333787,
+        0.01367239172635932,
+        -0.1386665107030467
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818989084411649,
+        0.13124617252091977,
+        0.01699125167812578,
+        -0.1355000854873107
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9817162109805787,
+        0.1310602015051731,
+        0.015204204669333587,
+        -0.1372054548468546
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9817162109805787,
+        0.1310602015051731,
+        0.015204204669333587,
+        -0.1372054548468546
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9821989733383248,
+        0.13050802729370772,
+        0.02046614810390556,
+        -0.13354388180232948
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9819441018210147,
+        0.13080603143131794,
+        0.0176328579456838,
+        -0.13551621807288317
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818070247648611,
+        0.1309602134408398,
+        0.016160955407526222,
+        -0.13654014844805415
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.981745453619525,
+        0.13102818627626114,
+        0.015510737349673042,
+        -0.1369923199504845
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.981745453619525,
+        0.13102818627626114,
+        0.015510737349673042,
+        -0.1369923199504845
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.984372942429794,
+        0.12807270713199692,
+        -0.005965166158149495,
+        -0.12071333270478814
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9830485210391323,
+        0.12967634571272116,
+        0.005601278304370602,
+        -0.12949237941564953
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9822772241795331,
+        0.1304981888549635,
+        0.011607853114198756,
+        -0.13404079718430834
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9819184323043153,
+        0.1308587445619565,
+        0.014260440954656494,
+        -0.13604712821843418
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818045303739092,
+        0.1309706258301171,
+        0.015085735128777564,
+        -0.1366710646133969
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9818045303739092,
+        0.1309706258301171,
+        0.015085735128777564,
+        -0.1366710646133969
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.981669757392195,
+        0.13094564059394828,
+        0.015878672218460923,
+        -0.13757032528699034
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9817425051287928,
+        0.1309591178840716,
+        0.015451708745733988,
+        -0.13708613264406105
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9817801325494407,
+        0.13096609724792513,
+        0.015229907072429652,
+        -0.1368345812775954
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9817801325494407,
+        0.13096609724792513,
+        0.015229907072429652,
+        -0.1368345812775954
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9820803563468107,
+        0.13092195907761764,
+        0.018329537105070768,
+        -0.13431918097767628
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9819206523005045,
+        0.13094598665479978,
+        0.01666053255588758,
+        -0.13567390250046926
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818358887708976,
+        0.1309582282923463,
+        0.015793491301445917,
+        -0.13637740134092186
+      ]
+    },
+    {
+      "kind": "value",
+      "controls": [
+        0.9818358887708976,
+        0.1309582282923463,
+        0.015793491301445917,
+        -0.13637740134092186
+      ]
+    },
+    {
+      "kind": "gradient",
+      "controls": [
+        0.9818358887708976,
+        0.1309582282923463,
+        0.015793491301445917,
+        -0.13637740134092186
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "bounded heat redistribution improves",
+      "passed": true,
+      "detail": [
+        0.0,
+        -35.658518271618505,
+        -35.882940063001115,
+        -35.890308880969314,
+        -35.89107109758197,
+        -35.891201299119075,
+        -35.89123168624724,
+        -35.891238886271594,
+        -35.89132287841039
+      ]
+    },
+    {
+      "name": "admissible forcing norm",
+      "passed": true,
+      "detail": [
+        0.9818358887708976,
+        0.1309582282923463,
+        0.015793491301445917,
+        -0.13637740134092186
+      ]
+    },
+    {
+      "name": "prescribed heat mean budget",
+      "passed": true,
+      "detail": {
+        "actual": -1.5244624184127688e-17,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed heat seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": -6.4225037072019436e-18,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt mean budget",
+      "passed": true,
+      "detail": {
+        "actual": 4.567290416760831e-19,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 4.0865230044702176e-18,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "positive salinity",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "initial temp inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "initial salt inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "applied heat redistribution budget",
+      "passed": true,
+      "detail": {
+        "actual": 2.2929671355138556e-19,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-08
+      }
+    },
+    {
+      "name": "applied salinity redistribution budget",
+      "passed": true,
+      "detail": {
+        "actual": 3.5754154959352216e-20,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-08
+      }
+    }
+  ],
+  "scientific_status": "passed",
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.4742626549996203,
+  "scope": "Exact cached replay of the remaining six iterations and their final gradient diagnostics, plus all eight original radius-one iterations composed with the two preserved stages. No new ocean trajectory, tangent or adjoint. Verify all saved endpoints/cotangents and keep stage checks and physical-policy scope. Does not promote the default-policy perturbation case or certify constrained stationarity."
+}

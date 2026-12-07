@@ -1,0 +1,80 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v1.py",
+    "sha256": "6839bde167e377827df44769ecd679e530632591f4db17dbf1c93dc4f48f4c6e"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+    "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v1.py",
+    "sha256": "1663e111753be3a1103fb781eb9607f251474fd4098e892deb9af688e408a45c"
+  },
+  "question": "Does the independent finite-background oracle reproduce the accepted ample-bank symmetric baseline before a carried continuation?",
+  "hypothesis": "Explicit feasible-fraction selection reduces exactly to the already verified ample branch and preserves all original criteria.",
+  "alternative": "A changed-oracle discrepancy blocks all continuation calls.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_RK45_integrations": 1,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Exactly parent original physical/moment/root/source/energy/background/inventory/PE/global/pressure/continuity/free-surface criteria, plus new exact staged tracer and diagnostic equations. No tolerance changes.",
+  "stop_rule": "One existing saved baseline and one independent RK45 integration only. Stop first original criterion miss before new ocean calls.",
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+    "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+  },
+  "retained_closed_face_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-cpu/result.json",
+    "sha256": "231bbb381956107486734e1b4e3b8967af813ee4af7577a72965d5e2f39864b8"
+  },
+  "change": "Current-state independent NumPy64-bisection maximal feasible background selection replaces ample-only2e-5assumption. Actual native selector and physics unchanged. Original physical lower bound remains nonnegative; strict-positive assumption applied only to earlier ample cases. All root/moment/bank/inventory/PE/global/source/continuity/pressure and independent point-work thresholds retained.",
+  "prototype_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v3-cpu/result.json",
+    "sha256": "34484f3eda8482e8f8066b89de0df00e86682490ae855cf3bb02585f425a6f66"
+  },
+  "retained_primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-cpu/result.json",
+    "sha256": "1b643e0046d7e3df9a4bb2b9b14f56dc3005b0bebefd15a55cced976aeee3c2b"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-v1-cpu/result.json",
+    "sha256": "b9f97042fe5500766278e2e31579f5d1015dfaee050c0d32a29d4922783037d3"
+  },
+  "control": 0.999,
+  "epsilon": 0.001,
+  "sign": -1,
+  "primary_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-specification.json",
+    "sha256": "b81f488296dbf165c618501676b3e0db022235f635c2fb99af83028770dafb25"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_calibration_v1.py",
+      "sha256": "fdc02008d6299393ecfe8cf69b0ac151df29e02703703d428c8e15cab3e2e9ea"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v1.py",
+      "sha256": "9933f6d61d5d88a80ca2d460899d5f85087ba9a77bdfac6e633e6dcf8cbc712e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    }
+  ],
+  "retained_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v5-cpu/result.json",
+    "sha256": "e90eb37142ea5f399c0b771dec80c17c5646c8235b6a50c847931ac46b68beca"
+  }
+}

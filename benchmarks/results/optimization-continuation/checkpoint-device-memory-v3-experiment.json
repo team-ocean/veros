@@ -1,0 +1,52 @@
+{
+  "created_utc": "2026-10-27T06:45:10.218563+00:00",
+  "user_request": "Assess whether experiments can use GPU memory to reduce host RAM pressure from the app.",
+  "hypothesis": "Keeping 16 full native checkpoint payloads on the GPU reduces host RSS by approximately their 980 MiB payload without changing any restored leaf.",
+  "prior_evidence": {
+    "native_payload_fields": 137,
+    "native_payload_bytes": 64229816,
+    "available_host_mib_at_request": 10737,
+    "available_gpu_mib_at_request": 10947,
+    "annual_checkpoint_slots": 16,
+    "recorded_annual_state_bytes": 63137048,
+    "limitation": "The payload comes from the saved native geometry state and is slightly larger than the historical annual carry. This experiment does not offload compilation or verify annual workflow replay."
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/checkpoint_device_memory_v3_profile.py",
+    "sha256": "4d93a4a4b50ad64e06518e3ecc73cf42e32a2ee87b6d37b5848be613a4653abc"
+  },
+  "criteria": {
+    "all_137_fields_in_all_16_restores_bitwise": true,
+    "same_payload_and_current_checkpoint_store": true,
+    "device_copies_independent_and_on_explicit_gpu": true,
+    "schema_and_budget_checks_unchanged": true,
+    "measure_host_RSS_and_device_active_bytes": true,
+    "minimum_useful_host_RSS_reduction_mib": 750,
+    "minimum_useful_guarded_peak_host_RSS_reduction_mib": 750,
+    "temporary_nonalias_GPU_validation_buffers": true,
+    "no_retained_checkpoint_Array_host_mirrors": true
+  },
+  "budget": {
+    "timeout_seconds_per_storage": 90,
+    "process_memory_mib": 2400,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "maximum_checkpoint_saves_per_storage": 16,
+    "maximum_checkpoint_restores_per_storage": 16,
+    "maximum_checkpoint_drops_per_storage": 16,
+    "new_ocean_steps": 0
+  },
+  "stopping_rule": "Wait for the active correctness diagnostic to finish. Run host and device profiles serially in separate processes. Stop at resource guards or failed bitwise/schema/independent-buffer checks. Treat a pass as storage feasibility only; require matched native adjoint workflow before production adoption.",
+  "production_change_adopted": false,
+  "completed_capability": false,
+  "prior_profile": {
+    "host": "checkpoint-memory-host/result.json",
+    "device": "checkpoint-memory-device/result.json",
+    "observation": "Checkpoint-save RSS drops from 1762.65 to 864.39 MiB, but validation directly converts retained device arrays to NumPy and fills their cached host mirrors. Full measured validation RSS therefore reaches 1859.85 MiB. Preserve both results; copy validation leaves to transient CPU buffers in v2."
+  },
+  "prior_v2_profile": {
+    "host": "checkpoint-memory-v2-host/result.json",
+    "device": "checkpoint-memory-v2-device/result.json",
+    "observation": "Direct GPU-to-CPU validation copies still retain approximately one checkpoint payload per validated slot in host RSS. Keep that failed peak-memory criterion. Validate a distinct nonaliasing temporary GPU copy, then drop that temporary after host access."
+  }
+}

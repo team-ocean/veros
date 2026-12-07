@@ -1,0 +1,106 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "native replay completed before independent observer serialization failed",
+      "passed": true
+    },
+    {
+      "name": "all native routing, ownership and turbulence checks completed successfully",
+      "passed": true
+    },
+    {
+      "name": "preserve the observed native storage failure",
+      "passed": true
+    },
+    {
+      "name": "the host binary64 arrays retain the high part exactly",
+      "passed": true
+    },
+    {
+      "name": "preserving the low part reconstructs the exact verified tracer state",
+      "passed": true
+    },
+    {
+      "name": "original pressure, work and inventory limits with two-part storage",
+      "passed": true
+    },
+    {
+      "name": "the host binary64 arrays retain the high part exactly",
+      "passed": true
+    },
+    {
+      "name": "preserving the low part reconstructs the exact verified tracer state",
+      "passed": true
+    },
+    {
+      "name": "original pressure, work and inventory limits with two-part storage",
+      "passed": true
+    },
+    {
+      "name": "the ordinary single-part storage physically fails the retained pressure-energy criterion",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 4.503762687003473,
+  "native_trace": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "5b31f89675c334816c07024f3d990abfb0d975d6edb5bfd407a5cc4f660d8a6e"
+  },
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "ordinary": {
+        "pressure_error_J": 1593.4061693611616,
+        "pressure_passed": false,
+        "work_error_J": 0.0006096121598177314,
+        "work_passed": true,
+        "tracer_inventory_passed": true
+      },
+      "with_compensation": {
+        "pressure_error_J": 0.0,
+        "pressure_passed": true,
+        "work_error_J": 6.334693562764964e-05,
+        "work_passed": true,
+        "tracer_inventory_passed": true
+      }
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "ordinary": {
+        "pressure_error_J": 2546.8452133102055,
+        "pressure_passed": false,
+        "work_error_J": 0.0011042819628645228,
+        "work_passed": true,
+        "tracer_inventory_passed": true
+      },
+      "with_compensation": {
+        "pressure_error_J": 0.0,
+        "pressure_passed": true,
+        "work_error_J": 1.807497793217546e-06,
+        "work_passed": true,
+        "tracer_inventory_passed": true
+      }
+    }
+  ],
+  "original_embedded_step_passed": false,
+  "storage_cause_verified": true,
+  "scope": "The physical state was retained from the first embedded replay. Reattaching the exact omitted low part rescues the independent observers. It does not change the failed live trajectory or yet propagate both parts through native dynamics.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_storage_discriminator_v2.py",
+    "sha256": "fe454ac27af3b5cfa7a9c0bd8066ee6ceeb08fdd8e3879eecbb72e2830f98d79"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-storage-discriminator-v2-specification.json",
+    "sha256": "a1ef14dd5303b869fcfe4176711f7cfe2339f6e03c500e58e197fcfe9c77559f"
+  }
+}

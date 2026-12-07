@@ -1,0 +1,259 @@
+{
+  "status": "local_preceding_shear_time_and_finite_response_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-comparison-decision-v1.json",
+    "sha256": "176715d1c076e8b719be51cd1a088d78d14ced193ee2a514510ad5c223401acf"
+  },
+  "results": {
+    "eos5-unclamped-matched-time-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-matched-time-v1-cpu/result.json",
+      "sha256": "2a4f14c3602e2f44201dcb14821bc288558f0d12c3f25307594ca7a3914330f9"
+    },
+    "eos5-unclamped-time-crossing-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-cpu/result.json",
+      "sha256": "0096224771dae27d31b3e68d4d88d0d54b9093d8bcd4d2d3b8aa9f930ba6295f"
+    },
+    "eos5-unclamped-matched-time-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-matched-time-v2-cpu/result.json",
+      "sha256": "700edea34fa8ac461f624c65c12dcc5ee78997bb2aff55b5acfee2ed5b862aa1"
+    },
+    "eos5-unclamped-held-power-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-held-power-v1-cpu/result.json",
+      "sha256": "ba04d8755642a78640151cdebd72e33c05351b0a8136dfc198ba56cabe3ae4a0"
+    },
+    "eos5-unclamped-preceding-time-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-preceding-time-v1-cpu/result.json",
+      "sha256": "5849988a633dd1aa9462cbd38f5d7259bad3d70acdd5b6fd6681f58e3eac0632"
+    },
+    "eos5-unclamped-preceding-prediction-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-preceding-prediction-v1-cpu/result.json",
+      "sha256": "1a5700f54d6eabdc19b4eae0e23910187f0b4f9d6df3007cda9436571cb2208d"
+    },
+    "eos5-unclamped-preceding-response-time-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-preceding-response-time-v1-cpu/result.json",
+      "sha256": "086730e1289dddf4c7c867889fdf66819d0239a101b5dd3efbd16735e4362951"
+    }
+  },
+  "completed_milestone": "Resolve friction-history treatment in an actual column where Prandtl-number limits do not determine the mixing.",
+  "checklist": [
+    {
+      "text": "Establish why the existing column cannot distinguish the shear interpretations.",
+      "done": true
+    },
+    {
+      "text": "Find a saved physical column with an unrestricted Prandtl response.",
+      "done": true
+    },
+    {
+      "text": "Compare energy-checked physical solutions under both history treatments.",
+      "done": true
+    },
+    {
+      "text": "Check finite predictions and time accuracy before a broader formulation choice.",
+      "done": true
+    }
+  ],
+  "verified": {
+    "current_viscosity_causal_time": {
+      "coarse_work_J": 92489764816.66736,
+      "time_budget_J": 924897648.1666737,
+      "fine_work_J": 85777860284.87035,
+      "shift_J": -6711904531.7970085,
+      "relative_shift": -0.07256915989678754,
+      "time_screen_passed": false
+    },
+    "held_power_counterfactual": {
+      "coarse_work_J": 92489764816.66736,
+      "time_budget_J": 924897648.1666737,
+      "fine_work_J": 92627555789.93054,
+      "shift_J": 137790973.26317596,
+      "relative_shift": 0.0014897969903621701,
+      "causal_shift_J": -6711904531.7970085,
+      "held_minus_causal_work_J": 6849695505.0601845,
+      "fraction_of_causal_error_removed": 0.9794706595407601,
+      "held_counterfactual_within_time_budget": true
+    },
+    "preceding_shear_causal_time": {
+      "coarse_work_J": 80347230169.87387,
+      "time_budget_J": 803472301.6987387,
+      "fine_work_J": 80434336929.46567,
+      "shift_J": 87106759.59178925,
+      "relative_shift": 0.001084128966333053,
+      "time_screen_passed": true
+    },
+    "preceding_shear_finite_predictions": [
+      {
+        "beta": 0.001,
+        "actual_change_J": 73696622.61470032,
+        "predicted_change_J": 73657675.61997576,
+        "relative_error": 0.0005287567710594407
+      },
+      {
+        "beta": 0.0003,
+        "actual_change_J": 22100807.01321411,
+        "predicted_change_J": 22097302.685992725,
+        "relative_error": 0.00015858619810681638
+      },
+      {
+        "beta": -0.001,
+        "actual_change_J": -73618543.59564209,
+        "predicted_change_J": -73657675.61997576,
+        "relative_error": 0.0005312687918033213
+      },
+      {
+        "beta": -0.0003,
+        "actual_change_J": -22093791.817382812,
+        "predicted_change_J": -22097302.685992725,
+        "relative_error": 0.00015888222466795495
+      }
+    ],
+    "preceding_shear_Taylor_orders": [
+      {
+        "sign": 1,
+        "order": 2.000213833410488,
+        "remainders_J": [
+          38946.994724562064,
+          3504.327221387128
+        ]
+      },
+      {
+        "sign": -1,
+        "order": 2.002601458847911,
+        "remainders_J": [
+          39132.024333665475,
+          3510.8686099117003
+        ]
+      }
+    ],
+    "preceding_shear_refined_responses": {
+      "0.001": {
+        "coarse_work_J": 80420926792.48857,
+        "coarse_effect_J": 73696622.61470032,
+        "fine_effect_J": 73920278.68332672,
+        "response_shift_J": 223656.0686264038,
+        "response_relative_shift": 0.0030348211450030678,
+        "response_allowance_J": 2789.301653686877,
+        "response_budget_J": 736576.7561997576,
+        "response_pass": true,
+        "allocation_shifts_J": {
+          "mixing_work_J": 87330415.66041565,
+          "dissipation_J": -12441850.922676086,
+          "friction_credit_J": 13675940.78673172,
+          "finite_enthalpy_change_J": 85536240.5374527,
+          "nonlinear_pressure_conversion_J": -1794175.1233286858,
+          "physical_TKE_final_J": -61212623.951049805
+        },
+        "allocation_allowance_J": 1394.6508268434386,
+        "allocation_budget_J": 803472301.6987387,
+        "allocation_pass": true
+      },
+      "-0.001": {
+        "coarse_work_J": 80273611626.27823,
+        "coarse_effect_J": -73618543.59564209,
+        "fine_effect_J": -73841418.59700012,
+        "response_shift_J": -222875.00135803223,
+        "response_relative_shift": 0.0030274301890865643,
+        "response_allowance_J": 2789.301653686877,
+        "response_budget_J": 736576.7561997576,
+        "response_pass": true,
+        "allocation_shifts_J": {
+          "mixing_work_J": 86883884.59043121,
+          "dissipation_J": -12371276.033576965,
+          "friction_credit_J": 13611981.552381516,
+          "finite_enthalpy_change_J": 85098819.85502625,
+          "nonlinear_pressure_conversion_J": -1785064.7367637157,
+          "physical_TKE_final_J": -60900627.00463867
+        },
+        "allocation_allowance_J": 1394.6508268434386,
+        "allocation_budget_J": 803472301.6987387,
+        "allocation_pass": true
+      }
+    },
+    "preceding_minus_current_at_refined_time_J": -5343523355.404678
+  },
+  "interpretation": "The saved four-level Southern Ocean column distinguishes the two friction-history laws. The current-viscosity law misses the frozen 1% time criterion by shifting cumulative work by 7.26%. Holding the incoming friction power across the midpoint removes 97.95% of that discrepancy in a controlled replay. The preceding-shear law passes with normally updated shear and friction power, with a 0.11% baseline shift. Its full-step finite predictions pass the original signed perturbations and accurate independent derivative checks. Its signed mixing responses change by about 0.30% under paired time refinement, within the frozen 1% criterion. The results support carrying the preceding shear in this prescribed column at the tested clocks. General event differentiation, embedded rollout, and global formulation evidence remain open.",
+  "scope": "Actual 98\u00b0E/66\u00b0S four-level EOS5 profile. Positive incoming TKE, finite EKE, prescribed clocks, original physical and prediction criteria. Reference checks used fixture-specific 1% time budgets with the earlier active-column absolute budgets as additional ceilings and its original pressure-energy allowances.",
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "e4bc54fbbdcb623f06efa9c53d69956831eb44c7",
+    "new_increment": "Research-only two-direction event handling now has independent physical and finite forward checks. Verify reverse through upward crossings and existing downward regressions before a focused public increment."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-24T00:48:57.547958+00:00",
+    "activation_start_UTC": "2026-11-24 00:38:23 UTC",
+    "guards": {
+      "eos5-unclamped-matched-time-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 898.61328125,
+        "seconds": 5.610579187996336
+      },
+      "eos5-unclamped-time-crossing-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 754.609375,
+        "seconds": 1.8702926930054673
+      },
+      "eos5-unclamped-matched-time-v2": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 893.34765625,
+        "seconds": 4.367058238000027
+      },
+      "eos5-unclamped-held-power-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 834.79296875,
+        "seconds": 4.371362193000095
+      },
+      "eos5-unclamped-preceding-time-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 873.6484375,
+        "seconds": 7.075948047000566
+      },
+      "eos5-unclamped-preceding-prediction-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 827.640625,
+        "seconds": 6.655069995998929
+      },
+      "eos5-unclamped-preceding-response-time-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 880.22265625,
+        "seconds": 12.918190712996875
+      }
+    },
+    "total_guarded_seconds": 42.868501067998295,
+    "effort": "About ten active minutes for this cycle. Older aggregate effort records are incomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Does continuous-event reverse differentiation remain correct through an independently verified upward crossing?",
+    "hypothesis": "The event-time terms cancel at continuous transverse crossings in either direction. The existing fixed-time reverse replay will agree with native forward differentiation and an independent variational calculation.",
+    "alternative": "If replay, derivative precision, or an existing regression fails, keep the two-direction integrator within the research fixture and isolate the discrepancy.",
+    "inputs": "Reuse the accepted frozen second-half current-viscosity trial with three upward crossings, plus the earlier preceding-shear trial and a retained downward-event case for regressions.",
+    "method": "Compare the derivative of the event moments in an incoming log turbulent-energy direction with independently propagated high-precision variations. Test the complete reverse contraction in the same direction and deterministic replay. Reuse existing accepted physical roots and traces.",
+    "criteria": "Original moment precision of 1e-11 relative plus 1e-16 absolute, independently resolved work derivative within .01 J, continuity and transverse crossing requirements, and retained existing event and physical regressions.",
+    "budget": {
+      "timeout_seconds": 60,
+      "process_memory_MiB": 1536,
+      "physical_roots": 0
+    },
+    "stop_rule": "First independent derivative, replay or existing regression failure stops public integration until diagnosed. A verified general calculation may be saved as a focused experimental increment in draft PR910."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria": "unchanged",
+    "failures": "retained"
+  }
+}

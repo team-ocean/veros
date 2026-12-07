@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_saved_v1.py",
+    "sha256": "ff58741ba4d6390eedabf9a20070b140c351ac60f0df00449d45c5309ad22041"
+  },
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+    "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_saved_v1.py",
+    "sha256": "2cbc275c14db95922db5f434d98ef005ed84e880e45f54f8b543aab1df600540"
+  },
+  "column_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_transport_column_saved_v1.py",
+    "sha256": "05cf3b1693b705987cf5ec51fbd2ec91e572b758690eb3fa248f9068ff9a5b25"
+  },
+  "solver_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-saved-v1.json",
+    "sha256": "934c01c27682334f14f27f9fac7c859a0789ab94c98ffe8720e1be28336aaf89"
+  },
+  "column_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-saved-v1.json",
+    "sha256": "673a241dd9b1fdc80a79f284d189c86c127d178b04caedec662108d7c940ae5a"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "question": "Can the independent forced-linear energy calculation be replaced by weighted-symmetric spectral moments without changing any physical/source/bank acceptance check?",
+  "independent_checks": "Reuse all6column and3native Radau-verified cases; spectral eigensystem residual/symmetry, original matrix moment/root/source/energy checks and saved metric parity. No new model/AD work."
+}

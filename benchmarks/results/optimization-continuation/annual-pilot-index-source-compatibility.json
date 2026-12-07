@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "parents": [
+    {
+      "path": "benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+      "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+      "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-physics-screen.json",
+      "sha256": "32092085bee1d4b03303428c70f61db27b2ace47336890c27704f2a3a4300f98"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/noisy-annual-preflight-verification.json",
+      "sha256": "853841a9b9ac70231d2d67b354cb0ff0f954da4634e2fc12ebb797a89c6486af"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/noisy-annual-scale-verification.json",
+      "sha256": "3c4b7cbb124502ae344e89b00a435427575f3c52659d79e2d8887afbbe16fc74"
+    }
+  ],
+  "before": {
+    "path": "benchmarks/results/optimization-continuation/annual-pilot-triage-before.py",
+    "sha256": "c78927caaeaee413b9063fbc77d9482848d20a40d9ced1eae5579a4b5e453daf"
+  },
+  "after": {
+    "path": "benchmarks/ad_demos/triage.py",
+    "sha256": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa"
+  },
+  "only_changes": "Seven supplementary evidence-index tuple entries. Removing them restores the complete prior AST exactly. All other archived numerical and analysis sources remain byte-identical.",
+  "index_entries": [
+    "annual_physics_screen",
+    "noisy_annual_preflight",
+    "noisy_annual_preflight_guard",
+    "noisy_annual_preflight_verification",
+    "noisy_annual_scale_probe",
+    "noisy_annual_scale_probe_guard",
+    "noisy_annual_scale_verification"
+  ],
+  "physical_or_numerical_execution_changed": false,
+  "new_ocean_steps": 0
+}

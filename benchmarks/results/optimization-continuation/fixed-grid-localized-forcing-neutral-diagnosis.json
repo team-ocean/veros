@@ -1,0 +1,3666 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_localized_forcing_neutral_diagnosis.py",
+    "sha256": "5e236bd215e3736fe162c6f6fbb1c09b9e9bf4c336fd0c453986ca818a1b63a9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-forcing-neutral-diagnosis-specification.json",
+    "sha256": "b9ddf748e74d29f9f41eb0e47593f7ca149b4200f79dde5092372a4b86bb30e5"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu/result.json",
+    "sha256": "60f156f53353d210c9b7e2be5754b052d2ee858968a8d23bd07b9eaedf5f64db"
+  },
+  "original_ice_exclusion": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-ice-gate-verification.json",
+    "sha256": "08b029648302e9a4397f75098e1eae42e8ad784172b4515d28d0b211e7277526"
+  },
+  "day15_native_flux_parity": [
+    {
+      "label": "baseline",
+      "day": 15,
+      "errors": {
+        "forc_temp_surface": {
+          "maximum_absolute_error": 9.656175598699024e-20,
+          "scale": 9.189286573907504e-05,
+          "passed": true
+        },
+        "forc_salt_surface": {
+          "maximum_absolute_error": 2.752857078576476e-19,
+          "scale": 0.0007023017986108876,
+          "passed": true
+        }
+      }
+    },
+    {
+      "label": "plus",
+      "day": 15,
+      "errors": {
+        "forc_temp_surface": {
+          "maximum_absolute_error": 9.571472303973594e-20,
+          "scale": 9.189369650645285e-05,
+          "passed": true
+        },
+        "forc_salt_surface": {
+          "maximum_absolute_error": 2.752857078576476e-19,
+          "scale": 0.0007023016916784229,
+          "passed": true
+        }
+      }
+    },
+    {
+      "label": "minus",
+      "day": 15,
+      "errors": {
+        "forc_temp_surface": {
+          "maximum_absolute_error": 9.656175598699024e-20,
+          "scale": 9.18920329532576e-05,
+          "passed": true
+        },
+        "forc_salt_surface": {
+          "maximum_absolute_error": 2.744386749103933e-19,
+          "scale": 0.0007023019054670138,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "first_conditional_ice_mask_difference_day": null,
+  "conditional_ice_activity": [
+    {
+      "day": 1,
+      "baseline_active_owned_cells": 6,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "baseline_active_owned_cells": 6,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "baseline_active_owned_cells": 6,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "baseline_active_owned_cells": 7,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "baseline_active_owned_cells": 9,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "baseline_active_owned_cells": 9,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "baseline_active_owned_cells": 8,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "baseline_active_owned_cells": 8,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "baseline_active_owned_cells": 8,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "baseline_active_owned_cells": 8,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "baseline_active_owned_cells": 8,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "baseline_active_owned_cells": 9,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "baseline_active_owned_cells": 9,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "baseline_active_owned_cells": 10,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "baseline_active_owned_cells": 10,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "baseline_active_owned_cells": 9,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "baseline_active_owned_cells": 9,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "baseline_active_owned_cells": 10,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "baseline_active_owned_cells": 9,
+      "comparisons": [
+        {
+          "label": "plus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        },
+        {
+          "label": "minus",
+          "changed_owned_cells": 0,
+          "examples": [],
+          "changed_mask_inventory_partition": [
+            {
+              "region": 0,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            },
+            {
+              "region": 1,
+              "direct_heat_inventory_change_K_m3": 0.0,
+              "direct_salt_inventory_change_gkg_m3": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "neutral_boundary_metrics": [
+    {
+      "day": 14,
+      "label": "baseline",
+      "metrics": {
+        "input_slot": 0,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23987,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.880354649680215e-10,
+            "minimum_joint_gradient": 1.1116777147263206e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 20,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23970,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.880354649680215e-10,
+            "minimum_joint_gradient": 3.423357769413404e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 18,
+                "both": 4
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23438,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.880354649680215e-10,
+            "minimum_joint_gradient": 6.759686286215399e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23397,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.880354649680215e-10,
+            "minimum_joint_gradient": 6.732445216973693e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 18,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24501,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.272878710656879e-10,
+            "minimum_joint_gradient": 3.549417988468118e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24509,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.272878710656879e-10,
+            "minimum_joint_gradient": 2.95065803902989e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23979,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.272878710656879e-10,
+            "minimum_joint_gradient": 4.9507417648099595e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 11,
+                "both": 1
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23967,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.272878710656879e-10,
+            "minimum_joint_gradient": 3.9773896367966315e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      }
+    },
+    {
+      "day": 14,
+      "label": "plus",
+      "metrics": {
+        "input_slot": 0,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23987,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.657476300512777e-10,
+            "minimum_joint_gradient": 1.1120448262244082e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 20,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23970,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.657476300512777e-10,
+            "minimum_joint_gradient": 3.3685655137816966e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 18,
+                "both": 4
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23438,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.657476300512777e-10,
+            "minimum_joint_gradient": 6.779944589340081e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23397,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.657476300512777e-10,
+            "minimum_joint_gradient": 6.731840806194563e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 18,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24501,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.8591620923215842e-10,
+            "minimum_joint_gradient": 3.5439234214287165e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24509,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.8591620923215842e-10,
+            "minimum_joint_gradient": 2.9706542012038054e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23979,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.8591620923215842e-10,
+            "minimum_joint_gradient": 4.950291631911108e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 11,
+                "both": 1
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23967,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.8591620923215842e-10,
+            "minimum_joint_gradient": 3.978657079675117e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      }
+    },
+    {
+      "day": 14,
+      "label": "minus",
+      "metrics": {
+        "input_slot": 0,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23987,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 5.103346717274515e-10,
+            "minimum_joint_gradient": 1.111310609234891e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 20,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23970,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 5.103346717274515e-10,
+            "minimum_joint_gradient": 3.478151962322117e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 18,
+                "both": 4
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23438,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 5.103346717274515e-10,
+            "minimum_joint_gradient": 6.739475817121177e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23397,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 5.103346717274515e-10,
+            "minimum_joint_gradient": 6.733033425956397e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 18,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24501,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 6.814902846711856e-11,
+            "minimum_joint_gradient": 3.554928228969428e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24509,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 6.814902846711856e-11,
+            "minimum_joint_gradient": 2.9306426751305884e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23979,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 6.814902846711856e-11,
+            "minimum_joint_gradient": 4.951168437114843e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 11,
+                "both": 1
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23967,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 6.814902846711856e-11,
+            "minimum_joint_gradient": 3.976092248024487e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      }
+    },
+    {
+      "day": 15,
+      "label": "baseline",
+      "metrics": {
+        "input_slot": 0,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23995,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 9.301428289209653e-11,
+            "minimum_joint_gradient": 3.5652077263614893e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23973,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 6.990807874228159e-10,
+            "minimum_joint_gradient": 7.428603064094208e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 13,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23439,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 6.990807874228159e-10,
+            "minimum_joint_gradient": 6.990807874228159e-10,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 10,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23404,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 9.301428289209653e-11,
+            "minimum_joint_gradient": 3.00920822213686e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 4
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24502,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 8.991334678240389e-11,
+            "minimum_joint_gradient": 1.0421189386406376e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24506,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 2.492795904921818e-11,
+            "minimum_joint_gradient": 6.931638733866522e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 13,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23972,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 2.492795904921818e-11,
+            "minimum_joint_gradient": 8.119457235083994e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 11,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23966,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 2.492795904921818e-11,
+            "minimum_joint_gradient": 2.2580783358018625e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 2,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.8512362474782855e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 2.5572363228734822e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 2.650225913117653e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 2.6919531728077257e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 2.2741679165859804e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.2727559170808272e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.771260537285156e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 2.563462324743855e-18,
+            "passed": true
+          },
+          {
+            "field": "K_33",
+            "maximum_absolute_error": 7.318364664277155e-17,
+            "passed": true
+          }
+        ],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      }
+    },
+    {
+      "day": 15,
+      "label": "plus",
+      "metrics": {
+        "input_slot": 0,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23995,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.0891540371635096e-10,
+            "minimum_joint_gradient": 3.5606341312640146e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23973,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 5.01223403524882e-10,
+            "minimum_joint_gradient": 7.09196396598588e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 13,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23439,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 5.01223403524882e-10,
+            "minimum_joint_gradient": 6.937321923547767e-10,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 10,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23404,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.0891540371635096e-10,
+            "minimum_joint_gradient": 3.0097814097701453e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 4
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24503,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.0418854610881972e-10,
+            "minimum_joint_gradient": 1.0424711633847348e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24507,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.1826234113889209e-11,
+            "minimum_joint_gradient": 6.845608150195606e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 13,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23973,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.1826234113889209e-11,
+            "minimum_joint_gradient": 8.127509759538726e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 11,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23967,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.1826234113889209e-11,
+            "minimum_joint_gradient": 2.256201595981692e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.4196991384649083e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.930434133807151e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.079390963586648e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.789604076316239e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 4.281836126633831e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.393128554952436e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.611485105802717e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 4.27713922233688e-18,
+            "passed": true
+          },
+          {
+            "field": "K_33",
+            "maximum_absolute_error": 1.2067170179763664e-16,
+            "passed": true
+          }
+        ],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      }
+    },
+    {
+      "day": 15,
+      "label": "minus",
+      "metrics": {
+        "input_slot": 0,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23995,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 7.710695554458329e-11,
+            "minimum_joint_gradient": 3.569816490069941e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23973,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 8.944409933294497e-10,
+            "minimum_joint_gradient": 7.428734044054e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 13,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23439,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 8.944409933294497e-10,
+            "minimum_joint_gradient": 8.944409933294497e-10,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 10,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23404,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 7.710695554458329e-11,
+            "minimum_joint_gradient": 3.008636051008712e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 4
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24502,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 7.563337237844266e-11,
+            "minimum_joint_gradient": 1.0417667688313854e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24506,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.795371875529158e-11,
+            "minimum_joint_gradient": 7.017707039219438e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 13,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23972,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.795371875529158e-11,
+            "minimum_joint_gradient": 8.111434887911795e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 1,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 11,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23966,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.795371875529158e-11,
+            "minimum_joint_gradient": 2.2599549108827494e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 2,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.1712152433266986e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.921534223228356e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.4402926637898677e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 2.7350722921156477e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.2505078057172367e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.2768624397039087e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 2.9263315261950928e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 2.935733409671387e-18,
+            "passed": true
+          },
+          {
+            "field": "K_33",
+            "maximum_absolute_error": 1.0379880548833098e-16,
+            "passed": true
+          }
+        ],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      }
+    }
+  ],
+  "neutral_activity_comparisons": [
+    {
+      "day": 14,
+      "label": "plus",
+      "comparisons": [
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "label": "minus",
+      "comparisons": [
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "label": "plus",
+      "comparisons": [
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 1
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 1
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 1
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 1
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "label": "minus",
+      "comparisons": [
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 0,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "x",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 0,
+          "changed_stable_points": 0
+        },
+        {
+          "direction": "y",
+          "vertical_quadrature": 1,
+          "neighbor": 1,
+          "changed_stable_points": 0
+        }
+      ]
+    }
+  ],
+  "independent_observation_primal_at_onset": [
+    {
+      "day": 14,
+      "label": "baseline",
+      "passed": true,
+      "maximum_absolute_error": 2.842170943040401e-14
+    },
+    {
+      "day": 15,
+      "label": "baseline",
+      "passed": true,
+      "maximum_absolute_error": 3.552713678800501e-14
+    },
+    {
+      "day": 14,
+      "label": "plus",
+      "passed": true,
+      "maximum_absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "day": 15,
+      "label": "plus",
+      "passed": true,
+      "maximum_absolute_error": 1.4210854715202004e-14
+    },
+    {
+      "day": 14,
+      "label": "minus",
+      "passed": true,
+      "maximum_absolute_error": 4.263256414560601e-14
+    },
+    {
+      "day": 15,
+      "label": "minus",
+      "passed": true,
+      "maximum_absolute_error": 4.263256414560601e-14
+    }
+  ],
+  "extracted_EOS_AST_sha256": "ce5186726e663b53f0af2f65cc1be5c3268189199535a82b9ee288bed968b648",
+  "new_model_steps": 0,
+  "new_AD_calls": 0,
+  "original_admission_promoted": false,
+  "scope": "Saved conditional-trajectory attribution only. Exact native forcing/tensor/primal-profile reconstruction gates precede interpretation. The older original-model ice exclusion and all failed original/frozen-convection FD criteria remain unchanged. No new timestep, AD, fit, physical-policy adoption, continuum accuracy, unique causal conclusion or original-matrix promotion.",
+  "seconds": 0.8580830009886995
+}

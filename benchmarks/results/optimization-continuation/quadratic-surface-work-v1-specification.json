@@ -1,0 +1,50 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_surface_work_v1.py",
+    "sha256": "ddfd688ed30cbe6b6515414ff18614cff3ed3df87c8dae9cffc1491bc837284d"
+  },
+  "accepted_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/native-report.json",
+    "sha256": "1bec9d7a95783612cd5a02f7c79db5c50aff499d5dd484bdfa8d4f40330a2077"
+  },
+  "accepted_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/independent-audit/result.json",
+    "sha256": "8f2e82a84751596b3b66d0f4c2337ab50cb634b9ef836432c4787cbf10e66711"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "linear_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "nonlinear_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/nonlinear_eq1.py",
+    "sha256": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183"
+  },
+  "native_diagnostic": {
+    "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+    "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+  },
+  "current_research_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_policy_v1.py",
+    "sha256": "b39b236bf1c4ea1fbb35be68d7d9dfdc75b91e030f47de36003b6b8e0b2c1ab9"
+  },
+  "question": "Does the zero-forcing nonlinear prototype boundary diagnostic remain finite-energy consistent at signed original heat forcing?",
+  "hypothesis": "Centered interior conversion also requires centered boundary thermodynamic coefficients under the same CNtracerstep.",
+  "alternative": "Current endpoint boundary coefficient already satisfies the unchanged finite-energy recovery bound.",
+  "physics": "Captured accepted nonlinear native column selected by firstmaximumverticallysummedinitialTKE,actualpremixingT/SandkappaH,originalH/area/grid. Isolated forcedCNwithheatflux0,+1e-4,-1e-4andlinearEOSpositivecontrol,not a new native rollout.",
+  "response": "Exact finite dynamic-enthalpy change versus interior midpoint enthalpy flux plus current endpoint or centered surface boundary input. Conversion remains separate from TKE.",
+  "independent_checks": "ActualEOSthermalderivatives,80digitforced4x4GaussianCNandfinite quadratic dynamicenthalpy,original tracerinventoryand464.8836089478129Jrecoverybound. All captured coefficients and requested forcing scales fixed.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "isolated_CNsolves": 4
+  },
+  "cost_basis": "Four4x4component solves with80digitindependent oracle,previousthreecasecomponent0.21sguarded.",
+  "stop_rule": "Stop first source,input,forcedCN,inventory,control or finiteidentity miss. No changed coefficient,profile,forcing,timestep,threshold or native call. If centeredidentitypassesandendpointfails,derive only a separately scoped native boundary coefficient correction and signed physical validation."
+}

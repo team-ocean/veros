@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-10-27T07:56:32.685572+00:00",
+  "hypothesis": "The explicit ram_device/checkpoint_device API and finite-response checkpoint-storage option reproduce the validated device-copy prototype, preserving default execution, independent copies, gradients, slot budgets and native dense-column references.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/device_api_regressions.py",
+    "sha256": "2e725d85666d8976c478194c03da4ac641925d388bcec2eff51571768cc87bcb"
+  },
+  "criteria": {
+    "support_tests": 64,
+    "checkpoint_subset_expected_passes": 24,
+    "native_and_CLI_expected_passes": 5,
+    "native_public_value_and_grad_steps": 1,
+    "native_storage_platform": "gpu",
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "independent_copy_and_direct_recurrence_tests": true,
+    "default_RAM_location": "host",
+    "GPU_launcher_backends": "cuda,cpu"
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "native_external_ordinary_calls": 1,
+    "native_driver_forward_calls": 1,
+    "native_reverse_calls": 1,
+    "previous_public_native_regression_seconds": 152.94,
+    "previous_public_native_peak_mib": 2162
+  },
+  "prior_sandbox_launch": {
+    "log": "benchmarks/results/optimization-continuation/device-checkpoint-api-cpu-regressions.log",
+    "exit_code": 143,
+    "numerical_result_available": false,
+    "handling": "Preserve the empty launch log; use the established guarded host test path with CPU platform explicitly selected for CPU tests."
+  },
+  "stopping_rule": "Run support, CPU checkpoint and native GPU subprocesses serially. Stop at any failed check or resource guard. Preserve sources, logs and native results. No tolerance or default-placement changes.",
+  "completed_capability": false
+}

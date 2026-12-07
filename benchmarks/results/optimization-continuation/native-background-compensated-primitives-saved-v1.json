@@ -1,0 +1,20 @@
+{
+  "status": "failed",
+  "checks": 15,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_primitives_saved_v1.py\", line 128, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_primitives_saved_v1.py\", line 114, in run\n    check(value['maximum_physical_balance'] < D('1e-75') and base['maximum_physical_balance'] < D('1e-75'), 'independent physical budgets')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_primitives_saved_v1.py\", line 43, in check\n    assert bool(okay), name\n           ~~~~^^^^^^\nAssertionError: independent physical budgets\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_primitives_saved_v1.py",
+    "sha256": "548f70dcf2894cde222063750a98b7b8b56c252d84e56303b674c0a93394a914"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v1-specification.json",
+    "sha256": "bbae07a6113dcc401fef0d9e6f8a73d4ad34ee1ce18fa3afea138b2f821134e6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-v1.json",
+    "sha256": "16eb601826e818072a3974039f860ac9fab14e67a920a304c927df05cc581d45"
+  },
+  "seconds": 0.026501404005102813
+}

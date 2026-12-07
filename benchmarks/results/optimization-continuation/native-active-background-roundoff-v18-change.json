@@ -1,0 +1,30 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v17.py",
+    "sha256": "5436dae5889cee8c8e3800399d4d94059905bf77b7d14df63a45a85ab951b866"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v18.py",
+    "sha256": "77dc54716cdffe21f42fc192472224a2094b8fb462f7e90d6fa622595f494333"
+  },
+  "changes": [
+    {
+      "original": "lower=npx.where(unresolved,refined*(1.-8*npx.finfo(available.dtype).eps),lower)",
+      "variant": "lower=npx.where(unresolved,refined,lower)*(1.-8*npx.finfo(available.dtype).eps)"
+    }
+  ],
+  "retained_native_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-horizon-finite-v1-cpu/result.json",
+    "sha256": "70e114f9d95a3abcb01947046d2f732060dbe2ab03123b8cbadf53fd406d040b"
+  },
+  "failing_native_point": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-horizon-finite-v1-cpu/case-1-interval-3-report.json",
+    "sha256": "216f800727c411f79f497a8e9a566f298f5d12cab3a430aa1dbf2ee241030f46"
+  },
+  "review_patch": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/active-background-roundoff.patch",
+    "sha256": "0d2af909d6b462aeca8573e77650a4a35e456695635f0e8d2df7334e92590962"
+  },
+  "reason": "Existing8epsilonfraction reserve applied only to unresolved refinement. Extend that same roundoff guard to every active finite-background fraction; funded fractions still return exactly1. No new reserve scale,store clipping/recharge or tolerance change. Candidate double rounded work could compare feasible while the accurately fused debit was negative;80digit arithmetic reproduces the actual native deficit.",
+  "scope": "One-line research numerical safeguard, not new physical policy or production support. Old unresolved behavior retained; only resolved active fractions gain the existing machine-precision reserve. All original500epsilonmaximal-feasibility/bank and strict nonnegative-store criteria retained. Whole-window matched derivatives/finite/replay/numerical screens require new affected-phase validation."
+}

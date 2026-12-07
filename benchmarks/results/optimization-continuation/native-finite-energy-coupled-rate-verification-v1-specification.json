@@ -1,0 +1,37 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct the saved frozen-rate energy candidate root and its common-hour budget screen.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_verification_v1.py",
+    "sha256": "dac6853e21f3c2ca28f457a7797aaed9f37f838a2cc7bc654c0a89c5d6a0e985"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_verification_v1_guard.py",
+    "sha256": "1676c901e294a24225dc32c5b541d339a2755c14ab7d04131c5718ca3b3fcf3b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-saved-v2.json",
+    "sha256": "23677889d512056796b644201da819978fd6c18f9771a7100f7e83115828895a"
+  },
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+    "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+  },
+  "independent_solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "temporal_recovery": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+    "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Longdouble pivoted dense-solve reconstruction of the archived root, positive energy, potential-energy budget and comparison with saved finest trajectory. Four starting guesses do not prove global uniqueness; no native implementation, derivatives, physical policy adoption or exact-continuum claim."
+}

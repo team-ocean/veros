@@ -1,0 +1,67 @@
+{
+  "status": "failed",
+  "stage": "independent80digit-density/work",
+  "checks": [
+    {
+      "name": "acceptednativecarry",
+      "passed": true
+    },
+    {
+      "name": "nativeCPUfloat64runtime",
+      "passed": true
+    },
+    {
+      "name": "finitepositivecommonpressurestability",
+      "passed": true
+    },
+    {
+      "name": "archivedindependentEOScoefficients",
+      "passed": true
+    },
+    {
+      "name": "boundedindependentdensitycalls",
+      "passed": true
+    },
+    {
+      "name": "originalindependentpointworkprecision",
+      "passed": false
+    }
+  ],
+  "native_EOS_compilations": 1,
+  "native_EOS_evaluations": 1,
+  "native_lowpart_JVPs": 4,
+  "MP_density_evaluations": 52,
+  "CN_solves": 0,
+  "event_integrations": 0,
+  "root_evaluations": 0,
+  "full_native_steps": 0,
+  "seconds": 0.38552002800861374,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v1-cpu/inputs.npz",
+    "sha256": "b9834775778917500089f17c5ff6468bfaac7c9429366604eab6b7c0636963db"
+  },
+  "compilation_seconds": 0.20668981899507344,
+  "execution_seconds": 0.000376607000362128,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v1-cpu/native-stratification.npz",
+    "sha256": "3b45eb9bf4697d9d4479ba9875e3cac1feb7ef47028485ae47a5131582994ccd"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v1-cpu/80digit-stratification.npz",
+    "sha256": "5805912d2b28229f091b7efa4c96ec4d423ba4c5cfb7074af7b5a073308f12b9"
+  },
+  "independent_work_J": 1308494162705.5554,
+  "native_work_J": 1308494162705.8884,
+  "native_work_error_J": 0.3329246897529084,
+  "rounded_work_error_J": 0.5253049458656649,
+  "maximum_relative_Nmid_error": 5.1377522671142934e-12,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_stability_v1.py\", line 35, in <module>\n    mid=[(x+y)/2 for x,y in zip(*reference)];report['reference']=snapshot('80digit-stratification',dict(Nold=np.array([str(x) for x in reference[0]]),Nnew=np.array([str(x) for x in reference[1]]),Nmid=np.array([str(x) for x in mid])));weight=[exact(rho)*exact(profile['area_t'])*43200*exact(point['input_kh'][j])*exact(old['d'][j]) for j in range(len(mid)-1)];workref=sum(w*N for w,N in zip(weight,mid));work_native=sum(w*exact(actual['Nmid'][j]) for j,w in enumerate(weight));work_rounded=sum(w*exact(actual['rounded_Nmid'][j]) for j,w in enumerate(weight));report.update(independent_work_J=float(workref),native_work_J=float(work_native),native_work_error_J=float(work_native-workref),rounded_work_error_J=float(work_rounded-workref),maximum_relative_Nmid_error=float(max(abs(exact(actual['Nmid'][j])-mid[j])/mid[j] for j in range(len(mid)))));save();check(report['MP_density_evaluations']==52,'boundedindependentdensitycalls');check(abs(work_native-workref)<=mp.mpf('.01'),'originalindependentpointworkprecision');report.update(status='verified',stage='complete',native_common_pressure_stability_verified=True,scope='OneacceptednativeCNendpoint/oldcarry,common-pressureEOS5densitywithlinearcarriedlow-partcorrections. Independent80digitdensity/workprecisionpassesoriginal.01J;zeroevent/root/CN/fullnativeVerosteps. No coupledrootorparameterderivativeclaim;low-partJVPsareonlyrepresentationcorrections.')\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_stability_v1.py\", line 22, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: originalindependentpointworkprecision\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_stability_v1.py",
+    "sha256": "07160000e21745f15f5002050a3f70d7d19ea43afde1ddf69010c8437c45c8bc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v1-specification.json",
+    "sha256": "056dadfed62f83ae36763e3441dcd845ca705bbe60c03a6b54cb586e79a51213"
+  }
+}

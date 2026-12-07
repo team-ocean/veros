@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_products_decision_v1.py",
+    "sha256": "8d19e3e0735f25661380e7cbc5465a5a4ae93b948c7f110926c379617b0ddeec"
+  },
+  "V5_negative_product_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-saved-v1.json",
+    "sha256": "07317161a17c4c1b5376638d49de7104f347cc5fa258be43c6b832b9730cd7be"
+  },
+  "V6_product_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-saved-v2.json",
+    "sha256": "4298ed60d3b89d936456fd2d5901086c97048176a45a57da6ba1c2ccf7d1e7d5"
+  },
+  "V6_native_primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-implicit-primal-saved-v1.json",
+    "sha256": "898e799b9ab346ab1b7c0ae185c2b96b13f47da9285f6f5c1b11c827a9036f7f"
+  },
+  "retained_loader_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v1-cpu/result.json",
+    "sha256": "c7154d0f5ac7521b838d3a1c33dd93f9536aed70650dd6cebe9cfe0b606108ab"
+  },
+  "V5_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v5.py",
+    "sha256": "14640325d992c7648c9eebcb85e3be84345930c5a4a5c1b739bbac2d80019202"
+  },
+  "V6_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "finding": "V5feasible bisection erases active background-budget sensitivity: selected-factor log-budget derivative is0 versus independent0.144875. Ample branches pass but limited branches fail analytic/FD and independent reverse gates. Separate V6scalar implicit differentiation passes all144original-scale feature FDgroups,72analytic groups and independent reverse contractions on four saved cases. All150native endpoint fields are bitwise identical to V5in four replayed cases, and complete original physical audits pass.",
+  "V5_failures": {
+    "analytic_groups": 22,
+    "FD_groups": 44,
+    "independent_reverse_cases": 2
+  },
+  "V6_maximum_FD_budget_fraction": 0.006266397851304259,
+  "V6_maximum_independent_transpose_error": 1.2807124609957865e-14,
+  "active_factor_log_bank_derivatives": [
+    {
+      "label": "limited-heating",
+      "V5_actual": 0.0,
+      "independent": 0.14487473595965047,
+      "V6_actual": 0.14487473595964742
+    },
+    {
+      "label": "limited-cooling",
+      "V5_actual": 0.0,
+      "independent": 0.1448748775415194,
+      "V6_actual": 0.144874877541516
+    }
+  ],
+  "native_primal_bitwise_cases": [
+    {
+      "label": "ample-heating",
+      "bitwise": true
+    },
+    {
+      "label": "ample-cooling",
+      "bitwise": true
+    },
+    {
+      "label": "limited-heating",
+      "bitwise": true
+    },
+    {
+      "label": "limited-cooling",
+      "bitwise": true
+    }
+  ],
+  "interpretation": "A converged feasible search is insufficient as a differentiation rule. The scalar active constraint supplies the missing response of mixing flux to available work; the unchanged bisection still selects primal values. The repair makes the background suboperator differentiable on the tested smooth branches without changing recorded native primal physics.",
+  "scope": "Four saved concurrent states,3log controls of available background work/frozen physical diffusivity/signed surface heat-flux amplitude and84features. Strictly active and ample branches only. Physical diffusivity is an input here; full coupled physical-root/native products remain unverified. No empty-bank/branch-boundary or transition derivative, temporal accuracy, nonlinear/global adoption or background source interpretation.",
+  "next_action": "Freeze a V6full-native one14.0625sproduct preflight at the exact limited-heating concurrent input. Use four fixed-pattern logcontrols: initial physical TKE, stratification, zonal shear and background funds. Retain original1e-3/3e-4FD scales,1e-8+.002norm groups and transpose budgets, fixed positive-reference observers, full150carry, complete primal replay and independent physics for17ordinary baseline/perturbed pairs. Start with the log-background JVP as mechanism admission before remaining products. Reuse the established native-product procedure and composition-scoped compiler checks. Do not infer full-native or boundary derivatives from the suboperator pass; no longer run before local admission.",
+  "preserved": "Original plan, scientific criteria,35matrix outcomes and all prior evidence unchanged. V5active product failures and initial module-loader failure retained. Original signed/global, transient-import, finite+0.01/joint and historical failures remain. Native core/V4/V5sources unchanged; V6is separate. Goal active and incomplete.",
+  "costs": {
+    "background-limiter-products-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v1-guard.json",
+        "sha256": "c86041beec40ec96a2fd19b931824d8ef1dd353629301f5d42a7bf12e7c4dd2e"
+      },
+      "timeout_seconds": 180,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 211.71875,
+      "seconds": 0.8270815519999815
+    },
+    "background-limiter-products-v2": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v2-guard.json",
+        "sha256": "51ff1bd4bf10571b41f691bfeef2a7577db92b85b3768193b8e0ea60ad8d80a6"
+      },
+      "timeout_seconds": 180,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 721.625,
+      "seconds": 10.174844119999761
+    },
+    "background-limiter-products-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-saved-v1-guard.json",
+        "sha256": "8d03e5ab38364472f46f4683af15c923bdccc3fad7e6bcace41a64cf99373683"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 82.875,
+      "seconds": 0.8274921639995227
+    },
+    "background-limiter-products-v3": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v3-guard.json",
+        "sha256": "5827b35db9504d25ba2068e800bc9655a05e6d382bfc0d9a1e75b025c608aee5"
+      },
+      "timeout_seconds": 180,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 748.234375,
+      "seconds": 12.665313018000234
+    },
+    "background-limiter-products-saved-v2": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-saved-v2-guard.json",
+        "sha256": "1ef620db9188366e72521115c5f4eaac9610a6f751b0f55fc5f5d1b6528db84e"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 82.90625,
+      "seconds": 0.8270909000002575
+    },
+    "native-background-implicit-primal-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-implicit-primal-v1-guard.json",
+        "sha256": "f52bf19fe1ed37458b07aa10361afb0456a7efd4d8dfca5db45e5a85284f9257"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1032.62890625,
+      "seconds": 8.275469037999756
+    },
+    "native-background-implicit-primal-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-implicit-primal-saved-v1-guard.json",
+        "sha256": "db364070f0fb898a25998f88c1d39ef407ce5cc2b956ffcf2a31cbe8d7a48d50"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 85.56640625,
+      "seconds": 0.6204093189999185
+    }
+  },
+  "total_guarded_seconds": 34.21770011099943,
+  "maximum_sampled_process_tree_mib": 1032.62890625,
+  "new_native_steps": 4,
+  "operator_evaluations": 136,
+  "operator_AD_calls": 32,
+  "independent_ordinary_evaluations": 104,
+  "full_native_AD_calls": 0
+}

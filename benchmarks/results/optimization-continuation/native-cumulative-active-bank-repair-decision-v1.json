@@ -1,0 +1,297 @@
+{
+  "status": "old_policy_cumulative_tangent_verified_finite_window_failed_exact_input_active_roundoff_repair_physically_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-first-limit-decision-v1.json",
+    "sha256": "a4cbb04b9048f2f2d0d793f1ad90848f707d61cf3510de7bca54cfaf826ec34e"
+  },
+  "question": "Does the cumulative circulation derivative remain physically consistent through the active funding constraint and predict admissible actual signed changes?",
+  "cumulative_V17_product": {
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-cumulative-jvp-v1-cpu/result.json",
+      "sha256": "fe605edd35ecf04de7f6f73c6e71c2202f594d329f94749a48a6b7f9fbaff59d"
+    },
+    "independent_saved_composition": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-background-repair-verification-v1-cpu/result.json",
+      "sha256": "b8ae34b02d2e255abf835a5f13574a7518d9c798d3e2cecaf5d1cc5ba7d2ffb0"
+    },
+    "cached_first_product": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-jvp-v1-cpu/result.json",
+      "sha256": "067e47222c30df50e3f5b9678051e223867f4eba3bc03bcc5ead702909412380"
+    },
+    "first_product_validation": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-jvp-saved-v1-cpu/result.json",
+      "sha256": "de0cae1f0a8cc048d56e76e4071642d172eab482e62b2248b80a5c78cf5cdd79"
+    },
+    "new_native_JVP_steps": 2,
+    "complete_carried_fields": 176,
+    "complete_floating_tangents": 164,
+    "exact_cached_primal_and_tangent_transfer": true,
+    "all_floating_tangents_finite": true,
+    "total_horizon_seconds": 2.63671875,
+    "cumulative_work_derivative_J": 36489035.138399914,
+    "per_interval_work_derivative_J": [
+      4007309.2266562916,
+      12102589.827722866,
+      20379136.084020752
+    ],
+    "stage_checks": [
+      {
+        "physical_work_derivative_J": 12102589.827722866,
+        "implicit_tangent_residual": 9.773703879134876e-16,
+        "local_directional_energy_error_to_bound": 0.0014983015815709802,
+        "directional_energy_residual_J": -1.260860517504625e-05,
+        "directional_energy_bound_J": 0.002092397282962149,
+        "background_directional_error_to_bound": 0.0006174733202186283,
+        "independent_directional_error_to_tolerance": {
+          "premix_temp": 2.940509509386336e-13,
+          "premix_salt": 5.6553369658745716e-11,
+          "postmix_temp": 3.069208682462109e-13,
+          "postmix_salt": 5.6539596600042954e-11,
+          "endpoint_temp": 4.895926200248222e-13,
+          "endpoint_salt": 1.0725620068294717e-10,
+          "mixing_midpoint_N": 1.051114761563577e-14,
+          "implicit_funding_fraction": 0.0
+        },
+        "active_funding_columns": 0,
+        "minimum_active_interface_gap": null,
+        "funding_fraction_tangent_min": -0.0,
+        "funding_fraction_tangent_max": -0.0
+      },
+      {
+        "physical_work_derivative_J": 20379136.084020752,
+        "implicit_tangent_residual": 6.72054703263799e-16,
+        "local_directional_energy_error_to_bound": 0.001308325912087072,
+        "directional_energy_residual_J": -1.0131028830073774e-05,
+        "directional_energy_bound_J": 0.0031730455979252204,
+        "background_directional_error_to_bound": 0.0005449499118782259,
+        "independent_directional_error_to_tolerance": {
+          "premix_temp": 1.7315064521933734e-13,
+          "premix_salt": 6.326408404339145e-11,
+          "postmix_temp": 2.0124580143865356e-13,
+          "postmix_salt": 6.324534755964088e-11,
+          "endpoint_temp": 2.661588075288416e-13,
+          "endpoint_salt": 1.1959503853618734e-10,
+          "mixing_midpoint_N": 1.3858822661202189e-14,
+          "implicit_funding_fraction": 1.1644198245248402e-12
+        },
+        "active_funding_columns": 128,
+        "minimum_active_interface_gap": 3.314492069823934e-09,
+        "funding_fraction_tangent_min": -3.845696447565429e-06,
+        "funding_fraction_tangent_max": 3.987936322588787e-06
+      }
+    ],
+    "scope": "Original circulation direction through actual saved prefix and two continued V17steps. Independent complex tracer/active-funding derivatives, actual implicit residual and propagated physical/background energy identities pass at original bounds. Whole-window finite/reverse/numerical gates remain separate; this is not derivative evidence for the changed V18active phase."
+  },
+  "actual_finite_failure": {
+    "native_batch": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-horizon-finite-v1-cpu/result.json",
+      "sha256": "70e114f9d95a3abcb01947046d2f732060dbe2ab03123b8cbadf53fd406d040b"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-horizon-finite-v1-guard.json",
+      "sha256": "3ec9e3172c948eabae8bbfe7067a8884e7edd2d022f1309ba14e15cac1f7171e"
+    },
+    "status": "failed_stopped_after4of8planned_native_intervals",
+    "completed_physical_negative001_point": true,
+    "failing_control": 0.9997,
+    "failing_epsilon": 0.0003,
+    "failing_sign": -1,
+    "failing_interval": 3,
+    "failing_native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-horizon-finite-v1-cpu/case-1-interval-3-report.json",
+      "sha256": "216f800727c411f79f497a8e9a566f298f5d12cab3a430aa1dbf2ee241030f46"
+    },
+    "negative_physical_nodes": 2,
+    "minimum_specific_background_energy": -6.785465962349055e-26,
+    "exact_debit_proofs": [
+      {
+        "node": [
+          56,
+          2,
+          2
+        ],
+        "double_rounded_balance": 0.0,
+        "independent80digit_balance": "-6.78546596234905514542952442713641403315705247223377227783203125E-26",
+        "native_stored_balance": -6.785465962349055e-26,
+        "repaired80digit_balance": "2.2949415236944840081149141544636371747856173897162079811096191406E-24",
+        "repaired_stored_balance": 2.294941523694484e-24
+      },
+      {
+        "node": [
+          56,
+          3,
+          2
+        ],
+        "double_rounded_balance": 0.0,
+        "independent80digit_balance": "-6.78546596234905514542952442713641403315705247223377227783203125E-26",
+        "native_stored_balance": -6.785465962349055e-26,
+        "repaired80digit_balance": "2.2949415236944840081149141544636371747856173897162079811096191406E-24",
+        "repaired_stored_balance": 2.294941523694484e-24
+      }
+    ],
+    "cause": "The double-rounded affordability product can compare feasible while the accurately fused subtraction spends slightly more than available.80digit arithmetic reproduces both negative native stores exactly; trial and actual mixing stratification match. This is an actual native strict-positivity failure, not the prior independent-checker defect.",
+    "scope": "All full-state captures precede assertions. Original radius, physical inputs and strict nonnegative criterion retained; no positive whole-window FD/Taylor/useful prediction decision. Remaining cases not run after the failure."
+  },
+  "V18_repair": {
+    "reversible_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-roundoff-v18-change.json",
+      "sha256": "131b47e07e0bac7a85682cf0509c68391975c96d5f41c05222eba5282e48e24e"
+    },
+    "policy": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v18.py",
+      "sha256": "77dc54716cdffe21f42fc192472224a2094b8fb462f7e90d6fa622595f494333"
+    },
+    "probe": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v5.py",
+      "sha256": "492f6854770e978c25e2ac18c89eb91f989a55cc225297cd7181666691651ac5"
+    },
+    "review_patch": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/active-background-roundoff.patch",
+      "sha256": "0d2af909d6b462aeca8573e77650a4a35e456695635f0e8d2df7334e92590962"
+    },
+    "native_point": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-repair-primal-v1-cpu/result.json",
+      "sha256": "3a5523c41d9eafa63179b5e1d7f5da8de966e07e297f02c078e8e10d22ac2c23"
+    },
+    "independent_physical_audit": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-repair-saved-v1-cpu/result.json",
+      "sha256": "eefc68d948c0416b513285af00d6a7be193bbecc6a2b42e552b74388e61e41c0"
+    },
+    "independent_saved": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-background-repair-verification-v1-cpu/result.json",
+      "sha256": "b8ae34b02d2e255abf835a5f13574a7518d9c798d3e2cecaf5d1cc5ba7d2ffb0"
+    },
+    "change": "Existing8machine-epsilonrelative fraction reserve now covers every active background fraction, not only unresolved refinement. Funded fractions still return exactly1; old unresolved behavior retained. This is a one-line applicability fix, with no new physical scale,clipping,recharge,input/control or tolerance change.",
+    "complete_input_fields_exactly_preserved": 176,
+    "old_minimum_background": -6.785465962349055e-26,
+    "repaired_minimum_background": 2.294941523694484e-24,
+    "unchanged_endpoint_fields": 170,
+    "changed_fields": {
+      "kappaH": 5.421010862427522e-20,
+      "P_diss_v": 1.3234889800848443e-23,
+      "research_background_energy": 2.5445497358808957e-24,
+      "research_background_kappa": 1.1858461261560205e-20,
+      "research_background_work": 2.895132143935597e-24,
+      "research_background_factor": 5.551115123125783e-16
+    },
+    "turbulent_mixing_work_unchanged_at_this_point": true,
+    "independent_reference_work_error_J": 0.00011920928955078125,
+    "independent_global_energy_residual_J": 11.70474733769877,
+    "original_global_energy_bound_J": 6947.306410709889,
+    "scope": "Exact failing negative.0003third-interval input only. All original independent physical/maximal-feasible-fraction/root/moment/bank/work/pressure/continuity checks pass. One sampled repair is not all-input robustness, matched cumulative sensitivity or completed finite-window support."
+  },
+  "scientific_decision": "V17has a consistent cumulative directional product through the first active background constraint, but its whole signed finite batch fails strict stored-energy positivity. Extending its existing machine-roundoff reserve repairs the same input while preserving turbulent work and170of176endpointfields. Next establish matched V18baseline/third-step derivative before completing original signed tests. The V17failure and all older acceptance/failure scopes remain unchanged.",
+  "limits": [
+    "No completed whole-window FD/Taylor/useful finite-prediction decision for V17orV18. The original batch stopped; it is not relabeled passed.",
+    "V18matched baseline/cumulative derivative,complete reverse/replay and paired time/spatial remain unverified in the active three-interval window.",
+    "The reserve is machine precision within original500epsilonfeasibility/bank tolerance; no continuity/global-differentiability or all-input robustness certificate at funded-to-limited transitions follows.",
+    "Known normalizedRKerror-diagnostic strict comparison failures remain unsupported. No arbitrary initial-empty-energy or other control class,interval4,cap-release,inference or physical-adoption claim.",
+    "Original35cases,102protected hashes,plan/criteria and all prior source/heat/geometry/annual/stationarity/global limitations preserved."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T18:53:19.412054+00:00",
+    "activation_start_utc": "2026-11-15T18:13:35+00:00",
+    "active_window_minutes": 39.7402009,
+    "guarded_seconds": 58.020289905005484,
+    "maximum_sampled_process_tree_MiB": 1741.90625,
+    "decision_stages": 5,
+    "new_native_JVP_steps": 2,
+    "control_seed_JVP_requests": 1,
+    "new_native_ordinary_steps": 5,
+    "finite_steps_before_failure": 4,
+    "changed_source_repair_steps": 1,
+    "independent_RK45_audits": 4,
+    "no_unchanged_native_rerun": true,
+    "components": [
+      {
+        "stem": "native-symmetric-cumulative-jvp-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-cumulative-jvp-v1-guard.json",
+          "sha256": "3d33644fbbc1b2081b3f3ab92d207b1b5437b14b0f6023b130fa183e77372b22"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1741.90625,
+          "seconds": 25.797177841013763
+        }
+      },
+      {
+        "stem": "native-symmetric-horizon-finite-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-horizon-finite-v1-guard.json",
+          "sha256": "3ec9e3172c948eabae8bbfe7067a8884e7edd2d022f1309ba14e15cac1f7171e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1367.296875,
+          "seconds": 17.466273243990145
+        }
+      },
+      {
+        "stem": "native-active-background-repair-primal-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-repair-primal-v1-guard.json",
+          "sha256": "de5eb23484ffc4cf3f30cd312195d77e009638e5691085b5f7b5c95df278fc5e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1262.0390625,
+          "seconds": 13.720925519999582
+        }
+      },
+      {
+        "stem": "native-active-background-repair-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-repair-saved-v1-guard.json",
+          "sha256": "cdd0d101d49596605225cbd9c477bf4f081df064152594efd30e7cadb47ce605"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 113.0390625,
+          "seconds": 0.6219175500009442
+        }
+      },
+      {
+        "stem": "native-cumulative-background-repair-verification-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-background-repair-verification-v1-guard.json",
+          "sha256": "9b2b5083ed24bbd0f7304cc75997ae2a450b1c6d8456e51e14551e0caeb19ad1"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 63.05078125,
+          "seconds": 0.4139957500010496
+        }
+      }
+    ]
+  },
+  "engineering": {
+    "saved": "Focused one-line active-fraction roundoff fix as frozen V18variant,reversible mapping and review patch, with exact native counterexample and independent original-criteria repair evidence. No production source change.",
+    "new_public_commit_or_PR": false,
+    "missing": "Finite-background selector exists only inside experimental research policy. Supported integration/selector owner and production regression contract are missing; matched active-phase derivative and full signed-response validation also remain. No speculative public API or unrelated addition to the pressure PR.",
+    "existing_pressure_PR": "https://github.com/team-ocean/veros/pull/887",
+    "recorded_head": "bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+    "recorded_all16checks": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-transport-ci-v1.json",
+      "sha256": "410cc6bf77b615f9007e0a40df641ce7618e6d4ced83fc9ffeef6b424bfeccff"
+    },
+    "merge": "not requested or performed"
+  },
+  "next_action": "Validate the repaired active phase at the original baseline before completing the finite batch. Keep the accepted V17ample prefix and its exact cached176-field inputs/164tangents; the guarded fraction returns1on funded columns, and phase/source assignments must remain explicit. First one V18ordinary third interval at the exact saved baseline input from native-symmetric-first-limit-primal-v1 interval3, then one V18JVP third interval at the exact saved AD input/tangent from native-symmetric-cumulative-jvp-v1 interval3. Max1ordinary step,1JVP,1operator evaluation,1independentRK45audit,120s4000MiB; no first/second interval rerun,other controls or interval4. Capture full176primal/all164tangents before assertions. Require strict nonnegative stores, original physical/root/moment/work/pressure/continuity criteria and original exact transfer; compare the changed AD primal to the matched repaired ordinary baseline at original physical/moment tolerances and .01Jwork. Reuse the independent complex tracer/funding derivative checker and incoming-energy/background directional balances; preserve unsupported normalizedRKerror precision. Accumulate the new cumulative gradient using the accepted unchanged first two contributions. Stop first physical/primal/finite/root/selector/energy mismatch. If both pass, specify completion of original4signed whole-window finite points under matched active guard, reusing their nonlinear ample prefixes and the already repaired negative.0003third point; old active-phase outputs cannot substitute for V18outputs. Original FD1e-8+.002norm,Taylor>=1.8,usefulprediction<=10%,whole-window reverse/replay/time/spatial remain required. No clipping,recharge,changed radius,tolerance relaxation or longer run.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "original_plan_criteria_cases_failures": "unchanged"
+  }
+}

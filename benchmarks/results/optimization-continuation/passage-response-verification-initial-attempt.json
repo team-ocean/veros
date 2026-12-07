@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_response_verification.py",
+    "sha256": "ca0bbad53e5e04cab6504fbef5b3cbe22d6ac7b9db9adbd4f641ec76987e209f"
+  },
+  "error": "AssertionError: exact stored hfacT >= 0.1",
+  "label": "finite-155",
+  "stored_minimum_fraction": 0.09999999999999998,
+  "exact_native_depth_m": 155.0,
+  "exact_native_lower_bound_m": 155.0,
+  "new_ocean_steps": 0,
+  "decision": "Preserve the strict stored-fraction failure. Independently verify actual native depth bounds and retain both statements in a versioned reconstruction; no model or experiment criterion changes."
+}

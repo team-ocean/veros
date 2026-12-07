@@ -1,0 +1,134 @@
+{
+  "verified": true,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-withheld-opening-screen-v1-specification.json",
+    "sha256": "56f26dd1d45d826da8c4055cccb068f740d27e7a4af364a27ef39726aaf4ae5a"
+  },
+  "withheld_step": 2400,
+  "same_wet_velocity_faces": true,
+  "original": {
+    "checks": {
+      "west": {
+        "0": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "-0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "-0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        }
+      },
+      "east": {
+        "0": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "-0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "-0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        },
+        "0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": true
+        }
+      }
+    },
+    "stored_model_time_s": 342144000.0,
+    "passed": true
+  },
+  "withheld": {
+    "checks": {
+      "west": {
+        "0": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "-0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "-0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        }
+      },
+      "east": {
+        "0": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "-0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "0.001": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "-0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        },
+        "0.0003": {
+          "positive": true,
+          "stable": true,
+          "free_length_uncapped": false
+        }
+      }
+    },
+    "stored_model_time_s": 238464000.0,
+    "passed": false
+  },
+  "archived_state_preflight_passed": false,
+  "withheld_native_opening_verified": false,
+  "transfer_rollout_verified": false,
+  "scope": "The archived starting state only. The unchanged active-branch checks must also hold after the actual native prevertical tracer, forcing and energy opening.",
+  "seconds": 0.09755251799651887
+}

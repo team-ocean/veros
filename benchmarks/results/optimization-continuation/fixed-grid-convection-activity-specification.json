@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-10-27T13:00:28.756238+00:00",
+  "hypothesis": "The retained 100000-fold convective diffusivity switch at Nsqr<0 may change activity in the failed thirty-day +/-0.001 grid pair. Identical activity would exclude this mask-switching explanation; changed activity alone would not establish causality.",
+  "competing_explanations": [
+    "neutral-quadrature conditioning or branches",
+    "continuous limiter kinks",
+    "iterative solver arithmetic or conditioning",
+    "other native model responses"
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-verification.json",
+    "sha256": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+  },
+  "prior_ice_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-ice-gate-verification.json",
+    "sha256": "08b029648302e9a4397f75098e1eae42e8ad784172b4515d28d0b211e7277526"
+  },
+  "saved_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/response_floor_saved_diagnosis.json",
+    "sha256": "85374f820cd247c4cb4d681a1d3fdfeff10521e66301b9943d03e7e11c757a36"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_convection_activity_probe.py",
+    "sha256": "6c295db375ac1fb1346ff7655114b40a2f04913ece3fc2a88015139459ebe8c8"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_convection_activity_guard.py",
+    "sha256": "342b0de1da2f4e7d2f28ef45a0a1225978f620d92061b10bed72ace20fe54863"
+  },
+  "coordinates": [
+    0.05,
+    0.051000000000000004,
+    0.049
+  ],
+  "response": "Unchanged prescribed-mixing global 4-degree fixed-domain geometry, original frozen state and 30 daily steps. No physics alteration, ablation, new derivative scale or AD.",
+  "numerical_rule": "VerosSetup._step_dynamics calls set_forcing and set_eke_diffusivities before set_tke_diffusivities. Neither modifies input Nsqr. The disabled-TKE routine sets kappaH=where(Nsqr[...,tau]<0,1.0,kappaH_0); verify every actual output coefficient bitwise against this rule.",
+  "recording": "Save full pre-step Nsqr in the input tau slot, maskW and convective activity, actual output kappaH, timestamps and tau indices. Compare internal wet interfaces between baseline and both perturbed trajectories. Record the first changed interface and both Nsqr/coefficient values. Saved profile replay must be bitwise identical to the failed original.",
+  "maximum_CFL": 0.5,
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 8000,
+    "ordinary_calls": 3,
+    "maximum_ordinary_steps": 90,
+    "tangent_calls": 0,
+    "adjoint_calls": 0,
+    "ablation_calls": 0,
+    "fine_allocations": 0,
+    "previous_three_response_ice_probe_guard_seconds": 22.771468208986335
+  },
+  "stopping_rule": "Run serially after parent GPU worker completes. Stop on source/input/hash mismatch, replay/coefficient/native/CFL failure or resource cap. Preserve every failed condition. Any activity result leaves original FD and Taylor gates failed; a follow-up causal experiment requires its own specification."
+}

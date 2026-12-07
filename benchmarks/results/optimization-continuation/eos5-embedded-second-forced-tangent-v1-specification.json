@@ -1,0 +1,58 @@
+{
+  "question": "Do the fully propagated independent derivatives predict second-step and cumulative mixing work at the two original signed scales?",
+  "method": "Reproduce one accepted zero-control second prepared advance and all its roots. Differentiate with native transported tracers, original carried momentum and shear, eddy supply, surface fluxes, explicit turbulence transport and evolving exterior viscosity. Combine the previously verified first derivative and test the identical original signed and cumulative gates.",
+  "criteria": "Unchanged original centered check 1e-8 plus 0.2 percent, resolved remainder above 500 epsilon times baseline, useful remainder at most ten percent of the effect, Taylor order at least 1.8 at each sign in each column and horizon.",
+  "stop_rule": "Stop on a mismatch of the independently verified zero roots or any original work condition. Keep a negative sensitivity result and its predicted work if the numerical run succeeds.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1536,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "physical_roots": 10,
+    "products": 1
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_forced_tangent_v1.py",
+    "sha256": "58ff5441de164716186cf46f176cb0e777ae8df83afbc498ed7f52e7581692bf"
+  },
+  "accepted_second_pair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-pair-v2-cpu/result.json",
+    "sha256": "60f82f7a8c143f3ee0e05176a4bc17a718a1485603b8cdfb08c51a5f9059e69a"
+  },
+  "replayed_second_pair_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-pair-v1-specification.json",
+    "sha256": "774346c3f41aa7e9df4a902762c84e003684ed38a946ce108ad1e09371830cef"
+  },
+  "second_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-pressure-tracers-decision-v1.json",
+    "sha256": "3ed304e0b1caf9182eb11e328bac10a4645d5d40af8c8efc145420374e095408"
+  },
+  "second_energy_direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-energy-direction-v1-cpu/result.json",
+    "sha256": "299d5c618e38afc913fba46a8a930355ee5b3ab269ce04c30e6ed95d48909bf1"
+  },
+  "first_step_direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-decision-v1.json",
+    "sha256": "a791ec0c1b275175ccaea1599f7184921b701f1a633d20e3a9182b7334ad7349"
+  },
+  "first_prognostic_seed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-prognostic-direction-v1.json",
+    "sha256": "0f9f1a8fbec361ae01a0daa7b143d6ed90a6a226cc1f1eb6501b254a2b982ec3"
+  },
+  "signed_observations": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-signed-observations-v1.json",
+    "sha256": "a8590b8e2c5981b525950db25daf810c16723535a3abff18bb99158aab516171"
+  },
+  "interval_arithmetic": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_taylor_precision_v1.py",
+    "sha256": "f1cfb9ecabda5ef59d3e76a768d0080acb86b0ca3fc0179bc8e3ae71b670a31a"
+  },
+  "original_work_conditions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_forced_tangent_v1.py",
+    "sha256": "a470670d30fb34fb80586c28d9ac8666d12e07f0e66035f6cb8519f96b766074"
+  },
+  "candidate": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-second-tangent-v1/prepared_pair.py",
+    "sha256": "a9d3fcb3013f194469a7b16049c4a68ece09ae069e6cc8872e303d2f03e013be"
+  }
+}

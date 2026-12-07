@@ -1,0 +1,166 @@
+{
+  "status": "measured_native_closed_water",
+  "geometry_calls": 10,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "events": [
+    {
+      "seed": "zero",
+      "mode": "domain",
+      "depth_m": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/zero-domain-0.npz",
+        "sha256": "a6af7489b5de1855fd8dbe9068c2ba47594ac625dbea9d0833e37dc5e2e8a525"
+      }
+    },
+    {
+      "seed": "zero",
+      "mode": "domain",
+      "depth_m": 75,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/zero-domain-75.npz",
+        "sha256": "f6553bdf3198e0026267876a93b37ebe5e3c75b69a8786fe4483dc89b6cba446"
+      }
+    },
+    {
+      "seed": "zero",
+      "mode": "components",
+      "depth_m": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/zero-components-0.npz",
+        "sha256": "a399de66b668752cbf1481ae4ad50929232187bc4343e7a9a6a06d293a7dc748"
+      }
+    },
+    {
+      "seed": "zero",
+      "mode": "components",
+      "depth_m": 75,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/zero-components-75.npz",
+        "sha256": "a4bfc8e7ad825f83bfd7818c831c6972421e70b034247f1f649a01c7c41e2ed2"
+      }
+    },
+    {
+      "seed": "zero",
+      "mode": "closed",
+      "depth_m": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/zero-closed-0.npz",
+        "sha256": "a399de66b668752cbf1481ae4ad50929232187bc4343e7a9a6a06d293a7dc748"
+      }
+    },
+    {
+      "seed": "zero",
+      "mode": "closed",
+      "depth_m": 75,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/zero-closed-75.npz",
+        "sha256": "f54b57447e15b9c1d4b9eb71e60e1563eff660887b91f1979e73cd408caefb44"
+      }
+    },
+    {
+      "seed": "history",
+      "mode": "components",
+      "depth_m": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/history-components-0.npz",
+        "sha256": "e8f4275a885b86b4070cfc690912383ef7248421319ef0b6f59663a69f53ac66"
+      }
+    },
+    {
+      "seed": "history",
+      "mode": "components",
+      "depth_m": 75,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/history-components-75.npz",
+        "sha256": "f1f483ca7d6482e8e1339c930f3654f5fa1c4bfa86c6e0c0534c15f9812bb480"
+      }
+    },
+    {
+      "seed": "history",
+      "mode": "closed",
+      "depth_m": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/history-closed-0.npz",
+        "sha256": "14c23012724e40ffc9aed9c146a893aa23b6fcec4a596d5f4320480366c5294b"
+      }
+    },
+    {
+      "seed": "history",
+      "mode": "closed",
+      "depth_m": 75,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/history-closed-75.npz",
+        "sha256": "56939675f48764dc90a7cf3c7e4f39746ce1d58ee07519eb89ee84599af33777"
+      }
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_closed_water_event_v1.py",
+    "sha256": "7dffaa8aed5b108b1c3db7420d25c2ec6ec7af239ce4e3856a3debf342432b67"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-specification.json",
+    "sha256": "095b0047d4d2e72b0b779cca591efab391df9698ad0758f45ce13fa0dff5432c"
+  },
+  "gravity": 9.81,
+  "fields": [
+    [
+      "temp",
+      "T"
+    ],
+    [
+      "salt",
+      "T"
+    ],
+    [
+      "u",
+      "U"
+    ],
+    [
+      "v",
+      "V"
+    ],
+    [
+      "du",
+      "U"
+    ],
+    [
+      "dv",
+      "V"
+    ],
+    [
+      "dtemp",
+      "T"
+    ],
+    [
+      "dsalt",
+      "T"
+    ],
+    [
+      "dHd",
+      "T"
+    ]
+  ],
+  "runtime": {
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "devices": [
+      "cpu:0"
+    ],
+    "dtype": "float64"
+  },
+  "initials": {
+    "zero": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/zero-initial.npz",
+      "sha256": "9c8aef617839ae70e55857ad1e46d83777c85c711ecd895525ed337751a65b80"
+    },
+    "history": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/history-initial.npz",
+      "sha256": "84d9e61f901e920b62e6eba05cba679ee85848582e8fe31661e7b1fa9e09f85f"
+    }
+  },
+  "seconds": 9.809041572996648,
+  "scope": "Native linear free-surface water storage plus unchanged reference-volume tracer/momentum convention. No variable-volume tracer, energy, excavation, or original passage adoption."
+}

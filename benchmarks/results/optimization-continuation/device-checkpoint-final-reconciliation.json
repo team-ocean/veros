@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json",
+      "sha256": "ff4bcbc9e00e65734435697ebc9577a8a2acc23784a75984eff7976d315d92d8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-public-device-checkpoint-verification.json",
+      "sha256": "8d6ea2bca03c3d0ded9640b893bbf98edf5e56a54beec59651685dc1e104534a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-triage/assessment-device-checkpoints-oct27.json",
+      "sha256": "c4843dff136ac7cfbc2f120d5eb349fc0db8d2e81eba34ffeb4492c95b6b943d"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+      "sha256": "dc0e3dd82fb1a658e74bf060f2fb05c5812aa505fe36b5f2990b3c8ace67fa37"
+    }
+  ],
+  "all_linked_report_hashes_verified": 100,
+  "case_count": 35,
+  "original_inventory_counts_unchanged": true,
+  "geometry_case_remains_unverified": true,
+  "current_placement_API_sources_verified": true,
+  "post_index_tests": {
+    "command": "env/veros-verification/bin/python -m pytest -q --backend numpy test/ad_triage_test.py",
+    "exit_code": 0,
+    "passed": 42,
+    "seconds": 0.96
+  },
+  "recorded_guarded_worker_hours": 79.4070284275501,
+  "new_ocean_steps": 0
+}

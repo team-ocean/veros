@@ -1,0 +1,53 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_coupled_products_v1.py",
+    "sha256": "58e7c7290039be1e95faae1dfe40ff57b08534721e2e30993e7e33e9758d3d0c"
+  },
+  "map": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_coupled_map_v1.py",
+    "sha256": "523c1adcf0d24bb0b6c6f7fb1727063c4ab0b8062d7f02392b67519bcd4f0765"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+    "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+  },
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-primal-v1-cpu/result.json",
+    "sha256": "a45f347b3b9a33ce2cb34a68f2ddc5a77316a990479faa43f8f3cbc4951e4655"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+    "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+  },
+  "question": "Does implicit native mean-root differentiation predict the five actual nonlinear circulation responses under the original sensitivity gates?",
+  "hypothesis": "Correct native capped conditional derivatives extend through the weak coupled root to reference-consistent physical sensitivities and resolved original-scale Taylor curvature.",
+  "alternative": "Implicit coupling/control-chain derivatives fail despite correct native primal states.",
+  "reference_contraction_bound": 0.005,
+  "linear_relative_tolerance": 1e-12,
+  "reverse_compiler_options": {},
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "budget": {
+    "AD_calls": 38,
+    "native_conditional_calls": 38,
+    "maximum_linear_iterations": 16,
+    "new_local_roots": 0,
+    "reused_native_roots": 5,
+    "native_ocean_steps": 0,
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000
+  },
+  "physics": "Exactly the verified native coupled capped map and saved64cellroot/environment. Only implicit circulation/mean-root differentiation is new. Native physical and adaptive numeric dependencies retained.",
+  "independent_checks": "Saved full independent256-column referenceJacobian/referencegradient; native tangent and adjoint actual equation residuals; all10moment/coefficient/CN/source/stratification groups; actual signed native roots and unchanged energy checks.",
+  "stop_rule": "Stop first finite,residual,reference,grouped difference,Taylor or useful prediction miss. No physical/AD graph/criterion change,fullstate native coupling or new ordinary root. Original conditional near-linear native Taylor failure remains a distinct retained limitation."
+}

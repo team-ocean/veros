@@ -1,0 +1,850 @@
+{
+  "status": "verified",
+  "checks": 2616,
+  "physical_pairs": 20,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "pairs": [
+    {
+      "step": 3,
+      "metric": {
+        "label": "limited-tail-step-3",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          1.1675964981527003e-36,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 302023526437806.9,
+        "remaining_TKE_J": 290174517006636.1,
+        "physical_work_J": 8219266395677.049,
+        "background_work_J": 7.684193285909472e-21,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 8226815543863.449,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 27882806888164.68,
+        "KE_change_J": -27882806888165.906,
+        "heat_J": 31512549923658.414,
+        "recovery_bound_J": 6782.566482295445,
+        "net_transport_J": -7.450580596923828e-09,
+        "energy_residual_J": 25.181384589523077,
+        "PE_work_residual_J": 26.40049123764038,
+        "maximum_physical_bank_relative_error": 5.998171043289334e-17,
+        "maximum_background_bank_relative_error": 1.0339028324336837e-17,
+        "maximum_root_residual": 1.9084616688548678e-16,
+        "maximum_factor_error": 1.699995082160963e-29,
+        "maximum_internal_cap_fraction": 0.39626972229484964,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 192339837345.17548,
+        "selected_factor": 1.699995082160963e-29
+      }
+    },
+    {
+      "step": 4,
+      "metric": {
+        "label": "limited-tail-step-4",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          2.180756753205107e-51,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 290174517006636.1,
+        "remaining_TKE_J": 278923502929453.53,
+        "physical_work_J": 7925984822400.389,
+        "background_work_J": 1.4374218620489832e-35,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 7933533970501.177,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 26886467068951.348,
+        "KE_change_J": -26886467068948.78,
+        "heat_J": 30211496323733.566,
+        "recovery_bound_J": 6771.839471685416,
+        "net_transport_J": -2.2351741790771484e-08,
+        "energy_residual_J": -56.636475060135126,
+        "PE_work_residual_J": -59.21116256713867,
+        "maximum_physical_bank_relative_error": 7.891640808726721e-17,
+        "maximum_background_bank_relative_error": 3.6475909067576955e-17,
+        "maximum_root_residual": 1.2264623030934677e-16,
+        "maximum_factor_error": 3.1825849730567085e-44,
+        "maximum_internal_cap_fraction": 0.3984022957432945,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 179556431258.56354,
+        "selected_factor": 3.1825849730567085e-44
+      }
+    },
+    {
+      "step": 5,
+      "metric": {
+        "label": "limited-tail-step-5",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          4.148515254159463e-66,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 278923502929453.53,
+        "remaining_TKE_J": 268233444595959.38,
+        "physical_work_J": 7643967339541.962,
+        "background_work_J": 2.7384721148537105e-50,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 7651516487702.366,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 25931868140750.855,
+        "KE_change_J": -25931868140752.91,
+        "heat_J": 28977959134703.027,
+        "recovery_bound_J": 6761.5349797946865,
+        "net_transport_J": -1.4901161193847656e-08,
+        "energy_residual_J": -1.644949410110712,
+        "PE_work_residual_J": 0.4044532775878906,
+        "maximum_physical_bank_relative_error": 5.901985115141785e-17,
+        "maximum_background_bank_relative_error": 4.5413984578128785e-17,
+        "maximum_root_residual": 3.102063124782016e-16,
+        "maximum_factor_error": 6.067966283556534e-59,
+        "maximum_internal_cap_fraction": 0.40046645434211176,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 167728520707.22162,
+        "selected_factor": 6.067966283556534e-59
+      }
+    },
+    {
+      "step": 6,
+      "metric": {
+        "label": "limited-tail-step-6",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          7.511316034551748e-81,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 268233444595959.38,
+        "remaining_TKE_J": 258070180070845.38,
+        "physical_work_J": 7372826168992.898,
+        "background_work_J": 4.965220241332745e-65,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 7380375317151.919,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 25017192987781.805,
+        "KE_change_J": -25017192987781.12,
+        "heat_J": 27807631343902.938,
+        "recovery_bound_J": 6751.632854019089,
+        "net_transport_J": 2.9802322387695312e-08,
+        "energy_residual_J": -0.293560478836298,
+        "PE_work_residual_J": -0.9786348342895508,
+        "maximum_physical_bank_relative_error": 2.0096434198564705e-17,
+        "maximum_background_bank_relative_error": 1.8077644644389884e-17,
+        "maximum_root_residual": 1.9203816789159777e-16,
+        "maximum_factor_error": 1.1010457784538708e-73,
+        "maximum_internal_cap_fraction": 0.4024607837004039,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 156789889046.40976,
+        "selected_factor": 1.1010457784538708e-73
+      }
+    },
+    {
+      "step": 7,
+      "metric": {
+        "label": "limited-tail-step-7",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          1.2530799368105837e-95,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 258070180070845.38,
+        "remaining_TKE_J": 248402147114972.3,
+        "physical_work_J": 7112180145627.086,
+        "background_work_J": 8.294256732979757e-80,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 7119729293761.998,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 24140695276451.137,
+        "KE_change_J": -24140695276451.668,
+        "heat_J": 26696548086697.14,
+        "recovery_bound_J": 6742.11407743569,
+        "net_transport_J": 0.0,
+        "energy_residual_J": -25.57793090119958,
+        "PE_work_residual_J": -25.08761215209961,
+        "maximum_physical_bank_relative_error": 1.6749933810119578e-16,
+        "maximum_background_bank_relative_error": 1.1536468090092111e-17,
+        "maximum_root_residual": 3.063332293239925e-16,
+        "maximum_factor_error": 1.8406429267967577e-88,
+        "maximum_internal_cap_fraction": 0.40438392586821875,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 146677987365.05215,
+        "selected_factor": 1.8406429267967577e-88
+      }
+    },
+    {
+      "step": 8,
+      "metric": {
+        "label": "limited-tail-step-8",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          2.4929492044237174e-110,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 248402147114972.3,
+        "remaining_TKE_J": 239200136421816.12,
+        "physical_work_J": 6861655431165.656,
+        "background_work_J": 1.6521855107232758e-94,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 6869204579322.209,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 23300698229961.02,
+        "KE_change_J": -23300698229961.53,
+        "heat_J": 25641053491951.535,
+        "recovery_bound_J": 6732.960689678577,
+        "net_transport_J": 0.0,
+        "energy_residual_J": -3.966259453445673,
+        "PE_work_residual_J": -3.4472479820251465,
+        "maximum_physical_bank_relative_error": 7.002658005847738e-17,
+        "maximum_background_bank_relative_error": 1.7997360472161778e-17,
+        "maximum_root_residual": 1.6585372167146552e-16,
+        "maximum_factor_error": 3.669184209138781e-103,
+        "maximum_internal_cap_fraction": 0.40623458250154426,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 137333842006.05489,
+        "selected_factor": 3.669184209138781e-103
+      }
+    },
+    {
+      "step": 9,
+      "metric": {
+        "label": "limited-tail-step-9",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          5.013507389457655e-125,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 239200136421816.12,
+        "remaining_TKE_J": 230437072285971.47,
+        "physical_work_J": 6620886106379.434,
+        "background_work_J": 3.3266358598346345e-109,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 6628435254562.618,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 22495593203093.797,
+        "KE_change_J": -22495593203089.72,
+        "heat_J": 24637771232559.08,
+        "recovery_bound_J": 6724.155714850775,
+        "net_transport_J": 7.450580596923828e-09,
+        "energy_residual_J": 27.308616187423468,
+        "PE_work_residual_J": 23.185041904449463,
+        "maximum_physical_bank_relative_error": 2.5482358609443625e-16,
+        "maximum_background_bank_relative_error": 5.295538920403601e-17,
+        "maximum_root_residual": 1.3967829157237848e-16,
+        "maximum_factor_error": 7.3931283648877915e-118,
+        "maximum_internal_cap_fraction": 0.4080115178516125,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 128701947312.1996,
+        "selected_factor": 7.3931283648877915e-118
+      }
+    },
+    {
+      "step": 10,
+      "metric": {
+        "label": "limited-tail-step-10",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          9.693029247002318e-140,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 230437072285971.47,
+        "remaining_TKE_J": 222087817397460.9,
+        "physical_work_J": 6389514655197.534,
+        "background_work_J": 6.438933635883692e-124,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 6397063803352.795,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 21723838097810.184,
+        "KE_change_J": -21723838097812.234,
+        "heat_J": 23683578331123.223,
+        "recovery_bound_J": 6715.683095706606,
+        "net_transport_J": 1.4901161193847656e-08,
+        "energy_residual_J": -6.784510109573603,
+        "PE_work_residual_J": -4.739173889160156,
+        "maximum_physical_bank_relative_error": 5.620775483434329e-17,
+        "maximum_background_bank_relative_error": 5.090870383644965e-17,
+        "maximum_root_residual": 2.3119307131367464e-16,
+        "maximum_factor_error": 1.4320001302665502e-132,
+        "maximum_internal_cap_fraction": 0.40971356156954447,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 120730147110.27097,
+        "selected_factor": 1.4320001302665502e-132
+      }
+    },
+    {
+      "step": 11,
+      "metric": {
+        "label": "limited-tail-step-11",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          1.706532454414266e-154,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 222087817397460.9,
+        "remaining_TKE_J": 214128998870556.22,
+        "physical_work_J": 6167192352874.309,
+        "background_work_J": 1.1348368207232975e-138,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 6174741501090.987,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 20983955654261.0,
+        "KE_change_J": -20983955654265.25,
+        "heat_J": 22775581828291.39,
+        "recovery_bound_J": 6707.52763343214,
+        "net_transport_J": -2.2351741790771484e-08,
+        "energy_residual_J": 52.451932456344366,
+        "PE_work_residual_J": 56.678850173950195,
+        "maximum_physical_bank_relative_error": 9.846277120389973e-17,
+        "maximum_background_bank_relative_error": 6.595947290986846e-17,
+        "maximum_root_residual": 2.190821218592389e-16,
+        "maximum_factor_error": 2.525589156337233e-147,
+        "maximum_internal_cap_fraction": 0.4113396113180811,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 113369507938.92297,
+        "selected_factor": 2.525589156337233e-147
+      }
+    },
+    {
+      "step": 12,
+      "metric": {
+        "label": "limited-tail-step-12",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          3.0935137590968634e-169,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 214128998870556.22,
+        "remaining_TKE_J": 206538852977081.84,
+        "physical_work_J": 5953579569106.188,
+        "background_work_J": 2.059254284127068e-153,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 5961128717294.528,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 20274531646648.02,
+        "KE_change_J": -20274531646651.055,
+        "heat_J": 21911097971016.215,
+        "recovery_bound_J": 6699.674932432868,
+        "net_transport_J": 0.0,
+        "energy_residual_J": 25.325162436813116,
+        "PE_work_residual_J": 28.339956760406494,
+        "maximum_physical_bank_relative_error": 1.2880942181606538e-16,
+        "maximum_background_bank_relative_error": 2.4609711545434252e-17,
+        "maximum_root_residual": 1.7831575909409795e-16,
+        "maximum_factor_error": 4.585996115542187e-162,
+        "maximum_internal_cap_fraction": 0.41288863518292857,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 106574186577.08038,
+        "selected_factor": 4.585996115542187e-162
+      }
+    },
+    {
+      "step": 13,
+      "metric": {
+        "label": "limited-tail-step-13",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          5.61239653642773e-184,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 206538852977081.84,
+        "remaining_TKE_J": 199297086368911.84,
+        "physical_work_J": 5748345995865.238,
+        "background_work_J": 3.7395636185374247e-168,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 5755895144023.565,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 19594213008946.09,
+        "KE_change_J": -19594213008942.324,
+        "heat_J": 21087633621250.848,
+        "recovery_bound_J": 6692.111349608451,
+        "net_transport_J": -1.4901161193847656e-08,
+        "energy_residual_J": 2.0844073556363583,
+        "PE_work_residual_J": -1.67333984375,
+        "maximum_physical_bank_relative_error": 9.955258583556773e-17,
+        "maximum_background_bank_relative_error": 4.319049440597456e-17,
+        "maximum_root_residual": 2.0458910215097779e-16,
+        "maximum_factor_error": 8.333615732193468e-177,
+        "maximum_internal_cap_fraction": 0.41435967387709305,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 100301294033.9706,
+        "selected_factor": 8.333615732193468e-177
+      }
+    },
+    {
+      "step": 14,
+      "metric": {
+        "label": "limited-tail-step-14",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          9.100033042840157e-199,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 199297086368911.84,
+        "remaining_TKE_J": 192384751848759.8,
+        "physical_work_J": 5551170808711.122,
+        "background_work_J": 6.068854669831893e-183,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 5558719956840.215,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 18941705911709.74,
+        "KE_change_J": -18941705911712.426,
+        "heat_J": 20302869623150.66,
+        "recovery_bound_J": 6684.823947656309,
+        "net_transport_J": 1.4901161193847656e-08,
+        "energy_residual_J": -33.5882324911654,
+        "PE_work_residual_J": -30.907154083251953,
+        "maximum_physical_bank_relative_error": 5.809106313800371e-17,
+        "maximum_background_bank_relative_error": 6.873520744651036e-18,
+        "maximum_root_residual": 2.3818206469107554e-16,
+        "maximum_factor_error": 1.353326909890165e-191,
+        "maximum_internal_cap_fraction": 0.4157518427324411,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 94510757814.14651,
+        "selected_factor": 1.353326909890165e-191
+      }
+    },
+    {
+      "step": 15,
+      "metric": {
+        "label": "limited-tail-step-15",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          1.503358008167216e-213,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 192384751848759.8,
+        "remaining_TKE_J": 185784136987734.3,
+        "physical_work_J": 5361742769443.616,
+        "background_work_J": 1.0034479096059392e-197,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 5369291917604.196,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 18315773807941.97,
+        "KE_change_J": -18315773807944.367,
+        "heat_J": 19554645899523.836,
+        "recovery_bound_J": 6677.800451999916,
+        "net_transport_J": -1.1175870895385742e-08,
+        "energy_residual_J": -1.8519119955599308,
+        "PE_work_residual_J": 0.5798454284667969,
+        "maximum_physical_bank_relative_error": 2.5198731003464334e-16,
+        "maximum_background_bank_relative_error": 6.694543081434856e-17,
+        "maximum_root_residual": 2.866434889356612e-16,
+        "maximum_factor_error": 2.2390768763116723e-206,
+        "maximum_internal_cap_fraction": 0.4170643334736918,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 89165183966.39542,
+        "selected_factor": 2.2390768763116723e-206
+      }
+    },
+    {
+      "step": 16,
+      "metric": {
+        "label": "limited-tail-step-16",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          2.964216663768601e-228,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 185784136987734.3,
+        "remaining_TKE_J": 179478664097093.28,
+        "physical_work_J": 5179760277151.909,
+        "background_work_J": 1.9801102088821915e-212,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 5187309425308.577,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 17715235463220.582,
+        "KE_change_J": -17715235463216.934,
+        "heat_J": 18840948076709.72,
+        "recovery_bound_J": 6671.02921098474,
+        "net_transport_J": -3.725290298461914e-09,
+        "energy_residual_J": 0.34852173551917076,
+        "PE_work_residual_J": -3.331362247467041,
+        "maximum_physical_bank_relative_error": 1.3956019021265586e-16,
+        "maximum_background_bank_relative_error": 2.460728998517296e-17,
+        "maximum_root_residual": 2.512707887541028e-16,
+        "maximum_factor_error": 4.421164153843739e-221,
+        "maximum_internal_cap_fraction": 0.4182964157709996,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 84229720159.85725,
+        "selected_factor": 4.421164153843739e-221
+      }
+    },
+    {
+      "step": 17,
+      "metric": {
+        "label": "limited-tail-step-17",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          5.69114071069097e-243,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 179478664097093.28,
+        "remaining_TKE_J": 173452800244159.84,
+        "physical_work_J": 5004931373994.253,
+        "background_work_J": 3.8045646058953385e-227,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 5012480522158.478,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 17138962982894.219,
+        "KE_change_J": -17138962982899.701,
+        "heat_J": 18159895461833.44,
+        "recovery_bound_J": 6664.499159026073,
+        "net_transport_J": 0.0,
+        "energy_residual_J": -1.2403340078890324,
+        "PE_work_residual_J": 4.224756717681885,
+        "maximum_physical_bank_relative_error": 7.657732311512177e-17,
+        "maximum_background_bank_relative_error": 3.4284329831609174e-17,
+        "maximum_root_residual": 1.708333069322679e-16,
+        "maximum_factor_error": 8.500028958570682e-236,
+        "maximum_internal_cap_fraction": 0.41944743856826755,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 79671920799.98415,
+        "selected_factor": 8.500028958570682e-236
+      }
+    },
+    {
+      "step": 18,
+      "metric": {
+        "label": "limited-tail-step-18",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          1.0341198097901678e-257,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 173452800244159.84,
+        "remaining_TKE_J": 167691976161906.4,
+        "physical_work_J": 4836973711392.64,
+        "background_work_J": 6.9180354130929286e-242,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 4844522859552.373,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 16585879847117.445,
+        "KE_change_J": -16585879847115.092,
+        "heat_J": 17509730217978.236,
+        "recovery_bound_J": 6658.199782429149,
+        "net_transport_J": -7.450580596923828e-09,
+        "energy_residual_J": 2.105466391891241,
+        "PE_work_residual_J": -0.26636314392089844,
+        "maximum_physical_bank_relative_error": 1.3988669828432034e-16,
+        "maximum_background_bank_relative_error": 1.0264326076723146e-16,
+        "maximum_root_residual": 2.9768747002155466e-16,
+        "maximum_factor_error": 1.5465415295709707e-250,
+        "maximum_internal_cap_fraction": 0.42051683118535954,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 75461614997.42955,
+        "selected_factor": 1.5465415295709707e-250
+      }
+    },
+    {
+      "step": 19,
+      "metric": {
+        "label": "limited-tail-step-19",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          1.9517761591850537e-272,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 167691976161906.4,
+        "remaining_TKE_J": 162182513041249.28,
+        "physical_work_J": 4675614481744.821,
+        "background_work_J": 1.3065592034944059e-256,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 4683163629954.187,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 16054958962743.543,
+        "KE_change_J": -16054958962748.29,
+        "heat_J": 16888807601655.898,
+        "recovery_bound_J": 6652.121087633561,
+        "net_transport_J": 9.313225746154785e-09,
+        "energy_residual_J": 44.64734223112464,
+        "PE_work_residual_J": 49.36518716812134,
+        "maximum_physical_bank_relative_error": 1.9571535758583748e-16,
+        "maximum_background_bank_relative_error": 4.15666186060177e-17,
+        "maximum_root_residual": 5.639593757558994e-17,
+        "maximum_factor_error": 2.922581256249704e-265,
+        "maximum_internal_cap_fraction": 0.42150410419336964,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 71570778031.15652,
+        "selected_factor": 2.922581256249704e-265
+      }
+    },
+    {
+      "step": 20,
+      "metric": {
+        "label": "limited-tail-step-20",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          1.6977390344370409e-286,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 162182513041249.28,
+        "remaining_TKE_J": 156911556317208.25,
+        "physical_work_J": 4520590320232.144,
+        "background_work_J": 1.1372052324610575e-270,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 4528139468409.212,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 15545220739593.47,
+        "KE_change_J": -15545220739595.693,
+        "heat_J": 16295587143402.34,
+        "recovery_bound_J": 6646.253571661767,
+        "net_transport_J": -5.587935447692871e-09,
+        "energy_residual_J": 14.851643111556768,
+        "PE_work_residual_J": 17.06826877593994,
+        "maximum_physical_bank_relative_error": 8.722592541284234e-17,
+        "maximum_background_bank_relative_error": 3.482657901362685e-17,
+        "maximum_root_residual": 1.3182367382059713e-16,
+        "maximum_factor_error": 2.54525032994653e-279,
+        "maximum_internal_cap_fraction": 0.4224088500631403,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 67973406799.86613,
+        "selected_factor": 2.54525032994653e-279
+      }
+    },
+    {
+      "step": 21,
+      "metric": {
+        "label": "limited-tail-step-21",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          3.037663711397684e-301,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 156911556317208.25,
+        "remaining_TKE_J": 151867015667013.84,
+        "physical_work_J": 4371647180831.05,
+        "background_work_J": 2.0359113979899667e-285,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 4379196329039.1206,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 15055731197333.66,
+        "KE_change_J": -15055731197338.16,
+        "heat_J": 15728624666697.045,
+        "recovery_bound_J": 6640.588194575752,
+        "net_transport_J": 0.0,
+        "energy_residual_J": 43.58342507109046,
+        "PE_work_residual_J": 48.070974826812744,
+        "maximum_physical_bank_relative_error": 1.0597301795461573e-16,
+        "maximum_background_bank_relative_error": 1.930582240060751e-15,
+        "maximum_root_residual": 2.754217601835799e-16,
+        "maximum_factor_error": 4.5593218855340284e-294,
+        "maximum_internal_cap_fraction": 0.42323074358820895,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 64645399630.42992,
+        "selected_factor": 4.5593218855340284e-294
+      }
+    },
+    {
+      "step": 22,
+      "metric": {
+        "label": "limited-tail-step-22",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          0.0,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 151867015667013.84,
+        "remaining_TKE_J": 147037510531923.78,
+        "physical_work_J": 4228540190212.51,
+        "background_work_J": 0.0,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 4236089338413.722,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 14585600108092.668,
+        "KE_change_J": -14585600108097.498,
+        "heat_J": 15186565052970.213,
+        "recovery_bound_J": 6635.116353767321,
+        "net_transport_J": -5.587935447692871e-09,
+        "energy_residual_J": 36.38775112852454,
+        "PE_work_residual_J": 41.21216559410095,
+        "maximum_physical_bank_relative_error": 6.585701965164847e-17,
+        "maximum_background_bank_relative_error": 0.0,
+        "maximum_root_residual": 2.432260667589441e-16,
+        "maximum_factor_error": 0.0,
+        "maximum_internal_cap_fraction": 0.4239695420843451,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 61564440705.7624,
+        "selected_factor": 0.0
+      }
+    }
+  ],
+  "all_saved_physics_admitted": true,
+  "first_physical_failure": null,
+  "admitted_native_steps_from_original_start": 22,
+  "exact_zero_reached_in_raw": true,
+  "stop_reason": "one native step beyond first exact zero",
+  "decision": "Accept only independently passing prefix. First failed unchanged physical criterion blocks longer sensitivities; retain exact two-step admission separately.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_tail_saved_v1.py",
+    "sha256": "17834e84842d2a6faf9e8682f10f94d0554c797d42b945ab97df171963eac27d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-saved-v1-specification.json",
+    "sha256": "60a220415142db20c6ecb46c1fd6b59330781fd55bb2e1f37d56f36c79156b51"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/result.json",
+    "sha256": "7dab266767219e2fdcaa2e94d25ae5f363938f0e7fbc3affd50d49a0513089e3"
+  },
+  "seconds": 0.527277879009489,
+  "scope": "Independent native depletion-tail physical audit through first failed criterion. Interface1 is the initially empty physical TKE interface at the start of the original window."
+}

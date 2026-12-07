@@ -1,0 +1,49 @@
+{
+  "verified_utc": "2026-10-26T19:44:53.219613+00:00",
+  "status": "passed",
+  "paper_evidence_index": {
+    "path": "doc/paper/veros-experiment-evidence.json",
+    "sha256": "6c7e4c011be87382b78d34610ab8062c1a23ba4e9d4dee1f5265ab7d00468833"
+  },
+  "verified_paper_report_references": 106,
+  "matrix_cells": 35,
+  "matrix_classifications": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "new_reconstructions": [
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-backend-execution-verification.json",
+      "sha256": "9bbb92f6c76ca9468f6b674a22b6ccb8d6bcdda816142e78da4aef05f9adbc74"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/tke-admissibility-reconstruction.json",
+      "sha256": "b56e2505103f9d1d4cd86f82e3cb9bdff7ae07699ab5e2aa6069fdb683bb6244"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/global-sampling-reconstruction.json",
+      "sha256": "b89bfd57e398c285ca5dd78f4ce393a0404dc783860781b3515dd388094811c8"
+    }
+  ],
+  "triage_source": {
+    "path": "benchmarks/ad_demos/triage.py",
+    "sha256": "1afc051937a4073f34543f5bfdae8fce69661bafd912c2be4257e1d50953d22c"
+  },
+  "focused_tests": {
+    "path": "benchmarks/results/optimization-continuation/backend-execution-triage-final-tests.log",
+    "sha256": "3baa95702d32553df8bdb581c66509187ce381e5b58389d0d12b6816d10f4a31"
+  },
+  "focused_test_count": 42,
+  "next_experiment": {
+    "path": "benchmarks/results/optimization-continuation/geometry-backend-composition-experiment.json",
+    "sha256": "5eaadf313971b5da7415690225856a000e710494e923df560da9d95ba68b19f4"
+  },
+  "next_experiment_launched": false,
+  "production_remedy_adopted": false,
+  "native_checkpoint_window_verification_complete": false,
+  "noisy_prediction_pilot_complete": false,
+  "new_ocean_steps": 0,
+  "scope": "Saved-data verification, bounded adoption/feasibility decisions, and maintained paper evidence only. The native workaround and remaining selected experiments require execution and independent validation; the active goal is incomplete."
+}

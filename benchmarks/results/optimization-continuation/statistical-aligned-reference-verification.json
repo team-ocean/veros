@@ -1,0 +1,183 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistical_aligned_reference_verification.py",
+    "sha256": "7bfbabe7a5a0f25ffc4197ee27f225097edaf6b6ee7864ae97a2b34aaf112fc3"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/statistical_evidence.py",
+    "sha256": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/result.json",
+    "sha256": "8775ff72cdfae1dc1c066b41102dc53496c0b62ae3090bff73ac9e25145d8d49"
+  },
+  "verification": {
+    "valid": true,
+    "evidence": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/result.json",
+        "sha256": "8775ff72cdfae1dc1c066b41102dc53496c0b62ae3090bff73ac9e25145d8d49"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure_statistics_aligned_reference_baseline_current.py",
+        "sha256": "1c578afb37fdc7d6390a67585fc481f6e31dc86ca380ce6a88ce2946cc6a6aff"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current-guard.json",
+        "sha256": "0e2f915e6807d7f30f96013d6a2d81d7eeb2bf0868a0870474298ada89ced682"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-seasonal-recycled-refined-stability.json",
+        "sha256": "f53a393b6377b9f1a313e173b8d316f26922136e1d5da9b28d78c737624fb056"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-seasonal-root-cycle-4.npz",
+        "sha256": "8d05e88ecced350f2d9abbdd3feb07daf3ce450c4b9f5732036aabfc15857fab"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-seasonal-recycled-refined-eigenpairs.npz",
+        "sha256": "e8864f424564f2189dddbcc6c6c3dcc844ff273b26df79d2b9d3f9afc7cc7871"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/closure_statistics-reference.npz",
+        "sha256": "d26155bf5d3e2582d48b05546cf322add42a74373bc28382b710a9d375406d1b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gsw-anomaly-accuracy.json",
+        "sha256": "5b36e7be51ffc9c57efbd1227137d472b1ffe43ecc30e6987518b427d9865b26"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/density-anomaly-current-verification.json",
+        "sha256": "395748082e03720257fa3415fafb1fb8f66779d0dc7c610d4956231d0a1bed30"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/instrumented-periodic-reference.py",
+        "sha256": "4003bb81a5842198fc4afcd0e0b86f5439774940a7d51a77e6ff376689d1cd8c"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/fine-statistical-target.npz",
+        "sha256": "f5d5d0491419879881b298f3d5beb1e0a7a66547a358cb348d9b6fc1ca7228b9"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/coarse-baseline-root.npz",
+        "sha256": "30a82efc19950d9354b1f0695cf3fbf567a9d64b323005264b0b064c34c1542e"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/fine-state-0.npz",
+        "sha256": "0a4f66f28e86db0521e66afef503cff952fbe3c0694de7f0a36186fb8fb5d2b5"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/fine-state-1.npz",
+        "sha256": "58f005f5a9fec781a681eccf55ddd34c764f7395da3c8f4681642b3e6344cfd5"
+      }
+    ],
+    "horizontal_face_relative_error": 0.0,
+    "scope": "Aligned fine statistical target with native residual/holdout/eigenpair/sensitivity gates, four independent climates and changed-start verification; conditional historical dominant-spectrum reuse, not a fresh dominant search or complete closure case."
+  },
+  "mutations": [
+    {
+      "name": "incomplete",
+      "rejected": true,
+      "reason": "The corrected statistical reference has not completed"
+    },
+    {
+      "name": "failed_status",
+      "rejected": true,
+      "reason": "The corrected statistical reference has not completed"
+    },
+    {
+      "name": "changed_setup",
+      "rejected": true,
+      "reason": "The reference is outside its declared stable-basin scope"
+    },
+    {
+      "name": "broken_parent_hash",
+      "rejected": true,
+      "reason": "Statistical reference evidence changed: /home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-seasonal-recycled-refined-stability.json"
+    },
+    {
+      "name": "additional_physical_change",
+      "rejected": true,
+      "reason": "Historical spectrum has additional physical source changes"
+    },
+    {
+      "name": "broken_target_hash",
+      "rejected": true,
+      "reason": "Statistical reference evidence changed: /home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-statistics-aligned-reference-baseline-current/fine-statistical-target.npz"
+    },
+    {
+      "name": "missing_fine_start",
+      "rejected": true,
+      "reason": "Independent fine initial states are missing"
+    },
+    {
+      "name": "same_fine_initial_state",
+      "rejected": true,
+      "reason": "Changed-start reference reused the same initial coordinates"
+    },
+    {
+      "name": "unresolved_pair",
+      "rejected": true,
+      "reason": "Fine native diagnostics or declared statistical budgets are unresolved"
+    },
+    {
+      "name": "unstable_radius",
+      "rejected": true,
+      "reason": "Fine native diagnostics or declared statistical budgets are unresolved"
+    },
+    {
+      "name": "unresolved_sensitivity",
+      "rejected": true,
+      "reason": "Fine native diagnostics or declared statistical budgets are unresolved"
+    },
+    {
+      "name": "short_sampling_budget",
+      "rejected": true,
+      "reason": "Fine native diagnostics or declared statistical budgets are unresolved"
+    },
+    {
+      "name": "short_burnin",
+      "rejected": true,
+      "reason": "Fine native diagnostics or declared statistical budgets are unresolved"
+    },
+    {
+      "name": "wrong_climate_seeds",
+      "rejected": true,
+      "reason": "Fine native diagnostics or declared statistical budgets are unresolved"
+    },
+    {
+      "name": "failed_native_holdout",
+      "rejected": true,
+      "reason": "A native fine operator holdout failed"
+    },
+    {
+      "name": "incomplete_climate",
+      "rejected": true,
+      "reason": "A fine forward climate is incomplete"
+    },
+    {
+      "name": "missing_climate",
+      "rejected": true,
+      "reason": "Four independent fine climates are missing or nonfinite"
+    },
+    {
+      "name": "inconsistent_climate_progress",
+      "rejected": true,
+      "reason": "Forward-climate progress and final statistics disagree"
+    },
+    {
+      "name": "shifted_fine_domain",
+      "rejected": true,
+      "reason": "Reference physical alignment or conservative projection is unresolved"
+    },
+    {
+      "name": "changed_forward_numerical_program",
+      "rejected": true,
+      "reason": "Forward-climate instrumentation changes the numerical program"
+    }
+  ],
+  "new_ocean_evaluations": 0,
+  "scope": "Aligned fine statistical reference only; no complete closure-case acceptance or fresh dominant-spectrum search.",
+  "seconds": 1.5388010189999477
+}

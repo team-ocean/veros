@@ -1,0 +1,48 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_interval_guard_v1.py",
+    "sha256": "4ef06de2fde263d02e81dde3efff701ff4b75675febfc188d4720c1de2517cc9"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_float64_v2.py",
+      "sha256": "371f51e86d1e155f54c370ced8ef7b32b8ce6a43bbff9b3cbf90eeb3a1f80c68"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_reference_v3.py",
+      "sha256": "3bc36371a325812c999b257243c0cc15a02be4df9a8dc68664d4e11ac54f43ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "compiled_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/result.json",
+    "sha256": "0540a6269e0d8bf77278bfee057567f4a0e6c08089bff33560360244e24b880c"
+  },
+  "failed_original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/result.json",
+    "sha256": "58266d6bcdfb0076f0659bdbef4c9041757226ae299714dc8497d3dd014930b7"
+  },
+  "question": "Can positive-semigroup bounds certify the originalnegative.001ray with no upwardcellcrossing?",
+  "hypothesis": "The all-decreasing guard is too restrictive; risingcomponents stayinside their affinecells.",
+  "alternative": "An upwardcrossing orambiguouslowercrossing requiresanother eventisolationmethod.",
+  "physics": "Samepreparedacceptedsecondhalf;E0scaled exp(-.001),allotherinputs fixed.",
+  "criteria": "Originalmoments1e-11/1e-16,mapping/events1e-13;positiveenergy/free-length/uncappedviscosity,certifiednoupwardevents andresolvedlowercrossings.",
+  "method": "Candidatefirstlowereventfromunchangedbisection;beforeacceptance certifywholecandidateintervalusingMetzlerpositive-semigroupstateandderivativebounds. C(t)=integralexp(As)ds, d=A E+b; state E+C min(d,0),E+C max(d,0); derivative d+C min(A*d,0),d+C max(A*d,0). Roundoffexpandedboundsaffecteligibilityonly.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "prepared_integrations": 1,
+    "MP_references": 1,
+    "CN": 0,
+    "EOS": 0,
+    "root": 0,
+    "ODE": 0,
+    "JAX": 0,
+    "AD": 0,
+    "native_steps": 0
+  },
+  "stop_rule": "Firstcertificate/reference/resource failure;no radius/tolerance/physics/inputchange. Ifpass,portidenticalguardtoJAXbeforeoriginalsignedFD/Taylorchecks."
+}

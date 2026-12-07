@@ -1,0 +1,242 @@
+{
+  "status": "prospective_two_interval_time_acceptance_positive",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-work-timing-decision-v1.json",
+    "sha256": "eb8bd8149fe4cd186416ab658c0934443b622b4a9e94c849a952698d23828eee"
+  },
+  "results": {
+    "eos5-shared-pair-prospective-dense-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/result.json",
+      "sha256": "0c248f0d57cf40642767780daafbf517d094cb0f3d5791856ad7e9f180410980"
+    },
+    "eos5-shared-pair-prospective-second-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v1-cpu/result.json",
+      "sha256": "ebf0a7ce38685d4884975243a2b1da54b019deb43886a2798de6eb5b81ef688e"
+    },
+    "eos5-shared-pair-prospective-second-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/result.json",
+      "sha256": "2d03f8f7053055cdd28fdef17e1e52720d9be2e66418fdb4d35eef49584a02ab"
+    },
+    "eos5-shared-pair-prospective-energy-audit-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-energy-audit-v1-cpu/result.json",
+      "sha256": "31daa09ad2d8641f26120c323867fc00e74b67edbb1b0f04c1978f917da76a40"
+    }
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "first_window": {
+    "signed_mixing_J": {
+      "coarse": 91566.12716121523,
+      "fine": 91586.719082988
+    },
+    "error_J": 20.5919217727651,
+    "relative_miss": 0.0002248352378919314,
+    "frozen_passed": true,
+    "relative_passed": true
+  },
+  "second_window": {
+    "signed_mixing_J": {
+      "coarse": 100602.96828551246,
+      "fine": 100460.9953967478
+    },
+    "two_interval_error_J": 141.97288876465743,
+    "two_interval_relative_miss": 0.0014112196805340438,
+    "frozen_one_percent_budget_J": 1006.0296828551246,
+    "original_independent_work_allowance_J": 0.12,
+    "unchanged_first_window_passed": true,
+    "two_window_passed": true
+  },
+  "cumulative_budget_reconciliation": {
+    "0.0": {
+      "coarse": {
+        "whole_energy_residual_J": [
+          "0.0032244898824808230576420446872869211841292935745924093959852853829863968924261999",
+          "0.0034228541402933230576420446872869214466525387792300365418547762983724946076123583"
+        ],
+        "stored_ledger_J": [
+          "-0.001360498368740082017502336653169692226583720184862613677978515625",
+          "-0.001360498368740081556716413346830307773416279815137386322021484375"
+        ],
+        "representation_correction_J": [
+          "0.0046922973035372028168794030758393626742956728312267954185637802782838566052589261",
+          "0.0046922973035372028168794030758393626742956728312267954185637802782838566052589261"
+        ],
+        "interval_representation_differences_J": [
+          -0.0025167759333974767,
+          0.007209073236934679
+        ],
+        "reconciled_agreement_overall_J": "0.00010730905231629820252094504172213371675009944149699970055701052029745971283272625",
+        "original_bound_J": 1859.5344357912516
+      },
+      "fine": {
+        "whole_energy_residual_J": [
+          "-0.0049847631141465474568498059694362734087479939904220555418384254457181384925962571",
+          "-0.0047692327186387349568498059694362731401650409689844770456857626593731253752760354"
+        ],
+        "stored_ledger_J": [
+          "0.00054883211851119927354551719655972874534199945628643035888671875",
+          "0.00054883211851120062879823280344027125465800054371356964111328125"
+        ],
+        "representation_correction_J": [
+          "-0.0054085208111048258314200950865407935046735102718031540008790190464204729805079545",
+          "-0.0054085208111048258314200950865407935046735102718031540008790190464204729805079545"
+        ],
+        "interval_representation_differences_J": [
+          -0.0006732991345774974,
+          -0.0004820415150628264,
+          -0.0017756908992301583,
+          -0.0024774892622343434
+        ],
+        "reconciled_agreement_overall_J": "0.00012507442155292225422794368633575115873248426233247118207268764929766551208830262",
+        "original_bound_J": 3719.068871582503
+      },
+      "allocation_differences_J": {
+        "mixing_work_J": 2788670.10042572,
+        "dissipation_J": -1916187.605606079,
+        "friction_credit_J": 2241571.8489484787,
+        "finite_enthalpy_change_J": 2384076.454147339,
+        "nonlinear_pressure_conversion_J": -404593.64830207825,
+        "physical_TKE_final_J": 1369089.35446167
+      }
+    },
+    "0.001": {
+      "coarse": {
+        "whole_energy_residual_J": [
+          "-0.0042083413018616130557048575484107869407666635570801800166670841551388134972984162",
+          "-0.004009977044049113055704857548410786678959448236549390598429916887303863967209321"
+        ],
+        "stored_ledger_J": [
+          "-0.005605459213256836804861737988403547205962240695953369140625",
+          "-0.005605459213256835070138262011596452794037759304046630859375"
+        ],
+        "representation_correction_J": [
+          "0.0014866738876874924635211232679141221070030469915036255765952377947415360327470262",
+          "0.0014866738876874924635211232679141221070030469915036255765952377947415360327470262"
+        ],
+        "interval_representation_differences_J": [
+          -0.0056073740458334395,
+          0.0070940479335209325
+        ],
+        "reconciled_agreement_overall_J": "0.00010880828152023128563575717207863841999974546790035296559984531795460000004365277",
+        "original_bound_J": 1859.5344357912516
+      },
+      "fine": {
+        "whole_energy_residual_J": [
+          "0.014713717229226692214310620367058025695577356657649659269463279638239068767918036",
+          "0.014929247624734504714310620367058025959588623885972237765141827913365728943917129"
+        ],
+        "stored_ledger_J": [
+          "0.00120921432971954310466554394221105894757783971726894378662109375",
+          "0.00120921432971954380939695605778894105242216028273105621337890625"
+        ],
+        "representation_correction_J": [
+          "0.013602795019576166858168603180901128746153148742206379795259453806751024829141272",
+          "0.013602795019576166858168603180901128746153148742206379795259453806751024829141272"
+        ],
+        "interval_representation_differences_J": [
+          0.009441186704400226,
+          -0.00475198444642389,
+          0.004084570911810019,
+          0.004829021849789812
+        ],
+        "reconciled_agreement_overall_J": "0.00011723827543879475147647324394583826585763542649691418326128035661470411477585752",
+        "original_bound_J": 3719.068871582503
+      },
+      "allocation_differences_J": {
+        "mixing_work_J": 2788528.127532959,
+        "dissipation_J": -1916291.6974105835,
+        "friction_credit_J": 2241310.3393446207,
+        "finite_enthalpy_change_J": 2383955.336174011,
+        "nonlinear_pressure_conversion_J": -404572.79279613495,
+        "physical_TKE_final_J": 1369073.9094238281
+      }
+    }
+  },
+  "previous_cumulative_failure_retained": true,
+  "scope": "Original baseline and positive western log-TKE perturbation in the fixed-exterior pair. The same prospective calculation generates fresh forecasts from actual column and kinematic states at whole and half clocks. Both original first-horizon limits pass. The positive perturbation passes the cumulative time limit through both intervals. Independent original-to-final budgets pass at both clocks after reconciling native work against the exact carried velocities. Opposite-sign time accuracy, useful trajectory derivative and full Veros support remain open.",
+  "cost": {
+    "recorded_UTC": "2026-11-25T00:22:29.409451+00:00",
+    "activation_start_UTC": "2026-11-25T00:04:21+00:00",
+    "active_minutes": 18.1,
+    "guards": {
+      "eos5-shared-pair-prospective-dense-v1": {
+        "timeout_seconds": 420,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1071.828125,
+        "seconds": 365.21536059799837
+      },
+      "eos5-shared-pair-prospective-second-v1": {
+        "timeout_seconds": 420,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 231.5,
+        "seconds": 1.0371523600042565
+      },
+      "eos5-shared-pair-prospective-second-v2": {
+        "timeout_seconds": 420,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1054.12890625,
+        "seconds": 360.41256189800333
+      },
+      "eos5-shared-pair-prospective-energy-audit-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 248.33203125,
+        "seconds": 1.2451902980101295
+      }
+    },
+    "total_guarded_seconds": 727.9102651540161,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired",
+    "branch": "codex/prepared-column-paired",
+    "commit": "b71050deac39cbf12c7f08bb2cc286e3afe730c3",
+    "parent": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "candidate": "Propose as a focused experimental forward pair after review of its prerequisite stack. Local commit and portable test are ready. Scope is fixed-exterior complete wet faces, with no claim of full Veros or public outer reverse support.",
+    "quarter_result": "The timed phase calculation and independent event verification are saved as research evidence. A separate experimental PR depends on portable verification and same-scheme time accuracy.",
+    "integrated_phase": "Original reusable forward pairing remains saved; new timing and moment projection are experimental and lack a prospectively verified entry point.",
+    "dense_work": "Validated reference calculations are saved as research evidence. Cold-start coverage and a portable native implementation remain open.",
+    "prospective_result": "The verified high-precision forecast and native phase benchmark are research reference evidence. The separable public improvement is a native differentiable phase integral with portable independent tests, once verified."
+  },
+  "next_bounded_decision": {
+    "question": "Can a reusable differentiable native evaluation recover the within-phase viscosity integrals used by the prospective trajectory?",
+    "method": "Use the existing preceding-shear event map twice at the fixed half-phase boundary with identical N, Q, work, and funding. Recombine moments and compare the two returned viscosity averages to the independent 80-digit event integration. Check energy and source derivatives through both halves without differentiating whole root iterations.",
+    "criteria": "Keep the original independent moment, event, work and energy thresholds and use saved prospective phases from both columns and both clocks. Require reverse and forward work directions to agree with independent variational reference where supported.",
+    "cap": {
+      "timeout_seconds": 90,
+      "process_memory_miB": 1536,
+      "changed_forecast_phases_at_most": 8,
+      "new_outer_roots": 0
+    },
+    "stop_rule": "First moment or derivative miss stops before differentiating the full carried trajectory."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

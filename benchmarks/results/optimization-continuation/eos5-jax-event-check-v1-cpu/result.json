@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "frozencomparisondependency",
+      "passed": true
+    },
+    {
+      "name": "accepted carriedhistoryphysical/time case",
+      "passed": true
+    },
+    {
+      "name": "bitwise frozenpreparedsource recovery",
+      "passed": true
+    },
+    {
+      "name": "declaredCPUfloat64runtime",
+      "passed": false
+    }
+  ],
+  "prepared_integrations": 0,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "ODE_integrations": 0,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "seconds": 0.3981443289958406,
+  "input_representation_maximum_absolute_errors": {
+    "energy": 4.301339185275744e-22,
+    "previous_source": 0.0
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_check_v1.py\", line 22, in <module>\n    checked(SPEC['producer']);checked(SPEC['kernel']);dependency=load(SPEC['reference_dependency']);check(mp.__version__==dependency['version'] and all(hashlib.sha256((Path(dependency['root'])/n).read_bytes()).hexdigest()==h for n,h in dependency['source_sha256'].items()),'frozencomparisondependency');parent=load(SPEC['temporal_result']);check(parent['actual_column_paired_temporal_screen_passed'],'accepted carriedhistoryphysical/time case');point=arrays(SPEC['point']);before=arrays(SPEC['initial_carry']);oracle=arrays(SPEC['independent_reference']);coarse=load(SPEC['coarse_result']);base=arrays(coarse['accepted_root']);profile=arrays(coarse['selected_column']['profiles']);s=dict(load(SPEC['historical_parent'])['response_settings']);s.update(dt_mom=900.,dt_tracer=43200.);kb=int(profile['kbot'])-1;power=profile['eke_diss_iw'][kb:].astype(np.longdouble);debit=np.minimum(before['EKE'],np.longdouble(900)*power)*(1-8*np.longdouble(np.finfo(float).eps));rate=np.asarray(debit/np.longdouble(900),dtype=np.float64);prepared=dict(n=len(point['N']),N=point['N'].astype(np.float64),N1=point['Nnew'].astype(np.float64),M=point['M'].astype(np.float64),Q=point['Q'].astype(np.float64),bg=base['bg'].astype(np.float64),fraction=np.float64(point['fraction']),ratio=np.float64(48),source0=point['source0'].astype(np.float64));data=dict(energy=before['energy'].astype(np.float64),previous_source=before['previous_source'].astype(np.float64),h=base['h'].astype(np.float64),width=np.r_[base['d'][:-1],base['d'][-1]/2].astype(np.float64),eke_rate=rate);check(np.array_equal(prepared['source0'],prepared['M']*s['kappaM_min']+rate),'bitwise frozenpreparedsource recovery');report['input_representation_maximum_absolute_errors']={key:float(np.max(abs(before[key].astype(np.longdouble)-data[key].astype(np.longdouble)))) for key in ('energy','previous_source')};check(bool(jax.config.jax_enable_x64) and jax.default_backend()=='cpu','declaredCPUfloat64runtime');report['prepared_integrations']=1;report['stage']='compiling';report['runtime']=dict(jax=jax.__version__,jaxlib=jaxlib.__version__,backend=jax.default_backend(),x64=bool(jax.config.jax_enable_x64));save();names=('N','Q','M','bg','fraction','ratio','energy','previous','h','eke_rate','total','ck','ce','mxl_min','mu_floor','mu_max');values=(prepared['N'],prepared['Q'],prepared['M'],prepared['bg'],prepared['fraction'],prepared['ratio'],data['energy'],data['previous_source'],data['h'],data['eke_rate'],900.,s['c_k'],s['c_eps'],s['mxl_min'],s['kappaM_min'],s['kappaM_max']);args=tuple(jnp.asarray(x,dtype=jnp.float64) for x in values);input_path=OUT/'jax-inputs.npz';np.savez_compressed(input_path,**{k:np.asarray(v) for k,v in zip(names,values)});report['compiled_inputs']=ref(input_path);started=time.perf_counter();compiled=jax.jit(event_moments).lower(*args).compile();report['compilation_seconds']=time.perf_counter()-started;report['stage']='compiled-primal';save();started=time.perf_counter();result=compiled(*args);jax.block_until_ready(result);report['execution_seconds']=time.perf_counter()-started;report['JAX_primal_evaluations']=1;v={k:np.asarray(value) for k,value in result.items()};check(int(v['status'])==0,'compilednativebranch/series/positiveenergy status');p=OUT/'float64-event.npz';np.savez_compressed(p,**v);report['fields']=ref(p);check(all(value.dtype==np.float64 for value in v.values() if isinstance(value,np.ndarray) and np.issubdtype(value.dtype,np.floating)),'allfloatingeventoutputsarefloat64');check(v['stage_minimum']>=0 and v['monotonicity_certified'],'strict continuouspositiveenergy');mp.mp.dps=80;comparisons=[];relative=[]\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_check_v1.py\", line 20, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: declaredCPUfloat64runtime\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_check_v1.py",
+    "sha256": "a0b421a7cc558f153cbbc72f2f2e3a2b8643a8555f98a007770e34d58a103c19"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v1-specification.json",
+    "sha256": "0bc87f3b6f963449333a1976aeab3778cf426788e7ce31739687b9ac226c9ed1"
+  }
+}

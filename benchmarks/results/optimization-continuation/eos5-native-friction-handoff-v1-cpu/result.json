@@ -1,0 +1,86 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "independent selected-column reference",
+      "passed": true
+    },
+    {
+      "name": "archived implicit vertical diffusion stage",
+      "passed": true
+    },
+    {
+      "name": "native stage reproduces archived friction",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary u",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work u",
+      "passed": true
+    },
+    {
+      "name": "periodic face work is single valued",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency u",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary v",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work v",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency v",
+      "passed": true
+    },
+    {
+      "name": "no registered work in dry tracer cells",
+      "passed": true
+    },
+    {
+      "name": "global mapped friction credit equals resolved kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "matches independent 80-digit selected column work",
+      "passed": true
+    },
+    {
+      "name": "matches independent 80-digit selected column preceding shear",
+      "passed": true
+    }
+  ],
+  "native_friction_stage_calls": 1,
+  "new_full_steps": 0,
+  "new_AD": 0,
+  "seconds": 0.11119814500125358,
+  "archived_friction_maximum_error": 7.940933880509066e-23,
+  "archived_friction_bound": 3.720796853455166e-20,
+  "mapped_minus_resolved_J": 0.39958953857421875,
+  "work_error_bound_J": 32323.014739402843,
+  "native_minus_resolved_J": 12882589611664.012,
+  "mapped_work_J": 126418690134788.9,
+  "resolved_work_J": 126418690134788.5,
+  "native_friction_handoff_verified": true,
+  "handoff": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/separate-friction-work-and-shear.npz",
+    "sha256": "cf4c548aa0a745368e1202029069f7faf719d0c71764b3513babd5c4d574b6e3"
+  },
+  "scope": "One native archived backward-Euler momentum friction stage. Mapped conservative work and preceding shear are stored separately.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_friction_handoff_v1.py",
+    "sha256": "6f52a7a8bde1d3cdfb544062940ba05bc5d049ec6ac52a34efc26887ac952cdc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-specification.json",
+    "sha256": "5aad2faa82e22c2a5d71a22053ebcd76d6f1fdde07b0748cdf4f4a5f73ef26a8"
+  }
+}

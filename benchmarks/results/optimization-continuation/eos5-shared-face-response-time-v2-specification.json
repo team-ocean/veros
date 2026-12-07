@@ -1,0 +1,64 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_response_time_v2.py",
+    "sha256": "fb42b7d4040bcd0b11fd1ae9691162b19032bfa30516613897b75cb1283ac1d6"
+  },
+  "workers": {
+    "momentum": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_time_momentum_worker_v1.py",
+      "sha256": "4623a6d88ae87fa4ae21d549245cd1f71ae0a696587104ebeb1a90335edd9003"
+    },
+    "mixing": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_time_mixing_worker_v1.py",
+      "sha256": "fb167a73a82e01211e8967886d06c0c34a723c138881d4849c49feee1dbf5515"
+    }
+  },
+  "coarse_baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-cpu/result.json",
+    "sha256": "8e84eda4ae33f175d24ff6190ba196b1c03feeb2311b742c24ad794ab78e27fb"
+  },
+  "coarse_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-response-v1-cpu/result.json",
+    "sha256": "b75ea31e312f7a6e837f4667550dd0910b652df105cb2935342d6e0d0d9d3fa1"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-two-interval-decision-v1.json",
+    "sha256": "b4f7e0eda63d73d961411fc305a241decac3f4e9cefdfe1591629b4dc9f90853"
+  },
+  "momentum_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v1-specification.json",
+    "sha256": "244b5e448e91b18f84e046407032834c8381f24a383df5372181d7311ee77f3a"
+  },
+  "mixing_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-specification.json",
+    "sha256": "efe6b74a54f7577ad8c430566564402cc0b2a35adafe8cf325f03b1998e74b05"
+  },
+  "dt_mom": 450.0,
+  "dt_tracer": 21600.0,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "response_budget_J": 2953.7127321848784,
+  "allocation_budget_J": 1450119519.6491144,
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_MiB": 1536,
+    "native_stages": 6,
+    "physical_roots": 12,
+    "native_conditionals": 420,
+    "root_iterates_per_point": 16,
+    "initial_preconditioner_products": 240,
+    "new_control_AD": 0
+  },
+  "decision": "Can the eastern mixing response to western turbulent energy be reproduced at the same horizon with both columns advancing causally at half steps?",
+  "physics": "Use archived center pair and frozen exterior states. Cases 0.0, +0.001, -0.001 in that order. Advance both live columns, shared velocities, preceding shear, and finite donor inventory over two 450 s/21600 s intervals. Reuse checked coarse signed effects.",
+  "criteria": "Retain all per-root checks. Freeze a 1% response budget from the original full-step prediction and a 1% allocation budget from its full-step eastern mixing work, capped by original active-column budgets. Apply original 3 PE allocation and 6 PE response allowances.",
+  "stop_rule": "Stop at first physical, resource, allocation or paired response miss. Keep saved fields and source ownership evidence. No finer repeat or changed scale.",
+  "retained_preflight_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v1-guard.json",
+    "sha256": "a4b2ab269d02e436f2e6c4419d2d65c0d9f4dff8c5ae95204882cf46f646a767"
+  },
+  "preflight_resolution": "Read predicted_change_J from the saved mixing prediction. No physical worker ran under the failed preflight.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-sources.zip",
+    "sha256": "2f495355a33c215ca94a3f121721f13e09ca876a58edd71cf065cf95d3de3386"
+  }
+}

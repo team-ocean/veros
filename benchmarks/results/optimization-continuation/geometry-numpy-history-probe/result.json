@@ -1,0 +1,42 @@
+{
+  "status": "running",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_numpy_history_probe.py",
+    "sha256": "67a3a64c670a926a685ee3aa287a1864096c01469295546da86d76dd09d6ce9b"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-post-momentum-capture-gpu/result.json",
+      "sha256": "b27d7b28455506dc5394cfe61f31779280b21fa08dc966414991da4d61a02783"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-reverse-released-gpu/result.json",
+      "sha256": "6661758ba6991d9a90a9c91fd4dda65f9065af52874573607d0e832cd1c260a6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-jvp-gpu/result.json",
+      "sha256": "ca5dfc4b5611cbdfbfac3c89e499c90cb692b73430d7848e6b1c72697217ee8c"
+    }
+  ],
+  "snapshots": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-post-momentum-capture-gpu/baseline-momentum.npz",
+    "sha256": "c6c511d2ad37f818bc6e0515ccfb514afab2ce6043348271e7f727a9690a69c0"
+  },
+  "terminal_seed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/adjoint-0-10.npz",
+    "sha256": "6f959453b3ac74478f8ab861610d64701cbf97d8506f48e27fbeda369e9442f1"
+  },
+  "baseline_comparisons": [],
+  "samples": [],
+  "suffix_calls": 0,
+  "scope": "Ordinary NumPy execution of the source-verified post-momentum suffix at the saved GPU counterexample. Check cross-backend primal compatibility before finite differences on additional multistep history rays. This does not validate a GPU checkpoint workaround or establish a production remedy.",
+  "seconds": 0.05083057197043672
+}

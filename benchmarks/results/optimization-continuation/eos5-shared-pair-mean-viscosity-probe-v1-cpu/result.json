@@ -1,0 +1,196 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "initial preceding shear independently resolved",
+      "passed": true
+    },
+    {
+      "name": "both independent solvers pass both saved states",
+      "passed": true
+    },
+    {
+      "name": "independently verified physics and resolved same-method time miss",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "each saved actual event moment independently verified",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "each saved actual event moment independently verified",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "independent resolved owner kinetic work",
+      "passed": true
+    },
+    {
+      "name": "bounded diagnostic reconstruction",
+      "passed": true
+    }
+  ],
+  "cases": {
+    "0.0": {
+      "actual_friction_J": [
+        1519334991.3919585,
+        1490785006.7935424
+      ],
+      "effective": {
+        "coarse_mean_one_stage": 1465033101.1044636,
+        "fine_mean_one_stage": 1465614869.2084126,
+        "fine_means_two_stages": 1465730305.2815766
+      },
+      "fourth_phase_work_nonnegative": true,
+      "fourth_phase_minimum_each_column": [
+        0.0,
+        0.0
+      ],
+      "coarse_mean_one_stage_viscosity": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-mean-viscosity-probe-v1-cpu/0.0-coarse_mean_one_stage-mean.npz",
+        "sha256": "8627f4c63616ba5072764163cb2459d1c4bd22a06d2cf59c53a95055e040b2d9"
+      },
+      "fine_mean_one_stage_viscosity": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-mean-viscosity-probe-v1-cpu/0.0-fine_mean_one_stage-mean.npz",
+        "sha256": "e5d94e4ae1aad335272f2778c205efe4e79b67bcda526d50b7bf3f16e22b800a"
+      }
+    },
+    "0.001": {
+      "actual_friction_J": [
+        1519600415.6021013,
+        1491001646.1148205
+      ],
+      "effective": {
+        "coarse_mean_one_stage": 1465207151.545267,
+        "fine_mean_one_stage": 1465788831.050115,
+        "fine_means_two_stages": 1465904286.3837724
+      },
+      "fourth_phase_work_nonnegative": true,
+      "fourth_phase_minimum_each_column": [
+        0.0,
+        0.0
+      ],
+      "coarse_mean_one_stage_viscosity": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-mean-viscosity-probe-v1-cpu/0.001-coarse_mean_one_stage-mean.npz",
+        "sha256": "8c818d51c06f1f817f169d6c05ad3921801eb5ef5d0486eecabb55074bf9b6a3"
+      },
+      "fine_mean_one_stage_viscosity": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-mean-viscosity-probe-v1-cpu/0.001-fine_mean_one_stage-mean.npz",
+        "sha256": "d63b368beff9f82b5abeba205e9e539c2b15d9cc0c4e586d2ec33a74957a405a"
+      }
+    }
+  },
+  "physical_roots": 0,
+  "momentum_stages": 8,
+  "full_law_ODEs": 0,
+  "MP_event_references": 0,
+  "MP_event_exponentials": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "seconds": 1.001674836006714,
+  "beta": 0.001,
+  "actual_signed_work_J": [
+    265424.2101428509,
+    216639.32127809525
+  ],
+  "projected_signed_work_J": {
+    "coarse_mean_one_stage": 174050.44080352783,
+    "fine_mean_one_stage": 173961.84170246124,
+    "fine_means_two_stages": 173981.10219573975
+  },
+  "actual_work_gap_J": 48784.88886475563,
+  "averaged_work_gap_J": 69.33860778808594,
+  "discrepancy_from_trajectory_means_J": 88.59910106658936,
+  "discrepancy_from_native_step_J": 19.260493278503418,
+  "fraction_original_work_gap_removed": 0.9985786867736788,
+  "momentum_consistency_admitted": true,
+  "projected_fourth_phase_supported": true,
+  "mean_viscosity_diagnostic_verified": true,
+  "scope": "Diagnostic substitution using viscosity moments of saved trajectories, including their ends. No prospective method or new corrected trajectories have been accepted.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_mean_viscosity_probe_v1.py",
+    "sha256": "f7299fcb7fb83082e6b9e3d5d754b907208ed7f296dc816bf373652d16c8c9ad"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-mean-viscosity-probe-v1-specification.json",
+    "sha256": "91e49e20447cc45fdeabdc9d643167ff048baa0d59d63e4ff14db1ef19662a42"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_primitives_saved_v2.py",
+    "sha256": "66eb874b318a531ccb3863894667e77284ca20856a94745cae33bf271a50698a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-v1.json",
+    "sha256": "16eb601826e818072a3974039f860ac9fab14e67a920a304c927df05cc581d45"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-v1-guard.json",
+    "sha256": "d738bc4b6b2884b17529d60bc00fc23f2f7571c08b5d3fecba3b18e1fdbf8355"
+  },
+  "question": "Do independently evaluated90digit finite differences verify the compensated binary64primitive response below actual original-radius curvature?",
+  "criteria": "Unchanged original Taylor1.8 and native failedgate. New mechanism verification: each work response error<1percent of independently verified curvature; all finite field differences relative2e-13, exactzero salt, independent conservation.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reference_evaluations": 5,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Any failed comparison rejects primitive admission; no coupled/root/full37step inference without success.",
+  "parent_failed_verifier": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v1.json",
+    "sha256": "3fd6373289ca6a2626605ca91edbcb83280d22d38996dce8c1c8610970f77e2e"
+  },
+  "correction": "Fixed-coefficient evaluations are not exact coupled roots. Check the exact forced-linear energy identity with rate*mean rather than replacing it by kappa; expose finite-response work and retain all response/conservation acceptance thresholds. No primitive/native rerun."
+}

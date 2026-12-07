@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_policy_tests_v1.py",
+    "sha256": "d773acbeca8fa13d91ac6e38ddd94dddd0858a30476801714023453b43a7e381"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "44ee264b1f93d035cbedf3f1e1ba1ec292d62dc3ce0883d047877d52fb8afe59"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/component_pooling_test.py",
+      "sha256": "aaf16241860e7da28440da6b70b22a0ede5009107b33c1051e94fe038dd4317b"
+    }
+  ],
+  "question": "Does the explicit component-scoped policy conserve each connected basin/history, preserve disconnected water, differentiate at fixed topology and rebuild rest dynamics?",
+  "response": "Eight focused regressions: three-basin signed histories/default-domain control, analytic75mJVP/VJP/twooriginalgeometryFDscales, three-step disconnected rest, unsupported isolated-pool rejection, periodic/nonperiodic one-component agreement and W-grid energy/work histories.",
+  "criteria": "Original inventory1e-12/1e-3, W-energy2e-12/1e-7, rest1e-12, geometryFD.002/1e-8. Exact unaffected-basin fields and default-versus-explicitdomain behavior. Analytic dilution derivative1e-10relative/1e-12absolute. No annual/passage adequacy promotion.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 2500,
+    "reserve_mib": 1500,
+    "maximum_tests": 8,
+    "explicit_dynamical_steps": 3,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Existingthree-basin geometry-only producer measured5.39s/1016.7MiB.180s/2500MiB permits focused gradient/dynamics/energy regressions and compilation cache without a large campaign rerun.",
+  "stop_rule": "Preserve failed tests and first resource stop. Repair only demonstrated defects; once focused checks pass run existing affected geometry/remapping regressions and independent saved-array comparison. Keep defaultdomain andfixedconcentration semantics."
+}

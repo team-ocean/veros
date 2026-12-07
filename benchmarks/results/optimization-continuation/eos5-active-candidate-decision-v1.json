@@ -1,0 +1,282 @@
+{
+  "status": "candidate_active_column_physical_prediction_and_time_screen_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-physical-solve-decision-v1.json",
+    "sha256": "c216ac8c73c22db09f7658404c959caf4502f105108ed01136d0aef8f2843fff"
+  },
+  "completed_milestone": {
+    "text": "Establish an energy-consistent physical response under the candidate history convention in the previously verified active-mixing column.",
+    "checklist": [
+      {
+        "text": "Verify the fresh-column prediction and save its guarded startup solve.",
+        "done": true
+      },
+      {
+        "text": "Check whether the candidate changes the active column\u2019s constitutive branches.",
+        "done": true
+      },
+      {
+        "text": "Verify any changed native conditional and physical root.",
+        "done": true
+      },
+      {
+        "text": "Verify original finite prediction and matched-time response under this convention.",
+        "done": true
+      }
+    ],
+    "scope": "Actual170E54S14-levelcolumn,acceptedpositiveincomingsecond-halfstate/actualfrictionhistory,originalincomingTKEcontrol,fundedmixingandfiniteEKE,explicitRi=N/max(previous/max(mu_floor,raw),eps)candidate."
+  },
+  "results": {
+    "eos5-active-floor-history-screen-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-floor-history-screen-v1-cpu/result.json",
+      "sha256": "f5e2a7d27469ad6b46babc8aa3413fce2a67d674b5ba68363ef143c9fc8ef200"
+    },
+    "eos5-active-candidate-root-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-candidate-root-v1-cpu/result.json",
+      "sha256": "98bcbd9c85d54094d2762937d069a63aa1e025d27711544d194d9f08d3eed5c2"
+    },
+    "eos5-active-candidate-response-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-candidate-response-v1-cpu/result.json",
+      "sha256": "d9ad51f37620869761768719520a522969ccc765f598c44ec74f02fc9729e186"
+    },
+    "eos5-active-candidate-finite-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-candidate-finite-v1-cpu/result.json",
+      "sha256": "1abacd801258210b4cb19b5cc7c1f9ec164492c556ec8a050da454699589c710"
+    },
+    "eos5-active-candidate-time-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-candidate-time-v1-cpu/result.json",
+      "sha256": "3c232e06fa401aa584aa3f60007f821d532ad5857c381b22a3ba81b4f9a89039"
+    }
+  },
+  "verified": {
+    "branch_counterexample": {
+      "state": "initial",
+      "node": 12,
+      "energy": 1.6602877545620778e-07,
+      "N": 6.266919146819889e-05,
+      "previous_source": 2.389327368613481e-10,
+      "raw_viscosity": 2.9660011616565576e-06,
+      "physical_viscosity": 0.0002,
+      "native_Pr": 5.134447129768093,
+      "candidate_Pr": 10.0,
+      "native_thermal_diffusivity": 4.689653351505569e-06,
+      "candidate_thermal_diffusivity": 4.447181551845786e-06,
+      "relative_diffusivity_change": -0.051703565591247606,
+      "maximum_independent_formula_error": 8.967320361041523e-24
+    },
+    "native_root_calls": 5,
+    "independent_full_law_ODEs": 2,
+    "native_event_segments": 3,
+    "candidate_baseline_work_change_J": -1955057617.0439453,
+    "condition_inf": 1.0020279690275484,
+    "implicit_work_response_J": 462436859759.99615,
+    "complete_adjoint_error_J": 2.086162567138672e-07,
+    "finite_predictions": [
+      {
+        "beta": 0.001,
+        "actual_change_J": 462668191.4279785,
+        "predicted_change_J": 462436859.7599962,
+        "relative_error": 0.0005002448725700886,
+        "passed": true
+      },
+      {
+        "beta": 0.0003,
+        "actual_change_J": 138751872.92016602,
+        "predicted_change_J": 138731057.92799884,
+        "relative_error": 0.00015003844472940078,
+        "passed": true
+      },
+      {
+        "beta": -0.001,
+        "actual_change_J": -462205682.2565918,
+        "predicted_change_J": -462436859.7599962,
+        "relative_error": 0.0004999114982407505,
+        "passed": true
+      },
+      {
+        "beta": -0.0003,
+        "actual_change_J": -138710247.09838867,
+        "predicted_change_J": -138731057.92799884,
+        "relative_error": 0.00015000844022225495,
+        "passed": true
+      }
+    ],
+    "Taylor_orders": [
+      {
+        "sign": 1,
+        "remainders_J": [
+          231331.6679823512,
+          20814.99216718135
+        ],
+        "roundoff_floor_J": 0.1450549797042414,
+        "resolved": true,
+        "order": 2.000193824890475,
+        "passed": true
+      },
+      {
+        "sign": -1,
+        "remainders_J": [
+          231177.50340436754,
+          20810.8296101624
+        ],
+        "roundoff_floor_J": 0.1450549797042414,
+        "resolved": true,
+        "order": 1.9998062366940468,
+        "passed": true
+      }
+    ],
+    "time_response": [
+      {
+        "beta": 0.001,
+        "coarse_change_J": 462668191.4279785,
+        "fine_change_J": 462668558.2453613,
+        "shift_J": 366.8173828125,
+        "allowance_J": 2789.301653686877,
+        "budget_J": 4622821.146016798,
+        "passed": true
+      },
+      {
+        "beta": -0.001,
+        "coarse_change_J": -462205682.2565918,
+        "fine_change_J": -462206047.60424805,
+        "shift_J": -365.34765625,
+        "allowance_J": 2789.301653686877,
+        "budget_J": 4622821.146016798,
+        "passed": true
+      }
+    ],
+    "allocation_screens": [
+      {
+        "beta": 0.0,
+        "differences_J": {
+          "mixing_work_J": 227862.11645507812,
+          "dissipation_J": 22417.17578125,
+          "friction_credit_J": -54.84248387813568,
+          "finite_enthalpy_change_J": 108553.62915039062,
+          "nonlinear_pressure_conversion_J": -119308.48748779297,
+          "physical_TKE_final_J": -250334.13647460938
+        },
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 26721953517.79098,
+        "passed": true
+      },
+      {
+        "beta": 0.001,
+        "differences_J": {
+          "mixing_work_J": 228228.93383789062,
+          "dissipation_J": 22898.23486328125,
+          "friction_credit_J": -55.09828209877014,
+          "finite_enthalpy_change_J": 108454.98095703125,
+          "nonlinear_pressure_conversion_J": -119773.95193481445,
+          "physical_TKE_final_J": -251182.26538085938
+        },
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 26721953517.79098,
+        "passed": true
+      },
+      {
+        "beta": -0.001,
+        "differences_J": {
+          "mixing_work_J": 227496.76879882812,
+          "dissipation_J": 21937.776000976562,
+          "friction_credit_J": -54.58735227584839,
+          "finite_enthalpy_change_J": 108652.37841796875,
+          "nonlinear_pressure_conversion_J": -118844.39056396484,
+          "physical_TKE_final_J": -249489.13500976562
+        },
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 26721953517.79098,
+        "passed": true
+      }
+    ],
+    "original_response_budget_J": 4622821.146016798
+  },
+  "interpretation": "Thecandidatechangestheactivecolumnmixinglaw,sooriginalnativerootswere notreusedas candidatephysicalsolutions. Anewnativephysicalrootandindependentfull-lawtrajectoriespass. Originalcoupledmean/incomingenergyvariationalreferencesandcompleteadjointpass,thenalloriginalsignedphysicalFD/Taylor/usefulpredictionandtheoriginalfrozenmatchedtime/energyallocationscreenspass. Thelargerpositivepredictionerrorisabout0.05%;timehalvingchangesitsphysicaleffectbyabout0.00008%. Thiscompletesthescopedactive-columnmilestoneandcomplementsfresh-startfloor-columnevidence,notglobalphysicaladoption.",
+  "milestone": "Make the tested alternative friction-history convention reproducible through the experimental Veros interface.",
+  "checklist": [
+    {
+      "text": "Verify physical predictions in the fresh and active columns.",
+      "done": true
+    },
+    {
+      "text": "Expose the tested alternative while retaining existing calculations.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Reproduce independent physical and derivative fixtures on supported JAX versions.",
+      "done": false
+    },
+    {
+      "text": "Save a focused commit and update the draft PR.",
+      "done": false
+    }
+  ],
+  "change_reason": "Active-columnphysical/response/timegatesarecompleteinthespecifiedcandidate. NextsaveanexplicitexperimentalAPIchoicewithretainedindependentfixtures,whilepreservingtheoriginalnativeconventionanditsrecordedoutcomes.",
+  "engineering": {
+    "existing_PR": "https://github.com/team-ocean/veros/pull/910",
+    "existing_head": "856a3f6abc468d385619718fad0a41b2dee420d9",
+    "last_CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-startup-solve-ci-v2.json",
+      "sha256": "3c387a151b62135d5aaf0f4140305254471a63f111eae7a35a6baf29d311ee88"
+    },
+    "CI_status": "14successes,2JAXjobsrunning,no failures asof14:31:57UTC",
+    "ready_increment": "Namedexperimentalforward/reversemomentfunctionsforthetestedfloored-viscosityhistoryconvention,sharingthecertifiedeventalgorithm. Currentpublicnativeconventionremainsdefault. Beforecommit,verifyactualactive/freshpositivecolumnindependentmoments/incomingenergyvariation,a below-floorintermediatePranalyticbranch,andcurrent/oldJAXcompatibility.",
+    "limitations": "Candidatephysicsresearch-onlyuntilpublicpackagingchecks;no defaultcorephysics,wholeVerosstep,longerhorizonororiginal35-casepromotion."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-17T14:35:39.983582+00:00",
+    "activation_start_UTC": "2026-11-17 14:13:05 UTC",
+    "guards": {
+      "eos5-active-floor-history-screen-v1": {
+        "timeout_seconds": 15,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.7734375,
+        "seconds": 0.20773616200312972
+      },
+      "eos5-active-candidate-root-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 798.484375,
+        "seconds": 4.769700664037373
+      },
+      "eos5-active-candidate-response-v1": {
+        "timeout_seconds": 75,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 941.0546875,
+        "seconds": 7.074470606981777
+      },
+      "eos5-active-candidate-finite-v1": {
+        "timeout_seconds": 75,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 778.35546875,
+        "seconds": 12.028726993012242
+      },
+      "eos5-active-candidate-time-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 817.625,
+        "seconds": 16.383748514053877
+      }
+    },
+    "total_guarded_seconds": 40.4643829400884,
+    "effort": "Approximately20active minutesatpublication;allfiveboundedsciencequestionschangedthenextactionorcleareda gate.No failednumericworkerthisline. Olderaggregateeffortrecordsremainincomplete."
+  },
+  "next_bounded_decision": {
+    "question": "CananexplicitexperimentalAPIreproducethecandidatephysicalmomentsandreversesensitivitieswhilepreservingtheexistingnative-conventionoutputs?",
+    "method": "Shareeventimplementationwithaprivateconstantselector;addnamedintegrate_floored_history/differentiable_floored_history_momentsfunctions. Retainexistingnativefunctionsandbranchalgebra. Frozenindependentactualcolumnfixturesand analyticfloor-Prandtlbranchguardthenewmodelchoice.",
+    "required": "OldandnewJAX/pure/compiledTDMAwherealready-supported,defaultfixturecompatibility,physicalmoments,independentincomingenergyJVP/VJPanddomainrejection. No broaderphysicsclaimfromcomponentchecks.",
+    "stop_rule": "Stoponchangeddefaultoutputs,independentcandidateprecision/reverse/domain/backendfailure;fixonlytheintroduceddifferenceandretainfailures.No tolerance,physics/control/stateorresourcecapchange."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria_and_native_failures": "unchanged"
+  }
+}

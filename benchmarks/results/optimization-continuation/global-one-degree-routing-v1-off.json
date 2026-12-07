@@ -1,0 +1,29 @@
+{
+  "status": "resource_stop",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "producer_sha256": "2d3681df0a1ffe2f5e8d137507734c3f01e5b2ede0b8a0b4e24844baf8f5a27b",
+  "record_source_sha256": "4fc150516b01f020e4428b0c72917d5029afa821a0506d7e8334b18576831935",
+  "original_kernel_sha256": {
+    "tke": "3cdaf2b85c77edae9f9a5c333fd504541dd53b5141c17a79de3758e3b84d2334",
+    "eke": "e7a0915fd64eed5a43fc14eff69e7c61a872ad7d20057a5f37df5bdf811e03ff"
+  },
+  "native_cpu_tdma_sha256": "7cda78920df72ba04c9471b5f4495a0fb1e49e8011d47273727d7df4911b8f95",
+  "time_averaging_disabled": true,
+  "jax": "0.11.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "enable_take_P_diss_adv_from_tke": false,
+  "steps": [],
+  "AD_calls": 0,
+  "stop_reason": "available_memory_reserve",
+  "returncode": -15,
+  "resource_budget": {
+    "timeout_seconds": 1100,
+    "process_memory_mib": 10500,
+    "available_reserve_mib": 1800,
+    "sampled_peak_process_tree_mib": 9699.73828125,
+    "seconds": 9.299223515998165
+  }
+}

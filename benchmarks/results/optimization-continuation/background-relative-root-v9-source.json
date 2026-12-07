@@ -1,0 +1,23 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+    "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+  },
+  "previous_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v8.py",
+    "sha256": "008a938c104c323a112b0b9516e088cb73106e74cfa813dd8fc668f07e3a2b92"
+  },
+  "changed_selection": {
+    "original": "lower, _ = jax.lax.fori_loop(0, 48, bisect, (zero, one))\nreturn npx.where(funded, 1.0, lower)",
+    "variant": "lower, upper = jax.lax.fori_loop(0, 48, bisect, (zero, one))\nwork = trial(lower)[0]\nrelative_slack = npx.where(available > 0, (available - work) / npx.where(available > 0, available, 1.0), 0.0)\nunresolved = ~funded & (npx.min(relative_slack[..., :-1], axis=-1) > 500 * npx.finfo(available.dtype).eps)\n\ndef refine(bounds):\n    lower, upper = bounds\n    nzero = trial(zero)[3]\n    capacity = s.dt_mom * background_diffusivity * 0.5 * (vs.Nsqr[..., vs.tau] + nzero)\n    ratio = npx.where(capacity > 0, available / npx.where(capacity > 0, capacity, 1.0), npx.inf)\n    estimate = npx.min(ratio[..., :-1], axis=-1)\n    candidate = npx.minimum(upper, npx.maximum(lower, 2 * estimate))\n    candidate_work = trial(candidate)[0]\n    infeasible = ~npx.all(candidate_work[..., :-1] <= available[..., :-1], axis=-1)\n    relative_upper = npx.where(infeasible, candidate, upper)\n    return jax.lax.fori_loop(0, 48, bisect, (lower, relative_upper))\nrefined, _ = jax.lax.cond(npx.any(unresolved), refine, lambda bounds: bounds, (lower, upper))\nlower = npx.where(unresolved, refined * (1.0 - 8 * npx.finfo(available.dtype).eps), lower)\nreturn npx.where(funded, 1.0, lower)"
+  },
+  "roundoff_reserve_eps": 8,
+  "original_active_bank_tolerance_eps": 500,
+  "relative_bracket": "Estimate upper scale from incoming/turbulent-only midpoint work capacities; explicitly test its infeasibility and otherwise retain the known old upper bracket. Perform48additionalbisections only for unresolved columns; select their conservative8eps-backed-offfactor. Resolved/ample/empty columns unchanged.",
+  "reason": "Preserve strict nonnegative and500epsactive-bank criteria for both original small-fund perturbations and much smaller residual funds. A fixed absolute64bitfactor interval cannot guarantee relative exhaustion as funds shrink.",
+  "scope": "Separate researchV9numerical root-precision candidate. No physical equation, custom implicit derivative, core/default, all-zero differentiability or tiny-signal PE recoverability claim."
+}

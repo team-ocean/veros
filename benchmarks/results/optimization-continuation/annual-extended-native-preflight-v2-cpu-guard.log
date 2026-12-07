@@ -1,0 +1,18 @@
+[1793379936.900735] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900765] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900771] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900776] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900780] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900784] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900787] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900791] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900795] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.900799] [Ahab:14   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1793379936.901540] [Ahab:14   :0]        mm_iface.c:705  UCX  ERROR Failed to auto-bind unix domain socket: Operation not permitted
+[1793379936.901657] [Ahab:14   :0]      ucp_worker.c:1415 UCX  ERROR uct_iface_open(sysv/memory) failed: Input/output error
+Abort(740443535): Fatal error in internal_Init_thread: Other MPI error, error stack:
+internal_Init_thread(71).: MPI_Init_thread(argc=(nil), argv=(nil), required=3, provided=0x7ffcee9847c0) failed
+MPII_Init_thread(289)....: 
+MPID_Init(549)...........: 
+MPIDI_UCX_init_local(245): 
+MPIDI_UCX_init_worker(86):  ucx function returned with failed status(ucx_init.c 86 MPIDI_UCX_init_worker Input/output error)

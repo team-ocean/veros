@@ -1,0 +1,60 @@
+{
+  "status": "running",
+  "stage": "resolved forecast work",
+  "checks": [
+    {
+      "name": "initial preceding shear independently resolved",
+      "passed": true
+    },
+    {
+      "name": "both independent solvers pass both saved states",
+      "passed": true
+    },
+    {
+      "name": "known causal need for temporally resolved work",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    }
+  ],
+  "cases": {
+    "0.0": {
+      "coarse": []
+    }
+  },
+  "physical_roots": 0,
+  "momentum_stages": 0,
+  "full_law_ODEs": 0,
+  "MP_event_references": 0,
+  "MP_event_exponentials": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "seconds": 0.6259366900048917,
+  "phase_paths": 0,
+  "beta": "0.0",
+  "resolution": "coarse",
+  "step": 0
+}

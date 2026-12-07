@@ -1,0 +1,172 @@
+{
+  "status": "reconstructed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_wind_centered_saved_reconstruction.py",
+    "sha256": "016c42d7f3e797f9edd3511d41eb8ea88a1aa56f04829f840bc963e2e4f403fd"
+  },
+  "failed_driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-gpu/result.json",
+    "sha256": "86c84b2a376fef111fee2c82bbecc6cb40d13db2a13c140ad64748c2c86f7660"
+  },
+  "observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_profile_observation.py",
+    "sha256": "141f1c83756031aea92c099193873b7a2935fa09b21afd2942697d4bb2231d7e"
+  },
+  "conditioning_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/result.json",
+    "sha256": "b15affac368bd8e4a4c132c12f40b9b74a8a6759acce12c03033586b199cb53f"
+  },
+  "corrected_evaluations": [
+    {
+      "label": "control-2-plus-1e-05",
+      "controls": [
+        0.0,
+        0.0,
+        1e-05
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/control-2-plus-1e-05.npz",
+        "sha256": "2eb8bd8b3375f48ab56a67ab1ddf8d9c9264f3bdece6b0eda5bc01bb53bae9de"
+      }
+    },
+    {
+      "label": "control-2-minus-1e-05",
+      "controls": [
+        -0.0,
+        -0.0,
+        -1e-05
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/control-2-minus-1e-05.npz",
+        "sha256": "079f02023e656f7dbd3d613b79706733605f0dc2516bf26f60b2b783c460f275"
+      }
+    },
+    {
+      "label": "control-2-plus-3e-06",
+      "controls": [
+        0.0,
+        0.0,
+        3e-06
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/control-2-plus-3e-06.npz",
+        "sha256": "2b20b2c22a985db8325d314f8a87ebe6dca7083ad0e2124a41dde83d0707d829"
+      }
+    },
+    {
+      "label": "control-2-minus-3e-06",
+      "controls": [
+        -0.0,
+        -0.0,
+        -3e-06
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/control-2-minus-3e-06.npz",
+        "sha256": "436a14bc4cd1c5fd2676808d7ae62bdf036d01e55b36057e785655d64bb81b39"
+      }
+    }
+  ],
+  "maximum_affine_identity_error": 9.094947017729282e-13,
+  "maximum_centered_error_against_extended": 1.019185845904726e-14,
+  "samples": [
+    {
+      "epsilon": 1e-05,
+      "groups_pass": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "group_errors": [
+        1.3795672325442426e-07,
+        1.4680542354989852e-07,
+        2.9793363046623996e-08,
+        5.489009200446651e-08,
+        8.624833860465327e-08,
+        8.150796414929026e-08,
+        1.1959314930690534,
+        0.36734354149701287,
+        5.286169771970888e-07,
+        8.249827044817014e-07,
+        0.47079578831986996,
+        0.14676482657268372
+      ],
+      "group_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05,
+        5.127997255008744,
+        0.5232021790278909,
+        0.0013068014203339966,
+        0.0004341086729032143,
+        1.4850804904500972,
+        0.2194933839381709,
+        0.012094837304988575,
+        0.003181261591891278,
+        3.467927772025666,
+        0.48679459119599894
+      ],
+      "remainder_norm": 2.6896122243017332e-05,
+      "order": null
+    },
+    {
+      "epsilon": 3e-06,
+      "groups_pass": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        1.6699906558851695e-07,
+        1.8065745983018713e-07,
+        5.0244294414191135e-08,
+        1.3888445666036732e-07,
+        4.151177623014291e-07,
+        1.6085527068766936e-07,
+        2.825509842334361e-06,
+        5.479239700064456e-07,
+        1.1696816858179115e-06,
+        9.794653290098919e-07,
+        1.076813465485847e-06,
+        3.246411863759003e-07
+      ],
+      "group_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05,
+        5.127997255008744,
+        0.5232021790278909,
+        0.0013068014203339966,
+        0.0004341086729032143,
+        1.4850804904500972,
+        0.2194933839381709,
+        0.012094837304988575,
+        0.003181261591891278,
+        3.467927772025666,
+        0.48679459119599894
+      ],
+      "remainder_norm": 6.420284030452997e-10,
+      "order": 8.839784501104072
+    }
+  ],
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "seconds": 0.7931564929895103,
+  "driver_error": "Inside values(), the name reference was reassigned to the convection baseline mask. The saved native trajectories/absolute observations and boundary projection inputs are valid. Correct fixed physical reference projections are reconstructed here without repeating dynamics.",
+  "decision": "Preserve the failed driver and all physical responses. Use these corrected projections and activity masks to distinguish numerical projection error from actual finite active-set effects. No original criterion or physical model changes."
+}

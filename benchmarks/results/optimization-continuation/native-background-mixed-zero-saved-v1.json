@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "checks": 204,
+  "physical_pairs": 1,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v1.py\", line 120, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v1.py\", line 113, in run\n    item=next(e for e in row['evaluations'] if e['direction']==index and e['epsilon']==epsilon and e['sign']==sign);saved=read(item['arrays']);controls=z+sign*epsilon*p;aa,bb=read(item['initial']),read(item['endpoint']);mm,observed=physical(aa,bb,controls,row['zero_interface']);check(np.array_equal(saved['controls'],controls) and np.allclose(saved['features'],observed,rtol=1e-12,atol=1e-11),'independent ordinary controls and observer');pair[sign]=observed;metrics[sign]=mm\n                                                                                                                                                                                                                                        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v1.py\", line 88, in physical\n    control(a,z);empty=np.flatnonzero(np.asarray(z)==0);check(len(empty)<=1,'at most one depleted internal bank');trial=dict(label='limited-mixed',background_pattern=a['research_background_energy'][2,2].tolist(),surface_temperature_flux=float(a['forc_temp_surface'][2,2]));metric=physics['audit_pair'](a,b,settings,trial,primary['physical_criteria'],solver,constants);result['physical_pairs']+=1\n                                                                                                                                                                                                                                                                                        ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_pair_audit_v1.py\", line 76, in audit_pair\n    index=int(np.argmin(remaining_bg[:-1]));active.append(index);check(0<factor<1 and remaining_bg[index]<=crit['bank_relative_eps']*eps*initial_bg[index],'active limiting background interface')\n                                                                 ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v1.py\", line 35, in check\n    result['checks']+=1;assert bool(condition),name\n                               ~~~~^^^^^^^^^^^\nAssertionError: active limiting background interface\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_saved_v1.py",
+    "sha256": "cec8055ec6198143f09638467422a4846c9bbc1674b78e2e3b5ad00ace00438b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1-specification.json",
+    "sha256": "e4fb35fc79ecbd3099d1761b24179589d08ba87c579fc4bff5d35e52d218dad3"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/result.json",
+    "sha256": "252a2f9b9e3463897b37e5567e5e1a78b8cbcf17b4a2021adedbc8846b74ab04"
+  },
+  "seconds": 0.11457194900140166,
+  "scope": "Three unique depletedinternalbackgroundbank cases andcanonicalpositivecontrol on one full native150field14.0625sV6step. Independent26physicalpairs,208features, physicalallocations andcompletecheckpointcotangents. No fullFrechetgradient, hour/globalor backgroundsourceinterpretation claim."
+}

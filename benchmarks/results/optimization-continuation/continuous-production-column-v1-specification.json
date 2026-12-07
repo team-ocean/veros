@@ -1,0 +1,53 @@
+{
+  "question": "Does a joint continuous-production mean-energy coefficient restore the original full-hour allocation gates in the same homogeneous shear-driven column?",
+  "hypothesis": "Mean-energy timing in both viscosity and diffusivity reduces resolved source normalization error. Alternative: stiff feedback or other discrete constitutive effects still dominate the one-hour allocation.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_column_v1.py",
+    "sha256": "4d27332407815241cb49ef64ba94a539551e30c4701c96a1ae3737f94c651c00"
+  },
+  "scalar_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-scalar-v1.json",
+    "sha256": "bd074e49f84c409afa38fed93e001e4dc5cce717587100615a7170a0f66b8984"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-hour-saved-v1.json",
+    "sha256": "1c17f480bd46f753dce8d057689fb7e57d2827f63c9817480f8a65cbbf942aec"
+  },
+  "native_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-hour-v1-cpu/result.json",
+    "sha256": "169c719e277de2ffbc226bd2fcd447d56e5393fa2fdcb4cebae74e5ab999d4ac"
+  },
+  "native_pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "levels": [
+    256,
+    512,
+    1024
+  ],
+  "physics": "Same four-layer homogeneous linear-EOS positive-bank shear case as verified native parent. Frozen incoming loss/viscosity rates, implicit updated tracer buoyancy and new-gradient shear, joint mean-energy factor on active viscosity and diffusivity at Pr=1. Last inactive coefficient retained nominal. No other sources.",
+  "response": "Complete one-hour PE, TKE heat, numerical BE heat, remaining TKE, physical shear and KE change.",
+  "controls": "No perturbations or fitting; identical saved initial fields and native settings.",
+  "observations": "Saved native 256-step trajectory and source-free one-step control, then complete column states and auxiliary fields.",
+  "normalization": "Eend=Eold exp(-lambda dt)+P dt phi; Emean=Eold phi+P dt psi. kappaM_bar=kappaH_bar=nominal*Emean/Eold on active interfaces. Factor may exceed1; separate from original sink-only bounded policy.",
+  "unchanged_criteria": {
+    "fine_difference_initial_bank_fraction": 0.01,
+    "resolved_minimum_order": 0.8,
+    "recovery_bound_maximum_bank_fraction": 0.001,
+    "root_residual": 1e-10,
+    "PE_work_absolute_recovery_J": 464.8836089478129
+  },
+  "independent_checks": "Shadow must match all256 saved native physical columns before new rule. Independent longdouble dense solves and matrix-exponential endpoint/mean, complete KE/PE/TKE/heat budget, cap monitors and original gate helper applied to saved joint trajectories.",
+  "stop_rule": "Stop on shadow/zero-source incompatibility, nonlinear root failure, nonfinite/nonpositive states or resource cap. Fine/hourly column success admits only smallest native joint mechanism test; failure parks binding pending named discriminator.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_shadow_steps": 256,
+    "maximum_column_steps": 1794,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "runtime": "Same verification Python/NumPy/SciPy runtime; CPU first4 affinity; one numerical worker."
+}

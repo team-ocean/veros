@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_joint_v1.py",
+    "sha256": "37de85974996258a348a5338b2fd92e5944c6520159ff4e5bc9a8f3ed8d637c6"
+  },
+  "coupled_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-saved-v1.json",
+    "sha256": "5a974eea02887865f3362bb921f38ab64e13e43a1658220a211b3abcfcdc18cf"
+  },
+  "crossing_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v2.json",
+    "sha256": "504bb2ad88ee945be9a181c29d2c585b19636df0c53675c9147b55a5f029a283"
+  },
+  "source_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-v1.json",
+    "sha256": "849871281e281040068d6da78fa2eecda52eae24afa93e2a593ef4386050a748"
+  },
+  "source_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_v1.py",
+    "sha256": "5f8063a095f4bdf7bf0a8fffc01a6ff7f7edc3e829308c5ec1adccecdb5f6ea1"
+  },
+  "question": "Does the candidate remove the joint cold zero-heat saltflux discontinuity, or only the diagnosed temperature/cooling jump?",
+  "relative_heat_probe_scales": [
+    0.001,
+    0.0003
+  ],
+  "controls": "Heat-source probes around zero at actualcoldT, actualnonzero unmasked saltflux; not windcontrol radii.",
+  "independent_checks": "At zero sensibleheat stock, derive exact piecewise output independently: negativeheat givesfraction0, nonnegativeheat givesfraction1. A persistent nonzero saltjump rules out joint continuity.",
+  "decision": "If nonzero saltjump remains, record jointcontinuity failure and limit/park broadsource adoption; if outputs converge, continue only with separately specified actualhorizon checks. No originalannual criteria change.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "source_calls": 6,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  }
+}

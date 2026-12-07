@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_reference_verification.py",
+    "sha256": "2ac077f5423ab4ffc5519bbc347dd003e37fef2de812c903a938c0f78fddec61"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-gate-v2-gpu/result.json",
+      "sha256": "116d37c6d2fede994b8fc0497f70ed01212674c38555e040c76ab867f4117c8d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-gate-v2-gpu-guard.json",
+      "sha256": "40ebe2e56db8a271a861f19b5e4616dd254598d454f43dd18f932157fe4c16af"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+      "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+    }
+  ],
+  "one_day_scientific_gate_passes": true,
+  "thirty_day_study_completed": false,
+  "independent_reference_from_frozen_base_verified": true,
+  "regional_inventory_errors": [
+    {
+      "field": "temp",
+      "regional_history_relative_error": 1.4383184718527387e-17
+    },
+    {
+      "field": "salt",
+      "regional_history_relative_error": 2.4655553571344143e-17
+    },
+    {
+      "field": "dtemp",
+      "regional_history_relative_error": 0.0
+    },
+    {
+      "field": "dsalt",
+      "regional_history_relative_error": 0.0
+    },
+    {
+      "field": "dHd",
+      "regional_history_relative_error": 0.0
+    }
+  ],
+  "reconstructed_objective": 0.01615605267794472,
+  "fine_restoring_flux_relative_error": 7.37956632409238e-17,
+  "coarse_restoring_flux_relative_error": 3.074631498262356e-16,
+  "resource_budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3589.89453125,
+    "seconds": 506.3515283620218
+  },
+  "new_ocean_steps": 0,
+  "seconds": 0.9847420450532809,
+  "scope": "Independent long-double regional profile and inventory quadrature, common-clock check, restored physical salinity-flux reconstruction and native-objective evidence audit. The reference is constructed once from the original carry, without candidate dependence. The one-day gate and thirty-day scientific program remain separately classified."
+}

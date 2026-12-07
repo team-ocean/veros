@@ -1,0 +1,58 @@
+{
+  "status": "verified_silent_hdf5_vertical_grid_mismatch",
+  "restored_tracer_histories_exact": true,
+  "grid_metric_datasets_in_core": [],
+  "reads": {
+    "matching": {
+      "reconstructed_widths_m": [
+        80.0,
+        120.0,
+        85.0,
+        115.0
+      ],
+      "inventory_relative_error_by_slot": {
+        "temp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "salt": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "original_widths": {
+      "reconstructed_widths_m": [
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "inventory_relative_error_by_slot": {
+        "temp": [
+          -0.0017881944444444258,
+          -0.0017881944444444258,
+          -0.0017881944444444258
+        ],
+        "salt": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "source_sha256": {
+    "veros/remapping.py": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee",
+    "veros/restart.py": "e20b15c666438a915e05709768389e3744c42b5622cfc1d57041fe26fe6050e2",
+    "veros/core/geometry.py": "fb8f2f2709e1a7170384a9bbb3f4f4fe352b9b4e370951179fd56a63560fa244",
+    "test/bathymetry_helpers.py": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+  },
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "seconds": 7.464848646020982,
+  "specification_sha256": "8928b1a6e28cdfed267ce0e1ca2876bcb1a1f7951e94795919ea2b54c1bc0c92",
+  "producer_sha256": "b85aaf166bedfb24dc425b7768aa5086c4bfa58e511c6144ac9495426026989d"
+}

@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+collecting ... collected 14 items
+
+test/adjustment_test.py::test_fixed_point_implicit_products_include_adjustment_and_direct_dependence PASSED [  7%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[False-1.0] PASSED [ 14%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[False-1e-14] PASSED [ 21%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[True-1.0] PASSED [ 28%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[True-1e-14] PASSED [ 35%]
+test/adjustment_test.py::test_stability_resolves_clustered_complex_modes_with_passive_histories PASSED [ 42%]
+test/adjustment_test.py::test_unstable_fixed_point_and_unresolved_adjustment_are_distinct PASSED [ 50%]
+test/adjustment_test.py::test_periodic_response_includes_the_phase_zero_state_derivative PASSED [ 57%]
+test/ocean_adjustment_test.py::test_adjusted_ocean_rejects_distributed_state_before_constructing_a_map PASSED [ 64%]
+test/ocean_adjustment_test.py::test_enthalpy_advection_history_has_prognostic_coordinates[False] PASSED [ 71%]
+test/ocean_adjustment_test.py::test_enthalpy_advection_history_has_prognostic_coordinates[True] PASSED [ 78%]
+test/ocean_adjustment_test.py::test_native_equilibrium_observation_products_and_initial_state_independence PASSED [ 85%]
+test/ocean_adjustment_test.py::test_native_cycle_checkpoint_budget_preserves_transpose[1] 

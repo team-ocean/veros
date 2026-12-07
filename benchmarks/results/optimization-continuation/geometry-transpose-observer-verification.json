@@ -1,0 +1,439 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_transpose_observer_verification.py",
+    "sha256": "bd3f12793b0e14edbd6a0fa1929690a77b54d22789cd06f3d3e837f092ddca03"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/result.json",
+      "sha256": "0dbd435d2742cae659b0da58f6f7894464b8a7e400d7555abe94f52364957600"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu-guard.json",
+      "sha256": "89d78a0374f3b1bd79d5025400783e1575e0d16fa26fe67dcf3f5753fcdbd9f1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-barrier-v2-gpu/result.json",
+      "sha256": "6e1796a0e6f33fd9f20b9f88e69adc343cd37374bcb6046102e8f3e332d8215d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-barrier-v2-gpu-guard.json",
+      "sha256": "48b3951532143838fa80c47aa8fbd9dd3d4421ba7a09d6433eecc38bb467cb20"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-barrier-gpu/result.json",
+      "sha256": "f4ece4acb8d49a47a1d0b2b2cea0267ab23f14b6832d772f7189aa269ce86cb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-mixing-reduction-gpu/result.json",
+      "sha256": "4a44c4012f43380d9645413cb351d9ec83ca5613ad5a95f17a198f4da7d28287"
+    }
+  ],
+  "exact_controlled_asts_verified": true,
+  "full_gradient_replay": {
+    "observer": true,
+    "barrier": true
+  },
+  "attribution_admitted": true,
+  "transpose_records": [
+    {
+      "index": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-0.npz",
+        "sha256": "14b55d0d202ebb308acdabafbecd8cc2965575d0b797f0cf7962d3e5a5ef2172"
+      },
+      "shape": [
+        90,
+        40,
+        15
+      ],
+      "rhs_norm": 12.813029419839095,
+      "relative_residual": 1.3480925868347006e-16,
+      "maximum_absolute_residual": 1.4296745655998603e-15,
+      "ordinary_mixing_comparisons": {
+        "redi": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.15522766414664593,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.01221472594812667
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.023209748982652992
+            }
+          ]
+        },
+        "vertical": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.010743572550840685,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.010743572550840685
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.010743572550840685
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-1.npz",
+        "sha256": "b8da7ac01eda5ee4796671328a134df84875583ca18ab33a6b4923191a4faaa2"
+      },
+      "shape": [
+        90,
+        40,
+        15
+      ],
+      "rhs_norm": 1.7221069667951119,
+      "relative_residual": 6.361263342030507e-17,
+      "maximum_absolute_residual": 7.221908787408571e-17,
+      "ordinary_mixing_comparisons": {
+        "redi": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.1515248070037888,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.019620440233840908
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.020124034696938707
+            }
+          ]
+        },
+        "vertical": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.018149286836554923,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.018149286836554923
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.018149286836554923
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 2,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-2.npz",
+        "sha256": "77429f12d4e60b820f2c671462278467f2f1e7f50bd7c13b55821a38f4b5b8b0"
+      },
+      "shape": [
+        90,
+        40,
+        15
+      ],
+      "rhs_norm": 3.904141524435199,
+      "relative_residual": 1.1252720423531316e-16,
+      "maximum_absolute_residual": 8.928947107309658e-17,
+      "ordinary_mixing_comparisons": {
+        "redi": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.15964097083416887,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.0017581218839056436
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.028241069394778107
+            }
+          ]
+        },
+        "vertical": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 2.220446049250313e-16,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 2.220446049250313e-16
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 2.220446049250313e-16
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 3,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-3.npz",
+        "sha256": "2ffb9038baa7930540702f1b40320b505481a18c8145d1e3eb1d48a889cf089c"
+      },
+      "shape": [
+        90,
+        40,
+        15
+      ],
+      "rhs_norm": 2.235806235642854,
+      "relative_residual": 9.640162676130968e-17,
+      "maximum_absolute_residual": 4.499496117126504e-17,
+      "ordinary_mixing_comparisons": {
+        "redi": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.15964097083416887,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.0017581218839056436
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.028241069394778107
+            }
+          ]
+        },
+        "vertical": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 2.220446049250313e-16,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 2.220446049250313e-16
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 2.220446049250313e-16
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 4,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-4.npz",
+        "sha256": "d894d7042d987f0273dc24566cb213b0ed50ef0508d67d5880bfd1a9940102aa"
+      },
+      "shape": [
+        90,
+        40,
+        15
+      ],
+      "rhs_norm": 3.9034289747280946,
+      "relative_residual": 1.062084814873986e-16,
+      "maximum_absolute_residual": 7.868155014699047e-17,
+      "ordinary_mixing_comparisons": {
+        "redi": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.07092546430253016,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 5.228502916966968e-05
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.014837203780784236
+            }
+          ]
+        },
+        "vertical": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.15964097083416887,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.0017581218839056436
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.01340386561399387
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 5,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-5.npz",
+        "sha256": "4761c7aa6dcd8eecfa0bcf4207e0caea394574ad5b26b6706cc8a286608255a8"
+      },
+      "shape": [
+        90,
+        40,
+        15
+      ],
+      "rhs_norm": 2.235572721193166,
+      "relative_residual": 9.986239812255661e-17,
+      "maximum_absolute_residual": 4.2897542199746144e-17,
+      "ordinary_mixing_comparisons": {
+        "redi": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.07092546430253016,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 5.228502916966968e-05
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.014837203780784236
+            }
+          ]
+        },
+        "vertical": {
+          "bitwise_equal": false,
+          "maximum_absolute_difference": 0.15964097083416887,
+          "selected_columns": [
+            {
+              "interior_index": [
+                85,
+                27
+              ],
+              "maximum_absolute_difference": 0.0017581218839056436
+            },
+            {
+              "interior_index": [
+                80,
+                31
+              ],
+              "maximum_absolute_difference": 0.01340386561399387
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 6,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-6.npz",
+        "sha256": "befcda973b04127b8876f68f2fd141b7fafbf8296425014670e01aed9023af1b"
+      },
+      "shape": [
+        91,
+        41,
+        15
+      ],
+      "rhs_norm": 2.739610917972907,
+      "relative_residual": 1.0362904310897103e-16,
+      "maximum_absolute_residual": 5.891069678148446e-17,
+      "ordinary_mixing_comparisons": {}
+    },
+    {
+      "index": 7,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/transpose-7.npz",
+        "sha256": "b78563919bc8af406081fbcd6067f88a1900bb1f9162502eea7c6649c29bdf36"
+      },
+      "shape": [
+        91,
+        41,
+        15
+      ],
+      "rhs_norm": 4.391931111386532,
+      "relative_residual": 1.1011453731426801e-16,
+      "maximum_absolute_residual": 1.0404528563948284e-16,
+      "ordinary_mixing_comparisons": {}
+    }
+  ],
+  "resource_budgets": {
+    "observer": {
+      "timeout_seconds": 360.0,
+      "process_memory_mib": 4000.0,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 2172.4296875,
+      "seconds": 151.0569823810365
+    },
+    "barrier": {
+      "timeout_seconds": 360.0,
+      "process_memory_mib": 4000.0,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 2231.96484375,
+      "seconds": 179.7956925110193
+    }
+  },
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.3860201289644465,
+  "scope": "The identity barrier is rejected as a remedy because the full failing gradient is unchanged. Native transpose observations support attribution only when all 124 gradient fields replay bitwise. Residuals and ordinary-matrix comparisons are recomputed from saved float64 operands in extended precision. They do not identify an unobserved compiler pass."
+}

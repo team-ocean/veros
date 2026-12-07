@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_event_water_budget_v1.py",
+    "sha256": "bbf76c0f0905a54acbd5adf6af89bde4fbac2d286d1323b10c05fc03fa6458be"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-cpu/result.json",
+    "sha256": "2e54eb15c7635230e66994a7be9071274e5372e9203fd8cf2702c09e6c86a33a"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-saved-v1.json",
+    "sha256": "0b2fd60c126a3696e09fb63c1f2ca1e3b2bb46020177298e4b9c10b540422042"
+  },
+  "sources": {
+    "settings": {
+      "path": "/home/dion/codes/veros/veros/settings.py",
+      "sha256": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a"
+    },
+    "pressure": {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    "metadata": {
+      "path": "/home/dion/codes/veros/veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+    },
+    "fixture": {
+      "path": "/home/dion/codes/veros/test/bathymetry_helpers.py",
+      "sha256": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+    }
+  },
+  "question": "Do the retained opening maps close component water storage when native free-surface pressure histories are counted?",
+  "hypothesis": "The75m event adds nominal volume without compensating free-surface storage.",
+  "alternative": "A pressure/SSH adjustment hidden in the existing rebuild already balances the added geometry volume.",
+  "physics": "Same retained8x10x4three-basin events, domain/components policies,0/75m openings. No external water or tracer sources in the closed-event diagnostic. Native linear free-surface height ispsi/grav. Unapplied uniform-height counterfactual only; its surface-aware tracer diagnostic explicitly uses top-cell concentrations and is not a native variable-volume tracer claim.",
+  "criteria": "Independent depth-integrated andhtvolume identities within500eps(binary64)input bounds, exact analytic20kmx20kmx75mvolume, allthreepressurehistories andSSH, original nominal tracer1e-12/1e-3 criteria. Algebraic correction within500eps(LD)backward bound. This is a separatephysical-sufficiency check, not retroactivefailureofdeclaredpoolingpolicy.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Four small retained geometry archives only; prior saved component-policy audit measured0.414s/48.77MiB. Same60s/1000MiB cap.",
+  "stop_rule": "Stop on provenance, units/convention, geometry identity, topology or storage mismatch. If uncompensated, select a declared water/reservoir convention before trajectory or pressure-only fix; if balanced, admit the next common-ocean preflight. No original criteria changes or adoption."
+}

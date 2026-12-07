@@ -1,0 +1,56 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________ test_positive_tke_compiled_ocean_and_checkpoint_mpi ______________
+
+    def test_positive_tke_compiled_ocean_and_checkpoint_mpi():
+        pytest.importorskip("mpi4py")
+        pytest.importorskip("mpi4jax")
+        launcher = str(Path(sys.executable).with_name("mpiexec"))
+        if not Path(launcher).exists():
+            pytest.skip("requires mpiexec")
+        kernel = Path(__file__).with_name("integration_kernel.py")
+        environment = dict(
+            os.environ,
+            PYTHONPATH=str(kernel.parents[2]),
+            JAX_PLATFORMS="cpu",
+            VEROS_DEVICE="cpu",
+            VEROS_USE_SPECIAL_TDMA="0",
+            VEROS_LINEAR_SOLVER="scipy_jax",
+            UCX_TLS="tcp,self",
+            OPENBLAS_NUM_THREADS="1",
+            OMP_NUM_THREADS="1",
+        )
+        results = []
+        for ranks in (1, 2):
+            completed = subprocess.run(
+                [launcher, "-n", str(ranks), sys.executable, str(kernel), "pressure", "scipy_jax", "positive_diffusion"],
+                env=environment,
+                capture_output=True,
+                text=True,
+                timeout=450,
+            )
+>           assert completed.returncode == 0, completed.stdout + completed.stderr
+E           AssertionError: Importing core modules
+E              Using computational backend jax on cpu
+E               Kernels are compiled during first iteration, be patient
+E              Runtime settings are now locked
+E             
+E             Running model setup
+E              Running diagnostic "averages" every 10.0 minutes
+E              Writing output for diagnostic "averages" every 30.0 minutes
+E             Forward trajectory
+E             Reverse derivative
+E             Forward derivative
+E             Traceback (most recent call last):
+E               File "/home/dion/codes/veros/test/distributed/integration_kernel.py", line 134, in <module>
+E                 assert abs(shared_gradients["mixing"]) > 1e-8
+E                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E             AssertionError
+E             
+E           assert 1 == 0
+E            +  where 1 = CompletedProcess(args=['/home/dion/codes/veros/env/veros-verification/bin/mpiexec', '-n', '1', '/home/dion/codes/veros...   assert abs(shared_gradients["mixing"]) > 1e-8\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n').returncode
+
+test/distributed/tke_energy_mpi_test.py:80: AssertionError
+=========================== short test summary info ============================
+FAILED test/distributed/tke_energy_mpi_test.py::test_positive_tke_compiled_ocean_and_checkpoint_mpi
+1 failed in 51.38s

@@ -1,0 +1,142 @@
+{
+  "status": "matched_full_schedule_time_screen_verified_spatial_coupling_next",
+  "question": "Does the useful physical funding effect remain within the original1percent time-error limit when both timestep phases are uniformly halved?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-compensated-observers-reverse-decision-v1.json",
+    "sha256": "cd7e670cbfb5d4d3ce790a1b42675a4e184ce918cc9012837c69b5f4f0986f2c"
+  },
+  "native_finer_stream": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-forward-v1-cpu/result.json",
+    "sha256": "06f94b099771dd6fa6863a3700345a9f29b89069e5999b6cbea9c346346beab9"
+  },
+  "finer_compensated_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-response-v1.json",
+    "sha256": "e88cd5744583b2ba6b8e6ce6642ab4b112855629aa948242cf4f9b519e25f111"
+  },
+  "independent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-saved-v1.json",
+    "sha256": "3ae53d663f398f0d98f3db22b57032aa7da82b423452ebda9e559e9eb9f30d15"
+  },
+  "comparison": {
+    "coarse_schedule": "16x0.87890625s+21x14.0625s=37steps",
+    "fine_schedule": "32x0.439453125s+42x7.03125s=74steps",
+    "horizon_seconds": 309.375,
+    "point": "Original+0.001normalized initial limiting fund2at(1,1,1), same exact stored initial state/input map",
+    "coarse_effect_J_decimal": "777.747915262559035454895238381081341426916693795569270924649888488818208851929023",
+    "finer_effect_J_decimal": "779.001584972657145042113533041818165816084650148754447882721715406147970974563415",
+    "effect_shift_J_decimal": "1.253669710098109587218294660736824389167956353185176958071826917329762122634392",
+    "frozen_coarse_prediction_J": 777.747915258177,
+    "time_error_fraction": 0.0016119229450868384,
+    "maximum_numerical_error_fraction": 0.01,
+    "finer_prediction_error_fraction": 0.0016119229507210425,
+    "maximum_prediction_error_fraction": 0.1,
+    "fine_own_derivative_prediction_error_fraction": 5.627673232540904e-12,
+    "passes_original_paired_time_and_prediction_gates": true
+  },
+  "independence": {
+    "native_physical_pairs": 74,
+    "reference_precision_digits": 90,
+    "absolute_reference_roots": 74,
+    "reference_evaluations": 1807,
+    "finer_response_error_J": 6.712045534903029e-13,
+    "methods": "Original native dense CN/staggered shear/spectral forced-linear physical audit at all74steps. Separate90digit absolute residual-preserving roots/direct augmented moments verify useful finite response and all physical/bank/inventory/conservation gates. Native ordinary states propagated separately from local AD candidate primals."
+  },
+  "paired_energy_response_difference_J": {
+    "source": "8.82291655248833871881694155107901488438876442559977910793287588023929082014555951963573",
+    "heat": "4.39849260198349436223757232872590635027792755151474465862442661670754218767885290005158",
+    "remaining": "3.17075424040652923324686851154644606610325065167716013711852357349292117353170196480000",
+    "work": "1.253669710098109587218294660736824389167956353185176958071826917329762122634392",
+    "background_work": "-1.8184860125151134333688295789904202025520246383794532779837222343773172895523825278364",
+    "remaining_background": "1.8184860125151134333688797761595659950274582538201066608640005497495330531599960971346"
+  },
+  "paired_allocation_residual_J": "2.0553611420605006983807883962986922269735411809877270906533630061265478415E-13",
+  "scientific_decision": "The selected finite physical response passes its declared full-horizon paired time screen. Its precision, original observer/forward/cumulative reverse and useful-point time checks now agree within their recorded research scope. Stop extending homogeneous arithmetic/precision tests; probe the physically necessary nonuniform coupled-column stress/TKE transfer next.",
+  "limits": [
+    "One uniformly halved schedule pair is a passed declared screen, not a continuum error bound or a convergence-order result.",
+    "The ordinary-native positive37step Taylor order0.283remains failed. The admitted finite response uses a separately verified residual-preserving compensated representation; no original case is promoted.",
+    "The74stepreference verifies one useful funding point and its native tangent/physical budgets, not all3funds/full208features/reverse products at74steps.",
+    "All previous energy/derivative evidence is horizontally homogeneous. Nonuniform staggered coupling, a broader finite useful range, physical funding-source interpretation, heat feedback, nonlinear/hour/global support remain open.",
+    "All-zero/multiple-empty/tied exclusions, original hour/transient/adoption failures and I2/I5/G2/G3/G4decisions remain preserved."
+  ],
+  "ledger_reassessment": "D4numerical prerequisites are now verified for the selected homogeneous funded point, including cumulative native reverse and matched time. The replacement-study requirement for coupled-column energy transfer is the next actionable physical extension, so use a single nonuniform native step rather than another homogeneous radius/horizon sweep. No new inference/global preparation or reopening of unchanged annual/spatial failures follows.",
+  "cost": {
+    "guarded_seconds": 51.30568405499798,
+    "peak_process_tree_mib": 1684.69140625,
+    "native_timestep_product_requests": 148,
+    "new_ordinary_native_steps": 74,
+    "new_native_JVP_calls": 74,
+    "control_AD_calls": 1,
+    "compensated_roots": 74,
+    "compensated_primitive_calls": 1040,
+    "independent_native_physical_pairs": 74,
+    "independent_reference_roots": 74,
+    "components": [
+      {
+        "stem": "native-background-matched-time-forward-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-forward-v1-cpu/result.json",
+          "sha256": "06f94b099771dd6fa6863a3700345a9f29b89069e5999b6cbea9c346346beab9"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-forward-v1-guard.json",
+          "sha256": "115844e184cdc8b7ca2fe8cdf054f54730e942516772bcf0418c545d36af5323"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1684.69140625,
+          "seconds": 45.253717234998476
+        }
+      },
+      {
+        "stem": "native-background-matched-time-response-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-response-v1.json",
+          "sha256": "e88cd5744583b2ba6b8e6ce6642ab4b112855629aa948242cf4f9b519e25f111"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-response-v1-guard.json",
+          "sha256": "f9c93bd541e124b8b41e6a26f07e94b7b6f28186ac65b72630dbca180f92e05f"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 83.30859375,
+          "seconds": 1.8776999739930034
+        }
+      },
+      {
+        "stem": "native-background-matched-time-saved-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-saved-v1.json",
+          "sha256": "3ae53d663f398f0d98f3db22b57032aa7da82b423452ebda9e559e9eb9f30d15"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-saved-v1-guard.json",
+          "sha256": "7cc76f77dc0463e298cb1a8220b0b6686008321c846e161efab98dd34a6ad278"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1200,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 111.171875,
+          "seconds": 4.174266846006503
+        }
+      }
+    ]
+  },
+  "next_action": "Test V10physical energy coupling beyond horizontal homogeneity on the existing2x2x4native tile before a longer/global or nonlinear run. Use the existing unequal-banks fixture contrast: multiply initial physicalTKE in x-column3by5, leaving T/S/U/V/background funds/forcing/geometry unchanged; enforce cyclic/masked boundaries and retain all histories. Same0.87890625s fine step, no new source/flux law. Freeze a separate versioned spatial-initial-state specification and original physical/cap criteria. Run one full native step (cap2new timesteps,90s/3000MiB) and save complete input/output/stage diagnostics. Independently check native staggered CNmomentum, tracer work, all-mean constitutive roots, exact forced-linear Wendpoint/mean, positive physical/background banks, uncapped regime and global energy accounting using actual U/Vface kinetic volumes and W/Tvolumes. Do not reuse homogeneous per-column KE=source assertions: sum staggered stress/source transfer globally. Verify or explicitly isolate other stage tendencies/work rather than assume them zero; newly diagnosed w alone is not a tracer-work contribution. Reuse the preserved homogeneous baseline as control. Only a passing coupled spatial primal admits original-scaleJVP/VJPtests for a spatial energy mode; if it fails, localize the first staggered source/work/root discrepancy before further runs. This advances the required coupled-column prerequisite without changing physics or promoting source/nonlinear/global adoption.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_scientific_criteria": "unchanged",
+    "all102_core_plan_hashes_exact": true,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all_prior_evidence": "retained"
+  }
+}

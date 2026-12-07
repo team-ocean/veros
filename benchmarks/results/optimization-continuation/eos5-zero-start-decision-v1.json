@@ -1,0 +1,212 @@
+{
+  "status": "native_empty_startup_physical_step_and_package_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-energy-response-decision-v1.json",
+    "sha256": "3bf5c6db8faefa8f6c8f39f61baa7032e1318a028cd9c0526c367669f8f4b3a4"
+  },
+  "minimum_length_bound": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-bound-v1-cpu/result.json",
+    "sha256": "0d20fabd0a199f15cb27fbe9ade13c07c5c3646cd3eab5d7b76e468721b23cea"
+  },
+  "native_physical_step": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/result.json",
+    "sha256": "c050c2ecdea7047bcc5009b1c1a0dcbcc3d4cecd709d661625f5ced2f79421ca"
+  },
+  "package": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-package-v1-cpu/result.json",
+    "sha256": "dd58f7c79b7185f1ea60b961f526a6a48c608912b5e6b24738abe6ef2b7ccf0a"
+  },
+  "previous_milestone": {
+    "text": "Make the verified self-consistent column response reproducible through a focused, tested Veros example.",
+    "completed": true,
+    "terminal_CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-energy-ci-terminal-v1.json",
+      "sha256": "048c199e4a2250c70b4b4c3e3ea995ba277fa55cf10645f599d1da4c2009e9b6"
+    },
+    "scope": "All16remotechecks passed atc63b288c;unmergeddraft. Scientificglobalgoalremainsactive."
+  },
+  "milestone": "Advance the freshly initialized actual column through its first source-history update, with nonnegative energy and the original physical accuracy requirements met.",
+  "checklist": [
+    {
+      "text": "Retain the physical zero-start reference and captured source budget.",
+      "done": true
+    },
+    {
+      "text": "Verify native startup from exactly zero energy.",
+      "done": true
+    },
+    {
+      "text": "Save the bounded startup calculation and independent checks.",
+      "done": true
+    },
+    {
+      "text": "Advance through the first generated source-history update.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Verify the matched-time physical calculation.",
+      "done": false
+    }
+  ],
+  "verified": {
+    "exact_zero_incoming_TKE": true,
+    "exact_zero_source_history": true,
+    "root_residual": 4.32986979603812e-15,
+    "maximum_minimumlength_work_error_bound_J": 0.004361802909507445,
+    "combined_native_and_minimumlength_bank_bound": 4.76716948600247e-19,
+    "original_bank_bound": 5.187275171388419e-19,
+    "physical_checks": {
+      "accepted": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/native-empty-column.npz",
+        "sha256": "8030938fad98b33289e9706bf78ed6d558d33899cd79576451c688ed968dfe69"
+      },
+      "accepted_trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/native-empty-trace.npz",
+        "sha256": "65076f45904a781b7bbae8410390aa45575385097ee0804bc302267421416f27"
+      },
+      "independent_moments": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_absolute_error": 2.217504903411411e-22,
+          "maximum_original_tolerance_fraction": 2.171011227587484e-06
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_absolute_error": 1.7546215430094853e-22,
+          "maximum_original_tolerance_fraction": 1.719485397850143e-06
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_absolute_error": 0.0,
+          "maximum_original_tolerance_fraction": 0.0
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_absolute_error": 1.4462003089739189e-21,
+          "maximum_original_tolerance_fraction": 1.4014600086577577e-05
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_absolute_error": 1.8377054751191665e-24,
+          "maximum_original_tolerance_fraction": 1.837250542414198e-08
+        }
+      ],
+      "relative_mapping_error": 4.530125822162439e-15,
+      "event_gap": 0.0,
+      "event_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/beta-empty-native-80digit-moments.npz",
+        "sha256": "a1b4689569968065cd50e0dc64f336313aec9a9176832562122dd4d9cb5c514d"
+      },
+      "local_bank_error": 3.530820444682599e-21,
+      "local_bank_bound": 5.187275171388419e-19,
+      "transport_error_J": 1.141415850725025e-10,
+      "transport_bound_J": 2.521661265111905e-06,
+      "minimum_zeroenergy_support": 1.232674050498353e-26,
+      "CN_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/beta-empty-native-80digit-CN.npz",
+        "sha256": "8b62e627a41dd88cd1c36686b74e6f44146cb3e023b8312cf4636a821ad75a54"
+      },
+      "CN_checks": [
+        {
+          "field": "T",
+          "maximum_absolute_error": 8.502011007400244e-22,
+          "passed": true,
+          "inventory_relative_error": 1.8578910257085764e-24
+        },
+        {
+          "field": "S",
+          "maximum_absolute_error": 2.0420847779095152e-22,
+          "passed": true,
+          "inventory_relative_error": 6.235932622363646e-26
+        },
+        {
+          "field": "U",
+          "maximum_absolute_error": 0.0,
+          "passed": true,
+          "inventory_relative_error": 0.0
+        },
+        {
+          "field": "V",
+          "maximum_absolute_error": 1.068118455669259e-21,
+          "passed": true,
+          "inventory_relative_error": 6.372847044178091e-20
+        }
+      ],
+      "source_error_J": 4.291068762540817e-07,
+      "source_bound_J": 1.534546290564324,
+      "independent_source_error_J": 6.472668493621833e-07,
+      "mixing_work_J": 104084062007.99403,
+      "CN_mixing_work_J": 104084062007.99408,
+      "dissipation_J": 72951803895.16081,
+      "friction_credit_J": 2207439133.9910016,
+      "finite_enthalpy_change_J": 77139116094.32434,
+      "nonlinear_pressure_conversion_J": -26944945913.66973,
+      "physical_TKE_final_J": 10217578013.595097,
+      "finite_energy_error_J": 8.863444232098779e-06,
+      "carry_energy_error_J": 9.334911739881874e-06,
+      "total_energy_error_J": -1.5650923155896386e-05,
+      "independent_work_error_J": 3.2827362770811095e-06,
+      "independent_observer_work_error_J": -4.615186598350849e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/beta-empty-native-carry.npz",
+        "sha256": "f91573bb18f3b5159678015ba58a510f62ae52c2f43a19160db545bbef95f02d"
+      }
+    }
+  },
+  "interpretation": "An actual fresh column can advance natively from exactly zero turbulent energy using unchanged captured sources. A uniform minimum-length defect bound and its independent prepared-parameter reconstruction fit original moment/work/bank criteria. Native CN/EOS/source/finite-energy/pointwork and acceptedmeanresidual pass. This removes a native startup prerequisite;later sourcehistoryandmatchedtimeaccuracyremainunverified.",
+  "scope": "Oneactualfresh98E/2Scolumn,1800s/86400sclocks,noseed,noclipofhistoricalsignedTKE,noextrasupply. Forwardstartupmomentsonly;no derivative,longerhorizon,globalinitialization/fullstep/adoptionclaim.",
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "37a86099e8ea2057b975bbaa728c9ea7efe20aed",
+    "base": "codex/ad-numerical-reliability",
+    "draft": true,
+    "publication": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-startup-publication-v1.json",
+      "sha256": "a082fbb63da31a96299787b1b378aab1b24805196866c89de8bb3b797f60bfbc"
+    },
+    "sources": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-public-sources-v1.zip",
+      "sha256": "49da0d19589b69f098f0dac24b2dd0996814d87d7569ba3ad29edbfc91c74d47"
+    },
+    "review": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/prepared-startup-package-review.json",
+      "sha256": "1ee69dca6d79780fa355d0168b4a406f820b4685db600fe5a36117a934575b07"
+    },
+    "local": "6startupchecks pass on JAX0.6.2fallback and0.11.2fallback/compiled;6NumPyskips. Originalphysicalcriteria,rejectioncases,Black23.10.1repository120targets,flake8andwhitespaceverified. Finalmoduleprose/namesalpha-equivalent toarchivedvalidatedsource.",
+    "remote": "NewheadfullCIpending;recordedpre-commit/documentationpass. Previousc63head16/16successretained. No merge."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-17T12:22:05.044921+00:00",
+    "previous_activation_start_UTC": "2026-11-17 01:43:29 UTC",
+    "previous_last_clock_UTC": "2026-11-17 01:58:14 UTC",
+    "resumption_UTC": "2026-11-17 12:11:52 UTC",
+    "decision_cycles": 3,
+    "guarded_seconds": [
+      0.41397439897991717,
+      4.152881708025234,
+      7.6896336659556255
+    ],
+    "effort": "At least15recordedminutesbeforethegap pluscurrentpackagingwork;exactcombinedactiveeffortincomplete. Resumptiongapexcluded."
+  },
+  "next_bounded_decision": {
+    "question": "Does the native fresh-zero column remain admissible and accurate through a generated source-history update at matched physical time?",
+    "required_outcome": "Advance the freshly initialized actual column through its first source-history update, with nonnegative energy and the original physical accuracy requirements met.",
+    "physics": "Samezero-startactual98E/2Scolumn,pairedT/S/U/V,finitecapturedEKErate,1800s/86400stotalhorizon. Replaceonecoarsephysicalstepwithtwo900s/43200shalves. AdvanceTKE,EKE,pairedCNcarry,generatedM*meanmu historyandclocksbetweenhalves. No positive seed,source reset ornewforcing.",
+    "method": "Firsthalfusesboundedempty-startkernel;secondusesexistingnativepositive-energy/historyeventkernel. Same savedmeansinitialguess,thenprecedinghalfmeans. Boundedlogfixed-pointmeanupdates,max16conditionalrequestsperhalf/32totalincludingtwoconsecutiveeligibleobservationchecks. No newAD. Saveeverytrial,branchstatus,carryandfirstadmissionfailure.",
+    "criteria": "All original root1e-13,physical1e-10,moments1e-11/1e-16,500epsbank/source,inventory1e-12,PE464.8836089478129J,work.01J at each accepted half. Firsthalfminimum-lengthboundverifiedatpreparedparameters. New fresh-case timeallocation screen freezes1%ofeachnonzero coarsephysicalenergyallocation beforefinecalculation,with3PEallowance. Historicalcriteria unchanged.",
+    "budget": "90s1536MiB,two native program definitions,at most32conditionalrequests/twophysicalroots,tighterworkcheckswithinthatcap. At most3MPmatrixexponentials,8MPCNsolves,56pressureintegrals,104workdensityevaluations;zero newAD/fullglobalsteps.",
+    "stop_rule": "Firstnativebranch/admission/root/physical/precision/time/resourcefailurestops. Nativeuncertifiedbranchisnotaphysicalnegativeenergyclaim. Preservefirsthalf/failedsecondinput;diagnosesamepointwithoutnewresolution,historyfreeze,source/radius/toleranceorcapchange."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_criteria_and_failures": "retained"
+  }
+}

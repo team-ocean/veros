@@ -1,0 +1,39 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_trajectory_deterministic_gpu_ram1.py",
+    "sha256": "49910c7937aa88a8cd24748a86b615f0dd81a3b981271e8b7f16c6ab81417734"
+  },
+  "config": {
+    "setup": "global_4deg",
+    "mode": "study",
+    "physics": "default",
+    "device": "gpu",
+    "steps": null,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 1,
+    "disk_checkpoints": 0,
+    "gradient_finer_scales": [
+      4e-10,
+      3e-10
+    ],
+    "execution_variant": "deterministic",
+    "xla_flags": " --xla_gpu_deterministic_ops=true",
+    "allocator_fraction": "0.90"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-gpu-configured-gate-replay.json",
+      "sha256": "bf37862983a64d812c8f17940f32921f06c35469b2ca9a025eb991a769f70ec7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/current-global-source-compatibility.json",
+      "sha256": "30feb85c12b6bbb8acc1db9c619d0dc96a3b2e26e59bb6db8cf30b1eaaff7cd2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-deterministic-gpu-complete-guard.json",
+      "sha256": "2bfe5436068598e610b9d889888be5442b2af3f4f87055cf5fba39555da066db"
+    }
+  ],
+  "scope": "Fresh full original geometry_trajectory program with thirty-day responses, native default physics and nonstable neutral policy. Explicit deterministic GPU execution, 0.90 process-local allocator, one RAM checkpoint, and additional gradient scales 4e-10 and 3e-10. Observation-only wrappers record adjoint call boundaries. Recompute response validation, inverse fit, held-out tests, conservative refined reference, realization, grid/depth design and every original check. No measured prefix, cached objective, derivative, fitted control or acceptance outcome is reused."
+}

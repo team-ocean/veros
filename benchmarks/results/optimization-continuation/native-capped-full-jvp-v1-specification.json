@@ -1,0 +1,131 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_jvp_v1.py",
+    "sha256": "97b94535cebd0b9cef5d95cbf68c13744f066333906059be30912163174d3ffb"
+  },
+  "native_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v5-cpu/result.json",
+    "sha256": "d77f6b718d9e292cfa0aa6cf3e5be7f3ec6facf1d71b7569906bcc99c936916e"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-cpu/result.json",
+    "sha256": "1b643e0046d7e3df9a4bb2b9b14f56dc3005b0bebefd15a55cced976aeee3c2b"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+    "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v1.py",
+      "sha256": "b8f25345fdf14834ea60046283086d56071170c75c0d7b143e7ee78319ce6e25"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_simulation_v3.py",
+      "sha256": "d3e3f58c66b5eb1e64591e992bead9e728b34500a1582f684b1ce31bb1cf78f8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_moments_v1.py",
+      "sha256": "fe8d66df2ec0f6ff4a965f65e337b13c3ee24b1e104a1e26998692ce8980fabc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+      "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v15.py",
+      "sha256": "45ad598068640910817be5d1776dafed717cf5556ed4a3bd430f3c1dec79810b"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/pressure-transport-rounding/veros/core/external/solve_pressure.py",
+      "sha256": "f9fc59a9478ac716bfa7597dd2d223dfc0283c565471694a117aba7780d748f1"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/pressure-transport-rounding/veros/core/external/transport.py",
+      "sha256": "08ce65e78aa10f98bcf29400d43609c575d1bae3f12a584c42b3bb016c2ef959"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    }
+  ],
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002
+  },
+  "linear_relative_tolerance": 1e-12,
+  "question": "Does one complete nativecappedcirculationJVP reproduce the independentcoupledsensitivity after faithful nativepressure/energy integration?",
+  "hypothesis": "Verifiedconditionalderivativesandweakimplicitmean-rootfeedbacktransfer to nativefull-steptracers/source/moments/workwith finitecompletecarrytangent.",
+  "alternative": "Nativecompiledcaller/implicitlinear-solve/pressureor diagnostics introduce unsupported/nonfinite/wrong derivatives despite correctprimals.",
+  "physics": "Same V15capped512node nativecaller,pressurematrix/forcing/solve,CNsource,tracer/energy/background physics. Only barotropic velocity transport is reconciled to the depth integral actually used in that unchanged pressure solve,using independentdecimal-verified accurate accumulation. No source,clipping,recharge or pressuretolerance changes.",
+  "controls": "Originalbaseline circulation1,oneunitdirectionperturbsallthreeU/W historiesbytheoriginalfixedsmoothmode,exactcyclicfaces. Tracers,energy/backgroundstores,forcing,geometry,oldexplicit tendenciesfixed. WdirectionderivedfromfinitevolumecontinuityofUmode.",
+  "observations": "Complete173-fieldprimal/statusandallfloatingtangentscapturedbeforefiniteassert; independent10moment/coefficient/tracer/friction-stage/source/Nmidgroups,physicalworkgradient,actualimplicitderivativeequationresidual,directionalenergybalance. Do notcomparepostpressureUtofriction-onlyreference.",
+  "compiler_options": {},
+  "budget": {
+    "native_evaluations": 1,
+    "AD_calls": 1,
+    "control_AD_calls": 1,
+    "VJP_calls": 0,
+    "timeout_seconds": 120,
+    "process_memory_mib": 4000,
+    "maximum_snapshot_bytes": 67108864
+  },
+  "runtime": "Samecpu/JAX64bit/nativeTDMA/scipy_jax/affinity4configuration asverifiednativev5baseline; comparefrozenruntimeversions/extensionsbeforeAD.",
+  "stop_rule": "Stopfirstunsupported/nonfinite/primal/reference/linear-root/directional-energy miss. No newADdetach,physics,time/criterionchange,completeVJP,signedFD,replayor moretime. Preserve allpriorfailures and originalconditionalTaylornegativeevidence."
+}

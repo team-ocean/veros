@@ -1,0 +1,70 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_coupled_primal_v1.py",
+    "sha256": "f8c7714525f6d71e08768c2eb9abc4513553b7cd284c65a1c010d0890ba57332"
+  },
+  "map": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_coupled_map_v1.py",
+    "sha256": "523c1adcf0d24bb0b6c6f7fb1727063c4ab0b8062d7f02392b67519bcd4f0765"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+    "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+  },
+  "source_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v3-specification.json",
+    "sha256": "8737042e4448de34dea7587217da7ee348a102f7cfd592170abaada54de7970a"
+  },
+  "component_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-saved-verification-v1.json",
+    "sha256": "8da227ad6fe679c276a69db9e10041e5864e1b29a2d7f6a29a8267a3a8989034"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+    "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v2.py",
+    "sha256": "3ad8c87945a895c6c3c25f39ea27a94016fe74f68c4aa1e50f8b683c000c251d"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "baseline_work_J": 1686343917762.4883,
+  "question": "Can the native capped conditional component close the original mean-viscosity/shear/stratification root and reproduce all five physical circulation responses?",
+  "hypothesis": "The verified native conditional component transfers to the coupled mean root without physical or point-work discrepancy.",
+  "alternative": "Coupling exposes a native equation/root discrepancy before automatic differentiation.",
+  "root_iteration_relative_tolerance": 1e-13,
+  "budget": {
+    "local_roots": 5,
+    "native_conditional_calls": 80,
+    "maximum_fixed_point_iterations": 16,
+    "reference_RK45_integrations": 5,
+    "AD_calls": 0,
+    "native_ocean_steps": 0,
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000
+  },
+  "physics": "Same capped64-cell symmetric reduction,original circulation inputs,finite source/background stores,CN momentum/tracers and conserved energy moments; no thermodynamic dissipated-heat feedback.",
+  "criteria": {
+    "root": 1e-10,
+    "bank_eps": 500,
+    "moment_rtol": 1e-11,
+    "moment_atol": 1e-16,
+    "point_work_J": 0.01
+  },
+  "stop_rule": "Stop first physical/reference/work miss; at most five roots/80moment evaluations. No AD,full-state native step,criterion or physics changes. Native conditional Taylor failure remains preserved; this tests actual nonlinear coupled states against previously verified reference states."
+}

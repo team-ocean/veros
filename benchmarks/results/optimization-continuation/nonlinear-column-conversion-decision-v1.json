@@ -1,0 +1,128 @@
+{
+  "status": "nonlinear_component_requires_midpoint_conversion_identity_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-control-refinement-decision-v1.json",
+    "sha256": "e4bed87fa6ac389b2ec633103c7a340501d3e593d210f4af5f369c00bd48ae07"
+  },
+  "question": "Can nonlinear density-gradient work alone close finite centered tracer-mixing dynamic enthalpy?",
+  "discriminator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v3-cpu/result.json",
+    "sha256": "9b0376c261a8647851437b13e4f65effe48e5e72dacc668c18e051f2269cd206"
+  },
+  "verified": {
+    "selected_column": {
+      "physical_index": [
+        16,
+        0
+      ],
+      "selection": "First maximum of captured initial vertically summed TKE,chosen before evaluating nonlinear energy.",
+      "temperature": [
+        2.7136320355762645e-06,
+        4.000009045410102,
+        12.000013568029704,
+        24.00000542717893
+      ],
+      "salt": [
+        35.0,
+        35.0,
+        35.0,
+        35.0
+      ],
+      "kappaH": [
+        1.4561649358097963,
+        0.0010847671736036978,
+        4.77575568833173,
+        0.5963384189611357
+      ],
+      "dzt": [
+        40.0,
+        60.0,
+        80.0,
+        120.0
+      ],
+      "dzw": [
+        40.0,
+        80.0,
+        80.0,
+        160.0
+      ],
+      "zt": [
+        -280.0,
+        -240.0,
+        -160.0,
+        -80.0
+      ],
+      "area_m2": 312500000.0,
+      "dt_seconds": 0.87890625
+    },
+    "EOS": "ActualVerosEOS2temperaturequadratic source,constant salinity,zero forcing/advection,fixed capturedCNcoefficient.",
+    "independent_oracle": "80digit4x4GaussianCNsolve and finite quadratic dynamic-enthalpy difference,actualsourceEOSfunctions and separate flux summation.",
+    "linear_and_zero_mixing_controls": true,
+    "finite_dynamic_enthalpy_change_J": "8089160002.090174178277097473219833754390740529367487872834481367170430558161778",
+    "turbulent_buoyancy_work_J": 40697113364.35148,
+    "nonlinear_conversion_J": -32607953362.308163,
+    "omitted_conversion_error_J": -32607953362.261307,
+    "endpoint_coefficient_error_J": -19393268.733573228,
+    "midpoint_conversion_recovery_error_J": 0.0468544065952301,
+    "unchanged_PE_recovery_bound_J": 464.8836089478129
+  },
+  "interpretation": "Updating only the density-gradient buoyancy debit is insufficient for this finite nonlinear mixing step. The separate nonlinear dynamic-enthalpy conversion is essential. Endpoint thermodynamic coefficients also fail the original finite-recovery bound,while midpoint coefficients recover the identity. Native thermodynamics already distinguishes a nonlinear diagnostic; the current linear-only research policy explicitly sets it to zero. This result supplies the algebraic requirement for a separate nonlinear prototype,not a production defect or general physical interpretation.",
+  "retained_failures": [
+    {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v1-cpu/result.json",
+        "sha256": "13f188adbf45686abab9c9e71abfa0fcd26155413352111633786260fb6f4de4"
+      },
+      "cause": "Invalid assertion that the captured surface viscosity diagnostic must be zero. Closed4levelCNuses only the first three interfaces; positive surface viscosity is not a boundary flux.",
+      "correction": "Drop only the unused-coefficient assertion. All captured arrays and operators preserved; failure occurred before any CNsolve."
+    },
+    {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v2-cpu/result.json",
+        "sha256": "01456a878078feefe6f4ea48b8d2a102500cb1ea575b09abc92a41279002577f"
+      },
+      "terminal_guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v2-guard.json",
+        "sha256": "699ac3b41e4b740befc9cc084ce38de062ee971c81a6c099c52d7f488fa5fc27"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v2-guard.log",
+        "sha256": "d00fd0bfeec5a98e53b30ec37484ad8107fba7a70917afeab1133f56b6744271"
+      },
+      "cause": "NumPyint64column index was not JSONserializable. Terminalguardreturncode1is authoritative despite stale running report.",
+      "correction": "Convert only the recorded indices to Pythonints. No physical/input/operator or criterion change; failure before any CNsolve."
+    }
+  ],
+  "cost": {
+    "guarded_seconds": 0.6202717990090605,
+    "new_native_intervals": 0,
+    "AD_calls": 0,
+    "isolated_CNsolves": 3,
+    "observed_component_work_started_utc": "2026-11-16T08:27:44+00:00"
+  },
+  "scope": "One isolated saved stable column,zero forcing/advection,same fixed CNcoefficient; linearEOScontrol,quadratic temperatureEOS2andzero-mixing control. Finite midpoint dynamic-enthalpy conversion is a component identity,not a complete coupled nonlinear native step,physical heat-reservoir interpretation,GSW/pressure-dependentEOS,global or adoption claim.",
+  "next_bounded_decision": {
+    "question": "Can a separately scoped coupled capped finite-bank reference retain nonnegative energy and recover finite dynamic enthalpy when temperature-quadraticEOS2andexplicit nonlinear conversion are active?",
+    "first_test": "One independent recoupled64x2x4reference root at the accepted nonzeroVinitial fields,original oneH,zero surface heat/salt forcing and no physical/default source patch. Use actualEOS2density for stratification,existing midpoint shear/CNsource and capped moments,finite background selection and an independently evaluated midpoint dynamic-enthalpy conversion.",
+    "criteria": "Original root,strict nonnegative energy/banks,local source/bank,inventory,constitutive caps,independent moments and0.01Jpointwork criteria. Recover finite dynamic-enthalpy change including the separately recorded nonlinear conversion under the original464.8836089478129Jbound. Record the conversion in the total budget without crediting it as an artificial TKEsource.",
+    "maximum": "60s1024MiB,one coupledroot,at most32DOP853plusoneRK45conditional integrations,no native/AD.",
+    "if_passes": "Only then prepare one separate nativeEOS2primal with zero surface forcing and an explicit midpoint conversion diagnostic,followed by an independent physical audit. No derivative or longer rollout until physical success.",
+    "if_fails": "Stop the native extension and diagnose the saved root/energy discrepancy. Do not change EOScoefficient,initialstate,tolerance or add an external reservoir.",
+    "scope": "Temperature-quadraticpressure-independentEOS2only. No generalEOS3/GSW,convective/surface thermodynamics,heat-reservoir interpretation,global preparation or adoption claim."
+  },
+  "priority_assessment": "This is preferable to another local control/horizon extension because the accepted research policy remains linearEOSonly,and the original global physical scope is unresolved. It is a small mechanism test with a result that determines the next coupling. The already completed linear surface-boundary test,original annual Taylor,stationarity and passage spatial cases are not reopened.",
+  "observed_activation": {
+    "start_utc": "2026-11-16T08:20:55+00:00",
+    "recorded_utc": "2026-11-16T08:37:34.663261+00:00",
+    "active_work_window_minutes": 16.66105435,
+    "cycles": 2,
+    "guarded_seconds": 19.74271028902149
+  },
+  "engineering": "No new production increment is ready. Current work consists of scoped research studies and an algebraic nonlinear requirement. Existing numerical continuity commitcc35f539inPR887awaits two running JAXchecks; no merge.",
+  "preserved": {
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged",
+    "goal": "active"
+  }
+}

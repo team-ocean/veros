@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "question": "Which saved candidate-specific branch margins and local coefficient curvature can explain the failed original-scale diagnostic without new model or ocean FD calls?",
+  "study": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu/result.json",
+    "sha256": "184cf6ffbbe3ce1153df7f0102979dc931e7c4bfb3f2d9544c814890abedff2a"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-saved-verification.json",
+    "sha256": "2d5e66c8c935f277473a7a7be895cc6457c31b96b1a16fede19ffe582f4818de"
+  },
+  "eos_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "eos_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "neutral_evaluator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_hotspot_neutral_diagnosis.py",
+    "sha256": "d4434b368b158da2b96203d5628d04d25a6ada0c92b602ecdf43671644eb1e8f"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_conditioning_diagnosis.py",
+    "sha256": "b1debda9841759c08aada39bc21475a815df14941eaccc3a90b645ae44c7c053"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_conditioning_diagnosis_guard.py",
+    "sha256": "a9a6ac1560af96593509e749253a6537aa402d1be230078cf93fba70260b7212"
+  },
+  "existing_FD_scales": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "selection_epsilon": 0.001,
+  "maximum_selected_interfaces": 6,
+  "iso_slopec": 0.001,
+  "iso_dslope": 0.004,
+  "complex_amplitude": 1e-30,
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "new_AD_calls": 0,
+    "device": "NumPy saved arrays and scalar complex local algebra only; no JAX import"
+  },
+  "analysis": {
+    "branch_margins": "Across all30incoming candidate states, report exactzeroNsqr, linearcontrolzero radii fromnativeNsqrtangent and predicted crossings at the3existing scales on allownedwetinternalinterfaces. Report conditionalice temperature/heat margins using originalmonthlyforcing andnativeincomingTtangent. These are tangent estimates, not certifiedglobalradii or actualfullpathfinite schedules.",
+    "selection": "Select up to6interfaces before coefficient reconstruction: maximumabsolute archivedK33native sensitivity inside each of2observationregions across30days, plus maximumvolumeweighted incomingday30T/Ssecant-minus-tangent discrepancy perregion/tracer at existingepsilon.001. The largest raw cell is associated with its lower interface ifsurface; no causalclaim followsfromassociation.",
+    "phase": "Globally verify archivedincomingday30T/S/Nsqr match canonicalendpointoldslot. Use eachFDendpoint oldslot for its actualincomingday30fields. Fullfinaltracer tangent is absent; do not substitute reversegradient or day29tangent as finaltangent.",
+    "coefficient": "At selectedinterfaces on all30days independently reconstruct nativeK33primal and complex frozen-real-branch derivative from correctly archivedinputT/S/geometry tangents. Original tolerances1e-10/1e-9primal,1e-5/1e-9product. Preservefailures. Record all8lanes h,v,hprime,vprime,slope,taper,thermal/halinecancellation and conditional h/vzero/taper-width scales.",
+    "finite_split": "At incomingday30, reconstruct K33 from actualsaved\u00b1inputs and compare with algebraic baseline\u00b1existingepsilon*nativeinputtangent. Split coefficientsecant\u2212nativeproduct into upstreaminputdeparture +localmapfinitecurvature. Only existing3oceanFDscales are reused as localalgebra inputs; no newocean FDscale ormodel call. Actual perturbed K33 was notarchived, so its reconstruction is identified as source-derived, not an independent savednativecoefficient measurement."
+  },
+  "scope": "Saved-only candidate-specific conditioning investigation after independently verified negative FDgate. Baselinefullpath linearbranch radii, selectedlocalproducts andlastincomingstep actualsource reconstructions cannot uniquelyattribute the global30dayprofileerror or certify a globaldifferentiabilityradius. NativeK33productparity distinguisheslocal derivative correctness from finitecurvature at inspected locations. Newtiny scales require a later evidence-reviewed frozenproposal; noneareauthorized here. Candidatefinite5.6228%target, alloriginalFDfailures andno-fitstatus remainunchanged.",
+  "stopping_rule": "Run only after rootserialhandoff. Stop/preserve on source/hash/EOS/policy/constantKiso/oldslot/nativeprimal/nativeproduct/finite-split/resource failure. No model/JAX/oceanAD/newFDscale/fit. Keep any unexpectedfailure andversionrepairs separately."
+}

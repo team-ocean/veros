@@ -1,0 +1,65 @@
+{
+  "status": "prepared_not_run",
+  "question": "Can the native coupled-rate policy stably and conservatively advance the first 32 fine steps of the original one-hour unsheared fixture, and what is its measured cost?",
+  "hypothesis": "The coupled-rate policy remains finite, root-consistent and conservative at the previously selected 14.0625-second step; measured cost can admit or reject the remaining refinement campaign.",
+  "competing_explanation": "A physical, root, solver, numerical or resource failure occurs; preserve it without concluding the full goal.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_pilot_v1.py",
+    "sha256": "606a0008942c362793ebdbe05c29b0b2b63344a785dc4a1c74ea4957af64f757"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_pilot_v1_guard.py",
+    "sha256": "79759b42ba34cc231bc043fb11707955a7922935e49e3ff804c1596074f41c93"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "derivative_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-saved-v1.json",
+    "sha256": "047ab9b9ed00a60c2cbaa9cdb95c1d401247a6420bccdfb098e12fa5539fdb5c"
+  },
+  "primal_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-cpu/result.json",
+    "sha256": "a1742f6233add83819bc3827f7c8ab21f56646fd4cc11d80d8a296136a281d61"
+  },
+  "original_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-cpu/initial.npz",
+    "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+  },
+  "recorded_settings": [
+    "rho_0",
+    "grav",
+    "dt_mom",
+    "dt_tracer",
+    "eq_of_state_type",
+    "enable_partial_cells",
+    "enable_tke",
+    "enable_conserve_energy",
+    "c_eps",
+    "kappaH_min",
+    "enable_kappaH_profile",
+    "enable_Prandtl_tke",
+    "Prandtl_tke0"
+  ],
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 2500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4000,
+    "CPU_cores": 4,
+    "maximum_native_steps": 32,
+    "AD_calls": 0,
+    "maximum_column_TS_solve_pairs": 32768,
+    "maximum_saved_bytes": 268435456
+  },
+  "method": "Reuse the originally declared 256/512/1024-step common-hour refinement policy; this stage runs only the first 32 of the 256 steps at 14.0625 seconds, saving all 33 complete carries. Per-step static bound is 1024 column solve pairs, not a measured solver counter.",
+  "criterion": "Exact original initial variables, 32 finite valid native steps, positive banks and stable stratification, per-W bank residual <=500 binary64 eps, coupled-root residual <=1e-10, independent PE/work recovery within the inherited original bound and tracer inventory relative error <=1e-12 at each step. Record compile, step and archive cost. No temporal convergence can be inferred from a prefix.",
+  "scope": "Process-local unsheared stable linear-EOS research tile. No AD, shear, bank transport, nonlinear EOS, exact boundary, global uniqueness or policy adoption claim.",
+  "stopping": "Stop at first source, primal, root, physical, solver or resource failure; preserve all artifacts and prior failures. Independent saved verification and separate resource admission are required before any continuation."
+}

@@ -1,0 +1,42 @@
+{
+  "observed_utc": "2026-10-26T20:37:58.359138+00:00",
+  "available_memory_mib": 1991.25,
+  "numerical_workers": [],
+  "native_composition_launched": false,
+  "required_native_admission_mib": 5000,
+  "preserved_available_reserve_mib": 1500,
+  "native_composition_specification": {
+    "path": "benchmarks/results/optimization-continuation/geometry-backend-composition-experiment.json",
+    "sha256": "4246054d2bc481239a010837e9ce70f4916fbe0d342dd215ecdc23998e44481e"
+  },
+  "annual_verified_path": {
+    "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/calibration_trajectory.json",
+    "sha256": "f26e2e49abe80f04c0f059f626d9bf47b35badc474ca98fd042e161f9217f60c"
+  },
+  "annual_recorded_peak_mib": 3455.72265625,
+  "annual_recorded_reserve_mib": 1500,
+  "consecutive_goal_turns_with_same_unmet_native_memory_prerequisite": 3,
+  "previous_turn_evidence": [
+    {
+      "path": "benchmarks/results/optimization-continuation/baseline-native-execution-update-verification.json",
+      "sha256": "268cdcb78e1ffb6cfc2342d44037b4cf224d0db329e5645dadd08a6527c37d6a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/baseline-passage-update-verification.json",
+      "sha256": "cd2445eeb3fbe8fec79d532dd9d8c4dfc842bd0ad3ec8bca7e11c06759e5b5af"
+    }
+  ],
+  "completed_independent_work": [
+    "Native execution and TKE/sampling reconstructions",
+    "Separate realizable passage and bounded forward/mixing diagnosis",
+    "History-input independent differences and metadata device-query fix"
+  ],
+  "remaining_required_work": [
+    "Isolate native compiled numerical cause and implement/test remedy",
+    "Validate native checkpoint windows and complete scientific objective",
+    "Conduct noisy annual finite-response prediction pilot",
+    "Evaluate the selected fixed-coordinate grid study after prerequisite gates"
+  ],
+  "decision": "Blocked on host memory after useful independent investigations at this budget. Recheck when at least 5000 MiB host RAM is available; no numerical job is queued or assumed live.",
+  "goal_complete": false
+}

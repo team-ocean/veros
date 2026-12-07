@@ -1,0 +1,11 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_transport_correction_pilot.py", line 91, in <module>
+    assert scalar['relative_inventory_residual'] < 1e-12
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

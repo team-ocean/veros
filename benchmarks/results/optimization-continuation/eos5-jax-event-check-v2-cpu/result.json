@@ -1,0 +1,122 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "frozencomparisondependency",
+      "passed": true
+    },
+    {
+      "name": "accepted carriedhistoryphysical/time case",
+      "passed": true
+    },
+    {
+      "name": "bitwise frozenpreparedsource recovery",
+      "passed": true
+    },
+    {
+      "name": "declaredCPUfloat64runtime",
+      "passed": true
+    },
+    {
+      "name": "compilednativebranch/series/positiveenergy status",
+      "passed": true
+    },
+    {
+      "name": "allfloatingeventoutputsarefloat64",
+      "passed": true
+    },
+    {
+      "name": "strict continuouspositiveenergy",
+      "passed": true
+    },
+    {
+      "name": "original saved80digitmomentcriteria",
+      "passed": true
+    },
+    {
+      "name": "originalmapping/eventaccuracy",
+      "passed": true
+    }
+  ],
+  "prepared_integrations": 1,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "ODE_integrations": 0,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "seconds": 0.7319059440051205,
+  "input_representation_maximum_absolute_errors": {
+    "energy": 4.301339185275744e-22,
+    "previous_source": 0.0
+  },
+  "selected_runtime_before_gate": {
+    "x64": true,
+    "backend": "cpu"
+  },
+  "stage": "compiled-primal",
+  "runtime": {
+    "jax": "0.11.2",
+    "jaxlib": "0.11.2",
+    "backend": "cpu",
+    "x64": true
+  },
+  "compiled_inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/jax-inputs.npz",
+    "sha256": "33038e959dffe6b646c03d9488a845eb4ec7167e66c242682899d8b51f1365e2"
+  },
+  "compilation_seconds": 0.5835743960051332,
+  "execution_seconds": 0.0094580169825349,
+  "JAX_primal_evaluations": 1,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/float64-event.npz",
+    "sha256": "6b1df44794c69b90b8ba1745ed2913110cb1bd7686de56448cb1122062c45e3a"
+  },
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 1.0970675139556493e-19,
+      "maximum_original_tolerance_fraction": 0.0006456984628480431
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 3.264565806889443e-20,
+      "maximum_original_tolerance_fraction": 0.0001901499254808551
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 2.3351663916586866e-17,
+      "maximum_original_tolerance_fraction": 0.0004467950575505117
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 2.2917983047592663e-18,
+      "maximum_original_tolerance_fraction": 0.00038315627437862074
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 3.759255596679669e-23,
+      "maximum_original_tolerance_fraction": 3.755912329943326e-07
+    }
+  ],
+  "relative_mapping_error": 4.77974468568128e-15,
+  "maximum_native_event_gap": 2.4284543530200414e-15,
+  "segment_count": 4,
+  "reference_segment_count": 4,
+  "minimum_segment_Pr": 0.0,
+  "jax_native_history_event_primal_verified": true,
+  "scope": "One compiledCPUJAXfloat64preparedsecond-halfcolumn integration withactualnativePrhistory. Originalsaved80digitmoment/mapping/eventcriteria andcontinuouspositivity. No newCN/EOS/root/ODE/AD/fullVerostimestep. Primalcomponentonly,notroot/carry/EOS/derivative/globaladoption support.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_check_v2.py",
+    "sha256": "91b8295e5d1b9bc525e9857b0557299e7739a5d48de3b4dcf71fbebee92cf1fd"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-specification.json",
+    "sha256": "b32395da94e99afa5396e2ddc33e57c30446b2bd85a4e6b4a040dccefc6753e4"
+  }
+}

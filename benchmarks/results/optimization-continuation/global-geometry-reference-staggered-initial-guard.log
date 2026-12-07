@@ -1,0 +1,12 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Running model setup
+Diffusion grid factor delta_iso1 = 0.004910569907130814
+{'status': 'passed', 'seconds': 37.18387603999872, 'checks': [{'name': 'positive refined staggered spacings', 'passed': True, 'detail': 15.0}, {'name': 'horizontal boundary faces align', 'passed': True, 'detail': 0.0}, {'name': 'matching physical wet depths', 'passed': True, 'detail': 0.0}, {'name': 'physical initial inventory temp', 'passed': True, 'detail': 4.3648954553647507e-16}, {'name': 'physical initial inventory salt', 'passed': True, 'detail': 5.713043858244928e-16}, {'name': 'finite independently refined error', 'passed': True, 'detail': 0.5944386366011163}, {'name': 'physical projection geometry', 'passed': True, 'detail': 1.6987990448140382e-15}, {'name': 'physical projection inventories', 'passed': True, 'detail': 3.1098129298101015e-16}]}

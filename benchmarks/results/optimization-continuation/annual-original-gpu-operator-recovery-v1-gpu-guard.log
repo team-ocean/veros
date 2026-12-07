@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "seconds": 2.289612222928554, "error": "RuntimeError: VerosSettings is locked to modifications. If you know what you are doing, you can unlock it via the \"VerosSettings.unlock()\" context manager.", "model_steps": 0}

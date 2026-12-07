@@ -1,0 +1,11 @@
+{
+  "commitment": "G4 / L4",
+  "question": "Can a standard HDF5 read install conserved remapped tracers on the original level widths without detecting the grid mismatch?",
+  "fixture": "The existing 8 by 10 by 4 BathymetryBasin with its standard physics and full cells.",
+  "candidate_widths_m": [80.0, 120.0, 85.0, 115.0],
+  "inventory_relative_tolerance": 2e-14,
+  "method": "Preserve total depth and wet indices using the public vertical-grid transform. Write an ordinary HDF5 restart, then read the same file after installing the original and the remapped setup states in turn. Compare exact tracer histories and cell widths. Independently sum owned tracer inventories with the destination metrics and verify the original conservation on the matching grid. Record whether the file contains the vertical spacings.",
+  "decision": "If only the matching grid preserves the inventory while both reads succeed, record a silent compatibility failure for this invalid setup. Any enforcement must preserve existing reads of historical files and the documented same-grid prerequisite.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0
+}

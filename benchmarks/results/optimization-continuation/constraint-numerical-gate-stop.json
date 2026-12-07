@@ -1,0 +1,21 @@
+{
+  "pid": 174079,
+  "command": "/home/dion/codes/veros/env/veros-verification/bin/python benchmarks/results/optimization-continuation/public_tke_terminal_constraint_optimization.py ",
+  "stopped_utc": "2026-10-21T15:12:48.417986+00:00",
+  "scheduling_pause_seconds": 2666.405855525998,
+  "reason": "The cost-start directional finite-difference plateau remains unresolved: one match at eight scales. Independent tangent/adjoint agreement and exact primal replay pass. Preserve the partial optimization and do not promote a minimum or complete case.",
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-last-scale/result.json",
+      "sha256": "7742a34036631b6e6d99f55f72788c61e4cabb1ffd027854d1b5ed13cd8d598f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-constraint-cost-start-tangent/result.json",
+      "sha256": "97466685f89673b0d957d19274ff23d05991cbde15e0cf08ed93f9240ea974d9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/constraint-gpu-scheduling-pause.json",
+      "sha256": "17a27f15885d66abe0157e08263e094a5dde005915f57c721471eb0027487f42"
+    }
+  ]
+}

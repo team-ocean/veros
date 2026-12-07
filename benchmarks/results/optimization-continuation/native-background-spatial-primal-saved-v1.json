@@ -1,0 +1,87 @@
+{
+  "status": "verified",
+  "checks": 146,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "spatial_primal_admitted": true,
+  "metrics": {
+    "label": "ample-spatial",
+    "background_pattern": [
+      1e-08,
+      1e-08,
+      1e-08,
+      0.0
+    ],
+    "surface_temperature_flux": 0.0001,
+    "initial_TKE_J": 983040000000000.1,
+    "remaining_TKE_J": 980507518015794.4,
+    "physical_work_J": 1686467510282.0405,
+    "background_work_J": 28307046.21468599,
+    "initial_background_J": 81920000.0,
+    "remaining_background_J": 53612953.78531401,
+    "PE_change_J": 1686967639088.6123,
+    "boundary_PE_input_J": 471821760.0,
+    "physical_shear_J": 5724999515021.465,
+    "KE_change_J": -5724999515026.721,
+    "heat_J": 6571013988945.538,
+    "recovery_bound_J": 6948.992400798009,
+    "net_transport_J": 3.771856427192688e-08,
+    "energy_residual_J": -4.632177381077781,
+    "PE_work_residual_J": 0.3571888662791025,
+    "maximum_physical_bank_relative_error": 3.6617911083125856e-16,
+    "maximum_background_bank_relative_error": 6.575439634943013e-17,
+    "maximum_root_residual": 3.6766255992758013e-16,
+    "maximum_factor_error": 0.0,
+    "maximum_internal_cap_fraction": 0.8734987085829035,
+    "active_background_interfaces": [],
+    "imported_initially_empty_interface_J": 185320759033.16306,
+    "selected_factor": 1.0
+  },
+  "face_stress_components": {
+    "u": {
+      "stress_work_J": 5724999515021.465,
+      "KE_change_J": -5724999515026.721
+    },
+    "v": {
+      "stress_work_J": 0.0,
+      "KE_change_J": 0.0
+    }
+  },
+  "face_stress_work_J": 5724999515021.465,
+  "mapped_TKE_source_J": 5724999515021.464,
+  "stress_transfer_absolute_error_J": 0.0009784698486328125,
+  "stress_transfer_relative_error": 1.7091177843167799e-16,
+  "global_stress_kinetic_residual_J": -5.256296157836914,
+  "nonlocal_witness": {
+    "kappaM": 0.00454088016349008,
+    "K_diss_v": 0.0011487162416363352
+  },
+  "original_physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "decision": "Admit original-scale native spatial-energy JVP/VJPtests at this nonuniform point; no longer trajectory or global/source/nonlinear adoption.",
+  "scope": "One stable linearEOS native step with x-column3physicalTKE\u00d75. Original physical budgets/root/cap criteria; staggered global KE transfer replaces inapplicable homogeneous per-column KE assertion. No new source/flux law.",
+  "original_ordinary_native_Taylor_gate_cleared": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_spatial_primal_saved_v1.py",
+    "sha256": "7b56e9ac7e32eb1c6a32320f62a36fa0a3f579f32eb68322066c5f7695583b60"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-saved-v1-specification.json",
+    "sha256": "e0a7c767b2eb25f0b95fe1c00fc9f3cf3a0bd64e113ba60bbd82db25efe46966"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/result.json",
+    "sha256": "1e82d1850d2ea5093a62c56ffbbeeeb8f05238199615a18280709acf9acba1e3"
+  },
+  "seconds": 0.09645843401085585
+}

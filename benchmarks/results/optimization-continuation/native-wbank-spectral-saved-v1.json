@@ -1,0 +1,23 @@
+{
+  "status": "verified",
+  "checks": 585,
+  "native_pairs": 3,
+  "column_pairs": 6,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_saved_v1.py",
+    "sha256": "ff58741ba4d6390eedabf9a20070b140c351ac60f0df00449d45c5309ad22041"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1-specification.json",
+    "sha256": "2a150121162f6befb9108108e426b061b9106158541ef9775db744cbccd0d04a"
+  },
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+    "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+  },
+  "scope": "Spectral replacement of the forced-linear Radau moment calculation only. All source/root/energy/native dense/PE checks and tolerances remain unchanged. Saved six column and three full-native Radau-verified pilot states reused; no model or AD work.",
+  "decision": "Weighted-symmetric spectral energy oracle agrees with saved Radau-verified pilots and is admitted for source-compatible full-hour physics reconstruction.",
+  "seconds": 0.10434989302302711
+}

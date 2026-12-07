@@ -1,0 +1,66 @@
+{
+  "status": "changed_source_cumulative_reverse_and_complete_replay_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-response-decision-v1.json",
+    "sha256": "e7ab4762b0aaac3db217f1886fa7b97e72c98ded5efd316159f9a310c08495ab"
+  },
+  "question": "Can full-input reverse differentiation reproduce the time-accurate cumulative circulation response through its first active funding limit?",
+  "map": "Frozen V19instantaneous-viscosity source/probe7compensated continuity,all threeHintervals with original startup.",
+  "reverse_phases": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-active-work-vjp-v1-cpu/result.json",
+      "sha256": "1e6d560806512926ba98edfcb225e06cd453ffe346c2d03f121424041037a7ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-work-vjp-phase2-v1-cpu/result.json",
+      "sha256": "0fa00c59dc9a7638cb92ea258425235bb2cf6d2142ed9e756854490bfc72e310"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-work-vjp-phase1-v1-cpu/result.json",
+      "sha256": "ed6ece55273af1d4a2672e2a5a53a5bac16aa1c119fc1a7ea22077e56c13fae1"
+    }
+  ],
+  "saved_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-work-vjp-verification-v1-cpu/result.json",
+    "sha256": "b50119fe21d09be88e6bed6bc97ca466bccdf6b283621d6f22176ba6bec3babc"
+  },
+  "verified": {
+    "initial_floating_cotangents": 164,
+    "bitwise_replay_fields_per_phase": 176,
+    "exact_cotangent_transfer_fields": 164,
+    "gradient_J_per_control": 36425383.5015137,
+    "forward_gradient_J_per_control": 36425383.501513846,
+    "transpose_absolute_error_J": 1.51012500282377e-07,
+    "signed_difference_radii": [
+      0.001,
+      0.0003
+    ],
+    "original_FD_and_transpose_bounds": true,
+    "checkpoint_steps": {
+      "forward": 3,
+      "recompute": 3,
+      "reverse": 3
+    },
+    "auxiliary_scalar_excluded_from_physical_work": true
+  },
+  "cost": {
+    "recorded_utc": "2026-11-16T00:47:38.457263+00:00",
+    "activation_start_utc": "2026-11-16T00:20:19+00:00",
+    "active_minutes": 27.324287716666667,
+    "guarded_seconds_reverse": 279.0633055390208,
+    "guarded_seconds_activation": 370.8975855030003,
+    "peak_reverse_MiB": 3184.21875,
+    "new_reverse_requests": 3,
+    "saved_verification_native_calls": 0
+  },
+  "engineering": "The verified research adjoint requires no production change. Numerical continuity remains separately proposed in human-authored26ea2512/PR887. No merge or experimental physics publication.",
+  "next_question": "Does fixed-domain whole-window spatial refinement preserve the original useful circulation effect within the unchanged frozen35.8576027387391Jnumerical budget? Reuse accepted64-cell baseline/positive trajectories and prior smooth-field geometry definitions. Preregister the smallest paired comparison and original independent physical audits before new compute. Do not transfer first-interval or old-map spatial acceptance.",
+  "retained_scope": "Original signed finite/Taylor/useful prediction and paired time pass in separately recorded scopes. Spatial acceptance remains open. Original adoption,uncapped,older time and long-term failures remain retained. No arbitrary-input derivative precision,normalizedRKerror diagnostic accuracy,other-control,inference,annual or adoption claim.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan": "unchanged",
+    "criteria": "unchanged"
+  }
+}

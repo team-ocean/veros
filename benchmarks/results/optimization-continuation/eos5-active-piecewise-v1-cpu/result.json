@@ -1,0 +1,120 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "positive monotone acceptedphysicalsegments",
+      "passed": true
+    },
+    {
+      "name": "original independent momentcriteria",
+      "passed": true
+    },
+    {
+      "name": "original root-iteration accuracy resolved by independent event/mappingreference",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "root_trials": 0,
+  "DOP853_integrations": 0,
+  "RK45_integrations": 0,
+  "high_precision_column_solves": 0,
+  "pressure_integrals": 0,
+  "trial_summaries": [],
+  "seconds": 1.1273234529944602,
+  "initialization": "Unchanged captured nonnegativeTKE/T/S/U/V with finite EKE donor;freshzero prior-sourcehistory. CapturedPr10matches nativefreshzero-historyrule. No signedstate clipping.",
+  "piecewise_mapping": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-piecewise-v1-cpu/event-resolved-map.npz",
+    "sha256": "9d635910c96a0052e146f4d38f679edd3e059aea26ec39f6a2c37d2c981544d2"
+  },
+  "segment_count": 10,
+  "monotonicity_certified": true,
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 1.3141622361589102e-22,
+      "maximum_original_tolerance_fraction": 1.2929171923283998e-06
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 1.2138542383287942e-22,
+      "maximum_original_tolerance_fraction": 1.1708510426247835e-06
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 2.651937402393612e-21,
+      "maximum_original_tolerance_fraction": 7.855666812863644e-07
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 9.743528245655015e-22,
+      "maximum_original_tolerance_fraction": 2.8320041811057804e-06
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 4.753548728486151e-25,
+      "maximum_original_tolerance_fraction": 4.752864685426083e-09
+    }
+  ],
+  "maximum_event_reference_gap": 4.240701453289291e-18,
+  "piecewise_vs80digit_mapping_error": 3.9924208427417116e-17,
+  "accurate_savedpoint_root_residual": 2.4193335594469135e-12,
+  "mapping_error_from_saved_DOP853": 6.6092617490043e-13,
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-piecewise-v1-cpu/80digit-piecewise-reference.npz",
+    "sha256": "7a487d0447381ad2dfb1fcc2cf3161f19d02a6d2775b333b00aed8de3957b12e"
+  },
+  "event_resolved_active_column_mapping_verified": true,
+  "scope": "One unchanged bestsavedactiveprofilepoint. Uncapped/free-native-length/Pr10branches explicitlycertified,monotoneenergyproves nohiddenrecrossing. Longdoublematrixseriespropagation splitatphysicalfloor events agreeswithindependent80digitmatrixexponentials andeventstates. Samephysicalpiecewisemaxlaw,noenergycorrection,clipping,tolerancechange orrootrerun. This is a mappingrepair reference,notanacceptedactivephysicalroot or portable/native/AD/globalclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_active_piecewise_v1.py",
+    "sha256": "a39b241ec8589062a6f1b669cd37a471ac58212464ad3e1bb02cc1447716b579"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-piecewise-v1-specification.json",
+    "sha256": "33f1b32d56a6fe4551219dc527cba47525e2cc2ca0ab9d74361b288546a1ee79"
+  }
+}

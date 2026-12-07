@@ -1,0 +1,83 @@
+{
+  "status": "measured",
+  "phase": "complete",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1-specification.json",
+    "sha256": "2a85d29f3a527a07165bcbab31d193998b8ef815c6675ec9dae4b1b5c5c2755f"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1.py",
+    "sha256": "cba64dae05f0baa8d42ce63dcd56d62a1d4a10af56ca6fb7f2f8bcb0fec47eca"
+  },
+  "ordinary_steps": 1,
+  "AD_calls": 0,
+  "original_root_accepted": false,
+  "physical_gate_passed": false,
+  "columns": [
+    [
+      23,
+      23
+    ],
+    [
+      33,
+      11
+    ]
+  ],
+  "focal_level": 12,
+  "settings": {
+    "dt_mom": 1800.0,
+    "dt_tracer": 86400.0,
+    "AB_eps": 0.1,
+    "grav": 9.81,
+    "alpha_tke": 30.0,
+    "c_eps": 0.7,
+    "enable_partial_cells": true,
+    "enable_eke": true,
+    "enable_idemix": false,
+    "enable_store_cabbeling_heat": false,
+    "enable_tke_positive_diffusion": false,
+    "enable_tke_superbee_advection": true,
+    "enable_tke_hor_diffusion": false
+  },
+  "override": {
+    "original": {
+      "path": "/tmp/veros-phase-zero-yqnw0_uu/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    "observer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1/observed_integrate_tke.py",
+      "sha256": "c78fb4854960ab5e466af243cc8c452ad2337c9385ffd15b399be9006a3830ab"
+    },
+    "restored_AST_identical": true,
+    "observed_payload_limit": 100000
+  },
+  "input_projection": {
+    "negative_coordinates_replaced": 28156,
+    "correction_linf": 15.415545203095922,
+    "extent": [
+      1684800,
+      1846800
+    ]
+  },
+  "input_clock": [
+    3,
+    0,
+    1,
+    2
+  ],
+  "payload": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1/implicit-columns.npz",
+    "sha256": "d3ac0cf21387999e71591a299c81600fff80809ec75f18ea4571037d68c50d57"
+  },
+  "packed_map_bitwise": false,
+  "packed_map_maximum_absolute_difference": 15.415545203095922,
+  "changed_packed_map_fields": {
+    "tke": 15.415545203095922,
+    "dtke": 0.04401750938805421
+  },
+  "projected_map": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1/projected-map.npz",
+    "sha256": "a2369b3b462cb19fdb7c7b602be442f98d41a994ab47b57d9f2aa41c4e174489"
+  },
+  "seconds": 46.31221984699732
+}

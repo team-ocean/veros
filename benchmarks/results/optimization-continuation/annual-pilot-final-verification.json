@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_pilot_final_verification.py",
+    "sha256": "8dfa8bd646a6abe34fb1944b697f8e2ab5e5a313297aafd667bda1f34dc7b2ac"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-physics-screen.json",
+      "sha256": "32092085bee1d4b03303428c70f61db27b2ace47336890c27704f2a3a4300f98"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-preflight-verification.json",
+      "sha256": "853841a9b9ac70231d2d67b354cb0ff0f954da4634e2fc12ebb797a89c6486af"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-scale-verification.json",
+      "sha256": "3c4b7cbb124502ae344e89b00a435427575f3c52659d79e2d8887afbbe16fc74"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+      "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+      "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu-guard.json",
+      "sha256": "66bd6d7ea5766fc1281ed85f08ad8a9f567052bd70eedb2a4511dcf4b6eac553"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu-guard.json",
+      "sha256": "d10222281883c5460e6b0b0fb788a6282f05bceab8a5ea3bb0c7d202a5f6f9a8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pilot-index-source-compatibility.json",
+      "sha256": "d0d2ced7639915169b5885c2ef140988f2d61d920113f9aef73eea06529288c1"
+    },
+    {
+      "path": "doc/paper/veros-experiment-evidence.json",
+      "sha256": "872a2b2bfcbedce6f0412bc36a5e235dd830afbbe9f940298104dac59341791a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-triage/assessment-annual-pilot-oct27.json",
+      "sha256": "b9fbea9bfcaecd95296e19ceac93a832f6417d24a5d5516835b62b41e99feda9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pilot-triage-regressions.log",
+      "sha256": "cc7ebace9f2631846fda50acdd8653306c7c959fcaf34567dd59e538eb4e28d7"
+    }
+  ],
+  "source_index_only_change_verified": true,
+  "all_linked_report_hashes_verified": 103,
+  "original_matrix_classifications_unchanged": true,
+  "noisy_inference_delivered": false,
+  "annual_pilot_decision": "deferred at numerical admission, with all failed gates retained",
+  "new_guarded_worker_seconds": 834.9349221469602,
+  "targeted_test_passes": 42,
+  "new_ocean_steps": 0
+}

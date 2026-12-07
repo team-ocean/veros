@@ -1,0 +1,220 @@
+{
+  "status": "fixed_step_cross_column_prediction_verified_refined_response_failed_and_cause_narrowed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-two-interval-decision-v1.json",
+    "sha256": "b4f7e0eda63d73d961411fc305a241decac3f4e9cefdfe1591629b4dc9f90853"
+  },
+  "results": {
+    "eos5-shared-face-work-response-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-response-v1-cpu/result.json",
+      "sha256": "fac9222862e0510e19a7732d37558f6617b5a1242faa2e14ffca0cc86497f4d2"
+    },
+    "eos5-shared-face-mixing-response-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-response-v1-cpu/result.json",
+      "sha256": "b75ea31e312f7a6e837f4667550dd0910b652df105cb2935342d6e0d0d9d3fa1"
+    },
+    "eos5-shared-face-response-time-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/result.json",
+      "sha256": "a22a7529165737a19fed012b5daf02e07cb8d7ea030636bd6e6652a8bf06a22a"
+    },
+    "eos5-shared-face-time-diagnosis-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-time-diagnosis-v1-cpu/result.json",
+      "sha256": "a3dc5e6a5ab15b00d33ece24d714646f66b41b9d56ebda01a4f4f53baeba2e91"
+    }
+  },
+  "milestone": "Verify a predictable mixing response across the shared velocity face of two actual ocean columns.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Advance both adjacent columns with independently owned shared and boundary work."
+    },
+    {
+      "done": true,
+      "step": "Check how changing turbulence in one column alters the work delivered to the other."
+    },
+    {
+      "done": true,
+      "step": "Check the resulting finite change in mixing against the coupled prediction."
+    },
+    {
+      "done": false,
+      "step": "Test whether the cross-column response survives time refinement before broader embedding.",
+      "here": true
+    }
+  ],
+  "verified": {
+    "native_face_work_predictions": [
+      {
+        "beta": 0.001,
+        "predicted_J": 649890.7915981896,
+        "actual_J": 650215.5702087879,
+        "relative_error": 0.0004997433642652906
+      },
+      {
+        "beta": 0.0003,
+        "predicted_J": 194967.23747945688,
+        "actual_J": 194996.46074581146,
+        "relative_error": 0.00014988808751870912
+      },
+      {
+        "beta": -0.001,
+        "predicted_J": -649890.7915981896,
+        "actual_J": -649566.2290682793,
+        "relative_error": 0.0004994108765754109
+      },
+      {
+        "beta": -0.0003,
+        "predicted_J": -194967.23747945688,
+        "actual_J": -194938.02004742622,
+        "relative_error": 0.00014985816288090673
+      }
+    ],
+    "native_face_work_Taylor_orders": [
+      2.000193491437719,
+      1.999806545970651
+    ],
+    "eastern_mixing_predictions": [
+      {
+        "beta": 0.001,
+        "actual_change_J": 295518.8798522949,
+        "predicted_change_J": 295371.27321848786,
+        "relative_error": 0.0004997325305154895
+      },
+      {
+        "beta": 0.0003,
+        "actual_change_J": 88624.66348266602,
+        "predicted_change_J": 88611.38196554634,
+        "relative_error": 0.00014988500150951085
+      },
+      {
+        "beta": -0.001,
+        "actual_change_J": -295223.76473999023,
+        "predicted_change_J": -295371.27321848786,
+        "relative_error": 0.0004994002188849206
+      },
+      {
+        "beta": -0.0003,
+        "actual_change_J": -88598.10311889648,
+        "predicted_change_J": -88611.38196554634,
+        "relative_error": 0.00014985486463836597
+      }
+    ],
+    "eastern_mixing_Taylor_orders": [
+      {
+        "sign": 1,
+        "order": 2.000192586189633,
+        "remainders_J": [
+          147.60663380705697,
+          13.281517119665757
+        ]
+      },
+      {
+        "sign": -1,
+        "order": 1.999807101285592,
+        "remainders_J": [
+          147.50847849763053,
+          13.278846649865493
+        ]
+      }
+    ],
+    "refinement": {
+      "coarse_effect_J": 295518.8798522949,
+      "fine_effect_J": 196463.05326843262,
+      "response_shift_J": -99055.8265838623,
+      "response_budget_J": 2953.7127321848784,
+      "response_allowance_J": 2789.301653686877,
+      "fraction_of_original_response": 0.3351928872814217,
+      "allocation_passed": true,
+      "response_passed": false
+    },
+    "diagnosis": {
+      "coarse_shared_work_response_J": 650215.5702087879,
+      "first_half_shared_work_response_J": 325287.461820364,
+      "second_half_shared_work_response_J": 54116.37449323442,
+      "refined_exterior_work_response_J": 1.4442452261204288,
+      "missing_work_response_J": 270811.7338951895,
+      "recovered_if_held_J": 271036.2039986461,
+      "recovery_fraction": 1.000828878794238,
+      "feedback_and_velocity_residual_J": -77.03155130031365
+    }
+  },
+  "interpretation": "The western turbulent-energy perturbation produces a resolved eastern friction-work and mixing response at the original full step. Independent variations, signed physical trials and Taylor checks pass. Halving both clocks changes the positive mixing response by 33.52%, outside the fixed 1% budget, even though both physical trajectories and absolute allocation checks pass. The eastern friction-work response falls by about 42%, almost entirely at the shared face. An independent midpoint replay recovers about 100% of that missing shared work when it holds only the western viscosity increment. That intervention identifies the cause of the transfer loss and leaves the failed causal result intact.",
+  "original_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v1-guard.json",
+    "sha256": "a4b2ab269d02e436f2e6c4419d2d65c0d9f4dff8c5ae95204882cf46f646a767"
+  },
+  "original_failure_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v1-guard.log",
+    "sha256": "87fe479c0304db2dbd661e1ec5b0bf1ff2e65c1e4b51c389807933c683e554cc"
+  },
+  "scope": "One full step with a western incoming TKE perturbation and one failed matched paired refinement. Both real adjacent columns advance with fixed exterior tracer data. No time-accurate sensitivity or broader embedding is claimed.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T07:58:00.194330+00:00",
+    "guards": {
+      "eos5-shared-face-work-response-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 636.3125,
+        "seconds": 1.2501770429953467
+      },
+      "eos5-shared-face-mixing-response-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 838.79296875,
+        "seconds": 12.070924902989645
+      },
+      "eos5-shared-face-response-time-v2": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 945.90625,
+        "seconds": 44.339371312002186
+      },
+      "eos5-shared-face-time-diagnosis-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.15625,
+        "seconds": 0.20750972798850853
+      },
+      "eos5-shared-face-response-time-v1": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.16796875,
+        "seconds": 0.20697309699608013
+      }
+    },
+    "total_guarded_seconds": 58.07495608297177,
+    "effort": "Approximately nine to ten active minutes. Earlier aggregate effort remains incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "success": 16,
+    "candidate": "The two-column prediction and its time failure remain research evidence. A supported coupling increment needs a physically closed improved time calculation and the retained response test."
+  },
+  "next_bounded_decision": {
+    "question": "Can period-averaged applied viscosity reproduce the refined eastward work response with one conservative momentum solve?",
+    "hypothesis": "Temporal sampling of the western viscosity perturbation causes the missing work response. Taking the average of the two saved half-step viscosities before the fixed-horizon face solve brings the work response within 1% of the resolved refined result.",
+    "alternative": "The average still misses, so time-dependent stress or velocity feedback matters at the original tolerance. Do not build an implicit viscosity coupling on the assumption that averaging suffices.",
+    "inputs": "Same original archived receiving and source columns and shared-face velocity. Use the two retained half-step applied viscosities for each column at baseline and +0.001. No new tracer or TKE solves and no changed sources.",
+    "method": "Form the time average of the two sampled viscosities, solve the same backward-Euler face equation over 900 s and independently compute assigned eastern kinetic work. Test the difference between positive and baseline against the retained paired fine face-work response.",
+    "criteria": "Original 500 eps work ownership and unchanged domain. Predeclare the diagnostic mismatch limit as 1% of the retained paired fine face-work response, with the existing .01 J independent work observer precision. This cannot pass the failed mixing response criterion.",
+    "budget": {
+      "timeout_seconds": 30,
+      "process_memory_MiB": 512,
+      "independent_face_solves": 2,
+      "new_column_roots": 0
+    },
+    "stop_rule": "Failure rules out a simple averaged-viscosity repair at this precision. Passing supports testing a physically closed predictor-corrector or coupled mean-viscosity solve that computes its own average, then repeats the original matched response gate."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

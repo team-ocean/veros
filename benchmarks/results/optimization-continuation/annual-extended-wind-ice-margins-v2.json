@@ -1,0 +1,406 @@
+{
+  "status": "measured",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "checkpoints": [
+    {
+      "day": 30,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": 40.96519474568566,
+          "index": [
+            75,
+            5
+          ],
+          "base_margin": 3.152148356182554,
+          "derivative_3e6": -0.07694698818719835,
+          "derivative_1e6": -0.0769469881826447,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": 1.587331828561064,
+          "index": [
+            30,
+            14
+          ],
+          "base_margin": -0.35253631542038,
+          "derivative_3e6": 0.22209364738811957,
+          "derivative_1e6": 0.2220936475517618,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 60,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": 20.327525549267495,
+          "index": [
+            75,
+            5
+          ],
+          "base_margin": 3.380137810350363,
+          "derivative_3e6": -0.1662837811792674,
+          "derivative_1e6": -0.16628378116405243,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": 0.009978301624195624,
+          "index": [
+            9,
+            10
+          ],
+          "base_margin": -0.05691818012690807,
+          "derivative_3e6": 5.7041951897797425,
+          "derivative_1e6": 5.704195190992315,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 90,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": 13.582313495389652,
+          "index": [
+            75,
+            5
+          ],
+          "base_margin": 2.783887897137556,
+          "derivative_3e6": -0.20496419097398333,
+          "derivative_1e6": -0.20496419099653473,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": 0.17512521810906972,
+          "index": [
+            80,
+            9
+          ],
+          "base_margin": -0.5227177603319944,
+          "derivative_3e6": 2.984822894018842,
+          "derivative_1e6": 2.9848228960071244,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 120,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": -6.820352182943058,
+          "index": [
+            69,
+            4
+          ],
+          "base_margin": 0.24195866061158125,
+          "derivative_3e6": 0.03547597750401995,
+          "derivative_1e6": 0.03547597749760509,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": -0.14726175081311602,
+          "index": [
+            8,
+            7
+          ],
+          "base_margin": -0.03680858624864445,
+          "derivative_3e6": -0.24995347430954254,
+          "derivative_1e6": -0.2499534729923092,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 150,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": -0.013041364270561902,
+          "index": [
+            72,
+            5
+          ],
+          "base_margin": -0.00039099240416843586,
+          "derivative_3e6": -0.0299809434087366,
+          "derivative_1e6": -0.029980943417392148,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": 0.41278318436610123,
+          "index": [
+            28,
+            12
+          ],
+          "base_margin": -3.3699444394563534,
+          "derivative_3e6": 8.163957658865092,
+          "derivative_1e6": 8.163957659821502,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 180,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": -0.003297933457544779,
+          "index": [
+            10,
+            6
+          ],
+          "base_margin": -0.00038602747668928174,
+          "derivative_3e6": -0.11705132370277375,
+          "derivative_1e6": -0.11705132377368056,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": -0.16075687100675698,
+          "index": [
+            67,
+            4
+          ],
+          "base_margin": -0.06866292597049022,
+          "derivative_3e6": -0.4271228068852134,
+          "derivative_1e6": -0.4271228066969959,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 210,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": 0.006407605449726939,
+          "index": [
+            38,
+            6
+          ],
+          "base_margin": 0.00028650346383644854,
+          "derivative_3e6": -0.04471303142559409,
+          "derivative_1e6": -0.04471303763641009,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": 0.03681060347105939,
+          "index": [
+            5,
+            12
+          ],
+          "base_margin": -0.23052044902789148,
+          "derivative_3e6": 6.2623382202665425,
+          "derivative_1e6": 6.262338215233531,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 240,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": 0.003147531899981489,
+          "index": [
+            4,
+            7
+          ],
+          "base_margin": 0.00011596965919915495,
+          "derivative_3e6": -0.036844633472924285,
+          "derivative_1e6": -0.03684463355284806,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": 0.0022282964065122,
+          "index": [
+            83,
+            11
+          ],
+          "base_margin": -0.010030395980681851,
+          "derivative_3e6": 4.501374211872353,
+          "derivative_1e6": 4.501374204641737,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 270,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": -0.1165700461682269,
+          "index": [
+            61,
+            5
+          ],
+          "base_margin": -0.0015902281442019767,
+          "derivative_3e6": -0.013641824778099984,
+          "derivative_1e6": -0.013641824898012744,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": 0.05850867463925445,
+          "index": [
+            70,
+            4
+          ],
+          "base_margin": 0.07468375096770125,
+          "derivative_3e6": -1.276456037129145,
+          "derivative_1e6": -1.2764560340094164,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 300,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": -1.8014392367310965,
+          "index": [
+            16,
+            7
+          ],
+          "base_margin": 1.7569696621713762,
+          "derivative_3e6": 0.9753144187974859,
+          "derivative_1e6": 0.9753136808796211,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": -0.20860025987412062,
+          "index": [
+            64,
+            26
+          ],
+          "base_margin": 0.0017285149806717517,
+          "derivative_3e6": 0.008286255164374293,
+          "derivative_1e6": 0.008286254496361195,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 330,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": -5.2616812918121845,
+          "index": [
+            16,
+            7
+          ],
+          "base_margin": 3.334492556228022,
+          "derivative_3e6": 0.6337313819095993,
+          "derivative_1e6": 0.6337309128344806,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": -0.3635664976719577,
+          "index": [
+            11,
+            4
+          ],
+          "base_margin": 0.13046874899494668,
+          "derivative_3e6": 0.35885800762826964,
+          "derivative_1e6": 0.3588580069491254,
+          "predicted_within_6e6": 0
+        }
+      }
+    },
+    {
+      "day": 360,
+      "predicates": {
+        "temperature_minus_freezing": {
+          "minimum_linear_delta": -11.709296237122864,
+          "index": [
+            16,
+            7
+          ],
+          "base_margin": 5.072740925520708,
+          "derivative_3e6": 0.43322338275448313,
+          "derivative_1e6": 0.433223050822374,
+          "predicted_within_6e6": 0
+        },
+        "raw_surface_heat": {
+          "minimum_linear_delta": -0.6925835006906983,
+          "index": [
+            91,
+            23
+          ],
+          "base_margin": -0.03454822573757907,
+          "derivative_3e6": -0.04988311980161942,
+          "derivative_1e6": -0.049883117741490735,
+          "predicted_within_6e6": 0
+        }
+      }
+    }
+  ],
+  "native_1e5_vs_3e6_ice_changes": [
+    {
+      "sign": "minus",
+      "input_step": 172,
+      "count": 1,
+      "indices": [
+        [
+          14,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 173,
+      "count": 1,
+      "indices": [
+        [
+          14,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 180,
+      "count": 1,
+      "indices": [
+        [
+          15,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 181,
+      "count": 1,
+      "indices": [
+        [
+          15,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 188,
+      "count": 1,
+      "indices": [
+        [
+          13,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 189,
+      "count": 1,
+      "indices": [
+        [
+          13,
+          6
+        ]
+      ]
+    }
+  ],
+  "minimum_checkpoint_temperature_delta": 0.003147531899981489,
+  "minimum_checkpoint_heat_delta": 0.0022282964065122,
+  "conditional_quadratic_6e6_remainder": 2.499416325815986e-09,
+  "observed_remainder_ratio": 9.002836711342697,
+  "decision": "Checkpoint-local linearized margins and archived native masks are diagnostics only. They do not bound unobserved intervening days, prove a 6e-6 smooth interval or change the original Taylor failure. Any wider-scale experiment needs its own frozen specification, actual branch checks and separate numerical admission.",
+  "seconds": 1.8981355129508302
+}

@@ -1,0 +1,4354 @@
+{
+  "status": "verified_full_window_directional_shear_budget",
+  "checks": 1179,
+  "maximum_errors": {
+    "initial W": 0.0,
+    "endpoint history W": 1.517332470063991e-17,
+    "terminal directional sum versus independent total": 1.6543612251060553e-24,
+    "terminal raw force histories": 5.343586757092559e-21,
+    "independent dense friction residual": 1.3877787807814457e-17,
+    "every-step shear momentum closure": 2.311179854600724e-19,
+    "first W": 1.3041660409756056e-19,
+    "first mixing": 0.0,
+    "cumulative shear momentum closure": 3.1013941957126756e-16,
+    "terminal W": 1.3493234849761004e-17,
+    "terminal mixing": 9.252388028916117e-20,
+    "terminal AB directional total": 1.388174503986491e-20,
+    "matched face areas": 0.0,
+    "complete common-grid cumulative shear closure": 1.7602699896659968e-16,
+    "cumulative signed projection closure": 1.5543122344752192e-15
+  },
+  "runs": [
+    {
+      "horizontal_refinement": 2,
+      "steps": 192,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-initial.npz",
+        "sha256": "c0f2c34863b6dc3f47f6ec92d32194ffc7bd239626ee6cdfcfe823f5d0bdb6cd"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-endpoint.npz",
+        "sha256": "a9caa688850e73bdb148c21624279b6cf7b8669f47afadf63784cc0e8935c6b7"
+      },
+      "samples": [
+        {
+          "step": 1,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0003972884743652343,
+            "zonal": 0.0,
+            "meridional": 0.0,
+            "vertical": 0.0,
+            "mixing": 0.0
+          },
+          "observed_shear_RMS_m_s": 0.00039728847436523425
+        },
+        {
+          "step": 2,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0006455937708435057,
+            "zonal": 2.0783578408171943e-08,
+            "meridional": 9.000503215627228e-11,
+            "vertical": 1.5725194954268698e-07,
+            "mixing": 1.2740048795992845e-08
+          },
+          "observed_shear_RMS_m_s": 0.0006454535594497731
+        },
+        {
+          "step": 3,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0008938990673217773,
+            "zonal": 8.541557046233765e-08,
+            "meridional": 4.723386047963129e-10,
+            "vertical": 3.6814063766164596e-07,
+            "mixing": 3.3421608434441075e-08
+          },
+          "observed_shear_RMS_m_s": 0.0008935736790022025
+        },
+        {
+          "step": 4,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0011422043638000486,
+            "zonal": 2.1254916408435243e-07,
+            "meridional": 1.4137173407441183e-09,
+            "vertical": 7.014436079616573e-07,
+            "mixing": 6.203781869754458e-08
+          },
+          "observed_shear_RMS_m_s": 0.0011416179852028708
+        },
+        {
+          "step": 5,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0013905096602783201,
+            "zonal": 4.156447366250584e-07,
+            "meridional": 3.167290192612336e-09,
+            "vertical": 1.2271816073283497e-06,
+            "mixing": 9.857728805769416e-08
+          },
+          "observed_shear_RMS_m_s": 0.0013895317198215382
+        },
+        {
+          "step": 6,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0016388149567565916,
+            "zonal": 7.052154702871856e-07,
+            "meridional": 5.926619339965149e-09,
+            "vertical": 1.9873621696297124e-06,
+            "mixing": 1.430205196252167e-07
+          },
+          "observed_shear_RMS_m_s": 0.0016372742190884522
+        },
+        {
+          "step": 7,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.001887120253234863,
+            "zonal": 1.0910578167102864e-06,
+            "meridional": 9.835911259962014e-09,
+            "vertical": 3.015926816175892e-06,
+            "mixing": 1.9534200690459582e-07
+          },
+          "observed_shear_RMS_m_s": 0.0018848139717810204
+        },
+        {
+          "step": 8,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0021354255497131346,
+            "zonal": 1.5839803751591548e-06,
+            "meridional": 1.501268459107454e-08,
+            "vertical": 4.34204021838422e-06,
+            "mixing": 2.5551162777072763e-07
+          },
+          "observed_shear_RMS_m_s": 0.0021321268163496288
+        },
+        {
+          "step": 9,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.002383730846191406,
+            "zonal": 2.196099554526068e-06,
+            "meridional": 2.1556722978720455e-08,
+            "vertical": 5.988622551161567e-06,
+            "mixing": 3.234957949317356e-07
+          },
+          "observed_shear_RMS_m_s": 0.002379196837234705
+        },
+        {
+          "step": 10,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.002632036142669677,
+            "zonal": 2.9398972142629303e-06,
+            "meridional": 2.9546690438663445e-08,
+            "vertical": 7.972719172087526e-06,
+            "mixing": 3.99258741087493e-07
+          },
+          "observed_shear_RMS_m_s": 0.00262601443952806
+        },
+        {
+          "step": 11,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0028803414391479487,
+            "zonal": 3.826964771982115e-06,
+            "meridional": 3.9034479812091304e-08,
+            "vertical": 1.030688036461952e-05,
+            "mixing": 4.827635038530168e-07
+          },
+          "observed_shear_RMS_m_s": 0.0028725731945178972
+        },
+        {
+          "step": 12,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00312864673562622,
+            "zonal": 4.8671852188789755e-06,
+            "meridional": 5.0042460737159314e-08,
+            "vertical": 1.2999555336511083e-05,
+            "mixing": 5.739724250096316e-07
+          },
+          "observed_shear_RMS_m_s": 0.0031188683732418314
+        },
+        {
+          "step": 13,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0033769520321044917,
+            "zonal": 6.068547760704623e-06,
+            "meridional": 6.256342794835884e-08,
+            "vertical": 1.6054292314290682e-05,
+            "mixing": 6.728474182873126e-07
+          },
+          "observed_shear_RMS_m_s": 0.003364897475926409
+        },
+        {
+          "step": 14,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.003625257328582763,
+            "zonal": 7.437391807758324e-06,
+            "meridional": 7.65620973416153e-08,
+            "vertical": 1.9468999317285247e-05,
+            "mixing": 7.793503049865955e-07
+          },
+          "observed_shear_RMS_m_s": 0.003610661239692137
+        },
+        {
+          "step": 15,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0038735626250610347,
+            "zonal": 8.978789908364619e-06,
+            "meridional": 9.197832983963241e-08,
+            "vertical": 2.323637151244595e-05,
+            "mixing": 8.934432893319198e-07
+          },
+          "observed_shear_RMS_m_s": 0.003856163779219558
+        },
+        {
+          "step": 16,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.004121867921539306,
+            "zonal": 1.0696879751121242e-05,
+            "meridional": 1.0873304340917836e-07,
+            "vertical": 2.734554715938378e-05,
+            "mixing": 1.0150894458771869e-06
+          },
+          "observed_shear_RMS_m_s": 0.004101411622636704
+        },
+        {
+          "step": 17,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.004370173218017578,
+            "zonal": 1.2595078602927492e-05,
+            "meridional": 1.267370169155514e-07,
+            "vertical": 3.1784181542697195e-05,
+            "mixing": 1.1442530578405966e-06
+          },
+          "observed_shear_RMS_m_s": 0.004346412303964299
+        },
+        {
+          "step": 18,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.004618478514495849,
+            "zonal": 1.4676179552548317e-05,
+            "meridional": 1.459010991189624e-07,
+            "vertical": 3.653993250528451e-05,
+            "mixing": 1.2808997443654255e-06
+          },
+          "observed_shear_RMS_m_s": 0.004591173376002593
+        },
+        {
+          "step": 19,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.004866783810974121,
+            "zonal": 1.6942343812228966e-05,
+            "meridional": 1.661449246247752e-07,
+            "vertical": 4.160074600068039e-05,
+            "mixing": 1.424996441321871e-06
+          },
+          "observed_shear_RMS_m_s": 0.0048357023371904135
+        },
+        {
+          "step": 20,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005115089107452392,
+            "zonal": 1.939500457077525e-05,
+            "meridional": 1.8740103926780461e-07,
+            "vertical": 4.695394499943041e-05,
+            "mixing": 1.5765113698697374e-06
+          },
+          "observed_shear_RMS_m_s": 0.005080007429668961
+        },
+        {
+          "step": 21,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005363394403930664,
+            "zonal": 2.2034708959850095e-05,
+            "meridional": 2.096125367243035e-07,
+            "vertical": 5.2584615625205365e-05,
+            "mixing": 1.7354141169950624e-06
+          },
+          "observed_shear_RMS_m_s": 0.005324098893349137
+        },
+        {
+          "step": 22,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005611699700408935,
+            "zonal": 2.4860943403319426e-05,
+            "meridional": 2.3272437275068537e-07,
+            "vertical": 5.847398436092413e-05,
+            "mixing": 1.9016758890194536e-06
+          },
+          "observed_shear_RMS_m_s": 0.0055679901543831565
+        },
+        {
+          "step": 23,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005860004996887206,
+            "zonal": 2.7871998853803856e-05,
+            "meridional": 2.5667056012692037e-07,
+            "vertical": 6.459839460140802e-05,
+            "mixing": 2.07526992305875e-06
+          },
+          "observed_shear_RMS_m_s": 0.005811698528107343
+        },
+        {
+          "step": 24,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.006108310293365477,
+            "zonal": 3.1064925137799775e-05,
+            "meridional": 2.8136065965404425e-07,
+            "vertical": 7.092922151874664e-05,
+            "mixing": 2.256171982887747e-06
+          },
+          "observed_shear_RMS_m_s": 0.006055245224650952
+        },
+        {
+          "step": 25,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.006356615589843749,
+            "zonal": 3.443559885804431e-05,
+            "meridional": 3.0666900681216206e-07,
+            "vertical": 7.743374066161387e-05,
+            "mixing": 2.444360838915257e-06
+          },
+          "observed_shear_RMS_m_s": 0.006298654671978994
+        },
+        {
+          "step": 26,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00660492088632202,
+            "zonal": 3.7978897542655305e-05,
+            "meridional": 3.3242909885498715e-07,
+            "vertical": 8.407669978914678e-05,
+            "mixing": 2.639818638102875e-06
+          },
+          "observed_shear_RMS_m_s": 0.006541953350936944
+        },
+        {
+          "step": 27,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.006853226182800292,
+            "zonal": 4.1688946378920215e-05,
+            "meridional": 3.584340094452332e-07,
+            "vertical": 9.082220239850028e-05,
+            "mixing": 2.8425311005540947e-06
+          },
+          "observed_shear_RMS_m_s": 0.006785168429961933
+        },
+        {
+          "step": 28,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.007101531479278563,
+            "zonal": 4.5559390849690797e-05,
+            "meridional": 3.844421715779725e-07,
+            "vertical": 9.763550790555013e-05,
+            "mixing": 3.0524875219602736e-06
+          },
+          "observed_shear_RMS_m_s": 0.007028326484937717
+        },
+        {
+          "step": 29,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.007349836775756835,
+            "zonal": 4.9583650190198295e-05,
+            "meridional": 4.1018680711801134e-07,
+            "vertical": 0.00010448445414460022,
+            "mixing": 3.26968060135156e-06
+          },
+          "observed_shear_RMS_m_s": 0.007271452514072533
+        },
+        {
+          "step": 30,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.007598142072235106,
+            "zonal": 5.37551189786722e-05,
+            "meridional": 4.353868742063576e-07,
+            "vertical": 0.00011134035617142474,
+            "mixing": 3.4941061416421665e-06
+          },
+          "observed_shear_RMS_m_s": 0.007514569348151606
+        },
+        {
+          "step": 31,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.007846447368713379,
+            "zonal": 5.806730147801193e-05,
+            "meridional": 4.597576080393801e-07,
+            "vertical": 0.00011817837703389718,
+            "mixing": 3.7257626821823437e-06
+          },
+          "observed_shear_RMS_m_s": 0.007757697452107076
+        },
+        {
+          "step": 32,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.008094752665191648,
+            "zonal": 6.251388021977858e-05,
+            "meridional": 4.830193360586235e-07,
+            "vertical": 0.0001249774666292424,
+            "mixing": 3.964651119420497e-06
+          },
+          "observed_shear_RMS_m_s": 0.008000855039790018
+        },
+        {
+          "step": 33,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00834305796166992,
+            "zonal": 6.708873328250574e-05,
+            "meridional": 5.049039787459118e-07,
+            "vertical": 0.00013172001348413454,
+            "mixing": 4.21077435870908e-06
+          },
+          "observed_shear_RMS_m_s": 0.008244058387760787
+        },
+        {
+          "step": 34,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.008591363258148191,
+            "zonal": 7.178592225593547e-05,
+            "meridional": 5.251592596818435e-07,
+            "vertical": 0.0001383913589669212,
+            "mixing": 4.464137022909621e-06
+          },
+          "observed_shear_RMS_m_s": 0.008487322230201847
+        },
+        {
+          "step": 35,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.008839668554626463,
+            "zonal": 7.659967497310496e-05,
+            "meridional": 5.435510076494312e-07,
+            "vertical": 0.00014497930003142358,
+            "mixing": 4.724745226373622e-06
+          },
+          "observed_shear_RMS_m_s": 0.008730660134342524
+        },
+        {
+          "step": 36,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.009087973851104734,
+            "zonal": 8.15243845898666e-05,
+            "meridional": 5.598640311149133e-07,
+            "vertical": 0.0001514736708264776,
+            "mixing": 4.992606408855146e-06
+          },
+          "observed_shear_RMS_m_s": 0.00897408478323828
+        },
+        {
+          "step": 37,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.009336279147583006,
+            "zonal": 8.65546407962229e-05,
+            "meridional": 5.739019688985768e-07,
+            "vertical": 0.00015786605640886507,
+            "mixing": 5.267729214216395e-06
+          },
+          "observed_shear_RMS_m_s": 0.009217608122974895
+        },
+        {
+          "step": 38,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.009584584444061277,
+            "zonal": 9.168530132827906e-05,
+            "meridional": 5.854863920939902e-07,
+            "vertical": 0.00016414965906945295,
+            "mixing": 5.550123393531435e-06
+          },
+          "observed_shear_RMS_m_s": 0.00946124136034024
+        },
+        {
+          "step": 39,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.009832889740539549,
+            "zonal": 9.691160397743237e-05,
+            "meridional": 5.944553483192342e-07,
+            "vertical": 0.00017031931139117675,
+            "mixing": 5.839799711075138e-06
+          },
+          "observed_shear_RMS_m_s": 0.009704994822574652
+        },
+        {
+          "step": 40,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01008119503701782,
+            "zonal": 0.00010222931225940624,
+            "meridional": 6.006615392505543e-07,
+            "vertical": 0.0001763716103906562,
+            "mixing": 6.136769834055132e-06
+          },
+          "observed_shear_RMS_m_s": 0.00994887771132084
+        },
+        {
+          "step": 41,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.010329500333496092,
+            "zonal": 0.00010763488278523202,
+            "meridional": 6.039703867278421e-07,
+            "vertical": 0.00018230513395478998,
+            "mixing": 6.441046192032632e-06
+          },
+          "observed_shear_RMS_m_s": 0.010192897796643978
+        },
+        {
+          "step": 42,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.010577805629974363,
+            "zonal": 0.0001131256397143468,
+            "meridional": 6.042583174452645e-07,
+            "vertical": 0.00018812069440630097,
+            "mixing": 6.752641798739708e-06
+          },
+          "observed_shear_RMS_m_s": 0.010437061102530157
+        },
+        {
+          "step": 43,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.010826110926452635,
+            "zonal": 0.00011869994154455372,
+            "meridional": 6.014116247825599e-07,
+            "vertical": 0.00019382158440405642,
+            "mixing": 7.071570036263924e-06
+          },
+          "observed_shear_RMS_m_s": 0.010681371632075288
+        },
+        {
+          "step": 44,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.011074416222930906,
+            "zonal": 0.00012435732756469235,
+            "meridional": 5.953262156072409e-07,
+            "vertical": 0.00019941377685804896,
+            "mixing": 7.3978444081306005e-06
+          },
+          "observed_shear_RMS_m_s": 0.01092583116959304
+        },
+        {
+          "step": 45,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.011322721519409178,
+            "zonal": 0.0001300986349247145,
+            "meridional": 5.859084212780522e-07,
+            "vertical": 0.0002049060515874314,
+            "mixing": 7.731478272567542e-06
+          },
+          "observed_shear_RMS_m_s": 0.01117043918056247
+        },
+        {
+          "step": 46,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01157102681588745,
+            "zonal": 0.00013592608168157524,
+            "meridional": 5.730768766327637e-07,
+            "vertical": 0.00021031003483157112,
+            "mixing": 8.072484569625013e-06
+          },
+          "observed_shear_RMS_m_s": 0.011415192812175168
+        },
+        {
+          "step": 47,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.011819332112365721,
+            "zonal": 0.00014184331558366904,
+            "meridional": 5.567652938216069e-07,
+            "vertical": 0.00021564015097750588,
+            "mixing": 8.42087555556024e-06
+          },
+          "observed_shear_RMS_m_s": 0.01166008698084044
+        },
+        {
+          "step": 48,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.012067637408843992,
+            "zonal": 0.00014785543211761246,
+            "meridional": 5.369258215372729e-07,
+            "vertical": 0.0002209134968893162,
+            "mixing": 8.776662555467804e-06
+          },
+          "observed_shear_RMS_m_s": 0.011905114521222475
+        },
+        {
+          "step": 49,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.012315942705322264,
+            "zonal": 0.00015396896802107556,
+            "meridional": 5.135326103198097e-07,
+            "vertical": 0.0002261496566915529,
+            "mixing": 9.139855741171986e-06
+          },
+          "observed_shear_RMS_m_s": 0.012150266365710784
+        },
+        {
+          "step": 50,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.012564248001800535,
+            "zonal": 0.00016019187785892947,
+            "meridional": 4.86585205958334e-07,
+            "vertical": 0.0002313704783622298,
+            "mixing": 9.51046393687773e-06
+          },
+          "observed_shear_RMS_m_s": 0.012395531723651109
+        },
+        {
+          "step": 51,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.012812553298278807,
+            "zonal": 0.00016653350138003066,
+            "meridional": 4.561114524172224e-07,
+            "vertical": 0.00023659983340995513,
+            "mixing": 9.888494450814528e-06
+          },
+          "observed_shear_RMS_m_s": 0.012640898234953993
+        },
+        {
+          "step": 52,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.013060858594757078,
+            "zonal": 0.00017300452840507668,
+            "meridional": 4.2216968027317266e-07,
+            "vertical": 0.00024186337812372134,
+            "mixing": 1.027395292780278e-05
+          },
+          "observed_shear_RMS_m_s": 0.012886352080943742
+        },
+        {
+          "step": 53,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01330916389123535,
+            "zonal": 0.0001796169662426936,
+            "meridional": 3.848500634026357e-07,
+            "vertical": 0.0002471883304593239,
+            "mixing": 1.0666843215641461e-05
+          },
+          "observed_shear_RMS_m_s": 0.013131878044512626
+        },
+        {
+          "step": 54,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.013557469187713622,
+            "zonal": 0.00018638411244322928,
+            "meridional": 3.4427513150980973e-07,
+            "vertical": 0.0002526032715708987,
+            "mixing": 1.1067167237566043e-05
+          },
+          "observed_shear_RMS_m_s": 0.01337745952015571
+        },
+        {
+          "step": 55,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.013805774484191893,
+            "zonal": 0.00019332053342563689,
+            "meridional": 3.00599533272001e-07,
+            "vertical": 0.0002581379761138719,
+            "mixing": 1.1474924863547625e-05
+          },
+          "observed_shear_RMS_m_s": 0.013623078481205687
+        },
+        {
+          "step": 56,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014054079780670165,
+            "zonal": 0.0002004420474542878,
+            "meridional": 2.540092996378582e-07,
+            "vertical": 0.0002638232712863561,
+            "mixing": 1.1890113774634614e-05
+          },
+          "observed_shear_RMS_m_s": 0.013868715416079274
+        },
+        {
+          "step": 57,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014302385077148436,
+            "zonal": 0.00020776570882880503,
+            "meridional": 2.0472124577833718e-07,
+            "vertical": 0.0002696909214464755,
+            "mixing": 1.2312729316507241e-05
+          },
+          "observed_shear_RMS_m_s": 0.014114349247574983
+        },
+        {
+          "step": 58,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014550690373626708,
+            "zonal": 0.00021530978912547138,
+            "meridional": 1.5298468930158058e-07,
+            "vertical": 0.0002757735331505074,
+            "mixing": 1.274276434056809e-05
+          },
+          "observed_shear_RMS_m_s": 0.014359957249519585
+        },
+        {
+          "step": 59,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014798995670104979,
+            "zonal": 0.00022309375095233084,
+            "meridional": 9.909696084630891e-08,
+            "vertical": 0.0002821044745612036,
+            "mixing": 1.318020903300438e-05
+          },
+          "observed_shear_RMS_m_s": 0.014605514973788605
+        },
+        {
+          "step": 60,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01504730096658325,
+            "zonal": 0.00023113820993241068,
+            "meridional": 4.356300446369589e-08,
+            "vertical": 0.00028871780323881186,
+            "mixing": 1.3625050734061033e-05
+          },
+          "observed_shear_RMS_m_s": 0.014850996198401857
+        },
+        {
+          "step": 61,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.015295606263061522,
+            "zonal": 0.00023946488142512668,
+            "meridional": 1.65551597600057e-08,
+            "vertical": 0.00029564819715171604,
+            "mixing": 1.4077273751173774e-05
+          },
+          "observed_shear_RMS_m_s": 0.015096372904464408
+        },
+        {
+          "step": 62,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.015543911559539794,
+            "zonal": 0.000248096509698631,
+            "meridional": 7.392232585419736e-08,
+            "vertical": 0.00030293088510178817,
+            "mixing": 1.453685917058289e-05
+          },
+          "observed_shear_RMS_m_s": 0.015341615286574973
+        },
+        {
+          "step": 63,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.015792216856018063,
+            "zonal": 0.00025705677870577334,
+            "meridional": 1.3358795404072668e-07,
+            "vertical": 0.0003106015744140919,
+            "mixing": 1.5003784672515224e-05
+          },
+          "observed_shear_RMS_m_s": 0.015586691798280913
+        },
+        {
+          "step": 64,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.016040522152496337,
+            "zonal": 0.0002663702051089389,
+            "meridional": 1.9401662949174372e-07,
+            "vertical": 0.0003186963754580433,
+            "mixing": 1.5478024355081808e-05
+          },
+          "observed_shear_RMS_m_s": 0.0158315692314815
+        },
+        {
+          "step": 65,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.016288827448974606,
+            "zonal": 0.00027606201556497275,
+            "meridional": 2.547886017072081e-07,
+            "vertical": 0.0003272517241292668,
+            "mixing": 1.595954857173834e-05
+          },
+          "observed_shear_RMS_m_s": 0.016076212826566072
+        },
+        {
+          "step": 66,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01653713274545288,
+            "zonal": 0.00028615801136616366,
+            "meridional": 3.155372305520491e-07,
+            "vertical": 0.00033630430463661265,
+            "mixing": 1.6448323786570234e-05
+          },
+          "observed_shear_RMS_m_s": 0.01632058640865274
+        },
+        {
+          "step": 67,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01678543804193115,
+            "zonal": 0.00029668442422446943,
+            "meridional": 3.759030132241394e-07,
+            "vertical": 0.0003458909756556195,
+            "mixing": 1.6944312450958565e-05
+          },
+          "observed_shear_RMS_m_s": 0.016564652544628543
+        },
+        {
+          "step": 68,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017033743338409423,
+            "zonal": 0.0003076677672262832,
+            "meridional": 4.3552634278266506e-07,
+            "vertical": 0.00035604870303110754,
+            "mixing": 1.7447472904346824e-05
+          },
+          "observed_shear_RMS_m_s": 0.01680837271577058
+        },
+        {
+          "step": 69,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017282048634887692,
+            "zonal": 0.00031913468477724803,
+            "meridional": 4.940461344366795e-07,
+            "vertical": 0.0003668145017079064,
+            "mixing": 1.7957759301137147e-05
+          },
+          "observed_shear_RMS_m_s": 0.01705170750146392
+        },
+        {
+          "step": 70,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017530353931365966,
+            "zonal": 0.0003311118047624907,
+            "meridional": 5.510999711891269e-07,
+            "vertical": 0.0003782253884848583,
+            "mixing": 1.8475121565112474e-05
+          },
+          "observed_shear_RMS_m_s": 0.017294616770771386
+        },
+        {
+          "step": 71,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017778659227844235,
+            "zonal": 0.0003436255952766061,
+            "meridional": 6.063249234995468e-07,
+            "vertical": 0.0003903183456408218,
+            "mixing": 1.8999505372350304e-05
+          },
+          "observed_shear_RMS_m_s": 0.017537059880146765
+        },
+        {
+          "step": 72,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01802696452432251,
+            "zonal": 0.00035670222726983964,
+            "meridional": 6.593588773087628e-07,
+            "vertical": 0.0004031302936502533,
+            "mixing": 1.9530852163429778e-05
+          },
+          "observed_shear_RMS_m_s": 0.01777899587717809
+        },
+        {
+          "step": 73,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01827526982080078,
+            "zonal": 0.00037036744346155174,
+            "meridional": 7.098423522651884e-07,
+            "vertical": 0.00041669806930596745,
+            "mixing": 2.0069099185728756e-05
+          },
+          "observed_shear_RMS_m_s": 0.01802038371166194
+        },
+        {
+          "step": 74,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01852357511727905,
+            "zonal": 0.00038464643302606676,
+            "meridional": 7.574208026183589e-07,
+            "vertical": 0.0004310584038239601,
+            "mixing": 2.061417956682781e-05
+          },
+          "observed_shear_RMS_m_s": 0.01826118245632825
+        },
+        {
+          "step": 75,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01877188041375732,
+            "zonal": 0.0003995637109647887,
+            "meridional": 8.017473623121463e-07,
+            "vertical": 0.000446247894127394,
+            "mixing": 2.116602242034792e-05
+          },
+          "observed_shear_RMS_m_s": 0.018501351540000495
+        },
+        {
+          "step": 76,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.019020185710235595,
+            "zonal": 0.0004151430008028735,
+            "meridional": 8.424859544859491e-07,
+            "vertical": 0.00046230295965903436,
+            "mixing": 2.1724552985925914e-05
+          },
+          "observed_shear_RMS_m_s": 0.018740850995805903
+        },
+        {
+          "step": 77,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.019268491006713864,
+            "zonal": 0.00043140711929958044,
+            "meridional": 8.79314647625133e-07,
+            "vertical": 0.00047925977685955043,
+            "mixing": 2.2289692805308334e-05
+          },
+          "observed_shear_RMS_m_s": 0.01897964172625264
+        },
+        {
+          "step": 78,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.019516796303192138,
+            "zonal": 0.00044837786220189015,
+            "meridional": 9.119291134150834e-07,
+            "vertical": 0.0004971541839127186,
+            "mixing": 2.2861359936753823e-05
+          },
+          "observed_shear_RMS_m_s": 0.019217685785661347
+        },
+        {
+          "step": 79,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.019765101599670407,
+            "zonal": 0.0004660758906260613,
+            "meridional": 9.400460289578037e-07,
+            "vertical": 0.0005160215494718157,
+            "mixing": 2.3439469209839246e-05
+          },
+          "observed_shear_RMS_m_s": 0.01945494667874736
+        },
+        {
+          "step": 80,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02001340689614868,
+            "zonal": 0.0004845206183225976,
+            "meridional": 9.63406269836516e-07,
+            "vertical": 0.0005358966007604693,
+            "mixing": 2.402393252251694e-05
+          },
+          "observed_shear_RMS_m_s": 0.019691389672316966
+        },
+        {
+          "step": 81,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02026171219262695,
+            "zonal": 0.000503730100760319,
+            "meridional": 9.81777759759172e-07,
+            "vertical": 0.0005568132085556556,
+            "mixing": 2.4614659181663317e-05
+          },
+          "observed_shear_RMS_m_s": 0.01992698211530145
+        },
+        {
+          "step": 82,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.020510017489105224,
+            "zonal": 0.0005237209275571965,
+            "meridional": 9.94957874474721e-07,
+            "vertical": 0.0005788041289479543,
+            "mixing": 2.5211556287572463e-05
+          },
+          "observed_shear_RMS_m_s": 0.020161693760923548
+        },
+        {
+          "step": 83,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.020758322785583493,
+            "zonal": 0.0005445081202133051,
+            "meridional": 1.0027753381920735e-06,
+            "vertical": 0.0006019007042556377,
+            "mixing": 2.581452916179348e-05
+          },
+          "observed_shear_RMS_m_s": 0.020395497083837838
+        },
+        {
+          "step": 84,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.021006628082061767,
+            "zonal": 0.0005661050373187583,
+            "meridional": 1.0050915948371107e-06,
+            "vertical": 0.0006261325278657036,
+            "mixing": 2.642348181659477e-05
+          },
+          "observed_shear_RMS_m_s": 0.020628367584703655
+        },
+        {
+          "step": 85,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.021254933378540036,
+            "zonal": 0.0005885232894041364,
+            "meridional": 1.0018016789543427e-06,
+            "vertical": 0.0006515270799237295,
+            "mixing": 2.7038317463113358e-05
+          },
+          "observed_shear_RMS_m_s": 0.020860284074846948
+        },
+        {
+          "step": 86,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.021503238675018306,
+            "zonal": 0.0006117726653911828,
+            "meridional": 9.928346471527464e-07,
+            "vertical": 0.0006781093425633397,
+            "mixing": 2.765893905407506e-05
+          },
+          "observed_shear_RMS_m_s": 0.021091228934379314
+        },
+        {
+          "step": 87,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02175154397149658,
+            "zonal": 0.0006358610722308066,
+            "meridional": 9.781536569991654e-07,
+            "vertical": 0.0007059014046649797,
+            "mixing": 2.828524985593941e-05
+          },
+          "observed_shear_RMS_m_s": 0.021321188338238907
+        },
+        {
+          "step": 88,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02199984926797485,
+            "zonal": 0.0006607944888428818,
+            "meridional": 9.577557939189744e-07,
+            "vertical": 0.0007349220669200729,
+            "mixing": 2.891715404442307e-05
+          },
+          "observed_shear_RMS_m_s": 0.021550152445934324
+        },
+        {
+          "step": 89,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.022248154564453122,
+            "zonal": 0.0006865769349629789,
+            "meridional": 9.31671747385652e-07,
+            "vertical": 0.0007651864582549259,
+            "mixing": 2.9554557316666285e-05
+          },
+          "observed_shear_RMS_m_s": 0.02177811555213567
+        },
+        {
+          "step": 90,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.022496459860931392,
+            "zonal": 0.0007132104550160825,
+            "meridional": 8.999654265643001e-07,
+            "vertical": 0.0007967056744830305,
+            "mixing": 3.0197367512850843e-05
+          },
+          "observed_shear_RMS_m_s": 0.022005076196514463
+        },
+        {
+          "step": 91,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.022744765157409665,
+            "zonal": 0.0007406951167261506,
+            "meridional": 8.627335852331983e-07,
+            "vertical": 0.0008294864494759873,
+            "mixing": 3.084549523981922e-05
+          },
+          "observed_shear_RMS_m_s": 0.022231037232274216
+        },
+        {
+          "step": 92,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.022993070453887935,
+            "zonal": 0.0007690290238660075,
+            "meridional": 8.201055001145694e-07,
+            "vertical": 0.0008635308682557957,
+            "mixing": 3.149885448915937e-05
+          },
+          "observed_shear_RMS_m_s": 0.022456005853577952
+        },
+        {
+          "step": 93,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02324137575036621,
+            "zonal": 0.0007982083423688391,
+            "meridional": 7.722427206226376e-07,
+            "vertical": 0.0008988361302964861,
+            "mixing": 3.215736324230538e-05
+          },
+          "observed_shear_RMS_m_s": 0.022679993582563455
+        },
+        {
+          "step": 94,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.023489681046844478,
+            "zonal": 0.0008282273389569914,
+            "meridional": 7.193388875819355e-07,
+            "vertical": 0.0009353943700501401,
+            "mixing": 3.282094405538894e-05
+          },
+          "observed_shear_RMS_m_s": 0.022903016216885397
+        },
+        {
+          "step": 95,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02373798634332275,
+            "zonal": 0.0008590784314775759,
+            "meridional": 6.61619612068708e-07,
+            "vertical": 0.0009731925403323787,
+            "mixing": 3.3489524616860435e-05
+          },
+          "observed_shear_RMS_m_s": 0.023125093738810523
+        },
+        {
+          "step": 96,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02398629163980102,
+            "zonal": 0.000890752250239219,
+            "meridional": 5.993424277240634e-07,
+            "vertical": 0.0010122123627488474,
+            "mixing": 3.4163038271249564e-05
+          },
+          "observed_shear_RMS_m_s": 0.023346250186908026
+        },
+        {
+          "step": 97,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.024234596936279294,
+            "zonal": 0.0009232377097869682,
+            "meridional": 5.327969135488589e-07,
+            "vertical": 0.0010524303478379683,
+            "mixing": 3.4841424502811714e-05
+          },
+          "observed_shear_RMS_m_s": 0.023566513491407808
+        },
+        {
+          "step": 98,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.024482902232757564,
+            "zonal": 0.000956522090699943,
+            "meridional": 4.623053209380067e-07,
+            "vertical": 0.0010938178860623244,
+            "mixing": 3.5524629373297e-05
+          },
+          "observed_shear_RMS_m_s": 0.02378591527441241
+        },
+        {
+          "step": 99,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.024731207529235837,
+            "zonal": 0.0009905911311204106,
+            "meridional": 3.8822473037762076e-07,
+            "vertical": 0.001136341409220754,
+            "mixing": 3.621260590856265e-05
+          },
+          "observed_shear_RMS_m_s": 0.024004490616382757
+        },
+        {
+          "step": 100,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.024979512825714107,
+            "zonal": 0.0010254291278026884,
+            "meridional": 3.1095409768993984e-07,
+            "vertical": 0.0011799626203040764,
+            "mixing": 3.69053144293244e-05
+          },
+          "observed_shear_RMS_m_s": 0.024222277790681146
+        },
+        {
+          "step": 101,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02522781812219238,
+            "zonal": 0.0010610190464938462,
+            "meridional": 2.3095945864669342e-07,
+            "vertical": 0.0012246387883196013,
+            "mixing": 3.7602722822031826e-05
+          },
+          "observed_shear_RMS_m_s": 0.024439317968425397
+        },
+        {
+          "step": 102,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02547612341867065,
+            "zonal": 0.0010973426414229977,
+            "meridional": 1.4889090096873698e-07,
+            "vertical": 0.0012703231032138197,
+            "mixing": 3.8304806746541246e-05
+          },
+          "observed_shear_RMS_m_s": 0.024655654896441694
+        },
+        {
+          "step": 103,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.025724428715148923,
+            "zonal": 0.0011343805835876198,
+            "meridional": 6.66134652925531e-08,
+            "vertical": 0.0013169650847849217,
+            "mixing": 3.901154977809653e-05
+          },
+          "observed_shear_RMS_m_s": 0.024871334551643927
+        },
+        {
+          "step": 104,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.025972734011627193,
+            "zonal": 0.0011721125973955973,
+            "meridional": 3.382774869896185e-08,
+            "vertical": 0.001364511038451219,
+            "mixing": 3.972294348201102e-05
+          },
+          "observed_shear_RMS_m_s": 0.02508640477565747
+        },
+        {
+          "step": 105,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.026221039308105466,
+            "zonal": 0.001210517605066246,
+            "meridional": 1.1394534952488931e-07,
+            "vertical": 0.0014129045499727865,
+            "mixing": 4.043898742033052e-05
+          },
+          "observed_shear_RMS_m_s": 0.025300914893894563
+        },
+        {
+          "step": 106,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.026469344604583736,
+            "zonal": 0.0012495738780294394,
+            "meridional": 2.0080832495873144e-07,
+            "vertical": 0.0014620870107398816,
+            "mixing": 4.1159689090779e-05
+          },
+          "observed_shear_RMS_m_s": 0.02551491532354329
+        },
+        {
+          "step": 107,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02671764990106201,
+            "zonal": 0.0012892591944053573,
+            "meridional": 2.8843196618148134e-07,
+            "vertical": 0.0015119981650505861,
+            "mixing": 4.188506379917405e-05
+          },
+          "observed_shear_RMS_m_s": 0.02572845717503527
+        },
+        {
+          "step": 108,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02696595519754028,
+            "zonal": 0.0013295510015118442,
+            "meridional": 3.7585630420207646e-07,
+            "vertical": 0.0015625766708872416,
+            "mixing": 4.2615134467493155e-05
+          },
+          "observed_shear_RMS_m_s": 0.025941591851511472
+        },
+        {
+          "step": 109,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.027214260494018552,
+            "zonal": 0.0013704265822416853,
+            "meridional": 4.624674047571914e-07,
+            "vertical": 0.0016137606660324726,
+            "mixing": 4.334993138060872e-05
+          },
+          "observed_shear_RMS_m_s": 0.02615437065062784
+        },
+        {
+          "step": 110,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.027462565790496822,
+            "zonal": 0.0014118632240836826,
+            "meridional": 5.477249442453407e-07,
+            "vertical": 0.001665488331891613,
+            "mixing": 4.408949187555271e-05
+          },
+          "observed_shear_RMS_m_s": 0.026366844372761107
+        },
+        {
+          "step": 111,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.027710871086975095,
+            "zonal": 0.001453838389530412,
+            "meridional": 6.311155539730159e-07,
+            "vertical": 0.0017176984480513885,
+            "mixing": 4.483385997788128e-05
+          },
+          "observed_shear_RMS_m_s": 0.026579062939322273
+        },
+        {
+          "step": 112,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.027959176383453365,
+            "zonal": 0.0014963298866193442,
+            "meridional": 7.121419223731612e-07,
+            "vertical": 0.0017703309313457983,
+            "mixing": 4.558308599032913e-05
+          },
+          "observed_shear_RMS_m_s": 0.026791075024493016
+        },
+        {
+          "step": 113,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02820748167993164,
+            "zonal": 0.00153931603838716,
+            "meridional": 7.903206763655033e-07,
+            "vertical": 0.0018233273539657246,
+            "mixing": 4.633722603946474e-05
+          },
+          "observed_shear_RMS_m_s": 0.027002927703295078
+        },
+        {
+          "step": 114,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.028455786976409908,
+            "zonal": 0.0015827758500722973,
+            "meridional": 8.651830053974595e-07,
+            "vertical": 0.0018766314358961342,
+            "mixing": 4.7096341586456296e-05
+          },
+          "observed_shear_RMS_m_s": 0.027214666118503563
+        },
+        {
+          "step": 115,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02870409227288818,
+            "zonal": 0.0016266891729699898,
+            "meridional": 9.362762771579996e-07,
+            "vertical": 0.0019301895076649707,
+            "mixing": 4.7860498908341675e-05
+          },
+          "observed_shear_RMS_m_s": 0.02742633316853297
+        },
+        {
+          "step": 116,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02895239756936645,
+            "zonal": 0.0016710368639195677,
+            "meridional": 1.0031660456498606e-06,
+            "vertical": 0.0019839509400268445,
+            "mixing": 4.862976855637465e-05
+          },
+          "observed_shear_RMS_m_s": 0.027637969218062546
+        },
+        {
+          "step": 117,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.029200702865844724,
+            "zonal": 0.0017158009394788185,
+            "meridional": 1.0654382222255252e-06,
+            "vertical": 0.002037868537781772,
+            "mixing": 4.940422479808644e-05
+          },
+          "observed_shear_RMS_m_s": 0.027849611832823615
+        },
+        {
+          "step": 118,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.029449008162322994,
+            "zonal": 0.0017609647239096296,
+            "meridional": 1.122701312757856e-06,
+            "vertical": 0.0020918988954542255,
+            "mixing": 5.0183945049663014e-05
+          },
+          "observed_shear_RMS_m_s": 0.028061295539640707
+        },
+        {
+          "step": 119,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.029697313458801267,
+            "zonal": 0.001806512990159711,
+            "meridional": 1.1745886731934207e-06,
+            "vertical": 0.0021460027130467303,
+            "mixing": 5.0969009305080394e-05
+          },
+          "observed_shear_RMS_m_s": 0.02827305161249631
+        },
+        {
+          "step": 120,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.029945618755279537,
+            "zonal": 0.0018524320930755444,
+            "meridional": 1.220760752174886e-06,
+            "vertical": 0.0022001450705532908,
+            "mixing": 5.175949956823523e-05
+          },
+          "observed_shear_RMS_m_s": 0.028484907885072904
+        },
+        {
+          "step": 121,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.030193924051757807,
+            "zonal": 0.001898710094122255,
+            "meridional": 1.2609072924911297e-06,
+            "vertical": 0.0022542956603870483,
+            "mixing": 5.255549929393455e-05
+          },
+          "observed_shear_RMS_m_s": 0.028696888589916415
+        },
+        {
+          "step": 122,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03044222934823608,
+            "zonal": 0.0019453368769186343,
+            "meridional": 1.2947494611231834e-06,
+            "vertical": 0.0023084289773546924,
+            "mixing": 5.335709284324527e-05
+          },
+          "observed_shear_RMS_m_s": 0.02890901422406694
+        },
+        {
+          "step": 123,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03069053464471435,
+            "zonal": 0.001992304252922892,
+            "meridional": 1.3220418745951227e-06,
+            "vertical": 0.002362524466301033,
+            "mixing": 5.416436495819702e-05
+          },
+          "observed_shear_RMS_m_s": 0.029121301440722103
+        },
+        {
+          "step": 124,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.030938839941192623,
+            "zonal": 0.002039606056630198,
+            "meridional": 1.3425744842538814e-06,
+            "vertical": 0.002416566628047046,
+            "mixing": 5.497740026031905e-05
+          },
+          "observed_shear_RMS_m_s": 0.029333762966245625
+        },
+        {
+          "step": 125,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.031187145237670893,
+            "zonal": 0.0020872382296701674,
+            "meridional": 1.3561742859892087e-06,
+            "vertical": 0.002470545084742739,
+            "mixing": 5.579628277690846e-05
+          },
+          "observed_shear_RMS_m_s": 0.02954640754161676
+        },
+        {
+          "step": 126,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.031435450534149166,
+            "zonal": 0.0021351988932243014,
+            "meridional": 1.3627068211131013e-06,
+            "vertical": 0.002524454606236348,
+            "mixing": 5.662109549836067e-05
+          },
+          "observed_shear_RMS_m_s": 0.029759239887243525
+        },
+        {
+          "step": 127,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.031683755830627436,
+            "zonal": 0.0021834884082226505,
+            "meridional": 1.3620774395537836e-06,
+            "vertical": 0.0025782950995044797,
+            "mixing": 5.74519199692672e-05
+          },
+          "observed_shear_RMS_m_s": 0.0299722606899381
+        },
+        {
+          "step": 128,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.031932061127105706,
+            "zonal": 0.002232109422827409,
+            "meridional": 1.3542323027912744e-06,
+            "vertical": 0.002632071563574294,
+            "mixing": 5.82888359154178e-05
+          },
+          "observed_shear_RMS_m_s": 0.030185466610778318
+        },
+        {
+          "step": 129,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03218036642358398,
+            "zonal": 0.0022810669067698133,
+            "meridional": 1.3391591115036598e-06,
+            "vertical": 0.0026857940126810607,
+            "mixing": 5.913192090828836e-05
+          },
+          "observed_shear_RMS_m_s": 0.030398850312551857
+        },
+        {
+          "step": 130,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03242867172006225,
+            "zonal": 0.00233036817217566,
+            "meridional": 1.3168875510809237e-06,
+            "vertical": 0.002739477370628756,
+            "mixing": 5.998125006806143e-05
+          },
+          "observed_shear_RMS_m_s": 0.03061240050549418
+        },
+        {
+          "step": 131,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03267697701654052,
+            "zonal": 0.0023800228805932696,
+            "meridional": 1.287489456428373e-06,
+            "vertical": 0.0027931413394496328,
+            "mixing": 6.083689580576906e-05
+          },
+          "observed_shear_RMS_m_s": 0.03082610201007966
+        },
+        {
+          "step": 132,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03292528231301879,
+            "zonal": 0.0024300430360244783,
+            "meridional": 1.2510787054283788e-06,
+            "vertical": 0.002846810245488661,
+            "mixing": 6.169892760471163e-05
+          },
+          "observed_shear_RMS_m_s": 0.03103993583569865
+        },
+        {
+          "step": 133,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03317358760949707,
+            "zonal": 0.0024804429638523077,
+            "meridional": 1.2078108579628228e-06,
+            "vertical": 0.0029005128659745066,
+            "mixing": 6.256741184094828e-05
+          },
+          "observed_shear_RMS_m_s": 0.03125387927414266
+        },
+        {
+          "step": 134,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03342189290597534,
+            "zonal": 0.00253123927565616,
+            "meridional": 1.1578825649006385e-06,
+            "vertical": 0.002954282238989629,
+            "mixing": 6.344241164234831e-05
+          },
+          "observed_shear_RMS_m_s": 0.03146790600691794
+        },
+        {
+          "step": 135,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03367019820245361,
+            "zonal": 0.0025824508200044333,
+            "meridional": 1.101530780075532e-06,
+            "vertical": 0.003008155459532046,
+            "mixing": 6.432398678542148e-05
+          },
+          "observed_shear_RMS_m_s": 0.031681986225508676
+        },
+        {
+          "step": 136,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03391850349893188,
+            "zonal": 0.002634098619413065,
+            "meridional": 1.039031820524264e-06,
+            "vertical": 0.0030621734640870943,
+            "mixing": 6.521219362895349e-05
+          },
+          "observed_shear_RMS_m_s": 0.0318960867638106
+        },
+        {
+          "step": 137,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.034166808795410154,
+            "zonal": 0.002686205793754663,
+            "meridional": 9.707003412884286e-07,
+            "vertical": 0.003116380805817421,
+            "mixing": 6.610708508327515e-05
+          },
+          "observed_shear_RMS_m_s": 0.032110171242053454
+        },
+        {
+          "step": 138,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.034415114091888424,
+            "zonal": 0.002738797470494943,
+            "meridional": 8.968883318115938e-07,
+            "vertical": 0.0031708254221516513,
+            "mixing": 6.700871061389704e-05
+          },
+          "observed_shear_RMS_m_s": 0.03232420022162476
+        },
+        {
+          "step": 139,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.034663419388366694,
+            "zonal": 0.002791900682219859,
+            "meridional": 8.179843258661948e-07,
+            "vertical": 0.003225558396223777,
+            "mixing": 6.791711627811433e-05
+          },
+          "observed_shear_RMS_m_s": 0.032538131370299504
+        },
+        {
+          "step": 140,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.034911724684844964,
+            "zonal": 0.0028455442519973438,
+            "meridional": 7.34413205350877e-07,
+            "vertical": 0.0032806337133008128,
+            "mixing": 6.883234479311891e-05
+          },
+          "observed_shear_RMS_m_s": 0.03275191963747013
+        },
+        {
+          "step": 141,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03516002998132324,
+            "zonal": 0.002899758667191683,
+            "meridional": 6.466374276669556e-07,
+            "vertical": 0.0033361080130474684,
+            "mixing": 6.975443563410452e-05
+          },
+          "observed_shear_RMS_m_s": 0.0329655174390593
+        },
+        {
+          "step": 142,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03540833527780151,
+            "zonal": 0.0029545759424163195,
+            "meridional": 5.551616821756867e-07,
+            "vertical": 0.0033920403382218145,
+            "mixing": 7.068342516083883e-05
+          },
+          "observed_shear_RMS_m_s": 0.03317887485188235
+        },
+        {
+          "step": 143,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03565664057427978,
+            "zonal": 0.0030100294723727763,
+            "meridional": 4.6054645659225845e-07,
+            "vertical": 0.0034484918801801906,
+            "mixing": 7.161934677110756e-05
+          },
+          "observed_shear_RMS_m_s": 0.03339193981730436
+        },
+        {
+          "step": 144,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03590494587075805,
+            "zonal": 0.0030661538753801163,
+            "meridional": 3.6344810332234685e-07,
+            "vertical": 0.00350552572139504,
+            "mixing": 7.25622310795009e-05
+          },
+          "observed_shear_RMS_m_s": 0.033604658354104595
+        },
+        {
+          "step": 145,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.036153251167236326,
+            "zonal": 0.003122984828451631,
+            "meridional": 2.64756296490074e-07,
+            "vertical": 0.0035632065750552367,
+            "mixing": 7.351210611996234e-05
+          },
+          "observed_shear_RMS_m_s": 0.03381697478051304
+        },
+        {
+          "step": 146,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.036401556463714596,
+            "zonal": 0.003180558894824087,
+            "meridional": 1.662376792763738e-07,
+            "vertical": 0.0036216005217224287,
+            "mixing": 7.446899757057982e-05
+          },
+          "observed_shear_RMS_m_s": 0.034028831945414256
+        },
+        {
+          "step": 147,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.036649861760192866,
+            "zonal": 0.0032389133448904126,
+            "meridional": 7.623307354279533e-08,
+            "vertical": 0.0036807747429549774,
+            "mixing": 7.543292899908494e-05
+          },
+          "observed_shear_RMS_m_s": 0.03424017146871736
+        },
+        {
+          "step": 148,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.036898167056671136,
+            "zonal": 0.0032980859715295552,
+            "meridional": 7.257740304675955e-08,
+            "vertical": 0.003740797251778892,
+            "mixing": 7.640392212759227e-05
+          },
+          "observed_shear_RMS_m_s": 0.034450933990863054
+        },
+        {
+          "step": 149,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03714647235314941,
+            "zonal": 0.003358114900867428,
+            "meridional": 1.6176443936939938e-07,
+            "vertical": 0.0038017366198781466,
+            "mixing": 7.73819971150842e-05
+          },
+          "observed_shear_RMS_m_s": 0.034661059431375096
+        },
+        {
+          "step": 150,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03739477764962768,
+            "zonal": 0.0034190383995401684,
+            "meridional": 2.61133919835303e-07,
+            "vertical": 0.003863661701390893,
+            "mixing": 7.836717285619815e-05
+          },
+          "observed_shear_RMS_m_s": 0.03487048725626427
+        },
+        {
+          "step": 151,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03764308294610595,
+            "zonal": 0.0034808946795647157,
+            "meridional": 3.612919731179318e-07,
+            "vertical": 0.003926641353230087,
+            "mixing": 7.935946729486038e-05
+          },
+          "observed_shear_RMS_m_s": 0.035079156753957126
+        },
+        {
+          "step": 152,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03789138824258422,
+            "zonal": 0.00354372170195121,
+            "meridional": 4.60342354230113e-07,
+            "vertical": 0.0039907441518946185,
+            "mixing": 8.035889775132073e-05
+          },
+          "observed_shear_RMS_m_s": 0.035287007319253175
+        },
+        {
+          "step": 153,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0381396935390625,
+            "zonal": 0.003607556980215885,
+            "meridional": 5.573320891318661e-07,
+            "vertical": 0.004056038106798972,
+            "mixing": 8.136548126107115e-05
+          },
+          "observed_shear_RMS_m_s": 0.03549397874461693
+        },
+        {
+          "step": 154,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03838799883554077,
+            "zonal": 0.0036724373849709264,
+            "meridional": 6.51545520828387e-07,
+            "vertical": 0.0041225903702255505,
+            "mixing": 8.237923492414105e-05
+          },
+          "observed_shear_RMS_m_s": 0.03570001151789178
+        },
+        {
+          "step": 155,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03863630413201904,
+            "zonal": 0.003738398950778111,
+            "meridional": 7.423574414535636e-07,
+            "vertical": 0.004190466944094537,
+            "mixing": 8.340017626315715e-05
+          },
+          "observed_shear_RMS_m_s": 0.035905047125288206
+        },
+        {
+          "step": 156,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03888460942849731,
+            "zonal": 0.0038054766864550897,
+            "meridional": 8.291913138933275e-07,
+            "vertical": 0.00425973238385284,
+            "mixing": 8.442832358848246e-05
+          },
+          "observed_shear_RMS_m_s": 0.036109028358257585
+        },
+        {
+          "step": 157,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03913291472497558,
+            "zonal": 0.003873704390016165,
+            "meridional": 9.115057416871018e-07,
+            "vertical": 0.004330449499907502,
+            "mixing": 8.546369636862932e-05
+          },
+          "observed_shear_RMS_m_s": 0.03631189962262259
+        },
+        {
+          "step": 158,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.039381220021453854,
+            "zonal": 0.003943114469412989,
+            "meridional": 9.88790382941183e-07,
+            "vertical": 0.004402679057171328,
+            "mixing": 8.650631560404697e-05
+          },
+          "observed_shear_RMS_m_s": 0.036513607248103826
+        },
+        {
+          "step": 159,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.039629525317932124,
+            "zonal": 0.004013737770214606,
+            "meridional": 1.0605654961270243e-06,
+            "vertical": 0.004476479473450258,
+            "mixing": 8.755620420218375e-05
+          },
+          "observed_shear_RMS_m_s": 0.0367140997961672
+        },
+        {
+          "step": 160,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.039877830614410394,
+            "zonal": 0.0040856034113309235,
+            "meridional": 1.1263829992289343e-06,
+            "vertical": 0.004551906517583345,
+            "mixing": 8.861338735165578e-05
+          },
+          "observed_shear_RMS_m_s": 0.036913328363923234
+        },
+        {
+          "step": 161,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04012613591088866,
+            "zonal": 0.004158738629839382,
+            "meridional": 1.1858281667834682e-06,
+            "vertical": 0.004629013008446251,
+            "mixing": 8.967789289313501e-05
+          },
+          "observed_shear_RMS_m_s": 0.037111246881644445
+        },
+        {
+          "step": 162,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04037444120736694,
+            "zonal": 0.004233168635922073,
+            "meridional": 1.2385215644401564e-06,
+            "vertical": 0.0047078485161460085,
+            "mixing": 9.074975168442287e-05
+          },
+          "observed_shear_RMS_m_s": 0.03730781240133335
+        },
+        {
+          "step": 163,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04062274650384521,
+            "zonal": 0.00430891647886048,
+            "meridional": 1.2841210214105347e-06,
+            "vertical": 0.004788459066965007,
+            "mixing": 9.182899795707194e-05
+          },
+          "observed_shear_RMS_m_s": 0.037502985373675676
+        },
+        {
+          "step": 164,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04087105180032348,
+            "zonal": 0.004386002924968414,
+            "meridional": 1.3223235332462877e-06,
+            "vertical": 0.004870886853851137,
+            "mixing": 9.29156696617024e-05
+          },
+          "observed_shear_RMS_m_s": 0.03769672991065392
+        },
+        {
+          "step": 165,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04111935709680175,
+            "zonal": 0.004464446348271225,
+            "meridional": 1.3528670326740113e-06,
+            "vertical": 0.004955169954492796,
+            "mixing": 9.400980879913034e-05
+          },
+          "observed_shear_RMS_m_s": 0.03788901403107681
+        },
+        {
+          "step": 166,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.041367662393280026,
+            "zonal": 0.004544262634662,
+            "meridional": 1.3755319899577885e-06,
+            "vertical": 0.005041342059254628,
+            "mixing": 9.511146173422799e-05
+          },
+          "observed_shear_RMS_m_s": 0.038079809886303266
+        },
+        {
+          "step": 167,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.041615967689758296,
+            "zonal": 0.004625465100183732,
+            "meridional": 1.3901428175898852e-06,
+            "vertical": 0.005129432211474448,
+            "mixing": 9.622067948944759e-05
+          },
+          "observed_shear_RMS_m_s": 0.038269093963504905
+        },
+        {
+          "step": 168,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.041864272986236566,
+            "zonal": 0.004708064424000971,
+            "meridional": 1.3965690623081803e-06,
+            "vertical": 0.005219464562824605,
+            "mixing": 9.73375180148442e-05
+          },
+          "observed_shear_RMS_m_s": 0.038456847263921116
+        },
+        {
+          "step": 169,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.042112578282714835,
+            "zonal": 0.004792068596535789,
+            "meridional": 1.3947263732320377e-06,
+            "vertical": 0.005311458146612883,
+            "mixing": 9.846203843146062e-05
+          },
+          "observed_shear_RMS_m_s": 0.03864305545371395
+        },
+        {
+          "step": 170,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04236088357919311,
+            "zonal": 0.004877482883151215,
+            "meridional": 1.3845772398720911e-06,
+            "vertical": 0.005405426672029466,
+            "mixing": 9.959430724497074e-05
+          },
+          "observed_shear_RMS_m_s": 0.038827708985227374
+        },
+        {
+          "step": 171,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04260918887567138,
+            "zonal": 0.00496430980367113,
+            "meridional": 1.3661314989983595e-06,
+            "vertical": 0.005501378342428775,
+            "mixing": 0.00010073439652653745
+          },
+          "observed_shear_RMS_m_s": 0.039010803186694414
+        },
+        {
+          "step": 172,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04285749417214965,
+            "zonal": 0.005052549127929068,
+            "meridional": 1.339446615845709e-06,
+            "vertical": 0.005599315700759996,
+            "mixing": 0.00010188238405801525
+          },
+          "observed_shear_RMS_m_s": 0.03919233831871548
+        },
+        {
+          "step": 173,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04310579946862792,
+            "zonal": 0.005142197887439989,
+            "meridional": 1.3046277541314359e-06,
+            "vertical": 0.005699235505221322,
+            "mixing": 0.00010303835343875878
+          },
+          "observed_shear_RMS_m_s": 0.0393723195961473
+        },
+        {
+          "step": 174,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0433541047651062,
+            "zonal": 0.005233250403189113,
+            "meridional": 1.2618276627635525e-06,
+            "vertical": 0.005801128638105259,
+            "mixing": 0.00010420239415157366
+          },
+          "observed_shear_RMS_m_s": 0.039550757174391535
+        },
+        {
+          "step": 175,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04360241006158447,
+            "zonal": 0.005325698329431048,
+            "meridional": 1.2112464282720179e-06,
+            "vertical": 0.00590498005062296,
+            "mixing": 0.00010537460158559301
+          },
+          "observed_shear_RMS_m_s": 0.03972766609944904
+        },
+        {
+          "step": 176,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04385071535806274,
+            "zonal": 0.005419530713291124,
+            "meridional": 1.1531311771962983e-06,
+            "vertical": 0.006010768746243609,
+            "mixing": 0.000106555077014213
+          },
+          "observed_shear_RMS_m_s": 0.0399030662215044
+        },
+        {
+          "step": 177,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04409902065454101,
+            "zonal": 0.005514734069860117,
+            "meridional": 1.0877758744185142e-06,
+            "vertical": 0.006118467804762154,
+            "mixing": 0.0001077439275265897
+          },
+          "observed_shear_RMS_m_s": 0.04007698207221796
+        },
+        {
+          "step": 178,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.044347325951019284,
+            "zonal": 0.0056112924723739355,
+            "meridional": 1.0155214778422198e-06,
+            "vertical": 0.006228044448919071,
+            "mixing": 0.00010894126591165084
+          },
+          "observed_shear_RMS_m_s": 0.04024944270632233
+        },
+        {
+          "step": 179,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.044595631247497554,
+            "zonal": 0.005709187656972548,
+            "meridional": 9.367569343824147e-07,
+            "vertical": 0.006339460154945649,
+            "mixing": 0.00011014721049400167
+          },
+          "observed_shear_RMS_m_s": 0.040420481508537595
+        },
+        {
+          "step": 180,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.044843936543975824,
+            "zonal": 0.00580839914143828,
+            "meridional": 8.519219718456726e-07,
+            "vertical": 0.0064526708079058834,
+            "mixing": 0.00011136188492164461
+          },
+          "observed_shear_RMS_m_s": 0.04059013596722748
+        },
+        {
+          "step": 181,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04509224184045409,
+            "zonal": 0.005908904357223521,
+            "meridional": 7.6151369691354e-07,
+            "vertical": 0.006567626902161351,
+            "mixing": 0.0001125854179059535
+          },
+          "observed_shear_RMS_m_s": 0.04075844741660811
+        },
+        {
+          "step": 182,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04534054713693237,
+            "zonal": 0.006010678793992833,
+            "meridional": 6.661015941815261e-07,
+            "vertical": 0.006684273786710097,
+            "mixing": 0.00011381794291488773
+          },
+          "observed_shear_RMS_m_s": 0.040925460749684554
+        },
+        {
+          "step": 183,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04558885243341064,
+            "zonal": 0.006113696155825155,
+            "meridional": 5.663625487691109e-07,
+            "vertical": 0.006802551954556836,
+            "mixing": 0.00011505959782101848
+          },
+          "observed_shear_RMS_m_s": 0.04109122410442096
+        },
+        {
+          "step": 184,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04583715772988891,
+            "zonal": 0.006217928528149032,
+            "meridional": 4.631693335711938e-07,
+            "vertical": 0.0069223973746727115,
+            "mixing": 0.00011631052450648988
+          },
+          "observed_shear_RMS_m_s": 0.04125578852594213
+        },
+        {
+          "step": 185,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04608546302636718,
+            "zonal": 0.006323346554417918,
+            "meridional": 3.578466330449452e-07,
+            "vertical": 0.007043741864511623,
+            "mixing": 0.00011757086842763373
+          },
+          "observed_shear_RMS_m_s": 0.04141920760781177
+        },
+        {
+          "step": 186,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.046333768322845456,
+            "zonal": 0.006429919621474316,
+            "meridional": 2.530858994007882e-07,
+            "vertical": 0.007166513500479383,
+            "mixing": 0.00011884077814248054
+          },
+          "observed_shear_RMS_m_s": 0.04158153711563353
+        },
+        {
+          "step": 187,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.046582073619323726,
+            "zonal": 0.006537616052500707,
+            "meridional": 1.5739471260947573e-07,
+            "vertical": 0.00729063706321407,
+            "mixing": 0.00012012040480495054
+          },
+          "observed_shear_RMS_m_s": 0.041742834596370786
+        },
+        {
+          "step": 188,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.046830378915801996,
+            "zonal": 0.006646403306412422,
+            "meridional": 1.0938743790492897e-07,
+            "vertical": 0.007416034514041891,
+            "mixing": 0.00012140990162998121
+          },
+          "observed_shear_RMS_m_s": 0.0419031589768806
+        },
+        {
+          "step": 189,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.047078684212280265,
+            "zonal": 0.006756248182512474,
+            "meridional": 1.638068162852283e-07,
+            "vertical": 0.007542625498532813,
+            "mixing": 0.00012270942333432642
+          },
+          "observed_shear_RMS_m_s": 0.042062570155205044
+        },
+        {
+          "step": 190,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04732698950875854,
+            "zonal": 0.006867117029201214,
+            "meridional": 2.645711487595493e-07,
+            "vertical": 0.007670327872702572,
+            "mixing": 0.0001240191255580878
+          },
+          "observed_shear_RMS_m_s": 0.042221128588161135
+        },
+        {
+          "step": 191,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04757529480523681,
+            "zonal": 0.006978975955514018,
+            "meridional": 3.761465293266731e-07,
+            "vertical": 0.007799058247099426,
+            "mixing": 0.00012533916427243095
+          },
+          "observed_shear_RMS_m_s": 0.042378894878720735
+        },
+        {
+          "step": 192,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04782360010171508,
+            "zonal": 0.007091791044248267,
+            "meridional": 4.906294846346573e-07,
+            "vertical": 0.007928732543780457,
+            "mixing": 0.00012666969517913866
+          },
+          "observed_shear_RMS_m_s": 0.04253592936657694
+        }
+      ],
+      "cumulative_shear_RMS_m_s": {
+        "hydrostatic": 0.04782360010171508,
+        "zonal": 0.007091791044248267,
+        "meridional": 4.906294846346573e-07,
+        "vertical": 0.007928732543780457,
+        "mixing": 0.00012666969517913866
+      },
+      "observed_shear_RMS_m_s": 0.04253592936657694
+    },
+    {
+      "horizontal_refinement": 4,
+      "steps": 192,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-initial.npz",
+        "sha256": "5eef5477d128bfa94472576037341a8ed1a091dad4b8888ec4c601bfe5a53c1c"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-endpoint.npz",
+        "sha256": "7e9ca62ca982a22e8f67fce4dd020baac2aae23f7d15611e2e2c24496730fde8"
+      },
+      "samples": [
+        {
+          "step": 1,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0004030255191192626,
+            "zonal": 0.0,
+            "meridional": 0.0,
+            "vertical": 0.0,
+            "mixing": 0.0
+          },
+          "observed_shear_RMS_m_s": 0.00040302551911926255
+        },
+        {
+          "step": 2,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0006549164685688018,
+            "zonal": 6.02940591357704e-08,
+            "meridional": 3.509139232645031e-10,
+            "vertical": 4.873100733659592e-07,
+            "mixing": 1.2924021487945195e-08
+          },
+          "observed_shear_RMS_m_s": 0.0006545003042701156
+        },
+        {
+          "step": 3,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0009068074180183409,
+            "zonal": 2.3670589338442618e-07,
+            "meridional": 1.7093044033909753e-09,
+            "vertical": 1.1355229347587236e-06,
+            "mixing": 3.386335978634112e-08
+          },
+          "observed_shear_RMS_m_s": 0.0009058915182175207
+        },
+        {
+          "step": 4,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00115869836746788,
+            "zonal": 5.659794676128131e-07,
+            "meridional": 4.626103136931081e-09,
+            "vertical": 2.229595945652454e-06,
+            "mixing": 6.280585706788856e-08
+          },
+          "observed_shear_RMS_m_s": 0.0011570118240362543
+        },
+        {
+          "step": 5,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0014105893169174192,
+            "zonal": 1.0780297248596994e-06,
+            "meridional": 9.557862520586437e-09,
+            "vertical": 3.936986775503836e-06,
+            "mixing": 9.971182353673227e-08
+          },
+          "observed_shear_RMS_m_s": 0.0014077171684184924
+        },
+        {
+          "step": 6,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0016624802663669583,
+            "zonal": 1.8013843450604306e-06,
+            "meridional": 1.6960171799434956e-08,
+            "vertical": 6.392350481456288e-06,
+            "mixing": 1.4452079127871387e-07
+          },
+          "observed_shear_RMS_m_s": 0.001657889141978317
+        },
+        {
+          "step": 7,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0019143712158164975,
+            "zonal": 2.7658248518364365e-06,
+            "meridional": 2.7254503947541326e-08,
+            "vertical": 9.691485811534489e-06,
+            "mixing": 1.971557306481457e-07
+          },
+          "observed_shear_RMS_m_s": 0.0019074483676426266
+        },
+        {
+          "step": 8,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0021662621652660365,
+            "zonal": 4.002511851516168e-06,
+            "meridional": 4.076644008928051e-08,
+            "vertical": 1.3898554624337496e-05,
+            "mixing": 2.5752928511885937e-07
+          },
+          "observed_shear_RMS_m_s": 0.0021563508438028726
+        },
+        {
+          "step": 9,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0024181531147155757,
+            "zonal": 5.542676178369934e-06,
+            "meridional": 5.7718817224538277e-08,
+            "vertical": 1.9067298920373567e-05,
+            "mixing": 3.255494321049346e-07
+          },
+          "observed_shear_RMS_m_s": 0.0024045649405550684
+        },
+        {
+          "step": 10,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.002670044064165115,
+            "zonal": 7.416139558572055e-06,
+            "meridional": 7.826203462400095e-08,
+            "vertical": 2.525062846469626e-05,
+            "mixing": 4.011217055846579e-07
+          },
+          "observed_shear_RMS_m_s": 0.002652058057330306
+        },
+        {
+          "step": 11,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0029219350136146537,
+            "zonal": 9.650259148823358e-06,
+            "meridional": 1.0249615833654828e-07,
+            "vertical": 3.2494941806824095e-05,
+            "mixing": 4.841494353938452e-07
+          },
+          "observed_shear_RMS_m_s": 0.0028987991824743035
+        },
+        {
+          "step": 12,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.003173825963064193,
+            "zonal": 1.226931047933861e-05,
+            "meridional": 1.304689814939569e-07,
+            "vertical": 4.082944842581672e-05,
+            "mixing": 5.745343411840959e-07
+          },
+          "observed_shear_RMS_m_s": 0.003144767322931092
+        },
+        {
+          "step": 13,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.003425716912513732,
+            "zonal": 1.5294168912608214e-05,
+            "meridional": 1.6216256350923673e-07,
+            "vertical": 5.025947487495178e-05,
+            "mixing": 6.721782961529225e-07
+          },
+          "observed_shear_RMS_m_s": 0.003389957019181148
+        },
+        {
+          "step": 14,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0036776078619632714,
+            "zonal": 1.874226267506348e-05,
+            "meridional": 1.974856758984921e-07,
+            "vertical": 6.076649837791821e-05,
+            "mixing": 7.769857785415167e-07
+          },
+          "observed_shear_RMS_m_s": 0.0036343784323558596
+        },
+        {
+          "step": 15,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00392949881141281,
+            "zonal": 2.2627844798453643e-05,
+            "meridional": 2.3628020351252028e-07,
+            "vertical": 7.231333118117776e-05,
+            "mixing": 8.888661898927176e-07
+          },
+          "observed_shear_RMS_m_s": 0.003878053538639236
+        },
+        {
+          "step": 16,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0041813897608623495,
+            "zonal": 2.6962548117186493e-05,
+            "meridional": 2.783395016336065e-07,
+            "vertical": 8.485136727035053e-05,
+            "mixing": 1.0077354833478313e-06
+          },
+          "observed_shear_RMS_m_s": 0.0041210110971322345
+        },
+        {
+          "step": 17,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.004433280710311889,
+            "zonal": 3.175604069285165e-05,
+            "meridional": 3.234315705007316e-07,
+            "vertical": 9.832696076698552e-05,
+            "mixing": 1.1335169622746483e-06
+          },
+          "observed_shear_RMS_m_s": 0.004363282577672505
+        },
+        {
+          "step": 18,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.004685171659761428,
+            "zonal": 3.701652883415414e-05,
+            "meridional": 3.7131911686759434e-07,
+            "vertical": 0.00011268494708505911,
+            "mixing": 1.2661414323635516e-06
+          },
+          "observed_shear_RMS_m_s": 0.004604900250831257
+        },
+        {
+          "step": 19,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.004937062609210967,
+            "zonal": 4.275091861636866e-05,
+            "meridional": 4.217703299522638e-07,
+            "vertical": 0.00012786863878071436,
+            "mixing": 1.4055470462027036e-06
+          },
+          "observed_shear_RMS_m_s": 0.004845897643806004
+        },
+        {
+          "step": 20,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005188953558660506,
+            "zonal": 4.896460284611823e-05,
+            "meridional": 4.745574409241752e-07,
+            "vertical": 0.00014381698552727107,
+            "mixing": 1.5516791778559281e-06
+          },
+          "observed_shear_RMS_m_s": 0.005086311733965292
+        },
+        {
+          "step": 21,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005440844508110046,
+            "zonal": 5.566100072798666e-05,
+            "meridional": 5.2944405002565e-07,
+            "vertical": 0.00016046055506512133,
+            "mixing": 1.7044905472744461e-06
+          },
+          "observed_shear_RMS_m_s": 0.00532618573570158
+        },
+        {
+          "step": 22,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005692735457559585,
+            "zonal": 6.284106772529803e-05,
+            "meridional": 5.86165642767595e-07,
+            "vertical": 0.00017771824765943153,
+            "mixing": 1.8639416403252176e-06
+          },
+          "observed_shear_RMS_m_s": 0.0055655712581774135
+        },
+        {
+          "step": 23,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.005944626407009123,
+            "zonal": 7.05029862063489e-05,
+            "meridional": 6.444094755548247e-07,
+            "vertical": 0.00019549618144810573,
+            "mixing": 2.030001307579757e-06
+          },
+          "observed_shear_RMS_m_s": 0.005804528961094477
+        },
+        {
+          "step": 24,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.006196517356458662,
+            "zonal": 7.864216438542252e-05,
+            "meridional": 7.037995428202111e-07,
+            "vertical": 0.00021368926539862176,
+            "mixing": 2.2026473292171055e-06
+          },
+          "observed_shear_RMS_m_s": 0.006043127438677862
+        },
+        {
+          "step": 25,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.006448408305908202,
+            "zonal": 8.725155916741506e-05,
+            "meridional": 7.638900802241688e-07,
+            "vertical": 0.00023218503364681972,
+            "mixing": 2.3818667279275537e-06
+          },
+          "observed_shear_RMS_m_s": 0.0062814406594515195
+        },
+        {
+          "step": 26,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.006700299255357741,
+            "zonal": 9.632224437449696e-05,
+            "meridional": 8.241681392751994e-07,
+            "vertical": 0.00025086870179244806,
+            "mixing": 2.567655682823548e-06
+          },
+          "observed_shear_RMS_m_s": 0.006519544662979255
+        },
+        {
+          "step": 27,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00695219020480728,
+            "zonal": 0.0001058440965639631,
+            "meridional": 8.840633668463188e-07,
+            "vertical": 0.000269628265442411,
+            "mixing": 2.7600190054184614e-06
+          },
+          "observed_shear_RMS_m_s": 0.006757514280114935
+        },
+        {
+          "step": 28,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.007204081154256819,
+            "zonal": 0.00011580646929705057,
+            "meridional": 9.429619392372978e-07,
+            "vertical": 0.00028835871661878575,
+            "mixing": 2.958969239547492e-06
+          },
+          "observed_shear_RMS_m_s": 0.006995420459468375
+        },
+        {
+          "step": 29,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0074559721037063586,
+            "zonal": 0.0001261987592386168,
+            "meridional": 1.0002216876160468e-06,
+            "vertical": 0.0003069649003190907,
+            "mixing": 3.1645255107462864e-06
+          },
+          "observed_shear_RMS_m_s": 0.007233328488212711
+        },
+        {
+          "step": 30,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.007707863053155898,
+            "zonal": 0.00013701081398767603,
+            "meridional": 1.0551863768179293e-06,
+            "vertical": 0.00032536296511729467,
+            "mixing": 3.3767122691204487e-06
+          },
+          "observed_shear_RMS_m_s": 0.007471297122920436
+        },
+        {
+          "step": 31,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.007959754002605436,
+            "zonal": 0.00014823317554452366,
+            "meridional": 1.1071982555331324e-06,
+            "vertical": 0.0003434806537804781,
+            "mixing": 3.595558052759215e-06
+          },
+          "observed_shear_RMS_m_s": 0.007709378469155134
+        },
+        {
+          "step": 32,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.008211644952054975,
+            "zonal": 0.00015985718571037737,
+            "meridional": 1.1556088855780339e-06,
+            "vertical": 0.0003612568062805162,
+            "mixing": 3.821094363215849e-06
+          },
+          "observed_shear_RMS_m_s": 0.007947618375215399
+        },
+        {
+          "step": 33,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.008463535901504515,
+            "zonal": 0.0001718749982589729,
+            "meridional": 1.199788648858483e-06,
+            "vertical": 0.0003786404476810097,
+            "mixing": 4.0533547055801036e-06
+          },
+          "observed_shear_RMS_m_s": 0.008186057105096492
+        },
+        {
+          "step": 34,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.008715426850954054,
+            "zonal": 0.00018427954923862198,
+            "meridional": 1.2391352636686538e-06,
+            "vertical": 0.0003955897664980862,
+            "mixing": 4.292373812049425e-06
+          },
+          "observed_shear_RMS_m_s": 0.00842473009063568
+        },
+        {
+          "step": 35,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.008967317800403593,
+            "zonal": 0.00019706453432697958,
+            "meridional": 1.27308133279751e-06,
+            "vertical": 0.000412071202562562,
+            "mixing": 4.538187042663591e-06
+          },
+          "observed_shear_RMS_m_s": 0.008663668607319696
+        },
+        {
+          "step": 36,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.009219208749853132,
+            "zonal": 0.00021022443349551876,
+            "meridional": 1.301100647458546e-06,
+            "vertical": 0.00042805878171592207,
+            "mixing": 4.79082993958203e-06
+          },
+          "observed_shear_RMS_m_s": 0.008902900262571116
+        },
+        {
+          "step": 37,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.009471099699302672,
+            "zonal": 0.00022375461041713852,
+            "meridional": 1.3227128607274958e-06,
+            "vertical": 0.0004435337643910848,
+            "mixing": 5.050337900682494e-06
+          },
+          "observed_shear_RMS_m_s": 0.009142449229484819
+        },
+        {
+          "step": 38,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00972299064875221,
+            "zonal": 0.0002376514988583296,
+            "meridional": 1.3374862722825914e-06,
+            "vertical": 0.0004584846149201187,
+            "mixing": 5.316745933437476e-06
+          },
+          "observed_shear_RMS_m_s": 0.009382336204655142
+        },
+        {
+          "step": 39,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.00997488159820175,
+            "zonal": 0.00025191287265047876,
+            "meridional": 1.3450387678267892e-06,
+            "vertical": 0.0004729072471677841,
+            "mixing": 5.590088450537151e-06
+          },
+          "observed_shear_RMS_m_s": 0.00962257811430416
+        },
+        {
+          "step": 40,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01022677254765129,
+            "zonal": 0.0002665381818323121,
+            "meridional": 1.3450373040603156e-06,
+            "vertical": 0.0004868054620677725,
+            "mixing": 5.870399074053208e-06
+          },
+          "observed_shear_RMS_m_s": 0.009863187632829843
+        },
+        {
+          "step": 41,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.010478663497100828,
+            "zonal": 0.0002815289271812998,
+            "meridional": 1.3371965958762616e-06,
+            "vertical": 0.0005001914682959624,
+            "mixing": 6.1577104240375134e-06
+          },
+          "observed_shear_RMS_m_s": 0.01010417260507945
+        },
+        {
+          "step": 42,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.010730554446550368,
+            "zonal": 0.0002968890400185671,
+            "meridional": 1.3212777659472262e-06,
+            "vertical": 0.0005130863722406592,
+            "mixing": 6.45205387858339e-06
+          },
+          "observed_shear_RMS_m_s": 0.010345535472872088
+        },
+        {
+          "step": 43,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.010982445395999907,
+            "zonal": 0.00031262523435883434,
+            "meridional": 1.29708764297338e-06,
+            "vertical": 0.0005255205377143497,
+            "mixing": 6.753459303468435e-06
+          },
+          "observed_shear_RMS_m_s": 0.01058727279643664
+        },
+        {
+          "step": 44,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.011234336345449446,
+            "zonal": 0.00032874730362701226,
+            "meridional": 1.2644791849845674e-06,
+            "vertical": 0.0005375337452609328,
+            "mixing": 7.061954758595374e-06
+          },
+          "observed_shear_RMS_m_s": 0.010829374936000578
+        },
+        {
+          "step": 45,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.011486227294898985,
+            "zonal": 0.0003452683428645642,
+            "meridional": 1.22335322998103e-06,
+            "vertical": 0.0005491751180014444,
+            "mixing": 7.37756619417874e-06
+          },
+          "observed_shear_RMS_m_s": 0.011071825924612005
+        },
+        {
+          "step": 46,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.011738118244348523,
+            "zonal": 0.0003622048877171264,
+            "meridional": 1.1736615106043375e-06,
+            "vertical": 0.0005605028173591124,
+            "mixing": 7.700317151510302e-06
+          },
+          "observed_shear_RMS_m_s": 0.011314603528363061
+        },
+        {
+          "step": 47,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.011990009193798062,
+            "zonal": 0.0003795769716177008,
+            "meridional": 1.1154106650046875e-06,
+            "vertical": 0.0005715835407720615,
+            "mixing": 8.030228481527825e-06
+          },
+          "observed_shear_RMS_m_s": 0.011557679461341874
+        },
+        {
+          "step": 48,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.012241900143247601,
+            "zonal": 0.00039740811089519475,
+            "meridional": 1.0486668572628756e-06,
+            "vertical": 0.000582491870677613,
+            "mixing": 8.36731809027655e-06
+          },
+          "observed_shear_RMS_m_s": 0.011801019704097006
+        },
+        {
+          "step": 49,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01249379109269714,
+            "zonal": 0.00041572523306597004,
+            "meridional": 9.735605895917639e-07,
+            "vertical": 0.0005933095290269721,
+            "mixing": 8.711600714952279e-06
+          },
+          "observed_shear_RMS_m_s": 0.012044584867357221
+        },
+        {
+          "step": 50,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01274568204214668,
+            "zonal": 0.0004345585659688974,
+            "meridional": 8.90291339159469e-07,
+            "vertical": 0.0006041245864750744,
+            "mixing": 9.063087728754804e-06
+          },
+          "observed_shear_RMS_m_s": 0.01228833054590866
+        },
+        {
+          "step": 51,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.012997572991596219,
+            "zonal": 0.0004539415049060788,
+            "meridional": 7.991317950607056e-07,
+            "vertical": 0.0006150306638482747,
+            "mixing": 9.42178696820216e-06
+          },
+          "observed_shear_RMS_m_s": 0.012532207618097669
+        },
+        {
+          "step": 52,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.013249463941045758,
+            "zonal": 0.00047391047216879166,
+            "meridional": 7.004317812383661e-07,
+            "vertical": 0.0006261261495163449,
+            "mixing": 9.787702573421973e-06
+          },
+          "observed_shear_RMS_m_s": 0.012776162461163972
+        },
+        {
+          "step": 53,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.013501354890495297,
+            "zonal": 0.0004945047790761804,
+            "meridional": 5.946227231115878e-07,
+            "vertical": 0.0006375134432905881,
+            "mixing": 1.0160834830511013e-05
+          },
+          "observed_shear_RMS_m_s": 0.01302013706860559
+        },
+        {
+          "step": 54,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.013753245839944837,
+            "zonal": 0.0005157664957722605,
+            "meridional": 4.822259182058871e-07,
+            "vertical": 0.0006492982277533723,
+            "mixing": 1.0541180005252399e-05
+          },
+          "observed_shear_RMS_m_s": 0.013264069070833872
+        },
+        {
+          "step": 55,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014005136789394376,
+            "zonal": 0.0005377403292548434,
+            "meridional": 3.6387759802738465e-07,
+            "vertical": 0.0006615887626047626,
+            "mixing": 1.0928730159135686e-05
+          },
+          "observed_shear_RMS_m_s": 0.013507891673069001
+        },
+        {
+          "step": 56,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014257027738843915,
+            "zonal": 0.0005604735060200312,
+            "meridional": 2.404402299152923e-07,
+            "vertical": 0.0006744951967339323,
+            "mixing": 1.1323472941393682e-05
+          },
+          "observed_shear_RMS_m_s": 0.013751533533981815
+        },
+        {
+          "step": 57,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014508918688293454,
+            "zonal": 0.0005840156526805743,
+            "meridional": 1.1390841320823043e-07,
+            "vertical": 0.0006881288955454444,
+            "mixing": 1.172539135430788e-05
+          },
+          "observed_shear_RMS_m_s": 0.013994918614716434
+        },
+        {
+          "step": 58,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.014760809637742994,
+            "zonal": 0.0006084186661581509,
+            "meridional": 3.9331216489018656e-08,
+            "vertical": 0.0007026017863775139,
+            "mixing": 1.213446349297597e-05
+          },
+          "observed_shear_RMS_m_s": 0.014237966030671755
+        },
+        {
+          "step": 59,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.015012700587192533,
+            "zonal": 0.0006337365646044645,
+            "meridional": 1.626902582735779e-07,
+            "vertical": 0.0007180257312334081,
+            "mixing": 1.2550662264709102e-05
+          },
+          "observed_shear_RMS_m_s": 0.014480589938054265
+        },
+        {
+          "step": 60,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.015264591536642072,
+            "zonal": 0.0006600253109896843,
+            "meridional": 2.9975284281237173e-07,
+            "vertical": 0.0007345119421334127,
+            "mixing": 1.2973955096927293e-05
+          },
+          "observed_shear_RMS_m_s": 0.014722699484191212
+        },
+        {
+          "step": 61,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.015516482486091611,
+            "zonal": 0.0006873426031186442,
+            "meridional": 4.3918689982050253e-07,
+            "vertical": 0.0007521704590013218,
+            "mixing": 1.3404303645557898e-05
+          },
+          "observed_shear_RMS_m_s": 0.014964198845497892
+        },
+        {
+          "step": 62,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01576837343554115,
+            "zonal": 0.0007157476264209764,
+            "meridional": 5.794457162305336e-07,
+            "vertical": 0.0007711097122390496,
+            "mixing": 1.3841663518327728e-05
+          },
+          "observed_shear_RMS_m_s": 0.015204987370506056
+        },
+        {
+          "step": 63,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.016020264384990688,
+            "zonal": 0.0007453007688769708,
+            "meridional": 7.194544430037973e-07,
+            "vertical": 0.0007914361914792215,
+            "mixing": 1.428598402886843e-05
+          },
+          "observed_shear_RMS_m_s": 0.015444959838205983
+        },
+        {
+          "step": 64,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01627215533444023,
+            "zonal": 0.0007760633005226848,
+            "meridional": 8.582216948920508e-07,
+            "vertical": 0.0008132542382732871,
+            "mixing": 1.4737207998176796e-05
+          },
+          "observed_shear_RMS_m_s": 0.015684006834843656
+        },
+        {
+          "step": 65,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.016524046283889766,
+            "zonal": 0.0008080970227683385,
+            "meridional": 9.947798858293208e-07,
+            "vertical": 0.0008366659738699683,
+            "mixing": 1.51952716198252e-05
+          },
+          "observed_shear_RMS_m_s": 0.015922015245884106
+        },
+        {
+          "step": 66,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.016775937233339307,
+            "zonal": 0.0008414638949527218,
+            "meridional": 1.1281734840919581e-06,
+            "vertical": 0.000861771364292723,
+            "mixing": 1.5660104404432842e-05
+          },
+          "observed_shear_RMS_m_s": 0.016158868854612356
+        },
+        {
+          "step": 67,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017027828182788845,
+            "zonal": 0.0008762256469176686,
+            "meridional": 1.257458377795207e-06,
+            "vertical": 0.0008886684144299806,
+            "mixing": 1.6131629217546564e-05
+          },
+          "observed_shear_RMS_m_s": 0.016394449035132822
+        },
+        {
+          "step": 68,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017279719132238386,
+            "zonal": 0.0009124433868097639,
+            "meridional": 1.3817045449208913e-06,
+            "vertical": 0.0009174534717834709,
+            "mixing": 1.660976242339916e-05
+          },
+          "observed_shear_RMS_m_s": 0.01662863552548624
+        },
+        {
+          "step": 69,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017531610081687923,
+            "zonal": 0.0009501772128191262,
+            "meridional": 1.4999999445448193e-06,
+            "vertical": 0.0009482216099278167,
+            "mixing": 1.709441414515445e-05
+          },
+          "observed_shear_RMS_m_s": 0.016861307266163358
+        },
+        {
+          "step": 70,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.017783501031137464,
+            "zonal": 0.000989485836288544,
+            "meridional": 1.611455043032872e-06,
+            "vertical": 0.00098106705262924,
+            "mixing": 1.7585488650408564e-05
+          },
+          "observed_shear_RMS_m_s": 0.01709234329019682
+        },
+        {
+          "step": 71,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.018035391980587002,
+            "zonal": 0.001030426221810356,
+            "meridional": 1.7152078417464078e-06,
+            "vertical": 0.0010160835928190507,
+            "mixing": 1.8082884868922493e-05
+          },
+          "observed_shear_RMS_m_s": 0.01732162365284073
+        },
+        {
+          "step": 72,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.018287282930036543,
+            "zonal": 0.0010730532478719333,
+            "meridional": 1.8104294012184738e-06,
+            "vertical": 0.0010533649568593372,
+            "mixing": 1.8586497047879467e-05
+          },
+          "observed_shear_RMS_m_s": 0.017549030391086018
+        },
+        {
+          "step": 73,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01853917387948608,
+            "zonal": 0.0011174193896226925,
+            "meridional": 1.8963298645930205e-06,
+            "vertical": 0.0010930050641429206,
+            "mixing": 1.909621554835143e-05
+          },
+          "observed_shear_RMS_m_s": 0.017774448505367937
+        },
+        {
+          "step": 74,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.018791064828935618,
+            "zonal": 0.001163574423688358,
+            "meridional": 1.972164941446e-06,
+            "vertical": 0.001135098135124288,
+            "mixing": 1.9611927784985383e-05
+          },
+          "observed_shear_RMS_m_s": 0.017997766957312648
+        },
+        {
+          "step": 75,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.01904295577838516,
+            "zonal": 0.0012115651538477667,
+            "meridional": 2.0372427532937503e-06,
+            "vertical": 0.001179738607209051,
+            "mixing": 2.013351930921502e-05
+          },
+          "observed_shear_RMS_m_s": 0.018218879677884128
+        },
+        {
+          "step": 76,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.019294846727834696,
+            "zonal": 0.0012614351559098646,
+            "meridional": 2.090930881666182e-06,
+            "vertical": 0.0012270208271409828,
+            "mixing": 2.0660875034222227e-05
+          },
+          "observed_shear_RMS_m_s": 0.018437686579657903
+        },
+        {
+          "step": 77,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.019546737677284237,
+            "zonal": 0.0013132245402736565,
+            "meridional": 2.1326634100103173e-06,
+            "vertical": 0.0012770385000462864,
+            "mixing": 2.119388059754684e-05
+          },
+          "observed_shear_RMS_m_s": 0.01865409456520401
+        },
+        {
+          "step": 78,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.019798628626733775,
+            "zonal": 0.0013669697313172858,
+            "meridional": 2.1619477194887554e-06,
+            "vertical": 0.0013298838884196879,
+            "mixing": 2.1732423854374614e-05
+          },
+          "observed_shear_RMS_m_s": 0.018868018520952948
+        },
+        {
+          "step": 79,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.020050519576183316,
+            "zonal": 0.0014227032637707335,
+            "meridional": 2.178370790262905e-06,
+            "vertical": 0.001385646768266267,
+            "mixing": 2.2276396491245175e-05
+          },
+          "observed_shear_RMS_m_s": 0.019079382282854145
+        },
+        {
+          "step": 80,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.020302410525632853,
+            "zonal": 0.0014804535973714339,
+            "meridional": 2.181604775275182e-06,
+            "vertical": 0.0014444131634887396,
+            "mixing": 2.2825695746165703e-05
+          },
+          "observed_shear_RMS_m_s": 0.01928811955711713
+        },
+        {
+          "step": 81,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.020554301475082394,
+            "zonal": 0.0015402449521756236,
+            "meridional": 2.171411651109771e-06,
+            "vertical": 0.0015062638925591324,
+            "mixing": 2.3380226217022033e-05
+          },
+          "observed_shear_RMS_m_s": 0.019494174776862414
+        },
+        {
+          "step": 82,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02080619242453193,
+            "zonal": 0.001602097167724864,
+            "meridional": 2.147646805997349e-06,
+            "vertical": 0.0015712729727027713,
+            "mixing": 2.39399017359066e-05
+          },
+          "observed_shear_RMS_m_s": 0.019697503874038444
+        },
+        {
+          "step": 83,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.021058083373981473,
+            "zonal": 0.001666025589726079,
+            "meridional": 2.110261492524732e-06,
+            "vertical": 0.001639505935522947,
+            "mixing": 2.450464728272709e-05
+          },
+          "observed_shear_RMS_m_s": 0.019898074945778662
+        },
+        {
+          "step": 84,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02130997432343101,
+            "zonal": 0.001732040987940073,
+            "meridional": 2.059304145564484e-06,
+            "vertical": 0.0017110181136543294,
+            "mixing": 2.507440090748539e-05
+          },
+          "observed_shear_RMS_m_s": 0.020095868795594954
+        },
+        {
+          "step": 85,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02156186527288055,
+            "zonal": 0.0018001495085992838,
+            "meridional": 1.9949206384550116e-06,
+            "vertical": 0.0017858529603393641,
+            "mixing": 2.5649115627130017e-05
+          },
+          "observed_shear_RMS_m_s": 0.020290879332358264
+        },
+        {
+          "step": 86,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02181375622233009,
+            "zonal": 0.0018703526639577514,
+            "meridional": 1.9173536188683275e-06,
+            "vertical": 0.0018640404627414534,
+            "mixing": 2.6228761260147215e-05
+          },
+          "observed_shear_RMS_m_s": 0.02048311381367032
+        },
+        {
+          "step": 87,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02206564717177963,
+            "zonal": 0.0019426473606210832,
+            "meridional": 1.8269411307626373e-06,
+            "vertical": 0.0019455957055947459,
+            "mixing": 2.6813326160217387e-05
+          },
+          "observed_shear_RMS_m_s": 0.02067259292463286
+        },
+        {
+          "step": 88,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.022317538121229167,
+            "zonal": 0.002017025967235955,
+            "meridional": 1.7241147987599663e-06,
+            "vertical": 0.0020305176349481365,
+            "mixing": 2.7402818809500403e-05
+          },
+          "observed_shear_RMS_m_s": 0.020859350687771786
+        },
+        {
+          "step": 89,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.022569429070678708,
+            "zonal": 0.0020934764210603133,
+            "meridional": 1.6093979493755321e-06,
+            "vertical": 0.0021187880629790256,
+            "mixing": 2.7997269232456506e-05
+          },
+          "observed_shear_RMS_m_s": 0.021043434204582295
+        },
+        {
+          "step": 90,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.022821320020128245,
+            "zonal": 0.00217198237199131,
+            "meridional": 1.4834042241625604e-06,
+            "vertical": 0.002210370944908884,
+            "mixing": 2.859673019264044e-05
+          },
+          "observed_shear_RMS_m_s": 0.021224903233499407
+        },
+        {
+          "step": 91,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.023073210969577786,
+            "zonal": 0.0022525233618727533,
+            "meridional": 1.3468376322324416e-06,
+            "vertical": 0.002305211948716939,
+            "mixing": 2.9201278137541235e-05
+          },
+          "observed_shear_RMS_m_s": 0.0214038296128364
+        },
+        {
+          "step": 92,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.023325101919027324,
+            "zonal": 0.0023350750363768926,
+            "meridional": 1.2004959235893316e-06,
+            "vertical": 0.002403238328292888,
+            "mixing": 2.981101386026056e-05
+          },
+          "observed_shear_RMS_m_s": 0.02158029654025242
+        },
+        {
+          "step": 93,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02357699286847686,
+            "zonal": 0.002419609386461355,
+            "meridional": 1.0452815729699076e-06,
+            "vertical": 0.0025043591014089145,
+            "mixing": 3.0426062851480845e-05
+          },
+          "observed_shear_RMS_m_s": 0.02175439772259486
+        },
+        {
+          "step": 94,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.023828883817926402,
+            "zonal": 0.0025060950163162624,
+            "meridional": 8.822315404057371e-07,
+            "vertical": 0.0026084655257536072,
+            "mixing": 3.104657532071424e-05
+          },
+          "observed_shear_RMS_m_s": 0.02192623641157765
+        },
+        {
+          "step": 95,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02408077476737594,
+            "zonal": 0.0025944974347932048,
+            "meridional": 7.125995965191019e-07,
+            "vertical": 0.002715431859403116,
+            "mixing": 3.1672725872033214e-05
+          },
+          "observed_shear_RMS_m_s": 0.02209592434181853
+        },
+        {
+          "step": 96,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02433266571682548,
+            "zonal": 0.002684779367489824,
+            "meridional": 5.381159713831858e-07,
+            "vertical": 0.002825116386506233,
+            "mixing": 3.230471282628388e-05
+          },
+          "observed_shear_RMS_m_s": 0.022263580588396063
+        },
+        {
+          "step": 97,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.024584556666275018,
+            "zonal": 0.002776901086892724,
+            "meridional": 3.6204264980955905e-07,
+            "vertical": 0.002937362684527033,
+            "mixing": 3.294275718898646e-05
+          },
+          "observed_shear_RMS_m_s": 0.02242933036141722
+        },
+        {
+          "step": 98,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02483644761572456,
+            "zonal": 0.0028708207582051498,
+            "meridional": 1.9597993584073808e-07,
+            "vertical": 0.003052001105968162,
+            "mixing": 3.3587101270550406e-05
+          },
+          "observed_shear_RMS_m_s": 0.02259330375519145
+        },
+        {
+          "step": 99,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.025088338565174097,
+            "zonal": 0.0029664947986645226,
+            "meridional": 1.2704206527916986e-07,
+            "vertical": 0.003168850444932324,
+            "mixing": 3.4238006972956514e-05
+          },
+          "observed_shear_RMS_m_s": 0.02275563446952851
+        },
+        {
+          "step": 100,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.025340229514623638,
+            "zonal": 0.0030638782482637766,
+            "meridional": 2.5917821445375666e-07,
+            "vertical": 0.003287719757038612,
+            "mixing": 3.4895753764403064e-05
+          },
+          "observed_shear_RMS_m_s": 0.022916458520417043
+        },
+        {
+          "step": 101,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.025592120464073175,
+            "zonal": 0.003162925149820655,
+            "meridional": 4.3890631708385625e-07,
+            "vertical": 0.0034084103000072722,
+            "mixing": 3.556063637047961e-05
+          },
+          "observed_shear_RMS_m_s": 0.02307591295687261
+        },
+        {
+          "step": 102,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.025844011413522716,
+            "zonal": 0.0032635889362957827,
+            "meridional": 6.25961909636463e-07,
+            "vertical": 0.0035307175616183994,
+            "mixing": 3.6232962216918124e-05
+          },
+          "observed_shear_RMS_m_s": 0.023234134600029308
+        },
+        {
+          "step": 103,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.026095902362972254,
+            "zonal": 0.0033658228231593676,
+            "meridional": 8.137448774350113e-07,
+            "vertical": 0.0036544333417275797,
+            "mixing": 3.691304866477073e-05
+          },
+          "observed_shear_RMS_m_s": 0.023391258819552598
+        },
+        {
+          "step": 104,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.026347793312421795,
+            "zonal": 0.003469580203470651,
+            "meridional": 9.996562596822922e-07,
+            "vertical": 0.003779347855591239,
+            "mixing": 3.7601220083705513e-05
+          },
+          "observed_shear_RMS_m_s": 0.023547418361156328
+        },
+        {
+          "step": 105,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.026599684261871332,
+            "zonal": 0.0035748150431891747,
+            "meridional": 1.1819891594586034e-06,
+            "vertical": 0.0039052518269206433,
+            "mixing": 3.829780481288948e-05
+          },
+          "observed_shear_RMS_m_s": 0.023702742237422723
+        },
+        {
+          "step": 106,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.026851575211320873,
+            "zonal": 0.003681482274107061,
+            "meridional": 1.3593367309566774e-06,
+            "vertical": 0.004031938540832142,
+            "mixing": 3.900313206149755e-05
+          },
+          "observed_shear_RMS_m_s": 0.023857354692289643
+        },
+        {
+          "step": 107,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02710346616077041,
+            "zonal": 0.003789538181697183,
+            "meridional": 1.5304310626897478e-06,
+            "vertical": 0.004159205829150567,
+            "mixing": 3.971752880214978e-05
+          },
+          "observed_shear_RMS_m_s": 0.024011374247549143
+        },
+        {
+          "step": 108,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02735535711021995,
+            "zonal": 0.003898940785127921,
+            "meridional": 1.6940908095895284e-06,
+            "vertical": 0.004286857963279923,
+            "mixing": 4.044131671050175e-05
+          },
+          "observed_shear_RMS_m_s": 0.02416491283757891
+        },
+        {
+          "step": 109,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02760724805966949,
+            "zonal": 0.004009650206708637,
+            "meridional": 1.8492036326114784e-06,
+            "vertical": 0.00441470743298077,
+            "mixing": 4.117480920283993e-05
+          },
+          "observed_shear_RMS_m_s": 0.02431807503639493
+        },
+        {
+          "step": 110,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.027859139009119026,
+            "zonal": 0.004121629028102031,
+            "meridional": 1.994721622771219e-06,
+            "vertical": 0.0045425765927680625,
+            "mixing": 4.191830862086178e-05
+          },
+          "observed_shear_RMS_m_s": 0.024470957379059695
+        },
+        {
+          "step": 111,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.028111029958568567,
+            "zonal": 0.004234842630764871,
+            "meridional": 2.129662040628151e-06,
+            "vertical": 0.0046702991611403625,
+            "mixing": 4.2672103609045043e-05
+          },
+          "observed_shear_RMS_m_s": 0.02462364777758275
+        },
+        {
+          "step": 112,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.028362920908018105,
+            "zonal": 0.004349259518247705,
+            "meridional": 2.2531103090879492e-06,
+            "vertical": 0.004797721561348601,
+            "mixing": 4.343646672518575e-05
+          },
+          "observed_shear_RMS_m_s": 0.024776225029770206
+        },
+        {
+          "step": 113,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.028614811857467646,
+            "zonal": 0.004464851618184434,
+            "meridional": 2.364223915348866e-06,
+            "vertical": 0.004924704095801421,
+            "mixing": 4.421165231907303e-05
+          },
+          "observed_shear_RMS_m_s": 0.024928758418055565
+        },
+        {
+          "step": 114,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.028866702806917183,
+            "zonal": 0.004581594562020578,
+            "meridional": 2.4622365898769632e-06,
+            "vertical": 0.005051121949396982,
+            "mixing": 4.4997894708008944e-05
+          },
+          "observed_shear_RMS_m_s": 0.0250813073941944
+        },
+        {
+          "step": 115,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.029118593756366724,
+            "zonal": 0.0046994679407515935,
+            "meridional": 2.5464624501748586e-06,
+            "vertical": 0.005176866020004934,
+            "mixing": 4.5795406671209685e-05
+          },
+          "observed_shear_RMS_m_s": 0.02523392134483024
+        },
+        {
+          "step": 116,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.029370484705816262,
+            "zonal": 0.0048184555351586476,
+            "meridional": 2.6162999487410794e-06,
+            "vertical": 0.005301843576958729,
+            "mixing": 4.660437827825717e-05
+          },
+          "observed_shear_RMS_m_s": 0.02538663943232482
+        },
+        {
+          "step": 117,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.029622375655265803,
+            "zonal": 0.004938545519230318,
+            "meridional": 2.6712355379438103e-06,
+            "vertical": 0.005425978750740722,
+            "mixing": 4.7424976059865695e-05
+          },
+          "observed_shear_RMS_m_s": 0.025539490504870605
+        },
+        {
+          "step": 118,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.02987426660471534,
+            "zonal": 0.00505973063563982,
+            "meridional": 2.7108469990574207e-06,
+            "vertical": 0.005549212859050836,
+            "mixing": 4.825734252256512e-05
+          },
+          "observed_shear_RMS_m_s": 0.025692493069740977
+        },
+        {
+          "step": 119,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03012615755416488,
+            "zonal": 0.005182008342306672,
+            "meridional": 2.7348063974511398e-06,
+            "vertical": 0.00567150457615524,
+            "mixing": 4.910159600254696e-05
+          },
+          "observed_shear_RMS_m_s": 0.025845655323556697
+        },
+        {
+          "step": 120,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03037804850361442,
+            "zonal": 0.005305380929210666,
+            "meridional": 2.7428826309779126e-06,
+            "vertical": 0.00579282995383143,
+            "mixing": 4.995783084808333e-05
+          },
+          "observed_shear_RMS_m_s": 0.025998975233631507
+        },
+        {
+          "step": 121,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03062993945306396,
+            "zonal": 0.005429855604748324,
+            "meridional": 2.734943539921828e-06,
+            "vertical": 0.0059131823033785145,
+            "mixing": 5.0826117914750396e-05
+          },
+          "observed_shear_RMS_m_s": 0.026152440664781992
+        },
+        {
+          "step": 122,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.030881830402513497,
+            "zonal": 0.00555544455103327,
+            "meridional": 2.710957548261326e-06,
+            "vertical": 0.006032571949062302,
+            "mixing": 5.170650535317847e-05
+          },
+          "observed_shear_RMS_m_s": 0.026306029546426864
+        },
+        {
+          "step": 123,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.031133721351963038,
+            "zonal": 0.005682164947648794,
+            "meridional": 2.6709948102295637e-06,
+            "vertical": 0.006151025864026646,
+            "mixing": 5.259901966532917e-05
+          },
+          "observed_shear_RMS_m_s": 0.026459710075338806
+        },
+        {
+          "step": 124,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.031385612301412576,
+            "zonal": 0.005810038963469803,
+            "meridional": 2.615227845447363e-06,
+            "vertical": 0.006268587200134417,
+            "mixing": 5.350366700244009e-05
+          },
+          "observed_shear_RMS_m_s": 0.02661344095002853
+        },
+        {
+          "step": 125,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03163750325086211,
+            "zonal": 0.005939093716288613,
+            "meridional": 2.5439316625865146e-06,
+            "vertical": 0.00638531472341028,
+            "mixing": 5.442043467564486e-05
+          },
+          "observed_shear_RMS_m_s": 0.026767171633414424
+        },
+        {
+          "step": 126,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03188939420031166,
+            "zonal": 0.006069361200109538,
+            "meridional": 2.4574833987781326e-06,
+            "vertical": 0.006501282166749469,
+            "mixing": 5.5349292848988225e-05
+          },
+          "observed_shear_RMS_m_s": 0.026920842641139593
+        },
+        {
+          "step": 127,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.032141285149761195,
+            "zonal": 0.0062008781801245255,
+            "meridional": 2.3563615452474003e-06,
+            "vertical": 0.0066165775113400825,
+            "mixing": 5.629019638399246e-05
+          },
+          "observed_shear_RMS_m_s": 0.027074385853617045
+        },
+        {
+          "step": 128,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03239317609921073,
+            "zonal": 0.006333686055547831,
+            "meridional": 2.241144899294495e-06,
+            "vertical": 0.006731302207832915,
+            "mixing": 5.7243086805021484e-05
+          },
+          "observed_shear_RMS_m_s": 0.027227724850587935
+        },
+        {
+          "step": 129,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03264506704866027,
+            "zonal": 0.006467830690672049,
+            "meridional": 2.1125114996040916e-06,
+            "vertical": 0.006845570347699076,
+            "mixing": 5.82078943553739e-05
+          },
+          "observed_shear_RMS_m_s": 0.027380775267643306
+        },
+        {
+          "step": 130,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03289695799810981,
+            "zonal": 0.006603362214709104,
+            "meridional": 1.971238009600995e-06,
+            "vertical": 0.006959507794464317,
+            "mixing": 5.918454011521065e-05
+          },
+          "observed_shear_RMS_m_s": 0.027533445174763558
+        },
+        {
+          "step": 131,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03314884894755935,
+            "zonal": 0.006740334791195007,
+            "meridional": 1.8182004076104504e-06,
+            "vertical": 0.007073251283627711,
+            "mixing": 6.0172938153961444e-05
+          },
+          "observed_shear_RMS_m_s": 0.02768563547745376
+        },
+        {
+          "step": 132,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03340073989700889,
+            "zonal": 0.0068788063579624595,
+            "meridional": 1.6543776432384371e-06,
+            "vertical": 0.007186947499093793,
+            "mixing": 6.11729976917e-05
+          },
+          "observed_shear_RMS_m_s": 0.027837240341481318
+        },
+        {
+          "step": 133,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03365263084645843,
+            "zonal": 0.0070188383389159685,
+            "meridional": 1.480861670855069e-06,
+            "vertical": 0.007300752132906704,
+            "mixing": 6.218462524600127e-05
+          },
+          "observed_shear_RMS_m_s": 0.027988147642546264
+        },
+        {
+          "step": 134,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.033904521795907964,
+            "zonal": 0.007160495329075135,
+            "meridional": 1.2988814341887113e-06,
+            "vertical": 0.007414828934008891,
+            "mixing": 6.32077267428837e-05
+          },
+          "observed_shear_RMS_m_s": 0.02813823944242806
+        },
+        {
+          "step": 135,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03415641274535751,
+            "zonal": 0.007303844754578471,
+            "meridional": 1.1098592949051014e-06,
+            "vertical": 0.007529348750691009,
+            "mixing": 6.424220957259142e-05
+          },
+          "observed_shear_RMS_m_s": 0.02828739249325504
+        },
+        {
+          "step": 136,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.034408303694807046,
+            "zonal": 0.007448956509557934,
+            "meridional": 9.155507484024895e-07,
+            "vertical": 0.007644488570386359,
+            "mixing": 6.528798457302264e-05
+          },
+          "observed_shear_RMS_m_s": 0.028435478771535492
+        },
+        {
+          "step": 137,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.034660194644256584,
+            "zonal": 0.007595902571999844,
+            "meridional": 7.184303706585855e-07,
+            "vertical": 0.007760430559520542,
+            "mixing": 6.634496792559505e-05
+          },
+          "observed_shear_RMS_m_s": 0.028582366043476134
+        },
+        {
+          "step": 138,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03491208559370612,
+            "zonal": 0.0077447566008978265,
+            "meridional": 5.229645350166547e-07,
+            "vertical": 0.00787736110527718,
+            "mixing": 6.74130829501496e-05
+          },
+          "observed_shear_RMS_m_s": 0.02872791846289868
+        },
+        {
+          "step": 139,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.035163976543155666,
+            "zonal": 0.007895593517176124,
+            "meridional": 3.4105115244827916e-07,
+            "vertical": 0.007995469860399321,
+            "mixing": 6.84922617871604e-05
+          },
+          "observed_shear_RMS_m_s": 0.028871997202751607
+        },
+        {
+          "step": 140,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0354158674926052,
+            "zonal": 0.008048489071015725,
+            "meridional": 2.2032662099181296e-07,
+            "vertical": 0.008114948791522957,
+            "mixing": 6.958244695700685e-05
+          },
+          "observed_shear_RMS_m_s": 0.02901446112080505
+        },
+        {
+          "step": 141,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03566775844205474,
+            "zonal": 0.008203519398350912,
+            "meridional": 2.681291920754053e-07,
+            "vertical": 0.008235991231037345,
+            "mixing": 7.06835927873661e-05
+          },
+          "observed_shear_RMS_m_s": 0.029155167459613607
+        },
+        {
+          "step": 142,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03591964939150428,
+            "zonal": 0.00836076056942016,
+            "meridional": 4.310646798890799e-07,
+            "vertical": 0.008358790932085336,
+            "mixing": 7.179566670090846e-05
+          },
+          "observed_shear_RMS_m_s": 0.029293972580236183
+        },
+        {
+          "step": 143,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03617154034095382,
+            "zonal": 0.00852028813235323,
+            "meridional": 6.224997193118001e-07,
+            "vertical": 0.008483541126050693,
+            "mixing": 7.291865035649538e-05
+          },
+          "observed_shear_RMS_m_s": 0.02943073272851523
+        },
+        {
+          "step": 144,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03642343129040336,
+            "zonal": 0.008682176654856311,
+            "meridional": 8.19727239602133e-07,
+            "vertical": 0.008610433581721982,
+            "mixing": 7.405254063790338e-05
+          },
+          "observed_shear_RMS_m_s": 0.029565304831943702
+        },
+        {
+          "step": 145,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0366753222398529,
+            "zonal": 0.008846499267119499,
+            "meridional": 1.0159071778261307e-06,
+            "vertical": 0.008739657665266817,
+            "mixing": 7.519735048484878e-05
+          },
+          "observed_shear_RMS_m_s": 0.029697547324292632
+        },
+        {
+          "step": 146,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.036927213189302435,
+            "zonal": 0.009013327209115681,
+            "meridional": 1.2078282752000945e-06,
+            "vertical": 0.008871399400190254,
+            "mixing": 7.635310956176517e-05
+          },
+          "observed_shear_RMS_m_s": 0.02982732099424558
+        },
+        {
+          "step": 147,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03717910413875197,
+            "zonal": 0.00918272938548653,
+            "meridional": 1.393415683214783e-06,
+            "vertical": 0.00900584052658323,
+            "mixing": 7.751986476035519e-05
+          },
+          "observed_shear_RMS_m_s": 0.029954489853304133
+        },
+        {
+          "step": 148,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03743099508820152,
+            "zonal": 0.009354771931218574,
+            "meridional": 1.5710588948977542e-06,
+            "vertical": 0.009143157559189789,
+            "mixing": 7.869768053252929e-05
+          },
+          "observed_shear_RMS_m_s": 0.030078922017210564
+        },
+        {
+          "step": 149,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.037682886037651055,
+            "zonal": 0.009529517791298719,
+            "meridional": 1.7393871266988188e-06,
+            "vertical": 0.009283520844137614,
+            "mixing": 7.988663905086007e-05
+          },
+          "observed_shear_RMS_m_s": 0.030200490594106687
+        },
+        {
+          "step": 150,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03793477698710059,
+            "zonal": 0.009707026317501944,
+            "meridional": 1.897183344197535e-06,
+            "vertical": 0.009427093614588496,
+            "mixing": 8.108684019427588e-05
+          },
+          "observed_shear_RMS_m_s": 0.030319074571641413
+        },
+        {
+          "step": 151,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03818666793655013,
+            "zonal": 0.009887352885402049,
+            "meridional": 2.043349057166014e-06,
+            "vertical": 0.009574031046079526,
+            "mixing": 8.229840135726127e-05
+          },
+          "observed_shear_RMS_m_s": 0.030434559694288658
+        },
+        {
+          "step": 152,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.038438558885999674,
+            "zonal": 0.010070548534606955,
+            "meridional": 2.1768900670789777e-06,
+            "vertical": 0.009724479312946604,
+            "mixing": 8.352145708146667e-05
+          },
+          "observed_shear_RMS_m_s": 0.030546839321278187
+        },
+        {
+          "step": 153,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03869044983544921,
+            "zonal": 0.010256659635101278,
+            "meridional": 2.2969115973010406e-06,
+            "vertical": 0.009878574647952498,
+            "mixing": 8.475615850932283e-05
+          },
+          "observed_shear_RMS_m_s": 0.030655815254812473
+        },
+        {
+          "step": 154,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03894234078489875,
+            "zonal": 0.010445727582429112,
+            "meridional": 2.402617814468337e-06,
+            "vertical": 0.010036442408081277,
+            "mixing": 8.60026726599713e-05
+          },
+          "observed_shear_RMS_m_s": 0.03076139852767855
+        },
+        {
+          "step": 155,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03919423173434829,
+            "zonal": 0.010637788524268608,
+            "meridional": 2.493313393136802e-06,
+            "vertical": 0.01019819615040332,
+            "mixing": 8.726118152867537e-05
+          },
+          "observed_shear_RMS_m_s": 0.030863510138999017
+        },
+        {
+          "step": 156,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03944612268379783,
+            "zonal": 0.010832873120737106,
+            "meridional": 2.5684059373639253e-06,
+            "vertical": 0.010363936722946854,
+            "mixing": 8.853188101176827e-05
+          },
+          "observed_shear_RMS_m_s": 0.03096208172672909
+        },
+        {
+          "step": 157,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.03969801363324737,
+            "zonal": 0.011031006340522372,
+            "meridional": 2.6274086243277124e-06,
+            "vertical": 0.010533751376612109,
+            "mixing": 8.981497966021538e-05
+          },
+          "observed_shear_RMS_m_s": 0.031057056165620447
+        },
+        {
+          "step": 158,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.039949904582696906,
+            "zonal": 0.011232207294664122,
+            "meridional": 2.6699427164728553e-06,
+            "vertical": 0.010707712905303089,
+            "mixing": 9.111069726594754e-05
+          },
+          "observed_shear_RMS_m_s": 0.031148388079753234
+        },
+        {
+          "step": 159,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04020179553214644,
+            "zonal": 0.011436489109513373,
+            "meridional": 2.6957397435291814e-06,
+            "vertical": 0.010885878822592492,
+            "mixing": 9.241926328634097e-05
+          },
+          "observed_shear_RMS_m_s": 0.031236044259393244
+        },
+        {
+          "step": 160,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04045368648159599,
+            "zonal": 0.011643858840079143,
+            "meridional": 2.704643249070565e-06,
+            "vertical": 0.011068290584332657,
+            "mixing": 9.374091511348876e-05
+          },
+          "observed_shear_RMS_m_s": 0.03132000397286248
+        },
+        {
+          "step": 161,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.040705577431045525,
+            "zonal": 0.011854317424636792,
+            "meridional": 2.6966100598011592e-06,
+            "vertical": 0.011254972867630384,
+            "mixing": 9.507589619629836e-05
+          },
+          "observed_shear_RMS_m_s": 0.03140025916530936
+        },
+        {
+          "step": 162,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04095746838049506,
+            "zonal": 0.012067859681124848,
+            "meridional": 2.6717110866928543e-06,
+            "vertical": 0.011445932917462945,
+            "mixing": 9.642445402491358e-05
+          },
+          "observed_shear_RMS_m_s": 0.03147681453771383
+        },
+        {
+          "step": 163,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0412093593299446,
+            "zonal": 0.012284474345502023,
+            "meridional": 2.6301317167420833e-06,
+            "vertical": 0.011641159972873648,
+            "mixing": 9.778683798846577e-05
+          },
+          "observed_shear_RMS_m_s": 0.03154968750113808
+        },
+        {
+          "step": 164,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.041461250279394145,
+            "zonal": 0.012504144151878524,
+            "meridional": 2.5721719124751227e-06,
+            "vertical": 0.011840624785097478,
+            "mixing": 9.916329711876679e-05
+          },
+          "observed_shear_RMS_m_s": 0.031618908003104865
+        },
+        {
+          "step": 165,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04171314122884368,
+            "zonal": 0.012726845953880067,
+            "meridional": 2.498246215714543e-06,
+            "vertical": 0.01204427924008541,
+            "mixing": 0.0001005540777341376
+          },
+          "observed_shear_RMS_m_s": 0.03168451822501292
+        },
+        {
+          "step": 166,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04196503217829322,
+            "zonal": 0.012952550886353805,
+            "meridional": 2.408883971456813e-06,
+            "vertical": 0.012252056097683527,
+            "mixing": 0.00010195942099920688
+          },
+          "observed_shear_RMS_m_s": 0.031746572151640964
+        },
+        {
+          "step": 167,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04221692312774276,
+            "zonal": 0.013181224566186527,
+            "meridional": 2.304730279799933e-06,
+            "vertical": 0.012463868859154218,
+            "mixing": 0.00010337956041810147
+          },
+          "observed_shear_RMS_m_s": 0.03180513501599744
+        },
+        {
+          "step": 168,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.042468814077192295,
+            "zonal": 0.01341282733068075,
+            "meridional": 2.1865485094279145e-06,
+            "vertical": 0.012679611773788374,
+            "mixing": 0.00010481471927998893
+          },
+          "observed_shear_RMS_m_s": 0.031860282624991465
+        },
+        {
+          "step": 169,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04272070502664184,
+            "zonal": 0.013647314511626893,
+            "meridional": 2.0552257832643343e-06,
+            "vertical": 0.012899159994050925,
+            "mixing": 0.00010626510807740931
+          },
+          "observed_shear_RMS_m_s": 0.0319121005735752
+        },
+        {
+          "step": 170,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04297259597609138,
+            "zonal": 0.013884636742922438,
+            "meridional": 1.91178391573233e-06,
+            "vertical": 0.013122369887042646,
+            "mixing": 0.00010773092191914755
+          },
+          "observed_shear_RMS_m_s": 0.03196068335708316
+        },
+        {
+          "step": 171,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.043224486925540914,
+            "zonal": 0.014124740299324735,
+            "meridional": 1.757400354032601e-06,
+            "vertical": 0.013349079508079394,
+            "mixing": 0.00010921233796057898
+          },
+          "observed_shear_RMS_m_s": 0.03200613339341375
+        },
+        {
+          "step": 172,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04347637787499045,
+            "zonal": 0.014367567463684804,
+            "meridional": 1.593447904309801e-06,
+            "vertical": 0.013579109239929082,
+            "mixing": 0.00011070951287538242
+          },
+          "observed_shear_RMS_m_s": 0.03204855996840844
+        },
+        {
+          "step": 173,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.043728268824439996,
+            "zonal": 0.014613056919797758,
+            "meridional": 1.4215711445608063e-06,
+            "vertical": 0.013812262598762165,
+            "mixing": 0.00011222258039322823
+          },
+          "observed_shear_RMS_m_s": 0.03208807811923421
+        },
+        {
+          "step": 174,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.043980159773889534,
+            "zonal": 0.014861144167822811,
+            "meridional": 1.243838347541583e-06,
+            "vertical": 0.014048327205228065,
+            "mixing": 0.00011375164892850924
+          },
+          "observed_shear_RMS_m_s": 0.032124807471721764
+        },
+        {
+          "step": 175,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04423205072333907,
+            "zonal": 0.015111761959074021,
+            "meridional": 1.0630589274643704e-06,
+            "vertical": 0.01428707591633908,
+            "mixing": 0.00011529679932529319
+          },
+          "observed_shear_RMS_m_s": 0.03215887104841749
+        },
+        {
+          "step": 176,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04448394167278861,
+            "zonal": 0.015364840746863253,
+            "meridional": 8.834890818866238e-07,
+            "vertical": 0.014528268111100456,
+            "mixing": 0.000116858082743469
+          },
+          "observed_shear_RMS_m_s": 0.03219039406454518
+        },
+        {
+          "step": 177,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04473583262223815,
+            "zonal": 0.015620309149990253,
+            "meridional": 7.124960512110798e-07,
+            "vertical": 0.014771651120146034,
+            "mixing": 0.00011843551871048133
+          },
+          "observed_shear_RMS_m_s": 0.03221950272912646
+        },
+        {
+          "step": 178,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04498772357168769,
+            "zonal": 0.01587809442542169,
+            "meridional": 5.644835396425027e-07,
+            "vertical": 0.015016961787096945,
+            "mixing": 0.00012002909336208709
+          },
+          "observed_shear_RMS_m_s": 0.03224632306817245
+        },
+        {
+          "step": 179,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04523961452113723,
+            "zonal": 0.016138122946681526,
+            "meridional": 4.6767780034334843e-07,
+            "vertical": 0.015263928147024134,
+            "mixing": 0.00012163875789423614
+          },
+          "observed_shear_RMS_m_s": 0.03227097978614026
+        },
+        {
+          "step": 180,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.045491505470586766,
+            "zonal": 0.016400320684488677,
+            "meridional": 4.592521079235979e-07,
+            "vertical": 0.015512271205324814,
+            "mixing": 0.00012326442724645863
+          },
+          "observed_shear_RMS_m_s": 0.032293595180767305
+        },
+        {
+          "step": 181,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04574339642003631,
+            "zonal": 0.016664613686223285,
+            "meridional": 5.440491646327177e-07,
+            "vertical": 0.015761706798569034,
+            "mixing": 0.00012490597903505973
+          },
+          "observed_shear_RMS_m_s": 0.03231428812498534
+        },
+        {
+          "step": 182,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04599528736948585,
+            "zonal": 0.016930928550878566,
+            "meridional": 6.873731161376814e-07,
+            "vertical": 0.01601194751747511,
+            "mixing": 0.00012656325275200688
+          },
+          "observed_shear_RMS_m_s": 0.03233317312791785
+        },
+        {
+          "step": 183,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.046247178318935385,
+            "zonal": 0.017199192896258802,
+            "meridional": 8.583213810641104e-07,
+            "vertical": 0.0162627046711597,
+            "mixing": 0.00012823604924267523
+          },
+          "observed_shear_RMS_m_s": 0.032350359485031385
+        },
+        {
+          "step": 184,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04649906926838492,
+            "zonal": 0.017469335815312723,
+            "meridional": 1.0406326985441827e-06,
+            "vertical": 0.016513690271195276,
+            "mixing": 0.000129924130472631
+          },
+          "observed_shear_RMS_m_s": 0.03236595052540311
+        },
+        {
+          "step": 185,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04675096021783446,
+            "zonal": 0.017741288318642547,
+            "meridional": 1.226116466357393e-06,
+            "vertical": 0.016764619013798516,
+            "mixing": 0.00013162721959044418
+          },
+          "observed_shear_RMS_m_s": 0.0323800429618477
+        },
+        {
+          "step": 186,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.047002851167284004,
+            "zonal": 0.018014983760398687,
+            "meridional": 1.4101699444739055e-06,
+            "vertical": 0.017015210238659626,
+            "mixing": 0.00013334500129018445
+          },
+          "observed_shear_RMS_m_s": 0.03239272634738481
+        },
+        {
+          "step": 187,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04725474211673354,
+            "zonal": 0.018290358244955087,
+            "meridional": 1.58983919914359e-06,
+            "vertical": 0.0172651898434874,
+            "mixing": 0.0001350771224738137
+          },
+          "observed_shear_RMS_m_s": 0.03240408263928867
+        },
+        {
+          "step": 188,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04750663306618308,
+            "zonal": 0.018567351011957188,
+            "meridional": 1.763001744389688e-06,
+            "vertical": 0.017514292134260628,
+            "mixing": 0.0001368231932102336
+          },
+          "observed_shear_RMS_m_s": 0.03241418586981037
+        },
+        {
+          "step": 189,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04775852401563262,
+            "zonal": 0.018845904797539774,
+            "meridional": 1.92800229781673e-06,
+            "vertical": 0.017762261592409283,
+            "mixing": 0.00013858278798434276
+          },
+          "observed_shear_RMS_m_s": 0.032423101920657386
+        },
+        {
+          "step": 190,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.04801041496508216,
+            "zonal": 0.019125966169722727,
+            "meridional": 2.0834796358607832e-06,
+            "vertical": 0.01800885454165839,
+            "mixing": 0.00014035544722612697
+          },
+          "observed_shear_RMS_m_s": 0.03243088839650711
+        },
+        {
+          "step": 191,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.0482623059145317,
+            "zonal": 0.019407485836205888,
+            "meridional": 2.228279610126616e-06,
+            "vertical": 0.018253840699009278,
+            "mixing": 0.00014214067910667583
+          },
+          "observed_shear_RMS_m_s": 0.032437594591263066
+        },
+        {
+          "step": 192,
+          "cumulative_shear_RMS_m_s": {
+            "hydrostatic": 0.048514196863981236,
+            "zonal": 0.019690418922997582,
+            "meridional": 2.361409601272089e-06,
+            "vertical": 0.018497004596259893,
+            "mixing": 0.00014393796158507541
+          },
+          "observed_shear_RMS_m_s": 0.032443261539467215
+        }
+      ],
+      "cumulative_shear_RMS_m_s": {
+        "hydrostatic": 0.048514196863981236,
+        "zonal": 0.019690418922997582,
+        "meridional": 2.361409601272089e-06,
+        "vertical": 0.018497004596259893,
+        "mixing": 0.00014393796158507541
+      },
+      "observed_shear_RMS_m_s": 0.032443261539467215
+    }
+  ],
+  "comparisons": [
+    {
+      "mode": "full_window_vertical_shear",
+      "total_difference_RMS_m_s": 0.016397072621864645,
+      "components": [
+        {
+          "component": "hydrostatic",
+          "vertical_shear_RMS_difference_m_s": 0.0006905967622661556,
+          "signed_projection_fraction": -0.03533862614261525
+        },
+        {
+          "component": "zonal",
+          "vertical_shear_RMS_difference_m_s": 0.012716088750286092,
+          "signed_projection_fraction": 0.5670644118954135
+        },
+        {
+          "component": "meridional",
+          "vertical_shear_RMS_difference_m_s": 9.772791929030164e-07,
+          "signed_projection_fraction": -1.6989093451036354e-05
+        },
+        {
+          "component": "vertical",
+          "vertical_shear_RMS_difference_m_s": 0.011364795398519053,
+          "signed_projection_fraction": 0.4709604507945236
+        },
+        {
+          "component": "mixing",
+          "vertical_shear_RMS_difference_m_s": 7.689689242583216e-05,
+          "signed_projection_fraction": -0.0026692474538723195
+        }
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "seconds": 3.9360478190064896,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v2-fields.npz",
+    "sha256": "b173c8bcdef235cbfc2b10ea989ffa66d6c98581a94c02f6bbfc17bcd41e911f"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_directional_advection_v2.py",
+    "sha256": "13d26241c54549f180770e5dbe86c0d8eee9fa9ddf47e22f27ce9ded3fdeb7fb"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v2-specification.json",
+    "sha256": "0345244a30fd93669b5e6969133b4cb7606ca9514f83b668aac5d508df11b6e7"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "scope": "Independent occupied-continuity W, directional finite-volume momentum fluxes, dense column implicit friction and complete shear budgets over all192saved increments per grid. Signed full-window projections use actual trajectories and can cancel; they do not prove a unique causal flux, an operator bug or continuum accuracy. No ocean/AD/GPU calls or original criterion/adoption change."
+}

@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-10-26T22:06:37.966537+00:00",
+  "hypothesis": "Disabling the LLVM passes selected by xla_llvm_disable_expensive_passes repairs the regular lane-dependent Redi coefficient replay error while retaining the original backend optimization level.",
+  "why_new": "Backend-opt0 repairs the full native reverse and thirty-day composition. All substantial observed effective-Redi changes lie in flattened lane one modulo four. Both tested identity barriers preserve the failing gradient. Observing K33/sums repairs it but changes execution, motivating a compiler-option comparison rather than adopting callbacks.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_step_llvm_expensive_disabled_gpu.py",
+    "sha256": "924c338262176067ec7c8637349075f9f845a502daea291d61b026f5effddc17"
+  },
+  "option_evidence": {
+    "installed_library": "env/veros-verification/lib/python3.14/site-packages/jaxlib/libjax_common.so",
+    "option_string_present": true,
+    "primary_source": "https://github.com/openxla/xla/blob/main/xla/debug_options_flags.cc",
+    "limitation": "No unique enabled/disabled compiler pass is inferred from the flag name or this test."
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "native_full_carry_and_parameter_gradient": true,
+    "all_21_saved_active_rays": true,
+    "independent_history_and_salt_entry_checks": true,
+    "primal_and_tangent_verification_required_before_adoption": true
+  },
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_reverse_calls": 1,
+    "prior_backend_opt0_seconds": 151.18,
+    "prior_backend_opt0_peak_mib": 2212
+  },
+  "stopping_rule": "Launch only after the original-source regression finishes. Stop at source mismatch or resource guard. A failing flag is excluded at this scope; a passing flag requires its own primal/tangent and checkpoint/objective checks before adoption. Do not claim a unique LLVM pass or relax tolerances.",
+  "completed_capability": false
+}

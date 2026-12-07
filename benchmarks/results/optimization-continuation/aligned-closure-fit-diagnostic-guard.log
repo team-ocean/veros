@@ -1,0 +1,8 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+{'status': 'passed', 'dataset': 'benchmarks/results/optimization-continuation/closure-trajectory-aligned/closure_trajectory-reference.npz', 'dataset_sha256': '7d68f9da61ea9d0fbfe58d694b5bd9228287a44ede00df0426b9835d28ed4e60', 'initial_point': [26.236567200943604, -95.82664353164581], 'initial_loss': 0.2558548214679722, 'initial_gradient': [2.2531524535625985e-07, -1.4340745143302802e-06], 'initial_hessian_eigenvalues': [1.4675913766944507e-05, 0.11456052846245167], 'final_point': [26.20788966101725, -95.73317589112881], 'final_loss': 0.25585475118078793, 'final_gradient': [5.419133024264777e-13, 1.7722628919969452e-13], 'scipy': {'success': True, 'message': 'Optimization terminated successfully.', 'iterations': 2}, 'seconds': 8.607415142003447, 'new_reference_rollouts': 0, 'scope': 'Saved corrected tendency dataset reconstructed through native EOS; same objective, unbounded weights and original 1e-7 gradient criterion. Diagnoses exact-curvature refinement, not independent full circulation acceptance.'}

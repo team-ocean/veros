@@ -1,0 +1,138 @@
+{
+  "version": 2,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_v2.py",
+    "sha256": "74ac44227d05704d88a06a21d7208b6bed49a16a54b37d3062b0380be0af5c4f"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "local_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-saved-v2.json",
+    "sha256": "72faaef1bd18b61d96a7a274542de72222166e8357b204adba062bfdda84e5ef"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_pair_audit_v2.py",
+    "sha256": "9863a0a27b70445e0a7a45194a0dae5a7a3c40d0c2fd086b89da7c9a8122605d"
+  },
+  "physical_helper_origin": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_pair_audit_v1.py",
+    "sha256": "6669ed6a297231cefbb28732ab0d20b923a193c7eebbf983260d9123cd8e5425"
+  },
+  "accounting_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_window_accounting_v1.py",
+    "sha256": "245f162e51bdee5881231390750cbd032a19b7aa4c2a5aa05146abd75b7e1cb1"
+  },
+  "spectral_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "source_gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_hour_v1.py",
+    "sha256": "fdba7bb014cb6d13cb923af3ba50be53173ad70a9ce73401112c4bbddd2d623d"
+  },
+  "question": "Do native energy balances and separately resolved physical/background allocations remain valid through finite-background depletion?",
+  "hypothesis": "The limiting interface exhausts while actual background flux falls to zero/resolution-limited values and transported physical turbulence remains funded.",
+  "alternative": "Repeated-stage root, reservoir or source accounting fails after depletion, or refinement fails despite local products passing.",
+  "horizon_seconds": 56.25,
+  "levels": [
+    {
+      "steps": 4,
+      "dt_seconds": 14.0625
+    },
+    {
+      "steps": 8,
+      "dt_seconds": 7.03125
+    },
+    {
+      "steps": 16,
+      "dt_seconds": 3.515625
+    }
+  ],
+  "surface_temperature_flux": 0.0001,
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "temporal_criteria": "Unchanged1%initial-physical-bank fine differences, resolved order>=0.8and recovery floor<0.1%bank for allocation/source. PEcompares internally funded PE excluding exact signed boundary input. Additional scoped background-work/remaining-bank screen uses1%its own initial bank, order>=0.8when resolved and recovery floor<0.1%; this changes no original gate.",
+  "audit_changes": "Generalize only initial-case assertions: allow nonuniform unrecharged background funds, zero background work/factor and later import direction. Preserve all equations, constitutive, per-interface bank, strict reservoir sign, factor-spacing, source, PE/energy, cap, inventory and native thresholds.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "maximum_new_native_steps": 27,
+    "reused_native_steps": 1,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 33554432
+  },
+  "stop_rule": "Stop on provenance, native status, nonfinite result, independent pair physics or resource cap failure. Preserve failed stages/criteria; no longer native or AD run before independent prefix admission.",
+  "scope": "One56.25snative limited-heating matched-resolution prefix, full150carry; no one-hour, useful finite update, transition derivative, nonlinear/global or background supply claim.",
+  "retained_restore_import_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v1-cpu/result.json",
+    "sha256": "d9fe2b6df9d35fab7c81cd95b089c2877365bf2e9e46f454858b3fad5b7c7dc7"
+  },
+  "repair": "Provide JAX numpy to the frozen restore helper. Prior launch stopped before any native step. All model sources, input, levels, physical equations, gates and caps unchanged."
+}

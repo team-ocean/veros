@@ -1,0 +1,152 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_v1.py",
+    "sha256": "e39631cca2454898d112e1a78229b9f6d235a7885f55e5fda49a78f60c11c009"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu-specification.json",
+    "sha256": "ed4831bdc0589633e3db364fdb61325502cf84e97e4cc5998ed7808c9812e358"
+  },
+  "coupled_steps": 1,
+  "prescribed_steps": 1,
+  "pressure_evaluations": 2,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "runtime": {
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "devices": [
+      "cpu:0"
+    ],
+    "backend": "jax",
+    "float_type": "float64",
+    "linear_solver": "scipy_jax",
+    "special_tdma": true,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "seconds": 14.82276395199915,
+  "setup_transform": {
+    "prior_factory": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/along_passage_setup.py",
+      "sha256": "f253766429e7624fc1e4adf92765b62b2a615b6f07ba2faed1c0eb7cfdb51458"
+    },
+    "variant": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/external_density_setup.py",
+      "sha256": "5f876a24640ca7fdbd109d268d25fbeb6bcdb88398b55780549d01ce575e5329"
+    },
+    "initialization_source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front.py",
+      "sha256": "6bd8f321b004122a4775063903282488925a267b8fd544fb428d6afccb7c40be"
+    },
+    "initialization_variant": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/physical_smooth_initialization.py",
+      "sha256": "a45df86686dfe801635438ffc18c8027a7cf220865791fc31a9d53a0a33a4740"
+    },
+    "initialization_AST_unchanged": true,
+    "metadata_addition_only": true,
+    "restored_factory_AST_identical": true,
+    "external_field": "passage_pressure_density_fixed"
+  },
+  "pressure_transform": {
+    "coupled": {
+      "original": {
+        "path": "/tmp/veros-anisotropic-native-yz6ahenl/veros/core/external/solve_pressure.py",
+        "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+      },
+      "override": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/experimental_prepare_forcing.py",
+        "sha256": "50cd240171ccfc4b5feaaa45dde3350e8bc6d3cf8ea493b1536fe5b7813ec61f"
+      },
+      "installer": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+        "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+      },
+      "helper": {
+        "path": "/tmp/veros-anisotropic-native-yz6ahenl/benchmarks/ad_demos/passage_pressure.py",
+        "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+      },
+      "scope": "Experimental linear-EOS, partial-cell, energy-disabled shared-face quadrature. Existing production sources and pressure/enthalpy path unchanged.",
+      "changed_expressions": "Hydrostatic construction and the two pressure jumps only; complete remaining AST restored identically."
+    },
+    "prescribed": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/prescribed_density_prepare_forcing.py",
+      "sha256": "b19bd9ed0012c670e07766da22de7f27968247984a55e9b6d2661004b9ef5f11"
+    },
+    "restored_pressure_AST_identical": true,
+    "changed_argument": "vs.rho[...,vs.tau] -> vs.passage_pressure_density_fixed",
+    "same_helper_and_all_other_expressions": true,
+    "external_field": "passage_pressure_density_fixed",
+    "no_pressure_observer_or_callback": true
+  },
+  "native_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/initial.npz",
+    "sha256": "284db2b43bc81c3175bfadae4e6ba1e955e9931b9099e6376656edc7bb6d7b43"
+  },
+  "initial_absolute_errors": {
+    "temp": 7.112366251504909e-16,
+    "salt": 0.0,
+    "rho": 4.024639779429129e-15,
+    "xt": 0.0,
+    "yt": 0.0,
+    "hfacT": 0.0,
+    "p_hydro": 2.9678408168531956e-14,
+    "du": 1.4063063030136534e-19,
+    "dv": 0.0
+  },
+  "initial_inventories": [
+    97359750000000.0,
+    372050000000000.0
+  ],
+  "coupled_first": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/coupled-first.npz",
+    "sha256": "4dfea6e6259afbbf579bb16baa78f4a6e825f38a6b3651d38a6b2d3bbb451348"
+  },
+  "fixed_density_sha256": "72225d71c7616e898bf0e41828c6eaebc28a9cb70f6c390d427690b2fa8bce55",
+  "fixed_pressure_sha256": "79f74bbca372e1e4bac958199ac4955f5d98b02a4e5c0b8a6e9ccd3b760cdae1",
+  "samples": [
+    {
+      "step": 1,
+      "CFL": 0.001142679970652828,
+      "inventory_relative_drift": 0.0,
+      "storage_balance_residual_sv": 3.2578106878844437e-15
+    }
+  ],
+  "prescribed_first": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/prescribed-first.npz",
+    "sha256": "4dfea6e6259afbbf579bb16baa78f4a6e825f38a6b3651d38a6b2d3bbb451348"
+  },
+  "first_step_bitwise_parity": {
+    "u": true,
+    "v": true,
+    "w": true,
+    "psi": true,
+    "p_hydro": true,
+    "du": true,
+    "dv": true,
+    "du_cor": true,
+    "dv_cor": true,
+    "du_mix": true,
+    "dv_mix": true,
+    "du_adv": true,
+    "dv_adv": true,
+    "surface_taux": true,
+    "surface_tauy": true,
+    "tau": true,
+    "taum1": true,
+    "taup1": true,
+    "transport": true
+  },
+  "transport_fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu/transport-fields.npz",
+    "sha256": "9205ef4848f6a6a45d759a45465590d00d9a6f548dcdcef463a810ae1c5b48c5"
+  }
+}

@@ -1,0 +1,71 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+Timeout (0:01:00)!
+Thread 0x00007b10deb40200 [python] (most recent call first):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/compiler.py", line 395 in backend_compile_and_load
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420 in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/compiler.py", line 774 in _compile_and_write_cache
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/compiler.py", line 509 in compile_or_get_cached
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1534 in _cached_compilation
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1754 in from_hlo
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1257 in compile
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1151 in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142 in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266 in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194 in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 171 in jvp
+  File "/home/dion/codes/veros/veros/backend.py", line 84 in callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71 in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93 in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226 in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816 in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413 in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420 in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166 in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142 in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266 in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194 in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88 in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320 in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739 in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731 in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 821 in eval_jaxpr
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 1595 in _linear_call_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320 in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739 in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731 in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 1584 in linear_call
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 271 in differentiate
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 309 in _flatten_jvp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212 in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/ad.py", line 574 in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389 in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731 in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299 in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194 in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/ad.py", line 63 in jvp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 1472 in _jvp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 1450 in jvp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194 in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_geometry_derivative_profile.py", line 69 in <module>
+Timeout (0:01:00)!
+Thread 0x00007b10deb40200 [python] (most recent call first):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/compiler.py", line 395 in backend_compile_and_load
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420 in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/compiler.py", line 774 in _compile_and_write_cache
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/compiler.py", line 509 in compile_or_get_cached
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1534 in _cached_compilation
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1754 in from_hlo
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1257 in compile
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1151 in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142 in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266 in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194 in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/veros/checkpointing.py", line 683 in value_and_grad
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 211 in vjp
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_geometry_derivative_profile.py", line 75 in <module>

@@ -1,0 +1,79 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______________ test_unsupported_derivative_fails_before_forward _______________
+
+tmp_path = PosixPath('/tmp/pytest-of-dion/pytest-2/test_unsupported_derivative_fa0')
+
+    def test_unsupported_derivative_fails_before_forward(tmp_path):
+        require_jax()
+        import jax
+        import jax.numpy as jnp
+    
+        class OpaqueIntegrator(ToyIntegrator):
+            def step(self, carry):
+                x = carry.variables["x"]
+                opaque = jax.pure_callback(lambda value: np.asarray(value), jax.ShapeDtypeStruct(x.shape, x.dtype), x)
+                return carry._replace(variables=dict(carry.variables, x=opaque)), {}
+    
+        observed = []
+        driver = CheckpointedIntegrator(OpaqueIntegrator(), terminal_objective=lambda carry: jnp.sum(carry.variables["x"]))
+        initial = toy_initial()
+        with pytest.raises(ValueError, match="Pure callbacks do not support JVP"):
+            driver.value_and_grad(
+                initial,
+                n_steps=10,
+                directory=tmp_path,
+                schedule=PeriodicDiskSchedule(10, disk_interval=2),
+                observer=lambda index, carry: observed.append(index),
+            )
+        assert not observed and not list(tmp_path.iterdir())
+    
+        seed = jax.grad(lambda carry: jnp.sum(carry.variables["x"] ** 2), allow_int=True)(initial)
+>       result = driver.value_and_grad(
+            initial,
+            n_steps=0,
+            terminal_cotangent=seed,
+            schedule=PeriodicDiskSchedule(0, disk_interval=2),
+            directory=tmp_path,
+            observer=lambda index, carry: observed.append(index),
+        )
+
+test/checkpointing_test.py:627: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+veros/checkpointing.py:615: in value_and_grad
+    self._collective(lambda: jax.eval_shape(self._reverse, initial, parameters, first_inputs, adjoint_shape))
+veros/checkpointing.py:440: in _collective
+    return function()
+           ^^^^^^^^^^
+veros/checkpointing.py:615: in <lambda>
+    self._collective(lambda: jax.eval_shape(self._reverse, initial, parameters, first_inputs, adjoint_shape))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+veros/checkpointing.py:421: in reverse
+    (final, contribution), pullback = jax.vjp(lambda c, p: step(c, p, inputs), carry, parameters)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+veros/checkpointing.py:421: in <lambda>
+    (final, contribution), pullback = jax.vjp(lambda c, p: step(c, p, inputs), carry, parameters)
+                                                           ^^^^^^^^^^^^^^^^^^
+veros/checkpointing.py:410: in step
+    final, records = prepared.step(carry, **overrides)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/checkpointing_test.py:610: in step
+    opaque = jax.pure_callback(lambda value: np.asarray(value), jax.ShapeDtypeStruct(x.shape, x.dtype), x)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py:386: in pure_callback
+    out_flat = pure_callback_p.bind(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def pure_callback_jvp_rule(*args, **kwargs):
+      del args, kwargs
+>     raise ValueError(
+          "Pure callbacks do not support JVP. "
+          "Please use `jax.custom_jvp` to use callbacks while taking gradients.")
+E     ValueError: Pure callbacks do not support JVP. Please use `jax.custom_jvp` to use callbacks while taking gradients.
+E     --------------------
+E     For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py:117: ValueError
+=========================== short test summary info ============================
+FAILED test/checkpointing_test.py::test_unsupported_derivative_fails_before_forward
+1 failed in 0.95s

@@ -1,0 +1,89 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_powered_256.py", line 50, in capture
+    raise RuntimeError('Captured fine engine')
+RuntimeError: Captured fine engine
+Powered calls 8
+Powered calls 16
+Powered calls 24
+Powered calls 32
+Powered calls 40
+Powered calls 48
+Powered calls 56
+Powered calls 64
+Powered calls 72
+Powered calls 80
+Powered calls 88
+Powered calls 96
+Powered calls 104
+Powered calls 112
+Powered calls 120
+Powered calls 128
+Powered calls 136
+Powered calls 144
+Powered calls 152
+Powered calls 160
+Powered calls 168
+Powered calls 176
+Powered calls 184
+Powered calls 192
+Powered calls 200
+Powered calls 208
+Powered calls 216
+Powered calls 224
+Powered calls 232
+Powered calls 240
+Powered calls 248
+Powered calls 256
+Powered calls 264
+Powered calls 272
+Powered calls 280
+Powered calls 288
+Powered calls 296
+Powered calls 304
+Powered calls 312
+Powered calls 320
+Powered calls 328
+Powered calls 336
+Powered calls 344
+Powered calls 352
+Powered calls 360
+Powered calls 368
+Powered calls 376
+Powered calls 384
+Powered calls 392
+Powered calls 400
+Powered calls 408
+Powered calls 416
+Powered calls 424
+Powered calls 432
+Powered calls 440
+Powered calls 448
+Powered calls 456
+Powered calls 464
+Powered calls 472
+Powered calls 480
+Powered calls 488
+Powered calls 496
+Powered calls 504
+Powered calls 512

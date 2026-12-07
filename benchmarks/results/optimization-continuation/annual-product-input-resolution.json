@@ -1,0 +1,121 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_product_input_resolution.py",
+    "sha256": "bba124e2921dc6426caed90bec89b68ea1e4ec4181e9caa6d27614f93ae0c628"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-prepared-product-audit-gpu/result.json",
+    "sha256": "02d9f1bed7afc48e91121862271dfdf7bd926ea8b51bc4f72652721be1c3e574"
+  },
+  "product": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-prepared-product-audit-gpu/native-product.npz",
+    "sha256": "383036b833eabe23aa4c413b5e5ceb55770edd07446af30cef81c20117aa26ff"
+  },
+  "tangent_norm": 1.9156967946994497e+30,
+  "baseline_output_norm": 101579.75524718803,
+  "unit_relative_output_scale": 5.302496487348599e-26,
+  "samples": [
+    {
+      "epsilon": 0.001,
+      "changed_plus_coordinates": 1202287,
+      "changed_minus_coordinates": 1202287,
+      "relative_direction_error": 4.800964213747133e-09,
+      "predicted_relative_output_increment": 1.8859041253227286e+22
+    },
+    {
+      "epsilon": 1e-05,
+      "changed_plus_coordinates": 1202287,
+      "changed_minus_coordinates": 1202287,
+      "relative_direction_error": 4.791044148909037e-07,
+      "predicted_relative_output_increment": 1.8859041253227286e+20
+    },
+    {
+      "epsilon": 1e-08,
+      "changed_plus_coordinates": 1201356,
+      "changed_minus_coordinates": 1201356,
+      "relative_direction_error": 0.00047680514645023547,
+      "predicted_relative_output_increment": 1.8859041253227286e+17
+    },
+    {
+      "epsilon": 1e-10,
+      "changed_plus_coordinates": 1160077,
+      "changed_minus_coordinates": 1160077,
+      "relative_direction_error": 0.04403550889462855,
+      "predicted_relative_output_increment": 1885904125322728.5
+    },
+    {
+      "epsilon": 1e-12,
+      "changed_plus_coordinates": 943606,
+      "changed_minus_coordinates": 943606,
+      "relative_direction_error": 0.4939049113093454,
+      "predicted_relative_output_increment": 18859041253227.285
+    },
+    {
+      "epsilon": 1e-14,
+      "changed_plus_coordinates": 95677,
+      "changed_minus_coordinates": 95677,
+      "relative_direction_error": 0.9261964502292316,
+      "predicted_relative_output_increment": 188590412532.27286
+    },
+    {
+      "epsilon": 1e-16,
+      "changed_plus_coordinates": 1545,
+      "changed_minus_coordinates": 1545,
+      "relative_direction_error": 0.9999484334152158,
+      "predicted_relative_output_increment": 1885904125.3227284
+    },
+    {
+      "epsilon": 1e-18,
+      "changed_plus_coordinates": 50,
+      "changed_minus_coordinates": 50,
+      "relative_direction_error": 0.9999975954266781,
+      "predicted_relative_output_increment": 18859041.253227286
+    },
+    {
+      "epsilon": 1e-20,
+      "changed_plus_coordinates": 0,
+      "changed_minus_coordinates": 0,
+      "relative_direction_error": 1.0000000000000073,
+      "predicted_relative_output_increment": 188590.41253227284
+    },
+    {
+      "epsilon": 1e-24,
+      "changed_plus_coordinates": 0,
+      "changed_minus_coordinates": 0,
+      "relative_direction_error": 1.0000000000000073,
+      "predicted_relative_output_increment": 18.859041253227282
+    },
+    {
+      "epsilon": 1e-28,
+      "changed_plus_coordinates": 0,
+      "changed_minus_coordinates": 0,
+      "relative_direction_error": 1.0000000000000073,
+      "predicted_relative_output_increment": 0.0018859041253227284
+    },
+    {
+      "epsilon": 1e-32,
+      "changed_plus_coordinates": 0,
+      "changed_minus_coordinates": 0,
+      "relative_direction_error": 1.0000000000000073,
+      "predicted_relative_output_increment": 1.8859041253227287e-07
+    },
+    {
+      "epsilon": 5.302496487348599e-26,
+      "changed_plus_coordinates": 0,
+      "changed_minus_coordinates": 0,
+      "relative_direction_error": 1.0000000000000073,
+      "predicted_relative_output_increment": 1.0
+    },
+    {
+      "epsilon": 1.06049929746972e-28,
+      "changed_plus_coordinates": 0,
+      "changed_minus_coordinates": 0,
+      "relative_direction_error": 1.0000000000000073,
+      "predicted_relative_output_increment": 0.002
+    }
+  ],
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Saved float64 input-rounding measurements only. Compare the normalized root-residual direction with its actually represented central perturbation. The output-change scales come from the recorded linear product; they are not additional acceptance tolerances. This documents conditioning and does not prove absence of a root, invariant climate, or derivative at other states."
+}

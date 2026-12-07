@@ -1,0 +1,59 @@
+{
+  "question": "Does the sampled EOS derivative arithmetic improvement remove the complete annual tiny-scale Taylor floor?",
+  "hypothesis": "Stable-anomaly derivatives reduce amplified EOS coefficient error in native neutral slopes. Archived samples improve by factors11\u201321 against independently verified extended references.",
+  "competing_explanation": "This lower-error EOS derivative arithmetic is insufficient; preserve the failed annual gate and stop this candidate as a stand-alone remedy.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "precision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/result.json",
+    "sha256": "d46aff3f7964d59c50d7ee80f8c56ccb6244d4680fc8c8a7261f785d54ec5d3c"
+  },
+  "precision_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-verification.json",
+    "sha256": "cdd5a2cb45e922e51b595cc7e2f60c355ce40f8c30150ef55079c526e097f374"
+  },
+  "range_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-curvature-range-verification.json",
+    "sha256": "bdfadf7707f349b0148dbba01f324305b54d2559897376b581ce73194a8f54a4"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_eos_anomaly_probe.py",
+    "sha256": "ea118887a6a043f6c5e6be86b7cb7e68d531e1cad1ed850a455cdeef9225fe23"
+  },
+  "override": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos_anomaly_derivative_override.py",
+    "sha256": "7a1a56480d5df4464f5cc73dd2ab2d999d94d71f6d4f36f9b2f72731df7657ac"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_eos_anomaly_guard.py",
+    "sha256": "2634d74a782c08ab7675b618bb11286a6e8fb701bfb6274d631138e909e6a11f"
+  },
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "reuse": "Exact original annual day360 full model/diagnostic/parameter/flag input, runtime and source compatibility. Original covariance and baseline/product for comparison. Recompute candidate baseline and vertical tangent; old Jacobian is not the new acceptance target.",
+  "change": "Process-local replacement of only gsw_drhodT and gsw_drhodS by native JVPs of unchanged stable gsw_rho. No production files changed. This preserves the mathematical density kernel but changes its numerical derivative evaluation.",
+  "criteria": "Require native candidate sampled T/S arithmetic errors <=half original maxima before integration. Require original baseline comparison, native tangent primal replay, original12group FD thresholds1e-8+2e-3 norm and Taylor order>=1.7 or both remainders<=1e-10. No gate relaxation, fit or matrix promotion.",
+  "budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "ordinary_responses": 5,
+    "maximum_forward_steps": 2160,
+    "tangent_steps": 360,
+    "new_preparations": 0
+  },
+  "cost_basis": "Original four ordinary annual responses cost47.1s; five responses plus one streamed tangent expected under150s without callback overhead. Guard240s, no concurrent GPU work.",
+  "stopping_rule": "Stop exact-input/source/runtime/native-reference/nonfinite/status/resource failure. Collect both specified pairs even if first Taylor check fails to discriminate scaling. If negative, no smaller scales or source adoption under this hypothesis. If positive, validate reverse and other controls/useful changes before inference."
+}

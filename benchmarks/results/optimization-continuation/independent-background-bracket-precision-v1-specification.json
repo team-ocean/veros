@@ -1,0 +1,61 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/independent_background_bracket_precision_v1.py",
+    "sha256": "c99320b497133e0a6e9f20e3403ab743af768aa4b3103904bc0ddfc08c824d44"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v3.py",
+    "sha256": "b4aae9781f590e2aef84f08ad816808251573361fa6e31f813eb023ad2dd1254"
+  },
+  "retained_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+    "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "first_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+    "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+  },
+  "matched": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-matched-v1-cpu/result.json",
+    "sha256": "59640f4c1a6e008146d374f8b852dd778c76fc2776b07b5d1784924ea07c4d0d"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v3.py",
+      "sha256": "b4aae9781f590e2aef84f08ad816808251573361fa6e31f813eb023ad2dd1254"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+      "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    }
+  ],
+  "columns": [
+    0,
+    54,
+    126
+  ],
+  "criteria": {
+    "bank_relative_eps": 500
+  },
+  "question": "Can the independent funding reference retain original relative precision near exhausted background stores?",
+  "hypothesis": "Tight verified brackets remove the absolute resolution floor of64bisections over[0,1].",
+  "alternative": "CN roundoff or bracket invalidity still prevents the original relative funding precision.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "scalar_cases": 12,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Stop first original precision, feasibility or previous accepted-factor mismatch. No physics/control/tolerance change or new ocean time interval.",
+  "scope": "Independent reference arithmetic only; scaled banks are numerical precision fixtures, not altered campaign physical evidence."
+}

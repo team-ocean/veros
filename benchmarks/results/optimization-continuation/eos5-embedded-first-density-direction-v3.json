@@ -1,0 +1,275 @@
+{
+  "verified": true,
+  "first_rotated_pressure_and_stratification_direction_verified": true,
+  "independent_equation_of_state_directions_verified_against_exact_reconstruction": true,
+  "all_native_diagnostic_baselines_reproduced": false,
+  "native_diagnostic_baseline_misses": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "0",
+      "field": "Hd",
+      "absolute_error": 7.967832800469517e-11,
+      "bound": 2.497376288741002e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "0",
+      "field": "int_drhodT",
+      "absolute_error": 1.037136723912834e-09,
+      "bound": 2.4358231077450527e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "-0.0003",
+      "field": "Hd",
+      "absolute_error": 7.862394376367824e-11,
+      "bound": 2.4973762887427026e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "-0.0003",
+      "field": "int_drhodT",
+      "absolute_error": 1.2205762835466975e-09,
+      "bound": 2.435823107706004e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "0.0003",
+      "field": "Hd",
+      "absolute_error": 5.741995144119281e-11,
+      "bound": 2.4973762887392992e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "0.0003",
+      "field": "int_drhodT",
+      "absolute_error": 1.0883791127789638e-09,
+      "bound": 2.4358231077841127e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "-0.001",
+      "field": "Hd",
+      "absolute_error": 5.6574432552970353e-11,
+      "bound": 2.4973762887466714e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "-0.001",
+      "field": "int_drhodT",
+      "absolute_error": 7.340123146401266e-10,
+      "bound": 2.4358231076149365e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "0.001",
+      "field": "Hd",
+      "absolute_error": 4.542237203070233e-11,
+      "bound": 2.4973762887353264e-11
+    },
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "control": "0.001",
+      "field": "int_drhodT",
+      "absolute_error": 6.959777799794076e-10,
+      "bound": 2.435823107875299e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "0",
+      "field": "Hd",
+      "absolute_error": 4.927296093572509e-11,
+      "bound": 1.7694749172008193e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "0",
+      "field": "int_drhodT",
+      "absolute_error": 7.803579770256361e-10,
+      "bound": 1.8778122929727864e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "-0.0003",
+      "field": "Hd",
+      "absolute_error": 5.6153336997980906e-11,
+      "bound": 1.7694749172008193e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "-0.0003",
+      "field": "int_drhodT",
+      "absolute_error": 8.746108839558966e-10,
+      "bound": 1.8778122929727864e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "0.0003",
+      "field": "Hd",
+      "absolute_error": 4.927296093572509e-11,
+      "bound": 1.7694749172008193e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "0.0003",
+      "field": "int_drhodT",
+      "absolute_error": 7.803579770256361e-10,
+      "bound": 1.8778122929727864e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "-0.001",
+      "field": "Hd",
+      "absolute_error": 4.927296093572509e-11,
+      "bound": 1.7694749172008193e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "-0.001",
+      "field": "int_drhodT",
+      "absolute_error": 7.803579770256361e-10,
+      "bound": 1.8778122929727864e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "0.001",
+      "field": "Hd",
+      "absolute_error": 7.200975815921834e-11,
+      "bound": 1.7694749172008193e-11
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "control": "0.001",
+      "field": "int_drhodT",
+      "absolute_error": 1.1143102008047246e-09,
+      "bound": 1.8778122929727864e-11
+    }
+  ],
+  "actual_second_opening_derivative_verified": false,
+  "two_step_mixing_tangent_accepted": false,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-density-direction-v3-specification.json",
+    "sha256": "db39fee0de884dfb9b14c99e2bda7f817970a8c7143c2070e5856c58372f705e"
+  },
+  "directions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-density-direction-v3-directions.npz",
+    "sha256": "b3dbc84d9b93401f305da757863a7097a940a47aa2e9da4e55ea502e9ec719c6"
+  },
+  "centered_relative_errors": {
+    "(29, 5)": {
+      "rho": {
+        "0.001": 1.6956500252709365e-07,
+        "0.0003": 1.528472560332924e-08
+      },
+      "Hd": {
+        "0.001": 1.6956507854658545e-07,
+        "0.0003": 1.5284827562245252e-08
+      },
+      "prho": {
+        "0.001": 1.9511234003427733e-07,
+        "0.0003": 2.890902892950687e-07
+      },
+      "int_drhodT": {
+        "0.001": 1.6934632758928665e-07,
+        "0.0003": 3.8061987465391494e-07
+      },
+      "int_drhodS": {
+        "0.001": 2.610004585097628e-07,
+        "0.0003": 6.618291738089172e-07
+      },
+      "Nsqr": {
+        "0.001": 1.7028669141607165e-07,
+        "0.0003": 1.5342266352790696e-08
+      }
+    },
+    "(30, 5)": {
+      "rho": {
+        "0.001": 1.6971358518283816e-07,
+        "0.0003": 9.979766308025046e-09
+      },
+      "Hd": {
+        "0.001": 1.7010883792703497e-07,
+        "0.0003": 1.5357899646869707e-08
+      },
+      "prho": {
+        "0.001": 1.854377817853112e-05,
+        "0.0003": 2.2315079506413337e-05
+      },
+      "int_drhodT": {
+        "0.001": 1.3961228213188435e-06,
+        "0.0003": 1.602489566980506e-06
+      },
+      "int_drhodS": {
+        "0.001": 2.398022501011133e-06,
+        "0.0003": 2.427035773084523e-06
+      },
+      "Nsqr": {
+        "0.001": 1.698755841453697e-07,
+        "0.0003": 7.664764726331628e-09
+      }
+    }
+  },
+  "seconds": 0.9499426190013764,
+  "peak_memory_mib": 165.3359375,
+  "scope": "Independent mathematical EOS directions pass both original scales. The frozen rotated pressure and stratification values also pass the native baseline reconstruction. The same baseline check records enthalpy diagnostic misses separately. Those fields need their native energy-budget verification before the second mixing derivative."
+}

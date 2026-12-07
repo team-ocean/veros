@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "question": "Which single shear amplitude supplies10%of the initial bank as new-gradient viscous work at the resolved firststep?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-v1-cpu/result.json",
+    "sha256": "577a56efd171c1cdd1b0aef96907d13bb8728aa4cc6b2ae7bb2662390c0f4834"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "target_initial_bank_fraction": 0.1,
+  "method": "Independent long-double4layer BE momentum solve at unit linear shear with actual saved kappaM. New-gradient work scales exactly with amplitude squared for this fixed operator; solve the scalar target without a sweep. Separate BE numerical damping and check the KE budget and predicted CFL.",
+  "criteria": "Positive physical work, nonnegative BE heat, independent column KE-work-heat residual<=1e-12*work, predicted momentum CFL<.5. Conditional amplitude selection only; no native coupling or physical adoption claim.",
+  "budget": {
+    "new_model_steps": 0,
+    "AD_calls": 0,
+    "maximum_dense_column_solves": 1,
+    "timeout_seconds": 30,
+    "process_memory_mib": 800
+  },
+  "stopping": "Stop on input/source/budget/CFL failure. Native column/source parity and a separately frozen coupled-energy experiment are required before any longer flow or derivative run.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_prediction_v1.py",
+    "sha256": "ae84f521a3070a678b7029dbc4c6a7bbc200a7b8d3ce1f014dd0d7afcbe7cff6"
+  }
+}

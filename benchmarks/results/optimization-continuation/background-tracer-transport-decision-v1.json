@@ -1,0 +1,364 @@
+{
+  "status": "resolved_tracer_stage_repaired_one_step_circulation_response_verified",
+  "question": "Can native coupled mixing use the actual advective tracer state and predict finite circulation changes?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-stage-source-decision-v1.json",
+    "sha256": "93965be1fd61ee2ca12f2df4e8b086421474aba8abe214d29cbd2722d9b79dd9"
+  },
+  "counterexample": {
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v1-cpu/result.json",
+      "sha256": "f98da59998d4393c7855c27f57a9d2e6b57843c2f649cc91164a77566b87d37b"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v2.json",
+      "sha256": "5693883730320464dfb917fd21377ddecfc32d3487f765e2c9ff96fbbde49a5f"
+    },
+    "maximum_predictor_change_K": 2.8125000000000372e-05,
+    "root_residual": 8.231503417758107e-07,
+    "original_root_limit": 1e-10,
+    "original_incoming_trial_residual": 1.104135297398664e-11,
+    "failed_gates": [
+      "original_root",
+      "original_physical_bank",
+      "tracer_mixing_PE",
+      "global_stage_energy"
+    ],
+    "global_energy_after_resolved_work_J": -817897.1067037913,
+    "original_global_bound_J": 6954.449923967435,
+    "attribution": "V11root/background trial uses incoming tracer and old stratification, while native thermodynamics mixes the ABadvected predictor. Friction source is already consistent. The unchanged old trial converges; actual mixing root/bank/PE/global energy fail."
+  },
+  "repair": {
+    "source_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tracer-predictor-v12-change.json",
+      "sha256": "7eb8c0d915fffbf87bff26bdd11c327d49c6a31dcfbb514346480f2f861527d7"
+    },
+    "policy": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v12.py",
+      "sha256": "bbfa770c5d72573f5a0326e7ee3bf550b03b15a35ba330b7fd160ee1db886ea7"
+    },
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v2-cpu/result.json",
+      "sha256": "6c3850a9431e6736889bab3fa5c4b013e56d6055e977b325d942c0ffd1f6cd8a"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v3.json",
+      "sha256": "e3148a19f2035765dacf1f43fe142a9f8e9f4f55f7747fc5b93760b2a08b711e"
+    },
+    "same_complete150field_input": true,
+    "numerical_change": "Predict actual native temperature/salinity ABadvection before the friction-stage root; consistently use pre/post-CNmixing stratification for trial diffusivity, finite background funding, physical TKErates/loss and work. Stored friction source retained. Horizontal diffusion/biharmonic/source/neutral/skew pathways excluded. No new carry variables, production source/defaults, closure law or tolerance changes.",
+    "maximum_root_residual": 1.8358316440787646e-16,
+    "maximum_physical_bank_relative_error": 1.3868108915087623e-16,
+    "global_energy_after_resolved_work_J": 6.018076935884885,
+    "original_global_bound_J": 6954.449924103644,
+    "all_original_gates": {
+      "original_root": true,
+      "original_physical_bank": true,
+      "original_spectral_friction_source": true,
+      "actual_source_spectral_replay": true,
+      "background_bank": true,
+      "tracer_mixing_PE": true,
+      "inactive_caps": true,
+      "mechanical_source_credit": true,
+      "positive_reservoirs": true,
+      "global_stage_energy": true,
+      "global_CN_kinetic_source": true,
+      "direct_face_to_W_source": true
+    }
+  },
+  "circulation_response": {
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v3-cpu/result.json",
+      "sha256": "30214d1c5cc9b8676c3071e7c10b9a80603419b0297f3b8de5b4d592cf65fbc9"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-saved-v1.json",
+      "sha256": "a93a522a6066c8e1fc27226062424f74225caddf7601f3e0551dd2f4db10c414"
+    },
+    "retained_forward_and_ordinary_states": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v1-cpu/result.json",
+      "sha256": "b2a10d93928ef37202ca3945289452b3761d4757439c972e90f5c8b8e3ef4adc"
+    },
+    "control": "Normalized initial circulation strength c=1. Prescribed Uand continuity-consistent Wmodes scaled together in all histories; fixed T/S/TKE/funds/forcing/geometry. Original eps0.001/0.0003, both signs.",
+    "observer_correction": "Original208observer ordering/normalization retained; physical import uses reconstructed actual pre-mixing stratification. The inherited incoming-state observer and its reverse are retained separately. Full native carry JVPand all4ordinary rays reused exactly; only corrected-observer reverse recomputed.",
+    "physical_pairs": 5,
+    "original_feature_group_checks": 30,
+    "original_allocation_checks": 16,
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 2.0009850328903434,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9996573199798218,
+        "passed": true
+      }
+    ],
+    "Taylor_trials": [
+      {
+        "epsilon": 0.001,
+        "sign": -1,
+        "physical_work_change_J": -8933.65848827362,
+        "predicted_change_J": -8938.398001400668,
+        "remainder_J": 4.739513127047229,
+        "prediction_error_fraction": 0.0005302418986382724
+      },
+      {
+        "epsilon": 0.001,
+        "sign": 1,
+        "physical_work_change_J": 8943.136909842491,
+        "predicted_change_J": 8938.398001400668,
+        "remainder_J": 4.738908441823315,
+        "prediction_error_fraction": 0.000530174248347491
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": -1,
+        "physical_work_change_J": -2681.093349814415,
+        "predicted_change_J": -2681.5194004202003,
+        "remainder_J": 0.42605060578537235,
+        "prediction_error_fraction": 0.00015888402885267554
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": 1,
+        "physical_work_change_J": 2681.946078181267,
+        "predicted_change_J": 2681.5194004202003,
+        "remainder_J": 0.4266777610664343,
+        "prediction_error_fraction": 0.00015911790942089508
+      }
+    ],
+    "maximum_transpose_error": 1.1628474875721717e-15,
+    "maximum_analytic_observer_absolute_error": 1.3032110113275763e-16,
+    "exact150field_checkpoint_replay": true,
+    "physical_work_derivative_J": 8938398.001400668
+  },
+  "scientific_decision": "A separate V12research candidate removes the verified advective-tracer stage mismatch at identical input and original physical gates. One-step circulation changes are now independently verified through actual tracer transport, implicit mixing and complete reverse. This advances a local numerical prerequisite for mixing in moving water, not broad physical adoption or inference.",
+  "limits": [
+    "Stable uncapped linear-EOS cyclic2x2x4tile, one0.87890625s step and one prescribed circulation control only.",
+    "V12initial-energy/funding sensitivities and successive-stage, matched-time, finite-range, nonlinear/hour/global claims are not inferred from older variants.",
+    "Horizontal TKEadvection, a physical replenishment model and heat feedback remain open. Resolved momentum/PEwork are explicit ledger terms; total closed-ocean energy/adoption is not established.",
+    "Original ordinary-native37stepfunding Taylor0.283still fails1.8. Original35case classifications and all prior failures/evidence remain unchanged."
+  ],
+  "engineering": {
+    "status": "research_patch_saved_not_PR_ready",
+    "patch": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/background-tracer-predictor-v12.patch",
+      "sha256": "06dba4afd79e9cdcd328af7e4168804d4479f79cb2b84e3d03b01efb16727e49"
+    },
+    "commit": null,
+    "pull_request": null,
+    "benefit": "Mixing can no longer debit energy and solve constitutive rates for a different tracer stage than the one actually mixed.",
+    "missing": "Successive resolved-flow/history regression and a justified production integration target. Native production already credits stored friction work; no general production bug is claimed.",
+    "recheck": "After the two-stage physical composition test, assess whether the regression or a supported predictor interface can be isolated for a focused commit/PR."
+  },
+  "failures_retained": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v1.json",
+        "sha256": "a57a1e52cf812871f6fcb33ff6c9dab35fd7f71707d97ba7fa207b8d5db7979b"
+      },
+      "cause": "Inherited saved-endpoint assertion was inappropriate for a declared circulation initial perturbation. Corrected audit checks the specified initial fields independently; no native rerun."
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v2-cpu/result.json",
+        "sha256": "dbeea9447b57dec7834d88935d722ff73c780a731b3812236656c4f959c4823e"
+      },
+      "cause": "Saved forward tangent transfer tried to put diagnostic values in the model-variable container. Corrected separate-container transfer preserves every floating leaf exactly and canonical float0leaves; failure preceded native AD."
+    }
+  ],
+  "cost": {
+    "guarded_seconds": 129.55060575099924,
+    "peak_process_tree_mib": 2393.1953125,
+    "native_requests": 9,
+    "native_AD_requests": 3,
+    "ordinary_discovery_repair_and_perturbation_steps": 6,
+    "description": "Two physical discovery/repair steps; one full native JVP; four ordinary perturbed steps; inherited and corrected checkpoint reverse requests. Separate observer JVPs and control pullbacks, saved audits and two retained setup failures included. Native checkpoint internal replay steps are reported in their raw statistics.",
+    "components": [
+      {
+        "stem": "native-background-transport-forward-v1",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v1-cpu/result.json",
+          "sha256": "f98da59998d4393c7855c27f57a9d2e6b57843c2f649cc91164a77566b87d37b"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v1-guard.json",
+          "sha256": "b6d31977f393b41afe66adc7af119dbe4a7c9d0af8d5e7afe5f3a17e3cd03c3e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1091.10546875,
+          "seconds": 9.325899346997176
+        }
+      },
+      {
+        "stem": "native-background-transport-saved-v1",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v1.json",
+          "sha256": "a57a1e52cf812871f6fcb33ff6c9dab35fd7f71707d97ba7fa207b8d5db7979b"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v1-guard.json",
+          "sha256": "74a31068b16db529b9a6299d0b9e79b451f8a2880f2739bb728447f19a44e556"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.421875,
+          "seconds": 0.4129127010019147
+        }
+      },
+      {
+        "stem": "native-background-transport-saved-v2",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v2.json",
+          "sha256": "5693883730320464dfb917fd21377ddecfc32d3487f765e2c9ff96fbbde49a5f"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v2-guard.json",
+          "sha256": "0aace6205a670a70dcf0faca7718b5bc67818a5cfbf08ff7ed3de79280c3e84d"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.1484375,
+          "seconds": 0.41333150699938415
+        }
+      },
+      {
+        "stem": "native-background-transport-forward-v2",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v2-cpu/result.json",
+          "sha256": "6c3850a9431e6736889bab3fa5c4b013e56d6055e977b325d942c0ffd1f6cd8a"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v2-guard.json",
+          "sha256": "662b743b0ecb4f01c811bf9eff73af808f888a40823f65271d45035c2e251f40"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1088.84765625,
+          "seconds": 9.122295465000207
+        }
+      },
+      {
+        "stem": "native-background-transport-saved-v3",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v3.json",
+          "sha256": "e3148a19f2035765dacf1f43fe142a9f8e9f4f55f7747fc5b93760b2a08b711e"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v3-guard.json",
+          "sha256": "59977166f0763978433743d6743e796e7aae2e22de79339a863e87843ea41e1a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.51171875,
+          "seconds": 0.41309912300130236
+        }
+      },
+      {
+        "stem": "native-background-transport-products-v1",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v1-cpu/result.json",
+          "sha256": "b2a10d93928ef37202ca3945289452b3761d4757439c972e90f5c8b8e3ef4adc"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v1-guard.json",
+          "sha256": "db5a9fd9932274af52ed8c7ac322bafa4a46d6880e0d77ca088c05a8abb9ffda"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2393.1953125,
+          "seconds": 59.4915993350005
+        }
+      },
+      {
+        "stem": "native-background-transport-products-v2",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v2-cpu/result.json",
+          "sha256": "dbeea9447b57dec7834d88935d722ff73c780a731b3812236656c4f959c4823e"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v2-guard.json",
+          "sha256": "65564de7754ceffd58e474c8694cb1b05e6ef68d4507667f701d0d1a54b4728c"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 708.5390625,
+          "seconds": 4.967580062999332
+        }
+      },
+      {
+        "stem": "native-background-transport-products-v3",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v3-cpu/result.json",
+          "sha256": "30214d1c5cc9b8676c3071e7c10b9a80603419b0297f3b8de5b4d592cf65fbc9"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v3-guard.json",
+          "sha256": "88a9224abdc03687d5eeee88ee77142302b22c4a84a939969d9b481abfc18963"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2310.1171875,
+          "seconds": 44.576640706000035
+        }
+      },
+      {
+        "stem": "native-background-transport-products-saved-v1",
+        "report": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-saved-v1.json",
+          "sha256": "a93a522a6066c8e1fc27226062424f74225caddf7601f3e0551dd2f4db10c414"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-saved-v1-guard.json",
+          "sha256": "ad1cae0b4432f037367efffb31bc9468818f7a7f37177c30c600813cac0bf718"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 93.66796875,
+          "seconds": 0.8272475039993878
+        }
+      }
+    ]
+  },
+  "ledger_reassessment": "D4now has a verified one-step resolved-transport circulation derivative under V12. Successive-stage/history physics remains the next shared prerequisite. D5/I2/I5/A1and G2/G3/G4are unchanged; this result does not admit fitting, annual/global preparation or geometry reruns.",
+  "next_action": "Test successive stage composition, not a long horizon: exact saved V12resolved-circulation endpoint, same0.87890625s step/controls/forcing, at most two more native steps. Freeze sources/inputs/runtime and90s3000MiBcap first. Save and independently audit each actual pair using actual ABhistory, pressure/CNfriction source and pre/post-mixing tracer work, original root/bank/PE/inventory/positivity/cap and resolved-work global bounds. Nonuniform tracer/history now makes both pressure and advection active. Stop first mismatch; isolate it before products or longer integration. If both pass, reconsider a small matched-time/horizon test only with a prespecified useful response and decision. V12funding/energy derivatives, longer-time screens and source/heat/nonlinear/global adoption remain separately scoped.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "all102_core_plan_hashes_exact": true,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_implementation_plan_and_acceptance": "unchanged",
+    "prior_work_and_evidence": "retained"
+  }
+}

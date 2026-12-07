@@ -1,0 +1,196 @@
+{
+  "status": "verified_momentum_advection_necessary_in_diagnostic",
+  "question": "Is momentum advection necessary for the large spatial mismatch in the prescribed-density passage diagnostic?",
+  "terminal_force_evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-force-v1.json",
+    "sha256": "19f1b2015eb0ebdc4c0898f6ae03202cf671841eee474d3e0ffeb3ab943e3c0a"
+  },
+  "terminal_shear_signed_projection_fractions": {
+    "hydrostatic": -0.012180196709515478,
+    "advection": 1.0140699642903992,
+    "mixing": -0.0018897675808842468,
+    "surface_pressure": 7.238666038151021e-39
+  },
+  "maximum_terminal_force_reconstruction_error_m_s2": 7.593021714869262e-20,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-v2-specification.json",
+    "sha256": "5705bdf4d16f2aec8dc652d6e7c507060bbf671169840f48af639afbbffd4559"
+  },
+  "measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-v2-gpu/result.json",
+    "sha256": "9fdf4f787f0fa7ebb89d4722f5ae88f6d0092cb58c7cbf6b69b0c2022d0ab1e3"
+  },
+  "independent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-verification-v2.json",
+    "sha256": "003c3e01633609f8fc7efd293da4a3465e79a8a81b7c4f334c9cef60388792cb"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-source-compatibility-v1.json",
+    "sha256": "7668b58513900468d40456d147c77b312ccbc738d080f3be5750fb4d122fc5ac"
+  },
+  "intervention": {
+    "scope": "Same prescribed-density setup; exactly two process-local zero multipliers before U/V momentum-advection accumulation. Native production files unchanged. Tracer advection, pressure, implicit mixing, initial states, grids and timestep retained.",
+    "transform": {
+      "original": {
+        "path": "/home/dion/codes/veros/veros/core/momentum.py",
+        "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-v2-gpu/no_advection_momentum.py",
+        "sha256": "c73c3ff19c67d542e6e87f64bcf13f88217c645f1db4cf1feddd7fba08d0f8de"
+      },
+      "added_statements": [
+        "vs.du_adv = 0.0 * vs.du_adv",
+        "vs.dv_adv = 0.0 * vs.dv_adv"
+      ],
+      "restored_AST_identical": true,
+      "scope": "Zero both momentum-advection contributions immediately before their existing du/dv accumulation. All other momentum expressions remain. No production module file changes."
+    },
+    "first_step_control": "Full original initialization and15first-step momentum arrays retain strict byte parity against fresh native controls.",
+    "platform_change": {
+      "previous": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "current": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+      "control": "All192U/Vstates per grid and each full endpoint replay original bits exactly.",
+      "control_count": 2,
+      "independent_replay_verified": true
+    },
+    "preserved_failed_preflight": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-v1-gpu/result.json",
+        "sha256": "8591f62b55b02d36ce1532d09f1a3dc9d696352fb1edb76b32796d5b654403b8"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-v1-gpu-guard.json",
+        "sha256": "f461f579f4d241669f7fd33fb60f3c343e46ec90d50640e07e25439077d3d592"
+      },
+      "ocean_steps": 0,
+      "reason": "Exact platform identity detected host kernel update; numerical packages/settings/extensions matched. Failure retained; revised experiment adds full trajectory controls."
+    }
+  },
+  "results": {
+    "original_prescribed_density_relative_errors_E_W_paired": [
+      0.35301222676178706,
+      0.31998113340768,
+      0.31998113340768
+    ],
+    "zero_advection_relative_errors_E_W_paired": [
+      0.0436846139856331,
+      0.07196940243854474,
+      0.07196940243854474
+    ],
+    "unchanged_threshold": 0.1,
+    "separate_diagnostic_screen_passed": true,
+    "endpoint_flows": [
+      {
+        "horizontal_refinement": 2,
+        "E_W_net_paired_storage_Sv": [
+          0.1765947048554842,
+          0.11814682691364785,
+          0.05844787794183634,
+          0.11814682691364785,
+          -0.0584478779418363
+        ]
+      },
+      {
+        "horizontal_refinement": 4,
+        "E_W_net_paired_storage_Sv": [
+          0.16920313137615642,
+          0.12730919349437078,
+          0.04189393788178562,
+          0.12730919349437078,
+          -0.04189393788178658
+        ]
+      }
+    ],
+    "independent_checks": 4214,
+    "zero_advection_recorded_steps": 384,
+    "all_inventory_CFL_storage_prerequisites_passed": true
+  },
+  "decision": "Removing momentum advection reduces the paired spatial discrepancy from32.00%to7.20%andallE/W/paired errors fall below the unchanged10%screen. Momentum advection is necessary for the large mismatch within this fixed-density intervention. Endpoint force attribution and causal intervention agree. This does not identify a bug or a unique flux/geometry mechanism, and does not justify deleting physical momentum advection.",
+  "limits": {
+    "original_coupled_spatial_gate": "Still failed; no promotion.",
+    "continuum_accuracy": "Not certified.",
+    "physical_or_energetic_adoption": false,
+    "optimization_or_original_matrix_admission": false,
+    "full_model_density_feedback": "Diagnostic force remains externally prescribed, not a dynamically consistent ocean EOS/energy model.",
+    "G4_physical_event": "Still parked pending independent storage/work/dissipation convention."
+  },
+  "cost": {
+    "guarded_seconds": 129.13116035502753,
+    "peak_process_tree_mib": 1174.3515625,
+    "peak_active_GPU_bytes": 197096448,
+    "peak_GPU_pool_bytes": 266338304,
+    "ordinary_steps": 770,
+    "coupled_first_step_controls": 2,
+    "platform_baseline_steps": 384,
+    "advection_off_steps": 384,
+    "independent_initial_pressure_evaluations": 4,
+    "AD_calls": 0,
+    "optimization_calls": 0,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-force-v1-guard.json",
+          "sha256": "706cf623d9c55bd663b0def831557add3448fe1766c4fb100e842f7ea8fbeaa4"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 105.15234375,
+          "seconds": 0.41379647600115277
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-v1-gpu-guard.json",
+          "sha256": "f461f579f4d241669f7fd33fb60f3c343e46ec90d50640e07e25439077d3d592"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 823.91796875,
+          "seconds": 2.8985312700096983
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-v2-gpu-guard.json",
+          "sha256": "69a7e0ec5a19b75c7bb5a32e226cba4dccde4a3736cede72866abb8504fc7343"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1174.3515625,
+          "seconds": 122.29610651099938
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-verification-v2-guard.json",
+          "sha256": "07d68cff05de38e3981763f2a5d815e764ad1787ba02168d3a2a8401b16fd85b"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 125.9375,
+          "seconds": 3.5227260980173014
+        }
+      }
+    ]
+  },
+  "next_action": "Split the retained prescribed-density momentum-advection flux divergence into zonal, meridional and vertical contributions. Reconstruct W from archived full U/V continuity and validate against first/end native W, then reconstruct both terminal advection histories and, if the identities pass, all192ABweighted shear increments. Compare the directional contributions on common face areas and quantify which can explain the observed shear mismatch. Reuse the exact replay controls; no new ocean run or advection-free physical adoption.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "all_prior_failures_and_evidence": "retained",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    }
+  }
+}

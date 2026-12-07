@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "cases": {
+    "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-opening]": "passed",
+    "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-removal]": "passed",
+    "test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[True]": "passed",
+    "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-levels]": "passed",
+    "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-bed]": "passed",
+    "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-opening]": "passed",
+    "test/wgrid_remapping_test.py::test_energy_remap_identity_and_rebuilt_diffusivities[True]": "passed",
+    "test/wgrid_remapping_test.py::test_idemix_energy_remap_remains_guarded[True]": "passed"
+  },
+  "seconds": 28.29604342499806,
+  "pytest_exit_code": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-tail-v1-specification.json",
+    "sha256": "a585f776423c8b7f3e8a64953bc90d4d3d6227b987af39beae6358f472dec98d"
+  }
+}

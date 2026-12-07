@@ -1,0 +1,205 @@
+{
+  "status": "first_staged_mixing_with_owned_momentum_work_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-decision-v1.json",
+    "sha256": "7e5e225387f5c387760a19d7ef96b04a0e4c28968b8237c4a110e220b24ad3ae"
+  },
+  "results": {
+    "eos5-staged-current-work-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-current-work-v1-cpu/result.json",
+      "sha256": "dbef52b5a378a550a25eef9e5d152732285019b141ef0c5a5234c5a23b97b202"
+    },
+    "eos5-staged-funded-mixing-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/result.json",
+      "sha256": "8a08203bde4906e277424ed5a16fee08c2d7e5cd817d4a76140c015bc765519c"
+    },
+    "eos5-staged-funded-mixing-audit-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-audit-v2-cpu/result.json",
+      "sha256": "2a9ca391e3bc6f1dcca05f71f17e040de221135919ec975f72264c927589c8c7"
+    }
+  },
+  "milestone": "Verify reverse differentiation through upward mixing-threshold crossings.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Reproduce the upward crossings in a saved physical column and verify the mixing calculation independently."
+    },
+    {
+      "done": true,
+      "step": "Check the forward and reverse derivatives through those crossings and retain the downward-crossing regression."
+    },
+    {
+      "done": true,
+      "step": "Save the verified repair in the existing experimental Veros interface."
+    },
+    {
+      "done": false,
+      "here": true,
+      "step": "Verify the published commit on the remote compatibility matrix."
+    }
+  ],
+  "verified": {
+    "local_friction_credit_J": 63239985018.8649,
+    "eddy_donor_debit_J": 63434858978.55096,
+    "initial_TKE_J": 953325438639.6387,
+    "mixing_work_J": 230309807328.39676,
+    "final_TKE_J": 574181578872.8785,
+    "physical": {
+      "accepted": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-9.npz",
+        "sha256": "5cf5f1bd937ad9fae74852dacffcd9f6df87442d471ea0ea6cd3f74d39d07d58"
+      },
+      "accepted_event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-9.npz",
+        "sha256": "5a2a47edbb08a4a1d750c0b7984ec7be44fc5ad5d13dd4dc20be535354965bb9"
+      },
+      "independent_moments": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_absolute_error": 6.638319574140344e-20,
+          "maximum_original_tolerance_fraction": 0.000137900067232016
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_absolute_error": 1.1720543887781261e-20,
+          "maximum_original_tolerance_fraction": 3.9436742711803524e-05
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_absolute_error": 5.0889754936970014e-18,
+          "maximum_original_tolerance_fraction": 6.591656289071148e-05
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_absolute_error": 4.2216137557085983e-19,
+          "maximum_original_tolerance_fraction": 6.436962929152971e-05
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_absolute_error": 8.217675806514476e-24,
+          "maximum_original_tolerance_fraction": 8.192939099288038e-08
+        }
+      ],
+      "relative_mapping_error": 6.609304631610595e-16,
+      "event_gap": 0.0,
+      "event_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-audit-v2-cpu/staged-funded-beta-staged-funded-80digit-moments.npz",
+        "sha256": "b36edef955057f03977044de215a80790b58d7dc1be7e87d32bf635c2e53dada"
+      },
+      "local_bank_error": 9.159536358922186e-20,
+      "local_bank_bound": 1.2189963292697473e-17,
+      "transport_error_J": 7.208436727523804e-07,
+      "transport_bound_J": 0.0026357761947751234,
+      "minimum_zeroenergy_support": 1.5962854376330072e-09,
+      "CN_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-audit-v2-cpu/staged-funded-beta-staged-funded-80digit-CN.npz",
+        "sha256": "48f205be66b9c709df76e7a063c703e893bd84c89730301a9f61ce2653c2364b"
+      },
+      "CN_checks": [
+        {
+          "field": "T",
+          "maximum_absolute_error": 1.6025847855410699e-19,
+          "passed": true,
+          "inventory_relative_error": 2.721217377224649e-19
+        },
+        {
+          "field": "S",
+          "maximum_absolute_error": 1.5508342201498457e-20,
+          "passed": true,
+          "inventory_relative_error": 8.0916276077888e-23
+        }
+      ],
+      "source_error_J": 0.0004151277244091034,
+      "source_bound_J": 1.847939354864432,
+      "mixing_work_J": 230309807328.39676,
+      "CN_mixing_work_J": 230309807328.39688,
+      "dissipation_J": 275508896435.7789,
+      "friction_credit_J": 63239985018.8649,
+      "finite_enthalpy_change_J": 222206316165.37274,
+      "nonlinear_pressure_conversion_J": -8103491163.026797,
+      "physical_TKE_final_J": 574181578872.8785,
+      "finite_energy_error_J": -0.0026560450156640904,
+      "carry_energy_error_J": -7.175666736676414e-05,
+      "total_energy_error_J": 0.002723875101418485,
+      "independent_work_error_J": 4.4770149751369935e-06,
+      "independent_observer_work_error_J": -0.00011213947252791476,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-audit-v2-cpu/staged-funded-beta-staged-funded-carry.npz",
+        "sha256": "8ba8f0b75c426158feb996eba7183bf1a48167dbda8682466f613103db79a065"
+      }
+    },
+    "root_iterates": 9,
+    "audit_reused_saved_inputs": true
+  },
+  "interpretation": "A single native staggered momentum stage supplies independently resolved kinetic work. The positive-energy four-level tracer and turbulence column uses that work and finite eddy energy once while using the actual preceding shear in the closure. The staged result passes the original independent energy, moment and inventory criteria.",
+  "failure": "The initial physical audit expected four carried fields. The corrected tracer-only audit verifies the same saved root and independent trajectories with the original criteria.",
+  "scope": "One prescribed vertical calculation with fixed momentum-stage work and isolated local tracer/TKE evolution. Wider coupled momentum, advection and boundary budgets remain open.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T01:11:13.932830+00:00",
+    "guards": {
+      "eos5-staged-current-work-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 255.7890625,
+        "seconds": 0.8305234029976418
+      },
+      "eos5-staged-funded-mixing-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 821.6484375,
+        "seconds": 3.533206510997843
+      },
+      "eos5-staged-funded-mixing-audit-v2": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 44.30859375,
+        "seconds": 0.8296440789999906
+      }
+    },
+    "guarded_seconds": 5.193373992995475,
+    "effort": "About five active minutes since resumption. Older aggregate effort remains incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "CI_snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-ci-v5.json",
+      "sha256": "7c545d8e47ef6c8d36117728ee836fec7057054fce37a064f5f046eb1ae5d9ef"
+    },
+    "success": 14,
+    "running": 2,
+    "candidate": "The staged work credit is research-only pending causal staging through a second interval and a supported coupling interface."
+  },
+  "next_bounded_decision": {
+    "question": "Can the four-level coastal staged calculation advance a second interval using its own carry and one newly allocated friction credit?",
+    "hypothesis": "The first interval correctly advances all local inputs, so its endpoint can fund one further verified interval without borrowing or duplicating energy.",
+    "alternative": "The second interval fails source, positivity, event, root, independent precision or cumulative energy checks. Localize the first failure and stop before embedding a horizontally coupled patch.",
+    "inputs": "Reuse the accepted T/S high and low parts, TKE, remaining EKE, outgoing staggered velocities, new preceding shear and elapsed clocks. Neighboring tracer columns stay at saved conditions as prescribed boundary data for this isolated test.",
+    "method": "Recalculate one native staggered friction stage using the carried local state and three wet faces. Hand its separately confirmed credit to one tracer/TKE physical solve. Check the energy of the composition with all intermediate emissions and donor debits included once.",
+    "criteria": "Retain all physical and independent criteria at 900 s momentum and 43200 s tracer, the original 16-iterate cap, strict nonnegative EKE and positive TKE, and original per-step pressure-energy bounds. Check the total two-step energy balance against the sum of the declared per-step bounds. No full embedded claim.",
+    "budget": {
+      "timeout_seconds": 90,
+      "process_memory_MiB": 1536,
+      "maximum_native_stages": 1,
+      "maximum_physical_roots": 1,
+      "maximum_root_iterates": 16,
+      "full_law_ODEs": 2,
+      "new_AD": 0
+    },
+    "stop_rule": "First failure stops. Passing establishes local causal staging and admits one bounded embedding choice before longer work."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

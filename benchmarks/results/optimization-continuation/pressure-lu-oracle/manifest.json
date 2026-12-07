@@ -1,0 +1,13 @@
+{
+  "status": "frozen",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-failure-step-replay/result.json",
+    "sha256": "6f61da56d01091da285bc8435067ceae06e9946bb4b8ca03aad111c268cb4f42"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_lu_oracle.py",
+    "sha256": "6886e349b4882085aeb6ae9e748cdb18acef9ee7c699a7bbe89c88fd8d330443"
+  },
+  "adopted": false,
+  "scope": "Serial fixed-matrix LU oracle using pure callbacks for solves and explicit transpose callbacks inside custom_linear_solve. Same native matvec and final residual gate. Fixed geometry only; no MPI, dynamic coefficient, grouped batching or production acceptance claim."
+}

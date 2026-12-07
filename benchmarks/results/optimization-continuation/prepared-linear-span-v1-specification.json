@@ -1,0 +1,19 @@
+{
+  "commitment": "M2 / A2",
+  "question": "Can a linear combination of the two saved Newton directions make the prepared state's native linear residual small enough for the original line-search admission?",
+  "parent": "global-equilibrium-prepared-linear-gpu/result.json",
+  "parent_sha256": "9818aa400a115e6a2220e22c7047b289e579c580ef1da5f84214ba5f160a3ad0",
+  "verification": "prepared-linear-verification.json",
+  "verification_sha256": "a2becdbfd5e41ef83f21913dc324fcd84f175015e03c1300e3ce74d96c0d9540",
+  "comparison": "The two saved directions have native relative residuals near 0.118 and 0.153. Both missed the strict 0.1 Newton admission. Their defects may complement each other, or the span may retain a relative residual above the gate.",
+  "method": "Reconstruct the same RHS and both input and native map-product pairs from the verified archives. Minimize the full infinity norm of c1*(d1-Jd1)+c2*(d2-Jd2)-rhs relative to the original RHS infinity norm. Independently bound the optimum from above by the full extended-precision residual of the candidate and from below by an exact rational dual certificate using archived rows. Coefficients are unconstrained, and the interval width must be <=1e-8. Exact arithmetic refers to the archived binary64 products.",
+  "decision": "An upper bound below 0.1 identifies a candidate for fresh native linearization agreement, physical admission and the original nonlinear line search if that configuration is ever reopened. A lower bound at or above 0.1 excludes recombining the two saved corrections at this preparation. An interval straddling the threshold is inconclusive. No ocean integration, new map product, root, or stability acceptance is part of this experiment.",
+  "budget": {
+    "timeout_seconds": 40,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "max_restricted_linear_programs": 48,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "question": "Which of the independently differentiated local carry quantities need native additions before the second opening?",
+  "method": "Validate the tracer, eddy and turbulence carry identities in the existing accepted runs. Compare the prepared derivative against centered rotated states at both original scales, resolving the measured time-dependent turbulence advection and the native momentum update separately.",
+  "success": "Allocate differences to observed updates, measuring kinetic and turbulent work and retaining the original 0.01 J carry-accounting precision. Treat this as an attribution screen. Build an independent native tangent for material missing quantities.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 192,
+    "native_steps": 0,
+    "product_calls": 0
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_rotated_direction_v1.py",
+    "sha256": "8921a192c268f87bc43a8b001e4d8cfb999aa13804b653cdc2f7f85dc041ec2b"
+  },
+  "first_direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-decision-v1.json",
+    "sha256": "a791ec0c1b275175ccaea1599f7184921b701f1a633d20e3a9182b7334ad7349"
+  },
+  "signed_work": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-signed-observations-v1.json",
+    "sha256": "a8590b8e2c5981b525950db25daf810c16723535a3abff18bb99158aab516171"
+  },
+  "native_settings": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "native_runs": {
+    "0": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-first-live-v2-cpu/result.json",
+      "sha256": "5291c08202f7871f409fb4cd92d654d5fa338b4ee997246c1e71eb67972e1261"
+    },
+    "-0.0003": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-first-live-v1-cpu/result.json",
+      "sha256": "e0a4c3b057093d3e5570dddbc55192655b2e9f6fb56a4fff47b683149392aef7"
+    },
+    "0.0003": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-first-live-v1-cpu/result.json",
+      "sha256": "2c45a7e509d0d874769fd3458001cd9eb1b7422c1ba668fdc790d9625fa32c13"
+    },
+    "-0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-first-live-v1-cpu/result.json",
+      "sha256": "35f551017253877ea370068982e7f8ed75143716ba7941cae91bb29c33c45fd5"
+    },
+    "0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-first-live-v1-cpu/result.json",
+      "sha256": "f883fcf1c66a8fbc96fa42e705c143a86140efc115c1324b2d41b25e2ac5ea44"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "action": "stop dependent optimization",
+  "worker_pid": 85214,
+  "failed_checks": [
+    "finite-difference plateau"
+  ],
+  "report_sha256": "f76aafff5c189d25c1c2c6e7d7a420468f16aedd6ca387f8d8fe5f9b4255fca2",
+  "reason": "Baseline ten-year gradient disagrees with finite differences; dependent optimizations cannot provide verified results."
+}

@@ -1,0 +1,113 @@
+{
+  "status": "prepared_column_forward_and_continuous_event_reverse_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-decision-v1.json",
+    "sha256": "b8c75a7b60e9c23dcaea5d0e8cc56520ad4659268b24eca11a1ee1b9db0b4267"
+  },
+  "results": {
+    "eos5-interval-guard-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-interval-guard-v1-cpu/result.json",
+      "sha256": "9f8cb21a7fb51b6f60448c5fd805f9a5562533d773227a8fc763f73d1747ad50"
+    },
+    "eos5-jax-initial-energy-jvp-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/result.json",
+      "sha256": "8f82e66e545e6bc109824f22b3892c02dfa45df30cbe3eb6399a1135743f2b58"
+    },
+    "eos5-reverse-interface-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-reverse-interface-v1-cpu/result.json",
+      "sha256": "ae6a6efed2b2a396864f10593c2f3fce785ad880f2d5226cdcdff7d861980071"
+    },
+    "eos5-event-reverse-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-event-reverse-v1-cpu/result.json",
+      "sha256": "36c622ad88db5e11651844e2a41560317569e2a714499299847690bac0e1f7c6"
+    },
+    "eos5-fullinput-reference-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fullinput-reference-v1-cpu/result.json",
+      "sha256": "4b50235a1b897408f68c428f9194f1c3d58056d51da7522c77ef82a4546d041f"
+    },
+    "eos5-package-check-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-package-check-v1-cpu/result.json",
+      "sha256": "4fe0d630b37cfe5a85d3b95bcb928fb37e5203e3c8938a834189fe0b27b66e24"
+    },
+    "eos5-package-check-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-package-check-v2-cpu/result.json",
+      "sha256": "5eff13bc67b796287aad2026ad4cf6a711983aad033549893957febbc1172797"
+    }
+  },
+  "verified": {
+    "original_negative_ray": "Same -.001 point now passes interval guard, original independent moments/mapping/events; physical energy never projected.",
+    "initial_energy_derivative": "Original signed radii .001/.0003 pass compiled ordinary/forward comparison and Taylor; orders about2.",
+    "mixed_prepared_input_reverse": "All16 argument gradients finite;one fixed mixed direction passes original forward/reverse,FDandTaylorcriteria. Independent80digitmanualvariationalreference passes allfive tangentmomentfamilies.",
+    "independent_mixed_work_error_J": 0.00042425581301921853,
+    "independent_work_limit_J": 0.01,
+    "mixed_Taylor": [
+      {
+        "sign": 1,
+        "remainders_J": [
+          45548.40677947286,
+          4099.452624006968
+        ],
+        "roundoff_floor_J": 0.1452720347023325,
+        "order": 1.9999805465585794,
+        "passed": true
+      },
+      {
+        "sign": -1,
+        "remainders_J": [
+          45551.484056050744,
+          4099.536017255086
+        ],
+        "roundoff_floor_J": 0.1452720347023325,
+        "order": 2.000019763364568,
+        "passed": true
+      }
+    ],
+    "package": "10 JAX tests passed,10 NumPy skipped;self-contained compact fixture. Final review-only edits preserve numerical AST;exact pinned formatter and lint pass."
+  },
+  "interpretation": "The prepared actual-column mixing calculation now supports a tested continuous-event reverse derivative. Positive-semigroup interval bounds remove an overly restrictive all-decreasing assumption without changing physical equations. This removes component integration/AD obstacles;it does not establish coupled ocean sensitivities or observation fitting.",
+  "scope": "One actual column and accepted prepared state,one incomingenergy direction andone mixedpreparedinputdirection. Native Prandtl histories retained. No new coupled root/native EOS/fullcarry/nativeVerosstep/control-useful-update/global/inference support.",
+  "retained_failures": "Original decreasing-domain failure,dynamic-loop reverse failure,CPU runtime admission failure andpackagingfixturedependencyfailure retained. No criterion/radius/forcing orscientificplan change.",
+  "cost": {
+    "recent_decisions": 6,
+    "recent_guarded_seconds": 22.92200133006554,
+    "component_line_decisions": 9,
+    "component_line_guarded_seconds": 28.11662811599672,
+    "recorded_utc": "2026-11-16T22:40:13.526668+00:00",
+    "tracked_effort": "Approximately55min recorded investigation from18:06:17to19:01:17UTC,plus resumed work after22:32:06UTC. Exactactiveeffortacrossresumptiongap unmeasured;do not countwhole wall-clock gap asagentwork.",
+    "earlier_line_aggregate": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "Can native float64 JAX Crank-Nicolson increments preserve the accepted high/low tracer and velocity carry?",
+    "purpose": "The event component now has prepared-input derivatives. Composition with the coupled mean equation still needs native differentiable preparation of stratification, shear and transport. First isolate the carried CN profiles before porting EOS5 preparation.",
+    "inputs": "Same accepted second-half point, initial half-1 carry and input mean viscosity/diffusivity. Preserve finite-source clocks and carried fields. No new root, state, radius or physics.",
+    "method": "One compiled four-field residual-form tridiagonal increment calculation, retaining incoming float64 high/low parts and compensated endpoint sums; compare with four independent80digitCNsolves and actual-pressure carry energy.",
+    "criteria": "Original native equation1e-12/1e-11, inventory1e-12, resolved KE/source500eps and finite-enthalpy464.8836089478129J. This partial preparation does not clear the later independent .01J buoyancy-work or full-root gates.",
+    "budget": "60s/1536MiB;oneJAXprimalcompilation/evaluation,fourMPCNsolves,28pressureintegrals;zeroeventintegrations,root/AD/fullnativeVerosteps.",
+    "stop_rule": "Stop first precision/conservation/source/carry or resource miss. Diagnose arithmetic before EOS/AD; no ordinary endpoint overwrite, physics/clock/tolerance change or larger run. If passes, port common-pressure EOS5 stratification preparation against original independent work precision."
+  },
+  "engineering": {
+    "commit": "cc8720f7259058c3bc9e502dd9c6d743ee7e15e6",
+    "branch": "codex/prepared-column-events",
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+    "base": "55bced6b453d27fc5400399a99450fa0fa1a0075",
+    "draft_PR": "https://github.com/team-ocean/veros/pull/910",
+    "publication": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-publication-v1.json",
+      "sha256": "0aa3b430c4eb47593e21b4ce29560763ade27100f837a1a0a9f445158e640c03"
+    },
+    "review": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/prepared-column-package-review.json",
+      "sha256": "1a611dcc558d41d916ce7f7943c2a666b9e305dfb33ffa6977f90836374afa31"
+    },
+    "validation_source_snapshot": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-column-package-v2-source",
+    "scope": "Four-file experimental prepared-column contribution;no productionphysicsadoptionorfulloceanclaim.",
+    "CI_observation": "At publication nine checks succeeded and seven remained in progress;no mergeperformed. Recheck exact head before using terminalCI claims.",
+    "previous_PR": "PR887 retained separately;16successfulchecks at recordedcc35f539,no mergeperformed."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

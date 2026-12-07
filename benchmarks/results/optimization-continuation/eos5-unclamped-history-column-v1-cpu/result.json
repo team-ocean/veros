@@ -1,0 +1,77 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "sameoriginalglobalarchive",
+      "passed": true
+    },
+    {
+      "name": "selectedcolumnnativeviscosityreconstructed",
+      "passed": true
+    },
+    {
+      "name": "independentselectedPrandtlformula",
+      "passed": true
+    }
+  ],
+  "new_native_calls": 0,
+  "new_roots": 0,
+  "new_trajectories": 0,
+  "new_AD": 0,
+  "counts": {
+    "interior_columns": 3600,
+    "geometry": 1639,
+    "positive_energy_stable_sources": 191,
+    "free_uncapped": 180,
+    "unclamped_any": 4,
+    "unclamped_active": 3
+  },
+  "seconds": 0.10417858500295551,
+  "eligible_same14level_columns": 0,
+  "eligible_other_columns": 3,
+  "source_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "selected": {
+    "native_index": [
+      26,
+      5
+    ],
+    "longitude": 98.0,
+    "latitude": -66.0,
+    "kbot": 12,
+    "wet_levels": 4,
+    "minimum_incoming_TKE": 3.2439212437716926e-05,
+    "minimum_active_interior_Pr": 3.3785853753538646,
+    "maximum_active_interior_Pr": 3.3785853753538646,
+    "active_interior_nodes": [
+      2
+    ],
+    "viscosity_to_floor_max": 84.13789474673686,
+    "friction_proxy_W": 62185273.3027798,
+    "profiles": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-cpu/selected-column.npz",
+      "sha256": "5646660c5137c50ec081ec757c3b877416d35ce629b87b4f70bd058914ef0520"
+    },
+    "captured_Pr": [
+      10.0,
+      10.0,
+      3.3785853753538646,
+      10.0
+    ],
+    "selection": "Maximumcapturedpositivefrictionweightedbyviscosityexcessattheactiveunclippednodes;preferoriginal14-levelgeometry.All archivedphysicalfieldsunchanged.Nosourcehistoryornewphysicalrootclaim."
+  },
+  "stage": "complete",
+  "unclamped_history_column_admission_verified": true,
+  "unclamped_active_column_found": true,
+  "scope": "Onefrozenglobaldefault3600sarchive,unchangedphysicalprofileeligibilityandpositivefree/uncappedeventdomain. Capturedfrictionandviscosityprovideanunclipped-diagnosticadmissionproxy,notyetatime-alignedcausalcolumnhistoryorpassingphysicalresponse. Ifnonefound,themethodadmissionbarrierisretained;noPr10fallback/seed/clipping.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_history_column_v1.py",
+    "sha256": "1285d24308fc855988025432d53b50109b0d84078bffd29f88d5d323596ee8b0"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-specification.json",
+    "sha256": "46d8a2a4445772f48ac7d4e8a59b2d2e0bc75aea05487b18fd1d6ade80d54fa8"
+  }
+}

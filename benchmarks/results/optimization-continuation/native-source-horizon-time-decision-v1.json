@@ -1,0 +1,70 @@
+{
+  "status": "changed_source_continuity_whole_window_paired_time_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-continuity-first-time-decision-v1.json",
+    "sha256": "85895cc37b1e76aa241335ba6ae6ed771f98ca0172977f949efad0e3945bc995"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/result.json",
+    "sha256": "9484ed4b00f7d4e7e6f3b7fa3908866e22d3434288fda7a7a59233781a77cfe3"
+  },
+  "saved_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-saved-v1-cpu/result.json",
+    "sha256": "64c8ec867faa6562d3752e8dd045b28bfa3cc812cfc5f19a6d56de30768165c4"
+  },
+  "horizon_seconds": 2.63671875,
+  "controls": [
+    1.0,
+    1.001
+  ],
+  "coarse_effect_J": 36445.3722486496,
+  "fine_effect_J": 36444.977330207825,
+  "effect_shift_J": -0.39491844177246094,
+  "original_effect_shift_limit_J": 35.8576027387391,
+  "paired_time_screen_passed": true,
+  "conservative_point_work_sum_J": 0.18,
+  "minimum_funding_fraction": 1.1294495944176115e-15,
+  "all18intervals_physical_criteria_verified": true,
+  "first_limited_debit": {
+    "coarse_interval": 3,
+    "fine_interval": 5,
+    "columns": 128
+  },
+  "scientific_decision": "The V19viscosity-following-source/probe7compensated-continuity formulation passes the original same-horizon paired-time screen through its first limiting energy debit. The original useful circulation effect changes by-0.394918Junder timestep halving against35.857603J. Every coarse/fine physical interval passes,including funding fractions near1e-15. Source placement and continuity fixes remove the sampled numerical obstacle without relaxed criteria. This is actual finite-response and paired-time evidence,not derivative or continuum acceptance.",
+  "limits": [
+    "Changed-map cumulative derivative,original signed finite-difference/Taylor/useful prediction,complete reverse/replay and full-window spatial gates remain open.",
+    "Older V17/V18finite/reverse evidence remains only in its original scope. Their48.1589Jwhole-window time failure remains failed.",
+    "One pair of resolutions and one circulation perturbation do not bound continuum error,all controls or longer horizons.",
+    "No physical-policy adoption,inference or long-term credibility claim. Original inactive-cap/adoption/annual/stationarity and geometry failures remain.",
+    "Fully wet continuity kernel production masked/partial-cell/backend/derivative regression remains required. Normalized RK diagnostic precision unsupported."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T20:20:16.552373+00:00",
+    "active_window_minutes": 11.756893816666667,
+    "decision_stages": 2,
+    "guarded_seconds": 45.74900012400758,
+    "new_native_model_steps": 12,
+    "new_reference_RK45_integrations": 12,
+    "new_AD_calls": 0,
+    "reused_first_time_endpoints": 6,
+    "maximum_sampled_process_tree_MiB": 1669.671875
+  },
+  "engineering": {
+    "new_commit_or_PR": false,
+    "saved_patch": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/compensated-continuity-research.patch",
+      "sha256": "bbd74c351c05562b8f73a859e704f537969ce283377c37ebb3851e18baa4e0f5"
+    },
+    "assessment": "Compensated continuity is a concrete numerical correction independent of experimental source physics. Four saved backends,one exact native counterexample repair and the full physical paired-time trajectory justify testing production topology/ADsupport now,before extending the scientific campaign further.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "existing_isolated_head": "bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+    "preserve_old_worktree": "Frozen input/specification hashes refer to existing pressure-transport source paths; use a new worktree for production changes."
+  },
+  "ledger_scan": "D4adoption remains negative,D5original long-response gates remain open; I2annual and I5stationarity and G2/G3/G4geometry limitations unchanged. New actionable increment is the separable continuity correction; unchanged investigations not reopened.",
+  "next_action": "Save the separable continuity engineering increment before more changed-map derivatives. Work in a new isolated worktree from existing PR887headbae1c8b3; preserve the old pressure-transport worktree byte-for-byte because frozen evidence references its sources. Generalize compensated face-prefix continuity to wet masks and optional fractional face thickness while retaining the original full/partial-cell mathematical equations. First bounded manufactured/backend/derivative test against80digit independent continuity on small periodic and closed domains,stepped/dry and fractional cells,nonuniform spherical metrics. Require original500epsilonlocal/global-volume bounds,original forward/reverse criteria and bitwise preservation of the four accepted fully wet outputs where applicable;60s3000MiB,at most12cases,no ocean/ODE. Stop first equation/topology/AD mismatch. Inspect existing production test conventions before implementation. If passed,write focused production regression tests and kernel change on isolated branch,reuse shared compensated arithmetic without changing existing preserve_transport math,run relevant NumPy/JAXand momentum/pressure tests. Save a human-authored focused commit and update existing relevant PR887after exact-head/remote check; no duplicate PR,merge or campaign artifacts. Keep old frozen source paths unchanged. If production support is narrower,document actual support and retain partial/topology gate rather than claim it. Then return to changed-map cumulative JVP,original signed finite/reverse and spatial gates; none inherit older-map acceptance.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102
+  }
+}

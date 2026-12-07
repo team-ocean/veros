@@ -1,0 +1,362 @@
+{
+  "status": "verified_nonmonotone_whole_cell_vertical_metric",
+  "vertical_metrics": {
+    "partial": {
+      "min_native_dzw_m": 25.0,
+      "nonpositive_dzw_indexes": [],
+      "centers_outside_layers": [],
+      "above_sill_dzw_m": [
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "metric_admissible": true
+    },
+    "whole": {
+      "min_native_dzw_m": -5.0,
+      "nonpositive_dzw_indexes": [
+        26,
+        28,
+        30,
+        32
+      ],
+      "centers_outside_layers": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "above_sill_dzw_m": [
+        -5.0,
+        55.0,
+        -5.0,
+        55.0,
+        -5.0,
+        55.0,
+        -5.0
+      ],
+      "metric_admissible": false
+    }
+  },
+  "cuts": {
+    "60000": {
+      "partial_checks": {
+        "current_force_m_s2": 2.6742749203839385e-21,
+        "previous_force_m_s2": 5.121075172315794e-21,
+        "implicit_diffusion_m_s2": 1.7347234760146724e-20,
+        "complete_increment_m_s2": 1.6134985028459358e-20,
+        "nominal_spacing_above_bottom_m": 25.0,
+        "occupied_spacing_above_bottom_m": 15.0,
+        "bottom_input_u_m_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.002907803669468231,
+          0.0028204305390439202,
+          0.0027952218261911898,
+          0.0027873081900814845,
+          0.0027873081900814845,
+          0.0027952218261911898,
+          0.0028204305390439202,
+          0.002907803669468231,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "whole_checks": {
+        "current_force_m_s2": 5.25921433461215e-21,
+        "previous_force_m_s2": 4.472565572074221e-21,
+        "implicit_diffusion_m_s2": 1.1564605348950742e-20,
+        "complete_increment_m_s2": 1.7451856563643778e-20,
+        "nominal_spacing_above_bottom_m": -5.0,
+        "occupied_spacing_above_bottom_m": 15.0,
+        "bottom_input_u_m_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.002907803669468228,
+          0.0028204305390439168,
+          0.0027952218261911906,
+          0.0027873081900814827,
+          0.0027873081900814827,
+          0.0027952218261911906,
+          0.0028204305390439168,
+          0.002907803669468227,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "comparison": {
+        "increment_difference_RMS_m_s2": 1.4705300222775853e-09,
+        "vertical_shear_difference_RMS_m_s2": 1.4669846054235863e-09,
+        "components": {
+          "hydrostatic": {
+            "RMS_m_s2": 1.1811281717512734e-09,
+            "signed_projection_onto_shear_difference": 0.09607695271187097
+          },
+          "advection": {
+            "RMS_m_s2": 8.235042088547652e-11,
+            "signed_projection_onto_shear_difference": 0.00679864597976794
+          },
+          "mixing": {
+            "RMS_m_s2": 1.804268456794894e-09,
+            "signed_projection_onto_shear_difference": 0.8971244013109924
+          },
+          "surface_pressure": {
+            "RMS_m_s2": 1.214134081610253e-10,
+            "signed_projection_onto_shear_difference": 0.0
+          }
+        },
+        "aggregate_mixing_RMS_m_s2": 1.804268456794894e-09,
+        "aggregate_mixing_RMS_after_occupied_spacing_m_s2": 1.885259691953117e-09,
+        "mixing_difference_after_over_before": 1.0448886831963444,
+        "whole_native_to_occupied_mixing_RMS_m_s2": 1.885259691952137e-09,
+        "mixing_difference_RMS_with_occupied_spacing_on_both_m_s2": 3.072078363488638e-21,
+        "total_same_rhs_RMS_after_changing_only_partial_mixing_distance_m_s2": 1.4724852375855204e-09
+      }
+    },
+    "65000": {
+      "partial_checks": {
+        "current_force_m_s2": 1.522012327097571e-21,
+        "previous_force_m_s2": 2.4302566396807953e-21,
+        "implicit_diffusion_m_s2": 1.1564823173178596e-20,
+        "complete_increment_m_s2": 1.6025797187602358e-20,
+        "nominal_spacing_above_bottom_m": 25.0,
+        "occupied_spacing_above_bottom_m": 15.0,
+        "bottom_input_u_m_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001969873886918494,
+          0.001947279623255323,
+          0.001936419779622793,
+          0.0019326600962246534,
+          0.0019326600962246534,
+          0.001936419779622793,
+          0.001947279623255323,
+          0.001969873886918494,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "whole_checks": {
+        "current_force_m_s2": 5.2434979029736424e-21,
+        "previous_force_m_s2": 2.4302566396807953e-21,
+        "implicit_diffusion_m_s2": 5.7828196623582165e-21,
+        "complete_increment_m_s2": 1.149119306958666e-20,
+        "nominal_spacing_above_bottom_m": -5.0,
+        "occupied_spacing_above_bottom_m": 15.0,
+        "bottom_input_u_m_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001969873886918493,
+          0.0019472796232553225,
+          0.0019364197796227925,
+          0.001932660096224652,
+          0.0019326600962246523,
+          0.0019364197796227925,
+          0.0019472796232553227,
+          0.001969873886918493,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "comparison": {
+        "increment_difference_RMS_m_s2": 2.0520401992540824e-09,
+        "vertical_shear_difference_RMS_m_s2": 2.0520401992540824e-09,
+        "components": {
+          "hydrostatic": {
+            "RMS_m_s2": 9.360473732946583e-20,
+            "signed_projection_onto_shear_difference": 3.5707020954328686e-12
+          },
+          "advection": {
+            "RMS_m_s2": 8.861766752334973e-25,
+            "signed_projection_onto_shear_difference": 1.901078480133371e-18
+          },
+          "mixing": {
+            "RMS_m_s2": 2.052040199246752e-09,
+            "signed_projection_onto_shear_difference": 0.9999999999964275
+          },
+          "surface_pressure": {
+            "RMS_m_s2": 1.2269211316007542e-18,
+            "signed_projection_onto_shear_difference": 0.0
+          }
+        },
+        "aggregate_mixing_RMS_m_s2": 2.052040199246752e-09,
+        "aggregate_mixing_RMS_after_occupied_spacing_m_s2": 2.144153581657305e-09,
+        "mixing_difference_after_over_before": 1.0448886831965403,
+        "whole_native_to_occupied_mixing_RMS_m_s2": 2.1441535816570455e-09,
+        "mixing_difference_RMS_with_occupied_spacing_on_both_m_s2": 1.189810140704854e-21,
+        "total_same_rhs_RMS_after_changing_only_partial_mixing_distance_m_s2": 2.1441535816643127e-09
+      }
+    },
+    "70000": {
+      "partial_checks": {
+        "current_force_m_s2": 3.955577689228578e-21,
+        "previous_force_m_s2": 6.284918294177904e-21,
+        "implicit_diffusion_m_s2": 1.7347234760146724e-20,
+        "complete_increment_m_s2": 2.1526548261079992e-20,
+        "nominal_spacing_above_bottom_m": 25.0,
+        "occupied_spacing_above_bottom_m": 15.0,
+        "bottom_input_u_m_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.002907801594990869,
+          0.0028204285230072467,
+          0.0027952198197266406,
+          0.0027873061842507534,
+          0.0027873061842507534,
+          0.0027952198197266406,
+          0.0028204285230072467,
+          0.002907801594990869,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "whole_checks": {
+        "current_force_m_s2": 6.4693795707772294e-21,
+        "previous_force_m_s2": 4.908489754889666e-21,
+        "implicit_diffusion_m_s2": 1.1565639324716433e-20,
+        "complete_increment_m_s2": 2.171183671829187e-20,
+        "nominal_spacing_above_bottom_m": -5.0,
+        "occupied_spacing_above_bottom_m": 15.0,
+        "bottom_input_u_m_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.002907801594990868,
+          0.002820428523007245,
+          0.0027952198197266414,
+          0.0027873061842507508,
+          0.0027873061842507508,
+          0.0027952198197266414,
+          0.002820428523007245,
+          0.002907801594990868,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "comparison": {
+        "increment_difference_RMS_m_s2": 2.731555201128486e-09,
+        "vertical_shear_difference_RMS_m_s2": 2.7296481644198924e-09,
+        "components": {
+          "hydrostatic": {
+            "RMS_m_s2": 1.1811281717492944e-09,
+            "signed_projection_onto_shear_difference": 0.3602646473799239
+          },
+          "advection": {
+            "RMS_m_s2": 8.235058576793259e-11,
+            "signed_projection_onto_shear_difference": 0.025035136135415265
+          },
+          "mixing": {
+            "RMS_m_s2": 1.804268456794453e-09,
+            "signed_projection_onto_shear_difference": 0.6147002164841024
+          },
+          "surface_pressure": {
+            "RMS_m_s2": 1.2141343096930487e-10,
+            "signed_projection_onto_shear_difference": 0.0
+          }
+        },
+        "aggregate_mixing_RMS_m_s2": 1.804268456794453e-09,
+        "aggregate_mixing_RMS_after_occupied_spacing_m_s2": 1.88525969195319e-09,
+        "mixing_difference_after_over_before": 1.0448886831966402,
+        "whole_native_to_occupied_mixing_RMS_m_s2": 1.8852596919529542e-09,
+        "mixing_difference_RMS_with_occupied_spacing_on_both_m_s2": 2.660496994918095e-21,
+        "total_same_rhs_RMS_after_changing_only_partial_mixing_distance_m_s2": 2.8378298945631998e-09
+      }
+    }
+  },
+  "ordinary_steps": 4,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/result.json",
+    "sha256": "8d075f58dc18b9824390ec46b6d0c567c7ee3cc0466650f20679fd4ced2b11d9"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1-guard.json",
+    "sha256": "bdb09d75645c30ca6a28d39ac443b4346eaff996a3ea711b21e164df0665e7e3"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_whole_cell_step2_v1_verify.py",
+    "sha256": "3ec909f8928e763bee6343c787f9615f7cdcd03a1007638bd04e50becb82116a"
+  },
+  "guarded_seconds": 22.87685366599908,
+  "host_seconds": 0.22364489599931403,
+  "scope": "Step two on saved inputs. Negative dzw makes the whole-cell run inadmissible. The independent occupied-spacing diagnostic changes only the implicit diffusion matrix on these inputs."
+}

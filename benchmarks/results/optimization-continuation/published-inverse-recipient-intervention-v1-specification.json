@@ -1,0 +1,16 @@
+{
+  "commitment": "D3 / M1",
+  "question": "Does excluding the focal day-17 recipient at fixed incoming state and integrated work reproduce the archived prediction for the original geometry loss?",
+  "transfer": {"path": "published-inverse-switch-transfer-v1-decision.json", "sha256": "cac3c5aaaf8b3a212ec0229144c6144db8ecde4ecc67a67079557dfd2995f647"},
+  "counterfactual": {"path": "published-inverse-switch-counterfactual-v1-decision.json", "sha256": "e64815e4b7c54ba18d6b6c2b69a790a63106bd90d36093035899cbf5051d550c"},
+  "thermodynamics_sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+  "producer_sha256": "3d1fe9fe80b718d9af829bc1f0cf8f43c706ffbfff8b380d5a45c4e9e7a0a653",
+  "focal_index": [86, 27, 4],
+  "day": 17,
+  "incoming_focal_tke": 6.684482578951497e-12,
+  "work_relative_tolerance": 1e-12,
+  "relative_jump_tolerance": 0.01,
+  "method": "Start both runs from one native continuation of the archived positive day-10 carry. For the intervention, set only the focal recipient predicate false in the legacy TKE redistribution on day 17. Leave the numerator intact and reduce the eligible volume by the focal cell volume through the original formula. Use the archived integrator for the baseline and for both trajectories after the intervention. Require bitwise archive reproduction on the baseline at days 10, 20 and 30 and fixed geometry in both lanes. Independently reconstruct the complete day-17 allocation and its integrated work, then reconstruct the day-20 and day-30 observations from saved fields. Compare the day-20 northern temperature at the previously identified level and the 96-observation loss with the prior prediction, using one percent of each predicted jump. Report the full observation-vector residual and the original interval intersection with the intervened positive endpoint.",
+  "decision": "If conserved work, both original-scale prediction checks and interval overlap hold, the single-recipient intervention explains the original discrepancy to the stated diagnostic tolerances. Otherwise report the failed comparisons and retained discrepancy. The production law and original derivative decision retain their archived status.",
+  "budget": {"timeout_seconds": 200, "process_memory_mib": 4096, "reserve_mib": 1500, "maximum_native_steps": 34, "maximum_payload_bytes": 12582912, "native_products": 0}
+}

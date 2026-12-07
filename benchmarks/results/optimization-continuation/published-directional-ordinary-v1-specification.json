@@ -1,0 +1,22 @@
+{
+  "commitment": "M1 / D3",
+  "method": "After the guarded combined attempt timed out with verified products and the first finite pair, reproduce the bitwise ordinary baseline and evaluate the second prespecified pair in a fresh ordinary-only process. Record one long-double contraction term per floating carry field and sign to allow independent summation. Stop on baseline, parameter, topology, or resource failure. Apply the original comparison and two-radius stability rule to the combined saved evidence.",
+  "directional_spec": "published-directional-v1-specification.json",
+  "directional_spec_sha256": "26530598ac18731f01674ae17848a9d7fa4e2f293a2ac70c08041e0e5637357d",
+  "products": "published-directional-v1/result.json",
+  "products_sha256": "3fd3e27d54a99e45c291101a92677569179f9ef34ae128a489e29dc20f695a1b",
+  "products_guard": "published-directional-v1-guard.json",
+  "products_guard_sha256": "a3c4e98e62083971c21a1001dcc04816d9400169950d6b427e0867235e442ff7",
+  "producer_sha256": "ad0ebe4fb74f1e77c5002b5c1a4123a1d3e8c1ce26485018aa633a2e2adc533d",
+  "scale": 0.0001,
+  "budget": {
+    "timeout_seconds": 150,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 3,
+    "native_jvps": 0,
+    "native_vjps": 0
+  }
+}

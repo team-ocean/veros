@@ -1,0 +1,30 @@
+{
+  "commitment": "A2",
+  "hypothesis": "Rerouting just the archived signed surface tracer work can remove the certified deficit bound in all 37 previously identified columns.",
+  "competing_explanation": "Even with this surface term supplied externally, some columns still lack energy under the original remaining sources and diffusion.",
+  "verification": "Reproduce the original conservative occupied-volume bound and its comparison data. Add the upper error-padded archived surface debit, independently checked against the native EOS result, and repeat with ten times the original reconstruction margin and ten interval widths of extra boundary allowance.",
+  "decision": "If any upper bound is still negative, surface work alone is insufficient at this state and the remaining non-boundary source budget needs an explanation. Otherwise prioritize a fully accounted boundary candidate before drawing a positivity conclusion.",
+  "maximum_host_seconds": 30,
+  "maximum_ordinary_steps": 0,
+  "maximum_AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_rerouting_bound_v1.py",
+    "sha256": "2988032ef24cca57834323e7e7baa03edec93c8394f891fa57dc6fce0b22cf62"
+  },
+  "original_bound": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-funding-coverage-v2-decision.json",
+    "sha256": "5240849a1133e96021aef19ec30fd3bba6cbdab86c63011d7340f6a4665c35d4"
+  },
+  "original_bound_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-funding-coverage-v2-specification.json",
+    "sha256": "e9e5b9eac36642edd22458d06d750bf93767600b9243b0bb652c612869679db6"
+  },
+  "surface_coverage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-boundary-coverage-v3-decision.json",
+    "sha256": "cbe0104198f1c1c25b5a26f999ce21e1bd3b0d2c3a8e69d78685967805b96da9"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  }
+}

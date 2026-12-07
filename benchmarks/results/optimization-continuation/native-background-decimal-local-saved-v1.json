@@ -1,0 +1,166 @@
+{
+  "status": "verified",
+  "checks": 43,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "conditional_local_reference_admitted": true,
+  "independent_precision": 90,
+  "reference_root_solves_replayed": 11,
+  "reference_residual_evaluations": 341,
+  "physical_work_precision_differences": [
+    {
+      "label": "baseline",
+      "physical_work_difference_J_decimal": "3.656609931520480454754E-57"
+    },
+    {
+      "label": "derivative--1",
+      "physical_work_difference_J_decimal": "6.023646694506433380700E-57"
+    },
+    {
+      "label": "derivative-1",
+      "physical_work_difference_J_decimal": "3.4736619789225941097615E-56"
+    },
+    {
+      "label": "ideal-0.001--1",
+      "physical_work_difference_J_decimal": "2.904312782656281148649E-57"
+    },
+    {
+      "label": "ideal-0.001-1",
+      "physical_work_difference_J_decimal": "3.139401045174481607049E-57"
+    },
+    {
+      "label": "ideal-0.0003--1",
+      "physical_work_difference_J_decimal": "3.763015623207439192879E-57"
+    },
+    {
+      "label": "ideal-0.0003-1",
+      "physical_work_difference_J_decimal": "3.244831303858815907209E-57"
+    },
+    {
+      "label": "actual_input-0.001--1",
+      "physical_work_difference_J_decimal": "2.886058109623425916457E-57"
+    },
+    {
+      "label": "actual_input-0.001-1",
+      "physical_work_difference_J_decimal": "4.190352582004882909049E-57"
+    },
+    {
+      "label": "actual_input-0.0003--1",
+      "physical_work_difference_J_decimal": "3.315728872405234752467E-57"
+    },
+    {
+      "label": "actual_input-0.0003-1",
+      "physical_work_difference_J_decimal": "3.139466794135336318022E-57"
+    }
+  ],
+  "maximum_reference_work_difference_J": 3.473661978922594e-56,
+  "reference_derivative_relative_error_to_native": 4.752616961324776e-16,
+  "reference_Taylor_orders": [
+    {
+      "family": "ideal",
+      "sign": -1,
+      "order": 2.0000000000104166,
+      "passes_original_order": true
+    },
+    {
+      "family": "ideal",
+      "sign": 1,
+      "order": 1.9999999999895837,
+      "passes_original_order": true
+    },
+    {
+      "family": "actual_input",
+      "sign": -1,
+      "order": 1.9833279955251322,
+      "passes_original_order": true
+    },
+    {
+      "family": "actual_input",
+      "sign": 1,
+      "order": 2.038295462470024,
+      "passes_original_order": true
+    }
+  ],
+  "native_conditional_Taylor_orders": [
+    {
+      "sign": -1,
+      "order": -1.3352933346416214,
+      "passes_original_order": false
+    },
+    {
+      "sign": 1,
+      "order": -0.15547905102077314,
+      "passes_original_order": false
+    }
+  ],
+  "response_error_decomposition": [
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "native_field_change_J_decimal": "1.129631501165889639492212223489461831419070529376469179820209020465704820648800",
+      "reference_change_J_decimal": "1.129621810703065017563018253040993443909884241177325271475429448178102945461703",
+      "response_error_J_decimal": "0.000009690462824621929193970448468387509186288199143908344779572287601875187097",
+      "reference_remainder_J_decimal": "7.101240720168161794230365194995036824272633276761866839975337036703E-12",
+      "native_field_remainder_J_decimal": "0.000009690469925862649362132242698752704181325023416541621541439127577212223800",
+      "stored_coefficient_response_error_J_decimal": "0.000009430568250592113816441178955713026463150166534571307080728196359321400709",
+      "assembly_response_error_J_decimal": "2.59894574029815377529269512674482723138032609337037698844091242553786388E-7"
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "native_field_change_J_decimal": "-1.129711313941006387061465620048585991300238781331385242151558884602765750991564",
+      "reference_change_J_decimal": "-1.129621810688621086837013398269702789760403513493277359366066257349515597545705",
+      "response_error_J_decimal": "-0.000089503252385300224452221778883201539835267838107882785492627253250153445859",
+      "reference_remainder_J_decimal": "7.342690005836692977060288954485690859775278832601323988612010879295E-12",
+      "native_field_remainder_J_decimal": "0.000089503245042610218615528801822912585349576978332603952891303264638142566564",
+      "stored_coefficient_response_error_J_decimal": "-0.000015955232715360393698508411787783702452115438097615268904228529606820583527",
+      "assembly_response_error_J_decimal": "-0.000073548019669939830753713367095417837383152400010267516588398723643332862332"
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "native_field_change_J_decimal": "0.338838177078497505891322588513056203049142112566579015072849179901769188852368",
+      "reference_change_J_decimal": "0.338886543209441202994354238407197051380448667172970047866559118940884754297713",
+      "response_error_J_decimal": "-0.000048366130943697103031649894140848331306554606391032793709939039115565445345",
+      "reference_remainder_J_decimal": "6.52069941499211033168127765981905867054256406958844539446471770213E-13",
+      "native_field_remainder_J_decimal": "0.000048366130291627161532438860972720565324648739336776386751094499669093675132",
+      "stored_coefficient_response_error_J_decimal": "0.000034249317812223408426513065372796169173046228226900116829936170098224867860",
+      "assembly_response_error_J_decimal": "-0.000082615448755920511458162959513644500479600834617932910539875209213790313205"
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "native_field_change_J_decimal": "-0.338994471542612869628633164809925041841239484393353279932594646929182617342560",
+      "reference_change_J_decimal": "-0.338886543208158068451717293139310653179962921471826079624917143137385144136732",
+      "response_error_J_decimal": "-0.000107928334454801176915871670614388661276562921527200307677503791797473205828",
+      "reference_remainder_J_decimal": "6.31064601137734234718270434503839834089711834683131264053138390768E-13",
+      "native_field_remainder_J_decimal": "0.000107928333823736575778137435896118226772723087437488472994372527744334815060",
+      "stored_coefficient_response_error_J_decimal": "0.000037742153015141668473950592914512124635834012923138318730473764791421091405",
+      "assembly_response_error_J_decimal": "-0.000145670487469942845389822263528900785912396934450338626407977556588894297233"
+    }
+  ],
+  "maximum_native_response_error_J": 0.00010792833445480118,
+  "maximum_resolved_curvature_J": 7.342690005836692e-12,
+  "native_error_to_reference_curvature_ratio": 14698745.877738146,
+  "native_arithmetic_dominates_local_curvature": true,
+  "full37step_native_Taylor_gate_cleared": false,
+  "baseline_error_decomposition_J": {
+    "coefficient": "-0.000054416181833783711677563364033285616501722867068726642119701754863100626731",
+    "assembly": "0.000089384849508391388250098322911892007388497112875407019327915772556844810161"
+  },
+  "decision": "Independent augmented propagation and90digit arithmetic reproduce the70digit roots, local derivative and quadratic curvature. Native stored-field response errors are quantified separately. Local reference diagnosis does not clear the original full37step native Taylor gate or admit a scheme.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_local_saved_v1.py",
+    "sha256": "2747ef6b4a34eb1cdfa597ced503f2c8d70d90bdce52189b92539579c8cccb01"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-saved-v1-specification.json",
+    "sha256": "97dfe709ff46e9358fe868dbbab24d36c6469d534de0511e10ae5a8df1875580"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-v1.json",
+    "sha256": "7aece2fde7a4bf0299cb3c30f2e2c78ac08214d3a4ea06e3f210183c36d53363"
+  },
+  "seconds": 0.37139636199572124,
+  "scope": "Independent TKE moment calculation and precision replay; CN/root residual structure shared and frozen, baseline native/AD agreement independently required. Conditional local equations only; full37step native gate remains failed."
+}

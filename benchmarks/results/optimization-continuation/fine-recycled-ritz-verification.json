@@ -1,0 +1,130 @@
+{
+  "status": "failed",
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/fine-recycled-ritz/products.json",
+    "sha256": "74e79c9a0c087af76d5cfb13e043a00e910dfe5762ffb8725667529cb61f6c68"
+  },
+  "checks": [
+    {
+      "name": "random candidate 0",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9999987229171755,
+        "value_imag": 0.0,
+        "modulus": 0.9999987229171755,
+        "original_residual": 0.0002509689104718736
+      }
+    },
+    {
+      "name": "random candidate 1",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9979546719909725,
+        "value_imag": 0.0,
+        "modulus": 0.9979546719909725,
+        "original_residual": 0.0016882369727801495
+      }
+    },
+    {
+      "name": "random candidate 2",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9977965633825143,
+        "value_imag": -0.0006111321582975359,
+        "modulus": 0.9977967505361354,
+        "original_residual": 0.0025908471688839813
+      }
+    },
+    {
+      "name": "random candidate 3",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9977965633825143,
+        "value_imag": 0.0006111321582975359,
+        "modulus": 0.9977967505361354,
+        "original_residual": 0.0025908471688839813
+      }
+    },
+    {
+      "name": "indexed_sine candidate 0",
+      "passed": false,
+      "detail": {
+        "value_real": 0.99999875223432,
+        "value_imag": 0.0,
+        "modulus": 0.99999875223432,
+        "original_residual": 0.0002508679309690419
+      }
+    },
+    {
+      "name": "indexed_sine candidate 1",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9999645822114057,
+        "value_imag": 0.0,
+        "modulus": 0.9999645822114057,
+        "original_residual": 0.00019867342118419
+      }
+    },
+    {
+      "name": "indexed_sine candidate 2",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9979642668755825,
+        "value_imag": 0.0,
+        "modulus": 0.9979642668755825,
+        "original_residual": 0.001730581331564509
+      }
+    },
+    {
+      "name": "indexed_sine candidate 3",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9978086739873435,
+        "value_imag": -0.0007150421591433251,
+        "modulus": 0.997808930191382,
+        "original_residual": 0.0024073486064190145
+      }
+    },
+    {
+      "name": "independent_random candidate 0",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9999997916524752,
+        "value_imag": 0.0,
+        "modulus": 0.9999997916524752,
+        "original_residual": 0.0002542171710384335
+      }
+    },
+    {
+      "name": "independent_random candidate 1",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9999990524621302,
+        "value_imag": 0.0,
+        "modulus": 0.9999990524621302,
+        "original_residual": 0.0002513727760918562
+      }
+    },
+    {
+      "name": "independent_random candidate 2",
+      "passed": false,
+      "detail": {
+        "value_real": 0.9999646033560983,
+        "value_imag": 0.0,
+        "modulus": 0.9999646033560983,
+        "original_residual": 0.00019864305128227061
+      }
+    },
+    {
+      "name": "independent_random candidate 3",
+      "passed": false,
+      "detail": {
+        "value_real": 0.997974642592869,
+        "value_imag": 0.0,
+        "modulus": 0.997974642592869,
+        "original_residual": 0.00186414094932089
+      }
+    }
+  ],
+  "interpretation": "All three inverse solves pass their internal and original-equation gates. Leading projected eigenpairs fail original-map Ritz residuals and stability margins. The parent passed status describes inverse-stage computation, not resolved refined stability. The retained inverse bases allow different projections without repeating the inverse solves."
+}

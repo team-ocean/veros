@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_sampled_branches_v2_verification.py",
+    "sha256": "7765e2a9d0aed869e9ebcf6d19ae5060a48f05e17c4b64158ef39e0e233a8977"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu/result.json",
+    "sha256": "7a3ba0dbedab1fc13f204f2718e238c3ceab76965a2299f688e1ccc44d2501f7"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu-guard.json",
+    "sha256": "b242578ca1697eafb54a922781c9d0dd06fb51f220011106c56743060247e6c0"
+  },
+  "restored_original_numerical_AST_identical": true,
+  "samples": [
+    {
+      "input_step": 1,
+      "wet_maximum_stencils": 209002,
+      "all_perturbed_sign_and_arm_changes": 0
+    },
+    {
+      "input_step": 14,
+      "wet_maximum_stencils": 209002,
+      "all_perturbed_sign_and_arm_changes": 0
+    },
+    {
+      "input_step": 250,
+      "wet_maximum_stencils": 209002,
+      "all_perturbed_sign_and_arm_changes": 0
+    }
+  ],
+  "analytic_bound": {
+    "maximum_taper": 0.6224593312018546,
+    "maximum_tapered_diffusivity_m2_s": 622.4593312018546,
+    "constant_floor_m2_s": 1000.0,
+    "strict_margin_m2_s": 377.54066879814536,
+    "source": {
+      "path": "/home/dion/codes/veros/veros/core/eke.py",
+      "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+    },
+    "scope": "EKE disabled and vertical-only control with unchanged K_iso_0=1000. Native assignment fills K_iso at every step. For every finite slope taper<=taper(0), so both K11/K22 maximum arms are globally fixed in this response. This does not cover larger isopycnal controls or infer native coefficient identity."
+  },
+  "horizontal_sign_scope": "Only the three archived inputs. No whole-year sign exclusion.",
+  "model_steps": 0,
+  "AD_calls": 0,
+  "annual_admission_promoted": false,
+  "decision": "The sampled omitted sign switches are absent, and a separate analytic bound excludes the K11/K22 maximum-arm switch throughout this exact vertical-control response. The annual Taylor failure remains unresolved; no additional branch-schedule integration is justified by these masks."
+}

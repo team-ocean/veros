@@ -1,0 +1,2831 @@
+{
+  "status": "measured",
+  "config": {
+    "setup": "global_4deg",
+    "physics": "default",
+    "mode": "study",
+    "steps": 120,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 16,
+    "disk_checkpoints": 0,
+    "device": "cpu"
+  },
+  "physics_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-pilot/result.json",
+    "sha256": "5b819d0298973f67b36bc875cd2da282d139ac69e86eb19147810c43792c1995"
+  },
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M .gitignore\n M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n M benchmarks/ad_demos/research_ocean.py\n M benchmarks/ad_demos/responses.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/tutorial/differentiation.rst\n M test/ad_matrix_test.py\n M test/bathymetry_test.py\n M test/checkpointing_test.py\n M test/pyom_consistency/advection_test.py\n M veros/backend.py\n M veros/checkpointing.py\n M veros/core/advection.py\n M veros/core/density/gsw.py\n M veros/core/diffusion.py\n M veros/core/eke.py\n M veros/core/friction.py\n M veros/core/geometry.py\n M veros/core/isoneutral/diffusion.py\n M veros/core/isoneutral/isoneutral.py\n M veros/core/thermodynamics.py\n M veros/core/tke.py\n M veros/diagnostics/cfl_monitor.py\n M veros/diagnostics/energy.py\n M veros/integration.py\n M veros/pyom_compat.py\n M veros/routines.py\n M veros/settings.py\n M veros/setups/global_4deg/global_4deg.py\n?? benchmarks/ad_demos/adjusted_basin.py\n?? benchmarks/ad_demos/adjusted_geometry_reference.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/feasibility.py\n?? benchmarks/ad_demos/finite_response.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/geometry_reference.py\n?? benchmarks/ad_demos/geometry_response.py\n?? benchmarks/ad_demos/geometry_setup.py\n?? benchmarks/ad_demos/grid_reference.py\n?? benchmarks/ad_demos/inverse.py\n?? benchmarks/ad_demos/m1.py\n?? benchmarks/ad_demos/m2.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/statistical_reference.py\n?? benchmarks/ad_demos/tracer_reference.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? test/ad_baseline_test.py\n?? test/ad_feasibility_test.py\n?? test/ad_finite_test.py\n?? test/ad_provenance_test.py\n?? test/ad_triage_test.py\n?? test/adjusted_geometry_reference_test.py\n?? test/adjustment_stability_test.py\n?? test/adjustment_test.py\n?? test/closure_fit_refinement_test.py\n?? test/control_objective_test.py\n?? test/cycle_reverse_test.py\n?? test/density_anomaly_test.py\n?? test/energy_projection_test.py\n?? test/friction_energy_test.py\n?? test/geometry_reference_initial_test.py\n?? test/geometry_reference_response_test.py\n?? test/geometry_reference_scope_test.py\n?? test/grid_reference_measure_test.py\n?? test/grid_reference_test.py\n?? test/neutral_policy_test.py\n?? test/ocean_adjustment_test.py\n?? test/optimization_progress_test.py\n?? test/partial_energy_test.py\n?? test/partial_friction_test.py\n?? test/partial_neutral_test.py\n?? test/pyom_compat_policy_test.py\n?? test/reference_alignment_verifier_test.py\n?? test/remapping_test.py\n?? test/research_geometry_setup_test.py\n?? test/statistical_reference_test.py\n?? test/statistical_response_test.py\n?? test/tracer_closure_test.py\n?? test/tracing_thread_context_test.py\n?? test/wet_geometry_test.py\n?? test/wgrid_advection_test.py\n?? test/wgrid_coupled_remapping_test.py\n?? test/wgrid_eke_diffusivity_test.py\n?? test/wgrid_energy_test.py\n?? test/wgrid_geometry_test.py\n?? test/wgrid_partial_coupled_test.py\n?? test/wgrid_public_turbulence_test.py\n?? test/wgrid_remapping_test.py\n?? test/wgrid_transport_test.py\n?? test/wgrid_turbulence_helpers.py\n?? test/wgrid_turbulence_settings_test.py\n?? test/wgrid_wet_geometry_test.py\n?? veros/adjustment.py\n?? veros/ocean_response.py\n?? veros/remapping.py\n?? veros/statistics.py\n?? veros/wet_geometry.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "9ac0a9be4ff53e005e34d4a030643dcca0faacb81aa19c6c6422e24c6b446d68",
+      "veros/adjustment.py": "8fefc315b53c4f3c2a0a5a36400778cf47a023a4bfbaab73301dd02ad63fa1dd",
+      "veros/ocean_response.py": "398a9688e1f704ce74fba9091cbafe0811cefd7d853bff966e6df3ea28f7b35e",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "014f11942753335af35d401b819e55182c3f6b73c1c666f9798866b78aff9de0",
+      "veros/pyom_compat.py": "43a7efb31a9ac2bdda94315e17014f38ef3a3458ab2b743a08203266d979057a",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "0902a625bf11d2921c155f82007fcf91b43ff38f83cc408ed66834a80dd13454",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "6559e184021323e95d3189b269f1c33d38adefbf3e6a6e3fa3d9567cf92f1b15",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "5af642a30254b2fd1b7a955fd39bca33f847367c1b76bf898dc5a21454f74b31",
+      "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "8935ca4617241111547be28d2d0f2799d266b3d63664b922f43e55b4de3f4b9b",
+      "veros/remapping.py": "7815565973fffddbc54c9a22cc1e5e2310b7cd79ab541aecd77aedd55d8fbfe1",
+      "veros/core/geometry.py": "93604bfbd34417e6d4eaf37c10689495eeca35bf17adbf726585c9de612da2c8",
+      "veros/core/advection.py": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "db559408c67530b64227ed23e7247986408397480cd34af4d1d8453452ce16eb",
+      "veros/core/operators.py": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2",
+      "veros/core/tke.py": "0d9fb1daedb115810326594cb2df3a00c6dbd3b50776473816721d20fdcc6499",
+      "veros/core/eke.py": "03c0661740b2854283e9f3c3a32c2b10ada50bb2ee2de2de572cabd5baecdbc7",
+      "veros/core/thermodynamics.py": "0a0b807270c50e976b220cf9d2e3123da85a7320d0923fc4c5ab1e756de7b561",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "65afa7cbc55c7ea4abb68882d81b0251ee686b950762abb9df06958013ac2c98",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "02ab85d92134af9b6f74b9e7e8d24a6e12683266c8038b4fa65e1fad3b595881",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "34602d9e089074e1a6c4a2b86f1ef48b39cfde42141436f48df6f591dd7fd50c",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+      "benchmarks/ad_demos/finite_response.py": "82a631598bf5e1687e2ef68dd5765a3d1d67d61c2d89f75b8df355e6b85674ca",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/geometry_reference.py": "df48d4bb8295a6b37633350144f157dc07efffef612be1aee451137a8cbba142",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "3372f9c0f4175e6a445fc7844ea2c15815cb756222ce4564ff67aab36e76c68c",
+      "benchmarks/ad_demos/grid_reference.py": "f8ccdb0a13b0e158dad0436ad680103469c7f93d4f349440a8a0cc46baee49e5",
+      "benchmarks/ad_demos/inverse.py": "4489c9a42354c0093c24f17cd2a8253e37adce183986af8af1abbf34d8f01a67",
+      "benchmarks/ad_demos/m1.py": "c0ca253c548561aec14a5a33a8802b62a5ffa8b99083df07c2096cf739b8d5e9",
+      "benchmarks/ad_demos/m2.py": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859",
+      "benchmarks/ad_demos/provenance.py": "daa266f05c2e1b369a8b38180ffaff372f8ab1c2fe8c4f3c28adc8831c3f4edd",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "43ecfebaa83b22b40900ed3fbf8e300023d5a39bd446688af4284818a15da4e9",
+      "benchmarks/ad_demos/triage.py": "316a512fedbd9d84a909c3bd8adc658e2f57b97f3f26bb69a277a0f7aef07b75",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "5b8dfe91771dbaa7b9754845bf6d4a9fff7e742704bfa14570690433f1026b48",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "42da9df101047089fda0a835ad3e80663ca39b467438f192bc7386f329ffdf0a",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "33abc2c73de777c9c8107fc5b7527ab747b101a13d9491344c002848fc71c667",
+      "benchmarks/ad_demos/research_ocean.py": "7c11b2420a6dc24b70705b6195a925e823c6ca2ed66276cbc50f95d6eba4adf5",
+      "benchmarks/ad_demos/responses.py": "d789c1ace5de66fe7a1204490ced2df9e0b9780ccf68dca86517c68430b54133"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-frontier/sources/ed5f8e2f4817f87f16cbf42687bb3a64155784c20f2cc55d9b2aec85f4a64a9c.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cpu",
+      "JAX_COMPILATION_CACHE_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/jax-cpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "probe_source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke_surface_constraint_frontier_program.py",
+  "probe_source_sha256": "97d9060b89ce66d272fe11bc739a9666e463a43f4909f0fab3b9b8a4c0c85126",
+  "initial_snapshot": {
+    "path": "benchmarks/results/optimization-m1/derivative-path/native-prepared-initial.npz",
+    "sha256": "491df810f510f2aa1b5fc89823c0d0cdec94cba00a244576a8fb0c9d0c377942"
+  },
+  "measurements": [
+    {
+      "step": 1,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.16796818754167483,
+              "secant_norm": 0.16796818755840945,
+              "relative_error": 3.210570445345637e-08,
+              "local_defect_norm": 5.392736987053658e-09,
+              "transported_incoming_error_norm": 3.8760252174843236e-17
+            },
+            "salt": {
+              "ad_norm": 0.3295566212117651,
+              "secant_norm": 0.3295566213001695,
+              "relative_error": 4.615566923354369e-08,
+              "local_defect_norm": 1.5210906402475324e-08,
+              "transported_incoming_error_norm": 8.650176108783532e-17
+            },
+            "tke": {
+              "ad_norm": 0.00045661036929445415,
+              "secant_norm": 0.0004566106890484464,
+              "relative_error": 1.6434395849010823e-05,
+              "local_defect_norm": 7.50411555779045e-09,
+              "transported_incoming_error_norm": 3.932003341593069e-19
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.16796818754167483,
+              "secant_norm": 0.16796818754740409,
+              "relative_error": 1.0450462734673244e-07,
+              "local_defect_norm": 1.755345284529337e-08,
+              "transported_incoming_error_norm": 2.7504022143345156e-17
+            },
+            "salt": {
+              "ad_norm": 0.3295566212117651,
+              "secant_norm": 0.32955662172066025,
+              "relative_error": 1.4905038450376715e-07,
+              "local_defect_norm": 4.9120541108632845e-08,
+              "transported_incoming_error_norm": 7.926712259033175e-17
+            },
+            "tke": {
+              "ad_norm": 0.00045661036929445415,
+              "secant_norm": 0.00045661150128769397,
+              "relative_error": 3.393917971714085e-05,
+              "local_defect_norm": 1.5496981384173855e-08,
+              "transported_incoming_error_norm": 3.8008609435249324e-19
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.16796818754167483,
+              "secant_norm": 0.16796818734195235,
+              "relative_error": 3.3148085417025905e-07,
+              "local_defect_norm": 5.567823827970384e-08,
+              "transported_incoming_error_norm": 5.848697651435313e-18
+            },
+            "salt": {
+              "ad_norm": 0.3295566212117651,
+              "secant_norm": 0.32955662062304225,
+              "relative_error": 4.3950062080955604e-07,
+              "local_defect_norm": 1.4484033961466656e-07,
+              "transported_incoming_error_norm": 5.19111841919832e-17
+            },
+            "tke": {
+              "ad_norm": 0.00045661036929445415,
+              "secant_norm": 0.0004566106144595641,
+              "relative_error": 0.0001154875264322613,
+              "local_defect_norm": 5.273280209330044e-08,
+              "transported_incoming_error_norm": 2.334226387850882e-19
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.3331469704386953,
+              "secant_norm": 2.333150319546205,
+              "relative_error": 1.4961018110729277e-06,
+              "local_defect_norm": 8.111885579092067e-07,
+              "transported_incoming_error_norm": 2.7035345819746774e-06
+            },
+            "salt": {
+              "ad_norm": 0.6870248104814045,
+              "secant_norm": 0.6870249229892664,
+              "relative_error": 5.731582990980647e-07,
+              "local_defect_norm": 9.938755483299306e-08,
+              "transported_incoming_error_norm": 3.2250460293587945e-07
+            },
+            "tke": {
+              "ad_norm": 0.001489676920050142,
+              "secant_norm": 0.0014896782682532446,
+              "relative_error": 6.216351676252872e-06,
+              "local_defect_norm": 8.914981309945376e-09,
+              "transported_incoming_error_norm": 2.6565252363013823e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.3331469704386953,
+              "secant_norm": 2.3331464139409537,
+              "relative_error": 1.1448996337385194e-06,
+              "local_defect_norm": 9.678486867037124e-08,
+              "transported_incoming_error_norm": 2.6862204540255042e-06
+            },
+            "salt": {
+              "ad_norm": 0.6870248104814045,
+              "secant_norm": 0.6870247683806522,
+              "relative_error": 9.642203295815194e-07,
+              "local_defect_norm": 1.8283576921511912e-07,
+              "transported_incoming_error_norm": 6.367520515515629e-07
+            },
+            "tke": {
+              "ad_norm": 0.001489676920050142,
+              "secant_norm": 0.0014896762337038882,
+              "relative_error": 1.2828749491953146e-05,
+              "local_defect_norm": 1.7956323863849942e-08,
+              "transported_incoming_error_norm": 6.630262029887094e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.3331469704386953,
+              "secant_norm": 2.3331071952728886,
+              "relative_error": 1.7562757759535443e-05,
+              "local_defect_norm": 2.0207637678002817e-07,
+              "transported_incoming_error_norm": 4.098377971343441e-05
+            },
+            "salt": {
+              "ad_norm": 0.6870248104814045,
+              "secant_norm": 0.6870235812497129,
+              "relative_error": 6.051631734425083e-06,
+              "local_defect_norm": 5.401281362387204e-07,
+              "transported_incoming_error_norm": 4.125720592903999e-06
+            },
+            "tke": {
+              "ad_norm": 0.001489676920050142,
+              "secant_norm": 0.0014896568511777231,
+              "relative_error": 3.606750142150315e-05,
+              "local_defect_norm": 3.99288318107811e-08,
+              "transported_incoming_error_norm": 3.063435104726241e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.8177251897550952,
+              "secant_norm": 0.8177254055042962,
+              "relative_error": 1.6014602765959361e-06,
+              "local_defect_norm": 3.0374405834380364e-08,
+              "transported_incoming_error_norm": 1.319003635109532e-06
+            },
+            "salt": {
+              "ad_norm": 0.9607539368274877,
+              "secant_norm": 0.9607539423950461,
+              "relative_error": 2.4684519629578656e-07,
+              "local_defect_norm": 6.59644318716928e-08,
+              "transported_incoming_error_norm": 2.2765668717594639e-07
+            },
+            "tke": {
+              "ad_norm": 0.0012094854062651378,
+              "secant_norm": 0.001209486597928878,
+              "relative_error": 9.780060389648307e-06,
+              "local_defect_norm": 1.1065729963982853e-08,
+              "transported_incoming_error_norm": 5.115076646319691e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.8177251897550952,
+              "secant_norm": 0.817724776524495,
+              "relative_error": 4.181221676187864e-06,
+              "local_defect_norm": 6.397169615756869e-08,
+              "transported_incoming_error_norm": 3.4188915344431354e-06
+            },
+            "salt": {
+              "ad_norm": 0.9607539368274877,
+              "secant_norm": 0.9607539101821365,
+              "relative_error": 7.152786268766128e-07,
+              "local_defect_norm": 2.1219512484960645e-07,
+              "transported_incoming_error_norm": 6.535465840365809e-07
+            },
+            "tke": {
+              "ad_norm": 0.0012094854062651378,
+              "secant_norm": 0.0012094840907305774,
+              "relative_error": 5.496782970966049e-05,
+              "local_defect_norm": 6.501544507332451e-08,
+              "transported_incoming_error_norm": 1.1437402133302759e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.8177251897550952,
+              "secant_norm": 0.8177212140167426,
+              "relative_error": 2.1370004791751303e-05,
+              "local_defect_norm": 1.897582778119733e-07,
+              "transported_incoming_error_norm": 1.7471899776475826e-05
+            },
+            "salt": {
+              "ad_norm": 0.9607539368274877,
+              "secant_norm": 0.9607538504707729,
+              "relative_error": 2.79035403641079e-06,
+              "local_defect_norm": 6.665373588983686e-07,
+              "transported_incoming_error_norm": 2.5937945197627042e-06
+            },
+            "tke": {
+              "ad_norm": 0.0012094854062651378,
+              "secant_norm": 0.0012094782079254847,
+              "relative_error": 5.469130457227391e-05,
+              "local_defect_norm": 5.05116101321124e-08,
+              "transported_incoming_error_norm": 3.5164711313091007e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.9129460815831735,
+              "secant_norm": 0.912946123483224,
+              "relative_error": 3.590230629710612e-06,
+              "local_defect_norm": 6.566798790006431e-08,
+              "transported_incoming_error_norm": 3.2880937904181895e-06
+            },
+            "salt": {
+              "ad_norm": 1.258322575573453,
+              "secant_norm": 1.258322551303251,
+              "relative_error": 3.9408652582800477e-07,
+              "local_defect_norm": 8.117184368193778e-08,
+              "transported_incoming_error_norm": 5.170474701470961e-07
+            },
+            "tke": {
+              "ad_norm": 0.001371132408042962,
+              "secant_norm": 0.0013711319906535352,
+              "relative_error": 7.077310186630687e-06,
+              "local_defect_norm": 6.047478852517596e-09,
+              "transported_incoming_error_norm": 7.51208104789207e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 1
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.9129460815831735,
+              "secant_norm": 0.9129427712616561,
+              "relative_error": 1.6057965429557288e-05,
+              "local_defect_norm": 6.377059224045599e-08,
+              "transported_incoming_error_norm": 1.466040050356703e-05
+            },
+            "salt": {
+              "ad_norm": 1.258322575573453,
+              "secant_norm": 1.2583225243366651,
+              "relative_error": 2.2988868536707347e-06,
+              "local_defect_norm": 2.2046062628060486e-07,
+              "transported_incoming_error_norm": 2.884730987675326e-06
+            },
+            "tke": {
+              "ad_norm": 0.001371132408042962,
+              "secant_norm": 0.0013711306041307794,
+              "relative_error": 3.566842926315394e-05,
+              "local_defect_norm": 1.8925426291003962e-08,
+              "transported_incoming_error_norm": 4.212926124663286e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 1
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 0.9129460815831735,
+              "secant_norm": 0.9129490971830473,
+              "relative_error": 7.559449793712947e-05,
+              "local_defect_norm": 1.985637366236129e-07,
+              "transported_incoming_error_norm": 6.901446967645684e-05
+            },
+            "salt": {
+              "ad_norm": 1.258322575573453,
+              "secant_norm": 1.2583227349113373,
+              "relative_error": 1.4264828608775326e-05,
+              "local_defect_norm": 6.775561185490757e-07,
+              "transported_incoming_error_norm": 1.794126507090277e-05
+            },
+            "tke": {
+              "ad_norm": 0.001371132408042962,
+              "secant_norm": 0.0013711391457726179,
+              "relative_error": 5.023371562915691e-05,
+              "local_defect_norm": 5.6390207360343784e-08,
+              "transported_incoming_error_norm": 4.03128209595185e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 1
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.0720776211501049,
+              "secant_norm": 1.0720775851489608,
+              "relative_error": 2.671123570440588e-06,
+              "local_defect_norm": 2.0341033035742313e-08,
+              "transported_incoming_error_norm": 2.863707073709252e-06
+            },
+            "salt": {
+              "ad_norm": 1.5365172312946345,
+              "secant_norm": 1.536517240273705,
+              "relative_error": 2.2237396175299563e-07,
+              "local_defect_norm": 7.287299089818906e-08,
+              "transported_incoming_error_norm": 3.3470033192032537e-07
+            },
+            "tke": {
+              "ad_norm": 0.0010477163964931937,
+              "secant_norm": 0.0010477168226400474,
+              "relative_error": 5.553380161621117e-06,
+              "local_defect_norm": 3.273382923171502e-09,
+              "transported_incoming_error_norm": 5.453144629470547e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.0720776211501049,
+              "secant_norm": 1.0720766945538105,
+              "relative_error": 1.030521841704895e-05,
+              "local_defect_norm": 6.750570554935027e-08,
+              "transported_incoming_error_norm": 1.1048517633104535e-05
+            },
+            "salt": {
+              "ad_norm": 1.5365172312946345,
+              "secant_norm": 1.5365171861467846,
+              "relative_error": 1.7064180417666338e-06,
+              "local_defect_norm": 2.500403736430202e-07,
+              "transported_incoming_error_norm": 2.6128287586531743e-06
+            },
+            "tke": {
+              "ad_norm": 0.0010477163964931937,
+              "secant_norm": 0.0010477152133065053,
+              "relative_error": 3.416824768591496e-05,
+              "local_defect_norm": 1.6019433854505467e-08,
+              "transported_incoming_error_norm": 3.007907159762531e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.0720776211501049,
+              "secant_norm": 1.0720789091240925,
+              "relative_error": 5.524393114352478e-05,
+              "local_defect_norm": 2.0020773494464937e-07,
+              "transported_incoming_error_norm": 5.922461472430084e-05
+            },
+            "salt": {
+              "ad_norm": 1.5365172312946345,
+              "secant_norm": 1.536517255866013,
+              "relative_error": 1.0191985074430685e-05,
+              "local_defect_norm": 7.065341590618563e-07,
+              "transported_incoming_error_norm": 1.5646387895594245e-05
+            },
+            "tke": {
+              "ad_norm": 0.0010477163964931937,
+              "secant_norm": 0.0010477144499518882,
+              "relative_error": 4.6088409410802335e-05,
+              "local_defect_norm": 3.196521151634577e-08,
+              "transported_incoming_error_norm": 3.785105308707098e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.381665090203687,
+              "secant_norm": 1.3816650691393817,
+              "relative_error": 2.2547218232789015e-06,
+              "local_defect_norm": 2.239172160502974e-08,
+              "transported_incoming_error_norm": 3.1148851373555736e-06
+            },
+            "salt": {
+              "ad_norm": 1.811626627918368,
+              "secant_norm": 1.8116266375680918,
+              "relative_error": 2.3256478585320181e-07,
+              "local_defect_norm": 7.203261398663215e-08,
+              "transported_incoming_error_norm": 4.132315159100133e-07
+            },
+            "tke": {
+              "ad_norm": 0.0012646009827138513,
+              "secant_norm": 0.0012646019616454132,
+              "relative_error": 3.988598078733136e-06,
+              "local_defect_norm": 2.537963750840519e-09,
+              "transported_incoming_error_norm": 4.452959027868451e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.381665090203687,
+              "secant_norm": 1.3816649518503412,
+              "relative_error": 9.68227704972653e-06,
+              "local_defect_norm": 6.492057695637893e-08,
+              "transported_incoming_error_norm": 1.337739193315733e-05
+            },
+            "salt": {
+              "ad_norm": 1.811626627918368,
+              "secant_norm": 1.8116265968055099,
+              "relative_error": 1.5309904605427359e-06,
+              "local_defect_norm": 2.3462349521762205e-07,
+              "transported_incoming_error_norm": 2.764553832776425e-06
+            },
+            "tke": {
+              "ad_norm": 0.0012646009827138513,
+              "secant_norm": 0.001264600017771709,
+              "relative_error": 1.7670233184914956e-05,
+              "local_defect_norm": 8.574928475828548e-09,
+              "transported_incoming_error_norm": 2.1267319672476464e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.381665090203687,
+              "secant_norm": 1.3816666485229967,
+              "relative_error": 4.404802893008749e-05,
+              "local_defect_norm": 1.9501098039348564e-07,
+              "transported_incoming_error_norm": 6.085908144323857e-05
+            },
+            "salt": {
+              "ad_norm": 1.811626627918368,
+              "secant_norm": 1.8116266299219084,
+              "relative_error": 8.436765894127272e-06,
+              "local_defect_norm": 7.184801267701622e-07,
+              "transported_incoming_error_norm": 1.527294977356094e-05
+            },
+            "tke": {
+              "ad_norm": 0.0012646009827138513,
+              "secant_norm": 0.0012645977714687783,
+              "relative_error": 3.1909348490344115e-05,
+              "local_defect_norm": 2.6439624682020463e-08,
+              "transported_incoming_error_norm": 3.1843009167703506e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.5739802040641129,
+              "secant_norm": 1.5739804515061107,
+              "relative_error": 2.0309749154675527e-06,
+              "local_defect_norm": 2.613836951990548e-08,
+              "transported_incoming_error_norm": 3.1966876869199577e-06
+            },
+            "salt": {
+              "ad_norm": 2.0801555509473912,
+              "secant_norm": 2.0801555641314886,
+              "relative_error": 2.1153405827326656e-07,
+              "local_defect_norm": 7.906309415347652e-08,
+              "transported_incoming_error_norm": 4.321065121117305e-07
+            },
+            "tke": {
+              "ad_norm": 0.0013379462538453152,
+              "secant_norm": 0.001337948342518267,
+              "relative_error": 4.8640741087425695e-06,
+              "local_defect_norm": 3.652820705715003e-09,
+              "transported_incoming_error_norm": 5.2947651876978416e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.5739802040641129,
+              "secant_norm": 1.5739793014609225,
+              "relative_error": 6.514534180551852e-06,
+              "local_defect_norm": 6.645470270630533e-08,
+              "transported_incoming_error_norm": 1.025287920857074e-05
+            },
+            "salt": {
+              "ad_norm": 2.0801555509473912,
+              "secant_norm": 2.0801554980893,
+              "relative_error": 1.2340606928758027e-06,
+              "local_defect_norm": 2.4476636444229523e-07,
+              "transported_incoming_error_norm": 2.5563676338373162e-06
+            },
+            "tke": {
+              "ad_norm": 0.0013379462538453152,
+              "secant_norm": 0.0013379442694989772,
+              "relative_error": 1.48431869487122e-05,
+              "local_defect_norm": 1.4237799139302026e-08,
+              "transported_incoming_error_norm": 1.4808514588273515e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.5739802040641129,
+              "secant_norm": 1.5739805383383825,
+              "relative_error": 3.7831394581678316e-05,
+              "local_defect_norm": 1.9317375299737447e-07,
+              "transported_incoming_error_norm": 5.95445553254714e-05
+            },
+            "salt": {
+              "ad_norm": 2.0801555509473912,
+              "secant_norm": 2.080155518760115,
+              "relative_error": 7.533195211185298e-06,
+              "local_defect_norm": 7.02885815627958e-07,
+              "transported_incoming_error_norm": 1.5651940704793135e-05
+            },
+            "tke": {
+              "ad_norm": 0.0013379462538453152,
+              "secant_norm": 0.0013379417432152535,
+              "relative_error": 5.999539034211432e-05,
+              "local_defect_norm": 7.407092270074546e-08,
+              "transported_incoming_error_norm": 3.37193294100864e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.869520782749351,
+              "secant_norm": 1.869521205064181,
+              "relative_error": 2.1971719284755532e-06,
+              "local_defect_norm": 2.4618239395516174e-08,
+              "transported_incoming_error_norm": 4.107823153238665e-06
+            },
+            "salt": {
+              "ad_norm": 2.345173281713747,
+              "secant_norm": 2.345173307013657,
+              "relative_error": 2.9150997357032153e-07,
+              "local_defect_norm": 7.954948715236634e-08,
+              "transported_incoming_error_norm": 6.800766791186091e-07
+            },
+            "tke": {
+              "ad_norm": 0.0017984540934383535,
+              "secant_norm": 0.0017984571934203377,
+              "relative_error": 4.536261196234611e-06,
+              "local_defect_norm": 4.845164970978447e-09,
+              "transported_incoming_error_norm": 6.769104469655879e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.869520782749351,
+              "secant_norm": 1.8695209203746004,
+              "relative_error": 9.887401893811134e-06,
+              "local_defect_norm": 6.697075157596578e-08,
+              "transported_incoming_error_norm": 1.848454047491629e-05
+            },
+            "salt": {
+              "ad_norm": 2.345173281713747,
+              "secant_norm": 2.345173226802874,
+              "relative_error": 1.8131541833362661e-06,
+              "local_defect_norm": 2.4805030553653994e-07,
+              "transported_incoming_error_norm": 4.244457904313644e-06
+            },
+            "tke": {
+              "ad_norm": 0.0017984540934383535,
+              "secant_norm": 0.001798449808600747,
+              "relative_error": 1.1048377405798238e-05,
+              "local_defect_norm": 1.6683226793491026e-08,
+              "transported_incoming_error_norm": 2.319282255562267e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 1.869520782749351,
+              "secant_norm": 1.869510686286182,
+              "relative_error": 4.905091049184013e-05,
+              "local_defect_norm": 1.907082905565924e-07,
+              "transported_incoming_error_norm": 9.170032291460602e-05
+            },
+            "salt": {
+              "ad_norm": 2.345173281713747,
+              "secant_norm": 2.3451729238175556,
+              "relative_error": 9.3430742087904e-06,
+              "local_defect_norm": 7.117730384684587e-07,
+              "transported_incoming_error_norm": 2.189953795682688e-05
+            },
+            "tke": {
+              "ad_norm": 0.0017984540934383535,
+              "secant_norm": 0.0017984303030368486,
+              "relative_error": 4.6357689142639876e-05,
+              "local_defect_norm": 3.330444651509792e-08,
+              "transported_incoming_error_norm": 9.145314755979437e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.046016768830391,
+              "secant_norm": 2.046016996571611,
+              "relative_error": 2.973006875016943e-06,
+              "local_defect_norm": 2.8421529194156575e-08,
+              "transported_incoming_error_norm": 6.0820585812493955e-06
+            },
+            "salt": {
+              "ad_norm": 2.583699759377658,
+              "secant_norm": 2.583699776748231,
+              "relative_error": 3.4668472012798763e-07,
+              "local_defect_norm": 7.876467457047425e-08,
+              "transported_incoming_error_norm": 8.912780410641103e-07
+            },
+            "tke": {
+              "ad_norm": 0.0018270719663126148,
+              "secant_norm": 0.0018270746495874382,
+              "relative_error": 4.152975105508294e-06,
+              "local_defect_norm": 3.459103286571729e-09,
+              "transported_incoming_error_norm": 6.620443829063461e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.046016768830391,
+              "secant_norm": 2.0460140874039867,
+              "relative_error": 1.4725485813560859e-05,
+              "local_defect_norm": 6.839541506946988e-08,
+              "transported_incoming_error_norm": 3.012852473504993e-05
+            },
+            "salt": {
+              "ad_norm": 2.583699759377658,
+              "secant_norm": 2.5836996872966047,
+              "relative_error": 1.844698479497929e-06,
+              "local_defect_norm": 2.576342847098282e-07,
+              "transported_incoming_error_norm": 4.759974789417516e-06
+            },
+            "tke": {
+              "ad_norm": 0.0018270719663126148,
+              "secant_norm": 0.0018270666459149292,
+              "relative_error": 1.0474470531794105e-05,
+              "local_defect_norm": 1.0862865657368492e-08,
+              "transported_incoming_error_norm": 1.5907516313060115e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.046016768830391,
+              "secant_norm": 2.0460121094561297,
+              "relative_error": 4.855107902240298e-05,
+              "local_defect_norm": 2.0295063884301164e-07,
+              "transported_incoming_error_norm": 9.933732373151837e-05
+            },
+            "salt": {
+              "ad_norm": 2.583699759377658,
+              "secant_norm": 2.583699689744898,
+              "relative_error": 7.330557021071261e-06,
+              "local_defect_norm": 7.216919467563967e-07,
+              "transported_incoming_error_norm": 1.8923030515942385e-05
+            },
+            "tke": {
+              "ad_norm": 0.0018270719663126148,
+              "secant_norm": 0.001827060492746477,
+              "relative_error": 3.1239969377416354e-05,
+              "local_defect_norm": 4.0065676137383376e-08,
+              "transported_incoming_error_norm": 4.5879793697657775e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.416902605434569,
+              "secant_norm": 2.416899482751438,
+              "relative_error": 8.081324307876833e-06,
+              "local_defect_norm": 3.1594876154670896e-08,
+              "transported_incoming_error_norm": 1.953245906426424e-05
+            },
+            "salt": {
+              "ad_norm": 2.831494144944474,
+              "secant_norm": 2.831494140610958,
+              "relative_error": 6.930400369292908e-07,
+              "local_defect_norm": 7.852895230289502e-08,
+              "transported_incoming_error_norm": 1.9605877889420557e-06
+            },
+            "tke": {
+              "ad_norm": 0.0018327095625407864,
+              "secant_norm": 0.0018327105225262555,
+              "relative_error": 4.404101108907603e-06,
+              "local_defect_norm": 4.4757712938474825e-09,
+              "transported_incoming_error_norm": 7.230692273482966e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.416902605434569,
+              "secant_norm": 2.4169093057294386,
+              "relative_error": 1.6475344129331013e-05,
+              "local_defect_norm": 7.88697263560247e-08,
+              "transported_incoming_error_norm": 3.981864646045276e-05
+            },
+            "salt": {
+              "ad_norm": 2.831494144944474,
+              "secant_norm": 2.83149417570579,
+              "relative_error": 1.5483273709427096e-06,
+              "local_defect_norm": 2.566054611538373e-07,
+              "transported_incoming_error_norm": 4.3746607595258595e-06
+            },
+            "tke": {
+              "ad_norm": 0.0018327095625407864,
+              "secant_norm": 0.0018327064783199923,
+              "relative_error": 2.4112057590295365e-05,
+              "local_defect_norm": 3.7354466446461975e-08,
+              "transported_incoming_error_norm": 1.7905603381466424e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.416902605434569,
+              "secant_norm": 2.4169040348682533,
+              "relative_error": 3.252049245160129e-05,
+              "local_defect_norm": 2.623313056037326e-07,
+              "transported_incoming_error_norm": 7.860050802917812e-05
+            },
+            "salt": {
+              "ad_norm": 2.831494144944474,
+              "secant_norm": 2.8314941302076186,
+              "relative_error": 5.472796570352475e-06,
+              "local_defect_norm": 7.301967794915374e-07,
+              "transported_incoming_error_norm": 1.5486754563503318e-05
+            },
+            "tke": {
+              "ad_norm": 0.0018327095625407864,
+              "secant_norm": 0.001832701336874993,
+              "relative_error": 7.376280467241404e-05,
+              "local_defect_norm": 1.1306658703440849e-07,
+              "transported_incoming_error_norm": 4.872786140768735e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.5056386766366074,
+              "secant_norm": 2.50563920918912,
+              "relative_error": 2.4941171799126447e-06,
+              "local_defect_norm": 6.002132085652903e-08,
+              "transported_incoming_error_norm": 6.249857158116302e-06
+            },
+            "salt": {
+              "ad_norm": 3.0443904766750434,
+              "secant_norm": 3.0443904944857336,
+              "relative_error": 2.865232992291537e-07,
+              "local_defect_norm": 8.007004007516279e-08,
+              "transported_incoming_error_norm": 8.692184482078365e-07
+            },
+            "tke": {
+              "ad_norm": 0.0019478034551987772,
+              "secant_norm": 0.0019478035566692046,
+              "relative_error": 3.2038173273419053e-06,
+              "local_defect_norm": 3.060734110801178e-09,
+              "transported_incoming_error_norm": 5.6480989934395376e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.5056386766366074,
+              "secant_norm": 2.505638669941681,
+              "relative_error": 4.969297234996624e-06,
+              "local_defect_norm": 7.408989524196086e-08,
+              "transported_incoming_error_norm": 1.2449575841685884e-05
+            },
+            "salt": {
+              "ad_norm": 3.0443904766750434,
+              "secant_norm": 3.0443904735929768,
+              "relative_error": 7.74591497615062e-07,
+              "local_defect_norm": 2.616965542743207e-07,
+              "transported_incoming_error_norm": 2.341093648879623e-06
+            },
+            "tke": {
+              "ad_norm": 0.0019478034551987772,
+              "secant_norm": 0.0019478016256014323,
+              "relative_error": 1.2722766266435992e-05,
+              "local_defect_norm": 1.036861587955139e-08,
+              "transported_incoming_error_norm": 2.5262768951624024e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 2.5056386766366074,
+              "secant_norm": 2.5056389012381404,
+              "relative_error": 3.146723897013767e-05,
+              "local_defect_norm": 2.438853259814109e-07,
+              "transported_incoming_error_norm": 7.884577865470661e-05
+            },
+            "salt": {
+              "ad_norm": 3.0443904766750434,
+              "secant_norm": 3.0443904728647966,
+              "relative_error": 4.85805869327485e-06,
+              "local_defect_norm": 7.805687531434143e-07,
+              "transported_incoming_error_norm": 1.4772271853732708e-05
+            },
+            "tke": {
+              "ad_norm": 0.0019478034551987772,
+              "secant_norm": 0.0019478026277189883,
+              "relative_error": 4.955342501774528e-05,
+              "local_defect_norm": 3.483668385907424e-08,
+              "transported_incoming_error_norm": 8.083950344274555e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.500016168153518,
+              "secant_norm": 3.500016774048486,
+              "relative_error": 1.8061798767659192e-06,
+              "local_defect_norm": 2.1007623432061714e-06,
+              "transported_incoming_error_norm": 5.9514528999566475e-06
+            },
+            "salt": {
+              "ad_norm": 3.2939868600576734,
+              "secant_norm": 3.293986871894884,
+              "relative_error": 2.598245279772855e-07,
+              "local_defect_norm": 1.4127794511885266e-07,
+              "transported_incoming_error_norm": 8.428725229896669e-07
+            },
+            "tke": {
+              "ad_norm": 0.0020873707537523065,
+              "secant_norm": 0.002087370743598726,
+              "relative_error": 2.986509756650021e-06,
+              "local_defect_norm": 4.8344190305227645e-09,
+              "transported_incoming_error_norm": 4.3437060966861164e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 1
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.500016168153518,
+              "secant_norm": 3.5000169595653756,
+              "relative_error": 3.701392026535723e-06,
+              "local_defect_norm": 2.114531790778565e-07,
+              "transported_incoming_error_norm": 1.2954447754687999e-05
+            },
+            "salt": {
+              "ad_norm": 3.2939868600576734,
+              "secant_norm": 3.293986885153005,
+              "relative_error": 7.096799620635676e-07,
+              "local_defect_norm": 2.601321523740123e-07,
+              "transported_incoming_error_norm": 2.32812515353431e-06
+            },
+            "tke": {
+              "ad_norm": 0.0020873707537523065,
+              "secant_norm": 0.002087370086641701,
+              "relative_error": 1.2172879646280658e-05,
+              "local_defect_norm": 1.889071471704875e-08,
+              "transported_incoming_error_norm": 1.5858220910628028e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 1
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.500016168153518,
+              "secant_norm": 3.5000187326968004,
+              "relative_error": 2.2735175191007434e-05,
+              "local_defect_norm": 2.781769169382551e-07,
+              "transported_incoming_error_norm": 7.957138900506227e-05
+            },
+            "salt": {
+              "ad_norm": 3.2939868600576734,
+              "secant_norm": 3.2939868615034547,
+              "relative_error": 4.383768774362344e-06,
+              "local_defect_norm": 7.349548781785384e-07,
+              "transported_incoming_error_norm": 1.4413100603844729e-05
+            },
+            "tke": {
+              "ad_norm": 0.0020873707537523065,
+              "secant_norm": 0.00208736713547504,
+              "relative_error": 3.8162816163265855e-05,
+              "local_defect_norm": 5.4086800473425874e-08,
+              "transported_incoming_error_norm": 5.861158812564808e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.0122223508303527,
+              "secant_norm": 3.012222697695232,
+              "relative_error": 2.0383395636346776e-06,
+              "local_defect_norm": 2.5667506667366594e-07,
+              "transported_incoming_error_norm": 6.133306269396135e-06
+            },
+            "salt": {
+              "ad_norm": 3.4784028787871306,
+              "secant_norm": 3.4784028913277454,
+              "relative_error": 2.4583296072827916e-07,
+              "local_defect_norm": 8.268437875249337e-08,
+              "transported_incoming_error_norm": 8.514213990282057e-07
+            },
+            "tke": {
+              "ad_norm": 0.002037993856574289,
+              "secant_norm": 0.0020379934762131038,
+              "relative_error": 2.5501543432115997e-06,
+              "local_defect_norm": 3.6335350028692587e-09,
+              "transported_incoming_error_norm": 4.146541161648203e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.0122223508303527,
+              "secant_norm": 3.0122218000024232,
+              "relative_error": 4.241559226397988e-06,
+              "local_defect_norm": 8.822291443186357e-08,
+              "transported_incoming_error_norm": 1.2777491465918895e-05
+            },
+            "salt": {
+              "ad_norm": 3.4784028787871306,
+              "secant_norm": 3.4784028616064853,
+              "relative_error": 7.007929724822668e-07,
+              "local_defect_norm": 2.682571998193392e-07,
+              "transported_incoming_error_norm": 2.426125227183465e-06
+            },
+            "tke": {
+              "ad_norm": 0.002037993856574289,
+              "secant_norm": 0.0020379948396066173,
+              "relative_error": 1.3217705647356469e-05,
+              "local_defect_norm": 2.2921110029392952e-08,
+              "transported_incoming_error_norm": 1.4127310043861094e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.0122223508303527,
+              "secant_norm": 3.0122201706834284,
+              "relative_error": 2.5745191316242083e-05,
+              "local_defect_norm": 2.497484742977402e-07,
+              "transported_incoming_error_norm": 7.754784765885078e-05
+            },
+            "salt": {
+              "ad_norm": 3.4784028787871306,
+              "secant_norm": 3.478402800725242,
+              "relative_error": 4.075839654447916e-06,
+              "local_defect_norm": 7.756815985041405e-07,
+              "transported_incoming_error_norm": 1.4146026014948752e-05
+            },
+            "tke": {
+              "ad_norm": 0.002037993856574289,
+              "secant_norm": 0.0020379918674527514,
+              "relative_error": 4.247867149258881e-05,
+              "local_defect_norm": 7.222375705094334e-08,
+              "transported_incoming_error_norm": 4.4787555044748067e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.772905614617914,
+              "secant_norm": 5.772937175090907,
+              "relative_error": 7.640697655537564e-06,
+              "local_defect_norm": 4.181537744453147e-05,
+              "transported_incoming_error_norm": 7.152257686698861e-06
+            },
+            "salt": {
+              "ad_norm": 3.6983115607865815,
+              "secant_norm": 3.698311713440091,
+              "relative_error": 6.731199771397918e-07,
+              "local_defect_norm": 2.1884052702385896e-06,
+              "transported_incoming_error_norm": 1.0076026829308552e-06
+            },
+            "tke": {
+              "ad_norm": 0.0042130583940471105,
+              "secant_norm": 0.004213094583178784,
+              "relative_error": 4.6104822613258745e-05,
+              "local_defect_norm": 1.9387362113075222e-07,
+              "transported_incoming_error_norm": 5.35053858846033e-09
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.772905614617914,
+              "secant_norm": 5.772914416874133,
+              "relative_error": 3.5587148259653565e-06,
+              "local_defect_norm": 3.7653856445379998e-06,
+              "transported_incoming_error_norm": 1.8679483055844977e-05
+            },
+            "salt": {
+              "ad_norm": 3.6983115607865815,
+              "secant_norm": 3.698311624511109,
+              "relative_error": 8.312166017964572e-07,
+              "local_defect_norm": 3.3043384530634847e-07,
+              "transported_incoming_error_norm": 3.033002892475362e-06
+            },
+            "tke": {
+              "ad_norm": 0.0042130583940471105,
+              "secant_norm": 0.004213068222083141,
+              "relative_error": 5.720676771665157e-06,
+              "local_defect_norm": 1.2207311764990361e-08,
+              "transported_incoming_error_norm": 1.9810610408569806e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.772905614617914,
+              "secant_norm": 5.772899430841815,
+              "relative_error": 1.3750121549812305e-05,
+              "local_defect_norm": 5.542638166354966e-07,
+              "transported_incoming_error_norm": 7.943774882224165e-05
+            },
+            "salt": {
+              "ad_norm": 3.6983115607865815,
+              "secant_norm": 3.698311564164072,
+              "relative_error": 3.849286940599459e-06,
+              "local_defect_norm": 7.638412939404894e-07,
+              "transported_incoming_error_norm": 1.4215344798216568e-05
+            },
+            "tke": {
+              "ad_norm": 0.0042130583940471105,
+              "secant_norm": 0.004213052593582773,
+              "relative_error": 1.5614509476688847e-05,
+              "local_defect_norm": 3.661404772540427e-08,
+              "transported_incoming_error_norm": 5.28720620376094e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.487726633274627,
+              "secant_norm": 3.487727425134041,
+              "relative_error": 3.466465459030263e-06,
+              "local_defect_norm": 7.481110796136605e-07,
+              "transported_incoming_error_norm": 1.1601115121240572e-05
+            },
+            "salt": {
+              "ad_norm": 3.876088470522481,
+              "secant_norm": 3.8760884616338167,
+              "relative_error": 3.5699987715236536e-07,
+              "local_defect_norm": 8.767141432724377e-08,
+              "transported_incoming_error_norm": 1.3742498247629126e-06
+            },
+            "tke": {
+              "ad_norm": 0.004248305352119554,
+              "secant_norm": 0.004248321833409647,
+              "relative_error": 2.5353634921938134e-05,
+              "local_defect_norm": 3.0491130411724354e-09,
+              "transported_incoming_error_norm": 1.0729238594005147e-07
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.487726633274627,
+              "secant_norm": 3.4877308013813635,
+              "relative_error": 7.0041585637570284e-06,
+              "local_defect_norm": 1.197859817824052e-07,
+              "transported_incoming_error_norm": 2.4423521359113026e-05
+            },
+            "salt": {
+              "ad_norm": 3.876088470522481,
+              "secant_norm": 3.87608855466938,
+              "relative_error": 1.033165345230921e-06,
+              "local_defect_norm": 2.641111953823449e-07,
+              "transported_incoming_error_norm": 3.998491980392853e-06
+            },
+            "tke": {
+              "ad_norm": 0.004248305352119554,
+              "secant_norm": 0.004248313298706178,
+              "relative_error": 6.4835001782554705e-06,
+              "local_defect_norm": 1.0528079810942591e-08,
+              "transported_incoming_error_norm": 2.5763581914299642e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 3.487726633274627,
+              "secant_norm": 3.487732766025512,
+              "relative_error": 2.5699962633361677e-05,
+              "local_defect_norm": 3.2676014616398076e-07,
+              "transported_incoming_error_norm": 8.962887177131408e-05
+            },
+            "salt": {
+              "ad_norm": 3.876088470522481,
+              "secant_norm": 3.8760885737339614,
+              "relative_error": 3.961400367210962e-06,
+              "local_defect_norm": 7.510981517395991e-07,
+              "transported_incoming_error_norm": 1.5347585970232647e-05
+            },
+            "tke": {
+              "ad_norm": 0.004248305352119554,
+              "secant_norm": 0.004248299107027908,
+              "relative_error": 1.5876280052056986e-05,
+              "local_defect_norm": 3.070677644550778e-08,
+              "transported_incoming_error_norm": 6.027005727253439e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.557092401104938,
+              "secant_norm": 5.557090515488433,
+              "relative_error": 2.2871710403842335e-06,
+              "local_defect_norm": 7.978888522870287e-07,
+              "transported_incoming_error_norm": 1.2671392147184375e-05
+            },
+            "salt": {
+              "ad_norm": 4.07276445968818,
+              "secant_norm": 4.072764410981394,
+              "relative_error": 3.9409961554568154e-07,
+              "local_defect_norm": 9.024850551681909e-08,
+              "transported_incoming_error_norm": 1.6028955226603793e-06
+            },
+            "tke": {
+              "ad_norm": 0.0038253693701283697,
+              "secant_norm": 0.0038253716080662715,
+              "relative_error": 1.8777888870590925e-05,
+              "local_defect_norm": 3.0180383045172692e-09,
+              "transported_incoming_error_norm": 7.178981098471909e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.557092401104938,
+              "secant_norm": 5.557084848633336,
+              "relative_error": 1.3811298246305155e-05,
+              "local_defect_norm": 1.1249023199188376e-07,
+              "transported_incoming_error_norm": 7.681421689822602e-05
+            },
+            "salt": {
+              "ad_norm": 4.07276445968818,
+              "secant_norm": 4.072764594286883,
+              "relative_error": 1.3996823247701649e-06,
+              "local_defect_norm": 2.568619520351702e-07,
+              "transported_incoming_error_norm": 5.696978346466282e-06
+            },
+            "tke": {
+              "ad_norm": 0.0038253693701283697,
+              "secant_norm": 0.003825369504278066,
+              "relative_error": 9.97276913167778e-06,
+              "local_defect_norm": 1.0672608223439599e-08,
+              "transported_incoming_error_norm": 3.6248390408105715e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.557092401104938,
+              "secant_norm": 5.557076267032266,
+              "relative_error": 2.3563618077007816e-05,
+              "local_defect_norm": 2.1432342276245205e-07,
+              "transported_incoming_error_norm": 0.0001309573833456911
+            },
+            "salt": {
+              "ad_norm": 4.07276445968818,
+              "secant_norm": 4.0727647611214595,
+              "relative_error": 4.015451464506015e-06,
+              "local_defect_norm": 7.776891110354215e-07,
+              "transported_incoming_error_norm": 1.6338519351157175e-05
+            },
+            "tke": {
+              "ad_norm": 0.0038253693701283697,
+              "secant_norm": 0.0038253547749859105,
+              "relative_error": 2.490589751142308e-05,
+              "local_defect_norm": 2.5932657320646163e-08,
+              "transported_incoming_error_norm": 9.05350176764959e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.429699556115937,
+              "secant_norm": 4.429700843850184,
+              "relative_error": 3.6786042988138563e-06,
+              "local_defect_norm": 7.089686088568561e-06,
+              "transported_incoming_error_norm": 1.3158821090860917e-05
+            },
+            "salt": {
+              "ad_norm": 4.244006246696551,
+              "secant_norm": 4.24400618910564,
+              "relative_error": 4.16222429975184e-07,
+              "local_defect_norm": 1.0113132680041916e-07,
+              "transported_incoming_error_norm": 1.7653644171467498e-06
+            },
+            "tke": {
+              "ad_norm": 0.002955831855374116,
+              "secant_norm": 0.002955834112967255,
+              "relative_error": 2.364056736280679e-05,
+              "local_defect_norm": 4.374266173879553e-09,
+              "transported_incoming_error_norm": 6.973076584555482e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.429699556115937,
+              "secant_norm": 4.429671499771771,
+              "relative_error": 2.257197874048819e-05,
+              "local_defect_norm": 6.835798631000929e-07,
+              "transported_incoming_error_norm": 0.00010060915701732664
+            },
+            "salt": {
+              "ad_norm": 4.244006246696551,
+              "secant_norm": 4.244006383224764,
+              "relative_error": 1.350255322413244e-06,
+              "local_defect_norm": 2.6899713600482684e-07,
+              "transported_incoming_error_norm": 5.720889121279601e-06
+            },
+            "tke": {
+              "ad_norm": 0.002955831855374116,
+              "secant_norm": 0.0029558074214805974,
+              "relative_error": 1.670661706393158e-05,
+              "local_defect_norm": 2.5087511524698727e-08,
+              "transported_incoming_error_norm": 3.9568009587759114e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.429699556115937,
+              "secant_norm": 4.4296767961304075,
+              "relative_error": 3.275923290799513e-05,
+              "local_defect_norm": 2.580167213604658e-07,
+              "transported_incoming_error_norm": 0.00014518327109799768
+            },
+            "salt": {
+              "ad_norm": 4.244006246696551,
+              "secant_norm": 4.244006607032239,
+              "relative_error": 3.805813698859386e-06,
+              "local_defect_norm": 8.232197817843303e-07,
+              "transported_incoming_error_norm": 1.6131688504409998e-05
+            },
+            "tke": {
+              "ad_norm": 0.002955831855374116,
+              "secant_norm": 0.0029557849685749953,
+              "relative_error": 3.47068826719865e-05,
+              "local_defect_norm": 7.37657385514364e-08,
+              "transported_incoming_error_norm": 5.773098513931383e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.01782259814207,
+              "secant_norm": 5.017822435007359,
+              "relative_error": 3.064103758322464e-06,
+              "local_defect_norm": 4.550452408257133e-07,
+              "transported_incoming_error_norm": 1.5400977931471894e-05
+            },
+            "salt": {
+              "ad_norm": 4.4170923189495435,
+              "secant_norm": 4.417092271992963,
+              "relative_error": 3.748526655403325e-07,
+              "local_defect_norm": 1.0521708928481561e-07,
+              "transported_incoming_error_norm": 1.6580885845730112e-06
+            },
+            "tke": {
+              "ad_norm": 0.00311127006739242,
+              "secant_norm": 0.0031112819621558732,
+              "relative_error": 2.429051069079364e-05,
+              "local_defect_norm": 3.819661816901451e-08,
+              "transported_incoming_error_norm": 6.45044459704912e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.01782259814207,
+              "secant_norm": 5.017809161982119,
+              "relative_error": 1.7112129973734312e-05,
+              "local_defect_norm": 8.001954277933534e-08,
+              "transported_incoming_error_norm": 8.587291641468797e-05
+            },
+            "salt": {
+              "ad_norm": 4.4170923189495435,
+              "secant_norm": 4.417092475920612,
+              "relative_error": 1.169418551411307e-06,
+              "local_defect_norm": 2.7598582765660435e-07,
+              "transported_incoming_error_norm": 5.157876677640675e-06
+            },
+            "tke": {
+              "ad_norm": 0.00311127006739242,
+              "secant_norm": 0.0031112071793559393,
+              "relative_error": 2.8852704527078042e-05,
+              "local_defect_norm": 1.3671196114682365e-08,
+              "transported_incoming_error_norm": 8.912677109117265e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 5.01782259814207,
+              "secant_norm": 5.017737879963689,
+              "relative_error": 3.9533987259148676e-05,
+              "local_defect_norm": 2.2828574293598205e-07,
+              "transported_incoming_error_norm": 0.0001983775496151153
+            },
+            "salt": {
+              "ad_norm": 4.4170923189495435,
+              "secant_norm": 4.417091936393253,
+              "relative_error": 4.47198659832665e-06,
+              "local_defect_norm": 7.860501411296886e-07,
+              "transported_incoming_error_norm": 1.9737763699577537e-05
+            },
+            "tke": {
+              "ad_norm": 0.00311127006739242,
+              "secant_norm": 0.003111191519572296,
+              "relative_error": 3.668804414556062e-05,
+              "local_defect_norm": 3.886955906311539e-08,
+              "transported_incoming_error_norm": 1.0990523479190238e-07
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.822179656042687,
+              "secant_norm": 4.82218050397047,
+              "relative_error": 2.886890428974901e-06,
+              "local_defect_norm": 1.3898294906303804e-07,
+              "transported_incoming_error_norm": 1.3837301864223447e-05
+            },
+            "salt": {
+              "ad_norm": 4.587392630439067,
+              "secant_norm": 4.587392588008429,
+              "relative_error": 3.3397675075667157e-07,
+              "local_defect_norm": 8.745318572260733e-08,
+              "transported_incoming_error_norm": 1.5320117145426996e-06
+            },
+            "tke": {
+              "ad_norm": 0.0028743385423976656,
+              "secant_norm": 0.002874350688459922,
+              "relative_error": 2.1889967026677698e-05,
+              "local_defect_norm": 3.2281468824659094e-09,
+              "transported_incoming_error_norm": 6.265949651538099e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.822179656042687,
+              "secant_norm": 4.822163926406538,
+              "relative_error": 1.6517363827535476e-05,
+              "local_defect_norm": 7.202283309022136e-08,
+              "transported_incoming_error_norm": 7.966068065995768e-05
+            },
+            "salt": {
+              "ad_norm": 4.587392630439067,
+              "secant_norm": 4.5873927104413035,
+              "relative_error": 1.1891570029989175e-06,
+              "local_defect_norm": 2.800227132178225e-07,
+              "transported_incoming_error_norm": 5.447587169089733e-06
+            },
+            "tke": {
+              "ad_norm": 0.0028743385423976656,
+              "secant_norm": 0.0028742779992145767,
+              "relative_error": 2.9021231737169424e-05,
+              "local_defect_norm": 1.1940825350185691e-08,
+              "transported_incoming_error_norm": 8.263370565893356e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.822179656042687,
+              "secant_norm": 4.822161103850949,
+              "relative_error": 2.8722116516649475e-05,
+              "local_defect_norm": 2.11384263188069e-07,
+              "transported_incoming_error_norm": 0.00013850089026485205
+            },
+            "salt": {
+              "ad_norm": 4.587392630439067,
+              "secant_norm": 4.587392243412345,
+              "relative_error": 4.004013845045291e-06,
+              "local_defect_norm": 7.814656294040607e-07,
+              "transported_incoming_error_norm": 1.835254485559345e-05
+            },
+            "tke": {
+              "ad_norm": 0.0028743385423976656,
+              "secant_norm": 0.002874268244315775,
+              "relative_error": 3.72035038534594e-05,
+              "local_defect_norm": 3.3658418782023205e-08,
+              "transported_incoming_error_norm": 9.994654013338133e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.935192897912729,
+              "secant_norm": 4.935194609997796,
+              "relative_error": 3.047503329986125e-06,
+              "local_defect_norm": 1.656344103092896e-07,
+              "transported_incoming_error_norm": 1.5090522919515953e-05
+            },
+            "salt": {
+              "ad_norm": 4.747356610518855,
+              "secant_norm": 4.747356588404976,
+              "relative_error": 3.237395205540074e-07,
+              "local_defect_norm": 8.503616788782636e-08,
+              "transported_incoming_error_norm": 1.5331787251362018e-06
+            },
+            "tke": {
+              "ad_norm": 0.0023432447970535963,
+              "secant_norm": 0.0023432537640698217,
+              "relative_error": 2.5207355493109177e-05,
+              "local_defect_norm": 1.002424220917764e-08,
+              "transported_incoming_error_norm": 5.782361081171135e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.935192897912729,
+              "secant_norm": 4.935180237755293,
+              "relative_error": 1.4624559321211995e-05,
+              "local_defect_norm": 7.119734013616519e-08,
+              "transported_incoming_error_norm": 7.216698080546912e-05
+            },
+            "salt": {
+              "ad_norm": 4.747356610518855,
+              "secant_norm": 4.747356667261767,
+              "relative_error": 1.0686182289402003e-06,
+              "local_defect_norm": 2.70158543503707e-07,
+              "transported_incoming_error_norm": 5.066003949325919e-06
+            },
+            "tke": {
+              "ad_norm": 0.0023432447970535963,
+              "secant_norm": 0.0023432065690471232,
+              "relative_error": 2.6166775813312342e-05,
+              "local_defect_norm": 2.1625393996154563e-08,
+              "transported_incoming_error_norm": 5.972289156518173e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 4.935192897912729,
+              "secant_norm": 4.935173857765986,
+              "relative_error": 3.181644648180133e-05,
+              "local_defect_norm": 2.0711578904928357e-07,
+              "transported_incoming_error_norm": 0.00015702026215924235
+            },
+            "salt": {
+              "ad_norm": 4.747356610518855,
+              "secant_norm": 4.747356596169292,
+              "relative_error": 3.4352003815699665e-06,
+              "local_defect_norm": 7.854673287179402e-07,
+              "transported_incoming_error_norm": 1.628075517123746e-05
+            },
+            "tke": {
+              "ad_norm": 0.0023432447970535963,
+              "secant_norm": 0.00234320108452942,
+              "relative_error": 4.2137662181696066e-05,
+              "local_defect_norm": 5.086992654472571e-08,
+              "transported_incoming_error_norm": 8.04288110782727e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.639546994850064,
+              "secant_norm": 7.639547445336388,
+              "relative_error": 1.8112158436602616e-06,
+              "local_defect_norm": 1.491248619319534e-06,
+              "transported_incoming_error_norm": 1.388340591477915e-05
+            },
+            "salt": {
+              "ad_norm": 4.94766867070894,
+              "secant_norm": 4.947668652313172,
+              "relative_error": 2.939009274063286e-07,
+              "local_defect_norm": 4.226179880708788e-07,
+              "transported_incoming_error_norm": 1.4048156117204372e-06
+            },
+            "tke": {
+              "ad_norm": 0.0023893303164410616,
+              "secant_norm": 0.0023893352152854854,
+              "relative_error": 2.307048118711839e-05,
+              "local_defect_norm": 4.157246203627267e-09,
+              "transported_incoming_error_norm": 5.480157575459508e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.639546994850064,
+              "secant_norm": 7.639530320754105,
+              "relative_error": 1.2139707070884742e-05,
+              "local_defect_norm": 1.8124386292184132e-07,
+              "transported_incoming_error_norm": 9.274101031838215e-05
+            },
+            "salt": {
+              "ad_norm": 4.94766867070894,
+              "secant_norm": 4.947668651561082,
+              "relative_error": 1.41740176279115e-06,
+              "local_defect_norm": 2.702289282848916e-07,
+              "transported_incoming_error_norm": 7.0062710453730715e-06
+            },
+            "tke": {
+              "ad_norm": 0.0023893303164410616,
+              "secant_norm": 0.0023893146739332656,
+              "relative_error": 2.1650991706736473e-05,
+              "local_defect_norm": 3.379804462281517e-08,
+              "transported_incoming_error_norm": 3.941698408008126e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.639546994850064,
+              "secant_norm": 7.639554174451795,
+              "relative_error": 1.5795977065908497e-05,
+              "local_defect_norm": 5.459127519252093e-07,
+              "transported_incoming_error_norm": 0.00012075203570641345
+            },
+            "salt": {
+              "ad_norm": 4.94766867070894,
+              "secant_norm": 4.947669097264641,
+              "relative_error": 2.8683367024704993e-06,
+              "local_defect_norm": 8.06488206828351e-07,
+              "transported_incoming_error_norm": 1.4182183746963456e-05
+            },
+            "tke": {
+              "ad_norm": 0.0023893303164410616,
+              "secant_norm": 0.0023893106935211255,
+              "relative_error": 3.802884881064906e-05,
+              "local_defect_norm": 7.786557608567855e-08,
+              "transported_incoming_error_norm": 6.226689711430144e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 8.132860438200762,
+              "secant_norm": 8.132860715214349,
+              "relative_error": 1.6430430281603e-06,
+              "local_defect_norm": 9.314634989915288e-08,
+              "transported_incoming_error_norm": 1.3381229000896961e-05
+            },
+            "salt": {
+              "ad_norm": 5.122291836264164,
+              "secant_norm": 5.122291804082426,
+              "relative_error": 2.697153776770896e-07,
+              "local_defect_norm": 8.627125167982023e-08,
+              "transported_incoming_error_norm": 1.3786939156894974e-06
+            },
+            "tke": {
+              "ad_norm": 0.002095408748728978,
+              "secant_norm": 0.002095411061881559,
+              "relative_error": 2.4770649561622696e-05,
+              "local_defect_norm": 2.990826890734863e-09,
+              "transported_incoming_error_norm": 5.1862460100242014e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 8.132860438200762,
+              "secant_norm": 8.132856158352238,
+              "relative_error": 8.079666092413443e-06,
+              "local_defect_norm": 7.224085985064942e-08,
+              "transported_incoming_error_norm": 6.57085448823042e-05
+            },
+            "salt": {
+              "ad_norm": 5.122291836264164,
+              "secant_norm": 5.122291893308404,
+              "relative_error": 9.422439628486452e-07,
+              "local_defect_norm": 2.791147603934828e-07,
+              "transported_incoming_error_norm": 4.820951486336515e-06
+            },
+            "tke": {
+              "ad_norm": 0.002095408748728978,
+              "secant_norm": 0.0020953989507251016,
+              "relative_error": 1.4807082121936412e-05,
+              "local_defect_norm": 1.1588373289844299e-08,
+              "transported_incoming_error_norm": 2.8511727123226644e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 8.132860438200762,
+              "secant_norm": 8.132871254475662,
+              "relative_error": 1.6393994062641342e-05,
+              "local_defect_norm": 2.0938044313780078e-07,
+              "transported_incoming_error_norm": 0.00013332883018539801
+            },
+            "salt": {
+              "ad_norm": 5.122291836264164,
+              "secant_norm": 5.122292301076207,
+              "relative_error": 3.827938676558272e-06,
+              "local_defect_norm": 8.072627887557908e-07,
+              "transported_incoming_error_norm": 1.9586826374748448e-05
+            },
+            "tke": {
+              "ad_norm": 0.002095408748728978,
+              "secant_norm": 0.002095401058280677,
+              "relative_error": 3.350134263874834e-05,
+              "local_defect_norm": 5.422091391104817e-08,
+              "transported_incoming_error_norm": 4.951951247580368e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 11.889819953273795,
+              "secant_norm": 11.889819703973211,
+              "relative_error": 1.051744367269324e-06,
+              "local_defect_norm": 3.0792901256907032e-06,
+              "transported_incoming_error_norm": 1.2446787375067465e-05
+            },
+            "salt": {
+              "ad_norm": 5.394792316774686,
+              "secant_norm": 5.3947923812030405,
+              "relative_error": 2.715916610737537e-07,
+              "local_defect_norm": 9.211688669460263e-07,
+              "transported_incoming_error_norm": 1.3276151719569212e-06
+            },
+            "tke": {
+              "ad_norm": 0.0023789061098522667,
+              "secant_norm": 0.0023789066823004987,
+              "relative_error": 2.081261690813087e-05,
+              "local_defect_norm": 3.6756180895412545e-09,
+              "transported_incoming_error_norm": 4.935036411698317e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 11.889819953273795,
+              "secant_norm": 11.88982364443296,
+              "relative_error": 5.380485318042596e-06,
+              "local_defect_norm": 2.846989781313001e-07,
+              "transported_incoming_error_norm": 6.396457888491731e-05
+            },
+            "salt": {
+              "ad_norm": 5.394792316774686,
+              "secant_norm": 5.3947925006229775,
+              "relative_error": 9.076954100063473e-07,
+              "local_defect_norm": 2.9390831791849214e-07,
+              "transported_incoming_error_norm": 4.892047526464047e-06
+            },
+            "tke": {
+              "ad_norm": 0.0023789061098522667,
+              "secant_norm": 0.002378905794904164,
+              "relative_error": 9.176843714228867e-06,
+              "local_defect_norm": 1.1689192571863216e-08,
+              "transported_incoming_error_norm": 1.8832218659266964e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 11.889819953273795,
+              "secant_norm": 11.889860676494148,
+              "relative_error": 1.0963746261651575e-05,
+              "local_defect_norm": 2.1366575654602416e-07,
+              "transported_incoming_error_norm": 0.0001303519441078674
+            },
+            "salt": {
+              "ad_norm": 5.394792316774686,
+              "secant_norm": 5.394793445049492,
+              "relative_error": 3.323473795024221e-06,
+              "local_defect_norm": 8.154665252136676e-07,
+              "transported_incoming_error_norm": 1.791271500397581e-05
+            },
+            "tke": {
+              "ad_norm": 0.0023789061098522667,
+              "secant_norm": 0.0023788999577386257,
+              "relative_error": 2.250018672546794e-05,
+              "local_defect_norm": 3.424518196921481e-08,
+              "transported_incoming_error_norm": 4.359226974054344e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.536220857698585,
+              "secant_norm": 7.53622126458335,
+              "relative_error": 1.7202144419034028e-06,
+              "local_defect_norm": 7.239056932841051e-07,
+              "transported_incoming_error_norm": 1.3055811039471894e-05
+            },
+            "salt": {
+              "ad_norm": 5.391339878957823,
+              "secant_norm": 5.391339883075194,
+              "relative_error": 2.494754924442446e-07,
+              "local_defect_norm": 2.2758520816519236e-07,
+              "transported_incoming_error_norm": 1.3619588649258704e-06
+            },
+            "tke": {
+              "ad_norm": 0.0019645839028975824,
+              "secant_norm": 0.00196458518927016,
+              "relative_error": 2.454582723549691e-05,
+              "local_defect_norm": 3.3353390856449893e-09,
+              "transported_incoming_error_norm": 4.811883591680821e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.536220857698585,
+              "secant_norm": 7.536214674886976,
+              "relative_error": 8.341081526572967e-06,
+              "local_defect_norm": 9.450573303853113e-08,
+              "transported_incoming_error_norm": 6.285559011284038e-05
+            },
+            "salt": {
+              "ad_norm": 5.391339878957823,
+              "secant_norm": 5.3913398394794285,
+              "relative_error": 8.944936685318902e-07,
+              "local_defect_norm": 2.805351143671017e-07,
+              "transported_incoming_error_norm": 4.81508986321875e-06
+            },
+            "tke": {
+              "ad_norm": 0.0019645839028975824,
+              "secant_norm": 0.001964580428679739,
+              "relative_error": 1.0104674765373419e-05,
+              "local_defect_norm": 1.1839305135022677e-08,
+              "transported_incoming_error_norm": 1.6257528229883972e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.536220857698585,
+              "secant_norm": 7.536219689007685,
+              "relative_error": 1.5121482542951431e-05,
+              "local_defect_norm": 2.0804557879089315e-07,
+              "transported_incoming_error_norm": 0.00011395401443760207
+            },
+            "salt": {
+              "ad_norm": 5.391339878957823,
+              "secant_norm": 5.3913398792713645,
+              "relative_error": 3.1902252415768353e-06,
+              "local_defect_norm": 8.045260548936933e-07,
+              "transported_incoming_error_norm": 1.7171136890314428e-05
+            },
+            "tke": {
+              "ad_norm": 0.0019645839028975824,
+              "secant_norm": 0.0019645854670841886,
+              "relative_error": 3.0115440786739437e-05,
+              "local_defect_norm": 4.1993847544720337e-08,
+              "transported_incoming_error_norm": 4.154410481323464e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 6.437648920659513,
+              "secant_norm": 6.437648307779176,
+              "relative_error": 4.540299276642682e-06,
+              "local_defect_norm": 1.0386039560952386e-05,
+              "transported_incoming_error_norm": 2.911864334752569e-05
+            },
+            "salt": {
+              "ad_norm": 5.450073247010111,
+              "secant_norm": 5.450073180746491,
+              "relative_error": 6.407107471267613e-07,
+              "local_defect_norm": 4.417055654797893e-07,
+              "transported_incoming_error_norm": 3.291065773110074e-06
+            },
+            "tke": {
+              "ad_norm": 0.002226630814248273,
+              "secant_norm": 0.002226627662979306,
+              "relative_error": 2.144601962398879e-05,
+              "local_defect_norm": 1.6495779809067753e-08,
+              "transported_incoming_error_norm": 5.204248581632632e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 6.437648920659513,
+              "secant_norm": 6.437641494087607,
+              "relative_error": 1.2562590130216965e-05,
+              "local_defect_norm": 9.006648423143251e-07,
+              "transported_incoming_error_norm": 8.070241270814621e-05
+            },
+            "salt": {
+              "ad_norm": 5.450073247010111,
+              "secant_norm": 5.450073300770826,
+              "relative_error": 1.455552121284821e-06,
+              "local_defect_norm": 2.8872706305432653e-07,
+              "transported_incoming_error_norm": 7.9409896908515e-06
+            },
+            "tke": {
+              "ad_norm": 0.002226630814248273,
+              "secant_norm": 0.002226667494352907,
+              "relative_error": 3.215306422986911e-05,
+              "local_defect_norm": 1.4493989930344834e-08,
+              "transported_incoming_error_norm": 6.920848356562083e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 6.437648920659513,
+              "secant_norm": 6.437642215962851,
+              "relative_error": 2.164916407730813e-05,
+              "local_defect_norm": 2.114599752405787e-07,
+              "transported_incoming_error_norm": 0.0001393645341988731
+            },
+            "salt": {
+              "ad_norm": 5.450073247010111,
+              "secant_norm": 5.450073250814155,
+              "relative_error": 3.4957478120143776e-06,
+              "local_defect_norm": 8.39631248904941e-07,
+              "transported_incoming_error_norm": 1.9041478855864838e-05
+            },
+            "tke": {
+              "ad_norm": 0.002226630814248273,
+              "secant_norm": 0.002226637323430633,
+              "relative_error": 0.0002535250621310413,
+              "local_defect_norm": 3.3745100448541553e-08,
+              "transported_incoming_error_norm": 5.634592952868712e-07
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 6.691288221345882,
+              "secant_norm": 6.691288590241242,
+              "relative_error": 3.695637154875321e-06,
+              "local_defect_norm": 1.9212449160419317e-06,
+              "transported_incoming_error_norm": 2.5045150568934082e-05
+            },
+            "salt": {
+              "ad_norm": 5.568841695153861,
+              "secant_norm": 5.568841671359416,
+              "relative_error": 4.969760538669037e-07,
+              "local_defect_norm": 2.3898066406066377e-07,
+              "transported_incoming_error_norm": 2.8508372106917997e-06
+            },
+            "tke": {
+              "ad_norm": 0.003075414651868758,
+              "secant_norm": 0.0030753970201161753,
+              "relative_error": 1.6812742066672817e-05,
+              "local_defect_norm": 9.043350285772276e-09,
+              "transported_incoming_error_norm": 5.5342946765463215e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 6.691288221345882,
+              "secant_norm": 6.691296278575892,
+              "relative_error": 3.310503871526318e-05,
+              "local_defect_norm": 1.64991338342571e-07,
+              "transported_incoming_error_norm": 0.0002213855319303466
+            },
+            "salt": {
+              "ad_norm": 5.568841695153861,
+              "secant_norm": 5.568841866031207,
+              "relative_error": 3.2778072201273422e-06,
+              "local_defect_norm": 2.7479891703951985e-07,
+              "transported_incoming_error_norm": 1.8237896290802626e-05
+            },
+            "tke": {
+              "ad_norm": 0.003075414651868758,
+              "secant_norm": 0.0030755085699180965,
+              "relative_error": 4.212465998787758e-05,
+              "local_defect_norm": 2.1602251402662927e-08,
+              "transported_incoming_error_norm": 1.2722271385083503e-07
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 6.691288221345882,
+              "secant_norm": 6.691335494279022,
+              "relative_error": 0.0001377725190510054,
+              "local_defect_norm": 3.698672804986659e-07,
+              "transported_incoming_error_norm": 0.0009215778350559353
+            },
+            "salt": {
+              "ad_norm": 5.568841695153861,
+              "secant_norm": 5.568842135668039,
+              "relative_error": 1.377921055462995e-05,
+              "local_defect_norm": 8.681793895402787e-07,
+              "transported_incoming_error_norm": 7.671033391167908e-05
+            },
+            "tke": {
+              "ad_norm": 0.003075414651868758,
+              "secant_norm": 0.0030754355863694136,
+              "relative_error": 3.957449081020909e-05,
+              "local_defect_norm": 1.020809358720697e-07,
+              "transported_incoming_error_norm": 6.440981915041002e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.9775847386310055,
+              "secant_norm": 7.97758531492694,
+              "relative_error": 2.967024638797658e-06,
+              "local_defect_norm": 5.748803474999789e-06,
+              "transported_incoming_error_norm": 2.3016988572375125e-05
+            },
+            "salt": {
+              "ad_norm": 5.807847747893707,
+              "secant_norm": 5.807847725526771,
+              "relative_error": 5.562448055059143e-07,
+              "local_defect_norm": 1.9271014997039388e-06,
+              "transported_incoming_error_norm": 2.5893273581051035e-06
+            },
+            "tke": {
+              "ad_norm": 0.006014064123584484,
+              "secant_norm": 0.006014059093314757,
+              "relative_error": 8.170839788235374e-06,
+              "local_defect_norm": 4.588803829576171e-09,
+              "transported_incoming_error_norm": 4.99524417822684e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.9775847386310055,
+              "secant_norm": 7.977604226601808,
+              "relative_error": 4.3267994169495735e-05,
+              "local_defect_norm": 5.258870692548872e-07,
+              "transported_incoming_error_norm": 0.0003450791203331955
+            },
+            "salt": {
+              "ad_norm": 5.807847747893707,
+              "secant_norm": 5.8078480939342745,
+              "relative_error": 4.835307504648766e-06,
+              "local_defect_norm": 3.3214625466932754e-07,
+              "transported_incoming_error_norm": 2.8074936708475884e-05
+            },
+            "tke": {
+              "ad_norm": 0.006014064123584484,
+              "secant_norm": 0.00601410126241975,
+              "relative_error": 1.8116919899348082e-05,
+              "local_defect_norm": 1.0380114494994375e-08,
+              "transported_incoming_error_norm": 1.0832151052898177e-07
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.9775847386310055,
+              "secant_norm": 7.977648076863924,
+              "relative_error": 0.00013091413060498339,
+              "local_defect_norm": 2.8269424040808605e-07,
+              "transported_incoming_error_norm": 0.0010441986231539964
+            },
+            "salt": {
+              "ad_norm": 5.807847747893707,
+              "secant_norm": 5.807848458086615,
+              "relative_error": 1.479261386104261e-05,
+              "local_defect_norm": 8.160360297738341e-07,
+              "transported_incoming_error_norm": 8.589632986617083e-05
+            },
+            "tke": {
+              "ad_norm": 0.006014064123584484,
+              "secant_norm": 0.0060140726771147155,
+              "relative_error": 1.3436709424004272e-05,
+              "local_defect_norm": 3.062579190564117e-08,
+              "transported_incoming_error_norm": 7.138278964278415e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.844745487365278,
+              "secant_norm": 7.844745921895544,
+              "relative_error": 2.857574375728692e-06,
+              "local_defect_norm": 1.3842595937134754e-07,
+              "transported_incoming_error_norm": 2.241691406378933e-05
+            },
+            "salt": {
+              "ad_norm": 5.813995824217428,
+              "secant_norm": 5.813995805441831,
+              "relative_error": 4.976850767041085e-07,
+              "local_defect_norm": 9.391783115981623e-08,
+              "transported_incoming_error_norm": 2.8921499880031402e-06
+            },
+            "tke": {
+              "ad_norm": 0.0038908955829914447,
+              "secant_norm": 0.0038908926365375817,
+              "relative_error": 1.1576597320074332e-05,
+              "local_defect_norm": 3.0278704291279827e-09,
+              "transported_incoming_error_norm": 4.524150753436094e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.844745487365278,
+              "secant_norm": 7.844747958749361,
+              "relative_error": 2.316543779987858e-05,
+              "local_defect_norm": 7.317986618362535e-08,
+              "transported_incoming_error_norm": 0.00018172682771107053
+            },
+            "salt": {
+              "ad_norm": 5.813995824217428,
+              "secant_norm": 5.813995973133703,
+              "relative_error": 2.6105818392988242e-06,
+              "local_defect_norm": 2.855601494426663e-07,
+              "transported_incoming_error_norm": 1.5175719322189215e-05
+            },
+            "tke": {
+              "ad_norm": 0.0038908955829914447,
+              "secant_norm": 0.003890921056617694,
+              "relative_error": 1.860182532023717e-05,
+              "local_defect_norm": 8.438425391521881e-09,
+              "transported_incoming_error_norm": 7.19173293281847e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 7.844745487365278,
+              "secant_norm": 7.844758346047009,
+              "relative_error": 6.833387896946538e-05,
+              "local_defect_norm": 2.0757415577176638e-07,
+              "transported_incoming_error_norm": 0.0005360613432543932
+            },
+            "salt": {
+              "ad_norm": 5.813995824217428,
+              "secant_norm": 5.813995993426183,
+              "relative_error": 7.90490487191095e-06,
+              "local_defect_norm": 7.802204826887583e-07,
+              "transported_incoming_error_norm": 4.5947976363877537e-05
+            },
+            "tke": {
+              "ad_norm": 0.0038908955829914447,
+              "secant_norm": 0.0038909015779824614,
+              "relative_error": 1.7012485036443138e-05,
+              "local_defect_norm": 2.6468284243503907e-08,
+              "transported_incoming_error_norm": 5.97763268904408e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 8.57079476906908,
+              "secant_norm": 8.570794945011524,
+              "relative_error": 2.520968741167973e-06,
+              "local_defect_norm": 9.71051148666374e-07,
+              "transported_incoming_error_norm": 2.1583493270903358e-05
+            },
+            "salt": {
+              "ad_norm": 5.939108832453513,
+              "secant_norm": 5.939108811022573,
+              "relative_error": 4.684675809314452e-07,
+              "local_defect_norm": 2.445644679988457e-07,
+              "transported_incoming_error_norm": 2.774306018206601e-06
+            },
+            "tke": {
+              "ad_norm": 0.0036763540365217016,
+              "secant_norm": 0.0036763548659604684,
+              "relative_error": 1.4099369991857232e-05,
+              "local_defect_norm": 3.114574718640307e-08,
+              "transported_incoming_error_norm": 4.14929855858609e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 8.57079476906908,
+              "secant_norm": 8.570794722085552,
+              "relative_error": 1.44366389787577e-05,
+              "local_defect_norm": 1.1560757667816707e-07,
+              "transported_incoming_error_norm": 0.0001237333406084519
+            },
+            "salt": {
+              "ad_norm": 5.939108832453513,
+              "secant_norm": 5.939108961256785,
+              "relative_error": 1.8496579399525034e-06,
+              "local_defect_norm": 2.7938675232297963e-07,
+              "transported_incoming_error_norm": 1.0983542543874256e-05
+            },
+            "tke": {
+              "ad_norm": 0.0036763540365217016,
+              "secant_norm": 0.0036763677607556553,
+              "relative_error": 1.1894949132065568e-05,
+              "local_defect_norm": 7.452244440697195e-09,
+              "transported_incoming_error_norm": 4.235007040917374e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 8.57079476906908,
+              "secant_norm": 8.570796057007191,
+              "relative_error": 3.914620529988419e-05,
+              "local_defect_norm": 2.401009597801304e-07,
+              "transported_incoming_error_norm": 0.00033551553631155505
+            },
+            "salt": {
+              "ad_norm": 5.939108832453513,
+              "secant_norm": 5.939108846201317,
+              "relative_error": 5.234655893934184e-06,
+              "local_defect_norm": 8.908194864880373e-07,
+              "transported_incoming_error_norm": 3.1077780164175146e-05
+            },
+            "tke": {
+              "ad_norm": 0.0036763540365217016,
+              "secant_norm": 0.0036763616924216517,
+              "relative_error": 1.4659037789712846e-05,
+              "local_defect_norm": 2.6504220089874865e-08,
+              "transported_incoming_error_norm": 4.899668258055813e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "pairs": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "ad_norm": 9.7244963464161,
+              "secant_norm": 9.72449600446293,
+              "relative_error": 4.765314452108646e-06,
+              "local_defect_norm": 1.510578890351678e-06,
+              "transported_incoming_error_norm": 4.6310307304475116e-05
+            },
+            "salt": {
+              "ad_norm": 6.041781136103397,
+              "secant_norm": 6.041781123022297,
+              "relative_error": 1.1087560701284377e-06,
+              "local_defect_norm": 2.7142737864444756e-07,
+              "transported_incoming_error_norm": 6.692085367473274e-06
+            },
+            "tke": {
+              "ad_norm": 0.003265358403090662,
+              "secant_norm": 0.00326535973244813,
+              "relative_error": 1.3982872457551988e-05,
+              "local_defect_norm": 9.113447189397719e-09,
+              "transported_incoming_error_norm": 4.474183448926984e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 9.7244963464161,
+              "secant_norm": 9.724495241665787,
+              "relative_error": 1.1778775999133876e-05,
+              "local_defect_norm": 1.462323914340236e-07,
+              "transported_incoming_error_norm": 0.00011454389628333571
+            },
+            "salt": {
+              "ad_norm": 6.041781136103397,
+              "secant_norm": 6.0417812294391,
+              "relative_error": 2.1564290333304114e-06,
+              "local_defect_norm": 2.9054253144239306e-07,
+              "transported_incoming_error_norm": 1.3027842453138616e-05
+            },
+            "tke": {
+              "ad_norm": 0.003265358403090662,
+              "secant_norm": 0.0032653620558072824,
+              "relative_error": 1.3338708110978045e-05,
+              "local_defect_norm": 2.051572735724889e-08,
+              "transported_incoming_error_norm": 3.92064714096586e-08
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "ad_norm": 9.7244963464161,
+              "secant_norm": 9.724493952283117,
+              "relative_error": 5.332126735612222e-05,
+              "local_defect_norm": 4.1420558959675614e-07,
+              "transported_incoming_error_norm": 0.0005185185758535696
+            },
+            "salt": {
+              "ad_norm": 6.041781136103397,
+              "secant_norm": 6.041781104864588,
+              "relative_error": 1.1811180148820182e-05,
+              "local_defect_norm": 8.115299678285271e-07,
+              "transported_incoming_error_norm": 7.135781386610362e-05
+            },
+            "tke": {
+              "ad_norm": 0.003265358403090662,
+              "secant_norm": 0.00326536634665604,
+              "relative_error": 6.36306742062999e-05,
+              "local_defect_norm": 2.90833602342839e-08,
+              "transported_incoming_error_norm": 2.0528801087492552e-07
+            }
+          },
+          "incoming_tke_positivity_crossings": 0
+        }
+      ]
+    }
+  ],
+  "snapshots": [],
+  "stopping_rule": "First day when the 1e-5 TKE field secant has relative tangent error above 0.1, or day 30. This is a diagnostic trigger, not a scientific acceptance gate.",
+  "scope": "Daily early-field error decomposition on the native CPU trajectory, restoring the historical 360-day prepared carry. Frozen experimental implicit surface constraint; not adopted. No full-ten-year claim.",
+  "seconds": 47.35482724599569
+}

@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "question": "Can coupling the actual conservative tracer flux to finite nonnegative TKE and external/background-work reservoirs avoid negative energy while preserving the exact discrete physical energy balance?",
+  "hypothesis": "An energy-dependent cap on actual shared temperature/salinity diffusivity can enforce nonnegative reservoirs. Capping only the TKE sink or clipping after unconstrained tracer mixing cannot close the energy budget at exhausted energy.",
+  "physical_scope": "Standalone two-layer stable linear-EOS experiment and donor-limited two-column energy exchange. No native ocean preparation, native TKE-policy change, externally justified ocean energy supply, or global adoption.",
+  "equations": {
+    "density_kg_m3": "rho=1024*(1-0.0002*T+0.0008*S)",
+    "potential_energy_J": "PE=g*sum(V_i*rho_i*z_i), g=9.81 m/s^2, bottom-to-top layers",
+    "stable_contrast": "Delta_rho=rho_lower-rho_upper>=0",
+    "alpha": "a=dt*A/(z_upper-z_lower)*(1/V_lower+1/V_upper)",
+    "coefficient": "C=dt*g*A*Delta_rho",
+    "implicit_tracers": "(diag(V)+dt*A*kappa/d*[[1,-1],[-1,1]])*q_new=diag(V)*q_old, independently for T and S",
+    "exact_PE_gain": "G(kappa)=C*kappa/(1+a*kappa)",
+    "source_convention": "Finite declared powers are deposited before mixing: E_available=E_old+dt*power, B_available=B_old+dt*background_power.",
+    "background_constraint": "Choose kappa_bg<=nominal with G(kappa_bg)<=B_available. If active, kappa_bg=B_available/(C-a*B_available).",
+    "turbulent_constraint": "Choose kappa_t<=nominal with C*kappa_t/(1+a*(kappa_bg+kappa_t))<=E_available. If active, kappa_t=E_available*(1+a*kappa_bg)/(C-a*E_available).",
+    "work_split": "W_bg=C*kappa_bg/(1+a*(kappa_bg+kappa_t)); W_t=C*kappa_t/(1+a*(kappa_bg+kappa_t)). Both use actual endpoint gradient.",
+    "dissipation": "E_new=(E_available-W_t)/(1+dt*rate); Q_heat=dt*rate*E_new>=0.",
+    "closed_balance": "E_new+B_new+Delta_PE+Q_heat=E_old+B_old+dt*(power+background_power).",
+    "exchange": "Two-column transfer bounded by the donor energy; sum of energy reservoirs is unchanged.",
+    "limitations": "Desired diffusivities are declared toy inputs, not a calibrated turbulence law. Background is a finite energy-limited nominal transport, not an unconditional diffusivity floor. No momentum/shear, nonlinear EOS, cabbeling, neutral flux, full advection or global physical claim."
+  },
+  "controls": {
+    "baseline_tracers_bottom_top": [
+      [
+        5,
+        35
+      ],
+      [
+        7,
+        34.9
+      ]
+    ],
+    "baseline_volumes_m3": [
+      1,
+      1
+    ],
+    "baseline_centroids_m": [
+      -1.5,
+      -0.5
+    ],
+    "baseline_area_m2": 1,
+    "baseline_dt_s": 1,
+    "desired_turbulent_diffusivity_m2_s": 0.1,
+    "scenarios": [
+      "exhausted banks",
+      "limited TKE",
+      "feasible TKE",
+      "finite background bank",
+      "explicit finite power with dissipation",
+      "both limiting branches",
+      "unequal cell volumes",
+      "16 repeated two-column steps with conservative donor-limited energy exchange"
+    ]
+  },
+  "independent_validation": {
+    "PE": "Long-double sum of physical density*volume*g*cell centroid from actual mixed tracer means, separately from rational formula.",
+    "tracers": "Independent NumPy dense 2x2 backward-Euler solves and volume-weighted T/S inventories.",
+    "constraints": "SciPy bracketed scalar roots using independent physical PE differences; no analytic cap reused.",
+    "derivatives": "JAX CPU float64 JVP/VJP and independent ordinary differences on all four smooth constraint branches. Physical finite updates cross exhaustion; no unique two-sided derivative claimed at a kink.",
+    "negative_controls": "Sink-only cap and post-step negative-energy clipping retain unconstrained positive PE gain without energy supply and fail the closed budget."
+  },
+  "numerical_criteria": {
+    "tracer_oracle_atol": 2e-12,
+    "tracer_inventory_atol": 2e-14,
+    "physical_energy_oracle_atol_J": 2e-11,
+    "physical_energy_oracle_rtol": 2e-09,
+    "closed_budget_atol_J": 2e-11,
+    "nonnegative_energy": "All post-step TKE and background banks >=0; active exhausted values set by constrained solution, not negative-state clipping.",
+    "transpose_rtol": 1e-11,
+    "transpose_atol": 1e-13,
+    "FD_scales": [
+      0.001,
+      0.0003
+    ],
+    "FD_rtol": 0.002,
+    "FD_atol": 1e-08,
+    "repeated_two_column_budget_atol_J": 1e-10
+  },
+  "budget": {
+    "device": "CPU only",
+    "maximum_ocean_steps": 0,
+    "maximum_global_preparations": 0,
+    "maximum_column_step_calls": 256,
+    "maximum_repeated_steps_per_column": 16,
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "available_reserve_mib": 1500,
+    "overlap_policy": "May run bounded CPU toy work alongside a separately guarded GPU campaign; no GPU allocation."
+  },
+  "stopping_rule": "Stop at any nonfinite state, negative physical reservoir, failed independent energy/tracer oracle, failed derivative check, or resource cap. Preserve failures. A pass admits only this toy prerequisite, not a native TKE formulation or another global preparation.",
+  "sources": [
+    {
+      "path": "benchmarks/ad_demos/energy_limited_column.py",
+      "sha256": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5"
+    },
+    {
+      "path": "test/energy_limited_column_test.py",
+      "sha256": "0a904f701d8775f5712dc959883a8be4e833404d6f5bc21c96631fee03e1f03d"
+    }
+  ],
+  "parents": [
+    {
+      "path": "doc/design/neutral-tke-formulation-decision.md",
+      "sha256": "5f2d16ee1f40589b11821a14e2e3f98d7d986a680d42877184fdeb49cb2a54b6"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/tke-admissibility-reconstruction.json",
+      "sha256": "b56e2505103f9d1d4cd86f82e3cb9bdff7ae07699ab5e2aa6069fdb683bb6244"
+    }
+  ],
+  "original_acceptance_criteria_unchanged": true,
+  "original_energy_failures_retained": true,
+  "production_change_adopted": false,
+  "initial_test_attempt": {
+    "passed": 12,
+    "failed": 1,
+    "seconds": 3.17,
+    "error": "ValueError: assignment destination is read-only",
+    "location": "test_two_columns_conserve_donor_limited_exchange_and_repeated_mixing_with_sources; energy[column] assignment",
+    "cause": "The test requested a zero-copy read-only NumPy view of a JAX device result, then tried to mutate that test buffer.",
+    "criterion_change": false,
+    "test_source_sha256": "c6fa5b29eccfc1840d56abc84745620b181ea0aca6855952e97ea8fdb21254bc",
+    "test_source": "\"\"\"Independent physical balances for the finite-reservoir column experiment.\"\"\"\n\nimport numpy as np\nimport pytest\n\n\n@pytest.fixture(autouse=True)\ndef double_precision():\n    import jax\n\n    previous = jax.config.jax_enable_x64\n    jax.config.update(\"jax_enable_x64\", True)\n    yield\n    jax.config.update(\"jax_enable_x64\", previous)\n\n\ndef physical_energy(tracers, volumes, centers):\n    values = np.asarray(tracers, dtype=np.longdouble)\n    rho = np.longdouble(1024) * (1 - np.longdouble(\"0.0002\") * values[:, 0]\n                               + np.longdouble(\"0.0008\") * values[:, 1])\n    return np.longdouble(\"9.81\") * np.sum(rho * volumes * centers)\n\n\n@pytest.mark.parametrize(\"energy,background_energy\", [(0.0, 0.0), (0.1, 0.0), (2.0, 0.0),\n                                                    (0.0, 0.2), (0.1, 0.03), (2.0, 2.0)])\ndef test_actual_flux_closes_both_reservoirs_and_matches_independent_implicit_solve(energy, background_energy):\n    from scipy.optimize import brentq\n    from benchmarks.ad_demos.energy_limited_column import step\n\n    tracers = np.array([[5.0, 35.0], [7.0, 34.9]])\n    volumes, centers = np.array([1.3, 0.8]), np.array([-1.5, -0.5])\n    dt, area, rate, power, background_power = 2.0, 0.7, 0.3, 0.0, 0.0\n\n    def ordinary(diffusivity):\n        conductance = dt * area * diffusivity / np.diff(centers)[0]\n        matrix = np.diag(volumes) + conductance * np.array([[1, -1], [-1, 1]])\n        mixed = np.linalg.solve(matrix, volumes[:, None] * tracers)\n        return mixed, float(physical_energy(mixed, volumes, centers) - physical_energy(tracers, volumes, centers))\n\n    # Solve scalar constraints from independent physical PE differences rather\n    # than the benchmark's rational inversion.\n    background_nominal, turbulent_nominal = 0.04, 0.1\n    background = background_nominal\n    if ordinary(background)[1] > background_energy:\n        background = 0.0 if background_energy == 0 else brentq(\n            lambda value: ordinary(value)[1] - background_energy, 0, background_nominal, xtol=1e-13)\n\n    def turbulent_work(diffusivity):\n        total = background + diffusivity\n        return 0.0 if total == 0 else ordinary(total)[1] * diffusivity / total\n\n    turbulent = turbulent_nominal\n    if turbulent_work(turbulent) > energy:\n        turbulent = 0.0 if energy == 0 else brentq(\n            lambda value: turbulent_work(value) - energy, 0, turbulent_nominal, xtol=1e-13)\n    result = step(tracers, energy, background_energy, turbulent_diffusivity=turbulent_nominal,\n                  background_diffusivity=background_nominal, volumes=volumes, centers=centers,\n                  area=area, dt=dt, power=power, background_power=background_power, dissipation_rate=rate)\n    expected, gain = ordinary(background + turbulent)\n    np.testing.assert_allclose(result[\"tracers\"], expected, rtol=0, atol=2e-12)\n    np.testing.assert_allclose(result[\"potential_gain\"], gain, rtol=2e-9, atol=2e-11)\n    np.testing.assert_allclose(np.sum(volumes[:, None] * result[\"tracers\"], axis=0),\n                               np.sum(volumes[:, None] * tracers, axis=0), rtol=0, atol=2e-14)\n    assert float(result[\"energy\"]) >= 0 and float(result[\"background_energy\"]) >= 0\n    assert float(result[\"dissipated\"]) >= 0\n    balance = float(result[\"energy\"] + result[\"background_energy\"] + result[\"dissipated\"]) + gain\n    np.testing.assert_allclose(balance, energy + background_energy, rtol=0, atol=2e-11)\n    np.testing.assert_allclose(result[\"budget_residual\"], 0, atol=2e-15)\n\n\ndef test_exhaustion_requires_coupling_the_tracer_flux_and_declaring_external_work():\n    from benchmarks.ad_demos.energy_limited_column import mix_tracers, step\n\n    tracers = np.array([[5.0, 35.0], [7.0, 34.9]])\n    mixed, required_work = mix_tracers(tracers, 0.1, volumes=(1.0, 1.0), centers=(-1.5, -0.5))\n    assert float(required_work) > 0.1\n    # Sink-only capping and clipping the negative unconstrained update both\n    # create this unaccounted PE gain when no source or energy is available.\n    sink_only_energy = 0.0 - min(0.0, float(required_work))\n    clipped_energy = max(0.0 - float(required_work), 0.0)\n    for invalid_energy in (sink_only_energy, clipped_energy):\n        assert invalid_energy + float(required_work) > 0.1\n    exhausted = step(tracers, 0.0, 0.0, turbulent_diffusivity=0.1)\n    np.testing.assert_array_equal(exhausted[\"tracers\"], tracers)\n    assert float(exhausted[\"potential_gain\"]) == 0\n    powered = step(tracers, 0.0, 0.0, turbulent_diffusivity=0.1, background_diffusivity=0.1,\n                   background_power=1.0)\n    assert float(powered[\"turbulent_diffusivity\"]) == 0\n    np.testing.assert_allclose(powered[\"tracers\"], mixed, atol=1e-14)\n    assert float(powered[\"background_work\"]) > 0\n    np.testing.assert_allclose(powered[\"background_energy\"] + powered[\"potential_gain\"], 1.0, atol=1e-15)\n\n\ndef test_two_columns_conserve_donor_limited_exchange_and_repeated_mixing_with_sources():\n    from benchmarks.ad_demos.energy_limited_column import exchange_energy, step\n\n    energy = np.array([0.1, 0.2])\n    for request, expected in ((0.3, [0, 0.3]), (-0.4, [0.3, 0]), (0.04, [0.06, 0.24])):\n        changed = exchange_energy(energy, request)\n        np.testing.assert_allclose(changed, expected, atol=1e-16)\n        np.testing.assert_allclose(changed.sum(), energy.sum(), atol=1e-16)\n        assert np.all(np.asarray(changed) >= 0)\n    tracers = np.array([[[5.0, 35.0], [7.0, 34.9]], [[3.0, 35.2], [8.0, 34.8]]])\n    background = np.array([0.05, 0.07])\n    total = float(energy.sum() + background.sum())\n    gains = 0.0\n    heat = 0.0\n    for _ in range(16):\n        energy = np.asarray(exchange_energy(energy, 0.02))\n        updated = []\n        for column in range(2):\n            result = step(tracers[column], energy[column], background[column], turbulent_diffusivity=0.1,\n                          background_diffusivity=0.02, power=0.01, background_power=0.005, dissipation_rate=0.2)\n            gains += float(physical_energy(np.asarray(result[\"tracers\"]), np.ones(2), np.array([-1.5, -0.5]))\n                           - physical_energy(tracers[column], np.ones(2), np.array([-1.5, -0.5])))\n            heat += float(result[\"dissipated\"])\n            energy[column], background[column] = float(result[\"energy\"]), float(result[\"background_energy\"])\n            assert energy[column] >= 0 and background[column] >= 0\n            updated.append(np.asarray(result[\"tracers\"]))\n        tracers = np.asarray(updated)\n    np.testing.assert_allclose(energy.sum() + background.sum() + heat + gains,\n                               total + 16 * 2 * 0.015, rtol=0, atol=1e-10)\n\n\n@pytest.mark.parametrize(\"energy,background_energy\", [(2.0, 2.0), (0.1, 2.0), (2.0, 0.03), (0.1, 0.03)])\ndef test_products_and_resolved_differences_on_each_smooth_active_branch(energy, background_energy):\n    import jax\n    import jax.numpy as jnp\n    from benchmarks.ad_demos.energy_limited_column import exchange_energy, step\n\n    def function(z):\n        result = step(jnp.array([[5.0, 35.0], [7.0, 34.9]]), energy * jnp.exp(z[0]),\n                      background_energy * jnp.exp(z[1]), turbulent_diffusivity=0.1 * jnp.exp(z[2]),\n                      background_diffusivity=0.04 * jnp.exp(z[3]), dissipation_rate=0.2)\n        return jnp.concatenate((result[\"tracers\"].ravel(), jnp.stack((result[\"energy\"],\n                                result[\"background_energy\"], result[\"potential_gain\"], result[\"dissipated\"]))))\n\n    point, direction = jnp.zeros(4), jnp.array([0.2, -0.1, 0.3, -0.2])\n    value, tangent = jax.jit(lambda z, v: jax.jvp(function, (z,), (v,)))(point, direction)\n    seed = jnp.sin(jnp.arange(value.size) + 0.3)\n    gradient = jax.jit(lambda z: jax.vjp(function, z)[1](seed)[0])(point)\n    np.testing.assert_allclose(jnp.vdot(tangent, seed), jnp.vdot(gradient, direction), rtol=1e-11, atol=1e-13)\n    assert np.linalg.norm(np.asarray(tangent)) > 1e-4\n    for epsilon in (1e-3, 3e-4):\n        difference = (function(point + epsilon * direction) - function(point - epsilon * direction)) / (2 * epsilon)\n        np.testing.assert_allclose(difference, tangent, rtol=2e-3, atol=1e-8)\n    for request in (0.04, 0.3, -0.4):\n        transfer = lambda q: exchange_energy(jnp.array([0.1, 0.2]), q)\n        tangent = jax.jvp(transfer, (jnp.asarray(request),), (jnp.asarray(1.0),))[1]\n        gradient = jax.vjp(transfer, jnp.asarray(request))[1](jnp.array([0.2, 0.7]))[0]\n        np.testing.assert_allclose(jnp.vdot(tangent, jnp.array([0.2, 0.7])), gradient, atol=1e-14)\n\n\ndef test_crossing_the_exhaustion_kink_uses_physical_finite_changes():\n    from benchmarks.ad_demos.energy_limited_column import step\n\n    tracers = np.array([[5.0, 35.0], [7.0, 34.9]])\n    nominal = step(tracers, 2.0, 0.0, turbulent_diffusivity=0.1)\n    threshold = float(nominal[\"potential_gain\"])\n    for energy in (0.9 * threshold, threshold, 1.1 * threshold):\n        result = step(tracers, energy, 0.0, turbulent_diffusivity=0.1)\n        assert float(result[\"energy\"]) >= 0\n        np.testing.assert_allclose(result[\"energy\"] + result[\"potential_gain\"], energy, atol=2e-15)\n        np.testing.assert_allclose(result[\"potential_gain\"], min(energy, threshold), rtol=1e-13)\n    # A unique two-sided derivative is not claimed at the switching boundary.\n",
+    "module_source_sha256": "a3a33efaa96b57461e8ded68f744698c63061914c02b82d54cb6976120b753d5",
+    "module_source": "\"\"\"Finite-reservoir mixing prerequisite with a linear equation of state.\n\nThis two-layer experiment changes the actual shared heat/salt diffusivity when\nmixing work exhausts TKE or a finite background-work reservoir. It does not\nmodify native ocean physics or certify a turbulence closure for global use.\n\"\"\"\n\n\ndef density(tracers):\n    \"\"\"Density in kg/m\u00b3 for cell-mean temperature and salinity.\"\"\"\n    return 1024.0 * (1 - 2e-4 * tracers[..., 0] + 8e-4 * tracers[..., 1])\n\n\ndef potential_energy(tracers, volumes, centers):\n    \"\"\"Gravitational potential energy in joules at fixed cell centroids.\"\"\"\n    import jax.numpy as jnp\n\n    return 9.81 * jnp.sum(density(tracers) * volumes * centers)\n\n\ndef _mixing_coefficients(tracers, volumes, centers, area, dt):\n    import jax.numpy as jnp\n\n    contrast = density(tracers)[0] - density(tracers)[1]\n    distance = centers[1] - centers[0]\n    alpha = dt * area / distance * jnp.sum(1 / volumes)\n    coefficient = dt * 9.81 * area * contrast\n    return alpha, coefficient\n\n\ndef mix_tracers(tracers, diffusivity, *, volumes, centers, area=1.0, dt=1.0):\n    \"\"\"Backward-Euler conservative mixing with one heat/salt diffusivity.\n\n    Layers are ordered bottom to top. Geometry and coefficients stay frozen\n    during this step. The supplied initial density contrast must be nonnegative.\n    \"\"\"\n    import jax.numpy as jnp\n\n    volumes, centers = jnp.asarray(volumes), jnp.asarray(centers)\n    alpha, coefficient = _mixing_coefficients(tracers, volumes, centers, area, dt)\n    difference = (tracers[1] - tracers[0]) / (1 + alpha * diffusivity)\n    transfer = dt * area * diffusivity * difference / (centers[1] - centers[0])\n    change = jnp.stack((transfer / volumes[0], -transfer / volumes[1]))\n    return tracers + change, coefficient * diffusivity / (1 + alpha * diffusivity)\n\n\ndef _limit(nominal, budget, coefficient, alpha, offset):\n    import jax.numpy as jnp\n\n    demand = coefficient * nominal / (offset + alpha * nominal)\n    active = budget < demand\n    denominator = jnp.where(coefficient > alpha * budget, coefficient - alpha * budget, 1.0)\n    allowed = budget * offset / denominator\n    return jnp.where(active, allowed, nominal), active\n\n\ndef step(tracers, energy, background_energy, *, turbulent_diffusivity,\n         background_diffusivity=0.0, volumes=(1.0, 1.0), centers=(-1.5, -0.5),\n         area=1.0, dt=1.0, power=0.0, background_power=0.0, dissipation_rate=0.0):\n    \"\"\"Spend finite energy on actual mixing, then dissipate remaining TKE.\n\n    Energies are joules, powers are watts and diffusivities are m\u00b2/s. Inputs\n    require nonnegative reservoirs, powers, diffusivities and damping, positive\n    volumes/area/timestep, ascending centroids and stable initial density.\n    Source power is deposited before mixing. Background mixing is limited first\n    against its separate reservoir; turbulent mixing uses remaining TKE. Both\n    tracer fluxes use their common backward-Euler endpoint gradient. Dissipation\n    is implicit, E_new = E_remaining / (1 + dt * rate), and heats a recorded\n    reservoir. Active constraints set the mathematical exhausted state to zero.\n    No negative-energy update is clipped after an unconstrained tracer step.\n    \"\"\"\n    import jax.numpy as jnp\n\n    tracers = jnp.asarray(tracers)\n    volumes, centers = jnp.asarray(volumes), jnp.asarray(centers)\n    alpha, coefficient = _mixing_coefficients(tracers, volumes, centers, area, dt)\n    available = energy + dt * power\n    background_available = background_energy + dt * background_power\n    background, background_active = _limit(background_diffusivity, background_available,\n                                            coefficient, alpha, 1.0)\n    turbulent, turbulent_active = _limit(turbulent_diffusivity, available,\n                                       coefficient, alpha, 1 + alpha * background)\n    diffusivity = background + turbulent\n    mixed, gain = mix_tracers(tracers, diffusivity, volumes=volumes, centers=centers, area=area, dt=dt)\n    denominator = 1 + alpha * diffusivity\n    background_work = coefficient * background / denominator\n    turbulent_work = coefficient * turbulent / denominator\n    remaining = jnp.where(turbulent_active, 0.0, available - turbulent_work)\n    energy_new = remaining / (1 + dt * dissipation_rate)\n    # On the background-limited branch, this nonnegative expression avoids\n    # subtraction at the exact exhausted-reservoir boundary.\n    background_new = jnp.where(background_active, background_available * alpha * turbulent / denominator,\n                               background_available - background_work)\n    dissipated = dt * dissipation_rate * energy_new\n    residual = energy_new + background_new + gain + dissipated - energy - background_energy\n    residual -= dt * (power + background_power)\n    return dict(tracers=mixed, energy=energy_new, background_energy=background_new,\n                dissipated=dissipated, potential_gain=gain, turbulent_work=turbulent_work,\n                background_work=background_work, turbulent_diffusivity=turbulent,\n                background_diffusivity=background, turbulent_limited=turbulent_active,\n                background_limited=background_active, budget_residual=residual)\n\n\ndef exchange_energy(energies, requested_transfer):\n    \"\"\"Transfer joules from column zero to one, bounded by the donor energy.\"\"\"\n    import jax.numpy as jnp\n\n    amount = jnp.where(requested_transfer >= 0,\n                       jnp.minimum(requested_transfer, energies[0]),\n                       -jnp.minimum(-requested_transfer, energies[1]))\n    return energies + jnp.stack((-amount, amount))\n\n\ndef run():\n    \"\"\"Measure exhausted, feasible, externally powered and transported cases.\"\"\"\n    import hashlib\n    import os\n    from pathlib import Path\n    import time\n\n    os.environ.setdefault(\"JAX_PLATFORMS\", \"cpu\")\n    import jax\n    import jax.numpy as jnp\n    import numpy as np\n\n    jax.config.update(\"jax_enable_x64\", True)\n    started = time.perf_counter()\n    initial = jnp.array([[5.0, 35.0], [7.0, 34.9]])\n    rows = []\n    for label, energy, background_energy, options in (\n        (\"exhausted\", 0.0, 0.0, {}),\n        (\"limited\", 0.1, 0.0, {}),\n        (\"feasible\", 2.0, 0.0, {}),\n        (\"background\", 0.0, 0.2, dict(background_diffusivity=0.1)),\n        (\"source_and_dissipation\", 0.0, 0.0, dict(power=0.2, background_power=0.1,\n                                                background_diffusivity=0.05, dissipation_rate=0.3)),\n    ):\n        result = step(initial, energy, background_energy, turbulent_diffusivity=0.1, **options)\n        row = {key: np.asarray(value).tolist() for key, value in result.items()}\n        row[\"label\"] = label\n        rows.append(row)\n    transported = exchange_energy(jnp.array([0.1, 0.2]), jnp.asarray(0.15))\n    source = Path(__file__).resolve()\n    return dict(status=\"measured\", producer=dict(path=str(source), sha256=hashlib.sha256(source.read_bytes()).hexdigest()),\n                cases=rows, transported_energy=np.asarray(transported).tolist(), new_ocean_steps=0,\n                production_change_adopted=False, seconds=time.perf_counter() - started,\n                scope=\"Two-layer linear-EOS finite-reservoir prerequisite. No native turbulence or global-ocean adoption.\")\n\n\nif __name__ == \"__main__\":\n    import json\n\n    print(json.dumps(run(), indent=2))\n",
+    "source_scope": "The initial module hash precedes formatting only; its numerical equations are unchanged in the current source. Exact initial test source is retained here."
+  },
+  "fixture_correction": "Request an independent writable NumPy copy for mutation in the repeated two-column test; all physical equations, source conventions and criteria remain unchanged."
+}

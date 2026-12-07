@@ -1,0 +1,22 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_history_reverse_saved_v1.py",
+    "sha256": "28d1c968c0970bfeb2b798cc08df4259f6e7219425f2615d25bde1f0a6b91334"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-v1-cpu/result.json",
+    "sha256": "feda90fa7406949458e0a6d68760f45b357baefeb8413fdf037f559b8b335ae8"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-v1-guard.json",
+    "sha256": "c9f47ef7d2ddab886c1992e14ed87175ab8510a84d678d9e2a925a4553321ca7"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "question": "Does full22step complete checkpoint reverse agree with independently validated original-funding products?",
+  "criteria": "All original transpose tolerances, exact150field endpoint replay, complete finite carry cotangents, independent analytic linear funding pullback and retained original-scale forward verification."
+}

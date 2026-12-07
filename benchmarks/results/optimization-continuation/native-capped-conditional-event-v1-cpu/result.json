@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "checks": [],
+  "native_conditional_calls": 0,
+  "native_ocean_steps": 0,
+  "AD_calls": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_event_v1.py\", line 31, in <module>\n    checked(SPEC['producer']);checked(SPEC['primitive']);parent=json.loads(checked(SPEC['parent']).read_text());checked(parent['producer']);check(parent['status']=='measured' and parent['native_conditional_calls']==1 and parent['AD_calls']==0 and all(q['passed'] for q in parent['checks']),'completed single native forward prerequisite')\n                                                                                                                        ~~~~~~^^^^^^^^^^^^\nKeyError: 'producer'\n",
+  "seconds": 0.0006166129969642498
+}

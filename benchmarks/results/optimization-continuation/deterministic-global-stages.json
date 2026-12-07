@@ -1,0 +1,45 @@
+{
+  "status": "returned",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_deterministic_global_stages.py",
+    "sha256": "32987db0203e25f94786150cf8004170e11492a77376eb0eab654b9925e5ebc2"
+  },
+  "stages": [
+    {
+      "producer": "global_seasonal_monthly_deterministic_gpu",
+      "result_path": "global-seasonal-monthly-deterministic-gpu/result.json",
+      "timeout": 900,
+      "memory": 4000,
+      "minimum_available_mib": 4500,
+      "status": "returned",
+      "plan_sha256": "510feaa273683e4fd74489710144471753e1138aabd0b985a9d67f075530224b",
+      "available_memory_mib": 5468.37109375,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-monthly-deterministic-gpu-guard.json",
+        "sha256": "eb6bdbeacbb864a0848f1cca7ad165ff2d308d0904ddb98e4029c15d3872275f"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "global_equilibrium_polynomial_deterministic_gpu",
+      "result_path": "global-equilibrium-polynomial-deterministic-gpu/result.json",
+      "timeout": 300,
+      "memory": 5000,
+      "minimum_available_mib": 5300,
+      "status": "returned",
+      "plan_sha256": "510feaa273683e4fd74489710144471753e1138aabd0b985a9d67f075530224b",
+      "available_memory_mib": 5467.765625,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-polynomial-deterministic-gpu-guard.json",
+        "sha256": "46a296770f304e44d286f29671afa49315b6fd3a8c26bda3e6f200368457c3c7"
+      },
+      "numerical_status": "measured"
+    }
+  ],
+  "seconds": 442.12261326998123,
+  "pending": null
+}

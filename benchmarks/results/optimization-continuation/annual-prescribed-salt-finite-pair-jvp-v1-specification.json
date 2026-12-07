@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_finite_pair_jvp_v1.py",
+    "sha256": "879420c4a12a44558bda46968a51955cf2a58c6cb992c3a31085da8b8a774ce7"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "source_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1.json",
+    "sha256": "1eca016b8770c29d07065deeb02e93b12e9eaee6343e5949929bd159423cc8a5"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "incoming": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+    "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "control_indices": [
+    8,
+    9,
+    4
+  ],
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "question": "Does a cold-baseline tangent predict the actual finite incoming crossing pair through one/two coupled days under existing observation-group budgets?",
+  "physics": "Sameglobal4deg geometry/linearEOSoption5/prescribedpositive mixing and existing annual controlfamily, newheatcap and imposedclimatological saltboundary only. Incoming savedpre172state cast tobinary64, then originalcontrol preparation/EOS initialization applied. NumPyreference will start from actualsaved controlledGPUinputs and parameters. No changedannual/reference admission.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "group_absolute": 1e-08,
+    "group_relative": 0.002,
+    "source_rtol_eps": 128,
+    "source_inventory_eps": 500
+  },
+  "observations": "Same64features. Fixedoriginalfirstwindow60x60Cholesky, four15profilegroups and separate4scalar group, independently computed actualLPpairdifference/coordinate. One-sidedfiniteprediction diagnostic, not originalcentralFD/Taylor gate. LocalTerrors and source residuals reportedseparately, no inventedpointrelative threshold.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "minimum_free_GPU_mib": 6500,
+    "GPU_fraction": 0.45,
+    "maximum_snapshot_bytes": 134217728,
+    "timestep_JVP_products": 2,
+    "ordinary_calls": 0,
+    "checkpoint_sweeps": 0
+  },
+  "cost_basis": "Earlier six native timestepJVPproducts completed between44.03s and114.68s includingfirstcompile. One two-step JVP withmoreactiveincomingfields capped180s/3000MiB including24ssetup. Existing fourLPordinaryendpoints reused; no repeatedFDs or largerhorizon.",
+  "stop_rule": "Stop on provenance/restore/operator/schema/status/nonfinite/primal/resource failure. Retainfailedobservationgroups as results, notproducerassertions. Save all172primal/153floatingtangentfields and completeinputdirection. Independent audit usesexistinggroupbudget andchecks source/physicalprimals. Failedgroups localizebeforeextension; passinggroups admitnext horizon-specific scientificspecification, notannual/modeladoption.",
+  "revision": "New conditionalresponse family: full saved172fieldnegative-minus-baseline difference dividedby existing-6e-6coordinate, matchingparameters, fixedinteger/booleanhistory. Extendedsubtraction before F64rounding; baseline roundedtoF64 withreportederrors. Scalarcurve changes onlynonzero directions, no EOS/controlreset. This is not an annualwindgradient or newradius.",
+  "reused_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-gpu/result.json",
+    "sha256": "64302c5cb5b3cb6c19fa09c7d532b8153c0162f9182bde8cb97887014757429f"
+  },
+  "reused_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-guard.json",
+    "sha256": "3ecf5fd3e2cf20cdc33cc5c04d3d056957aad7143aabfec98e2b2d9bb457b372"
+  },
+  "reused_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v3-gpu/result.json",
+    "sha256": "0481166426fde0215c85f3002029bda24446718551f8a0067cb5b0762aa2259c"
+  },
+  "reused_reverse_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v3-guard.json",
+    "sha256": "73b887efd360dece84907c68a1eea8e89172f38d49509976090d39dcd0d06e28"
+  },
+  "matched_memory_basis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu-guard.json",
+    "sha256": "66bd6d7ea5766fc1281ed85f08ad8a9f567052bd70eedb2a4511dcf4b6eac553"
+  },
+  "native_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-forward-v1.json",
+    "sha256": "a5556ad6ffcc32f1c01f60bef7d77d514caee91e14f5db46e9416e89a8dee564"
+  },
+  "forward_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-saved-v1.json",
+    "sha256": "83bd1317a8e5aabe743d63d19599b12e28f557420e9a3a2d8708745e13231c07"
+  },
+  "pair_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/result.json",
+    "sha256": "22546e82d123fdfe9a85fe97d15a27bd151ee06eba4a8bfd2237db9690d47f8f"
+  },
+  "pair_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-saved-v1.json",
+    "sha256": "a2ef7fab047ebd7ca94b49552c7ff814d86ec21b382a5e53c7d1e38ddf7a1f05"
+  },
+  "pair_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-decision-v1.json",
+    "sha256": "0bc373bebe5d97ae8bef659160ddcb137aa03dd00342379fa4a99bbc309416b8"
+  },
+  "coordinate": -6e-06,
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  }
+}

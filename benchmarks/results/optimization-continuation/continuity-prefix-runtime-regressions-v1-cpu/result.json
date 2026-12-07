@@ -1,0 +1,91 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "label": "jax062",
+      "backend": "jax",
+      "runtime": {
+        "python": "3.10.21 (main, Sep 24 2026, 17:54:40) [Clang 22.1.3 ]",
+        "jax": "0.6.2",
+        "numpy": "2.2.6",
+        "scipy": "1.15.3"
+      },
+      "returncode": 0,
+      "statistics": {
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-cpu/jax062.log",
+        "sha256": "dc94ef95fcc23d9e361507393aa4ef8ae4cffb12d1d29071a09997b8942fd5d7"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-cpu/jax062.xml",
+        "sha256": "8f6a9d73492f7c92a588310daae0317536a26e8b85621db97b0834f1c8473a4f"
+      }
+    },
+    {
+      "label": "jax_current",
+      "backend": "jax",
+      "runtime": {
+        "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+        "jax": "0.11.2",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1"
+      },
+      "returncode": 0,
+      "statistics": {
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-cpu/jax_current.log",
+        "sha256": "730c251b81c4388fb2153ff72cee09fdf5816173f311e4d9cc9fa6c9879db376"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-cpu/jax_current.xml",
+        "sha256": "8da02541b328f4350de0b9f9d3cb687c899ee48a69347e092d34c0abf551fea5"
+      }
+    },
+    {
+      "label": "numpy_current",
+      "backend": "numpy",
+      "runtime": {
+        "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+        "jax": "0.11.2",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1"
+      },
+      "returncode": 0,
+      "statistics": {
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 9
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-cpu/numpy_current.log",
+        "sha256": "a2e2dba04b8ead3e86c8357812b3c676f162cdda1f182b655260dcf44612eeee"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-cpu/numpy_current.xml",
+        "sha256": "3c10f13a0267edae6d76d66a8eb0d3ba65f5a0a131f27d8a14f9d03991168825"
+      }
+    }
+  ],
+  "seconds": 39.777846872020746,
+  "old_and_current_runtime_continuity_pressure_checks_verified": true,
+  "scope": "Isolated repair worktree. Existing80digit/full/partial/stepped/Cartesian/spherical/volume/velocity-derivative and pressure-helper checks run unchanged under JAX0.6.2,currentJAX,andNumPy. No full ocean workflow or remote CIacceptance claim. Targetedfixprobe inherited no-source-change prose is superseded: only integrate_continuityarithmeticordering changed; source hashes and this specification are authoritative.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_prefix_runtime_regressions_v1.py",
+    "sha256": "1614de3e1259bf6e06bcfd773ce7f1b108aaf54c09a6e4f26b364a1cdbada6fc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-specification.json",
+    "sha256": "fcec2e88f6969403de1753991175e59632c3db8bfb4f8d038203a4ad5de59499"
+  }
+}

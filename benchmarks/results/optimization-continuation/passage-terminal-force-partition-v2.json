@@ -1,0 +1,508 @@
+{
+  "status": "verified",
+  "version": 2,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_terminal_force_partition.py",
+    "sha256": "c670b1a8ca9b7e26389cf4a337939fea4b1754718ad75fdbb01fe88366692902"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-terminal-force-partition-specification-v2.json",
+    "sha256": "a1584eb77079d43feac74b9db873fdecb730dcf18061b6270311af79db678566"
+  },
+  "checks": [
+    {
+      "name": "smooth-h2 last_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 7.031035206700735e-21
+    },
+    {
+      "name": "smooth-h2 saved du_adv",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 8.257330464810599e-22
+    },
+    {
+      "name": "smooth-h2 preceding_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 2.9447629806887785e-21
+    },
+    {
+      "name": "smooth-h2 complete momentum increment",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 1.4608588644115256e-19
+    },
+    {
+      "name": "smooth-h4 last_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 1.0161086644601392e-20
+    },
+    {
+      "name": "smooth-h4 saved du_adv",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 1.8939851088050106e-21
+    },
+    {
+      "name": "smooth-h4 preceding_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 1.1613615800244509e-20
+    },
+    {
+      "name": "smooth-h4 complete momentum increment",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 1.674776042623864e-19
+    },
+    {
+      "name": "sharp-h2 last_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 8.298275905131974e-21
+    },
+    {
+      "name": "sharp-h2 saved du_adv",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 6.916328520194358e-22
+    },
+    {
+      "name": "sharp-h2 preceding_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 5.967280938957542e-21
+    },
+    {
+      "name": "sharp-h2 complete momentum increment",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 2.866354530424877e-19
+    },
+    {
+      "name": "sharp-h4 last_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 9.831868760805287e-21
+    },
+    {
+      "name": "sharp-h4 saved du_adv",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 4.933511968419395e-21
+    },
+    {
+      "name": "sharp-h4 preceding_input raw internal force",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 1.2498699055676248e-20
+    },
+    {
+      "name": "sharp-h4 complete momentum increment",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 5.83180943413667e-19
+    },
+    {
+      "name": "smooth conservative face areas",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 0.0
+    },
+    {
+      "name": "smooth partitioned grid difference",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 1.892884958590315e-19
+    },
+    {
+      "name": "sharp conservative face areas",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 0.0
+    },
+    {
+      "name": "sharp partitioned grid difference",
+      "passed": true,
+      "maximum_absolute_difference_m_s2": 5.584867069968151e-19
+    }
+  ],
+  "runs": [
+    {
+      "label": "smooth-h2",
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h2-endpoint.npz",
+        "sha256": "db8cb94dab43a3af8927d7bdfec21f675f7c74a4052a639ae82e56c11402a9cb"
+      },
+      "input_history_slots": [
+        0,
+        2
+      ],
+      "output_slot": 1,
+      "components": {
+        "hydrostatic": {
+          "area_mean_m_s2": 6.1686538966020926e-06,
+          "weighted_RMS_m_s2": 7.253314960750949e-06,
+          "vertical_shear_RMS_m_s2": 3.815529201747143e-06
+        },
+        "advection": {
+          "area_mean_m_s2": 7.602731257469382e-07,
+          "weighted_RMS_m_s2": 1.6229161376113318e-06,
+          "vertical_shear_RMS_m_s2": 1.433820445254486e-06
+        },
+        "mixing": {
+          "area_mean_m_s2": 7.021861507119028e-21,
+          "weighted_RMS_m_s2": 1.8591494773489013e-08,
+          "vertical_shear_RMS_m_s2": 1.8591494773489013e-08
+        },
+        "surface_pressure": {
+          "area_mean_m_s2": -9.737191685385613e-06,
+          "weighted_RMS_m_s2": 9.738233186640652e-06,
+          "vertical_shear_RMS_m_s2": 0.0
+        },
+        "total": {
+          "area_mean_m_s2": -2.808264663036565e-06,
+          "weighted_RMS_m_s2": 4.226838117396713e-06,
+          "vertical_shear_RMS_m_s2": 3.1556239250051667e-06
+        }
+      },
+      "input_force_history": [
+        {
+          "label": "last_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 6.173772912563962e-06,
+            "weighted_RMS_m_s2": 7.25633636415867e-06,
+            "vertical_shear_RMS_m_s2": 3.812994343962123e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 7.605255771113215e-07,
+            "weighted_RMS_m_s2": 1.6218951932250398e-06,
+            "vertical_shear_RMS_m_s2": 1.432530747894814e-06
+          }
+        },
+        {
+          "label": "preceding_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 6.182304605833745e-06,
+            "weighted_RMS_m_s2": 7.261380210194128e-06,
+            "vertical_shear_RMS_m_s2": 3.8087713253936894e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 7.609463293852936e-07,
+            "weighted_RMS_m_s2": 1.6201967077585186e-06,
+            "vertical_shear_RMS_m_s2": 1.4303836854350458e-06
+          }
+        }
+      ]
+    },
+    {
+      "label": "smooth-h4",
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h4-endpoint.npz",
+        "sha256": "bee3736853b7e04ab6ad116ea8b66ad9ef4295aab81c37d74d4d9b6095d9abf9"
+      },
+      "input_history_slots": [
+        0,
+        2
+      ],
+      "output_slot": 1,
+      "components": {
+        "hydrostatic": {
+          "area_mean_m_s2": 7.915741176339854e-06,
+          "weighted_RMS_m_s2": 9.684235163831956e-06,
+          "vertical_shear_RMS_m_s2": 5.57899862981601e-06
+        },
+        "advection": {
+          "area_mean_m_s2": 1.7233629499096028e-07,
+          "weighted_RMS_m_s2": 1.5828017025892183e-06,
+          "vertical_shear_RMS_m_s2": 1.5733843012357525e-06
+        },
+        "mixing": {
+          "area_mean_m_s2": -2.374931548311755e-21,
+          "weighted_RMS_m_s2": 2.3097699591027396e-08,
+          "vertical_shear_RMS_m_s2": 2.3097699591027396e-08
+        },
+        "surface_pressure": {
+          "area_mean_m_s2": -1.7026347905471812e-05,
+          "weighted_RMS_m_s2": 1.7040114579184786e-05,
+          "vertical_shear_RMS_m_s2": 0.0
+        },
+        "total": {
+          "area_mean_m_s2": -8.938270434141006e-06,
+          "weighted_RMS_m_s2": 1.0140797834108229e-05,
+          "vertical_shear_RMS_m_s2": 4.739742701305668e-06
+        }
+      },
+      "input_force_history": [
+        {
+          "label": "last_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 7.915444002266309e-06,
+            "weighted_RMS_m_s2": 9.680680071618613e-06,
+            "vertical_shear_RMS_m_s2": 5.573248088132741e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 1.7972670477951165e-07,
+            "weighted_RMS_m_s2": 1.6019578014535768e-06,
+            "vertical_shear_RMS_m_s2": 1.5918369303395688e-06
+          }
+        },
+        {
+          "label": "preceding_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 7.914948712143737e-06,
+            "weighted_RMS_m_s2": 9.674760491308107e-06,
+            "vertical_shear_RMS_m_s2": 5.5636653172729564e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 1.9204405442709726e-07,
+            "weighted_RMS_m_s2": 1.6339371578035733e-06,
+            "vertical_shear_RMS_m_s2": 1.62260561380454e-06
+          }
+        }
+      ]
+    },
+    {
+      "label": "sharp-h2",
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/h2-v2-endpoint.npz",
+        "sha256": "1354e8cef50e05e827c84632e2a141a8ff42e5c04095788e63fe2e18f5df03f2"
+      },
+      "input_history_slots": [
+        0,
+        2
+      ],
+      "output_slot": 1,
+      "components": {
+        "hydrostatic": {
+          "area_mean_m_s2": 1.2817511704525794e-05,
+          "weighted_RMS_m_s2": 1.4788371730826998e-05,
+          "vertical_shear_RMS_m_s2": 7.3761325769197e-06
+        },
+        "advection": {
+          "area_mean_m_s2": 1.8849137376637382e-08,
+          "weighted_RMS_m_s2": 1.0118821493551944e-07,
+          "vertical_shear_RMS_m_s2": 9.93668389409841e-08
+        },
+        "mixing": {
+          "area_mean_m_s2": -1.6933694882203096e-20,
+          "weighted_RMS_m_s2": 4.78985140921121e-08,
+          "vertical_shear_RMS_m_s2": 4.78985140921121e-08
+        },
+        "surface_pressure": {
+          "area_mean_m_s2": -1.4148953917036298e-05,
+          "weighted_RMS_m_s2": 1.4149123218467816e-05,
+          "vertical_shear_RMS_m_s2": 2.9245251020114406e-25
+        },
+        "total": {
+          "area_mean_m_s2": -1.3125930751338955e-06,
+          "weighted_RMS_m_s2": 7.402509318066448e-06,
+          "vertical_shear_RMS_m_s2": 7.284902927512001e-06
+        }
+      },
+      "input_force_history": [
+        {
+          "label": "last_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 1.2829585045443211e-05,
+            "weighted_RMS_m_s2": 1.48017394993795e-05,
+            "vertical_shear_RMS_m_s2": 7.38195363538766e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 1.9072822544957775e-08,
+            "weighted_RMS_m_s2": 1.0136813991678877e-07,
+            "vertical_shear_RMS_m_s2": 9.95085155321363e-08
+          }
+        },
+        {
+          "label": "preceding_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 1.2849707280305573e-05,
+            "weighted_RMS_m_s2": 1.4824019296636082e-05,
+            "vertical_shear_RMS_m_s2": 7.391655467976765e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 1.9445631158825096e-08,
+            "weighted_RMS_m_s2": 1.0167183448686868e-07,
+            "vertical_shear_RMS_m_s2": 9.974766879745735e-08
+          }
+        }
+      ]
+    },
+    {
+      "label": "sharp-h4",
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/h4-v2-endpoint.npz",
+        "sha256": "a5d9335f33908471d6f9ae9bc85069c6945e86644bf8527a6169fa850a41e877"
+      },
+      "input_history_slots": [
+        0,
+        2
+      ],
+      "output_slot": 1,
+      "components": {
+        "hydrostatic": {
+          "area_mean_m_s2": 1.64196011339729e-05,
+          "weighted_RMS_m_s2": 1.8575888986747193e-05,
+          "vertical_shear_RMS_m_s2": 8.68665378799212e-06
+        },
+        "advection": {
+          "area_mean_m_s2": 5.065651499891535e-07,
+          "weighted_RMS_m_s2": 1.9041883039518807e-06,
+          "vertical_shear_RMS_m_s2": 1.8324202049070008e-06
+        },
+        "mixing": {
+          "area_mean_m_s2": -8.451717448186396e-20,
+          "weighted_RMS_m_s2": 8.553029413345964e-08,
+          "vertical_shear_RMS_m_s2": 8.553029413345964e-08
+        },
+        "surface_pressure": {
+          "area_mean_m_s2": -2.0588402460301847e-05,
+          "weighted_RMS_m_s2": 2.0592207767544768e-05,
+          "vertical_shear_RMS_m_s2": 0.0
+        },
+        "total": {
+          "area_mean_m_s2": -3.662236176339911e-06,
+          "weighted_RMS_m_s2": 8.060068669115245e-06,
+          "vertical_shear_RMS_m_s2": 7.175057655495543e-06
+        }
+      },
+      "input_force_history": [
+        {
+          "label": "last_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 1.6503086719048034e-05,
+            "weighted_RMS_m_s2": 1.867330341918127e-05,
+            "vertical_shear_RMS_m_s2": 8.73716431525735e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 5.044242525980638e-07,
+            "weighted_RMS_m_s2": 1.8938769657373438e-06,
+            "vertical_shear_RMS_m_s2": 1.8223558865101448e-06
+          }
+        },
+        {
+          "label": "preceding_input",
+          "hydrostatic": {
+            "area_mean_m_s2": 1.6642229360839922e-05,
+            "weighted_RMS_m_s2": 1.8835668297011096e-05,
+            "vertical_shear_RMS_m_s2": 8.821356503333807e-06
+          },
+          "advection": {
+            "area_mean_m_s2": 5.008560902795808e-07,
+            "weighted_RMS_m_s2": 1.8767485911347834e-06,
+            "vertical_shear_RMS_m_s2": 1.8056407583251283e-06
+          }
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "family": "smooth",
+      "projections": [
+        {
+          "mode": "full",
+          "total_difference_RMS_m_s2": 6.388812145896078e-06,
+          "components": [
+            {
+              "component": "hydrostatic",
+              "weighted_RMS_difference_m_s2": 2.5079663176666946e-06,
+              "signed_projection_fraction": -0.18619111549818002
+            },
+            {
+              "component": "advection",
+              "weighted_RMS_difference_m_s2": 6.073114848983761e-07,
+              "signed_projection_fraction": 0.0856521165668195
+            },
+            {
+              "component": "mixing",
+              "weighted_RMS_difference_m_s2": 6.654258228395574e-09,
+              "signed_projection_fraction": -8.424994942269395e-05
+            },
+            {
+              "component": "surface_pressure",
+              "weighted_RMS_difference_m_s2": 7.305563463632034e-06,
+              "signed_projection_fraction": 1.100623248880782
+            }
+          ]
+        },
+        {
+          "mode": "vertical_shear",
+          "total_difference_RMS_m_s2": 1.731012881361898e-06,
+          "components": [
+            {
+              "component": "hydrostatic",
+              "weighted_RMS_difference_m_s2": 1.7993047274741597e-06,
+              "signed_projection_fraction": 1.0365057819187933
+            },
+            {
+              "component": "advection",
+              "weighted_RMS_difference_m_s2": 1.5211631933431313e-07,
+              "signed_projection_fraction": -0.035358132380134286
+            },
+            {
+              "component": "mixing",
+              "weighted_RMS_difference_m_s2": 6.654258228395574e-09,
+              "signed_projection_fraction": -0.0011476495386442975
+            },
+            {
+              "component": "surface_pressure",
+              "weighted_RMS_difference_m_s2": 1.4622625510057203e-25,
+              "signed_projection_fraction": -5.344683515693268e-39
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "sharp",
+      "projections": [
+        {
+          "mode": "full",
+          "total_difference_RMS_m_s2": 2.5166863678442485e-06,
+          "components": [
+            {
+              "component": "hydrostatic",
+              "weighted_RMS_difference_m_s2": 3.854913358726276e-06,
+              "signed_projection_fraction": -1.3720646608557794
+            },
+            {
+              "component": "advection",
+              "weighted_RMS_difference_m_s2": 1.805464021334638e-06,
+              "signed_projection_fraction": -0.024942949242256738
+            },
+            {
+              "component": "mixing",
+              "weighted_RMS_difference_m_s2": 3.810124963589659e-08,
+              "signed_projection_fraction": -0.00047072956298954596
+            },
+            {
+              "component": "surface_pressure",
+              "weighted_RMS_difference_m_s2": 6.445882667750678e-06,
+              "signed_projection_fraction": 2.397478339661015
+            }
+          ]
+        },
+        {
+          "mode": "vertical_shear",
+          "total_difference_RMS_m_s2": 8.809637338598686e-07,
+          "components": [
+            {
+              "component": "hydrostatic",
+              "weighted_RMS_difference_m_s2": 1.3727474056056744e-06,
+              "signed_projection_fraction": -0.2856218199190623
+            },
+            {
+              "component": "advection",
+              "weighted_RMS_difference_m_s2": 1.7367813766466381e-06,
+              "signed_projection_fraction": 1.2894634328668917
+            },
+            {
+              "component": "mixing",
+              "weighted_RMS_difference_m_s2": 3.810124963589659e-08,
+              "signed_projection_fraction": -0.0038416129478508233
+            },
+            {
+              "component": "surface_pressure",
+              "weighted_RMS_difference_m_s2": 1.4622625510057203e-25,
+              "signed_projection_fraction": -1.0317548915282761e-39
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "original_failures_retained": true,
+  "physical_adoption": false,
+  "seconds": 0.34747604408767074,
+  "decision": "Interpret only the saved terminal increment. Signed projections include cancellation and can exceed unity. They do not establish full-trajectory causality or clear any original transport-refinement gate.",
+  "scope": "Independent long-double Gaussian hydrostatic pressure and occupied finite-volume momentum-advection reconstruction, two history levels, AB and surface/mixing terms, plus conservative matched-face differences. No new ocean model, derivative, GPU work or physical-policy adoption."
+}

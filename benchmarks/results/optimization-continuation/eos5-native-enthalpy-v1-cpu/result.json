@@ -1,0 +1,464 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "verifiedphysicalmeanresponse",
+      "passed": true
+    },
+    {
+      "name": "nativeobservertranspose finite_enthalpy",
+      "passed": true
+    },
+    {
+      "name": "nativeobservertranspose flux_enthalpy",
+      "passed": true
+    },
+    {
+      "name": "nativeobservertranspose conversion",
+      "passed": true
+    },
+    {
+      "name": "nativeobservertranspose mixing_work",
+      "passed": true
+    },
+    {
+      "name": "originalbaseenergyandworkprecision",
+      "passed": true
+    },
+    {
+      "name": "archivedindependentEOS",
+      "passed": true
+    },
+    {
+      "name": "independentenergyvariationandoriginalworkprecision",
+      "passed": true
+    },
+    {
+      "name": "originalenergyrecoveryonlinearizedphysicalresponse",
+      "passed": true
+    },
+    {
+      "name": "originalphysicaltrialenergyandworkprecision 0.001",
+      "passed": true
+    },
+    {
+      "name": "originalphysicaltrialenergyandworkprecision -0.001",
+      "passed": true
+    },
+    {
+      "name": "originalphysicaltrialenergyandworkprecision 0.0003",
+      "passed": true
+    },
+    {
+      "name": "originalphysicaltrialenergyandworkprecision -0.0003",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD finite_enthalpy 0.001",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD finite_enthalpy 0.0003",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor finite_enthalpy 1",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor finite_enthalpy -1",
+      "passed": true
+    },
+    {
+      "name": "originalfiniteprediction finite_enthalpy",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD flux_enthalpy 0.001",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD flux_enthalpy 0.0003",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor flux_enthalpy 1",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor flux_enthalpy -1",
+      "passed": true
+    },
+    {
+      "name": "originalfiniteprediction flux_enthalpy",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD conversion 0.001",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD conversion 0.0003",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor conversion 1",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor conversion -1",
+      "passed": true
+    },
+    {
+      "name": "originalfiniteprediction conversion",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD mixing_work 0.001",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalFD mixing_work 0.0003",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor mixing_work 1",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedTaylor mixing_work -1",
+      "passed": true
+    },
+    {
+      "name": "originalfiniteprediction mixing_work",
+      "passed": true
+    },
+    {
+      "name": "boundedobserverandreferencecalls",
+      "passed": true
+    }
+  ],
+  "native_JVP": 1,
+  "native_VJP": 4,
+  "native_primal": 5,
+  "MP_pressure_integrals": 14,
+  "MP_density_evaluations": 21630,
+  "new_roots": 0,
+  "new_physical_maps": 0,
+  "seconds": 5.116570561018307,
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "mpmath": "1.3.0",
+    "backend": "cpu"
+  },
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-enthalpy-v1-cpu/inputs.npz",
+    "sha256": "dd85161928cdefb7f34a11a5306d7c72839a2359aa2559bfebeb996ccc5b3d31"
+  },
+  "primal": {
+    "finite_enthalpy": 1116858615213.1643,
+    "flux_enthalpy": 1116858615213.164,
+    "conversion": -191635547492.39136,
+    "mixing_work": 1308494162705.5554
+  },
+  "tangent": {
+    "finite_enthalpy": 402463680100.25586,
+    "flux_enthalpy": 402463680100.2558,
+    "conversion": -59818434501.4234,
+    "mixing_work": 462282114601.6792
+  },
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-enthalpy-v1-cpu/native-base-and-tangent.npz",
+    "sha256": "0c9850ad402598851eff4f8785803cb4032f73b49b2a7b93c29dc1e4efada71f"
+  },
+  "transpose": [
+    {
+      "observer": "finite_enthalpy",
+      "contraction": 402463680100.2558,
+      "error_J": 7.611513137817383e-05,
+      "bound_J": 464.8836089478129
+    },
+    {
+      "observer": "flux_enthalpy",
+      "contraction": 402463680100.2557,
+      "error_J": 0.00010588765144348145,
+      "bound_J": 464.8836089478129
+    },
+    {
+      "observer": "conversion",
+      "contraction": -59818434501.42355,
+      "error_J": 0.00015011802315711975,
+      "bound_J": 464.8836089478129
+    },
+    {
+      "observer": "mixing_work",
+      "contraction": 462282114601.67926,
+      "error_J": 4.419684410095215e-05,
+      "bound_J": 0.01
+    }
+  ],
+  "independent_base_errors_J": {
+    "finite_enthalpy": 0.6943359375,
+    "flux_enthalpy": 0.694091796875,
+    "conversion": 0.6953125,
+    "mixing_work": -0.001220703125
+  },
+  "independent_tangent_reference_J": {
+    "finite_enthalpy": "402463680100.21746040988879318778572741741147728628121375297532881604511677956127",
+    "flux_enthalpy": "402463680100.21746040988879318778572741741147728628121375297532881604511677956127",
+    "conversion": "-59818434501.462288125267456812214272582588522713718786247024671183954883220438729",
+    "mixing_work": "462282114601.67974853515625"
+  },
+  "independent_tangent_errors_J": {
+    "finite_enthalpy": 0.038398965111206815,
+    "flux_enthalpy": 0.038337929954956815,
+    "conversion": 0.038887246361206815,
+    "mixing_work": -0.00054931640625
+  },
+  "pressure_variation_cells": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-enthalpy-v1-cpu/80digit-pressure-variation.npz",
+    "sha256": "1b082a61cc05dba628d46e591dfc21f139700507f2ab17a198cc9b4609d1ca3e"
+  },
+  "independent_linearized_global_energy_error_J": -0.03364179920239334,
+  "trials": [
+    {
+      "beta": 0.001,
+      "values_J": {
+        "finite_enthalpy": 1117261280158.8625,
+        "flux_enthalpy": 1117261280158.8628,
+        "conversion": -191695395835.1726,
+        "mixing_work": 1308956675994.0354
+      },
+      "independent_errors_J": {
+        "finite_enthalpy": 1.07958984375,
+        "flux_enthalpy": 1.079833984375,
+        "conversion": 1.07958984375,
+        "mixing_work": -0.000244140625
+      }
+    },
+    {
+      "beta": -0.001,
+      "values_J": {
+        "finite_enthalpy": 1116456352662.9355,
+        "flux_enthalpy": 1116456352662.9355,
+        "conversion": -191575758947.85352,
+        "mixing_work": 1308032111610.789
+      },
+      "independent_errors_J": {
+        "finite_enthalpy": -0.53466796875,
+        "flux_enthalpy": -0.53466796875,
+        "conversion": -0.534210205078125,
+        "mixing_work": -0.000732421875
+      }
+    },
+    {
+      "beta": 0.0003,
+      "values_J": {
+        "finite_enthalpy": 1116979372425.15,
+        "flux_enthalpy": 1116979372425.1497,
+        "conversion": -191653495715.58203,
+        "mixing_work": 1308632868140.7317
+      },
+      "independent_errors_J": {
+        "finite_enthalpy": -0.993896484375,
+        "flux_enthalpy": -0.994140625,
+        "conversion": -0.994842529296875,
+        "mixing_work": 0.0
+      }
+    },
+    {
+      "beta": -0.0003,
+      "values_J": {
+        "finite_enthalpy": 1116737894215.0603,
+        "flux_enthalpy": 1116737894215.0603,
+        "conversion": -191617604652.75146,
+        "mixing_work": 1308355498867.8118
+      },
+      "independent_errors_J": {
+        "finite_enthalpy": 0.597412109375,
+        "flux_enthalpy": 0.597412109375,
+        "conversion": 0.59735107421875,
+        "mixing_work": 0.0
+      }
+    }
+  ],
+  "FD": [
+    {
+      "observer": "finite_enthalpy",
+      "radius": 0.001,
+      "error": 67863.24510881305,
+      "bound": 804927360.2005117
+    },
+    {
+      "observer": "finite_enthalpy",
+      "radius": 0.0003,
+      "error": 3382.4101915061474,
+      "bound": 804927360.2005117
+    },
+    {
+      "observer": "flux_enthalpy",
+      "radius": 0.001,
+      "error": 67863.3672401607,
+      "bound": 804927360.2005116
+    },
+    {
+      "observer": "flux_enthalpy",
+      "radius": 0.0003,
+      "error": 3382.003351509571,
+      "bound": 804927360.2005116
+    },
+    {
+      "observer": "conversion",
+      "radius": 0.001,
+      "error": 9158.122496314347,
+      "bound": 119636869.0028468
+    },
+    {
+      "observer": "conversion",
+      "radius": 0.0003,
+      "error": 3549.5206147767603,
+      "bound": 119636869.0028468
+    },
+    {
+      "observer": "mixing_work",
+      "radius": 0.001,
+      "error": 77021.4897364676,
+      "bound": 924564229.2033584
+    },
+    {
+      "observer": "mixing_work",
+      "radius": 0.0003,
+      "error": 6931.523966282606,
+      "bound": 924564229.2033584
+    }
+  ],
+  "Taylor": [
+    {
+      "observer": "finite_enthalpy",
+      "sign": 1,
+      "remainders_J": [
+        201265.59798631974,
+        18107.95551895589
+      ],
+      "roundoff_floor_J": 0.12404091977545467,
+      "resolved": true,
+      "order": 2.0002727943888328
+    },
+    {
+      "observer": "finite_enthalpy",
+      "sign": -1,
+      "remainders_J": [
+        201129.87149610213,
+        18105.926072840986
+      ],
+      "roundoff_floor_J": 0.12404091977545467,
+      "resolved": true,
+      "order": 1.999805581637119
+    },
+    {
+      "observer": "flux_enthalpy",
+      "sign": 1,
+      "remainders_J": [
+        201265.59847466202,
+        18107.955518974202
+      ],
+      "roundoff_floor_J": 0.1240409197754547,
+      "resolved": true,
+      "order": 2.0002727964032854
+    },
+    {
+      "observer": "flux_enthalpy",
+      "sign": -1,
+      "remainders_J": [
+        201129.87174018173,
+        18105.926316963298
+      ],
+      "roundoff_floor_J": 0.1240409197754547,
+      "resolved": true,
+      "order": 1.999805571446304
+    },
+    {
+      "observer": "conversion",
+      "sign": 1,
+      "remainders_J": [
+        29908.279826597874,
+        2692.8402468094337
+      ],
+      "roundoff_floor_J": 0.021282464217084195,
+      "resolved": true,
+      "order": 1.9996621686674243
+    },
+    {
+      "observer": "conversion",
+      "sign": -1,
+      "remainders_J": [
+        29889.96358160525,
+        2690.7105344405663
+      ],
+      "roundoff_floor_J": 0.021282464217084195,
+      "resolved": true,
+      "order": 1.9998105034413352
+    },
+    {
+      "observer": "mixing_work",
+      "sign": 1,
+      "remainders_J": [
+        231173.87830125992,
+        20800.795765783638
+      ],
+      "roundoff_floor_J": 0.1453233839925389,
+      "resolved": true,
+      "order": 2.000193770731845
+    },
+    {
+      "observer": "mixing_work",
+      "sign": -1,
+      "remainders_J": [
+        231019.83532178696,
+        20796.636851403862
+      ],
+      "roundoff_floor_J": 0.1453233839925389,
+      "resolved": true,
+      "order": 1.9998062095593503
+    }
+  ],
+  "prediction": [
+    {
+      "observer": "finite_enthalpy",
+      "achieved_J": 402664945.6982422,
+      "predicted_J": 402463680.10025585,
+      "relative_error": 0.0004998339193329159
+    },
+    {
+      "observer": "flux_enthalpy",
+      "achieved_J": 402664945.69873047,
+      "predicted_J": 402463680.1002558,
+      "relative_error": 0.0004998339205450856
+    },
+    {
+      "observer": "conversion",
+      "achieved_J": -59848342.78125,
+      "predicted_J": -59818434.5014234,
+      "relative_error": 0.0004997344694391294
+    },
+    {
+      "observer": "mixing_work",
+      "achieved_J": 462513288.47998047,
+      "predicted_J": 462282114.6016792,
+      "relative_error": 0.0004998210517604961
+    }
+  ],
+  "native_finite_enthalpy_conversion_response_verified": true,
+  "scope": "Native residual-form finiteenthalpyandconversion observationchain atone accepted actualcolumn physicalmeanresponse,signedoriginaltrialsandindependentpressurevariation. Existingenergy/work/root/physicalFD/Taylor/predictioncriteriaretained. Newenergyvariationprecisionceilingexplicitlyreusesthe464.8836089478129Jenergyrecoveryceiling. No newroot,physicalmap,fullVerosstep,time/refinement/globalclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_enthalpy_v1.py",
+    "sha256": "d9c66d30360d6a963050e802d1fd8c46349def7f397bd777a79fdaa86a9a9a12"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-enthalpy-v1-specification.json",
+    "sha256": "1db94d95e261953edbd7a74ad0c9644790d6034491e09c1a3c7a4c0e47285d22"
+  }
+}

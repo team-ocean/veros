@@ -1,0 +1,908 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic_full_response.py",
+    "sha256": "c594797c4fa62db33ca2b4e7d295cb5f62860c9f428dcd9f68bd810d92b7795a"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic-full-response-regressions/result.json",
+      "sha256": "544fe2242e723cd865636ece96d8b04955eec5dbc6c20106aea36c618f9fe1a4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-m1/statistical-feasibility-segmented/statistics.json",
+      "sha256": "ba3fe8e0edd9cf45ef61b4b9999d3b3a2dbf1948ea7a1f086f590d31a539174b"
+    }
+  ],
+  "source_sha256": {
+    "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+    "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+    "test/chaotic_response_test.py": "740921db238f92252c43e41937fc88f7d8f15e43da965a1c0bc0338e1d3d20f7"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "map": "2*x + a*sin(2*pi*h*x)/(2*pi), modulo one",
+  "harmonics": [
+    1,
+    2,
+    4
+  ],
+  "observables": [
+    1,
+    2,
+    4
+  ],
+  "checks": [
+    {
+      "name": "full analytic density response",
+      "passed": true,
+      "detail": {
+        "size": 64
+      }
+    },
+    {
+      "name": "full density adjoint",
+      "passed": true,
+      "detail": {
+        "size": 64
+      }
+    },
+    {
+      "name": "normalized native density equations",
+      "passed": true,
+      "detail": {
+        "size": 64
+      }
+    },
+    {
+      "name": "full analytic density response",
+      "passed": true,
+      "detail": {
+        "size": 128
+      }
+    },
+    {
+      "name": "full density adjoint",
+      "passed": true,
+      "detail": {
+        "size": 128
+      }
+    },
+    {
+      "name": "normalized native density equations",
+      "passed": true,
+      "detail": {
+        "size": 128
+      }
+    },
+    {
+      "name": "full analytic density response",
+      "passed": true,
+      "detail": {
+        "size": 256
+      }
+    },
+    {
+      "name": "full density adjoint",
+      "passed": true,
+      "detail": {
+        "size": 256
+      }
+    },
+    {
+      "name": "normalized native density equations",
+      "passed": true,
+      "detail": {
+        "size": 256
+      }
+    },
+    {
+      "name": "bounded shadowing transpose",
+      "passed": true,
+      "detail": {
+        "length": 4096
+      }
+    },
+    {
+      "name": "segmented bounded shadowing equations",
+      "passed": true,
+      "detail": {
+        "length": 4096
+      }
+    },
+    {
+      "name": "bounded shadowing transpose",
+      "passed": true,
+      "detail": {
+        "length": 16384
+      }
+    },
+    {
+      "name": "segmented bounded shadowing equations",
+      "passed": true,
+      "detail": {
+        "length": 16384
+      }
+    },
+    {
+      "name": "bounded shadowing transpose",
+      "passed": true,
+      "detail": {
+        "length": 65536
+      }
+    },
+    {
+      "name": "segmented bounded shadowing equations",
+      "passed": true,
+      "detail": {
+        "length": 65536
+      }
+    },
+    {
+      "name": "nonzero response omitted by bounded shadowing",
+      "passed": true,
+      "detail": {
+        "full": -0.5,
+        "bounded": 0.00011613239193769925
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.1,
+        "size": 128
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.1,
+        "size": 256
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.1,
+        "budget": 0
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.1,
+        "budget": 0
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.1,
+        "budget": 1
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.1,
+        "budget": 1
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.03,
+        "size": 128
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.03,
+        "size": 256
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.03,
+        "budget": 0
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.03,
+        "budget": 0
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.03,
+        "budget": 1
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 2,
+        "epsilon": 0.03,
+        "budget": 1
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.1,
+        "size": 128
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.1,
+        "size": 256
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.1,
+        "budget": 0
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.1,
+        "budget": 0
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.1,
+        "budget": 1
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.1,
+        "budget": 1
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.03,
+        "size": 128
+      }
+    },
+    {
+      "name": "nonlinear invariant-density equations",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.03,
+        "size": 256
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.03,
+        "budget": 0
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.03,
+        "budget": 0
+      }
+    },
+    {
+      "name": "independent nonlinear forward response",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.03,
+        "budget": 1
+      }
+    },
+    {
+      "name": "nonzero forward response resolved",
+      "passed": true,
+      "detail": {
+        "h": 4,
+        "epsilon": 0.03,
+        "budget": 1
+      }
+    }
+  ],
+  "density": [
+    {
+      "residual": 1.695457548016686e-15,
+      "adjoint_residual": 2.42861286636753e-17,
+      "mass_error": 9.71445146547012e-17,
+      "source_mass_error": 1.6306400674181987e-16,
+      "size": 64,
+      "gradient": [
+        [
+          -1.6710527288997595e-18,
+          -0.5,
+          -0.9999999999999996
+        ],
+        [
+          3.5318365136828115e-18,
+          5.859966617327873e-17,
+          -0.9999999999999991
+        ],
+        [
+          5.111919672331809e-18,
+          8.3509643488805e-17,
+          4.180648751331252e-16
+        ]
+      ]
+    },
+    {
+      "residual": 3.1086244689504383e-15,
+      "adjoint_residual": 4.380176776841438e-17,
+      "mass_error": 1.2836953722228372e-16,
+      "source_mass_error": 1.3704315460216776e-16,
+      "size": 128,
+      "gradient": [
+        [
+          -5.0077468399495826e-18,
+          -0.5,
+          -0.9999999999999997
+        ],
+        [
+          8.389494605418121e-19,
+          -6.712702591139652e-18,
+          -0.9999999999999998
+        ],
+        [
+          2.779222104279904e-18,
+          4.3556992208223516e-17,
+          2.479956712220197e-16
+        ]
+      ]
+    },
+    {
+      "residual": 5.329070518200751e-15,
+      "adjoint_residual": 1.9949319973733282e-17,
+      "mass_error": 7.806255641895632e-17,
+      "source_mass_error": 1.5178830414797062e-16,
+      "size": 256,
+      "gradient": [
+        [
+          -6.913819769590802e-18,
+          -0.5,
+          -0.9999999999999999
+        ],
+        [
+          -6.620858724787613e-19,
+          8.205480482895115e-17,
+          -0.9999999999999996
+        ],
+        [
+          1.01176199802926e-18,
+          6.662835664228885e-17,
+          2.384294983100996e-16
+        ]
+      ]
+    }
+  ],
+  "shadowing": [
+    {
+      "gradient": [
+        [
+          0.24989400181169885,
+          0.00023109249273142507,
+          0.004106771255399952
+        ],
+        [
+          0.24615286491402377,
+          0.4995949023679216,
+          0.00048515430000504805
+        ],
+        [
+          0.26122376422693167,
+          0.4927445522285921,
+          0.9996247739951536
+        ]
+      ],
+      "adjoint_gradient": [
+        [
+          0.24989400181169882,
+          0.00023109249273142718,
+          0.00410677125539996
+        ],
+        [
+          0.24615286491402372,
+          0.4995949023679215,
+          0.00048515430000504545
+        ],
+        [
+          0.2612237642269316,
+          0.492744552228592,
+          0.9996247739951537
+        ]
+      ],
+      "continuity_residual": 5.551115123125783e-17,
+      "segmented": [
+        {
+          "segment_length": 4,
+          "maximum_difference": 1.6653345369377348e-16
+        },
+        {
+          "segment_length": 8,
+          "maximum_difference": 2.5396351688300456e-15
+        },
+        {
+          "segment_length": 16,
+          "maximum_difference": 5.512812428776215e-13
+        }
+      ],
+      "length": 4096
+    },
+    {
+      "gradient": [
+        [
+          0.25013081628998807,
+          0.0003645232491151231,
+          0.004206685299062692
+        ],
+        [
+          0.24664229587287811,
+          0.5002398693474212,
+          0.0007039434410764484
+        ],
+        [
+          0.25489126047841043,
+          0.4933163435977346,
+          1.0005176665068503
+        ]
+      ],
+      "adjoint_gradient": [
+        [
+          0.25013081628998807,
+          0.00036452324911512464,
+          0.004206685299062694
+        ],
+        [
+          0.24664229587287814,
+          0.5002398693474213,
+          0.0007039434410764524
+        ],
+        [
+          0.2548912604784104,
+          0.49331634359773446,
+          1.0005176665068503
+        ]
+      ],
+      "continuity_residual": 5.551115123125783e-17,
+      "segmented": [
+        {
+          "segment_length": 4,
+          "maximum_difference": 1.6653345369377348e-16
+        },
+        {
+          "segment_length": 8,
+          "maximum_difference": 2.609024107869118e-15
+        },
+        {
+          "segment_length": 16,
+          "maximum_difference": 6.717994216476342e-13
+        }
+      ],
+      "length": 16384
+    },
+    {
+      "gradient": [
+        [
+          0.250362467478011,
+          0.00011613239193769925,
+          0.0016883327124400864
+        ],
+        [
+          0.2489028341929458,
+          0.500717804243021,
+          0.00024021496979124217
+        ],
+        [
+          0.2509109311720657,
+          0.49784412701910497,
+          1.0014524125551905
+        ]
+      ],
+      "adjoint_gradient": [
+        [
+          0.2503624674780111,
+          0.00011613239193769849,
+          0.001688332712440086
+        ],
+        [
+          0.24890283419294604,
+          0.5007178042430216,
+          0.00024021496979124396
+        ],
+        [
+          0.2509109311720658,
+          0.497844127019105,
+          1.0014524125551905
+        ]
+      ],
+      "continuity_residual": 5.551115123125783e-17,
+      "segmented": [
+        {
+          "segment_length": 4,
+          "maximum_difference": 1.8041124150158794e-16
+        },
+        {
+          "segment_length": 8,
+          "maximum_difference": 2.609024107869118e-15
+        },
+        {
+          "segment_length": 16,
+          "maximum_difference": 6.717994216476342e-13
+        }
+      ],
+      "length": 65536
+    }
+  ],
+  "ensembles": [
+    {
+      "harmonic": 2,
+      "epsilon": 0.1,
+      "seed": 123,
+      "ensembles": 32,
+      "particles": 1024,
+      "burnin": 32,
+      "samples": 32,
+      "mean": [
+        -0.5063609064757207,
+        -0.008924607769306777,
+        -0.004388685689638951
+      ],
+      "standard_error": [
+        0.004811640940459202,
+        0.004647727246056302,
+        0.004609414665522669
+      ],
+      "nonlinear_reference": [
+        -0.5044892223443583,
+        -0.005154444214068542,
+        -7.092982209904331e-05
+      ],
+      "infinitesimal_reference": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.0044892223443583346,
+        -0.005154444214068542,
+        -7.092982209904331e-05
+      ],
+      "seconds": 0.1913507350254804
+    },
+    {
+      "harmonic": 2,
+      "epsilon": 0.1,
+      "seed": 456,
+      "ensembles": 64,
+      "particles": 2048,
+      "burnin": 64,
+      "samples": 64,
+      "mean": [
+        -0.5067138302706282,
+        -0.007019427436996674,
+        -0.0018685652889177127
+      ],
+      "standard_error": [
+        0.0016621436340070652,
+        0.0017140328175060567,
+        0.0016999070658837408
+      ],
+      "nonlinear_reference": [
+        -0.5044892223443583,
+        -0.005154444214068542,
+        -7.092982209904331e-05
+      ],
+      "infinitesimal_reference": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.0044892223443583346,
+        -0.005154444214068542,
+        -7.092982209904331e-05
+      ],
+      "seconds": 1.9102496429986786
+    },
+    {
+      "harmonic": 2,
+      "epsilon": 0.03,
+      "seed": 123,
+      "ensembles": 32,
+      "particles": 1024,
+      "burnin": 32,
+      "samples": 32,
+      "mean": [
+        -0.49317888664791987,
+        0.005630468699656969,
+        0.00906385058903854
+      ],
+      "standard_error": [
+        0.014136439258003636,
+        0.015237185613801652,
+        0.014011218775641444
+      ],
+      "nonlinear_reference": [
+        -0.5003946490108718,
+        -0.0004512181577365331,
+        -5.430380211907809e-07
+      ],
+      "infinitesimal_reference": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.00039464901087182813,
+        -0.0004512181577365331,
+        -5.430380211907809e-07
+      ],
+      "seconds": 0.19537252202280797
+    },
+    {
+      "harmonic": 2,
+      "epsilon": 0.03,
+      "seed": 456,
+      "ensembles": 64,
+      "particles": 2048,
+      "burnin": 64,
+      "samples": 64,
+      "mean": [
+        -0.49878433814990647,
+        0.0022706397483456065,
+        0.004067352592095857
+      ],
+      "standard_error": [
+        0.005699354099441402,
+        0.005693713466695099,
+        0.005925578731521162
+      ],
+      "nonlinear_reference": [
+        -0.5003946490108718,
+        -0.0004512181577365331,
+        -5.430380211907809e-07
+      ],
+      "infinitesimal_reference": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.00039464901087182813,
+        -0.0004512181577365331,
+        -5.430380211907809e-07
+      ],
+      "seconds": 1.783766772976378
+    },
+    {
+      "harmonic": 4,
+      "epsilon": 0.1,
+      "seed": 123,
+      "ensembles": 32,
+      "particles": 1024,
+      "burnin": 32,
+      "samples": 32,
+      "mean": [
+        -1.044213786555421,
+        -1.0365219889421953,
+        -0.04398413954942498
+      ],
+      "standard_error": [
+        0.004369579486957195,
+        0.004702883107953833,
+        0.004818592549319452
+      ],
+      "nonlinear_reference": [
+        -1.0467532738315155,
+        -1.0390342020072756,
+        -0.045423525110606634
+      ],
+      "infinitesimal_reference": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.04675327383151551,
+        -0.03903420200727559,
+        -0.045423525110606634
+      ],
+      "seconds": 0.1910042160016019
+    },
+    {
+      "harmonic": 4,
+      "epsilon": 0.1,
+      "seed": 456,
+      "ensembles": 64,
+      "particles": 2048,
+      "burnin": 64,
+      "samples": 64,
+      "mean": [
+        -1.0447113882898018,
+        -1.0370480999697398,
+        -0.04380247543463385
+      ],
+      "standard_error": [
+        0.0018945050335502486,
+        0.0019330227914615254,
+        0.0019363251954771878
+      ],
+      "nonlinear_reference": [
+        -1.0467532738315155,
+        -1.0390342020072756,
+        -0.045423525110606634
+      ],
+      "infinitesimal_reference": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.04675327383151551,
+        -0.03903420200727559,
+        -0.045423525110606634
+      ],
+      "seconds": 1.7444620750029571
+    },
+    {
+      "harmonic": 4,
+      "epsilon": 0.03,
+      "seed": 123,
+      "ensembles": 32,
+      "particles": 1024,
+      "burnin": 32,
+      "samples": 32,
+      "mean": [
+        -0.9992647504868581,
+        -0.9970552958561797,
+        0.002420567691588499
+      ],
+      "standard_error": [
+        0.01584163462171237,
+        0.015330701379841246,
+        0.0168406465680432
+      ],
+      "nonlinear_reference": [
+        -1.003856074339768,
+        -1.0031790130456235,
+        -0.0036392872411354494
+      ],
+      "infinitesimal_reference": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.0038560743397679786,
+        -0.0031790130456235133,
+        -0.0036392872411354494
+      ],
+      "seconds": 0.19326476901187561
+    },
+    {
+      "harmonic": 4,
+      "epsilon": 0.03,
+      "seed": 456,
+      "ensembles": 64,
+      "particles": 2048,
+      "burnin": 64,
+      "samples": 64,
+      "mean": [
+        -1.0058252784793964,
+        -1.0071221519226412,
+        -0.007416140105937854
+      ],
+      "standard_error": [
+        0.005561349581746027,
+        0.005496278339705446,
+        0.005582084899591127
+      ],
+      "nonlinear_reference": [
+        -1.003856074339768,
+        -1.0031790130456235,
+        -0.0036392872411354494
+      ],
+      "infinitesimal_reference": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "reference_grid": 256,
+      "finite_step_bias": [
+        -0.0038560743397679786,
+        -0.0031790130456235133,
+        -0.0036392872411354494
+      ],
+      "seconds": 1.7516026080120355
+    }
+  ],
+  "references": [
+    {
+      "title": "Linear response, or else",
+      "author": "Viviane Baladi",
+      "year": 2014,
+      "url": "https://www.imj-prg.fr/wp-content/uploads/2020/prix/baladi2014.pdf",
+      "scope": "Transfer-operator formulation. Harmonic formulas below are derived for this benchmark."
+    }
+  ],
+  "scope": "One-dimensional uniformly expanding-map benchmark. Validate the full invariant-density tangent and adjoint, including responses absent from bounded shadowing, with analytic values, nonlinear invariant-density references and independent ordinary forward ensembles. This is neither an ocean NILSS/NILSAS implementation nor selection of an ocean estimator.",
+  "ocean_steps": 0,
+  "completed_ocean_case": false,
+  "seconds": 8.389550711988704,
+  "arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic-full-response/raw-evidence.npz",
+    "sha256": "3294989a0901592e732feac24fc878651a6c434ba01a1924018f705788f36baf"
+  },
+  "decision": "The full-density benchmark resolves nonzero responses absent from bounded shadowing. Dense density grids do not provide a scalable ocean estimator; ocean stationarity and an appropriate trajectory-based full-response method remain unverified."
+}

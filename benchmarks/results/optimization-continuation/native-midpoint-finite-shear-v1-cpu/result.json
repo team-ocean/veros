@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "levels": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "snapshot_bytes": 31976,
+  "timing": {
+    "snapshot_seconds": 0.006261652015382424
+  },
+  "physical_checks": 100,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_finite_shear_v1.py",
+    "sha256": "b66d23a478e4beb7bdd82c9876d39baa01fb19d63e290e2389cfd9b85e720acb"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v1-specification.json",
+    "sha256": "06868e9729a6d166bfb35fc7aa6d6619e700807264c22b0173cf84b71989f8e3"
+  },
+  "seconds": 2.754567781026708,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v2.py",
+      "sha256": "5f71da55f6bf7ae24ae1a050301fb0edf7ee5654694dfb0b505149a86fdbbc5b"
+    },
+    "primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_rule_v1.py",
+      "sha256": "954185825fb70d4f766654d78bdacdaced990f4dde4e84e9b1c72bd03e7b9cc0"
+    },
+    "fixed_point_iterations": 32,
+    "coarse_fixed_point_iterations": 512,
+    "replaced": [
+      "friction.implicit_vert_friction",
+      "thermodynamics.vertmix_tempsalt",
+      "thermodynamics.diag_P_diss_v",
+      "tke.integrate_tke_kernel"
+    ],
+    "scope": "Homogeneous stable uncapped flat2x2x4linear-EOS research tile with no external forcing/advection contribution. Native TDMA, pressure and complete carry remain active; no default/global policy change.",
+    "source_convention": "Squared midpoint velocity-gradient viscous work exactly once. CN kinetic work has no BE numerical heat. Momentum root selects mean coefficients before native pressure and tracer stages; audits must exclude extra stage contributions."
+  },
+  "error": "AssertionError: cpu_affinity",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_finite_shear_v1.py\", line 116, in <module>\n    assert provenance[key] == parent['levels'][0]['provenance'][key], key\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: cpu_affinity\n"
+}

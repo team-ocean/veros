@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_import_curvature_v1.py",
+    "sha256": "db656dfc9defea0ae972aed749b997f7199cf49ae7ae1d8a3381383ce19496e8"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-saved-v1.json",
+    "sha256": "f39c52f93eb45a5ddb3ac46849beffba9772cb472daa6c125ad5dda7e34390ad"
+  },
+  "control": 2,
+  "scales": [
+    0.001,
+    0.0003
+  ],
+  "steps": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    256
+  ],
+  "question": "Is the auxiliary transient import-group coarse-scale gap central finite-difference truncation rather than a tangent error?",
+  "hypothesis": "Saved vector errors shrink as epsilon squared, and their two-scale Richardson extrapolation matches the tangent. Alternative: a scale-independent tangent discrepancy remains. The original coarse-window failures are preserved regardless of this diagnostic.",
+  "diagnostic_criteria": {
+    "maximum_epsilon_squared_vector_residual_fraction": 0.01,
+    "maximum_extrapolation_original_budget_fraction": 0.01,
+    "interpretation": "New saved-data discriminator only. Does not replace or relax any original FDscale/tolerance; the0.001import-group windows remain failed."
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0,
+    "maximum_FD_saved_samples": 36
+  },
+  "stop_rule": "Stop on provenance/observer/data mismatch. If curvature explains the vector errors, retain exact-hour pass and scoped transient failures and proceed only to the separately specified exact-hour finite-effect test. Otherwise isolate the transient observer/operator before extending derivative claims."
+}

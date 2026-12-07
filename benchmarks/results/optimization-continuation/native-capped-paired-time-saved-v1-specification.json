@@ -1,0 +1,40 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_paired_time_saved_v1.py",
+    "sha256": "665774cbfd22f58dbf2f049f990d3738b4a292664ccd7a8b6c08e47b01810a31"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-v1-cpu/result.json",
+    "sha256": "18d73744c215a4edab54a70421de6fc1906dd8d9545e27d88398d758837703a0"
+  },
+  "native_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-v1-guard.json",
+    "sha256": "67f5586b2b1658a45a381afb602f3228bf1f2960737e75054154d60b70402407"
+  },
+  "coarse_native": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v6-cpu/result.json",
+      "sha256": "d02d39d9114a609f5ba28c47a9df321625fa6571f29880ec920144097427886c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-v1-cpu/case-1-report.json",
+      "sha256": "e138044026b9547bc544dbeb88b61f377f0300780a6035af32304efb6d900261"
+    }
+  ],
+  "horizon_seconds": 0.87890625,
+  "frozen_coarse_effect_J": 3587.9638671875,
+  "frozen_prediction_J": 3585.7602738739124,
+  "effect_shift_limit_J": 35.8576027387391,
+  "question": "Does independent saved-array integration confirm the failed original time-effect screen and locate its algebraic coefficient/stratification contributions?",
+  "hypothesis": "The194.9995Jshift is a genuine discrete response change rather than workscalar/cancellation error.",
+  "alternative": "Saved-array integration disagrees within original .01Jwork precision and invalidates the producer decision.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "criteria": "Original1%of frozenprediction, original .01Jpoint-work agreement, all173 initial/carry equality, exact source/audit bindings, original physical audit checks. Algebraic decomposition is diagnostic, not a causal intervention.",
+  "stop_rule": "Saved states only. No new physical or reference integration; preserve original failed time criterion."
+}

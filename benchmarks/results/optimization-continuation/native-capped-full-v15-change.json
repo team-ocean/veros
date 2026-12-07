@@ -1,0 +1,65 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v14.py",
+    "sha256": "0d8adede8221c1cb1d69aba4e40cf1be2a966327f5114d3c4ec7af87379ca801"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v15.py",
+    "sha256": "45ad598068640910817be5d1776dafed717cf5556ed4a3bd430f3c1dec79810b"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_moments_v1.py",
+    "sha256": "fe8d66df2ec0f6ff4a965f65e337b13c3ee24b1e104a1e26998692ce8980fabc"
+  },
+  "changes": [
+    {
+      "original": "\"\"\"Finite-background candidate with joint conservative TKE advection moments.\"\"\"",
+      "variant": "\"\"\"Capped full64x2x4 research caller with native CN and finite background stores.\"\"\""
+    },
+    {
+      "original": "from coupled_advected_wbank_moments_v1 import coupled_energy,transport_generator",
+      "variant": "from native_capped_full_moments_v1 import capped_energy,transport_generator"
+    },
+    {
+      "original": "assert s.nx==s.ny==2 and s.nz==4 and s.enable_cyclic_x and not s.coord_degree",
+      "variant": "assert s.nx==64 and s.ny==2 and s.nz==4 and s.enable_cyclic_x and not s.coord_degree"
+    },
+    {
+      "original": "            a,gamma,loss=rates(state,.5*(npre+nnew))\n            production=source(state,.5*(vs.u[...,vs.tau]+u),.5*(vs.v[...,vs.tau]+v),kappa)\n            _,mean=coupled_energy(vs.tke[...,vs.tau],production,loss,kappa,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom,advection_matrix)\n            target=(a*mean)[interior]\n            return target,kappa,u,v,production,total,extra,factor",
+      "variant": "            nmid=.5*(npre+nnew)\n            production=source(state,.5*(vs.u[...,vs.tau]+u),.5*(vs.v[...,vs.tau]+v),kappa)\n            moments,operator=capped_energy(state,vs.tke[...,vs.tau],production,nmid,kappa,advection_matrix)\n            target=moments['mean_viscosity']\n            return target,kappa,u,v,production,total,extra,factor,moments,nmid,operator"
+    },
+    {
+      "original": "            shape=rhs.shape\n            flat=lambda value:linear(value.reshape(shape)).reshape(-1)\n            jacobian=jax.lax.map(flat,jnp.eye(rhs.size,dtype=rhs.dtype)).T\n            return jnp.linalg.solve(jacobian,rhs.reshape(-1)).reshape(shape)",
+      "variant": "            # Research-only bounded solve; no full-state derivative claim precedes residual validation.\n            return jax.lax.fori_loop(0,16,lambda _,value:rhs+value-linear(value),rhs)"
+    },
+    {
+      "original": "        _,kappa,u,v,production,total,extra,factor=trial(coefficient)",
+      "variant": "        target,kappa,u,v,production,total,extra,factor,moments,nmid,operator=trial(coefficient)\n        root_error=npx.max(npx.abs(coefficient-target)/npx.maximum(coefficient,target))"
+    },
+    {
+      "original": "            research_background_kappa=extra,research_background_factor=factor)",
+      "variant": "            research_background_kappa=extra,research_background_factor=factor,\n            research_capped_premix_temp=pre_temp,research_capped_premix_salt=pre_salt,\n            research_capped_npre=npre,research_capped_trial_nmid=nmid,\n            research_capped_stage_u=u,research_capped_stage_v=v,\n            research_capped_trial_kappa=utilities.enforce_boundaries(update(npx.zeros_like(vs.kappaM),at[interior],target),True),\n            research_capped_root_residual=root_error)"
+    },
+    {
+      "original": "        _,gamma,loss=rates(state,.5*(npre+vs.Nsqr[...,vs.taup1]))\n        endpoint,mean=coupled_energy(vs.tke[...,vs.tau],vs.K_diss_v,loss,vs.kappaM,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom,transport_generator(state))\n        return KernelOutput(tke=update(vs.tke,at[...,vs.taup1],npx.where(vs.maskW,endpoint,vs.tke[...,vs.taup1])),\n            tke_diss=gamma*mean*vs.maskW,tke_surf_corr=npx.zeros_like(vs.tke_surf_corr),\n            research_background_energy=utilities.enforce_boundaries(vs.research_background_energy-s.dt_mom*vs.research_background_work,True))",
+      "variant": "        nmid=.5*(npre+vs.Nsqr[...,vs.taup1])\n        moments,operator=capped_energy(state,vs.tke[...,vs.tau],vs.K_diss_v,nmid,vs.kappaM,transport_generator(state))\n        interior=(slice(2,-2),slice(2,-2),slice(None))\n        def expand(value):\n            return utilities.enforce_boundaries(update(npx.zeros_like(vs.kappaM),at[interior],value),True)\n        endpoint=expand(moments['endpoint']);mean=expand(moments['mean_energy']);viscosity=expand(moments['mean_viscosity']);heat=expand(moments['mean_heat'])\n        return KernelOutput(tke=update(vs.tke,at[...,vs.taup1],npx.where(vs.maskW,endpoint,vs.tke[...,vs.taup1])),\n            tke_diss=heat*vs.maskW,tke_surf_corr=npx.zeros_like(vs.tke_surf_corr),\n            research_background_energy=utilities.enforce_boundaries(vs.research_background_energy-s.dt_mom*vs.research_background_work,True),\n            research_capped_mean_energy=mean,research_capped_mean_kappa=viscosity,research_capped_mean_heat=heat,\n            research_capped_nmid=nmid,research_capped_transport=operator,research_capped_trace=moments['trace'],\n            research_capped_RK_status=moments['status'].astype(vs.kappaM.dtype),\n            research_capped_RK_accepted=moments['accepted'].astype(vs.kappaM.dtype),\n            research_capped_RK_rejected=moments['rejected'].astype(vs.kappaM.dtype),\n            research_capped_minimum_stage_energy=moments['minimum_stage_energy'])"
+    },
+    {
+      "original": "primitive=reference(Path(__file__).with_name('coupled_advected_wbank_moments_v1.py'))",
+      "variant": "primitive=reference(Path(__file__).with_name('native_capped_full_moments_v1.py'))"
+    },
+    {
+      "original": "scope='Stable uncapped flat2x2x4linear-EOS research joint conservative-advection variant with finite background-work bank and signed surface tracer forcing. Physical and derivative support follows separate configuration-specific evidence. Native TDMA, pressure and complete carry remain active; no default/global policy change.'",
+      "variant": "scope='Stable capped flat64x2x4 linear-EOS research finite-bank formulation,all512physicalenergy nodes. Native TDMA/CN,pressure,checkpointcarry and original source/background selection remain active. No full-state derivative or production/default/global support claim.'"
+    },
+    {
+      "original": "root_variable='Joint sixteen absolute mean Wviscosities, including surface transport links; no incoming-energy division.'",
+      "variant": "root_variable='Joint512 absolute mean capped Wviscosities, including surface transport links; device-resident32 fixedpointiterations. Bounded implicit tangent solver is unverified until separately checked; no incoming-energy division.'"
+    },
+    {
+      "original": "Exact transport timing is a separately scoped research formulation.",
+      "variant": "Adaptive capped energy/viscosity/heat moments replace the earlier uncapped exponential; this is the separately verified capped research formulation."
+    }
+  ],
+  "scope": "No original source edited; full64x2 nativecappedprimalcaller only,physicsfrom verifiedcappedreference. Originalbackgroundselection/nativeCN/source andpressure preserved. Full-state derivatives not yet supported."
+}

@@ -1,0 +1,59 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_realization_metrics.py",
+    "sha256": "0aaa67d072cb15234d83cae1baa032ee7107b08a4787e31ff954fb7d80b933dd"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-local-deferred/result.json",
+    "sha256": "517d0d261a5eeb5bad349a323f1b41a44f48656e1f6b1958baf75c96733b6217"
+  },
+  "controls": [
+    0.1499999999856943,
+    0.2333333333272447,
+    0.316666666672144,
+    0.40000005243559084
+  ],
+  "widths": [
+    669.3602815911914,
+    625.0831905274824,
+    580.1721214026032,
+    534.6204936391532,
+    488.4216664391773,
+    441.5689382691821,
+    394.0555463409292,
+    345.87466608797405,
+    297.0194106379173,
+    247.4828302803323,
+    197.25791193033615,
+    146.33757858776903,
+    105.23854310216309,
+    74.16856312591518,
+    53.33825803787426
+  ],
+  "native_zw": [
+    -4530.639718408808,
+    -3905.5565278813256,
+    -3325.3844064787227,
+    -2790.7639128395695,
+    -2302.342246400392,
+    -1860.77330813121,
+    -1466.7177617902807,
+    -1120.8430957023065,
+    -823.8236850643893,
+    -576.3408547840572,
+    -379.08294285372085,
+    -232.74536426595205,
+    -127.50682116378903,
+    -53.33825803787386,
+    0.0
+  ],
+  "requested_depth": 122.14027901826579,
+  "rounded_depth": 127.50682116378945,
+  "selected_whole_layers": 2,
+  "legacy_count": 3,
+  "legacy_fraction": 4.051040891379437e-15,
+  "legacy_admissible": false,
+  "new_ocean_timestep_calls": 0,
+  "scope": "Native metric/control reproduction only. Rounded whole-cell interfaces must retain their selected integer layer count; a recomputed floating comparison may disagree. A full carried-state regression is required before changing realization behavior."
+}

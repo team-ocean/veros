@@ -1,0 +1,67 @@
+{
+  "status": "measured",
+  "phase": "complete",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-column-v1-specification.json",
+    "sha256": "c5b64c77c1ef158073856c37f64e7b61db257812751e0b78ffc316da2d50d915"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_column_v1.py",
+    "sha256": "a9f154313f75bdd53b293e4a7cf5ffc10868008818d0593b5cd5778cf0771720"
+  },
+  "ordinary_steps": 1,
+  "AD_calls": 0,
+  "original_root_accepted": false,
+  "physical_gate_passed": false,
+  "columns": [
+    [
+      23,
+      23
+    ],
+    [
+      33,
+      11
+    ]
+  ],
+  "focal_level": 12,
+  "settings": {
+    "dt_mom": 1800.0,
+    "dt_tracer": 86400.0,
+    "AB_eps": 0.1,
+    "grav": 9.81,
+    "alpha_tke": 30.0,
+    "c_eps": 0.7,
+    "enable_partial_cells": true,
+    "enable_eke": true,
+    "enable_idemix": false,
+    "enable_store_cabbeling_heat": false,
+    "enable_tke_positive_diffusion": false,
+    "enable_tke_superbee_advection": true,
+    "enable_tke_hor_diffusion": false
+  },
+  "override": {
+    "original": {
+      "path": "/tmp/veros-phase-zero-ntr3f6o5/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    "observer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-column-v1/observed_integrate_tke.py",
+      "sha256": "c78fb4854960ab5e466af243cc8c452ad2337c9385ffd15b399be9006a3830ab"
+    },
+    "restored_AST_identical": true,
+    "observed_payload_limit": 100000
+  },
+  "input_clock": [
+    3,
+    0,
+    1,
+    2
+  ],
+  "payload": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-column-v1/implicit-columns.npz",
+    "sha256": "47cf66ceaa43d253174e9a5b7e61a165db824b0975a249f959d4844dd8cb5ac2"
+  },
+  "packed_map_bitwise": true,
+  "packed_map_maximum_absolute_difference": 0.0,
+  "seconds": 47.216660322999815
+}

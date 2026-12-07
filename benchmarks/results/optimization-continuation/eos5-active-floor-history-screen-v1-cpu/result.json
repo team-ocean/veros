@@ -1,0 +1,120 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "independentlyverifiednativeactivecolumn",
+      "passed": true
+    },
+    {
+      "name": "certifiednativebranchpath",
+      "passed": true
+    },
+    {
+      "name": "boundedarchivedcolumn",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/0",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/1",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/2",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/3",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/4",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/5",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/6",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/7",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/8",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/9",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/10",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/11",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateformula initial/12",
+      "passed": true
+    }
+  ],
+  "new_native_calls": 0,
+  "new_roots": 0,
+  "new_trajectories": 0,
+  "new_AD": 0,
+  "new_MP_integrations": 0,
+  "scalar_node_comparisons": 13,
+  "seconds": 0.025333909958135337,
+  "archived_segments": 4,
+  "maximum_node_comparisons": 126,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-v1-cpu/inputs.npz",
+    "sha256": "ff7fbcf409135e5f35b4aae6a889e4bfa8917f0e171802c33d4347323f10abed"
+  },
+  "prepared": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-v1-cpu/prepared.npz",
+    "sha256": "a8cf12c5f51cdfe4719254cd8e2758de05f8c7364df4dd3d1aa37399ae150ba3"
+  },
+  "event": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-v1-cpu/event.npz",
+    "sha256": "0080448193f0d3ee13745afbf29fc427d56dc52a5580a19f38c5e461dcf44b74"
+  },
+  "previous_nonzero_nodes": 13,
+  "stage": "complete",
+  "active_history_branch_screen_verified": true,
+  "candidate_changes_saved_mixing_law": true,
+  "counterexample": {
+    "state": "initial",
+    "node": 12,
+    "energy": 1.6602877545620778e-07,
+    "N": 6.266919146819889e-05,
+    "previous_source": 2.389327368613481e-10,
+    "raw_viscosity": 2.9660011616565576e-06,
+    "physical_viscosity": 0.0002,
+    "native_Pr": 5.134447129768093,
+    "candidate_Pr": 10.0,
+    "native_thermal_diffusivity": 4.689653351505569e-06,
+    "candidate_thermal_diffusivity": 4.447181551845786e-06,
+    "relative_diffusivity_change": -0.051703565591247606,
+    "maximum_independent_formula_error": 8.967320361041523e-24
+  },
+  "maximum_independent_formula_error": 8.967320361041523e-24,
+  "scope": "Onearchivedindependentlyverifiedactive-mixingcolumnconditional,actualhistoryretained. A changedrateisacounterexampletolawidentityandprecludesinheritingtheoldphysicalroot/response. Pointagreementalonewouldnotproveintervalidentityorbroadercandidateaccuracy. Defaultformulaandallpriorresultsunchanged.",
+  "decision": "Achangedcandidatephysicalrootisrequiredbeforeextendingtheactive-columnresponseclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_active_floor_history_screen_v1.py",
+    "sha256": "1088f1b4b449c76963157f004f8e2fd0602cf4c4fc2e630a06dc8db0abaf376f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-floor-history-screen-v1-specification.json",
+    "sha256": "68767064df1e0830014cc57dcbfe4cc850c8e87403ef8b65269e8213589f8a2e"
+  }
+}

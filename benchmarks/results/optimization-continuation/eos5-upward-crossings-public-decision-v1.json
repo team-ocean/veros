@@ -1,0 +1,116 @@
+{
+  "status": "reverse_verified_and_upward_crossing_fix_published",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-and-prediction-decision-v1.json",
+    "sha256": "0bc7372c24d3613b43b8f06e80eb70db80fc2beb871673fdb4b20e6539179c8d"
+  },
+  "independent_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-event-reverse-v1-cpu/result.json",
+    "sha256": "e7077b6464daf90244401aa3696e72758dc92507646d55d2dfed9d4841d8e3d5"
+  },
+  "milestone": "Verify reverse differentiation through upward mixing-threshold crossings.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Reproduce the upward crossings in a saved physical column and verify the mixing calculation independently."
+    },
+    {
+      "done": true,
+      "step": "Check the forward and reverse derivatives through those crossings and retain the downward-crossing regression."
+    },
+    {
+      "done": true,
+      "step": "Save the verified repair in the existing experimental Veros interface."
+    },
+    {
+      "done": false,
+      "here": true,
+      "step": "Verify the published commit on the remote compatibility matrix."
+    }
+  ],
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "parent": "e4bc54fbbdcb623f06efa9c53d69956831eb44c7",
+    "draft": true,
+    "CI_snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-ci-v1.json",
+      "sha256": "08d356cfeae7be2831e4491be80b3da3548c3006eff9855b325f769a4fba71d6"
+    },
+    "git_worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-directional-events",
+    "PR_description": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-events-upward.md",
+      "sha256": "dfdc6c5e749b10d76079da5796486985d3f47b22cd7636aab8e6bef1627782cd"
+    },
+    "tests": {
+      "jax-current": {
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-jax-current-v1-guard.json",
+          "sha256": "f9cbcc2ac5fa2c7093b442eda93fd9ac93f1c02727f8194abcf038c0d2ea3a2b"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-jax-current-v1-guard.log",
+          "sha256": "1a5a62b37233a4bbbf43b1a0fc48b15a14f736f589652c4f25229c7b431b5443"
+        },
+        "passed": 50
+      },
+      "jax-minimum": {
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-jax-minimum-v2-guard.json",
+          "sha256": "debf9d68ab7c300a0ad9f510b13633971ddfd3b047f7bbccfb2a067c04ef06a9"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-jax-minimum-v2-guard.log",
+          "sha256": "035bff5e1dfe94250a952b99ee325a0bf4d7b6335034d47cab7cef877947c9a5"
+        },
+        "passed": 50
+      }
+    },
+    "files": {
+      "benchmarks/ad_demos/prepared_column_events.py": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-directional-events/benchmarks/ad_demos/prepared_column_events.py",
+        "sha256": "65afc1e572e016b4a1864fd5d74a8d13ae72026d29ff9a2200018d2c4e6f06ee"
+      },
+      "benchmarks/ad_demos/README.md": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-directional-events/benchmarks/ad_demos/README.md",
+        "sha256": "90dd34ca40a472fd74136b0d6d15bf091b836b207f0c84212046db76303cd1d8"
+      },
+      "test/prepared_column_floored_history_test.py": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-directional-events/test/prepared_column_floored_history_test.py",
+        "sha256": "710b51b976918ae813a7b3a8018fcebc3ef0c025c5314852e7f1221a7430ea7c"
+      },
+      "test/reference_data/prepared_column_upward_events.json": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-directional-events/test/reference_data/prepared_column_upward_events.json",
+        "sha256": "e5cd204f05c776a728f7431c07d50eac1aa6f5954d3b446490b8b291e1db1b9d"
+      }
+    }
+  },
+  "interpretation": "Deterministic fixed-interval reverse replay agrees with an independent variational derivative through upward and downward threshold crossings. Published floored-history entry points now accept independently certified upward crossings without changing their constitutive law. The preceding-shear law remains a distinct research comparison.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T00:58:04.486992+00:00",
+    "activation_start_UTC": "2026-11-24 00:49:17 UTC",
+    "total_guarded_seconds": 72.09417061699787,
+    "effort": "About seven active minutes to verified publication. Older aggregate effort remains incomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Can the preceding friction history be reconstructed on the actual staggered Veros grid from the saved momentum stage?",
+    "hypothesis": "The archived preceding velocities, applied viscosities and neighboring face geometry suffice to reconstruct native stored friction power and a distinct preceding shear diagnostic at 98\u00b0E/66\u00b0S.",
+    "alternative": "The archive lacks a needed stage or transformation. The independent reconstruction will miss the stored power and a staged capture is needed before an embedded test.",
+    "inputs": "Unchanged four-level Southern Ocean location in full 3600-second archive. Four surrounding U/V faces, preceding momentum clock, native velocity and viscosity fields, wet masks and actual grid weights.",
+    "method": "Recreate implicit vertical friction on the four masked face columns independently and map their powers to the tracer column. Compare to archived K_diss_v before inferring any shear history. Quantify kinetic work and compare carried actual shear against the current-viscosity surrogate with no change to source power.",
+    "criteria": "Original numerical accuracy of reconstructed states and 500 eps power consistency. This checks source ownership and state availability for embedding, not tuned global parameters.",
+    "budget": {
+      "timeout_seconds": 30,
+      "process_memory_MiB": 512,
+      "face_solves": 4,
+      "physical_roots": 0
+    },
+    "stop_rule": "First failure stops causal interpretation. Match admits design of a short embedded stage with explicit ownership of preceding shear and friction credits."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

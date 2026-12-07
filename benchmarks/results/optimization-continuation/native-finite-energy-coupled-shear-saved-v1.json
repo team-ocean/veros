@@ -1,0 +1,84 @@
+{
+  "status": "verified",
+  "checks": 82,
+  "cases": [
+    {
+      "label": "zero_shear",
+      "summary": {
+        "initial_bank_J": 327680000000000.0,
+        "remaining_bank_J": 288665904412667.25,
+        "physical_shear_J": 0.0,
+        "BE_heat_J": 0.0,
+        "TKE_heat_J": 31101067989083.2,
+        "mixing_work_J": 7913027598249.577,
+        "PE_gain_J": 7913027598298.818,
+        "KE_change_J": 0.0,
+        "energy_residual_J": 49.242868423461914,
+        "recovery_bound_J": 536.760393741381,
+        "PE_work_error_J": 49.241212368011475,
+        "root_maximum_error": 1.5233040523421337e-16,
+        "bank_relative_error": 1.7730517168400642e-17,
+        "historical_credit_excess_J": 0.0,
+        "negative_oracle_bound_ratio": 0.0,
+        "source_initial_bank_fraction": 0.0,
+        "momentum_CFL": 0.0,
+        "maximum_native_equation_residual": 7.112366251504909e-15
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/zero_shear-initial.npz",
+        "sha256": "5e9f419c21e15d9513fc6b6fd006c38b61760372ed91c2456cb5167bdee9b87c"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/zero_shear-endpoint.npz",
+        "sha256": "6d3f2648772fe639e1d68f94ab2f61fdb01ec8e670b3ac920f9e82a843a27467"
+      }
+    },
+    {
+      "label": "predicted_shear",
+      "summary": {
+        "initial_bank_J": 327680000000000.0,
+        "remaining_bank_J": 318330223514023.56,
+        "physical_shear_J": 32768000000000.01,
+        "BE_heat_J": 10630879616.52969,
+        "TKE_heat_J": 34193771339587.45,
+        "mixing_work_J": 7924005146389.013,
+        "PE_gain_J": 7924005146361.562,
+        "KE_change_J": -32778630879614.32,
+        "energy_residual_J": -25.21880340576172,
+        "recovery_bound_J": 6805.783103856444,
+        "PE_work_error_J": 27.451411724090576,
+        "root_maximum_error": 1.0907073855204175e-16,
+        "bank_relative_error": 2.9758646089302974e-17,
+        "historical_credit_excess_J": 21261759233.06758,
+        "negative_oracle_bound_ratio": 3124072.411449576,
+        "source_initial_bank_fraction": 0.10000000000000002,
+        "momentum_CFL": 0.0004761895354140842,
+        "maximum_native_equation_residual": 7.115835698456863e-15
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/predicted_shear-initial.npz",
+        "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/predicted_shear-endpoint.npz",
+        "sha256": "cbd0dd164bcbbef450ecd7c50baea6eb6e2f0e47f6e94d685a6c8182b54a907f"
+      }
+    }
+  ],
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_saved_v1.py",
+    "sha256": "dc14e139b1f4ddf389521327ba9c560412318bbe119a25c5bb355feaa67cc1bc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-saved-v1-specification.json",
+    "sha256": "70b567275be2865882972c1cad233709e600ca9e182af8910d9567983688c3df"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "decision": "Native momentum/source prediction and conservative shear-funded coupled bank pass the original one-step energy/root criteria. Zero-source replay passes. Using historical Kdissv as production would overfund the bank by2BEheat, far above recovery uncertainty. Temporal accuracy, derivatives, other work sources and production adoption remain open.",
+  "seconds": 0.08167747300467454
+}

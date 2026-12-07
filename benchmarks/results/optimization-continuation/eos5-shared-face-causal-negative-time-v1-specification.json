@@ -1,0 +1,86 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_causal_negative_time_v1.py",
+    "sha256": "d0c43bf01a8f460190094a8dc740c1401e1f709a4d63934f7734c35dbd97dded"
+  },
+  "workers": {
+    "momentum": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_time_momentum_worker_v1.py",
+      "sha256": "4623a6d88ae87fa4ae21d549245cd1f71ae0a696587104ebeb1a90335edd9003"
+    },
+    "mixing": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_time_mixing_worker_v1.py",
+      "sha256": "fb167a73a82e01211e8967886d06c0c34a723c138881d4849c49feee1dbf5515"
+    },
+    "corrected": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_viscosity_predictor_momentum_v1.py",
+      "sha256": "6f32f0dd5d13755dde28550287c0e729d7007b755bacd59cfd9c1b058f761a27"
+    },
+    "scheduled": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_negative_scheduled_worker_v1.py",
+      "sha256": "bf21668740990c0f546ab08ff0d62d1f9930c31329a8c73f07b238dd7275fa73"
+    }
+  },
+  "coarse_baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-cpu/result.json",
+    "sha256": "8e84eda4ae33f175d24ff6190ba196b1c03feeb2311b742c24ad794ab78e27fb"
+  },
+  "coarse_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-response-v1-cpu/result.json",
+    "sha256": "b75ea31e312f7a6e837f4667550dd0910b652df105cb2935342d6e0d0d9d3fa1"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-two-interval-decision-v1.json",
+    "sha256": "b4f7e0eda63d73d961411fc305a241decac3f4e9cefdfe1591629b4dc9f90853"
+  },
+  "momentum_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v1-specification.json",
+    "sha256": "244b5e448e91b18f84e046407032834c8381f24a383df5372181d7311ee77f3a"
+  },
+  "mixing_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-specification.json",
+    "sha256": "efe6b74a54f7577ad8c430566564402cc0b2a35adafe8cf325f03b1998e74b05"
+  },
+  "dt_mom": 450.0,
+  "dt_tracer": 21600.0,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "response_budget_J": 2953.7127321848784,
+  "allocation_budget_J": 1450119519.6491144,
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_MiB": 1536,
+    "native_stages": 3,
+    "physical_roots": 5,
+    "root_iterates_per_point": 16,
+    "new_control_AD": 0
+  },
+  "decision": "Does the same causal early/remainder work schedule meet the original matched-time criterion for the negative incoming western TKE perturbation?",
+  "physics": "Advance only beta=-.001 with the same controls and unchanged clocks. The refined comparison uses two half steps. The corrected full step uses its own saved first-half predictor to average viscosity and schedule work.",
+  "criteria": "Retain all per-root checks. Freeze a 1% response budget from the original full-step prediction and a 1% allocation budget from its full-step eastern mixing work, capped by original active-column budgets. Apply original 3 PE allocation and 6 PE response allowances.",
+  "stop_rule": "First physical or original time-response failure stops. A pass verifies both signs in the eastern receiver and supports a separate bilateral end-to-end derivative test.",
+  "retained_preflight_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v1-guard.json",
+    "sha256": "a4b2ab269d02e436f2e6c4419d2d65c0d9f4dff8c5ae95204882cf46f646a767"
+  },
+  "preflight_resolution": "Read predicted_change_J from the saved mixing prediction. No physical worker ran under the failed preflight.",
+  "retained_baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/result.json",
+    "sha256": "a22a7529165737a19fed012b5daf02e07cb8d7ea030636bd6e6652a8bf06a22a"
+  },
+  "earlier_causal_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-work-root-v1-cpu/result.json",
+    "sha256": "d265544e632d0fad590291c8f9b93d38f5fd9e96a72cfb4fbbce3c47611b4be7"
+  },
+  "correction_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-work-root-v1-specification.json",
+    "sha256": "b697d8514bf181221f0b823b50a66bbc37254f1aa6b6abc76b7ab1cac16c8eab"
+  },
+  "original_signed_points": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-response-v1-cpu/result.json",
+    "sha256": "b75ea31e312f7a6e837f4667550dd0910b652df105cb2935342d6e0d0d9d3fa1"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-sources.zip",
+    "sha256": "49e3b6a07acbe8a93a62cc925cc82c120dce111acca499bd5a66f5ebf94bacfc"
+  }
+}

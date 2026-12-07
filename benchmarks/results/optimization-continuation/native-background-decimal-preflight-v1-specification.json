@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_preflight_v1.py",
+    "sha256": "041733e63ea45cc5d5047eb8c7309214992b6063ce846a34e0f16e3fdd824b03"
+  },
+  "column_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_column_v1.py",
+    "sha256": "fb4d47d54c252b9bf6f65f660b4a5530588a1f1a56786b8413c8267addb1b9bf"
+  },
+  "decimal_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_precision_local_v1.py",
+    "sha256": "3fa5378bc2ab4b361f988d3715d15ac1f7d512364ceee741666314bbfb11aec4"
+  },
+  "hour_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-saved-v1.json",
+    "sha256": "5ced00b2af7c149ee76758a1929c2cc8be4822b328d3743e7263a278d31e063d"
+  },
+  "input_attribution": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-precision-inputs-v1.json",
+    "sha256": "d89ae756eda51020951a27cfd9df032091806eee07bb93195d11f9b5ad9da5a9"
+  },
+  "EOS": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "question": "Can an independent highprecision homogeneous coupled V6column reproduce the saved native physical transitions and supply a bounded wholehour precision discriminator?",
+  "criteria": {
+    "native_rtol": 1e-11,
+    "native_atol": 1e-16,
+    "precision_convergence_abs": 1e-38,
+    "root_relative_residual": 1e-20
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "maximum_reduced_steps": 14
+  },
+  "decision": "If allseven50/70digit comparisons pass, estimate independent fullhour cost from measured postdepletion localsteps before admission. Ifnot repair or reject the reduced oracle without rerunning native model or changing original gates."
+}

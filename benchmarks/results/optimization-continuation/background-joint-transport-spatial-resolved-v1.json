@@ -1,0 +1,193 @@
+{
+  "status": "verified",
+  "checks": 72,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "local_roots": 2,
+  "residual_evaluations": 142,
+  "solutions": [
+    {
+      "nx": 8,
+      "control": 1.0,
+      "solver_success": true,
+      "root_residual": 4.735986171983158e-16,
+      "ODE_root_residual": 2.669715642529416e-15,
+      "physical_bank_relative_error": 8.280469753735365e-17,
+      "maximum_internal_cap_fraction": 0.9683283884744368,
+      "global_energy_residual_J": 1.7939417362213135,
+      "original_global_recovery_bound_J": 6951.721013933333,
+      "mixing_work_J": 1686440290724.1726,
+      "ODE_work_discrepancy_J": 7.779353952005043e-05,
+      "source_J": 5726134494559.238,
+      "upwind_exchange_J": 17538428918.83467,
+      "centered_exchange_J": 16853955035.389309,
+      "upwind_diffusive_exchange_J": 7650801034.189044,
+      "initial_energy_J": 983040000000000.4,
+      "initial_circulation_mode_kinetic_energy_J": 12288000000000.057,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 1.05436563912284e-06,
+      "viscosity": [
+        [
+          0.33537579837314246,
+          5.5889901064290266e-05,
+          1.093222245025795,
+          0.13626844895388446
+        ],
+        [
+          0.8531726129074094,
+          0.0003613115950220572,
+          2.7816229261017167,
+          0.3471254401631074
+        ],
+        [
+          1.3574042621505877,
+          0.0009157139680004619,
+          4.4259438369286315,
+          0.5527492217101125
+        ],
+        [
+          1.3571816083437598,
+          0.0009154501959133314,
+          4.425519131885538,
+          0.55275537908068
+        ],
+        [
+          0.8527673113126484,
+          0.00036098173257068377,
+          2.7808867182064363,
+          0.3471377900770975
+        ],
+        [
+          0.33513645442779294,
+          5.5797660245923595e-05,
+          1.0928370881403353,
+          0.1362773296728392
+        ],
+        [
+          0.10734843489787957,
+          5.8306168381094765e-06,
+          0.34996006412210107,
+          0.043586095937673174
+        ],
+        [
+          0.10740512171070965,
+          5.838493132694158e-06,
+          0.35003371342039447,
+          0.043583397830750596
+        ]
+      ],
+      "independent_oracle": {
+        "nx": 8,
+        "control": 1.0,
+        "checks": 12,
+        "maximum_root_residual": 1.5714771209762883e-15,
+        "bank_relative_error": 7.289015852408403e-17,
+        "global_energy_residual_J": 1.9563298225402832,
+        "work_J": 1686440290724.1726,
+        "work_difference_J": 0.0,
+        "minimum_initial_energy": 0.0,
+        "initial_energy_J": 983040000000000.2
+      }
+    },
+    {
+      "nx": 8,
+      "control": 1.001,
+      "solver_success": true,
+      "root_residual": 4.352242005978689e-16,
+      "ODE_root_residual": 3.0564344495907096e-15,
+      "physical_bank_relative_error": 8.39397741250694e-17,
+      "maximum_internal_cap_fraction": 0.968328417832577,
+      "global_energy_residual_J": -1.8091716766357422,
+      "original_global_recovery_bound_J": 6951.72647416225,
+      "mixing_work_J": 1686440294396.7778,
+      "ODE_work_discrepancy_J": 0.0005089992413233042,
+      "source_J": 5726139292072.803,
+      "upwind_exchange_J": 17539406333.37794,
+      "centered_exchange_J": 16854247976.04913,
+      "upwind_diffusive_exchange_J": 7651606678.015636,
+      "initial_energy_J": 983040000000000.4,
+      "initial_circulation_mode_kinetic_energy_J": 12312588288000.053,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 1.0543830258798222e-06,
+      "viscosity": [
+        [
+          0.33537588834858467,
+          5.58900799235123e-05,
+          1.0932224782306075,
+          0.1362684490971609
+        ],
+        [
+          0.853172773455352,
+          0.00036131352676242745,
+          2.781623353496166,
+          0.3471254401741198
+        ],
+        [
+          1.3574043475829194,
+          0.0009157208474254179,
+          4.425944080291198,
+          0.552749222181399
+        ],
+        [
+          1.3571815162133196,
+          0.0009154568053361464,
+          4.425518901569561,
+          0.5527553795866615
+        ],
+        [
+          0.8527671579426604,
+          0.0003609833282570347,
+          2.7808863101293353,
+          0.34713779004267264
+        ],
+        [
+          0.33513637174233996,
+          5.57977462468754e-05,
+          1.0928368637529906,
+          0.1362773296662962
+        ],
+        [
+          0.10734841760284426,
+          5.830713205557248e-06,
+          0.34996001621958267,
+          0.043586096025810074
+        ],
+        [
+          0.1074051407131896,
+          5.838597298294039e-06,
+          0.350033761312139,
+          0.0435833979779774
+        ]
+      ],
+      "independent_oracle": {
+        "nx": 8,
+        "control": 1.001,
+        "checks": 12,
+        "maximum_root_residual": 2.3348863976289553e-15,
+        "bank_relative_error": 1.2044548158208847e-16,
+        "global_energy_residual_J": -1.7616209983825684,
+        "work_J": 1686440294396.7776,
+        "work_difference_J": -0.000244140625,
+        "minimum_initial_energy": 0.0,
+        "initial_energy_J": 983040000000000.2
+      }
+    }
+  ],
+  "resolved_pair_screen_passed": false,
+  "four_cell_effect_J": 3984.2666015625,
+  "eight_cell_effect_J": 3672.605224609375,
+  "response_shift_J": -311.661376953125,
+  "spatial_shift_fraction_of_four_cell_effect": 0.07822302273419693,
+  "maximum_effect_relative_spatial_fraction": 0.01,
+  "decision": "Four-cell response also fails the paired spatial screen despite matching circulation energy; do not build a larger native trajectory from this unresolved fixture yet.",
+  "scope": "Two new8cellroots,2saved4cellroots reused, fixed original declared positive smooth energy/velocity continuation and first-interval+.001circulation control. Original physical criteria and independent quadrature/directflux/ODEchecks. One paired screen, not continuum convergence; no native finer-grid, derivative, longer or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_resolved_v1.py",
+    "sha256": "c3a28c9edc907778d8e6df4f812cf3be022845e1cde9535a66be23a74dbbe336"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-resolved-v1-specification.json",
+    "sha256": "94a1b0542836c0a77c20efd2029f33fa1f419160eb07ff99434cf5c79665796a"
+  },
+  "seconds": 0.14105955400009407
+}

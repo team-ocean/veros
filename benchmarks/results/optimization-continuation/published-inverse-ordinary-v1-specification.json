@@ -1,0 +1,32 @@
+{
+  "commitment": "M1 / D3",
+  "question": "Can the original thirty-day geometry inverse loss on the published typed-CUDA source support a common directional derivative at the two original fallback radii that agreed on the historical build?",
+  "hypotheses": "The original finite agreement survives the changed native arithmetic, or the two ordinary differences no longer support any common derivative at the original tolerance. The cached neutral-default one-step result used a different policy and observation.",
+  "published_source": "published-reverse-v1-specification.json",
+  "published_source_sha256": "f68166938545848d0cfbb84287c2ccdb16f454855f1eba661a38fd51b2c75001",
+  "historical_ordinary": "geometry-trajectory-gradient-start-resume/result.json",
+  "historical_ordinary_sha256": "9ec3f56a717ecdb1e8a398d904ae897f0bc664e4f34284120685390d0bf02d90",
+  "historical_products": "geometry-inverse-public-device-checkpoint-composition-gpu/result.json",
+  "historical_products_sha256": "c3bc10a00da6405f66dcffd86d4d93ff7e805a64a69063ef9d80f90027f23abe",
+  "producer_sha256": "e7c2a441bf6550ec8e5b1739a81fb8b3eed47b9bad11a1148725ddecdcd0efb0",
+  "case": "geometry_trajectory",
+  "control_indices": [12, 13, 14, 15],
+  "boundaries": [10, 20, 30],
+  "objective": "Use the original zero-control baseline, linearly spaced synthetic truth from 0.15 to 0.4, and observation scale floor 0.001. At all three boundaries train on northern temperature and salinity profiles, Atlantic heat transport and overturning. Evaluate the original half squared whitened loss. Reconstruct the same normalized training observations and scalar loss separately on the host from native endpoint fields.",
+  "radii": [0.00001, 0.000003],
+  "ordinary_rtol": 0.002,
+  "ordinary_atol": 1e-8,
+  "observation_oracle_rtol": 1e-10,
+  "observation_oracle_atol": 1e-10,
+  "decision": "If the ordinary centered losses have disjoint allowable intervals, do not compile adjoints for these two radii. If the intervals intersect and all observation and topology checks pass, use the saved fixed targets and endpoint hashes for a separately budgeted native product comparison. This stage does not replace the original full scale ladder, certify a derivative or admit fitting.",
+  "budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 180,
+    "native_jvps": 0,
+    "native_vjps": 0
+  }
+}

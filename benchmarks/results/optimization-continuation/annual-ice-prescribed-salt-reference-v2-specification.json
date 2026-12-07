@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "reverse_scope": "Only one-step reverse completed. V4 timeout preserves all forward/FD data; the independent calculation adjudicates forward gates, not two-step reverse.",
+  "question": "Do all native threecontrol one/two-step derivatives for the separate prescribed-salt boundary agree with extended ordinary reference at the unchanged two radii?",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_reference_v2.py",
+    "sha256": "a4f20efc5afdbefacddf642099adffc445b3f630e107c3789886d1962a2e9481"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-forward-v1.json",
+    "sha256": "a5556ad6ffcc32f1c01f60bef7d77d514caee91e14f5db46e9416e89a8dee564"
+  },
+  "native_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v4-guard.json",
+    "sha256": "63da7b33561dcf3c66a7641e899fe6ce5555ff011c92a5a502b9e2f261ef3629"
+  },
+  "template": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-specification.json",
+    "sha256": "60567a16b01022a1faece8a9261a36db9f9f2a664723e3a98c4e739d688664b7"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+    "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "inventory_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "maximum_native_calls": 26,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_bytes": 1073741824
+  },
+  "cost_basis": "Previously measured two extended coupled steps took4.625s including two setups.13pairs forecast60.125s;2xforecast+30s=150.25s within180s.26full carry endpoints estimated26x22MiB plus520small systems fit1GiB.",
+  "physics": "Same process-local source as native; NumPy63mantissa reference uses exact original GPUA64pressure and frozen extended island/TDMA. Losslessly promoted actual savedGPU controls/parameters, no separate EOS or control initialization. All172fields and all520selected systems saved; all runtime monitors copied before clear.",
+  "observations": "Same64physicalfeatures. Firstwindow original60x60covariance for four15level profile groups; four scalar features separately. No new noise.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "Taylor_floor": 1e-10,
+    "minimum_Taylor_order": 1.7
+  },
+  "stop_rule": "Stop on provenance/restore/parameter/schema/clock/status/downcast/nonfinite/native-reference primal/original500epsinventory/linear/resource failure. Final saved audit reconstructs source, physics, selectedsystems and originalFD/Taylor decisions. No originalnegative step or annual admission.",
+  "revision": "Correct serial NumPybootstrap: import backend-native policy only after runtime_settings sets mpi_comm=None, matching frozen reference. V1 exited before result creation or any model call because operators import queried uninitializedMPI. All inputs/physics/criteria/budgets unchanged."
+}

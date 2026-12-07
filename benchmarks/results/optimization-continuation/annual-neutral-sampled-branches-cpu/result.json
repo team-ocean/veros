@@ -1,0 +1,367 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_sampled_branches.py",
+    "sha256": "5e599d8319db1b3d71b0682d3d6e149485d0577e519cbe5499c65ddd57def9b2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-specification.json",
+    "sha256": "396c6c9bbb1255f7581ca25fdc8312af98a219ab3c59cddab376b0b85bf366f0"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu/source_neutral_branch_observer.py",
+      "sha256": "e2c036d5fbbdf4c59d80384fd1c08318b648bb20625e944d1692831069b1135a"
+    }
+  ],
+  "restored_numerical_AST_identical": true,
+  "required_input_variables": [
+    "Ai_bx",
+    "Ai_by",
+    "Ai_ez",
+    "Ai_nz",
+    "K_11",
+    "K_22",
+    "K_33",
+    "K_iso",
+    "cost",
+    "cosu",
+    "dxt",
+    "dxu",
+    "dyt",
+    "dyu",
+    "dzt",
+    "dzw",
+    "hfacU",
+    "hfacV",
+    "maskT",
+    "maskU",
+    "maskV",
+    "maskW",
+    "salt",
+    "tau",
+    "temp",
+    "zt"
+  ],
+  "frames": [
+    {
+      "input_step": 1,
+      "input_arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-1-threshold-1e-12.npz",
+        "sha256": "3405c3eaff1565de0200bb376bda9854eb4a4f0f14abed15259ce56e6a80bb93"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu/day-1-branches.npz",
+        "sha256": "e0642c31272e33cc9fd20d845b22e3af4b89db81a86ec675ccc956c1d51f19b6"
+      },
+      "comparisons": [
+        {
+          "label": "baseline",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 0.0,
+            "Ai_nz": 0.0,
+            "Ai_bx": 0.0,
+            "Ai_by": 0.0,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 0.0
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        },
+        {
+          "label": "plus",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 0.0,
+            "Ai_nz": 0.0,
+            "Ai_bx": 0.0,
+            "Ai_by": 0.0,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 0.0
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        },
+        {
+          "label": "minus",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 0.0,
+            "Ai_nz": 0.0,
+            "Ai_bx": 0.0,
+            "Ai_by": 0.0,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 0.0
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        }
+      ]
+    },
+    {
+      "input_step": 14,
+      "input_arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-14-threshold-1e-10.npz",
+        "sha256": "0c926a945613de6e63f8f4d4f1c22ca2be8d26207e0436309e695d44f88f77a3"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu/day-14-branches.npz",
+        "sha256": "4a30f3fa5f9567c25d2a1276fa2274e958b8d7115cbf08c0ddb73a8807ed9053"
+      },
+      "comparisons": [
+        {
+          "label": "baseline",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 0.0,
+            "Ai_nz": 0.0,
+            "Ai_bx": 0.0,
+            "Ai_by": 0.0,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 0.0
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        },
+        {
+          "label": "plus",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 3.1659582670328507e-09,
+            "Ai_nz": 3.501871484135825e-09,
+            "Ai_bx": 3.1659582670328507e-09,
+            "Ai_by": 3.501871484135825e-09,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 1.0147446518693828e-08
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        },
+        {
+          "label": "minus",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 3.16491706627009e-09,
+            "Ai_nz": 3.501415098304734e-09,
+            "Ai_bx": 3.16491706627009e-09,
+            "Ai_by": 3.501415098304734e-09,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 1.0146810587498972e-08
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        }
+      ]
+    },
+    {
+      "input_step": 250,
+      "input_arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-250-threshold-1e-09.npz",
+        "sha256": "9822328e8d31c9fac43a0e6750be86dea28518d243ec67bbdb5a4f4765a5b8da"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu/day-250-branches.npz",
+        "sha256": "3bb68d33a98ab19f255928126fe569c5fe26a74080e0dba94385a1edd6379bfe"
+      },
+      "comparisons": [
+        {
+          "label": "baseline",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 0.0,
+            "Ai_nz": 0.0,
+            "Ai_bx": 0.0,
+            "Ai_by": 0.0,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 0.0
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        },
+        {
+          "label": "plus",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 5.554053559740039e-08,
+            "Ai_nz": 1.911869432539258e-08,
+            "Ai_bx": 5.554053559740039e-08,
+            "Ai_by": 1.911869432539258e-08,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 4.96276546835565e-08
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        },
+        {
+          "label": "minus",
+          "wet_stable_horizontal_sign_changes": 0,
+          "all_wet_horizontal_sign_changes": 0,
+          "wet_stable_sign_change_maximum_abs_gradient": 0.0,
+          "wet_stable_sign_change_maximum_abs_slope": 0.0,
+          "wet_stable_sign_change_minimum_abs_vertical": null,
+          "wet_maximum_arm_changes": 0,
+          "wet_maximum_floor_count": 209002,
+          "wet_maximum_tapered_count": 0,
+          "wet_maximum_tie_count": 0,
+          "wet_maximum_margin_range": [
+            -1000.0,
+            -377.54066879814536
+          ],
+          "K_iso_steep": 1000.0,
+          "K_iso_0": 1000.0,
+          "maximum_absolute_coefficient_changes": {
+            "Ai_ez": 5.5598880858748374e-08,
+            "Ai_nz": 1.9118878275578392e-08,
+            "Ai_bx": 5.5598880858748374e-08,
+            "Ai_by": 1.9118878275578392e-08,
+            "K_11": 0.0,
+            "K_22": 0.0,
+            "K_33": 4.94255022819674e-08
+          },
+          "stable_predicate_changes": 0,
+          "source_reconstruction_native_identity_claimed": false
+        }
+      ]
+    }
+  ],
+  "source_neutral_evaluations": 9,
+  "model_steps": 0,
+  "AD_calls": 0,
+  "seconds": 1.337191975908354,
+  "original_annual_failure_preserved": true,
+  "annual_admission_promoted": false,
+  "decision": "Survey only three complete archived baseline and actual perturbed input frames. Horizontal sign and maximum-arm changes remain sampled active-set evidence; unchanged masks cannot exclude unobserved annual switching. NumPy source reconstruction is not identity with a compiled native intermediate or a resolved annual error bound."
+}

@@ -1,0 +1,45 @@
+{
+  "status": "returned",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_forward_determinism_stages.py",
+    "sha256": "8d8ec600a458ab6f78120b09aeb5c4dca0a1d4523f1417d243bb2d36a0504f08"
+  },
+  "stages": [
+    {
+      "producer": "global_forward_determinism_baseline",
+      "result_path": "global-forward-determinism-baseline/result.json",
+      "timeout": 300,
+      "memory": 4000,
+      "minimum_available_mib": 4500,
+      "status": "returned",
+      "plan_sha256": "939e3a9ad9b788c8fc845ca944231fac2758146a7bbf46eb1ea8acfeb6c408da",
+      "available_memory_mib": 5475.3046875,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-forward-determinism-baseline-guard.json",
+        "sha256": "05e6a07053a17d2c693feb28f883054aa594e855cdf6b55295641f1fd97d8192"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "global_forward_determinism_deterministic",
+      "result_path": "global-forward-determinism-deterministic/result.json",
+      "timeout": 300,
+      "memory": 4000,
+      "minimum_available_mib": 4500,
+      "status": "returned",
+      "plan_sha256": "939e3a9ad9b788c8fc845ca944231fac2758146a7bbf46eb1ea8acfeb6c408da",
+      "available_memory_mib": 5402.34765625,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-forward-determinism-deterministic-guard.json",
+        "sha256": "bb1f7fe5959f3a8328d4c0a5e3939c5a1f8b8c430d376bcccced2a6672b50461"
+      },
+      "numerical_status": "measured"
+    }
+  ],
+  "seconds": 91.97231914597796,
+  "pending": null
+}

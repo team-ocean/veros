@@ -1,0 +1,95 @@
+{
+  "status": "verified",
+  "checks": 19490,
+  "physical_pairs": 148,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "direct_physical_work_derivative_J": 777747.9152581532,
+  "observer_derivative_difference_J": 1.3520775610231794e-09,
+  "original_small_contrast_slopes": [
+    {
+      "epsilon": 0.001,
+      "central_slope_J": 777405.4565429688,
+      "relative_error_to_direct_AD": 0.00044032096835753957
+    },
+    {
+      "epsilon": 0.0003,
+      "central_slope_J": 776235.809326172,
+      "relative_error_to_direct_AD": 0.001944210845591806
+    }
+  ],
+  "larger_diagnostic_slopes": [
+    {
+      "epsilon": 0.05,
+      "central_slope_J": 777754.6271514893,
+      "relative_error_to_direct_AD": 8.629908488697555e-06,
+      "absolute_error_J_per_normalized_fund": 6.711893335953164,
+      "even_remainder_J": 1.5277328491210938
+    },
+    {
+      "epsilon": 0.1,
+      "central_slope_J": 777747.691078186,
+      "relative_error_to_direct_AD": 2.8824245346267713e-07,
+      "absolute_error_J_per_normalized_fund": 0.2241799672694924,
+      "even_remainder_J": 0.7056655883789062
+    }
+  ],
+  "minimum_small_to_worst_large_error_improvement": 51.02266946795791,
+  "strong_scale_dependent_floor_evidence": true,
+  "diagnostic_trials": [
+    {
+      "epsilon": 0.05,
+      "sign": -1,
+      "work_decimal": "137112815883283.03843",
+      "change_J": -38886.20362854004,
+      "predicted_change_J": -38887.39576290767,
+      "signed_remainder_J": 1.192134367626167,
+      "maximum_physical_bank_relative_error": 4.379448948797683e-16
+    },
+    {
+      "epsilon": 0.05,
+      "sign": 1,
+      "work_decimal": "137112815961058.501144",
+      "change_J": 38889.25908660889,
+      "predicted_change_J": 38887.39576290767,
+      "signed_remainder_J": 1.8633237012214892,
+      "maximum_physical_bank_relative_error": 5.092330236575418e-16
+    },
+    {
+      "epsilon": 0.1,
+      "sign": -1,
+      "work_decimal": "137112815844395.17862",
+      "change_J": -77774.06343841553,
+      "predicted_change_J": -77774.79152581534,
+      "signed_remainder_J": 0.7280873998031154,
+      "maximum_physical_bank_relative_error": 5.362676517522362e-16
+    },
+    {
+      "epsilon": 0.1,
+      "sign": 1,
+      "work_decimal": "137112815999944.716835",
+      "change_J": 77775.47477722168,
+      "predicted_change_J": 77774.79152581534,
+      "signed_remainder_J": 0.6832514063492283,
+      "maximum_physical_bank_relative_error": 4.777795253265072e-16
+    }
+  ],
+  "original_Taylor_failure_preserved": true,
+  "candidate_segmented_reverse_admitted": false,
+  "decision": "Central slopes approach independent AD strongly as contrast increases, supporting a native rounding/conditioning floor at original Taylor radii. Original Taylor gate remains failed; no candidate/reverse/finite-point admission.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_scale_diagnostic_saved_v1.py",
+    "sha256": "f40e5c94c402c201e40395575f332a3528204ad987d2bfa5911692e835dd7231"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-saved-v1-specification.json",
+    "sha256": "a1fa0361b8d6d42fd1dfff29eca1fe949bb8b6fc6550bbe6eb140aa9b576484d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-v1-cpu/result.json",
+    "sha256": "61c6cef65549704eb57df4df46dee45793b2379b3d683608d334e0285231a64b"
+  },
+  "seconds": 2.9387871689978056,
+  "scope": "Diagnostic0.05/0.1radii only. All original0.001/0.0003Taylor/minimum1.8criteria and failures preserved. Scale convergence is empirical evidence, not a certified high-precision reference or proof of zero derivative bias."
+}

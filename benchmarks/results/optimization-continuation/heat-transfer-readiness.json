@@ -1,0 +1,20 @@
+{
+  "status": "running",
+  "pending_stage": {
+    "producer": "public_tke_terminal_heat_optimization",
+    "timeout": 14400,
+    "memory": 10000
+  },
+  "scope": "Production batching passed the two-assignment compatibility proof and native bitwise comparison. The remaining original heat stage is running in the adaptive serial queue with the unchanged physical model, budget and stopping rule. Follow-up replay, native linear correction, distributed recurrence and forward sampling remain separate gates. The measured 120-day speedup is not a ten-year performance claim.",
+  "native_measurement": {
+    "path": "benchmarks/results/optimization-continuation/checkpoint-bulk-native-adjoint-gpu/result.json",
+    "sha256": "a238431f1956c2dd370991ccb8e31a8ae8facf951687d1a9e656b76b92daee41"
+  },
+  "native_time_reduction": 0.12544863601828593,
+  "queue": "benchmarks/results/optimization-continuation/final-verification-stages.json",
+  "plan": "benchmarks/results/optimization-continuation/final-verification-stage-plan.json",
+  "previous": {
+    "path": "benchmarks/results/optimization-continuation/heat-transfer-readiness-before-launch.json",
+    "sha256": "ff31d81bcf3ca1a0af79215b5d917a8f1c45a5036bb2c240a78f39e61aadf43c"
+  }
+}

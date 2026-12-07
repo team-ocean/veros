@@ -1,0 +1,40 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_stage_saved_v2.py",
+    "sha256": "f0ff559b5612c9a062f9e1b27dd7f08189501ce8afd4fa4f9b2a67303a50a67f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-forward-v1-cpu/result.json",
+    "sha256": "9e67414753bab57952afb9bc5b4ea04e6ddb21a4ba630a66d22cc40a55a47575"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-forward-v1-guard.json",
+    "sha256": "1462deea842c98e38bfb5a7200d7b55b6773bfbb76dfa84fb8e27c6d0ff6b037"
+  },
+  "calibration": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "kernel_order": {
+    "path": "/home/dion/codes/veros/veros/veros.py",
+    "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+  },
+  "question": "Which tracer/momentum stage actually supplies the finite mixing root, work and TKEsource once pressure is active?",
+  "criteria": "Original root1e-10, Wbank500epsilon, spectral endpoint/mean1e-11+1e-16, PE464.8836089478129Jand nativeCNcriteria retained. Mechanical face-friction source credit500epsilon from spatial audit. Independent stage identities must close before a verified physical miss is reported.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop trajectory on any verified original physical/source mismatch. Do not silently replace a stage, add power, change tolerance or claim general advection validation.",
+  "previous_failed_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v1-guard.json",
+    "sha256": "51f8d76b51ab64eae68807fe26fb310fbc41d03a12cad0e01fcd6b619ac820da"
+  },
+  "previous_failed_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v1-guard.log",
+    "sha256": "8c0354c2b911a186d127e5494e046b3b89f95752cd5a9614d5e5a2d1a03dbb1b"
+  },
+  "correction": "Convert numpy boolean gate values to Pythonbool for JSONserialization. No scientific equation/criterion change or native rerun; first failed guard/log/source retained."
+}

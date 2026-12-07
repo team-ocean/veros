@@ -1,0 +1,31 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_reference_v1.py",
+    "sha256": "674cf4bb34f101cc6efd709e8ff1596b9aa5687392b4dc73959d2a6d1e4fd726"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_reference_v2.py",
+    "sha256": "6e4688377a9c2de2656f4e6e1940834d34c55c54b9d263be02d4af5ad1496cbe"
+  },
+  "original_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-specification.json",
+    "sha256": "bdd0c0c1d4c8840fc8e1e3e50072814949b4cf9cc9882733e6b937ca270518db"
+  },
+  "new_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v2-specification.json",
+    "sha256": "5f7ff9dc54091b576d260347a9f1ff4b7c5816acdfe7c141726e3fd00f4a5f2f"
+  },
+  "projection_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/accurate_spatial_projection_v1.py",
+    "sha256": "99062fbea1fdcef45f114024a75eac05fed7895da91f9bf99d084c7915889414"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-cpu/result.json",
+    "sha256": "b0eec76d4ced284cde7462bb4134b3af3ed6763a9f1624898bbd9c015e30a43a"
+  },
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-cpu/result.json",
+    "sha256": "a82245f61cfcd0e7b5849f8eef103cb1726c5849a90f3ba2218a30646ab1f594"
+  },
+  "scope": "Only independent reference occupied-transport projection and face assembly now accumulate in longdouble before rounding final operator entries. Exact80digit depth-integral identity verifies closure at unchanged500epsilon tolerance, original fields untouched. Rounded operators retain original1e-12/1e-18matching thresholds. All root/physical/response criteria and cost caps unchanged."
+}

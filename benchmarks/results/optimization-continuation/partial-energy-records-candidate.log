@@ -1,0 +1,39 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+____________ test_native_partial_energy_records_and_mixing_work[1] _____________
+test/partial_energy_test.py:188: in test_native_partial_energy_records_and_mixing_work
+    np.testing.assert_allclose(actual, expected, rtol=1e-8, atol=1e-8)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-08, atol=1e-08
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 2.44469908e-06
+E   Max relative difference among violations: 1.05072161e-08
+E    ACTUAL: array(-232.66858)
+E    DESIRED: array(-232.668583)
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 16.666666666666668
+____________ test_native_partial_energy_records_and_mixing_work[3] _____________
+test/partial_energy_test.py:188: in test_native_partial_energy_records_and_mixing_work
+    np.testing.assert_allclose(actual, expected, rtol=1e-8, atol=1e-8)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-08, atol=1e-08
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 1.0483633e-05
+E   Max relative difference among violations: 4.26261163e-08
+E    ACTUAL: array(-245.943904)
+E    DESIRED: array(-245.943893)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+Diffusion grid factor delta_iso1 = 16.666666666666668
+=========================== short test summary info ============================
+FAILED test/partial_energy_test.py::test_native_partial_energy_records_and_mixing_work[1]
+FAILED test/partial_energy_test.py::test_native_partial_energy_records_and_mixing_work[3]
+2 failed in 20.38s

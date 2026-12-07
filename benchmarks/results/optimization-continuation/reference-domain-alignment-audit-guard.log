@@ -1,0 +1,45 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{
+  "status": "passed",
+  "reopened": [
+    "closure_local",
+    "closure_trajectory",
+    "closure_equilibrium",
+    "closure_seasonal",
+    "closure_statistics"
+  ],
+  "example": {
+    "x": {
+      "coarse_boundary_m": [
+        -20000.0,
+        140000.0
+      ],
+      "fine_boundary_m": [
+        -10000.0,
+        150000.0
+      ],
+      "maximum_parent_block_centre_offset_m": 10000.0,
+      "coarse_origin_m": 0.0,
+      "recorded_fine_origin_m": 0.0,
+      "aligned_fine_origin_m": -10000.0
+    },
+    "y": {
+      "coarse_boundary_m": [
+        -20000.0,
+        180000.0
+      ],
+      "fine_boundary_m": [
+        -10000.0,
+        190000.0
+      ],
+      "maximum_parent_block_centre_offset_m": 10000.0,
+      "coarse_origin_m": 0.0,
+      "recorded_fine_origin_m": 0.0,
+      "aligned_fine_origin_m": -10000.0
+    }
+  }
+}

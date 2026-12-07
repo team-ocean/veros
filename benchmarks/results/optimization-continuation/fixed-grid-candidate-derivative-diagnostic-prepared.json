@@ -1,0 +1,22 @@
+{
+  "status": "prepared_unrun",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic.py",
+    "sha256": "d0d9ce47c7f23cf22ae11cd668c2e09934644fb15a3e6ab152c280ff9a58efa8"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_guard.py",
+    "sha256": "4f947ddb8cc00aed3934723441112ec518f30fa2bbc6a9c200db561401d76fe9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-specification.json",
+    "sha256": "4132f457286682e8ed95d11b6c434004ebb88554c0dd6a61ea660622cb78e310"
+  },
+  "AST_parse_passes": true,
+  "new_model_steps_executed": 0,
+  "planned_ordinary_steps": 180,
+  "planned_tangent_primal_advances": 30,
+  "planned_timestep_JVP_products": 30,
+  "planned_checkpoint_sweeps": 1,
+  "fit_authorized": false
+}

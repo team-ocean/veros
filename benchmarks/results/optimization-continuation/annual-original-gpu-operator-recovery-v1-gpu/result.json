@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "model_steps": 0,
+  "AD_calls": 0,
+  "pressure_solves": 0,
+  "assets_read": 0,
+  "seconds": 2.289612222928554,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v1.py",
+    "sha256": "f228b7e02451ab50a528e518b297acacfe8bf2cde0e57ebaaf8252c4436cee7e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v1-specification.json",
+    "sha256": "2f2e357bfedf3453af1a53935397087825184bcf1413508342e3fb9252c23fe7"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v1.py",
+    "sha256": "96a2df9a44bd6f874303468f6175435af70b1cb51b3ba6224dda1f0e463c82f9"
+  },
+  "error": "RuntimeError: VerosSettings is locked to modifications. If you know what you are doing, you can unlock it via the \"VerosSettings.unlock()\" context manager.",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v1.py\", line 54, in <module>\n    model, observation, callback_source = restore_model(checked(frame['arrays']), 'baseline', frame,\n                                          ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        parent['settings'], parent['config'], None, np.float64)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v1.py\", line 242, in restore_model\n    model.set_parameter(model.state)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 237, in __call__\n    out = self.function(*args, **kwargs)\n  File \"/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py\", line 35, in set_parameter\n    settings.identifier = \"global_4deg\"\n    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/state.py\", line 180, in __setattr__\n    return super().__setattr__(key, val)\n           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/state.py\", line 130, in __setattr__\n    raise RuntimeError(\n    ...<2 lines>...\n    )\nRuntimeError: VerosSettings is locked to modifications. If you know what you are doing, you can unlock it via the \"VerosSettings.unlock()\" context manager.\n",
+  "decision": "Preserve constructor/input/source/bitwise failure and retain the explicitly qualified CPUoperator route. No model or AD rerun follows automatically."
+}

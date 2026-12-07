@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [],
+  "native_evaluations": 0,
+  "operator_evaluations": 0,
+  "AD_calls": 0,
+  "snapshot_bytes": 0,
+  "timing": {
+    "snapshot_seconds": 0.0
+  },
+  "cases": [],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_time_v1.py",
+    "sha256": "c0cc96335a67909d8a94bee04352332dc840a73288cc3174fde9ff212dea7618"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v1-specification.json",
+    "sha256": "b597859ee3a95022613c3a95b59e21048624480a4e68d0e92d34af6312032b56"
+  },
+  "seconds": 0.0014062069822102785,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_time_v1.py\", line 27, in <module>\n    first=json.loads(checked(SPEC['accepted_first_time']).read_text());first_saved=json.loads(checked(SPEC['accepted_first_saved']).read_text());check(first['status']=='measured' and first_saved['complete_paired_time_physical_reconstruction_verified'] and first_saved['paired_time_screen_passed'],'matched changed-source/continuity first-time physical prerequisite');baseline=json.loads(checked(first['cases'][0]['coarse'][0]['native']).read_text());s=dict(baseline['settings'],AB_eps=.1);source=json.loads(checked(SPEC['source_specification']).read_text());origin=json.loads(checked(source['native_configuration']).read_text());a=read(origin['cases'][0]['initial']);base=read(source['unperturbed_initial'])\n                             ~~~~^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'accepted_first_time'\n"
+}

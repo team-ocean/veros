@@ -1,0 +1,63 @@
+{
+  "status": "verified",
+  "paired_spatial_screen_passed": true,
+  "coarse_effect_J": 4016.4869067668915,
+  "fine_effect_J": 4009.512935757637,
+  "effect_shift_J": 6.973971009254456,
+  "original_allowed_shift_J": 35.8576027387391,
+  "point_precision_allowance_J": 0.04,
+  "cases": [
+    {
+      "nx": 32,
+      "control": 1.0,
+      "work_J": 1686345074390.2761,
+      "independent_bank_relative_error": 7.286820429025568e-16,
+      "root_residual": 8.623749593906817e-14
+    },
+    {
+      "nx": 32,
+      "control": 1.001,
+      "work_J": 1686345078406.763,
+      "independent_bank_relative_error": 1.1476018187150584e-15,
+      "root_residual": 8.581697187748264e-14
+    },
+    {
+      "nx": 64,
+      "control": 1.0,
+      "work_J": 1686344339311.494,
+      "independent_bank_relative_error": 1.264271678431269e-15,
+      "root_residual": 2.3154997529695086e-15
+    },
+    {
+      "nx": 64,
+      "control": 1.001,
+      "work_J": 1686344343321.0068,
+      "independent_bank_relative_error": 2.1967724475094193e-15,
+      "root_residual": 1.578088928133893e-15
+    }
+  ],
+  "next_horizon_prediction": {
+    "model": "Frozen first verified interval background debit; prospective estimate only, not an evolved-state proof.",
+    "minimum_remaining_full_debits": 1.3150640943457192,
+    "estimated_first_limiting_interval": 3,
+    "planned_additional_intervals": 2,
+    "planned_total_horizon_seconds": 2.63671875,
+    "native_baseline": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+      "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+    }
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_saved_v1.py",
+    "sha256": "4d82d0b3028608d800bf82f68fe3399143dfdd9df8e6e238d02954d293ebceb7"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-saved-v1-specification.json",
+    "sha256": "f5dd61705927748017e4d38ea637986a345e21b1910c7ef491e3994b4f174d6a"
+  },
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "seconds": 0.054837675008457154,
+  "scope": "Independent saved-array work/root/bank verification. Coarse initial energy reconstructed by conservative neighboring fine-cell averaging, using actual native64input. No new ocean/root/ODE calls. Paired spatial screen only; longer responses and continuum accuracy remain unverified."
+}

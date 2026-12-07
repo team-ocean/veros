@@ -1,0 +1,360 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_backend_execution_verification.py",
+    "sha256": "3e27a7d66b496e4eda7dba1bdb0eccb7a8022ec2b95fdeda31e24af7bde8cc71"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-jvp-gpu/result.json",
+      "sha256": "ca5dfc4b5611cbdfbfac3c89e499c90cb692b73430d7848e6b1c72697217ee8c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-reverse-released-gpu/result.json",
+      "sha256": "6661758ba6991d9a90a9c91fd4dda65f9065af52874573607d0e832cd1c260a6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-reverse-released-gpu-guard.json",
+      "sha256": "98b6f2158972d6da157652e34fcb22cd285543baffa1ff4b0862cedcb5a90e2d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-full-scalar-salt-output-gpu/result.json",
+      "sha256": "4fd391dd64cfd8c5ac98581553b4f9795e43f325b99eece8b025d8391f1efe5b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-full-scalar-salt-output-gpu-guard.json",
+      "sha256": "b93b29b972466ce503511f3230684b7427cc88ff07c286e66f9f08876e778e35"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-tracers-parameters-gpu/result.json",
+      "sha256": "58f782df67f5ed149217bff911560331dd21e95161ab689eeb118b6cb30f221a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-tracers-parameters-gpu-guard.json",
+      "sha256": "953a364d2d35363eb652df905dfe1c5f6a68a7c060a4754a32b0223d35ec9e29"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-input-fields-gpu/result.json",
+      "sha256": "a7062a67b5fa1342b16b31baad12495df2ab31de13b6b0a5ff184708840758ff"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-unique-gpu/result.json",
+      "sha256": "c40a817534d9b8f8e8748e2e5f5f84e42939ddde76fdedd24e71a866ee97b5dd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-cell-finite-difference-gpu/result.json",
+      "sha256": "11d77d9772cc9bf31bf311606a1c9d8a52fae71f4fda418a86ea7b7ead2edd0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-capture-gpu/result.json",
+      "sha256": "b4d4fc75a16ff54aa6bc063d3a6f0b7588380016903229e178d7aa40ecd0dfb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+      "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+    }
+  ],
+  "original_rtol": 1e-05,
+  "original_atol": 1e-09,
+  "primal_bitwise_fields": 124,
+  "tangent_bitwise_fields": 124,
+  "native_jvp": -2.5353567590306003,
+  "original_full_adjoint": -2.5354200107695535,
+  "backend_opt0_full_adjoint": -2.53535675903063,
+  "selected_entry_adjoint": -0.008040711191639016,
+  "field_comparisons": [
+    {
+      "field": "zt",
+      "jvp": -0.030993442856431446,
+      "backend_opt0_adjoint": -0.030993442856431453,
+      "original_adjoint": -0.03099349275083632,
+      "passes": true
+    },
+    {
+      "field": "zw",
+      "jvp": -1.0949266821080536e-05,
+      "backend_opt0_adjoint": -1.0949266821080499e-05,
+      "original_adjoint": -1.094932133392113e-05,
+      "passes": true
+    },
+    {
+      "field": "dzt",
+      "jvp": -0.019996151058009993,
+      "backend_opt0_adjoint": -0.01999615105800955,
+      "original_adjoint": -0.019992158897325925,
+      "passes": true
+    },
+    {
+      "field": "dzw",
+      "jvp": -0.036727895353445734,
+      "backend_opt0_adjoint": -0.036727895353443916,
+      "original_adjoint": -0.03673246603530111,
+      "passes": true
+    },
+    {
+      "field": "ht",
+      "jvp": 6.380600927571944e-07,
+      "backend_opt0_adjoint": 6.380600927571944e-07,
+      "original_adjoint": 6.38044782038044e-07,
+      "passes": true
+    },
+    {
+      "field": "hfacT",
+      "jvp": -0.00036213653098042666,
+      "backend_opt0_adjoint": -0.0003621365309804269,
+      "original_adjoint": -0.00036189607774089413,
+      "passes": true
+    },
+    {
+      "field": "hfacU",
+      "jvp": 0.0010974314781414078,
+      "backend_opt0_adjoint": 0.0010974314781414148,
+      "original_adjoint": 0.0010974319916814883,
+      "passes": true
+    },
+    {
+      "field": "hfacV",
+      "jvp": -0.0014523409988926469,
+      "backend_opt0_adjoint": -0.001452340998893249,
+      "original_adjoint": -0.001452358257547722,
+      "passes": true
+    },
+    {
+      "field": "hu",
+      "jvp": 0.022485148885606827,
+      "backend_opt0_adjoint": 0.022485148885606744,
+      "original_adjoint": 0.022485148885606744,
+      "passes": true
+    },
+    {
+      "field": "hv",
+      "jvp": 0.0028643427819246554,
+      "backend_opt0_adjoint": 0.002864342781924079,
+      "original_adjoint": 0.002864342781924079,
+      "passes": true
+    },
+    {
+      "field": "hur",
+      "jvp": 0.0,
+      "backend_opt0_adjoint": 0.0,
+      "original_adjoint": 0.0,
+      "passes": true
+    },
+    {
+      "field": "hvr",
+      "jvp": 0.0,
+      "backend_opt0_adjoint": 0.0,
+      "original_adjoint": 0.0,
+      "passes": true
+    },
+    {
+      "field": "rho",
+      "jvp": 0.08496560324310654,
+      "backend_opt0_adjoint": 0.08496560324308942,
+      "original_adjoint": 0.08496560324308942,
+      "passes": true
+    },
+    {
+      "field": "int_drhodT",
+      "jvp": -4.0065506517065646e-05,
+      "backend_opt0_adjoint": -4.0065506517065646e-05,
+      "original_adjoint": -4.015404018571898e-05,
+      "passes": true
+    },
+    {
+      "field": "int_drhodS",
+      "jvp": 3.9111424789306126e-05,
+      "backend_opt0_adjoint": 3.9111424789306126e-05,
+      "original_adjoint": 3.913358367270846e-05,
+      "passes": true
+    },
+    {
+      "field": "Nsqr",
+      "jvp": 0.0,
+      "backend_opt0_adjoint": 0.0,
+      "original_adjoint": 0.0,
+      "passes": true
+    },
+    {
+      "field": "Hd",
+      "jvp": 0.0,
+      "backend_opt0_adjoint": 0.0,
+      "original_adjoint": 0.0,
+      "passes": true
+    },
+    {
+      "field": "temp",
+      "jvp": -0.7790737174914549,
+      "backend_opt0_adjoint": -0.7790737174914548,
+      "original_adjoint": -0.7790705847093041,
+      "passes": true
+    },
+    {
+      "field": "salt",
+      "jvp": -1.7781523358417224,
+      "backend_opt0_adjoint": -1.778152335841722,
+      "original_adjoint": -1.7782182492107341,
+      "passes": true
+    },
+    {
+      "field": "kappaH",
+      "jvp": 0.0,
+      "backend_opt0_adjoint": 0.0,
+      "original_adjoint": 0.0,
+      "passes": true
+    },
+    {
+      "field": "L_rossby",
+      "jvp": 0.0,
+      "backend_opt0_adjoint": 0.0,
+      "original_adjoint": 0.0,
+      "passes": true
+    }
+  ],
+  "changed_gradient_fields": [
+    {
+      "field": "time",
+      "maximum_absolute_difference": 2.4320069538569575e-18
+    },
+    {
+      "field": "dxt",
+      "maximum_absolute_difference": 3.044381835251741e-11
+    },
+    {
+      "field": "dxu",
+      "maximum_absolute_difference": 1.481933962979378e-11
+    },
+    {
+      "field": "dyt",
+      "maximum_absolute_difference": 9.33085408526442e-11
+    },
+    {
+      "field": "dyu",
+      "maximum_absolute_difference": 5.387641743454731e-11
+    },
+    {
+      "field": "zt",
+      "maximum_absolute_difference": 6.11342298572487e-09
+    },
+    {
+      "field": "zw",
+      "maximum_absolute_difference": 4.372850371716909e-13
+    },
+    {
+      "field": "dzt",
+      "maximum_absolute_difference": 2.0853151666739862e-07
+    },
+    {
+      "field": "dzw",
+      "maximum_absolute_difference": 1.0684702560236937e-07
+    },
+    {
+      "field": "cost",
+      "maximum_absolute_difference": 4.5874691826597314e-05
+    },
+    {
+      "field": "cosu",
+      "maximum_absolute_difference": 2.8758045783616737e-05
+    },
+    {
+      "field": "ht",
+      "maximum_absolute_difference": 7.198733528194626e-13
+    },
+    {
+      "field": "hfacT",
+      "maximum_absolute_difference": 1.2814867328747766e-05
+    },
+    {
+      "field": "hfacU",
+      "maximum_absolute_difference": 7.943019806239712e-06
+    },
+    {
+      "field": "hfacV",
+      "maximum_absolute_difference": 2.6296918803920405e-06
+    },
+    {
+      "field": "int_drhodT",
+      "maximum_absolute_difference": 2.1581335630868545e-08
+    },
+    {
+      "field": "int_drhodS",
+      "maximum_absolute_difference": 4.718022131476907e-09
+    },
+    {
+      "field": "temp",
+      "maximum_absolute_difference": 3.3051041411893967e-05
+    },
+    {
+      "field": "dtemp",
+      "maximum_absolute_difference": 0.2121018468726561
+    },
+    {
+      "field": "salt",
+      "maximum_absolute_difference": 0.0002294187130665315
+    },
+    {
+      "field": "dsalt",
+      "maximum_absolute_difference": 0.4896226296223034
+    },
+    {
+      "field": "u",
+      "maximum_absolute_difference": 0.00018295359498186892
+    },
+    {
+      "field": "v",
+      "maximum_absolute_difference": 0.00010778033539553863
+    },
+    {
+      "field": "w",
+      "maximum_absolute_difference": 1.1135132493931437
+    },
+    {
+      "field": "sss_clim",
+      "maximum_absolute_difference": 2.309947312977554e-12
+    },
+    {
+      "field": "sst_clim",
+      "maximum_absolute_difference": 5.418967970418824e-12
+    },
+    {
+      "field": "qnec",
+      "maximum_absolute_difference": 3.2608916205103904e-17
+    },
+    {
+      "field": "qnet",
+      "maximum_absolute_difference": 1.2707044094150395e-13
+    },
+    {
+      "field": "research_heat_mean",
+      "maximum_absolute_difference": 1.2696246199864242e-13
+    },
+    {
+      "field": "research_heat_seasonal",
+      "maximum_absolute_difference": 1.2696246199864242e-13
+    },
+    {
+      "field": "research_salt_mean",
+      "maximum_absolute_difference": 1.196426702154696e-07
+    },
+    {
+      "field": "research_salt_seasonal",
+      "maximum_absolute_difference": 1.196426702154696e-07
+    }
+  ],
+  "projected_and_restricted_salt_bitwise_equal": true,
+  "projected_salt_maximum_difference": 0.0,
+  "scope": "Disabling backend optimization preserves the native primal and tangent and repairs the measured full-state reverse contraction, all 21 active-field rays, and the independently FD-validated salinity entry. With the original backend, retaining only salinity from a full-input gradient gives the same salinity array. These execution-dependent results do not identify a unique compiler pass, certify all Jacobian entries, or establish checkpoint-window or scientific-objective correctness.",
+  "new_ocean_steps": 0,
+  "production_change_adopted": false,
+  "original_full_gate_cleared": false,
+  "completed_case": false,
+  "verification_seconds": 1.0218392449896783
+}

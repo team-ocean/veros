@@ -1,0 +1,44 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_saved_v1.py",
+    "sha256": "b0bd56927be7df552258ec9f4f676ab8b4505a544b04941fe38bcdb3ff506add"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-finite-v1-cpu/result.json",
+    "sha256": "875a65b5d4331c7b8dd38b94b6b58cdc43fc059d4ce3d41dd5784d786c00e77a"
+  },
+  "native_JVP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-jvp-v2-cpu/result.json",
+    "sha256": "f2db96812cf8afa8f2117f6d019ef3776a99254890b5d9f2da36c06832967784"
+  },
+  "prefix_JVP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-jvp-v1-cpu/result.json",
+    "sha256": "deb894456a42e59d2a97fb7c3e860e21612e2631250c5719083f7e7d1a1169f6"
+  },
+  "native_trajectory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/result.json",
+    "sha256": "9484ed4b00f7d4e7e6f3b7fa3908866e22d3434288fda7a7a59233781a77cfe3"
+  },
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "question": "Does the carried original circulation derivative predict physically valid cumulative changes through the first post-limit interval?",
+  "physics": "Same frozen V19source/probe7original64cellmap and all original signed controls. Exact saved three-step ordinary and differentiated histories reused; one fourth interval only,with no state or seed reset.",
+  "response": "Cumulative physical mixing-work effect through4H=3.515625s and all163physical floating endpoint fields. Actual initial-control signed differences at original\u00b1.001and\u00b1.0003.",
+  "independent_checks": "Saved arrays independently reconstruct physical work and actual global volume/free-surface equations. Every phase has its original independent physical audit; exact176fieldordinary/ADprimal and164fieldtangent transfers verified. Original finite/Taylor/useful criteria unchanged.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Saved verification only. Stop first physical/source/history/work/FD/Taylor/volume mismatch. No model rerun,new radius,criterion change or5thinterval. Unsupported error-estimate and near-zero-bank arbitrary-input precision remain explicit."
+}

@@ -1,0 +1,9 @@
+{
+  "commitment": "M2 / A2",
+  "span": "prepared-linear-span-v1.json",
+  "span_sha256": "13764d46f36d5833649f165e92e746d7842cad6d566ea4751ce6115541ae0978",
+  "question": "Does any original Armijo trial size along the saved residual-minimizing combination remove negative current-slot TKE from the prepared state?",
+  "method": "Use the archived packed-state layout and positive TKE scale. Reconstruct the proposed trial states at their 16 declared multipliers, before evaluating the map. Seek a common negative current-slot witness at both ends of the segment and verify its endpoint signs using exact binary64 rationals.",
+  "decision": "A negative witness at both endpoints excludes positivity along the segment. A passing screen is only a prerequisite for physical evaluation. Keep the original numerical line search separate from the current physical TKE policy.",
+  "budget": {"timeout_seconds": 20, "process_memory_mib": 384, "reserve_mib": 1500, "new_ocean_steps": 0}
+}

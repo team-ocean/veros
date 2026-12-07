@@ -1,0 +1,32 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "eighty-digit remedy prerequisite",
+      "passed": true
+    },
+    {
+      "name": "complete fully wet research state",
+      "passed": true
+    },
+    {
+      "name": "NumPy and JAX64bitwise kernel parity",
+      "passed": false
+    }
+  ],
+  "cases": [],
+  "native_model_steps": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "native_kernel_calls": 2,
+  "seconds": 0.6287455940037034,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_face_prefix_continuity_v1.py\", line 38, in <module>\n    check(np.array_equal(numpy,device),'NumPy and JAX64bitwise kernel parity')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_face_prefix_continuity_v1.py\", line 19, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: NumPy and JAX64bitwise kernel parity\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_face_prefix_continuity_v1.py",
+    "sha256": "24065814235f867234f9e970ebf3c909c3f47d5eb6be6d5843995041879b34c0"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v1-specification.json",
+    "sha256": "e537b01a9cfc9d67678d1f4e4c76e51c3b7dcdce5dc433e4c0626ae685e0c466"
+  }
+}

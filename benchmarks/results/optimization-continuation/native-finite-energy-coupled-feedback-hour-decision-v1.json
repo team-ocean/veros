@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_hour_decision_v1.py",
+    "sha256": "d333321d9eaab9567f3444b897f9ef08d1e85995971c06bbb999ddbd7483bd1c"
+  },
+  "independent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-saved-v1.json",
+    "sha256": "a50934dbbc442e75e0ddb4f8f7f01b42451873a582032bc439266db75a209e58"
+  },
+  "preflight_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-saved-v1.json",
+    "sha256": "54da6e75b6a57a4e71a333f71b561051869c721ebc0535aefa0129b8d3932ce8"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-specification.json",
+    "sha256": "8d4be3b56001bf69e41db05e3598f4cbb2048da11c47573516f77bf37bdb7de6"
+  },
+  "weak_case_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-decision-v1.json",
+    "sha256": "4a1f0e294643f6585af8651ba52b2a050dd98be9c68607311efe2b7afb401853"
+  },
+  "relative_buoyancy_changes": [
+    {
+      "steps": 256,
+      "value": 0.011287668995738328
+    },
+    {
+      "steps": 512,
+      "value": 0.011295669127989223
+    },
+    {
+      "steps": 1024,
+      "value": 0.01129968297655573
+    }
+  ],
+  "maximum_internal_length_cap_fraction": 0.3906404981299302,
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 8516350929.1171875,
+        "fine_difference_J": 4269441465.71875,
+        "fine_difference_initial_bank_fraction": 1.3029301348018647e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": true,
+        "observed_order": 0.9961880526310452,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 8516351215.96875,
+        "fine_difference_J": 4269439674.75,
+        "fine_difference_initial_bank_fraction": 1.3029295882415772e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": true,
+        "observed_order": 0.9961887064143122,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 0.0036597615327522703,
+        "fine_difference_J": 0.0018039361017159194,
+        "fine_difference_initial_bank_fraction": 5.5051760916623515e-18,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -0.0007575743133188725,
+      "TKE_heat_J": 0.0007575743073224068,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": -9.15888380538907e-15
+    },
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "original_hourly_failure_preserved": {
+    "PE_gain_J": 0.6215890667376556,
+    "TKE_heat_J": -0.6281283458557498,
+    "BE_heat_J": 0.0,
+    "remaining_TKE_J": 0.006539276393037243
+  },
+  "finding": "The1e4positive-energy homogeneous linear-EOS case realizes1.130%stratification change, passes unchanged root/physical/common-hour allocation gates and resolves first-order PE/heat allocation at order0.996. Every fine pair and the separate hourly response are independently reconstructed.",
+  "meaning": "Numerical temporal allocation is verified with appreciable buoyancy feedback in this specific unsheared tile. This clears the weak-feedback limitation of the earlier temporal test without establishing shear, transported-bank, nonlinear-EOS, active-boundary, multi-step derivative, global uniqueness or production support.",
+  "next_question": "Do sensitivities remain correct through the complete256step one-hour response with appreciable buoyancy feedback?",
+  "next_action": "Reuse the existing two-log-control energy/stratification transform and original product/finite-scale criteria. Test native JVP/VJP/ordinary-primal parity at the amplified firststep, then freeze a measured-cost full256step sensitivity experiment with complete canonical replay, separate JVP primal advances, transpose, original two FDscales and independent physical endpoint reconstruction. Do not infer a full-hour derivative from the existing weak one-step result.",
+  "preserved": "Original hourly62.16%excess mixing, signed-energy failures, grid useful-update failures, old driver failures and all35matrix classifications remain unchanged.",
+  "costs": {
+    "preflight": {
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 948.54296875,
+        "seconds": 8.33121165499324
+      }
+    },
+    "preflight_verification": {
+      "resource_budget": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 9.296875,
+        "seconds": 0.20893950799654704
+      }
+    },
+    "full_hour": {
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 2500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1069.8828125,
+        "seconds": 89.96597082400694
+      }
+    },
+    "full_hour_verification": {
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 47.6796875,
+        "seconds": 19.202804815999116
+      }
+    }
+  },
+  "native_steps_new": 1793,
+  "AD_calls": 0,
+  "decision": "Proceed to the exact full-hour derivative-composition prerequisite after a smallest-case product test and separate frozen cost cap. Broader physical adoption and decadal optimization remain gated."
+}

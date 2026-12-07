@@ -1,0 +1,384 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/momentum_arithmetic_audit.py",
+    "sha256": "9480bf231fd1989971e01e76f6789195d9702a281efe256ccaba702f43c0e0cb"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/result.json",
+    "sha256": "d045e125511c18eb65e93e73fc7c92824443e7861556bcb3e5703e84c8ebfd3b"
+  },
+  "reports": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-roundoff-segment-probe/result.json",
+      "sha256": "48d9d858e0be829e6bd1012e1c0f8d505e88a7a1e54effc35f41970ca0deaaf3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-lu-roundoff-segment/result.json",
+      "sha256": "0e4a8c21f3b14c3fc8e1498a35daa546123dd8842f31ddfafee389b0dc46eafc"
+    }
+  ],
+  "measurements": [
+    {
+      "case": "native-840",
+      "state": {
+        "step": 840,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-base.npz",
+        "sha256": "2feff98a082c797219b83e66568af9d37be1b35ba0999118cf35292850886639"
+      },
+      "pressure_error_max": 1.6708856520608606e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.1938240066497363e-17,
+          "native_error_max": 1.1856085185250646e-18,
+          "density_difference_error_norm": 1.837134128551275e-20,
+          "density_difference_error_max": 2.8322664173815668e-21
+        },
+        "v": {
+          "native_error_norm": 7.747362104510518e-18,
+          "native_error_max": 4.861675468122228e-19,
+          "density_difference_error_norm": 4.732758855189428e-20,
+          "density_difference_error_max": 3.700806060562246e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.048087694418132e-16,
+          "extended_precision_error_max": 3.020858303087737e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 2.9613631717379195e-16,
+          "extended_precision_error_max": 3.117081245895825e-17
+        }
+      }
+    },
+    {
+      "case": "native-960",
+      "state": {
+        "step": 960,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-base.npz",
+        "sha256": "a6efa25426f0132cbb05db84001b5a414c66f82fe0844b5fece86f11994db132"
+      },
+      "pressure_error_max": 1.8907098109366416e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.1825411760494933e-17,
+          "native_error_max": 1.2858934596855958e-18,
+          "density_difference_error_norm": 1.9497603229181075e-20,
+          "density_difference_error_max": 2.6751021009964915e-21
+        },
+        "v": {
+          "native_error_norm": 7.648013534014374e-18,
+          "native_error_max": 4.977352540884706e-19,
+          "density_difference_error_norm": 4.571279863508754e-20,
+          "density_difference_error_max": 3.2698449614221184e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.2370956450292875e-16,
+          "extended_precision_error_max": 3.0249240612345574e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 3.026396700294622e-16,
+          "extended_precision_error_max": 2.4977307548634808e-17
+        }
+      }
+    },
+    {
+      "case": "transition-846",
+      "state": {
+        "day": 846,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-846-base.npz",
+        "sha256": "ad2304e714238afee83e0617565f744f42099990f82ce5ea2cf9aa0962de833a"
+      },
+      "pressure_error_max": 1.7946755193065655e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.172383478335693e-17,
+          "native_error_max": 9.683876584943718e-19,
+          "density_difference_error_norm": 1.78175711818879e-20,
+          "density_difference_error_max": 1.7705801011697557e-21
+        },
+        "v": {
+          "native_error_norm": 7.604170337440316e-18,
+          "native_error_max": 5.592714946029748e-19,
+          "density_difference_error_norm": 4.6008237262196697e-20,
+          "density_difference_error_max": 3.937379715752412e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.2768568236901417e-16,
+          "extended_precision_error_max": 3.35831622927385e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 6.938893903907228e-18,
+          "extended_precision_error_norm": 2.9937006444778046e-16,
+          "extended_precision_error_max": 2.867714746224159e-17
+        }
+      }
+    },
+    {
+      "case": "transition-847",
+      "state": {
+        "day": 847,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-base.npz",
+        "sha256": "bc4ec0ab8f92e4828f226c32a8225ac80bbff9b6e3602b4e9f310dec21489f5a"
+      },
+      "pressure_error_max": 1.8907098109366416e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.1824621339420847e-17,
+          "native_error_max": 9.755135351281805e-19,
+          "density_difference_error_norm": 1.8740730234804033e-20,
+          "density_difference_error_max": 2.123372632423622e-21
+        },
+        "v": {
+          "native_error_norm": 7.649771544763458e-18,
+          "native_error_max": 5.657697220976148e-19,
+          "density_difference_error_norm": 4.6904766703888893e-20,
+          "density_difference_error_max": 3.254955710396164e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.056508061488285e-16,
+          "extended_precision_error_max": 2.6156377411212794e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 2.9968808977886473e-16,
+          "extended_precision_error_max": 3.1048839714553633e-17
+        }
+      }
+    },
+    {
+      "case": "consistent-tke-roundoff-segment-probe-repeat",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-roundoff-segment-probe/repeat.npz",
+        "sha256": "c9c155e11c389d0ead12dbcfdcad509e933e8c101544917ee52aec04b9ee18e7"
+      },
+      "pressure_error_max": 1.8907098109366416e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.1825411760494933e-17,
+          "native_error_max": 1.2858934596855958e-18,
+          "density_difference_error_norm": 1.9497603229181075e-20,
+          "density_difference_error_max": 2.6751021009964915e-21
+        },
+        "v": {
+          "native_error_norm": 7.648013534014374e-18,
+          "native_error_max": 4.977352540884706e-19,
+          "density_difference_error_norm": 4.571279863508754e-20,
+          "density_difference_error_max": 3.2698449614221184e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.2370956450292875e-16,
+          "extended_precision_error_max": 3.0249240612345574e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 3.026396700294622e-16,
+          "extended_precision_error_max": 2.4977307548634808e-17
+        }
+      }
+    },
+    {
+      "case": "consistent-tke-roundoff-segment-probe-single_up",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-roundoff-segment-probe/single_up.npz",
+        "sha256": "77e9f7c8971b32c7381ea9ebffa8f5932c12dc7203177d261ee6a7183c3800e2"
+      },
+      "pressure_error_max": 2.0922152899061075e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.2029060522658e-17,
+          "native_error_max": 1.0284109081203341e-18,
+          "density_difference_error_norm": 1.8861908106366524e-20,
+          "density_difference_error_max": 1.6374040225487183e-21
+        },
+        "v": {
+          "native_error_norm": 8.029276782034867e-18,
+          "native_error_max": 5.735952125838845e-19,
+          "density_difference_error_norm": 4.417852288440676e-20,
+          "density_difference_error_max": 2.987776372541536e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 4.1475378973868484e-16,
+          "extended_precision_error_max": 3.461315435659973e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 3.0670888370893147e-16,
+          "extended_precision_error_max": 3.072357906280798e-17
+        }
+      }
+    },
+    {
+      "case": "consistent-tke-roundoff-segment-probe-single_down",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-roundoff-segment-probe/single_down.npz",
+        "sha256": "7b957fcf2f1587bff93aa20e4d25db44033409c4fbe262d2783fef1c3986e762"
+      },
+      "pressure_error_max": 2.0289325775024736e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.1535458909633575e-17,
+          "native_error_max": 9.033043899650577e-19,
+          "density_difference_error_norm": 1.9727718334730175e-20,
+          "density_difference_error_max": 1.8675670279915982e-21
+        },
+        "v": {
+          "native_error_norm": 7.75505004237057e-18,
+          "native_error_max": 5.041738728802185e-19,
+          "density_difference_error_norm": 4.5671636002863897e-20,
+          "density_difference_error_max": 2.962960954164945e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.27741877138917e-16,
+          "extended_precision_error_max": 3.6591823321385775e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 2.9851322121204455e-16,
+          "extended_precision_error_max": 2.1643385868241882e-17
+        }
+      }
+    },
+    {
+      "case": "pressure-lu-roundoff-segment-repeat",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-lu-roundoff-segment/repeat.npz",
+        "sha256": "bde1dcb9d188969fa4638481957dfe4b02172ebf5c05672aea0fdd5c6c0887ac"
+      },
+      "pressure_error_max": 1.8779422461534523e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.1817965296518165e-17,
+          "native_error_max": 1.2535694708572682e-18,
+          "density_difference_error_norm": 1.9297515468752415e-20,
+          "density_difference_error_max": 1.9331210915364257e-21
+        },
+        "v": {
+          "native_error_norm": 7.886316961004435e-18,
+          "native_error_max": 4.543562484049647e-19,
+          "density_difference_error_norm": 4.5179314732410425e-20,
+          "density_difference_error_max": 3.8108210820317985e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.2001636129307904e-16,
+          "extended_precision_error_max": 3.504683522559393e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 3.0260279045072516e-16,
+          "extended_precision_error_max": 3.003240017784847e-17
+        }
+      }
+    },
+    {
+      "case": "pressure-lu-roundoff-segment-single_up",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-lu-roundoff-segment/single_up.npz",
+        "sha256": "6a6d13416697b06c7914ffd36f361ddd0505b7b89eb0c8dfc9667f499532606c"
+      },
+      "pressure_error_max": 1.674216321134736e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.2235882375465972e-17,
+          "native_error_max": 1.1787712503768544e-18,
+          "density_difference_error_norm": 1.9263918900530824e-20,
+          "density_difference_error_max": 2.1734170594830802e-21
+        },
+        "v": {
+          "native_error_norm": 7.78917587056438e-18,
+          "native_error_max": 5.50130631846381e-19,
+          "density_difference_error_norm": 4.5541249381891664e-20,
+          "density_difference_error_max": 3.465886766597186e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 2.7755575615628914e-17,
+          "extended_precision_error_norm": 4.175353660302061e-16,
+          "extended_precision_error_max": 3.164515090942066e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 3.0499563724014786e-16,
+          "extended_precision_error_max": 2.9883322379131716e-17
+        }
+      }
+    },
+    {
+      "case": "pressure-lu-roundoff-segment-single_down",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-lu-roundoff-segment/single_down.npz",
+        "sha256": "c05fc7670fe426eee9d9e6d105df75f1eb69e8761874afc65aefc33ea04dff51"
+      },
+      "pressure_error_max": 1.73749903353837e-13,
+      "island_system_condition": 8.77184983131558,
+      "gradients": {
+        "u": {
+          "native_error_norm": 1.2072971954942284e-17,
+          "native_error_max": 1.242348145462527e-18,
+          "density_difference_error_norm": 1.9061457287304326e-20,
+          "density_difference_error_max": 1.5422782521051201e-21
+        },
+        "v": {
+          "native_error_norm": 7.892761628247756e-18,
+          "native_error_max": 5.589862206892206e-19,
+          "density_difference_error_norm": 4.5661890069824226e-20,
+          "density_difference_error_max": 3.3906133308548604e-21
+        }
+      },
+      "velocities": {
+        "u": {
+          "native_reconstruction_error_max": 5.551115123125783e-17,
+          "extended_precision_error_norm": 4.2133802035463155e-16,
+          "extended_precision_error_max": 3.656471826707364e-17
+        },
+        "v": {
+          "native_reconstruction_error_max": 1.3877787807814457e-17,
+          "extended_precision_error_norm": 3.1321954408939495e-16,
+          "extended_precision_error_max": 2.8189256484623115e-17
+        }
+      }
+    }
+  ],
+  "ocean_steps": 0,
+  "seconds": 1.002694242997677,
+  "scope": "Independent reconstruction from saved old-slot density and tendency histories. Compare native hydrostatic pressure gradients and velocity updates with extended precision. A pairwise density-difference integration is mathematically identical on wet full-cell faces; its arithmetic error is measured separately. This does not attribute accumulated response error or adopt a reformulated numerical kernel."
+}

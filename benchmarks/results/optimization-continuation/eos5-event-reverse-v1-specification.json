@@ -1,0 +1,71 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_reverse_v1.py",
+    "sha256": "461b079d08f74e4870a695441535bc23a44ad38db7380ee6fd9dddc1ec57e82f"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_reverse_v1.py",
+      "sha256": "1bfd94a658656fc28ccb910c8369e6df07bb60b77312fb0b158c8ce11a84cab9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py",
+      "sha256": "ebf6a4589c72fba139659e668a057eebfa7e1432e025cf084a7a2fd429871cd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_float64_v2.py",
+      "sha256": "371f51e86d1e155f54c370ced8ef7b32b8ce6a43bbff9b3cbf90eeb3a1f80c68"
+    }
+  ],
+  "accepted_derivative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/result.json",
+    "sha256": "8f82e66e545e6bc109824f22b3892c02dfa45df30cbe3eb6399a1135743f2b58"
+  },
+  "compiled_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/result.json",
+    "sha256": "0540a6269e0d8bf77278bfee057567f4a0e6c08089bff33560360244e24b880c"
+  },
+  "failed_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-reverse-interface-v1-cpu/result.json",
+    "sha256": "ae6a6efed2b2a396864f10593c2f3fce785ad880f2d5226cdcdff7d861980071"
+  },
+  "direction_coefficients": [
+    0.3,
+    0.25,
+    -0.4,
+    0.2,
+    0.1,
+    -0.2,
+    1.0,
+    0.5,
+    -0.3,
+    0.4,
+    0.1,
+    -0.2,
+    0.3,
+    0.2,
+    -0.1,
+    0.2
+  ],
+  "question": "Can a continuous-event reverse calculation support the samepreparedcomponent andoriginalderivativecriteria?",
+  "hypothesis": "Savedinternaldurationsandbranchidentitiesyieldcorrectderivativesbecausephysicalflow/integrandsarecontinuous;total-timevariationmustberetainedinfinalsegment.",
+  "alternative": "Replayprecision,eventnonsmoothness,incorrectparameterdependenceorstatic-loopcostblocksreverseuse.",
+  "physics": "Sameactualsecond-halfpreparedinputs. No newroot/EOS/CN/fullmodeltrajectory. Onefixedfullinputlogdirection;QuniformscalingpreservesMetzlerandconservativeform. Originalsignedradii.001/.0003;noadaptivechoice.",
+  "criteria": "Originalprimalmoment1e-11/1e-16,energyprojectionindependentwork.01J,transpose1e-5/1e-9,FD1e-8+.002norm,Taylor>=1.8atresolvedremainders;strictintervaleligibility/positivity. Fullinputindependent80digitvariationnotclaimed.",
+  "independent_checks": "Reuse80digitincomingenergyreference;comparefullinputreversewithoriginaleventforwardADandfourindependentNumPyordinarymaps. No ADthroughoracle orneworacleclaim.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "reverse_compilations": 1,
+    "reverse_evaluations": 1,
+    "fullinput_JVP_compilations": 1,
+    "fullinput_JVP_evaluations": 1,
+    "ordinary_integrations": 4,
+    "MP_references": 0,
+    "CN": 0,
+    "EOS": 0,
+    "root": 0,
+    "native_steps": 0
+  },
+  "stop_rule": "Firstcompilation/nonfinite/eligibility/moment/reference/FD/Taylor/resourcefailure;no originalradius/tolerance/physicschange. Ifpass,fullinputindependentvariationandselfcontainedinterface/testsbecomeengineeringprerequisites;nocoupledderivativeclaim."
+}

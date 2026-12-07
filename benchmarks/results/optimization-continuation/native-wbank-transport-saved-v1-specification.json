@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_transport_saved_v1.py",
+    "sha256": "7e7015d7a53c3feaf0e3912c11db04baea39d7e6a6d75d202cd40abee1735c9a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/result.json",
+    "sha256": "99d925beceb9fa890ca856717fbf32ff588c5b26f5e1857338f28bb7a74194cb"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-guard.json",
+    "sha256": "ceddf6eeba427d2a7b0e092c87e1c2fa1caeb56cfd79804e6e8ec258bfce2409"
+  },
+  "question": "Independently verify native imported-bank funding, original dense/source/budget checks and column parity for three full-carry cases.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_linear_rhs_calls": 20000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "Frozen native full145field source/clock/history/status/geometry/EOS/diagnostic/inventory audit with independent native-stencil Wtransport column audit. Actual midpoint source and KEwork identity; forced-linear Radau source/loss/transport moments, per-interface imported funding and full energy closure. Independent verified column parity; exact zero and original no-transport controls. No additional model/product calls."
+}

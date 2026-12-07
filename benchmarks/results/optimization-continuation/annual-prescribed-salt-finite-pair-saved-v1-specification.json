@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_finite_pair_saved_v1.py",
+    "sha256": "88d978cc19079ebd7f621a0166de0352659ca33ac6ac159bfa61bc97673327ec"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-jvp-v1-gpu/result.json",
+    "sha256": "8665b0ea202c41b231e181ed59ebbb5fbc51032c50fb2c81ac3c2223b7948a5d"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-jvp-v1-guard.json",
+    "sha256": "ebeb6a367841ceebfdd8773cf811a0e46aa11403013587a1f036c151699374b9"
+  },
+  "projection_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "forcing_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "question": "Independently decide finite-pair prediction accuracy and reconstruct nativeprimals, incomingdirection and observationdifferential using savedarrays only.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Originalfirstwindow60x60covariance; four15profilegroups plusseparate4scalar group. Errorbudget1e-8+.002*norm ofnativeJVP versusactualLPpairdifference dividedbyexisting-6e-6coordinate. Originalcrossprecisionprimal1e-10/1e-9;500eps(inputdtype)nativeinventory. Observerdifferential exactsymmetricpolynomialidentity atfrozengeometry. No localrelative-temperature gate or originalTaylor/annualclearance.",
+  "scope": "Onlynewconditionalincomingstate line; preserve all failedgroups andlocalerror. ReusepreviousindependentLPphysics/source/linear checks forordinarypair. Auditnewnativefull172primals/153tangents andindependentobserverdirection, no repeatedmodelwork."
+}

@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_tracer_increment_verification.py",
+    "sha256": "4f5abcb81103fbb5d9b6e0457bf888c8bba69e391d530dd29f2ca499af6b6690"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/result.json",
+    "sha256": "cc34445e9f7e82cd2eed7f5e31f548391d0ba1adf6df94c5336b50700376d515"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu-guard.json",
+    "sha256": "c5e32b98dbf8886b6a5262bab0eecbac3c97b2c34d6a35562aa0cc72c720d0be"
+  },
+  "preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-verification.json",
+    "sha256": "dd57a6dfdf35dec52dfc04e4a9788a09dc08463258d70a4b2f77157bc94e1402"
+  },
+  "checks": [
+    {
+      "name": "all original inputs including diagnostics and parameters bitwise",
+      "passed": true,
+      "detail": {
+        "compared_fields": 172,
+        "model_fields": 125
+      }
+    },
+    {
+      "name": "candidate and original baseline observations",
+      "passed": true,
+      "detail": 2.0941115508321673e-10
+    },
+    {
+      "name": "candidate tangent primal replay",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "candidate vertical product and original product",
+      "passed": true,
+      "detail": 7.28222415702362e-09
+    }
+  ],
+  "samples": [
+    {
+      "epsilon": 3e-06,
+      "all12_groups_pass": true,
+      "remainder_norm": 9.063844583815613e-10,
+      "order": null,
+      "even_norm": 9.01078712594753e-10,
+      "odd_norm": 8.04957166665235e-12
+    },
+    {
+      "epsilon": 1e-06,
+      "all12_groups_pass": true,
+      "remainder_norm": 1.1538090043866374e-10,
+      "order": 1.8762076042490514,
+      "even_norm": 1.1077674311569626e-10,
+      "odd_norm": 6.4405428760799546e-12
+    }
+  ],
+  "baseline_whitened_change": 9.83836881968328e-10,
+  "tangent_whitened_change": 4.1753150489199695e-08,
+  "annual_Taylor_gate_passed": true,
+  "production_sources_changed": false,
+  "noisy_fit_performed": false,
+  "new_ocean_steps": 0,
+  "decision": "The native tracer increment candidate passes the unchanged selected vertical annual gate. Separate native transpose, other control and useful-change gates remain before adoption or inference."
+}

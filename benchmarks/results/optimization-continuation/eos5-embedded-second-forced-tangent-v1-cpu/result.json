@@ -1,0 +1,227 @@
+{
+  "status": "verified",
+  "stage": "complete verified decision",
+  "checks": [
+    {
+      "name": "same independent second zero-control work and pressure acceptance",
+      "passed": true
+    },
+    {
+      "name": "independent accepted work directions and signed trajectories",
+      "passed": true
+    },
+    {
+      "name": "objective is the original evolving second work",
+      "passed": true
+    },
+    {
+      "name": "the failed western stock budget passes with unchanged distributed transport",
+      "passed": true
+    },
+    {
+      "name": "use the measured second opening with its verified surface and pressure corrections",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "the new correction uses the accepted preceding face shear",
+      "passed": true
+    },
+    {
+      "name": "the second native prevertical tracers admit the same stable closure",
+      "passed": true
+    },
+    {
+      "name": "exact measured tracer-clock transport enters the momentum-clock work once",
+      "passed": true
+    },
+    {
+      "name": "the two-part candidate starts at the exact observed high tracer fields",
+      "passed": true
+    },
+    {
+      "name": "the new correction uses the accepted preceding face shear",
+      "passed": true
+    },
+    {
+      "name": "the second native prevertical tracers admit the same stable closure",
+      "passed": true
+    },
+    {
+      "name": "exact measured tracer-clock transport enters the momentum-clock work once",
+      "passed": true
+    },
+    {
+      "name": "the two-part candidate starts at the exact observed high tracer fields",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exactly one second prepared solve",
+      "passed": true
+    },
+    {
+      "name": "same independently verified second west inputs",
+      "passed": true
+    },
+    {
+      "name": "same independently verified second west output",
+      "passed": true
+    },
+    {
+      "name": "same independently verified second west event",
+      "passed": true
+    },
+    {
+      "name": "same independently verified second east inputs",
+      "passed": true
+    },
+    {
+      "name": "same independently verified second east output",
+      "passed": true
+    },
+    {
+      "name": "same independently verified second east event",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "physical_roots": 10,
+  "products": 1,
+  "seconds": 82.38120319100562,
+  "columns": [],
+  "directions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-forced-tangent-v1-cpu/second-mixing-directions.npz",
+    "sha256": "9ab5a7f5cfb884832af58603aaf1efc47101d43564ad9fb010ee5dc36f0feca6"
+  },
+  "comparisons": {
+    "west": {
+      "second": {
+        "slope_J": "10451407177.5817432403564453125",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0007995403501247203102008752720666288768412111398453846626967982708983446420999",
+          "-1": "2.0001846122775422913637112805151261709222565250480957841710662359932731937055294"
+        }
+      },
+      "cumulative": {
+        "slope_J": "129261483161.6249408721923828125",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0002386888214012714126469585769902696998930205070245628244248032078395503499513",
+          "-1": "1.9998334427477199653111950023359418751120284633743215352068692730549387194946833"
+        }
+      }
+    },
+    "east": {
+      "second": {
+        "slope_J": "22431557.6595266796648502349853515625",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0081004738735881223289006302366010464344968477632913952996658051855415387873759",
+          "-1": "1.9239584503866874219156093513872920219553742311751227836685644442099978809207285"
+        }
+      },
+      "cumulative": {
+        "slope_J": "118024969.0994822867214679718017578125",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "1.9982279033240629516763266059567685443829557176080396978010778818135392557798636",
+          "-1": "1.9817384445939081974228989405967660486891687869133633491369392854300164546966240"
+        }
+      }
+    }
+  },
+  "independently_differentiated_two_step_work_gate_passed": true,
+  "two_step_mixing_tangent_accepted": true,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-forced-tangent-v1-specification.json",
+    "sha256": "4a28df61e76f59d8f0f7630993397a4ec33d681599b0f07a8dc938c599d09306"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_forced_tangent_v1.py",
+    "sha256": "58ff5441de164716186cf46f176cb0e777ae8df83afbc498ed7f52e7581692bf"
+  }
+}

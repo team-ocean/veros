@@ -1,0 +1,2763 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "evaluations": [],
+  "products": [],
+  "checks": [
+    {
+      "name": "verified unique-active suboperator products",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same native settings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compatible runtime runtime",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compatible runtime versions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compatible runtime native_extensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "compatible runtime cpu_affinity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite208feature baseline empty-interface-0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-0 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-0 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-0 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete checkpoint transpose empty-interface-0",
+      "passed": true,
+      "detail": {
+        "actual": [
+          -0.3978215681926587,
+          0.10554389112302642,
+          0.04476517607753144
+        ],
+        "forward": [
+          -0.39782156819265857,
+          0.1055438911230264,
+          0.04476517607753146
+        ]
+      }
+    },
+    {
+      "name": "finite ordinary empty-interface-0-FD-0-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-0-FD-0-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-0-FD-1-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-0-FD-1-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-0-FD-2-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-0-FD-2-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite208feature baseline empty-interface-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-1 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-1 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-1 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete checkpoint transpose empty-interface-1",
+      "passed": true,
+      "detail": {
+        "actual": [
+          0.06928603941060262,
+          -0.36011253352149863,
+          0.04476517607753144
+        ],
+        "forward": [
+          0.06928603941060263,
+          -0.36011253352149847,
+          0.04476517607753146
+        ]
+      }
+    },
+    {
+      "name": "finite ordinary empty-interface-1-FD-0-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-1-FD-0-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-1-FD-1-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-1-FD-1-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-1-FD-2-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-1-FD-2-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite208feature baseline empty-interface-2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-2 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-2 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay empty-interface-2 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete checkpoint transpose empty-interface-2",
+      "passed": true,
+      "detail": {
+        "actual": [
+          0.06928603941060262,
+          0.10554389112302642,
+          -0.2665369860337466
+        ],
+        "forward": [
+          0.06928603941060263,
+          0.1055438911230264,
+          -0.26653698603374654
+        ]
+      }
+    },
+    {
+      "name": "finite ordinary empty-interface-2-FD-0-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-2-FD-0-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-2-FD-1-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-2-FD-1-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-2-FD-2-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary empty-interface-2-FD-2-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite208feature baseline positive-control",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact150field positive replay initial",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact150field positive replay endpoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native full JVP replay positive-control 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive common-fund derivative replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete checkpoint transpose positive-control",
+      "passed": true,
+      "detail": {
+        "actual": [
+          -0.09170705526340026
+        ],
+        "forward": [
+          -0.0917070552634002
+        ]
+      }
+    },
+    {
+      "name": "finite ordinary positive-control-FD-0-0.001--1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary positive-control-FD-0-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary positive-control-FD-0-0.0003--1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite ordinary positive-control-FD-0-0.0003-1",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "native_evaluations": 40,
+  "AD_calls": 14,
+  "snapshot_bytes": 1895861,
+  "timing": {
+    "snapshot_seconds": 0.4582612681260798
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_zero_v1.py",
+    "sha256": "d69c345020e6b7ad655789a411276a58d86150beb69a14a80a1db7aa5c5f871c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-specification.json",
+    "sha256": "88d4488f0c1ca60d2e387818c64d2b9c26426cfdaa0215d4f9bd582ec78e26c7"
+  },
+  "cases": [
+    {
+      "label": "empty-interface-0",
+      "point": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "zero_interface": 0,
+      "central": false,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-initial.npz",
+        "sha256": "a2439ab3a49a3edf3c0d46d76cb7027787cd68a6af6863db9754d0cb34c1647c"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-endpoint.npz",
+        "sha256": "86d33d3b8f4470cf849cf6c52794900ccb7282ff35d195cf0003b2b12512a23b"
+      },
+      "baseline_features": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-baseline.npz",
+        "sha256": "55d579208eaa22fd01efbbbe5dc007345faf6fbfa45eb2fc21b6dbc768e18320"
+      },
+      "products": [
+        {
+          "kind": "JVP",
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-JVP-0.npz",
+            "sha256": "c0478f4ae6afac9bb24b64eb043c77c53962adb430850c15542741459d1a5d76"
+          }
+        },
+        {
+          "kind": "JVP",
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-JVP-1.npz",
+            "sha256": "4a0e55f03f7f9684b83dac17ba9550241ba173f821a2af4d9d3894de14966512"
+          }
+        },
+        {
+          "kind": "JVP",
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-JVP-2.npz",
+            "sha256": "bb6e4012ec3f9061dabe3448e565868a7e47361cfc9eef9f7277c372f2693cea"
+          }
+        },
+        {
+          "kind": "VJP",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-VJP.npz",
+            "sha256": "c6d0cddee56c19707d6e020321c87aa395d61fc7227fbce986a4d8b5cbbd5ea7"
+          },
+          "carry_gradient": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-complete-carry-gradient.npz",
+            "sha256": "6031433661bed9122dfa0da234a1e99674defa71bdca698c004a196130ae3dc8"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-reverse-endpoint.npz",
+            "sha256": "86d33d3b8f4470cf849cf6c52794900ccb7282ff35d195cf0003b2b12512a23b"
+          },
+          "statistics": {
+            "ram_storage_device": "cpu:0",
+            "ram_storage_platform": "cpu",
+            "ram_saves": 1,
+            "disk_saves": 0,
+            "ram_restores": 1,
+            "disk_restores": 0,
+            "disk_bytes_written": 0,
+            "disk_bytes_read": 0,
+            "peak_ram_checkpoints": 1,
+            "peak_disk_checkpoints": 0,
+            "peak_ram_bytes": 114016,
+            "peak_disk_bytes": 0,
+            "forward_steps": 1,
+            "recomputed_steps": 1,
+            "reverse_steps": 1,
+            "state_bytes": 114016,
+            "adjoint_bytes": 113128,
+            "parameter_bytes": 0,
+            "forward_signatures": 1,
+            "reverse_signatures": 0,
+            "reverse_compiler_options": {
+              "xla_backend_optimization_level": 0
+            },
+            "ranks": 1,
+            "input_peak_ram_bytes": 0,
+            "input_peak_disk_bytes": 0,
+            "forward_memory": {
+              "argument_bytes": 114016,
+              "output_bytes": 115232,
+              "alias_bytes": 0,
+              "temporary_bytes": 354808,
+              "generated_code_bytes": 0
+            },
+            "reverse_memory": {
+              "argument_bytes": 183408,
+              "output_bytes": 115114,
+              "alias_bytes": 0,
+              "temporary_bytes": 3667544,
+              "generated_code_bytes": 0
+            },
+            "memory_profile_signatures": 2
+          }
+        }
+      ],
+      "evaluations": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-0-0.001-1.npz",
+            "sha256": "725740fe80f3ee03b1ddfe44e3df7659d8fca458f37f23159ce3a4dd7cf1a260"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-0-0.001-1-initial.npz",
+            "sha256": "e22970cb08a6115f0210e40acfa83de9ab935fe112f9fd8578d95c5e832b8e1c"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-0-0.001-1-endpoint.npz",
+            "sha256": "53d227ce138c95013c9300bf6799b5838524082c13872eb409d1e6081c41f7dc"
+          }
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-0-0.0003-1.npz",
+            "sha256": "a00e1496ff16b6b08e2dd84527f727abb185ca23e57649454fce7a1a1dfeb541"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-0-0.0003-1-initial.npz",
+            "sha256": "186ea8cf9dc1d943830831aa0ab53e1d0f47069e4a5d601520a5f46ae1a326f6"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-0-0.0003-1-endpoint.npz",
+            "sha256": "e359ecf8075bf385d53780a20f0fadf6ab0679f0322eef712864ed9f137b949c"
+          }
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-1-0.001-1.npz",
+            "sha256": "b5333ee5e397c7e150fe2a706313c2e3771c599c9ed912fbeb021f7a9494bef5"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-1-0.001-1-initial.npz",
+            "sha256": "699f47c7282c636d1ca78944c578a5680399aab5ffb473db12f3a4e0a9fddeec"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-1-0.001-1-endpoint.npz",
+            "sha256": "5dfdc6df70bd83aceb05ba1f168c7fdc5314d5164460c56eae50bc8a656d3ce9"
+          }
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-1-0.0003-1.npz",
+            "sha256": "1f20c9a1c6ad8a8518b034a00e662a227d54c59cc8d3a70f9f2105d8f2c931a1"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-1-0.0003-1-initial.npz",
+            "sha256": "605f037bad19769a40fbd3cb13f9de52a6f022c5da3c29d9b7e10fadc2e644f4"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-1-0.0003-1-endpoint.npz",
+            "sha256": "089aac686d862b0722b42525fc0148dad3d071924b7d604c01846bb93d6911d2"
+          }
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-2-0.001-1.npz",
+            "sha256": "9612d64a9e63da378ecc3e15fc84dcba00a3d9ee8ef4d76a6f1fcd6c461e2e6c"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-2-0.001-1-initial.npz",
+            "sha256": "f7b48ea5184bd54cc46eb71010b719260071416ecff6ce840dd42cfcd122422d"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-2-0.001-1-endpoint.npz",
+            "sha256": "1928c6a41ad79b8038aa6bfb87b0990976d462efe3d3a39df7f0db813015bb0e"
+          }
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-2-0.0003-1.npz",
+            "sha256": "4ce219960ed77995caa3d4c0b178f836a41fead408db2c955d8dd52257268178"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-2-0.0003-1-initial.npz",
+            "sha256": "3e0d83b66033507b752f6b7eb5c5acb4340f44d2ac7ac0b5e6a0c1c96da1328a"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-0-FD-2-0.0003-1-endpoint.npz",
+            "sha256": "5810e8c130499f32626e31b8e93e74c1e24b0b6d3b44dc428b0909813e2a2865"
+          }
+        }
+      ],
+      "FD": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "errors": [
+            1.097885509538424e-11,
+            1.4210854715274733e-11,
+            2.2581771732987925e-08,
+            1.8762763900007008e-12,
+            1.798086213317061e-12,
+            0.0,
+            2.9171746401869784e-13,
+            6.058123542711924e-14,
+            3.069448576940931e-13,
+            1.8478077599157263e-15,
+            5.204291849075558e-11,
+            1.24763742055252e-11,
+            5.2142355528663805e-11,
+            7.203238006070478e-12,
+            0.0
+          ],
+          "norms": [
+            3.494325846297226e-07,
+            1.8588103820626046e-22,
+            0.00012642775973368487,
+            5.1089436176288825e-05,
+            6.072634741271579e-11,
+            0.0,
+            2.773797028864423e-09,
+            1.3440076020776812e-06,
+            1.7236992592837656e-09,
+            3.51706925620216e-11,
+            3.609836786948574,
+            0.7530400616245034,
+            4.126853720257989,
+            0.4347678822894795,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "errors": [
+            3.1073471699597467e-11,
+            4.736951571716972e-11,
+            9.437274179820943e-08,
+            1.734625670691243e-11,
+            4.307638604829311e-12,
+            0.0,
+            2.6351694773907924e-12,
+            2.9511993062742625e-13,
+            1.2029761331077786e-12,
+            3.471406640654804e-14,
+            7.494869946540013e-11,
+            1.2137355883915778e-11,
+            7.507219012228586e-11,
+            7.007561197980294e-12,
+            0.0
+          ],
+          "norms": [
+            3.494325846297226e-07,
+            1.8588103820626046e-22,
+            0.00012642775973368487,
+            5.1089436176288825e-05,
+            6.072634741271579e-11,
+            0.0,
+            2.773797028864423e-09,
+            1.3440076020776812e-06,
+            1.7236992592837656e-09,
+            3.51706925620216e-11,
+            3.609836786948574,
+            0.7530400616245034,
+            4.126853720257989,
+            0.4347678822894795,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2026824808563106e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2004620348070603e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2026824808563106e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2004620348070603e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "empty-interface-1",
+      "point": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "zero_interface": 1,
+      "central": false,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-initial.npz",
+        "sha256": "258f51ee5a2a396dfc2a82e128da1c1ac61312cdec3f2456f5ddb2cd15d30d49"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-endpoint.npz",
+        "sha256": "002113eab0a09e6c72e951a729d951e7683e8065e45326bd316441cfc6dbafba"
+      },
+      "baseline_features": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-baseline.npz",
+        "sha256": "31236820cfcd26be7c9d53ab3566f9485bb2cb23502550b95b293e3bc6b56e44"
+      },
+      "products": [
+        {
+          "kind": "JVP",
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-JVP-0.npz",
+            "sha256": "bcfbbb61cb9937ef0d89f481d043c90543c85a7fa889b4946367cc961d0e4973"
+          }
+        },
+        {
+          "kind": "JVP",
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-JVP-1.npz",
+            "sha256": "4a56f37c798274b31f339bd6c062bbad86ed9ff89a2df6ffb059a9202bb3b5fa"
+          }
+        },
+        {
+          "kind": "JVP",
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-JVP-2.npz",
+            "sha256": "6e32b6a5e97620209782d3c3fc6d036f82a52d7d98fa528431f39f0ffefd60a0"
+          }
+        },
+        {
+          "kind": "VJP",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-VJP.npz",
+            "sha256": "87f0c26dbb6b464cb091adbb9eee107dfed9f6e92f7b7bb88a0f496758666fd9"
+          },
+          "carry_gradient": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-complete-carry-gradient.npz",
+            "sha256": "33d5307e8eba9369581915329eee8e2f01b1e92ad7377cf88b40a22e759fe212"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-reverse-endpoint.npz",
+            "sha256": "002113eab0a09e6c72e951a729d951e7683e8065e45326bd316441cfc6dbafba"
+          },
+          "statistics": {
+            "ram_storage_device": "cpu:0",
+            "ram_storage_platform": "cpu",
+            "ram_saves": 1,
+            "disk_saves": 0,
+            "ram_restores": 1,
+            "disk_restores": 0,
+            "disk_bytes_written": 0,
+            "disk_bytes_read": 0,
+            "peak_ram_checkpoints": 1,
+            "peak_disk_checkpoints": 0,
+            "peak_ram_bytes": 114016,
+            "peak_disk_bytes": 0,
+            "forward_steps": 1,
+            "recomputed_steps": 1,
+            "reverse_steps": 1,
+            "state_bytes": 114016,
+            "adjoint_bytes": 113128,
+            "parameter_bytes": 0,
+            "forward_signatures": 1,
+            "reverse_signatures": 0,
+            "reverse_compiler_options": {
+              "xla_backend_optimization_level": 0
+            },
+            "ranks": 1,
+            "input_peak_ram_bytes": 0,
+            "input_peak_disk_bytes": 0,
+            "forward_memory": {
+              "argument_bytes": 114016,
+              "output_bytes": 115232,
+              "alias_bytes": 0,
+              "temporary_bytes": 354808,
+              "generated_code_bytes": 0
+            },
+            "reverse_memory": {
+              "argument_bytes": 183408,
+              "output_bytes": 115114,
+              "alias_bytes": 0,
+              "temporary_bytes": 3667544,
+              "generated_code_bytes": 0
+            },
+            "memory_profile_signatures": 2
+          }
+        }
+      ],
+      "evaluations": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-0-0.001-1.npz",
+            "sha256": "fbfcc183950493ec6a8aa8c796ba7391db819332dcc4752148f93425e6c8b95a"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-0-0.001-1-initial.npz",
+            "sha256": "753b2303f588ece7eafc80a0d33d9eb52d7bf82245b2a27aa7a9feac02a379df"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-0-0.001-1-endpoint.npz",
+            "sha256": "acb56b290ef4a11e30ef87488b5f971380bd2e56fcfcc2889bee71fe24ca7623"
+          }
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-0-0.0003-1.npz",
+            "sha256": "2dd9b5466de5d9fa769c17cbfa93eee334508f4ecb8873e7afedafbbec858a8f"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-0-0.0003-1-initial.npz",
+            "sha256": "79c3fb087f4483c9497c98e789d8beb45f4ecc6fcd1fa8a0ff21e7438cded9c9"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-0-0.0003-1-endpoint.npz",
+            "sha256": "e554aeefe4e67f10de88d89cdb312f3b3130f593bac8cbe3525bafa00f17842d"
+          }
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-1-0.001-1.npz",
+            "sha256": "9f15c9ffbd5a2426c36b1a7f5d0c3fd7df8d9f1da863b9556d49aba98f373454"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-1-0.001-1-initial.npz",
+            "sha256": "fc34312baba8e4a92276a645a4b5e2ff1193ac87921cee6ece199471622606d1"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-1-0.001-1-endpoint.npz",
+            "sha256": "f8c1cb0377bdeb6a13fb13bde3e199215293f2e465590a9052d2a768cbf37e92"
+          }
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-1-0.0003-1.npz",
+            "sha256": "39a3f6c36f12927509ced58c408644bcceaa239c722d20e50632863b17c9c99d"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-1-0.0003-1-initial.npz",
+            "sha256": "d6174441d6593420634febc633433cc2b1a082b06abb09f244e2f4b45ab9106a"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-1-0.0003-1-endpoint.npz",
+            "sha256": "afa8599fa23f5f62110a4d2d62833271c3ad198b7f424eeff02a54abbe1ade1f"
+          }
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-2-0.001-1.npz",
+            "sha256": "b40cb638792403c5d84753832565d13eabe4fbd25c5e12ffab85e0bef5529bb3"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-2-0.001-1-initial.npz",
+            "sha256": "5798af4f5fd118295c934177e90d3a8d256e7542f7e2e50a5b4a4bbcb928b154"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-2-0.001-1-endpoint.npz",
+            "sha256": "00862bc69c34a4f1fbbc4b1684523471e3702f3f4d50c195e018bbcc8ba07666"
+          }
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-2-0.0003-1.npz",
+            "sha256": "9c51776bc23fe8b1231c97427d723ab011b594ad80bbc5979f6dfb8959411b75"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-2-0.0003-1-initial.npz",
+            "sha256": "c919eb6675fbeb0a9a8dbb47d6bfe8c911d56fe49ff3e8f436e81eec85901211"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-1-FD-2-0.0003-1-endpoint.npz",
+            "sha256": "db509587ee24a5b3bb99fdffb04dc4f9b0da0c19c319fe31897e47bc514b6c26"
+          }
+        }
+      ],
+      "FD": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2026824808563106e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2004620348070603e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.001,
+          "errors": [
+            6.76277174630136e-12,
+            2.0097183471110765e-11,
+            6.170731189056764e-08,
+            5.134599271718586e-12,
+            1.2208812589059056e-12,
+            0.0,
+            6.793912407494636e-13,
+            1.0753163585420103e-13,
+            3.5915821606974245e-13,
+            1.2201054992841383e-14,
+            6.67752018827076e-11,
+            5.971087585623923e-12,
+            6.675970277192675e-11,
+            3.447409024914805e-12,
+            0.0
+          ],
+          "norms": [
+            3.4834698764138896e-07,
+            9.625211016396155e-23,
+            0.0001260349812658322,
+            5.0930714464324226e-05,
+            6.05376863010635e-11,
+            0.0,
+            2.765179556329697e-09,
+            1.3398321168216077e-06,
+            1.7183441698989192e-09,
+            3.506142628405441e-11,
+            3.5951724074557703,
+            0.7507005602186446,
+            4.114032649278725,
+            0.43341717052303735,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.0003,
+          "errors": [
+            1.5622278707987147e-11,
+            4.736951571725897e-11,
+            1.1016492125601473e-07,
+            1.6514047461065727e-11,
+            4.414432694011078e-12,
+            0.0,
+            1.7266847658696975e-12,
+            2.754578146833628e-13,
+            1.2550831216411319e-12,
+            2.8741868253217204e-14,
+            1.9893915738135284e-10,
+            3.468717012206128e-11,
+            1.9823985577299695e-10,
+            2.0026702518549655e-11,
+            0.0
+          ],
+          "norms": [
+            3.4834698764138896e-07,
+            9.625211016396155e-23,
+            0.0001260349812658322,
+            5.0930714464324226e-05,
+            6.05376863010635e-11,
+            0.0,
+            2.765179556329697e-09,
+            1.3398321168216077e-06,
+            1.7183441698989192e-09,
+            3.506142628405441e-11,
+            3.5951724074557703,
+            0.7507005602186446,
+            4.114032649278725,
+            0.43341717052303735,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2026824808563106e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2004620348070603e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "empty-interface-2",
+      "point": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "zero_interface": 2,
+      "central": false,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-initial.npz",
+        "sha256": "118020fd01562abade5f92988ebc98f28dea456b3c055ed2415628824bfb5879"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-endpoint.npz",
+        "sha256": "05855099adf4e1aa83120b00ebabac61f5a02c3b06b9b68674682fae2ef166b3"
+      },
+      "baseline_features": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-baseline.npz",
+        "sha256": "cf28547ee65a3939cde369a883628b3a8e4768cd0a271e78e2e7fae8291dad8c"
+      },
+      "products": [
+        {
+          "kind": "JVP",
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-JVP-0.npz",
+            "sha256": "0a91baee01d15dea67195b45f55f441ce00091ee6f4a768ddb703db30a7d0a41"
+          }
+        },
+        {
+          "kind": "JVP",
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-JVP-1.npz",
+            "sha256": "148b9228242acd1806bcce99668bf27d8e3b6dd5e6fa55db1951c33b15134b1c"
+          }
+        },
+        {
+          "kind": "JVP",
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-JVP-2.npz",
+            "sha256": "7ec9ef90dd1be0a0c2f9c7ad0e6d9a659dbfdf5e5225c7c770da020b86e3ece6"
+          }
+        },
+        {
+          "kind": "VJP",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-VJP.npz",
+            "sha256": "ce3826cff3bbe2dba4eef3575d5a5c1fcd6060f3ede45545dbc9140248181c45"
+          },
+          "carry_gradient": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-complete-carry-gradient.npz",
+            "sha256": "7156bd165f5816c88218cf8cf200a497263f1129623098818d645650fcb0b83e"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-reverse-endpoint.npz",
+            "sha256": "05855099adf4e1aa83120b00ebabac61f5a02c3b06b9b68674682fae2ef166b3"
+          },
+          "statistics": {
+            "ram_storage_device": "cpu:0",
+            "ram_storage_platform": "cpu",
+            "ram_saves": 1,
+            "disk_saves": 0,
+            "ram_restores": 1,
+            "disk_restores": 0,
+            "disk_bytes_written": 0,
+            "disk_bytes_read": 0,
+            "peak_ram_checkpoints": 1,
+            "peak_disk_checkpoints": 0,
+            "peak_ram_bytes": 114016,
+            "peak_disk_bytes": 0,
+            "forward_steps": 1,
+            "recomputed_steps": 1,
+            "reverse_steps": 1,
+            "state_bytes": 114016,
+            "adjoint_bytes": 113128,
+            "parameter_bytes": 0,
+            "forward_signatures": 1,
+            "reverse_signatures": 0,
+            "reverse_compiler_options": {
+              "xla_backend_optimization_level": 0
+            },
+            "ranks": 1,
+            "input_peak_ram_bytes": 0,
+            "input_peak_disk_bytes": 0,
+            "forward_memory": {
+              "argument_bytes": 114016,
+              "output_bytes": 115232,
+              "alias_bytes": 0,
+              "temporary_bytes": 354808,
+              "generated_code_bytes": 0
+            },
+            "reverse_memory": {
+              "argument_bytes": 183408,
+              "output_bytes": 115114,
+              "alias_bytes": 0,
+              "temporary_bytes": 3667544,
+              "generated_code_bytes": 0
+            },
+            "memory_profile_signatures": 2
+          }
+        }
+      ],
+      "evaluations": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-0-0.001-1.npz",
+            "sha256": "7071354aff5787777e3353e1e7c469c7a1a8c3272024dcb270c390bc8cb34bc6"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-0-0.001-1-initial.npz",
+            "sha256": "42c6357afbdf72213e5fe3b33cba14a0b9a5656b5ad4db1fb1891e69d95fd19e"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-0-0.001-1-endpoint.npz",
+            "sha256": "4cdcf09710e0c2a37568c87e6f4daf36c141d2124224c17c7416433e0769c280"
+          }
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-0-0.0003-1.npz",
+            "sha256": "f9b0f4f80e1e1f1b89b260354ebbc7b889c1c8c9e8ff10e92c8eca42a65691ad"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-0-0.0003-1-initial.npz",
+            "sha256": "68779d703da1ac1c5f986f58878b0729c6ed2d9346065809b8d41422004c1639"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-0-0.0003-1-endpoint.npz",
+            "sha256": "fdebf0b035127836edb5edcac2f549bad3ead5656febed7bf001db2c8132d792"
+          }
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-1-0.001-1.npz",
+            "sha256": "e6ce7bb8f20c1add270889dc096984c569692b6c1d1d66de7b17b13fa4a5596e"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-1-0.001-1-initial.npz",
+            "sha256": "f2bd8662c942e01f1f37a1f1099a6c861251711b6d907a9d517b2e7f9dcd0d54"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-1-0.001-1-endpoint.npz",
+            "sha256": "70a46fcfb31d7bf13f8cc3a4ecb4ce28d68f3b04a1d8244dbb6831abd108b533"
+          }
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-1-0.0003-1.npz",
+            "sha256": "886adbaaa32220d0e89ff34efc9879b2f1c0a9b62a24f2b53ce35c7c173bb612"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-1-0.0003-1-initial.npz",
+            "sha256": "2a4cac7ce8ecda5fd17d80b86b1bd5b585b84d693508be97594c2e34d91d1da1"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-1-0.0003-1-endpoint.npz",
+            "sha256": "c61df0b056b03f001b4d3a0557840185eb903e5b463298f19ec102f4968222a5"
+          }
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-2-0.001-1.npz",
+            "sha256": "fc1d78695f56e15fedb6a9135dbfce8a5f5ec8f4aaf855f0f5060421bc7c92d9"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-2-0.001-1-initial.npz",
+            "sha256": "7b17cc7bb98267af9fafee9e4c247db85228ee04a195085ca25be8d3fb821cc6"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-2-0.001-1-endpoint.npz",
+            "sha256": "0b97d2c819bc714425658af2589456a643446c766b7280d09be304e86a6de9fc"
+          }
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-2-0.0003-1.npz",
+            "sha256": "860533adc7cc35f91b41463b652dfe67d669e6138b69ef5c3d175dd5ec5f4c1f"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-2-0.0003-1-initial.npz",
+            "sha256": "c27ef235412fb97a806e29af3aead7ae5988d39ff5c642ae504124753606a6e0"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/empty-interface-2-FD-2-0.0003-1-endpoint.npz",
+            "sha256": "d95178fdcdbe3fcd1517e44dd6a190f21613e296140cc4e8c136b27fb737809f"
+          }
+        }
+      ],
+      "FD": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2026824808563106e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2004620348070603e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2026824808563106e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 1,
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2004620348070603e-13,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "norms": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.001,
+          "errors": [
+            8.84680008263392e-12,
+            2.009718347120024e-11,
+            5.576125284813629e-08,
+            4.5666111111298455e-12,
+            1.8814273320140554e-12,
+            0.0,
+            3.467208027014746e-13,
+            1.1471661256288885e-13,
+            4.4702155633241225e-13,
+            3.956201431543656e-15,
+            3.5632893949023296e-11,
+            3.800543453368476e-12,
+            3.5445497885809775e-11,
+            2.1942447858691594e-12,
+            0.0
+          ],
+          "norms": [
+            2.328780720689023e-07,
+            6.745655770264639e-23,
+            8.425731954554129e-05,
+            3.404836847836818e-05,
+            4.047085283773704e-11,
+            0.0,
+            1.8485869172071777e-09,
+            8.957089664361426e-07,
+            1.1487530871053626e-09,
+            2.3439379833024846e-11,
+            1.8879344522323007,
+            0.5018608036442549,
+            2.7503266162268214,
+            0.2897494700797325,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 2,
+          "epsilon": 0.0003,
+          "errors": [
+            2.3386550149989857e-11,
+            6.745655770264639e-23,
+            7.328802757090724e-08,
+            5.1395653313438176e-12,
+            6.486357433067431e-12,
+            0.0,
+            8.854724117763464e-13,
+            1.21840614294255e-13,
+            4.3482416044562095e-13,
+            2.610285363461666e-14,
+            9.182306806429973e-11,
+            1.6107504646223286e-11,
+            9.19090730532418e-11,
+            9.299672143470161e-12,
+            0.0
+          ],
+          "norms": [
+            2.328780720689023e-07,
+            6.745655770264639e-23,
+            8.425731954554129e-05,
+            3.404836847836818e-05,
+            4.047085283773704e-11,
+            0.0,
+            1.8485869172071777e-09,
+            8.957089664361426e-07,
+            1.1487530871053626e-09,
+            2.3439379833024846e-11,
+            1.8879344522323007,
+            0.5018608036442549,
+            2.7503266162268214,
+            0.2897494700797325,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "label": "positive-control",
+      "point": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "zero_interface": null,
+      "central": true,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-initial.npz",
+        "sha256": "8ab15cce2ddd842f1cb5cc3e35f5d4c4a0ce3263d4e8917e1cd5c45b7b3bf167"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-endpoint.npz",
+        "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+      },
+      "baseline_features": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-baseline.npz",
+        "sha256": "94177b07a1235f956b1dc02d0e4091550d4a1594c6f0bb00c2625080af5e04a9"
+      },
+      "products": [
+        {
+          "kind": "JVP",
+          "direction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-JVP-0.npz",
+            "sha256": "091dd0f32c71a846c5f98512e3491ed8b7c29db214faec5ab9a3290fa9fc0001"
+          }
+        },
+        {
+          "kind": "VJP",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-VJP.npz",
+            "sha256": "a034090b097c8e7fd43a89086bbb648caf2bf0993707485d5c2cb44b646ccc8b"
+          },
+          "carry_gradient": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-complete-carry-gradient.npz",
+            "sha256": "ac5772e36c7e9994de20f0f1fcecc5b03bb865f59827adee552c50ef595afafd"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-reverse-endpoint.npz",
+            "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+          },
+          "statistics": {
+            "ram_storage_device": "cpu:0",
+            "ram_storage_platform": "cpu",
+            "ram_saves": 1,
+            "disk_saves": 0,
+            "ram_restores": 1,
+            "disk_restores": 0,
+            "disk_bytes_written": 0,
+            "disk_bytes_read": 0,
+            "peak_ram_checkpoints": 1,
+            "peak_disk_checkpoints": 0,
+            "peak_ram_bytes": 114016,
+            "peak_disk_bytes": 0,
+            "forward_steps": 1,
+            "recomputed_steps": 1,
+            "reverse_steps": 1,
+            "state_bytes": 114016,
+            "adjoint_bytes": 113128,
+            "parameter_bytes": 0,
+            "forward_signatures": 1,
+            "reverse_signatures": 0,
+            "reverse_compiler_options": {
+              "xla_backend_optimization_level": 0
+            },
+            "ranks": 1,
+            "input_peak_ram_bytes": 0,
+            "input_peak_disk_bytes": 0,
+            "forward_memory": {
+              "argument_bytes": 114016,
+              "output_bytes": 115232,
+              "alias_bytes": 0,
+              "temporary_bytes": 354808,
+              "generated_code_bytes": 0
+            },
+            "reverse_memory": {
+              "argument_bytes": 183408,
+              "output_bytes": 115114,
+              "alias_bytes": 0,
+              "temporary_bytes": 3667544,
+              "generated_code_bytes": 0
+            },
+            "memory_profile_signatures": 2
+          }
+        }
+      ],
+      "evaluations": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "sign": -1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.001--1.npz",
+            "sha256": "af665cfdd049a7717858b0eb7c21bd70bdf30d5fa61c8fbe38ff019f16802cc6"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.001--1-initial.npz",
+            "sha256": "29f3a411c283d17ed24bf12d3bbe1d16394034bea8618105477ce564482324c3"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.001--1-endpoint.npz",
+            "sha256": "d9fd94bcffa2784891199dfa98f5a209ac795156425ec01a2162421c7ae4b1ec"
+          }
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.001-1.npz",
+            "sha256": "ab7e8a8ca70bca94cdf553862e364aafb0752c924dfdec12ae75a8f68d79a03e"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.001-1-initial.npz",
+            "sha256": "fe66a195c19d3136b8533eb5be77219e8cf818290f767e40d8c4a11f0b7ef44a"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.001-1-endpoint.npz",
+            "sha256": "f90a3bf56bd98ddcd55f103e26e9183b3b511d5c537b9cb1c7bc74942b668be0"
+          }
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "sign": -1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.0003--1.npz",
+            "sha256": "95f6ee23308934155102c5f4429ae01f0405a99e1653d5b841af48508b0a6e31"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.0003--1-initial.npz",
+            "sha256": "02d54115e2c57504ff7569de7cc5306b6702e5658324a014cfda8d043c334431"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.0003--1-endpoint.npz",
+            "sha256": "ec9c6b0bcb92635dfda190603f8ecb8d20988cdede583216e43bf5c8a215c270"
+          }
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "sign": 1,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.0003-1.npz",
+            "sha256": "2ff8a843c0af56675f33bb1df51eff883fae08f2655698918693fe3d079527dc"
+          },
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.0003-1-initial.npz",
+            "sha256": "35f680f5a2fcd624f822d990920ddd1e795be3670aae546d32ccdba55b7fde59"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/positive-control-FD-0-0.0003-1-endpoint.npz",
+            "sha256": "441b8ba6d465efa47a8ac8b620aa01d9e4bd5fdea55b4afe4d812af3e3bad7a2"
+          }
+        }
+      ],
+      "FD": [
+        {
+          "direction": 0,
+          "epsilon": 0.001,
+          "errors": [
+            7.807324659693828e-12,
+            1.230696119283395e-11,
+            1.1451923762605328e-08,
+            6.684099019764732e-13,
+            2.403251881869651e-13,
+            0.0,
+            2.3521524981687574e-13,
+            2.8986968318334116e-14,
+            1.24142803815112e-13,
+            1.2520426347999469e-15,
+            1.3955078483267663e-11,
+            2.437355204991167e-12,
+            1.3756134818796047e-11,
+            1.4349632593280148e-12,
+            0.0
+          ],
+          "norms": [
+            2.3287806848786192e-07,
+            4.965483798978255e-22,
+            8.425731838380756e-05,
+            3.404836869432519e-05,
+            4.0470852190687385e-11,
+            0.0,
+            1.8485868862362049e-09,
+            8.957089591048499e-07,
+            1.1487530588333986e-09,
+            2.3439379703979675e-11,
+            0.9404995529836363,
+            0.5018608068316254,
+            2.750326610083493,
+            0.2897494719199617,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "direction": 0,
+          "epsilon": 0.0003,
+          "errors": [
+            4.182589705968667e-12,
+            4.965483798978255e-22,
+            2.4755478057184944e-08,
+            1.4111383443362722e-12,
+            2.9038021371197193e-12,
+            0.0,
+            1.5592326442752883e-13,
+            1.4461756606283667e-14,
+            9.147908100668319e-14,
+            6.7187100927780745e-15,
+            1.983323294035858e-11,
+            3.668051324276648e-12,
+            1.984377130239645e-11,
+            2.117750419472486e-12,
+            0.0
+          ],
+          "norms": [
+            2.3287806848786192e-07,
+            4.965483798978255e-22,
+            8.425731838380756e-05,
+            3.404836869432519e-05,
+            4.0470852190687385e-11,
+            0.0,
+            1.8485868862362049e-09,
+            8.957089591048499e-07,
+            1.1487530588333986e-09,
+            2.3439379703979675e-11,
+            0.9404995529836363,
+            0.5018608068316254,
+            2.750326610083493,
+            0.2897494719199617,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    }
+  ],
+  "seconds": 52.03976486501051,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+      "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+    },
+    "primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+      "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+    },
+    "fixed_point_iterations": 32,
+    "coarse_fixed_point_iterations": 512,
+    "replaced": [
+      "friction.implicit_vert_friction",
+      "thermodynamics.vertmix_tempsalt",
+      "thermodynamics.diag_P_diss_v",
+      "tke.integrate_tke_kernel"
+    ],
+    "scope": "Homogeneous stable uncapped flat2x2x4linear-EOS research tile with finite background-work bank and signed surface tracer forcing. No wind/advection contribution. Native TDMA, pressure and complete carry remain active; no default/global policy change.",
+    "background_diffusivity": 2e-05,
+    "background_bisection_iterations": 48,
+    "background_convention": "Column-wide feasible diffusivity fraction pays exact centered interior PE work from each Wbank. No background-bank transport, recharge or physical-TKE production; signed surface PE input is separate. Implicit scalar constraint supplies smooth active/ample derivatives. Empty-bank and branch-boundary products require separate validation.",
+    "root_variable": "All four absolute mean Wviscosities, including the coefficient used by the surface transport link; no incoming-energy division.",
+    "source_convention": "Squared midpoint velocity-gradient viscous work exactly once. CN kinetic work has no BE numerical heat. Momentum root selects mean coefficients before native pressure and tracer stages; audits must exclude extra stage contributions."
+  },
+  "settings": {
+    "identifier": "native_background_v5",
+    "description": "",
+    "nx": 2,
+    "ny": 2,
+    "nz": 4,
+    "dt_mom": 14.0625,
+    "dt_tracer": 14.0625,
+    "runlen": 14.0625,
+    "AB_eps": 0.1,
+    "x_origin": 0.0,
+    "y_origin": 0.0,
+    "pi": 3.141592653589793,
+    "radius": 6370000.0,
+    "degtom": 111177.4733520388,
+    "omega": 7.292123516990375e-05,
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "coord_degree": false,
+    "enable_cyclic_x": true,
+    "enable_partial_cells": false,
+    "eq_of_state_type": 1,
+    "enable_implicit_vert_friction": true,
+    "enable_explicit_vert_friction": false,
+    "enable_hor_friction": false,
+    "enable_hor_diffusion": false,
+    "enable_biharmonic_friction": false,
+    "enable_biharmonic_mixing": false,
+    "enable_hor_friction_cos_scaling": false,
+    "enable_ray_friction": false,
+    "enable_bottom_friction": false,
+    "enable_bottom_friction_var": false,
+    "enable_quadratic_bottom_friction": false,
+    "enable_tempsalt_sources": false,
+    "enable_momentum_sources": false,
+    "enable_superbee_advection": false,
+    "enable_conserve_energy": true,
+    "enable_store_bottom_friction_tke": false,
+    "enable_store_cabbeling_heat": false,
+    "enable_noslip_lateral": false,
+    "enable_streamfunction": false,
+    "A_h": 0.0,
+    "K_h": 0.0,
+    "r_ray": 0.0,
+    "r_bot": 0.0,
+    "r_quad_bot": 0.0,
+    "hor_friction_cosPower": 3.0,
+    "A_hbi": 0.0,
+    "K_hbi": 0.0,
+    "biharmonic_friction_cosPower": 0.0,
+    "kappaH_0": 0.0,
+    "kappaM_0": 0.0,
+    "enable_neutral_diffusion": false,
+    "enable_neutral_nonstable_zero_slope": false,
+    "enable_skew_diffusion": false,
+    "enable_TEM_friction": false,
+    "K_iso_0": 0.0,
+    "K_iso_steep": 0.0,
+    "K_gm_0": 0.0,
+    "iso_dslope": 0.0008,
+    "iso_slopec": 0.001,
+    "enable_idemix": false,
+    "tau_v": 172800.0,
+    "tau_h": 1296000.0,
+    "gamma": 1.57,
+    "jstar": 5.0,
+    "mu0": 0.3333333333333333,
+    "enable_idemix_hor_diffusion": false,
+    "enable_eke_diss_bottom": false,
+    "enable_eke_diss_surfbot": false,
+    "eke_diss_surfbot_frac": 1.0,
+    "enable_idemix_superbee_advection": false,
+    "enable_idemix_upwind_advection": false,
+    "enable_tke": true,
+    "enable_tke_positive_diffusion": false,
+    "c_k": 0.1,
+    "c_eps": 0.7,
+    "alpha_tke": 1.0,
+    "mxl_min": 1e-12,
+    "kappaM_min": 0.0,
+    "kappaM_max": 100.0,
+    "tke_mxl_choice": 1,
+    "enable_tke_superbee_advection": false,
+    "enable_tke_upwind_advection": false,
+    "enable_tke_hor_diffusion": false,
+    "K_h_tke": 2000.0,
+    "enable_eke": false,
+    "eke_lmin": 100.0,
+    "eke_c_k": 1.0,
+    "eke_cross": 1.0,
+    "eke_crhin": 1.0,
+    "eke_c_eps": 1.0,
+    "eke_k_max": 10000.0,
+    "alpha_eke": 1.0,
+    "enable_eke_superbee_advection": false,
+    "enable_eke_upwind_advection": false,
+    "enable_eke_isopycnal_diffusion": false,
+    "restart_input_filename": null,
+    "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+    "restart_frequency": 0.0,
+    "kappaH_min": 0.0,
+    "enable_kappaH_profile": false,
+    "enable_Prandtl_tke": false,
+    "Prandtl_tke0": 1.0
+  },
+  "carry_schema": {
+    "variables": [
+      "tau",
+      "taup1",
+      "taum1",
+      "time",
+      "itt",
+      "dxt",
+      "dxu",
+      "dyt",
+      "dyu",
+      "zt",
+      "zw",
+      "dzt",
+      "dzw",
+      "cost",
+      "cosu",
+      "tantr",
+      "coriolis_t",
+      "kbot",
+      "ht",
+      "hu",
+      "hv",
+      "hur",
+      "hvr",
+      "beta",
+      "area_t",
+      "area_u",
+      "area_v",
+      "maskT",
+      "maskU",
+      "maskV",
+      "maskW",
+      "maskZ",
+      "rho",
+      "prho",
+      "int_drhodT",
+      "int_drhodS",
+      "Nsqr",
+      "Hd",
+      "dHd",
+      "temp",
+      "dtemp",
+      "salt",
+      "dsalt",
+      "dtemp_vmix",
+      "dtemp_hmix",
+      "dsalt_vmix",
+      "dsalt_hmix",
+      "dtemp_iso",
+      "dsalt_iso",
+      "forc_temp_surface",
+      "forc_salt_surface",
+      "u",
+      "v",
+      "w",
+      "du",
+      "dv",
+      "du_cor",
+      "dv_cor",
+      "du_mix",
+      "dv_mix",
+      "du_adv",
+      "dv_adv",
+      "p_hydro",
+      "kappaM",
+      "kappaH",
+      "surface_taux",
+      "surface_tauy",
+      "forc_rho_surface",
+      "ssh",
+      "psi",
+      "K_gm",
+      "K_iso",
+      "K_diss_v",
+      "K_diss_bot",
+      "K_diss_h",
+      "K_diss_gm",
+      "P_diss_v",
+      "P_diss_nonlin",
+      "P_diss_iso",
+      "P_diss_skew",
+      "P_diss_hmix",
+      "P_diss_adv",
+      "P_diss_sources",
+      "u_wgrid",
+      "v_wgrid",
+      "w_wgrid",
+      "xt",
+      "xu",
+      "yt",
+      "yu",
+      "tke",
+      "sqrttke",
+      "dtke",
+      "Prandtlnumber",
+      "mxl",
+      "forc_tke_surface",
+      "tke_diss",
+      "tke_surf_corr",
+      "research_background_energy",
+      "research_background_kappa",
+      "research_background_work",
+      "research_background_factor",
+      "research_boundary_pe_flux"
+    ],
+    "diagnostics": {
+      "averages": [
+        "average_nitts"
+      ],
+      "energy": [
+        "nitts",
+        "k_m",
+        "Hd_m",
+        "eke_m",
+        "iw_m",
+        "tke_m",
+        "dE_tot_m",
+        "dk_m",
+        "dHd_m",
+        "deke_m",
+        "diw_m",
+        "dtke_m",
+        "ke_diss_m",
+        "Hd_diss_m",
+        "eke_diss_m",
+        "iw_diss_m",
+        "tke_diss_m",
+        "adv_diss_m",
+        "wind_m",
+        "dHd_sources_m",
+        "iw_forc_m",
+        "tke_forc_m",
+        "ke_hd_m",
+        "ke_tke_m",
+        "ke_iw_m",
+        "tke_hd_m",
+        "ke_eke_m",
+        "hd_eke_m",
+        "eke_tke_m",
+        "eke_iw_m",
+        "cabb_m",
+        "cabb_iso_m"
+      ],
+      "overturning": [
+        "nitts",
+        "sigma",
+        "zarea",
+        "trans",
+        "vsf_iso",
+        "vsf_depth",
+        "bolus_iso",
+        "bolus_depth"
+      ],
+      "tracer_monitor": [
+        "tempm1",
+        "vtemp1",
+        "saltm1",
+        "vsalt1"
+      ]
+    },
+    "carry_flags": [
+      "failure_code",
+      "failed_iteration"
+    ]
+  },
+  "provenance": {
+    "commit": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+    "working_tree": "M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/baseline.py\n M benchmarks/ad_demos/finite_response.py\n M benchmarks/ad_demos/provenance.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/design/shadowing-evaluation-plan.md\n M test/ad_baseline_test.py\n M test/ad_provenance_test.py\n M test/checkpointing_test.py\n M test/geometry_reference_scope_test.py\n M test/scipy_jax_residual_test.py\n M veros/checkpointing.py\n M veros/integration.py\n M veros/remapping.py\n M veros/wet_geometry.py\n?? benchmarks/ad_demos/energy_limited_column.py\n?? benchmarks/ad_demos/fixed_grid.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/native_reverse_regression.py\n?? benchmarks/ad_demos/observation_evidence.py\n?? benchmarks/ad_demos/passage.py\n?? benchmarks/ad_demos/passage_forward.py\n?? benchmarks/ad_demos/passage_preflight.py\n?? benchmarks/ad_demos/passage_pressure.py\n?? benchmarks/ad_demos/passage_response.py\n?? benchmarks/ad_demos/passage_rest_diagnosis.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/chaotic-response-feasibility.md\n?? doc/design/geometry-study-specifications.md\n?? doc/design/global-response-feasibility-decision.md\n?? doc/design/neutral-tke-formulation-decision.md\n?? doc/design/optimization-agent-loop.md\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-completion-gates.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-goal-ledger.md\n?? doc/design/optimization-handoff.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? doc/paper/\n?? test/ad_triage_test.py\n?? test/closed_water_event_test.py\n?? test/component_pooling_test.py\n?? test/energy_limited_column_test.py\n?? test/fixed_grid_test.py\n?? test/native_reverse_regression_test.py\n?? test/passage_forward_test.py\n?? test/passage_preflight_test.py\n?? test/passage_pressure_test.py\n?? test/passage_response_test.py\n?? test/reference_alignment_verifier_test.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "1d6853c2033a8f8803a35c4247fb751fa23c07d8a7e8fa02082995d4157ea350",
+      "veros/ocean_response.py": "fa66e12fb7f87ba9579d9419c804c6f6a95183a805029e6e70956392f1a3db13",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+      "veros/pyom_compat.py": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "eb53e2cc4255d2baf561055b7d6e5d7f2a7f6a7e1f5d916e1cf489709af3855c",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "a2f3f684dc819b484681401c39313589e1c1b3588c4468ec2512555d5c16d01d",
+      "veros/remapping.py": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/tke_energy.py": "78858955a270abfd636ca48c073621fb63fb99b45f143b5ac37530a528c109ac",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "5e90b8aab725250238863b7211a1332f06bf95c5967a3ca1afacbe5b12800c39",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+      "benchmarks/ad_demos/fixed_grid.py": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/native_reverse_regression.py": "62f3bb80b2a4bbf786ddb843e9178beebe63a45da4246e92055807b2595caa9c",
+      "benchmarks/ad_demos/observation_evidence.py": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2",
+      "benchmarks/ad_demos/passage.py": "ce1e90257ec6dc8f60181b8e02712fcceef48c8a33be94bb9a3b747c036a6aca",
+      "benchmarks/ad_demos/passage_forward.py": "fef9fc1fae1700772c9b74b4b5a5a119d13529dd2ab4ed036e949697bde90a8c",
+      "benchmarks/ad_demos/passage_preflight.py": "e21dbbfdbd4c5c13e901bf6165768511ee87310b4353938bdb4392f3e791ace1",
+      "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+      "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6",
+      "benchmarks/ad_demos/passage_rest_diagnosis.py": "bd23d148a56e830df24479e31b7ab02a39cdc0a99593cb3828cdba5947311163",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/triage.py": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "2e8a4c6ebac3bb4a8ec198be94aa80772ad44b38b5a63049db2644aa7bf20fcb",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707",
+      "benchmarks/ad_demos/feasibility.py": "8b3373a4cfb8f2851c3817ecc2f2a8b1fa7e92fa791e3b6891249d2d5cadff7d",
+      "benchmarks/ad_demos/finite_response.py": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f",
+      "benchmarks/ad_demos/geometry_reference.py": "b7e0586ecc85c2678f9fa7ccd2ac1580c9a0f023da4727be2823c034fc7ce249",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "039ea5a622d714489e87a03ee93635642714fabc352f9645822680fd766b7450",
+      "benchmarks/ad_demos/grid_reference.py": "9d465310e59f972412f389e5b2ed204fbbb72481c7ce90530f9ea22a861c25f7",
+      "benchmarks/ad_demos/inverse.py": "4b45053d06539ce7623e843ae0361d550f3fecd2349c906860dda3f98d7be6ba",
+      "benchmarks/ad_demos/m1.py": "117ca5a6d1a3cdcba2648bae3d92e1db9eaf0a716026249473f77dc3a3b229c8",
+      "benchmarks/ad_demos/m2.py": "1924127645c305481f838a3d4232a5e73a638db02276f51080d5a552e9b3725d",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/nonintrusive_shadowing.py": "bd88ffb584fa11d03fb35a67e0e974f3ffc3bd0bf6c1446d92a79f86beec1488",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/provenance.py": "400e069d1f6d532bcd717bcec9cd2d03ae6ad580232ac17505e4263d6926aadb",
+      "benchmarks/ad_demos/research.py": "32482cb748163a09bb98b109f6857a621d23f3e1066bba3958043fe38d775e37",
+      "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "benchmarks/ad_demos/responses.py": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "e8063ecafa10af13f58113bcc28ac5965348d109702b2251121ca7d4c4ddb4e7"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/sources/0a9b2490dbdd0ccd119f5431aaa12646fac42ec1a2b3bb20c2c96673a292ca5e.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": null,
+      "JAX_PLATFORMS": "cpu",
+      "JAX_COMPILATION_CACHE_DIR": null,
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {},
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "normalization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/fixed-reference-normalization.npz",
+    "sha256": "4c58c12137964f1cde852e9efa0d5a30d0ffdea3ffd1d749bb78446dd32c7d90"
+  },
+  "decision": "Full native one-step mixed-zero products, checkpoints and all26ordinary physical pairs captured. Independent physical/observer/control and unchangedgrouped derivative gates must decide admission. No fullFrechet/hour/global extension."
+}

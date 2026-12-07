@@ -1,0 +1,76 @@
+{
+  "status": "actual_profile_EOS5_finite_energy_increment_mechanism_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-decision-v1.json",
+    "sha256": "783d7c2e6f478cfc5d82deadbffd46dac1441f8b4ea179f2e6f4489d067141a9"
+  },
+  "floor_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-floor-v1-cpu/result.json",
+    "sha256": "e53850644c48f4238b49931b722c0b914aafc32d8cb9f4b67b4411992f6c5279"
+  },
+  "original_energy_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-energy-v2-cpu/result.json",
+    "sha256": "defef21f3f7161f34a5a0b17b690a568f303742ce118ce4100bbfeb5fc9917fe"
+  },
+  "increment_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-increment-v1-cpu/result.json",
+    "sha256": "25eaf9973311ef1ffceeb1bb20651fb7b2f9865cea136fa9488935f6ce4c93fd"
+  },
+  "verified": {
+    "floor_nodes": 13364,
+    "floor_demand_fraction": 1.0,
+    "floor_heat_maximum_error": 1.3552527156068805e-20,
+    "retained_misses": {
+      "ordinary_enthalpy_arithmetic_error_J": -16866845.41068338,
+      "float_column_endpoint_energy_error_J": -11450.238345153171,
+      "centered_derivative_enthalpy_error_J": -6242.259636732273
+    },
+    "repair": {
+      "carry_energy_error_J": -8.29215318857701e-07,
+      "path_observer_energy_error_J": 0.005559296329277707,
+      "independent_flux_energy_error_J": 0.005570296329277706,
+      "buoyancy_work_reference_error_J": -4.2343617940282844e-05,
+      "path4_to8_difference_J": 0.001316070556640625,
+      "nonlinear_pressure_conversion_J": -11396924244801.562,
+      "conversion_reference_error_J": 0.005612639947217989,
+      "reference_finite_enthalpy_change_J": 28651095310630.883
+    },
+    "original_PE_recovery_bound_J": 464.8836089478129,
+    "original_point_work_bound_J": 0.01
+  },
+  "interpretation": "All qualifying archived stable energy-unavailable cells use prescribed heat and viscosity floors. The actual EOS5 column then exposes ordinary enthalpy arithmetic,endpoint and nonquadratic midpoint errors beyond the original recovery bound. Preserved high/low tracer carry,longdouble increment solves and path-integrated thermodynamic derivatives remove those three obstacles in an isolated reference mechanism. Finite-energy error is about0.0056J versus464.88J,and independent buoyancywork differs by0.000043J versus0.01J.",
+  "scope": "One actual14wetlevelclosedmixing demand probe. No funded physical rollout,TKE/EKEevolution,portablefloat64/JAXimplementation,derivative,globaladoption or inference claim. EOS5conversion remains separate from TKEcredit. Original scientific misses and import failure retained.",
+  "cost": {
+    "activation_start_utc": "2026-11-16T16:23:50+00:00",
+    "recorded_utc": "2026-11-16T16:39:32.018811+00:00",
+    "activation_minutes": 15.700313516666666,
+    "scientific_decision_cycles": 3,
+    "guarded_seconds": 6.004228570993291,
+    "prior_global_demand_seconds": 0.41376583601231687,
+    "combined_pre_gap_active_effort": "unmeasured",
+    "failed_import": "mpmath missing;no numerical work. Isolated pinned1.3.0dependencycorrectedv2. No verification-environmentchange."
+  },
+  "next_bounded_decision": {
+    "question": "How do actual separate source and tracer clocks constrain energy-funded mixing in the selected physical column?",
+    "case": "Distinct fresh nonnegative-energy column using actual captured14wetlevelT/S,U/V,metrics,EOS5andfloorprofiles. InitialphysicalTKEandbackgroundbankzero;originalsignedstateisnotclippedorcontinued. No horizontaltransport,heat/saltboundaryinput or surfaceTKEcorrection.",
+    "source": "CNfriction of copiedU/Vprofiles with capturedviscosity for1800s;credit exactly its independently recovered resolvedKE loss. Add only an explicit finiteEKEtransfer:capturednonnegativeEKErate for1800s,boundedbythe unchanged nonnegativeincomingEKEreservoir,debit donor exactly. No nonlinearconversion or surfacecorrection creditedTKE.",
+    "consumer": "Find maximal common fraction of capturedheatdiffusivityprofile that actual midpointbuoyancywork can fund at every internal interface. Compare tracer86400s with matched1800scontrol,keeping identical1800smechanical/EKEcredit. Retainpositivefeasiblereserve and unusedsourceasnonnegativeTKE;no implicitrecharge.",
+    "checks": "IndependentMPmomentum/selectedtracerCN,localbank500eps/strictpositivity,sourceKE identity,EKEdonorbalance,original464.8836Jfiniteenthalpy/conversion recovery,.01Jpointwork,inventory and fundingbracket. Preservedincrements/pathconversionfromacceptedrepair. No AD/native/globalclaim.",
+    "budget": "30s512MiB;two momentum increment solves and atmost270totalincrement solves,two fundingroots,fourselectedMPtracerandtwoMPmomentumsolves,zero nativeintervals/AD. Stop first missing/negative donor or originalphysical/precision miss.",
+    "if_clock_effect_resolved": "Record a source/consumerclock constraint for this column before any globalreplacement. Decide required energy-source scaling or timestep interpretation explicitly;do not call it a demonstrated globalmodelbug.",
+    "otherwise": "If supply-starved interfaces dominatebothclocks,resolve donor/transport topology before anylongertrajectory. Ifphysical/precisionfails,fixthesavedmechanismfirst."
+  },
+  "engineering": {
+    "new_increment": "Research-only EOS5 increment/carry/conversion helper saved in campaign evidence;not yet a production increment.",
+    "missing": "Portablefloat64/JAXimplementation and derivative validation after physicalsource/clockspecification;longdoubleNumPyalone does not qualify.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "state": "All16CIchecks successful,open/non-draft/unmerged;no new publicationaction."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "original_plan_and_criteria": "unchanged"
+  }
+}

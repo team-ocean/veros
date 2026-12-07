@@ -1,0 +1,17 @@
+{
+  "status": "failed_before_guard",
+  "created_utc": "2026-10-28T14:56:08.248288+00:00",
+  "interpreter": "/home/dion/.virtualenvs/veros/bin/python",
+  "error": "ModuleNotFoundError: No module named 'psutil'",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "array_analysis_started": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_transport_diagnosis_guard.py",
+    "sha256": "d9dd817a32d5ec7eadffae15382d7e0e4571a3fc12918cb8fe1e7e54e8705323"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis-specification.json",
+    "sha256": "1ea866811e1862de43fd06b05b24d6dff17effe568aefdc9266d33f0501f4c1e"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "status": "heated_quadratic_native_prediction_reverse_spatial_time_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-surface-decision-v1.json",
+    "sha256": "cfcf56574adfb397af5767a3d7fa0430246a71a1469c84f7e2488444ee07562d"
+  },
+  "directional_and_physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-control-v1-cpu/result.json",
+    "sha256": "52d11f8aa0a41863b55baf4a9482af61f9fc7be1b4dcfccf1187a48e8069269d"
+  },
+  "finite_prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-control-saved-v1-cpu/result.json",
+    "sha256": "cf3328f5a624f2f7eade4bfc9b3afd257628ea3ba01d4bd56700ab9ae910e758"
+  },
+  "fresh_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-work-vjp-v1-cpu/result.json",
+    "sha256": "16a8bca8362bb124a527287ea18fe8dc6de2022d14d6c3df7262ae0369166f99"
+  },
+  "saved_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-reverse-saved-v1-cpu/result.json",
+    "sha256": "8d8ce2ce917f167d0b3d0c735efc8287c61676f7199b13d9ac5f6a37c2a64ccd"
+  },
+  "spatial_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-reference-v1-cpu/result.json",
+    "sha256": "86b55eb8ccdc418896ab00fb5a2d4d39f647fc6ee6ca7c535f104a78b34f3f23"
+  },
+  "spatial_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-native-meridional-v1-cpu/result.json",
+    "sha256": "a8ddd3020ab8a5cc492785be109705c4da63605e63782396d95d40bade048c16"
+  },
+  "temporal_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-time-pair-v1-cpu/result.json",
+    "sha256": "e294ab01ba4209d3b10e22acf2c107893aa3a75ec9d9bb747eba1d34ae55c5cc"
+  },
+  "verified": {
+    "case": "64x2x4quadraticEOS2,fixedheatforcing1e-4,saltforcing0,nonzeroV,oneH=.87890625s,centered interior/boundary conversion,meridional-amplitude control.",
+    "physical_FD_fields": 163,
+    "input_cotangents": 164,
+    "bitwise_replay_fields": 176,
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 2.0006302599358077,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 2.0002382916498633,
+        "passed": true
+      }
+    ],
+    "useful_point": {
+      "control": 1.001,
+      "epsilon": 0.001,
+      "sign": 1,
+      "actual_work_change_J": 2038.4177675247192,
+      "predicted_change_J": 2037.3741131412605,
+      "remainder_J": 1.043654383458663,
+      "prediction_error_fraction": 0.0005122546599208221,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-control-v1-cpu/case-1-report.json",
+        "sha256": "17490f4a9be9c2989022182cbc53fcfe71501f7677e71cab8f8a8577bba86103"
+      }
+    },
+    "gradient_J_per_amplitude": 2037374.1131412606,
+    "forward_reverse_error_J": 4.7066350816749036e-11,
+    "coarse_effect_J": 2038.4177675247192,
+    "fine_spatial_effect_J": 2032.1870725154877,
+    "spatial_shift_J": -6.230695009231567,
+    "spatial_native_reference_error_J": -0.0001424551010131836,
+    "fine_temporal_effect_J": 2038.659652709961,
+    "time_shift_J": 0.24188518524169922,
+    "frozen_effect_budget_J": 20.373741131412604,
+    "spatial_point_allowance_J": 0.04,
+    "temporal_point_allowance_J": 0.06,
+    "all_original_numeric_criteria": true
+  },
+  "cost": {
+    "guarded_seconds": 220.7892648849811,
+    "peak_process_tree_MiB": 3173.4375,
+    "ordinary_native_intervals": 10,
+    "new_JVP_intervals": 1,
+    "control_seed_ADcalls": 1,
+    "new_complete_reverse_requests": 1,
+    "reverse_statistics": {
+      "ram_storage_device": "cpu:0",
+      "ram_storage_platform": "cpu",
+      "ram_saves": 1,
+      "disk_saves": 0,
+      "ram_restores": 1,
+      "disk_restores": 0,
+      "disk_bytes_written": 0,
+      "disk_bytes_read": 0,
+      "peak_ram_checkpoints": 1,
+      "peak_disk_checkpoints": 0,
+      "peak_ram_bytes": 3605192,
+      "peak_disk_bytes": 0,
+      "forward_steps": 1,
+      "recomputed_steps": 1,
+      "reverse_steps": 1,
+      "state_bytes": 3605192,
+      "adjoint_bytes": 3595376,
+      "parameter_bytes": 0,
+      "forward_signatures": 1,
+      "reverse_signatures": 0,
+      "reverse_compiler_options": {},
+      "ranks": 1,
+      "input_peak_ram_bytes": 0,
+      "input_peak_disk_bytes": 0,
+      "forward_memory": {
+        "argument_bytes": 3605192,
+        "output_bytes": 3606616,
+        "alias_bytes": 0,
+        "temporary_bytes": 62943672,
+        "generated_code_bytes": 0
+      },
+      "reverse_memory": {
+        "argument_bytes": 4166376,
+        "output_bytes": 3605382,
+        "alias_bytes": 0,
+        "temporary_bytes": 294717840,
+        "generated_code_bytes": 0
+      },
+      "memory_profile_signatures": 2
+    },
+    "reference_roots": 2,
+    "reference_conditional_integrations": 10,
+    "new_native_physical_RK45audits": 10,
+    "accepted_heated_baseline_reused": true,
+    "decision_cycles": 5,
+    "observed_work_start_utc": "2026-11-16T09:38:41+00:00",
+    "pre_gap_active_minutes_approx": 32,
+    "total_active_minutes": null,
+    "unclassified_wall_gap_utc": [
+      "2026-11-16T10:10:42+00:00",
+      "2026-11-16T15:49:11+00:00"
+    ],
+    "timing_note": "The continuation gap is not counted as active work; combined agent effort is not reliably measured.",
+    "publication_utc": "2026-11-16T15:51:43.933416+00:00"
+  },
+  "interpretation": "The boundary-corrected heated composition now has independently verified native physical and meridional useful-response support,including fresh complete reverse/replay and its own prescribed spatial/matched-time screens. These complete the promised bounded heated investigation. Further local horizons/controls are stopped for a physical-priority review.",
+  "scope": "One positiveheatforcingpoint,one meridional control,temperature-quadraticpressure-independentEOS2,one short horizon and prescribed continuations. No heat-forcing derivative,arbitrary-input/error-diagnostic precision,continuum bound,physical source/recharge interpretation,pressure-dependent/general EOS,longer-horizon,inference,global or adoption claim.",
+  "next_bounded_decision": {
+    "question": "Does native surface stress add resolved mechanical energy with correct subsequent shear-source ownership?",
+    "hypothesis": "Native stress enters resolved momentum after the stored CNfriction source is determined. Its exact discrete work remains resolved energy; the stored source equals actual friction loss without recrediting post-wind shear.",
+    "alternative": "Surface stress or cyclic/stage ownership introduces missing or duplicate mechanical energy not exposed by the heat-only tests.",
+    "test": "Use the accepted heated initial state and captured coupled CNfriction stage/coefficient. Evaluate native wind-tendency and extracted pressure prepare-forcing kernels for zero and opposite constant zonal stresses,with other explicit momentum tendencies suppressed in this component experiment. Compare independent wind increments and finite mechanical work,stored friction credit,and deliberately post-wind recomputed shear credit. Capture all component arrays before judging.",
+    "forcing_design": "Choose positive constant stress so its independently predicted startup wind work is1percentofcaptured initial physical TKE. Solve the positive quadratic work relation using actual surfacefrictionvelocity,Ucellarea/thickness,originalH,rhoandnativeunitbranch. Negativecontrol uses the same magnitude,without renormalization. This is a forcing amplitude choice,not a changed acceptance criterion.",
+    "criteria": "Original native equation tolerances and500epsiloncomponent-energy recovery rule; actual pressure/source ownership and cyclic masks remain explicit. No extra TKEsource or background-bank recharge is introduced.",
+    "budget": "30s1500MiB,at most3windtendency+3pressureprepare+3shearsource component evaluations,no new coupled root,full native interval orAD. Reuse accepted captured friction fields; do not recompute their unchanged root.",
+    "if_passes": "Only then specify a minimal fully coupled wind-forced continuation that can transfer newly resolved wind energy through subsequent shear. Do not jump to a global climate or a longer blind rollout.",
+    "if_fails": "Stop wind expansion and isolate the source/metric/stage mismatch at the saved fields before any new trajectory.",
+    "priority": "The heated composition now passes its declared short physical/sensitivity/numerical gates. Stop more short-fixture controls or doublings. Mechanical boundary energy is a shared missing physical prerequisite for wind-driven ocean use. Annual Taylor,stationarity,passage/grid spatial failures and background source/recharge interpretation retain their separate reopening conditions."
+  },
+  "engineering": {
+    "new_production_increment": "None. The centered boundary research correction now has heated-case sensitivity and numerical support,but is not a drop-in change to the production time formulation.",
+    "existing_numerical_contribution": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-ci-repair-decision-v1.json",
+      "sha256": "cb15b1e92e1915fcfc11a0597dda40c29f95bcbc008ed00c4f59e9e9a9ec3c9a"
+    },
+    "terminal_CI": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v7.json",
+      "sha256": "2ece5d9b0c3262ec74c7ec5fdc62cd08e9692d18cc770bab33195236668ad20a"
+    },
+    "PR": "https://github.com/team-ocean/veros/pull/887",
+    "status": "Open,non-draft,all16checks successful atcc35f539,no merge."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

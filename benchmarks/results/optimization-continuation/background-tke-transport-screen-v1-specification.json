@@ -1,0 +1,45 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_screen_v1.py",
+    "sha256": "2f56185dd6b9b194a52c125e976474e4108b100af109c07841bc5dff1bede02c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/result.json",
+    "sha256": "5c4cc703adc3cc9dea7280ac8ae1edf58b4f9d0d2e1ba4a60e7477cfdd4ceb3c"
+  },
+  "physical_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-saved-v1.json",
+    "sha256": "72b310b7c15891fed96fffbc1ae385e60d43d9406b22c9affba533140de2163e"
+  },
+  "independent_midpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_products_saved_v1.py",
+    "sha256": "c5b4bbb7bd3a59e984403fbac08d6368de980e4f7342460bff016c627907db59"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/advection.py",
+      "sha256": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    }
+  ],
+  "question": "Does the existing moving-water fixture exercise the omitted conservative TKEadvection term, and does native upwind diffusion dominate that activity?",
+  "hypothesis": "Nonuniform TKEand resolved flow produce conservative transport that changes conditional energy means and breaks the original constitutive root if ignored.",
+  "alternative": "This tiny periodic fixture suppresses resolved transport or its coupling; choose a more discriminating fixture before any new physics.",
+  "physics": "Saved V13baseline and original+.001circulation first-interval states only. Independent projection, native donor-cell flux generator, centered/upwind-diffusion decomposition. Frozen actual source, diffusivity and rates; no native trajectory or ADcalls.",
+  "criteria": "Original native equation, moment1e-11/1e-16, source/work/heat bank500epsilon and root1e-10checks validate calculations. Transport activity and conditional response shifts are diagnostics, not new physical-adoption or numerical-contamination thresholds.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 512,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "conditional_moment_solves": 6
+  },
+  "stop_rule": "Stop any independent projection/flux/conservation/moment/bank mismatch. No recoupled response, long trajectory or physics adoption inferred. Use result to choose recoupling or a discriminating fixture."
+}

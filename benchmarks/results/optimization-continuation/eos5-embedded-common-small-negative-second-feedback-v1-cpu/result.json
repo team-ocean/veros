@@ -1,0 +1,228 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "the second signed tracer transport is verified",
+      "passed": true
+    },
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "the native sources come from the original controlled first-step state",
+      "passed": true
+    },
+    {
+      "name": "reuse the independently verified conditional native sources",
+      "passed": true
+    },
+    {
+      "name": "the zero-perturbation replay exactly recovers all measured physical source fields",
+      "passed": true
+    },
+    {
+      "name": "all independent work differences are finite",
+      "passed": true
+    },
+    {
+      "name": "both independent radii distinguish which physical terms exceed the original work floor",
+      "passed": true
+    }
+  ],
+  "native_steps": 5,
+  "candidate_steps": 0,
+  "seconds": 22.32870919000561,
+  "amplified_differences": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-feedback-v1-cpu/amplified-native-differences.npz",
+    "sha256": "87bf466e77fba377a75c7b35c58c3fd3a96fe93b6f0323ad489ef48775ea414d"
+  },
+  "feedback": [
+    {
+      "effect": "29,5 prevertical tracer pressure feedback",
+      "estimates_J": [
+        5.27490291682628e-05,
+        -1.900645026439653e-05
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "29,5 surface tracer pressure feedback",
+      "estimates_J": [
+        -0.059655655941368055,
+        -0.05965565594226004
+      ],
+      "classification": "material"
+    },
+    {
+      "effect": "29,5 turbulence work P_diss_adv",
+      "estimates_J": [
+        -3.59349425691908e-08,
+        -3.593492921087667e-08
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "29,5 turbulence work K_diss_bot",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "29,5 turbulence work eke_diss_iw",
+      "estimates_J": [
+        -0.0008387244430372385,
+        -0.0008387244574531528
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "29,5 turbulence work eke_diss_tke",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "29,5 wind turbulence work",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "29,5 explicit turbulence transport",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 prevertical tracer pressure feedback",
+      "estimates_J": [
+        0.0052242734486531535,
+        0.005259041003333784
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 surface tracer pressure feedback",
+      "estimates_J": [
+        -0.008289298373301307,
+        -0.008289298369364716
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 turbulence work P_diss_adv",
+      "estimates_J": [
+        -2.8877579098688398e-08,
+        -2.887756836385079e-08
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 turbulence work K_diss_bot",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 turbulence work eke_diss_iw",
+      "estimates_J": [
+        0.004082028392429553,
+        0.004082028410296891
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 turbulence work eke_diss_tke",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 wind turbulence work",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "30,5 explicit turbulence transport",
+      "estimates_J": [
+        0.0,
+        0.0
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "u,28,5 kinetic energy after momentum",
+      "estimates_J": [
+        -0.067500104372382,
+        -0.06750010517316243
+      ],
+      "classification": "material"
+    },
+    {
+      "effect": "u,29,5 kinetic energy after momentum",
+      "estimates_J": [
+        0.02406042334943508,
+        0.02406042407911324
+      ],
+      "classification": "material"
+    },
+    {
+      "effect": "u,30,5 kinetic energy after momentum",
+      "estimates_J": [
+        0.03803653739737857,
+        0.03803653745273216
+      ],
+      "classification": "material"
+    },
+    {
+      "effect": "v,29,5 kinetic energy after momentum",
+      "estimates_J": [
+        -0.004835422637529739,
+        -0.004835422645317047
+      ],
+      "classification": "resolved below work floor"
+    },
+    {
+      "effect": "v,30,5 kinetic energy after momentum",
+      "estimates_J": [
+        -0.0005952015273706418,
+        -0.0005952015667938465
+      ],
+      "classification": "resolved below work floor"
+    }
+  ],
+  "feedback_screen_verified": true,
+  "needs_native_feedback": true,
+  "significant_effects": [
+    "29,5 surface tracer pressure feedback",
+    "u,28,5 kinetic energy after momentum",
+    "u,29,5 kinetic energy after momentum",
+    "u,30,5 kinetic energy after momentum"
+  ],
+  "scope": "Native centered differences assess feedback of the two transported tracer parts on the next ordinary forecast, with the paired eddy donor. The two larger radii lift the small parts above storage rounding. These previews do not generate or accept a second corrected vertical state.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_small_negative_second_feedback_v1.py",
+    "sha256": "52ba2bdba6edfa5e6ab55776c365ce2912b9f594e9113d144a899825419e4538"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-feedback-v1-specification.json",
+    "sha256": "9572baf699398a7a1dc98534619c5d0dbc632ee9907d666ac50f63e44e255bcb"
+  }
+}

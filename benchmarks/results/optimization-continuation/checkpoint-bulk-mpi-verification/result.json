@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint_bulk_mpi_verification.py",
+    "sha256": "71f28a4c35db99369dcf7562afc8c897e381fa42afcd2412265e3190a4436ea4"
+  },
+  "proof": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-production-verification-focused/result.json",
+    "sha256": "3967d5ec9b168aad3ea73ad3906bfed3736fbf73b297093fda3db6dd32d69acf"
+  },
+  "kernel": {
+    "path": "/home/dion/codes/veros/test/distributed/checkpointing_kernel.py",
+    "sha256": "3a0be71922ffbaa27c41927416d14650846b782d0fb36f98a183bcfaa7260a53"
+  },
+  "ranks": [
+    {
+      "ranks": 1,
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/mpiexec",
+        "-n",
+        "1",
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "/home/dion/codes/veros/test/distributed/checkpointing_kernel.py"
+      ],
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-mpi-verification/ranks-1.log",
+        "sha256": "881fc5a9a8acc1902dd05b4f8255bd3415bdc6e6650a6afa7412660118eb6524"
+      },
+      "result": {
+        "value": 349.7540058445401,
+        "scale": 489.1195934832723,
+        "forcing": 1002.5559930309
+      }
+    },
+    {
+      "ranks": 2,
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/mpiexec",
+        "-n",
+        "2",
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "/home/dion/codes/veros/test/distributed/checkpointing_kernel.py"
+      ],
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-mpi-verification/ranks-2.log",
+        "sha256": "f5336de0fa1544e139347e6948af7c6bfe1eeccd4e2f54e460198c64d7a43d44"
+      },
+      "result": {
+        "value": 349.7540058445401,
+        "scale": 489.1195934832723,
+        "forcing": 1002.5559930309
+      }
+    },
+    {
+      "ranks": 4,
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/mpiexec",
+        "-n",
+        "4",
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "/home/dion/codes/veros/test/distributed/checkpointing_kernel.py"
+      ],
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-mpi-verification/ranks-4.log",
+        "sha256": "f5336de0fa1544e139347e6948af7c6bfe1eeccd4e2f54e460198c64d7a43d44"
+      },
+      "result": {
+        "value": 349.7540058445401,
+        "scale": 489.1195934832723,
+        "forcing": 1002.5559930309
+      }
+    }
+  ],
+  "new_ocean_steps": 0,
+  "scope": "Existing distributed five-step recurrence, shared initial/parameter cotangents, halo adjoints, forcing replay, RAM/disk schedules, and mismatch guards. Preserve the existing cross-rank comparison at rtol=atol=1e-11. This is not a new distributed ocean case.",
+  "seconds": 12.340741124004126
+}

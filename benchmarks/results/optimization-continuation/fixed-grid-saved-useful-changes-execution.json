@@ -1,0 +1,46 @@
+{
+  "status": "measured",
+  "exit_status": 0,
+  "producer_seconds": 0.007383930962532759,
+  "resource_budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 256,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 5.20703125,
+    "seconds": 0.2030945469159633
+  },
+  "complete_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-useful-changes-guard.log",
+    "sha256": "9bef47d9dd045025f523af465f7f087ad750caaec411625ae16f89baaab98ea6"
+  },
+  "artifacts": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-useful-changes.json",
+      "sha256": "e549c88cada1a9bf50f2d84be64ec6209daae5ceaed86483111a7714afb9bf98"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-useful-changes-guard.json",
+      "sha256": "86a9d603951b52a5c6beea70fe5d76f302cf05dbd15d93377bbfc8d384310a0c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-useful-changes-specification.json",
+      "sha256": "7be0b4081036ebf16c5d19fc5cb39e0d5641e5efc21bc808475ee4b2e9dad733"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_useful_changes.py",
+      "sha256": "74c18187dc27408f62282885c571e4f9ccbdb9133045cc29f4180dbe29a7eaad"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_useful_changes_guard.py",
+      "sha256": "97a7b2718ba8db1aae364faaa659febe7dc0ba21f0e5e95a1c6a6aef29b89b6c"
+    }
+  ],
+  "new_model_steps": 0,
+  "new_AD_calls": 0,
+  "new_optimizer_calls": 0,
+  "ordinary_trial_records": 13,
+  "unique_coordinates": 12,
+  "original_scientific_target_passes": false,
+  "best_relative_improvement": 0.0,
+  "scope": "Pure saved-data interpretation; no boundary trial orfit. All originalfailedderivativescales retained."
+}

@@ -1,0 +1,378 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_storage_preflight.py",
+    "sha256": "4670259ccc62067447703715efd76bc3e52daf41d865902ed384a27b276f1747"
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-equilibrium-current/result.json",
+      "sha256": "ad6bccc0e7675fde9e3400a56ba34ac7d81c1d194ad90016ea0832aff1b05a03"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-equilibrium-current/progress.json",
+      "sha256": "f32208b1f317c9e50aa29c3c849b06fd0d1acd5d1818bfc23892b97aa45d4fda"
+    },
+    {
+      "path": "veros/adjustment.py",
+      "sha256": "ca6dd80606cc6a4d71300e7f76e45ebc3a1741950e617ed6fa4100b840a66030"
+    },
+    {
+      "path": "veros/ocean_response.py",
+      "sha256": "02124e3e7e1efe8898e50683d8602c6adb2f2896c202c18fe521f542f196e1c9"
+    },
+    {
+      "path": "veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+    },
+    {
+      "path": "veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    {
+      "path": "benchmarks/ad_demos/geometry_reference.py",
+      "sha256": "df48d4bb8295a6b37633350144f157dc07efffef612be1aee451137a8cbba142"
+    },
+    {
+      "path": "benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141"
+    },
+    {
+      "path": "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/sparse/linalg/_isolve/iterative.py",
+      "sha256": "0fe686ee49308a66e59a4f610346a8ba9f6d5eb7166f84748f7558420c938a70"
+    }
+  ],
+  "coarse_coordinates": 2332800,
+  "fine_coordinates": 18619200,
+  "coarse_fields": [
+    {
+      "name": "dHd",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "temp",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "dtemp",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "salt",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "dsalt",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "u",
+      "dimensions": [
+        "xu",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "v",
+      "dimensions": [
+        "xt",
+        "yu",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "w",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "du",
+      "dimensions": [
+        "xu",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "dv",
+      "dimensions": [
+        "xt",
+        "yu",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "psi",
+      "dimensions": [
+        "xt",
+        "yt",
+        "timesteps"
+      ],
+      "coordinates": 10800
+    },
+    {
+      "name": "K_diss_v",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw"
+      ],
+      "coordinates": 54000
+    },
+    {
+      "name": "tke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "dtke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "eke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    },
+    {
+      "name": "deke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 162000
+    }
+  ],
+  "fine_fields": [
+    {
+      "name": "dHd",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "temp",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "dtemp",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "salt",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "dsalt",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "u",
+      "dimensions": [
+        "xu",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "v",
+      "dimensions": [
+        "xt",
+        "yu",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "w",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "du",
+      "dimensions": [
+        "xu",
+        "yt",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "dv",
+      "dimensions": [
+        "xt",
+        "yu",
+        "zt",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "psi",
+      "dimensions": [
+        "xt",
+        "yt",
+        "timesteps"
+      ],
+      "coordinates": 43200
+    },
+    {
+      "name": "K_diss_v",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw"
+      ],
+      "coordinates": 432000
+    },
+    {
+      "name": "tke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "dtke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "eke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    },
+    {
+      "name": "deke",
+      "dimensions": [
+        "xt",
+        "yt",
+        "zw",
+        "timesteps"
+      ],
+      "coordinates": 1296000
+    }
+  ],
+  "restart": 120,
+  "itemsize": 8,
+  "coarse_basis_bytes": 2258150400,
+  "fine_basis_bytes": 18023385600,
+  "physical_ram_bytes": 16144785408,
+  "fine_full_basis_exceeds_physical_ram": true,
+  "new_ocean_steps": 0,
+  "allocated_state_vectors": 0,
+  "completed_case": false,
+  "scope": "Exact coordinate and full-restart basis capacity bound for the current partial-cell default physics, verified against the measured coarse count. It excludes model carries, products and executables. An early solve or a different bounded-memory method may avoid touching the full basis. This is not an observed fine-grid OOM, a nonexistence proof or case acceptance.",
+  "seconds": 0.1791539219993865
+}

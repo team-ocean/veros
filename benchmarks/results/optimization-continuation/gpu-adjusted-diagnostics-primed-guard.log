@@ -1,0 +1,81 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 691, in <lambda>
+    lambda u: np.asarray([engine.diagnostics(u)[name] for name in metrics], dtype=u.dtype),
+                          ~~~~~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_adjusted_diagnostics_primed.py", line 100, in diagnostics
+    raise RuntimeError("Adjusted diagnostics callback executes on CPU for the GPU model")
+RuntimeError: Adjusted diagnostics callback executes on CPU for the GPU model
+{'status': 'error', 'seconds': 26.311326545001066, 'error': 'JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):\n  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_adjusted_diagnostics_primed.py", line 128, in <module>\n  File "/home/dion/codes/veros/veros/integration.py", line 345, in equilibrium_response\n  File "/home/dion/codes/veros/veros/ocean_response.py", line 690, in response\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl\n  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__\n  File "/home/dion/codes/veros/veros/ocean_response.py", line 691, in <lambda>\n  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_adjusted_diagnostics_primed.py", line 100, in diagnostics\nRuntimeError: Adjusted diagnostics callback executes on CPU for the GPU model [executable_name=\'jit_unstack\']'}
+Exception ignored in atexit callback <function clean_up at 0x7743d832ca90>:
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 2856, in clean_up
+    clear_backends(_crash=True)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 2832, in clear_backends
+    effects_barrier()
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 2755, in effects_barrier
+    dispatch.runtime_tokens.block_until_ready()
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 171, in block_until_ready
+    token.block_until_ready()
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_adjusted_diagnostics_primed.py", line 128, in <module>
+  File "/home/dion/codes/veros/veros/integration.py", line 345, in equilibrium_response
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 690, in response
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 691, in <lambda>
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_adjusted_diagnostics_primed.py", line 100, in diagnostics
+RuntimeError: Adjusted diagnostics callback executes on CPU for the GPU model [executable_name='jit_pure_callback']
+Exception ignored in atexit callback <function wait_for_tokens at 0x7743d830c720>:
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 178, in wait_for_tokens
+    runtime_tokens.block_until_ready()
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 171, in block_until_ready
+    token.block_until_ready()
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_adjusted_diagnostics_primed.py", line 128, in <module>
+  File "/home/dion/codes/veros/veros/integration.py", line 345, in equilibrium_response
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 690, in response
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 691, in <lambda>
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_adjusted_diagnostics_primed.py", line 100, in diagnostics
+RuntimeError: Adjusted diagnostics callback executes on CPU for the GPU model [executable_name='jit_pure_callback']

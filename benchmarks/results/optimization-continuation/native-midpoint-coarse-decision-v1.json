@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_coarse_decision_v1.py",
+    "sha256": "016ed04b4da43006f2c328d78d9ba4c2d1b61ab02993086aa5af3735817d2bce"
+  },
+  "previous_native_mechanism": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-decision-v1.json",
+    "sha256": "c8389b054065cfc13930fa3c637c15aa0d8b7c509b8cad44c282a08aeb05bd1f"
+  },
+  "coarse_failure_attribution": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-coarse-solver-v1.json",
+    "sha256": "2dc4b4570a60660bbd84270398d9cd70610a47c0d347a327b47353bef4a6d93e"
+  },
+  "repaired_native_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-cpu/result.json",
+    "sha256": "7daadb063649783da3d6fadb85cdb46b2d0fbce45589ee0263454e1c98a2065a"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-solver-saved-v3.json",
+    "sha256": "26fba3d527388d552e8d2226d56803084712d51dd4696ea2974e456bc6b63cdc"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v2.py",
+    "sha256": "5f71da55f6bf7ae24ae1a050301fb0edf7ee5654694dfb0b505149a86fdbbc5b"
+  },
+  "coarse_summary": {
+    "initial_bank_J": 327680000000000.0,
+    "remaining_TKE_J": 104700989991620.69,
+    "PE_gain_J": 721039268488262.0,
+    "TKE_heat_J": 2556405439708906.0,
+    "physical_shear_J": 3054465698188790.0,
+    "actual_mixing_work_J": 721039268488264.2,
+    "KE_change_J": -3054465698188781.5,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 7062.087241197667,
+    "maximum_bank_relative_error": 5.419042688530783e-16,
+    "maximum_root_residual": 5.430995672442132e-16,
+    "maximum_internal_cap_fraction": 0.3906404981299302,
+    "energy_residual_J": 7.0,
+    "endpoint_gradient_clock_credit_error_J": -415103060861895.2,
+    "endpoint_gradient_clock_error_recovery_ratio": 58779089904.2331,
+    "momentum_CFL": 0.10916624589715045
+  },
+  "fine_summary": {
+    "initial_bank_J": 327680000000000.0,
+    "remaining_TKE_J": 319227251378902.75,
+    "PE_gain_J": 8358334399059.938,
+    "TKE_heat_J": 32640576631821.14,
+    "physical_shear_J": 32546162409765.438,
+    "actual_mixing_work_J": 8358334399041.552,
+    "KE_change_J": -32546162409763.242,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 6805.710254702742,
+    "maximum_bank_relative_error": 7.641066233783313e-17,
+    "maximum_root_residual": 1.3928247590753536e-16,
+    "maximum_internal_cap_fraction": 0.391692111276048,
+    "energy_residual_J": 20.578125,
+    "endpoint_gradient_clock_credit_error_J": -20759036995.41121,
+    "endpoint_gradient_clock_error_recovery_ratio": 3050238.140988551,
+    "momentum_CFL": 0.00047618777643841474
+  },
+  "finding": "The coarse native discrepancy was nonlinear iteration truncation. Independent equations/source and energy moments were faithful at the supplied coefficient, while the coupled root/bank identity failed. An evidence-selected coarse-only512iteration budget repairs the native root without changing the fine map or scientific criteria.",
+  "failure": {
+    "root_relative_error": 0.000661723518165591,
+    "bank_relative_error": 0.00014217026738335577,
+    "local_iteration_spectral_radius": 0.864962601281115,
+    "first_iteration_residual_below_1e_14": 204,
+    "selected_coarse_iterations": 512
+  },
+  "repair": "PolicyV2 keeps32iterations for original fine levels and uses512for the coarse comparison. This count follows the predeclared saved-replay selection rule. All145fine endpoint fields replay bitwise; the coarse step matches the independently verified column and passes original dense/source/root/PE/energy criteria.",
+  "scope": "Same process-local homogeneous positive-bank uncapped linear-EOS2x2x4tile. Solver repair establishes discrete mechanics, not3600stime accuracy. The coarse PE/heat still differ36.23%/126.81%bank versus the finest column. No new native full-hour, derivative or default/global support.",
+  "next_action": "Run native common-hour validation with policyV2 at original256/512/1024levels. Reuse the verified first fine pair and verified coarse pair from solverV2, so at most1791new native steps are needed. Preserve all145fields every step; use frozen native midpoint audit and original temporal/source gates, plus parity with saved column trajectories. Admit no native AD until the full native hour passes independent physics and unchanged accuracy checks.",
+  "preserved": "Keep V1coarse32iteration root failure, V2verifier loader failure and all earlier temporal, signed/hourly/grid/annual failures. V3verification only adds ast to loader globals. Old native fine and zero-source mechanism evidence retains scope.",
+  "costs": {
+    "coarse_native_attempt": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hourly-v1-guard.json",
+        "sha256": "cf6f662704b2ad8a57e6d463e5594d849c2398572fa90571ac0471f3b7fe3719"
+      },
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1006.93359375,
+        "seconds": 6.256969616020797
+      }
+    },
+    "independent_failure_attribution": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-coarse-solver-v1-guard.json",
+        "sha256": "76dfc4a39a2ea1de3229d17ccc3fabaa024910ac3a91bb2ce0feeaa9492216bd"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 63.3515625,
+        "seconds": 0.41374600600101985
+      }
+    },
+    "native_iteration_repair": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-guard.json",
+        "sha256": "9e23cc3f842c8d01946f252198bae66b8dc3c3d61b5057fae4037b5068a3a487"
+      },
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1058.23046875,
+        "seconds": 9.775321021006675
+      }
+    },
+    "preserved_verifier_loader_failure": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-solver-saved-v2-guard.json",
+        "sha256": "a4121f28b79d80d25aa2a8851b15d256570f789b01ec5781c7c8c981844ca7eb"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.63671875,
+        "seconds": 0.20736447899253108
+      }
+    },
+    "independent_repair_verification": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-solver-saved-v3-guard.json",
+        "sha256": "def103f005d6fc13d1f9cb16b538127b28644fcec1a17944ecc1fd3f5756725e"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 64.203125,
+        "seconds": 0.4143753039825242
+      }
+    }
+  },
+  "total_guarded_seconds": 17.067776426003547,
+  "maximum_sampled_process_tree_mib": 1058.23046875,
+  "new_native_steps": 3,
+  "AD_calls": 0,
+  "independent_column_map_calls": 519,
+  "decision": "Coarse solver implementation failure is independently diagnosed and repaired; original coarse time failure remains. Proceed to admitted native refined-hour batch. Goal remains active and incomplete."
+}

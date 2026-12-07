@@ -1,0 +1,130 @@
+{
+  "status": "failed",
+  "stage": "original signed tracer and enthalpy work contractions",
+  "checks": [
+    {
+      "name": "independently verified second momentum and surface directions",
+      "passed": true
+    },
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "carry the original selected original control to its second opening",
+      "passed": true
+    },
+    {
+      "name": "start from the independently accepted first signed native state",
+      "passed": true
+    },
+    {
+      "name": "retained state exactly reproduces the verified tracer and equation-of-state carry",
+      "passed": true
+    },
+    {
+      "name": "full native input direction shapes",
+      "passed": true
+    },
+    {
+      "name": "original second prevertical temp",
+      "passed": true
+    },
+    {
+      "name": "absolute enthalpy storage leaves tracer temp and its derivative unchanged",
+      "passed": true
+    },
+    {
+      "name": "original second prevertical salt",
+      "passed": true
+    },
+    {
+      "name": "absolute enthalpy storage leaves tracer salt and its derivative unchanged",
+      "passed": true
+    },
+    {
+      "name": "finite native tracer and energy directions",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at 0",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at 0.001",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at -0.001",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "verified second tracer and energy sources at -0.0003",
+      "passed": true
+    },
+    {
+      "name": "original zero advective work (29, 5)",
+      "passed": true
+    },
+    {
+      "name": "original signed transported tracer pressure work (29, 5) 0.001",
+      "passed": true
+    },
+    {
+      "name": "original signed turbulent advection energy transfer (29, 5) 0.001",
+      "passed": true
+    },
+    {
+      "name": "original signed transported tracer pressure work (29, 5) 0.0003",
+      "passed": true
+    },
+    {
+      "name": "original signed turbulent advection energy transfer (29, 5) 0.0003",
+      "passed": true
+    },
+    {
+      "name": "original zero advective work (30, 5)",
+      "passed": true
+    },
+    {
+      "name": "original signed transported tracer pressure work (30, 5) 0.001",
+      "passed": true
+    },
+    {
+      "name": "original signed turbulent advection energy transfer (30, 5) 0.001",
+      "passed": true
+    },
+    {
+      "name": "original signed transported tracer pressure work (30, 5) 0.0003",
+      "passed": false
+    }
+  ],
+  "native_steps": 0,
+  "tracer_products": 2,
+  "seconds": 27.910618400987005,
+  "accepted_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-first-live-v2-cpu/accepted-signed-state.npz",
+    "sha256": "c3109c39d7c5379834854a0a10b09030434eb3b64c461da56e0ee604dfcf2101"
+  },
+  "directions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-tracer-opening-direction-v1-cpu/second-tracer-and-energy-directions.npz",
+    "sha256": "6d01a6aef268112e21b13f8857b69283f33144f26ec9142378051b5c3a3f3773"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v1.py\", line 243, in <module>\n    comparisons = compare_tracer_and_work(definition, scope, primal, slopes, updated, shifted_slopes)\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v1.py\", line 147, in compare_tracer_and_work\n    check(tracer_error <= mp.mpf(\".01\") + mp.mpf(\".002\") * abs(observed_work),\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n          f\"original signed transported tracer pressure work {(x, y)} {radius}\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v1.py\", line 55, in check\n    assert value, name\n           ^^^^^\nAssertionError: original signed transported tracer pressure work (30, 5) 0.0003\n",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-tracer-opening-direction-v1-specification.json",
+    "sha256": "ae6cbfff57053f321587e3f8bdbf1a57f2f8be32a5302fd1e0fcb1cd869dee18"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v1.py",
+    "sha256": "20d82bb442097d044097f40692325c891910781a853c9af233bb3ed632f5c9f3"
+  }
+}

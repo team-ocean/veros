@@ -1,0 +1,267 @@
+{
+  "status": "focused_device_checkpoint_storage_commit_published_to_existing_draft_PR_CI_pending",
+  "question": "Can the campaign save a separable, supported checkpoint-storage improvement without publishing research physics or sweeping unrelated changes?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-three-step-circulation-decision-v1.json",
+    "sha256": "3dcc160433f5eaf6b91ba165d157391fddc9466193ebc1047f7e34db1c855d21"
+  },
+  "commit": {
+    "sha": "17fe0884a5fee0f982ef76969d993009a1ea2933",
+    "url": "https://github.com/team-ocean/veros/commit/17fe0884a5fee0f982ef76969d993009a1ea2933",
+    "author": "Dion H\u00e4fner <mail@dionhaefner.de>",
+    "message": "feat: support device-resident adjoint checkpoints",
+    "base": "53afbdcb09f50567b11d490119dcd2e43accc93f",
+    "isolated_worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/checkpoint-device-storage",
+    "files": [
+      "veros/checkpointing.py",
+      "test/checkpointing_test.py",
+      "doc/tutorial/differentiation.rst"
+    ],
+    "description": "Optional chosen-device copies for state RAMcheckpoints, independent non-aliasing saves, existing slot/byte accounting and location statistics. Driver forwards checkpoint_device; forcing storage retains its own policy. Three regressions cover exact independent copies, recurrence gradients and byte limits. Default host behavior preserved; no physics or reverse-compiler option changes."
+  },
+  "pull_request": {
+    "number": 881,
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "draft": true,
+    "head_verified": "17fe0884a5fee0f982ef76969d993009a1ea2933",
+    "base": "dion/ad-mpi",
+    "head_branch": "dion/ad-checkpointing",
+    "existing_review_updated_without_force_push": true,
+    "body": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-dion-ad-checkpointing.md",
+      "sha256": "a9a90622a3a79cba04da29637c561da45d0699576a5ade234ab693f7015c31c5"
+    },
+    "verified_snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pr881-after.json",
+      "sha256": "26d04f0a729918e2cd6b75752048c74e97ad5784a2250896e06d829c45d15917"
+    },
+    "checks": [
+      {
+        "name": "Test pip install (ubuntu-latest, 3.10, false)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407816/job/132490941184"
+      },
+      {
+        "name": "Test conda env (ubuntu-latest)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407895/job/132490942764"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.10, numpy)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407795/job/132490941084"
+      },
+      {
+        "name": "Build documentation",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407811/job/132490940953"
+      },
+      {
+        "name": "pre-commit",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407840/job/132490940901"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.14, false)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407816/job/132490941114"
+      },
+      {
+        "name": "Test conda env (macos-latest)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407895/job/132490942309"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.10, jax)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407795/job/132490940853"
+      },
+      {
+        "name": "Test conda env (windows-latest)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407895/job/132490942746"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.14, numpy)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407795/job/132490941010"
+      },
+      {
+        "name": "Test pip install (macos-latest, 3.10, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407816/job/132490941165"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.14, jax)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407795/job/132490941131"
+      },
+      {
+        "name": "Test pip install (macos-latest, 3.14, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407816/job/132490941281"
+      },
+      {
+        "name": "Test pip install (windows-latest, 3.10, false)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407816/job/132490941134"
+      },
+      {
+        "name": "Test pip install (windows-latest, 3.14, false)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407816/job/132490940947"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.10, true)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43609407816/job/132490941195"
+      }
+    ],
+    "CI_complete": false
+  },
+  "validation": {
+    "summary": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation-summary.json",
+      "sha256": "59e1a361c73960262d1345ff9902ff191493ad10dea2d72597b861ad265e29ed"
+    },
+    "case_coverage": 27,
+    "fully_completed_targeted_cases": 26,
+    "coverage_note": "25fully completed focused cases plus standalone full-physics case, with fixed-mixing among the20pass prefix of the deterministic native module run. Exact source hashes and collection order verified. The module-wide run itself timed out; no complete-module result is claimed.",
+    "new_device_tests": 3,
+    "standalone_full_physics_case_passed": true,
+    "full_module_attempts": "Both240swhole-module attempts timed out after20passing tests, including fixed_mixing. No full-module success is claimed. Remaining cases and new feature checks pass in completed bounded groups; collection/source hashes reconcile all27cases.",
+    "formatting": "Pinned Black23.10.1, Flake8 6.1.0 and whitespace pass. Remote pre-commit and documentation checks already succeed in verified snapshot.",
+    "native_extension_compatibility": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-native-extension-compatibility.json",
+      "sha256": "e4d398dce80f1a3179ba38c94f27fd425152d46b1684fb7cc07c7a6d988e0dcd"
+    },
+    "engineering_prose_review": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-review.json",
+      "sha256": "d6b0e2d62bda7e32e6b2c455618fa500b9549fad453bb30dbbe0f75abafd2fa9"
+    }
+  },
+  "engineering_decision": "A concrete integration capability is now saved and proposed in its existing draft review. The isolated commit preserves the campaign working tree and excludes the provisional mixing model and independent compiler-control increment. This advances reviewable engineering without promoting scientific support.",
+  "cost": {
+    "guarded_test_seconds": 648.4986595549963,
+    "peak_process_tree_mib": 2778.48828125,
+    "description": "Two retained240smodule timeouts,25focused tests and one completed standalone full-physics regression. Formatting/setup and review effort are separate from guarded test runtime.",
+    "components": [
+      {
+        "name": "checkpoint-device-validation",
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation/guard.json",
+          "sha256": "50ff34487f436313cbf3548be2e6131530159d059877c7774e62c6c0d93b6ad6"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation/guard.log",
+          "sha256": "5ed321bce1f0091ed4b438161637abb3bc8b8e8e4e459d07f3a64593ea0e5b2c"
+        },
+        "status": "resource_stop",
+        "stop_reason": "timeout",
+        "returncode": -15,
+        "resource_budget": {
+          "timeout_seconds": 240,
+          "process_memory_mib": 3500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2770.9765625,
+          "seconds": 240.3142319139988
+        }
+      },
+      {
+        "name": "checkpoint-device-validation-native",
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation-native/guard.json",
+          "sha256": "2db5192d2b2bbb88a129ad834bdad626d23e0f103a3d8d3c057069c88499bd90"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation-native/guard.log",
+          "sha256": "5ed321bce1f0091ed4b438161637abb3bc8b8e8e4e459d07f3a64593ea0e5b2c"
+        },
+        "status": "resource_stop",
+        "stop_reason": "timeout",
+        "returncode": -15,
+        "resource_budget": {
+          "timeout_seconds": 240,
+          "process_memory_mib": 3500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2714.0,
+          "seconds": 240.3925847440005
+        }
+      },
+      {
+        "name": "checkpoint-device-validation-focused",
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation-focused/guard.json",
+          "sha256": "b4f8e23c8bdbcfdcaa9a326262b8f0f0ed41caf9b683b4b0044db9739babb42a"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation-focused/guard.log",
+          "sha256": "d2daa1886c673568ce587e9caf7cf4793a948044c53505f987315c86b8518702"
+        },
+        "resource_budget": {
+          "timeout_seconds": 240,
+          "process_memory_mib": 3500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 900.23046875,
+          "seconds": 18.395214259999193
+        }
+      },
+      {
+        "name": "checkpoint-device-validation-full",
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation-full/guard.json",
+          "sha256": "dac0f04c62bfbf198c789b9b81dd78b179730f383f6d6adeb200f1bc8d88c87b"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-device-validation-full/guard.log",
+          "sha256": "327bffd4ebb1990ac32a21b047746c3166634dd224d07364582dd059f7c78524"
+        },
+        "resource_budget": {
+          "timeout_seconds": 240,
+          "process_memory_mib": 3500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2778.48828125,
+          "seconds": 149.39662863699778
+        }
+      }
+    ]
+  },
+  "tool_failures_retained": {
+    "formatter_pool_stop": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-formatter-pool-stop.json",
+      "sha256": "d08423a9cc13131c5fdfad5a29105e6b5f878eff5c200f700d1af8a754244414"
+    },
+    "formatting_resolution": "Pinned tool per-file execution succeeds without a worker pool.",
+    "PR_description_edit": "Older gh pr edit path failed on deprecated projectCardsGraphQLfield. Supported REST PATCHsucceeded; exact published body/head/draft verified."
+  },
+  "limits": [
+    "Draft review only; remaining remote CIchecks are running. No merge or release.",
+    "Fresh local numeric checks use CPU/JAXwith source-identical native solver binaries. No new GPUor distributed device-storage validation is claimed.",
+    "Scientific model/source hashes in original checkout are unchanged. Earlier reverse-compiler control and research mixing evidence remain separately scoped."
+  ],
+  "next_action": "Inspect existing draft PR881checks for exact head17fe0884a5fee0f982ef76969d993009a1ea2933; retain current pending snapshot. Fix any attributable failure in the isolated checkout and fast-forward only after rechecking remote state. Do not merge or claim CIcomplete while jobs run. After the review checks settle, return to D4with one saved-state discriminator for the omitted resolved TKEadvection term: independently reconstruct conservative Wgrid tracer/momentum energy transport on existing circulation states before selecting any new native physics/horizon experiment. This asks whether the short moving-water fixture exercises the missing transport sufficiently; no long rollout or physical-adoption claim follows automatically.",
+  "preserved": {
+    "goal": "active",
+    "original_branch": "dion/diffphys",
+    "original_head": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+    "original_cases": 35,
+    "protected_source_hashes_exact": 102,
+    "implementation_plan_scientific_criteria_and_prior_evidence": "unchanged and retained"
+  }
+}

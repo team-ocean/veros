@@ -1,0 +1,68 @@
+{
+  "status": "frozen_before_run",
+  "question": "Do the original native product and finite-scale gates pass at the amplified14.0625sfirststep before full-hour sensitivity admission?",
+  "hypothesis": "Verified stable nonlinear background retains correct native custom-root JVP/VJP and ordinary differences at the original two control scales.",
+  "competing_explanation": "A tracing, root derivative, primal, transpose, physical or finite-difference failure prevents full-hour admission.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_preflight_v1.py",
+    "sha256": "ecbe68a714ea8989a6620d49d5091f1d2b3c8ab7167fe47bebd54508f4bd0fc2"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_preflight_v1_guard.py",
+    "sha256": "758f6a47acdbd2c847042b7b35d07d67105af428a309bb485705316f8a0f3e2d"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-saved-v1.json",
+    "sha256": "54da6e75b6a57a4e71a333f71b561051869c721ebc0535aefa0129b8d3932ce8"
+  },
+  "recorded_settings": [
+    "rho_0",
+    "grav",
+    "dt_mom",
+    "dt_tracer",
+    "eq_of_state_type",
+    "enable_partial_cells",
+    "enable_tke",
+    "enable_conserve_energy",
+    "c_eps",
+    "kappaH_min",
+    "enable_kappaH_profile",
+    "enable_Prandtl_tke",
+    "Prandtl_tke0"
+  ],
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 2500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4000,
+    "CPU_cores": 4,
+    "maximum_native_evaluations": 12,
+    "maximum_AD_calls": 3,
+    "maximum_column_TS_solve_pairs": 12288,
+    "maximum_saved_bytes": 536870912
+  },
+  "method": "Original verified unsheared 2\u00d72\u00d74 linear-EOS tile; two log controls scale initial positive TKE and temperature stratification. One baseline, two JVPs, one complete VJP, and eight ordinary \u00b11e-3/\u00b13e-4 endpoints. The 1024 column-pair allowance per evaluation is a conservative static bound, not a measured solver counter.",
+  "criterion": "Original four feature groups/scales and two log controls unchanged. All98baseline variables replay against the independently verified amplified firststep; original native product, rtol1e-10/atol1e-9primal, rtol1e-5/atol1e-9transpose and1e-8+.002*groupnorm FDcriteria at1e-3/3e-4 remain. Independent dense tracer/root/PE/bank/inventory checks reconstruct all9physical endpoints.",
+  "scope": "Amplified unsheared stable linear-EOS firststep only; no full-hour derivative, root uniqueness, broader physics or production adoption.",
+  "stopping": "Stop/preserve first tracing, primal, product, physical, FD or resource failure. Verify saved arrays independently before a separately frozen complete-hour experiment.",
+  "primal_primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-specification.json",
+    "sha256": "75267e474cca7786567c68b11620e467c2258a288203f2732f480dbdef6ec776"
+  },
+  "version": 1,
+  "energy_multiplier": 10000.0,
+  "dt_seconds": 14.0625,
+  "physics_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-saved-v1.json",
+    "sha256": "a50934dbbc442e75e0ddb4f8f7f01b42451873a582032bc439266db75a209e58"
+  },
+  "cost_basis": "Original same two-control12evaluation derivative test took20.47s/1267.75MiB; retain180s/2500MiBcap for changed background. No horizon sweep."
+}

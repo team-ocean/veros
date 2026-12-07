@@ -1,0 +1,266 @@
+{
+  "status": "four_interval_paired_time_and_finer_spatial_screens_pass_short_window_extension_stopped",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-decision-v1.json",
+    "sha256": "197dd6181472964ad76e9c586a263dbfb9ede8bba1283da4a35a050a7624a11d"
+  },
+  "question": "Do original numerical-resolution budgets still pass at the first post-limit horizon?",
+  "map": "Frozen V19instantaneous-viscosity source/probe7compensated continuity,original64x2x4flatfullywetlinearEOScase,originalcontrols1and1.001,4H=3.515625s. All176state/history fields preserved. No physical source or criterion change.",
+  "time_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v2-cpu/result.json",
+    "sha256": "28a0e34d03fcea569f5183e842c5234923063b5a0607d082ed8750d65327d710"
+  },
+  "time_saved": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-saved-v1-cpu/result.json",
+    "sha256": "2101d7af58d56ac8ab6b4eab4f06914aedeb817c7117efaa95f2656c26beb5fa"
+  },
+  "spatial_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v2-cpu/result.json",
+    "sha256": "bf63abbe96b2a4383dfec88dc2cf85155c3049250d81c362d494aaa31c88377b"
+  },
+  "spatial_saved": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-saved-v1-cpu/result.json",
+    "sha256": "82fc6abc0f8629e1fe01d3459a547cd34299acc071af85ff499762dd7b4ec7f8"
+  },
+  "verified": {
+    "coarse64_useful_effect_J": 65274.274919986725,
+    "half_step_useful_effect_J": 65273.10288858414,
+    "fine128_useful_effect_J": 65247.88008213043,
+    "time_effect_shift_J": -1.1720314025878906,
+    "spatial_effect_shift_J": -26.394837856292725,
+    "unchanged_effect_budget_J": 35.8576027387391,
+    "conservative_time_point_work_sum_J": 0.24,
+    "conservative_spatial_point_work_sum_J": 0.16,
+    "unique_independent_physical_point_audits": 32,
+    "unique_audits": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/baseline-coarse-audit/result.json",
+        "sha256": "301e1d6aadd6a022d5b2e336d178f08d2121e90e8c0dbc4d4de929111563adb5"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-coarse-2-audit/result.json",
+        "sha256": "fecfef3c4aa1bc200ac4e3e99d6d1301fc072fa9b0ef0665ca327f3a952244cd"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-coarse-3-audit/result.json",
+        "sha256": "83dc67bc39208734ea523598ec8056e477a3f6b95cffb6f6461ac4736d46fdc0"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-finite-v1-cpu/case-0-interval-4-audit/result.json",
+        "sha256": "a9fbc5e6fe68c26096082c5b3ff4436726d8a214d2747fba0625c322071d2207"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-half-v1-cpu/audit/result.json",
+        "sha256": "9b5f5abc5f5abc437d5737f14797288c03f07bc3246168783b843db2e7226841"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/baseline-fine1-audit/result.json",
+        "sha256": "fb0653fc0490f6bee89692407f15fc537b0e9570b5e34acf9b6cce9bdb53866f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-fine-3-audit/result.json",
+        "sha256": "044db07db1a41639e75fcb2b015143f7e538c90f343b4b2529f902304e9516f2"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-fine-4-audit/result.json",
+        "sha256": "9acd7e53553fe50768630c8126ad50ec7664ed11426474d6c483e50ac9050e6b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-fine-5-audit/result.json",
+        "sha256": "7560dd20e734f4c0c5145d75b229149b688acf0d5543cba6deaed11cec471a08"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-fine-6-audit/result.json",
+        "sha256": "6099162b641edce678072fb5acfbd22a8241365491bd26c5cf0771d60e960022"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v2-cpu/baseline-fine-7-audit/result.json",
+        "sha256": "acd451fc4be9661da071e0556f19e8a1533fd6c4f3716eab99bfc8c7f07aa388"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v2-cpu/baseline-fine-8-audit/result.json",
+        "sha256": "a4ce5b4bdaa6d67a449271518c5e1a778ae560335323b018228be7a43b1d6e22"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/useful-coarse-audit/result.json",
+        "sha256": "9bec11fe2f0020f8ecb02197aa499c51283d61878fe68104186b8dbef1e75592"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/useful-coarse-2-audit/result.json",
+        "sha256": "ebf9bbff4f23ed0eddfeddcaaf99e623acb7a737aad4b7f59dc133394c313541"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/useful-coarse-3-audit/result.json",
+        "sha256": "51b8c7a690679ace2dcdca96549392923cbcafc2bdba0e970578a3f3c06c57ba"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-finite-v1-cpu/case-4-interval-4-audit/result.json",
+        "sha256": "7321309c7bcab6488ad59920ae52d0bfdcf00b0f777837363d824e26fadc9b4e"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/useful-fine0-audit/result.json",
+        "sha256": "3ea3c26b63f9532a46b2a5629bea069ef8dede23bffa0de9197f7350c23d8853"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/useful-fine1-audit/result.json",
+        "sha256": "1ff351a0bc24c73b35eaed591dcb58c3a18f3f241ac3b092d2758df0b77ff53e"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/useful-fine-3-audit/result.json",
+        "sha256": "7e8024d40eadb46078b212412e5af84a36e14f63652bb6f2ea4cdd6f5a064776"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/useful-fine-4-audit/result.json",
+        "sha256": "a4ef469f6068bf409d4536c54435552c3d3bce32ab9a8234a3fc3026f70b6ba5"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/useful-fine-5-audit/result.json",
+        "sha256": "dfc600f967c20889c745803351bcfd11c9d6caa39142e2ad0967d7df336ec48b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/useful-fine-6-audit/result.json",
+        "sha256": "527bc65f85b9e6c3651ecd665e72cb03fe4e49e3e23986f679d8a1d3a2f8cce2"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v2-cpu/useful-fine-7-audit/result.json",
+        "sha256": "03d2ce4cd64d441ea45253967a77166b7fd752f40dab8f13ed74bab843bfd2a4"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v2-cpu/useful-fine-8-audit/result.json",
+        "sha256": "5dcf69bbea019a97d03c71619338c35f396f5d681c2e0bf07c1a65bf81a1ec26"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-spatial-128-audit-recovery-v1-cpu/result.json",
+        "sha256": "8f3abdf44cd3c5521bb30cd52ab8a0970d01386cbc7acfe905afba410800a5f7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v3-cpu/baseline-128-2-audit/result.json",
+        "sha256": "d490984f41d7d0b795bf20d9c90eaf65140b6b605cb8824336323a8246284225"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v3-cpu/baseline-128-3-audit/result.json",
+        "sha256": "3302f849ceba9df850dc4c4a86a99094a52cdb38576fa4bf390765479316766b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v2-cpu/baseline-128-4-audit/result.json",
+        "sha256": "a50d2f52c42df40d0cc4921502d539d51374c1f00f373bfbf8623d7a85ee07f4"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v3-cpu/useful-128-1-audit/result.json",
+        "sha256": "3e7eb02b96dfe36f5ea547ee86f95aede944f912eeebb52ce44c2db53f07dbb6"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v3-cpu/useful-128-2-audit/result.json",
+        "sha256": "1a36a5991672dc7e6bd898510b1401782d0b1fab218e2e078331e05c0dfec2a7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v3-cpu/useful-128-3-audit/result.json",
+        "sha256": "6a9cd802ae5c7cb779f8019048ac9785eb8b129af43a61f8a374710b6ddf2c5b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v2-cpu/useful-128-4-audit/result.json",
+        "sha256": "cddf738d01ac74719f9b3db89f1d30ebf434f6d9e311233ded354e926ab3691e"
+      }
+    ],
+    "new_native_intervals": 6,
+    "new_independent_physical_audits": 6,
+    "complete_carried_fields": 176,
+    "source_and_physics": "Every new interval passes unchanged independent CN/RK45/source/funding,root/moments,available-energy,tracer,momentum/pressure,continuity/free-surface/global-volume and .01Jwork checks. Saved arrays independently reconstruct cumulative work and exact histories.",
+    "scope": "Separate paired time and64to128spatial screens. No joint continuum bound or general physical adoption. The original3H32to64failure remains failed; no new4H32cellrun or three-grid order inferred."
+  },
+  "retained_software_stops": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v1-cpu/result.json",
+        "sha256": "f83a49cf8bae093144f558063fddb4ed271e4998acdbf12246c4cd2c5a546398"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v1-guard.json",
+        "sha256": "63d146832cd7cb7b4d8bff4a30b2591c9e8d6cb4d0c11ef78a9f1a0d20674437"
+      },
+      "cause": "Wrong specification prerequisite key,zero native/operator/audit requests. Corrected in v2 with all literal specification accesses checked."
+    },
+    {
+      "failure_record": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-setup-failure-v1.json",
+        "sha256": "9f0ec091d42d71402213ba04d2c88ed48e6da96aae37241a27c71b96f9e13e4e"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v1-guard.json",
+        "sha256": "b312fdc775a904bdb40371444e33061970a61f13157abdf85e20d31403b4a145"
+      },
+      "last_saved_running_report_is_terminal": true,
+      "cause": "Status dictionary shadows imported clock module. Two model preparations but zero new native/operator/audit requests. Guard returncode1andtrace establish termination. Corrected name in v2; original saved report/log/source retained."
+    }
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-16T01:52:09.382649+00:00",
+    "activation_start_utc": "2026-11-16T01:32:43+00:00",
+    "active_minutes": 19.439710816666665,
+    "work_stages": 6,
+    "guarded_seconds": 70.28306040703319,
+    "peak_process_tree_MiB": 1737.87890625,
+    "ordinary_native_steps": 6,
+    "independent_RK45_audits": 6,
+    "AD_calls": 0,
+    "no_native_endpoint_repeated": true,
+    "saved_verification_native_calls": 0
+  },
+  "priority_review": {
+    "ledger": "doc/design/optimization-goal-ledger.md",
+    "selected": "D4/C3:meridional shear/source energetics before broader embedded rollout",
+    "baseline_meridional_velocity": [
+      {
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/baseline-coarse-report.json",
+          "sha256": "30f0f350c3c9b7631a51bfeec89af673cd5fb2cb635d5162201576dc3d6e787d"
+        },
+        "maximum_absolute_V_m_s": 0.0
+      },
+      {
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-coarse-2-report.json",
+          "sha256": "eaa254f75b525627a285a1ae71ac76e4e997facc1616ccf3182af8239bdbc9b2"
+        },
+        "maximum_absolute_V_m_s": 0.0
+      },
+      {
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/baseline-coarse-3-report.json",
+          "sha256": "d904974a52d769be7668ed724a091ccd9213e1cc42f4ab8679a9ceb621e5e9e0"
+        },
+        "maximum_absolute_V_m_s": 0.0
+      },
+      {
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-finite-v1-cpu/case-0-interval-4-report.json",
+          "sha256": "be36b56d0c0c355d76c40dc0af1cb76f08aa3c1323aeb5370a7d5b4772035d82"
+        },
+        "maximum_absolute_V_m_s": 0.0
+      }
+    ],
+    "reason": "The accepted baseline has exactly zero meridional velocity at all four endpoints. Its source/energy validation therefore does not exercise nonzero meridional shear or cross-row source ownership. This is a cheap discriminating physical-transfer check before global/longer-time adoption.",
+    "next_question": "Does the existing positive instantaneous-viscosity production operator reproduce native meridional CNfriction credit and available-energy budgets in a genuinely two-dimensional state?",
+    "leading_hypothesis": "The same source operator and independent full-state reference remain energy-consistent when both velocity components and cross-row transport are active.",
+    "alternative": "Staggered averaging,meridional masks or pressure/source ownership are incorrect but invisible at V=0.",
+    "next_bounded_action": "Specify one original-size64x2x4structural variant with closed-wall nonzeroVderived from the existing circulation-mode scale,full continuity recomputed from actual rounded U/V,and unchanged physical criteria. Start with one ordinary interval plus independent source/friction-energy and full physical audit. No derivative/longer rollout until that passes. Preserve original case identity and all existing controls/results.",
+    "short_window_extension": "Stopped after promised4Hresolution checks. No fifth coarse interval or extra doubling. Reopen only for a named physical/observational horizon and a justified bounded discriminator.",
+    "deferred": {
+      "I2_I3_I4": "Annual fixed-response Taylor obstacle unchanged; no new evidence reopens it and no noisy fitting is admitted.",
+      "G2_G3_G5": "Original grid/passage finite-response or spatial failures remain; no changed dependency or new mechanism from this local tile justifies unchanged reruns.",
+      "I5": "Original stationarity0.0078913>.001andphysicaladoption gate remain; no ten-year optimization or minimum-cost claim.",
+      "A1_A2_A3_S1_S4": "No admitted new global preparation or stationary-ocean sampling hypothesis. Small research-tile success does not establish those gates.",
+      "C2": "Excluded shared positive-diffusivity reference family remains excluded; this separate energetics transfer check does not enlarge or refit it."
+    }
+  },
+  "engineering": "No new production increment. Source and dimension extensions remain research-only. Continuity commit26ea2512already in PR887; latest exact-headCI14success/twoJAXrunning,no merge. Frozen pressure worktree and protected core remain unchanged.",
+  "scientific_status": "The original64cell4Hresearch response now has separately passing physical,JVP,original163field signed finite/Taylor/useful prediction,complete164cotangent/176fieldreverse-replay,paired time and finer spatial checks. No general-ocean,inference,annual,continuum,boundary-continuity,arbitrary near-zero-bank input derivative or physical-adoption promotion.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan": "unchanged",
+    "criteria": "unchanged",
+    "all_historical_failures": "retained"
+  }
+}

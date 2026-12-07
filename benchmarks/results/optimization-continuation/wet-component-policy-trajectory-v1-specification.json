@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_policy_trajectory_v1.py",
+    "sha256": "4667b3ccdc7e2a7e2de523cb4e956d53435f9433dac938d9746f69e76aaebc57"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "44ee264b1f93d035cbedf3f1e1ba1ec292d62dc3ce0883d047877d52fb8afe59"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/component_pooling_test.py",
+      "sha256": "f3d2396026a7de3d49bb36da10e1b6048fcb4d3b2a750ea2ecfb436d759046a8"
+    }
+  ],
+  "nodeids": [
+    "test/component_pooling_test.py::test_component_pooling_trajectory_and_checkpoint_products"
+  ],
+  "question": "Does the explicit component remap compose correctly with two-step dynamics and full-state checkpoint reverse, including disconnected-basin locality?",
+  "criteria": "Existing geometry-composition criteria: JVP/VJP/checkpoint1e-8relative/1e-10absolute; both0.01/0.001ordinarydifferences2e-3relative/1e-8absolute. Unaffected-basin tangent1e-12absolute and opened/closed ordinary trajectories1e-10. No criterion relaxations.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 2500,
+    "reserve_mib": 1500,
+    "maximum_tests": 1,
+    "maximum_timestep_or_product_evaluations": 32,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Existingdefaulttwo-stepgeometry/checkpointtestcompletedinretainedregressionprefix;focused8newtestsmeasured32.52s/1446.89MiB.120s/2500MiB testsoneadditionalcompositionwithoutrepeatingearlierchecks.",
+  "stop_rule": "Stoponproduct/replay/locality/resourcefailure; preservefailureandresolvebeforeanylongereventtrajectory. A pass isonlytwo-stepnumericalcomposition,notphysicalexcavation/energy/spatialadoption."
+}

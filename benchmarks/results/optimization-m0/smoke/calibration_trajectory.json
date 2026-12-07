@@ -1,0 +1,621 @@
+{
+  "demo": "calibration_trajectory",
+  "config": {
+    "setup": "acc",
+    "mode": "smoke",
+    "physics": "default",
+    "device": "cpu",
+    "steps": null,
+    "spinup_steps": 0
+  },
+  "measured_utc": "2026-10-12T11:49:43.542049+00:00",
+  "jax_version": "0.11.2",
+  "devices": [
+    "cpu:0"
+  ],
+  "dtype": "float64",
+  "use_special_tdma": true,
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/results/\n?? test/ad_baseline_test.py",
+    "source_sha256": {
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "94a5e4aec51c3e25439b4d895bb3d8fbe78b69efbd59994ae5ad366808206f64",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "1094285cd94bac8a5c4ce956e214f620fa1ccce927257552a034071cad5eb9c5",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "7fe2564320eca28161e9ae5e4ab946795d15f2dc27df1d2e81aa22e546c1560f",
+      "benchmarks/ad_demos/research_ocean.py": "a8d21fd755c64d91d8c05d30f2e2679bb9bf5c63cbb138309926e5a3daa81d02",
+      "benchmarks/ad_demos/responses.py": "1accdb7eab82db95c5c5e885d59a98aee429fad01d5f1b94cc6cc8665dfd11a7",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/backend.py": "9ac0a9be4ff53e005e34d4a030643dcca0faacb81aa19c6c6422e24c6b446d68",
+      "veros/checkpointing.py": "4b1dacdf91395b75197c8587475c18bf6cded372d41900b14972681b0df0ebff",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/advection.py": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/diffusion.py": "db559408c67530b64227ed23e7247986408397480cd34af4d1d8453452ce16eb",
+      "veros/core/eke.py": "03c0661740b2854283e9f3c3a32c2b10ada50bb2ee2de2de572cabd5baecdbc7",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/friction.py": "b4c66a6f8713b7f17b9e7729a707c55d670d673ee4f8d3ac3ef454edbb8989b9",
+      "veros/core/geometry.py": "40b4b23c5b744863a947b3888114a0ad6294c2e666a629516c1c9412308dd77e",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "bd3030ffaf10982a06923c54d61a6d58c15aac8df1f2138c40a2a62b3c54dc81",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/isoneutral/isoneutral.py": "4104192f3121232cbc439556d0bc4a8451e09da32edcb0ef3b64847444cda98b",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/operators.py": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/thermodynamics.py": "9130ea6a1e6aea049912445ff09ce2692cf207eddd13bb3b3f9eb34ec7347e65",
+      "veros/core/tke.py": "4bd74df44aacbc49f67b66f187550d22496121df747ad25ec5fdde58b47ef319",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/diagnostics/cfl_monitor.py": "34602d9e089074e1a6c4a2b86f1ef48b39cfde42141436f48df6f591dd7fd50c",
+      "veros/diagnostics/energy.py": "02ab85d92134af9b6f74b9e7e8d24a6e12683266c8038b4fa65e1fad3b595881",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/integration.py": "03b4bb71493e80b984426b79f5e4da15907369a963427e6a14978ca1180a7dbb",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/pyom_compat.py": "43a7efb31a9ac2bdda94315e17014f38ef3a3458ab2b743a08203266d979057a",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/routines.py": "0902a625bf11d2921c155f82007fcf91b43ff38f83cc408ed66834a80dd13454",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/settings.py": "3b390d870539465a236dfd956aaa3f0d91edc0ca945452dfe1141a53e64df17c",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "fa831d97cc87b29a1c4476518a3bedf7d86dcdd48a0a6b6e9862e110493898da",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "benchmarks/ad_demos/provenance.py": "f1b3744dd112310f8dbb1d2a3b7e54f4702c71d4e296f87c5f9b41297fedb639",
+      "benchmarks/ad_demos/baseline.py": "6d4175f8ad99706e5246251dc2a8841094d9b0a9973a69c3d1c0930de410e52d"
+    },
+    "source_snapshot": "benchmarks/results/optimization-m0/smoke/sources/a5822893cd5e6562d7ffb815fe318fe37b3b446f8022ee555ddaaf5a7284d66c.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": "jax",
+      "VEROS_DEVICE": "cpu",
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/env/verification-work/assets",
+      "JAX_PLATFORMS": "cpu",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {},
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "status": "smoke_failed",
+  "checks": [
+    {
+      "name": "finite response",
+      "passed": true,
+      "detail": {
+        "shape": [
+          3,
+          64
+        ]
+      }
+    },
+    {
+      "name": "forward/reverse primal",
+      "passed": true,
+      "detail": {
+        "actual": 0.00014856585515762996,
+        "expected": 0.00014856585515762996,
+        "rtol": 1e-10,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "forward/reverse directional derivative",
+      "passed": true,
+      "detail": {
+        "actual": -2.883868822029689e-05,
+        "expected": -2.8838688220297392e-05,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "finite gradient",
+      "passed": true,
+      "detail": [
+        8.84453286069722e-15,
+        2.885476306314604e-07,
+        -3.6160528691484613e-05
+      ]
+    },
+    {
+      "name": "finite-difference plateau",
+      "passed": true,
+      "detail": {
+        "epsilons": [
+          0.01,
+          0.003,
+          0.001,
+          0.0003,
+          0.0001
+        ],
+        "derivatives": [
+          -2.8838710986457097e-05,
+          -2.8838721721891808e-05,
+          -2.8838652083468816e-05,
+          -2.8838649288332373e-05,
+          -2.8838535566185798e-05
+        ],
+        "ad": -2.8838688220297392e-05
+      }
+    },
+    {
+      "name": "Taylor remainder",
+      "passed": true,
+      "detail": {
+        "epsilons": [
+          0.01,
+          0.003,
+          0.001,
+          0.0003,
+          0.0001
+        ],
+        "remainders": [
+          5.262984847062775e-08,
+          4.736677247559068e-09,
+          5.264059328045765e-10,
+          4.73670462064793e-11,
+          5.388827358130788e-12
+        ],
+        "orders": [
+          2.0000015982920263,
+          1.9998124346831685,
+          2.0001663514438577,
+          1.9784950333831592
+        ],
+        "unresolved_tolerance": 1e-09
+      }
+    },
+    {
+      "name": "training misfit reduced by 90%",
+      "passed": false,
+      "detail": [
+        0.00014856585515762996,
+        0.00014796813398341315,
+        0.00014796194612187816,
+        0.00014796194612187816
+      ]
+    },
+    {
+      "name": "withheld region and response improve by 50%",
+      "passed": false,
+      "detail": [
+        0.06883322291703259,
+        0.06246502486388271
+      ]
+    },
+    {
+      "name": "observable combinations recovered",
+      "passed": false,
+      "detail": {
+        "singular_values": [
+          6.293609720371484e-05,
+          7.899266049474251e-07,
+          3.749642254821295e-15
+        ],
+        "observable_error": 0.36470038293240553
+      }
+    },
+    {
+      "name": "no transport diagnostic deteriorates",
+      "passed": true,
+      "detail": {
+        "baseline": [
+          [
+            0.014197817264544286,
+            0.3965892892568454,
+            0.02093012061907789
+          ],
+          [
+            0.051539632485940706,
+            0.7414277011166802,
+            0.07639486055558553
+          ],
+          [
+            0.10935804828389971,
+            1.0861808703055074,
+            0.1625565640153923
+          ]
+        ],
+        "fitted": [
+          [
+            0.014198034216166002,
+            0.40085411312867775,
+            0.020930446090554375
+          ],
+          [
+            0.05154291263991957,
+            0.7554598176947164,
+            0.07639981927807579
+          ],
+          [
+            0.10937168487539467,
+            1.1154812412056738,
+            0.1625773359657527
+          ]
+        ]
+      }
+    },
+    {
+      "name": "prescribed heat mean budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed heat seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt mean budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "positive salinity",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "initial temp inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "initial salt inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    }
+  ],
+  "metrics": {
+    "task": "calibration",
+    "response": "trajectory",
+    "research_questions": {
+      "isopycnal_transport": "Can isopycnal mixing improve thermocline structure without worsening heat transport?",
+      "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?"
+    },
+    "controls": [
+      "isopycnal_mixing",
+      "vertical_mixing",
+      "wind_mean"
+    ],
+    "experiment_scope": "small ACC numerical fixture",
+    "extension_contracts": [],
+    "prepared_time_seconds": 0.0,
+    "model_settings": {
+      "identifier": "acc_basic",
+      "description": "My ACC basic setup",
+      "nx": 8,
+      "ny": 8,
+      "nz": 15,
+      "dt_mom": 600.0,
+      "dt_tracer": 600.0,
+      "runlen": 630720000.0,
+      "AB_eps": 0.1,
+      "x_origin": 0.0,
+      "y_origin": -40.0,
+      "pi": 3.141592653589793,
+      "radius": 6370000.0,
+      "degtom": 111177.4733520388,
+      "omega": 7.292123516990375e-05,
+      "rho_0": 1024.0,
+      "grav": 9.81,
+      "coord_degree": true,
+      "enable_cyclic_x": true,
+      "enable_partial_cells": false,
+      "eq_of_state_type": 3,
+      "enable_implicit_vert_friction": true,
+      "enable_explicit_vert_friction": false,
+      "enable_hor_friction": true,
+      "enable_hor_diffusion": false,
+      "enable_biharmonic_friction": false,
+      "enable_biharmonic_mixing": false,
+      "enable_hor_friction_cos_scaling": true,
+      "enable_ray_friction": false,
+      "enable_bottom_friction": true,
+      "enable_bottom_friction_var": false,
+      "enable_quadratic_bottom_friction": false,
+      "enable_tempsalt_sources": false,
+      "enable_momentum_sources": false,
+      "enable_superbee_advection": false,
+      "enable_conserve_energy": true,
+      "enable_store_bottom_friction_tke": false,
+      "enable_store_cabbeling_heat": false,
+      "enable_noslip_lateral": false,
+      "enable_streamfunction": true,
+      "A_h": 219872.23064520778,
+      "K_h": 0.0,
+      "r_ray": 0.0,
+      "r_bot": 1e-05,
+      "r_quad_bot": 0.0,
+      "hor_friction_cosPower": 1.0,
+      "A_hbi": 0.0,
+      "K_hbi": 0.0,
+      "biharmonic_friction_cosPower": 0.0,
+      "kappaH_0": 0.0,
+      "kappaM_0": 0.0,
+      "enable_neutral_diffusion": true,
+      "enable_skew_diffusion": true,
+      "enable_TEM_friction": false,
+      "K_iso_0": 1000.0,
+      "K_iso_steep": 500.0,
+      "K_gm_0": 1000.0,
+      "iso_dslope": 0.005,
+      "iso_slopec": 0.01,
+      "enable_idemix": false,
+      "tau_v": 172800.0,
+      "tau_h": 1296000.0,
+      "gamma": 1.57,
+      "jstar": 5.0,
+      "mu0": 0.3333333333333333,
+      "enable_idemix_hor_diffusion": false,
+      "enable_eke_diss_bottom": false,
+      "enable_eke_diss_surfbot": false,
+      "eke_diss_surfbot_frac": 1.0,
+      "enable_idemix_superbee_advection": false,
+      "enable_idemix_upwind_advection": false,
+      "enable_tke": true,
+      "c_k": 0.1,
+      "c_eps": 0.7,
+      "alpha_tke": 30.0,
+      "mxl_min": 1e-08,
+      "kappaM_min": 0.0002,
+      "kappaM_max": 100.0,
+      "tke_mxl_choice": 2,
+      "enable_tke_superbee_advection": false,
+      "enable_tke_upwind_advection": false,
+      "enable_tke_hor_diffusion": false,
+      "K_h_tke": 2000.0,
+      "enable_eke": false,
+      "eke_lmin": 100.0,
+      "eke_c_k": 1.0,
+      "eke_cross": 1.0,
+      "eke_crhin": 1.0,
+      "eke_c_eps": 1.0,
+      "eke_k_max": 10000.0,
+      "alpha_eke": 1.0,
+      "enable_eke_superbee_advection": false,
+      "enable_eke_upwind_advection": false,
+      "enable_eke_isopycnal_diffusion": false,
+      "restart_input_filename": null,
+      "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+      "restart_frequency": 0.0,
+      "kappaH_min": 2e-05,
+      "enable_kappaH_profile": true,
+      "enable_Prandtl_tke": false,
+      "Prandtl_tke0": 10.0
+    },
+    "grid_shape": [
+      8,
+      8,
+      15
+    ],
+    "steps": 6,
+    "period_days": 360,
+    "statistical_windows": 4,
+    "burnin_years": 20,
+    "truth": [
+      0.15,
+      0.275,
+      0.4
+    ],
+    "fitted": [
+      -8.644372176802569e-12,
+      -0.0002624608702651602,
+      0.032998956148951396
+    ],
+    "total_loss_history": [
+      0.00014856585515762996,
+      0.00014796813398341315,
+      0.00014796194612187816,
+      0.00014796194612187816
+    ],
+    "observation_loss": 0.00014741744612556374,
+    "prior_loss": 5.444999963144189e-07,
+    "held_out_loss": 0.06246502486388271,
+    "initial_total_loss": 0.00014856585515762996,
+    "optimizer": {
+      "method": "normalized gradient descent with finite backtracking",
+      "stopping": "backtracking_exhausted",
+      "max_iterations": 24,
+      "accepted_iterations": 2,
+      "accepted_steps": [
+        0.03,
+        0.003
+      ],
+      "gradient_norm": 4.388605634061875e-07,
+      "projected_gradient_norm": 4.3886056340634334e-07,
+      "gradient_tolerance": 1e-12,
+      "radius": 1,
+      "control_norm": 0.03299999988831572
+    },
+    "truth_observation_loss": 0.0,
+    "truth_total_loss": 0.00012906250000000003,
+    "truth_control_norm": 0.5080600358225394,
+    "identifiability": {
+      "numerical_rank": 1,
+      "numerical_cutoff": 1e-06,
+      "observation_singular_values": [
+        6.293609720371484e-05,
+        7.899266049474251e-07,
+        3.749642254821295e-15
+      ],
+      "objective_singular_values": [
+        0.0064233885229710245,
+        8.062154651542741e-05,
+        3.8269626009546456e-13
+      ],
+      "weak_observation_combinations": [
+        [
+          -7.793952964660797e-13,
+          -0.008312004290506159,
+          0.9999654546956481
+        ],
+        [
+          8.259481650255455e-11,
+          -0.9999654546956481,
+          -0.00831200429050627
+        ],
+        [
+          1.0,
+          8.258548490243236e-11,
+          1.465896841161146e-12
+        ]
+      ],
+      "null_combinations": [
+        [
+          8.259481650255455e-11,
+          -0.9999654546956481,
+          -0.00831200429050627
+        ],
+        [
+          1.0,
+          8.258548490243236e-11,
+          1.465896841161146e-12
+        ]
+      ],
+      "observation_error_scope": "physical observation scales in ResearchOcean.observe",
+      "objective_scale_scope": "truth/baseline difference floored at 1e-3; mean squared residual",
+      "prior_weight": 0.0005
+    }
+  },
+  "seconds": 133.60747068701312,
+  "peak_rss_mib": 3215.0859375
+}

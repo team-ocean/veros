@@ -1,0 +1,42 @@
+[
+  {
+    "producer": "checkpoint_bulk_transfer_pilot_gpu",
+    "timeout": 120,
+    "memory": 4000
+  },
+  {
+    "producer": "geometry_trajectory_current_grid_audit",
+    "timeout": 1800,
+    "memory": 9000
+  },
+  {
+    "producer": "checkpoint_bulk_native_adjoint_gpu",
+    "timeout": 900,
+    "memory": 6000
+  },
+  {
+    "producer": "geometry_trajectory_current_grid_audit_expanded_memory",
+    "timeout": 1800,
+    "memory": 11000
+  },
+  {
+    "producer": "global_seasonal_forward_preparation_gpu",
+    "timeout": 600,
+    "memory": 4000
+  },
+  {
+    "producer": "global_seasonal_prepared_product_audit_gpu",
+    "timeout": 600,
+    "memory": 5000
+  },
+  {
+    "producer": "global_fine_checkpoint_vjp_gpu_current",
+    "timeout": 600,
+    "memory": 11000
+  },
+  {
+    "producer": "global_geometry_equilibrium_gpu_current",
+    "timeout": 1800,
+    "memory": 11000
+  }
+]

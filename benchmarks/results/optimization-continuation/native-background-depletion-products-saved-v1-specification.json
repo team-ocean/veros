@@ -1,0 +1,306 @@
+{
+  "version": 4,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_products_saved_v1.py",
+    "sha256": "6f211c8c666e56677100a88c2a9d5b207e8d34538a921fe96807b75de97653fa"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/result.json",
+    "sha256": "d17641e7911960d0679b0c96119f82b2fced69ee34afde23a5c69844797a5912"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-guard.json",
+    "sha256": "7ebaf57f147c1878e85f0e1b782109b92ac25a68ddc39fcc66e17cbe0ae55e75"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Do two-step physical budgets, final response sensitivities and checkpoint contraction pass the unchanged criteria?",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "independent_validation": "Onlythreeauditorchanges: declare per-interfacebankpattern, allowthephysicallyrequiredzero-workbranch atuniqueemptybank, andrequirepositivebackgroundworkonlyforfundedcases. AllotherdenseCN/spectral/source/energy/inventorychecks restoredbyte-identical tooriginalauditor. Independentlyreconstructlinearcontrols,208features, all26physicalpairs and15groupFD/8allocationchecks, complete150fieldcheckpointandcarrypullbacks. Independently restore the V6wholemodule AST after removing only the declared adaptive selection and two metadatafields; verify all physical and implicitderivative equations otherwiseidentical. Preserve V6failure andalloriginal tolerances. The only additional metadatafield is the declared8epsroundoffreserve. Independently verify the exactselectbody andrestore the wholeV6module AST; do not alter physicalauditorchecks or original numericalcriteria.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "physical_pairs": 26
+  },
+  "cost_basis": "Prior17pair fullnativeproductauditusedsmall saved2x2x4states;26pairswithunchangedcolumnsolves andno modelcompilation.60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance, positivecontrol, physical, checkpoint or observer mismatch; retainfailure. DerivativeFDfailureisrecordedmeasuredscientificoutcome. No originalcriterionrelaxation, fullFrechet/hour/globaladoption or repeatednativebatch.",
+  "precision_source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+    "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+  },
+  "retained_V6_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1.json",
+    "sha256": "3e999b09e4942a75f1cd0489adb88785d3a1022fde1af00ca268f3a9fc951be4"
+  },
+  "retained_V7_physical_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v3.json",
+    "sha256": "ceefc98604fc07384ce4c7b1d86646cada736d706b5b583267593c0083bfcb1c"
+  },
+  "bound_inputs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-initial.npz",
+      "sha256": "8ab15cce2ddd842f1cb5cc3e35f5d4c4a0ce3263d4e8917e1cd5c45b7b3bf167"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-middle.npz",
+      "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-endpoint.npz",
+      "sha256": "c5f6a9ed465bc44b7636fb906bb09e9519ef2203192eb7baea25ac35257f22a1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-baseline.npz",
+      "sha256": "c4d5d2bd596667675dcb7a44e82ccdfb1956e06fafaf4d5ed37b03429366fc78"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-JVP-0.npz",
+      "sha256": "bf0260f40040be9323357ec9a6da69b15efc5f445804f8db580e8861fb76a1a0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-JVP-1.npz",
+      "sha256": "d0370cb687d74b8d582751a5fc30a7db43e3463a3581bef7bbf2bc5244c05ab5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-JVP-2.npz",
+      "sha256": "c9017f7016d26b648aa5381b1a3cf8b6c52fe7aa9075350e68f99ca9566f209f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-VJP.npz",
+      "sha256": "c863c277f8df3426bf12e185ab4ad373e9b6e00a21ccdb4eb3bc28d9639ef401"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-complete-carry-gradient.npz",
+      "sha256": "06c43f6ba623f378d506cf5c03e547f8d6c721d6df5b298bcfd5fd98b20cacaf"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-reverse-endpoint.npz",
+      "sha256": "c5f6a9ed465bc44b7636fb906bb09e9519ef2203192eb7baea25ac35257f22a1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001--1-initial.npz",
+      "sha256": "a117cf946a7efc3cc0c16647af5fff41f5f6baf814fe692792afcafe61c4d34d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001--1-middle.npz",
+      "sha256": "6ec0d9fa28b7a563c47c4a83dec18fbfbec336a9a698ea858d948fe1b45f9cbe"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001--1-endpoint.npz",
+      "sha256": "f3dfea369c66ac7a77fa64f46910c9d56b9eb9ba2b3e21d3ba2409215e6a6d98"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001--1.npz",
+      "sha256": "c3d5743a6ea8b2034d91dc9fdcb6fd3efa63cea793312a8f1bca33b7daf2a30e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001-1-initial.npz",
+      "sha256": "d779fecac22d3190b02e0e9b43df53e2d5ab870bc89afc1742877c214e603cde"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001-1-middle.npz",
+      "sha256": "38098938732df898d17276caad4f569804ef79039dd5ab7965b6823c2bd56767"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001-1-endpoint.npz",
+      "sha256": "e17d2727b7ded9a99eb7ddbc23f7ba8d355211be6314be3739a507aa75c5dff9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.001-1.npz",
+      "sha256": "9e5a9b7d92cdf8b7aa4fa34f728b02b40817e5f317d81f58d1f35a1789c79d99"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003--1-initial.npz",
+      "sha256": "7ff75105804611c8332c57e0789fce7ed6beed8737e4badf3c41494dfe6afa87"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003--1-middle.npz",
+      "sha256": "1afbbcbdb7dd850679422e57ca1b10755aa2d0e6d8c94073032b2e85a146862a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003--1-endpoint.npz",
+      "sha256": "d1fd8164b0b7bc93cdd15f24a8b04a0df58d393c8f1b2cb9a822a6a219e9175b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003--1.npz",
+      "sha256": "b6b0f4d917e3caf14980a893ff9bc7e9c303b1ab593b9ee8474b4748858edb66"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003-1-initial.npz",
+      "sha256": "2de667cb8396a93184adcc01d18b1c3b37c9303026e6cb1ab3be67f2a9d22dfc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003-1-middle.npz",
+      "sha256": "395f35fd37008eb1800b32c97a01458d1d063ce7878e5003bb68cc707b7d42cf"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003-1-endpoint.npz",
+      "sha256": "1cac1476145384c77ea1423df2c0d00121643e658a4c93de5a64b0192b644360"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-0-0.0003-1.npz",
+      "sha256": "c56f0fc161c3163e0d34e004c55d1a9dacae30fd47c200de3558f6299594463b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001--1-initial.npz",
+      "sha256": "04373ffbb1305e2fde573cd23631af4546ce3b360700b49d686a45cbfb81b0b2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001--1-middle.npz",
+      "sha256": "5e556ba5cf233e648e10370a14f31ecacea4fc38a4db347f54fa7f3e36efeb1b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001--1-endpoint.npz",
+      "sha256": "2c2169c5e8ca11b89a52f85203c4b2e27cc26fb54b84d660188006a9c293e9ce"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001--1.npz",
+      "sha256": "fb0e26bd1b965030b1e1de339e53967b36bbca1fdf55dd989a457e112098afdd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001-1-initial.npz",
+      "sha256": "3ea776551eae24cbddb2073199a5d1c601469c619df30cd6d0f128d56a7750f7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001-1-middle.npz",
+      "sha256": "024b2f7d1eaab786774da415746bba14c751bab2a57b088c07b457bfea12e8df"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001-1-endpoint.npz",
+      "sha256": "07dd50081c6e474c158bd4f8e9e9bfe3150a54a01191e02e9b5e218d3bc83e23"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.001-1.npz",
+      "sha256": "da13940f1886fbbd466cfe9dd6cc3ae9a17291ca1b54d99cae4bac831cd49c00"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003--1-initial.npz",
+      "sha256": "2902c4ea2eda831b1c5385a07bd4af390a73c85c6b219dbd91f2b85e105f704d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003--1-middle.npz",
+      "sha256": "3ace7be9cb00f7a8497c97ed59b0a1b010e8ad67fd4290939a4aa60b58690cff"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003--1-endpoint.npz",
+      "sha256": "34cc4bc3ed6f5f3c3099d3bb40ff7e8eb8cb0769d25dd154dc2e1db1f96f7843"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003--1.npz",
+      "sha256": "e45c551a7cd0c052981a437e7d3a684dd08186ad2a817bcfba3eb1b9177766b6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003-1-initial.npz",
+      "sha256": "275621885509d6616f79fc3b76ed69fde2d524a6df1964ea1b76bf156844fc01"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003-1-middle.npz",
+      "sha256": "c1c75ba69dba49259dab157ab5149e245044b2abb030c4c215b0adb4a1249a53"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003-1-endpoint.npz",
+      "sha256": "169d04a7f185ea6e204fb21bd54b275e898fabcaab4c6d41e0fb1089c469f763"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-1-0.0003-1.npz",
+      "sha256": "d4151914bd51362cfec7dbaac904d2cb5984897e88d48a9b08ffc5497cae8eee"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001--1-initial.npz",
+      "sha256": "6c8737bd3dd4b7685e7c252b883350970eb771a9a739e2daa80f8184f42345e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001--1-middle.npz",
+      "sha256": "ca8947ef7eb20e8a19b022e1de7e9059e716cbc5c67c6587d94e4302549a187e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001--1-endpoint.npz",
+      "sha256": "b549c7065cd2bd0bcf17d99351eaedb1f5c643709185a8788b35f5f737605015"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001--1.npz",
+      "sha256": "f71afaf8082518c5ac9a504ca95409308c9c72809994797bbff6094e07908b4e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001-1-initial.npz",
+      "sha256": "32d75e597251f4042029cf7535af08130f2deaca9ebf1e048bf5dbf0f31a0c7a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001-1-middle.npz",
+      "sha256": "2a0ca7a7554a26eee57d99196a80bfcd1b195a5f034d64d8a3dbb391a4be6793"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001-1-endpoint.npz",
+      "sha256": "7241a163c98406f3215623a47c550b1bbaa1b893422759a91fbb48533c3abd53"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.001-1.npz",
+      "sha256": "94a97150f56269065fcbe843944eef27a0e102fcbab7179597bcdc3c5b6a5cc9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003--1-initial.npz",
+      "sha256": "ea52982620b0e68a7f71425324848d7a854fd6b2a6d5fd70159ed926c273ece7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003--1-middle.npz",
+      "sha256": "6b243cb66592b1469780ad7066baa6c97d483a16bfb7936bb0b151ebd246df72"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003--1-endpoint.npz",
+      "sha256": "03a4c4c77e65fae10127814f2126b0759214abd2b1cc4a8baab03bda84d6a985"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003--1.npz",
+      "sha256": "3cfd05e20643795ce857b6ab22f4fd5703070cbcdcb0d52e5d0be0d02285686e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003-1-initial.npz",
+      "sha256": "6922b453ab5bb81fd88fdcd439894c1600eb81f0135d4e1b003e9b2afc1f3c84"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003-1-middle.npz",
+      "sha256": "c9cd84e237dffffa54e8e458d440991e727df6250dc39899f266a85d8b9d132d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003-1-endpoint.npz",
+      "sha256": "88dd8d0aa24d0f3ae864d8db3c85846e4a58f5d5fe0ee88b1b2f5207aeafaf7b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-FD-2-0.0003-1.npz",
+      "sha256": "2e064191f8f176e0d05c8eeb54a6d8f733651f784546c891ce26a4ea72becc28"
+    }
+  ],
+  "scope": "PE derivative spans fixed initial state to final endpoint. Other flux derivatives are final-step rates/integrals; final reservoirs at endpoint. Both physical step budgets independently reconstructed. No cumulative heat/work derivative admission."
+}

@@ -1,0 +1,97 @@
+{
+  "question": "Does common-face hydrostatic quadrature correct stratified physical partial-cell rest and yield a verified, spatially resolved four-hour passage response?",
+  "hypothesis": "Integrating reconstructed physical density over the same occupied face removes the diagnosed rest defect. Remaining driven-flow spatial dependence can persist independently.",
+  "prior_evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-stratified-rest-verification.json",
+      "sha256": "da2dd5f815b9c682a259f321a1eb06cd36fadfb8cb37aaecad63076c5d86c5ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-verification.json",
+      "sha256": "a5e6d0a7083baf09a7696e2ae1687e06551f92bb0f3e1d9b69419cb6d1ff45f4"
+    }
+  ],
+  "source": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_response.py",
+    "sha256": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+  },
+  "tests": {
+    "path": "/home/dion/codes/veros/test/passage_response_test.py",
+    "sha256": "62545b72b322b8f2580d5c186e8522ff79ad77ab9170d28776aa000053d194c3"
+  },
+  "physical_domain_m": [
+    120000,
+    120000,
+    800
+  ],
+  "ridge_x_m": [
+    60000,
+    70000
+  ],
+  "aperture_y_m": [
+    40000,
+    80000
+  ],
+  "depth_m": 175,
+  "horizon_hours": 4,
+  "coarse_steps": 48,
+  "FD_scales_m": [
+    1,
+    0.3,
+    0.1
+  ],
+  "FD_rtol": 0.002,
+  "FD_atol_sv_per_m": 1e-09,
+  "transpose_rtol": 1e-05,
+  "transpose_atol_sv_per_m": 1e-09,
+  "useful_depths_m": [
+    155,
+    195
+  ],
+  "useful_change_gate": "paired exchange prediction error <= 20% of actual change + 1e-6 Sv",
+  "time_refinement_gate": "eastward, westward and paired transports differ <= 5% between 300 and 150 s on coarse grid",
+  "spatial_refinement_gate": "same three transports differ <= 10% for 2x vs 4x and coarse vs 4x, each with matched domain, initial field and physical opening",
+  "initialization": "Same physical analytic cell averages and fixed-basin inventory convention as V2. New experimental pressure quadrature applies also to whole cells in partial mode. Linear EOS only; energy disabled. No adoption of the established energetic path.",
+  "maximum_CFL": 0.5,
+  "inventory_relative_tolerance": 1e-12,
+  "storage_balance": "abs(net+west_storage_rate) <= 1e-5 max(E,W,abs(storage),1e-6 Sv)",
+  "numerical_stop": "Stop at any derivative, primal, finite-gradient, inventory, rest or CFL prerequisite failure; no optimizer, tolerance changes or unchanged rerun.",
+  "scientific_stop": "Retain every finite-change or refinement failure. A corrected rest defect does not demonstrate resolved transport; stop before optimization if refinement fails. No energy formulation adoption.",
+  "reverse_compiler_options": null,
+  "checkpoint_storage": "GPU, 16 slots",
+  "budget": {
+    "timeout_seconds": 1200,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 7000,
+    "maximum_active_GPU_bytes": 8589934592,
+    "maximum_ordinary_steps": 960,
+    "maximum_tangent_steps": 48,
+    "maximum_checkpoint_steps": 48,
+    "maximum_spatial_refinement": 4
+  },
+  "resource_basis": "Prior native GPU checkpoint regression passed with <= 2.5 GiB host; thirty-day grid worker peaked 3.13 GiB host. New passage starts at 2304 cells; largest realization has 147456 cells. Hard guard caps compilation/RSS despite device checkpoint storage.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_study_v3.py",
+    "sha256": "0dab361b19404e3daec52a7f45c1e6910f4fb97edb7249fd96ccbc40f1b8ee55"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_study_v3_guard.py",
+    "sha256": "b70cd3156a6a8226bab571e7276eeab1ff1c88001e9051ddaa9aed8d9ee617fe"
+  },
+  "startup_diagnostic_correction": "Native solve_pressure initializes all psi history slots at itt=0. The first-step monitor must use the input pressure from the initialized model; later endpoint diagnostics retain their preceding history slot. No dynamics, tolerance or scientific gate changed. All runs start with zero input pressure.",
+  "pressure_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+    "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+  },
+  "pressure_installer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+    "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+  },
+  "analytical_tests": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-analytical-tests.json",
+    "sha256": "9f78fb73158448e77ee7cf2df2d3fc180b3d52f549d2e5c293798c6acb09eda7"
+  },
+  "additional_prerequisite": "Stratified zero-mixing 48-step physical partial-cell rest must satisfy unchanged speed<=1e-12 before native products. Original V2 measured failures remain unchanged."
+}

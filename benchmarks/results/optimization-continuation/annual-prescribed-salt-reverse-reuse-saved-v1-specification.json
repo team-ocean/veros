@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_reverse_reuse_saved_v1.py",
+    "sha256": "0d093f8907aca9e0fc9170c56fc8fcb45d3a5c77024ead131eeeed8fe12cf381"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-reverse-reuse-v3-gpu/result.json",
+    "sha256": "a5b403f05646b80023fa4f0b0730bb8087a1ad9d3d7af3a5ffeffdb5e54faf41"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-reverse-reuse-v3-guard.json",
+    "sha256": "1c02429485db36da8478cba2db82c6e03231958c6d462e0d95c4d5e94174874d"
+  },
+  "projection_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "question": "Does the explicitly reused two-step reverse satisfy the same fullcarry replay/finitecotangent/seededtranspose/physicalobjective contract as the completed forwardreference?",
+  "criteria": {
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "full_replay": "all172fields bitwise",
+    "finite_cotangent": "everyinitialfloatingfield plus bothsettingsparameters"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Independent analytical transpose of Kiso/kappaH exponential controls and southernwindmean with cyclicghosts. Existing60FD/6Taylor independentreference remainsreused; no repeated unchanged modelwork. Verify exact savedIR/provenance andfull172bitwisereplay, original2+2+2schedulecounts, compileonce andmemoryprofile reuse. No annual/model/performance adoption."
+}

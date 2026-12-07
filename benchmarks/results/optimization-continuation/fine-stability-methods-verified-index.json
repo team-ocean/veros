@@ -1,0 +1,512 @@
+{
+  "status": "measured",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "helpers": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_companion_preconditioner.py",
+      "sha256": "b77f5156305e5bdfe63c4e2c840bc6d2a91a63efe4a2a81a7fcda624f392ed7c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_pressure_preconditioner.py",
+      "sha256": "6a42448826a688974ea1811dc26ccc69062d9bc9ab490b069ce0edc0a661a1b7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_kinematic_preconditioner.py",
+      "sha256": "eec15a1bb9bd4cade41d3292f7e99ef355572aaea520ce820272c02fe3bf26da"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_projected_preconditioner.py",
+      "sha256": "0706d641954f5740b64e7446bc952e7df2b3d5b9c0961f7105d39761d3d3ff48"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_reduced_coordinates.py",
+      "sha256": "d411cfb0b3cd74e2ccf9090572911254d155a6480bd4465c7de2ce8326a8eacf"
+    }
+  ],
+  "experiments": [
+    {
+      "name": "fine-mode-layout",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+        "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+      },
+      "status": "measured",
+      "seconds": 14.06973581200873,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "new_shifted_solve_attempts": 0
+    },
+    {
+      "name": "fine-companion-correction",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-companion-correction/products.json",
+        "sha256": "6c33c1b92856c66ca78defbf48945b3ca2908535239fd4d19bce20859e33bcab"
+      },
+      "status": "measured",
+      "seconds": 15.885668528004317,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "correction": {
+        "inner_info": 4,
+        "original_projected_equation_residual": 1.3541442872838156,
+        "orthogonality": 7.293734199353092e-19,
+        "operator_calls": 125,
+        "iterations": [
+          {
+            "iteration": 1,
+            "seconds": 0.013108984989230521,
+            "operator_calls": 2
+          },
+          {
+            "iteration": 2,
+            "seconds": 0.494886617991142,
+            "operator_calls": 33
+          },
+          {
+            "iteration": 3,
+            "seconds": 0.9628833569877315,
+            "operator_calls": 64
+          },
+          {
+            "iteration": 4,
+            "seconds": 1.4370933229947696,
+            "operator_calls": 95
+          }
+        ],
+        "seconds": 1.9085968969884561
+      },
+      "new_shifted_solve_attempts": 1
+    },
+    {
+      "name": "fine-pressure-correction",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-pressure-correction/products.json",
+        "sha256": "62c92f3d5d2ddfeaa0aa9411212f1c462d4722c43c9f62101d5bedcc3cdb3561"
+      },
+      "status": "measured",
+      "seconds": 16.330521149007836,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "correction": {
+        "inner_info": 4,
+        "original_projected_equation_residual": 2.1752669240025773,
+        "orthogonality": 1.0899920764807445e-18,
+        "operator_calls": 125,
+        "iterations": [
+          {
+            "iteration": 1,
+            "seconds": 0.011356139002600685,
+            "operator_calls": 2
+          },
+          {
+            "iteration": 2,
+            "seconds": 0.5727929660060909,
+            "operator_calls": 33
+          },
+          {
+            "iteration": 3,
+            "seconds": 1.132700381000177,
+            "operator_calls": 64
+          },
+          {
+            "iteration": 4,
+            "seconds": 1.7068198420020053,
+            "operator_calls": 95
+          }
+        ],
+        "seconds": 2.281366766008432
+      },
+      "new_shifted_solve_attempts": 1
+    },
+    {
+      "name": "fine-preconditioner-defects",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-preconditioner-defects/products.json",
+        "sha256": "292f3f3652ce5df39123160da4c6f4090c624a060eac84ca1e49da605c8b1565"
+      },
+      "status": "measured",
+      "seconds": 14.17305550898891,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "new_shifted_solve_attempts": 0
+    },
+    {
+      "name": "fine-kinematic-correction",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-kinematic-correction/products.json",
+        "sha256": "c68ffb7f05c98d6d6ea5f79e34062ffc4eea2001180cee8d11f75338a9e5328c"
+      },
+      "status": "measured",
+      "seconds": 16.393999380001333,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "correction": {
+        "inner_info": 4,
+        "original_projected_equation_residual": 363.57870545331406,
+        "orthogonality": 4.871576664115672e-18,
+        "operator_calls": 125,
+        "iterations": [
+          {
+            "iteration": 1,
+            "seconds": 0.010922461995505728,
+            "operator_calls": 2
+          },
+          {
+            "iteration": 2,
+            "seconds": 0.5673383210087195,
+            "operator_calls": 33
+          },
+          {
+            "iteration": 3,
+            "seconds": 1.133432504007942,
+            "operator_calls": 64
+          },
+          {
+            "iteration": 4,
+            "seconds": 1.7034125549980672,
+            "operator_calls": 95
+          }
+        ],
+        "seconds": 2.2773958460020367
+      },
+      "new_shifted_solve_attempts": 1
+    },
+    {
+      "name": "fine-constrained-correction",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-constrained-correction/products.json",
+        "sha256": "b07318d9877384b11650b2138483f0c92efa4d17876b53473949a6f7077ad170"
+      },
+      "status": "measured",
+      "seconds": 16.566020389989717,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "correction": {
+        "inner_info": 4,
+        "original_projected_equation_residual": 332.3526629854991,
+        "orthogonality": 7.195899793644686e-18,
+        "operator_calls": 128,
+        "iterations": [
+          {
+            "iteration": 1,
+            "seconds": 0.011359264011844061,
+            "operator_calls": 2,
+            "original_residual": 1.0
+          },
+          {
+            "iteration": 2,
+            "seconds": 0.6144876680045854,
+            "operator_calls": 34,
+            "original_residual": 471.1842260525925
+          },
+          {
+            "iteration": 3,
+            "seconds": 1.2198265199986054,
+            "operator_calls": 66,
+            "original_residual": 422.90127301872116
+          },
+          {
+            "iteration": 4,
+            "seconds": 1.8373770790058188,
+            "operator_calls": 98,
+            "original_residual": 345.0877136992338
+          }
+        ],
+        "seconds": 2.4438179889984895
+      },
+      "new_shifted_solve_attempts": 1
+    },
+    {
+      "name": "fine-right-correction",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-right-correction/products.json",
+        "sha256": "649e49e722bdb17c8f9989f3cf6e43aeaf55d7ac6629984ca25deee57018ad3d"
+      },
+      "status": "measured",
+      "seconds": 16.6567390380078,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "correction": {
+        "inner_info": 4,
+        "original_projected_equation_residual": 0.999686000045783,
+        "orthogonality": 3.592334472406021e-18,
+        "operator_calls": 128,
+        "iterations": [
+          {
+            "iteration": 1,
+            "seconds": 0.016134474994032644,
+            "operator_calls": 2,
+            "original_residual": 1.0
+          },
+          {
+            "iteration": 2,
+            "seconds": 0.599985712004127,
+            "operator_calls": 34,
+            "original_residual": 0.999688105473206
+          },
+          {
+            "iteration": 3,
+            "seconds": 1.189384227996925,
+            "operator_calls": 66,
+            "original_residual": 0.9996878158564434
+          },
+          {
+            "iteration": 4,
+            "seconds": 1.7857621519942768,
+            "operator_calls": 98,
+            "original_residual": 0.9996864185813539
+          }
+        ],
+        "seconds": 2.3711351249949075
+      },
+      "new_shifted_solve_attempts": 1
+    },
+    {
+      "name": "fine-block-triangular-correction",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-block-triangular-correction/products.json",
+        "sha256": "737343e16d038b211c4251cee1c6e3efe9b0ff633fbf2d80bb72bb15fb4e171c"
+      },
+      "status": "measured",
+      "seconds": 18.116451931011397,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "correction": {
+        "inner_info": 4,
+        "original_projected_equation_residual": 0.9986699117705683,
+        "orthogonality": 4.528718928431242e-18,
+        "operator_calls": 128,
+        "iterations": [
+          {
+            "iteration": 1,
+            "seconds": 0.027744626000639983,
+            "operator_calls": 2,
+            "original_residual": 1.0
+          },
+          {
+            "iteration": 2,
+            "seconds": 1.0200505230022827,
+            "operator_calls": 34,
+            "original_residual": 0.9979066176518973
+          },
+          {
+            "iteration": 3,
+            "seconds": 2.021335083001759,
+            "operator_calls": 66,
+            "original_residual": 0.997901219664487
+          },
+          {
+            "iteration": 4,
+            "seconds": 3.0235193550033728,
+            "operator_calls": 98,
+            "original_residual": 0.9984982040033852
+          }
+        ],
+        "seconds": 3.9908612389990594
+      },
+      "new_shifted_solve_attempts": 1
+    },
+    {
+      "name": "fine-reduced-gate",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-gate/products.json",
+        "sha256": "db46b31b32a17fb0ea2aee55195f5a352a878d871056afbfbb15f0914b530d7d"
+      },
+      "status": "passed",
+      "seconds": 14.02719262400933,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "lifted_candidate": {
+        "original_residual": 5.879225418290441e-05,
+        "relative_vector_change": 0.00013515976442524957
+      },
+      "new_shifted_solve_attempts": 0
+    },
+    {
+      "name": "fine-reduced-arnoldi",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-arnoldi/products.json",
+        "sha256": "307afc07ac6506a909831ea134f56b616945dd83541195c98f18a32db5197967"
+      },
+      "status": "measured",
+      "seconds": 23.704316287999973,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "arnoldi_stopping": "iteration_limit",
+      "operator_calls": 1599,
+      "eigenpairs": [],
+      "new_shifted_solve_attempts": 0
+    },
+    {
+      "name": "fine-reduced-correction",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-correction/products.json",
+        "sha256": "1e8aabc3b47cd125fae9a53db82a07641f9a54013c1aa891b8c791564f71c22f"
+      },
+      "status": "measured",
+      "seconds": 17.916593567992095,
+      "root_residual": 9.88948506419618e-13,
+      "original_candidate": {
+        "real": 0.9979396441103449,
+        "imag": 0.0014928174246753333,
+        "modulus": 0.9979407606621473,
+        "original_residual": 0.00010273999349822494
+      },
+      "correction": {
+        "inner_info": 4,
+        "original_projected_equation_residual": 0.9975809631237607,
+        "iterations": [
+          {
+            "iteration": 1,
+            "operator_calls": 1,
+            "original_residual": 1.0,
+            "seconds": 0.02741128198977094
+          },
+          {
+            "iteration": 2,
+            "operator_calls": 33,
+            "original_residual": 0.9974122003725772,
+            "seconds": 0.96591496799374
+          },
+          {
+            "iteration": 3,
+            "operator_calls": 65,
+            "original_residual": 0.9963799144916763,
+            "seconds": 1.890055622003274
+          },
+          {
+            "iteration": 4,
+            "operator_calls": 97,
+            "original_residual": 0.9967913275214433,
+            "seconds": 2.8086128559953067
+          }
+        ],
+        "operator_calls": 127,
+        "seconds": 3.701386296990677
+      },
+      "new_shifted_solve_attempts": 1
+    }
+  ],
+  "guard_reports": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout-guard.json",
+      "sha256": "75be10247a645ead46db255cfe667926a8460a21ec295e959e8fcba669494aaa"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout-corrected-guard.json",
+      "sha256": "659a6135ff9aa6524a2022e4a4250a081b2787d1cd31b3c32dffe066c4bfe4ce"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout-verified-guard.json",
+      "sha256": "163ebc4be3487e2d5bd8987e57ba0884f309dd50ff2123ca8d496639a4552c62"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-companion-correction-guard.json",
+      "sha256": "a945f4c48d223e5860b9e0839d9affe1ae6e1e5f7814e2e5ac5161f97871a7a7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-pressure-correction-guard.json",
+      "sha256": "892dc32a62f02e38db5a72da15704c38afa0a746a78ef35a238b1aecabcc7461"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-preconditioner-defects-guard.json",
+      "sha256": "f9501dc160ed332da1195805ceccf428443f84a287a98147eb8e7aa86cceebc6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-kinematic-correction-guard.json",
+      "sha256": "1867b2698ff174c612454b499c9f2dd3966c36c73c7d17cb40e27bc3bf1b1b05"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-constrained-correction-guard.json",
+      "sha256": "93429c2cc63e345e64ec0574202aaea2669af9055e97fcce051e5eb9fb7fec10"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-right-correction-guard.json",
+      "sha256": "465fded29e62054c1310aefb160c66530b618451a91995ff26944fa32313cbb5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-block-triangular-correction-guard.json",
+      "sha256": "fefb2c6917ea04c991acbf0541c90ded78664a9047864091ad700f0ff6651a27"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-gate-guard.json",
+      "sha256": "266403af8cee277a6443a5548939ed0f3c555e3721781115c77fa7fb451957e1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-arnoldi-guard.json",
+      "sha256": "9147b5ff3098a2d7e0cbb2cb37ec06bb9e955b393899b838c753d5f1ea8c0874"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-correction-guard.json",
+      "sha256": "b7174d38d171f45cfd24353c5f6bb57b55c20aaedc63a0d0a1c5f7c96a0c9a38"
+    }
+  ],
+  "guarded_worker_seconds": 194.8330845190212,
+  "versions": {
+    "jax": "0.11.2",
+    "jaxlib": "0.11.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "accepted_eigenpairs": 0,
+  "scope": "All completed diagnostic reports retain identical saved state/input arrays and a freshly passing root residual. Helper and producer hashes are bound. The native structural coordinate checks pass, but no new shifted correction or dominant eigenpair clears the original full-state acceptance gates. Do not extend these stagnant trials unchanged.",
+  "parent_index": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-stability-methods-index.json",
+    "sha256": "e118e3d75b779d8ef405ae02ebc8a2b733406035274c67d0435c3791fe81c0ba"
+  },
+  "new_shifted_solve_attempts": 7,
+  "counter_note": "The raw correction reports inherit new_inverse_solves=0 from the restoration-only template. Each correction performed one bounded LGMRES shifted solve attempt, counted here. No new reference-training integrations or adjusted root solves were performed. Preserve the raw reports and use these explicit attempt counts."
+}

@@ -1,0 +1,54 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 1 item
+
+test/ocean_adjustment_test.py::test_native_equilibrium_observation_products_and_initial_state_independence Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+FAILED
+
+=================================== FAILURES ===================================
+_ test_native_equilibrium_observation_products_and_initial_state_independence __
+
+tmp_path = PosixPath('/home/dion/codes/veros/benchmarks/results/optimization-m2/native-tests/tmp/test_native_equilibrium_observ0')
+
+    
+    def test_adjusted_ocean_rejects_distributed_state_before_constructing_a_map(monkeypatch):
+        from types import SimpleNamespace
+        import veros
+        from veros.integration import CompiledCompatibilityError
+        from veros.ocean_response import response
+    
+        monkeypatch.setattr(veros, "_runtime_state", SimpleNamespace(proc_num=2))
+        with pytest.raises(CompiledCompatibilityError, match="serial"):
+            response(None, None, parameters={}, observe=lambda c: 0, tolerance=1e-7, max_iterations=1)
+    
+    
+    @pytest.mark.parametrize("energy", (False, True))
+    def test_enthalpy_advection_history_has_prognostic_coordinates(energy):
+        import jax.numpy as jnp
+        from types import SimpleNamespace
+        from veros.state import get_default_state
+        from veros.integration import IntegrationState, PreparedIntegrator
+        from veros.ocean_response import PrognosticCoordinates
+    
+        state = get_default_state()
+>       with state.settings.unlock():
+E       AssertionError: [{'name': 'Taylor remainder', 'passed': False, 'detail': {'epsilons': [0.01, 0.003, 0.001, 0.0003, 0.0001], 'remainders': [3.5387051220618464e-09, 5.026133989939819e-07, 2.6079719765827674e-07, 6.835340121867585e-08, 1.0576126325976774e-08], 'orders': [-4.116422223827826, 0.597188112732084, 1.1121943587774301, 1.6985902263679482], 'unresolved_tolerance': 1.679093019465913e-09}}]
+E       assert False
+E        +  where False = all(<generator object test_native_equilibrium_observation_products_and_initial_state_independence.<locals>.<genexpr> at 0x705877b43030>)
+
+test/ocean_adjustment_test.py:27: AssertionError
+=========================== short test summary info ============================
+FAILED test/ocean_adjustment_test.py::test_native_equilibrium_observation_products_and_initial_state_independence - AssertionError: [{'name': 'Taylor remainder', 'passed': False, 'detail': {'epsilons': [0.01, 0.003, 0.001, 0.0003, 0.0001], 'remainders': [3.5387051220618464e-09, 5.026133989939819e-07, 2.6079719765827674e-07, 6.835340121867585e-08, 1.0576126325976774e-08], 'orders': [-4.116422223827826, 0.597188112732084, 1.1121943587774301, 1.6985902263679482], 'unresolved_tolerance': 1.679093019465913e-09}}]
+assert False
+ +  where False = all(<generator object test_native_equilibrium_observation_products_and_initial_state_independence.<locals>.<genexpr> at 0x705877b43030>)
+======================== 1 failed in 1956.01s (0:32:36) ========================

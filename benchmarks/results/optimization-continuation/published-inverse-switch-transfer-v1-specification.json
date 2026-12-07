@@ -1,0 +1,23 @@
+{
+  "commitment": "D3 / M1",
+  "question": "Do the same TKE recipient brackets predict the original northern-temperature observation and thirty-day inverse loss under held-out momentum perturbations?",
+  "crossing": "published-anchor-pressure-crossing-v1-decision.json",
+  "crossing_sha256": "6f838f5bca9f9347066a841d5dbcf5a90301bcdebd127fbf7db8ee9f4f2c497c",
+  "loss_partition": "published-inverse-loss-partition-v1.json",
+  "loss_partition_sha256": "28b1974b14864445c7766a91afb29a20aa1098ff54b5c8637d59e40b3ddc540f",
+  "producer_sha256": "e5b2a0fd811cd88bfb1041efcf1571d875e119c3b642d72ed8b706debf3a754e",
+  "temperature_level": 4,
+  "minimum_day20_signal_k": 1e-10,
+  "relative_jump_tolerance": 0.01,
+  "lanes": ["baseline", "du_slope", "du_recipient_on", "du_recipient_off", "dv_slope", "dv_recipient_on", "dv_recipient_off", "jump_training"],
+  "method": "Reproduce the archived positive day-10 carry and all day-20 pressure fields and focal TKE/diffusivity histories of the selected existing paths. Keep the original day-10 observations fixed. Estimate the local observation slopes from the archived positive 1e-4 momentum points. Use the existing negative du=3e-4 point to train one observation jump after removing the slope contribution. Predict the day-20 dominant northern temperature level at all four previously pressure-bracketed points. Continue the same lanes to day 30 only if that scalar jump exceeds the resolution floor and all four held-out errors use at most 1 percent of the inferred jump. Use the unchanged original observation vectors, archived truth, zero-control scales and loss for the fifteen northern temperature, fifteen northern salinity and two transport values at each boundary. Evaluate a branch-conditioned loss prediction using the trained full observation-vector jump and slopes; compare its absolute errors with the jump in the training loss. Save compact native fields for independent host reconstruction.",
+  "decision": "If the day-20 screen fails, retain the temperature results and skip day 30. If day 30 is admitted, report whether each held-out loss error is within the same 1 percent scale and where errors remain in the full observation vector. This is a fixed-physics momentum probe of the original observation and loss. It does not repair or change the original geometry-direction derivative requirements or authorize a fit.",
+  "budget": {
+    "timeout_seconds": 220,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "maximum_native_steps": 160,
+    "maximum_payload_bytes": 25165824,
+    "native_products": 0
+  }
+}

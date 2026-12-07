@@ -1,0 +1,164 @@
+{
+  "status": "signed_eastern_causal_work_timing_passes_original_time_test",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-averaged-viscosity-decision-v1.json",
+    "sha256": "57576e64eb0ee3edafc59c25bb0d09298aa125f9f37460ea6c8ec554f4bc20b4"
+  },
+  "results": {
+    "eos5-shared-face-viscosity-predictor-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/result.json",
+      "sha256": "edaa2ffb858cc0c7d62a57e3d378c76d03c9d3bea39a8a2f34885e102096a56e"
+    },
+    "eos5-shared-face-work-timing-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-timing-v1-cpu/result.json",
+      "sha256": "b8e8575ef65de2e961564bf98f5057675843842b7d561fb43a28d407bb013b71"
+    },
+    "eos5-shared-face-work-schedule-root-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-schedule-root-v1-cpu/result.json",
+      "sha256": "80f159ad9fdd02454f8294d78e9cc44e1dd75a9fc4f2765665e8d3820d784d43"
+    },
+    "eos5-shared-face-causal-work-root-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-work-root-v1-cpu/result.json",
+      "sha256": "d265544e632d0fad590291c8f9b93d38f5fd9e96a72cfb4fbbce3c47611b4be7"
+    },
+    "eos5-shared-face-causal-negative-time-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/result.json",
+      "sha256": "bfbd5b42950edb15c7f2259888d0d025f2e68a08065c29b5a775ca613457569a"
+    }
+  },
+  "completed_milestone": "Verify a predictable mixing response across the shared velocity face of two actual ocean columns.",
+  "completed_checklist": [
+    {
+      "done": true,
+      "step": "Advance both adjacent columns with independently owned shared and boundary work."
+    },
+    {
+      "done": true,
+      "step": "Check how changing turbulence in one column alters the work delivered to the other."
+    },
+    {
+      "done": true,
+      "step": "Check the resulting finite change in mixing against the coupled prediction."
+    },
+    {
+      "done": true,
+      "step": "Test whether the cross-column response survives time refinement before broader embedding."
+    }
+  ],
+  "milestone": "Verify the corrected shared-face response through both live columns.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Resolve the signed eastern response at matched time with causal work timing."
+    },
+    {
+      "done": false,
+      "here": true,
+      "step": "Advance both columns with scheduled work and verify their combined energy budget."
+    },
+    {
+      "done": false,
+      "step": "Differentiate the predictor and correction and test the original finite controls."
+    },
+    {
+      "done": false,
+      "step": "Verify a reusable calculation before a coupled Veros rollout."
+    }
+  ],
+  "verified": {
+    "uniform_correction_response_shift": 0.12464426841658437,
+    "independent_timing_recovery": 0.9992067191006145,
+    "scheduled_observed_miss_J": 18.368484497070312,
+    "positive": {
+      "response_J": 196450.9807434082,
+      "refined_J": 196463.05326843262,
+      "miss_J": 12.072525024414062
+    },
+    "negative": {
+      "response_J": -196254.1255493164,
+      "refined_J": -196266.18072509766,
+      "miss_J": 12.05517578125
+    },
+    "original_response_budget_J": 2953.7127321848784,
+    "original_response_allowance_J": 2789.301653686877
+  },
+  "interpretation": "Averaged viscosity recovers the shared friction-work response but misses eastern mixing by 12.46% when delivered uniformly. Spending the same work on an early and late schedule removes the remaining discrepancy. A causal version uses only the measured first-half predictor and corrected full-step remainder. Its positive and negative responses each match the independently verified two-half-step result within about 12 J, well inside the original paired allowance. Both earlier uniform-work failures are retained.",
+  "scope": "Prescribed 110\u00b0E/114\u00b0E pair, fixed exterior tracer conditions, eastern receiving roots at the original horizon and signed \u00b10.001. Both columns evolve in the predictor and refined comparator. Bilateral correction and end-to-end corrected sensitivities remain open.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T08:09:34.776316+00:00",
+    "activation_start_UTC": "2026-11-24 07:59:43 UTC",
+    "guards": {
+      "eos5-shared-face-viscosity-predictor-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 921.14453125,
+        "seconds": 22.537298037990695
+      },
+      "eos5-shared-face-work-timing-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 746.68359375,
+        "seconds": 2.2924304509942885
+      },
+      "eos5-shared-face-work-schedule-root-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 916.6640625,
+        "seconds": 11.90458290600509
+      },
+      "eos5-shared-face-causal-work-root-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 920.9765625,
+        "seconds": 11.704292352995253
+      },
+      "eos5-shared-face-causal-negative-time-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 921.015625,
+        "seconds": 29.242649323001388
+      }
+    },
+    "total_guarded_seconds": 77.68125307098671,
+    "effort": "Roughly nine active minutes. Earlier aggregate effort records remain incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "success": 16,
+    "candidate": "Causal schedule remains research until both columns and the corrected derivative pass. Existing crossing repair is in PR910."
+  },
+  "next_bounded_decision": {
+    "question": "Does the western column pass the same causal work schedule, allowing the pair to advance together with one correctly allocated shared-face budget?",
+    "hypothesis": "Both columns can spend their first-half measured work and each remaining credit, so the complete pair closes the budget under all baseline/positive/negative initial conditions.",
+    "alternative": "The western late credit becomes negative or its original physical checks fail. Preserve the eastern signed time result, and repair only the localized western or patch ownership issue.",
+    "inputs": "Reuse the same three archived initial states, saved half-step momentum predictors, corrected full momentum stages and already verified scheduled eastern endpoints. The western roots use their own layer credits and unchanged exterior work shares.",
+    "method": "Apply early measured work and the rest of corrected full-interval work to the western TKE solve. Reuse the same two-phase physical tracer root and independent audits. Check full-patch energy and shared-face accounting including the already verified eastern data.",
+    "criteria": "Original layerwise nonnegative work, finite donor, 16 root iterations, original moments, inventory, pressure and work checks. Apply the retained patch energy allowance, with exterior shares subtracted once. Signed east time evidence remains separate from the derivative of the corrected method.",
+    "budget": {
+      "timeout_seconds": 120,
+      "process_memory_MiB": 1536,
+      "new_momentum_stages": 0,
+      "western_roots": 3,
+      "root_iterates_per_point": 16,
+      "original_controls": [
+        0.0,
+        0.001,
+        -0.001
+      ],
+      "new_control_AD": 0
+    },
+    "stop_rule": "First layerwise source, root or independent energy miss stops. A pass makes a bilateral replay available before differentiating the full causal predictor."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

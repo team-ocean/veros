@@ -1,0 +1,27 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_scale_diagnostic_saved_v1.py",
+    "sha256": "f40e5c94c402c201e40395575f332a3528204ad987d2bfa5911692e835dd7231"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-v1-cpu/result.json",
+    "sha256": "61c6cef65549704eb57df4df46dee45793b2379b3d683608d334e0285231a64b"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-v1-guard.json",
+    "sha256": "9666e8596948c905e26c89ef131fc391ae3e398fbab5eb8fa6afcfb6acb0d9e6"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "question": "Does same-branch contrast scaling distinguish the original Taylor residual floor from persistent AD bias?",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 148
+  },
+  "decision_rule": "Verify same first2ample/thirdlimited branch and all original physical criteria on all148pairs. Independently contract saved tangent d(kappaM*midpointNsqr), compare central slopes at0.05/0.1to original0.001/0.0003. At least10fold error reduction is strong diagnostic evidence only; original Taylor failure and reverse prohibition remain."
+}

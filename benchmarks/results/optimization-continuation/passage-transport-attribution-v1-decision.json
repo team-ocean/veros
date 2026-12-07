@@ -1,0 +1,121 @@
+{
+  "status": "verified_saved_transport_attribution",
+  "observables": [
+    "eastward",
+    "westward",
+    "paired"
+  ],
+  "coarse_transport_sv": [
+    0.16540713657262865,
+    0.10720397609852253,
+    0.10720397609852253
+  ],
+  "fine_transport_sv": [
+    0.122251028705412,
+    0.081216294222148,
+    0.081216294222148
+  ],
+  "contributions_sv": {
+    "initial_shear": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "depth_mean": [
+      -0.009810529137624069,
+      0.007357896853218052,
+      0.007357896853218052
+    ],
+    "normal_footprint": [
+      -0.024576895136068252,
+      -0.024576895136068252,
+      -0.024576895136068252
+    ],
+    "common_footprint_remainder": [
+      -0.006664569114234207,
+      -0.006664569114234207,
+      -0.006664569114234207
+    ],
+    "mapped_state": [
+      -0.004174115507886723,
+      -0.004174115507886723,
+      -0.004174115507886723
+    ],
+    "hydrostatic": [
+      0.0020717902867984682,
+      0.0020717902867984682,
+      0.0020717902867984682
+    ],
+    "mixing": [
+      -1.7892582017755909e-06,
+      -1.7892582017755909e-06,
+      -1.7892582017755909e-06
+    ],
+    "fine_sign_cancellation_in_restriction": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "contribution_closure_error_sv": 8.902655088821598e-17,
+  "diagnostic_replacements": {
+    "same_field_shear": {
+      "transport_sv": [
+        0.13427950606231923,
+        0.0760763455882131,
+        0.0760763455882131
+      ],
+      "relative_errors": [
+        0.09839162487452122,
+        0.06328716033110031,
+        0.06328716033110031
+      ],
+      "descriptive_ten_percent_screen": true
+    },
+    "depth_mean": {
+      "transport_sv": [
+        0.15559660743500459,
+        0.11456187295174058,
+        0.11456187295174058
+      ],
+      "relative_errors": [
+        0.2727631749418267,
+        0.4105774469145762,
+        0.4105774469145762
+      ],
+      "descriptive_ten_percent_screen": false
+    },
+    "same_field_shear_and_depth_mean": {
+      "transport_sv": [
+        0.12435514318470213,
+        0.08332040870143813,
+        0.08332040870143813
+      ],
+      "relative_errors": [
+        0.017211425552584907,
+        0.025907541084487437,
+        0.025907541084487437
+      ],
+      "descriptive_ten_percent_screen": true
+    },
+    "complete_mapped_difference": {
+      "transport_sv": [
+        0.122251028705412,
+        0.081216294222148,
+        0.081216294222148
+      ],
+      "relative_errors": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "descriptive_ten_percent_screen": true
+    }
+  },
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "scope": "Fixed externally prescribed density, 192-step endpoint and one coincident passage face. The transport attribution integrates a straight interpolation of velocities and uses information from both saved trajectories. It is an exact diagnostic partition, with no causal forecast, physical intervention, new model calls, or change to the original coupled spatial gate.",
+  "seconds": 0.1973981999908574,
+  "specification_sha256": "101c87b1d6f200b17d8fb4f4edc5df3e43f1c27f31030d5592c77af6c76054e2",
+  "producer_sha256": "92aed5a462a532b00da01186918653ec09c976b01abb47561841ec347acf0365"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "verified",
+  "checks": 5495,
+  "physical_pairs": 42,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "classification": "initial_interval_timing_dominates_at_tested_tolerance",
+  "coarse_effect_J": 742.518424987793,
+  "fine_effect_J": 767.7516098022461,
+  "hybrid_effect_J": 768.4894256591797,
+  "initial_interval_contribution_J": 25.97100067138672,
+  "later_integration_contribution_J": -0.7378158569335938,
+  "threshold_J": 7.431035261598602,
+  "hybrid_distance_from_coarse_J": 25.97100067138672,
+  "hybrid_distance_from_fine_J": 0.7378158569335938,
+  "hybrid_physics": [
+    {
+      "label": "baseline",
+      "hybrid_total_physical_work_J": 137112558974139.34,
+      "maximum_physical_bank_relative_error": 2.883986084141092e-16,
+      "maximum_background_bank_relative_error": 1.7263559862691542e-15,
+      "remainder_energy_residual_J": 362.1374388448894
+    },
+    {
+      "label": "funding-plus",
+      "hybrid_total_physical_work_J": 137112558974907.83,
+      "maximum_physical_bank_relative_error": 2.787691101396581e-16,
+      "maximum_background_bank_relative_error": 1.831601185550668e-15,
+      "remainder_energy_residual_J": -22.0144109018147
+    }
+  ],
+  "finite_point_admitted": false,
+  "decision": "Classify only this tested matched-time intervention. It separates initial interval from later integration along this path; it does not establish a unique interaction-free attribution or supply a finest-time reference/adopted scheme.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_hybrid_saved_v1.py",
+    "sha256": "8b44d5c66932c427b5545c6d70c6e7c5375bbee6ae742f0c987edea03af92e23"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-saved-v1-specification.json",
+    "sha256": "ff5d9b38c88c1c76956816b36b1ebc4dcbbe20658360f6f1db9bb9651a9ce6eb"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-v1-cpu/result.json",
+    "sha256": "57be5a8fdf8735f7938b9d27a689f130b9798573dbfd2f1c0c1850d90449b0ce"
+  },
+  "seconds": 0.7618373059958685,
+  "scope": "Two fine first-interval steps reused, then21coarse steps on both original funding points. Whole physical_work_J effect at309.375s. Causal diagnostic only, all original criteria and failures preserved."
+}

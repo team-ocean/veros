@@ -1,0 +1,130 @@
+{
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-saved-v1.json",
+    "sha256": "5d8bab538e133d500a58217e8863d889def6b397b2701ddb447760537f3c0231"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "template": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-specification.json",
+    "sha256": "60567a16b01022a1faece8a9261a36db9f9f2a664723e3a98c4e739d688664b7"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+    "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "inventory_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "forcing_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "version": 2,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_burst_replay_v2.py",
+    "sha256": "64c405bc9f9fd707d38a939bcb4fb5afacc1ffc04e585924fefa4d3e69d4232a"
+  },
+  "boilerplate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_baseline_prefix_v1.py",
+    "sha256": "bbad162f7cde2a524ae562a04e1829c58ddb36f95e95dbe222bfad37c09d8090"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-even-growth-v1.json",
+    "sha256": "3070fd59a18c4a8ee6308f8445457b9f5f740b230f61c997b806c20f0a58cdab"
+  },
+  "cases": [
+    {
+      "label": "baseline",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/result.json",
+        "sha256": "1d0161ad2760cc227a110094359bf4aa63980a5782c3e718f79c68ed248f839e"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-saved-v1.json",
+        "sha256": "7121e1576dfb4ba4aba7b57f0e357cea392bf06b9f4aecbcb8b2152ce88d661c"
+      },
+      "restart": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-240.npz",
+        "sha256": "55726bfd38619d1678fa3c834960c9275e18c87837543f481d236ed73c06d2d2"
+      }
+    },
+    {
+      "label": "plus",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/result.json",
+        "sha256": "1db58e88961b7c1b29e0d49ba92459d5a56e0ff151d28f0948fecf38a00f5796"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-saved-v1.json",
+        "sha256": "bc78f9da7ba19e3091d52df1f80d2553b6dbb309d46147dbf2518a22bf14c930"
+      },
+      "restart": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-240.npz",
+        "sha256": "1690504e4bb6bdda4285147a2073c0d52ecee5599cb19ee0b007cb15fc414147"
+      }
+    },
+    {
+      "label": "minus",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-v1-cpu/result.json",
+        "sha256": "3b8cdf8379c5847c965c8c0658fbe8153b6e9fe74dbe749ff82b07ca438a4ee5"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-saved-v1.json",
+        "sha256": "9e72abf3c22074f82c63820a32caef17a6f17e68dc1683c9e03e623020d6592d"
+      },
+      "restart": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-v1-cpu/checkpoint-240.npz",
+        "sha256": "d35834373697c1a28a1391cff641972544d1eeb5d52ab432b58984317a90668d"
+      }
+    }
+  ],
+  "capture_days": [
+    254,
+    255,
+    256,
+    257
+  ],
+  "question": "Which actual temperature stage produces the day255 even-response burst, and do captured neutral branches change between the original wind paths?",
+  "hypothesis": "A localized neutral/isopycnal/skew response produces the burst.",
+  "alternative": "Advection or vertical mixing of the incoming even state dominates it; unchanged source active sets already exclude a new heat-cap switch.",
+  "physics": "Same source/core, annual inputs, original \u00b13e-6 wind radius, settings, numerical versions and original archived GPU pressure operator. Restore full172day240LPcheckpoints exactly without EOS/control reset. Private extended ordinary helper unchanged.",
+  "response": "Three independent ordinary path replays, days241through257 inclusive. Process-local wrappers return unmodified kernel outputs. Save full thermal T stages daily, all16raw neutral-slope operands/coefficient outputs at254through257, allselected20systems andmonitors perday, and full172states at240/254/255/256/257.",
+  "criteria": "Exact numerical equality of all64ordinary observations to corresponding previously verified extended trajectories, complete172finite/precision/clock/status, unchanged128epsLDsource/linear and500epsLPinventory bounds, positive wet salinity. Independent stage budgets and neutral operand/branch reconstruction before attribution. New neutral differences are diagnostic evidence, not admission.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "maximum_native_calls": 51,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_bytes": 1073741824
+  },
+  "cost_basis": "Annual extended paths cost about0.91s perstep.51steps predict46.4s, plus three restores and retained rich process/neutral captures.120s/1500MiB is a bounded diagnostic, not longer annual rerun. Last compatible reference peak891.97MiB. No overlapping worker.",
+  "stop_rule": "Stop on provenance, restoration, exact archived observation replay, schema/precision/clock/status/physical/source/solver/resource failures. Preserve first failing before/after. No second-radius admission run or criteria changes. If neutral dominates, identify captured branch/coefficient support; otherwise retain and isolate the actual dominant stage.",
+  "previous_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-cpu/result.json",
+    "sha256": "9ba49c03253e5418c993c55d243fc69d29a55b3f8881c917d63f9efb59761544"
+  },
+  "previous_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-guard.json",
+    "sha256": "82a45392949e0365ca1dface66bcaf7e7cef1953186e916f6406896b67527144"
+  },
+  "change": "Capture updated state for in-place routines that return None; pure kernels retain their returned temperature. Version1 stopped during first isopycnal capture before completing any ordinary step. Same sources, inputs, numerical operations, criteria and resource cap. Preserve failed attempt and its partially advanced state."
+}

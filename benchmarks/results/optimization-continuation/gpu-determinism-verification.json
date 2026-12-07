@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_determinism_verification.py",
+    "sha256": "d7acddfb589d8e275f4cc9dbb2a0b3098ff09f622b905ac8f552f70ab903731a"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-forward-determinism-baseline/result.json",
+      "sha256": "40d91cfc53e7d7e1ad0940dc4ced08641212872e8e1628c6c71b30572f775fbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-forward-determinism-deterministic/result.json",
+      "sha256": "70f70fcfb7118ba7358eefa784dc495ccede97ae3a34aee26b73547ade9f3111"
+    }
+  ],
+  "repeatability": [
+    {
+      "variant": "baseline",
+      "horizon": 1,
+      "bitwise_equal": false,
+      "maximum_scaled_error": 5.950795411990839e-14
+    },
+    {
+      "variant": "deterministic",
+      "horizon": 1,
+      "bitwise_equal": true,
+      "maximum_scaled_error": 0.0
+    },
+    {
+      "variant": "deterministic",
+      "horizon": 360,
+      "bitwise_equal": true,
+      "maximum_scaled_error": 0.0
+    }
+  ],
+  "one_step_primal_parity": [
+    {
+      "field": "dHd",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "temp",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "dtemp",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "salt",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "dsalt",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "u",
+      "maximum_scaled_difference": 7.077671781985373e-15,
+      "maximum_physical_difference": 7.077671781985373e-16,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "v",
+      "maximum_scaled_difference": 3.1780134079895106e-15,
+      "maximum_physical_difference": 3.178013407989511e-16,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "w",
+      "maximum_scaled_difference": 4.1775241442108466e-15,
+      "maximum_physical_difference": 4.1775241442108466e-17,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "du",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "dv",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "psi",
+      "maximum_scaled_difference": 5.81756864903582e-14,
+      "maximum_physical_difference": 2.327027459614328e-13,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "K_diss_v",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "tke",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "dtke",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "eke",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    },
+    {
+      "field": "deke",
+      "maximum_scaled_difference": 0.0,
+      "maximum_physical_difference": 0.0,
+      "one_step_primal_parity_passed": true
+    }
+  ],
+  "primal_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-12
+  },
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.3780190819816198,
+  "scope": "Array and provenance verification of native baseline one-step variability and bitwise deterministic-variant one-step/annual repeats. Check all sixteen packed fields for close one-step physical parity across variants. Execution variants remain separate; no production default, annual derivative, adjusted state, stability or matrix case is accepted."
+}

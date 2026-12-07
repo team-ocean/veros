@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_gpu_pressure_jvp_verification.py",
+    "sha256": "bb713534860092126d79c6a37f5373e258d6c52b9bcd66caa591c01e0e36c6a6"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-gpu-tests/result.json",
+      "sha256": "d97adc4bc848d124ec67f7adff412f39c70647ed81a4d67d4c218ac8c817f263"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-gpu-tests-guard.json",
+      "sha256": "c55ce4443400064b9d08d26fa716fb2792b3bb0ab05d62f80a7a4c2489fba1c7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-gpu-tests-corrected/result.json",
+      "sha256": "134d9abc9ef5d877d71165ab49cae1ed4ed2c9edde30eb589abe8042b13088c0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-gpu-tests-corrected-guard.json",
+      "sha256": "69b73c76c3a0a107e2773e6996c13974a58f8f3b5d85f11ec8bc35c605af16bc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-transpose-gpu/result.json",
+      "sha256": "f646e6231616630052a25c7602499af4cb6f7ad410e3a2c7ffebcfa0a6867084"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-transpose-gpu-guard.json",
+      "sha256": "171fe9180fd8ebff57bf7eb85d8b9b7266f2bfd6debc11c9c86190f49e68d34c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-capture-gpu/result.json",
+      "sha256": "b4d4fc75a16ff54aa6bc063d3a6f0b7588380016903229e178d7aa40ecd0dfb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-capture-gpu-guard.json",
+      "sha256": "7d011e38b60b7355d0ad4fb24180c5c1fcf037edc048da377bc12a2499c7c120"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-actual-problem-gpu/result.json",
+      "sha256": "3700168c96b5a0df894d143cc6a2217d958daedebd44e8c5f973cfa562632312"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-actual-problem-gpu-guard.json",
+      "sha256": "80d50e539b7ad8b152459426298b2fa5d06f4e2de9ba371165273157e1de3bf4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+      "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu-guard.json",
+      "sha256": "90453876004468e762a2e271622d4c82b5200a1e99b1a88d778ca88563c56343"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-gpu/result.json",
+      "sha256": "55182505eff840567895bb32382050ade3a53fd20f82006526d89fe7d7cb29f3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-gpu-guard.json",
+      "sha256": "ef9a0057e55fec1e2db64c9bb1084acf24bdd447f07f2d4b47e88f3693527d3c"
+    }
+  ],
+  "gpu_regressions_passed": 3,
+  "saved_geometry_pressure_checks_passed": 11,
+  "captured_pressure_checks_passed": 5,
+  "ordinary_pressure_capture_bitwise_fields": 124,
+  "ordinary_jvp_primal_bitwise_fields": 124,
+  "independently_reconstructed_actual_pressure_contraction": 99.817974912156,
+  "independently_reconstructed_timestep_jvp": -2.5353567590306003,
+  "checkpoint_reverse_result_complete": false,
+  "preserved_harness_errors": 1,
+  "preserved_reverse_resource_stops": 1,
+  "original_trajectory_transpose_gate_cleared": false,
+  "completed_case": false,
+  "new_ocean_steps": 0,
+  "scope": "Verify source-bound GPU records, independent captured-pressure scalar contractions and the saved native one-step JVP. Bind unchanged queued JVP expressions, bitwise ordinary/observed/JVP endpoint comparisons, the initial recorder error and the terminal reverse cap stop. Actual pressure test directions and seed remain synthetic. No original trajectory gate or full reverse comparison is promoted."
+}

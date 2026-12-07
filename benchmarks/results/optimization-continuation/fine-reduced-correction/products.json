@@ -1,0 +1,104 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_reduced_correction.py",
+    "sha256": "3f7353ab98e5f7cdbc190445b1e2eb022e7fd0e941b9f36a4c989379f7fb710c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-correction/correction.npz",
+    "sha256": "af150d84c2768fb09694274a732685e52f7affac7aeb3ce42b02e28b7172259d"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 523,
+  "seconds": 17.916593567992095,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "layout_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "reduction_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_reduced_coordinates.py",
+    "sha256": "d411cfb0b3cd74e2ccf9090572911254d155a6480bd4465c7de2ce8326a8eacf"
+  },
+  "preconditioner_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_kinematic_preconditioner.py",
+    "sha256": "eec15a1bb9bd4cade41d3292f7e99ef355572aaea520ce820272c02fe3bf26da"
+  },
+  "preconditioner_metrics": {
+    "interior_block_condition": 11539.651276568266,
+    "unmatched_block_condition": 2438.3393657767033,
+    "coupled_velocity_cells": 2280,
+    "unmatched_u_cells": 120,
+    "unmatched_v_cells": 152,
+    "sparse_unknowns": 5152,
+    "sparse_nonzeros": 42720,
+    "factor_nonzeros": 1292689,
+    "model": "staggered Coriolis, Rayleigh, free surface, diagnosed vertical velocity, tracer restoring and histories"
+  },
+  "reduced_dimension": 20544,
+  "reduced_candidate": {
+    "real": 0.9979397987178616,
+    "imag": 0.0014928306085211403,
+    "residual": 0.00010219013881630238
+  },
+  "projected_model_algebra_residual": 4.598405167623442e-11,
+  "correction": {
+    "inner_info": 4,
+    "original_projected_equation_residual": 0.9975809631237607,
+    "iterations": [
+      {
+        "iteration": 1,
+        "operator_calls": 1,
+        "original_residual": 1.0,
+        "seconds": 0.02741128198977094
+      },
+      {
+        "iteration": 2,
+        "operator_calls": 33,
+        "original_residual": 0.9974122003725772,
+        "seconds": 0.96591496799374
+      },
+      {
+        "iteration": 3,
+        "operator_calls": 65,
+        "original_residual": 0.9963799144916763,
+        "seconds": 1.890055622003274
+      },
+      {
+        "iteration": 4,
+        "operator_calls": 97,
+        "original_residual": 0.9967913275214433,
+        "seconds": 2.8086128559953067
+      }
+    ],
+    "operator_calls": 127,
+    "seconds": 3.701386296990677
+  },
+  "scope": "Right-preconditioned projected Jacobi-Davidson correction in the retained physical coordinates. The approximate block-triangular inverse uses native velocity-to-tracer coupling and a constrained inverse. Four outer iterations are retained. A successful correction must also lift to a vector satisfying the original full-state eigenpair residual gate; one mode does not certify dominant-spectrum coverage."
+}

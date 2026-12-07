@@ -1,0 +1,55 @@
+{
+  "status": "specified_not_launched",
+  "version": 1,
+  "created_utc": "2026-10-28T14:58:39.384962+00:00",
+  "question": "At the saved final step, does grid-dependent evolving hydrostatic forcing or momentum advection account for the measured internal shear-force difference?",
+  "hypothesis": "The initially resolved smooth force evolves differently near the abrupt ridge through density adjustment, rather than a missing depth-uniform pressure projection or physical aperture mismatch. Competing explanation: momentum advection and its discrete geometry dominate the difference.",
+  "decision_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-decision-v1.json",
+    "sha256": "e80a7b89bdab577dc53812496a0f426c99454ed9795df3f1dc76fec4f08e4f9d"
+  },
+  "diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis.json",
+    "sha256": "660827dd5113242271392751d045c44630e24c04616521d70614bb9f6461558c"
+  },
+  "saved_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+      "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    }
+  ],
+  "method": [
+    "Reuse only the same hashed h2v2/h4v2 smooth and sharp endpoint arrays. No new preparations or ocean steps.",
+    "Independently reconstruct common-face hydrostatic forces in long-double arithmetic from the two saved input density histories, geometry and linear cell reconstructions; use quadrature rather than import the JAX helper.",
+    "Independently reconstruct actual finite-volume momentum-advection flux divergence at the section from the corresponding saved u/v/w histories and occupied transports. Include boundary and mask conventions.",
+    "Verify raw du history equals reconstructed hydrostatic plus momentum-advection, with zero wind/Coriolis confirmed from the exact settings and saved fields. Then reconstruct AB-weighted internal force, du_mix and surface-pressure acceleration against the observed endpoint velocity increment.",
+    "Conservatively match h4 onto h2 physical y faces. Compare depth-mean and shear components of hydrostatic/advection forcing differences, signed projections onto the measured total force difference and initial-versus-terminal gradients. Record cross terms; do not assume nonorthogonal physical forcings add in norm."
+  ],
+  "acceptance": {
+    "raw_force_reconstruction_rtol": 1e-10,
+    "raw_force_reconstruction_atol_m_s2": 1e-12,
+    "complete_increment_rtol": 1e-10,
+    "complete_increment_atol_m_s2": 1e-12,
+    "original_E_W_paired_ten_percent_failure": "unchanged; no scientific promotion"
+  },
+  "result_interpretation": "An exactly negligible component can be excluded for this saved terminal increment. Otherwise report both signed contributions and residual; final-step dominance is not full-trajectory causality. Select a new ocean intervention only if this partition identifies a discriminating operator or density-feedback hypothesis.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 768,
+    "reserve_mib": 1500,
+    "new_model_calls": 0,
+    "new_AD_calls": 0,
+    "GPU_calls": 0,
+    "new_experiments": 1
+  },
+  "admission": "Queue after the root missing-corner worker and require a new explicit serial CPU-slot handoff. Freeze producer/spec and guard/hash evidence before execution.",
+  "stop": "Stop on source/hash/input, independent force reconstruction or resource failure. Preserve all failed checks and initial/rest/refinement outcomes. No automatic front-width tuning, new grid ladder, changed diagnostic target or tolerance."
+}

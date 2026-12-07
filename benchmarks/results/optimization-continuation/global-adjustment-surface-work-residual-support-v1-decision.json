@@ -1,0 +1,58 @@
+{
+  "status": "verified_annual_tracer_residual_support",
+  "tracer_residuals": {
+    "temp": {
+      "owned_index": [
+        70,
+        17,
+        13
+      ],
+      "history_slot": 0,
+      "depth_m": -65.0,
+      "initial": 12.16733688897309,
+      "annual_end": 6.6822418024139445,
+      "change": -5.485095086559145,
+      "physical_unit": "degC",
+      "wet_current_absolute_percentiles": {
+        "p50": 0.012202178700429833,
+        "p90": 0.20043618996473153,
+        "p95": 0.3543866539485875,
+        "p99": 0.9693806476572284
+      },
+      "wet_current_volume_weighted_mean": -0.008226435208662156,
+      "wet_current_volume_weighted_rms": 0.11352122187630567
+    },
+    "salt": {
+      "owned_index": [
+        77,
+        31,
+        13
+      ],
+      "history_slot": 0,
+      "depth_m": -65.0,
+      "initial": 34.71010721827489,
+      "annual_end": 36.91961111745808,
+      "change": 2.20950389918319,
+      "physical_unit": "g/kg",
+      "wet_current_absolute_percentiles": {
+        "p50": 0.0011200205264714214,
+        "p90": 0.02289606901362049,
+        "p95": 0.04494259021760595,
+        "p99": 0.1425896880285235
+      },
+      "wet_current_volume_weighted_mean": 0.0008285441458909822,
+      "wet_current_volume_weighted_rms": 0.01654518235731971
+    }
+  },
+  "host_seconds": 0.24482880500727333,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-residual-support-v1-specification.json",
+    "sha256": "41866071075eb453a0f97145cdffd0b7d6d2c16e4d31045c5af1853516a1ce67"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_work_residual_support_v1.py",
+    "sha256": "2a9ccdc89da72a41b0fcac7ed3ab12df29ec8fc8716aa77af922da4ed9e480e3"
+  }
+}

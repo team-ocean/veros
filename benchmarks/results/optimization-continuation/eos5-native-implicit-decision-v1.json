@@ -1,0 +1,85 @@
+{
+  "status": "native_local_implicit_mean_response_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-decision-v1.json",
+    "sha256": "f9e4e337d7b1492c462bdc749913e3f7e93e46ab26543fd9021cf2d0b4e23fee"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-implicit-v1-cpu/result.json",
+    "sha256": "1d0c5bc69c7ea0d97c3e2309206bdeb097b92032b6dc568e4a87a1c4176efcbf"
+  },
+  "milestone": "A native actual-column calculation that predicts a finite change in mixing caused by changing incoming turbulent energy, with its mixing means solved self-consistently and the original energy and numerical criteria met.",
+  "checklist": [
+    {
+      "done": true,
+      "text": "Identify an actual column with available mixing energy and retained source history."
+    },
+    {
+      "done": true,
+      "text": "Reproduce the accepted column calculation natively."
+    },
+    {
+      "done": true,
+      "text": "Check a mean-equation derivative independently."
+    },
+    {
+      "done": true,
+      "text": "Account for how the solved mixing coefficients change with incoming energy."
+    },
+    {
+      "done": false,
+      "text": "Verify finite physical changes and their required numerical accuracy.",
+      "here": true
+    }
+  ],
+  "verified": {
+    "local_condition_inf": 1.0032372655602828,
+    "minimum_singular_value": 0.9994949446182064,
+    "independent_matrix_action": {
+      "error": 2.220446049250313e-16,
+      "bound": 1.0000141294595682e-11
+    },
+    "direct_linear_backward_error": 8.646413909344367e-17,
+    "adjoint_linear_backward_error": 5.998852709593494e-17,
+    "implicit_work_tangent_J": 462282114601.67975,
+    "direct_adjoint_work_error_J": 7.263601735116624e-05,
+    "independent_partial_work_error_J": 0.0002381954934308002,
+    "linearized_bank_error": 7.212704748732694e-20,
+    "linearized_bank_bound": 2.2744585164726386e-18
+  },
+  "interpretation": "The testedmean-equation adjustment is locallywellconditioned,anddirect/adjointincomingenergyresponsespassretainedindependentmoment/workandlinearizedenergycriteria. Thisclearsalocalprerequisite;finitephysicalpredictionandrequirednumericalaccuracyremainunverified.",
+  "scope": "Oneacceptedactualcolumn,oneincomingTKEamplitude,local27mean-coefficientimplicitresponse.No globaluniqueness,finiteupdate,uncertaintyrange,fullVerosstep,globaladoptionorinferenceclaim.",
+  "cost": {
+    "decision_cycles": 1,
+    "guarded_seconds": 3.3273359370068647,
+    "recorded_utc": "2026-11-17T00:25:49.583704+00:00",
+    "effort": "Approximately25recordedminutesfortheimplicit-responseconstruction/check;exactlargeraggregateactiveeffortincomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Does the implicit response predict finite,self-consistentphysicalmixingchangeswhileoriginalenergy/precisiongateshold?",
+    "required_outcome": "Retain the existing milestone and checklist;the remaining step is finite physical verification and required numerical accuracy,not another conditional derivative.",
+    "inputs": "Sameactualcolumn/secondhalfcarry,clocks,finiteEKEsourceandhistory.IncomingTKEE0(beta)=E0*exp(beta),originalsignedbeta=.001/.0003.No source/forcing/reset orhorizonchange.",
+    "method": "Four native physical roots.Use qbeta*beta as the declared initial predictor and the saved baseJacobian for Newton corrections. Maximum16maprequestsperpoint/64total,including tighter-solve observation checks.No alternate starts orautomaticcapincrease.Retain everytrialandcompleteacceptedcolumncarry.",
+    "criteria": "Originalroot1e-13/physical1e-10,CN1e-12/1e-11,moments1e-11/1e-16,bank/source500eps,strictpositivity/backgroundsupport,inventory1e-12,finitePE/conversion/global464.8836089478129J,independentwork.01J. BothsignedFDscales1e-8+.002norm,Taylor>=1.8;declared+.001trialpredictionerror<=10%. This is not an inference uncertainty-range claim.",
+    "numerical_accuracy": "Estimate observation error from the local inverse residual action and check a tighter solve within the same per-point cap. Retain remaining full-response accuracy requirements before claiming the milestone achieved.",
+    "independent_checks": "FourMPeventreferences,16MPCNsolves,112pressureintegrals,independentEOSworkandsource/budgetreconstruction;compatiblebaseprimal/implicitderivative reused.",
+    "budget": "90s/1536MiB,one native physical-map compilation,at most64conditional evaluations/four physicalroots. At most228MPeventexponentials(existing57segmentcap perpoint),16MPCNsolves,112pressureintegrals. No newAD orlongerintegration.",
+    "stop_rule": "Firstroot/branch/energy/precision/FD/Taylor/prediction/resource miss stops. Diagnose the same point;do not shrinkradius,chooseeasierstate,changephysicalpolicy,toleranceorbudget. Passingpointcomparisonsalone doesnotclearunperformednumerical-accuracyrequirements."
+  },
+  "engineering": {
+    "draft_PR": "https://github.com/team-ocean/veros/pull/910",
+    "saved_native_preparation_head": "6e8bda30ac0fea1fc13987270c2b1c598759a614",
+    "publication": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-native-publication-v1.json",
+      "sha256": "a0d33281e9cac8215b899fd17f12d6f06a0b42a9d724180e9c2664fc2134cc3d"
+    },
+    "implicit_increment": "Localimplicitoperator/responsecapturedasresearchartifact. Aphysical-responsewrapperbecomesafocusedpublicationcandidateafterfinitephysicalpointandrequiredaccuracychecks;donotwaitforfullcampaigncompletion.",
+    "CI": "LatestrecordednewheadCIisnotterminal;no mergeperformed."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_and_criteria": "unchanged"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "status": "verified_independent_column_attribution",
+  "column": {
+    "owned_x": 84,
+    "owned_y": 25,
+    "lon": -22.0,
+    "lat": 22.0,
+    "signed_contribution_k": 0.01623612148469552
+  },
+  "level": 4,
+  "capture_days": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "attribution_days": [
+    18,
+    19,
+    20
+  ],
+  "replayed_paths": 5,
+  "max_pre_mixing_reconstruction_error_k": 4.08897302695763e-15,
+  "max_native_increment_error_k": 5.479727463843573e-15,
+  "gap_k_per_unit_control_by_day": {
+    "17": {
+      "geometry": 9.656863782391126e-15,
+      "diffusivity": 1.408637341329845e-15,
+      "incoming_temperature": -3.0177200419570383e-10,
+      "surface_flux": 4.695583972710583e-49,
+      "native": -3.700743442992305e-10
+    },
+    "18": {
+      "geometry": 5.93871209183022e-08,
+      "diffusivity": 0.7947112761074243,
+      "incoming_temperature": 6.935552292832932e-07,
+      "surface_flux": 4.0857551551256597e-45,
+      "native": 0.7947120289027627
+    },
+    "19": {
+      "geometry": 5.273316023050603e-08,
+      "diffusivity": 0.7054907215178813,
+      "incoming_temperature": -9.984120762603619e-05,
+      "surface_flux": 4.793750416366114e-45,
+      "native": 0.70539093295352
+    },
+    "20": {
+      "geometry": 2.5534349057024363e-08,
+      "diffusivity": 0.3417271203915468,
+      "incoming_temperature": -0.00019698906320396952,
+      "surface_flux": 2.9159131723207723e-45,
+      "native": 0.3415301568443492
+    }
+  },
+  "centered_k_per_unit_control_by_day_and_radius": {
+    "17": [
+      {
+        "geometry": 1.0725870019936676e-07,
+        "diffusivity": 5.562451110199138e-07,
+        "incoming_temperature": 3.6383849729792818e-06,
+        "surface_flux": 1.5649863582794789e-44,
+        "native": 4.301892175797704e-06
+      },
+      {
+        "geometry": 1.0725869054250299e-07,
+        "diffusivity": 5.562451096112764e-07,
+        "incoming_temperature": 3.6386867449834774e-06,
+        "surface_flux": 1.5649394024397518e-44,
+        "native": 4.302262250142003e-06
+      }
+    ],
+    "18": [
+      {
+        "geometry": 1.6668036935564086e-07,
+        "diffusivity": 0.794711832234692,
+        "incoming_temperature": 4.459984585897444e-06,
+        "surface_flux": 1.8089534165071757e-44,
+        "native": 0.7947164588406607
+      },
+      {
+        "geometry": 1.0729324843733865e-07,
+        "diffusivity": 5.561272676879194e-07,
+        "incoming_temperature": 3.7664293566141512e-06,
+        "surface_flux": 1.4003779009946097e-44,
+        "native": 4.429937897994575e-06
+      }
+    ],
+    "19": [
+      {
+        "geometry": 3.075881894995183e-07,
+        "diffusivity": 0.6999953905341996,
+        "incoming_temperature": -9.411635928417525e-05,
+        "surface_flux": 3.6397247460714807e-44,
+        "native": 0.6999015817577002
+      },
+      {
+        "geometry": 2.548550292690123e-07,
+        "diffusivity": -0.0054953309836817,
+        "incoming_temperature": 5.724848341860935e-06,
+        "surface_flux": 3.1603497044348695e-44,
+        "native": -0.005489351195819741
+      }
+    ],
+    "20": [
+      {
+        "geometry": 3.620950655837393e-07,
+        "diffusivity": 0.33348014949105126,
+        "incoming_temperature": -0.0001895365184711351,
+        "surface_flux": 5.093919626991914e-44,
+        "native": 0.3332909750630718
+      },
+      {
+        "geometry": 3.3656071652671494e-07,
+        "diffusivity": -0.008246970900495545,
+        "incoming_temperature": 7.452544732834393e-06,
+        "surface_flux": 4.802328309759838e-44,
+        "native": -0.008239181781277399
+      }
+    ]
+  },
+  "cumulative_gap_k_per_unit_control": {
+    "geometry": 1.3765463020583258e-07,
+    "diffusivity": 1.8419291180168524,
+    "incoming_temperature": -0.0002961367156007224,
+    "surface_flux": 1.1795418743812546e-44,
+    "native": 1.8416331187006318
+  },
+  "attribution_shares": {
+    "geometry": 7.474595716597186e-08,
+    "diffusivity": 1.0001607265384267,
+    "incoming_temperature": -0.00016080114578394543,
+    "surface_flux": 6.404868930753606e-45
+  },
+  "dominant_block": "diffusivity",
+  "guarded_seconds": 129.61224356800085,
+  "native_steps": 100,
+  "native_products": 0,
+  "sources": {
+    "published-inverse-vertical-column-v1-specification.json": "1177c5622baa9e2f53fced383e9169809616c12f3d7ea688b5700a430d2a40a8",
+    "published-inverse-vertical-column-v1/result.json": "134221b42d7c9e9ff685e675d4f83f988f8ed1a6e817c3675c7dd39a7098069f",
+    "published-inverse-vertical-column-v1-guard.json": "4cbd4e337e6d3e0a3640fee9a27ca80432b08068d6a6c43b2bb17791c0516b04",
+    "published-inverse-layer-budget-v1-decision.json": "7403668ab29d0a541e023e357d6cbb7eb124a68e437986676eed4c2d0d7b7ff1"
+  },
+  "verifier_sha256": "ecbc5a51d0b6907ff299efc4b6d7c1fbe244d3eac4626e5f0cd0146724d437f4"
+}

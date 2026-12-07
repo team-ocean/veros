@@ -1,0 +1,27 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_harmonic_ritz.py", line 50, in capture
+    raise RuntimeError('Captured fine engine')
+RuntimeError: Captured fine engine
+ordinary [{'value_real': 0.9999997916524752, 'value_imag': 0.0, 'modulus': 0.9999997916524752, 'original_residual': 0.0002542171710384335, 'resolved_candidate': False}, {'value_real': 0.9999990524621302, 'value_imag': 0.0, 'modulus': 0.9999990524621302, 'original_residual': 0.0002513727760918562, 'resolved_candidate': False}, {'value_real': 0.9999646033560983, 'value_imag': 0.0, 'modulus': 0.9999646033560983, 'original_residual': 0.00019864305128227061, 'resolved_candidate': False}, {'value_real': 0.997974642592869, 'value_imag': 0.0, 'modulus': 0.997974642592869, 'original_residual': 0.00186414094932089, 'resolved_candidate': False}]
+harmonic [{'value_real': 0.9988655206089748, 'value_imag': 0.0, 'modulus': 0.9988655206089748, 'original_residual': 0.0011088858177454263, 'resolved_candidate': False}, {'value_real': 0.9972994022291666, 'value_imag': 0.0, 'modulus': 0.9972994022291666, 'original_residual': 0.001392372816825445, 'resolved_candidate': False}, {'value_real': 0.9971052576866867, 'value_imag': 0.0, 'modulus': 0.9971052576866867, 'original_residual': 0.0016099847432699888, 'resolved_candidate': False}, {'value_real': 0.9968276811671861, 'value_imag': 0.0, 'modulus': 0.9968276811671861, 'original_residual': 0.0018195537077863705, 'resolved_candidate': False}]

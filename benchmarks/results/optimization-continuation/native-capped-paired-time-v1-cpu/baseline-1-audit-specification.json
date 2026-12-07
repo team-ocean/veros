@@ -1,0 +1,76 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_current_state_audit_v1.py",
+    "sha256": "0c5101c7c525c43fdc4cd5355962b1715544e73146e3ca1bc3326d1999792bba"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-v1-cpu/baseline-1-report.json",
+    "sha256": "d35db067eb6e32802a3ffdcad7f8c6d8585957349e61719293f0290fd88397a5"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_physical_reference_v1.py",
+    "sha256": "8902c1b4f49881e8cbecc2a99bdab702029eb746259d75ed0ce293eca856db9f"
+  },
+  "question": "Does this actual carried halfstep satisfy the unchanged independent physical criteria?",
+  "hypothesis": "Full saved-state inputs reproduce the original fixture result and physical budgets at unchanged criteria.",
+  "alternative": "A changed oracle mismatch blocks all new native calls until explained.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_RK45_integrations": 1,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Exactly native parent specification physical/moment/work/inventory/root criteria, plus original native500epsiloncontinuity/free-surface/closed-volume checks. All original inactive-cap and nativeconditionalTaylor failures remain retained.",
+  "stop_rule": "Savedstateonly;stop first originalphysicalcriterionmiss. No newnativecalls orcriterionchange. Complete173fieldcaptures retained.",
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+    "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+  },
+  "retained_closed_face_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-cpu/result.json",
+    "sha256": "231bbb381956107486734e1b4e3b8967af813ee4af7577a72965d5e2f39864b8"
+  },
+  "change": "Full actual saved pre-advection state and AB history replace first-step fixture assumptions. Independent 512-node face transfers replace symmetric-block reconstruction. Both velocity components included in CN source and kinetic budgets. Original numerical/physical thresholds retained.",
+  "prototype_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v3-cpu/result.json",
+    "sha256": "34484f3eda8482e8f8066b89de0df00e86682490ae855cf3bb02585f425a6f66"
+  },
+  "retained_primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-cpu/result.json",
+    "sha256": "1b643e0046d7e3df9a4bb2b9b14f56dc3005b0bebefd15a55cced976aeee3c2b"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-v1-cpu/result.json",
+    "sha256": "b9f97042fe5500766278e2e31579f5d1015dfaee050c0d32a29d4922783037d3"
+  },
+  "control": 0.999,
+  "epsilon": 0.001,
+  "sign": -1,
+  "primary_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v6-specification.json",
+    "sha256": "d9e4f70fa1ae9ed6d27dd5478081167f8f9bd98364b01086677d643338b558c0"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_physical_reference_v1.py",
+      "sha256": "8902c1b4f49881e8cbecc2a99bdab702029eb746259d75ed0ce293eca856db9f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_time_oracle_calibration_v1.py",
+      "sha256": "bcc84cec5a3d3caf6aea317ee9f53fba5e6707e1c3d272dffeb10b2807efd9d3"
+    }
+  ],
+  "retained_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v5-cpu/result.json",
+    "sha256": "e90eb37142ea5f399c0b771dec80c17c5646c8235b6a50c847931ac46b68beca"
+  }
+}

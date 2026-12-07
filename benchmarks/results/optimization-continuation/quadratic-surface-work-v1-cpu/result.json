@@ -1,0 +1,267 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "accepted captured physical column source",
+      "passed": true
+    },
+    {
+      "name": "stable constant-salinity captured column and physical mixing coefficient",
+      "passed": true
+    },
+    {
+      "name": "independent80digitCN equation",
+      "passed": true
+    },
+    {
+      "name": "actualEOSsource matches independent nonlinear density",
+      "passed": true
+    },
+    {
+      "name": "actualEOSdynamicenthalpy matches independent formula",
+      "passed": true
+    },
+    {
+      "name": "actual nonlinear stratification remains stable",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "finite centered boundary plus interior enthalpy identity under original bound",
+      "passed": true
+    },
+    {
+      "name": "linear or zero-forcing control retains endpoint identity",
+      "passed": true
+    },
+    {
+      "name": "independent80digitCN equation",
+      "passed": true
+    },
+    {
+      "name": "actualEOSsource matches independent nonlinear density",
+      "passed": true
+    },
+    {
+      "name": "actualEOSdynamicenthalpy matches independent formula",
+      "passed": true
+    },
+    {
+      "name": "actual nonlinear stratification remains stable",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "finite centered boundary plus interior enthalpy identity under original bound",
+      "passed": true
+    },
+    {
+      "name": "linear or zero-forcing control retains endpoint identity",
+      "passed": true
+    },
+    {
+      "name": "independent80digitCN equation",
+      "passed": true
+    },
+    {
+      "name": "actualEOSsource matches independent nonlinear density",
+      "passed": true
+    },
+    {
+      "name": "actualEOSdynamicenthalpy matches independent formula",
+      "passed": true
+    },
+    {
+      "name": "actual nonlinear stratification remains stable",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "finite centered boundary plus interior enthalpy identity under original bound",
+      "passed": true
+    },
+    {
+      "name": "endpoint nonlinear boundary work fails at original forcing scale",
+      "passed": true
+    },
+    {
+      "name": "independent80digitCN equation",
+      "passed": true
+    },
+    {
+      "name": "actualEOSsource matches independent nonlinear density",
+      "passed": true
+    },
+    {
+      "name": "actualEOSdynamicenthalpy matches independent formula",
+      "passed": true
+    },
+    {
+      "name": "actual nonlinear stratification remains stable",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "finite centered boundary plus interior enthalpy identity under original bound",
+      "passed": true
+    },
+    {
+      "name": "endpoint nonlinear boundary work fails at original forcing scale",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "cases": [
+    {
+      "eos": 1,
+      "forcing_temp_K_m_s": 0.0001,
+      "temperature": [
+        0.0032007615568300073,
+        3.997878426414711,
+        12.006451480408177,
+        23.99571351153792
+      ],
+      "finite_dynamic_enthalpy_change_J": "24293636637.256844816864101671045050859260262527994516481360059166088042663617927",
+      "interior_enthalpy_transfer_J": 24289950529.76126,
+      "turbulent_buoyancy_work_J": 24289950529.76126,
+      "separate_nonlinear_conversion_J": -1.862645149230957e-09,
+      "centered_boundary_input_J": 3686107.5,
+      "current_endpoint_boundary_input_J": 3686107.5,
+      "centered_finite_recovery_error_J": -0.004416322335600853,
+      "endpoint_finite_recovery_error_J": -0.004416322335600853,
+      "original_PE_bound_J": 464.8836089478129
+    },
+    {
+      "eos": 2,
+      "forcing_temp_K_m_s": 0.0,
+      "temperature": [
+        0.0032007615568300073,
+        3.997878426414711,
+        12.006451480211673,
+        23.99571277924705
+      ],
+      "finite_dynamic_enthalpy_change_J": "6119542205.144793183617989963133158282074113762609521745540389761176518626358404",
+      "interior_enthalpy_transfer_J": 6119542205.129525,
+      "turbulent_buoyancy_work_J": 33572584048.433304,
+      "separate_nonlinear_conversion_J": -27453041843.30378,
+      "centered_boundary_input_J": 0.0,
+      "current_endpoint_boundary_input_J": 0.0,
+      "centered_finite_recovery_error_J": 0.015268146060407162,
+      "endpoint_finite_recovery_error_J": 0.015268146060407162,
+      "original_PE_bound_J": 464.8836089478129
+    },
+    {
+      "eos": 2,
+      "forcing_temp_K_m_s": 0.0001,
+      "temperature": [
+        0.0032007615568300073,
+        3.997878426414711,
+        12.006451480408177,
+        23.99571351153792
+      ],
+      "finite_dynamic_enthalpy_change_J": "6126350896.284558245285684693245419231124368662363908672194192247099692360460070",
+      "interior_enthalpy_transfer_J": 6119542002.491748,
+      "turbulent_buoyancy_work_J": 33572585266.31742,
+      "separate_nonlinear_conversion_J": -27453043263.825672,
+      "centered_boundary_input_J": 6808893.781374134,
+      "current_endpoint_boundary_input_J": 6808420.114834203,
+      "centered_finite_recovery_error_J": 0.011436389293521643,
+      "endpoint_finite_recovery_error_J": 473.67797632003203,
+      "original_PE_bound_J": 464.8836089478129
+    },
+    {
+      "eos": 2,
+      "forcing_temp_K_m_s": -0.0001,
+      "temperature": [
+        0.0032007615568300073,
+        3.997878426414711,
+        12.006451480015173,
+        23.99571204695618
+      ],
+      "finite_dynamic_enthalpy_change_J": "6112733514.193552522626862494470092044946979384166801363327176561781440012541277",
+      "interior_enthalpy_transfer_J": 6119542407.767277,
+      "turbulent_buoyancy_work_J": 33572582830.54921,
+      "separate_nonlinear_conversion_J": -27453040422.781933,
+      "centered_boundary_input_J": -6808893.619739232,
+      "current_endpoint_boundary_input_J": -6808419.791564398,
+      "centered_finite_recovery_error_J": 0.0460150227881968,
+      "endpoint_finite_recovery_error_J": -473.7821598104201,
+      "original_PE_bound_J": 464.8836089478129
+    }
+  ],
+  "seconds": 0.050435726006980985,
+  "selected_column": {
+    "physical_index": [
+      16,
+      0
+    ],
+    "selection": "First maximum of captured initial vertically summed TKE,chosen before evaluating nonlinear energy.",
+    "temperature": [
+      2.7136320355762645e-06,
+      4.000009045410102,
+      12.000013568029704,
+      24.00000542717893
+    ],
+    "salt": [
+      35.0,
+      35.0,
+      35.0,
+      35.0
+    ],
+    "kappaH": [
+      1.4564349460738832,
+      0.0009640600898519978,
+      3.909013937879773,
+      0.48839177434232256
+    ],
+    "dzt": [
+      40.0,
+      60.0,
+      80.0,
+      120.0
+    ],
+    "dzw": [
+      40.0,
+      80.0,
+      80.0,
+      160.0
+    ],
+    "zt": [
+      -280.0,
+      -240.0,
+      -160.0,
+      -80.0
+    ],
+    "area_m2": 312500000.0,
+    "dt_seconds": 0.87890625
+  },
+  "input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-surface-work-v1-cpu/input.npz",
+    "sha256": "8385ba538527ca7b1593824050ecab5985e3beb1dfc6052cc696143508e0d638"
+  },
+  "quadratic_signed_surface_discriminator_verified": true,
+  "endpoint_boundary_coefficient_insufficient": true,
+  "centered_surface_identity_verified": true,
+  "scope": "One captured nonlinear native column,original coefficient and H,transport suppressed,heat forcing0andplus/minus1e-4,andlinearEOSpositivecontrol. Actual source thermodynamic derivatives and independent80digitforcedCN/energy calculation show the centered boundary identity. No coupled signed-forcing native interval,derivative,numerical refinement,global or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_surface_work_v1.py",
+    "sha256": "ddfd688ed30cbe6b6515414ff18614cff3ed3df87c8dae9cffc1491bc837284d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-surface-work-v1-specification.json",
+    "sha256": "f4d0e4f3546739b966a5e7839958a855a25cb5bfe6d4fa023c78653499bdf5d6"
+  }
+}

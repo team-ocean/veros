@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "question": "Does coupled-rate mixing retain full-hour allocation accuracy when stratification changes by at least1%?",
+  "hypothesis": "The1e4positive energy case passes original common-hour root/energy/refinement gates while resolving appreciable buoyancy feedback.",
+  "competing": "Nonlinear feedback causes root/physical/refinement failure, or the predicted1%response is not realized.",
+  "prediction": "Verified first14.0625s step changesN2by0.1219%with internal lengths<=39.064%of caps. Saved weak full-hour scaling predicts1.13%change. Original1%fine-pair bank tolerance and0.1%recovery bound remain unchanged; any resolved orders must be>=.8. The hourly comparison is reported separately without inventing an hourly acceptance tolerance.",
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-v1-cpu/result.json",
+    "sha256": "577a56efd171c1cdd1b0aef96907d13bb8728aa4cc6b2ae7bb2662390c0f4834"
+  },
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-saved-v1.json",
+    "sha256": "54da6e75b6a57a4e71a333f71b561051869c721ebc0535aefa0129b8d3932ce8"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    }
+  ],
+  "original_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-cpu/initial.npz",
+    "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+  },
+  "temporal_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+    "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_saved_v1.py",
+    "sha256": "14af9c504cb7b28e7db0744668e9310764fe113a29e23b804e1dc3f412341c10"
+  },
+  "gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "levels": [
+    256,
+    512,
+    1024
+  ],
+  "PE_recovery_bound_J": 464.8836089478129,
+  "gates": {
+    "fine_pair_each_allocation_initial_bank_fraction": 0.01,
+    "independent_recovery_initial_bank_fraction": 0.001,
+    "minimum_order_when_both_differences_above_independent_floor": 0.8,
+    "quantities": [
+      "PE_gain_J",
+      "TKE_heat_J",
+      "BE_heat_J",
+      "remaining_TKE_J"
+    ],
+    "below_floor": "Report unresolved order, never infer a convergence rate.",
+    "hourly": "Preserve and separately compare old3600s allocation to finest; no criterion changed based on outcome."
+  },
+  "runtime": "Original CPUbinary64runtime/versions/extensions/affinity; same original settings except dt. All145fullcarry fields exact to preflight initial; original98variables differ only by tke*1e4. Restore verified firststep completely; no other prefix rerun.",
+  "criteria": "Unchanged original physical/root/PE/inventory and common-hour allocation gates. Added scientific response target>=1%relative N2change at all three fine levels distinguishes appreciable feedback from the weak case. All owned internal mixing-length inputs must remain below caps. This target does not waive any original numerical gate.",
+  "independent_validation": "Independent long-double reconstruction of all1792fine pairs plus the1hourly pair, complete145field clocks/schema/geometry, updated buoyancy/rates/roots, positive banks, actual mixing/heat/PE/inventories and actual feedback/clip margins. Reapply original gates. Preserve weak-case and original hourly failures.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 2500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4000,
+    "CPU_cores": 4,
+    "maximum_new_native_steps": 1792,
+    "maximum_column_TS_solve_pairs": 1835008,
+    "maximum_snapshot_bytes": 268435456,
+    "AD_calls": 0
+  },
+  "saved_verification_budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "cost_basis": "Previous full three-level case took63.17guarded seconds/1062.52MiB; new case adds one hourly response and reuses one verified fine step.180scap provides<3x measured-cost allowance. Independent previous1792paircheck took18.31s/47.47MiB.",
+  "stopping": "Stop/preserve on source/runtime/input/root/physical/new-internal-clip/resource failure; otherwise finish original three levels and one hourly comparison. Judge numerical and>=1%response gates separately. No scale sweep, AD, shear/transport/nonlinearEOS, longer horizon or production adoption follows automatically.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_hour_v1.py",
+    "sha256": "0a794cec4edf82df7f5270175eb4546d969e750a5d1282a71eb2bc4fad09644b"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_hour_v1_guard.py",
+    "sha256": "67df9ccce56f5ed338d62644c76ef6e5ce563f3ad200aad50d19209bd55a8859"
+  },
+  "energy_multiplier": 10000.0,
+  "preflight_dt_seconds": 14.0625,
+  "target_relative_buoyancy_change": 0.01
+}

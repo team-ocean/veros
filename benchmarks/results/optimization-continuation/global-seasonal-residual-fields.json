@@ -1,0 +1,183 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_seasonal_residual_fields.py",
+    "sha256": "251b5478ce5407496325dff406a82b30aa0f98c193027bd4833138dad3bab910"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-seasonal-current/progress.json",
+      "sha256": "8f3aad4372686ae6f3c5c7ec68e6ddf43fd465d5f71b81ebe3a2b8603aa1e4c0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-saved-product-gpu-current/result.json",
+      "sha256": "8adf9a32e5bad1960ab0efeda9b1edf026fff475116452d2f81619e2c4a8f31d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-storage-preflight.json",
+      "sha256": "4e551bf0d41f4561b5bfa03707f50373c39a6ac5d8910dac7ff957cd09b17e9a"
+    }
+  ],
+  "snapshots": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-seasonal-current/engine-1-initial-root.npz",
+      "sha256": "a8755dcb531907edd00ac91c0cb2006118fc7658d8dfccd60aa0d3bf0f911c4f"
+    },
+    {
+      "step": 360,
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-saved-product-gpu-current/step-360.npz",
+      "sha256": "2ed633e58f1fa3f8b011bf524932c96aac1cd243769a11917b16859415cf493d"
+    }
+  ],
+  "fields": [
+    {
+      "field": "dHd",
+      "coordinates": 162000,
+      "physical_scale": 1.1574074074074073e-05,
+      "scaled_residual_maximum": 0.1676094626905637,
+      "physical_residual_maximum": 1.939924336696339e-06,
+      "native_product_maximum": 77178.62304789085,
+      "packing_verified": true
+    },
+    {
+      "field": "temp",
+      "coordinates": 162000,
+      "physical_scale": 1,
+      "scaled_residual_maximum": 2.817802824351741,
+      "physical_residual_maximum": 2.817802824351741,
+      "native_product_maximum": 13732.898620938655,
+      "packing_verified": true
+    },
+    {
+      "field": "dtemp",
+      "coordinates": 162000,
+      "physical_scale": 1.1574074074074073e-05,
+      "scaled_residual_maximum": 0.042467577363555775,
+      "physical_residual_maximum": 4.915228861522659e-07,
+      "native_product_maximum": 636.7344320918812,
+      "packing_verified": true
+    },
+    {
+      "field": "salt",
+      "coordinates": 162000,
+      "physical_scale": 0.1,
+      "scaled_residual_maximum": 7.155431898039808,
+      "physical_residual_maximum": 0.7155431898039808,
+      "native_product_maximum": 13114.106928931362,
+      "packing_verified": true
+    },
+    {
+      "field": "dsalt",
+      "coordinates": 162000,
+      "physical_scale": 1.1574074074074074e-06,
+      "scaled_residual_maximum": 0.10715131364120453,
+      "physical_residual_maximum": 1.240177241217645e-07,
+      "native_product_maximum": 936.5283571466955,
+      "packing_verified": true
+    },
+    {
+      "field": "u",
+      "coordinates": 162000,
+      "physical_scale": 0.1,
+      "scaled_residual_maximum": 0.10144796332380351,
+      "physical_residual_maximum": 0.010144796332380352,
+      "native_product_maximum": 41635.27876654908,
+      "packing_verified": true
+    },
+    {
+      "field": "v",
+      "coordinates": 162000,
+      "physical_scale": 0.1,
+      "scaled_residual_maximum": 0.12874803181036237,
+      "physical_residual_maximum": 0.012874803181036239,
+      "native_product_maximum": 13938.298588642658,
+      "packing_verified": true
+    },
+    {
+      "field": "w",
+      "coordinates": 162000,
+      "physical_scale": 0.01,
+      "scaled_residual_maximum": 0.0020841959513660043,
+      "physical_residual_maximum": 2.0841959513660043e-05,
+      "native_product_maximum": 698.1359171131189,
+      "packing_verified": true
+    },
+    {
+      "field": "du",
+      "coordinates": 162000,
+      "physical_scale": 5.555555555555556e-05,
+      "scaled_residual_maximum": 0.018888481573956048,
+      "physical_residual_maximum": 1.0493600874420028e-06,
+      "native_product_maximum": 1473.9600911641191,
+      "packing_verified": true
+    },
+    {
+      "field": "dv",
+      "coordinates": 162000,
+      "physical_scale": 5.555555555555556e-05,
+      "scaled_residual_maximum": 0.01608302759096264,
+      "physical_residual_maximum": 8.935015328312578e-07,
+      "native_product_maximum": 3043.717109693962,
+      "packing_verified": true
+    },
+    {
+      "field": "psi",
+      "coordinates": 10800,
+      "physical_scale": 4,
+      "scaled_residual_maximum": 0.15347853768121844,
+      "physical_residual_maximum": 0.6139141507248738,
+      "native_product_maximum": 4278.97307490716,
+      "packing_verified": false
+    },
+    {
+      "field": "K_diss_v",
+      "coordinates": 54000,
+      "physical_scale": 1.1574074074074074e-08,
+      "scaled_residual_maximum": 3.650784908317842,
+      "physical_residual_maximum": 4.225445495738243e-08,
+      "native_product_maximum": 15461.544230794432,
+      "packing_verified": true
+    },
+    {
+      "field": "tke",
+      "coordinates": 162000,
+      "physical_scale": 0.001,
+      "scaled_residual_maximum": 0.993248090854717,
+      "physical_residual_maximum": 0.000993248090854717,
+      "native_product_maximum": 49188.91159806204,
+      "packing_verified": true
+    },
+    {
+      "field": "dtke",
+      "coordinates": 162000,
+      "physical_scale": 1.1574074074074074e-08,
+      "scaled_residual_maximum": 0.009011580099992067,
+      "physical_residual_maximum": 1.0430069560176003e-10,
+      "native_product_maximum": 227.26386609261445,
+      "packing_verified": true
+    },
+    {
+      "field": "eke",
+      "coordinates": 162000,
+      "physical_scale": 0.001,
+      "scaled_residual_maximum": 10.03595407657474,
+      "physical_residual_maximum": 0.01003595407657474,
+      "native_product_maximum": 110169.68784255057,
+      "packing_verified": true
+    },
+    {
+      "field": "deke",
+      "coordinates": 162000,
+      "physical_scale": 1.1574074074074074e-08,
+      "scaled_residual_maximum": 0.26183789517990474,
+      "physical_residual_maximum": 3.0305311942118606e-09,
+      "native_product_maximum": 2111.9013436573814,
+      "packing_verified": true
+    }
+  ],
+  "direction_norm": 0.9999999999999993,
+  "product_norm": 567199.2340233339,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Partition the actual saved full annual root residual and native product by the production coordinate scales. Independently verify each partition against the complete native endpoint, except psi whose connected-basin gauge normalization is not reconstructed. This diagnoses the initial warm state, not a converged root, spectrum or derivative-acceptance gate."
+}

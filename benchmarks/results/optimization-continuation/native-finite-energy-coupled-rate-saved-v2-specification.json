@@ -1,0 +1,65 @@
+{
+  "status": "prepared_not_run",
+  "question": "Can a coupled frozen-rate mean-bank formulation reproduce the verified fine common-hour allocation on the saved unsheared stable linear-EOS tile?",
+  "hypothesis": "Treating mixing and dissipation as competing frozen-rate sinks reduces the measured hourly ordering bias while maintaining the original native discrete tracer work identity.",
+  "competing_explanation": "Frozen rates remain inaccurate, the work convention does not match, the bounded nonlinear system has unresolved or multiple roots, or recovered budgets fail.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_saved_v2.py",
+    "sha256": "c97cfb74e071a35de0300625b27a6de8a8244e4fb411461ec81e8bf3d3f2f09f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_saved_v2_guard.py",
+    "sha256": "0442c5dd2cb1af316a9a8ab497004c7b6582eeb680ca7c48352dd776a2ced90f"
+  },
+  "proposal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-proposal-v1.md",
+    "sha256": "d61b95298c1243dc800dc412fb0723c41266abb3881e3fd303e73c54e9f42820"
+  },
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+    "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+  },
+  "temporal_recovery": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+    "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+      "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+    }
+  ],
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "method": "Frozen initial bank, nominal native diffusivity and native damping rate on the original unsheared 4-level tile; independent dense implicit tracer solve coupled to three mean-bank fractions. Four fixed root starts, 300 evaluations each; reject invalid/nonpositive/unstable roots or residual above 1e-10. Compare roots, record spread; sampled agreement is not global uniqueness.",
+  "criterion": "Check actual native discrete tracer equation and linear-EOS work, conservative bank identity and independent potential-energy recovery within the inherited original bound. Compare mixing work and TKE heat against the saved finest common-hour trajectory, each within 1% of the initial bank. This is a bounded screen, not an exact continuum reference or a change to the failed original hourly criterion.",
+  "scope": "Saved arrays and dense NumPy/SciPy solves only. No new ocean/AD calls, native implementation, nonlinear-EOS, shear, bank transport, active-boundary or global adoption. Preserve the original hourly failure and limiter safety jump.",
+  "stopping": "Stop on source, native-work, stability, positive-bank, bounded-root, multiple observed root, budget or resource failure. Preserve the result and do not select a favorable root or automatically launch a native variant.",
+  "prior_unrun_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-saved-v1-specification.json",
+    "sha256": "d10beaf7ca12cdecc2b9f899732c7850b6d207a2d4895ea86122878c204d00ea"
+  },
+  "revision": "V1 was not executed. V2 includes the native reference density in the W-cell energy conversion; physical and scientific criteria remain unchanged."
+}

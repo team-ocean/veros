@@ -1,0 +1,25 @@
+{
+  "commitment": "M3 / G3",
+  "question": "Do the sharp-front entrance to midpoint contrasts survive aggregation across each depth layer, and does the saved vertical flow close that layer budget?",
+  "parent": "passage-aligned-section-v2.json",
+  "parent_sha256": "a809b633922219c51671e803ef2e3ab5837b7acfac810af166b33e71904e1f3a",
+  "volumes": "Two closed-wall half-ridge slabs covering the full 40 km aperture, from the west entrance to 65 km and from 65 km to the east entrance. Analyze each 25 m layer at the saved four-hour endpoints of both resolutions and both fronts.",
+  "method": "Sum boundary U transports layer by layer. Verify zero occupied transport through the north/south walls and zero vertical bed flux. Compare the cumulative layer convergence against an independent area-weighted sum of the saved W velocities at every interface. Compare surface W to the free-surface volume tendency and independently reconstruct the original directional fluxes.",
+  "decision": "If aggregating by layer retains at least 90% of the sharp-front entrance-to-midpoint change at both entrances and resolutions, and the layer continuity closes, the collapsed midpoint exchange is associated with redistribution across depths inside the ridge. A substantial loss under aggregation supports opposing flow across the aperture at the same depth instead. Report the smooth-front trend separately. A snapshot budget cannot track material pathways or redefine the original response.",
+  "transverse_bounds_m": [40000, 80000],
+  "aperture_depth_m": 175,
+  "sections_m": [60000, 65000, 70000],
+  "gravity_m_s2": 9.81,
+  "dt_seconds": 75,
+  "atol_sv": 1e-12,
+  "rtol": 1e-12,
+  "minimum_paired_change_retained": 0.9,
+  "budget": {
+    "timeout_seconds": 25,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "ad_calls": 0,
+    "gpu_calls": 0
+  }
+}

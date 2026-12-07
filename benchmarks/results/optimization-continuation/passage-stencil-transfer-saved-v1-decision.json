@@ -1,0 +1,62 @@
+{
+  "status": "verified_saved_passage_stencil_transfer",
+  "training_samples": 95,
+  "training_coefficient": 2.0358268531865193,
+  "per_time_training_coefficient_range": [
+    1.2523515995955832,
+    2.0902791641619314
+  ],
+  "exact_heldout_coefficient": 2.124419446157967,
+  "heldout_seconds": 14400,
+  "relative_L2_shear_lost_by_10km_aggregation": 0.0014472788765371976,
+  "outcomes": {
+    "saved_full_shear": {
+      "transport_sv": [
+        0.12435514318470213,
+        0.08332040870143813,
+        0.08332040870143813
+      ],
+      "relative_error": [
+        0.01721142555258493,
+        0.025907541084487458,
+        0.025907541084487458
+      ],
+      "meets_scale": true,
+      "relative_shear_error": 0.0
+    },
+    "fine_shear_projected_to_10km": {
+      "transport_sv": [
+        0.12435514318470213,
+        0.08332040870143813,
+        0.08332040870143813
+      ],
+      "relative_error": [
+        0.01721142555258493,
+        0.025907541084487458,
+        0.025907541084487458
+      ],
+      "meets_scale": true,
+      "relative_shear_error": 0.0014472788765371976
+    },
+    "fitted_10km_stencil": {
+      "transport_sv": [
+        0.12789286089993734,
+        0.08685812641667333,
+        0.08685812641667333
+      ],
+      "relative_error": [
+        0.04614956826351488,
+        0.06946675231319256,
+        0.06946675231319256
+      ],
+      "meets_scale": true,
+      "relative_shear_error": 0.07282488954938521
+    }
+  },
+  "original_coupled_gate_changed": false,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "seconds": 0.8287355140000727,
+  "specification_sha256": "ce48300c84f466af274c0d04bc312c14b46b5d9c1e07c74df34ff79d38efc0db",
+  "producer_sha256": "343815b33e68dc1d84c672fcd1454745bc425ff44759855c8d46024b6ee8de44"
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_hour_v1.py",
+    "sha256": "8612f57272145204d44cbe46c00948c61d73e87f6c5dd9534e88bff57ce660f2"
+  },
+  "preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-preflight-v1.json",
+    "sha256": "79f7a7cbe29245abadbe26d415fc3b53fd25333b1857f6bd7c9d9114c52e04cf"
+  },
+  "column_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_column_v1.py",
+    "sha256": "fb4d47d54c252b9bf6f65f660b4a5530588a1f1a56786b8413c8267addb1b9bf"
+  },
+  "decimal_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_precision_local_v1.py",
+    "sha256": "3fa5378bc2ab4b361f988d3715d15ac1f7d512364ceee741666314bbfb11aec4"
+  },
+  "question": "Do independent50/70digit coupled hour trajectories resolve the original-scale weak-background sensitivities that fail native64bit ordinary differences?",
+  "controls": "Sameoriginal0.001/0.0003initial logbackground control, actual saved controlled initialstates; same original native4control Jacobian backgroundcolumn. Othercontrols not remeasured.",
+  "physics": "Homogeneous fixedgeometry2x2x4V6column, same linearEOS/CN/forcing/32physicalroot/48backgroundbisection/transport/midpointshear/forcedmoments. No parameter, criterion or timestep change.",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "precision_error_fraction_of_original_budget": 0.1,
+    "original_native_gate_remains_failed": true
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "library_AD_calls": 0,
+    "maximum_reduced_steps": 1792,
+    "measured_50digit_step_upper_seconds": 0.1404359089992795,
+    "measured_70digit_step_upper_seconds": 0.1728928079992329,
+    "twofold_forecast_including30s_reserve": 566.55816242937
+  },
+  "decision": "Converged highprecision differences passing all original groups support native ordinary-trajectory precision contamination. Failure directs independent coupled derivative analysis. Neither outcome replaces native failed scales or admits a useful finiteupdate. Retain all states/journals and costs."
+}

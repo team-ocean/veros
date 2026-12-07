@@ -1,0 +1,25 @@
+{
+  "evidence": [
+    {
+      "path": "doc/design/compiled-compatibility-validation.md",
+      "sha256": "c931e73c8588451649ea692247b6416e99f5526c2e523ccd08bbdef9bd53d877"
+    },
+    {
+      "path": "doc/design/tke-gradient-investigation.md",
+      "sha256": "9a0a1c456af6b3459fb2203194887ce06f1aa5845fc92a60fc0118fa417c4229"
+    },
+    {
+      "path": "doc/design/neutral-parity-investigation.md",
+      "sha256": "3fdbd384ed544752ddfd06dfc5e3928cee5d1b1a2197eaa118747bc7cdc86b22"
+    },
+    {
+      "path": "benchmarks/tke-gradient-investigation.json",
+      "sha256": "4c0e3d8ee236d79f50c66a1a6ee8b10f429ce2159a5b08d5aa4a2ca8879bb030"
+    },
+    {
+      "path": "benchmarks/neutral-parity-investigation.json",
+      "sha256": "cd7aa86009802995a638b176343fac9bbda7e6b0cdfdc2cac36f34b9cf93fad8"
+    }
+  ],
+  "scope": "Existing CPU/GPU/MPI and neutral-stencil evidence; configuration and horizon limits remain in the source reports"
+}

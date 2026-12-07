@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_salt_advection_verification.py",
+    "sha256": "b955816fc2c0a61d2bbb016e2f0218fb497a98f9edf0775afcb490847a2c2917"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-salt-advection-gpu/result.json",
+    "sha256": "bfedfe0160727dadff283e9516fedbc0341127201b7d728bbae5cf8c9bf2e2dc"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-salt-advection-gpu-guard.json",
+    "sha256": "cb36e6d2ec96b5582a8cfd41b928fbf393b2a2e35dacf45a0ee2bf71a02b8ec5"
+  },
+  "preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-verification.json",
+    "sha256": "dd57a6dfdf35dec52dfc04e4a9788a09dc08463258d70a4b2f77157bc94e1402"
+  },
+  "checks": [
+    {
+      "name": "all original inputs including diagnostics and parameters bitwise",
+      "passed": true,
+      "detail": {
+        "compared_fields": 172,
+        "model_fields": 125
+      }
+    },
+    {
+      "name": "candidate and original baseline observations",
+      "passed": true,
+      "detail": 2.0941115508321673e-10
+    },
+    {
+      "name": "candidate tangent primal replay",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "candidate wind product and original product",
+      "passed": true,
+      "detail": 5.938727287713164e-10
+    }
+  ],
+  "samples": [
+    {
+      "epsilon": 3e-06,
+      "activity": [
+        {
+          "sign": "plus",
+          "convection_cell_steps": 0,
+          "ice_cell_steps": 0
+        },
+        {
+          "sign": "minus",
+          "convection_cell_steps": 0,
+          "ice_cell_steps": 0
+        }
+      ],
+      "group_errors": [
+        4.380166090593801e-07,
+        4.670410227553954e-07,
+        7.96030607907874e-08,
+        1.4750986415554065e-07,
+        2.7902115446569604e-07,
+        3.6366069607583735e-07,
+        1.0870357061308779e-06,
+        2.738554396324594e-07,
+        1.880529124898085e-07,
+        4.688825763223133e-07,
+        4.00031454150471e-07,
+        4.980854742900999e-07
+      ],
+      "group_norms": [
+        3.091525423760126e-05,
+        1.2127650434506681e-05,
+        5.127997255009532,
+        0.5232021790281696,
+        0.0013068014203339526,
+        0.00043410867290321183,
+        1.4850804903327763,
+        0.2194933838812461,
+        0.01209483730499172,
+        0.003181261591892441,
+        3.467927771868175,
+        0.486794591163347
+      ],
+      "all12_groups_pass": false,
+      "remainder_norm": 6.420717746589715e-10,
+      "order": null,
+      "even_norm": 6.391480784368161e-10,
+      "odd_norm": 4.807640244199551e-12
+    },
+    {
+      "epsilon": 1e-06,
+      "activity": [
+        {
+          "sign": "plus",
+          "convection_cell_steps": 0,
+          "ice_cell_steps": 0
+        },
+        {
+          "sign": "minus",
+          "convection_cell_steps": 0,
+          "ice_cell_steps": 0
+        }
+      ],
+      "group_errors": [
+        5.646298642263546e-07,
+        9.653640774932232e-07,
+        1.6887557724497017e-07,
+        7.446658680483714e-07,
+        3.977555320698969e-07,
+        9.006328810355011e-07,
+        1.0569546243174984e-06,
+        6.158333178096722e-07,
+        7.883977260690574e-07,
+        1.3509505780983138e-06,
+        1.1510448045700485e-06,
+        6.743637063606932e-07
+      ],
+      "group_norms": [
+        3.091525423760126e-05,
+        1.2127650434506681e-05,
+        5.127997255009532,
+        0.5232021790281696,
+        0.0013068014203339526,
+        0.00043410867290321183,
+        1.4850804903327763,
+        0.2194933838812461,
+        0.01209483730499172,
+        0.003181261591892441,
+        3.467927771868175,
+        0.486794591163347
+      ],
+      "all12_groups_pass": false,
+      "remainder_norm": 8.281579386426648e-11,
+      "order": null,
+      "even_norm": 8.130806373571666e-11,
+      "odd_norm": 2.919904569700504e-12
+    }
+  ],
+  "baseline_whitened_change": 9.847754460853057e-10,
+  "tangent_whitened_change": 3.78927343441845e-09,
+  "annual_Taylor_gate_passed": false,
+  "production_sources_changed": false,
+  "noisy_fit_performed": false,
+  "new_ocean_steps": 0,
+  "decision": "Salinity-advection centering is insufficient for the unchanged annual wind gate. Preserve all source/annual and prior failures and stop this stand-alone candidate without new scale/prior/noise tuning. No production adoption, noisy fit or matrix promotion follows."
+}

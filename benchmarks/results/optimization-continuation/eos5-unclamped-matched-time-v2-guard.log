@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "matched-time-accuracy", "current_model": "current_viscosity", "current_half": 2, "matched_time_passed": null, "root_iterates": 8, "physical_roots": 1, "seconds": 3.329263629995694, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_matched_time_v2.py\", line 402, in <module>\n    check(passed, \"original one percent time fraction \" + model)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_matched_time_v2.py\", line 87, in check\n    assert bool(v), name\n           ~~~~^^^\nAssertionError: original one percent time fraction current_viscosity\n"}

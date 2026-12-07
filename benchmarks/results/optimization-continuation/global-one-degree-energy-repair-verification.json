@@ -1,0 +1,101 @@
+{
+  "status": "verified_first_day",
+  "scope": "The pinned 360 × 160 × 115 global_1deg cold startup on JAX CPU float64 and a same-state EKE transport comparison. This result measures forward behavior through 24 hours.",
+  "base_revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "repair_revision": "1d1cbbc055e1d47f40ae4b44535abdf93d451224",
+  "branch": "codex/issue-922-energy",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "wet_cells": 3283827,
+  "day_one": {
+    "full_steps": 48,
+    "step_seconds": 1800.0,
+    "minimum_eke": 0.0,
+    "minimum_tke": 0.0,
+    "minimum_wave_energy": 0.0,
+    "max_eke_transport_cfl": 0.7781476398181679,
+    "max_velocity_component": 2.0505848624860845,
+    "original_first_step_tke_negative_cells": 2933391,
+    "original_day_one_eke_minimum": -10679059.793904833,
+    "eke_floor_cell_updates": 1,
+    "eke_floor_added_joules": 4.486994687332559e-15,
+    "tke_floor_added_joules": 56187538487015.234,
+    "tke_surface_correction_joules": 1026129723686510.6,
+    "wave_dissipation_joules": 4.560446869508546e+16,
+    "tke_floor_as_fraction_of_wave_dissipation": 0.001232062122304042
+  },
+  "stock_step_18": {
+    "before_transport_at_argmin": 0.015814759821963845,
+    "before_transport_negative_cells": 0,
+    "legacy_endpoint_at_argmin": -0.008312816728787193,
+    "legacy_endpoint_negative_cells": 1,
+    "split_negative_cells": 0,
+    "split_nonfinite_cells": 0,
+    "split_relative_inventory_error": 1.939328045669313e-19,
+    "substeps": 1,
+    "transport_cfl": 0.5781386720467587,
+    "transported_at_legacy_argmin": 0.015700603509446492
+  },
+  "focused_pytest": {
+    "numpy": 11,
+    "jax": 11
+  },
+  "mpi": {
+    "ranks": 2,
+    "numpy_exact_serial_agreement": true,
+    "jax_exact_serial_agreement": true,
+    "test_cfl": 0.0754876033057851
+  },
+  "pyom_reference": {
+    "version": "2.3.1, vendored Fortran IDEMIX1, TKE and EKE kernels",
+    "build": "Local Python-wrapper build included missing modules, omitted an incompatible wrapper for ROSSMIX2 smoothing, and provided fail-fast stubs for unrelated NetCDF diagnostics and unavailable biharmonic-thickness entry points. The tested scientific kernels were used as vendored.",
+    "passing_cases": 15,
+    "known_failure": "The same set_idemix_parameter check for v0 and alpha_c fails on the pinned base and repair. An independent recomputation matches both Fortran fields when gofx2's in-place clamp of N/|f| is also applied to their inputs.",
+    "column": {
+      "cold": {
+        "cold_waves": true,
+        "backend": "numpy",
+        "max_diffusivity_difference": 0.0,
+        "max_wave_energy_difference": 3.8116482626443515e-20,
+        "max_wave_loss_difference": 0.0,
+        "max_tke_difference_after_floor": 0.0,
+        "max_positive_wave_loss": 0.0,
+        "column_pyom_before_interior_floor": [
+          -0.0003586546298000134,
+          1.1075686307561153e-07,
+          0.0
+        ]
+      },
+      "positive": {
+        "cold_waves": false,
+        "backend": "numpy",
+        "max_diffusivity_difference": 0.0,
+        "max_wave_energy_difference": 1.0299920638612292e-18,
+        "max_wave_loss_difference": 5.1285197978287716e-23,
+        "max_tke_difference_after_floor": 0.0,
+        "max_positive_wave_loss": 9.431618049079261e-09,
+        "column_pyom_before_interior_floor": [
+          -0.0003417411312557282,
+          1.1387032538229706e-07,
+          0.0
+        ]
+      }
+    }
+  },
+  "compute": {
+    "repair_seconds": 462.78185152300284,
+    "legacy_transport_confirmation_seconds": 165.71532144999946,
+    "all_issue_replay_seconds": 1619.9904474030045,
+    "tracking_scope": "Guarded repair and mechanism replays, including failed and discarded candidates"
+  },
+  "input_sha256": {
+    "global-one-degree-energy-repair-v4.json": "d20d23bf13443286955ee94dcc5b80f8873c86c0d3ac8e1659982b9b30fa563b",
+    "global-one-degree-energy-step18.json": "9883ebf12dc8e2f91999f23d6d36d49d052ac2c4f5dde7a6525104fc13ff4fc6",
+    "global-one-degree-energy-column-cold.json": "6fa1f9116cb759b1edf2a0c2905f0824420df76dbd6915cffc1387dfb9e5b9b0",
+    "global-one-degree-energy-column-positive.json": "ba18d0fc7c59ddb6a9d6a851fdfb5f1ae52a5a21f3542c52a517d33cc28fbbb9",
+    "global-one-degree-routing-v3-off.json": "d3cfdeb8a23b4466c403f040c198dad283f78a6a964242de8673f0f829b1cded",
+    "global-one-degree-routing-v3-decision.json": "58ae38ca763f368f00cf473b890093781052b5f3ce1a1a203278c3ca291a5355",
+    "global-one-degree-energy-repair.patch": "07268029c768a5ac4f498db4c4ac3dfcd0de68ccdd50ac4a75cda84775de800e",
+    "global_one_degree_eke_mpi.py": "f223d91f222d0128700fc1e44892f1848a937004a527052f9b11c57bc311a985",
+    "global_one_degree_energy_reference_column.py": "2e3e1c25fc5378788056554c64ec8bbe71ab33806cc30299b1a39409e2ef5bfb"
+  }
+}

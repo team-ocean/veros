@@ -1,0 +1,303 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/reference_domain_alignment_audit.py",
+    "sha256": "9dc8aca5fcaabae859a7c95433a1e0f86e11c482cbeee2067e69392d790138b9"
+  },
+  "cases": [
+    {
+      "case": "closure_local",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_local.json",
+        "sha256": "5986d37961a17a9af4891f6b5e5d286716de5e0a78294e4cbbd9f8b3d6256e94"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_local-reference.npz",
+        "sha256": "400172309b1ecbc4ef7e538f91b286130b73e16078878625050b271e65b77ac1"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "mode": "study",
+        "physics": "fixed",
+        "device": "cpu",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "artifact_directory": "benchmarks/results/optimization-m2/analytic-reference-verification"
+      },
+      "axes": {
+        "x": {
+          "coarse_boundary_m": [
+            -20000.0,
+            140000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            150000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        },
+        "y": {
+          "coarse_boundary_m": [
+            -20000.0,
+            180000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            190000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        }
+      },
+      "recorded_checks_retained": true,
+      "same_physical_domain_reference_valid": false
+    },
+    {
+      "case": "closure_trajectory",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_trajectory.json",
+        "sha256": "8826ef4ad21bd62652c206af76c09cffe6f6ced3ac8e52daf0f1cdfbda9a2488"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_trajectory-reference.npz",
+        "sha256": "1597cd0f73c78320d0ed40be98a6793d7f5ab348e47aa813d6cf494a5db3e0a6"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "mode": "study",
+        "physics": "fixed",
+        "device": "cpu",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "artifact_directory": "benchmarks/results/optimization-m2/analytic-reference-verification"
+      },
+      "axes": {
+        "x": {
+          "coarse_boundary_m": [
+            -20000.0,
+            140000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            150000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        },
+        "y": {
+          "coarse_boundary_m": [
+            -20000.0,
+            180000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            190000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        }
+      },
+      "recorded_checks_retained": true,
+      "same_physical_domain_reference_valid": false
+    },
+    {
+      "case": "closure_equilibrium",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-equilibrium-current/result.json",
+        "sha256": "6fdab2cd9ee6ed1df93318b56ce078adef27166a194c01379ec14585db4159fb"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-equilibrium-current/closure_equilibrium-reference.npz",
+        "sha256": "ad1609a0027055cc2e28659cda8f3ab504aa1463b93989b6db16783cbad9c277"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "physics": "fixed",
+        "mode": "study",
+        "device": "cpu",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-equilibrium-current"
+      },
+      "axes": {
+        "x": {
+          "coarse_boundary_m": [
+            -20000.0,
+            140000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            150000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        },
+        "y": {
+          "coarse_boundary_m": [
+            -20000.0,
+            180000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            190000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        }
+      },
+      "recorded_checks_retained": true,
+      "same_physical_domain_reference_valid": false
+    },
+    {
+      "case": "closure_seasonal",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_seasonal.json",
+        "sha256": "97fef7d03d787cfdc3fd655f55c7013e6165358b33455c5dd6ae563dac0b6b4b"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_seasonal-reference.npz",
+        "sha256": "1597cd0f73c78320d0ed40be98a6793d7f5ab348e47aa813d6cf494a5db3e0a6"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "mode": "study",
+        "physics": "fixed",
+        "device": "cpu",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "artifact_directory": "benchmarks/results/optimization-m2/analytic-reference-verification"
+      },
+      "axes": {
+        "x": {
+          "coarse_boundary_m": [
+            -20000.0,
+            140000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            150000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        },
+        "y": {
+          "coarse_boundary_m": [
+            -20000.0,
+            180000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            190000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        }
+      },
+      "recorded_checks_retained": true,
+      "same_physical_domain_reference_valid": false
+    },
+    {
+      "case": "closure_statistics",
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-closure/result.json",
+        "sha256": "e44f62549194a7c48ff98adb9ccd346c78891c6008e9d7d616465ecc2856818c"
+      },
+      "dataset": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-closure/closure_statistics-reference.npz",
+        "sha256": "1597cd0f73c78320d0ed40be98a6793d7f5ab348e47aa813d6cf494a5db3e0a6"
+      },
+      "config": {
+        "setup": "adjusted_basin",
+        "physics": "fixed",
+        "mode": "study",
+        "steps": null,
+        "spinup_steps": 0,
+        "neutral_policy": "nonstable",
+        "ram_checkpoints": 64,
+        "disk_checkpoints": 0,
+        "device": "cpu",
+        "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-closure"
+      },
+      "axes": {
+        "x": {
+          "coarse_boundary_m": [
+            -20000.0,
+            140000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            150000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        },
+        "y": {
+          "coarse_boundary_m": [
+            -20000.0,
+            180000.0
+          ],
+          "fine_boundary_m": [
+            -10000.0,
+            190000.0
+          ],
+          "maximum_parent_block_centre_offset_m": 10000.0,
+          "coarse_origin_m": 0.0,
+          "recorded_fine_origin_m": 0.0,
+          "aligned_fine_origin_m": -10000.0
+        }
+      },
+      "recorded_checks_retained": true,
+      "same_physical_domain_reference_valid": false
+    }
+  ],
+  "current_numerics": {
+    "path": "/home/dion/codes/veros/veros/core/numerics.py",
+    "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+  },
+  "current_setup": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+    "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+  },
+  "criterion": "A nested refinement must retain the coarse physical boundary faces. Inventory agreement by array index does not establish spatial alignment.",
+  "new_ocean_operator_calls": 0,
+  "new_root_solves": 0,
+  "finding": "All five saved closure references translate the Cartesian fine domain by 10 km in both axes. Their saved fine coordinates match the native grid convention with unchanged origin; the same-domain origin must instead shift by minus one fine-cell width. Their fitted results, column bounds, roots and spectra remain evidence for their recorded datasets, but do not complete independent same-domain refinement validation. Corrected references and affected case outcomes must be revalidated.",
+  "reference_validations_reopened": [
+    "closure_local",
+    "closure_trajectory",
+    "closure_equilibrium",
+    "closure_seasonal",
+    "closure_statistics"
+  ]
+}

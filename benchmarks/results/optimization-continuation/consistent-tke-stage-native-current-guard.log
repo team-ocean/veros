@@ -1,0 +1,12 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_stage_native_current.py", line 118, in <module>
+    state.dimensions["isle"] = int(data["base"]["dpsin"].shape[0])
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-stage-native-current/physics/veros/state.py", line 153, in __setitem__
+    raise RuntimeError("Cannot overwrite existing values")
+RuntimeError: Cannot overwrite existing values

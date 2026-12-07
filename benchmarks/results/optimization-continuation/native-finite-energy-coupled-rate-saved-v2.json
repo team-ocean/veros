@@ -1,0 +1,107 @@
+{
+  "status": "measured",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "starts": [
+    {
+      "seed": 0.05,
+      "success": true,
+      "evaluations": 6,
+      "root": [
+        0.03410180427399441,
+        0.03410179463710725,
+        0.02784400426192524
+      ],
+      "maximum_residual": 1.360821177964766e-13,
+      "minimum_buoyancy": 0.00016382681481525238
+    },
+    {
+      "seed": 0.3,
+      "success": true,
+      "evaluations": 9,
+      "root": [
+        0.03410180427399562,
+        0.03410179463710868,
+        0.027844004262201207
+      ],
+      "maximum_residual": 4.12048867248771e-13,
+      "minimum_buoyancy": 0.00016382681481525238
+    },
+    {
+      "seed": 0.7,
+      "success": true,
+      "evaluations": 11,
+      "root": [
+        0.03410180427399428,
+        0.03410179463710738,
+        0.027844004261789148
+      ],
+      "maximum_residual": 6.245004513516506e-17,
+      "minimum_buoyancy": 0.00016382681481525238
+    },
+    {
+      "seed": 0.95,
+      "success": true,
+      "evaluations": 11,
+      "root": [
+        0.03410180427399428,
+        0.03410179463710732,
+        0.027844004261790824
+      ],
+      "maximum_residual": 1.6479873021779667e-15,
+      "minimum_buoyancy": 0.00016382681481525238
+    }
+  ],
+  "root_spread": 2.759667494522944e-13,
+  "nominal_factor": [
+    0.12529846694127184,
+    0.12529846694127184,
+    0.12529846694127184,
+    0.12529846694127184
+  ],
+  "old_bank": [
+    2e-06,
+    3e-06,
+    5e-06,
+    1e-06
+  ],
+  "frozen_gamma": [
+    0.00633542540008167,
+    0.0063354254000816705,
+    0.00775927976683403,
+    0.007759279766834032
+  ],
+  "frozen_nominal_kappa": [
+    2.2097963618701162e-05,
+    3.314694542805175e-05,
+    4.5107279350336964e-05,
+    9.02145587006739e-06
+  ],
+  "allocation": {
+    "initial_bank_J": 32768000000.0,
+    "work_J": 6553597465.90457,
+    "heat_J": 26214402534.090595,
+    "remaining_bank_J": 0.0048372859745478254,
+    "independent_PE_J": 6553597439.832821,
+    "PE_recovery_bound_J": 464.8836089478129
+  },
+  "fine_reference": {
+    "actual_mixing_work_J": 6717793471.067897,
+    "TKE_heat_J": 26050206528.925556,
+    "physical_shear_J": 0.0,
+    "initial_bank_J": 32768000000.0,
+    "remaining_TKE_J": 0.006560045608088401,
+    "PE_gain_J": 6717793565.537066,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 476035.2018899096,
+    "maximum_dimensionless_rate": 0.03507263733892615,
+    "limited_column_steps": 0
+  },
+  "work_difference_fraction_of_initial_bank": 0.005010864415384742,
+  "heat_difference_fraction_of_initial_bank": 0.005010864415436983,
+  "one_percent_work_screen": true,
+  "one_percent_heat_screen": true,
+  "decision": "Saved homogeneous unsheared linear-EOS frozen-rate candidate only. Agreement of four starts does not prove global root uniqueness. The reference is the finest saved trajectory, not an exact solution. No native implementation, derivative, nonlinear-EOS, active-boundary or global adoption follows.",
+  "seconds": 0.03446685697417706
+}

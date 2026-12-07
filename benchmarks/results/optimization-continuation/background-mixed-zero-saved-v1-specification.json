@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_mixed_zero_saved_v1.py",
+    "sha256": "ef944761174158f3aa30cea9b879c0d3c038819b2a9afbefa7b90a0e654d0ddf"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/result.json",
+    "sha256": "7dfb6937987076e21b9139b05fe5f28483b52d0a31f735f7bf4662e2149f6a78"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-guard.json",
+    "sha256": "07dd903b6eb4f936d7d41c4d7551ac72e808abbdc0de263de01754d15c8c9c35"
+  },
+  "solver_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "bound_inputs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_mixed_zero_v1.py",
+      "sha256": "3904b7b648bc61f2cf2fea144843370e058f78bed53b856caaa8c8ae12ce3910"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+      "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-saved-v1.json",
+      "sha256": "9644cc67e4a65cdfe0039d36714dd6f3f1f085b9fe040b2ca575d369d3d4a875"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-v1-cpu/limited-heating/initial.npz",
+      "sha256": "8ab15cce2ddd842f1cb5cc3e35f5d4c4a0ce3263d4e8917e1cd5c45b7b3bf167"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-v1-cpu/limited-heating/endpoint.npz",
+      "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/empty-interface-0.npz",
+      "sha256": "2922dc2e63624851add5297ea4ee7ba5bddef9dbf97a1bde12a7fca9ee9d9792"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/empty-interface-1.npz",
+      "sha256": "4bebe9a8a35be60c68ad22f880fb295f2957f03e53df81c2d8dd1f32ecb8fcf3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/empty-interface-2.npz",
+      "sha256": "447aa1dfe950c6765b0bfb105af9f05dd076a3275daa49c3ac406bf6faa1ea8b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/positive-control.npz",
+      "sha256": "b36ef712a68fee042218df6d8fca5719041faa69707f66be1f07d06b8691b4d1"
+    }
+  ],
+  "question": "Do independent unique-active physical right derivatives and full transpose calculations validate the native mixed-zero suboperator products?",
+  "physics": "Same frozenphysicallypositive diffusivity andnativeV6funding map. Independent dense long-double CNmatrix/solve, linearEOS and Brentprimalroots. Differentiate centered work atits uniqueactiveconstraint, rather than nativecustomroot. Validate bankvalues everywhere and onlydepleted-bank derivative nonnegativity.",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "primal_rtol": 1e-12,
+    "primal_atol": 1e-11,
+    "factor_spacing": 3.552713678800501e-15,
+    "bank_eps_multiplier": 500
+  },
+  "root_precision": "Brent xtol=smallestpositivebinary64,rtol=4eps(binary64), with longdouble CN/work evaluation; original physical500epsbudget and all primal/FD/transpose tolerances unchanged.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "ordinary_points": 26
+  },
+  "cost_basis": "Existing sevenpoint denseCNboundary verifier measuredsubsecond.26smallcolumnpoints withallbasisderivatives;60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance, physicalprimal/uniqueness or oracleexception. Nativeproduct/FD/transpose failures are scientificallymeasured outcomes, not verifierexceptions. Admit a coupled composition only if all original groups and physical checks pass; preserveallzero nonadditivity."
+}

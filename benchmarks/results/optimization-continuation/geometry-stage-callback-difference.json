@@ -1,0 +1,87 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_stage_callback_difference.py",
+    "sha256": "429864f92f6402f2f5b7d58cb7667f7c646a66b4aa7bc5f7c31320853a275830"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-stage-callback-gpu/result.json",
+      "sha256": "bb90283fc4e0f3b1dcca5587f1f9ef2ec6ea362e8740cae5d99983280108114c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+      "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    }
+  ],
+  "arrays": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-stage-callback-gpu/vertical_velocity.npz",
+      "sha256": "b7a5820b54a2986f98843e5da2c3ae6449d19099a4e63a0a8aaa9cf0d82c14e7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/step-jvp.npz",
+      "sha256": "60d444be993e29b73a807caa692ce5c193acbb7db2bd03c6c45ca5745303f89a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/adjoint-0-10.npz",
+      "sha256": "6f959453b3ac74478f8ab861610d64701cbf97d8506f48e27fbeda369e9442f1"
+    }
+  ],
+  "differing_final_primal_fields": [
+    "P_diss_iso",
+    "eke"
+  ],
+  "differing_final_tangent_fields": [
+    "eke"
+  ],
+  "eke_shape": [
+    94,
+    44,
+    15,
+    3
+  ],
+  "slots": [
+    {
+      "slot": 0,
+      "differing_coordinates": 0,
+      "maximum_absolute_difference": 0.0,
+      "relative_l2_difference": 0.0,
+      "cotangent_contraction_difference": 0.0
+    },
+    {
+      "slot": 1,
+      "differing_coordinates": 0,
+      "maximum_absolute_difference": 0.0,
+      "relative_l2_difference": 0.0,
+      "cotangent_contraction_difference": 0.0
+    },
+    {
+      "slot": 2,
+      "differing_coordinates": 271,
+      "maximum_absolute_difference": 3.3881317890172014e-21,
+      "relative_l2_difference": 2.3561667224863137e-19,
+      "cotangent_contraction_difference": -4.740788803713193e-23
+    }
+  ],
+  "largest_difference_coordinate": [
+    9,
+    11,
+    11,
+    2
+  ],
+  "largest_absolute_difference": 3.3881317890172014e-21,
+  "native_tangent_at_largest_difference": 1.561628214182381e-05,
+  "instrumented_tangent_at_largest_difference": 1.5616282141823814e-05,
+  "retained_eke_cotangent_contraction_difference": -4.740788803713193e-23,
+  "native_timestep_contraction": -2.5353567590306003,
+  "native_endpoint_parity_passed": false,
+  "native_stage_reverse_admitted": false,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Compare the rejected instrumentation's retained post-vertical-velocity EKE tangent with the original native final EKE tangent, separately for all three history slots. The native tail changes clock/index metadata and diagnoses bolus streamfunctions; the reported EKE array is retained. This is an instrumentation-sensitivity diagnosis, not accepted native stage data, a unique cause of the original trajectory discrepancy, or a relaxed bitwise gate."
+}

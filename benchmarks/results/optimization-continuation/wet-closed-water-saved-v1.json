@@ -1,0 +1,229 @@
+{
+  "status": "verified_native_closed_water",
+  "checks": 154,
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "events": [
+    {
+      "seed": "zero",
+      "depth_m": 0,
+      "component_count": 3,
+      "budgets": [
+        {
+          "component": 19,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7105427357601002,
+            0.7105427357601002,
+            0.7105427357601002
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": 49,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7105427357601002,
+            0.7105427357601002,
+            0.7105427357601002
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": 79,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7105427357601002,
+            0.7105427357601002,
+            0.7105427357601002
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "zero",
+      "depth_m": 75,
+      "component_count": 2,
+      "budgets": [
+        {
+          "component": 49,
+          "history_water_residual_m3": [
+            5.7220458984375e-06,
+            5.7220458984375e-06,
+            5.7220458984375e-06
+          ],
+          "roundoff_bound_m3": [
+            1.4277468096679513,
+            1.4277468096679513,
+            1.4277468096679513
+          ],
+          "height_offsets_m": [
+            -1.829268292682927,
+            -1.829268292682927,
+            -1.829268292682927
+          ]
+        },
+        {
+          "component": 79,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7105427357601002,
+            0.7105427357601002,
+            0.7105427357601002
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "history",
+      "depth_m": 0,
+      "component_count": 3,
+      "budgets": [
+        {
+          "component": 19,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7108980071279802,
+            0.7107203714440402,
+            0.7112532784958603
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": 49,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7108980071279802,
+            0.7107203714440402,
+            0.7112532784958603
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "component": 79,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7108980071279802,
+            0.7107203714440402,
+            0.7112532784958603
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": "history",
+      "depth_m": 75,
+      "component_count": 2,
+      "budgets": [
+        {
+          "component": 49,
+          "history_water_residual_m3": [
+            -9.5367431640625e-07,
+            0.0,
+            -9.5367431640625e-07
+          ],
+          "roundoff_bound_m3": [
+            1.4277468096679513,
+            1.4281020810358314,
+            1.4277468096679513
+          ],
+          "height_offsets_m": [
+            -1.8341463414634147,
+            -1.826829268292683,
+            -1.8390243902439025
+          ]
+        },
+        {
+          "component": 79,
+          "history_water_residual_m3": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "roundoff_bound_m3": [
+            0.7108980071279802,
+            0.7107203714440402,
+            0.7112532784958603
+          ],
+          "height_offsets_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy_defaults_exact": true,
+  "nominal_fields_unchanged": true,
+  "all_history_component_water_closed": true,
+  "untouched_basin_exact": true,
+  "source_branch_isolated": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/result.json",
+    "sha256": "8c2fa24ba25df5d0e517e8f161b6e8d036982ae2951ad786dc79eaa47ca2347d"
+  },
+  "scope": "Native reference-depth plus linear-free-surface water budgets only. Reference-volume tracer/momentum convention retained. Energy/work and variable-volume physical excavation remain unverified.",
+  "seconds": 0.2342462800006615
+}

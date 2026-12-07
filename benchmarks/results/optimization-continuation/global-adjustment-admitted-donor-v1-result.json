@@ -1,0 +1,144 @@
+{
+  "status": "observed_withheld_failure",
+  "ordinary_steps": 2,
+  "AD_calls": 0,
+  "lanes": [
+    {
+      "label": "reference",
+      "iteration": 3600,
+      "original_root_residual": 0.41863090159755245,
+      "steps": [
+        {
+          "step": 1,
+          "time_seconds": 86400.0,
+          "raw_minimum_m2_s2": 4.594059866322202e-11,
+          "final_minimum_m2_s2": 4.595099477611889e-11,
+          "eke_minimum_m2_s2": 4.221823569041832e-07,
+          "raw_negative_levels": 0,
+          "final_negative_levels": 0,
+          "eke_negative_levels": 0,
+          "transport_only_negative_levels": 0,
+          "maximum_active_diffusivity_m2_s": 12.240474609166439,
+          "maximum_full_step_volume_imbalance_fraction": 4.143568944384183e-05,
+          "maximum_substep_outgoing_fraction": 0.0558933119195715,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1/reference-step-1.npz",
+            "sha256": "c441b0ce427146679b9621679127e6d55a0bf203c57b539b4aa48d438790f078"
+          },
+          "transport_inventory": {
+            "net_j": 0.002724289894104004,
+            "gross_j": 39432767209833.75,
+            "roundoff_limit_j": 197.3007309868065,
+            "passes": true
+          },
+          "transport_oracle_maximum_error_m2_s2": 2.380162581784584e-19,
+          "maximum_difference_from_saved_donor_m2_s2": 0.0
+        }
+      ],
+      "input_projection": {
+        "negative_coordinates_replaced": 28156,
+        "correction_linf": 15.415545203095922,
+        "extent": [
+          1684800,
+          1846800
+        ]
+      },
+      "incoming_zero_tke_columns": 35,
+      "incoming_positive_tke_levels": 19116
+    },
+    {
+      "label": "withheld",
+      "iteration": 360,
+      "original_root_residual": 1.6674756220944857,
+      "steps": [
+        {
+          "step": 1,
+          "time_seconds": 86400.0,
+          "raw_minimum_m2_s2": -2.9619778184516616e-07,
+          "final_minimum_m2_s2": -2.960227645431609e-07,
+          "eke_minimum_m2_s2": 2.127563560481141e-06,
+          "raw_negative_levels": 696,
+          "final_negative_levels": 694,
+          "eke_negative_levels": 0,
+          "transport_only_negative_levels": 0,
+          "maximum_active_diffusivity_m2_s": 9.50778925229781,
+          "maximum_full_step_volume_imbalance_fraction": 4.54673535029334e-05,
+          "maximum_substep_outgoing_fraction": 0.05530214632811527,
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1/withheld-step-1.npz",
+            "sha256": "2ca5967800ed545df1d72fea6cf422ef5fde7bad8ae0800d224f1cfd9da92628"
+          },
+          "transport_inventory": {
+            "net_j": -0.02384987473487854,
+            "gross_j": 27583275852737.68,
+            "roundoff_limit_j": 155.4346881954766,
+            "passes": true
+          },
+          "transport_oracle_maximum_error_m2_s2": 2.3431048903422083e-19
+        }
+      ],
+      "input_projection": {
+        "negative_coordinates_replaced": 38535,
+        "correction_linf": 3.5435495043305534,
+        "extent": [
+          1684800,
+          1846800
+        ]
+      },
+      "incoming_zero_tke_columns": 82,
+      "incoming_positive_tke_levels": 15798,
+      "failure_gate": "implicit_tke_source"
+    }
+  ],
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1-specification.json",
+    "sha256": "c639b1a5a87906a579f66d140e99695a42e5e9a30cc1c8b5ac91cff4232fa4fb"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_admitted_donor_v1.py",
+    "sha256": "0bb1b103a150534314fe00404b3dac70abf3e003d1686b398ec2b9082e3c3d81"
+  },
+  "clocks_seconds": {
+    "tracer": 86400.0,
+    "momentum": 1800.0
+  },
+  "variants": {
+    "set_tke_diffusivities_kernel": {
+      "original": {
+        "path": "/tmp/veros-tke-withheld-3cwqk4k9/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1/set_tke_diffusivities_kernel.py",
+        "sha256": "64961e2801759328928b21e5fd57517a7e23be670d91e1ff2723d7ccc5c1567c"
+      }
+    },
+    "vertmix_tempsalt": {
+      "original": {
+        "path": "/tmp/veros-tke-withheld-3cwqk4k9/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1/vertmix_tempsalt.py",
+        "sha256": "b392cc1d1ae0af5d0cac5c1dc6fbda029ebfc99811a80cb49fadddbb2e85f518"
+      }
+    },
+    "integrate_tke_kernel": {
+      "original": {
+        "path": "/tmp/veros-tke-withheld-3cwqk4k9/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1/integrate_tke_kernel.py",
+        "sha256": "7095a21c942ec210c45ec8d0d002cf26c438bcea0d7f11ea878c02ff47d752c8"
+      }
+    }
+  },
+  "resource_budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4200,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2106.65625,
+    "seconds": 29.700371897008154
+  }
+}

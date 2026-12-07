@@ -1,0 +1,76 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned_fine_seasonal_ritz_preflight.py",
+    "sha256": "cc2870cc839a63da88fd822cafd6cd3ff06fd281e95dcf881d8af796430e4848"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-seasonal-stability-prefix.json",
+    "sha256": "245f2f1dadbfcf4f0e1ee21edda064794a926a895bc488400279c46481edeec8"
+  },
+  "state_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-seasonal-root-cycle-4.npz",
+    "sha256": "8d05e88ecced350f2d9abbdd3feb07daf3ce450c4b9f5732036aabfc15857fab"
+  },
+  "product_count": 22,
+  "retained_rank": 22,
+  "singular_values": [
+    275.1931180876538,
+    1.4726964762611994,
+    1.381784243684469,
+    1.3311002310251192,
+    1.2494509856855862,
+    1.146601816249008,
+    1.1079254011297146,
+    1.0080901093508183,
+    1.0012782218016187,
+    1.0000000000000004,
+    1.0,
+    0.9999999999999998,
+    0.9999999999999997,
+    0.9999722894160238,
+    0.998501946589684,
+    0.9787594697467522,
+    0.8973116147846545,
+    0.7886874791758152,
+    0.5560223961725577,
+    0.43724052904174915,
+    0.29622791055640546,
+    0.23937594036638363
+  ],
+  "eigenvalues": [
+    [
+      0.006276600752737289,
+      -0.0002515719226945908
+    ],
+    [
+      0.006276600752737289,
+      0.0002515719226945908
+    ],
+    [
+      0.005444989563004973,
+      0.00021434621754530788
+    ],
+    [
+      0.005444989563004973,
+      -0.00021434621754530788
+    ]
+  ],
+  "represented_residuals": [
+    0.000503317271493727,
+    0.000503317271493727,
+    0.0012877580822737247,
+    0.0012877580822737247
+  ],
+  "original_residual_gate": 1e-05,
+  "all_represented_residuals_pass": false,
+  "eigenpair_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-seasonal-ritz-preflight-pairs.npz",
+    "sha256": "26a637c916243a8fd1361d33385a1fa0bc8c41d41016c847cb66f887134f36ea"
+  },
+  "new_ocean_operator_calls": 0,
+  "fresh_native_eigenpair_checks_passed": false,
+  "stability_verified": false,
+  "scope": "Rayleigh-Ritz estimates on the union of saved native Krylov vectors. Retained product combinations supply residual estimates; fresh full native eigenpair checks and dominant-spectrum assessment are still required. This audit does not certify annual stability or complete a closure case.",
+  "seconds": 0.42220425501000136
+}

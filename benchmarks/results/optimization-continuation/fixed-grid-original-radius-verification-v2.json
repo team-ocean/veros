@@ -1,0 +1,2149 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "campaign terminal and guard clean",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all primary checks pass",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact bounded operations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two frozen scales only",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/variables.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/backend.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/adjustment.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/ocean_response.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/signals.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/settings.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/pyom_compat.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/plugins.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/time.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/state.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/routines.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/distributed.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/logs.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/restart.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/_distributed_jax.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/wet_geometry.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/_version.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/runtime.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/timer.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/statistics.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/checkpointing.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/veros.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/progress.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/integration.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/remapping.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/geometry.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/advection.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/diffusion.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/operators.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/tke.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/eke.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/thermodynamics.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/numerics.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/idemix.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/momentum.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/friction.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/tke_energy.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/utilities.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/cli/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/cli/veros_run.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/cli/veros_create_mask.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/cli/veros_copy_setup.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/cli/veros_resubmit.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/cli/veros.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/tools/setup.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/tools/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/tools/filelock.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/tools/assets.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/io_tools/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/io_tools/netcdf.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/io_tools/hdf5.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/snapshot.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/tracer_monitor.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/energy.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/averages.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/api.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/overturning.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/cfl_monitor.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/diagnostics/base.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/global_flexible/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/global_flexible/global_flexible.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/global_4deg/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/global_4deg/global_4deg.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/acc/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/acc/acc.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/north_atlantic/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/north_atlantic/north_atlantic.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/global_1deg/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/global_1deg/global_1deg.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/acc_basic/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/setups/acc_basic/acc_basic.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/density/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/density/get_rho.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/density/gsw.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/density/linear_eq.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/density/nonlinear_eq3.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/density/nonlinear_eq1.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/density/nonlinear_eq2.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/isoneutral/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/isoneutral/diffusion.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/isoneutral/isoneutral.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/isoneutral/friction.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/line_integrals.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solve_stream.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/island.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solve_pressure.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/streamfunction_init.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/poisson_matrix.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/special/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/special/tdma_.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solvers/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solvers/petsc_jax.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solvers/scipy.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solvers/scipy_jax.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solvers/petsc_.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot veros/core/external/solvers/base.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/energy_limited_column.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/fixed_grid.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/geometry_evidence.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/native_reverse_regression.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/observation_evidence.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/passage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/passage_forward.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/passage_preflight.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/passage_pressure.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/passage_response.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/passage_rest_diagnosis.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/statistical_case_evidence.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/statistical_evidence.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/triage.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/__main__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/adjusted_basin.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/adjusted_geometry_reference.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/baseline.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/bathymetry.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/chaotic_response.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/column.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/common.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/feasibility.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/finite_response.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/geometry_reference.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/geometry_response.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/geometry_setup.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/grid_reference.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/inverse.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/m1.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/m2.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/matrix.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/nonintrusive_shadowing.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/ocean.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/provenance.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/research.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/research_ocean.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/responses.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/statistical_reference.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source snapshot benchmarks/ad_demos/tracer_reference.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "immutable139 source lineage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recorded exact original settings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original config except artifact directory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original failures preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native products reused verbatim",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unchanged frozen target",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all121 fresh baseline native fields bitwise",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fresh baseline profiles and scalar bitwise",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry dzt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry dzw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry zt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry zw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry ht",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry hu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry hv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry hfacT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry hfacU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry hfacV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry maskW",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry dxu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry dxt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry dyu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry dyt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry cost",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry cosu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry area_t",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry xt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry xu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry yt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint geometry yu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline fixed physical area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline widths and physical depths",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline physical topology maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline physical topology maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline physical topology maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline physical topology kbot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline independent physical profile",
+      "passed": true,
+      "detail": 3.552713678800501e-14
+    },
+    {
+      "name": "baseline independent scalar",
+      "passed": true,
+      "detail": {
+        "independent": 0.22164086121374554,
+        "saved": 0.22164086121421422
+      }
+    },
+    {
+      "name": "baseline complete schedules",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline daily finite physical monitors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline physical volume and endpoint inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline conservative initial remap inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline fixed volume through trajectory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline last complete convection predicate and actual coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline last complete ice and actual flux",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline independent endpoint CFL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline endpoint hotspot K33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "full baseline30day convection schedule matches original raw Nsqr",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry dzt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry dzw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry zt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry zw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry ht",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry hu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry hv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry hfacT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry hfacU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry hfacV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry maskW",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry dxu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry dxt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry dyu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry dyt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry cost",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry cosu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry area_t",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry xt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry xu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry yt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint geometry yu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus fixed physical area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus widths and physical depths",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus physical topology maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus physical topology maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus physical topology maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus physical topology kbot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus independent physical profile",
+      "passed": true,
+      "detail": 4.973799150320701e-14
+    },
+    {
+      "name": "radius1-plus independent scalar",
+      "passed": true,
+      "detail": {
+        "independent": 0.22164096355839807,
+        "saved": 0.2216409635589372
+      }
+    },
+    {
+      "name": "radius1-plus complete schedules",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus daily finite physical monitors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus physical volume and endpoint inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus conservative initial remap inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus fixed volume through trajectory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus last complete convection predicate and actual coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus last complete ice and actual flux",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus independent endpoint CFL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus endpoint hotspot K33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-plus independently recomputed complete mask parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry dzt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry dzw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry zt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry zw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry ht",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry hu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry hv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry hfacT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry hfacU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry hfacV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry maskW",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry dxu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry dxt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry dyu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry dyt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry cost",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry cosu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry area_t",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry xt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry xu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry yt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint geometry yu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus fixed physical area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus widths and physical depths",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus physical topology maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus physical topology maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus physical topology maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus physical topology kbot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus independent physical profile",
+      "passed": true,
+      "detail": 4.263256414560601e-14
+    },
+    {
+      "name": "radius1-minus independent scalar",
+      "passed": true,
+      "detail": {
+        "independent": 0.2216407588715118,
+        "saved": 0.22164075887197732
+      }
+    },
+    {
+      "name": "radius1-minus complete schedules",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus daily finite physical monitors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus physical volume and endpoint inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus conservative initial remap inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus fixed volume through trajectory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus last complete convection predicate and actual coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus last complete ice and actual flux",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus independent endpoint CFL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus endpoint hotspot K33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius1-minus independently recomputed complete mask parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry dzt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry dzw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry zt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry zw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry ht",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry hu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry hv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry hfacT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry hfacU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry hfacV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry maskW",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry dxu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry dxt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry dyu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry dyt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry cost",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry cosu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry area_t",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry xt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry xu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry yt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint geometry yu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus fixed physical area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus widths and physical depths",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus physical topology maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus physical topology maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus physical topology maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus physical topology kbot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus independent physical profile",
+      "passed": true,
+      "detail": 7.105427357601002e-15
+    },
+    {
+      "name": "radius2-plus independent scalar",
+      "passed": true,
+      "detail": {
+        "independent": 0.22164089192240866,
+        "saved": 0.22164089192239433
+      }
+    },
+    {
+      "name": "radius2-plus complete schedules",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus daily finite physical monitors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus physical volume and endpoint inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus conservative initial remap inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus fixed volume through trajectory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus last complete convection predicate and actual coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus last complete ice and actual flux",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus independent endpoint CFL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus endpoint hotspot K33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-plus independently recomputed complete mask parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry dzt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry dzw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry zt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry zw",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry ht",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry hu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry hv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry hfacT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry hfacU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry hfacV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry maskW",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry dxu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry dxt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry dyu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry dyt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry cost",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry cosu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry area_t",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry xt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry xu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry yt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint geometry yu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus fixed physical area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus widths and physical depths",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus physical topology maskT",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus physical topology maskU",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus physical topology maskV",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus physical topology kbot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus independent physical profile",
+      "passed": true,
+      "detail": 4.973799150320701e-14
+    },
+    {
+      "name": "radius2-minus independent scalar",
+      "passed": true,
+      "detail": {
+        "independent": 0.2216408305202334,
+        "saved": 0.22164083052092684
+      }
+    },
+    {
+      "name": "radius2-minus complete schedules",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus daily finite physical monitors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus physical volume and endpoint inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus conservative initial remap inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus fixed volume through trajectory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus last complete convection predicate and actual coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus last complete ice and actual flux",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus independent endpoint CFL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus endpoint hotspot K33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius2-minus independently recomputed complete mask parity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scale1e-06 exact original gates from saved values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scale1e-06 independent physical quadrature gates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scale3e-07 exact original gates from saved values",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scale3e-07 independent physical quadrature gates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complex hotspot evidence retained",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_verification_v2.py",
+    "sha256": "65be0180140259f269723b491bfa743058e40774f8b8d1b251aad303a1320ca4"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2-specification.json",
+    "sha256": "c84b9d264c6e2e4aab973f2f8ee3c77b43991e8aaca5d79c7a96933c778940dc"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+      "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu-guard.json",
+      "sha256": "4319052ca9addf0f8f414bec534705fefe84df7c97c059eaa5536534b634fb70"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis.json",
+      "sha256": "8c58a8415682a24bab23827a51e128cedb6c27f8720d04d418f5a2d801bfd4fb"
+    }
+  ],
+  "baseline_native_fields_bitwise": 121,
+  "samples": [
+    {
+      "epsilon": 1e-06,
+      "scalar_FD": 0.10234347994075854,
+      "scalar_JVP": 0.10234070899782209,
+      "group_errors": [
+        [
+          2.2726912264262617e-06,
+          8.015699446083431e-08
+        ],
+        [
+          1.2685313343080445e-05,
+          3.3956555756792207e-06
+        ]
+      ],
+      "independent_group_errors": [
+        [
+          2.288485142351342e-06,
+          1.4983391816327292e-07
+        ],
+        [
+          1.2536487181898976e-05,
+          3.3807556444020848e-06
+        ]
+      ],
+      "independent_scalar_FD": 0.10234344313686528
+    },
+    {
+      "epsilon": 3e-07,
+      "scalar_FD": 0.10233577915630399,
+      "scalar_JVP": 0.10234070899782209,
+      "group_errors": [
+        [
+          4.2136636789647525e-06,
+          3.5117142607809456e-07
+        ],
+        [
+          2.397814953857359e-05,
+          9.772770472515145e-06
+        ]
+      ],
+      "independent_group_errors": [
+        [
+          3.631547847075342e-06,
+          9.48442785077889e-08
+        ],
+        [
+          1.9827643413534557e-05,
+          8.062620659219672e-06
+        ]
+      ],
+      "independent_scalar_FD": 0.10233695876826765
+    }
+  ],
+  "endpoints": [
+    {
+      "label": "baseline",
+      "independently_reconstructed_scalar": 0.22164086121374554,
+      "profile_max_absolute_error": 3.552713678800501e-14,
+      "inventory_change_K_m3_gkg_m3": [
+        3067501418492986.0,
+        50944697019096.0
+      ]
+    },
+    {
+      "label": "radius1-plus",
+      "independently_reconstructed_scalar": 0.22164096355839807,
+      "profile_max_absolute_error": 4.973799150320701e-14,
+      "inventory_change_K_m3_gkg_m3": [
+        3067503337968559.5,
+        50944525101096.0
+      ]
+    },
+    {
+      "label": "radius1-minus",
+      "independently_reconstructed_scalar": 0.2216407588715118,
+      "profile_max_absolute_error": 4.263256414560601e-14,
+      "inventory_change_K_m3_gkg_m3": [
+        3067499499025166.5,
+        50944868912012.0
+      ]
+    },
+    {
+      "label": "radius2-plus",
+      "independently_reconstructed_scalar": 0.22164089192240866,
+      "profile_max_absolute_error": 7.105427357601002e-15,
+      "inventory_change_K_m3_gkg_m3": [
+        3067501994326875.0,
+        50944645421428.0
+      ]
+    },
+    {
+      "label": "radius2-minus",
+      "independently_reconstructed_scalar": 0.2216408305202334,
+      "profile_max_absolute_error": 4.973799150320701e-14,
+      "inventory_change_K_m3_gkg_m3": [
+        3067500842640639.0,
+        50944748558216.0
+      ]
+    }
+  ],
+  "resource_budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1297.84765625,
+    "seconds": 25.170428241952322
+  },
+  "original_larger_failures": [
+    {
+      "epsilon": 0.01,
+      "difference": 0.08904944556989702,
+      "objective_passes": false,
+      "groups_pass": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "group_errors": [
+        [
+          0.08206516275903418,
+          0.20002716518576424
+        ],
+        [
+          0.07162386208452115,
+          0.008821919664269345
+        ]
+      ],
+      "group_norms": [
+        [
+          0.34910385283549916,
+          0.9016372965428538
+        ],
+        [
+          0.5626796926900478,
+          0.3275001047595693
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-FD-0.01.npz",
+        "sha256": "a7fad427fa699c5d56bc702f003c9b5644fd1a9989980177b8053ae81ffbc85e"
+      }
+    },
+    {
+      "epsilon": 0.003,
+      "difference": 0.09798112099212535,
+      "objective_passes": false,
+      "groups_pass": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "group_errors": [
+        [
+          0.19638153144545856,
+          0.5476818028053384
+        ],
+        [
+          0.16185684752605398,
+          0.2219109775890633
+        ]
+      ],
+      "group_norms": [
+        [
+          0.34910385283549916,
+          0.9016372965428538
+        ],
+        [
+          0.5626796926900478,
+          0.3275001047595693
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-FD-0.003.npz",
+        "sha256": "38a1e7c80cca5baafb2a64df004de29aad497d1ae1b5625f964efb3be7f49af5"
+      }
+    },
+    {
+      "epsilon": 0.001,
+      "difference": 0.1301659291376711,
+      "objective_passes": false,
+      "groups_pass": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "group_errors": [
+        [
+          0.48468699824647443,
+          1.7719320103940164
+        ],
+        [
+          0.39389598761166106,
+          0.7295266902973555
+        ]
+      ],
+      "group_norms": [
+        [
+          0.34910385283549916,
+          0.9016372965428538
+        ],
+        [
+          0.5626796926900478,
+          0.3275001047595693
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-FD-0.001.npz",
+        "sha256": "10c0f2c0f1c171907570aabd70ca670bbc0fbe16fcdb6734136310abfa4ff221"
+      }
+    }
+  ],
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "seconds": 1.270598688046448,
+  "narrow_original_admission_passes": true,
+  "physical_or_global_radius_certified": false,
+  "convergence_order_established": false,
+  "intermediate_evidence_scope": "All30convective/ice masks are saved and directly compared for all5paths. Original baseline rawNsqr/actualkappa arrays independently support the baseline30step rule. All5laststep rawNsqr/kappa/ice/actualflux and endpointCFL/inventory are independently reconstructed. Intermediate response actualkappa/flux and dailyCFL/inventories are producer-asserted/recorded monitors; their rawfullfields were not saved. No claim of independent rawarray reconstruction for those intermediate quantities.",
+  "inventory_scope": "Initial conservative-remap and final physical inventories are independently reconstructed. Forced response inventory changes include external and interior discrete effects; no closed full heat/salt budget is asserted.",
+  "scope": "Independent saved evidence for a narrowly conditioned original thirty-day derivative admission. Native local complex coefficient parity and measuredfinitecurvature are retained as a conditioning explanation; no globally isolated causal mechanism or globalradius proof. No errorconvergenceorder established by2FDerrorlevels. Large failedscales remain preserved. Useful finite changes, optimization andfittedpointvalidation remain unperformed. No physical adoption orwholeG2completion."
+}

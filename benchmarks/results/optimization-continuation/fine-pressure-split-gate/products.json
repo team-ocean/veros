@@ -1,0 +1,270 @@
+{
+  "status": "running",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_pressure_split_gate.py",
+    "sha256": "2b2b7208a37cb45df9c84042f0c364eb0baa2c1cb7cdcea68feb57da586d9561"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/correction.npz",
+    "sha256": "bac5f7efda27a36b0fe6ff4ca79a6320f2cb2f0de67e6acaafac46b1177f62d1"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 25,
+  "seconds": 28.40462048300833,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "primal_max_difference": 0.0,
+  "layout_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "coordinate_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_sparse_coordinates.py",
+    "sha256": "34164c21c1d0fc2585ebb72ca6769b22cd78eeb04d1f7eeef0a3dbec00adb8e4"
+  },
+  "reduced_dimension": 20224,
+  "pressure_columns": 320,
+  "split_checks": [
+    {
+      "trial": 0,
+      "relative_split_residual": 2.8242477413278316e-16,
+      "local_pressure_output_maximum": 3.7041666511861135e-17
+    },
+    {
+      "trial": 1,
+      "relative_split_residual": 2.760579034978058e-16,
+      "local_pressure_output_maximum": 2.4522933905757326e-17
+    }
+  ],
+  "support_checks": [
+    {
+      "name": "temp",
+      "slot": 0,
+      "column": 1360,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 0.9818857569798074,
+      "nonzero_rows": 43
+    },
+    {
+      "name": "temp",
+      "slot": 0,
+      "column": 0,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 0.9845127265917742,
+      "nonzero_rows": 26
+    },
+    {
+      "name": "salt",
+      "slot": 0,
+      "column": 6480,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 0.9815700300113199,
+      "nonzero_rows": 43
+    },
+    {
+      "name": "salt",
+      "slot": 0,
+      "column": 5120,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 0.9844480905711493,
+      "nonzero_rows": 26
+    },
+    {
+      "name": "u",
+      "slot": 0,
+      "column": 11600,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 60.47768063964022,
+      "nonzero_rows": 169
+    },
+    {
+      "name": "u",
+      "slot": 0,
+      "column": 10240,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 60.47128410544104,
+      "nonzero_rows": 119
+    },
+    {
+      "name": "v",
+      "slot": 0,
+      "column": 13936,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 1,
+      "max_value": 60.47889909529411,
+      "nonzero_rows": 169
+    },
+    {
+      "name": "v",
+      "slot": 0,
+      "column": 12640,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 1,
+      "max_value": 60.47128410544104,
+      "nonzero_rows": 119
+    },
+    {
+      "name": "du",
+      "slot": 1,
+      "column": 16432,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "du",
+      "slot": 1,
+      "column": 15072,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "dv",
+      "slot": 1,
+      "column": 18768,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "dv",
+      "slot": 1,
+      "column": 17472,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.6000000000000001,
+      "nonzero_rows": 1
+    },
+    {
+      "name": "dtemp",
+      "slot": 1,
+      "column": 3920,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.599998754741701,
+      "nonzero_rows": 3
+    },
+    {
+      "name": "dtemp",
+      "slot": 1,
+      "column": 2560,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.5999989155407027,
+      "nonzero_rows": 3
+    },
+    {
+      "name": "dsalt",
+      "slot": 1,
+      "column": 9040,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 0,
+      "max_value": 0.5999987547417008,
+      "nonzero_rows": 3
+    },
+    {
+      "name": "dsalt",
+      "slot": 1,
+      "column": 7680,
+      "location": [
+        2,
+        2
+      ],
+      "radius": 0,
+      "max_value": 0.5999989155407027,
+      "nonzero_rows": 3
+    },
+    {
+      "name": "psi",
+      "slot": 0,
+      "column": 20074,
+      "location": [
+        10,
+        12
+      ],
+      "radius": 10,
+      "max_value": 2.333727447401124e-19,
+      "nonzero_rows": 320
+    }
+  ]
+}

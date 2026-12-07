@@ -1,0 +1,21 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v1.py",
+    "sha256": "ef77f33b1151ad94ab1b55671c3871abf56d24a030e917b4c53b5b42671e96d1"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+    "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+  },
+  "changes": [
+    {
+      "original": "minimum_step=10*jnp.abs(jnp.nextafter(time,jnp.asarray(jnp.inf,dtype))-time)",
+      "variant": "guard_time=jax.lax.stop_gradient(time);minimum_step=10*jnp.abs(jnp.nextafter(guard_time,jnp.asarray(jnp.inf,dtype))-guard_time)"
+    }
+  ],
+  "reason": "JAXnextafterhas no derivative. Minimum_step is consumed only by Boolean size_ok/status checks and does not enter numerical step values,RKstages,error norm,next-step adaptation or physical moments. Detach only its representational time argument. Forward program is unchanged; all physical/adaptive numerical dependencies remain differentiated.",
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v1-cpu/result.json",
+    "sha256": "418aad848b3297cdeb76a2f68c3ebcfda5d5644b34599842523493937fe7bd7f"
+  }
+}

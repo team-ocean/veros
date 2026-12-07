@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_cn_v1.py",
+    "sha256": "96726f020c60261426426a978e935b87521c5846492a319ad42f80193de18331"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_cn_carry_v1.py",
+      "sha256": "2ef9e7814763982e59b7aaa657f074893bc6b3f7f9b5a8b2c826d241d5458bc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/special/tdma_.py",
+      "sha256": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530"
+    }
+  ],
+  "dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "temporal_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/result.json",
+    "sha256": "e6a4288da61820b630f778642c575bddb786fcef8cdce8fd23ea0916513fc5ae"
+  },
+  "point": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-2-request-34.npz",
+    "sha256": "9be9595dd0cac2925ac9a982b26e06599f115da7e4241d9fcdaafff626aac728"
+  },
+  "initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-1-carry.npz",
+    "sha256": "a1843aec9dc6792817660e3a9b6411f3a85654af5bb606f2b5865ef63fb4e650"
+  },
+  "question": "Can nativefloat64residualCNincrements retainacceptedtracer/velocitycarry beforeEOS5/coupledcomposition?",
+  "hypothesis": "ResidualRHSandcompensatedhigh/lowsumsremoveendpointloss;nativeTDMAaccuracyisadequate.",
+  "alternative": "TDMA/fluxdifference/compilerarithmeticcorruptssmallincrementsorcarryenergy;diagnosebeforeEOS/AD.",
+  "physics": "Exactacceptedsecondhalfstate,inputmeanviscosity/diffusivity,and900s/43200sclocks. Fourfieldsbatchedonce.No forcing/control/physicalcasechange.",
+  "criteria": "OriginalCN1e-12/1e-11,inventory1e-12,resolvedKE/source500eps,finiteenthalpycarry464.8836089478129J. Later.01Jbuoyancyworknotclaimed.",
+  "finite_enthalpy_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_CN_compilations": 1,
+    "native_CN_evaluations": 1,
+    "MP_CN_solves": 4,
+    "pressure_integrals": 28,
+    "event_integrations": 0,
+    "root": 0,
+    "AD": 0,
+    "full_native_steps": 0
+  },
+  "stop_rule": "Firstprecision/inventory/source/carry/resourcefailure;no endpointoverwrite,physics/clock/tolerance/radiuschange. Ifpass,nextnativeEOS5commonpressurestratificationagainstoriginal.01Jwork."
+}

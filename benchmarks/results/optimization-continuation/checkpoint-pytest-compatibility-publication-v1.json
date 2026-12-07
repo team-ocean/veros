@@ -1,0 +1,164 @@
+{
+  "status": "upstream_test_runner_compatibility_repaired_numpy_CI_passes_JAX_pending",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-storage-publication-v1.json",
+    "sha256": "43b9fb38def536e3abaeba0ef1c861cacec8093a1b880ac4cd1938f7c67d6384"
+  },
+  "commit": {
+    "sha": "0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "url": "https://github.com/team-ocean/veros/commit/0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "author": "Dion H\u00e4fner <mail@dionhaefner.de>",
+    "file": "setup.py",
+    "change": "Constrain the test extra to pytest<9.2. Product and research-model code unchanged."
+  },
+  "failure": {
+    "affected_head": "17fe0884a5fee0f982ef76969d993009a1ea2933",
+    "retained_job_log": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pr881-numpy310-job.log",
+      "sha256": "f83f0d1b3dea03acaef5d378aa8da4cd602fc4cfe00ad1cc6b98c3eade3e4c0d"
+    },
+    "cause": "pytest9.2report metadata cannot be marshalled by pytest-forked1.7.5; child exits3even for passing tests. This affects unchanged cases across the repository.",
+    "upstream": "https://github.com/pytest-dev/pytest-forked/issues/113"
+  },
+  "validation": {
+    "specification": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pytest-compatibility/specification.json",
+      "sha256": "94623dc06038c9b85cfe031a9aa9399dff6c6f63b232582af2b6202deee4bc5e"
+    },
+    "guard": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pytest-compatibility/guard.json",
+      "sha256": "1414966fb61847cc7fe372da7c99327e46788389fa9aa404c603a1e455b970ab"
+    },
+    "log": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pytest-compatibility/guard.log",
+      "sha256": "347b518162fe3ede8bfac19f38382f25a9a17695a3d2c0648009de7852fc69d6"
+    },
+    "junit": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pytest-compatibility/junit.xml",
+      "sha256": "62368fc7763ba04db96fc195f43003922381071049c5858dbadd055ef62096db"
+    },
+    "passed": 8,
+    "expected_JAX_backend_skips": 19,
+    "configuration": "NumPy,forked,coverage under pytest9.1.1; same failing CIpattern",
+    "pinned_formatting_lint_and_whitespace": "passed"
+  },
+  "pull_request": {
+    "number": 881,
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "draft": true,
+    "verified_head": "0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "body": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-dion-ad-checkpointing-v2.md",
+      "sha256": "8f74035be6ec608a4916c5087770aad792ad20a015855acce5e38f24ce02ec1e"
+    },
+    "snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pr881-current-v2.json",
+      "sha256": "d29bbe3efe4c35e4b515cf7861e9ed598a52d114affc619de3429ef5cbc8d974"
+    },
+    "checks": [
+      {
+        "name": "Build documentation",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714353/job/132497983413"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.10, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983437"
+      },
+      {
+        "name": "Test conda env (ubuntu-latest)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714289/job/132497983708"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.10, numpy)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983374"
+      },
+      {
+        "name": "pre-commit",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714294/job/132497983206"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.10, jax)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983471"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.14, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983430"
+      },
+      {
+        "name": "Test conda env (macos-latest)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714289/job/132497983791"
+      },
+      {
+        "name": "Test pip install (macos-latest, 3.10, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983372"
+      },
+      {
+        "name": "Test conda env (windows-latest)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714289/job/132497983489"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.14, numpy)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983626"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.14, jax)",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983412"
+      },
+      {
+        "name": "Test pip install (macos-latest, 3.14, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983482"
+      },
+      {
+        "name": "Test pip install (windows-latest, 3.10, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983341"
+      },
+      {
+        "name": "Test pip install (windows-latest, 3.14, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983389"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.10, true)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983424"
+      }
+    ],
+    "CI_complete": false
+  },
+  "limits": "Storage contribution remains draft. NumPyjobs now pass; two JAXjobs still run. No merge/release or scientific support promotion.",
+  "preserved": {
+    "original_checkout_protected_hashes": 102,
+    "old_artifacts_and_failures": "retained",
+    "goal": "active"
+  }
+}

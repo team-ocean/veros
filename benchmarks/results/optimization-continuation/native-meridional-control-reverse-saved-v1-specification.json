@@ -1,0 +1,33 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_meridional_control_reverse_saved_v1.py",
+    "sha256": "464ad8bea3cae68b53739f2d7292c904f0596b25bbc3a01b27186d87c4b72163"
+  },
+  "reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-work-vjp-v1-cpu/result.json",
+    "sha256": "9ccb1b850dae46c94d83dfe085a4492a5b791c1632a4979392e659af942e370a"
+  },
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "physical_work_value_J": 0.01
+  },
+  "question": "Can the compatible retained complete-input reverse validate the new meridional-control derivative without rerunning the model?",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Retained arrays only. Stop first source,runtime,input,objective,replay,gradient or contraction mismatch. No new model/ADcall or tolerance change.",
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/result.json",
+    "sha256": "9529c5764b74c00b5d143e5dd21b9edfeb9c384ac4a1333f816aca2a7654acc4"
+  },
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-saved-v1-cpu/result.json",
+    "sha256": "da153ff6f334547beb559ee4a55a6ef8817c3f6f84ba475dce36291c744774f4"
+  }
+}

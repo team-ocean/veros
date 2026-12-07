@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_native_verification.py",
+    "sha256": "5a1c1bb7c286964ef096e0692340e901bc1b12bb76998e8ed2f98f2efe21c17d"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-native-preflight-v1/result.json",
+      "sha256": "39a2197644f29e1a74cc08ea8763c936c38dbcb0618e761c4034e131757499ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-native-preflight-v1-guard.json",
+      "sha256": "0aff4987e6f8f26bf7858462effb184fd96012166ed0902bbc649e03629a58ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-forward-v1/result.json",
+      "sha256": "96b1e4719543355d5ac6952ab59c517b085959f90b364c98af863eecdaa6ecf8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-forward-v1-guard.json",
+      "sha256": "65f0eb583ccc3819cdc9265ff676a0e959a46fad09efa149e290d65add13764d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-rest-diagnosis-v1/result.json",
+      "sha256": "18f995ee8a97f5d762d014e4dc993583e7b4d621f1a19a2df3238b55acca0a00"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-rest-diagnosis-v1-guard.json",
+      "sha256": "a7be9ae823e0ddf73475eb6698f1dec6d3708524b1f5adabe1eab7c0c38ae8f8"
+    }
+  ],
+  "geometry_samples_verified": 10,
+  "native_depth_responses": [
+    {
+      "depth_m": 100,
+      "paired_exchange_sv": 0.05576421964381462,
+      "net_transport_sv": -0.005575833251117016,
+      "storage_balance_residual_m3_s": 1.6552803572267294e-10
+    },
+    {
+      "depth_m": 200,
+      "paired_exchange_sv": 0.23223883552927874,
+      "net_transport_sv": 0.007165796934371407,
+      "storage_balance_residual_m3_s": 2.874003257602453e-10
+    },
+    {
+      "depth_m": 300,
+      "paired_exchange_sv": 0.5286206454604969,
+      "net_transport_sv": 0.00014949726007715798,
+      "storage_balance_residual_m3_s": 6.524771833937848e-10
+    }
+  ],
+  "independent_first_step_diffusion_change_k": 1.199985600663922e-06,
+  "retained_failed_checks": [
+    "depth=300 contrast=0 step=16 resting velocities"
+  ],
+  "exact_rest_controls_verified": 2,
+  "ordinary_worker_steps": 272,
+  "derivative_products": 0,
+  "original_program_passed": false,
+  "completed_matrix_case": false,
+  "scope": "Independent geometry connectivity, native face area, finite endpoint exchange, tracer inventory and free-surface storage reconstruction. The original stratified-rest failure remains failed; source-bound ablations and an independent column solve support its mixing-driven explanation. No gradient, optimization or grid-accuracy result is established.",
+  "seconds": 0.21904005395481363
+}

@@ -1,0 +1,214 @@
+{
+  "status": "verified",
+  "checks": 86,
+  "native_steps": 0,
+  "native_AD_calls": 0,
+  "residual_evaluations": 146,
+  "solutions": [
+    {
+      "label": "baseline",
+      "mode": "omitted",
+      "solver_success": true,
+      "solver_message": "The solution converged.",
+      "root_residual": 1.328448365524319e-16,
+      "maximum_physical_bank_relative_error": 1.3855082214972673e-16,
+      "maximum_internal_cap_fraction": 0.8731270298426497,
+      "global_energy_residual_J": -0.6942346096038818,
+      "original_global_recovery_bound_J": 6954.4499241036265,
+      "mixing_work_J": 1686471709250.5344,
+      "source_J": 5730003565218.301,
+      "heat_J": 6571028374179.021,
+      "minimum_physical_energy": 4.6190276292053465e-06,
+      "maximum_viscosity_shift_fraction": 6.642241827621591e-16,
+      "viscosity": [
+        [
+          [
+            0.22275990372062177,
+            2.550442965602171e-05,
+            0.725379863707263,
+            0.08992312609824976
+          ],
+          [
+            0.22275990372062177,
+            2.550442965602171e-05,
+            0.725379863707263,
+            0.08992312609824976
+          ]
+        ],
+        [
+          [
+            1.1036812002216878,
+            0.0006006711028015052,
+            3.599638164454336,
+            0.4499229362314392
+          ],
+          [
+            1.1036812002216878,
+            0.0006006711028015052,
+            3.599638164454336,
+            0.4499229362314392
+          ]
+        ]
+      ]
+    },
+    {
+      "label": "baseline",
+      "mode": "native_upwind",
+      "solver_success": true,
+      "solver_message": "The solution converged.",
+      "root_residual": 2.640671775484974e-16,
+      "maximum_physical_bank_relative_error": 4.539462195185243e-17,
+      "maximum_internal_cap_fraction": 0.8731189083385424,
+      "global_energy_residual_J": 1.4820055961608887,
+      "original_global_recovery_bound_J": 6954.449924205878,
+      "mixing_work_J": 1686471467481.7046,
+      "source_J": 5730004244458.727,
+      "heat_J": 6571027674727.552,
+      "minimum_physical_energy": 4.647613353546099e-06,
+      "maximum_viscosity_shift_fraction": 0.006436171982256343,
+      "viscosity": [
+        [
+          [
+            0.22278013127442797,
+            2.566113532527118e-05,
+            0.7253999582771016,
+            0.0899260018020222
+          ],
+          [
+            0.22278013127442797,
+            2.566113532527118e-05,
+            0.7253999582771016,
+            0.0899260018020222
+          ]
+        ],
+        [
+          [
+            1.1036606738233652,
+            0.0006045371253239073,
+            3.5996147808625354,
+            0.4499201770243237
+          ],
+          [
+            1.1036606738233652,
+            0.0006045371253239073,
+            3.5996147808625354,
+            0.4499201770243237
+          ]
+        ]
+      ]
+    },
+    {
+      "label": "useful",
+      "mode": "omitted",
+      "solver_success": true,
+      "solver_message": "The solution converged.",
+      "root_residual": 1.8049847206041897e-16,
+      "maximum_physical_bank_relative_error": 4.649529856508703e-17,
+      "maximum_internal_cap_fraction": 0.8731270301788475,
+      "global_energy_residual_J": -3.090420722961426,
+      "original_global_recovery_bound_J": 6954.460844607537,
+      "mixing_work_J": 1686471718193.6714,
+      "source_J": 5730013576850.503,
+      "heat_J": 6571028405169.803,
+      "minimum_physical_energy": 4.619028158746767e-06,
+      "maximum_viscosity_shift_fraction": 7.970689315922525e-16,
+      "viscosity": [
+        [
+          [
+            0.22275990856366898,
+            2.550443246294106e-05,
+            0.7253798751085896,
+            0.08992312603517842
+          ],
+          [
+            0.22275990856366898,
+            2.550443246294106e-05,
+            0.7253798751085896,
+            0.08992312603517842
+          ]
+        ],
+        [
+          [
+            1.1036812028816831,
+            0.0006006711082421712,
+            3.5996381789107152,
+            0.4499229365510415
+          ],
+          [
+            1.1036812028816831,
+            0.0006006711082421712,
+            3.5996381789107152,
+            0.4499229365510415
+          ]
+        ]
+      ]
+    },
+    {
+      "label": "useful",
+      "mode": "native_upwind",
+      "solver_success": true,
+      "solver_message": "The solution converged.",
+      "root_residual": 0.0,
+      "maximum_physical_bank_relative_error": 2.939617267113885e-17,
+      "maximum_internal_cap_fraction": 0.8731189083292633,
+      "global_energy_residual_J": 5.881634712219238,
+      "original_global_recovery_bound_J": 6954.460844709895,
+      "mixing_work_J": 1686471476178.6333,
+      "source_J": 5730014256782.321,
+      "heat_J": 6571027705005.115,
+      "minimum_physical_energy": 4.647641779656512e-06,
+      "maximum_viscosity_shift_fraction": 0.0064426222247864675,
+      "viscosity": [
+        [
+          [
+            0.22278013669678015,
+            2.566129202215694e-05,
+            0.7253999684080809,
+            0.08992600193798801
+          ],
+          [
+            0.22278013669678015,
+            2.566129202215694e-05,
+            0.7253999684080809,
+            0.08992600193798801
+          ]
+        ],
+        [
+          [
+            1.103660675610535,
+            0.0006045410052739193,
+            3.599614793301452,
+            0.4499201772645754
+          ],
+          [
+            1.103660675610535,
+            0.0006045410052739193,
+            3.599614793301452,
+            0.4499201772645754
+          ]
+        ]
+      ]
+    }
+  ],
+  "coupled_positive_reference_exists": true,
+  "first_interval_circulation_responses_J": {
+    "omitted": 8943.136962890625,
+    "native_upwind": 8696.9287109375
+  },
+  "reference_transport_response_shift_J": -246.208251953125,
+  "decision": "Positive conservative transport can be recoupled at the original two inputs; a separately scoped native implementation and derivatives are now testable.",
+  "scope": "Four independent local coupled roots near actual first-interval native viscosities, at baseline and original+.001circulation control, with/without native upwind spatial generator. Exact coupled moments replace native explicit ABtransport timing as a separate research formulation. No global uniqueness, native implementation, derivative, spatial/time accuracy or physical-adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-reference-v1-specification.json",
+    "sha256": "e136c69b409a5943038f4588c442b868d7cfa589e8dfc1ed7c7b4025c37a03c0"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/result.json",
+    "sha256": "5c4cc703adc3cc9dea7280ac8ae1edf58b4f9d0d2e1ba4a60e7477cfdd4ceb3c"
+  },
+  "seconds": 0.1286342239982332
+}

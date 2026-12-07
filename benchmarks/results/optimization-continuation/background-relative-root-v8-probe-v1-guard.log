@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "measured", "mechanism_probe_passed": true, "operator_evaluations": 2, "AD_calls": 0, "seconds": 0.8954741269990336, "error": null, "cases": [{"label": "positive-control", "positive_control_exact": true, "maximum_feature_difference": 0.0}, {"label": "small-fund", "limiting_interface": 1, "V6_relative_slack": [4.113809908709157e-11, 4.113809908709157e-11, 4.113809908709157e-11, 4.113809908709157e-11], "V7_relative_slack": [2.558012961996668e-15, 2.558012961996668e-15, 2.558012961996668e-15, 2.558012961996668e-15], "criterion": 1.1102230246251565e-13, "original_criterion_passed": true}]}

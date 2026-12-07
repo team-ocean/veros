@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_hour_decision_v1.py",
+    "sha256": "47429834cb2a6531ea57a29216f17c019391e021992af603bae1475a8d0c53ba"
+  },
+  "prefix_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-saved-v1.json",
+    "sha256": "bea6ebbe73c9311ba4ff02ccce326013fe02b0aa5d846c03a91ab856f4719101"
+  },
+  "hour_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-saved-v1.json",
+    "sha256": "d540f7c8e0dc4cc5e98d3f55b555d34acf6891f1ad03440c586afe9db4061f5b"
+  },
+  "retained_restore_import_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v1-cpu/result.json",
+    "sha256": "d9fe2b6df9d35fab7c81cd95b089c2877365bf2e9e46f454858b3fad5b7c7dc7"
+  },
+  "local_native_product_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-decision-v1.json",
+    "sha256": "c92d53f2bf12f03b62d1dc469a91dc7a37686d6459cf374ff52640b388f9d873"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "physical_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_pair_audit_v2.py",
+    "sha256": "9863a0a27b70445e0a7a45194a0dae5a7a3c40d0c2fd086b89da7c9a8122605d"
+  },
+  "finding": "Exact one-hour native V6limited-heating physics passes original256/512/1024physical allocation/source gates after finite-background exhaustion. All1792transitions have independent150field coverage, with28verified prefix pairs reused and1764new hour-continuation pairs reconstructed. Both reservoirs remain nonnegative without clipping; background flux is zero after the first step at each resolution while physical turbulence continues.",
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.06,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 21040120560.1875,
+        "fine_difference_J": 5257715883.5,
+        "fine_difference_initial_bank_fraction": 1.6045275523376463e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941484.70904763,
+        "fine_recovery_floor_J": 9881999.507833723,
+        "order_resolved": true,
+        "observed_order": 2.0006348825099844,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 73043242760.0,
+        "fine_difference_J": 18252558015.75,
+        "fine_difference_initial_bank_fraction": 5.570238652267455e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941484.70904763,
+        "fine_recovery_floor_J": 9881999.507833723,
+        "order_resolved": true,
+        "observed_order": 2.0006521497653766,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941484.70904763,
+        "fine_recovery_floor_J": 9881999.507833723,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 761756041.765625,
+        "fine_difference_J": 190488879.703125,
+        "fine_difference_initial_bank_fraction": 5.813259268283843e-07,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941484.70904763,
+        "fine_recovery_floor_J": 9881999.507833723,
+        "order_resolved": true,
+        "observed_order": 1.9996222584964405,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "source_gates": {
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_J": 23319767490.75,
+        "fine_difference_initial_bank_fraction": 7.116628262557982e-05,
+        "order_resolved": true,
+        "observed_order": 2.000657351703521,
+        "passed": true
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_J": 23319767286.0,
+        "fine_difference_initial_bank_fraction": 7.11662820007324e-05,
+        "order_resolved": true,
+        "observed_order": 2.000657363875834,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "background_gates": {
+    "comparisons": [
+      {
+        "quantity": "background_work_J",
+        "coarse_difference_J": 28254.636701852083,
+        "fine_difference_J": 14397.195320092142,
+        "fine_difference_initial_background_fraction": 0.00017574701318471853,
+        "order_resolved": true,
+        "observed_order": 0.9726998477363764,
+        "passed": true
+      },
+      {
+        "quantity": "remaining_background_J",
+        "coarse_difference_J": 28254.63670185767,
+        "fine_difference_J": 14397.195320088416,
+        "fine_difference_initial_background_fraction": 0.00017574701318467305,
+        "order_resolved": true,
+        "observed_order": 0.9726998477370351,
+        "passed": true
+      }
+    ],
+    "independent_recovery_passes": true,
+    "passed": true,
+    "scope": "Additional explicitly scoped1%own-background-bank and resolved-order0.8screen. Original physical-bank temporal/source gates remain separate and unchanged."
+  },
+  "finest_allocation": {
+    "physical_work_J": 503709929752275.5,
+    "background_work_J": 65550576.19769745,
+    "PE_change_J": 505642577231200.75,
+    "boundary_PE_input_J": 1932581928960.0,
+    "physical_shear_J": 2065023422148797.8,
+    "KE_change_J": -2065023422149023.0,
+    "heat_J": 1797422295455111.8,
+    "recovery_bound_J": 6587838.022626146,
+    "net_transport_J": -2.5114040624885092e-08,
+    "initial_TKE_J": 327680000000000.06,
+    "remaining_TKE_J": 91571196941411.34,
+    "initial_background_J": 81920000.0,
+    "remaining_background_J": 16369423.802302549,
+    "energy_residual_J": -835.41650390625,
+    "initial_bank_J": 327680000000000.06,
+    "PE_gain_J": 503709995302240.75,
+    "TKE_heat_J": 1797422295455111.8,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 6587838.022626146
+  },
+  "depletion": [
+    {
+      "steps": 256,
+      "first_roundoff_depleted_step": 1,
+      "subsequent_zero_background_flux_steps": 255,
+      "post_depletion_physical_work_J": 494895026792278.4
+    },
+    {
+      "steps": 512,
+      "first_roundoff_depleted_step": 1,
+      "subsequent_zero_background_flux_steps": 511,
+      "post_depletion_physical_work_J": 499253164866321.5
+    },
+    {
+      "steps": 1024,
+      "first_roundoff_depleted_step": 1,
+      "subsequent_zero_background_flux_steps": 1023,
+      "post_depletion_physical_work_J": 501468586893808.2
+    }
+  ],
+  "maximum_internal_cap_fraction": 0.42691052071431906,
+  "interpretation": "Physical mixing/heat/source refinement is near second order and comfortably below original1%initial-physical-bank gates. Background allocation is about0.973order and separately resolves to0.0176%of its own initial funds against the predeclared1%screen. These are distinct accuracy statements. A column-wide limiter exhausts one interface while leaving funds elsewhere unused; physical TKEcontinues funding mixing for the remaining hour. No recharge, clipping or unlimited supply is introduced.",
+  "scope": "Exact3600snative V6homogeneous stable uncapped linear-EOS limited-heating fixture. Actual centered work, source/transport/heat, signed boundary input, both bank balances, energy and inventories independently checked. Original physical gates unchanged; the additional background screen is separately scoped. No hour derivatives, useful finite-hour update, arbitrary-state/active-transition derivative, nonlinear/global adoption or physical background source claim.",
+  "next_action": "Freeze exact256step one-hour V6checkpoint products for the same four initial logcontrols and208terminal physical/background features. Reuse verified local full150carry contractions and the canonical hour primal. Retain original FDscales/group/transpose budgets, complete150carry/binomial16RAM replay, and composition-scoped reverse compiler option0. Independently reconstruct all4096ordinary hour FDtransitions plus cumulative global energy allocations from endpoint budgets. Keep terminal source/work/heat/import observers distinct from cumulative allocations, and retain any auxiliary intermediate-time failures. Use measured local ADand hour-step costs to bound the full batch before launch; do not infer composed products from local admission. No global run or default adoption.",
+  "preserved": "Original plan, acceptance criteria,35matrix outcomes and prior evidence unchanged. V5product, original syntax/loader and current zero-step restore-import failures retained, alongside original signed/global/transient/finite-trial failures. Core/V4/V5/V6sources unchanged. Goal active and incomplete.",
+  "costs": {
+    "native-background-depletion-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v1-guard.json",
+        "sha256": "a9ef293385b02f0f734b1b9578a404d6d61a948e343e49961fa942813fe10a6f"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 696.40625,
+      "seconds": 3.9377286209992235
+    },
+    "native-background-depletion-v2": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v2-guard.json",
+        "sha256": "fe8fca140871b6b9b6a448684f4fcf6715e698efb1e441914c63801df7aaaa9f"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1228.83984375,
+      "seconds": 20.098790736999945
+    },
+    "native-background-depletion-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-saved-v1-guard.json",
+        "sha256": "6c6d6797c4ca6e93d365920331e98262b4a04340472edea0a344412e4c64bebd"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 86.015625,
+      "seconds": 0.8268863289995352
+    },
+    "native-background-hour-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-v1-guard.json",
+        "sha256": "bb6d437cff3952eb47f58e89306fc4457d61c6651fde4b50f0aed8ec494ba685"
+      },
+      "timeout_seconds": 300,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1212.859375,
+      "seconds": 110.95306995200008
+    },
+    "native-background-hour-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-saved-v1-guard.json",
+        "sha256": "933dcef8c9b3e2d8f3d94738a5c1339d66a405074c3a072e6b33006cb837caa2"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 101.34765625,
+      "seconds": 29.360585985000398
+    }
+  },
+  "total_guarded_seconds": 165.17706162399918,
+  "maximum_sampled_process_tree_mib": 1228.83984375,
+  "new_native_steps": 1791,
+  "reused_prior_native_steps": 1,
+  "unique_hour_transition_coverage": 1792,
+  "AD_calls": 0
+}

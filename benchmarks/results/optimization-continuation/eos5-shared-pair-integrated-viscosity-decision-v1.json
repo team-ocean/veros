@@ -1,0 +1,166 @@
+{
+  "status": "same_method_sampling_failure_integrated_viscosity_diagnosed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-timing-decision-v1.json",
+    "sha256": "944c22b99fbf6103d3a855c3b9474d4dd0589e204969cdc44f969189544c0ccf"
+  },
+  "results": {
+    "eos5-shared-pair-quarter-self-refine-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-self-refine-v1-cpu/result.json",
+      "sha256": "ef4701f989cedbdd48d58d4de3d60a7c3faea47b732f0b4a43b88df7c645408e"
+    },
+    "eos5-shared-pair-mean-viscosity-probe-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-mean-viscosity-probe-v1-cpu/result.json",
+      "sha256": "9fa0f8e1faa2f8f6fa0796fa285f7d3b9f68cd5051543c86d3364b39c5dff28d"
+    },
+    "eos5-shared-pair-integrated-phase-work-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-integrated-phase-work-v1-cpu/result.json",
+      "sha256": "ae1ed2bfdaada917f72e9e0f220d692dcfa1d257d31869ef140667e1eedba920"
+    },
+    "eos5-shared-pair-integrated-mixing-probe-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-integrated-mixing-probe-v1-cpu/result.json",
+      "sha256": "03da4ed0702dc0d81d77ca48ea3780daba9074d34f53db0dbe1a72c5ecf7a5fd"
+    }
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": false,
+      "step": "Compare signed mixing at matched time with half-size steps.",
+      "here": true
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation."
+    }
+  ],
+  "original_same_method": {
+    "original_clocks_full_effect_J": 139701.12804368493,
+    "half_clocks_fine_effect_J": 114248.92863412328,
+    "difference_J": 25452.199409561643,
+    "relative_error": 0.1821903642868415,
+    "independent_one_percent_passed": false,
+    "original_frozen_passed": false,
+    "original_frozen_budget_J": 2953.7127321848784,
+    "original_frozen_PE_allowance_J": 2789.301653686877
+  },
+  "moment_work": {
+    "actual_signed_work_J": [
+      265424.2101428509,
+      216639.32127809525
+    ],
+    "projected_signed_work_J": {
+      "coarse_mean_one_stage": 174050.44080352783,
+      "fine_mean_one_stage": 173961.84170246124,
+      "fine_means_two_stages": 173981.10219573975
+    },
+    "averaged_work_gap_J": 69.33860778808594,
+    "discrepancy_from_trajectory_means_J": 88.59910106658936,
+    "discrepancy_from_native_step_J": 19.260493278503418,
+    "fraction_original_work_gap_removed": 0.9985786867736788
+  },
+  "conditional_signed_response": {
+    "signed_mixing_J": {
+      "coarse": 91206.9963708604,
+      "fine": 91542.02942083083
+    },
+    "signed_mechanical_work_J": {
+      "coarse": 174080.6279785633,
+      "fine": 173997.9388771057
+    },
+    "mixing_miss_J": 335.0330499704265,
+    "mixing_miss_fraction": 0.003659882264901897,
+    "frozen_J_passed": false,
+    "relative_passed": true,
+    "mechanical_relative_miss": 0.0004752303503778796
+  },
+  "conditional_original_gates_pass": false,
+  "remaining_error_partition": {
+    "signed": {
+      "stratification_J": 3.180888501672598,
+      "diffusivity_J": 331.8521709651686,
+      "whole_mixing_J": 335.03305946523324,
+      "friction_J": -82.689103007433,
+      "eddy_J": 0.0,
+      "dissipation_J": 263.40119323832914,
+      "internal_TKE_growth_J": -681.1234504316235
+    },
+    "prior_shear_changes_Prandtl": false,
+    "interpretation": "The realized physical remainder is almost entirely in turbulent diffusivity, with small direct stratification weight. The energy ledger shows changed heat dissipation and storage despite near-matched total friction work. The next test holds the entire work schedule fixed."
+  },
+  "scope": "Positive western log-TKE perturbation, fixed exterior and archived wet geometry at the first originally tested horizon. The four-phase endpoint-sampled method fails when compared with itself at half clocks. Exact within-step viscosity moments remove nearly all the work discrepancy. The prescribed integrated-viscosity replay closes the energy budgets and reduces the mixing discrepancy to 0.37%. The tighter original allowance still fails. The remaining difference is almost entirely in thermal diffusivity; changing the carried shear would leave the clipped Prandtl number unchanged in these states.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T23:55:42.211702+00:00",
+    "activation_start_UTC": "2026-11-24T23:45:19+00:00",
+    "active_minutes": 10.4,
+    "guards": {
+      "eos5-shared-pair-quarter-self-refine-v1": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 953.24609375,
+        "seconds": 154.25282136299938
+      },
+      "eos5-shared-pair-mean-viscosity-probe-v1": {
+        "timeout_seconds": 40,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 657.32421875,
+        "seconds": 1.4532627389999107
+      },
+      "eos5-shared-pair-integrated-phase-work-v1": {
+        "timeout_seconds": 150,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 949.62109375,
+        "seconds": 85.80921070399927
+      },
+      "eos5-shared-pair-integrated-mixing-probe-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 7.96484375,
+        "seconds": 0.20678995100024622
+      }
+    },
+    "total_guarded_seconds": 241.7220847569988,
+    "effort": "Earlier cumulative records remain incomplete."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired",
+    "branch": "codex/prepared-column-paired",
+    "commit": "b71050deac39cbf12c7f08bb2cc286e3afe730c3",
+    "parent": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "candidate": "Propose as a focused experimental forward pair after review of its prerequisite stack. Local commit and portable test are ready. Scope is fixed-exterior complete wet faces, with no claim of full Veros or public outer reverse support.",
+    "quarter_result": "The timed phase calculation and independent event verification are saved as research evidence. A separate experimental PR depends on portable verification and same-scheme time accuracy.",
+    "integrated_phase": "Original reusable forward pairing remains saved; new timing and moment projection are experimental and lack a prospectively verified entry point."
+  },
+  "next_bounded_decision": {
+    "question": "Does using exactly the same measured phase work at both resolutions remove the remaining tracer time error?",
+    "method": "Reuse the accepted fine replay work and end velocities through all eight subintervals. For zero and +0.001, supply that identical work history and separately held eddy debit to a single full tracer step with eight turbulence phases. Compare with the retained two half-clock roots. No change to the kinetic calculation or times.",
+    "criteria": "Original physical gates and .01 J work witnesses, original signed response limits with six PE allowances. This is a conditional test of identical temporal forcing, not admission of a prospective time scheme.",
+    "cap": {
+      "timeout_seconds": 120,
+      "process_memory_miB": 1536,
+      "new_tracer_roots": 4,
+      "physical_phases_per_root": 8,
+      "new_momentum_stages": 0
+    },
+    "stop_rule": "First physical miss stops. If matching phase work fixes the response, correct the momentum predictor\u2019s delivery. If it does not, isolate the tracer coupling between intervals before any further full refinements."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

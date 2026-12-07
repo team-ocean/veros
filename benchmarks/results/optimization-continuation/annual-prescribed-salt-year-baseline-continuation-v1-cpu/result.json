@@ -1,0 +1,178 @@
+{
+  "status": "measured",
+  "stage": "baseline_day360_complete",
+  "native_calls_requested": 240,
+  "native_calls_completed": 240,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "cases": [],
+  "saved_bytes": 411732248,
+  "checks": 87973,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_baseline_continuation_v1.py",
+    "sha256": "4a752d997eb64c2fbbcd188ff0f938dabc179a7050f825b3bfccbeb24450f93d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-specification.json",
+    "sha256": "1f6f3a9656f4d32e8272de290988da39ba2bd09f0088c5ff9bb63bff9ca11e69"
+  },
+  "seconds": 219.53539247300068,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+      "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+    },
+    "source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/prescribed_salt_forcing_kernel.py",
+      "sha256": "7fd469c3e9e7e99f7cbc7a8892c099883630607a69e03aa773f8b2e97d9b3570"
+    },
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    "changed": "Only ice-source assignments; prescribed salt restoring is independent of thermal cooling gate.",
+    "scope": "Process-local research policy. No latent-heat/ice/freshwater reservoir. Heat capacity kinks remain; zero research heat/salt control fields required in this pilot."
+  },
+  "runtime": {
+    "versions": {
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "mantissa_bits": 63,
+    "itemsize": 16,
+    "CPU_affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "origin_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/controlled-baseline-initial.npz",
+    "sha256": "0cd84964394a2b730eb2582a5319bbb9b953a4b8d170f65c1a6da43f4a1a4da8"
+  },
+  "resume_input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-v1-cpu/checkpoint-120.npz",
+    "sha256": "f4407c8740f902425fb0f952921faf95a3fd9c653366add00cf5a1d3dc876c2d"
+  },
+  "predecessor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-v1-cpu/result.json",
+    "sha256": "bfe59ed8893bd14e5d76c4643f6d3dc315e3d1abda10c7733272da3eb6afde1d"
+  },
+  "predecessor_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-saved-v1.json",
+    "sha256": "51481753694d8e0749600e511637ee5644cf70f269bceef2d5963d95a1161502"
+  },
+  "parameters": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/controlled-baseline-parameters.npz",
+    "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+  },
+  "initial_extended": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/initial-extended.npz",
+    "sha256": "f4407c8740f902425fb0f952921faf95a3fd9c653366add00cf5a1d3dc876c2d"
+  },
+  "island_sha256": "92b234e3fcddccb370a50fedf40e58290067612f37c332e185d371f692803c06",
+  "callback_sha256": "a8599592474203c67ec78dc9dcd3d4b8791f3b92e448eae285f7b06a071e1115",
+  "checkpoints": [
+    {
+      "day": 121,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-121.npz",
+        "sha256": "e02da8bac716a81764a9d44afc08e469bfa9f5a7326979d2a702ccdf1f839d8c"
+      }
+    },
+    {
+      "day": 150,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-150.npz",
+        "sha256": "aa8e9e1b0914d979b396eb027be081599604fbc961df5e032414043fc7f7f468"
+      }
+    },
+    {
+      "day": 180,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-180.npz",
+        "sha256": "bbd9d649c81c256eb618b564f3499c742af21cd43e9e60d59a5c12b63cb194ba"
+      }
+    },
+    {
+      "day": 210,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-210.npz",
+        "sha256": "3b81585eb1c2c28d9ee0dfcd5c70e6b6ee9c08eab4489bb7e8e0eabd4be2674c"
+      }
+    },
+    {
+      "day": 239,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-239.npz",
+        "sha256": "b6e3d8cac031de6464cc23b631918473d4042cf9f2f81adf0ae45a4d7a49a915"
+      }
+    },
+    {
+      "day": 240,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-240.npz",
+        "sha256": "55726bfd38619d1678fa3c834960c9275e18c87837543f481d236ed73c06d2d2"
+      }
+    },
+    {
+      "day": 270,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-270.npz",
+        "sha256": "88bf2d1f8146cc5ea9cc17647cf7efa3a50db914d7f323908d35b5522945de4f"
+      }
+    },
+    {
+      "day": 300,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-300.npz",
+        "sha256": "3c13f9190204550918be1f91f0fb98acf3995db74b6db528462232f8831a8c4e"
+      }
+    },
+    {
+      "day": 330,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-330.npz",
+        "sha256": "72e509f5c295bf071c387e5d482a36255e82c8369970f623d7bc5c24207a4965"
+      }
+    },
+    {
+      "day": 359,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-359.npz",
+        "sha256": "a294e81a1f51cca7b92fe6f3bf40a2dd67c9aa18d82cc2890055ff472695c161"
+      }
+    },
+    {
+      "day": 360,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-360.npz",
+        "sha256": "e7c59a023d850aab7501f5f86d5b994b48148c66195873670e274499b3568a91"
+      }
+    }
+  ],
+  "start_day": 120,
+  "last_day": 360,
+  "last_primal_difference": 1.8014256752962865e-10,
+  "journal_progress_path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/journal.jsonl",
+  "journal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/journal.jsonl",
+    "sha256": "8ce602724fb2d73703c916635a4e3d9753df3618670d7e679d4de18396431db8"
+  },
+  "observations": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/daily-observations.npz",
+    "sha256": "a9d6dee838fc476b94ba275632c269b8ba769b2d283a2a5c2be2a996ae51e93f"
+  },
+  "final_checkpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/checkpoint-360.npz",
+    "sha256": "e7c59a023d850aab7501f5f86d5b994b48148c66195873670e274499b3568a91"
+  },
+  "scope": "Days121through360 of separate changed-source baseline, restartedlosslessly fromverifiedday120full172extendedcheckpoint. Combinedwithprefix thiscoversfullannualbaseline, subjecttoindependentsavedaudit. Allordinary/source/physicalmonitors anddailyobservations retained. No FD/Taylor/reverse or annualinference acceptance."
+}

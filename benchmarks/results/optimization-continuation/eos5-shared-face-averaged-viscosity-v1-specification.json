@@ -1,0 +1,48 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_averaged_viscosity_v1.py",
+    "sha256": "e48a211ed165d414075b6a1d1e8d85669c56da80de3eed23f1aa617825b06656"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "time_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/result.json",
+    "sha256": "a22a7529165737a19fed012b5daf02e07cb8d7ea030636bd6e6652a8bf06a22a"
+  },
+  "coarse_work_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-response-v1-cpu/result.json",
+    "sha256": "fac9222862e0510e19a7732d37558f6617b5a1242faa2e14ffca0cc86497f4d2"
+  },
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "independent_face_solves": 2,
+    "new_column_roots": 0
+  },
+  "question": "Can period-averaged applied viscosity reproduce the refined eastward work response with one conservative momentum solve?",
+  "hypothesis": "Temporal sampling of the western viscosity perturbation causes the missing work response. Taking the average of the two saved half-step viscosities before the fixed-horizon face solve brings the work response within 1% of the resolved refined result.",
+  "alternative": "The average still misses, so time-dependent stress or velocity feedback matters at the original tolerance. Do not build an implicit viscosity coupling on the assumption that averaging suffices.",
+  "criteria": "Original 500 eps work ownership and unchanged domain. Predeclare the diagnostic mismatch limit as 1% of the retained paired fine face-work response, with the existing .01 J independent work observer precision. This cannot pass the failed mixing response criterion.",
+  "stop_rule": "Failure rules out a simple averaged-viscosity repair at this precision. Passing supports testing a physically closed predictor-corrector or coupled mean-viscosity solve that computes its own average, then repeats the original matched response gate.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-averaged-viscosity-v1-sources.zip",
+    "sha256": "015c458433f0650db544798c5777b37bca6226ec88dc20059d9129bdb9926eb7"
+  },
+  "inputs": "Same original archived receiving and source columns and shared-face velocity. Use the two retained half-step applied viscosities for each column at baseline and +0.001. No new tracer or TKE solves and no changed sources.",
+  "method": "Form the time average of the two sampled viscosities, solve the same backward-Euler face equation over 900 s and independently compute assigned eastern kinetic work. Test the difference between positive and baseline against the retained paired fine face-work response.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-decision-v1.json",
+    "sha256": "2ef9213ba34854aaeed1f7c06230271d1c516c1a1f0ec57f58e04c941f9c35a1"
+  },
+  "time_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-time-diagnosis-v1-cpu/result.json",
+    "sha256": "a3dc5e6a5ab15b00d33ece24d714646f66b41b9d56ebda01a4f4f53baeba2e91"
+  }
+}

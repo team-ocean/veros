@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 9 items
+
+test/wet_geometry_test.py::test_opening_preserves_signed_histories_and_nonnegative_tracers Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+PASSED
+test/wet_geometry_test.py::test_channel_rest_and_discrete_realization_match_independent_setup[False] Running model setup
+Running model setup
+PASSED
+test/wet_geometry_test.py::test_channel_rest_and_discrete_realization_match_independent_setup[True] Running model setup
+Running model setup
+PASSED
+test/wet_geometry_test.py::test_opening_geometry_products_and_checkpoint_chain Running model setup
+PASSED
+test/wet_geometry_test.py::test_new_wet_forcing_and_channel_declarations_require_repreparation Running model setup
+PASSED
+test/wet_geometry_test.py::test_adjusted_coordinates_retain_new_wet_topology_and_prognostic_fields[False] Running model setup
+PASSED
+test/wet_geometry_test.py::test_adjusted_coordinates_retain_new_wet_topology_and_prognostic_fields[True] Running model setup
+PASSED
+test/wet_geometry_test.py::test_pressure_constraints_preserve_each_connected_basin_mean Running model setup
+PASSED
+test/wet_geometry_test.py::test_connected_components_follow_cyclic_faces_and_open_passages Running model setup
+Running model setup
+PASSED
+
+============================== 9 passed in 51.07s ==============================

@@ -1,0 +1,370 @@
+{
+  "status": "uncapped_continuum_extension_parked_capped_coupled_reference_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-decision-v1.json",
+    "sha256": "76f90f5fc2e77df6141770a01568f548b649396c5e0bfc411729be483530884b"
+  },
+  "question": "Can the declared smooth spatial continuation retain the inactive mixing-length assumption, and if not is a positive work-consistent capped reference possible?",
+  "analytic_cap": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v3.json",
+      "sha256": "a1ed8d44e2ae5d551f2922b8f2dd9bf6997a06aa229b95c9b72be8db0279ae18"
+    },
+    "maximum_continuum_initial_cap_fraction": 1.0061155051113038,
+    "original_strict_inactive_cap_limit": 1.0,
+    "limiting_interface": 0,
+    "geometric_limits_m": [
+      40.0,
+      100.0,
+      160.0,
+      80.0
+    ],
+    "peak_energy": 0.13266951739495694,
+    "activation_energy": 0.1310616,
+    "native_to_uncapped_peak_viscosity_ratio": 0.9939216669654373,
+    "saved_discrete_caps": [
+      {
+        "nx": 2,
+        "maximum_initial_cap_fraction": 0.8734987085829031,
+        "maximum_mean_cap_fraction": 0.8731189083385424,
+        "reconstructed_combined_cap_fraction": 0.8734987085829031,
+        "saved_initial_or_mean_cap_fraction": 0.8734987085829035,
+        "horizontal_factor_maximum": 4.999999999999997
+      },
+      {
+        "nx": 8,
+        "maximum_initial_cap_fraction": 0.968092727797705,
+        "maximum_mean_cap_fraction": 0.9683283884744368,
+        "reconstructed_combined_cap_fraction": 0.9683283884744368,
+        "saved_initial_or_mean_cap_fraction": 0.9683283884744368,
+        "horizontal_factor_maximum": 6.1415697058481635
+      }
+    ],
+    "decision": "The fixed continuation crosses the upper cap. No amplitude/profile/control or strict<1criterion change; park further refinement of the uncapped moment model."
+  },
+  "isolated_capped_moments": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v2.json",
+      "sha256": "929103eb8c331ae837f3e4c4a23286ddb663166d59e10b66d5ee242f1487d25c"
+    },
+    "primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_scalar_moments_v1.py",
+      "sha256": "0bfe313c9633b22abfd323b988751c8c73472ccffb84d9a21e47687be516dc86"
+    },
+    "actual_native_positive_diffusion_flag": false,
+    "cases": [
+      {
+        "dt_seconds": 0.87890625,
+        "exact": {
+          "endpoint": 0.13172084212983348,
+          "mean_energy": 0.13219445399225122,
+          "mean_viscosity": 1.4543414298362662,
+          "work": 0.00020940854890938223,
+          "heat": 0.0007392667162140786,
+          "critical_energy": 0.1310616,
+          "capped_seconds": 0.87890625,
+          "bank_defect": 0.0
+        },
+        "ODE_endpoint": 0.13172084212983354,
+        "maximum_moment_absolute_difference": 2.7200464103316335e-15,
+        "independent_transition_seconds": 1.4944463381044637,
+        "old_free_length_formula_viscosity": 1.4606141174574159,
+        "relative_old_formula_viscosity_error": 0.004313077721959572,
+        "uncapped_counterfactual_endpoint": 0.1317231052909697,
+        "uncapped_counterfactual_mean": 0.13219574671618223
+      },
+      {
+        "dt_seconds": 2.63671875,
+        "exact": {
+          "endpoint": 0.12984780166126017,
+          "mean_energy": 0.13125275855457733,
+          "mean_viscosity": 1.4476934366033793,
+          "work": 0.0006253539415270888,
+          "heat": 0.002196361792169624,
+          "critical_energy": 0.1310616,
+          "capped_seconds": 1.494446338104444,
+          "bank_defect": 5.941427905220564e-17
+        },
+        "ODE_endpoint": 0.12984780166126067,
+        "maximum_moment_absolute_difference": 4.3298697960381105e-15,
+        "independent_transition_seconds": 1.4944463381044637,
+        "old_free_length_formula_viscosity": 1.4502093416966086,
+        "relative_old_formula_viscosity_error": 0.0017378714509697496,
+        "uncapped_counterfactual_endpoint": 0.12985048691567372,
+        "uncapped_counterfactual_mean": 0.13125495671300297
+      }
+    ],
+    "decision": "Exact source-free capped/free-length moments agree with independent ODEand transition-time quadrature. At the original fine horizon,the old viscosity-from-mean-energy formula overestimates the actual capped mean by0.4313percent. The cap releases at1.4944463381sfor this isolated source-free bank, not for the ocean trajectory."
+  },
+  "coupled_capped_reference": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v2.json",
+      "sha256": "5c367bbd692ee29c3e99f397986322cd4c03c1563b470f99311aa6afca048659"
+    },
+    "primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_v1.py",
+      "sha256": "d333d6b9ed7bae533f448ddb5d909b2c66e2050e7ef2fe9c0136272268a51454"
+    },
+    "nx": 32,
+    "local_roots": 2,
+    "moment_solves": 19,
+    "uncapped_calibration": {
+      "root_residual": 9.471972343966313e-16,
+      "work_J": 1686440290724.1726,
+      "recorded_work_J": 1686440290724.1726,
+      "empty_initial_nodes": 8,
+      "upper_cap_active_samples": 0
+    },
+    "solutions": [
+      {
+        "control": 1.0,
+        "nx": 32,
+        "fixed_point_iterations": 8,
+        "independent_moment_maximum_absolute_difference": 5.329070518200751e-15,
+        "root_residual": 7.205946496736362e-15,
+        "physical_bank_relative_error": 6.959894763939353e-16,
+        "global_energy_residual_J": -1.031646966934204,
+        "original_global_bound_J": 6951.720938402092,
+        "mixing_work_J": 1686344653965.6394,
+        "cap_active_initial_count": 2,
+        "cap_active_sample_count": 80,
+        "initial_empty_energy_count": 32,
+        "floor_active_initial_count": 32,
+        "maximum_free_length_cap_ratio": 1.0040929132387222,
+        "maximum_actual_length_cap_ratio": 1.0,
+        "minimum_ODE_energy": 0.0,
+        "maximum_viscosity": 4.758027486667602
+      },
+      {
+        "control": 1.001,
+        "nx": 32,
+        "fixed_point_iterations": 8,
+        "independent_moment_maximum_absolute_difference": 3.552713678800501e-15,
+        "root_residual": 6.1382408595127766e-15,
+        "physical_bank_relative_error": 4.740941519193575e-16,
+        "global_energy_residual_J": -1.1521203517913818,
+        "original_global_bound_J": 6951.726398616329,
+        "mixing_work_J": 1686344657561.7017,
+        "cap_active_initial_count": 2,
+        "cap_active_sample_count": 80,
+        "initial_empty_energy_count": 32,
+        "floor_active_initial_count": 32,
+        "maximum_free_length_cap_ratio": 1.0040929306685507,
+        "maximum_actual_length_cap_ratio": 1.0,
+        "minimum_ODE_energy": 0.0,
+        "maximum_viscosity": 4.758027574740684
+      }
+    ],
+    "first_interval_circulation_effect_J": 3596.062255859375,
+    "formulation": "Eprime=Q(meanK)E+S(meanK)-Nmid*Kinstant(E)-epsinstant(E). IntegrateE,integralE,integralKand integralheat. meanKcontrols native-formCNtracers/friction and vertical conservative energy operator; Nmidfrom actual pre/postCNtrial; constant source matches CNfriction work. Native capped/floored mixing-length and saved dissipation formulas used continuously in the nonlinear energy solve.",
+    "verified_scope": "Two first-interval primal roots under separately declared capped-moment research time formulation. Strict nonnegative trajectories including32initially empty nodes per reduced model, active caps, original root/bank/PE/inventory/source/global criteria; DOP853and independent RK45moments agree at original1e-11/1e-16tolerances. No native implementation or derivative."
+  },
+  "scientific_decision": "The uncapped spatial continuation is physically inadmissible under its original strict inactive-cap assumption. The obstacle is addressed by a separately scoped capped mean-moment reference, not by relaxing that gate or changing the field. This makes capped-reference spatial validation actionable before a larger native implementation.",
+  "limits": [
+    "The original uncapped inactive-cap criterion remains failed. Actual capped length reaching its geometric limit is an intentional different physical regime, not a passing replacement for that old gate.",
+    "The capped moment model is a new research time formulation; it is not native frozen-incoming implicit TKEtime integration. Original native defaults/source code are unchanged.",
+    "Only one fine first interval and the original circulation points on a32x2x4smoothcontinuation reduced by exact ysymmetry. No native larger-grid, complete derivatives, time/spatial convergence, longer horizon or adoption claim.",
+    "The reported3596.06Jfiniteeffect is not compared against an ADprediction; effect-relative independent numerical and spatial screens remain next.",
+    "Dissipated heat is accounted as a separate reservoir in the audit but is not returned to resolved thermodynamics. Broader source/heat feedback, nonlinear/global physics,inference and annual gates remain open.",
+    "All original35case classifications, ordinary-native funding Taylor failures, previous coarse spatial failures, and prior evidence remain retained."
+  ],
+  "retained_failures": [
+    {
+      "stem": "background-joint-transport-continuum-cap-v1",
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v1-specification.json",
+        "sha256": "12b26e8bfdc3f826d744c06e30186b1aa1c909737c4f5c42b68079ccb3fc51b4"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v1-guard.json",
+        "sha256": "66b6076d4a08171b0b601a8f903b406991aeec5a232b35486ec3e5ae5036c95c"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v1-guard.log",
+        "sha256": "5e0ed5fa30e2dee83c76144d4193a02a02b2d6df2bb3d186ea2c552bc93ab936"
+      },
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v1.json",
+        "sha256": "773a96bf633273c068553f08371b9f3dff4eaa32400eb95bf7270f13b76bf73b"
+      }
+    },
+    {
+      "stem": "background-joint-transport-continuum-cap-v2",
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v2-specification.json",
+        "sha256": "2b26244a023a02cc2fdf92a0f8991a912c5af5493bb77e03c8a2adc317ee2fdb"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v2-guard.json",
+        "sha256": "b8253aab41db20c53fc93e6195f6b4126790f9195494b018a6df6fdc72b7d2ca"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v2-guard.log",
+        "sha256": "7417c15931e50216678c5f7e357e4c0b819b4b85e2a31e14e211a708a33d3335"
+      }
+    },
+    {
+      "stem": "background-capped-coupled-reference-v1",
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v1-specification.json",
+        "sha256": "f06cc838a8d5a807cf12a719a2b7494b78df2b2cda634ade26e141683b94475a"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v1-guard.json",
+        "sha256": "22b72615c237902943e84e755f7ea8dad018750713cc37b4465ece43d52ab7cd"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v1-guard.log",
+        "sha256": "13c65f707ae40b8721fe2489f234d77ba3cceef4dd7010f46ed522ff7d2c6d77"
+      },
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v1.json",
+        "sha256": "d661969f46c49e80041b399e29cfce0183e59206d6cf40b872bf2d810bc0de7a"
+      }
+    }
+  ],
+  "cost": {
+    "guarded_seconds": 2.8943595810051193,
+    "peak_process_tree_mib": 88.515625,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "new_local_roots": 2,
+    "coupled_conditional_moment_solves": 19,
+    "agent_elapsed_since_first_clock_minutes": 16.9915016,
+    "agent_start_utc": "2026-11-14T20:04:24+00:00",
+    "recorded_utc": "2026-11-14T20:21:23.490096+00:00",
+    "components": [
+      {
+        "stem": "background-joint-transport-continuum-cap-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v1-guard.json",
+          "sha256": "66b6076d4a08171b0b601a8f903b406991aeec5a232b35486ec3e5ae5036c95c"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 9.24609375,
+          "seconds": 0.20768248999956995
+        }
+      },
+      {
+        "stem": "background-joint-transport-continuum-cap-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v2-guard.json",
+          "sha256": "b8253aab41db20c53fc93e6195f6b4126790f9195494b018a6df6fdc72b7d2ca"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 72.3359375,
+          "seconds": 0.4129826429998502
+        }
+      },
+      {
+        "stem": "background-joint-transport-continuum-cap-v3",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v3-guard.json",
+          "sha256": "bbc29d9859bb89b88e02c2526ee4b20a8c7e6e54c81bf472a1a5763a683e503b"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 73.81640625,
+          "seconds": 0.4136703820040566
+        }
+      },
+      {
+        "stem": "background-capped-scalar-moments-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v1-guard.json",
+          "sha256": "17056f66694e03dbc10db0493e475d5e3697b83660e8b45a2a0309420ba2bee1"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 73.55078125,
+          "seconds": 0.4126418050000211
+        }
+      },
+      {
+        "stem": "background-capped-scalar-moments-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v2-guard.json",
+          "sha256": "74bce18ef73b60d04233210e023964cffd68d81253b9d4f7a11fdbe5ab549df2"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 72.89453125,
+          "seconds": 0.4135840779999853
+        }
+      },
+      {
+        "stem": "background-capped-coupled-reference-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v1-guard.json",
+          "sha256": "22b72615c237902943e84e755f7ea8dad018750713cc37b4465ece43d52ab7cd"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.01953125,
+          "seconds": 0.41306753500248305
+        }
+      },
+      {
+        "stem": "background-capped-coupled-reference-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v2-guard.json",
+          "sha256": "6e98bef17d35b04b9d023e27c40738186aa19de1c93a3a4f7b569892fdcda7e7"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 88.515625,
+          "seconds": 0.620730647999153
+        }
+      }
+    ],
+    "interpretation": "Three scientific decisions:analytic regime failure,isolated capped moments,coupled capped reference. Includes retained audit/report/setup failures and policy-scope correction; agent effort distinct from numerical computation."
+  },
+  "engineering": {
+    "status": "Research-only moment primitives and reference drivers; no new general production-ready increment.",
+    "existing_contribution": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-storage-ci-v1.json",
+      "sha256": "84d1ef292d0131adc34df61df396a0f1baf0763979354da8cf0548955dd10776"
+    },
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "draft": true,
+    "latest_verified_checks": "All16pass at retained authoritative snapshot; no new PRchange or merge.",
+    "readiness": "Needs resolved physical-reference admission, a supported native caller and full derivative/replay verification before proposing these moment primitives for Veros."
+  },
+  "ledger_reassessment": "D4uncapped continuum path is now parked by physical-regime evidence. A new explicitly capped reference clears only its primal physical/moment subset. Spatial/temporal/native/sensitivity/adoption requirements remain. Other original D5/I2/I5/A1/G2/G3/G4results unchanged.",
+  "next_action": "Test capped-reference spatial dependence at32versus64cells before native integration/AD. Freeze sources/runtime/fixed declared smooth field/domain/vertical metrics/original first-interval horizon and baseline/useful+.001control. Reuse2verified32cellroots, solve only2new64cellmean-viscosity roots, max32fixed-pointiterations each,no native/AD,120s500MiB. Keep actual cap/floor/viscosity/dissipation law and explicit energy/viscosity/heat moments; no field/control renormalization. Reproduce32cellconditional root/work and original physical criteria; independently compare nonlinear moments and recovered work at both64cellpoints, with <=.01Jperpoint/<=.02Jresponse numerical discrepancy. Declare new spatial budget1percentof frozen32cellfiniteeffect3596.062255859375J; no derivative is claimed there and no historical gate is promoted. Report active-cap/floor topology and strict positivity. Stop first convergence/root/energy/PE/inventory/independent-method/effectprecision failure. If the paired screen fails,park native expansion and identify one source/transport/cap spatial discriminator; no blind refinement. If it passes,only a separately specified differentiable capped-moment primitive/native implementation test becomes actionable. Original inactive-cap,coarse spatial,annual/inference/global and funding Taylor failures remain unchanged.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_prior_evidence": "unchanged and retained"
+  }
+}

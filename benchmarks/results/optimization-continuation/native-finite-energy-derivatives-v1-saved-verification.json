@@ -1,0 +1,1263 @@
+{
+  "status": "verified_completed_slice",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification-specification.json",
+    "sha256": "ed961d34d38f6f4fc4f7cda1335a3ea1aecac7328468b506a2a63658c539fc8f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/result.json",
+    "sha256": "49aa6495a087b03f30746fcbce82d00976d4e956e0e51a92acbf2f5547174665"
+  },
+  "parent_failure_preserved": true,
+  "parent_failed_check": {
+    "name": "finite-exhaustion-0.0 finite nonnegative banks",
+    "passed": false,
+    "detail": {
+      "minimum_TKE": 0.0,
+      "factors": [
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ]
+    }
+  },
+  "prerequisite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+    "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+  },
+  "physical_native_endpoints_verified": 14,
+  "physical": [
+    {
+      "label": "baseline",
+      "minimum_specific_TKE": 6.596767852555979e-17,
+      "energy_residual_J": 8.473097177222371,
+      "recovery_bound_J": 590.621620268458,
+      "PE_gain_minus_actual_flux_work_J": 8.419795379042625,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 8.419795796275139,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.053299416197546634,
+      "physical_shear_J": 50561205083.23079,
+      "BE_heat_J": 1260566.8923009078,
+      "TKE_heat_J": 24394609344.20841,
+      "relative_W_bank_equation_error": 9.000824291556601e-17,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.2148748229530947,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.2148748229535588,
+          "relative_root_error": 2.1598667237493795e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.1108660740375623,
+          "active_constraint_logfactor_derivative": 0.9999860120331929,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.2148748229530947,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.2148748229535588,
+          "relative_root_error": 2.1598667237493795e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.1108660740375623,
+          "active_constraint_logfactor_derivative": 0.9999860120331929,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17643166806784646,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166806799537,
+          "relative_root_error": 8.440019006137883e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944706215988644,
+          "active_constraint_logfactor_derivative": 0.9999798792494976,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17643166806784646,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166806799537,
+          "relative_root_error": 8.440019006137883e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944706215988644,
+          "active_constraint_logfactor_derivative": 0.9999798792494976,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-0-0.001-1",
+      "minimum_specific_TKE": 6.50470545481405e-17,
+      "energy_residual_J": 17.025109929963946,
+      "recovery_bound_J": 590.6216340078875,
+      "PE_gain_minus_actual_flux_work_J": 17.08730723708868,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 17.08731572329998,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": 0.06219833353145532,
+      "physical_shear_J": 50611786527.891174,
+      "BE_heat_J": 1263090.357750196,
+      "TKE_heat_J": 24419016236.9287,
+      "relative_W_bank_equation_error": 1.4667470096384523e-16,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": 4.163244739174843e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21487481324943186,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487481324956764,
+          "relative_root_error": 6.319041020128955e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086605980032295,
+          "active_constraint_logfactor_derivative": 0.999985998039282,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21487481324943186,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487481324956764,
+          "relative_root_error": 6.319041020128955e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086605980032295,
+          "active_constraint_logfactor_derivative": 0.999985998039282,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.1764316643637684,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166436394245,
+          "relative_root_error": 9.865304808697412e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944705216647501,
+          "active_constraint_logfactor_derivative": 0.9999798591199751,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.1764316643637684,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166436394245,
+          "relative_root_error": 9.865304808697412e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944705216647501,
+          "active_constraint_logfactor_derivative": 0.9999798591199751,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-0-0.001--1",
+      "minimum_specific_TKE": 6.504945110467046e-17,
+      "energy_residual_J": -39.44371734187007,
+      "recovery_bound_J": 590.6216065427653,
+      "PE_gain_minus_actual_flux_work_J": -39.41418043524027,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": -39.4141685590148,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": 0.029535160240357072,
+      "physical_shear_J": 50510674184.655174,
+      "BE_heat_J": 1258048.4681778394,
+      "TKE_heat_J": 24370226846.30479,
+      "relative_W_bank_equation_error": 1.9159933447159234e-16,
+      "maximum_native_tracer_equation_residual": 7.105427357601002e-15,
+      "conservative_transport_error_J": 2.776738256216049e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21487483264767368,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487483264785406,
+          "relative_root_error": 8.394816819780489e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086608826058511,
+          "active_constraint_logfactor_derivative": 0.999986026013119,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21487483264767368,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487483264785406,
+          "relative_root_error": 8.394816819780489e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086608826058511,
+          "active_constraint_logfactor_derivative": 0.999986026013119,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.1764316717679757,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643167176834787,
+          "relative_root_error": 2.109454100274171e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944707214331897,
+          "active_constraint_logfactor_derivative": 0.9999798993589034,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.1764316717679757,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643167176834787,
+          "relative_root_error": 2.109454100274171e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944707214331897,
+          "active_constraint_logfactor_derivative": 0.9999798993589034,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-0-0.0003-1",
+      "minimum_specific_TKE": 6.60238798274519e-17,
+      "energy_residual_J": 15.769077576696873,
+      "recovery_bound_J": 590.6216243888438,
+      "PE_gain_minus_actual_flux_work_J": 15.770197533071041,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 15.77020911872387,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": 0.0011325526459131652,
+      "physical_shear_J": 50576374206.99091,
+      "BE_heat_J": 1261323.402139752,
+      "TKE_heat_J": 24401928849.52958,
+      "relative_W_bank_equation_error": 2.1602465076794372e-16,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -4.857080057263374e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21487482004290426,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487482004337993,
+          "relative_root_error": 2.2137310216460765e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086606976788407,
+          "active_constraint_logfactor_derivative": 0.9999860078364887,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21487482004290426,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487482004337993,
+          "relative_root_error": 2.2137310216460765e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086606976788407,
+          "active_constraint_logfactor_derivative": 0.9999860078364887,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17643166695688628,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166695716817,
+          "relative_root_error": 1.5977042603171677e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944705916291131,
+          "active_constraint_logfactor_derivative": 0.9999798732127541,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17643166695688628,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166695716817,
+          "relative_root_error": 1.5977042603171677e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944705916291131,
+          "active_constraint_logfactor_derivative": 0.9999798732127541,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-0-0.0003--1",
+      "minimum_specific_TKE": 6.489732750085206e-17,
+      "energy_residual_J": 56.59910960122943,
+      "recovery_bound_J": 590.621616149302,
+      "PE_gain_minus_actual_flux_work_J": 56.5877118781209,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 56.58771700412035,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.011401270957321685,
+      "physical_shear_J": 50546040508.61796,
+      "BE_heat_J": 1259810.8361857175,
+      "TKE_heat_J": 24387292034.389744,
+      "relative_W_bank_equation_error": 7.515211005532312e-17,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -2.7765054255723953e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21487482586275086,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487482586286497,
+          "relative_root_error": 5.310215884883235e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086607830596157,
+          "active_constraint_logfactor_derivative": 0.9999860162286386,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21487482586275086,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21487482586286497,
+          "relative_root_error": 5.310215884883235e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086607830596157,
+          "active_constraint_logfactor_derivative": 0.9999860162286386,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.1764316691783679,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166917848951,
+          "relative_root_error": 6.893599823319835e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944706515596367,
+          "active_constraint_logfactor_derivative": 0.9999798852844308,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.1764316691783679,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17643166917848951,
+          "relative_root_error": 6.893599823319835e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944706515596367,
+          "active_constraint_logfactor_derivative": 0.9999798852844308,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-1-0.001-1",
+      "minimum_specific_TKE": 6.503479944349315e-17,
+      "energy_residual_J": 20.011445466428995,
+      "recovery_bound_J": 590.8733308425869,
+      "PE_gain_minus_actual_flux_work_J": 19.985421545803547,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 19.985437281429768,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.026012238314478964,
+      "physical_shear_J": 50662428683.25608,
+      "BE_heat_J": 1263090.5489019903,
+      "TKE_heat_J": 24410608701.31008,
+      "relative_W_bank_equation_error": 1.555273408776857e-16,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21505415487777801,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.2150541548779153,
+          "relative_root_error": 6.383465461191994e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11090977463867108,
+          "active_constraint_logfactor_derivative": 0.9999860003593591,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21505415487777801,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.2150541548779153,
+          "relative_root_error": 6.383465461191994e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11090977463867108,
+          "active_constraint_logfactor_derivative": 0.9999860003593591,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17653403475639948,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17653403475682272,
+          "relative_root_error": 2.3975250616446223e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09948407203272663,
+          "active_constraint_logfactor_derivative": 0.9999798675758237,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17653403475639948,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17653403475682272,
+          "relative_root_error": 2.3975250616446223e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09948407203272663,
+          "active_constraint_logfactor_derivative": 0.9999798675758237,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-1-0.001--1",
+      "minimum_specific_TKE": 6.606729438812195e-17,
+      "energy_residual_J": 19.04718584753573,
+      "recovery_bound_J": 590.370412612389,
+      "PE_gain_minus_actual_flux_work_J": 19.06698341667652,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 19.066996298730373,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": 0.019814142914810873,
+      "physical_shear_J": 50460183728.093254,
+      "BE_heat_J": 1258048.2779739592,
+      "TKE_heat_J": 24378641953.103275,
+      "relative_W_bank_equation_error": 3.3311779691660815e-16,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21469584933828637,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21469584933880076,
+          "relative_root_error": 2.3959200164727503e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.1108223879658897,
+          "active_constraint_logfactor_derivative": 0.9999860236837028,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21469584933828637,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21469584933880076,
+          "relative_root_error": 2.3959200164727503e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.1108223879658897,
+          "active_constraint_logfactor_derivative": 0.9999860236837028,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17632950591028487,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17632950591033164,
+          "relative_root_error": 2.6523153156294554e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09941008339129717,
+          "active_constraint_logfactor_derivative": 0.9999798908998477,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17632950591028487,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17632950591033164,
+          "relative_root_error": 2.6523153156294554e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09941008339129717,
+          "active_constraint_logfactor_derivative": 0.9999798908998477,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-1-0.0003-1",
+      "minimum_specific_TKE": 6.557464800884378e-17,
+      "energy_residual_J": 7.876344526186585,
+      "recovery_bound_J": 590.6970805885281,
+      "PE_gain_minus_actual_flux_work_J": 7.881963260471821,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 7.881966598331928,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": 0.005634679998593128,
+      "physical_shear_J": 50591550909.11811,
+      "BE_heat_J": 1261323.4593868894,
+      "TKE_heat_J": 24399405791.944294,
+      "relative_W_bank_equation_error": 2.2427069337704596e-16,
+      "maximum_native_tracer_equation_residual": 7.105427357601002e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21492858487541722,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21492858487574606,
+          "relative_root_error": 1.5300340812464946e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11087918269595103,
+          "active_constraint_logfactor_derivative": 0.9999860085334941,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21492858487541722,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21492858487574606,
+          "relative_root_error": 1.5300340812464946e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11087918269595103,
+          "active_constraint_logfactor_derivative": 0.9999860085334941,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.1764623565801454,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17646235658025583,
+          "relative_root_error": 6.258526606741712e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09945816185737459,
+          "active_constraint_logfactor_derivative": 0.9999798757498467,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.1764623565801454,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17646235658025583,
+          "relative_root_error": 6.258526606741712e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09945816185737459,
+          "active_constraint_logfactor_derivative": 0.9999798757498467,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-1-0.0003--1",
+      "minimum_specific_TKE": 6.497458759728271e-17,
+      "energy_residual_J": 29.64022386074066,
+      "recovery_bound_J": 590.5462052109974,
+      "PE_gain_minus_actual_flux_work_J": 29.598491087555885,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 29.59849600493908,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.0417147464449954,
+      "physical_shear_J": 50530877459.377846,
+      "BE_heat_J": 1259810.7790228836,
+      "TKE_heat_J": 24389815773.288685,
+      "relative_W_bank_equation_error": 3.0147857888927327e-16,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21482109327908666,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21482109327922555,
+          "relative_root_error": 6.465328812011891e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11085296668682361,
+          "active_constraint_logfactor_derivative": 0.9999860155307926,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21482109327908666,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21482109327922555,
+          "relative_root_error": 6.465328812011891e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11085296668682361,
+          "active_constraint_logfactor_derivative": 0.9999860155307926,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17640099796339168,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17640099796353406,
+          "relative_root_error": 8.071728876364443e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09943596526178237,
+          "active_constraint_logfactor_derivative": 0.9999798827470496,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17640099796339168,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17640099796353406,
+          "relative_root_error": 8.071728876364443e-13,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09943596526178237,
+          "active_constraint_logfactor_derivative": 0.9999798827470496,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-2-0.001-1",
+      "minimum_specific_TKE": 6.57119707422138e-17,
+      "energy_residual_J": 3.9249804243445396,
+      "recovery_bound_J": 593.7700693011909,
+      "PE_gain_minus_actual_flux_work_J": 3.834581173956394,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 3.834584914147854,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.09039358043037282,
+      "physical_shear_J": 50535933318.83987,
+      "BE_heat_J": 1259307.0507031642,
+      "TKE_heat_J": 24391091697.221756,
+      "relative_W_bank_equation_error": 1.4949385936347579e-16,
+      "maximum_native_tracer_equation_residual": 7.105427357601002e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21472266115526722,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21472266115566044,
+          "relative_root_error": 1.831261021218249e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11085515801463511,
+          "active_constraint_logfactor_derivative": 0.9999860289254284,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21472266115526722,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21472266115566044,
+          "relative_root_error": 1.831261021218249e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11085515801463511,
+          "active_constraint_logfactor_derivative": 0.9999860289254284,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17631792743862626,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17631792743880667,
+          "relative_root_error": 1.023215529596115e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09943781918029615,
+          "active_constraint_logfactor_derivative": 0.9999799022711754,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17631792743862626,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17631792743880667,
+          "relative_root_error": 1.023215529596115e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09943781918029615,
+          "active_constraint_logfactor_derivative": 0.9999799022711754,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-2-0.001--1",
+      "minimum_specific_TKE": 6.572484576687544e-17,
+      "energy_residual_J": -14.955245239660144,
+      "recovery_bound_J": 587.4763181117548,
+      "PE_gain_minus_actual_flux_work_J": -14.9756550937891,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": -14.975633792579174,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.020402791839842394,
+      "physical_shear_J": 50586489484.14213,
+      "BE_heat_J": 1261827.994229204,
+      "TKE_heat_J": 24398128600.88248,
+      "relative_W_bank_equation_error": 1.3793002039017186e-16,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21502710564494312,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.2150271056453129,
+          "relative_root_error": 1.7197252077465449e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11087699096196246,
+          "active_constraint_logfactor_derivative": 0.999985995119683,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21502710564494312,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.2150271056453129,
+          "relative_root_error": 1.7197252077465449e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11087699096196246,
+          "active_constraint_logfactor_derivative": 0.999985995119683,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17654549115421608,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.1765454911544809,
+          "relative_root_error": 1.4999870300680527e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09945630707832669,
+          "active_constraint_logfactor_derivative": 0.9999798562004134,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17654549115421608,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.1765454911544809,
+          "relative_root_error": 1.4999870300680527e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09945630707832669,
+          "active_constraint_logfactor_derivative": 0.9999798562004134,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-2-0.0003-1",
+      "minimum_specific_TKE": 6.614993142278499e-17,
+      "energy_residual_J": -20.003372432664037,
+      "recovery_bound_J": 591.5658244131046,
+      "PE_gain_minus_actual_flux_work_J": -19.914798349142075,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": -19.914782412350178,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": 0.08858905546799178,
+      "physical_shear_J": 50553622227.36622,
+      "BE_heat_J": 1260188.8075514007,
+      "TKE_heat_J": 24393553881.165974,
+      "relative_W_bank_equation_error": 2.8018267036834283e-16,
+      "maximum_native_tracer_equation_residual": 7.108896804552955e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.2148291617245937,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.214829161725122,
+          "relative_root_error": 2.459161605554511e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086279913597226,
+          "active_constraint_logfactor_derivative": 0.999986017103096,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.2148291617245937,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.214829161725122,
+          "relative_root_error": 2.459161605554511e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086279913597226,
+          "active_constraint_logfactor_derivative": 0.999986017103096,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.17639753722405602,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17639753722426169,
+          "relative_root_error": 1.1659392673398537e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944428906240523,
+          "active_constraint_logfactor_derivative": 0.9999798861588771,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.17639753722405602,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17639753722426169,
+          "relative_root_error": 1.1659392673398537e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944428906240523,
+          "active_constraint_logfactor_derivative": 0.9999798861588771,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "FD-2-0.0003--1",
+      "minimum_specific_TKE": 6.569422792889666e-17,
+      "energy_residual_J": -32.653900330886245,
+      "recovery_bound_J": 589.6776993426399,
+      "PE_gain_minus_actual_flux_work_J": -32.825009025633335,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": -32.82499581575394,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.17110303023127926,
+      "physical_shear_J": 50568789076.38219,
+      "BE_heat_J": 1260945.0904820932,
+      "TKE_heat_J": 24395664952.152355,
+      "relative_W_bank_equation_error": 1.831044144741334e-16,
+      "maximum_native_tracer_equation_residual": 7.105427357601002e-15,
+      "conservative_transport_error_J": -3.4691765904426575e-06,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 0.21492049506207295,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21492049506244193,
+          "relative_root_error": 1.716833111365058e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086934902028452,
+          "active_constraint_logfactor_derivative": 0.999986006961375,
+          "funded": false
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 0.21492049506207295,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.21492049506244193,
+          "relative_root_error": 1.716833111365058e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.11086934902028452,
+          "active_constraint_logfactor_derivative": 0.999986006961375,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 0.1764658063326966,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17646580633288544,
+          "relative_root_error": 1.07017297239157e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944983543186409,
+          "active_constraint_logfactor_derivative": 0.9999798723376517,
+          "funded": false
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 0.1764658063326966,
+          "factor_irrelevant": false,
+          "independently_rooted_factor": 0.17646580633288544,
+          "relative_root_error": 1.07017297239157e-12,
+          "active_interface": 2,
+          "next_interface_gap_normalized": 0.09944983543186409,
+          "active_constraint_logfactor_derivative": 0.9999798723376517,
+          "funded": false
+        }
+      ]
+    },
+    {
+      "label": "finite-exhaustion-0.0",
+      "minimum_specific_TKE": 0.0,
+      "energy_residual_J": 0.0,
+      "recovery_bound_J": 590.6078877160489,
+      "PE_gain_minus_actual_flux_work_J": 0.0,
+      "PE_gain_minus_independently_reconstructed_flux_work_J": 0.0,
+      "KE_loss_minus_physical_shear_and_BE_heat_J": -0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 0.0,
+      "relative_W_bank_equation_error": 0.0,
+      "maximum_native_tracer_equation_residual": 0.0,
+      "conservative_transport_error_J": 0.0,
+      "advection_increment": 0.0,
+      "roots": [
+        {
+          "column": [
+            0,
+            0
+          ],
+          "factor": 1.0,
+          "factor_irrelevant": true,
+          "active_interface": null
+        },
+        {
+          "column": [
+            0,
+            1
+          ],
+          "factor": 1.0,
+          "factor_irrelevant": true,
+          "active_interface": null
+        },
+        {
+          "column": [
+            1,
+            0
+          ],
+          "factor": 1.0,
+          "factor_irrelevant": true,
+          "active_interface": null
+        },
+        {
+          "column": [
+            1,
+            1
+          ],
+          "factor": 1.0,
+          "factor_irrelevant": true,
+          "active_interface": null
+        }
+      ]
+    }
+  ],
+  "JVP": [
+    {
+      "index": 0,
+      "maximum_primal_error": 5.551115123125783e-17
+    },
+    {
+      "index": 1,
+      "maximum_primal_error": 5.551115123125783e-17
+    },
+    {
+      "index": 2,
+      "maximum_primal_error": 5.551115123125783e-17
+    }
+  ],
+  "complete_transpose_error": 2.417770844642675e-15,
+  "VJP_gradient": [
+    -0.020540521040673984,
+    -0.05815890197502397,
+    -4.4093291200421945
+  ],
+  "FD": [
+    {
+      "control": 0,
+      "epsilon": 0.001,
+      "errors": [
+        6.454601717550942e-11,
+        1.2306961248880968e-11,
+        1.0190054869129822e-11,
+        0.0,
+        6.983013508014502e-08,
+        1.4222465808097092e-10
+      ],
+      "norms": [
+        0.00038366872845438377,
+        3.241346846641221e-19,
+        6.125265233363961e-05,
+        0.0,
+        0.4213466723017604,
+        1.4681937732189295e-05
+      ],
+      "groups_passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "control": 0,
+      "epsilon": 0.0003,
+      "errors": [
+        1.4935686332612843e-11,
+        5.5545680771698435e-11,
+        9.956810040517066e-13,
+        0.0,
+        8.972094050744279e-09,
+        9.324635624839926e-10
+      ],
+      "norms": [
+        0.00038366872845438377,
+        3.241346846641221e-19,
+        6.125265233363961e-05,
+        0.0,
+        0.4213466723017604,
+        1.4681937732189295e-05
+      ],
+      "groups_passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "control": 1,
+      "epsilon": 0.001,
+      "errors": [
+        1.7387803333108803e-10,
+        1.1234667163654691e-11,
+        2.1988925559480066e-07,
+        0.0,
+        2.573179633511042e-07,
+        1.945960260047069e-07
+      ],
+      "norms": [
+        0.00025823600092529956,
+        2.7701561904983003e-19,
+        1.319335602120279,
+        0.0,
+        0.38554044265524656,
+        0.29173162448080986
+      ],
+      "groups_passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "control": 1,
+      "epsilon": 0.0003,
+      "errors": [
+        2.4267360861865425e-11,
+        2.9007785906456316e-11,
+        1.9789844844892578e-08,
+        0.0,
+        2.3669398926007503e-08,
+        1.715687913901485e-08
+      ],
+      "norms": [
+        0.00025823600092529956,
+        2.7701561904983003e-19,
+        1.319335602120279,
+        0.0,
+        0.38554044265524656,
+        0.29173162448080986
+      ],
+      "groups_passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "control": 2,
+      "epsilon": 0.001,
+      "errors": [
+        6.564556573325071e-06,
+        1.507288731331072e-11,
+        1.2802636540823544e-12,
+        0.0,
+        3.189175680855677e-08,
+        2.936137657546869e-08
+      ],
+      "norms": [
+        39.3873641288783,
+        5.208922783068219e-19,
+        3.062632616681981e-05,
+        0.0,
+        0.2887542190754104,
+        0.2687672417523595
+      ],
+      "groups_passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "control": 2,
+      "epsilon": 0.0003,
+      "errors": [
+        5.908113932885243e-07,
+        4.10232038714246e-11,
+        3.6740800937368916e-13,
+        0.0,
+        2.5277258110115824e-09,
+        2.988629661679833e-09
+      ],
+      "norms": [
+        39.3873641288783,
+        5.208922783068219e-19,
+        3.062632616681981e-05,
+        0.0,
+        0.2887542190754104,
+        0.2687672417523595
+      ],
+      "groups_passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "completed_group_FD_comparisons": 36,
+  "zero_bank": {
+    "physical_endpoint_verified": true,
+    "original_feature_NaNs": 4,
+    "cause": "Four0/0kappaH-to-nominal ratios in the reporting projection; all native fields and physical energy/bank equations pass.",
+    "reconstructed_irrelevant_factors": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_failed_report_preserved": true
+  },
+  "maximum_feature_projection_reconstruction_error": 2.7755575615628914e-17,
+  "minimum_unique_active_gap_normalized": 0.09941008339129717,
+  "minimum_positive_active_root_slope": 0.9999798562004134,
+  "missing_work": "The prescribed1e-12ordinary corner was not executed. No completed AD/model evaluations need repetition; no derivative is claimed at the zero-energy corner.",
+  "model_steps": 0,
+  "AD_calls": 0,
+  "seconds": 0.6197572010569274,
+  "decision": "The saved strict limited composition passes independent physical/root/transport and complete product/FD reconstruction. The zero-bank stop is a feature-projection failure, with its physical endpoint verified separately. Preserve that failure and finish only the missing ordinary finite corner before closing this bounded campaign. No global/default TKE adoption follows."
+}

@@ -1,0 +1,68 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_zero_start_v1.py",
+    "sha256": "eec4b095222304d681c0db5f314892f4d098bb51a96b01706f59b033b6036561"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_zero_start_v1.py",
+      "sha256": "4138be6f559d311a0e68088d476d3fc8f6fd95c05db052776c5293cf71d18a42"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_zero_start_bounds_v2.py",
+      "sha256": "2eafdb2d52a7b59b848b76e140be7ee7a767efc68c1f6804f5a40bd0d0af1b9f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_conditional_v2.py",
+      "sha256": "c8c357522bbbe59a3c139f1ca9faf3baf187320ea89d95e2345aafdb297712d6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_cn_carry_v1.py",
+      "sha256": "2ef9e7814763982e59b7aaa657f074893bc6b3f7f9b5a8b2c826d241d5458bc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_stability_v2.py",
+      "sha256": "8da152280deb3bcc035f7bc125d84d5fe5f8552a02793d2c4baa90771a594c14"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py",
+      "sha256": "ebf6a4589c72fba139659e668a057eebfa7e1432e025cf084a7a2fd429871cd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_physical_column_audit_v2.py",
+      "sha256": "24aa66c39e644c086129219396a2cf95bc2c133d9e3adf6e77cfb5cf41fd8bd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_reference_v3.py",
+      "sha256": "3bc36371a325812c999b257243c0cc15a02be4df9a8dc68664d4e11ac54f43ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "startup_bound": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-bound-v1-cpu/result.json",
+    "sha256": "0d20fabd0a199f15cb27fbe9ade13c07c5c3646cd3eab5d7b76e468721b23cea"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-prognostic-v1-cpu/result.json",
+    "sha256": "829f53d618f5b13a645f2ed31e1834337759149d22bd9806dddee37bf5f5fab4"
+  },
+  "question": "Does one native zero-start conditional at the accepted means retain original physical and precision criteria?",
+  "physics": "Samefresh98E/2Szeroenergy/history,finiteEKE,CNinputmeansand1800s/86400sclocks. Affinefloor/Pr10momentswithseparatelycertifiednative-minimumlengthdefect;no energyseed/sourcechange.",
+  "criteria": "Originalroot1e-13forphysicalstepclaim,moments1e-11/1e-16,mapping/events1e-13,bank/source500eps,strictnonnegativeincludingzeroinitial,inventory1e-12,PE464.8836089478129J,independentwork.01J. Nativefloatcertificateboundsmustdominateindependent80digitboundsatpreparedparameters;addnativebankroundofftominimumlengthboundbefore500epscomparison.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 75,
+    "process_memory_MiB": 1536,
+    "native_conditionals": 1,
+    "new_roots": 0,
+    "new_AD": 0,
+    "MP_matrix_exponentials": 2,
+    "MP_CN_solves": 4,
+    "pressure_integrals": 28,
+    "MP_work_density_evaluations": 52
+  },
+  "stop_rule": "Firstoriginalphysical/precision/certificate/provenance/resourcefailure stops. No seed,clipping,source,clock,radius,criterionorcapchange. Ifconditionalpassesbutrootresidualmisses,retainacceptedconditionalandadmitoneboundedrootcorrectionlater;do not labelphysicalsteppassed."
+}

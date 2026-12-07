@@ -1,0 +1,114 @@
+{
+  "status": "failed",
+  "stage": "original-signed-finite-scales",
+  "checks": [
+    {
+      "name": "acceptedcompiledCPUprimal",
+      "passed": true
+    },
+    {
+      "name": "CPUfloat64tangent runtime",
+      "passed": true
+    },
+    {
+      "name": "validfinitecompiledforwardtangent",
+      "passed": true
+    },
+    {
+      "name": "originalprimalmomentcompatibility",
+      "passed": true
+    },
+    {
+      "name": "sameverifiednativeeventsequence",
+      "passed": true
+    },
+    {
+      "name": "continuousphysicalflow/integrandsattransverseevents",
+      "passed": true
+    },
+    {
+      "name": "originalmomentaccuracyforindependentJVP",
+      "passed": true
+    },
+    {
+      "name": "originalindependentpointworkprecisionfortangent",
+      "passed": true
+    }
+  ],
+  "JAX_JVP_evaluations": 1,
+  "ordinary_integrations": 2,
+  "MP_variational_references": 1,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "native_steps": 0,
+  "seconds": 1.5981594379991293,
+  "compilation_seconds": 1.0471865569998045,
+  "execution_seconds": 0.01625098698423244,
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/compiled-jvp-primal.npz",
+    "sha256": "6b1df44794c69b90b8ba1745ed2913110cb1bd7686de56448cb1122062c45e3a"
+  },
+  "tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/compiled-tangent.npz",
+    "sha256": "3114b5f08251554f7103c007b87cb8cf61ce29bf4d5d3093028c40a2f5b3a42b"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/independent80digit-variation.npz",
+    "sha256": "394c17a33a482e9b5f6458c5ca8b22f49ea820856376596f498badb7b3e71fbc"
+  },
+  "maximum_relative_event_continuity_gap": 5.805606219197091e-17,
+  "minimum_normalized_event_transversality": 0.002225108325994896,
+  "independent_tangent_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 7.013677987373538e-20,
+      "maximum_original_tolerance_fraction": 0.0003758622916959023
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 2.306815346847231e-20,
+      "maximum_original_tolerance_fraction": 0.00011872691841083087
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 1.9865066954227957e-17,
+      "maximum_original_tolerance_fraction": 0.00023597103426309675
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 2.1382949995707662e-18,
+      "maximum_original_tolerance_fraction": 0.00025131473951128244
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 5.67736264516669e-24,
+      "maximum_original_tolerance_fraction": 5.675488981025983e-08
+    }
+  ],
+  "work_tangent_J": 462246587708.4039,
+  "work_tangent_reference_error_J": 0.0001834129134365121,
+  "ordinary_cases": [
+    {
+      "alpha": 0.001,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/ordinary-0.001.npz",
+        "sha256": "f6559db065ed726d4bbb72689ded311d2a267f9e3810f148f3a34342cf3697a2"
+      }
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_initial_energy_jvp_v1.py\", line 37, in <module>\n    alpha=sign*radius;test_data=dict(data,energy=np.exp(alpha)*data['energy']);report['ordinary_integrations']+=1;v=integrate(prepared,test_data,settings);fields=snapshot('ordinary-'+str(alpha),v);cases[alpha]=v;report['ordinary_cases'].append(dict(alpha=alpha,fields=fields));save()\n                                                                                                                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_float64_v1.py\", line 102, in integrate\n    raise ValueError('monotone decreasing branch not certified')\nValueError: monotone decreasing branch not certified\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_initial_energy_jvp_v1.py",
+    "sha256": "3acf2d139ecefe2fbeaea27995fbc849ee6bc4aca4c6429d3eaaf5b20aa58a47"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-specification.json",
+    "sha256": "fd2c14d328563d208bee8f29faeb7ee55b4feb816ac6938d6a5de0ed3fec7fda"
+  }
+}

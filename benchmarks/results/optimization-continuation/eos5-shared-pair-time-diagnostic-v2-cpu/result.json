@@ -1,0 +1,238 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "initial preceding shear independently resolved",
+      "passed": true
+    },
+    {
+      "name": "fully admitted trajectories with a resolved time-response miss",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "single resolved shared momentum face",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "single resolved shared momentum face",
+      "passed": true
+    },
+    {
+      "name": "same prior resolved time miss and nonzero resolved shared credit change",
+      "passed": true
+    },
+    {
+      "name": "bounded momentum-only observation",
+      "passed": true
+    }
+  ],
+  "cases": {
+    "0.0": {
+      "actual": {
+        "coarse": [
+          {
+            "east_face_J": 726381551.1859747,
+            "east_momentum_credit_J": 1584446658.2270236,
+            "east_mixing_J": 144956936197.41797
+          },
+          {
+            "east_face_J": 506168054.4520423,
+            "east_momentum_credit_J": 1357012694.1371062,
+            "east_mixing_J": 110152310485.04138
+          }
+        ],
+        "fine": [
+          {
+            "east_face_J": 662294594.4291877,
+            "east_momentum_credit_J": 1519023255.5220299,
+            "east_mixing_J": 144928091219.2693
+          },
+          {
+            "east_face_J": 502856492.15454984,
+            "east_momentum_credit_J": 1353527507.4284492,
+            "east_mixing_J": 110145100545.55508
+          }
+        ]
+      },
+      "candidates": {
+        "midpoint_only": {
+          "east_credit_J": 1430549677.6533694,
+          "shared_east_credit_J": 575769749.4116114,
+          "nonnegative_later_work": true,
+          "minimum_later_rate_each_column": [
+            0.0,
+            0.0
+          ]
+        },
+        "diagnostic_fine_sampled": {
+          "east_credit_J": 1518901874.5055842,
+          "shared_east_credit_J": 662251295.3303039,
+          "nonnegative_later_work": true,
+          "minimum_later_rate_each_column": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "0.001": {
+      "actual": {
+        "coarse": [
+          {
+            "east_face_J": 726760906.8879542,
+            "east_momentum_credit_J": 1584826015.3760686,
+            "east_mixing_J": 144957132648.3987
+          },
+          {
+            "east_face_J": 506180760.4155629,
+            "east_momentum_credit_J": 1357025402.0299413,
+            "east_mixing_J": 110152332880.86586
+          }
+        ],
+        "fine": [
+          {
+            "east_face_J": 662560121.064803,
+            "east_momentum_credit_J": 1519288783.6988153,
+            "east_mixing_J": 144928230947.22113
+          },
+          {
+            "east_face_J": 502865487.22460556,
+            "east_momentum_credit_J": 1353536503.833043,
+            "east_mixing_J": 110145114043.61047
+          }
+        ]
+      },
+      "candidates": {
+        "midpoint_only": {
+          "east_credit_J": 1430658070.8658786,
+          "shared_east_credit_J": 575878139.73155,
+          "nonnegative_later_work": true,
+          "minimum_later_rate_each_column": [
+            0.0,
+            0.0
+          ]
+        },
+        "diagnostic_fine_sampled": {
+          "east_credit_J": 1519167371.2281628,
+          "shared_east_credit_J": 662516790.5118617,
+          "nonnegative_later_work": true,
+          "minimum_later_rate_each_column": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "physical_roots": 0,
+  "momentum_stages": 6,
+  "full_law_ODEs": 0,
+  "MP_event_references": 0,
+  "MP_event_exponentials": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "seconds": 0.9667495479952777,
+  "roots": 0,
+  "positive_time_miss_localized": true,
+  "actual_signed": {
+    "coarse": [
+      {
+        "east_face_J": 379355.70197951794,
+        "east_momentum_credit_J": 379357.14904499054,
+        "east_mixing_J": 196450.9807434082
+      },
+      {
+        "east_face_J": 12705.963520646095,
+        "east_momentum_credit_J": 12707.892835140228,
+        "east_mixing_J": 22395.824478149414
+      }
+    ],
+    "fine": [
+      {
+        "east_face_J": 265526.6356153488,
+        "east_momentum_credit_J": 265528.17678546906,
+        "east_mixing_J": 139727.95184326172
+      },
+      {
+        "east_face_J": 8995.07005572319,
+        "east_momentum_credit_J": 8996.40459394455,
+        "east_mixing_J": 13498.055389404297
+      }
+    ]
+  },
+  "candidates": {
+    "midpoint_only": {
+      "signed_east_credit_J": 108393.21250915527,
+      "miss_J": -157134.96427631378,
+      "improvement_fraction": -0.3804478873626118,
+      "both_controls_nonnegative": true
+    },
+    "diagnostic_fine_sampled": {
+      "signed_east_credit_J": 265496.72257852554,
+      "miss_J": -31.454206943511963,
+      "improvement_fraction": 0.9997236713437788,
+      "both_controls_nonnegative": true
+    }
+  },
+  "fraction_east_work_gap_on_shared_face": 0.9999957404316522,
+  "mixing_change_after_rescaling_coarse_by_fine_work_J": -10.882497580751078,
+  "scope": "Actual face ownership independently verifies the location of the positive time error. The fine-sampled viscosity diagnostic uses future states and does not define a practical method. Momentum-only candidates make no new tracer or time-acceptance claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_time_diagnostic_v2.py",
+    "sha256": "1a9c884efd21e59afb42ebfd03c0c2ca3fe73bcbd1a41a33e06101e882b3904f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-time-diagnostic-v2-specification.json",
+    "sha256": "0c2bbd0c35c1606d990807cbf5b314f7b66c47db92d9c4b51f5516da126e26c6"
+  }
+}

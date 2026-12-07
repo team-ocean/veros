@@ -1,0 +1,51 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_history_v1.py",
+    "sha256": "148e473b6aa5ceff62e62a70c89b606ba3b095dbbc7079d108428d1e513c0d91"
+  },
+  "local_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-saved-v1.json",
+    "sha256": "ad707925cfc3d284cb089c9fe0de6d381af8158f3918365b4a88ee4bdbe63e1a"
+  },
+  "native_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+    "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-history-v1.json",
+    "sha256": "ffc5010acccdc35a6cac20b0fc4ce1b9bfe2fcad6c0ed7f02e1cb65ae05f69c6"
+  },
+  "question": "Does compensated finite-response arithmetic resolve original-radius mixing-work curvature through the entire selected37step native history?",
+  "hypothesis": "Generalized CN identities and block moments retain finite-response precision through depletion/tiny fractions/empty states.",
+  "alternative": "Composition, tiny-bank scaling or root conditioning loses curvature precision; isolate the first failing step before broader native work.",
+  "physics": "Same homogeneous linearEOS four-layer column,16steps0.87890625s then21steps14.0625s,309.375s. Native150field baseline remains unchanged. All physical/equation residuals about that baseline are held fixed: CN/EOS/moment/root/bank. Branches selected from saved native baseline; relative fraction increments avoid tiny-factor underflow. Full tracer/momentum/E/N/bank finite increments and cumulative physical work propagated.",
+  "controls": "Only limiting normalized initial background fund, unchanged0.001/0.0003bothsigns, ideal increments and actual stored initial fund differences. Native tangent seeds only. No reference coefficient seeds.",
+  "criteria": {
+    "original_minimum_Taylor_order": 1.8,
+    "scaled_increment_root_atol": 2e-15,
+    "physical_finite_balance_specific_atol": 1e-23,
+    "transport_weighted_atol": 1e-23,
+    "tracer_finite_inventory_atol": 1e-20,
+    "active_constraint_transfer_atol": 1e-25,
+    "nonnegative_physical_and_background_energy": true,
+    "exact_constant_salt": true,
+    "exact_zero_all_steps": true,
+    "local_work_parity_to_curvature_max": 0.01,
+    "independent_full_response_error_to_resolved_curvature_max": 0.01,
+    "original_native_gate_cleared": false
+  },
+  "independent_check": "Separate90digit augmented-series moment/absolute-root replay of this residual-preserving native-baseline map, all steps and finite fields, original curvature and physical/funding invariants. Shared frozen equations disclosed; no block/increment root reuse.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1200,
+    "maximum_primitive_calls": 7000,
+    "maximum_roots": 300,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "All-step zero and first limiting-step local parity before full trajectories. Stop on first root, physical, funding, inventory, branch, Taylor or budget failure. Independently verify before any full-response admission. Preserve original native failure and remaining carry/feature/reverse/time/range/physics gates."
+}

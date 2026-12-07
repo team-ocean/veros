@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_precision_inputs_v1.py",
+    "sha256": "7ec4693c2baac1783e2abc09457b9bcae166401598f2450f719f60c0e8941a0e"
+  },
+  "local_proof": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-precision-local-v1.json",
+    "sha256": "a446e768e2ddfb84b3871c999f8b205dc2243c7c1d1201e883d9f46db101a1b2"
+  },
+  "decimal_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_precision_local_v1.py",
+    "sha256": "3fa5378bc2ab4b361f988d3715d15ac1f7d512364ceee741666314bbfb11aec4"
+  },
+  "steps": [
+    93,
+    256
+  ],
+  "epsilon": [
+    0.001,
+    0.0003
+  ],
+  "question": "Which saved moment input carries the weak-background TKE difference error?",
+  "decision": "Decompose conditional output directional error into incomingTKE, stratificationloss, viscositytransport and shearproduction. If the sum reproduces output error within1percent, target the dominant input; otherwise investigate tangent/nonlinear effects. No native model change or original gate promotion.",
+  "independent_checks": [
+    "50/70digit analytic exponential derivative agreement below1e-40",
+    "50digit local finite directional derivative below1e-28absolute",
+    "Observed output error reconstruction with declared1percent discriminator"
+  ],
+  "budget": {
+    "timeout_seconds": 40,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "library_AD_calls": 0,
+    "analytic_frozen_exponential_derivatives": 96,
+    "local_finite_derivative_checks": 48
+  }
+}

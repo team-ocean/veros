@@ -1,0 +1,808 @@
+{
+  "status": "verified",
+  "checks": 1851,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "cases": [
+    {
+      "label": "baseline",
+      "day": 1,
+      "inventory": {
+        "temp": {
+          "residual": -0.19070879183709621,
+          "bound": 524.430989019888,
+          "retained_AB_advection": -1.0812655091285706e-05
+        },
+        "salt": {
+          "residual": -1.3062779542524368,
+          "bound": 4998.74140256442,
+          "retained_AB_advection": -0.00016335281543433666
+        }
+      },
+      "local_budget": {
+        "temperature_before": "-1.8000002616985554806",
+        "temperature_after": "-1.7885351491819881991",
+        "surface_change": "0.0114651125165672814225",
+        "terms": {
+          "advection": "0.00781602145067572043",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0022717032885456345027",
+          "vertical_surface": "0.0013773877773459256836"
+        },
+        "surface_residual": "8.0552833283883962245e-19",
+        "surface_bound": "2.4936652804508025862e-16",
+        "column_maximum_absolute_residual": 9.850993176567513e-19
+      }
+    },
+    {
+      "label": "baseline",
+      "day": 2,
+      "inventory": {
+        "temp": {
+          "residual": -0.19611158035695553,
+          "bound": 524.4182331902383,
+          "retained_AB_advection": -2.489425241947174e-05
+        },
+        "salt": {
+          "residual": -1.3560092594707385,
+          "bound": 4998.74098645354,
+          "retained_AB_advection": -0.00011323427315801382
+        }
+      },
+      "local_budget": {
+        "temperature_before": "-1.7885351491819881991",
+        "temperature_after": "-1.7893064170021612537",
+        "surface_change": "-0.0007712678201730545401",
+        "terms": {
+          "advection": "0.0072060579191382879375",
+          "horizontal": "0.0",
+          "neutral_skew": "0.002106542738795167149",
+          "vertical_surface": "-0.0100838684781065105"
+        },
+        "surface_residual": "8.732909686191836496e-19",
+        "surface_bound": "2.4921677326635707664e-16",
+        "column_maximum_absolute_residual": 9.491004173984435e-19
+      }
+    },
+    {
+      "label": "negative",
+      "day": 1,
+      "inventory": {
+        "temp": {
+          "residual": -0.1926029734313488,
+          "bound": 524.4309884519384,
+          "retained_AB_advection": 6.537884473800659e-06
+        },
+        "salt": {
+          "residual": -1.3329528857721016,
+          "bound": 4998.741402513512,
+          "retained_AB_advection": -0.00011238560546189547
+        }
+      },
+      "local_budget": {
+        "temperature_before": "-1.7999999945995178721",
+        "temperature_after": "-1.7885348957687509447",
+        "surface_change": "0.011465098830766927321",
+        "terms": {
+          "advection": "0.007816014337110067737",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0022717023795064439043",
+          "vertical_surface": "0.0013773821141504148354"
+        },
+        "surface_residual": "8.436448154652831377e-19",
+        "surface_bound": "2.4936649908614457422e-16",
+        "column_maximum_absolute_residual": 9.783230540787169e-19
+      }
+    },
+    {
+      "label": "negative",
+      "day": 2,
+      "inventory": {
+        "temp": {
+          "residual": -0.1958067361265421,
+          "bound": 524.4182326224177,
+          "retained_AB_advection": -9.30391252040863e-06
+        },
+        "salt": {
+          "residual": -1.4153487660223618,
+          "bound": 4998.740986402505,
+          "retained_AB_advection": -0.0001411460107192397
+        }
+      },
+      "local_budget": {
+        "temperature_before": "-1.7885348957687509447",
+        "temperature_after": "-1.7893064250783365876",
+        "surface_change": "-0.0007715293095856428935",
+        "terms": {
+          "advection": "0.007206050775883132287",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0021065419194590551175",
+          "vertical_surface": "-0.010084122004927831089"
+        },
+        "surface_residual": "7.911287727355165167e-19",
+        "surface_bound": "2.492167732786718858e-16",
+        "column_maximum_absolute_residual": 9.596883292391223e-19
+      }
+    }
+  ],
+  "linear_samples": [
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-0.npz",
+        "sha256": "c9efd9a61f2d3c2196826fea206e930ce4c4cf825e4284ac8014b06e7c3dd5e9"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-1.npz",
+        "sha256": "7ad27edd02e75b8bcb86edbaa919db3f07d54b7cc5e7b2b91bbb06cf06a61f5d"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-2.npz",
+        "sha256": "5cc1fdc652f0b086f324e27ace008f609f832cedf331666179705b454997fadf"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-3.npz",
+        "sha256": "6620765ab84d65a71d96912d4e469a55406ce15588a828366af9a48d634017e4"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-4.npz",
+        "sha256": "820e0c98eea94b53e332972f4f3cfd2c483928d5625b501a6bc93ee5806d72fb"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-5.npz",
+        "sha256": "1d752ce41b5e2df9e3dcb7c2f84f47ce9a4b2639e78db544782921c748b914e0"
+      }
+    },
+    {
+      "kind": "pressure",
+      "error": 1.198205474194853e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-6.npz",
+        "sha256": "5b290b93c1a5d5d993794dc96c1a7aa9ed2e40b73f45cf2ed731b5ecf6cebcca"
+      }
+    },
+    {
+      "kind": "island",
+      "error": 3.029669825506648e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-7.npz",
+        "sha256": "0d88799aa29a5b6aee079daeb71cdbe2c48717be4d347231f7aa98335108ba48"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.314308930459571e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-8.npz",
+        "sha256": "b9a75d31a84dfbec90798785a68a8a27e4b9fd656e2371d757661ebc066bca98"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.874980240312376e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-9.npz",
+        "sha256": "43e864f97457d9952a84172b60ac0fab4c59d7bfabb64b70b5890110eae5aa09"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.1663393815630943e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-10.npz",
+        "sha256": "2b865cea5015e6b1a45f8579f8caecfd463a642758dd1d2cab3799ea6cab0152"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 9.98468850423884e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-11.npz",
+        "sha256": "c83e78e6dadd86021032ac21e8794be76ec3a4584403bd932a782164894e84a7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0001178160157376e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-12.npz",
+        "sha256": "9afcfe8226280d9d8379be7cde3dbfe815cfa7cb6d60ce4cdf64e6fbfd06e4b0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.966302762712604e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-13.npz",
+        "sha256": "a89f21d70260f6e65be0dcd4bc4a3e772129f223b58dd637f281797e97702388"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 6.704398876518512e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-14.npz",
+        "sha256": "ba2126dec3c5494589bb94d91e5cce6c56b645021fd200f96de51893a71f5138"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.2615186322395186e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-15.npz",
+        "sha256": "fa0ac142fce04e616cb18b7f60d2d72269bea64e38f82bb340534293a8b9c14c"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 3.719224283297044e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-16.npz",
+        "sha256": "e076ca6f182ba6675234d57aec51c392124e5ba1aa1bd2e3baac7698814f08ee"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.045813975728289e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-17.npz",
+        "sha256": "871fa9a881817c1f207fd7e95e11ae5f14c675e3ab3e055771f2c94933779ea6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.011184456046887e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-18.npz",
+        "sha256": "91f9da36164a02c2434895faad03778f93eca46d73e0445fcaed2c57173b6a84"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.092494813377295e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-19.npz",
+        "sha256": "6334d903f6f1206127422eb707c804754d6fb4295a70199000605bcc9d541251"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-0.npz",
+        "sha256": "b5f0f7e63e37802588f9f17e918825cfb827ffbb0ec8fc3da80a07a0d9c20509"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-1.npz",
+        "sha256": "9d7110f83508946f842a480541afbdd4eb27cc015f700d594679925a64255a01"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-2.npz",
+        "sha256": "1a25b535d7d7c90a357a1fd97c6542fc49f122fdf8839e09cd4bb05f6df73d2a"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-3.npz",
+        "sha256": "8ce940cce85d234b848049ac511a7421ba590c22dcc2348d96710321acda0dd0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-4.npz",
+        "sha256": "b345ef9a96e35083c17c1922cf42eb2cab3cd7e8277a1bf12daf33bde10ca592"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-5.npz",
+        "sha256": "f85ce5c0fdfd9db1500c8a424b60c6f17fdb8bd0f7fcd55a6a1313428087cb5a"
+      }
+    },
+    {
+      "kind": "pressure",
+      "error": 1.2201997052746755e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-6.npz",
+        "sha256": "b05c95f8fed0ff2c4e41e82604e18f59179e75f3722c86309486f56e69249e34"
+      }
+    },
+    {
+      "kind": "island",
+      "error": 3.084253622393581e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-7.npz",
+        "sha256": "447c6a64fe052b43cc05e8c8809f6b5bbefd1aae33bf60ad009be58d2e458b77"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 6.738971200834061e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-8.npz",
+        "sha256": "cb1bf81beaf316db665f8eaf41b32607ce42c672138b987c3dedec84dcf776f1"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.873318445655307e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-9.npz",
+        "sha256": "2851dc3cb2afb2cbf959120cc78a8d42f55ac5d58fb10d85833d0304113121e4"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 7.435404982594996e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-10.npz",
+        "sha256": "ec313e994537be0738fb864c6361f7b71444c7e955ccefef7eec6483bf09007e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0834545638298205e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-11.npz",
+        "sha256": "07889640136a53ef2a3774d5e183ea4cc88cefc7f465c64cbd53ebe0881be4b8"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.99038623219211e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-12.npz",
+        "sha256": "7dd63ffca0a85e5c4880c1a579a16477477c3d29ffaac620bb9c04eb5b87727e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.9662718957877585e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-13.npz",
+        "sha256": "67bb8d4dfd43abd49844eec513b1713b333f5183dde5aaac3c9549317a53dc6c"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 7.602619025835717e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-14.npz",
+        "sha256": "8b9c5c0b584fb3ec888f778c60258931dd76c5b6adf3c5f0e44426ed4fc2c546"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 1.0177319247826132e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-15.npz",
+        "sha256": "3b9314f6715d82b4d210495c9865672f9b881ac87645f4690e3c15d7b8c7ac96"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 3.745046969181268e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-16.npz",
+        "sha256": "de3f0900922be27fa2c450d660a8eb66f7a40899384b56ede9cab68a226092c2"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 1.0001696317987015e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-17.npz",
+        "sha256": "c4d8fe596fe8f652ba4a041a18d5a03027ec271d5337083dcb658ba16147e2db"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.091399303911635e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-18.npz",
+        "sha256": "6984a8761af3fb684f4869e79e0fb5c3e76685249048fb19b3fe31451e83fb68"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.094463442301339e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-19.npz",
+        "sha256": "30c42f08f23680d00e1ebe55a0021adb5f44ea3c525c6fb700e68bd90250b8e9"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-0.npz",
+        "sha256": "0f298c5260a922fed8cdeec41cbe6ce4cd11a850f4216b57e607893ed39695f6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-1.npz",
+        "sha256": "d05a8334d5ec5cfff5793361b0331019b631a9fabb86d4866959cb1ee7183b17"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-2.npz",
+        "sha256": "753d1ec1ede55fa7feec2219c5dd36043d2783b40a84a61f4e6d74d61980ed62"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-3.npz",
+        "sha256": "c3c8bd460e6db29c3e5461bd1676ff577fd8caf9704f3c124a20cf542dfe3b08"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-4.npz",
+        "sha256": "8d0785614dd19db70cb14d0b300af0991173f47a7c10fcc08ef48ae58286bc73"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-5.npz",
+        "sha256": "e26428b8f92b10ef2b4c73f9131b9364e6f51a37cf2d83147ac15fbaa7a6e7f3"
+      }
+    },
+    {
+      "kind": "pressure",
+      "error": 1.0232400062321245e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-6.npz",
+        "sha256": "0a5ad5149c03f361c5e76ee72b4e6ac4b5402f0734b065d2898e7f43d72b344c"
+      }
+    },
+    {
+      "kind": "island",
+      "error": 4.1959061102353315e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-7.npz",
+        "sha256": "45234a918cb8facf1619c15d043125f142d9dab26211a3853c6d075f0e27e992"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 7.375872710334402e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-8.npz",
+        "sha256": "2a598668fba18493fc1bbec6f99f93b8d32b92cd5bc3ece879e15af011f4d05e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.874980112012234e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-9.npz",
+        "sha256": "3e045c69b5fc684cf1486bd7a12d18d81c634b49222339dd2f49588fec311a3c"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.3033724929731715e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-10.npz",
+        "sha256": "4d9b3ee08da41fada9bfd1843d21f35493635c2965a9313efecca5060e3e27ea"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 9.99347683726939e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-11.npz",
+        "sha256": "0788e2292b193cde2762aecc9ae387fa06578ac45c82cf6593d52a8409c4ab45"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.000117816114914e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-12.npz",
+        "sha256": "9f9db98c6ddf9d566edca550659dc12d50e1100bcd00055d0a4c06264c83c918"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.9816800660032914e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-13.npz",
+        "sha256": "b1e288e3f932f51f214124bb30deefec7bb53019e3f7cf6443714af3cb1b9dd8"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 6.145698502875212e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-14.npz",
+        "sha256": "7262dfcef536b826c8c7b79bd42de3565646981eef18a35aec4d1ed4ffc1e4bb"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 1.0185811002716929e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-15.npz",
+        "sha256": "0ff4b094baf51714e9516730181d3995602a86b5a5bd7f0690a1dc5c4763b93b"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 8.377573277189935e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-16.npz",
+        "sha256": "e59b382b61ebaa3ffd2644ebef1b4097a6f3979acd8a6bbfd6f065e4823c327e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0458139740841685e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-17.npz",
+        "sha256": "9a48592b354b6803eeb9c1ad4e569cb8a8eb49d0820b4461306ea699d64f39e6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0111844663723425e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-18.npz",
+        "sha256": "c808834017bb6294e12acffcd4dacccb33593fe3babb27c63f02239edbda6e00"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.092494813377295e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-19.npz",
+        "sha256": "691eee593f009b7101f3298a99d801610d9a47063ffe94f08f5e9064d3db9cba"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-0.npz",
+        "sha256": "9fb14316ede228827056bb8a1274178b2d23352de491364f6c3c657f8010b633"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-1.npz",
+        "sha256": "e85960184bab54c6dfca70470bebb7fccade3316e3d2f828048cbb6ba0f7a3e2"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-2.npz",
+        "sha256": "8a95b406164b39f4e96fa09a6f87778a45a5865cd1f0bbe32f14f08ba8a9931f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-3.npz",
+        "sha256": "58fe29db51569819b7581d2c46943f5f2d4aac91c3e49b06ae0b4dc8e954d137"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-4.npz",
+        "sha256": "68296d709043e4bfa8f3309de4cc5f571e9a649925b8513e8b43c670f847e33d"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-5.npz",
+        "sha256": "9539c1a5cf58a1043269c095fef8a398bf15d7b0fc428480012b9fd869015b49"
+      }
+    },
+    {
+      "kind": "pressure",
+      "error": 1.1342244310037012e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-6.npz",
+        "sha256": "f816de0d438a97caeeab06ecc70caf12a1be6c2dd436af4606eb988571cf298e"
+      }
+    },
+    {
+      "kind": "island",
+      "error": 4.907542034527834e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-7.npz",
+        "sha256": "5fa68e410f0ec8f3d0c5e56b5a8cf8facb9bc71527e71b14d1938961e7b763fc"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.3871087572783936e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-8.npz",
+        "sha256": "b3b61aeca74d4637f5fbc81aba710b22a86f51bf552ec22259ff48a9c862020e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 1.009722513527158e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-9.npz",
+        "sha256": "ab16034d936bd0a60c305e4d6fca0042c7624fbffeb4bcadfe0fddbf5dd98670"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.303571480044945e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-10.npz",
+        "sha256": "a63ae2548829b97837b83952eecc2b7869cb47dcf7e96601fe3a4b858a566e06"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 1.0008072102872164e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-11.npz",
+        "sha256": "30a80e2598e11b04f11f7e6973444981c883a6ef3541317dc7eb844abdc7f2a0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.994675149469962e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-12.npz",
+        "sha256": "6d14d7950b8719a6b3755b8fab6447afc81fdf314a669adc5b24ff29b968d9e6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.093471345475367e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-13.npz",
+        "sha256": "59f65e3a5ceb8f4918b6a1608d548d125006c4f5c1f309060276b14e08e0e4e7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.639665051624475e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-14.npz",
+        "sha256": "5cf8efdf2efb231a4024cf103752c76eb4ccb991af87e640007659c58ec7f95f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 8.636856612522449e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-15.npz",
+        "sha256": "7f39e954f73e517a77c7254fbbc9ea4a8f431eb4f8820468970c2c235724f47b"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.765074168312503e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-16.npz",
+        "sha256": "d8386620da0870f5aca033ffa59f818ef976bc33299db5743751fa4955a5b5fc"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0459297549065695e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-17.npz",
+        "sha256": "7b14fecc643d4446b365fabfb69a7d96579f8fb5f104bde8c133801db4a390ed"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0913993044573725e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-18.npz",
+        "sha256": "ce5fac08bd931c63abcdf212bc4b2a00c5bd5377070c2430c4fdc046c7d2897c"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 9.976372865256697e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-19.npz",
+        "sha256": "bad1fd0fdfbcd9415147f57746131ef71517e15b44776a58b1872103588d021f"
+      }
+    }
+  ],
+  "pair_response": [
+    {
+      "day": 1,
+      "incoming_local_temperature_separation": "2.670990376084933851e-07",
+      "outgoing_local_temperature_separation": "2.5341323725439155595e-07",
+      "amplification": 0.9487613265976566,
+      "limit": 10,
+      "passed": true,
+      "baseline_local_temperature": "-1.7885351491819881991",
+      "negative_local_temperature": "-1.7885348957687509447"
+    },
+    {
+      "day": 2,
+      "incoming_local_temperature_separation": "2.670990376084933851e-07",
+      "outgoing_local_temperature_separation": "-8.076175333961849168e-09",
+      "amplification": 0.030236632098239496,
+      "limit": 10,
+      "passed": true,
+      "baseline_local_temperature": "-1.7893064170021612537",
+      "negative_local_temperature": "-1.7893064250783365876"
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_crossing_pair_saved_v1.py",
+    "sha256": "54bf769503b5bf50e070ab8d1c2ab514499cb6ea4bfbc23423219077c7c11c67"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-saved-v1-specification.json",
+    "sha256": "b55a051049101c738b69866b38b8a621bdfae449f7dc587c58179e9e3803786c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/result.json",
+    "sha256": "22546e82d123fdfe9a85fe97d15a27bd151ee06eba4a8bfd2237db9690d47f8f"
+  },
+  "coupled_pair_passes": true,
+  "scope": "Actual saved pre172pair, four changedsource calls, no EOS/control reset. Independent128eps source/minwithdrawal, original500epsglobalT/Sinventories/localT, completeweightedobservations and80selectedlinear residuals. FullunsavedTDMAcoveredbyretainedruntime monitors. Bound10 is localtemperature mechanism only, not fullstateconditioning, branchidentity, annualresponse, originalcase repair or seaice/adoption.",
+  "seconds": 1.2958638979980606
+}

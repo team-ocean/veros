@@ -1,0 +1,15 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_spatial_v1.py", line 64, in <module>
+    finally:save()
+            ~~~~^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_spatial_v1.py", line 20, in save
+    def save():report['seconds']=time.perf_counter()-START;(OUT/'result.json').write_text(json.dumps(report,indent=2)+'\n')
+                                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'perf_counter'

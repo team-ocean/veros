@@ -1,0 +1,14 @@
+{
+  "commitment": "M1 / D3 / L4",
+  "base_commit": "c1494e56cd4f8888f29141f6c78c55242d836f4e",
+  "comparison": "Reuse the existing callback regression with a positive horizon and a zero horizon. The callback in the numerical step has no JAX derivative rule.",
+  "hypothesis": "Reverse preflight traces the numerical step at length zero and rejects an otherwise valid terminal response. The terminal state, value, and cotangent can be computed without the step in that case.",
+  "decision": "Require the positive-horizon failure before any original forward observer or disk write, and exact value and analytic gradient at length zero with an explicit terminal seed. No model or reverse step or observer may run at length zero. Run the related checkpoint tests and the established 1/2/4-rank CPU regression after changing the shared path.",
+  "budget": {
+    "baseline_timeout_seconds": 20,
+    "fixed_timeout_seconds": 90,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "ocean_simulations": 0
+  }
+}

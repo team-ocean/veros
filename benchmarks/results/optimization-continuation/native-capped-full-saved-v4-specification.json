@@ -1,0 +1,43 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_saved_v4.py",
+    "sha256": "08b5562a2226e072d87025569c5aee8bfaad5f401662dfd67eaf427e283c094b"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v5-cpu/result.json",
+    "sha256": "d77f6b718d9e292cfa0aa6cf3e5be7f3ec6facf1d71b7569906bcc99c936916e"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v2.py",
+    "sha256": "3ad8c87945a895c6c3c25f39ea27a94016fe74f68c4aa1e50f8b683c000c251d"
+  },
+  "question": "Does the exact extracted public native pressure code preserve every original physical/free-surface criterion on the scientific fixture?",
+  "hypothesis": "The independently verified transport correction clears the surface miss while preserving the original physical checks.",
+  "alternative": "A remaining physical/reference/closed-volume mismatch blocks caller acceptance.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_RK45_integrations": 1,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Exactly native parent specification physical/moment/work/inventory/root criteria, plus original native500epsiloncontinuity/free-surface/closed-volume checks. All original inactive-cap and nativeconditionalTaylor failures remain retained.",
+  "stop_rule": "One independent saved-field audit; identical criterion code exceptextra captured summaries. No newmodelcalls or criterionchanges. Stop firstoriginalgate miss.",
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+    "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+  },
+  "retained_closed_face_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-cpu/result.json",
+    "sha256": "231bbb381956107486734e1b4e3b8967af813ee4af7577a72965d5e2f39864b8"
+  },
+  "change": "Only native input record changes to exact isolated contribution source; independent equations,observations and all criteria identical.",
+  "prototype_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v3-cpu/result.json",
+    "sha256": "34484f3eda8482e8f8066b89de0df00e86682490ae855cf3bb02585f425a6f66"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "status": "verified_counterexample",
+  "checks": 86,
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "events": [
+    {
+      "depth_m": 0.0,
+      "independent_component_count": 3,
+      "fields": [
+        {
+          "name": "temp",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "-1.5582913666768791028e-19",
+            "-5.816604604304264822e-17",
+            "-1.1556160946687062342e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "salt",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-3.445883183794376091e-16",
+            "1.9680778935270489835e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "u",
+          "grid": "U",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.8084796869920358027e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "v",
+          "grid": "V",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.5019013741869983924e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "du",
+          "grid": "U",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.8084796869920358027e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "dv",
+          "grid": "V",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.5019013741869983924e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "dtemp",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.7955446512334874924e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "dsalt",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.7955446512334874924e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "dHd",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.7955446512334874924e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        }
+      ]
+    },
+    {
+      "depth_m": 75.0,
+      "independent_component_count": 2,
+      "fields": [
+        {
+          "name": "temp",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "-0.003115264797507724221",
+            "-0.0031152647975077756717",
+            "-0.0031152647975078250878"
+          ],
+          "remote_unchanged": false,
+          "expected_factor": "0.9968847352024922118"
+        },
+        {
+          "name": "salt",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "-0.0031152647975076780054",
+            "-0.0031152647975080194599",
+            "-0.0031152647975075764258"
+          ],
+          "remote_unchanged": false,
+          "expected_factor": "0.9968847352024922118"
+        },
+        {
+          "name": "u",
+          "grid": "U",
+          "relative_remote_inventory_change": [
+            "-0.012345679012345603048",
+            "-0.012345679012345603048",
+            "-0.012345679012345904527"
+          ],
+          "remote_unchanged": false,
+          "expected_factor": "0.98765432098765432097"
+        },
+        {
+          "name": "v",
+          "grid": "V",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.5019013741869983924e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "du",
+          "grid": "U",
+          "relative_remote_inventory_change": [
+            "-0.012345679012345603048",
+            "-0.012345679012345603048",
+            "-0.012345679012345904527"
+          ],
+          "remote_unchanged": false,
+          "expected_factor": "0.98765432098765432097"
+        },
+        {
+          "name": "dv",
+          "grid": "V",
+          "relative_remote_inventory_change": [
+            "0.0",
+            "-0.0",
+            "-1.5019013741869983924e-16"
+          ],
+          "remote_unchanged": true,
+          "expected_factor": "1.0"
+        },
+        {
+          "name": "dtemp",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "-0.0031152647975076359975",
+            "-0.0031152647975076359975",
+            "-0.00311526479750793809"
+          ],
+          "remote_unchanged": false,
+          "expected_factor": "0.9968847352024922118"
+        },
+        {
+          "name": "dsalt",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "-0.0031152647975076359975",
+            "-0.0031152647975076359975",
+            "-0.00311526479750793809"
+          ],
+          "remote_unchanged": false,
+          "expected_factor": "0.9968847352024922118"
+        },
+        {
+          "name": "dHd",
+          "grid": "T",
+          "relative_remote_inventory_change": [
+            "-0.0031152647975076359975",
+            "-0.0031152647975076359975",
+            "-0.00311526479750793809"
+          ],
+          "remote_unchanged": false,
+          "expected_factor": "0.9968847352024922118"
+        }
+      ]
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-cpu/result.json",
+    "sha256": "6ee44d6161043346f91748969f01892b789cf1519a27f6af5d87f25cedecd75c"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-source-archive.json",
+    "sha256": "370859ab4ba369d82afb66a38456a555779672cfe014c5f39bf9dd55cdd510d4"
+  },
+  "global_inventory_passed": true,
+  "untouched_component_locality_passed": false,
+  "finding": "At75m the third basin loses1/321ofitsT-grid tracer/tendency histories and1/81ofitsU-grid kinematic momentum histories; itsV-grid histories remain unchanged. Its geometry/isolation are unchanged and global inventories pass.",
+  "scope": "Separate physical-sufficiency discriminator for the explicitly documented domain-pooling convention. Temperature/salinity integrals and kinematic momentum/history measures only, with no dynamical, pressure, energy or water-mass event adoption. Original passage cases/criteria remain unchanged.",
+  "seconds": 0.028187531999719795
+}

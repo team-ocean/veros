@@ -1,0 +1,10 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+{'status': 'measured', 'seconds': 12.645493965013884, 'residual': 1.0864342194980003e-12, 'root_converged': False, 'candidates': [{'fraction': 0.5, 'residual': 6.122036211309023e-11, 'snapshot': {'path': '/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-diagnostic-block-0.5.npz', 'sha256': 'af77fa4798b840b779ddc0596e880605395a4e2aff70b6127f2d7c1a26c417dd'}, 'maximum_state_change': 1.3174822344197423e-11, 'field_residuals': {'dHd': 2.7755575615628914e-17, 'temp': 1.5081269566508126e-12, 'dtemp': 9.436039189597567e-13, 'salt': 6.122036211309023e-11, 'dsalt': 3.82190198763068e-11, 'u': 6.178391132038996e-13, 'v': 6.45261621912141e-13, 'w': 5.432129355706361e-13, 'du': 7.007708215794883e-13, 'dv': 6.827954000809822e-13, 'psi': 8.574252419180084e-13}}, {'fraction': 1.0, 'residual': 1.2227019396959804e-10, 'snapshot': {'path': '/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-diagnostic-block-1.0.npz', 'sha256': 'f1e2ebfeb070e0b598d479f84dbcebdb94ecb154cb830a8365564f492b0cb566'}, 'maximum_state_change': 2.6422877774656683e-11, 'field_residuals': {'dHd': 2.7755575615628914e-17, 'temp': 3.0162539133016253e-12, 'dtemp': 1.886701298664528e-12, 'salt': 1.2227019396959804e-10, 'dsalt': 7.64412577510589e-11, 'u': 6.178529909917074e-13, 'v': 6.45261621912141e-13, 'w': 1.5200514458246772e-16, 'du': 7.007771641621974e-13, 'dv': 6.82770029750146e-13, 'psi': 8.574330481736503e-13}}]}

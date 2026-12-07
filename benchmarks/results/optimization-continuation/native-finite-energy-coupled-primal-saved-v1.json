@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "checks": 128,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-cpu/result.json",
+    "sha256": "a1742f6233add83819bc3827f7c8ab21f56646fd4cc11d80d8a296136a281d61"
+  },
+  "bank_relative_error": 1.197757526976784e-16,
+  "root_maximum_residual": 3.228889594933393e-18,
+  "potential_energy_error_J": 28.75887570157647,
+  "decision": "One native unsheared stable linear-EOS coupled-rate primal step passes independent dense tracer, root, bank, energy and inventory reconstruction. V1 tracing failure is preserved. Native JAX derivatives, temporal convergence, global uniqueness and broader physics remain open; no production adoption follows.",
+  "seconds": 0.0362944679800421
+}

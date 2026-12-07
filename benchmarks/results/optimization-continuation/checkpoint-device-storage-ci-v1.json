@@ -1,0 +1,116 @@
+{
+  "status": "all_16_remote_checks_pass_on_existing_draft_PR",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-pytest-compatibility-publication-v1.json",
+    "sha256": "0d9022239cb0f5fff52f923cc7ac8cadef3b2a5b89244d0c1f0bb15f3e9154b6"
+  },
+  "pull_request": {
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "head": "0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "draft": true,
+    "snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/checkpoint-pr881-all-green-v1.json",
+      "sha256": "4681912e6237564722c4ca593203a4f30bf377ef4d479bb44db9c77b26642883"
+    },
+    "checks": [
+      {
+        "name": "Build documentation",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714353/job/132497983413"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.10, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983437"
+      },
+      {
+        "name": "Test conda env (ubuntu-latest)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714289/job/132497983708"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.10, numpy)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983374"
+      },
+      {
+        "name": "pre-commit",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714294/job/132497983206"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.14, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983430"
+      },
+      {
+        "name": "Test conda env (macos-latest)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714289/job/132497983791"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.10, jax)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983471"
+      },
+      {
+        "name": "Test pip install (macos-latest, 3.10, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983372"
+      },
+      {
+        "name": "Test conda env (windows-latest)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714289/job/132497983489"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.14, numpy)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983626"
+      },
+      {
+        "name": "Test pip install (macos-latest, 3.14, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983482"
+      },
+      {
+        "name": "Run tests (ubuntu-24.04, 3.14, jax)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714367/job/132497983412"
+      },
+      {
+        "name": "Test pip install (windows-latest, 3.10, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983341"
+      },
+      {
+        "name": "Test pip install (windows-latest, 3.14, false)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983389"
+      },
+      {
+        "name": "Test pip install (ubuntu-latest, 3.10, true)",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/team-ocean/veros/actions/runs/43611714396/job/132497983424"
+      }
+    ]
+  },
+  "engineering": "Device-resident independent checkpoint buffers and recurrence gradients are saved in17fe0884. The separate0ad4905atest-runner compatibility cap also passes all remote checks, including both JAX and NumPyversions.",
+  "limits": "Draft retained. No merge, production physics change or scientific case reclassification. Earlier local full-module timeouts and failed-head logs remain retained."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_aligned_section_v1.py\", line 216, in main\n    result = analyze(json.loads(spec_path.read_text()))\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_aligned_section_v1.py\", line 199, in analyze\n    if fails(comparison[\"interior\"])\n       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_aligned_section_v1.py\", line 184, in fails\n    assert all(error is not None for error in errors)\n           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "model_calls": 0,
+  "ad_calls": 0,
+  "gpu_calls": 0,
+  "seconds": 0.1379328189999569,
+  "specification_sha256": "32d77909a0f6db3f18c5d1572ace1fab8aa3651a0514978f85669e84ecee13a1",
+  "producer_sha256": "6a8b3fab69a5c5fdfed21c4ccacc5f90aee06d066496f408446deeb45af0014d"
+}

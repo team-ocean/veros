@@ -1,0 +1,96 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-original-controls-decision-v1.json",
+    "sha256": "ee800404f7e2a866dfb56dad1c15de71afafb44e973cf35fa02dd3ce33de1cbf"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-replay-v1-cpu/result.json",
+    "sha256": "f9941646eb72545b97325a121277387732eb8477d05e83a3365c21d12d81d589"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-replay-v1-guard.json",
+    "sha256": "495704b84db002f93610f23b18fdcd9591a4fe0cc10ddd5dacc32c2ad9781b44"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-replay-v1-specification.json",
+    "sha256": "b0977bb0914c813db828e1e2c116b4b6034797285a5685548f45fd0558ac1de5"
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "A reusable benchmark Veros entry point generates all three short forecasts, the four-phase provisional tracer solve, eight native momentum updates and the corrected tracer advance for each of two baseline intervals. It uses only returned carrying velocities and column states. It matches the independently admitted physical roots, budgets and original carried velocities. Signed and reusable derivative comparisons remain open.",
+  "engineering": {
+    "prior": {
+      "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+      "branch": "codex/prepared-column-viscosity-windows",
+      "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+      "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+      "related_PR": "https://github.com/team-ocean/veros/pull/910",
+      "draft": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+        "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+      },
+      "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+    },
+    "branch": "codex/prepared-column-prospective",
+    "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+    "local_pr_draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+      "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+    },
+    "regression_attempts": [
+      {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+        "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+      },
+      {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+        "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+      },
+      {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+        "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+      }
+    ],
+    "focused_regressions_verified": false,
+    "focused_regression_guard": null,
+    "forward_candidate_saved": true,
+    "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+  },
+  "costs": {
+    "recorded_UTC": "2026-11-25T14:51:38.844118+00:00",
+    "wall_minutes_since_prior": 12.1,
+    "guarded_seconds": 88.10555670401664,
+    "maximum_RSS_MiB": 1061.86328125,
+    "note": "Wall elapsed includes supervised runs and waiting for memory."
+  },
+  "next_bounded_decision": {
+    "question": "Does the same reusable entry point retain the response for both original signs with fully carried states?",
+    "method": "Replay the independently admitted large negative and positive states through both coarse intervals. Require the same physical roots, exact staggered velocity, and original work comparisons before making a coupled reusable derivative claim.",
+    "stop_rule": "First failed inherited state, work or branch check stops the derivative work."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

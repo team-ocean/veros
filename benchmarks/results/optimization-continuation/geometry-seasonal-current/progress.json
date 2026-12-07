@@ -1,0 +1,44 @@
+{
+  "status": "running",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_geometry_adjustment_residuals.py",
+    "sha256": "4de96d4e9a9546012d64dcd87be429163c20df22334490a57089d97be5f4ac91"
+  },
+  "response": "seasonal",
+  "device": "cpu",
+  "engines": [
+    {
+      "map_calls": 5,
+      "products": 0,
+      "maps": [
+        {
+          "call": 1,
+          "residual": 373.68358747675524
+        },
+        {
+          "call": 2,
+          "residual": 15.86786138091379
+        },
+        {
+          "call": 3,
+          "residual": 18.55158158080437
+        },
+        {
+          "call": 4,
+          "residual": 36.204729477350284
+        },
+        {
+          "call": 5,
+          "residual": 10.03595407657474
+        }
+      ],
+      "last_linear_solve": null,
+      "root_checkpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-seasonal-current/engine-1-initial-root.npz",
+        "sha256": "a8755dcb531907edd00ac91c0cb2006118fc7658d8dfccd60aa0d3bf0f911c4f"
+      }
+    }
+  ],
+  "scope": "The original global/default adjusted geometry program, unchanged root, stability, sensitivity and scientific gates. Wrappers record native map and product work; no convergence override, precomputed spectrum or alternate physical policy is installed.",
+  "seconds": 141.21562431200437
+}

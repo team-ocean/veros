@@ -1,0 +1,25 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Running model setup
+Diffusion grid factor delta_iso1 = 0.004910569907130814
+W1021 21:56:01.486162  227276 bfc_allocator.cc:598] Allocator (GPU_0_bfc) ran out of memory trying to allocate 5.81GiB (rounded to 6234750976) from the lower end requested by op 
+If this is caused by memory fragmentation, the environment variable 'TF_GPU_ALLOCATOR=cuda_malloc_async' may improve the situation.
+Current allocation summary follows.
+W1021 21:56:01.495784  227276 bfc_allocator.cc:609] *******************************************************************________________________________*
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_fine_checkpoint_vjp_gpu_current.py", line 82, in <module>
+    result = driver.value_and_grad(carry, parameters=parameters, n_steps=1, schedule=BinomialSchedule(1, ram_checkpoints=1), max_checkpoint_ram_bytes=report["state_bytes"], observer=observer)
+  File "/home/dion/codes/veros/veros/checkpointing.py", line 685, in value_and_grad
+    jax.block_until_ready(adjoint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 2790, in block_until_ready
+    xc.batched_block_until_ready(arrays)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+jax.errors.JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 5.81GiB with allocator GPU_0_bfc on device 0. [executable_name='jit_reverse'] [tf-allocator-allocation-error='']

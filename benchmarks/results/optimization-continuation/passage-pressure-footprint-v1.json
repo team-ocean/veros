@@ -1,0 +1,382 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_footprint_check.py",
+    "sha256": "58ee6ba15d9b64b34d2f8af1dad530ab9e68208f9fca44bd07ea3f3da8323d2d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-footprint-specification-v1.json",
+    "sha256": "6767eeca6a3e3ddc5a9ad2d9f6ef0f07ec1080c88e8f21a52d5b2c2d69b3fe8e"
+  },
+  "analytic_polynomials": [
+    {
+      "degree": 0,
+      "coarse_T_average_difference": "0",
+      "three_fine_face_binomial_average": "0",
+      "same_x_face_fine_difference": "0",
+      "exact_point_gradient": "0",
+      "exact_coarse_dual_volume_average_gradient": "0"
+    },
+    {
+      "degree": 1,
+      "coarse_T_average_difference": "1",
+      "three_fine_face_binomial_average": "1",
+      "same_x_face_fine_difference": "1",
+      "exact_point_gradient": "1",
+      "exact_coarse_dual_volume_average_gradient": "1"
+    },
+    {
+      "degree": 2,
+      "coarse_T_average_difference": "0",
+      "three_fine_face_binomial_average": "0",
+      "same_x_face_fine_difference": "0",
+      "exact_point_gradient": "0",
+      "exact_coarse_dual_volume_average_gradient": "0"
+    },
+    {
+      "degree": 3,
+      "coarse_T_average_difference": "2",
+      "three_fine_face_binomial_average": "2",
+      "same_x_face_fine_difference": "1/2",
+      "exact_point_gradient": "0",
+      "exact_coarse_dual_volume_average_gradient": "1"
+    },
+    {
+      "degree": 4,
+      "coarse_T_average_difference": "0",
+      "three_fine_face_binomial_average": "0",
+      "same_x_face_fine_difference": "0",
+      "exact_point_gradient": "0",
+      "exact_coarse_dual_volume_average_gradient": "0"
+    },
+    {
+      "degree": 5,
+      "coarse_T_average_difference": "16/3",
+      "three_fine_face_binomial_average": "16/3",
+      "same_x_face_fine_difference": "1/3",
+      "exact_point_gradient": "0",
+      "exact_coarse_dual_volume_average_gradient": "1"
+    }
+  ],
+  "checks": [
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth initial binomial pressure commutation",
+      "passed": true,
+      "maximum_absolute_difference": 8.271806125530277e-25
+    },
+    {
+      "name": "smooth initial exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 6.203854594147708e-25
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth preceding_terminal_input binomial pressure commutation",
+      "passed": true,
+      "maximum_absolute_difference": 2.481541837659083e-24
+    },
+    {
+      "name": "smooth preceding_terminal_input exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 2.274746684520826e-24
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth last_terminal_input binomial pressure commutation",
+      "passed": true,
+      "maximum_absolute_difference": 2.481541837659083e-24
+    },
+    {
+      "name": "smooth last_terminal_input exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 2.481541837659083e-24
+    },
+    {
+      "name": "smooth AB exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 4.549493369041652e-24
+    },
+    {
+      "name": "smooth full previous same-field term replay",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "smooth vertical_shear previous same-field term replay",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp initial binomial pressure commutation",
+      "passed": true,
+      "maximum_absolute_difference": 1.6543612251060553e-24
+    },
+    {
+      "name": "sharp initial exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 1.6543612251060553e-24
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp preceding_terminal_input binomial pressure commutation",
+      "passed": true,
+      "maximum_absolute_difference": 1.6543612251060553e-24
+    },
+    {
+      "name": "sharp preceding_terminal_input exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 1.6543612251060553e-24
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp common occupied vertical layer heights",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp last_terminal_input binomial pressure commutation",
+      "passed": true,
+      "maximum_absolute_difference": 3.308722450212111e-24
+    },
+    {
+      "name": "sharp last_terminal_input exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 3.308722450212111e-24
+    },
+    {
+      "name": "sharp AB exact x-curvature identity",
+      "passed": true,
+      "maximum_absolute_difference": 6.617444900424222e-24
+    },
+    {
+      "name": "sharp full previous same-field term replay",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "name": "sharp vertical_shear previous same-field term replay",
+      "passed": true,
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "families": [
+    {
+      "family": "smooth",
+      "records": [
+        {
+          "record": "initial",
+          "common_aperture_area_m2": 7000000.0,
+          "density_restriction_inventory_relative_error": 0.0,
+          "same_x_face_minus_coarse_pressure": {
+            "full_RMS_m_s2": 9.636152816770887e-08,
+            "vertical_shear_RMS_m_s2": 4.780870628356917e-08
+          },
+          "common_support_binomial_commutation_residual": {
+            "full_RMS_m_s2": 4.693742396186646e-25,
+            "vertical_shear_RMS_m_s2": 4.646438777312808e-25
+          },
+          "quarter_fine_second_difference": {
+            "full_RMS_m_s2": 9.636152816770887e-08,
+            "vertical_shear_RMS_m_s2": 4.780870628356917e-08
+          }
+        },
+        {
+          "record": "preceding_terminal_input",
+          "common_aperture_area_m2": 7000000.0,
+          "density_restriction_inventory_relative_error": 0.0,
+          "same_x_face_minus_coarse_pressure": {
+            "full_RMS_m_s2": 2.5641523472321006e-06,
+            "vertical_shear_RMS_m_s2": 1.7738212081122754e-06
+          },
+          "common_support_binomial_commutation_residual": {
+            "full_RMS_m_s2": 7.715328141372428e-25,
+            "vertical_shear_RMS_m_s2": 6.609543589035787e-25
+          },
+          "quarter_fine_second_difference": {
+            "full_RMS_m_s2": 2.5641523472321006e-06,
+            "vertical_shear_RMS_m_s2": 1.7738212081122754e-06
+          }
+        },
+        {
+          "record": "last_terminal_input",
+          "common_aperture_area_m2": 7000000.0,
+          "density_restriction_inventory_relative_error": 0.0,
+          "same_x_face_minus_coarse_pressure": {
+            "full_RMS_m_s2": 2.5691416810562074e-06,
+            "vertical_shear_RMS_m_s2": 1.778660233346948e-06
+          },
+          "common_support_binomial_commutation_residual": {
+            "full_RMS_m_s2": 7.5997093173763725e-25,
+            "vertical_shear_RMS_m_s2": 6.879563227458329e-25
+          },
+          "quarter_fine_second_difference": {
+            "full_RMS_m_s2": 2.5691416810562074e-06,
+            "vertical_shear_RMS_m_s2": 1.778660233346948e-06
+          }
+        }
+      ],
+      "AB_curvature": {
+        "full_RMS_m_s2": 2.572136144268934e-06,
+        "vertical_shear_RMS_m_s2": 1.781563899955241e-06
+      },
+      "AB_binomial_commutation_residual": {
+        "full_RMS_m_s2": 1.2063634395051104e-24,
+        "vertical_shear_RMS_m_s2": 1.128202275350337e-24
+      }
+    },
+    {
+      "family": "sharp",
+      "records": [
+        {
+          "record": "initial",
+          "common_aperture_area_m2": 7000000.0,
+          "density_restriction_inventory_relative_error": 0.0,
+          "same_x_face_minus_coarse_pressure": {
+            "full_RMS_m_s2": 1.651019375163133e-05,
+            "vertical_shear_RMS_m_s2": 8.191349999999999e-06
+          },
+          "common_support_binomial_commutation_residual": {
+            "full_RMS_m_s2": 6.252897686141098e-25,
+            "vertical_shear_RMS_m_s2": 5.789058359650707e-25
+          },
+          "quarter_fine_second_difference": {
+            "full_RMS_m_s2": 1.651019375163133e-05,
+            "vertical_shear_RMS_m_s2": 8.191349999999999e-06
+          }
+        },
+        {
+          "record": "preceding_terminal_input",
+          "common_aperture_area_m2": 7000000.0,
+          "density_restriction_inventory_relative_error": 0.0,
+          "same_x_face_minus_coarse_pressure": {
+            "full_RMS_m_s2": 6.284418063031146e-06,
+            "vertical_shear_RMS_m_s2": 2.6450708185039974e-06
+          },
+          "common_support_binomial_commutation_residual": {
+            "full_RMS_m_s2": 8.113345584545912e-25,
+            "vertical_shear_RMS_m_s2": 7.74883716472993e-25
+          },
+          "quarter_fine_second_difference": {
+            "full_RMS_m_s2": 6.284418063031146e-06,
+            "vertical_shear_RMS_m_s2": 2.6450708185039974e-06
+          }
+        },
+        {
+          "record": "last_terminal_input",
+          "common_aperture_area_m2": 7000000.0,
+          "density_restriction_inventory_relative_error": 0.0,
+          "same_x_face_minus_coarse_pressure": {
+            "full_RMS_m_s2": 6.170265357338666e-06,
+            "vertical_shear_RMS_m_s2": 2.5851041559822105e-06
+          },
+          "common_support_binomial_commutation_residual": {
+            "full_RMS_m_s2": 9.910807388698874e-25,
+            "vertical_shear_RMS_m_s2": 8.762066117185716e-25
+          },
+          "quarter_fine_second_difference": {
+            "full_RMS_m_s2": 6.170265357338666e-06,
+            "vertical_shear_RMS_m_s2": 2.5851041559822105e-06
+          }
+        }
+      ],
+      "AB_curvature": {
+        "full_RMS_m_s2": 6.101800056112818e-06,
+        "vertical_shear_RMS_m_s2": 2.54915394439884e-06
+      },
+      "AB_binomial_commutation_residual": {
+        "full_RMS_m_s2": 1.5400537603967638e-24,
+        "vertical_shear_RMS_m_s2": 1.3475372749567826e-24
+      }
+    }
+  ],
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "original_failures_retained": true,
+  "seconds": 0.3061027399962768,
+  "unique_operator_bug_identified": false,
+  "interpretation": "The same-x-face restriction compares different horizontal numerical footprints. Three-face binomial restriction commutes with the coarse pressure stencil on this common wet support. The previous same-field term is exactly the fine force's local x curvature, not an independently established continuum error. Initial and terminal records remain distinct; no full-trajectory attribution follows.",
+  "physical_control_volume_caveat": "The three-face binomial reference is an algebraic multigrid restriction. For cubic pressure, a gradient formed from tracer-cell pressure averages differs from both the exact point gradient and the exact coarse dual-volume average gradient by expected truncation terms. This check does not certify continuum accuracy, a particular U-variable interpretation, or energetic adoption.",
+  "original_smooth_transport_gate_passes": false
+}

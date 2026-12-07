@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_native_verification_current.py",
+    "sha256": "a2b18f805cbbaad7cfe44ad1674387fb88afda6736a9cf2ec9f5fc93b7cae8c6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-reference-verification.json",
+    "sha256": "e9e5d3d1b685c75e458c1366662b2b10507033a29180ce94b7122f81b3d8aeb5"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_native_kernels.py",
+    "sha256": "1a694a7754d3e7455ee770a9f203201f8ac968da363ed5c75dbbe721a4abed58"
+  },
+  "allocation": [
+    {
+      "power": -1e-09,
+      "conservation_error": 4.1359030627651384e-25
+    },
+    {
+      "power": 0,
+      "conservation_error": 0.0
+    },
+    {
+      "power": 1e-09,
+      "conservation_error": 4.1359030627651384e-25
+    }
+  ],
+  "native_column_reference_errors": [
+    1.1102230246251565e-16,
+    5.551115123125783e-17,
+    0.0,
+    5.551115123125783e-17,
+    0.0,
+    2.7755575615628914e-17
+  ],
+  "new_ocean_evaluations": 0,
+  "adopted": false,
+  "scope": "Native TDMA/JAX implementation of the proposed column equations, independent NumPy/convex reference agreement, conservation, geometry-aware allocation JVP/VJP/FD and column JVP/VJP/FD/JIT. Full native physics integration and ocean trajectory acceptance remain unverified.",
+  "seconds": 7.5652311490048305
+}

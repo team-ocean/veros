@@ -1,0 +1,192 @@
+{
+  "negative_reference_verified": true,
+  "cases": [
+    {
+      "accepted": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-1-mixing/column-30-5-request-6.npz",
+        "sha256": "f7ae0dbd611a709b5718b1263ee508ea3dc8acd0ac7771882e27116dfa58566f"
+      },
+      "accepted_event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-1-mixing/column-30-5-event-6.npz",
+        "sha256": "98ea7af6a2c56a32b5616f9bfb33a57631c765df3bcd5599d26d06768489d22d"
+      },
+      "independent_moments": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_absolute_error": 1.8217896384633286e-20,
+          "maximum_original_tolerance_fraction": 8.022658553276263e-05
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_absolute_error": 1.2360334383285666e-20,
+          "maximum_original_tolerance_fraction": 4.6823328791105685e-05
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_absolute_error": 2.724870939419452e-19,
+          "maximum_original_tolerance_fraction": 6.788759702709895e-05
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_absolute_error": 1.911719310055324e-20,
+          "maximum_original_tolerance_fraction": 7.497422861706415e-05
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_absolute_error": 2.0086733045325255e-23,
+          "maximum_original_tolerance_fraction": 1.9999291610466637e-07
+        }
+      ],
+      "relative_mapping_error": 1.266529728214424e-15,
+      "event_gap": 6.61086018002679e-16,
+      "event_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-1-mixing/column-30-5-beta-column-30-5-80digit-moments.npz",
+        "sha256": "64408655f9f22fbfec7ff5c1048769cf3b30f7ff6454e986d0d747c952a2b413"
+      },
+      "local_bank_error": 2.729034276934949e-20,
+      "local_bank_bound": 3.598724330144902e-18,
+      "transport_error_J": 1.1721567716449499e-08,
+      "transport_bound_J": 2.4766010772030796e-05,
+      "minimum_zeroenergy_support": 2.9755076038467553e-24,
+      "CN_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-1-mixing/column-30-5-beta-column-30-5-80digit-CN.npz",
+        "sha256": "ae14b5a9ebf0a518f31df6e7d82b3c7cbc4b6a27967c83e296259e0323426a6d"
+      },
+      "CN_checks": [
+        {
+          "field": "T",
+          "maximum_absolute_error": 1.6296038475844777e-20,
+          "passed": true,
+          "inventory_relative_error": 3.870495609699106e-22
+        },
+        {
+          "field": "S",
+          "maximum_absolute_error": 1.756153491370421e-21,
+          "passed": true,
+          "inventory_relative_error": 2.3676913342868507e-24
+        }
+      ],
+      "source_error_J": 0.001677065680269152,
+      "source_bound_J": 2.970817413392232,
+      "mixing_work_J": 82110826259.1004,
+      "CN_mixing_work_J": 82110826259.1004,
+      "dissipation_J": 105020829410.21565,
+      "friction_credit_J": 869067203.4948896,
+      "finite_enthalpy_change_J": 74480819763.6458,
+      "nonlinear_pressure_conversion_J": -7630006495.454216,
+      "physical_TKE_final_J": 166685856790.15024,
+      "finite_energy_error_J": 0.0003908763856142547,
+      "carry_energy_error_J": -1.1123578354955892e-05,
+      "total_energy_error_J": 0.001155461814954898,
+      "independent_work_error_J": -9.860475896381581e-08,
+      "independent_observer_work_error_J": 4.714470306648977e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-1-mixing/column-30-5-beta-column-30-5-carry.npz",
+        "sha256": "6c95a33e1d22265f7c1544c74a1098fad85f62fd5216cb8e3f3da90fbddf6f09"
+      }
+    },
+    {
+      "accepted": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-2-mixing/column-30-5-request-6.npz",
+        "sha256": "3b2872ba1481ee838a629bed259fa729675ae87891230bfffcf4974f71760459"
+      },
+      "accepted_event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-2-mixing/column-30-5-event-6.npz",
+        "sha256": "d29a166892c373978b3d529c3fe430715c676dfdfd30060a50773509b5a72e76"
+      },
+      "independent_moments": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_absolute_error": 1.0190816586880104e-20,
+          "maximum_original_tolerance_fraction": 5.1073255359422285e-05
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_absolute_error": 6.131306210327045e-21,
+          "maximum_original_tolerance_fraction": 2.9111721128794763e-05
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_absolute_error": 2.1906272221144534e-19,
+          "maximum_original_tolerance_fraction": 7.486676314817699e-05
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_absolute_error": 1.9867684048900863e-20,
+          "maximum_original_tolerance_fraction": 5.172272795461679e-05
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_absolute_error": 2.0261463374007674e-23,
+          "maximum_original_tolerance_fraction": 2.020188705926866e-07
+        }
+      ],
+      "relative_mapping_error": 7.75159440611352e-16,
+      "event_gap": 1.4625028544554931e-16,
+      "event_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-2-mixing/column-30-5-beta-column-30-5-80digit-moments.npz",
+        "sha256": "7c3b0fb85b48a91efa69f6d1dcb480b83c053e75d4a43dc8f477f8590d7d8258"
+      },
+      "local_bank_error": 1.9317148844950855e-20,
+      "local_bank_bound": 2.580233847112438e-18,
+      "transport_error_J": 1.1565134627744555e-08,
+      "transport_bound_J": 1.3811753073449642e-05,
+      "minimum_zeroenergy_support": 2.9630877777549557e-24,
+      "CN_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-2-mixing/column-30-5-beta-column-30-5-80digit-CN.npz",
+        "sha256": "cf4387835bdf8ef8775f408ccdc157f30ca685892d5808f420674d2bcf8fbf3a"
+      },
+      "CN_checks": [
+        {
+          "field": "T",
+          "maximum_absolute_error": 1.10193274526109e-20,
+          "passed": true,
+          "inventory_relative_error": 4.900511843457111e-22
+        },
+        {
+          "field": "S",
+          "maximum_absolute_error": 8.796580180838483e-22,
+          "passed": true,
+          "inventory_relative_error": 1.4815459252800887e-24
+        }
+      ],
+      "source_error_J": 0.0026472959434613585,
+      "source_bound_J": 2.970641532213262,
+      "mixing_work_J": 62848862354.26796,
+      "CN_mixing_work_J": 62848862354.26797,
+      "dissipation_J": 71816660230.02963,
+      "friction_credit_J": 715129620.650435,
+      "finite_enthalpy_change_J": 56860450421.36382,
+      "nonlinear_pressure_conversion_J": -5988411932.904176,
+      "physical_TKE_final_J": 134468848014.43155,
+      "finite_energy_error_J": -3.8039658240493057e-05,
+      "carry_energy_error_J": -1.3741835798886243e-05,
+      "total_energy_error_J": 0.0027738332487861474,
+      "independent_work_error_J": -1.7498611526251877e-06,
+      "independent_observer_work_error_J": -6.182956607794866e-06,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-2-mixing/column-30-5-beta-column-30-5-carry.npz",
+        "sha256": "c7e7ce7624be20bad75dfe557017b92a7cbf993be7b35bd7232bf993bd58328a"
+      }
+    }
+  ],
+  "fine_total": {
+    "mixing_work_J": 144959688613.36835,
+    "dissipation_J": 176837489640.2453,
+    "friction_credit_J": 1584196824.1453247,
+    "finite_enthalpy_change_J": 131341270185.00961,
+    "nonlinear_pressure_conversion_J": -13618418428.35839,
+    "physical_TKE_final_J": 134468848014.43155
+  },
+  "fine_effect_J": -196266.18072509766
+}

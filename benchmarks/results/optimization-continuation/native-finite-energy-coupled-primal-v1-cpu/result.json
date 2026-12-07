@@ -1,0 +1,59 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "native_steps": 0,
+  "AD_calls": 0,
+  "checks": [
+    {
+      "name": "verified saved root",
+      "passed": true
+    },
+    {
+      "name": "verified local Jacobian",
+      "passed": true
+    },
+    {
+      "name": "original runtime version jax",
+      "passed": true
+    },
+    {
+      "name": "original runtime version jaxlib",
+      "passed": true
+    },
+    {
+      "name": "original runtime version numpy",
+      "passed": true
+    },
+    {
+      "name": "original runtime version scipy",
+      "passed": true
+    },
+    {
+      "name": "exact candidate policy",
+      "passed": true
+    }
+  ],
+  "production_sources_changed": false,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v1.py",
+      "sha256": "14c8e68ed3abf232a126ee535eefb64db958ac1ee0a437d674501818aa74db87"
+    },
+    "original_sources": [
+      {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      }
+    ],
+    "fixed_point_iterations": 32,
+    "production_sources_changed": false,
+    "scope": "Unsheared stable flat linear-EOS native research tile only; root residual and physical budgets must be verified independently."
+  },
+  "error": "CompiledCompatibilityError: Cannot trace the model step; forcing, hooks, and diagnostics must use JAX operations",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/veros/integration.py\", line 181, in __init__\n    jax.eval_shape(self._step, initial)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/integration.py\", line 728, in _step\n    return jax.lax.cond(\n           ~~~~~~~~~~~~^\n        carry.failure_code == 0,\n        ^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n        carry,\n        ^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/veros/integration.py\", line 701, in advance\n    self._step_dynamics(state)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 208, in __call__\n    self.function(*args, **kwargs)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/veros.py\", line 279, in _step_dynamics\n    thermodynamics.thermodynamics(state)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 208, in __call__\n    self.function(*args, **kwargs)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/core/thermodynamics.py\", line 448, in thermodynamics\n    vs.update(vertmix_tempsalt(state))\n              ~~~~~~~~~~~~~~~~^^^^^^^\n  File \"/home/dion/codes/veros/veros/routines.py\", line 343, in __call__\n    return function(*bound_args.arguments.values())\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v1.py\", line 76, in coupled_vertmix\n    root = jax.lax.custom_root(residual, guess, fixed_point, tangent_solve)\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v1.py\", line 63, in residual\n    return factor - phi(dt * rate[interior])\n           ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/numpy/array_methods.py\", line 1532, in op\n    return getattr(self.aval, f\"_{name}\")(self, *args)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/numpy/array_methods.py\", line 758, in _operator_sub\n    return ufuncs.subtract(self, cast(ArrayLike, other))\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/numpy/ufunc_api.py\", line 183, in __call__\n    return call(*args)\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/numpy/ufuncs.py\", line 1678, in subtract\n    out = lax.sub(*promote_args(\"subtract\", x, y))\nTypeError: sub got incompatible shapes for broadcasting: (2, 2, 3), (2, 2, 2).\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_primal_v1.py\", line 31, in <module>\n    model=simulation(prandtl=1.);prepared=model.prepare_integrator(record_diagnostics=(),checkpoint=True);carry=prepared.pack(model.state)\n                                          ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/veros/veros.py\", line 358, in prepare_integrator\n    return PreparedIntegrator(\n        self,\n    ...<3 lines>...\n        fixed_parameters=fixed_parameters,\n    )\n  File \"/home/dion/codes/veros/veros/integration.py\", line 183, in __init__\n    raise CompiledCompatibilityError(\n        \"Cannot trace the model step; forcing, hooks, and diagnostics must use JAX operations\"\n    ) from error\nveros.integration.CompiledCompatibilityError: Cannot trace the model step; forcing, hooks, and diagnostics must use JAX operations\n",
+  "seconds": 3.9730485399486497
+}

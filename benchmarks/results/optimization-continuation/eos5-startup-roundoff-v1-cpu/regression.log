@@ -1,0 +1,37 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________________ test_startup_bound_covers_source_cancellation _________________
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+
+    def test_startup_bound_covers_source_cancellation(startup):
+        import jax
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_native import prepare
+    
+        r,args,_,_,_,weights,_,function = startup
+        case = r["half_step_certificate"]
+        changed = list(args)
+        changed[2],changed[3] = (jnp.asarray(case[key]) for key in ("mu","kh"))
+        changed[12],changed[13] = (jnp.asarray(case[key]) for key in ("dt_mom","dt_tracer"))
+        _,_,event_args = jax.jit(prepare)(*changed)
+        event = function(*event_args,weights/2)
+        assert int(event["status"]) == 0
+>       assert np.all(np.asarray(event["upper_energy"]) >= case["upper_energy"])
+E       assert np.False_
+E        +  where np.False_ = <function all at 0x7f3639949a70>(array([1.73689184e-08, 9.95643405e-10, 3.38336057e-14, 8.11315484e-10,\n       1.32260898e-09, 5.93094693e-09, 9.109358...724e-08,\n       8.22568591e-09, 2.77784713e-08, 1.49810583e-07, 4.03884537e-08,\n       3.70929788e-08, 2.14156660e-07]) >= [1.7368918449371878e-08, 9.956434047238934e-10, 3.3833605682160167e-14, 8.113154844556761e-10, 1.3226089777552006e-09, 5.93094692847914e-09, ...])
+E        +    where <function all at 0x7f3639949a70> = np.all
+E        +    and   array([1.73689184e-08, 9.95643405e-10, 3.38336057e-14, 8.11315484e-10,\n       1.32260898e-09, 5.93094693e-09, 9.109358...724e-08,\n       8.22568591e-09, 2.77784713e-08, 1.49810583e-07, 4.03884537e-08,\n       3.70929788e-08, 2.14156660e-07]) = <built-in function asarray>(Array([1.73689184e-08, 9.95643405e-10, 3.38336057e-14, 8.11315484e-10,\n       1.32260898e-09, 5.93094693e-09, 9.109358... 8.22568591e-09, 2.77784713e-08, 1.49810583e-07, 4.03884537e-08,\n       3.70929788e-08, 2.14156660e-07], dtype=float64))
+E        +      where <built-in function asarray> = np.asarray
+
+test/prepared_column_startup_test.py:119: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+=========================== short test summary info ============================
+FAILED test/prepared_column_startup_test.py::test_startup_bound_covers_source_cancellation
+1 failed in 2.25s

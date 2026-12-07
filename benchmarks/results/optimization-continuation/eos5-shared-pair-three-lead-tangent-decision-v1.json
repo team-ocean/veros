@@ -1,0 +1,162 @@
+{
+  "status": "complete_three_leads_and_provisional_tangent",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-carried-tangent-decision-v1.json",
+    "sha256": "835b4a56924c21375261e804ccb5102ee3ac2e948c162612f75aaba5ead2aa05"
+  },
+  "results": {
+    "eos5-shared-pair-lead2-carried-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead2-carried-tangent-v1-cpu/result.json",
+      "sha256": "c9cce1ac4baf15cede0fe92625eec58a9ae1b8d61682795f4215e391e89e29ee"
+    },
+    "eos5-shared-pair-lead3-carried-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/result.json",
+      "sha256": "6ed223d7cff22ac0624283d4f2f9a873bf91bfac1c1cec0896ef99550c261f7e"
+    },
+    "provisional": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-provisional-tangent-v1-cpu/result.json",
+      "sha256": "b1a3cb9da5ac01e28a8fa4653da7baef6accbccfdec4c0d7029cedef9838d2de"
+    }
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "Original positive western turbulence control through all three actual 225-second momentum and 10800-second tracer leads of the opening coarse forecast. Independent linear momentum, heat, salt, stratification and physical event variations verify the complete carries. The recorded original positive states agree. The four-phase provisional sensitivity also passes the independent equations and positive-state checks.",
+  "last_lead_carry": {
+    "mechanical": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/lead3-kinematic-directions.npz",
+      "sha256": "f9bd564b1d3215282fdbe20ace11790898cac20316df6040816627d84022a975"
+    },
+    "columns": [
+      {
+        "side": "west",
+        "root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-lead3-west-physical-root.npz",
+          "sha256": "75a6cde95fff9c80ee5fdb66cb1ab7b9e6752b62b0bc838cefafc2c222d0be18"
+        },
+        "derivative": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/lead3-west-implicit-derivative.npz",
+          "sha256": "92b90800f8f60a4fe7ef430c5db9016f581e67dbb4001656f4909879a3b7a41d"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/lead3-west-linear-system.npz",
+          "sha256": "9499fe97fa960ec6c0e1c35cbac902f0126094e69c156c2b099d68ebb49aafcd"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/lead3-west-tracer-carry-direction.npz",
+          "sha256": "4d863fb2eb878d6c3a9d28525bcc3fa00ecdcb92f4df3c7a863b00e51e21a2a9"
+        },
+        "work_derivative_error_J": 7.055368263102066e-07
+      },
+      {
+        "side": "east",
+        "root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-lead3-east-physical-root.npz",
+          "sha256": "c37a80e3f26d82b56a085ac665dfa6089a66f6a0a2e3c10bbeda34021de38c83"
+        },
+        "derivative": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/lead3-east-implicit-derivative.npz",
+          "sha256": "f5c79077043bb538a9dd0acd357615840fbb1ff8e6db82eee725512dcfb5a773"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/lead3-east-linear-system.npz",
+          "sha256": "5547c96794c05f6e2a6770515d928e0881dd4491b58d5f3147592cc7ceaec491"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/lead3-east-tracer-carry-direction.npz",
+          "sha256": "71f6de6002505293fa7a9ebb5a9643cf5d2cfd8fbad15f459c0dcc77c668d60f"
+        },
+        "work_derivative_error_J": -1.2152537995196427e-09
+      }
+    ]
+  },
+  "provisional_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-provisional-tangent-v1-specification.json",
+    "sha256": "2567defd8f40e0ef3f4d687d6e53921234336dbf98de1159733825b2899657bf"
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-25T08:32:24.074782+00:00",
+    "active_periods_UTC": [
+      [
+        "2026-11-25T08:21:09+00:00",
+        "2026-11-25T08:28:28+00:00"
+      ],
+      [
+        "2026-11-25T08:31:13+00:00",
+        "2026-11-25T08:32:24.074782+00:00"
+      ]
+    ],
+    "active_minutes": 8.5,
+    "guards": {
+      "eos5-shared-pair-lead2-carried-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 885.6484375,
+        "seconds": 6.720390643022256
+      },
+      "eos5-shared-pair-lead3-carried-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 878.1171875,
+        "seconds": 7.344753721001325
+      },
+      "eos5-shared-pair-provisional-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1016.10546875,
+        "seconds": 35.20266261600773
+      }
+    },
+    "guarded_seconds": 49.26780698003131,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+    "branch": "codex/prepared-column-viscosity-windows",
+    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+    },
+    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+  },
+  "next_bounded_decision": {
+    "question": "Does the complete provisional forecast transmit its verified derivative into eight viscosity windows and final mechanical work?",
+    "method": "Generate all eight native half-window moments and directions from the verified four-phase tangents. Retain original phase timing and compare with 80-digit independent propagation through each window and through the native face velocities and work.",
+    "criteria": "Unchanged viscosity moments, derivative conservation, .01 J work precision and the recorded positive state. No new outer roots.",
+    "cap": {
+      "timeout_seconds": 90,
+      "process_memory_miB": 1536,
+      "new_outer_roots": 0
+    },
+    "stop_rule": "First miss stops before the final corrected tracer derivative."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "stage": "level-4",
+  "levels": [],
+  "new_native_steps": 0,
+  "reused_native_steps": 0,
+  "AD_calls": 0,
+  "snapshot_bytes": 0,
+  "timing": {
+    "snapshot_seconds": 0.0
+  },
+  "physical_checks": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_v1.py",
+    "sha256": "fab78851d7a3a57c4050115a632341a8b022b2e87ed0fbab02ee25901644634e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v1-specification.json",
+    "sha256": "b40782ca9586948056ad1af25e92813510e55a2b333ccb5821e82305ffae19e0"
+  },
+  "seconds": 3.0439698130003308,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+      "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+    },
+    "primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+      "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+    },
+    "fixed_point_iterations": 32,
+    "coarse_fixed_point_iterations": 512,
+    "replaced": [
+      "friction.implicit_vert_friction",
+      "thermodynamics.vertmix_tempsalt",
+      "thermodynamics.diag_P_diss_v",
+      "tke.integrate_tke_kernel"
+    ],
+    "scope": "Homogeneous stable uncapped flat2x2x4linear-EOS research tile with finite background-work bank and signed surface tracer forcing. No wind/advection contribution. Native TDMA, pressure and complete carry remain active; no default/global policy change.",
+    "background_diffusivity": 2e-05,
+    "background_bisection_iterations": 48,
+    "background_convention": "Column-wide feasible diffusivity fraction pays exact centered interior PE work from each Wbank. No background-bank transport, recharge or physical-TKE production; signed surface PE input is separate. Implicit scalar constraint supplies smooth active/ample derivatives. Empty-bank and branch-boundary products require separate validation.",
+    "root_variable": "All four absolute mean Wviscosities, including the coefficient used by the surface transport link; no incoming-energy division.",
+    "source_convention": "Squared midpoint velocity-gradient viscous work exactly once. CN kinetic work has no BE numerical heat. Momentum root selects mean coefficients before native pressure and tracer stages; audits must exclude extra stage contributions."
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_v1.py\", line 84, in <module>\n    carry=restore(first['initial'],prepared.pack(model.state),first['schema']);settings=dict(model.state.settings.items())\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py\", line 75, in restore\n    variables.update({name: jnp.asarray(saved[name]) for name in schema[\"variables\"]})\n                            ^^^\nNameError: name 'jnp' is not defined. Did you mean: 'np'?\n"
+}

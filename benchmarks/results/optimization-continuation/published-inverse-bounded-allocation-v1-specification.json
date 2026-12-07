@@ -1,0 +1,24 @@
+{
+  "commitment": "M1 / D4",
+  "question": "Where does the existing bounded allocation send the same whole-domain advective work on the five frozen day-17 inputs?",
+  "primary": "published-inverse-tke-conservative-v1-decision.json",
+  "primary_sha256": "73d06a175de5ad014b76bdec571c9baadd8c64cecb7b13f5e5edeff6432fa13c",
+  "producer_sha256": "47f2f361655533b0b074c14e0728e67f5425da5c7c1c941840dd52bb3021817d",
+  "horizon": 17,
+  "method": "Replay the original five paths, require bitwise day-10 carry and exact focal day-17 TKE plus the native global redistribution on day 17. Capture old TKE and occupied and nominal W geometry. Freeze total legacy advective work from the saved day-17 fields and evaluate only the published bounded allocation kernel on that same work. Retain the evaluated field without inserting it into a trajectory.",
+  "oracle": "Independently reconstruct the occupied-grid input scaling and solve the monotone allocation equation by extended-precision bisection. Require independently conserved signed power within 128 binary64 eps relative, native-versus-oracle rate agreement, and the per-cell energy-account bound. Report surface and interior power, negative old TKE and quota-sized recipient fractions, and the independently reconstructed focal column response with bounded work and its other inputs frozen.",
+  "decision": "If conservation, the energy-account bound and the local activation threshold pass, determine whether the redistribution footprint gives a physically resolved next hypothesis. Stop for nonconservation or unexplained source mismatch. A fixed-state check does not authorize a new default or overturn the original thirty-day acceptance failure.",
+  "rate_rtol": 1e-12,
+  "rate_atol": 1e-22,
+  "power_machine_epsilon_allowance": 128,
+  "budget": {
+    "timeout_seconds": 200,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 85,
+    "native_products": 0,
+    "isolated_allocation_calls": 5
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "status": "historical_shear_interpretation_resolved_in_clamped_scope",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floored-history-public-decision-v1.json",
+    "sha256": "39d9b9bc39d8ada7d4e206f71dad0fb7c5f3f3ba7619d2ebd26b178d99af05e3"
+  },
+  "completed_milestone": {
+    "text": "Establish what shear the friction-history diagnostic represents before considering broader physical adoption.",
+    "checklist": [
+      {
+        "text": "Save the tested history-convention comparison as a reproducible experiment.",
+        "done": true
+      },
+      {
+        "text": "Compare inferred shear with the shear that generated the stored friction.",
+        "done": true
+      },
+      {
+        "text": "Determine whether any mismatch changes the thermal mixing law.",
+        "done": true
+      },
+      {
+        "text": "Decide which physical interpretation the tested formulation supports.",
+        "done": true
+      }
+    ],
+    "scope": "Savedactual170E54Sactive-columnconditional900s43200sintervalonly."
+  },
+  "results": {
+    "eos5-historical-shear-interpretation-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-historical-shear-interpretation-v1-cpu/result.json",
+      "sha256": "029f6589999fd723880c2bd0833b4cbf9b8b2a6227e4d0b924622937e25ec480"
+    },
+    "eos5-historical-shear-interval-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-historical-shear-interval-v1-cpu/result.json",
+      "sha256": "51809131b7072004d2312cc0a06fe24aed4f3460ba6d7ba37dc863bc1aaa558e"
+    },
+    "eos5-historical-shear-identity-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-historical-shear-identity-v1-cpu/result.json",
+      "sha256": "514f7b11cf92696637a418f7f0b43157af12040af057fd5ee40ac0caabaf66e2"
+    }
+  },
+  "verified": {
+    "independent_preceding_CN_shear_and_source_lineage": true,
+    "maximum_relative_source_lineage_error": 1.6609166633696674e-16,
+    "maximum_candidate_relative_shear_error": 0.3779013412408391,
+    "historical_Pr": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "same_Pr10_on_all_certified_segments": true,
+    "whole_interval_thermal_identity": true,
+    "additional_physical_root_unnecessary": true
+  },
+  "interpretation": "StoredpowerisconsistentwiththeactualprecedingCNmidpointshearandappliedmeanviscosity.Thecurrent-viscositynormalizerdoesnotreconstructthatshearexactlywhenviscositychanges.Itis alaggedsurrogate.However,allvisitedPrandtlbranchesare10andmatchthehistorical-shearvalue,sothefundedthermalfunction,piecewiseenergy-equationsandmomentscoincidethroughouttheacceptedintervalwithinretainedeventaccuracy.Thiscasecannotdistinguishtheshearinterpretationsorjustifytheirbroaderphysicalequivalence.",
+  "milestone": "Resolve friction-history treatment in an actual column where Prandtl-number limits do not determine the mixing.",
+  "checklist": [
+    {
+      "text": "Establish why the existing column cannot distinguish the shear interpretations.",
+      "done": true
+    },
+    {
+      "text": "Find a saved physical column with an unrestricted Prandtl response.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Compare energy-checked physical solutions under both history treatments.",
+      "done": false
+    },
+    {
+      "text": "Check finite predictions and time accuracy before a broader formulation choice.",
+      "done": false
+    }
+  ],
+  "change_reason": "Theinterpretationquestionisresolvedinthetestedcolumn,anditsclippingmakesanotherphysicalrootuninformative.ThepreviouscolumnwasexplicitlyselectedfromPr10profiles;broaderphysicalevaluationnowrequiresanactualunclippedregimeratherthanmoretrialsonthiscase.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T00:08:11.088402+00:00",
+    "activation_start_UTC": "2026-11-23 23:54:06 UTC",
+    "guards": {
+      "eos5-historical-shear-interpretation-v1": {
+        "timeout_seconds": 15,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.09765625,
+        "seconds": 0.2067752750008367
+      },
+      "eos5-historical-shear-interval-v1": {
+        "timeout_seconds": 15,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 9.19140625,
+        "seconds": 0.20789024900295772
+      },
+      "eos5-historical-shear-identity-v1": {
+        "timeout_seconds": 15,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.2734375,
+        "seconds": 0.20722394000040367
+      }
+    },
+    "total_guarded_seconds": 0.6218894640041981,
+    "effort": "Approximately15active minutesofsaved-statealgebra,source-lineageinterpretationandCIinvestigationatthispublication.InactiveNovember17-23gapexcluded.Olderaggregateeffortrecordsremainincomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "e4bc54fbbdcb623f06efa9c53d69956831eb44c7",
+    "CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-floored-history-ci-v2.json",
+      "sha256": "64fd625ce767b5eb1224c5b28ea35684c69b9e8e82192b39d454b0ae896e0896"
+    },
+    "failed_job": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-numpy314-job-v1.json",
+      "sha256": "e25ebc480670570e2b9b238cae2118b15c15e74851ca2ea1c9759f5b26b10b25"
+    },
+    "failure_log": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-numpy314-job-raw-v1.log",
+      "sha256": "b360a397e89927e1f15b81d9211fe516fefc42afb8431fce4eeb012095521dfb"
+    },
+    "failure_reason": "test_setup_flexiblefailedreadingglobalforcingfromsid.erda.dkafter10sHTTPreadtimeout;183otherNumPytestspassed. No numericalassertionfailureinthisjob.",
+    "retry": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-numpy314-retry-v1.json",
+      "sha256": "bb4446ac191c6af58f772e69ff664105f93626a56fbbc96f81d02936fd6dbc34"
+    },
+    "retry_status": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-numpy314-retry-status-v1.json",
+      "sha256": "ab7d15a3b53a4bea523f8628ff88d7ec2a4629949f3971661bd8c4a2ff3b04bd"
+    },
+    "status": "15originalCIcheckssucceeded;onlyfailedNumPyjobunderoneunchanged-headretryatlastobservation.Originaltimeoutretained.",
+    "new_increment": "No newpublicalgorithmchangeisneededfortheprovedclippedequivalence.Research-onlyinterpretationrecordsarenowretained.Publickernel/solveralready saved. Unclippedphysicalcomparisonisthenextmissingvalidation.",
+    "merge": false
+  },
+  "next_bounded_decision": {
+    "question": "Does the same archived global state contain an admissible actual column in which the floored-viscosity Prandtl number is unrestricted at an active-viscosity node?",
+    "hypothesis": "TheearlierPr10restrictionhidavailablehistory-sensitiveprofiles. Removingthatrestrictionwithoutchangingphysicalfieldswillidentifyarealunclippedregime.",
+    "alternative": "Nosavedprofilemeetstheexistingpositive/stable/free-length/sourceconditionsandunclippedactiveregime;broaderclaimneedsthedistinctphysical/dataadmissionbarrierresolved.",
+    "source_state": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+      "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+    },
+    "method": "Readtheoriginaldefault3600sstate.Reuseexistingprofileeligibility(TKE/EKE,stableN,nonnegativecapturedEKEpower,wetgeometry),withpositiveTKEandfree/uncappedbranchrequirementsforthecurrenteventmethod.ComputePrfromcapturedfrictionpowerandactualflooredviscosity,ratherthanselectingoldPr10profiles.SelectonecolumnwithactiveviscosityandstrictlyinteriorPr,usingtheexistingpositive-frictionweightedscore;preferretained14-levelgeometry.Thisissaved-stateadmission,notyetacausal-columnhistoryorphysicalroot.",
+    "budget": "30s512MiB,oneexistingglobalarchive,zero nativecalls/roots/trajectories/AD;savecounts/rejectionreasonsandoneunchangedprofile.",
+    "if_found": "Admitoneindependentlyauditedphysicalcolumn/historycalculationunderoriginalcriteria;reconstructitsowncausalcolumnfrictionshearbeforehistory-modelcomparison.",
+    "if_absent": "Recordtheactualadmissionlimitation;do notseed/clipenergy,changeforcingorfall backtoanotherPr10case.",
+    "stop_rule": "Firstprovenance/nativeviscosityreconstruction/resourcefailurestops.No arbitrary sweep,newclock/control/source/criterionorcap. A candidateprofileisnotapassingphysicalresponse."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria_and_all_failures": "unchanged"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "use the measured second opening and independent amplified feedback",
+      "passed": true
+    },
+    {
+      "name": "the amplified and represented temperatures stay on the same ice-free forcing branch",
+      "passed": true
+    },
+    {
+      "name": "analytic surface restoring agrees with independent native finite differences",
+      "passed": true
+    },
+    {
+      "name": "analytic surface restoring agrees with independent native finite differences",
+      "passed": true
+    },
+    {
+      "name": "the amplified and represented temperatures stay on the same ice-free forcing branch",
+      "passed": true
+    },
+    {
+      "name": "analytic surface restoring agrees with independent native finite differences",
+      "passed": true
+    },
+    {
+      "name": "analytic surface restoring agrees with independent native finite differences",
+      "passed": true
+    },
+    {
+      "name": "the original work floor identifies the same material restoring effects",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 1.6681849800006603,
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "native_surface": [
+        1.0317355337998966e-05,
+        -1.1453013589364975e-06
+      ],
+      "analytic_offsets": [
+        5.489854546271048e-23,
+        -5.1926256825752516e-20
+      ],
+      "binary64_surface": [
+        1.0317355337998966e-05,
+        -1.1453013589365494e-06
+      ],
+      "uncorrected_pressure_error_J": 0.09813144208282538,
+      "rounding_pressure_error_J": 9.371840012566578e-05,
+      "represented": true
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "native_surface": [
+        1.2562242313471496e-05,
+        -1.2384767987007722e-06
+      ],
+      "analytic_offsets": [
+        8.234781819406572e-23,
+        4.897732730568199e-20
+      ],
+      "binary64_surface": [
+        1.2562242313471496e-05,
+        -1.2384767987007232e-06
+      ],
+      "uncorrected_pressure_error_J": 0.09242000324590997,
+      "rounding_pressure_error_J": 0.00010293786723995814,
+      "represented": true
+    }
+  ],
+  "rounding_discriminator_verified": true,
+  "usable_existing_surface_input": true,
+  "scope": "Saved-data validation of the two-part surface restoring correction for the presently admitted opening. Analytic changes are checked against native amplified forecasts. Whether a single binary64 flux preserves the compensated work is measured separately. Momentum feedback remains outside this test.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_second_restoring_v1.py",
+    "sha256": "bd1d220a1aa519233c5c47eee15a5a659148f99fc0f45f87e8fe448ce31f37e6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-restoring-v1-specification.json",
+    "sha256": "95cf57950dbf4db477ae96357c5e2c191293cf0b8fcbde1a385a3e465d226036"
+  }
+}

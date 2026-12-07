@@ -1,0 +1,141 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "changed-map physical and original signed finite prerequisites",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "saved actual176field ordinary checkpoint replay",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "exact176field adjoint phase connection",
+      "passed": true
+    },
+    {
+      "name": "exact164field downstream gradient connection",
+      "passed": true
+    },
+    {
+      "name": "linear auxiliary objective value excluded from physical work",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "saved actual176field ordinary checkpoint replay",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "exact176field adjoint phase connection",
+      "passed": true
+    },
+    {
+      "name": "exact164field downstream gradient connection",
+      "passed": true
+    },
+    {
+      "name": "linear auxiliary objective value excluded from physical work",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "saved actual176field ordinary checkpoint replay",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "complete initial circulation seed contraction",
+      "passed": true
+    },
+    {
+      "name": "original cumulative forward reverse contraction",
+      "passed": true
+    },
+    {
+      "name": "original cumulative signed work differences at both radii",
+      "passed": true
+    },
+    {
+      "name": "original cumulative signed work differences at both radii",
+      "passed": true
+    },
+    {
+      "name": "three original driver reverse requests",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.48998483701143414,
+  "cumulative_reverse_derivative_J": 36425383.5015137,
+  "cumulative_forward_derivative_J": 36425383.501513846,
+  "transpose_absolute_error_J": 1.51012500282377e-07,
+  "physical_cumulative_baseline_work_J": 5045171796262.865,
+  "per_phase_contractions_J": [
+    36425383.5015137,
+    32439282.35356339,
+    20357910.330754273
+  ],
+  "initial_gradient": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-work-vjp-phase1-v1-cpu/complete-input-gradient.npz",
+    "sha256": "82b78d38860faab48be48108ad3d83fba9b1cb80b7e8d06e33f9a6f24b902ffb"
+  },
+  "complete_floating_gradient_fields": 164,
+  "complete_replayed_fields": 176,
+  "complete_cumulative_native_work_reverse_and_replay_verified": true,
+  "scope": "Frozen time-accurate V19instantaneous-viscosity source/probe7continuity across all three intervals through the first funding limit. Complete initial164floating physical cumulative-work cotangents are finite; exact176field replay and164field cotangent transfer link every phase. Original circulation contraction matches staged forward derivative and original actual signed work differences. Auxiliary adjoint-objective scalar values are excluded from physical cumulative work. No arbitrary-input derivative accuracy, normalized adaptive diagnostic accuracy, spatial accuracy beyond the separately retained paired-time result, longer-horizon, inference or production adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_cumulative_work_vjp_verification_v1.py",
+    "sha256": "7c8c1987b8a080d9c2200a481998b909805f160b226207466ab2d646c471445c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-work-vjp-verification-v1-specification.json",
+    "sha256": "60f1282ebc831fcdbc1051c80d4ede697cf98a8c82d48d05dc459898f6e7d89e"
+  }
+}

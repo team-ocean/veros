@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+collecting ... collected 13 items
+
+test/adjustment_test.py::test_fixed_point_implicit_products_include_adjustment_and_direct_dependence PASSED [  7%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[False-1.0] PASSED [ 15%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[False-1e-14] PASSED [ 23%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[True-1.0] PASSED [ 30%]
+test/adjustment_test.py::test_implicit_linear_solve_preserves_small_sensitivity_units[True-1e-14] PASSED [ 38%]
+test/adjustment_test.py::test_polynomial_fallback_checks_the_original_equation[False-1.0] PASSED [ 46%]
+test/adjustment_test.py::test_polynomial_fallback_checks_the_original_equation[False-1e-14] PASSED [ 53%]
+test/adjustment_test.py::test_polynomial_fallback_checks_the_original_equation[True-1.0] PASSED [ 61%]
+test/adjustment_test.py::test_polynomial_fallback_checks_the_original_equation[True-1e-14] PASSED [ 69%]
+test/adjustment_test.py::test_polynomial_fallback_cannot_hide_an_invalid_original_residual PASSED [ 76%]
+test/adjustment_test.py::test_stability_resolves_clustered_complex_modes_with_passive_histories PASSED [ 84%]
+test/adjustment_test.py::test_unstable_fixed_point_and_unresolved_adjustment_are_distinct PASSED [ 92%]
+test/adjustment_test.py::test_periodic_response_includes_the_phase_zero_state_derivative PASSED [100%]
+
+============================== 13 passed in 3.80s ==============================

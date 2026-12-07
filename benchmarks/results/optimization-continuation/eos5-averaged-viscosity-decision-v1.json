@@ -1,0 +1,76 @@
+{
+  "status": "averaged_viscosity_recovers_refined_shared_work_only",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-decision-v1.json",
+    "sha256": "2ef9213ba34854aaeed1f7c06230271d1c516c1a1f0ec57f58e04c941f9c35a1"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-averaged-viscosity-v1-cpu/result.json",
+    "sha256": "59e357cf74f794c24481438257f9720618b3ab21247b9519fb1d311e1685085a"
+  },
+  "milestone": "Verify a predictable mixing response across the shared velocity face of two actual ocean columns.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Advance both adjacent columns with independently owned shared and boundary work."
+    },
+    {
+      "done": true,
+      "step": "Check how changing turbulence in one column alters the work delivered to the other."
+    },
+    {
+      "done": true,
+      "step": "Check the resulting finite change in mixing against the coupled prediction."
+    },
+    {
+      "done": false,
+      "step": "Test whether the cross-column response survives time refinement before broader embedding.",
+      "here": true
+    }
+  ],
+  "verified": {
+    "candidate_response_J": 379355.7022241021,
+    "fine_response_J": 379403.83631359844,
+    "relative_error": 0.00012686769317888272,
+    "response_budget_J": 3794.038363135984
+  },
+  "interpretation": "Averaging the two sampled native viscosities reproduces the refined eastward work response at the original 900-second horizon within 0.013%. The 33.52% causal mixing response failure remains. The next test lets a causal midpoint predictor supply the momentum viscosity and audits full-interval mixing.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T07:59:25.047519+00:00",
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-averaged-viscosity-v1-guard.json",
+      "sha256": "0763cedb1c5beed51a196efb891f7373decb6ca2486fd6bf000bc42bf22a8ea0"
+    },
+    "guarded_seconds": 0.2070636689895764,
+    "total_guarded_seconds": 58.28201975196134
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "success": 16,
+    "candidate": "The two-column prediction and its time failure remain research evidence. A supported coupling increment needs a physically closed improved time calculation and the retained response test."
+  },
+  "next_bounded_decision": {
+    "question": "Does applying a causally predicted mean viscosity recover the refined eastern mixing response in one full interval?",
+    "hypothesis": "A half-step predictor supplies time-averaged momentum viscosity without altering the accepted start. For this pair the improved work transfer is sufficient to recover the paired eastern mixing response within the original 1% limit.",
+    "alternative": "The new stage transfers the right work but eastern mixing is still time sensitive. The source timing or evolving tracer/TKE response needs a separate repair.",
+    "inputs": "Use the original archived pair for both baseline and +0.001, with the saved independently verified first half step as the causal midpoint predictor. Average native start and midpoint physical viscosities for the two live columns. Keep exterior tracer conditions fixed.",
+    "method": "Re-run momentum over the full interval from the unchanged archived velocities with the predicted averages. Count only its resolved work. Spend that measured work in the full-interval column calculation with original clocks, incoming preceding shear and finite EKE. Check the same refined eastern response and retained per-column budgets. Already verified causal midpoint states avoid rerunning predictors.",
+    "criteria": "All original source/physics gates and predeclared paired response allowance. Use the same 2953.7127321848784 J limit and 6 PE allowance. Work-transfer diagnostic success does not substitute for mixing response.",
+    "budget": {
+      "timeout_seconds": 120,
+      "process_memory_MiB": 1536,
+      "native_momentum_stages": 2,
+      "physical_roots": 4,
+      "root_iterates_per_point": 16,
+      "new_control_AD": 0
+    },
+    "stop_rule": "First physical or accuracy miss stops. A positive comparison pass admits signed finite and matched-time validation of the full predictor method; a miss localizes what remains before another repair."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

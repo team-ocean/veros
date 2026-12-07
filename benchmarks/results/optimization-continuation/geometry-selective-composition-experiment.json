@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-27T06:48:51.629278+00:00",
+  "hypothesis": "Applying backend optimization zero only to native reverse executables passes all three checkpoint windows and the original thirty-day inverse objective while preserving ordinary/tangent execution under the original global XLA flags.",
+  "why_new": "The selective one-step reverse returns all 124 gradient fields bitwise equal to the agreeing global-backend-opt0 execution. Only the global option has been tested through the complete composition. This checks the narrower implementation boundary before adding a compilation-option API.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_inverse_selective_backend_opt0_composition_gpu.py",
+    "sha256": "b35c9282b8d8c6544c69a98910fae3dd005505a66748f1f6402d1d06d75ab3b5"
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "all_124_primal_and_tangent_fields_at_four_boundaries_bitwise": true,
+    "all_three_native_checkpoint_transposes": true,
+    "original_zero_control_inverse_objective": true,
+    "unchanged_process_wide_XLA_flags": true,
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    }
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_complete_JVP_calls": 1,
+    "maximum_complete_VJP_calls": 1,
+    "maximum_window_adjoints": 3,
+    "measured_global_opt0_composition_seconds": 191.2,
+    "measured_global_opt0_composition_peak_mib": 3123
+  },
+  "stopping_rule": "Launch after the serial host/device memory profiles. Stop on incompatible source, resource guard or completed comparison. Preserve every original failed scale and full-case status. Require independent array/source reconstruction before public API adoption.",
+  "completed_capability": false
+}

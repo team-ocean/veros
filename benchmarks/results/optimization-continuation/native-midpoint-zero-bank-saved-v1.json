@@ -1,0 +1,200 @@
+{
+  "status": "verified",
+  "checks": 3331,
+  "positive_pairs": 5,
+  "exact_zero_pairs": 1,
+  "retained_invalid_pairs": 1,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "cases": [
+    {
+      "label": "v2-energy-0.0001",
+      "physical": {
+        "initial_bank_J": 32768000000.000004,
+        "remaining_TKE_J": 31923590785.336636,
+        "PE_gain_J": 835990507.2464327,
+        "TKE_heat_J": 3264698039.1039577,
+        "physical_shear_J": 3256279327.250972,
+        "actual_mixing_work_J": 835990502.8103813,
+        "KE_change_J": -3256279324.2168183,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6730.272834867244,
+        "maximum_bank_relative_error": 1.1363552689016432e-16,
+        "maximum_root_residual": 1.834618484285031e-16,
+        "maximum_internal_cap_fraction": 0.0039157322046562216,
+        "energy_residual_J": 7.470202922821045,
+        "endpoint_gradient_clock_credit_error_J": -207.731714236535,
+        "endpoint_gradient_clock_error_recovery_ratio": 0.03086527386532504,
+        "momentum_CFL": 0.00047649759141178065
+      }
+    },
+    {
+      "label": "v2-energy-1e-06",
+      "physical": {
+        "initial_bank_J": 327680000.0,
+        "remaining_TKE_J": 319235908.71092325,
+        "PE_gain_J": 8359903.0450484315,
+        "TKE_heat_J": 32646981.025189564,
+        "physical_shear_J": 32562794.91974947,
+        "actual_mixing_work_J": 8359905.183636668,
+        "KE_change_J": -32562794.96075373,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6730.265365650229,
+        "maximum_bank_relative_error": 1.1084358346054943e-17,
+        "maximum_root_residual": 2.6217730268759733e-16,
+        "maximum_internal_cap_fraction": 0.00039157320868755057,
+        "energy_residual_J": -2.179592505097389,
+        "endpoint_gradient_clock_credit_error_J": -0.020773173299512084,
+        "endpoint_gradient_clock_error_recovery_ratio": 3.0865310906660113e-06,
+        "momentum_CFL": 0.00047649762209782284
+      }
+    },
+    {
+      "label": "v3-energy-0.0001",
+      "physical": {
+        "initial_bank_J": 32768000000.000004,
+        "remaining_TKE_J": 31923590785.336636,
+        "PE_gain_J": 835990507.2464327,
+        "TKE_heat_J": 3264698039.1039577,
+        "physical_shear_J": 3256279327.250972,
+        "actual_mixing_work_J": 835990502.8103813,
+        "KE_change_J": -3256279324.2168183,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6730.272834867244,
+        "maximum_bank_relative_error": 1.1363552689016432e-16,
+        "maximum_root_residual": 1.834618484285031e-16,
+        "maximum_internal_cap_fraction": 0.0039157322046562216,
+        "energy_residual_J": 7.470202922821045,
+        "endpoint_gradient_clock_credit_error_J": -207.731714236535,
+        "endpoint_gradient_clock_error_recovery_ratio": 0.03086527386532504,
+        "momentum_CFL": 0.00047649759141178065
+      }
+    },
+    {
+      "label": "v3-energy-1e-06",
+      "physical": {
+        "initial_bank_J": 327680000.0,
+        "remaining_TKE_J": 319235908.71092325,
+        "PE_gain_J": 8359903.0450484315,
+        "TKE_heat_J": 32646981.025189564,
+        "physical_shear_J": 32562794.91974947,
+        "actual_mixing_work_J": 8359905.183636668,
+        "KE_change_J": -32562794.96075373,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6730.265365650229,
+        "maximum_bank_relative_error": 1.1084358346054943e-17,
+        "maximum_root_residual": 2.6217730268759733e-16,
+        "maximum_internal_cap_fraction": 0.00039157320868755057,
+        "energy_residual_J": -2.179592505097389,
+        "endpoint_gradient_clock_credit_error_J": -0.020773173299512084,
+        "endpoint_gradient_clock_error_recovery_ratio": 3.0865310906660113e-06,
+        "momentum_CFL": 0.00047649762209782284
+      }
+    },
+    {
+      "label": "v3-energy-1",
+      "physical": {
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 319227251378902.75,
+        "PE_gain_J": 8358334399059.939,
+        "TKE_heat_J": 32640576631821.14,
+        "physical_shear_J": 32546162409765.44,
+        "actual_mixing_work_J": 8358334399041.553,
+        "KE_change_J": -32546162409763.242,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6805.710254702742,
+        "maximum_bank_relative_error": 7.641066233783313e-17,
+        "maximum_root_residual": 1.9770564722216058e-16,
+        "maximum_internal_cap_fraction": 0.391692111276048,
+        "energy_residual_J": 20.578125,
+        "endpoint_gradient_clock_credit_error_J": -20759036995.41121,
+        "endpoint_gradient_clock_error_recovery_ratio": 3050238.140988551,
+        "momentum_CFL": 0.00047618777643841474
+      }
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_zero_bank_saved_v1.py",
+    "sha256": "44c181fcd0dc84ec7cef9980e83d52202905cfe55d04ccc9a3266e9f968719fc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-saved-v1-specification.json",
+    "sha256": "25ed680de5bf2a36845c50591482b94ab4021fd4698842a0bffda38454396b31"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-v1-cpu/result.json",
+    "sha256": "d4ff1bc0a33638b5aeabb67c61b1d6bdb8b4fb170c7f200f406dee49f6c0cc52"
+  },
+  "fine_step_feedback_gain": [
+    0.059643599670014466,
+    0.059643599670014466,
+    0.04829140969172291,
+    0.0
+  ],
+  "mean_energy_limit_factor": [
+    1.0047809888291526,
+    1.0047809888291526,
+    0.9803663451970202,
+    0.9473739364898455
+  ],
+  "endpoint_energy_limit_factor": [
+    1.0093828869450614,
+    1.0093828869450614,
+    0.9616295644854156,
+    0.8966274144479935
+  ],
+  "coarse_3600s_feedback_gain": [
+    1.0446415106668876,
+    1.0446415106668876,
+    0.7009396423971098,
+    0.0
+  ],
+  "critical_dt_seconds": [
+    1628.6682487838739,
+    1628.6682487838739,
+    null,
+    null
+  ],
+  "strict_side_limit_checks": [
+    {
+      "policy_version": 2,
+      "energy_scale": 0.0001,
+      "maximum_absolute_ratio_error": 2.837555134155116e-08
+    },
+    {
+      "policy_version": 2,
+      "energy_scale": 1e-06,
+      "maximum_absolute_ratio_error": 2.83757768258959e-10
+    },
+    {
+      "policy_version": 3,
+      "energy_scale": 0.0001,
+      "maximum_absolute_ratio_error": 2.837555134155116e-08
+    },
+    {
+      "policy_version": 3,
+      "energy_scale": 1e-06,
+      "maximum_absolute_ratio_error": 2.83757768258959e-10
+    }
+  ],
+  "full_carry_parity": [
+    {
+      "label": "V2/V3 epsilon0.0001",
+      "fields": 145,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "label": "V2/V3 epsilon1e-06",
+      "fields": 145,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "label": "original positive-bank endpoint",
+      "fields": 145,
+      "maximum_absolute_error": 5.551115123125783e-17
+    }
+  ],
+  "decision": "The fine-step zero-bank failure is removable normalization. The absolute-coefficient candidate preserves positive-bank physics and has an exact absorbing zero-energy state matching the admissible strict-side limit. Existing3600s feedback gains exceed1 at two interfaces, so no coarse or global boundary support follows.",
+  "scope": "One14.0625sstep in the existing homogeneous stable uncapped linear-EOS fixture. No boundary JVP, full-carry differentiability, signed-deficit repair, transported bank, nonlinear-EOS or full-hour V3 support established.",
+  "seconds": 0.18418979499256238
+}

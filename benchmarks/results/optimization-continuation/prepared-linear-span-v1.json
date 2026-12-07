@@ -1,0 +1,51 @@
+{
+  "status": "verified_bound",
+  "outcome": "candidate_below_gate",
+  "coordinates": 2332800,
+  "rhs_infinity_norm": 0.41863090159755245,
+  "primal_coefficients": [
+    0.6952527923772065,
+    0.3843040895126628
+  ],
+  "original_direction_norms": [
+    4.265656790719171,
+    4.0404834499811235
+  ],
+  "combined_direction_norm": 4.468236489604604,
+  "lower_bound": 0.08830739960933714,
+  "upper_bound": 0.08830739960933918,
+  "primal_worst_coordinate": 2134029,
+  "primal_worst_field": "eke",
+  "dual_certificate": [
+    {
+      "coordinate": 2134029,
+      "field": "eke",
+      "sign": -1,
+      "weight": 0.15211951340692634,
+      "exact_weight": "4771308206027971940693375725/31365523719922207761909148851"
+    },
+    {
+      "coordinate": 2134030,
+      "field": "eke",
+      "sign": -1,
+      "weight": 0.02716000556668441,
+      "exact_weight": "851887798835059026451161964/31365523719922207761909148851"
+    },
+    {
+      "coordinate": 2159583,
+      "field": "eke",
+      "sign": -1,
+      "weight": 0.8207204810263893,
+      "exact_weight": "25742327715059176794764611162/31365523719922207761909148851"
+    }
+  ],
+  "restricted_programs": 4,
+  "active_coordinate_count": 6,
+  "original_relative_threshold": 0.1,
+  "original_root_accepted": false,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "seconds": 0.9277490039999066,
+  "producer_sha256": "52bc3bffbbe8d4a21e677950c6bcf600a8f23d77a8727601341a50ae52cc8ae5",
+  "specification_sha256": "4704009488700dc99897ee6521783b44a18053292b500c29cdb2eb3bcc7f910e"
+}

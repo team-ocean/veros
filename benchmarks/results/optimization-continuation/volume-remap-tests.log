@@ -1,0 +1,58 @@
+...FImporting core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+.Running model setup
+.Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+.
+=================================== FAILURES ===================================
+___ test_volume_change_retains_column_inventories_and_has_resolved_products ____
+
+    def test_volume_change_retains_column_inventories_and_has_resolved_products():
+        import jax
+        import jax.numpy as jnp
+    
+        old = jnp.array([[0.0, 1.0, 2.0, 1.0], [1.0, 2.0, 1.0, 0.0]])
+        new = jnp.array([[0.0, 0.8, 1.8, 1.0], [1.2, 2.1, 1.1, 0.0]])
+        values = jnp.asarray(np.random.default_rng(61).uniform(0.1, 2, (2, 4, 3)))
+        mapped = jax.jit(lambda widths: remap_column_inventories(values, old, widths, axis=1))(new)
+        np.testing.assert_allclose(
+            jnp.sum(mapped * new[..., None], axis=1), jnp.sum(values * old[..., None], axis=1), atol=1e-14
+        )
+        assert np.min(mapped) >= 0
+        constant = remap_column_inventories((old > 0).astype(old.dtype), old, new)
+        expected = jnp.sum(old, axis=-1) / jnp.sum(new, axis=-1)
+        np.testing.assert_allclose(constant, (new > 0) * expected[..., None], atol=1e-14)
+        direction = jnp.array([[0, 0.1, -0.2, 0.15], [0.05, -0.1, 0.2, 0]])
+        seed = jnp.sin(jnp.arange(values.size)).reshape(values.shape)
+    
+        def function(widths):
+            return remap_column_inventories(values, old, widths, axis=1)
+    
+        tangent = jax.jvp(function, (new,), (direction,))[1]
+        transpose = jax.vjp(function, new)[1](seed)[0]
+        np.testing.assert_allclose(jnp.vdot(seed, tangent), jnp.vdot(transpose, direction), atol=1e-13)
+        difference = (function(new + 1e-5*direction) - function(new - 1e-5*direction)) / 2e-5
+>       np.testing.assert_allclose(tangent, difference, rtol=1e-5, atol=1e-9)
+E       AssertionError: 
+E       Not equal to tolerance rtol=1e-05, atol=1e-09
+E       
+E       Mismatched elements: 1 / 24 (4.17%)
+E       Mismatch at index:
+E        [1, 2, 0]: 0.004978415954953681 (ACTUAL), 0.004978474266170706 (DESIRED)
+E       Max absolute difference among violations: 5.8311217e-08
+E       Max relative difference among violations: 1.17126682e-05
+E        ACTUAL: array([[[ 0.      ,  0.      ,  0.      ],
+E               [ 0.001511,  0.025882, -0.143443],
+E               [ 0.007121,  0.019636, -0.060209],...
+E        DESIRED: array([[[ 0.      ,  0.      ,  0.      ],
+E               [ 0.001511,  0.025882, -0.143443],
+E               [ 0.007121,  0.019636, -0.060209],...
+
+test/remapping_test.py:91: AssertionError
+=========================== short test summary info ============================
+FAILED test/remapping_test.py::test_volume_change_retains_column_inventories_and_has_resolved_products
+1 failed, 6 passed in 54.13s

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_saved_v1.py",
+    "sha256": "1bb2245712ed9da2afa4519f93bd9f926f85a2d793ac7da33a0ea36d2c79b2b8"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-guard.json",
+    "sha256": "80ec24e02f655f038b4b0dae2bd0d628e2194fd113457ba3fdab67346da8372d"
+  },
+  "question": "Do the saved annual native data support the declared source, physical-monitor, complete-observer-product and input/restart claims?",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Original primal/observer rtol1e-10/atol1e-9,128eps(binary64) source recovery scaledbyfullinputs,500eps(inputdtype) inventory. Preserve exact172checkpoint/153floatingcolumn schemas, completeoriginalcovariance,3controls and3e-6/1e-6inputs. Sourceoracleuses63mantissaarithmetic; observerdifferential uses exactdegree2symmetricidentity atfixedgeometry.",
+  "scope": "Independent source and archived nativepredicate reconstruction for360days; four fullnativeinventory transitions; nineobserverdifferentials; originalpreparation/controlledinputs/covariance. Othernativeinventories remain runtime monitors. Nativeoriginalprofilechange andoriginal-maskforcingcontrast onchangedtrajectory are diagnostic only. No annualFD/Taylor/reverse or inference acceptance.",
+  "cost_basis": "635.5MB compressednativearrays includeall360sourcewitnesses, thirteencontrolledinputs andeightfullstates. Earlier26fullstep savedaudit took12.85s/568.77MiB. Streaming360small witnesses plusfourfullbudgets/nineobserverproducts capped180s/1500MiB; no modelcalls."
+}

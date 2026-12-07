@@ -1,0 +1,19 @@
+{
+  "commitment": "M1 / L4",
+  "question": "Can the standard HDF5 restart reproduce the complete day-10 to day-20 geometry trajectory on the same restored geometry?",
+  "anchor": "published-geometry-anchor-v1-decision.json",
+  "anchor_sha256": "9e163675529cf4582a511aa4e8eeec39d75442e3220d6c556a36c9c7c1ca569f",
+  "producer_sha256": "c4cef5c860f1664a8d097fc821a4fa8a4f08a1db85b4253d0abbb99a348687a2",
+  "method": "Decode the verified day-10 full-carry checkpoint against a fresh compatible template. Generate the same larger-positive geometry controls independently for the receiving model at day zero. Write the day-10 state through standard restart.write_restart, reset the receiving state to the independently prepared controls, and read through standard restart.read_restart. Use unchanged timestep parameters to advance the HDF5 state to day 20. Compare every model field against the previously verified original at both boundaries. Inspect the standard HDF5 metadata and report which day-10 mismatches persist or emerge by day 20. A failure during integration stops the replay and is retained.",
+  "decision": "If day-20 parity passes, determine whether ordinary HDF5 supports this restricted endpoint workflow. If it fails, retain the exact full-carry checkpoint for bitwise replay and assess the discrepancy before considering a public interface. Neither outcome changes the original trajectory or any of its numerical gates.",
+  "budget": {
+    "timeout_seconds": 165,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 10,
+    "native_products": 0,
+    "maximum_payload_bytes": 100663296
+  }
+}

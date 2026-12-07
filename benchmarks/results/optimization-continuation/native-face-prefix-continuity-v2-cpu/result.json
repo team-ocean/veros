@@ -1,0 +1,278 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "eighty-digit remedy prerequisite",
+      "passed": true
+    },
+    {
+      "name": "complete fully wet research state",
+      "passed": true
+    },
+    {
+      "name": "NumPy and JAX64bitwise kernel parity",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision numpy",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision jax",
+      "passed": true
+    },
+    {
+      "name": "complete fully wet research state",
+      "passed": true
+    },
+    {
+      "name": "NumPy and JAX64bitwise kernel parity",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision numpy",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision jax",
+      "passed": true
+    },
+    {
+      "name": "complete fully wet research state",
+      "passed": true
+    },
+    {
+      "name": "NumPy and JAX64bitwise kernel parity",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision numpy",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision jax",
+      "passed": true
+    },
+    {
+      "name": "complete fully wet research state",
+      "passed": true
+    },
+    {
+      "name": "NumPy and JAX64bitwise kernel parity",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision numpy",
+      "passed": true
+    },
+    {
+      "name": "original local/global/free-surface precision jax",
+      "passed": true
+    },
+    {
+      "name": "four saved cases two backends only",
+      "passed": true
+    },
+    {
+      "name": "actual captured counterexample remains failed",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "label": "failed-source-half",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/baseline-fine0-report.json",
+        "sha256": "4da720ff7e77b56b07b1d654b2dfcb91495551c71c5ef0a8229226349e2c09a9"
+      },
+      "stored_volume": {
+        "rate_m3_s": 1.9587636894413674e-10,
+        "bound_m3_s": 9.955749961953288e-11,
+        "error_to_bound": 1.9674697505732293,
+        "passed": false
+      },
+      "backends": {
+        "numpy": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.785989555926729e-17,
+          "volume": {
+            "rate_m3_s": 8.208711488322251e-15,
+            "bound_m3_s": 9.955749961952298e-11,
+            "error_to_bound": 8.245196514268969e-05,
+            "passed": true
+          },
+          "free_surface_error_m_s": 2.4436656089953207e-21,
+          "original_free_surface_bound_m_s": 2.785989555926729e-17
+        },
+        "jax": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.785989555926729e-17,
+          "volume": {
+            "rate_m3_s": 8.208711488322251e-15,
+            "bound_m3_s": 9.955749961952298e-11,
+            "error_to_bound": 8.245196514268969e-05,
+            "passed": true
+          },
+          "free_surface_error_m_s": 2.4436656089953207e-21,
+          "original_free_surface_bound_m_s": 2.785989555926729e-17
+        }
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/failed-source-half.npz",
+        "sha256": "a1bf2639198bdaef4e51fccdb0fb379203c65be428d7933641dc975f26908c12"
+      }
+    },
+    {
+      "label": "accepted-source-full",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-primal-v1-cpu/native-report.json",
+        "sha256": "892da0f01f1be199dc33bc212853d8349ee65181a9a68396f7bab5c4059e5f53"
+      },
+      "stored_volume": {
+        "rate_m3_s": 2.011703303939072e-11,
+        "bound_m3_s": 1.9911466444032192e-10,
+        "error_to_bound": 0.10103240309264183,
+        "passed": true
+      },
+      "backends": {
+        "numpy": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.7861602568136695e-17,
+          "volume": {
+            "rate_m3_s": 1.9567680809018384e-15,
+            "bound_m3_s": 1.991146644403327e-10,
+            "error_to_bound": 9.827342885075196e-06,
+            "passed": true
+          },
+          "free_surface_error_m_s": 5.5413410846295525e-21,
+          "original_free_surface_bound_m_s": 2.7861602568136695e-17
+        },
+        "jax": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.7861602568136695e-17,
+          "volume": {
+            "rate_m3_s": 1.9567680809018384e-15,
+            "bound_m3_s": 1.991146644403327e-10,
+            "error_to_bound": 9.827342885075196e-06,
+            "passed": true
+          },
+          "free_surface_error_m_s": 5.5413410846295525e-21,
+          "original_free_surface_bound_m_s": 2.7861602568136695e-17
+        }
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/accepted-source-full.npz",
+        "sha256": "fa4d6b310b35e57a28b0fba84d31e05e7f7c07da934da3f155e5103e8c8c05cf"
+      }
+    },
+    {
+      "label": "accepted-active-third",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-matched-v1-cpu/ordinary-report.json",
+        "sha256": "2886db778f27137492496073255223b8358d7a404693c7ee2687daa0229f3728"
+      },
+      "stored_volume": {
+        "rate_m3_s": 8.629152947747798e-11,
+        "bound_m3_s": 5.971436699853953e-10,
+        "error_to_bound": 0.14450714930895686,
+        "passed": true
+      },
+      "backends": {
+        "numpy": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.786822944639902e-17,
+          "volume": {
+            "rate_m3_s": 6.204758928873844e-14,
+            "bound_m3_s": 5.971436699853893e-10,
+            "error_to_bound": 0.00010390730473665843,
+            "passed": true
+          },
+          "free_surface_error_m_s": 1.880947320634497e-20,
+          "original_free_surface_bound_m_s": 2.786822944639902e-17
+        },
+        "jax": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.786822944639902e-17,
+          "volume": {
+            "rate_m3_s": 6.204758928873844e-14,
+            "bound_m3_s": 5.971436699853893e-10,
+            "error_to_bound": 0.00010390730473665843,
+            "passed": true
+          },
+          "free_surface_error_m_s": 1.880947320634497e-20,
+          "original_free_surface_bound_m_s": 2.786822944639902e-17
+        }
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/accepted-active-third.npz",
+        "sha256": "36faac93963eafa23747ce2cdbb605d7c735919cf08b4e1955a6101b1091bfab"
+      }
+    },
+    {
+      "label": "accepted-original-first",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+        "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+      },
+      "stored_volume": {
+        "rate_m3_s": 1.291725407193134e-10,
+        "bound_m3_s": 1.9911466443545548e-10,
+        "error_to_bound": 0.6487344419636437,
+        "passed": true
+      },
+      "backends": {
+        "numpy": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.786160252441084e-17,
+          "volume": {
+            "rate_m3_s": -7.875644580934704e-15,
+            "bound_m3_s": 1.9911466443544693e-10,
+            "error_to_bound": 3.955331267671645e-05,
+            "passed": true
+          },
+          "free_surface_error_m_s": 5.145231431141757e-21,
+          "original_free_surface_bound_m_s": 2.786160252441084e-17
+        },
+        "jax": {
+          "high_precision_error_m_s": 0.0,
+          "original_local_bound_m_s": 2.786160252441084e-17,
+          "volume": {
+            "rate_m3_s": -7.875644580934704e-15,
+            "bound_m3_s": 1.9911466443544693e-10,
+            "error_to_bound": 3.955331267671645e-05,
+            "passed": true
+          },
+          "free_surface_error_m_s": 5.145231431141757e-21,
+          "original_free_surface_bound_m_s": 2.786160252441084e-17
+        }
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/accepted-original-first.npz",
+        "sha256": "fea4dc73927a2ef99adba6a824e67c2096db6ee64a1f65ad2f1c9604c62b8d7f"
+      }
+    }
+  ],
+  "native_model_steps": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "native_kernel_calls": 8,
+  "seconds": 0.7910878179973224,
+  "pending_case": {
+    "label": "accepted-original-first",
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/accepted-original-first-precheck.npz",
+      "sha256": "fea4dc73927a2ef99adba6a824e67c2096db6ee64a1f65ad2f1c9604c62b8d7f"
+    },
+    "backend_maximum_difference": 0.0
+  },
+  "compensated_face_prefix_saved_backends_verified": true,
+  "scope": "Four saved512wet-node states only. Pure NumPy and compiled JAX64bitwise agree and match independently recomputed80digit face-prefix continuity at original500epsilonlocal/global/free-surface bounds. Native pressure/velocity/source fields unchanged. No full-model rerun,topology/partial-cell,AD or production-readiness claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_face_prefix_continuity_v2.py",
+    "sha256": "3e578bfc6a68c934c55b5edf873425d91a592410dfb173998ef89d009b07dc72"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-specification.json",
+    "sha256": "90152e03ff822e08cc66dbbeef9a344273ba9da9549d5126b23b2f2184a8be2b"
+  }
+}

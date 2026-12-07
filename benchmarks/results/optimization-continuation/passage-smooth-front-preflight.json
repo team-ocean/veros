@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "scope": "Pure-array physical-average, independent integral and source-AST preflight; no model setup, timestep, JAX client or GPU job.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front.py",
+    "sha256": "6bd8f321b004122a4775063903282488925a267b8fd544fb428d6afccb7c40be"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front_guard.py",
+    "sha256": "03f4557e7ae2e90434f8e9dd50532fc6d1258df6107fb710ece65ba813a1315f"
+  },
+  "verifier": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front_verification.py",
+    "sha256": "9cacd884c7bedf95e6c840d2e66d241a0a8e6ba7cad7ea00769d33ba923b5c86"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-specification.json",
+    "sha256": "6329897575c221db4bd011fe2951c929f1e3dfa66d759e86e564e4d3880c2048"
+  },
+  "checks": [
+    {
+      "name": "all three Python artifacts compile",
+      "passed": true
+    },
+    {
+      "name": "producer physical averages versus independent 8-node quadrature at both grids",
+      "passed": true,
+      "maximum_absolute_anomaly_k": 1.3877787807814457e-17,
+      "tolerance_k": 5e-14
+    },
+    {
+      "name": "factory AST matches saved axis factory and restores original source exactly",
+      "passed": true
+    },
+    {
+      "name": "independent physical heat inventory equals retained sharp target",
+      "passed": true,
+      "heat_inventory_k_m3": 97359750000000.0
+    }
+  ],
+  "model_calls": 0,
+  "GPU_jobs": 0
+}

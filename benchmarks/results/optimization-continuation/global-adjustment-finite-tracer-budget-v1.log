@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_finite_tracer_budget_v1.py", line 291, in <module>
+    main()
+    ~~~~^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_finite_tracer_budget_v1.py", line 216, in main
+    e1 = enthalpy_ledger(
+        inputs,
+    ...<6 lines>...
+        spec,
+    )
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_finite_tracer_budget_v1.py", line 89, in enthalpy_ledger
+    assert np.all(np.abs(defect) <= tolerance), float(np.max(np.abs(defect) / tolerance))
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2.686724541876786

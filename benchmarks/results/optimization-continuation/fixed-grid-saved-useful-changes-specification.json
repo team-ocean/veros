@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "question": "Which already saved original thirty-day trial steps achieve useful finite score changes, and how well does the admitted local derivative predict them?",
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "radius": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+    "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2.json",
+    "sha256": "ca9ca1194466e58f0c3c9b880b1afd330c56add3eb67adb5cde6ca9132c307c2"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_useful_changes.py",
+    "sha256": "74c18187dc27408f62282885c571e4f9ccbdb9133045cc29f4180dbe29a7eaad"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_useful_changes_guard.py",
+    "sha256": "97a7b2718ba8db1aae364faaa659febe7dc0ba21f0e5e95a1c6a6aef29b89b6c"
+  },
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 256,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "new_AD_calls": 0,
+    "new_optimizer_calls": 0,
+    "device": "Standard library saved JSON only; no NumPy/JAX/model imports"
+  },
+  "criteria": {
+    "scientific_baseline_coordinate": 0.0,
+    "linearization_coordinate": 0.05,
+    "original_bounds": [
+      -0.25,
+      0.25
+    ],
+    "original_scientific_score_reduction": 0.05,
+    "frozen_target": "Original aligned independent refined thirty-day16profile target. Mean squared scaled discrepancy using.05K/.02gkg comparison units; no new observational noise orpriors.",
+    "data": "13saved entries from8originalordinary responses+5newradiusresponses,12uniquecoordinates. Duplicate.05 mustmatchprofiles/scalarbitwise.",
+    "validation": "Every score independently rebuilt from16savedprofiles andfrozen target at originalprimalrtol1e-10,atol1e-9. Positive radiusverifier andall139sourcehashes checked. Originalfailedderivativescales retained.",
+    "output": "Signed native-gradient predicted and achievedscorechanges, predictionresidual relativeachievedchange andscientific5%effect, scoreoflinearlypredictedprofiles, allcandidate5%targetoutcomes. No new posthoc finite-prediction passcutoff."
+  },
+  "scope": "Pure saved-response interpretation. Reuse originalcoordinate0 scientificbaseline, \u00b1.25bounds, frozen target,5%criterion. Narrow local derivative acceptance and ordinary finite-step usefulness are separate. All larger failed derivative scales remainfailed. Bestsavedtrial is an admissible observed trial, not an optimized or globallybestgrid; no boundendpoint runs, fit, fittedpointproduct validation, physicaladoption orcontinuumclaim. Errorconvergenceorder not inferred.",
+  "stopping_rule": "Wait root separate admission. Stop/preserve on hash/schema/score/duplicate/bounds/verification/resource failure. No model/AD/optimizer/newscale calls."
+}

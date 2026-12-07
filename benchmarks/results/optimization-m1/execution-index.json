@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "path": "benchmarks/results/optimization-m1/global-acceptance/sensitivity_local.json",
+      "status": "passed",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1200,
+        "sampled_peak_process_tree_mib": 6305.125,
+        "seconds": 184.69657084900246
+      }
+    },
+    {
+      "path": "benchmarks/results/optimization-m1/global-acceptance/estimation_local.json",
+      "status": "failed",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1200,
+        "sampled_peak_process_tree_mib": 6106.54296875,
+        "seconds": 365.5795539499959
+      }
+    }
+  ]
+}

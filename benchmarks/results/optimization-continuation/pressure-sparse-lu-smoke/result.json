@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "oracle": {
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py",
+      "sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917"
+    },
+    "original_method_ast_sha256": "95b7b9a26b1d31e30fd3948c71f65d2273a8a8809083871d5844db4848ffadb8",
+    "experimental_source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-sparse-lu-smoke/pressure_sparse_lu_method.py",
+      "sha256": "34bfd080b45d754bd14942b32451728b9f7f199d6fecc3a75b9c19614bf79ddd"
+    },
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_sparse_lu_override.py",
+      "sha256": "3d51f4a8ccb5f8baf906f1b48bf89054cde4eafc4e97a7af4c721a74d77ce912"
+    },
+    "physical_gate_unchanged": true,
+    "operator_and_implicit_rule_unchanged": true,
+    "adopted": false,
+    "scope": "Replace primal/tangent/transpose iterative solve callbacks by independent host sparse LU. Retain the native operator, coefficient derivatives and outer physical gate. Record executed solves through an ordered diagnostic callback."
+  },
+  "records": [
+    {
+      "tag": 0,
+      "residual_norm": 1.2412670766236366e-16
+    },
+    {
+      "tag": 0,
+      "residual_norm": 1.2412670766236366e-16
+    },
+    {
+      "tag": 0,
+      "residual_norm": 5.551115123125783e-17
+    },
+    {
+      "tag": 0,
+      "residual_norm": 1.2412670766236366e-16
+    },
+    {
+      "tag": 1,
+      "residual_norm": 5.551115123125783e-17
+    }
+  ],
+  "jvp_contraction": -0.18995826569276203,
+  "adjoint_contraction": -0.18995826569276203,
+  "independent_contraction": -0.18995826569276206,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_sparse_lu_smoke.py",
+    "sha256": "070d43aa8d3948e7ea0ed01f1f24778a320f2f677da33e45d169f55da8ea12e0"
+  },
+  "scope": "Nonsymmetric native CPU operator with coefficient and RHS derivatives under JIT/JVP/VJP. The independent sparse-LU callback and its transposition agree with a dense analytic solve. No ocean acceptance."
+}

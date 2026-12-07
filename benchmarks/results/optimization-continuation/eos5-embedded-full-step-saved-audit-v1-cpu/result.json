@@ -1,0 +1,206 @@
+{
+  "status": "failed",
+  "stage": "independent retained native boundary verification",
+  "checks": [
+    {
+      "name": "native replay completed before independent observer serialization failed",
+      "passed": true
+    },
+    {
+      "name": "all native routing, ownership and turbulence checks completed successfully",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/velocity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/viscosity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/S",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_S",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure and other momentum terms are active",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "the measured opening TKE and native explicit transport are retained exactly",
+      "passed": true
+    },
+    {
+      "name": "independent embedded turbulent stock with corrected work and native explicit transport",
+      "passed": true
+    },
+    {
+      "name": "the embedded pair keeps positive turbulence and nonnegative eddies",
+      "passed": true
+    },
+    {
+      "name": "the host EKE state contains one paired debit",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "the measured opening TKE and native explicit transport are retained exactly",
+      "passed": true
+    },
+    {
+      "name": "independent embedded turbulent stock with corrected work and native explicit transport",
+      "passed": true
+    },
+    {
+      "name": "the embedded pair keeps positive turbulence and nonnegative eddies",
+      "passed": true
+    },
+    {
+      "name": "the host EKE state contains one paired debit",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "original embedded tracer inventory with surface flux",
+      "passed": true
+    },
+    {
+      "name": "original embedded tracer inventory with surface flux",
+      "passed": true
+    },
+    {
+      "name": "ordinary tracer storage meets the original finite pressure energy bound",
+      "passed": false
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 1.6009250629867893,
+  "native_trace": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "5b31f89675c334816c07024f3d990abfb0d975d6edb5bfd407a5cc4f660d8a6e"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_full_step_saved_audit_v1.py\", line 232, in <module>\n    check(\n    ~~~~~^\n        abs(compensated_energy - represented_energy) <= mp.mpf(str(SPEC[\"PE_recovery_bound_J\"])),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"ordinary tracer storage meets the original finite pressure energy bound\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_full_step_saved_audit_v1.py\", line 45, in check\n    assert value, name\n           ^^^^^\nAssertionError: ordinary tracer storage meets the original finite pressure energy bound\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_full_step_saved_audit_v1.py",
+    "sha256": "245c8a668956917c763281a5497c8e29674b5de3e07b65e93fa5b8c4ee584135"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-saved-audit-v1-specification.json",
+    "sha256": "4323d6d10c4144bc982021a55bc4eabd978ed34299d667d902dc6d7cfcfb32a2"
+  }
+}

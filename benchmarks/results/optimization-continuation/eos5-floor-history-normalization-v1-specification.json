@@ -1,0 +1,44 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_floor_history_normalization_v1.py",
+    "sha256": "f3c2d35e8ea6b48ef294a38217fee15f125bbe03dcc4f51843a37d66acdcded0"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "native_history": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v3-cpu/result.json",
+    "sha256": "059fdebfd135282bc3ed28b56d0a6fda35415ea79dd6cafa1f86e256561b7227"
+  },
+  "counterfactual": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/result.json",
+    "sha256": "fcf1722e9fad892a566cd01613df3bb5934887d9e0aee5223b4d3da2627a5c54"
+  },
+  "native_tke_source": {
+    "path": "/home/dion/codes/veros/veros/core/tke.py",
+    "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+  },
+  "native_step_source": {
+    "path": "/home/dion/codes/veros/veros/veros.py",
+    "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+  },
+  "question": "Does native raw-viscosity normalization of floor-generated friction history create the Prandtl change,and is a physical-viscosity-normalized candidate identical to the audited counterfactual in this regime?",
+  "hypothesis": "Storedpower=M*physicalnu;dividingbyrawnu<floor misrepresentshistoricalshear. Floor-normalizationrecoversshearandPr10 inthiscolumn.",
+  "alternative": "Memoryage/otherphysicsstillrequiresPrchange;correctednormalizationdoesnotmatchkinematicshearorclipbranch,andcandidatewouldneednewroot/evidence.",
+  "method": "Independentvelocity-gradientreconstruction,scalarRi/Prcomparisonsalong savednativepath. One80digitsteadycomparison solveprovescounterfactualintervalstaysfloorvisc/Pr10/free-length/below-background,socandidatewithactualhistoryhasidenticalequationsandphysicalroot.",
+  "candidate": "Separateexperimentalformulation Ri=N/max(previous/max(mu_floor,raw),1e-12). Thischangesnativeconstitutivediagnostic,notcriteria,sourcesorhistoryinputs. Do not reclassifydefaultnativecase.",
+  "criteria": "Originalsource-lineage500epsandnativeequation1e-12/1e-11forconsistency;strictcandidatebranchdomainandPr10equality. Inheritedroot/physical/timecriteriaareclaimableonlyifbranchidentityprovesidenticalequationstoindependentlyauditedcounterfactual.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_MiB": 512,
+    "MP_linear_solves": 1,
+    "new_roots": 0,
+    "new_integrations": 0,
+    "new_native_evaluations": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "Firstlineage/consistency/resourcefailurestops. Failedbranchidentityrequiresnewcandidatephysicalroot;noforcedPr10,historyfreeze,supply/radius/tolerancechange. Passinglocalidentitydoesnotadoptnewglobalphysicalpolicy."
+}

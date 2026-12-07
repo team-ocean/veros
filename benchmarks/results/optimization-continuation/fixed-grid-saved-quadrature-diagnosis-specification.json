@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "question": "Do saved first-step and last-step incoming neutral quadratures or final physical-observer reconstruction branches lie exactly on a switching boundary relevant to the residual grid finite-difference discrepancy?",
+  "hypothesis": "No exactly-zero owned input Nsqr was found over the original30steps, but native neutral drdz is a different quadrature quantity. Joint zero gradients, an observer reconstruction boundary, or neither may occur at saved boundaries. Finding neither narrows these saved-boundary explanations without excluding an unsaved interior transition, another quadrature family, a shared omitted derivative, or amplified arithmetic error.",
+  "saved_activity_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-activity-diagnosis-v2.json",
+    "sha256": "40871db6bcd56949a0ddcb82e77e474401d737450419842026e2fc9f652f64e9"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "numerical_sources": {
+    "eos": {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    "neutral": {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    "observer": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/fixed_grid.py",
+      "sha256": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec"
+    },
+    "remapping": {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b"
+    },
+    "w_geometry": {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    }
+  },
+  "boundaries": [
+    {
+      "label": "initial_coordinate_0.05",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-native-preflight-gpu/coordinate-0.05.npz",
+        "sha256": "0027086a6d404a3aa8d9b13fb96462d1195ecebd6af66b1a172fa8672e0f094d"
+      },
+      "neutral_input_slot_field": "tau",
+      "compare_saved_coefficients": false,
+      "neutral_response_phase": "Input to original step1; source/settings lineage and full input Nsqr must agree with saved baseline activity. No claim of a retained computed initial neutral tensor."
+    },
+    {
+      "label": "final_carry_step30_input_and_day30_observer",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-ordinary.npz",
+        "sha256": "ac736ffd61746040ccfdea302a7c67aa3e9dfd7ff6d4ac9849b6b02542d0aa7b"
+      },
+      "neutral_input_slot_field": "taum1",
+      "compare_saved_coefficients": true,
+      "neutral_response_phase": "The saved carry is day30; native carried neutral coefficients were computed from day29 input, now in taum1. Reconstruct that input for coefficient parity. Observer uses day30 tau."
+    }
+  ],
+  "observation_geometry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-native-preflight-gpu/observation-geometry.npz",
+    "sha256": "1b77cad5ca4251b434a70ede07e205b3a0dd4773a7ff9bdfe931c7bfd9d08b61"
+  },
+  "baseline_activity_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/baseline.npz",
+    "sha256": "8e16779fb003b77da8d70304473f5f0b17e4fa9c342756e61e722e594862b518"
+  },
+  "iso_slopec": 0.001,
+  "iso_dslope": 0.004,
+  "native_primal_rtol": 1e-10,
+  "native_primal_atol": 1e-09,
+  "density_gradient_thresholds": [
+    0,
+    1e-14,
+    1e-12,
+    1e-10,
+    1e-08
+  ],
+  "observer_margin_thresholds": [
+    0,
+    1e-12,
+    1e-10,
+    1e-08
+  ],
+  "maximum_examples": 8,
+  "independent_reconstructions": {
+    "eos": "Extract original archived-matching scalar constants and gsw_drhodT/S ASTs, strip decorators, execute with NumPy and ordinary sqrt only. No JAX import, ocean step or AD product.",
+    "neutral": "Reassemble internal K33 x/y quadrature gradients and tensor contributions with occupied face fractions. Exclude dry and zero-fraction faces and prescribed surface-zero stencils. Check carried Ai_bx/Ai_by and K33 at last-step input under original native primal criterion.",
+    "observer": "Inspect only wet neighboring pairs adjacent to tracer cells cut by internal physical depth boundaries and within each observed region. Count outer Bernstein-min ties only when the same-sign branch is active. Equal positive neighbors whose outer min selects their mean are not counted as active ties.",
+    "W_geometry": "Independently intersect nominal tracer-center intervals with the bed/surface, compare with native W-volume convention including surface half cell. This is not an adopted physical centroid formulation."
+  },
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 400,
+    "available_reserve_mib": 1500,
+    "device": "CPU only; NumPy and standard library, no JAX import",
+    "maximum_full_native_snapshots": 2,
+    "maximum_saved_Nsqr_archives": 1,
+    "maximum_K33_lanes_per_boundary": 8,
+    "maximum_examples_per_lane": 8,
+    "new_model_steps": 0,
+    "new_AD_calls": 0
+  },
+  "scope": "Saved-boundary diagnosis only. Initial and day29 incoming fields do not provide the full neutral schedule over30steps. K33 quadratures do not cover every Ai_ez/Ai_nz stencil. A branch margin or zero alone establishes no causal attribution or failed derivative. Potential reference defects cannot by themselves explain target-free profile FD failures. Original and frozen-convection gates remain failed. No physical adoption, fit, extra FD scale, continuum certificate or matrix promotion.",
+  "stopping_rule": "Do not execute until root releases the serial CPU slot. Stop on source/hash, saved input-slot, coefficient-parity, finite-value or resource failure; preserve the guard/log and all original failures. No model/AD worker is admitted by this specification."
+}

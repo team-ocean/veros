@@ -1,0 +1,91 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_active_background_work_vjp_v1.py",
+    "sha256": "edeef8e698a4d9598207eec3dcd0bf413fb537a93cf8bde7a9cb5aaf7e6e6587"
+  },
+  "matched": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-matched-v1-cpu/result.json",
+    "sha256": "59640f4c1a6e008146d374f8b852dd778c76fc2776b07b5d1784924ea07c4d0d"
+  },
+  "finite_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-verification-v1-cpu/result.json",
+    "sha256": "731130e74bdb86f762313a3e8ca5e2b95f74a460d7d197102bb8b3fddbbfe65a"
+  },
+  "finite_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-v1-cpu/result.json",
+    "sha256": "c7ac07f4eb056fddb644af5811c73b5fb0cce645be1e8787fae068e1e03d2220"
+  },
+  "fixture_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+    "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v18.py",
+      "sha256": "77dc54716cdffe21f42fc192472224a2094b8fb462f7e90d6fa622595f494333"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v5.py",
+      "sha256": "492f6854770e978c25e2ac18c89eb91f989a55cc225297cd7181666691651ac5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_simulation_v4.py",
+      "sha256": "a0e13a1f39b071dc747e4c4eed226e27c0c1e69fa0e5d37d1f44e410ef79ed8e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_moments_v2.py",
+      "sha256": "b02ab5cce8b66cf05c4885f1d271a91d20e8c33a2044ab5e3cf86fa7cf732c41"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v3.py",
+      "sha256": "062babd421d15baabb676fafc65af3643a757f35bd1562b37ea58404b94be515"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_tangent_checks_v1.py",
+      "sha256": "6047bfa1b298d97868147eeae9e68a6ca7211e0d49f9f4d4cc11cf9943cb598d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v2.py",
+      "sha256": "67883983fbbcc3c979bab6747e2caa07f3efeac86a7184b2cd2e0e26fd1f6614"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+      "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+      "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+    }
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "physical_work_value_J": 0.01
+  },
+  "reverse_compiler_options": {},
+  "question": "Can complete-input reverse differentiation recover the checked active-funding response with exact replay?",
+  "hypothesis": "The repaired selector and full capped implicit trajectory support finite cotangents and the original circulation contraction.",
+  "alternative": "A replay, reverse numerical or custom tangent defect prevents this active-phase reverse.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_MiB": 6000,
+    "native_requests": 1,
+    "reverse_requests": 1,
+    "forward_steps": 1,
+    "recomputed_steps": 1,
+    "reverse_steps": 1
+  },
+  "cost_basis": "Measured predecessor85.52s and3003MiB for identical map shape and complete-input work reverse; allow active-phase compilation under original single request, not a retry.",
+  "stop_rule": "Capture raw endpoint/cotangents before checking; stop on first nonfinite, replay, value, count or original contraction/difference miss. No compiler/tolerance/control/source change or unchanged retry.",
+  "scope": "Only active third phase, explicit V18/probe5. No whole-window reverse acceptance."
+}

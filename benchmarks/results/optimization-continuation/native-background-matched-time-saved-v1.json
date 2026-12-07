@@ -1,0 +1,5667 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": 2979,
+  "native_physical_pairs": 74,
+  "reference_roots": 74,
+  "reference_evaluations": 1807,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "steps": [
+    {
+      "step": 1,
+      "branch": "ample",
+      "normalized_root_residual_decimal": "8.28750317804314412743959534094138763917398272420317026576189361831970032880725252108418088E-90",
+      "iterations": 0,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 0.0
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 0.0
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 0.0
+        },
+        {
+          "field": "energy",
+          "relative_error": 0.0
+        },
+        {
+          "field": "bank",
+          "relative_error": 2.000000000000379e-87
+        }
+      ],
+      "work_response_error_J_decimal": "3E-78"
+    },
+    {
+      "step": 2,
+      "branch": "ample",
+      "normalized_root_residual_decimal": "1.00247895322407455604018522143635705892207374381391685504691969261121057363986728534673595E-89",
+      "iterations": 0,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 0.0
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 0.0
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 0.0
+        },
+        {
+          "field": "energy",
+          "relative_error": 0.0
+        },
+        {
+          "field": "bank",
+          "relative_error": 6.000000000001137e-87
+        }
+      ],
+      "work_response_error_J_decimal": "5E-78"
+    },
+    {
+      "step": 3,
+      "branch": "ample",
+      "normalized_root_residual_decimal": "8.93982499201641748375012001666240428485615957966230037961651766607024041034625152147737120E-90",
+      "iterations": 0,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 0.0
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 0.0
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 0.0
+        },
+        {
+          "field": "energy",
+          "relative_error": 0.0
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.0000000000001896e-86
+        }
+      ],
+      "work_response_error_J_decimal": "4E-78"
+    },
+    {
+      "step": 4,
+      "branch": "ample",
+      "normalized_root_residual_decimal": "1.12110223618605408918430070780330382946318340338934858722533629185834709987620392803024726E-89",
+      "iterations": 0,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 0.0
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 0.0
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 0.0
+        },
+        {
+          "field": "energy",
+          "relative_error": 0.0
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.5000000000002844e-86
+        }
+      ],
+      "work_response_error_J_decimal": "6E-78"
+    },
+    {
+      "step": 5,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "2.40657512302749140718671947398010950936439155080627216629058027350217452051610842175628442E-83",
+      "iterations": 3,
+      "constraint_transfer_decimal": "3.278019E-92",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.969479343196376e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 1.5344826962704606e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 7.2161581407940055e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.500378578574e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176262113766e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-5.3573959272675585236564372847777112123146362625199554595015218E-17"
+    },
+    {
+      "step": 6,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "4.86722273344580582514537244418227026456131961204750657621238095781878443829139369929111726E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.75550905659216723886922767789523163735866546630859375E-85",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.829010349094666e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.545027266753976e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 7.575429495294103e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.76680341334726e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.49122882187858553390277138945020535053151950402221518091271815E-16"
+    },
+    {
+      "step": 7,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "4.95981340003323474226836567457156408805062641545214809144729814528964906887052313412212424E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-3.1528235551296150738727907621846287136399496604799441712430052575655281543731689453125E-100",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.471281503950896e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.468060554752927e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 7.907438647559751e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.126261576344247e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.36663854072676358777258755822768334104049515506675609206548629E-16"
+    },
+    {
+      "step": 8,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.05332294592999838314920440200182939373531260600955531187327968114498936990002173469335838E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-5.61596455766795341332903664948245348499681640328837162224978945758209732246486181259093051E-115",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 8.722044081351063e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.328489574051822e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 9.824372048384915e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.398139797130468e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "5.52661461267628348923714306459276996868422171277910306831393498E-16"
+    },
+    {
+      "step": 9,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.14774993825181815427055886736495614181538759870087546513282153530133898028465574176284374E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.08849227263034372011289234614497131083211999837769690398201590443364998622872725536729418E-129",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 8.590755969952478e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 9.076170651630959e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 1.0353360680795064e-15
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.755742255426339e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.80928245185796130044208469498659377395612203512964154254483303E-16"
+    },
+    {
+      "step": 10,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.24309287910986974232153531921513067314392604164997421053392203482071673652004579575073863E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.85128512437544663110178610151211577173248716951920358623129340790551051042379896288218965E-144",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 7.069674379423477e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 9.107461379124381e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 9.212607407200464e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 8.906453065033147e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.74116935278383458247111724543209421659991149705083096256812326E-16"
+    },
+    {
+      "step": 11,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.33935020653786998303127617106427075866802291668202226421929787838931051886852781298574861E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-3.26500333058655459603425123863603943806951061966484202092438239694468637137204409650321124E-159",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.699645116414351e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 9.148727678278055e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.640671337810362e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 9.961368583215235e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.33781233054664118106065472395335027443671482906516995514562251E-16"
+    },
+    {
+      "step": 12,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.43652029541072795611809464980557932551871133818305791380195832117273125772727405636836773E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-5.60181435669822800811004897106468769595840935308275894978775407659991973644633898679049297E-174",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.691690951291671e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 8.025606671293614e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.04316670903745e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 8.485412150190215e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "2.09491074319612908379463438621075525726793211324519964896866668E-16"
+    },
+    {
+      "step": 13,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.53460145835500952763391078838901282801775749712261588230276899534606377995627513549412407E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.01552972498260192960651063024187119835426381834236174944336445313328089835831301379121354E-188",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.875497653851261e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.118558143410487e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.876329612806228e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 9.21652782155472e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "2.92361885815462302007223519039789101074477623355469275331869521E-16"
+    },
+    {
+      "step": 14,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.63359194665121472972948301435969904596158626419264501007773928646346265998319344187676147E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.84523118137358552746513431325031875463392279826081624580963691987343425560492432982116795E-203",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.577786437382974e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.534106760243058e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.973003035059584e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 7.839896579549532e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.78567403415813164362732833326321670372324720631541224971058631E-16"
+    },
+    {
+      "step": 15,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.73348995112774001468399110505576040648245424322854796049820229301168425353252960561740692E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-3.36853768062910285527703402448906455206561292407134435081092551152029587155287528813961915E-218",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.1420924826223687e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 8.264998906949989e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.119367349146301e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.5372129529054725e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.02686960785216973900574509193406684618731150664172572362315330E-16"
+    },
+    {
+      "step": 16,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.83429360304695911445393638060228483018808509218765972039626851363441454802159302450584090E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-6.20687345816913309801192426141313044781349575106055838635316504308787508757507316627390451E-233",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 2.8363458048531102e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.497979017634409e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.063564135852658e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.2884437255481093e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.43017510204358475410365888290824920379272770086069525323420437E-16"
+    },
+    {
+      "step": 17,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "5.93600097498307607475254113693813880351784162483295891771745997644547788183699533225634021E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.16441590232799518615006855057232319079196385442192242828218247097286553191195890516804195E-247",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.4014950308658963e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.415715007744245e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.77355336292985e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.597090125915507e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.29355896302121108417858411729280060015422943964000499554396775E-16"
+    },
+    {
+      "step": 18,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.03861008169206400505259203598432591579833853698052520010853848324677436678315525686788969E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-2.25825390699915376613495974526584075821509231470490315875962281209301323244659543578094604E-262",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.9041758939730497e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.243166377080487e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.7661286558746215e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 2.401864455429086e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-5.3594332856261111560571414048450591954245077537467358290979583E-17"
+    },
+    {
+      "step": 19,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.14211888097370673513413536149283627768697672730223330239010762579069006875020720855595557E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-4.24552294392515959444126366999728010938677837188274871470766457464258702924889491371308757E-277",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.58600746164929e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.041234919256002e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.317672104120596e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 2.859839900513272e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.41904509941918554737366608114136495434991815975823851155877460E-16"
+    },
+    {
+      "step": 20,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.24652527452575222739915485802210684345940811370363372774364557995450881420877711184402165E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-6.85248913422391600770746977345263956596554525584194914258797926970682653333072679690387744E-292",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.640815784953125e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.227489853310338e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.365180360394445e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.2043580497382777e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-3.46911672117370808946966440376093780420747401310522182965738555E-16"
+    },
+    {
+      "step": 21,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.35182710879016189722410666894457342037287279236876377538013635409984187376176232764575949E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.32577286594443044048835320146113571676673929746650069315961449361783935616686441868906219E-306",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.1966213107289383e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.402636895323295e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.875983111928738e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.4241401531516555e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-6.25303810789419261953106665732925398364699490144282887697541656E-16"
+    },
+    {
+      "step": 22,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.45802217579171804297241929906385527930994508916378336661649412858180891022726387988296526E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-1.19413330220719970433885650852531598146943048073180040741220671191049241297064313352455272E-320",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.85245745316817e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.1188207427371546e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.868123243443272e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.028095715966339e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-4.60273624179451319152151010879750643703937585724120970499222707E-16"
+    },
+    {
+      "step": 23,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.56510821396893977358708224475274494620888010282232856302067887369322150273004069039934372E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-2.06286628394187293517064586157886303099220509084175696514600588178063841637874089101805685E-335",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.3137657298143914e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.648895270420208e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.079153046425742e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.646093709908155e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "6.16470364569272116571110872356786643434077947112066862945725139E-16"
+    },
+    {
+      "step": 24,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.67308290899720822304665877397611938173290093682440536360054697730044451311154731711707859E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-3.53741814111617182401879804632803378431176748192349636620559298148585292767206563463636784E-350",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.603215266137851e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.299784961503973e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.105522011427405e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.511370211536071e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.19135513935992446380146405831198123787899401652570993231001710E-16"
+    },
+    {
+      "step": 25,
+      "branch": "limited",
+      "normalized_root_residual_decimal": "6.78194389460440685483122763582490931504565073839510661283734105602460701465943636224684844E-62",
+      "iterations": 2,
+      "constraint_transfer_decimal": "-6.796682861813937838599485939518076503633794E-365",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.539598844163297e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.611821948483945e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.33376091319544e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.613535753447057e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "4.56723032997038984179472837503005761541762446701828931850701171E-16"
+    },
+    {
+      "step": 26,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "2.01672609429919329205962015440216705355500092877499537577718992076006803249837733954443121E-63",
+      "iterations": 2,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.1638117880436446e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.765644813667767e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.343093740087424e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.667400991014669e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.115259735332560245796804715840374068993003564429145491633092108E-15"
+    },
+    {
+      "step": 27,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.99518427790554867090361495411986879535310403822532728063756764961413974730454040734910326E-63",
+      "iterations": 2,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.789737108355893e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.9539979723158555e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.88881181128358e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.406139539120875e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "3.09649857161067576643259617993105280193127040406681209537188219E-16"
+    },
+    {
+      "step": 28,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.97634885691512377492731327100419577330055166295596704050939475772715252282746701133847888E-63",
+      "iterations": 2,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.729678137509454e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.239132190275585e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.462049275368758e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.562620239310011e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "5.31239548492172005614611569449093585634970214223132142312541901E-16"
+    },
+    {
+      "step": 29,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.95995187348146531052476337827655024401111484786969945420675672204108974618360593103041350E-63",
+      "iterations": 2,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.2906196883910066e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.120336777520163e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.810365262784542e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.264509867121279e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "7.01126166297775189522012654841492137911894120746826611780239749E-16"
+    },
+    {
+      "step": 30,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.94576185361242251698149584108472210083228856460580714965135892465390337049654589251482319E-63",
+      "iterations": 2,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.1564299844371177e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 2.9998438755020404e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.863099817410059e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.50626771037804e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "3.70509341716689867713560676341017827445333491193618837999752768E-16"
+    },
+    {
+      "step": 31,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.93357782665379650408801119555004637219437714202578770917462958332910786382152415239856354E-63",
+      "iterations": 2,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.023148125921111e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 2.9514138862579237e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.615067833531787e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.13682336019653e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "3.11308499878342114554970607601769525595684431789958198057239981E-16"
+    },
+    {
+      "step": 32,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.92322448390919491266678547448875418561664162365300304337142817367716269395318857336370485E-63",
+      "iterations": 2,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.428760123549195e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.2703009121558653e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.6938955770252214e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.675018138951025e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.85244656876090368248147097426515647314570944849452688123843490E-16"
+    },
+    {
+      "step": 33,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.60989029662383537288846616421944095812917880578663288935401053477704206023868073746645970E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.958536390798749e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.216663866581319e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.085174903355561e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.880049409977999e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "6.86130955392666540086735559083502330670861637973193852836570567E-15"
+    },
+    {
+      "step": 34,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "3.12355668569071006649743241104033218459946308471736356129715853501894727226236029888210759E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.017652427362812e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.631474427946098e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.642232103615809e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.3246191195981353e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "2.104581709591444024844328710750354985669171190092704923503486411E-14"
+    },
+    {
+      "step": 35,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.85218505843766174231229175748705789211225791176151347989464470729911150682741283995712506E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.810564056518206e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.463255555475664e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.870371067402461e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.056139997285117e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.154863324670618907715508014580660789280195270959524236949953360E-14"
+    },
+    {
+      "step": 36,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.02450334213296693091635687168482250462762541798296115723886509494479726823589216340237441E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.650860262027115e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.974873771342768e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.244051486467151e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.874112980920153e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.083162067067861803964616101736078468242770727686044572283997597E-14"
+    },
+    {
+      "step": 37,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.79808852282260529025391951294426619121788813049093176278440502788506240623746582212396851E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.701043336221916e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.19257125973501e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 8.041307449899068e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.652001431714349e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.95223999357315989888882874179091172694265435423642603016918415E-15"
+    },
+    {
+      "step": 38,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.30595540192383489717053615200129261094189142603180517284558876360337342931110264155199216E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 8.81776102238479e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 8.5579647333270655e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 9.31985763373225e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.135993241749902e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "4.67817016892638632365967535812179814731241090249752137186412060E-15"
+    },
+    {
+      "step": 39,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.59292196095735906356728261719913091841249935341060488276384660628987962100248071998419118E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 7.119227515818118e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 8.008439290727271e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.637614714141862e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.166335080300998e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.80480331481070784723739573450203766528035658590968658884371651E-15"
+    },
+    {
+      "step": 40,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.57105964975170751623167877799513290200030593654234987864615043922699935999918161586746887E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.492426956464185e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.722148711253464e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.124837205400116e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.3612285354704576e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "3.00471521835509585564943826341700613206289299961527488551014039E-15"
+    },
+    {
+      "step": 41,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "2.01783523632439255144098638602729087792920249093963138534852744445630657303222223623146908E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.670506380186847e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.7546201084853845e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.896232400648143e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.484828527005402e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "8.04490996100038797325770384447375410030008720900808381856603210E-15"
+    },
+    {
+      "step": 42,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.06727000033312647219985801451924732985786237024412225317764602212439122300010694713934413E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.906967986905652e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.017054789115829e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.081357468743746e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.207832839597743e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "8.822329430050373283788556574393428647083483955799189700494855E-17"
+    },
+    {
+      "step": 43,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.55412652632924429361292335307989022124431840048080951331801432266657736531008255910172518E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.569686764984914e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 3.5478585602174034e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.4060231511873996e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.70980983718314e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-7.91869247067425982278202866842270425890594566294742920865308952E-15"
+    },
+    {
+      "step": 44,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.88367073033309122340995533256846427633017515259373771731744389129851040481035247206459558E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.0406698313066735e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 3.45689054356619e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.676405680381184e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.712898639295724e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "2.16333627953762973208020625368880673856977708604400427463655956E-15"
+    },
+    {
+      "step": 45,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.27349293612117587592835843678375145667855520539941319710336145279067869780874328821248499E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.599094778591987e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.036070625904476e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.349309599445518e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.7926003614098856e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-5.32014552300067437541293143499481321887721524276241197460613528E-15"
+    },
+    {
+      "step": 46,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "4.17259099878478102135037491559991832711936558192391319314304426569595133530376925105102556E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.836599907726192e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 3.9604385105733144e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.332789918358732e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.946581705552545e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.092921370538219102617123196953082838331700513455413117408031456E-14"
+    },
+    {
+      "step": 47,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "2.95041152033372816360966898841684806570152453965804098625610733522922863823490515182179567E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.749845557489251e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 3.069529860538331e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.252668026389846e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 3.849609837262369e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "1.42973031113554649112768926383834246177144123790884218916288440E-15"
+    },
+    {
+      "step": 48,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.26016621950923765932355920162984861156812138660644547409222902892776838457812020810463975E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.76968806301691e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.0816146617674134e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.923907031290381e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.583108612238007e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-6.47509415308464023873565927023169018913245827281250891484444009E-15"
+    },
+    {
+      "step": 49,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.67468650360331825785850974571606732784448439800566775284643981489364573465859758271102362E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.681659361273412e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 3.695915844891229e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.505512192288626e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.415972001993759e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.39862153555373845781221704735307886074229908896411257621825518E-15"
+    },
+    {
+      "step": 50,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.22851254924405209779695062640389504742556729207884797658018047363343617694651513535699288E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.280105054656897e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.556393538260812e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.584092017496394e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.196414217115235e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-7.69190970798196591521192163549305529398703208265435876767399111E-15"
+    },
+    {
+      "step": 51,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "6.70514738022213686708531574349034546119356565006877972873712700415032268917772245131347415E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.511656942719096e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.504372904677734e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.3377800305162463e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.875562063885039e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.004142504894584693814305767114436575850181844262240326402672996E-14"
+    },
+    {
+      "step": 52,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.91969967496872230067917887425749135116336023526025146623314671188821936355355407999350566E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.162101593834593e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.016915424884775e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.986816006369121e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.806081114161931e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-6.96190228208742554646386270347697483662681985325307192452786827E-15"
+    },
+    {
+      "step": 53,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.24082826652121120368731277403970761490095501315062083752938359451228610846944471545612766E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.026815522326869e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.5983754181665125e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.1123135163239656e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.085837873662294e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.281333304184412542042646389366511658067963402329865706287887452E-14"
+    },
+    {
+      "step": 54,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.47873084279700017228700761124601228092906252945861774300489025798444150716196630357945210E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.710527188665301e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.300305470565304e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.994564736733525e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.794664591299225e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.994212090993008242638160933555934391559040855351621564675829442E-14"
+    },
+    {
+      "step": 55,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.16675771247681403382505644778027512232199039889395142119306607531655131381766233121130047E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.855940605432441e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.237626739619695e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.436086122832542e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.894065364240418e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.960766051106707215410420783269747129934912777272573291025356188E-14"
+    },
+    {
+      "step": 56,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "2.27924188945142071397223282160304142659575925837609714185076129819258797442291227941392719E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.620839437096298e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.949557582936386e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.704261361194272e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.97627609960317e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.821000555342280313593546917138006665862284238934380662588608701E-14"
+    },
+    {
+      "step": 57,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.31129457380054494644822416417627449016873121358793193404948477956812125944860375387620464E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.090210429119602e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.634445580168173e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.655547565296397e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.191853682565737e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.919999688747776447718268239438348680171141802417282177861116891E-14"
+    },
+    {
+      "step": 58,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.16630202651809213321688985581788113775959635022639419936381333760178603664118683098975520E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.264272898656274e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.968530912415743e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.488050495256604e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.149695326485459e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.711570785597927585389650605798246236300553040741805769693283692E-14"
+    },
+    {
+      "step": 59,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.44594599952178212774917758703324504262486533237448600226438387271675486388262622158975517E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.356965203170303e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.47679482552681e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.634095272112974e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.015388634533444e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.649471397669192795000467856434329729413285642501466143628219898E-14"
+    },
+    {
+      "step": 60,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.62603706471819883658019810954631598662112618566392300775173907535977110505486128095118374E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.117475149698934e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.120413233484476e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.4241308267761244e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.180312010326826e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.437324330894471755678436623359235369093855222615604567111492930E-14"
+    },
+    {
+      "step": 61,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.11343626537741520556419497287449291924785134345446797658813634290455667611682379820559977E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.043073901948915e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 5.617134136088325e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.2608481011226426e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.493640824785828e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.794899457230740616765408583859326059253348733981330301259490200E-14"
+    },
+    {
+      "step": 62,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "2.02438789071326278548267700870678265053041573999773377107563385552283110696421016925213869E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 5.749985225582275e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.347248060098873e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.439750724554803e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.784432154125653e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-3.435072683984202708474229158147800570575487912464725937455985419E-14"
+    },
+    {
+      "step": 63,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "3.49653855790709864800266785559213120756055781630229688525396607079204911248128393063322510E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.454307012492717e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.823554608218517e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.36720591224013e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.780338780401497e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-3.973879699580475668385664785602757730486420288138212511337303541E-14"
+    },
+    {
+      "step": 64,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.09330069020220441882932464393838230983566403684582523246863153697033554825975963989175115E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 7.06638110395421e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.728831544625551e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.2852511612294535e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.478335748330356e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-1.357848096682085750470320144013489919654299423309442098592074415E-14"
+    },
+    {
+      "step": 65,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.04152187708073721240356544557170593635692110250892305298016908937333179701472720510595329E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 7.99788503337343e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.986071278101809e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.657205531479732e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.145251670710064e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.898531694608267731276332834810041239866885358240697048340580406E-14"
+    },
+    {
+      "step": 66,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "2.03327566244573409318445015985254118437158187303173457835430593154310005466061541929066651E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 7.695942221058716e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.108264444619488e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 7.060261397130248e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.268251478570536e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.947121177901621038295728029841868448115508537858101544623235807E-14"
+    },
+    {
+      "step": 67,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.42539647767871135356828004264289636245626675041615238388657763998601565738917234219371037E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 7.237193141843452e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.303153911406569e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 5.405377177299188e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.665765337337753e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.679899892650654856822842647320304892719646913778685798880047115E-14"
+    },
+    {
+      "step": 68,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.49882380312607784479981760272751630331131995159599747981216842051657224959596699539605944E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.97494590537542e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.934920554851207e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 4.106533583144992e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.259640070203102e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-3.314806569804305621377295986514395214066786801826424383336559753E-14"
+    },
+    {
+      "step": 69,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "8.01007072048736453417417137904647810053175691772234132685728746246246767943542232377452030E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.670985315113944e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 7.441884825940887e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.194334782626811e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.403773901733723e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-3.454982755721290173640493340967576775317331423136089919642712628E-14"
+    },
+    {
+      "step": 70,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.20013450614231275324290739648239274909058601140779262336925409922911543333634164032044654E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.472477158197415e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 6.006771744310791e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.630656153649753e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.338765476244334e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-3.711185298229613306220448531459109864527880403210627378205568885E-14"
+    },
+    {
+      "step": 71,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.74221523197892685067098758383182721159602500027880661191257163016250304551393826223640525E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.042447879211888e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.924969644222089e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 6.130064869653679e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.715966423884497e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-2.870863884529917956637558793037246648878412132129073674421940119E-14"
+    },
+    {
+      "step": 72,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "1.61561603019848205488624450425819431722734500507860852938244735582361698142198335487307881E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.781079439759868e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.606486894140667e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 9.495172370662348e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.360899818078758e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-4.177829477525101945028865110451924342648664947207674547388226205E-14"
+    },
+    {
+      "step": 73,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "9.62858676280229222290187573109535815597092334902763527553418860807235791520737410425977077E-90",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 6.232265162619977e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 3.923397330001298e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 7.662392457601341e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.428852312204544e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-5.579022987871829303089837112921515885699366225648635963817451653E-14"
+    },
+    {
+      "step": 74,
+      "branch": "empty",
+      "normalized_root_residual_decimal": "2.93550770858608896944230597351795866782528856212124234529949641490407386235709439904250076E-89",
+      "iterations": 3,
+      "constraint_transfer_decimal": "0",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 7.236929394415974e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.01173702197374e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 7.089363692876305e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 6.732509484269825e-16
+        },
+        {
+          "field": "bank",
+          "relative_error": 1.8069176605617023e-16
+        }
+      ],
+      "work_response_error_J_decimal": "-5.310546099977220929629105595031015513616755255212889794581663619E-14"
+    }
+  ],
+  "matched_time_effect_admitted": true,
+  "finer_effect_J_decimal": "779.001584972657145042113533041818165816084650148754447882721715406147970974563415",
+  "coarse_effect_J_decimal": "777.747915262559035454895238381081341426916693795569270924649888488818208851929023",
+  "finer_response_error_J": 6.712045534903029e-13,
+  "time_effect_shift_J_decimal": "1.253669710098109587218294660736824389167956353185176958071826917329762122634392",
+  "time_error_fraction": 0.0016119229450868384,
+  "maximum_numerical_error_fraction": 0.01,
+  "candidate_prediction_J": 777.747915258177,
+  "finer_prediction_error_fraction": 0.0016119229507210425,
+  "fine_native_derivative_J": 779001.5849682732,
+  "fine_own_prediction_error_fraction": 5.627673232540904e-12,
+  "finer_response_allocation_J": {
+    "source": "7406.83916949958522182387682155066039411196270270790483444583083468063648204592945894609600",
+    "heat": "2714.38912608594769962907787685434690718771052070018548299528298548136333024423126302578400",
+    "remaining": "3913.44845844098031505561810504843329899638695958065953812074822709522143679853170196480000",
+    "work": "779.001584972657145042113533041818165816084650148754447882721715406147970974563415",
+    "background_work": "65552.4446332425932602101275476286380558234610928170935657863405892940004675220851041528492",
+    "remaining_background": "-32784.4446332488050530679962063857081352693000210397498157863405892940004669468400039028654"
+  },
+  "coarse_response_allocation_J": {
+    "source": "7398.01625294709688310505987999958137922757393828230505533789795880039719122578389942646027",
+    "heat": "2709.99063348396420526684030452562100083743259314867073833665855886465578805655241012573242",
+    "remaining": "3910.27770420057378582237123653688685293028370892898237798362970352172851562500000000000000",
+    "work": "777.747915262559035454895238381081341426916693795569270924649888488818208851929023",
+    "background_work": "65554.2631192551083736434963772076284760260131174554730190643243115283777848116374866806856",
+    "remaining_background": "-32786.2631192613201665013650861618677012643274792935699224472045898437500000000000000000000"
+  },
+  "time_response_allocation_difference_J": {
+    "source": "8.82291655248833871881694155107901488438876442559977910793287588023929082014555951963573",
+    "heat": "4.39849260198349436223757232872590635027792755151474465862442661670754218767885290005158",
+    "remaining": "3.17075424040652923324686851154644606610325065167716013711852357349292117353170196480000",
+    "work": "1.253669710098109587218294660736824389167956353185176958071826917329762122634392",
+    "background_work": "-1.8184860125151134333688295789904202025520246383794532779837222343773172895523825278364",
+    "remaining_background": "1.8184860125151134333688797761595659950274582538201066608640005497495330531599960971346"
+  },
+  "paired_allocation_residual_J": "2.0553611420605006983807883962986922269735411809877270906533630061265478415E-13",
+  "native_physical_metrics": [
+    {
+      "label": "ample-candidate",
+      "background_pattern": [
+        1e-08,
+        1e-08,
+        1e-08,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 327680000000000.06,
+      "remaining_TKE_J": 327257559191619.44,
+      "physical_work_J": 281295912619.3881,
+      "background_work_J": 14154464.466166232,
+      "initial_background_J": 81920000.0,
+      "remaining_background_J": 67765535.53383377,
+      "PE_change_J": 281545977962.09247,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 954939100969.4573,
+      "KE_change_J": -954939100965.8368,
+      "heat_J": 1096083996730.6814,
+      "recovery_bound_J": 6803.099672381668,
+      "net_transport_J": -2.3283064365386963e-10,
+      "energy_residual_J": 1.8641719081206247,
+      "PE_work_residual_J": -1.7618024091189,
+      "maximum_physical_bank_relative_error": 2.0269560974081637e-17,
+      "maximum_background_bank_relative_error": 3.792590796812954e-17,
+      "maximum_root_residual": 1.426903033596144e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.3906769013328925,
+      "active_background_interfaces": [],
+      "imported_initially_empty_interface_J": 7150527820.407462,
+      "selected_factor": 1.0
+    },
+    {
+      "label": "ample-candidate",
+      "background_pattern": [
+        8.560187095087838e-09,
+        8.56004621006528e-09,
+        7.840260490753158e-09,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 327257559191619.44,
+      "remaining_TKE_J": 326835829391313.25,
+      "physical_work_J": 280974363959.47516,
+      "background_work_J": 14154087.935132114,
+      "initial_background_J": 67765535.53383377,
+      "remaining_background_J": 53611447.598701656,
+      "PE_change_J": 281224428926.5702,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 953833332216.1553,
+      "KE_change_J": -953833332212.1031,
+      "heat_J": 1094588768562.8717,
+      "recovery_bound_J": 6802.731226629619,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 3.209848151425831,
+      "PE_work_residual_J": -0.8400851468286419,
+      "maximum_physical_bank_relative_error": 2.5519564257715792e-17,
+      "maximum_background_bank_relative_error": 3.571766150586026e-17,
+      "maximum_root_residual": 6.151494687844283e-17,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39074964546425095,
+      "active_background_interfaces": [],
+      "imported_initially_empty_interface_J": 7134844450.13924,
+      "selected_factor": 1.0
+    },
+    {
+      "label": "ample-candidate",
+      "background_pattern": [
+        7.120519877617031e-09,
+        7.119956393978053e-09,
+        5.6806990720906455e-09,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 326835829391313.25,
+      "remaining_TKE_J": 326414809085283.8,
+      "physical_work_J": 280653201515.7927,
+      "background_work_J": 14153711.677205935,
+      "initial_background_J": 53611447.598701656,
+      "remaining_background_J": 39457735.92149572,
+      "PE_change_J": 280903266110.621,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 952729047198.1484,
+      "KE_change_J": -952729047201.6987,
+      "heat_J": 1093096151711.7844,
+      "recovery_bound_J": 6802.363255803224,
+      "net_transport_J": -2.3283064365386963e-10,
+      "energy_residual_J": -0.41553486802149564,
+      "PE_work_residual_J": 3.150988385261371,
+      "maximum_physical_bank_relative_error": 5.5268456002121837e-17,
+      "maximum_background_bank_relative_error": 2.0250087659073113e-17,
+      "maximum_root_residual": 2.923668854166144e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39082232795042277,
+      "active_background_interfaces": [],
+      "imported_initially_empty_interface_J": 7119198147.782988,
+      "selected_factor": 1.0
+    },
+    {
+      "label": "ample-candidate",
+      "background_pattern": [
+        5.680998373347107e-09,
+        5.679730690337536e-09,
+        3.5213155091875557e-09,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 326414809085283.8,
+      "remaining_TKE_J": 325994496763889.5,
+      "physical_work_J": 280332424902.1735,
+      "background_work_J": 14153335.692070074,
+      "initial_background_J": 39457735.92149572,
+      "remaining_background_J": 25304400.229425643,
+      "PE_change_J": 280582489122.6169,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 951626243907.3754,
+      "KE_change_J": -951626243905.2191,
+      "heat_J": 1091606140399.4326,
+      "recovery_bound_J": 6801.995759150959,
+      "net_transport_J": 2.3283064365386963e-10,
+      "energy_residual_J": 6.838247225503437,
+      "PE_work_residual_J": 4.751315257799433,
+      "maximum_physical_bank_relative_error": 2.6045899268450947e-16,
+      "maximum_background_bank_relative_error": 5.3339843085046104e-17,
+      "maximum_root_residual": 1.067767640170247e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39089494874241965,
+      "active_background_interfaces": [],
+      "imported_initially_empty_interface_J": 7103588835.812928,
+      "selected_factor": 1.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        4.241622607993893e-09,
+        4.239369237573734e-09,
+        1.3621095675069696e-09,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 325994496763889.5,
+      "remaining_TKE_J": 325574890921244.3,
+      "physical_work_J": 280012033777.7011,
+      "background_work_J": 8928961.200843625,
+      "initial_background_J": 25304400.229425643,
+      "remaining_background_J": 16375439.02858202,
+      "PE_change_J": 280256873617.4726,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 950524920168.7357,
+      "KE_change_J": -950524920167.2181,
+      "heat_J": 1090118729036.2467,
+      "recovery_bound_J": 6801.628736502714,
+      "net_transport_J": -6.984919309616089e-10,
+      "energy_residual_J": 0.09819488308858126,
+      "PE_work_residual_J": -1.429338448029739,
+      "maximum_physical_bank_relative_error": 6.162348686705068e-17,
+      "maximum_background_bank_relative_error": 3.4693188267409844e-17,
+      "maximum_root_residual": 2.5206672023624596e-16,
+      "maximum_factor_error": 1.887379141862766e-15,
+      "maximum_internal_cap_fraction": 0.39096750759286625,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 7088016435.657977,
+      "selected_factor": 0.6308900195841041
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.3336267637056275e-09,
+        3.3305740170064414e-09,
+        3.606798276415301e-24,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 325574890921244.3,
+      "remaining_TKE_J": 325155990054931.2,
+      "physical_work_J": 279692027833.0342,
+      "background_work_J": 2.3644757337927893e-08,
+      "initial_background_J": 16375439.02858202,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 279927938712.0607,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 949425073688.749,
+      "KE_change_J": -949425073696.4094,
+      "heat_J": 1088633912168.832,
+      "recovery_bound_J": 6801.262189261002,
+      "net_transport_J": 6.984919309616089e-10,
+      "energy_residual_J": -8.604860677500255,
+      "PE_work_residual_J": -0.973450624745679,
+      "maximum_physical_bank_relative_error": 5.629725839806085e-17,
+      "maximum_background_bank_relative_error": 7.728047392015647e-17,
+      "maximum_root_residual": 1.4413152856416208e-16,
+      "maximum_factor_error": 1.1463931778507101e-24,
+      "maximum_internal_cap_fraction": 0.3910400041128292,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 7072480868.030731,
+      "selected_factor": 1.6707024250394078e-15
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        6.356738249685954e-39,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 325155990054931.2,
+      "remaining_TKE_J": 324737792667036.8,
+      "physical_work_J": 279372406635.78577,
+      "background_work_J": 4.167459770176766e-23,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 279608317517.0056,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 948326702632.5988,
+      "KE_change_J": -948326702625.0155,
+      "heat_J": 1087151683891.2849,
+      "recovery_bound_J": 6800.896116921085,
+      "net_transport_J": 1.3969838619232178e-09,
+      "energy_residual_J": 8.855849251965992,
+      "PE_work_residual_J": 1.2198504209518433,
+      "maximum_physical_bank_relative_error": 1.8600191889519388e-16,
+      "maximum_background_bank_relative_error": 5.613768792687022e-18,
+      "maximum_root_residual": 1.8984312311893248e-16,
+      "maximum_factor_error": 2.944741453761226e-30,
+      "maximum_internal_cap_fraction": 0.39111243844967364,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 7056982056.869097,
+      "selected_factor": 2.944741453761226e-30
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.1113409172059987e-53,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 324737792667036.8,
+      "remaining_TKE_J": 324320297264408.5,
+      "physical_work_J": 279053169722.15094,
+      "background_work_J": 7.286323261318164e-38,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 279289080597.32355,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 947229805288.0165,
+      "KE_change_J": -947229805296.7198,
+      "heat_J": 1085672038194.1423,
+      "recovery_bound_J": 6800.530515763236,
+      "net_transport_J": 4.656612873077393e-10,
+      "energy_residual_J": -13.52318508841563,
+      "PE_work_residual_J": -4.827415883541107,
+      "maximum_physical_bank_relative_error": 3.5696237806882884e-17,
+      "maximum_background_bank_relative_error": 2.4445277606425466e-17,
+      "maximum_root_residual": 1.732673629703592e-16,
+      "maximum_factor_error": 5.1486775417528634e-45,
+      "maximum_internal_cap_fraction": 0.39118481089248053,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 7041519927.051583,
+      "selected_factor": 5.1486775417528634e-45
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        2.1145010649060373e-68,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 324320297264408.5,
+      "remaining_TKE_J": 323903502357979.75,
+      "physical_work_J": 278734316706.22437,
+      "background_work_J": 1.386414354195887e-52,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 278970227588.91125,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 946134379657.7871,
+      "KE_change_J": -946134379645.667,
+      "heat_J": 1084194969380.3427,
+      "recovery_bound_J": 6800.165385043171,
+      "net_transport_J": 4.656612873077393e-10,
+      "energy_residual_J": 14.826055512647144,
+      "PE_work_residual_J": 2.6868610978126526,
+      "maximum_physical_bank_relative_error": 5.683780438055674e-17,
+      "maximum_background_bank_relative_error": 1.6803118496896375e-16,
+      "maximum_root_residual": 3.4917651854378414e-16,
+      "maximum_factor_error": 9.796970502029823e-60,
+      "maximum_internal_cap_fraction": 0.3912571213924561,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 7026094401.619229,
+      "selected_factor": 9.796970502029823e-60
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        3.530902784025726e-83,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 323903502357979.75,
+      "remaining_TKE_J": 323487406462755.7,
+      "physical_work_J": 278415847202.15674,
+      "background_work_J": 2.315233883782722e-67,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 278651758082.9071,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 945040423746.865,
+      "KE_change_J": -945040423743.6488,
+      "heat_J": 1082720471768.8384,
+      "recovery_bound_J": 6799.800724018046,
+      "net_transport_J": -9.313225746154785e-10,
+      "energy_residual_J": 4.0216837980551645,
+      "PE_work_residual_J": 0.7503706812858582,
+      "maximum_physical_bank_relative_error": 1.8794288797764628e-16,
+      "maximum_background_bank_relative_error": 3.844052385945872e-17,
+      "maximum_root_residual": 1.3868389262813505e-16,
+      "maximum_factor_error": 1.6360821716459453e-74,
+      "maximum_internal_cap_fraction": 0.39132936990084544,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 7010705403.726508,
+      "selected_factor": 1.6360821716459453e-74
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        6.114982543360171e-98,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 323487406462755.7,
+      "remaining_TKE_J": 323072008097799.44,
+      "physical_work_J": 278097760824.15515,
+      "background_work_J": 4.009851289782618e-82,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 278333671703.2651,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 943947935562.3718,
+      "KE_change_J": -943947935560.9795,
+      "heat_J": 1081248539694.5403,
+      "recovery_bound_J": 6799.436531946445,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 0.579248056630604,
+      "PE_work_residual_J": -0.8900610506534576,
+      "maximum_physical_bank_relative_error": 3.0047996502076086e-16,
+      "maximum_background_bank_relative_error": 1.4287636494475147e-16,
+      "maximum_root_residual": 1.9979741670369837e-16,
+      "maximum_factor_error": 2.8336746768159667e-89,
+      "maximum_internal_cap_fraction": 0.3914015563689334,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6995352856.641346,
+      "selected_factor": 2.8336746768159667e-89
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.0304043859501536e-112,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 323072008097799.44,
+      "remaining_TKE_J": 322657305786218.25,
+      "physical_work_J": 277780057186.4852,
+      "background_work_J": 6.75716685803252e-97,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 278015968065.6571,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 942856913113.5977,
+      "KE_change_J": -942856913111.939,
+      "heat_J": 1079779167508.2618,
+      "recovery_bound_J": 6799.072808088385,
+      "net_transport_J": 2.3283064365386963e-10,
+      "energy_residual_J": 0.7645048358244821,
+      "PE_work_residual_J": -0.8281151056289673,
+      "maximum_physical_bank_relative_error": 2.635042213310473e-16,
+      "maximum_background_bank_relative_error": 6.475389463823573e-17,
+      "maximum_root_residual": 1.5095297879610438e-16,
+      "maximum_factor_error": 4.7752689642193096e-104,
+      "maximum_internal_cap_fraction": 0.39147368074804406,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6980036683.745154,
+      "selected_factor": 4.7752689642193096e-104
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.8348741686712864e-127,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 322657305786218.25,
+      "remaining_TKE_J": 322243298055150.2,
+      "physical_work_J": 277462735903.4725,
+      "background_work_J": 1.20333651446856e-111,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 277698646781.23956,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 941767354412.0028,
+      "KE_change_J": -941767354407.9249,
+      "heat_J": 1078312349576.6669,
+      "recovery_bound_J": 6798.709551705308,
+      "net_transport_J": -4.656612873077393e-10,
+      "energy_residual_J": 1.9167334892554209,
+      "PE_work_residual_J": -2.2328841984272003,
+      "maximum_physical_bank_relative_error": 2.739490735341179e-16,
+      "maximum_background_bank_relative_error": 3.0824373902369213e-17,
+      "maximum_root_residual": 2.1340624054149075e-16,
+      "maximum_factor_error": 8.504166493197771e-119,
+      "maximum_internal_cap_fraction": 0.39154574298954103,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6964756808.532886,
+      "selected_factor": 8.504166493197771e-119
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        3.275407943719553e-142,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 322243298055150.2,
+      "remaining_TKE_J": 321829983435749.56,
+      "physical_work_J": 277145796589.5032,
+      "background_work_J": 2.1481768626191237e-126,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 277381707470.71704,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 940679257471.2158,
+      "KE_change_J": -940679257472.2372,
+      "heat_J": 1076848080282.2124,
+      "recovery_bound_J": 6798.346762060077,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 0.06253270886372775,
+      "PE_work_residual_J": 1.2138499021530151,
+      "maximum_physical_bank_relative_error": 5.148199116651582e-16,
+      "maximum_background_bank_relative_error": 2.8230609917118896e-17,
+      "maximum_root_residual": 1.584269044788387e-16,
+      "maximum_factor_error": 1.5181900810358644e-133,
+      "maximum_internal_cap_fraction": 0.39161774304482805,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6949513154.613056,
+      "selected_factor": 1.5181900810358644e-133
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        5.875195926638957e-157,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 321829983435749.56,
+      "remaining_TKE_J": 321417360463174.5,
+      "physical_work_J": 276829238859.0264,
+      "background_work_J": 3.853459359486721e-141,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 277065149738.8358,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 939592620307.0353,
+      "KE_change_J": -939592620308.0414,
+      "heat_J": 1075386354023.0974,
+      "recovery_bound_J": 6797.9844384169755,
+      "net_transport_J": 4.656612873077393e-10,
+      "energy_residual_J": -1.1558927438454702,
+      "PE_work_residual_J": -0.19062450528144836,
+      "maximum_physical_bank_relative_error": 7.17669547244403e-17,
+      "maximum_background_bank_relative_error": 5.021541428570926e-17,
+      "maximum_root_residual": 1.3212341967892628e-16,
+      "maximum_factor_error": 2.723443352220522e-148,
+      "maximum_internal_cap_fraction": 0.39168968086534817,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6934305645.707788,
+      "selected_factor": 2.723443352220522e-148
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.0638603197699213e-171,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 321417360463174.5,
+      "remaining_TKE_J": 321005427676572.2,
+      "physical_work_J": 276513062326.5553,
+      "background_work_J": 6.978093693200348e-156,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 276748973206.759,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 938507440937.4307,
+      "KE_change_J": -938507440940.2565,
+      "heat_J": 1073927165213.2078,
+      "recovery_bound_J": 6797.622580041701,
+      "net_transport_J": 2.3283064365386963e-10,
+      "energy_residual_J": -2.6118860981659964,
+      "PE_work_residual_J": 0.20367372035980225,
+      "maximum_physical_bank_relative_error": 4.673592408479288e-17,
+      "maximum_background_bank_relative_error": 1.5506202814242092e-17,
+      "maximum_root_residual": 1.949942532709497e-16,
+      "maximum_factor_error": 4.9319174623956593e-163,
+      "maximum_internal_cap_fraction": 0.39176155640258453,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6919134205.65285,
+      "selected_factor": 4.9319174623956593e-163
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.9616167639381445e-186,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 321005427676572.2,
+      "remaining_TKE_J": 320594183619065.94,
+      "physical_work_J": 276197266606.6678,
+      "background_work_J": 1.2867378344047196e-170,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 276433177483.50323,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 937423717382.5416,
+      "KE_change_J": -937423717390.9005,
+      "heat_J": 1072470508282.0613,
+      "recovery_bound_J": 6797.261186201366,
+      "net_transport_J": -6.984919309616089e-10,
+      "energy_residual_J": -11.583704485674389,
+      "PE_work_residual_J": -3.164528638124466,
+      "maximum_physical_bank_relative_error": 2.1279533133513794e-16,
+      "maximum_background_bank_relative_error": 1.722497049647268e-16,
+      "maximum_root_residual": 9.634027046560162e-17,
+      "maximum_factor_error": 9.094535169741344e-178,
+      "maximum_internal_cap_fraction": 0.39183336960806037,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6903998758.39767,
+      "selected_factor": 9.094535169741344e-178
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        3.739691545651807e-201,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 320594183619065.94,
+      "remaining_TKE_J": 320183626837741.9,
+      "physical_work_J": 275881851314.0089,
+      "background_work_J": 2.4532136606066313e-185,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 276117762190.0706,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 936341447664.6785,
+      "KE_change_J": -936341447669.235,
+      "heat_J": 1071016377674.7566,
+      "recovery_bound_J": 6796.900256164488,
+      "net_transport_J": 2.3283064365386963e-10,
+      "energy_residual_J": -8.471417858381756,
+      "PE_work_residual_J": -3.9382659792900085,
+      "maximum_physical_bank_relative_error": 1.387696485125477e-16,
+      "maximum_background_bank_relative_error": 8.190557921541667e-17,
+      "maximum_root_residual": 3.39267415293629e-16,
+      "maximum_factor_error": 1.7339526535545865e-192,
+      "maximum_internal_cap_fraction": 0.39190512043333925,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6888899228.005385,
+      "selected_factor": 1.7339526535545865e-192
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        6.912147137165353e-216,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 320183626837741.9,
+      "remaining_TKE_J": 319773755883635.06,
+      "physical_work_J": 275566816063.2919,
+      "background_work_J": 4.534571099978672e-200,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 275802726940.9881,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 935260629808.3241,
+      "KE_change_J": -935260629816.1283,
+      "heat_J": 1069564767851.9183,
+      "recovery_bound_J": 6796.5397892009905,
+      "net_transport_J": 2.3283064365386963e-10,
+      "energy_residual_J": -10.023006036062725,
+      "PE_work_residual_J": -2.303818941116333,
+      "maximum_physical_bank_relative_error": 3.1298693236838097e-16,
+      "maximum_background_bank_relative_error": 3.894880774914484e-17,
+      "maximum_root_residual": 2.517030712473358e-16,
+      "maximum_factor_error": 3.205158364798047e-207,
+      "maximum_internal_cap_fraction": 0.39197680883002445,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6873835538.652874,
+      "selected_factor": 3.205158364798047e-207
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.0970081498220118e-230,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 319773755883635.06,
+      "remaining_TKE_J": 319364569311716.2,
+      "physical_work_J": 275252160469.2987,
+      "background_work_J": 7.197086289434819e-215,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 275488071350.2789,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 934181261840.1313,
+      "KE_change_J": -934181261847.3492,
+      "heat_J": 1068115673289.6442,
+      "recovery_bound_J": 6796.179784582197,
+      "net_transport_J": -2.3283064365386963e-10,
+      "energy_residual_J": -6.277544095297344,
+      "PE_work_residual_J": 0.980149656534195,
+      "maximum_physical_bank_relative_error": 1.4456984274790918e-16,
+      "maximum_background_bank_relative_error": 5.0927661680053055e-17,
+      "maximum_root_residual": 2.878799523475318e-16,
+      "maximum_factor_error": 5.0872302569925783e-222,
+      "maximum_internal_cap_fraction": 0.39204843474976053,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6858807614.630761,
+      "selected_factor": 5.0872302569925783e-222
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        2.0872307184018482e-245,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 319364569311716.2,
+      "remaining_TKE_J": 318956065680878.75,
+      "physical_work_J": 274937884146.88275,
+      "background_work_J": 1.3694333246752072e-229,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 275173795027.58984,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 933103341788.9266,
+      "KE_change_J": -933103341795.4756,
+      "heat_J": 1066669088479.4528,
+      "recovery_bound_J": 6795.820241580829,
+      "net_transport_J": -4.656612873077393e-10,
+      "energy_residual_J": -5.86344672658015,
+      "PE_work_residual_J": 0.707072377204895,
+      "maximum_physical_bank_relative_error": 8.673325866466e-17,
+      "maximum_background_bank_relative_error": 1.6708024447677945e-16,
+      "maximum_root_residual": 4.604013468362641e-16,
+      "maximum_factor_error": 9.680036124092627e-237,
+      "maximum_internal_cap_fraction": 0.39211999814423193,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6843815380.34348,
+      "selected_factor": 9.680036124092627e-237
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.8490696837237285e-259,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 318956065680878.75,
+      "remaining_TKE_J": 318548243553925.25,
+      "physical_work_J": 274623986710.9694,
+      "background_work_J": 1.2132414952392792e-243,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 274859897593.45508,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 932026867685.7075,
+      "KE_change_J": -932026867680.3024,
+      "heat_J": 1065225007928.2303,
+      "recovery_bound_J": 6795.461159471008,
+      "net_transport_J": 2.3283064365386963e-10,
+      "energy_residual_J": 7.858614788274281,
+      "PE_work_residual_J": 2.4856811612844467,
+      "maximum_physical_bank_relative_error": 1.019460539065592e-16,
+      "maximum_background_bank_relative_error": 1.5254245078576646e-19,
+      "maximum_root_residual": 2.0856039327572224e-16,
+      "maximum_factor_error": 8.576196720733186e-251,
+      "maximum_internal_cap_fraction": 0.39219149896516364,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6828858760.309263,
+      "selected_factor": 8.576196720733186e-251
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        3.142166460489719e-274,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 318548243553925.25,
+      "remaining_TKE_J": 318141101497554.06,
+      "physical_work_J": 274310467776.55746,
+      "background_work_J": 2.0618006571802168e-258,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 274546378657.64972,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 930951837563.6451,
+      "KE_change_J": -930951837563.0796,
+      "heat_J": 1063783426158.1793,
+      "recovery_bound_J": 6795.102537528238,
+      "net_transport_J": -4.656612873077393e-10,
+      "energy_residual_J": 1.5666069843573496,
+      "PE_work_residual_J": 1.0922625362873077,
+      "maximum_physical_bank_relative_error": 3.6846933365151656e-16,
+      "maximum_background_bank_relative_error": 5.915874213801552e-17,
+      "maximum_root_residual": 1.0671843182502046e-16,
+      "maximum_factor_error": 1.4574898441133643e-265,
+      "maximum_internal_cap_fraction": 0.39226293716432176,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6813937679.160213,
+      "selected_factor": 1.4574898441133643e-265
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        5.301025312223733e-289,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 318141101497554.06,
+      "remaining_TKE_J": 317734638082346.6,
+      "physical_work_J": 273997326958.7204,
+      "background_work_J": 3.478570705768273e-273,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 274233237835.2562,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 929878249458.0826,
+      "KE_change_J": -929878249457.7522,
+      "heat_J": 1062344337706.7639,
+      "recovery_bound_J": 6794.744375029416,
+      "net_transport_J": -2.3283064365386963e-10,
+      "energy_residual_J": -3.172976329107769,
+      "PE_work_residual_J": -3.46418659389019,
+      "maximum_physical_bank_relative_error": 9.216154987376481e-17,
+      "maximum_background_bank_relative_error": 2.686361949943668e-17,
+      "maximum_root_residual": 1.662161870798676e-16,
+      "maximum_factor_error": 2.459071043122694e-280,
+      "maximum_internal_cap_fraction": 0.39233431269351304,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6799052061.642275,
+      "selected_factor": 2.459071043122694e-280
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        1.0021732658716435e-303,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 317734638082346.6,
+      "remaining_TKE_J": 317328851882753.8,
+      "physical_work_J": 273684563872.60825,
+      "background_work_J": 6.576687517857025e-288,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 273920474749.33102,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 928806101406.5369,
+      "KE_change_J": -928806101409.8477,
+      "heat_J": 1060907737126.6616,
+      "recovery_bound_J": 6794.386671252821,
+      "net_transport_J": 4.656612873077393e-10,
+      "energy_residual_J": -6.679319336195476,
+      "PE_work_residual_J": -3.277235686779022,
+      "maximum_physical_bank_relative_error": 3.2316687806783145e-16,
+      "maximum_background_bank_relative_error": 2.0971580501391857e-15,
+      "maximum_root_residual": 2.6368218835428166e-16,
+      "maximum_factor_error": 4.649313346685271e-295,
+      "maximum_internal_cap_fraction": 0.3924056255045852,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6784201832.615305,
+      "selected_factor": 4.649313346685271e-295
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 317328851882753.8,
+      "remaining_TKE_J": 316923741477083.3,
+      "physical_work_J": 273372178133.44824,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 273608089011.5108,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 927735391448.6974,
+      "KE_change_J": -927735391449.6249,
+      "heat_J": 1059473618985.7079,
+      "recovery_bound_J": 6794.029425478111,
+      "net_transport_J": 0.0,
+      "energy_residual_J": -2.9200475952820852,
+      "PE_work_residual_J": -1.9374532401561737,
+      "maximum_physical_bank_relative_error": 2.019797660818349e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.1152039623394055e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.3924768755494271,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6769386917.0530615,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 316923741477083.3,
+      "remaining_TKE_J": 316519305447486.3,
+      "physical_work_J": 273060169356.54648,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 273296080238.92297,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 926666117626.4275,
+      "KE_change_J": -926666117631.5398,
+      "heat_J": 1058041977866.8461,
+      "recovery_bound_J": 6793.6726369863245,
+      "net_transport_J": 9.313225746154785e-10,
+      "energy_residual_J": -2.725035800714977,
+      "PE_work_residual_J": 2.376486763358116,
+      "maximum_physical_bank_relative_error": 5.0489499193846856e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.1743657915737651e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39254806277996873,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6754607240.043238,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 316519305447486.3,
+      "remaining_TKE_J": 316115542379944.75,
+      "physical_work_J": 272748537157.28934,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 272984448034.79636,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 925598277983.7654,
+      "KE_change_J": -925598277977.5153,
+      "heat_J": 1056612808368.0768,
+      "recovery_bound_J": 6793.316305059875,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 3.8053383090300485,
+      "PE_work_residual_J": -2.4929537028074265,
+      "maximum_physical_bank_relative_error": 1.9391382993982846e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.251246908850671e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39261918714818134,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6739862726.787487,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 316115542379944.75,
+      "remaining_TKE_J": 315712450864258.1,
+      "physical_work_J": 272437281151.14453,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 272673192030.88138,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 924531870566.9227,
+      "KE_change_J": -924531870565.6549,
+      "heat_J": 1055186105102.405,
+      "recovery_bound_J": 6792.960428982543,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 0.976160989026539,
+      "PE_work_residual_J": -0.2631417065858841,
+      "maximum_physical_bank_relative_error": 1.2746591068797363e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.545070032921256e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.3926902486060777,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6725153302.601436,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 315712450864258.1,
+      "remaining_TKE_J": 315310029494031.0,
+      "physical_work_J": 272126400953.66226,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 272362311834.7747,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 923466893424.2836,
+      "KE_change_J": -923466893424.3221,
+      "heat_J": 1053761862697.79,
+      "recovery_bound_J": 6792.605008039475,
+      "net_transport_J": 2.3283064365386963e-10,
+      "energy_residual_J": 1.131315574864857,
+      "PE_work_residual_J": 1.112418457865715,
+      "maximum_physical_bank_relative_error": 1.995771567038636e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.8525646140513546e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39276124710571214,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6710478892.914685,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 315310029494031.0,
+      "remaining_TKE_J": 314908276866659.8,
+      "physical_work_J": 271815896180.47736,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 272051807063.62698,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 922403344606.4087,
+      "KE_change_J": -922403344610.9313,
+      "heat_J": 1052340075797.0951,
+      "recovery_bound_J": 6792.250041517186,
+      "net_transport_J": -4.656612873077393e-10,
+      "energy_residual_J": -1.407247259397991,
+      "PE_work_residual_J": 3.1496084928512573,
+      "maximum_physical_bank_relative_error": 1.3730166338628686e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.57413599179838e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39283218259918057,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6695839423.2708645,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 314908276866659.8,
+      "remaining_TKE_J": 314507191583320.56,
+      "physical_work_J": 271505766447.3095,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 271741677327.97305,
+      "boundary_PE_input_J": 235910880.0,
+      "physical_shear_J": 921341222166.032,
+      "KE_change_J": -921341222165.1707,
+      "heat_J": 1050920739058.0348,
+      "recovery_bound_J": 6791.895528703549,
+      "net_transport_J": -4.656612873077393e-10,
+      "energy_residual_J": 1.574079976300709,
+      "PE_work_residual_J": 0.6635255813598633,
+      "maximum_physical_bank_relative_error": 1.6321076894888695e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.7032545388237298e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39290305503862044,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 6681234819.327606,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 314507191583320.56,
+      "remaining_TKE_J": 308179895495665.56,
+      "physical_work_J": 4301891709275.392,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 4305666283356.5176,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 14597125725102.182,
+      "KE_change_J": -14597125725098.688,
+      "heat_J": 16622530103481.736,
+      "recovery_bound_J": 6792.61240661552,
+      "net_transport_J": -1.4901161193847656e-08,
+      "energy_residual_J": 4.603327525779605,
+      "PE_work_residual_J": 1.1252858638763428,
+      "maximum_physical_bank_relative_error": 6.317870523230403e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.8501954258726764e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39350466510087706,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 104922465139.26003,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 308179895495665.56,
+      "remaining_TKE_J": 302017500170078.6,
+      "physical_work_J": 4224127599499.578,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 4227902173577.659,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 14331390921132.465,
+      "KE_change_J": -14331390921139.377,
+      "heat_J": 16269658647219.875,
+      "recovery_bound_J": 6786.989332732729,
+      "net_transport_J": -1.1175870895385742e-08,
+      "energy_residual_J": -8.796020733192563,
+      "PE_work_residual_J": -1.918574571609497,
+      "maximum_physical_bank_relative_error": 1.0820551681451866e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.295593359873837e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39462123811845584,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 101333231404.78255,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 302017500170078.6,
+      "remaining_TKE_J": 296014652491867.8,
+      "physical_work_J": 4147859230585.9365,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 4151633804670.76,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 14071296831167.447,
+      "KE_change_J": -14071296831160.438,
+      "heat_J": 15926285278792.334,
+      "recovery_bound_J": 6781.479606439561,
+      "net_transport_J": 3.725290298461914e-09,
+      "energy_residual_J": 11.82559753768146,
+      "PE_work_residual_J": 4.823184013366699,
+      "maximum_physical_bank_relative_error": 5.179884983571623e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.3401588626459914e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39572135984236084,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 97879161837.09074,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 296014652491867.8,
+      "remaining_TKE_J": 290166220548439.6,
+      "physical_work_J": 4073061669360.2314,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 4076836243438.825,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 13816720731663.102,
+      "KE_change_J": -13816720731663.78,
+      "heat_J": 15592091005731.04,
+      "recovery_bound_J": 6776.080443637565,
+      "net_transport_J": 7.450580596923828e-09,
+      "energy_residual_J": -2.115762935951352,
+      "PE_work_residual_J": -1.4064040184020996,
+      "maximum_physical_bank_relative_error": 1.1951933906126012e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.3796775992680816e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39680484039412434,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 94555640652.25998,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 290166220548439.6,
+      "remaining_TKE_J": 284467282253526.8,
+      "physical_work_J": 3999710123804.1245,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 4003484697884.161,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 13567542171425.516,
+      "KE_change_J": -13567542171430.584,
+      "heat_J": 15266770342534.188,
+      "recovery_bound_J": 6770.789142368009,
+      "net_transport_J": 0.0,
+      "energy_residual_J": -5.036485897377133,
+      "PE_work_residual_J": 0.03639054298400879,
+      "maximum_physical_bank_relative_error": 9.469454653374624e-18,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.5201029008966402e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39787149293939145,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 91358171159.77817,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 284467282253526.8,
+      "remaining_TKE_J": 278913114644895.56,
+      "physical_work_J": 3927779960030.355,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3931554534108.811,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 13323642963594.455,
+      "KE_change_J": -13323642963599.096,
+      "heat_J": 14950030612195.35,
+      "recovery_bound_J": 6765.603079747277,
+      "net_transport_J": 1.1175870895385742e-08,
+      "energy_residual_J": -6.16348765976727,
+      "PE_work_residual_J": -1.5438673496246338,
+      "maximum_physical_bank_relative_error": 7.636308597013654e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.600050527948976e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39892113379948163,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 88282375177.68459,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 278913114644895.56,
+      "remaining_TKE_J": 273499183812758.38,
+      "physical_work_J": 3857246717947.6855,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3861021292030.898,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 13084907174892.205,
+      "KE_change_J": -13084907174886.59,
+      "heat_J": 14641591289081.752,
+      "recovery_bound_J": 6760.519709049643,
+      "net_transport_J": 3.725290298461914e-09,
+      "energy_residual_J": 8.862561954185367,
+      "PE_work_residual_J": 3.2121076583862305,
+      "maximum_physical_bank_relative_error": 1.7038442630167262e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.33594663359321e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39995358256063573,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 85323992232.92613,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 273499183812758.38,
+      "remaining_TKE_J": 268221135418945.3,
+      "physical_work_J": 3788086125689.7266,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3791860699771.004,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 12851221112392.855,
+      "KE_change_J": -12851221112386.17,
+      "heat_J": 14341183380516.21,
+      "recovery_bound_J": 6755.536556928886,
+      "net_transport_J": -7.450580596923828e-09,
+      "energy_residual_J": 7.972482455894351,
+      "PE_work_residual_J": 1.2774016857147217,
+      "maximum_physical_bank_relative_error": 8.876299768732435e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.6719215749292075e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.40096866218086763,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 82478878568.17784,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 268221135418945.3,
+      "remaining_TKE_J": 263074785769520.78,
+      "physical_work_J": 3720274112877.7095,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3724048686960.5767,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 12622473308047.965,
+      "KE_change_J": -12622473308045.387,
+      "heat_J": 14048548844594.791,
+      "recovery_bound_J": 6750.6512207706655,
+      "net_transport_J": -7.450580596923828e-09,
+      "energy_residual_J": 5.444527400657535,
+      "PE_work_residual_J": 2.86685848236084,
+      "maximum_physical_bank_relative_error": 2.501636982888779e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.240345869745436e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4019661990943368,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 79743005974.9317,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 263074785769520.78,
+      "remaining_TKE_J": 258056113405985.9,
+      "physical_work_J": 3653786822783.4185,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3657561396861.3315,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 12398554501186.27,
+      "KE_change_J": -12398554501180.53,
+      "heat_J": 13763440041937.719,
+      "recovery_bound_J": 6745.861366168203,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 3.6446759831160307,
+      "PE_work_residual_J": -2.086963653564453,
+      "maximum_physical_bank_relative_error": 3.8098969661812347e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.2560128588849036e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.40294602331316326,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 77112460471.29112,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 258056113405985.9,
+      "remaining_TKE_J": 253161251182494.6,
+      "physical_work_J": 3588600623454.8574,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3592375197533.999,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 12179357619188.432,
+      "KE_change_J": -12179357619193.268,
+      "heat_J": 13485619219224.863,
+      "recovery_bound_J": 6741.164724514188,
+      "net_transport_J": 3.725290298461914e-09,
+      "energy_residual_J": -5.717355953529477,
+      "PE_work_residual_J": -0.8587591648101807,
+      "maximum_physical_bank_relative_error": 9.848550529178588e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.283925104893121e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.40390796852660676,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 74583440841.61772,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 253161251182494.6,
+      "remaining_TKE_J": 248386478798643.16,
+      "physical_work_J": 3524692117863.8506,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3528466691943.917,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 11964777756522.467,
+      "KE_change_J": -11964777756517.346,
+      "heat_J": 13214858022510.043,
+      "recovery_bound_J": 6736.55909070236,
+      "net_transport_J": 7.450580596923828e-09,
+      "energy_residual_J": 5.189617885276675,
+      "PE_work_residual_J": 0.06638646125793457,
+      "maximum_physical_bank_relative_error": 9.554094824620014e-18,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.070706752004766e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.40485187219753577,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 72152257053.9587,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 248386478798643.16,
+      "remaining_TKE_J": 243728215759380.97,
+      "physical_work_J": 3462038153131.5483,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3465812727210.567,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 11754712152311.193,
+      "KE_change_J": -11754712152316.46,
+      "heat_J": 12950937038441.807,
+      "recovery_bound_J": 6732.042320932589,
+      "net_transport_J": -3.725290298461914e-09,
+      "energy_residual_J": -6.2770750392228365,
+      "PE_work_residual_J": -0.9815003871917725,
+      "maximum_physical_bank_relative_error": 6.857286741822423e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.900096217955753e-17,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.40577757565611156,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 69815328570.03366,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 243728215759380.97,
+      "remaining_TKE_J": 239183014735443.66,
+      "physical_work_J": 3400615828884.803,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3404390402962.7236,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 11549060166589.678,
+      "KE_change_J": -11549060166588.727,
+      "heat_J": 12693645361642.188,
+      "recovery_bound_J": 6727.612330613674,
+      "net_transport_J": -3.725290298461914e-09,
+      "energy_residual_J": -1.13028453476727,
+      "PE_work_residual_J": -2.0796847343444824,
+      "maximum_physical_bank_relative_error": 5.3461122568252177e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.5508969405888827e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.40668492419061836,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 67569182561.47562,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 239183014735443.66,
+      "remaining_TKE_J": 234747555299438.56,
+      "physical_work_J": 3340402504793.5566,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3344177078875.5415,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 11347723255398.836,
+      "KE_change_J": -11347723255397.857,
+      "heat_J": 12442780186610.432,
+      "recovery_bound_J": 6723.267092358455,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 3.0182054173201323,
+      "PE_work_residual_J": 1.9845941066741943,
+      "maximum_physical_bank_relative_error": 2.615400029022964e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.81388475184355e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4075737671353707,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 65410452045.00131,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 234747555299438.56,
+      "remaining_TKE_J": 230418638014325.3,
+      "physical_work_J": 3281375807336.645,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3285150381415.3457,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 11150604944849.602,
+      "KE_change_J": -11150604944858.861,
+      "heat_J": 12198146422626.168,
+      "recovery_bound_J": 6719.0046340661675,
+      "net_transport_J": 5.587935447692871e-09,
+      "energy_residual_J": -10.57447456009686,
+      "PE_work_residual_J": -1.2991478443145752,
+      "maximum_physical_bank_relative_error": 1.1190650288090873e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.4338376309939805e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.408443957955635,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 63335873948.22358,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 230418638014325.3,
+      "remaining_TKE_J": 226193178852539.66,
+      "physical_work_J": 3223513635840.949,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3227288209920.227,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 10957610804281.92,
+      "KE_change_J": -10957610804279.176,
+      "heat_J": 11959556330226.61,
+      "recovery_bound_J": 6714.8230370872825,
+      "net_transport_J": -3.725290298461914e-09,
+      "energy_residual_J": 1.9902007710188627,
+      "PE_work_residual_J": -0.7224066257476807,
+      "maximum_physical_bank_relative_error": 1.3578942924617715e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 7.690496352039746e-17,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.40929535432950076,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 61342287116.91543,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 226193178852539.66,
+      "remaining_TKE_J": 222068203925410.6,
+      "physical_work_J": 3166794167836.4272,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3170568741917.061,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 10768648418633.18,
+      "KE_change_J": -10768648418634.717,
+      "heat_J": 11726829177925.84,
+      "recovery_bound_J": 6710.720434466366,
+      "net_transport_J": 1.862645149230957e-09,
+      "energy_residual_J": -0.884028660133481,
+      "PE_work_residual_J": 0.6337459087371826,
+      "maximum_physical_bank_relative_error": 1.3497424485301727e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.5696948851202355e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.41012781822664507,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 59426630273.687904,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 222068203925410.6,
+      "remaining_TKE_J": 218040844503833.97,
+      "physical_work_J": 3111195863767.2334,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3114970437847.346,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 10583627360121.451,
+      "KE_change_J": -10583627360123.037,
+      "heat_J": 11499790917930.854,
+      "recovery_bound_J": 6706.695009258778,
+      "net_transport_J": -1.1175870895385742e-08,
+      "energy_residual_J": -1.45411323197186,
+      "PE_work_residual_J": 0.11268377304077148,
+      "maximum_physical_bank_relative_error": 7.295651986910505e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.252307634359402e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4109412159839338,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 57585939937.242744,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 218040844503833.97,
+      "remaining_TKE_J": 214108332312387.53,
+      "physical_work_J": 3056697471097.119,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3060472045180.167,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 10402459159341.07,
+      "KE_change_J": -10402459159339.049,
+      "heat_J": 11278273879690.395,
+      "recovery_bound_J": 6702.744992917296,
+      "net_transport_J": 9.313225746154785e-09,
+      "energy_residual_J": 5.074900401756167,
+      "PE_work_residual_J": 3.0480782985687256,
+      "maximum_physical_bank_relative_error": 2.8707186481278675e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.0083938428275981e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4117354183778064,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 55817348310.617,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 214108332312387.53,
+      "remaining_TKE_J": 210267995080214.4,
+      "physical_work_J": 3003278027845.167,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 3007052601926.5386,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 10225057275859.973,
+      "KE_change_J": -10225057275858.623,
+      "heat_J": 11062116480187.928,
+      "recovery_bound_J": 6698.868663744965,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 2.706061137840152,
+      "PE_work_residual_J": 1.3718535900115967,
+      "maximum_physical_bank_relative_error": 6.33333053608e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.226914272539681e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4125103006933977,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 54118081146.13225,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 210267995080214.4,
+      "remaining_TKE_J": 206517252333069.16,
+      "physical_work_J": 2950916865586.1045,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2954691439669.7334,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 10051337068401.523,
+      "KE_change_J": -10051337068398.578,
+      "heat_J": 10851162949960.648,
+      "recovery_bound_J": 6695.064345410708,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 6.578136218711734,
+      "PE_work_residual_J": 3.6290478706359863,
+      "maximum_physical_bank_relative_error": 6.834275831648102e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 8.764485211836133e-17,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4132657427903497,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 52485455594.106926,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 206517252333069.16,
+      "remaining_TKE_J": 202853611411916.3,
+      "physical_work_J": 2899593611947.566,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2903368186026.3994,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 9881215764686.695,
+      "KE_change_J": -9881215764686.68,
+      "heat_J": 10645263073892.021,
+      "recovery_bound_J": 6691.330405524477,
+      "net_transport_J": 3.725290298461914e-09,
+      "energy_residual_J": -1.1208364833146334,
+      "PE_work_residual_J": -1.16621732711792,
+      "maximum_physical_bank_relative_error": 1.4294031505220531e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.2472488528316077e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4140016291652726,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 50916878041.77405,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 202853611411916.3,
+      "remaining_TKE_J": 199274663704401.16,
+      "physical_work_J": 2849288192635.0044,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2853062766718.23,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 9714612431006.545,
+      "KE_change_J": -9714612431009.627,
+      "heat_J": 10444271945886.69,
+      "recovery_bound_J": 6687.665254268861,
+      "net_transport_J": 3.725290298461914e-09,
+      "energy_residual_J": 0.14261223189532757,
+      "PE_work_residual_J": 3.2254562377929688,
+      "maximum_physical_bank_relative_error": 1.4636919751707445e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 9.197184839900147e-17,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.41471784901081654,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 49409841948.27363,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 199274663704401.16,
+      "remaining_TKE_J": 195778081076383.4,
+      "physical_work_J": 2799980833013.324,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2803755407089.175,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 9551447941589.266,
+      "KE_change_J": -9551447941599.168,
+      "heat_J": 10248049736593.707,
+      "recovery_bound_J": 6684.067343084291,
+      "net_transport_J": -1.862645149230957e-09,
+      "energy_residual_J": -14.04284499771893,
+      "PE_work_residual_J": -4.149301528930664,
+      "maximum_physical_bank_relative_error": 4.26302927747676e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.3959263618167314e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4154142962713216,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 47961925681.052635,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 195778081076383.4,
+      "remaining_TKE_J": 192361612491534.12,
+      "physical_work_J": 2751652059272.789,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2755426633358.1113,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 9391644947820.94,
+      "KE_change_J": -9391644947809.006,
+      "heat_J": 10056461473397.438,
+      "recovery_bound_J": 6680.535163405166,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 17.269286883994937,
+      "PE_work_residual_J": 5.322278738021851,
+      "maximum_physical_bank_relative_error": 6.246048471236806e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.1973604618671898e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.41609086969501285,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 46570790358.50532,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 192361612491534.12,
+      "remaining_TKE_J": 189023080807757.84,
+      "physical_work_J": 2704282699205.268,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2708057273279.4517,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 9235127847374.15,
+      "KE_change_J": -9235127847375.564,
+      "heat_J": 9869376831945.123,
+      "recovery_bound_J": 6677.067245444322,
+      "net_transport_J": -1.862645149230957e-09,
+      "energy_residual_J": -7.257709728553891,
+      "PE_work_residual_J": -5.816603660583496,
+      "maximum_physical_bank_relative_error": 1.9421181300942552e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.353121576185089e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.41674747288271735,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 45234177703.219604,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 189023080807757.84,
+      "remaining_TKE_J": 185760379739909.8,
+      "physical_work_J": 2657853882615.578,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2661628456698.847,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 9081822753294.355,
+      "KE_change_J": -9081822753293.898,
+      "heat_J": 9686669938526.82,
+      "recovery_bound_J": 6673.662157023499,
+      "net_transport_J": 1.862645149230957e-09,
+      "energy_residual_J": 3.716027034446597,
+      "PE_work_residual_J": 3.2686758041381836,
+      "maximum_physical_bank_relative_error": 4.4630356275992475e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.72321133569215e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.41738401433307776,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 43949907909.76329,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 185760379739909.8,
+      "remaining_TKE_J": 182571470978941.6,
+      "physical_work_J": 2612347041391.3154,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2616121615475.88,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 8931657463089.643,
+      "KE_change_J": -8931657463085.799,
+      "heat_J": 9508219182666.56,
+      "recovery_bound_J": 6670.318502447543,
+      "net_transport_J": -1.862645149230957e-09,
+      "energy_residual_J": 8.42519928328693,
+      "PE_work_residual_J": 4.564408779144287,
+      "maximum_physical_bank_relative_error": 1.0143270683668618e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.9605433895764506e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.41800040748424555,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 42715877530.538635,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 182571470978941.6,
+      "remaining_TKE_J": 179454381458229.7,
+      "physical_work_J": 2567743909253.3687,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2571518483334.976,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 8784561427865.703,
+      "KE_change_J": -8784561427867.235,
+      "heat_J": 9333907039324.252,
+      "recovery_bound_J": 6667.034921420224,
+      "net_transport_J": -5.587935447692871e-09,
+      "energy_residual_J": 0.08129383437335491,
+      "PE_work_residual_J": 1.6070594787597656,
+      "maximum_physical_bank_relative_error": 8.519588661380484e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.0610133199589004e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.41859657075203976,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 41530057382.85987,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 179454381458229.7,
+      "remaining_TKE_J": 176407200758420.25,
+      "physical_work_J": 2524026521208.1436,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2527801095291.2285,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 8640465721544.374,
+      "KE_change_J": -8640465721544.286,
+      "heat_J": 9163619900145.701,
+      "recovery_bound_J": 6663.81008799969,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 3.209770930930972,
+      "PE_work_residual_J": 3.0847134590148926,
+      "maximum_physical_bank_relative_error": 2.978984416639393e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 7.669823867491243e-17,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4191724275645579,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 40390490480.060745,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 176407200758420.25,
+      "remaining_TKE_J": 173428078642666.16,
+      "physical_work_J": 2481177212721.394,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2484951786799.3325,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 8499303010200.744,
+      "KE_change_J": -8499303010204.8545,
+      "heat_J": 8997247913233.398,
+      "recovery_bound_J": 6660.642709591676,
+      "net_transport_J": -1.862645149230957e-09,
+      "energy_residual_J": -6.201860653236508,
+      "PE_work_residual_J": -2.061563491821289,
+      "maximum_physical_bank_relative_error": 2.081597362563619e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.902037250294394e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4197279063932364,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 39295289989.116776,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 173428078642666.16,
+      "remaining_TKE_J": 170515222714640.62,
+      "physical_work_J": 2439178618632.5376,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2442953192710.7964,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 8361007521550.864,
+      "KE_change_J": -8361007521548.568,
+      "heat_J": 8834684830943.852,
+      "recovery_bound_J": 6657.531525978709,
+      "net_transport_J": 1.862645149230957e-09,
+      "energy_residual_J": 0.5448405873030424,
+      "PE_work_residual_J": -1.7413206100463867,
+      "maximum_physical_bank_relative_error": 9.435038232530016e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.7597546659300314e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.42026294078035414,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 38242637216.968864,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 170515222714640.62,
+      "remaining_TKE_J": 167666896192184.47,
+      "physical_work_J": 2398013671827.3115,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2401788245911.129,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 8225515014619.217,
+      "KE_change_J": -8225515014622.098,
+      "heat_J": 8675827865248.094,
+      "recovery_bound_J": 6654.475308383632,
+      "net_transport_J": 4.6566128730773926e-09,
+      "energy_residual_J": 0.9582402836531401,
+      "PE_work_residual_J": 3.817373752593994,
+      "maximum_physical_bank_relative_error": 1.797903771373192e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.9586706563723102e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.42077746936298205,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 37230779627.459435,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 167666896192184.47,
+      "remaining_TKE_J": 164881415789890.5,
+      "physical_work_J": 2357665601685.696,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2361440175766.2153,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 8092762749612.567,
+      "KE_change_J": -8092762749611.434,
+      "heat_J": 8520577550220.821,
+      "recovery_bound_J": 6651.472858565882,
+      "net_transport_J": 2.7939677238464355e-09,
+      "energy_residual_J": 1.6603539120405912,
+      "PE_work_residual_J": 0.5192618370056152,
+      "maximum_physical_bank_relative_error": 6.701414736566188e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.92759095862002e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4212714358933855,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 36258028890.538155,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 164881415789890.5,
+      "remaining_TKE_J": 162157149704343.06,
+      "physical_work_J": 2318117932321.1357,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2321892506406.3706,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 7962689458024.391,
+      "KE_change_J": -7962689458021.017,
+      "heat_J": 8368837611250.71,
+      "recovery_bound_J": 6648.523007949046,
+      "net_transport_J": -3.725290298461914e-09,
+      "energy_residual_J": 8.623532546684146,
+      "PE_work_residual_J": 5.235183000564575,
+      "maximum_physical_bank_relative_error": 1.2186262074392975e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.0319998493337777e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4217447892558849,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 35322758965.15984,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 162157149704343.06,
+      "remaining_TKE_J": 159492515696119.06,
+      "physical_work_J": 2279354480626.2354,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2283129054706.7363,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 7835235312991.827,
+      "KE_change_J": -7835235312994.245,
+      "heat_J": 8220514840589.585,
+      "recovery_bound_J": 6645.624616778277,
+      "net_transport_J": 4.6566128730773926e-09,
+      "energy_residual_J": -1.9221389163285494,
+      "PE_work_residual_J": 0.5011625289916992,
+      "maximum_physical_bank_relative_error": 1.25570140748691e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.7162329763521785e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4221974834801908,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 34423404217.0817,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 159492515696119.06,
+      "remaining_TKE_J": 156885979263023.06,
+      "physical_work_J": 2241359354139.315,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2245133928219.427,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 7710341899925.09,
+      "KE_change_J": -7710341899923.236,
+      "heat_J": 8075518978881.8125,
+      "recovery_bound_J": 6642.776573306282,
+      "net_transport_J": -9.313225746154785e-10,
+      "energy_residual_J": 1.9786584507673979,
+      "PE_work_residual_J": 0.11156940460205078,
+      "maximum_physical_bank_relative_error": 1.8324067468920527e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.0744322262765686e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4226294777512299,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 33558457572.56894,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 156885979263023.06,
+      "remaining_TKE_J": 154336051899367.7,
+      "physical_work_J": 2204116948745.4175,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2207891522824.4585,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 7587952187427.273,
+      "KE_change_J": -7587952187430.004,
+      "heat_J": 7933762602337.264,
+      "recovery_bound_J": 6639.977793006588,
+      "net_transport_J": -9.313225746154785e-10,
+      "energy_residual_J": -3.638124691322446,
+      "PE_work_residual_J": -0.9588425159454346,
+      "maximum_physical_bank_relative_error": 3.851999372811931e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.0040192082590558e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.42304073641548,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 32726468708.835896,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 154336051899367.7,
+      "remaining_TKE_J": 151841289436431.9,
+      "physical_work_J": 2167611946224.6707,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2171386520306.6062,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 7468010498520.851,
+      "KE_change_J": -7468010498517.8955,
+      "heat_J": 7795161015231.99,
+      "recovery_bound_J": 6637.227217812955,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 4.901060355827212,
+      "PE_work_residual_J": 1.935373067855835,
+      "maximum_physical_bank_relative_error": 1.1272865741506397e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.2515512719856277e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.42343122898384256,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 31926042281.884148,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 151841289436431.9,
+      "remaining_TKE_J": 149400290459527.1,
+      "physical_work_J": 2131829311660.2036,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2135603885741.5432,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 7350462482195.394,
+      "KE_change_J": -7350462482190.029,
+      "heat_J": 7659632147439.973,
+      "recovery_bound_J": 6634.523815383786,
+      "net_transport_J": -2.7939677238464355e-09,
+      "energy_residual_J": 6.698720706626773,
+      "PE_work_residual_J": 1.3395636081695557,
+      "maximum_physical_bank_relative_error": 1.6288817291422187e-16,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 1.7602832506097922e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4238009301310762,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 31155836192.24643,
+      "selected_factor": 0.0
+    },
+    {
+      "label": "limited-candidate",
+      "background_pattern": [
+        3.333626763705625e-09,
+        3.330574017006439e-09,
+        0.0,
+        0.0
+      ],
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 149400290459527.1,
+      "remaining_TKE_J": 147011694797382.16,
+      "physical_work_J": 2096754290717.1514,
+      "background_work_J": 0.0,
+      "initial_background_J": 16375439.028581996,
+      "remaining_background_J": 16375439.028581996,
+      "PE_change_J": 2100528864800.2632,
+      "boundary_PE_input_J": 3774574080.0,
+      "physical_shear_J": 7235255085289.639,
+      "KE_change_J": -7235255085290.54,
+      "heat_J": 7527096456717.437,
+      "recovery_bound_J": 6631.866578390495,
+      "net_transport_J": 9.313225746154785e-10,
+      "energy_residual_J": 2.213804019615054,
+      "PE_work_residual_J": 3.1118608713150024,
+      "maximum_physical_bank_relative_error": 9.536883272274153e-17,
+      "maximum_background_bank_relative_error": 0.0,
+      "maximum_root_residual": 2.6395410774166836e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.4241498196918269,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 30414559889.00721,
+      "selected_factor": 0.0
+    }
+  ],
+  "independent_precision": 90,
+  "scope": "Single declared useful+0.001fund2point under full uniform halving of selected37step two-phase schedule. Original1percent time and10percent prediction criteria. All74native physical pairs and74independent90digit roots. Paired screen, not a continuum bound or74step full-observer/reverse admission.",
+  "original_ordinary_native_Taylor_gate_cleared": false,
+  "decision": "Matched full-horizon time-effect screen passes; remaining finite range/source/nonlinear/global gates stay open.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_matched_time_saved_v1.py",
+    "sha256": "c7da9fcb71e059effed451d06df5c2720cec8ba97cec542a6998f8feba96c17e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-saved-v1-specification.json",
+    "sha256": "e6777b8bf1593abc03c5e7bbc4342e811eb1258fe58f0dc6d2e2645fb5c7399b"
+  },
+  "seconds": 3.704413958999794
+}

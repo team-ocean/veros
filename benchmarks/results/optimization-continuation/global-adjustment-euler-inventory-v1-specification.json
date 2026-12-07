@@ -1,0 +1,16 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v1.py",
+    "sha256": "1b3bb865e8ff28d850f898f68e148f68398a582dc1efd960f9095ce6eb41c809"
+  },
+  "tracer_budget": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-finite-tracer-budget-v2-decision.json",
+    "sha256": "2e33956d724936be480fe6f04641b83d6c0fd0e6af5ec1a7f64b564ee50ef047"
+  },
+  "roundoff_ulps": 64,
+  "timeout_seconds": 30,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "hypothesis": "On the archived one-step state, the already-saved Superbee tendency produces no negative TKE without the old tendency extrapolation and conserves occupied W-grid TKE inventory without a floor.",
+  "comparison": "Require the tendency\u2019s signed inventory change to be within 64 binary64 epsilons of the absolute energy moved. Also test the state update using the endpoint inventories as the rounding scale. Keep the two legacy tendencies and the original Adams\u2013Bashforth map for comparison. These diagnostics do not change the original global acceptance gates."
+}

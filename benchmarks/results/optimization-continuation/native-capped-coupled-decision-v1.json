@@ -1,0 +1,333 @@
+{
+  "status": "native_capped_coupled_circulation_values_and_implicit_sensitivity_verified_in_one_interval",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-component-decision-v1.json",
+    "sha256": "18b3615feb96d455704f8704bc50f2e927dfad499abdf6819b5023a8eef3ec2c"
+  },
+  "question": "Can the verified capped reference transfer to native differentiated calculations without changing physics or sensitivity criteria?",
+  "reverse_configuration": {
+    "one_RK_probe": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-one-rk-reverse-v1-cpu/result.json",
+      "sha256": "25798e68ca37114d3b95f34bba8be2d8641a9675cc501fe1c12682eb1bd04b39"
+    },
+    "default_reverse": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-reverse-default-v1-cpu/result.json",
+      "sha256": "e33ba9a748baf5d3a8f2373a6f8c2215e954f957687c4410fbb0e24e1d8f821a"
+    },
+    "original_failure": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-reverse-capture-v1-cpu/result.json",
+      "sha256": "d7ef061067de85d3356d0db2d2b9146e978f4cceda96df5c39234692179a11c0"
+    },
+    "result": "Rolled/static one-step reverses are finite with bitwise-identical primals. Normal default reverse compilation restores finite complete full-adaptive conditional cotangents with bitwise-original primals. The old optimization-level0 workaround fails in this component; no unique compiler mechanism or general backend-support claim.",
+    "contraction": {
+      "reverse": 5.826355814753947e-06,
+      "forward": 5.826355814753961e-06,
+      "independent": 5.82635581475394e-06,
+      "transpose_rtol": 1e-05,
+      "transpose_atol": 1e-09,
+      "reference_rtol": 0.002,
+      "reference_atol": 1e-08,
+      "passed": true
+    }
+  },
+  "conditional_limit": {
+    "native_failed_batch": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v3-cpu/result.json",
+      "sha256": "c0bfa527c51a5b6d7dfdb3ef69a672b0b90ef8dbd4c417a8cf807d2fd5092a40"
+    },
+    "independent_saved_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-saved-verification-v1.json",
+      "sha256": "8da227ad6fe679c276a69db9e10041e5864e1b29a2d7f6a29a8267a3a8989034"
+    },
+    "precision_discriminator": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/result.json",
+      "sha256": "64bfcdffad797b4e0fbe1856ef17e8365278e3ceea82e729f963640e72eadbcd"
+    },
+    "native_Taylor_orders": [
+      3.6785575838751585,
+      -1.2714068486039434
+    ],
+    "extended_precision_Taylor_orders": [
+      {
+        "steps": 32,
+        "sign": -1,
+        "order": 2.03676589235184
+      },
+      {
+        "steps": 32,
+        "sign": 1,
+        "order": 1.973728004127801
+      },
+      {
+        "steps": 64,
+        "sign": -1,
+        "order": 2.0302853919256347
+      },
+      {
+        "steps": 64,
+        "sign": 1,
+        "order": 2.0496611906168947
+      }
+    ],
+    "decision": "Original native conditional Taylor gate remains failed. NativeJVP/completeVJP/independent-reference/groupedFD/energy checks pass. Extended precision on unchanged radii/inputray resolves ordertwo, with32/64steprefinement, supporting cancellation of near-linear physical curvature in native float64 moments/work. The diagnostic does not replace native integration or waive the failed gate."
+  },
+  "analytic_cap_release": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-release-products-v1-cpu/result.json",
+      "sha256": "b8058a21e5c30d8ef271e689fed493086c0c31461f6d18a5b7f5e52d1063b417"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-saved-verification-v1.json",
+      "sha256": "8da227ad6fe679c276a69db9e10041e5864e1b29a2d7f6a29a8267a3a8989034"
+    },
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 2.000592507051538,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9994077456964545,
+        "passed": true
+      }
+    ],
+    "positive_prediction_error_fraction": 0.016374841175354277,
+    "scope": "Original source-free peak-energy direction and signed radii, independently exact source-free derivative through caprelease; complete nativeinputcotangents and original finite/energy checks. Arbitraryempty-energy derivatives not claimed."
+  },
+  "native_coupled_primal": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-primal-v1-cpu/result.json",
+      "sha256": "a45f347b3b9a33ce2cb34a68f2ddc5a77316a990479faa43f8f3cbc4951e4655"
+    },
+    "map": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_coupled_map_v1.py",
+      "sha256": "523c1adcf0d24bb0b6c6f7fb1727063c4ab0b8062d7f02392b67519bcd4f0765"
+    },
+    "five_points": 5,
+    "native_moment_evaluations": 21,
+    "maximum_point_work_discrepancy_J": 0.00044465065002441406,
+    "declared_point_work_budget_J": 0.01,
+    "finite_effect_J": 3587.964111328125,
+    "maximum_root_residual": 6.87879712471415e-14,
+    "maximum_native_bank_relative_error": 7.096350068394217e-16,
+    "independent_checks": "At each root, independent NumPy/SciPy RK45conditional reconstructs nativeCN/source/operator/moments and passes original root,strictnonnegative TKE/background,500epsilonbank,inventory,PE,sourceand global recovery criteria. Allnative affected values agree at originalmoment tolerances."
+  },
+  "native_coupled_derivative": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-cpu/result.json",
+      "sha256": "db231ac7f813a51c22b8d54a536be19d9fe40bbfdbfdd205cce5480c0c7adaf7"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-saved-verification-v1.json",
+      "sha256": "54643d6b21537a40a183e78be5c6b470886a63d816343b4a40b6e9553cd8f67b"
+    },
+    "physical_work_derivative_J": 3585760.2738738446,
+    "reverse_gradient_J": 3585760.2738738446,
+    "independent_gradient_J": 3585760.2738739136,
+    "native_tangent_residual": 1.8511893031425376e-15,
+    "native_adjoint_residual": 2.9228598460043974e-15,
+    "independent_Jacobian_tangent_residual": 1.850985942788463e-15,
+    "independent_Jacobian_adjoint_residual": 2.9094275856826862e-15,
+    "directional_energy_residual_J": 5.678000889020041e-06,
+    "original_directional_energy_bound_J": 0.001033688721742278,
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 2.0001255914291725,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9996393665825538,
+        "passed": true
+      }
+    ],
+    "positive_prediction_error_fraction": 0.0006146081405211883,
+    "FD": [
+      {
+        "epsilon": 0.001,
+        "sign": -1,
+        "change_J": -3583.556640625,
+        "prediction_J": -3585.7602738738447,
+        "remainder_J": 2.2036332488446497,
+        "prediction_error_fraction": 0.0006145511915284771
+      },
+      {
+        "epsilon": 0.001,
+        "sign": 1,
+        "change_J": 3587.964111328125,
+        "prediction_J": 3585.7602738738447,
+        "remainder_J": 2.2038374542803503,
+        "prediction_error_fraction": 0.0006146081405211883
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": -1,
+        "change_J": -1075.52978515625,
+        "prediction_J": -1075.7280821621534,
+        "remainder_J": 0.19829700590339494,
+        "prediction_error_fraction": 0.00018433748192650044
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": 1,
+        "change_J": 1075.926513671875,
+        "prediction_J": 1075.7280821621534,
+        "remainder_J": 0.19843150972160506,
+        "prediction_error_fraction": 0.00018446251707287292
+      }
+    ],
+    "scope": "Implicit native circulation/mean-coefficient sensitivity in one64cellsymmetricinterval. NativephysicalCN/source/transport/moments and adaptive numeric dependencies differentiated; host-controlled bounded forward/adjoint linear iterations,actual native residuals and independent256columnreferencechecks. Ten fieldgroups/work pass originalsignedFD/Taylor/usefulcriteria. Complete full-state native ocean adjoint/replay is not established."
+  },
+  "scientific_decision": "Native capped mean-root mixing now predicts the actual five nonlinear circulation responses with original physics/criteria. This removes the reference-only implementation obstacle in this scoped one-interval model. Proceed to one complete native64x2x4checkpoint-state caller before broader controls,time/replay or physicaladoption. The native conditional near-linear Taylor failure remains preserved and scientifically explained by higherprecision evidence rather than promoted to pass.",
+  "limits": [
+    "Research symmetric64celloneinterval,linearEOS,finiteexistingbackgroundsource policy,constantfrictionsourceperconditionalinterval; no dissipatedheat feedback intoresolvedthermodynamics.",
+    "Native JAX conditional/CN/source/transport and implicit sensitivity are verified under host orchestration. No supported wholeoceanstate/custom-rootinterface,arbitraryempty-initial-energy derivatives,completeobservers/fullstateadjoint/replay,timeorannual inference claim.",
+    "Normal compiler configuration passes this capped component; the earlier optimizationlevel0 workaround remains separately scoped to its previouslyverifiedcallers. No generalcompilerbugcause orglobalrecommendation follows.",
+    "Near-linear conditional nativeTaylorfailure and all original uncapped/spatial/fundingTaylor/physicalpolicy/annual/inference/geometry/global failures remain exact retained evidence. Higherprecisionfixed-step arithmetic is diagnostic only.",
+    "One weakly coupled root and the independent32to64cellpairedscreen do not prove global uniqueness,continuumconvergence or physical adoption."
+  ],
+  "cost": {
+    "guarded_seconds": 28.01044654299767,
+    "peak_process_tree_mib": 1497.328125,
+    "agent_start_utc": "2026-11-14T21:11:35+00:00",
+    "recorded_utc": "2026-11-14T21:35:11.761516+00:00",
+    "agent_elapsed_minutes": 23.612691933333334,
+    "decision_cycles": 7,
+    "complete_conditional_or_derivative_evaluations": 49,
+    "one_RK_diagnostic_reverses": 2,
+    "AD_requests": 22,
+    "new_native_coupled_local_roots": 5,
+    "independent_RK45_integrations": 5,
+    "extended_precision_integrations": 10,
+    "native_ocean_steps": 0,
+    "components": [
+      {
+        "stem": "native-capped-one-rk-reverse-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-one-rk-reverse-v1-guard.json",
+          "sha256": "fa5d0e399c6c3fdd3670e20609f6f413c91573c801b0c4c3f3110a3b45b4fbf7"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 775.05859375,
+          "seconds": 2.895939560003171
+        }
+      },
+      {
+        "stem": "native-capped-conditional-reverse-default-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-reverse-default-v1-guard.json",
+          "sha256": "5c63651117257d34f1d37d623b6428a67f3af397c35582e4a4f4a42e17503be8"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1478.7578125,
+          "seconds": 3.3277848300058395
+        }
+      },
+      {
+        "stem": "native-capped-conditional-products-v3",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v3-guard.json",
+          "sha256": "7c5fe2bc83107512c3283053a1c8e34d647af6a1827700cd61f14d560ef10e1d"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1497.328125,
+          "seconds": 4.576069631999417
+        }
+      },
+      {
+        "stem": "native-capped-conditional-precision-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-guard.json",
+          "sha256": "dc51ee8dbd1bd132fba418c61bbd99eb7fd6f6af8f842fb04bfba82513386c81"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 41.68359375,
+          "seconds": 2.2742541170009645
+        }
+      },
+      {
+        "stem": "native-capped-release-products-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-release-products-v1-guard.json",
+          "sha256": "60600d11e12db53e58de3146e17f9d87c87eaee524db1d4cd94bb1fad3f8ee5d"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 870.37109375,
+          "seconds": 3.93185014899791
+        }
+      },
+      {
+        "stem": "native-capped-coupled-primal-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-primal-v1-guard.json",
+          "sha256": "9316bf30b16909ef006cb9ea49cfb8a30f55a80e81403beb876128b112fafbfb"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 760.1953125,
+          "seconds": 2.4876698589941952
+        }
+      },
+      {
+        "stem": "native-capped-coupled-products-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-guard.json",
+          "sha256": "9c628db2a652fc4c9dda0ff57b54b9e5ecc7986f7faa5c6e126f9a650cb2dd13"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1157.09765625,
+          "seconds": 8.516878395996173
+        }
+      }
+    ],
+    "interpretation": "Agent investigation/build/interpretation time is distinct from measured numerical worker time. Includes the failed original nativeconditionalTaylorbatch and all new discriminators. Pre-run producer syntax correction cost no numerical calls."
+  },
+  "engineering": {
+    "status": "Research-onlynativecappedmap/host-root prototype retained,not a production-readyincrement.",
+    "missing": "A faithful complete nativecheckpoint-state caller and focused interface regressions. No general compiler/default change justified by the component alone.",
+    "next_save_condition": "Reassess a focused isolated commit/PR after native caller passes and the reusable interface can be separated from research physics.",
+    "existing_draft_PR": "https://github.com/team-ocean/veros/pull/881",
+    "existing_verified_CI": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-storage-ci-v1.json",
+      "sha256": "84d1ef292d0131adc34df61df396a0f1baf0763979354da8cf0548955dd10776"
+    },
+    "latest_verified_checks": "All16passed in retainedsnapshot; no new remote refresh,PR updateor merge this activation."
+  },
+  "ledger_reassessment": "D4 gains nativecappedcoupledconditionalcirculationvaluesandsensitivity in its declaredscope. D5originalannual/decadal/fullstate and I2/I5/geometry/global commitments remainunchanged. Full nativecaller is thenextactionabledependency; do not reopenunchangedparkedhypotheses.",
+  "next_action": "One bounded complete native64x2x4 baseline interval, not more isolated derivative reruns. Adapt the existing V14 full-state research caller and native_background_simulation_v1 setup to the fixed smooth64cellcontinuation and the verified capped conditional/CN/source/transport map. Keep actual64x2 wet cells,original energy/tracer/velocity/background stores,original interval and source/heat formulation. Symmetry reduction may be used only after proving both yrows and their native operators coincide. Use a bounded device-resident mean-root solve retaining the original1e-10constitutive and1e-13iteration checks, no host callback to NumPy. Capture the complete incoming/final checkpoint, intermediate pre-mix tracers/stratification,CNfriction source,transport generator,moment groups,bank/debit/heat allocations and native free-surface diagnostics before numerical work ends. Before running, freeze the versioned source/control/runtime specification and independently verify the saved64cell inputs. Max2native requests,0AD,120s4000MiB,serializedwithlive-process/reserve checks. Compare the physical interior and all affected native diagnostics with the verified baseline reference at original equation/moment/work/energy/inventory/root criteria, and audit unchanged native fields and periodic background ownership. Stop first discrepancy; do not proceed to full-state adjoint,replay,timewindows or more timesteps until that caller passes. If the full-state formulation cannot faithfully carry the source and capped means, identify that interface mismatch instead of altering the reference physics.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_failures": "retained unchanged"
+  }
+}

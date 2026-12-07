@@ -1,0 +1,54 @@
+{
+  "status": "measured",
+  "seconds": 0.0049482780013931915,
+  "weights": [
+    25.779999408012443,
+    -94.52975471069577
+  ],
+  "parent_snapshot": {
+    "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/reference-target.npz",
+    "sha256": "7137f10f76f2620bbf4b298dee7ec48ace8269a941401510514300fc58423961"
+  },
+  "scalar_flux": "q(x) = [kappa_base + 1e-5 exp(a+b tanh(x))] x",
+  "samples": [
+    {
+      "normalized_buoyancy_gradient": 0.0,
+      "positive_total_diffusivity": 1570765.978980782,
+      "scalar_flux_derivative": 1570765.978980782
+    },
+    {
+      "normalized_buoyancy_gradient": 0.1,
+      "positive_total_diffusivity": 127.16467973099778,
+      "scalar_flux_derivative": -1062.9786661856983
+    },
+    {
+      "normalized_buoyancy_gradient": 0.2,
+      "positive_total_diffusivity": 0.012401225674193193,
+      "scalar_flux_derivative": -0.2127403002808272
+    },
+    {
+      "normalized_buoyancy_gradient": 0.3,
+      "positive_total_diffusivity": 1.1724392305631902e-05,
+      "scalar_flux_derivative": -3.302755716007444e-05
+    },
+    {
+      "normalized_buoyancy_gradient": 0.4,
+      "positive_total_diffusivity": 1.00003960786705e-05,
+      "scalar_flux_derivative": 9.987581614806122e-06
+    },
+    {
+      "normalized_buoyancy_gradient": 0.5,
+      "positive_total_diffusivity": 1.0000000167675207e-05,
+      "scalar_flux_derivative": 9.999993934960468e-06
+    },
+    {
+      "normalized_buoyancy_gradient": 1.0,
+      "positive_total_diffusivity": 1e-05,
+      "scalar_flux_derivative": 1e-05
+    }
+  ],
+  "positive_diffusivity_does_not_ensure_monotone_flux": true,
+  "sufficient_uniform_absolute_b_bound": 2.2334230637464416,
+  "critical_x": 0.7717023192091041,
+  "scope": "Scalar buoyancy-gradient reduction with a locally linear equation of state. These are historical fitted weights, not proof of instability of the current restored discrete ocean. The positive baseline diffusivity weakens the necessary parameter restriction; |b| <= limit is sufficient, not necessary. No closure model or scientific target is changed."
+}

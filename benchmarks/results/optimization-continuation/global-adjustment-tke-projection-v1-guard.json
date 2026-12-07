@@ -1,0 +1,21 @@
+{
+  "resource_budget": {
+    "timeout_seconds": 245,
+    "process_memory_mib": 5000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2123.6015625,
+    "seconds": 47.56237086699912
+  },
+  "snapshot_sha256": "42b21e257579b139033e5324ae7c44cddac23407cebd139b07e8bb9f332c9398",
+  "source_inventory_sha256": "01e74b1e8396c86717e7f410a7dcc28619dde928c9cb77dce910df0693fe5c6e",
+  "verified_source_files": 133,
+  "native_extensions": {
+    "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+    "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+  },
+  "admission_free_gpu_mib": 9371,
+  "cpu_affinity": [
+    10,
+    11
+  ]
+}

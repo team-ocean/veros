@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_even_growth_v1.py",
+    "sha256": "aaf0ad26505e4af3b60ff19938960b8b106b56b03589bd85142aa837a0a72f41"
+  },
+  "decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-decision-v1.json",
+    "sha256": "0c86f203bace94ae99b90bcdeb87c0ae13ed1a009a8db2dc2ee6f8358a2d6fa1"
+  },
+  "obstruction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-taylor-obstruction-v1.json",
+    "sha256": "0d7cf7b7670514bc95bcf53fdea465034e37113103f3762d2cd03308574e0630"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "paths": [
+    [
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-v1-cpu/result.json",
+          "sha256": "bfe59ed8893bd14e5d76c4643f6d3dc315e3d1abda10c7733272da3eb6afde1d"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-saved-v1.json",
+          "sha256": "51481753694d8e0749600e511637ee5644cf70f269bceef2d5963d95a1161502"
+        }
+      },
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/result.json",
+          "sha256": "1d0161ad2760cc227a110094359bf4aa63980a5782c3e718f79c68ed248f839e"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-saved-v1.json",
+          "sha256": "7121e1576dfb4ba4aba7b57f0e357cea392bf06b9f4aecbcb8b2152ce88d661c"
+        }
+      }
+    ],
+    [
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/result.json",
+          "sha256": "e9ed072da8bf4ef520bb3e96ff87f8848e270b1636dfca0675423a0cb6ed5f3c"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1.json",
+          "sha256": "cfd565a21f8dbb54759bdb602e2358b0cbfefddb84f5d9d77d3d857528cb3bc4"
+        }
+      },
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/result.json",
+          "sha256": "1db58e88961b7c1b29e0d49ba92459d5a56e0ff151d28f0948fecf38a00f5796"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-saved-v1.json",
+          "sha256": "bc78f9da7ba19e3091d52df1f80d2553b6dbb309d46147dbf2518a22bf14c930"
+        }
+      }
+    ],
+    [
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-v1-cpu/result.json",
+          "sha256": "d1d2e2a868dfd106586abd02093806d5f35547813c1816f9d0138298579f13ba"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-saved-v1.json",
+          "sha256": "b8d596fe3fc040a80ff01fdc8e0ca4340577c90ff8743977555626ce8a3437b2"
+        }
+      },
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-v1-cpu/result.json",
+          "sha256": "3b8cdf8379c5847c965c8c0658fbe8153b6e9fe74dbe749ff82b07ca438a4ee5"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-saved-v1.json",
+          "sha256": "9e72abf3c22074f82c63820a32caef17a6f17e68dc1683c9e03e623020d6592d"
+        }
+      }
+    ]
+  ],
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+      "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+    }
+  ],
+  "question": "When does the even Southern temperature response develop, and do retained thermal budgets or source changes explain its growth?",
+  "hypothesis": "Transport contributions accumulate late in the annual response.",
+  "alternative": "A localized nonlinear heat-cap or vertical-mixing event creates the dominant response.",
+  "physics": "Same separate imposed source and original frozen annual preparation, wind radius3e-6, controls/settings/observer/covariance. Saved 63-mantissa-bit ordinary arrays only. No new integration or physical model.",
+  "criteria": "Preserve all acceptance criteria. Reconstruct complete owned thermal budgets using unchanged500eps(LD) input-scaled bounds. Cross-check histories against five explicit adjacent transitions per path and physical T observations by independent volume averaging. Verify daily complete owned heat affinity at128eps(LD) input-scaled bounds. Norms, signed projections and fractional chronology are localization diagnostics, not new scientific admission thresholds.",
+  "response": "All360daily observations and source witnesses on three verified ordinary paths; all17retained last-step full-temperature stage budgets. North/South depth-profile norms use physical K, with no replacement for original annual correlated whitening.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_new_saved_bytes": 8388608
+  },
+  "cost_basis": "Reuses compressed saved evidence only. Annual reference saved audits processed240days plus4800samples in7.04s/766MiB.90s/1500MiB permits reading three paths, 51thermal checkpoints and1080source witnesses without new models.",
+  "stop_rule": "Stop on provenance, precision, schema, chronology, budget, source-affinity or reconstruction failure. If transport dominates, localize its onset and process stage before replay; if source/mixing differs, isolate that mechanism first. Preserve fixed Taylor obstruction and parked second-radius run. No fitting or model adoption."
+}

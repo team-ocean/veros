@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "pairs_checked": 0,
+  "FD": [],
+  "native_steps": 0,
+  "AD_calls": 0,
+  "error": "AssertionError: conservative transport generator",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_hour_saved_v1.py\", line 68, in <module>\n    row=json.loads(line);check(row['step']==clock+1,'ordered reduced trajectory');current=column(row['state']);audit(previous,current)\n                                                                                                               ~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_hour_saved_v1.py\", line 34, in audit\n    check(np.allclose(q,b['q'],rtol=1e-12,atol=1e-18),'conservative transport generator');moments=spectral_reference(a['tke'],production,loss,q,dt,width)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_hour_saved_v1.py\", line 12, in check\n    def check(value,name):assert bool(value),name\n                                 ~~~~^^^^^^^\nAssertionError: conservative transport generator\n",
+  "seconds": 0.08157806099916343
+}

@@ -1,0 +1,73 @@
+F
+=================================== FAILURES ===================================
+_ test_native_continuity_matches_exact_equation_and_closed_volume[float32-False-full-False] _
+
+cyclic = False, kind = 'full', spherical = False, dtype = 'float32'
+
+    @pytest.mark.parametrize("cyclic,kind,spherical", CASES)
+    @pytest.mark.parametrize("dtype", ("float32", "float64"))
+    def test_native_continuity_matches_exact_equation_and_closed_volume(cyclic, kind, spherical, dtype):
+        from veros.core.momentum import vertical_velocity_kernel
+        from veros.core.operators import numpy as npx
+        from veros.routines import tracing_context
+        from veros.state import get_default_state
+    
+        state = get_default_state()
+        with state.settings.unlock():
+            state.settings.nx, state.settings.ny, state.settings.nz = 4, 3, 4
+            state.settings.enable_partial_cells = kind == "partial"
+            state.settings.enable_cyclic_x = cyclic
+            state.settings.coord_degree = spherical
+        state.initialize_variables()
+        arrays, _ = manufactured(cyclic, kind, spherical)
+        arrays = tuple(value.astype(dtype) for value in arrays)
+        u, v, dz, dx, dy, cost, cosu, mask, fu, fv = arrays
+        vs = state.variables
+        with vs.unlock():
+            vs.u = npx.asarray(np.repeat(u[..., None], 3, axis=-1))
+            vs.v = npx.asarray(np.repeat(v[..., None], 3, axis=-1))
+            vs.w = npx.full_like(vs.u, 123)
+            for name, value in zip(("dzt", "dxt", "dyt", "cost", "cosu", "maskW", "hfacU", "hfacV"), arrays[2:]):
+>               setattr(vs, name, npx.asarray(value))
+
+test/continuity_test.py:113: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = VerosVariables(
+    tau = <class 'numpy.ndarray'> with shape (), dtype int32,
+    taup1 = <class 'numpy.ndarray'> with...lass 'numpy.ndarray'> with shape (7,), dtype float64,
+    yu = <class 'numpy.ndarray'> with shape (7,), dtype float64
+)
+key = 'hfacU'
+val = array([[[0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0...       [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.]]], dtype=float32)
+
+    def __setattr__(self, key, val):
+        if key.startswith("_") or key not in self.__metadata__:
+            return super().__setattr__(key, val)
+    
+        var = self.__metadata__[key]
+    
+        # check whether variable is active
+        if not var.active:
+>           raise RuntimeError(
+                f"Variable {key} is not active in this configuration. Check your settings and try again."
+            )
+E           RuntimeError: Variable hfacU is not active in this configuration. Check your settings and try again.
+
+veros/state.py:237: RuntimeError
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend numpy on cpu
+ Runtime settings are now locked
+
+=========================== short test summary info ============================
+FAILED test/continuity_test.py::test_native_continuity_matches_exact_equation_and_closed_volume[float32-False-full-False]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 0.64s

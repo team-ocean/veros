@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/initial_heat_optimization_verification.py", line 76, in <module>
+    fit, history = descend(
+                   ~~~~~~~^
+        lambda z: jnp.asarray(values[tuple(np.asarray(z))]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        value_and_grad_fn=lambda z: gradients[tuple(np.asarray(z))],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/common.py", line 155, in descend
+    trial = float(evaluate(candidate))
+                  ~~~~~~~~^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/initial_heat_optimization_verification.py", line 77, in <lambda>
+    lambda z: jnp.asarray(values[tuple(np.asarray(z))]),
+                          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: (np.float64(-0.012227022685722228), np.float64(0.999925247164128))

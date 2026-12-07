@@ -1,0 +1,238 @@
+{
+  "status": "scoped_fresh_column_circulation_prediction_and_matched_time_screen_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-physical-floor-history-decision-v1.json",
+    "sha256": "21095c03883d86aee516cc5148d5b6f42d92cdce42f360885b8dcd432e9f59d9"
+  },
+  "completed_milestone": {
+    "text": "Predict a finite change in the freshly initialized column\u2019s mixing from changed initial circulation, carrying source history with the candidate normalization and retaining physical and numerical accuracy.",
+    "checklist": [
+      {
+        "text": "Verify the candidate physical pair with generated history.",
+        "done": true
+      },
+      {
+        "text": "Check the local circulation response and solved mixing adjustment.",
+        "done": true
+      },
+      {
+        "text": "Propagate the response through both halves and check its adjoint.",
+        "done": true
+      },
+      {
+        "text": "Verify original signed physical trials and finite prediction.",
+        "done": true
+      },
+      {
+        "text": "Check the physical response at matched time.",
+        "done": true
+      }
+    ],
+    "scope": "Fresh98E/2Scolumn,zeroinitialTKE/history,finiteunchangedEKE,explicitphysical-viscosityhistorynormalizercandidate;originalnativeformula/timefailureunchanged."
+  },
+  "results": {
+    "local": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coarse-circulation-response-v1-cpu/result.json",
+      "sha256": "0eb9f67baee302beba1787beffa985f8ed31c3bc4cd95f8790c828ae20b7ecf1"
+    },
+    "complete_forward_reverse": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-pair-circulation-response-v1-cpu/result.json",
+      "sha256": "b49f43d3ae8e798ef86701acbaadba8605f670783457c15086c57cbea6000864"
+    },
+    "coarse_failed_acceptance": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coarse-circulation-trials-v1-cpu/result.json",
+      "sha256": "c55fd6bf5d76bab99a708cbb9235d6eac9e36a7f5b7e495d4970a459762c72fa"
+    },
+    "coarse_physical_trials": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coarse-circulation-trials-v2-cpu/result.json",
+      "sha256": "6127ce1e8ac032cb8f8da5d0025f868d00b777a3d0a32065d52b485f2b1d06c9"
+    },
+    "fine_physical_trials": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fine-circulation-trials-v1-cpu/result.json",
+      "sha256": "522dc48b94e1760e5e61301bd82513054193afab6db51e5d0b6fca59af1ed7ec"
+    }
+  },
+  "verified": {
+    "local_condition_inf": 1.0000051167853201,
+    "coarse_work_tangent_J": 2452359543.4452815,
+    "fine_work_tangent_J": 2452368559.72693,
+    "native_reverse_error_J": 2.7567148208618164e-07,
+    "physical_predictions": [
+      {
+        "alpha": 0.001,
+        "actual_change_J": 2454822.5639953613,
+        "predicted_change_J": 2452368.55972693,
+        "error_J": 2454.0042684311356,
+        "relative_error": 0.0009996666579588165,
+        "passed": true
+      },
+      {
+        "alpha": 0.0003,
+        "actual_change_J": 735931.3252105713,
+        "predicted_change_J": 735710.567918079,
+        "error_J": 220.75729249231108,
+        "relative_error": 0.00029996996313364703,
+        "passed": true
+      },
+      {
+        "alpha": -0.001,
+        "actual_change_J": -2449917.8252868652,
+        "predicted_change_J": -2452368.55972693,
+        "error_J": 2450.734440064958,
+        "relative_error": 0.0010003333233342213,
+        "passed": true
+      },
+      {
+        "alpha": -0.0003,
+        "actual_change_J": -735489.8989105225,
+        "predicted_change_J": -735710.567918079,
+        "error_J": 220.66900755651704,
+        "relative_error": 0.00030002996354320155,
+        "passed": true
+      }
+    ],
+    "Taylor_orders": [
+      {
+        "sign": 1,
+        "order": 2.00038778449281,
+        "resolved": true,
+        "remainders_J": [
+          2454.0042684311356,
+          220.75729249231108
+        ],
+        "passed": true
+      },
+      {
+        "sign": -1,
+        "order": 1.9996125709371368,
+        "resolved": true,
+        "remainders_J": [
+          2450.734440064958,
+          220.66900755651704
+        ],
+        "passed": true
+      }
+    ],
+    "physical_time_screens": [
+      {
+        "fine_change_J": 2454822.5639953613,
+        "coarse_change_J": 2454813.5387268066,
+        "difference_J": 9.0252685546875,
+        "allowance_J": 0.04,
+        "budget_J": 24548.135387268067,
+        "passed": true
+      },
+      {
+        "fine_change_J": -2449917.8252868652,
+        "coarse_change_J": -2449908.818008423,
+        "difference_J": -9.007278442382812,
+        "allowance_J": 0.04,
+        "budget_J": 24499.08818008423,
+        "passed": true
+      },
+      {
+        "fine_change_J": 735931.3252105713,
+        "coarse_change_J": 735928.6195526123,
+        "difference_J": 2.705657958984375,
+        "allowance_J": 0.04,
+        "budget_J": 7359.286195526123,
+        "passed": true
+      },
+      {
+        "fine_change_J": -735489.8989105225,
+        "coarse_change_J": -735487.1948242188,
+        "difference_J": -2.7040863037109375,
+        "allowance_J": 0.04,
+        "budget_J": 7354.8719482421875,
+        "passed": true
+      }
+    ],
+    "paired_energy_screens_passed": true
+  },
+  "interpretation": "The declared initial-circulation control now predicts actual mixing changes at all original signed radii, with complete carried native forward/reverse agreement, independent moments/CN/pressure/source/energy checks and matched-time physical-response screening. Prediction error is about0.1%at.001,againstoriginal10%;resolvedTaylorordersareabout2. Localpredictionmilestonecompletedonlyinthescopedcandidate. Thisdoesnotestablishdefaultnativepolicy,wholeVerosstep,globalorlong-termcapability.",
+  "failure_and_fix": "Atpositive.0003,themeanrootmet1e-13andworkconsistencybutitsphysicalbankplusboundedstartupdefectexceededunchanged500eps. Thehostcontrollernowrequirescombinedenergyadmissibilitybeforeacceptance. Savedrootresumedwithoneadditionalmeanadjustment,withinoriginal16cap;twoalreadyverifiedtrialsreused. Affectedthirdtrialauditrecomputed;thefailedrecordandallworkcostsretained.",
+  "milestone": "Provide a reusable, energy-checked solve for a freshly initialized column in the experimental Veros example.",
+  "checklist": [
+    {
+      "text": "Identify the physical acceptance failure in a signed circulation trial.",
+      "done": true
+    },
+    {
+      "text": "Add a guarded mean solve using the verified native calculation.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Reproduce independent physical trials on the supported JAX versions.",
+      "done": false
+    },
+    {
+      "text": "Save a focused commit and update the draft PR.",
+      "done": false
+    }
+  ],
+  "change_reason": "The finitecirculationpredictionmilestoneisnowcompleted. The next usefulincrementisaseparablehostmeansolvethatpreventsacceptanceoftheobservedphysicallyinadmissiblenear-root,withoutwaitingforbroadercandidatephysicsadoption.",
+  "engineering": {
+    "existing_PR": "https://github.com/team-ocean/veros/pull/910",
+    "existing_head": "a5fa19e570f66933e1e3db821bf8bebb24404a97",
+    "CI_at_UTC": "2026-11-17 13:57 UTC",
+    "CI": "14successes,2JAXjobsinprogress,nofailures;worktreeclean;draftopen;nomerge.",
+    "ready_increment": "Guardedempty-columnphysicalmeansolve,usingexistingpublicnativepreparationandstartupmoments. PublicAPI/testpackagingnotyetimplemented;researchacceptancefixandindependentlyauditedtrialsprovidearegressiontarget.",
+    "candidate_status": "Explicitphysicalfloor-historycandidateanditscompletecirculationresponseverifiedinresearchscope;notaddedtodefaultcorephysics."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-17T14:00:16.884865+00:00",
+    "activation_start_UTC": "2026-11-17 13:20:54 UTC",
+    "guards": {
+      "eos5-coarse-circulation-response-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 773.46484375,
+        "seconds": 2.9120499559794553
+      },
+      "eos5-pair-circulation-response-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 983.84765625,
+        "seconds": 9.423437310033478
+      },
+      "eos5-coarse-circulation-trials-v1": {
+        "timeout_seconds": 75,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 728.91796875,
+        "seconds": 8.92865035898285
+      },
+      "eos5-coarse-circulation-trials-v2": {
+        "timeout_seconds": 65,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 740.3359375,
+        "seconds": 6.648254228988662
+      },
+      "eos5-fine-circulation-trials-v1": {
+        "timeout_seconds": 75,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 738.29296875,
+        "seconds": 21.370947114017326
+      }
+    },
+    "total_guarded_seconds": 49.28333896800177,
+    "effort": "Approximately39recordedminutesofactiveinvestigationatthispublication,includingdriverconstruction,independentchecks,rootacceptancediagnosisandreporting. Broaderaggregateeffortrecordsareincomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Can the public experimental example provide a bounded physical mean solve that rejects the observed energy-invalid near-root and reproduces accepted signed trials?",
+    "approach": "Addanempty-columnnativeevaluate/hostsolvearoundexistingverifiedintegrate_empty. Preserve13thermalmeanunknowns,strictfloorviscosity,all22nativeinputs,andoriginal16evaluation/root/work/combinedenergychecks. Reuseactualsignedphysicalstatesandindependentreferences;donotrecomputeunchangedphysicaloracles.",
+    "validation": "Regressionatthesavedpositive.0003near-root:loosemean/workacceptancewouldstopbeforeenergyadmissibility;newsolvecontinuesandmatchesindependentlyauditedacceptedroot. CurrentJAX.11.2compiled/fallbackand.6.2fallbackwithinboundedserialworkers. Checkfailure/domain/capbehaviorwithmeaningfulfixtures.",
+    "stop_rule": "Stoponfirstchangedphysicalbehaviororprecision/regressionmiss;donotrelaxcriteriaorclaimfullfresh-response/defaultpolicyfromthehostsolver."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria_and_failures": "unchanged"
+  }
+}

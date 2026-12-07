@@ -1,0 +1,204 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "original verified whole-window time failure",
+      "passed": true
+    },
+    {
+      "name": "identical176field first coarse/fine input",
+      "passed": true
+    },
+    {
+      "name": "first incoming advection generator identical",
+      "passed": true
+    },
+    {
+      "name": "stable original capped diagnostic inputs",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "original independent method moment and point-work precision",
+      "passed": true
+    },
+    {
+      "name": "identical176field first coarse/fine input",
+      "passed": true
+    },
+    {
+      "name": "first incoming advection generator identical",
+      "passed": true
+    },
+    {
+      "name": "stable original capped diagnostic inputs",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "original independent method moment and point-work precision",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "control": 1.0,
+      "method": "RK45",
+      "physical_diagnostic_work_J": 1686346656121.046,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-shear-production-clock-v1-cpu/1.0-RK45.npz",
+        "sha256": "dd091e86d4660aac98aad0becc29482180275f8b61d5f660a1fe311e9a23fe8e"
+      },
+      "pieces": [
+        {
+          "samples": 131,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 130,
+          "minimum_energy": 2.778538873257466e-07
+        }
+      ]
+    },
+    {
+      "control": 1.0,
+      "method": "DOP853",
+      "physical_diagnostic_work_J": 1686346656121.0461,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-shear-production-clock-v1-cpu/1.0-DOP853.npz",
+        "sha256": "c4a4acc9094b738e393f0893cfe22280270ce2bbdcaef82fb35045350c0118a1"
+      },
+      "pieces": [
+        {
+          "samples": 134,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 129,
+          "minimum_energy": 2.778538873257467e-07
+        }
+      ]
+    },
+    {
+      "control": 1.001,
+      "method": "RK45",
+      "physical_diagnostic_work_J": 1686346660114.9011,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-shear-production-clock-v1-cpu/1.001-RK45.npz",
+        "sha256": "3ff5cc5a0ee8519d2af5774cf3e7dd91069f096f57564d0309fb2f545b534c38"
+      },
+      "pieces": [
+        {
+          "samples": 131,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 130,
+          "minimum_energy": 2.778611648841866e-07
+        }
+      ]
+    },
+    {
+      "control": 1.001,
+      "method": "DOP853",
+      "physical_diagnostic_work_J": 1686346660114.9014,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-shear-production-clock-v1-cpu/1.001-DOP853.npz",
+        "sha256": "467e34e9f87dd374a5be5c7cc11e5d8c35d3a7685040fc0c5eba81efbbfb583c"
+      },
+      "pieces": [
+        {
+          "samples": 134,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 129,
+          "minimum_energy": 2.7786116488418637e-07
+        }
+      ]
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 8,
+  "seconds": 4.903417786001228,
+  "saved_shear_production_clock_isolation_verified": true,
+  "first_coarse_effect_J": 4009.512939453125,
+  "first_fine_effect_J": 3993.7874755859375,
+  "first_time_defect_J": -15.7254638671875,
+  "hybrid_effect_J": 3993.8551988601685,
+  "isolated_production_correction_J": -15.657740592956543,
+  "fraction_first_defect_accounted": 0.9956934005379474,
+  "remaining_first_defect_J": -0.06772327423095703,
+  "scope": "First original coarse interval only at both original circulation controls. Two saved fine shear-production rates replace only the coarse production clock, holding coarse full transport,Nmid and all constitutive inputs fixed. Independent capped RK45/DOP853 moments agree at original bounds. This hybrid is a numerical diagnostic, not a coupled physical state, a repaired native map or a complete causal decomposition. Coupled coefficient feedback and all other clocks remain separate; original time failure and discrete sensitivities retained.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved_shear_production_clock_v1.py",
+    "sha256": "c81cd7166dc3b2301b619a3cabdd9e5b3ead98292c076876346aa18cad282dcc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-shear-production-clock-v1-specification.json",
+    "sha256": "6b8f8401a5e486e9611342ad7e8287ea7e2f7528bbb295940d50a87b3b658965"
+  }
+}

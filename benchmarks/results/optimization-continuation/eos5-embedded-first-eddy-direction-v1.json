@@ -1,0 +1,86 @@
+{
+  "verified": true,
+  "first_local_eddy_supply_direction_verified": true,
+  "native_rollout_sensitivity_verified": false,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-eddy-direction-v1-specification.json",
+    "sha256": "371e2dac921556398d7e63724cc322ba629a534f5879cf0e92ce13eb39ff7da8"
+  },
+  "direction": {
+    "west": {
+      "first_wet_index": 4,
+      "implicit_eddy_stock_direction": [
+        9.50596796411426e-21,
+        1.1873417831073552e-16,
+        1.0465519415534335e-12,
+        8.042468776712813e-09,
+        1.1195074504581986e-08,
+        -2.93431294170915e-08,
+        3.5819554174129866e-09,
+        5.5517521007200325e-06,
+        1.6076935079158584e-05,
+        9.615860103530638e-06,
+        -7.294620598516625e-05
+      ],
+      "paired_eddy_loss_rate_direction": [
+        5.3484977841059094e-27,
+        7.699200863847035e-23,
+        7.006220892714532e-19,
+        5.8747301989001495e-15,
+        8.737149603287424e-15,
+        -2.55397872019406e-14,
+        3.6161869828839325e-15,
+        6.8590590229333546e-12,
+        2.943356748842111e-11,
+        2.3530311815822967e-11,
+        -1.9640626785558304e-10
+      ]
+    },
+    "east": {
+      "first_wet_index": 5,
+      "implicit_eddy_stock_direction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_eddy_loss_rate_direction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "diagnostics": {
+    "west": {
+      "baseline_work_error_J": 2.371675573537037e-05,
+      "centered_weighted_direction_error_fraction": {
+        "0.001": 1.3959939694188212e-07,
+        "0.0003": 1.255407057311205e-08
+      }
+    },
+    "east": {
+      "baseline_work_error_J": 2.307910095811801e-05,
+      "centered_weighted_direction_error_fraction": {
+        "0.001": 0.0,
+        "0.0003": 0.0
+      }
+    }
+  },
+  "scope": "Derivative of the compensated implicit eddy donor and delivered rate at the first opening, with the measured forcing, loss coefficient and wet geometry held fixed.",
+  "seconds": 0.05962240700318944,
+  "peak_memory_mib": 45.8984375
+}

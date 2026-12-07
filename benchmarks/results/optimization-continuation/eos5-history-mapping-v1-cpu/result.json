@@ -1,0 +1,147 @@
+{
+  "status": "verified",
+  "stage": "history-aware-event-mapping",
+  "checks": [
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "verified generatedhistory/nativebranches",
+      "passed": true
+    },
+    {
+      "name": "original independentmoments/mapping/eventaccuracy",
+      "passed": true
+    },
+    {
+      "name": "strict continuousphysicalenergy",
+      "passed": true
+    },
+    {
+      "name": "unchangedzero-history casebackwardcompatibility",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "root_trials": 0,
+  "DOP853_integrations": 0,
+  "RK45_integrations": 0,
+  "high_precision_column_solves": 0,
+  "pressure_integrals": 0,
+  "trial_summaries": [],
+  "seconds": 1.6613824400119483,
+  "initialization": "Unchanged captured nonnegativeTKE/T/S/U/V with finite EKE donor;freshzero prior-sourcehistory. CapturedPr10matches nativefreshzero-historyrule. No signedstate clipping.",
+  "updated_history_mapping": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-history-mapping-v1-cpu/updated-history.npz",
+    "sha256": "5adb496096c7a34de602455629b5788bf6634b95165939aebc80277496f567d2"
+  },
+  "independent80digit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-history-mapping-v1-cpu/independent80digit.npz",
+    "sha256": "a8dc7ed96a139cdfd3ac71c675ce8407d973c35e26dde4bccaec8e37e18af1fb"
+  },
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 6.1855998775444e-23,
+      "maximum_original_tolerance_fraction": 5.875305908059558e-07
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 8.538370640910428e-23,
+      "maximum_original_tolerance_fraction": 8.309859747493342e-07
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 2.3795722435690034e-20,
+      "maximum_original_tolerance_fraction": 6.452430820462226e-07
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 2.429572243569003e-21,
+      "maximum_original_tolerance_fraction": 2.8910089401909134e-06
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 3.3444462652120817e-25,
+      "maximum_original_tolerance_fraction": 3.344085919341891e-09
+    }
+  ],
+  "piecewise_vs80digit_mapping_error": 4.075602863292421e-17,
+  "maximum_event_reference_gap": 7.977067215764715e-15,
+  "segment_count": 12,
+  "minimum_segment_Pr": 1.0,
+  "visited_intermediate_Pr": true,
+  "history_aware_native_Prandtl_mapping_verified": true,
+  "zero_history_compatibility": [
+    {
+      "moment": "end",
+      "passed": true
+    },
+    {
+      "moment": "mean",
+      "passed": true
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true
+    },
+    {
+      "moment": "heat",
+      "passed": true
+    }
+  ],
+  "updated_history_root_residual": 0.03015137842739703,
+  "maximum_heat_moment_relative_change": 0.030610534347620136,
+  "scope": "Same acceptedcolumn meaninputs with generatedpreviousfrictionsource as a controlled constitutivehistorychange. Exact nativePr1/intermediate/Pr10andheatfloorevents;independent80digitmapping/eventverification. Zero-historyregressionreusesacceptedmoments. No root/trajectory/timeaccuracy or acceptednextphysicalstep claim;all updatedmeaninputshaveyet tobesolvedselfconsistently.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_mapping_v1.py",
+    "sha256": "194254a40e601d872992824a2496df55aa97d833a68f988bbd4c4daf6692c51c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-history-mapping-v1-specification.json",
+    "sha256": "95b17c5280846240d89a417f1e8f88b1261b794e406de525f7a09dd97d46c073"
+  }
+}

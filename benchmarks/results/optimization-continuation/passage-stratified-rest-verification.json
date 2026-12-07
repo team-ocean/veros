@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_stratified_rest_verification.py",
+    "sha256": "38752ab90698bb687591bccdab0edfa61c2f3e71b9ac02cd637065ec379c00b0"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-stratified-rest-gpu/result.json",
+    "sha256": "b9a77437e0bbc2993977241dab5c9bbe012513bb30969abd05dda2b2344aee0a"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-stratified-rest-gpu-guard.json",
+    "sha256": "9bc7b77f1ac0ba0b26a1e46ed9ef50478ea27755574dbeb96e58f7e07af5742f"
+  },
+  "reconstructions": [
+    {
+      "refinement": 1,
+      "pressure_error": 9.280770596475918e-17,
+      "du_error": 4.659353294146351e-24,
+      "dv_error": 0.0,
+      "density_error": 0.0,
+      "initial_acceleration_m_s2": 1.0239187500000157e-07,
+      "endpoint_speed_m_s": 0.0012642072451514723,
+      "rest_passes": false
+    },
+    {
+      "refinement": 2,
+      "pressure_error": 1.7298445662006223e-16,
+      "du_error": 0.0,
+      "dv_error": 0.0,
+      "density_error": 0.0,
+      "initial_acceleration_m_s2": 0.0,
+      "endpoint_speed_m_s": 0.0,
+      "rest_passes": true
+    },
+    {
+      "refinement": 4,
+      "pressure_error": 9.627715291671279e-17,
+      "du_error": 0.0,
+      "dv_error": 0.0,
+      "density_error": 0.0,
+      "initial_acceleration_m_s2": 0.0,
+      "endpoint_speed_m_s": 0.0,
+      "rest_passes": true
+    }
+  ],
+  "decision": "Nominal pressure quadrature applied to physical partial-cell density averages creates a hydrostatic-rest defect. Whole-cell controls stay exactly at rest. This does not uniquely explain driven-flow spatial refinement, and does not validate a remedy.",
+  "production_equations_changed": false,
+  "new_model_steps": 0,
+  "derivative_products": 0,
+  "retained_attempts": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-stratified-rest-initial-attempt/result.json",
+      "sha256": "0b127f03581aca0d72ad60582d97f7c247c166227cb8b970ea4e84962c9b7437"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-stratified-rest-second-attempt/result.json",
+      "sha256": "f2ce840ace90b6dfc54d34c4d5c7892e53f4fa4250f47a5081d387ebb0c39765"
+    }
+  ]
+}

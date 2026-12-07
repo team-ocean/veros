@@ -1,0 +1,58 @@
+{
+  "status": "independently_verified_passage_transport_history",
+  "levels": 32,
+  "clocks_verified": 192,
+  "output_series_verified": 7,
+  "defined_steps": 164,
+  "combined_passing_steps": 162,
+  "combined_misses": [
+    {
+      "step": 29,
+      "seconds": 2175,
+      "relative_errors": [
+        0.0004812303919101642,
+        0.9621244613503005,
+        0.9621244613503005
+      ],
+      "absolute_errors_sv": [
+        3.9341328469330194e-05,
+        3.9341328469330194e-05,
+        3.9341328469330194e-05
+      ],
+      "fine_transport_sv": [
+        0.08175154589295851,
+        4.0890061576977604e-05,
+        4.0890061576977604e-05
+      ]
+    },
+    {
+      "step": 30,
+      "seconds": 2250,
+      "relative_errors": [
+        0.0015291126682038614,
+        0.14428822581987663,
+        0.14428822581987663
+      ],
+      "absolute_errors_sv": [
+        0.00011631301647604969,
+        0.00011631301647604969,
+        0.00011631301647604969
+      ],
+      "fine_transport_sv": [
+        0.07606569410786075,
+        0.0008061157853673383,
+        0.0008061157853673383
+      ]
+    }
+  ],
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "primary_guarded_seconds": 0.8032883180130739,
+  "seconds": 0.5281471440102905,
+  "sources": {
+    "passage-transport-history-v1-specification.json": "9e576a6b6a65e07711f6763fc1c41f74225425565b3fe085e27f293d8dbb32bb",
+    "passage-transport-history-v1-decision.json": "44625cab274c9743f8e179ebfb3aa73fb3f9a59719fff5073f5903257c646835",
+    "passage-transport-history-v1-guard.json": "a733c86cfe96b7dc6026d063833fb418827649c6e0593ff9fe33bc51fb006afc"
+  },
+  "verifier_sha256": "bd98743abe7d566da05a5983815d1bec77a8a73a6f722a4285c31aba7fee1030"
+}

@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "new2Dreverseandoriginalfiniteprerequisites",
+      "passed": true
+    },
+    {
+      "name": "retained reverse uses exactly the same settings",
+      "passed": true
+    },
+    {
+      "name": "retained reverse runtime compatibility runtime",
+      "passed": true
+    },
+    {
+      "name": "retained reverse runtime compatibility versions",
+      "passed": true
+    },
+    {
+      "name": "retained reverse runtime compatibility native_extensions",
+      "passed": true
+    },
+    {
+      "name": "retained reverse runtime compatibility cpu_affinity",
+      "passed": true
+    },
+    {
+      "name": "same retained physical mixing-work objective and units",
+      "passed": true
+    },
+    {
+      "name": "all164finite input cotangents and raw capture",
+      "passed": true
+    },
+    {
+      "name": "actual176fieldbitwiseinitialandcheckpointreplay",
+      "passed": true
+    },
+    {
+      "name": "one forward,recomputeandreverse",
+      "passed": true
+    },
+    {
+      "name": "original meridional-amplitude forward/reverse criterion",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "one retained complete-input reverse request,not repeated",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.17172596501768567,
+  "physical_work_derivative_J": 2140777.043717874,
+  "forward_work_derivative_J": 2140777.043717874,
+  "forward_reverse_absolute_error_J": 2.1145751816220582e-10,
+  "complete_input_fields": 164,
+  "complete_replayed_fields": 176,
+  "meridional_amplitude_reverse_contraction_verified": true,
+  "scope": "The retained complete physical-work input gradient is contracted with the new meridional-amplitude seed at its exact accepted64x2x4oneHinput. Source hashes,settings,runtime,objective,164finite rawcotangents and176bitwise checkpoint fields are checked. Contraction agrees with the new forward derivative and both actual signed radii. No new model or reverse call. No spatial transfer of the new control,longer-horizon,inference or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_meridional_control_reverse_saved_v1.py",
+    "sha256": "464ad8bea3cae68b53739f2d7292c904f0596b25bbc3a01b27186d87c4b72163"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-reverse-saved-v1-specification.json",
+    "sha256": "302d1deb195f1c3b6580191851e5e0bbfd2416c18d85508ed3aa3a6b56a596f1"
+  }
+}

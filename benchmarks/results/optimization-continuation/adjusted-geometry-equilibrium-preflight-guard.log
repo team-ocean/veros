@@ -1,0 +1,74 @@
+F
+=================================== FAILURES ===================================
+_ test_adjusted_geometry_error_matches_jvp_vjp_and_finite_differences[equilibrium] _
+test/adjusted_geometry_reference_test.py:96: in test_adjusted_geometry_error_matches_jvp_vjp_and_finite_differences
+    np.testing.assert_allclose(jax.jit(objective)(z), value, rtol=1e-10, atol=1e-12)
+                               ^^^^^^^^^^^^^^^^^^^^^
+E   jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+E     File "/home/dion/codes/veros/veros/adjustment.py", line 325, in <lambda>
+E     File "/home/dion/codes/veros/veros/adjustment.py", line 290, in _solution
+E     File "/home/dion/codes/veros/veros/adjustment.py", line 206, in solve
+E     File "/home/dion/codes/veros/veros/ocean_response.py", line 299, in initial
+E     File "/home/dion/codes/veros/veros/ocean_response.py", line 174, in constrain
+E     File "/home/dion/codes/veros/veros/integration.py", line 278, in replace_variables
+E     File "/home/dion/codes/veros/veros/state.py", line 88, in update
+E     File "/home/dion/codes/veros/veros/state.py", line 249, in __setattr__
+E     File "/home/dion/codes/veros/veros/state.py", line 256, in _get_expected_shape
+E     File "/home/dion/codes/veros/veros/variables.py", line 138, in get_shape
+E   AttributeError: '_thread._local' object has no attribute 'is_dist_safe'
+E   --------------------
+E   For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+------------------------------ Captured log call -------------------------------
+ERROR    jax._src.callback:callback.py:95 jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 325, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 290, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/veros/adjustment.py", line 206, in solve
+    initial = np.asarray(self.initial(inputs))
+                         ~~~~~~~~~~~~^^^^^^^^
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 299, in initial
+    return self.state.pack(self.state.constrain(carry, carry))
+                           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 174, in constrain
+    return self.prepared.replace_variables(carry, **changes) if changes else carry
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/integration.py", line 278, in replace_variables
+    variables.update(values)
+    ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/dion/codes/veros/veros/state.py", line 88, in update
+    setattr(self, key, val)
+    ~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/state.py", line 249, in __setattr__
+    expected_shape = self._get_expected_shape(var.dims)
+  File "/home/dion/codes/veros/veros/state.py", line 256, in _get_expected_shape
+    return var_mod.get_shape(self.__dimensions__, dims)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/variables.py", line 138, in get_shape
+    if local and CURRENT_CONTEXT.is_dist_safe:
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_thread._local' object has no attribute 'is_dist_safe'
+=========================== short test summary info ============================
+FAILED test/adjusted_geometry_reference_test.py::test_adjusted_geometry_error_matches_jvp_vjp_and_finite_differences[equilibrium]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 142.70s (0:02:22)

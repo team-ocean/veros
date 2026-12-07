@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/remap_coincident_completion.py",
+    "sha256": "8ce6ff32728d0a4a5a796921f92008d40377279544ec42cd84e26587b9ec6d50"
+  },
+  "source": {
+    "path": "/home/dion/codes/veros/veros/remapping.py",
+    "sha256": "0e512bb95135632024a2129a0928de3e034b805ee5382b9ca3ca5fd6d5914e37"
+  },
+  "counterexample": {
+    "before": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/remap-coincident-roundoff-probe.json",
+      "sha256": "a290e1c4acc69e85d5b1bd2976c1fa883d5bbc889538e0bbd756fe206f9860ab"
+    },
+    "after": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/remap-coincident-primitive-probe.json",
+      "sha256": "a1f9905150e267950d58ac2f636aa3e7bd612fdf17d687a9126d93804cdb7167"
+    },
+    "maximum_prior_analytic_error": 1.4828273575041515,
+    "maximum_corrected_analytic_error": 1.2649745682036407e-14
+  },
+  "verification": [
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/remap-coincident-primitive-verification.json",
+        "sha256": "b657fb2b22f0780aa03d0a304e7f3e377133f3402007cd522dd6d608b9b32ae3"
+      },
+      "tests": 11
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/remap-geometry-regression-verification.json",
+        "sha256": "ebf086c4af15c81a49585280c2cfb2e808fb8aeebdd6703bd13c74eb672e8498"
+      },
+      "tests": 35
+    }
+  ],
+  "global_default": {
+    "before": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/research-global-channel-production-products.json",
+      "sha256": "ead996428412a947698a60f643aae3acfeb7f0f24a12dca5b84acbd87ed91433"
+    },
+    "after": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/research-global-channel-remap-corrected-products.json",
+      "sha256": "42d08d556ca680823ffdec4d01692442d45152a05b016f3f589f90a624548b6c"
+    },
+    "derivatives_verified": false,
+    "amoc_acc_matches": 3,
+    "heat_matches": 0,
+    "transpose_skipped": true,
+    "primal_relative_difference": 6.0822134969145325e-09
+  },
+  "global_nonstable": {
+    "evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/research-global-channel-nonstable-products.json",
+      "sha256": "4ed773e54a877d93be285d2dc7a161870641b74c6b12154639efcfb0438b43a6"
+    },
+    "derivatives_verified": true,
+    "checks": [
+      {
+        "name": "canonical primal finite",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "canonical tangent primal agreement",
+        "passed": true,
+        "detail": 0.0
+      },
+      {
+        "name": "finite tangent",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "two scalar finite differences heat",
+        "passed": true,
+        "detail": 3
+      },
+      {
+        "name": "two scalar finite differences amoc",
+        "passed": true,
+        "detail": 3
+      },
+      {
+        "name": "two scalar finite differences acc",
+        "passed": true,
+        "detail": 3
+      },
+      {
+        "name": "two scalar finite differences full_observation_vector",
+        "passed": true,
+        "detail": 3
+      },
+      {
+        "name": "one-step geometry tangent transpose",
+        "passed": true,
+        "detail": {
+          "jvp": 5.747086833349499,
+          "vjp": 5.747086833349782,
+          "error": 4.929957108707841e-14
+        }
+      }
+    ],
+    "forward_policy_comparison": {
+      "max_absolute_difference": 5.714606140827527e-05,
+      "relative_norm": 8.236832422550493e-09
+    }
+  },
+  "matrix_cases_cleared": 0,
+  "ten_year_derivative_verified": false,
+  "scope": "Cumulative remap reconstruction and its shape derivatives with constant tracers on irregular coincident grids; 46 native/core/reference/setup tests. The one-step global default neutral policy retains heat/profile failures. The opt-in nonstable policy is separately measured; neither configuration establishes full geometry, adjusted global, or ten-year acceptance."
+}

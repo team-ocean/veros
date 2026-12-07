@@ -1,0 +1,98 @@
+{
+  "status": "experimental_native_physical_response_packaged_and_published",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-finite-response-decision-v1.json",
+    "sha256": "4aea6ef3516df96d5aeade15278862ce157a0a331c004a19382329690dec8364"
+  },
+  "milestone": "Make the verified self-consistent column response reproducible through a focused, tested Veros example.",
+  "checklist": [
+    {
+      "text": "Retain independent finite physical and matched-time evidence.",
+      "done": true
+    },
+    {
+      "text": "Package the mean solve and local physical response.",
+      "done": true
+    },
+    {
+      "text": "Compare the public interface with the independent physical references.",
+      "done": true
+    },
+    {
+      "text": "Save a focused commit and update the existing draft PR.",
+      "done": true,
+      "here": true
+    }
+  ],
+  "milestone_state": "Focused example is independently checked locally and published;required full remote CI is pending.",
+  "validation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-response-package-v2-cpu/result.json",
+    "sha256": "d201083b370f7d52df77c087545bc6c17bd219256ba73040c200a9529a500777"
+  },
+  "initial_validation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-response-package-v1-cpu/result.json",
+    "sha256": "b5406ebc99d7c937a3b2137f3d4afbd2fb19a4bcf30a39d67b0a8de72f2eac4d"
+  },
+  "publication": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-response-publication-v1.json",
+    "sha256": "eeb925f7d1f8cf9579879a77890a65aae2df76645270392a9e9c7e18eb785281"
+  },
+  "review": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/prepared-response-package-review.json",
+    "sha256": "949278ee7b7c0d26aafdf12495b367a261b07f00e55f82549c0ab57127f3e97e"
+  },
+  "format_correction": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/response-format-correction.json",
+    "sha256": "af4e0ff38ad388472474633ba5c4a7b4edd0e11304e2d452364e0f25ebe7051e"
+  },
+  "saved": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "fff4a9174463b3c512b41bec330bc0d0c0c683ba",
+    "response_commit": "87dd477e41d3d1e97b5fc7769250910b70546406",
+    "base": "codex/ad-numerical-reliability",
+    "draft": true,
+    "files": [
+      "benchmarks/ad_demos/README.md",
+      "benchmarks/ad_demos/prepared_column_events.py",
+      "benchmarks/ad_demos/prepared_column_native.py",
+      "benchmarks/ad_demos/prepared_column_response.py",
+      "test/prepared_column_events_test.py",
+      "test/prepared_column_native_test.py",
+      "test/prepared_column_response_test.py",
+      "test/reference_data/prepared_column_events.json"
+    ],
+    "human_author": "Dion H\u00e4fner <mail@dionhaefner.de>",
+    "merged": false
+  },
+  "engineering_checks": {
+    "local": "9 response tests pass on JAX0.6.2fallback,0.11.2fallback and0.11.2compiled;9 NumPy skips. Black23.10.1 at repository120/targetversions,flake8 and whitespace pass.",
+    "remote": "At recorded exact head:3successes,13inprogress,no failures. Pre-commit and documentation pass. FullCIpending.",
+    "repair": "Initial contribution used wrong Black line limit110. Remote pre-commitfailure retained;fff4a917applies repository120 and targetversions with module/testASTunchanged. No numerical rerun for formatting.",
+    "superseded": "Confirmedlive whole-suite workflows for6e8bda30and87dd477e cancelled after replacementheads started;no merge."
+  },
+  "effort": {
+    "recorded_UTC": "2026-11-17T01:20:06.776422+00:00",
+    "activation_start_UTC": "2026-11-17 00:28:09 UTC",
+    "decision_cycles_this_activation": 3,
+    "engineering_guard_seconds": [
+      5.007621884986293,
+      14.171044461021665
+    ],
+    "active_effort": "About50minutes thisactivation,includingtwoscientificdecisionsandengineeringdelivery. Largeraggregateactiverecordincomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Does the native finite potential-energy and nonlinear conversion response meet the retained derivative and precision requirements?",
+    "reason": "Mixing-work prediction is verified;the existing completion gate still lacks the native enthalpy/conversion derivative through the physical mean adjustment.",
+    "reuse": "Same accepted actual column,paired carries,independently verified incoming-energy tangent,and four saved physical trials. Reuse 80-digit actual-pressure references. No new state,control,horizon or time refinement.",
+    "method": "Before launch freeze one native residual-form finite-enthalpy calculation using the existing along-path enthalpy derivatives,one incoming-energy JVP,and an independent high-precision pressure-integral variation. Compare with saved finite physical trials and energy/conversion identities. Retain original criteria;do not use direct nearly-equal endpoint subtraction.",
+    "decision": "Pass admits that scoped native energy-response increment;failure isolates arithmetic/formulation at the same point. No full-step/global promotion. First define precise source/call/time/memory caps;do not automatically run a broad study.",
+    "engineering_first": "Check current exact-head CI on resumption. Repair any concrete failure;do not rerun passing checks without a changed dependency."
+  },
+  "scope": "Experimental host mean solve and explicit local implicit response for the verified short actual column. Root/event/work/rejection criteria retained;no customADrule forconvergedroot,fullVerosstep,longterm/global/source-policyclaim.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "criteria_and_failures": "unchanged"
+  }
+}

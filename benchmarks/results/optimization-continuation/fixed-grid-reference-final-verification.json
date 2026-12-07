@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_reference_final_verification.py",
+    "sha256": "b7012308a0205c40e9626815878bf951264ef30a0a4a6e0da0292c87061480d5"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-native-verification.json",
+      "sha256": "618e0b8b4d78e961a5c5d2a8c2d251e9a124e684464536d3f6b1da91b76c259c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-verification.json",
+      "sha256": "40923612dad9fe4635d976880fad1df0592685695a6542fc4ebdc3b2714799c0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-verification.json",
+      "sha256": "155cfd66cbcbb776c02d3d86328865a3421882ecc1d84893c5487cac2bbc6be2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-native-preflight-gpu-guard.json",
+      "sha256": "860cbd1a046a3f7ccae271825735fa501431dae9d5a7996268d8672085a4199b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-gate-gpu-guard.json",
+      "sha256": "0df203c46afa5d222534576a428c7d263ba9ff46a271f430553c8d090e5abce4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-gate-v2-gpu-guard.json",
+      "sha256": "40ebe2e56db8a271a861f19b5e4616dd254598d454f43dd18f932157fe4c16af"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-gpu-guard.json",
+      "sha256": "9ab86c0d287b7f8df2ef1d8d644ed8cd085d3c52691ceff8cf484294bfc3f808"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-observation-tests.log",
+      "sha256": "86cc3dcd44e2c98944d215b53e1f7498b1c3afac37fa106e1e05e6df72c8834a"
+    },
+    {
+      "path": "doc/paper/veros-experiment-evidence.json",
+      "sha256": "9478c575127d67f55d9acada132950bab110544cc44b9970c82f225fe24346e1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-triage/assessment-fixed-grid-reference-oct27.json",
+      "sha256": "1570d568abb305ac2a8cfd9ce6392856e38744c0e33c260b9c6584ff00de24a2"
+    }
+  ],
+  "portable_tests_passed": 3,
+  "original_test_functions_and_tolerances_unchanged": true,
+  "driver_fix_is_result_attribute_and_metadata_only": true,
+  "interrupted_attempt_and_failed_FD_scale_preserved": true,
+  "original_matrix_classifications_unchanged": true,
+  "thirty_day_reference_verified": true,
+  "thirty_day_coarse_scientific_study_completed": false,
+  "new_guarded_worker_seconds": 767.6887128429953,
+  "all_linked_report_hashes_verified": 106,
+  "new_ocean_steps": 0
+}

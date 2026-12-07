@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_partial_energy_sign_verification.py",
+    "sha256": "6ed7b0ded5ad55c533f1556113df282e82dd8a5385d0ef2655c8e445730f60ab"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/products.json",
+    "sha256": "0dfad8518e547cec41543e8904df9af29f69366b9d6f13c3b922d39f2907db63"
+  },
+  "active_wet_tke_signs_verified": true,
+  "independent_first_step_columns": [
+    {
+      "case": "midpoint_partial_cells",
+      "index": [
+        1,
+        20,
+        13
+      ],
+      "bottom_index": 3,
+      "maximum_absolute_solution_error": 6.776263578034403e-21,
+      "old_tke": 0.0,
+      "net_source": -3.068527857663805e-08,
+      "rhs": -5.523350143794849e-05,
+      "native_tke": -5.4883399348531026e-05,
+      "independently_solved_tke": -5.488339934853103e-05,
+      "source_terms": {
+        "K_diss_v": 0.0,
+        "P_diss_v": 3.962409633659921e-08,
+        "P_diss_adv": 0.0,
+        "P_diss_nonlin": -8.938817759961156e-09,
+        "eke_diss_iw": 0.0,
+        "eke_diss_tke": 0.0,
+        "K_diss_bot": 0.0
+      }
+    },
+    {
+      "case": "full_cell_limit",
+      "index": [
+        1,
+        20,
+        13
+      ],
+      "bottom_index": 3,
+      "maximum_absolute_solution_error": 6.776263578034403e-21,
+      "old_tke": 0.0,
+      "net_source": -3.068527857663805e-08,
+      "rhs": -5.523350143794849e-05,
+      "native_tke": -5.4883399348531026e-05,
+      "independently_solved_tke": -5.488339934853103e-05,
+      "source_terms": {
+        "K_diss_v": 0.0,
+        "P_diss_v": 3.962409633659921e-08,
+        "P_diss_adv": 0.0,
+        "P_diss_nonlin": -8.938817759961156e-09,
+        "eke_diss_iw": 0.0,
+        "eke_diss_tke": 0.0,
+        "K_diss_bot": 0.0
+      }
+    }
+  ],
+  "negative_threshold": -1e-12,
+  "raw_key_note": "The raw below_minus_1e12_cells key counts values below -1e-12; the producer code and this independent recount define the threshold.",
+  "global_default_energy_positivity_passed": false,
+  "full_cell_limit_also_has_negative_energies": true,
+  "finding": "Both matched global runs develop active negative TKE/EKE on day one. The most negative TKE column starts from zero, has a net buoyancy-work sink, zero advective tendency, and is reproduced by an independent implicit column solve to below 7e-21. The result is not solely caused by occupied-volume discretization. Finite primal values and CFL below one do not establish energetic admissibility. A positivity remedy would require an explicit model/initialization or energy-transfer policy and separate validation; no remedy or unique ten-year derivative explanation is asserted.",
+  "new_ocean_operator_calls": 0,
+  "geometry_matrix_cases_cleared": 0
+}

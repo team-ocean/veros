@@ -1,0 +1,284 @@
+{
+  "status": "verified_saved_vertical_averaging_partition",
+  "evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-uniform-depth-changes-cpu-v1-decision.json",
+    "sha256": "3798cac374a8ffa0652e42aad6b2f38f36b32476ebf949161e789a26f139ef73"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_uniform_depth_projection_v1.py",
+    "sha256": "17426b2b1e292bd29cb5a1892b938a273f681b334b2509c674a4100c283412a7"
+  },
+  "endpoint_errors_sv": {
+    "155": {
+      "60000": {
+        "raw_error": {
+          "eastward": 0.0013843958385657037,
+          "westward": 0.0015098507719041284,
+          "paired": 0.0015098507719041284
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0015269157966133413,
+          "westward": 0.0015269157966133413,
+          "paired": 0.0015269157966133413
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.0001425199580476376,
+          "westward": -1.706502470921292e-05,
+          "paired": -1.706502470921292e-05
+        }
+      },
+      "65000": {
+        "raw_error": {
+          "eastward": -0.00033563423796769776,
+          "westward": -0.00021009503131481607,
+          "paired": -0.00021009503131481607
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0005569194788305838,
+          "westward": 0.0005569194788305838,
+          "paired": 0.0005569194788305838
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.0008925537167982817,
+          "westward": -0.0007670145101454,
+          "paired": -0.0007670145101454
+        }
+      },
+      "70000": {
+        "raw_error": {
+          "eastward": 0.0015129708214529525,
+          "westward": 0.0016353671114824873,
+          "paired": 0.0016353671114824873
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0,
+          "westward": 0.0,
+          "paired": 0.0
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": 0.0015129708214529525,
+          "westward": 0.0016353671114824873,
+          "paired": 0.0016353671114824873
+        }
+      }
+    },
+    "175": {
+      "60000": {
+        "raw_error": {
+          "eastward": -0.004656685252383957,
+          "westward": -0.00398493387006728,
+          "paired": -0.00398493387006728
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0008423118344725647,
+          "westward": 0.0008423118344725647,
+          "paired": 0.0008423118344725647
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.005498997086856521,
+          "westward": -0.004827245704539845,
+          "paired": -0.004827245704539845
+        }
+      },
+      "65000": {
+        "raw_error": {
+          "eastward": 0.0005611851426306563,
+          "westward": 0.00123675742306305,
+          "paired": 0.00123675742306305
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0018981538542447308,
+          "westward": 0.0018981538542447308,
+          "paired": 0.0018981538542447308
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.0013369687116140745,
+          "westward": -0.0006613964311816807,
+          "paired": -0.0006613964311816807
+        }
+      },
+      "70000": {
+        "raw_error": {
+          "eastward": -0.014520270437207857,
+          "westward": -0.013852353269196515,
+          "paired": -0.013852353269196515
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.002363510317799352,
+          "westward": 0.002363510317799352,
+          "paired": 0.002363510317799352
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.01688378075500721,
+          "westward": -0.016215863586995866,
+          "paired": -0.016215863586995866
+        }
+      }
+    },
+    "195": {
+      "60000": {
+        "raw_error": {
+          "eastward": -0.007128248767058898,
+          "westward": -0.006595667276094,
+          "paired": -0.007128248767058898
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0007685310166166282,
+          "westward": 0.0007685310166166282,
+          "paired": 0.0007685310166166282
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.007896779783675527,
+          "westward": -0.007364198292710628,
+          "paired": -0.007896779783675527
+        }
+      },
+      "65000": {
+        "raw_error": {
+          "eastward": -0.0010818836063937194,
+          "westward": -0.0005464238465591434,
+          "paired": -0.0010818836063937194
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0,
+          "westward": 0.0,
+          "paired": 0.0
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.0010818836063937194,
+          "westward": -0.0005464238465591434,
+          "paired": -0.0010818836063937194
+        }
+      },
+      "70000": {
+        "raw_error": {
+          "eastward": -0.014664122062138914,
+          "westward": -0.014134954561299626,
+          "paired": -0.014664122062138914
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0004605030808269796,
+          "westward": 0.0004605030808269796,
+          "paired": 0.0004605030808269796
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.015124625142965894,
+          "westward": -0.014595457642126606,
+          "paired": -0.015124625142965894
+        }
+      }
+    }
+  },
+  "finite_change_errors_sv": {
+    "155": {
+      "60000": {
+        "raw_error": {
+          "eastward": 0.00604108109094966,
+          "westward": 0.005494784641971408,
+          "paired": 0.005494784641971408
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": 0.0006846039621407764,
+          "westward": 0.0006846039621407764,
+          "paired": 0.0006846039621407764
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": 0.005356477128808884,
+          "westward": 0.004810180679830632,
+          "paired": 0.004810180679830632
+        }
+      },
+      "65000": {
+        "raw_error": {
+          "eastward": -0.000896819380598354,
+          "westward": -0.0014468524543778663,
+          "paired": -0.0014468524543778663
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": -0.001341234375414147,
+          "westward": -0.001341234375414147,
+          "paired": -0.001341234375414147
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": 0.000444414994815793,
+          "westward": -0.00010561807896371922,
+          "paired": -0.00010561807896371922
+        }
+      },
+      "70000": {
+        "raw_error": {
+          "eastward": 0.016033241258660808,
+          "westward": 0.015487720380679002,
+          "paired": 0.015487720380679002
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": -0.002363510317799352,
+          "westward": -0.002363510317799352,
+          "paired": -0.002363510317799352
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": 0.01839675157646016,
+          "westward": 0.017851230698478354,
+          "paired": 0.017851230698478354
+        }
+      }
+    },
+    "195": {
+      "60000": {
+        "raw_error": {
+          "eastward": -0.0024715635146749415,
+          "westward": -0.0026107334060267197,
+          "paired": -0.003143314896991619
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": -7.378081785593647e-05,
+          "westward": -7.378081785593646e-05,
+          "paired": -7.378081785593647e-05
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": -0.002397782696819005,
+          "westward": -0.002536952588170783,
+          "paired": -0.0030695340791356824
+        }
+      },
+      "65000": {
+        "raw_error": {
+          "eastward": -0.0016430687490243756,
+          "westward": -0.0017831812696221935,
+          "paired": -0.0023186410294567692
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": -0.0018981538542447308,
+          "westward": -0.0018981538542447308,
+          "paired": -0.0018981538542447308
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": 0.0002550851052203553,
+          "westward": 0.00011497258462253732,
+          "paired": -0.00042048717521203855
+        }
+      },
+      "70000": {
+        "raw_error": {
+          "eastward": -0.0001438516249310561,
+          "westward": -0.0002826012921031119,
+          "paired": -0.0008117687929423982
+        },
+        "change_by_rectifying_before_averaging": {
+          "eastward": -0.0019030072369723722,
+          "westward": -0.0019030072369723722,
+          "paired": -0.0019030072369723722
+        },
+        "native_velocity_error_after_projection": {
+          "eastward": 0.0017591556120413162,
+          "westward": 0.0016204059448692604,
+          "paired": 0.0010912384440299743
+        }
+      }
+    }
+  },
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "host_seconds": 0.1341803549985343
+}

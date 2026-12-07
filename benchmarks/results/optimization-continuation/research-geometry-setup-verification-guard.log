@@ -1,0 +1,21 @@
+.....F
+=================================== FAILURES ===================================
+__________ test_panama_box_is_declared_in_physical_coordinates[True] ___________
+test/research_geometry_setup_test.py:130: in test_panama_box_is_declared_in_physical_coordinates
+    np.testing.assert_array_equal(selected, expected)
+E   AssertionError: 
+E   Arrays are not equal
+E   
+E   Mismatched elements: 1 / 80 (1.25%)
+E   Mismatch at index:
+E    [3, 2]: False (ACTUAL), True (DESIRED)
+E    ACTUAL: array([[False, False, False, False, False, False, False, False, False,
+E           False],
+E          [False, False, False, False, False, False, False, False, False,...
+E    DESIRED: array([[False, False, False, False, False, False, False, False, False,
+E           False],
+E          [False, False, False, False, False, False, False, False, False,...
+=========================== short test summary info ============================
+FAILED test/research_geometry_setup_test.py::test_panama_box_is_declared_in_physical_coordinates[True]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 5 passed in 7.11s

@@ -1,0 +1,260 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(28, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(29, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(30, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on v(29, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on v(30, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "ordinary pressure and other momentum terms are active after friction",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory T0",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory S0",
+      "passed": true
+    },
+    {
+      "name": "live native eddy transfer and friction credit reach turbulence once",
+      "passed": true
+    },
+    {
+      "name": "independent native local turbulence energy at original work precision",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory T1",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory S1",
+      "passed": true
+    },
+    {
+      "name": "live native eddy transfer and friction credit reach turbulence once",
+      "passed": true
+    },
+    {
+      "name": "independent native local turbulence energy at original work precision",
+      "passed": true
+    },
+    {
+      "name": "every exterior eddy state remains identical",
+      "passed": true
+    },
+    {
+      "name": "finite donor remains nonnegative",
+      "passed": true
+    },
+    {
+      "name": "same physical donor debit and receiver credit at the original precision",
+      "passed": true
+    },
+    {
+      "name": "native turbulence consumes the explicitly paired rate once",
+      "passed": true
+    },
+    {
+      "name": "finite donor remains nonnegative",
+      "passed": true
+    },
+    {
+      "name": "same physical donor debit and receiver credit at the original precision",
+      "passed": true
+    },
+    {
+      "name": "native turbulence consumes the explicitly paired rate once",
+      "passed": true
+    },
+    {
+      "name": "turbulence surface work and transport require an explicit retained contribution",
+      "passed": true
+    },
+    {
+      "name": "the legacy credit cannot be added to the measured kinetic loss",
+      "passed": true
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 19.391428091999842,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-cpu/ordinary-step-boundaries.npz",
+    "sha256": "265f6cc69790ec6246ac9a1d4fce13bb4e96962bbc98d91171c5ea93a11b63a2"
+  },
+  "faces": {
+    "u-28-5": {
+      "resolved_loss_J": 152767305241.50565,
+      "maximum_pressure_and_other_velocity_change": 0.002015551292083667
+    },
+    "u-29-5": {
+      "resolved_loss_J": 3505986243.4587436,
+      "maximum_pressure_and_other_velocity_change": 0.0001947725780235346
+    },
+    "u-30-5": {
+      "resolved_loss_J": 1924687588.269677,
+      "maximum_pressure_and_other_velocity_change": 0.0002095725933144582
+    },
+    "v-29-5": {
+      "resolved_loss_J": 2531225621.1412096,
+      "maximum_pressure_and_other_velocity_change": 9.247499114316358e-05
+    },
+    "v-30-5": {
+      "resolved_loss_J": 1518851676.6367483,
+      "maximum_pressure_and_other_velocity_change": 0.00025660887520956646
+    }
+  },
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "tracers": {
+        "T": {
+          "maximum_prevertical_change": 0.02094799959927829,
+          "surface_inventory": 0.9159968946857395,
+          "mixing_inventory_residual": 7.169720546429392e-14
+        },
+        "S": {
+          "maximum_prevertical_change": 0.001074549054685292,
+          "surface_inventory": -0.08118079267495895,
+          "mixing_inventory_residual": 6.276427402980567e-13
+        }
+      },
+      "resolved_vertical_kinetic_loss_J": 79402258553.0528,
+      "named_turbulence_sources_J": {
+        "K_diss_v": 82943243541.17245,
+        "P_diss_v": 107230196671.20572,
+        "P_diss_adv": 5642970850.7218275,
+        "P_diss_nonlin": -3620665965.6722426,
+        "K_diss_bot": 0.0,
+        "eke_diss_iw": 439987359165.62604,
+        "eke_diss_tke": 0.0
+      },
+      "TKE_surface_work_J": 315682733920.524,
+      "TKE_advective_energy_J": -2870388463.2309523,
+      "TKE_heat_loss_J": 717094030835.0966,
+      "TKE_stock_discrepancy_J": -1.9492581486701965e-06
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "tracers": {
+        "T": {
+          "maximum_prevertical_change": 0.014342753690312682,
+          "surface_inventory": 1.1099717849228372,
+          "mixing_inventory_residual": 1.1415564674099876e-14
+        },
+        "S": {
+          "maximum_prevertical_change": 0.0010477454740254188,
+          "surface_inventory": -0.09452825003402646,
+          "mixing_inventory_residual": 2.013195518494118e-12
+        }
+      },
+      "resolved_vertical_kinetic_loss_J": 3474762754.1825843,
+      "named_turbulence_sources_J": {
+        "K_diss_v": 3476008400.713809,
+        "P_diss_v": 111308490403.47237,
+        "P_diss_adv": 4534732086.451809,
+        "P_diss_nonlin": -2646946123.2437773,
+        "K_diss_bot": 0.0,
+        "eke_diss_iw": 475834921401.54407,
+        "eke_diss_tke": 0.0
+      },
+      "TKE_surface_work_J": 265649514764.15143,
+      "TKE_advective_energy_J": -486641999.3986408,
+      "TKE_heat_loss_J": 616497158567.7542,
+      "TKE_stock_discrepancy_J": 3.9509497582912445e-05
+    }
+  ],
+  "paired_eddy_exchange": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "turbulence_credit_J": 439987359165.62604,
+      "independently_inferred_donor_debit_J": 439987359165.6184,
+      "paired_stock_error_J": -0.007617950439453125
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "turbulence_credit_J": 475834921401.54407,
+      "independently_inferred_donor_debit_J": 475834921401.5415,
+      "paired_stock_error_J": -0.0025730133056640625
+    }
+  ],
+  "paired_eddy_exchange_verified": true,
+  "candidate_requires_additional_native_terms": true,
+  "scope": "One ordinary Veros step with a local research intervention in eddy damping. The declared two-column paired stock transfer closes at the unchanged native clocks. Prepared vertical mixing remains separate.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_paired_eddy_v2.py",
+    "sha256": "f0a387f83cbdc335327c4064b4e4e968d2d46f1f7f9d01925de799604b36658b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-specification.json",
+    "sha256": "8e244680e2b8ffc1c53806ea2249c8c64def69d387709e9e58205cfff4cbd653"
+  }
+}

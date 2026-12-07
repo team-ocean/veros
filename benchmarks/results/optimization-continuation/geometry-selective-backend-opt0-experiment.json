@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-10-27T06:43:22.668689+00:00",
+  "hypothesis": "Backend optimization level zero applied only to the top-level native reverse executable repairs the coefficient replay while keeping ordinary, tangent and process-wide compilation unchanged.",
+  "why_new": "Global backend-opt0 passes native one-step and thirty-day checkpoint/objective checks. Directional/transpose barriers and the expensive-passes option all preserve the failed gradient. A per-executable option can implement a scoped remedy without changing global JAX flags or physical formulas.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_step_selective_backend_opt0_gpu.py",
+    "sha256": "73ec09ef439de045dbabccba5b907c2ed649d072571faa4276778a9fd4a389e6"
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "original_XLA_flags": true,
+    "full_carry_and_parameter_reverse": true,
+    "all_21_active_rays_and_independent_salt_history_entries": true,
+    "ordinary_and_tangent_source_execution_unchanged": true
+  },
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_native_reverse_calls": 1,
+    "prior_global_backend_opt0_seconds": 151.18,
+    "prior_global_backend_opt0_peak_mib": 2212
+  },
+  "stopping_rule": "Launch after the serial checkpoint memory profiles. Stop at source mismatch or resource guard. Require independent saved-gradient reconstruction and the native checkpoint/scientific-objective composition before adding a supported compilation-option API. Preserve the default native failure and original scientific gates.",
+  "completed_capability": false
+}

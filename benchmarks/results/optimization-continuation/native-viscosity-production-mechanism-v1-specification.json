@@ -1,0 +1,41 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_viscosity_production_mechanism_v1.py",
+    "sha256": "75f5ebc4f9c519157a697d845f23559142b3f58d81d21a7d318ed6823aa6d8e6"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v4.py",
+    "sha256": "f9600a169f80eb174f99ca1309ce65b955b74d8bbd2c8205a4989dc57de7fb94"
+  },
+  "original_primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v3.py",
+    "sha256": "062babd421d15baabb676fafc65af3643a757f35bd1562b37ea58404b94be515"
+  },
+  "time_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-v1-cpu/result.json",
+    "sha256": "783a51d26b43eae3229efafdaa163469b46e3ae39affdb3432283ffff979cb43"
+  },
+  "source_clock": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-shear-production-clock-v1-cpu/result.json",
+    "sha256": "eef63e42c1c022b8f5268f234d9bf555801d0f023a2281001b4b93c397e2af65"
+  },
+  "question": "Can shear production follow instantaneous viscosity while conserving the mean friction-work credit?",
+  "hypothesis": "A positive linear face-to-energy operator on viscosity makes its integrated production exactly the same operator on mean viscosity,compatible with the existing coupled mean root.",
+  "alternative": "Native integration,zero-energy behavior,operator conservation or independent moment precision fails.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 3000,
+    "native_primitive_calls": 2,
+    "native_model_steps": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 4
+  },
+  "criteria": {
+    "moment_rtol": 1e-11,
+    "moment_atol": 1e-16,
+    "bank_relative_eps": 500,
+    "point_work_J": 0.01
+  },
+  "stop_rule": "Stop first mapping,positivity,native/independent moment or local energy/work mismatch. No CN recoupling,changed campaign inputs or altered criteria. Prior time failure retained.",
+  "scope": "Mechanism with frozen saved shear/transport/Nmid only. Mean viscosity changes require new coupled CNroot before any physical-model or time-accuracy claim."
+}

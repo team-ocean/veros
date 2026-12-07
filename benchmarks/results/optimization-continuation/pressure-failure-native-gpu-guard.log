@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "passed", "checks": [{"name": "physical saved-RHS solve", "passed": true, "residual": 2.1684045237394274e-12, "relative_error": 2.2400114804472235e-14}, {"name": "native JVP", "amplitude": 1.0, "passed": true, "relative_error": 1.4084724864815535e-13}, {"name": "native JVP", "amplitude": 1e-100, "passed": true, "relative_error": 1.9069187809071085e-13}, {"name": "native transpose", "passed": true, "relative_error": 1.6046098852790262e-13}], "seconds": 4.910643682000227}

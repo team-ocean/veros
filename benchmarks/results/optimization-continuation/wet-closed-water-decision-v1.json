@@ -1,0 +1,232 @@
+{
+  "status": "verified_opt_in_native_closed_water",
+  "question": "Can a wet opening preserve native component water storage and existing nominal inventories through differentiable short trajectories?",
+  "counterexample": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-event-water-budget-v1.json",
+    "sha256": "ca2aa8e2c1b7205ba88da5696606df00952f7c3484cf1c3a039856c63a9da140"
+  },
+  "measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/result.json",
+    "sha256": "8c2fa24ba25df5d0e517e8f161b6e8d036982ae2951ad786dc79eaa47ca2347d"
+  },
+  "independent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-saved-v1.json",
+    "sha256": "90bd01d9462c3ba31a2d81372a7a5189517d5d608e8bf0fa2b034c47b7ab9d34"
+  },
+  "implementation": {
+    "API": "with_wet_geometry(..., redistribution=\"components\", conserve=(\"temp\", \"salt\", \"momentum\", \"water\"))",
+    "default": "Original domain redistribution and three-inventory conserve tuple unchanged.",
+    "convention": "Native linear free-surface storage: sum(reference cell volumes)+sum(surface wet area*psi/grav), for each target connected component and all three pressure histories. New columns start at old component area-mean pressure, followed by a uniform per-history offset. SSH is current pressure/grav. Reference-volume tracer and kinematic momentum histories retain existing component mapping.",
+    "guards": "Requires component redistribution and free-surface pressure; newly isolated pools or nonpositive actual top-cell water are rejected with whole-variable safe freeze.",
+    "sources": [
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+          "sha256": "eb53e2cc4255d2baf561055b7d6e5d7f2a7f6a7e1f5d916e1cf489709af3855c"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-final-source-v1/veros/wet_geometry.py",
+          "sha256": "eb53e2cc4255d2baf561055b7d6e5d7f2a7f6a7e1f5d916e1cf489709af3855c"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/veros/integration.py",
+          "sha256": "a2f3f684dc819b484681401c39313589e1c1b3588c4468ec2512555d5c16d01d"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-final-source-v1/veros/integration.py",
+          "sha256": "a2f3f684dc819b484681401c39313589e1c1b3588c4468ec2512555d5c16d01d"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/veros/remapping.py",
+          "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-final-source-v1/veros/remapping.py",
+          "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/test/closed_water_event_test.py",
+          "sha256": "04fbd82fb67e318b76678285d0544abcac80b5c68483174b87522a42990621b5"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-final-source-v1/test/closed_water_event_test.py",
+          "sha256": "04fbd82fb67e318b76678285d0544abcac80b5c68483174b87522a42990621b5"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/test/component_pooling_test.py",
+          "sha256": "893837fba0149f66a932ca37d9ed39693b5a0155c4e3f8b5f2c5167e1ab3c102"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-final-source-v1/test/component_pooling_test.py",
+          "sha256": "893837fba0149f66a932ca37d9ed39693b5a0155c4e3f8b5f2c5167e1ab3c102"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/test/bathymetry_helpers.py",
+          "sha256": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-final-source-v1/test/bathymetry_helpers.py",
+          "sha256": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/veros/checkpointing.py",
+          "sha256": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-final-source-v1/veros/checkpointing.py",
+          "sha256": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198"
+        }
+      }
+    ],
+    "current_source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    }
+  },
+  "evidence": {
+    "added_reference_water_m3": 30000000000.0,
+    "zero_seed_height_offset_m": -1.829268292682927,
+    "maximum_saved_water_residual_m3": 5.7220458984375e-06,
+    "independent_checks": 154,
+    "pressure_history_component_water": true,
+    "nominal_tracer_momentum_fields_exact_versus_component_map": true,
+    "untouched_basin_exact": true,
+    "legacy_default_full_arrays_exact": true,
+    "source_branch_isolated": true,
+    "tests": [
+      {
+        "result": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-tests-v1/result.json",
+          "sha256": "18a26352c07b18555532dec162a232f35d74bc0724ab4c44ff6f331e06ed5885"
+        },
+        "JUnit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-tests-v1/junit.xml",
+          "sha256": "37da9144ebe7b05bd643cbab40f29cec39322b5d5d7b15fceec23232d85d4b43"
+        },
+        "passed_cases": 5
+      },
+      {
+        "result": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-trajectory-v1/result.json",
+          "sha256": "3e229f4ffe31154e14f536fd1891344868320ab10d2971a51ca69e042ff918b7"
+        },
+        "JUnit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-trajectory-v1/junit.xml",
+          "sha256": "04f094c77335392e8eebe558bdee77ea055320ccd6440b321aa7d1e9a1ada170"
+        },
+        "passed_cases": 1
+      }
+    ],
+    "scope": "Five focused tests plus one new two-step trajectory variant. Analytic JVP/VJP, ordinary .01/.001 differences, three rest steps, two-step full/checkpoint sensitivities and remote-basin locality. Earlier unchanged component and regression evidence is retained, not rerun.",
+    "trajectory_provenance": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-trajectory-v1-provenance.json",
+      "sha256": "f48e002df2fb14a762d274dd2aea683cd336c110e989793bcfa4649901b22da6"
+    }
+  },
+  "limits": {
+    "variable_volume_tracer_physics": "Not implemented or claimed. Existing native reference-volume convention remains explicit.",
+    "energy_and_external_excavation_work": "Unverified; next consequential question.",
+    "physical_excavation_adoption": false,
+    "original_passage_refinement": "Unchanged failures.",
+    "annual_inference": "Unchanged parked Taylor obstruction.",
+    "original_cases_reclassified": false
+  },
+  "quality": {
+    "formatting": "Black line_length120 verified on both core files and both tests",
+    "lint": "flake8 --jobs1 passed on both core files and both tests",
+    "whitespace": "git diff --check passed on changed core files"
+  },
+  "cost": {
+    "guarded_seconds": 94.06102884000575,
+    "peak_process_tree_mib": 2097.41796875,
+    "direct_geometry_measurement_calls": 10,
+    "model_and_product_calls_in_tests": "Not instrumented. Frozen scopes include three rest steps and a two-step AD/ordinary/checkpoint test; no exact runtime count is inferred.",
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-event-water-budget-v1-guard.json",
+          "sha256": "a040c2569a68c23fcb54096b30a30e81d3774dff9edfb33ae2134f5945e5126a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 7.78125,
+          "seconds": 0.20624410999880638
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-tests-v1-guard.json",
+          "sha256": "3bfdadcd7a34672a930775ccde64b305af3f0656b6be6d97baed49b4b6321c2a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1490.5625,
+          "seconds": 29.852403003998916
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-trajectory-v1-guard.json",
+          "sha256": "4cb78f51ed9df91862600e11eda7d7a43f9f6667b5121d559a3abacbfd6fbe9f"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2097.41796875,
+          "seconds": 53.1561495460046
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-guard.json",
+          "sha256": "4240c61f7f95b8fbc0a688632e7979dbadf2939c6e4993e3aeb2ee30d9a61244"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1078.96875,
+          "seconds": 10.431061153998598
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-saved-v1-guard.json",
+          "sha256": "cc3a389f1e169cb5ce404813cefcc151d1a066ecb23c0f8eb2ae63248164fb2e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 41.078125,
+          "seconds": 0.4151710260048276
+        }
+      }
+    ]
+  },
+  "next_action": "Use saved closed-event states to quantify native mechanical-energy changes and necessary external work before any physical common-ocean passage trajectory. Declare the reservoir/work convention using the original plan; do not change the event to make closure easier. Preserve failed spatial passage gates and parked annual inference.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "plan_and_criteria": "unchanged",
+    "other100core_plan_sources": "unchanged",
+    "prior_work_and_evidence": "preserved"
+  }
+}

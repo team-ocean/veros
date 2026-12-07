@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-10-27T13:12:51.073016+00:00",
+  "question": "Does convective diffusivity activity change in the original annual vertical-mixing +/-1e-6 pair whose Taylor remainder plateaus?",
+  "hypothesis": "A changed Nsqr<0 activity schedule could generate one-sided finite response error. Identical schedules exclude that explanation for the tested vertical pair, while leaving solver arithmetic, neutral conditioning and other effects open.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "scales": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+    "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+  },
+  "saved_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/response_floor_saved_diagnosis.json",
+    "sha256": "85374f820cd247c4cb4d681a1d3fdfeff10521e66301b9943d03e7e11c757a36"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_convection_activity_probe.py",
+    "sha256": "63592b2b19857c4b8d45f0f8a47baae3344e07ba35be22b6c90e83c04e81f803"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_convection_activity_guard.py",
+    "sha256": "3e31311ff3b2012353532ece6b2cb7da35bc21c60401ef656b882bbd0255ef68"
+  },
+  "controls": {
+    "indices": [
+      8,
+      9,
+      4
+    ],
+    "points": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1e-06,
+        0
+      ],
+      [
+        0,
+        -1e-06,
+        0
+      ]
+    ],
+    "uncertainty_prior_amplitudes_unchanged": true
+  },
+  "response": "Restore exact archived day360/itt360 preparation, retain original global prescribed-mixing configuration, source hashes, control map, ordinary per-step solver and observations at120/240/360 subsequent days. No new preparation, AD, noisy fit, ablation, callback or solver change.",
+  "recording": "Compact packed full Nsqr<0 predicates and wet mask for all1080 input steps. Record minimum absolute wet internal Nsqr, actual output kappaH hashes and exact-rule comparison at each step. Stream only360 baseline input Nsqr frames to compressed ZIP without retaining a full trajectory in host memory. At first changed wet interface retain exact baseline/perturbed Nsqr frame and actual kappaH. Full annual saved responses must replay bitwise.",
+  "criteria": {
+    "profile_and_transport_replay": "bitwise for original saved full3x64 response",
+    "actual_kappaH_rule": "where(input Nsqr[...,tau]<0,1,control kappaH0), bitwise at all1080steps",
+    "original_failed_Taylor_gate_unchanged": true
+  },
+  "budget": {
+    "timeout_seconds": 300,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 8000,
+    "ordinary_calls": 3,
+    "maximum_ordinary_steps": 1080,
+    "AD_calls": 0,
+    "fine_allocations": 0,
+    "previous_annual_forward_pair_seconds": 10
+  },
+  "stopping_rule": "Queue after pressure and grid-ablation workers, never overlap numerical GPU jobs. Stop on source/runtime/input mismatch, nonfinite/native/resource failure, coefficient or response replay failure. Preserve all findings; do not alter priors, errors, physics or scales. The annual isopycnal failures and other vertical scales remain separate."
+}

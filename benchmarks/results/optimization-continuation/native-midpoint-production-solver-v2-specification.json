@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "question": "Does the evidence-selected512iteration coarse repair solve the native root while preserving the32iteration fine map bitwise?",
+  "hypothesis": "Increasing only the coarse nonlinear iteration budget to512 resolves the diagnosed truncation. All145fine endpoint fields should replay bitwise because the fine branch remains32iterations.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_solver_v2.py",
+    "sha256": "e2be641b19336568cb0bd7853ff5c23714905eca65b969fdd6a26b3c84349b23"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v2.py",
+    "sha256": "5f71da55f6bf7ae24ae1a050301fb0edf7ee5654694dfb0b505149a86fdbbc5b"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_rule_v1.py",
+    "sha256": "954185825fb70d4f766654d78bdacdaced990f4dde4e84e9b1c72bd03e7b9cc0"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "reference_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-saved-v1.json",
+    "sha256": "eed285504669b0b502222d476173146289ef016f9128f827a1fcd1f90ac36526"
+  },
+  "column_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-saved-v1.json",
+    "sha256": "30ed8b49005e237f44995b9ae9cf6e481a27357bd597307a465b57723cbfe2a5"
+  },
+  "column_pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-v1.json",
+    "sha256": "e0e4510212c5d73ddbffc6d1668b7b592e2445f0e7226ebfad38489056b657cf"
+  },
+  "dt_seconds": 14.0625,
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "physics": "Separate process-local flat homogeneous stable uncapped linear-EOS2x2x4tile. Native masked TDMA solves CN momentum and tracers with common midpoint mean-energy coefficient; midpoint buoyancy/rates/source; exact constant-production bank moments. Native pressure, advection and full carry remain active and must independently show no extra physical contribution.",
+  "response": "One native fine replay and one repaired coarse step, full145field endpoints and midpoint source; no equation, parameter or criterion changes.",
+  "controls": "No parameter perturbations. Identical original positive-bank/shear inputs and settings. This separate CN zero-source endpoint is compared with verified CN column control, not the old BE map.",
+  "observations": "Complete state, history, diagnostic and failure flag schema; native physical source; settings/runtime/source provenance; column endpoint parity.",
+  "unchanged_criteria": {
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "root_residual": 1e-10,
+    "bank_relative_roundoff_eps": 500,
+    "column_state_rtol": 1e-11,
+    "native_dense_equation_rtol": 1e-12,
+    "full_hour_fine_bank_fraction": 0.01,
+    "full_hour_minimum_resolved_order": 0.8
+  },
+  "independent_checks": "All columns: longdouble dense CN equations, independent staggered squared midpoint-gradient source and interpolation, matrix-exponential bank endpoint/mean, midpoint P_diss_v/K_diss_v/TKE heat diagnostics, KE/PE/TKE/heat budgets, constitutive caps, advection/pressure work absence, clocks/history/full carry and frozen column parity.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_native_steps": 2,
+    "fixed_point_iterations": 32,
+    "maximum_snapshot_bytes": 16777216,
+    "AD_calls": 0,
+    "coarse_fixed_point_iterations": 512
+  },
+  "stop_rule": "Stop on failed fine full-carry replay, coarse column mismatch or independent native source/root/equation/budget failure. A converged coarse root does not repair its known temporal inaccuracy. Original native-hour gates remain required before AD.",
+  "solver_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-coarse-solver-v1.json",
+    "sha256": "2dc4b4570a60660bbd84270398d9cd70610a47c0d347a327b47353bef4a6d93e"
+  },
+  "column_hour": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1.json",
+    "sha256": "b3292bdcdc43b20bb0190ea16cd82a83ea54a084966593363805e55f24b3ff12"
+  },
+  "fine_native_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-primal-v1-cpu/result.json",
+    "sha256": "fe83aefc647b970494400f8956d857254664a03bbd74b13602eadcfc47d457a8"
+  },
+  "local_timesteps_seconds": [
+    14.0625,
+    3600.0
+  ]
+}

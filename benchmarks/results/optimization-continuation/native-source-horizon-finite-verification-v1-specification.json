@@ -1,0 +1,38 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_horizon_finite_verification_v1.py",
+    "sha256": "28d075a8403a5e5f4de4c170354e636793e744074e530fc8fe44dbe00b9a1ffa"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-finite-v1-cpu/result.json",
+    "sha256": "774b47aa2f50a1aa932415db3a2c696dae0f164eacaee19c6a11b550049068be"
+  },
+  "native_JVP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-jvp-v1-cpu/result.json",
+    "sha256": "deb894456a42e59d2a97fb7c3e860e21612e2631250c5719083f7e7d1a1169f6"
+  },
+  "native_trajectory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/result.json",
+    "sha256": "9484ed4b00f7d4e7e6f3b7fa3908866e22d3434288fda7a7a59233781a77cfe3"
+  },
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "question": "Does the repaired-model cumulative derivative predict original signed physically valid changes through the energy limit?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Saved arrays only. Original163physical-field/work FD1e-8+.002norm,Taylor>=1.8,usefulprediction<=10%,actualvolume/free-surface and.01Jpoint work. Known normalizedRKerror diagnostic unsupported,retain measured comparison. Stop first original criterion miss.",
+  "scope": "Changed V19source/probe7 three-interval circulation direction only. No reverse/spatial/other-control or adoption claim."
+}

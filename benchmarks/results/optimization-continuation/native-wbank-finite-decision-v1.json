@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_finite_decision_v1.py",
+    "sha256": "eb77a2ec78b2bfe0ee6bb64f3c027ccef1595ffaa1f5583ac4016c767ac57fde"
+  },
+  "original_joint_trial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-shear-saved-v1.json",
+    "sha256": "38b90991220e7ef17aea66c8ef576ab1392c560a34fd85fc6d9fdf579087b30d"
+  },
+  "smaller_radius_refinement": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-refinement-saved-v1.json",
+    "sha256": "7dd6a360bc85cabd336399610c331331957883d6367fd2ea66a974fcaa8da64c"
+  },
+  "baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v2.json",
+    "sha256": "7e56ecb3099b0adf94ea141fd1ddd5ebaf199170867f6d171acb389a6764626f"
+  },
+  "sensitivity": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-saved-v1.json",
+    "sha256": "f39c52f93eb45a5ddb3ac46849beffba9772cb472daa6c125ad5dda7e34390ad"
+  },
+  "prediction": [
+    {
+      "log_shear_change": 0.005,
+      "predicted_change_per_initial_bank": 0.1631399395065377,
+      "achieved_change_per_initial_bank": 0.17269525817982995,
+      "absolute_remainder_per_initial_bank": 0.009555318673292235,
+      "error_fraction_of_predicted_change": 0.0585713020502212,
+      "direction_passes": true,
+      "finite_budget_passes": true
+    },
+    {
+      "log_shear_change": 0.01,
+      "predicted_change_per_initial_bank": 0.3262798790130754,
+      "achieved_change_per_initial_bank": 0.36298165612623035,
+      "absolute_remainder_per_initial_bank": 0.03670177711315494,
+      "error_fraction_of_predicted_change": 0.11248556675995379,
+      "direction_passes": true,
+      "finite_budget_passes": false
+    }
+  ],
+  "Taylor_order": 1.9414740270560193,
+  "original_joint_trial_still_failed": true,
+  "larger_radius_prediction_still_failed": true,
+  "smaller_radius_admitted": true,
+  "numerical_effect_error_fraction_of_prediction": {
+    "smaller": 0.00022157143396953936,
+    "larger": 0.0002184672172002669
+  },
+  "finding": "The +0.005 initial log-shear trial predicts hour mixing work within 5.86% and passes its own 256/512/1024 numerical refinement. The +0.01 trial misses by 11.25% and fails the declared 10% prediction budget despite passing physical, temporal and numerical-effect checks. The original joint trial remains failed.",
+  "scope": "One admitted finite change in the homogeneous stable uncapped linear-EOS V4 mixed-empty transported-bank fixture. The 10% prediction, 1% numerical-effect and Taylor-order 1.8 criteria were separately specified for this trial; original physical and 1% bank/order 0.8 temporal/source gates are unchanged. No interval of validity, intermediate-time import prediction, nonlinear-EOS or global adoption follows.",
+  "new_native_steps": 3584,
+  "AD_calls": 0,
+  "independently_reconstructed_new_pairs": 3584,
+  "reused_verified_pairs": 256,
+  "costs": {
+    "native-wbank-finite-shear-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-shear-v1-guard.json",
+        "sha256": "4fb78b545fb793713773cf8345f5ae996fb79fc29d5adddda00d52ea9781f737"
+      },
+      "timeout_seconds": 240,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1158.95703125,
+      "seconds": 107.43303102900018
+    },
+    "native-wbank-finite-shear-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-shear-saved-v1-guard.json",
+        "sha256": "3fd3857b24593ff2fa32bc5c85f402469ae5edac58e505c9dc1d55f42dff2cf3"
+      },
+      "timeout_seconds": 180,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 53.52734375,
+      "seconds": 27.925686670000005
+    },
+    "native-wbank-finite-refinement-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-refinement-v1-guard.json",
+        "sha256": "dbe9e80ce10c48b5acc111ad18ae80f84f9d94c466c5c0589a9c0ab9a12e24ec"
+      },
+      "timeout_seconds": 180,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1121.69140625,
+      "seconds": 75.43223496399969
+    },
+    "native-wbank-finite-refinement-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-refinement-saved-v1-guard.json",
+        "sha256": "256bd75c20e49407357386037e4e25469200dc70e6f812a7c573a1a39e1b82ff"
+      },
+      "timeout_seconds": 180,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 53.32421875,
+      "seconds": 20.884516845000235
+    }
+  },
+  "total_guarded_seconds": 231.6754695080001,
+  "maximum_sampled_process_tree_mib": 1158.95703125,
+  "next_action": "Use the saved day-one matched global zero-TKE states to reconstruct the prescribed-diffusivity share of consuming buoyancy work and the frozen implicit TKE response with that work externally funded. Distinguish interior background work from surface and nonlinear-EOS terms using the archived source. If funding interior work removes all first-step deficits, admit a native finite background-work-bank pilot; if deficits remain, identify the residual source requirement before a new formulation. No global integration or unchanged positivity audit is admitted.",
+  "preserved": "Implementation plan, original scientific criteria and all 35 matrix outcomes unchanged. Preserve +0.01 and original joint-trial failures, transient import failures, all historical failures and prior policy scopes. Native core sources unchanged. Goal active and incomplete."
+}

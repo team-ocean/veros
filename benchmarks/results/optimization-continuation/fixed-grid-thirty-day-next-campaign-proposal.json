@@ -1,0 +1,96 @@
+{
+  "status": "proposal_not_admitted",
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-specification.json",
+      "sha256": "c24c4f9924a21274f66ceca512d9a092822092824cf3aabfc2c6dfddbf789550"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+      "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis.json",
+      "sha256": "8c58a8415682a24bab23827a51e128cedb6c27f8720d04d418f5a2d801bfd4fb"
+    }
+  ],
+  "scientific_scope": {
+    "response": "Original thirty-day prescribed-positive-mixing global model with neutral nonstable policy; original15verticalwidths normalized to5200m, fixed bathymetry/monthlyforcing/50m restoringconductance.",
+    "coordinate": "dzt_ref*exp(.15*a*linspace(-1,1,15)), normalized tofixed5200m",
+    "bounds": [
+      -0.25,
+      0.25
+    ],
+    "scientific_baseline": "Original savedcoordinate0 thirty-day trajectory/value, NOT admissioncoordinate.05. Reuse unchanged exactoriginalbaseline snapshot/value.",
+    "target": "Original independent aligned2x refined thirty-day profile target,16fixedphysicalT/Smeans, Northern andSouthern regions and0\u2013200/200\u20131000/1000\u20133000/3000\u20135200m intervals.",
+    "score": "Mean((profiles\u2212target)/[.05K,.02g/kg])\u00b2 over16means. No noise, priors ordatarefitting; this is numericalgrid-placement study.",
+    "unchanged_scientific_target": "Atleast5%score reduction fromoriginalcoordinate0baseline; misses are reported asfinite scientific outcomes, not infeasibility."
+  },
+  "stages": [
+    {
+      "name": "saved_useful_change_evaluation",
+      "depends_on": "Independent radius verifier passes and canonicaladmission recorded.",
+      "inputs": "All8originalordinary saved evaluations plus5newradius responses,13records/12uniquecoordinates. Retain duplicatecoordinate.05 asbitwise replayevidence. All original\u00b1.01/.003/.001failedderivative scales remain failed, but ordinaryscores remain valid achievedfinite responses.",
+      "work": "Atcoordinate.05 compare native-gradient predicted versus achievedscore changes for every savedtrial, including \u00b1.01/.003/.001 andnewscales andoriginalcoordinate0. Report signedpredicted/actualchange, predictionresidual relative to achievedchange and 5%baseline scientificeffect. Distinguish infinitesimalverification from usefulfinitepredictions without introducinga newposthoc passcriterion.",
+      "budget": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 256,
+        "new_model_steps": 0,
+        "new_AD_calls": 0
+      },
+      "decision": "If saveduseful changes already demonstrate an admissible loweringtrial, use thatcandidate aspossible incumbent; do not infer globally valid derivative or eliminateunaltered candidates solely from Taylorfailure."
+    },
+    {
+      "name": "original_endpoint_finite_trials",
+      "depends_on": "Saveduseful-change evidence reviewed; separate explicitcampaignadmission.",
+      "coordinates": [
+        -0.25,
+        0.25
+      ],
+      "new_ordinary_steps_max": 60,
+      "work": "Originalordinary30day responses atdeclaredbounds; verifyphysicaldomain/topology/CFL/finiteinventorymonitors/frozenconductance. Record predictedandachievedchanges fromadmissioncoordinate.05 andretainall16profiles, endpointsandschedules. Reusebaseline0,.05,new4tinyscale endpoints frompreviouscampaigns. No optimizer ornewAD inthisstage.",
+      "budget": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 2500,
+        "available_reserve_mib": 1500,
+        "maximum_artifact_bytes": 134217728
+      },
+      "decision": "Evaluate width-control utility andphysicaladmissibility; originalspec didnot declare aquantitativeuseful-prediction cutoff, so do not inventone. Record nonlinearfinitefailure separately fromlocalnativecorrectness."
+    },
+    {
+      "name": "bounded_scalar_fit",
+      "depends_on": "Numericaladmission independentlyverified, finite-trial utility/admissibility reviewed, separateexplicitadmission. Noautomaticfit fromradiuspass.",
+      "method": "Original scipy.optimize.minimize_scalar(method=bounded,bounds=(-.25,.25),xatol=1e-3,maxiter=16). Preserveallevaluatedcandidates/endpoints; memoizeidenticalcoordinatesonly.",
+      "new_ordinary_responses_max": 16,
+      "new_ordinary_steps_max": 480,
+      "new_AD_calls": 0,
+      "budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "maximum_artifact_bytes": 268435456
+      },
+      "output": "Frozen-reference bestcandidate andcompleteactualscores; nodeclaration ofgloballyoptimalgrid orcontinuumaccuracy. Optimizerfailure preserved, noautomaticrepeatedfit."
+    },
+    {
+      "name": "fitted_point_native_and_ordinary_validation",
+      "depends_on": "Fit completed andcandidate chosen; NEWspec/source/productcallbudgets mustbe inspected andadmittedbeforeexecution.",
+      "required": "Originalstudy fittedpoint criteria require nativeJVP/VJP,checkpointvalue/endpointreplay,allfloatingcarrygradientfiniteness,independentordinaryprimal,allfourphysicalprofilegroups+scalarFD attwoexplicitlyconfiguredresolvedscales,physicaldomain/CFL/screens,independentphysicalquadrature. Radiusat.05 doesnotcertifycandidate derivative; candidate-specificconditioning mayrequirea boundedsource/saveddiagnosisbeforechoosingscales.",
+      "minimum_coarse_work": "30JVPproducts+30separateordinarycanonicaltangentprimalsteps;checkpointforward/replayreverse schedule asoriginal16RAMslots;30independentordinarysteps+4\u00d730FDsteps=150ordinaryoutsidecanonicaltangentadvance. Exactcheckpointreplaycount mustbefrozenfromBinomialSchedule whenvalidationproduceriswritten.",
+      "provisional_budget": {
+        "timeout_seconds": 360,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "maximum_artifact_bytes": 268435456
+      },
+      "decision": "No candidate scientificclaim untilthisgatepasses. Ifcandidate derivativesfail,retainbestordinaryscientificscoreasqualifiedfiniteevidenceandkeepfitted-validationcommitmentopen. Noautomaticrerun/scale-fishing."
+    }
+  ],
+  "budget_relation": "Original1080 ordinarycoarseforwardstep cap and36ordinaryresponse cap exclude tangent sweeps/canonicaltangentprimal advancement and checkpointreplay, matchingoriginalordinary_coarse_steps counter. Actualcompletedoriginal240steps/8responses +150radius/5 +60proposedendpoints/2 +480maximumfit/16 +150fittedvalidationindependentordinaryand4FD/5 =1080steps/36responses. Fittedvalidation additionallyuses30canonicaltangentprimalsteps and30JVPproducts under second/finaloriginaltangentsweep;checkpointreplay separatelybudgeted. Exactcachehits reducework. Do not confuse thiscounter withallmodelkernelcalls: totalordinarycalls includeadditionalcanonicalprimaladvancement, reportedseparately. No extra failedvalidation rerunor thirdfittedFDscale fitsremainingmaximumbudgetwithoutnewbudgetdecision.",
+  "scope": "Source-only proposal. No extra model orsavednumericalanalysis isexecuted. WholeG2 scientificdeliverables remainopen; successfullocalradiusadmission alone doesnotfinishstudy.",
+  "completed_original_counters": {
+    "ordinary_response_calls": 8,
+    "ordinary_coarse_steps": 240,
+    "tangent_steps": 30
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "status": "verified_conservative_global_funding_support",
+  "wet_columns": 2320,
+  "all_zero_input_columns": 35,
+  "certified_negative_rhs_columns": 37,
+  "certified_negative_rhs_all_zero_input_columns": 31,
+  "count_with_tenfold_roundoff_bound": 37,
+  "nonnegative_input_geometry_scope": "A partial lowest W cell may reduce its width. The bound uses only guaranteed full negative contributions above that cell.",
+  "guaranteed_deficit_energy_equivalent_J": 7272970075879.652,
+  "minimum_rhs_upper_bound_equivalent_J": -422382952341.2317,
+  "focal_rhs_upper_bound_equivalent_J": -159545970774.71396,
+  "certified_owned_horizontal_indices": [
+    [
+      2,
+      19
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      14,
+      26
+    ],
+    [
+      15,
+      26
+    ],
+    [
+      23,
+      22
+    ],
+    [
+      23,
+      23
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      24,
+      20
+    ],
+    [
+      28,
+      21
+    ],
+    [
+      29,
+      22
+    ],
+    [
+      30,
+      16
+    ],
+    [
+      32,
+      19
+    ],
+    [
+      33,
+      19
+    ],
+    [
+      36,
+      16
+    ],
+    [
+      36,
+      17
+    ],
+    [
+      43,
+      18
+    ],
+    [
+      43,
+      19
+    ],
+    [
+      48,
+      20
+    ],
+    [
+      49,
+      20
+    ],
+    [
+      50,
+      19
+    ],
+    [
+      51,
+      19
+    ],
+    [
+      59,
+      21
+    ],
+    [
+      60,
+      12
+    ],
+    [
+      60,
+      21
+    ],
+    [
+      61,
+      12
+    ],
+    [
+      61,
+      21
+    ],
+    [
+      61,
+      22
+    ],
+    [
+      62,
+      21
+    ],
+    [
+      62,
+      22
+    ],
+    [
+      62,
+      23
+    ],
+    [
+      63,
+      22
+    ],
+    [
+      63,
+      23
+    ],
+    [
+      63,
+      24
+    ],
+    [
+      63,
+      25
+    ],
+    [
+      64,
+      24
+    ],
+    [
+      67,
+      11
+    ],
+    [
+      68,
+      12
+    ]
+  ],
+  "scope": "Sufficient support bound at one projected archived input. The integrated RHS cannot be made nonnegative by conservative column redistribution and nonnegative damping alone at these certified columns. The unclassified columns require separate evidence.",
+  "original_root_accepted": false,
+  "global_policy_admitted": false,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-funding-coverage-v2-specification.json",
+    "sha256": "e9e5b9eac36642edd22458d06d750bf93767600b9243b0bb652c612869679db6"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_funding_coverage_v2.py",
+    "sha256": "11c344c3a2997fbe59c7326242f4fae154c16204532e20101b1a59cc3d075eec"
+  },
+  "host_seconds": 0.26400341800035676
+}

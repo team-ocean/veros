@@ -1,0 +1,150 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "source-clock attribution prerequisite",
+      "passed": true
+    },
+    {
+      "name": "nonnegative production operator and zero surface source",
+      "passed": true
+    },
+    {
+      "name": "independent face operator reproduces stored midpoint production",
+      "passed": true
+    },
+    {
+      "name": "no production from zero viscosity",
+      "passed": true
+    },
+    {
+      "name": "finite positive native viscosity-source moments",
+      "passed": true
+    },
+    {
+      "name": "independent positive capped viscosity-source path",
+      "passed": true
+    },
+    {
+      "name": "original native versus independent moment precision",
+      "passed": true
+    },
+    {
+      "name": "independent positive capped viscosity-source path",
+      "passed": true
+    },
+    {
+      "name": "original native versus independent moment precision",
+      "passed": true
+    },
+    {
+      "name": "original local integrated energy identity with source from mean viscosity",
+      "passed": true
+    },
+    {
+      "name": "original .01Jindependent physical work precision",
+      "passed": true
+    },
+    {
+      "name": "original .01Jindependent physical work precision",
+      "passed": true
+    },
+    {
+      "name": "nonnegative production operator and zero surface source",
+      "passed": true
+    },
+    {
+      "name": "independent face operator reproduces stored midpoint production",
+      "passed": true
+    },
+    {
+      "name": "no production from zero viscosity",
+      "passed": true
+    },
+    {
+      "name": "finite positive native viscosity-source moments",
+      "passed": true
+    },
+    {
+      "name": "independent positive capped viscosity-source path",
+      "passed": true
+    },
+    {
+      "name": "original native versus independent moment precision",
+      "passed": true
+    },
+    {
+      "name": "independent positive capped viscosity-source path",
+      "passed": true
+    },
+    {
+      "name": "original native versus independent moment precision",
+      "passed": true
+    },
+    {
+      "name": "original local integrated energy identity with source from mean viscosity",
+      "passed": true
+    },
+    {
+      "name": "original .01Jindependent physical work precision",
+      "passed": true
+    },
+    {
+      "name": "original .01Jindependent physical work precision",
+      "passed": true
+    },
+    {
+      "name": "bounded two native primitives and four independent paths",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "control": 1.0,
+      "native_moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.0-native.npz",
+        "sha256": "66157eec0e9d0ed8e3b598a731733b04c826a46ca4f2f1c20bc255eb4ab2ece8"
+      },
+      "production_operator": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.0-production-operator.npz",
+        "sha256": "3b74a1e855e4998e3330813a391e1d99dcb1bac205445dde9beb3c8b0cdedf0b"
+      },
+      "native_work_J": 1686346364991.9307,
+      "local_energy_error_to_bound": 0.004464280243918876,
+      "mean_viscosity_shift_fraction": 0.0013864962448016025,
+      "mean_source_difference_from_old_CN": 5.9862071003260445e-09,
+      "physical_CN_recoupling_required": true
+    },
+    {
+      "control": 1.001,
+      "native_moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.001-native.npz",
+        "sha256": "9da2ee4a29ec4f051fc84695c9c99a227b0b461d50f6935ed87f72c0b6508991"
+      },
+      "production_operator": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-cpu/1.001-production-operator.npz",
+        "sha256": "a854b8fb859655f59c179c88e78411c1bbf9aea0f9fcd3b99061581f6154c563"
+      },
+      "native_work_J": 1686346368980.2207,
+      "local_energy_error_to_bound": 0.004791373528092166,
+      "mean_viscosity_shift_fraction": 0.0013865718283939958,
+      "mean_source_difference_from_old_CN": 5.986207072039591e-09,
+      "physical_CN_recoupling_required": true
+    }
+  ],
+  "native_model_steps": 0,
+  "native_primitive_calls": 2,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 4,
+  "seconds": 1.3174687070131768,
+  "native_viscosity_production_moment_mechanism_verified": true,
+  "scope": "Two actual saved first-interval inputs at original circulation controls, with fixed coarse CNmidpoint shear,transport and stratification. Shear production is a nonnegative linear operator on instantaneous capped viscosity. Integrated production is exactly that operator on integrated viscosity, so a later mean-viscosity root can match physical midpoint friction work without recharge or coefficient division. Native capped moments match independent RK45/DOP853 and original local energy/.01Jwork bounds. CNvelocity,background,tracer and constitutive mean coefficients have not been recoupled; this is not a validated changed native model or time repair. No new derivative or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_viscosity_production_mechanism_v1.py",
+    "sha256": "75f5ebc4f9c519157a697d845f23559142b3f58d81d21a7d318ed6823aa6d8e6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-production-mechanism-v1-specification.json",
+    "sha256": "0825d0275844e8efb0af38c1ef215db676aa913a5f34abb4e39693b73e63f8c6"
+  }
+}

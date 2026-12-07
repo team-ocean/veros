@@ -1,0 +1,14 @@
+{
+  "status": "superseded_before_start",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/remaining_gpu_stages_gate.py",
+    "sha256": "b279ae7a961d1c0eb80cee65f8fe68b3cce0bb4e8f61da4e2f91ae156decfd9c"
+  },
+  "prior_pid": 192590,
+  "prior_created": 1792597123.09,
+  "stages": [],
+  "seconds": 0.00011359599739080295,
+  "replaced_by": "run_remaining_stages.py",
+  "replacement_reason": "Read the explicit stage plan between runs so new scientific prerequisites can be inserted without interrupting numerical workers.",
+  "waited_seconds": 1129.4051585197449
+}

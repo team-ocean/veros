@@ -1,0 +1,410 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "evaluations": [
+    {
+      "label": "FD-0-0.001-1",
+      "index": 0,
+      "epsilon": 0.001,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.001-1.npz",
+        "sha256": "94a5677564f8842f52ba7203c64a9dc086729f6edc798a8c0cec39aac93f57a0"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.001-1-input.npz",
+        "sha256": "40d849ea5ea4bbca67f0439c2556ccbb36046df7ee1ee068ea1c22eefa71b5bf"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.001-1-endpoint.npz",
+        "sha256": "780a1606108f34659c099fafd5928536712bcd5e1be80a647556463380a16c20"
+      }
+    },
+    {
+      "label": "FD-0-0.001--1",
+      "index": 0,
+      "epsilon": 0.001,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.001--1.npz",
+        "sha256": "39243e9ff5ffff36c4ddf0bf3fbfcdc9f30ad8686205b2c9a35a246637df03b6"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.001--1-input.npz",
+        "sha256": "600d2b48da2a18d41e94c44cfc9e1b6a339ae6d7617f4297b8c0383a15f04530"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.001--1-endpoint.npz",
+        "sha256": "079376830a5ff1327436d2b08f843d20ddd8547d6711d3a82231057327cceb3e"
+      }
+    },
+    {
+      "label": "FD-0-0.0003-1",
+      "index": 0,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.0003-1.npz",
+        "sha256": "ab437992ed786872016329baab0fd1937bab3a634eed2688140b88ec44329c06"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.0003-1-input.npz",
+        "sha256": "f308409a55c4333fe470bfd3045c074ceeb3ec60fbaa9cc821cd897807152395"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.0003-1-endpoint.npz",
+        "sha256": "8c85939f0a424022f5add340fb53b692f0084be461609eed05605bb6f7265a86"
+      }
+    },
+    {
+      "label": "FD-0-0.0003--1",
+      "index": 0,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.0003--1.npz",
+        "sha256": "6c8a6db2cefe95536d656d3d7a98dc0978db291d4ffd6f81bb5bfcda1edf088d"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.0003--1-input.npz",
+        "sha256": "015101ee76f70bd71878989fa7f0a92511a99a35a601f23f89bfa9822630cb34"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-0-0.0003--1-endpoint.npz",
+        "sha256": "0e59fb1d79a34ab9b5a8bc766cb64fca22123cb5332a1fbec7eb09f073066004"
+      }
+    },
+    {
+      "label": "FD-1-0.001-1",
+      "index": 1,
+      "epsilon": 0.001,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.001-1.npz",
+        "sha256": "9762fa3571f1359ae9e14e1fdbd8d999809ee1d11bb6be8fabbb75f3e6bc5641"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.001-1-input.npz",
+        "sha256": "0feb1a54c21a6a61dd9571fa17e98163145160014cbe0647ea592d1a6e7950b4"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.001-1-endpoint.npz",
+        "sha256": "7c0db4a309bd4401b134e9946661e80773ca7f7ef2ace2f8d3bff24aba75e912"
+      }
+    },
+    {
+      "label": "FD-1-0.001--1",
+      "index": 1,
+      "epsilon": 0.001,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.001--1.npz",
+        "sha256": "4b47980051567c96757e935826773d6946d0fd6af7c857e23fa49c3abf219a2d"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.001--1-input.npz",
+        "sha256": "8e3da29f1fdd3dd1d76fa599add3e7e72372c025c31bf8e10a09fd9b47573050"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.001--1-endpoint.npz",
+        "sha256": "031c1ba440b98cf2096aba91840dd0efe830126bb4bef9e981946842d7ff951b"
+      }
+    },
+    {
+      "label": "FD-1-0.0003-1",
+      "index": 1,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.0003-1.npz",
+        "sha256": "af851903fa0a18170cec00e1a50432c3b117f3a7e9f328b4b9396c3274dde781"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.0003-1-input.npz",
+        "sha256": "614ee59d08ba7d87b1ec05ad59275889d509b4c280f88059f52b4728c699cd57"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.0003-1-endpoint.npz",
+        "sha256": "eafba22fb4b5ecfc248cdb7146bf94fbfc631a11cb99d9b31e2606b1c2f1ff32"
+      }
+    },
+    {
+      "label": "FD-1-0.0003--1",
+      "index": 1,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.0003--1.npz",
+        "sha256": "e55075c574c2a22e626f31c1fb596a0dfe82135c20012098e48aa21ca3115d55"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.0003--1-input.npz",
+        "sha256": "aeea18c33063be1079469f5b3c43e56e3eb76b18ff2e49388e1ee012fd9577ff"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/FD-1-0.0003--1-endpoint.npz",
+        "sha256": "6ab611f456294501871ddf5a4f3d3a811cc204954c49d26a1f9c80dadab7bd33"
+      }
+    }
+  ],
+  "products": [
+    {
+      "kind": "JVP",
+      "index": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/JVP-0.npz",
+        "sha256": "f0fa99b69e80a54189893176f0ef18fa80a7f4cbc6ae8e765d22e9e8079a7ca2"
+      }
+    },
+    {
+      "kind": "JVP",
+      "index": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/JVP-1.npz",
+        "sha256": "48b537ffb4bdad8e8c36a9b95ecf02f84c6f85a63df7fddfe40042d3b813307a"
+      }
+    },
+    {
+      "kind": "VJP",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/VJP.npz",
+        "sha256": "5d3aeb5879a1d443ba3a3d8a3908444dd1e3d2d06c6a249bc434ea6701e52b2f"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "verified native coupled primal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version jax",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version jaxlib",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version numpy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original runtime version scipy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact candidate policy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "controlled zero input replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "coupled primal endpoint replay",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite stable baseline",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native JVP primal replay 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native JVP primal replay 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete native transpose",
+      "passed": true,
+      "detail": {
+        "gradient": [
+          2.179526174142821e-06,
+          -5.15490030636734
+        ],
+        "forward": [
+          2.179526174143912e-06,
+          -5.154900306367343
+        ]
+      }
+    },
+    {
+      "name": "finite physical endpoint FD-0-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite physical endpoint FD-0-0.001--1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original group differences 0 0.001",
+      "passed": true,
+      "detail": {
+        "errors": [
+          4.4132041459300385e-12,
+          3.522249924122191e-20,
+          3.3102811000043847e-19,
+          6.071431477996772e-15
+        ],
+        "norms": [
+          1.9447599381862955e-05,
+          3.522249924122191e-20,
+          1.986170574438583e-12,
+          1.962310519250137e-08
+        ]
+      }
+    },
+    {
+      "name": "finite physical endpoint FD-0-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite physical endpoint FD-0-0.0003--1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original group differences 0 0.0003",
+      "passed": true,
+      "detail": {
+        "errors": [
+          1.4347767285135407e-11,
+          3.3495305752643476e-11,
+          2.98056547241467e-20,
+          2.508920876329912e-13
+        ],
+        "norms": [
+          1.9447599381862955e-05,
+          3.522249924122191e-20,
+          1.986170574438583e-12,
+          1.962310519250137e-08
+        ]
+      }
+    },
+    {
+      "name": "finite physical endpoint FD-1-0.001-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite physical endpoint FD-1-0.001--1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original group differences 1 0.001",
+      "passed": true,
+      "detail": {
+        "errors": [
+          6.564552188381972e-06,
+          2.288299864596552e-20,
+          8.674052789095334e-16,
+          2.3203347593438933e-09
+        ],
+        "norms": [
+          39.38730760028372,
+          2.288299864596552e-20,
+          2.8364689279346123e-11,
+          0.05568801996180097
+        ]
+      }
+    },
+    {
+      "name": "finite physical endpoint FD-1-0.0003-1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite physical endpoint FD-1-0.0003--1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original group differences 1 0.0003",
+      "passed": true,
+      "detail": {
+        "errors": [
+          5.908106644279807e-07,
+          3.3495305772371126e-11,
+          7.806592176657124e-17,
+          2.08750905520516e-10
+        ],
+        "norms": [
+          39.38730760028372,
+          2.288299864596552e-20,
+          2.8364689279346123e-11,
+          0.05568801996180097
+        ]
+      }
+    }
+  ],
+  "native_evaluations": 12,
+  "AD_calls": 3,
+  "production_sources_changed": false,
+  "seconds": 19.26285201893188,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+      "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+    },
+    "original_sources": [
+      {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      }
+    ],
+    "fixed_point_iterations": 32,
+    "production_sources_changed": false,
+    "scope": "Unsheared stable flat linear-EOS native research tile only; root residual and physical budgets must be verified independently."
+  },
+  "settings": {
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "dt_mom": 3600.0,
+    "dt_tracer": 3600.0,
+    "eq_of_state_type": 1,
+    "enable_partial_cells": false,
+    "enable_tke": true,
+    "enable_conserve_energy": true,
+    "c_eps": 0.7,
+    "kappaH_min": 0.0,
+    "enable_kappaH_profile": false,
+    "enable_Prandtl_tke": false,
+    "Prandtl_tke0": 1.0
+  },
+  "conservative_column_TS_pair_bound": 12288,
+  "baseline_input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/baseline-input.npz",
+    "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+  },
+  "baseline_endpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/baseline-endpoint.npz",
+    "sha256": "319c92fe9540220b26cc32cf6865bf6c3275c38f011c8ddbf4e1c78f8c72053f"
+  },
+  "baseline_features": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/baseline-features.npz",
+    "sha256": "638a222fe5e7df7d041daa4aae65186151fb5b252402a0f300eeef49881d5a95"
+  },
+  "decision": "Two native JVPs, complete VJP and finite-difference groups pass on this unsheared stable tile. Independent saved reconstruction is required; no shear, transport, nonlinear EOS, global uniqueness or production support follows."
+}

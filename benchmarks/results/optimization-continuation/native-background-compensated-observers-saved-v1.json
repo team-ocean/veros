@@ -1,0 +1,491 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": 13545,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "reference_roots": 0,
+  "conditional_moment_pairs": 296,
+  "cases": [
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": -1,
+      "maximum_allocation_error_J": 2.8978754718935167e-16
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": 1,
+      "maximum_allocation_error_J": 2.8978754718935167e-16
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "maximum_allocation_error_J": 1.8815778132070214e-18
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "maximum_allocation_error_J": 1.8815778132070214e-18
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": -1,
+      "maximum_allocation_error_J": 5.795750943787033e-16
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": 1,
+      "maximum_allocation_error_J": 5.795750943787033e-16
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "maximum_allocation_error_J": 3.763155626414043e-18
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "maximum_allocation_error_J": 3.763155626414043e-18
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": -1,
+      "maximum_allocation_error_J": 6.604873424461095e-13
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": 1,
+      "maximum_allocation_error_J": 5.646797383708147e-13
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "maximum_allocation_error_J": 1.3602796869854758e-13
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "maximum_allocation_error_J": 1.834646404757114e-13
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": -1,
+      "maximum_allocation_error_J": 2.7755575615628914e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": 1,
+      "maximum_allocation_error_J": 4.440892098500626e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "maximum_allocation_error_J": 1.1102230246251565e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "maximum_allocation_error_J": 1.1102230246251565e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": -1,
+      "maximum_allocation_error_J": 5.551115123125783e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": 1,
+      "maximum_allocation_error_J": 8.881784197001252e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "maximum_allocation_error_J": 2.220446049250313e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "maximum_allocation_error_J": 2.220446049250313e-16
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": -1,
+      "maximum_allocation_error_J": 5.985489366109589e-13
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": 1,
+      "maximum_allocation_error_J": 6.789058408368283e-13
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "maximum_allocation_error_J": 1.7145063203668633e-13
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "maximum_allocation_error_J": 1.7357725199476294e-13
+    }
+  ],
+  "full_compensated_observers_admitted": true,
+  "candidate_segmented_reverse_admitted": true,
+  "maximum_observer_relative_error": 1.3181308606397427e-14,
+  "maximum_observer_error_to_verification_bound": 0.006590654303198713,
+  "feature_group_checks_per_family": 90,
+  "cumulative_allocation_checks_per_family": 48,
+  "FD": [
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.001,
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.4026565006431652e-12,
+        7.266016560778163e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299492e-18,
+        1.5486975476580312e-18,
+        5.4220104407869e-18,
+        1.1115346137957612e-19,
+        2.0899952502224815e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.4026565006431652e-12,
+        7.266016560778163e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299492e-18,
+        1.5486975476580312e-18,
+        5.4220104407869e-18,
+        1.1115346137957612e-19,
+        2.0899952502224815e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.001,
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.57304575750732e-18,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.57304575750732e-18,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.001,
+      "group_error_to_tolerance": [
+        9.786364771473338e-15,
+        0.0,
+        4.941786406084531e-13,
+        5.430441540357079e-15,
+        2.0427786877782954e-16,
+        0.0,
+        1.100465543368888e-15,
+        7.518558925235618e-17,
+        4.091173722817924e-16,
+        1.3163280813320644e-17,
+        2.454465376585242e-14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "group_error_to_tolerance": [
+        1.2656054782072377e-14,
+        0.0,
+        6.702459624652699e-13,
+        9.694056333146985e-15,
+        3.2461758350816712e-16,
+        0.0,
+        1.5625555525044986e-15,
+        2.468366922420284e-16,
+        9.346795224816055e-16,
+        2.2586879100876877e-17,
+        4.9106681825649146e-14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.001,
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.4026565006431652e-12,
+        7.266016560778163e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299492e-18,
+        1.5486975476580312e-18,
+        5.4220104407869e-18,
+        1.1115346137957612e-19,
+        5.3435733981998816e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.4026565006431652e-12,
+        7.266016560778163e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299492e-18,
+        1.5486975476580312e-18,
+        5.4220104407869e-18,
+        1.1115346137957612e-19,
+        1.5495811403705802e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.001,
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.3435733981590635e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5495811402298212e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.001,
+      "group_error_to_tolerance": [
+        2.44695228877691e-12,
+        0.0,
+        5.388618867557806e-11,
+        1.7385560574818866e-12,
+        5.700970064095907e-14,
+        0.0,
+        1.741390605015782e-13,
+        2.6003175165443894e-14,
+        9.10086862802072e-14,
+        2.545466126710614e-15,
+        5.345070004989828e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "group_error_to_tolerance": [
+        7.130978013717351e-13,
+        0.0,
+        1.4848151621722847e-11,
+        4.933619804564367e-13,
+        1.6277724302376028e-14,
+        0.0,
+        4.8654198336443075e-14,
+        7.226644561862088e-15,
+        2.5202288882789148e-14,
+        7.131042187852137e-16,
+        1.5426815144660514e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "Taylor_orders": [
+    {
+      "family": "ideal",
+      "sign": -1,
+      "order": 1.9983968208556415
+    },
+    {
+      "family": "ideal",
+      "sign": 1,
+      "order": 2.0021551457113325
+    },
+    {
+      "family": "actual_input",
+      "sign": -1,
+      "order": 2.016739962577691
+    },
+    {
+      "family": "actual_input",
+      "sign": 1,
+      "order": 1.9597702548924054
+    }
+  ],
+  "positive_prediction_error_fraction": 5.630550345435043e-12,
+  "independent_precision": 90,
+  "scope": "208original observations/eight allocations at90digits conditional on saved physical/coefficient responses, backed by independent full-root proof. All3funds and original FD/Taylor/prediction criteria. Distinct revised residual-preserving response; original ordinary-native failure retained.",
+  "original_ordinary_native_Taylor_gate_cleared": false,
+  "decision": "Admit a separately scoped native37step complete checkpoint/transpose test with the verified compensated finite-response evaluation. No time/range/physics/scheme adoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_observers_saved_v1.py",
+    "sha256": "e1bc7d40077cc57d9289c799e12acb363367d3b6ca1a74f15715287fc285f422"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-saved-v1-specification.json",
+    "sha256": "b51637cec8f78f127713ab1e9899bb3e8fffb38e0058f7f847a6c88b73af435b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1.json",
+    "sha256": "f58279f62ab8f49f53151cd38100089e9d8b62ac16a92061f7f73f6d8aa24248"
+  },
+  "seconds": 1.0042089769849554
+}

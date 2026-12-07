@@ -1,0 +1,109 @@
+{
+  "status": "verified_annual_eke_witness_budget",
+  "owned_index": [
+    31,
+    25,
+    13
+  ],
+  "annual_change_m2_s2": 0.027395996410271798,
+  "signed_increments_m2_s2": {
+    "gm": 0.0,
+    "horizontal_friction": 0.9089802928122069,
+    "skew": 0.26860392510839964,
+    "horizontal_tracer_mixing": 0.0,
+    "isoneutral": -0.020462612076912072,
+    "implicit_damping": -0.9408652869055172,
+    "implicit_vertical_diffusion": -0.10953094625086568,
+    "horizontal_diffusion": -0.029251561688922907,
+    "advection": -0.050077814588116505
+  },
+  "local_sources_after_damping_m2_s2": 0.21625631893817732,
+  "net_import_m2_s2": -0.18886032252790508,
+  "annual_closure_defect_m2_s2": -4.440892098500626e-16,
+  "maximum_stage_defects_m2_s2": {
+    "rhs": 6.938893903907228e-18,
+    "implicit": 6.418476861114186e-17,
+    "horizontal": 0.0,
+    "final": 3.469446951953614e-18
+  },
+  "maximum_annual_packed_difference": 0.0,
+  "maximum_energy_minimum_difference_m2_s2": 0.0,
+  "coupled_diffusivity_range_m2_s": [
+    4215.308719892723,
+    10000.0
+  ],
+  "quarter_budgets": [
+    {
+      "end_day": 90,
+      "change_m2_s2": 0.016997638987851314,
+      "signed_increments_m2_s2": {
+        "gm": 0.0,
+        "horizontal_friction": 0.3353094208617589,
+        "skew": 0.059523793950223475,
+        "horizontal_tracer_mixing": 0.0,
+        "isoneutral": -0.004998017817763539,
+        "implicit_damping": -0.3011635912362816,
+        "implicit_vertical_diffusion": -0.055025651827722025,
+        "horizontal_diffusion": -0.009645114746696784,
+        "advection": -0.007003200195666723
+      }
+    },
+    {
+      "end_day": 180,
+      "change_m2_s2": -0.018411427660957182,
+      "signed_increments_m2_s2": {
+        "gm": 0.0,
+        "horizontal_friction": 0.24434243594467508,
+        "skew": 0.03205796296517797,
+        "horizontal_tracer_mixing": 0.0,
+        "isoneutral": 0.00036364331409547665,
+        "implicit_damping": -0.26753916590482896,
+        "implicit_vertical_diffusion": -0.004901901016256645,
+        "horizontal_diffusion": -0.008056935000958505,
+        "advection": -0.014677467962861578
+      }
+    },
+    {
+      "end_day": 270,
+      "change_m2_s2": -0.009784743828274396,
+      "signed_increments_m2_s2": {
+        "gm": 0.0,
+        "horizontal_friction": 0.14734999243823582,
+        "skew": 0.005963453050440753,
+        "horizontal_tracer_mixing": 0.0,
+        "isoneutral": 0.00016591463066125613,
+        "implicit_damping": -0.15702054778569446,
+        "implicit_vertical_diffusion": 0.0004834148785183445,
+        "horizontal_diffusion": -0.0028253648362384816,
+        "advection": -0.003901606204197594
+      }
+    },
+    {
+      "end_day": 360,
+      "change_m2_s2": 0.03859452891165206,
+      "signed_increments_m2_s2": {
+        "gm": 0.0,
+        "horizontal_friction": 0.1819784435675371,
+        "skew": 0.17105871514255747,
+        "horizontal_tracer_mixing": 0.0,
+        "isoneutral": -0.01599415220390527,
+        "implicit_damping": -0.21514198197871215,
+        "implicit_vertical_diffusion": -0.05008680828540536,
+        "horizontal_diffusion": -0.008724147105029136,
+        "advection": -0.02449554022539061
+      }
+    }
+  ],
+  "scope": "This closes the native EKE equation at one wet fixed cell over the second revised year. The signed isoneutral and skew entries are native rates and are not an independent campaign-wide energetic or closure attribution.",
+  "host_seconds": 0.4751103110029362,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-second-seasonal-eke-audit-v1-specification.json",
+    "sha256": "64609b318c469ce109aa6466ce3a58f290d5d731a3c1b9dc3ffcfe1b8adb87f1"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_second_seasonal_eke_audit_v1.py",
+    "sha256": "d729e10c033289da1ae7754b772635ab4337079ea05dc91f53afda66da8f2bc7"
+  }
+}

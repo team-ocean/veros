@@ -1,0 +1,67 @@
+{
+  "status": "verified_seasonal_isoneutral_work",
+  "tracer_errors": {
+    "temp": {
+      "tracer_cell_residual": 9.990542572753862e-13,
+      "local_flux_defects": {
+        "x0_13": -5.421010862427522e-20,
+        "x0_14": 0.0,
+        "x1_13": 0.0,
+        "x1_14": 0.0,
+        "y0_13": 0.0,
+        "y0_14": 5.421010862427522e-20,
+        "y1_13": 0.0,
+        "y1_14": 0.0,
+        "z": 1.6543612251060553e-24
+      }
+    },
+    "salt": {
+      "tracer_cell_residual": 9.280846167999964e-12,
+      "local_flux_defects": {
+        "x0_13": 0.0,
+        "x0_14": 0.0,
+        "x1_13": 0.0,
+        "x1_14": 0.0,
+        "y0_13": 0.0,
+        "y0_14": 0.0,
+        "y1_13": 0.0,
+        "y1_14": 0.0,
+        "z": -6.617444900424222e-24
+      }
+    }
+  },
+  "total_finite_enthalpy_change_j": -6247992098998721.0,
+  "total_finite_face_work_j": -6247992100762926.0,
+  "tracer_roundoff_work_j": 1782519.244562141,
+  "remaining_global_enthalpy_defect_j": -18314.2445621409,
+  "total_finite_work_after_native_w_mapping_j": -6247992100762926.0,
+  "maximum_native_work_defect_m2_s3": 2.9778502051908996e-23,
+  "witness": {
+    "owned_index": [
+      18,
+      39,
+      13
+    ],
+    "occupied_cell_volume_m3": 1233541450233.3418,
+    "native_charge_m2_s2": 1.669686910131838e-05,
+    "native_horizontal_charge_m2_s2": -9.77525210663919e-07,
+    "native_vertical_charge_m2_s2": 1.76743943119823e-05,
+    "finite_horizontal_charge_m2_s2": -9.777577496710963e-07,
+    "finite_vertical_charge_m2_s2": 1.767408258993919e-05,
+    "finite_charge_m2_s2": 1.6696324840268095e-05,
+    "diagnostic_charge_j": 21090590848.610867,
+    "finite_charge_j": 21089903367.200024
+  },
+  "cross_program_maximum_eke_difference_m2_s2": 1.2313891226134466e-12,
+  "host_seconds": 0.3698469930095598,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-balance-v1-specification.json",
+    "sha256": "c2a7d0566c8e30a55b9d7c7ab34788205f706f7439f038139ceede96c645dc84"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_balance_v1.py",
+    "sha256": "d0a6925eb62c1236a447b4d1335a96ee3ded58df40f3f37f6c3d0d2e7464542e"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "verified_immediate_hdf5_observation_difference",
+  "unaffected_profile_observations": 30,
+  "observations": {
+    "atlantic_heat": {
+      "full_carry": -0.8680320966718817,
+      "hdf5_read": -0.8353894054779979,
+      "read_minus_full": 0.032642691193883855,
+      "omitted_gm": -0.032642691193883855,
+      "units": "PW"
+    },
+    "amoc_below_1000m": {
+      "full_carry": 12.364564521352206,
+      "hdf5_read": 12.37597733641515,
+      "read_minus_full": 0.011412815062945421,
+      "omitted_gm": -0.011412815062945421,
+      "units": "Sv"
+    }
+  },
+  "single_path_original_loss_diagnostic": {
+    "original": 0.9999670748034986,
+    "with_readback_day10": 0.9985707152727912,
+    "increase": -0.0013963595307074643,
+    "uncertainty_units": [
+      0.06818591541478691,
+      0.0011665168120656344
+    ]
+  },
+  "day20_full_carry_match_preserved": true,
+  "changes_original_inference_gate": false,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "seconds": 0.09427353803766891,
+  "specification_sha256": "db2a048ce113c730c0808e0ae2d31ae23d44be6357cc5f7e9aec474092eebd39",
+  "producer_sha256": "1f2c99e98bbf5c2aedf7d85d7b55fcac528eb1d056a0fa8cb01e4fae5d039114"
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_policy_saved_v1.py",
+    "sha256": "0b11a3731e241c9474766e0bd9aa1969f5c8bda91d544a3f3d4a664aa86b07db"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-cpu/result.json",
+    "sha256": "2e54eb15c7635230e66994a7be9071274e5372e9203fd8cf2702c09e6c86a33a"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-guard.json",
+    "sha256": "57520d82d5d96fab214eedf19a5b53f431d18855b3212694c4f276a0a85a2f7e"
+  },
+  "legacy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-cpu/result.json",
+    "sha256": "6ee44d6161043346f91748969f01892b789cf1519a27f6af5d87f25cedecd75c"
+  },
+  "legacy_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-source-archive.json",
+    "sha256": "370859ab4ba369d82afb66a38456a555779672cfe014c5f39bf9dd55cdd510d4"
+  },
+  "current_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-source-archive.json",
+    "sha256": "0d55ecb6263665c0b59e1fb8d2b966e20709107e08f28c4dd93d40cc2e58a4f8"
+  },
+  "question": "Independently verify component-local field/history equations and exact preservation of the old default and non-event code paths.",
+  "criteria": "Independent long-double equations at1e-12/1e-3inventory bounds,1e-12scaledfield bounds, union-find topology, exact remote fields and full archiveddomainoutputs. Structural comparison must remove only explicitnewoption andnewdispatch; oldremapfunctionsandallotherintegrationmethodsremainidentical.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "stop_rule": "Stop on source/archive/schema/topology/equation/inventory/defaultreplay/structural mismatch. No retroactive originalcase reclassification or physical excavation adoption."
+}

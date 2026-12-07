@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-10-26T19:57:16.654635+00:00",
+  "producer": {
+    "path": "benchmarks/ad_demos/passage_forward.py",
+    "sha256": "fef9fc1fae1700772c9b74b4b5a5a119d13529dd2ab4ed036e949697bde90a8c"
+  },
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/passage-native-preflight-v1/result.json",
+    "sha256": "39a2197644f29e1a74cc08ea8763c936c38dbcb0618e761c4034e131757499ca"
+  },
+  "hypothesis": "The realizable whole-cell passage produces resolved finite counterflow during four hours of gravitational adjustment from a one-Kelvin reservoir contrast. A horizontally uniform control stays at rest.",
+  "competing_explanation": "The native setup or diagnostic is ineffective or numerically inaccurate, so dynamics remain unresolved despite geometric connectivity.",
+  "configuration": {
+    "domain_m": [
+      120000,
+      120000,
+      800
+    ],
+    "nx": 12,
+    "ny": 12,
+    "nz": 16,
+    "depths_m": [
+      100,
+      200,
+      300
+    ],
+    "initial_contrast_k": 1,
+    "rest_control_depth_m": 300,
+    "steps": 48,
+    "dt_seconds": 300,
+    "backend": "numpy",
+    "pressure_solver": "scipy",
+    "equation_of_state": "linear",
+    "mixing": "fixed kappaH=1e-4, kappaM=1e-3",
+    "external_forcing": 0,
+    "initialization": "independent prescribed geometry, fixed concentrations, stable vertical temperature gradient, zero momentum histories",
+    "comparison": "each geometry is a distinct initial-value problem; no excavation/remap intervention or unchanged total inventory across geometries is assumed"
+  },
+  "criteria": {
+    "relative_tracer_inventory_tolerance": 1e-12,
+    "maximum_cfl": 0.5,
+    "section_plus_west_surface_storage_relative_tolerance": 1e-05,
+    "section_balance_scale_floor_m3_s": 1,
+    "resting_velocity_absolute_tolerance_m_s": 1e-12,
+    "observations_at_steps": [
+      16,
+      32,
+      48
+    ],
+    "net_flow": "may be nonzero during transient free-surface storage; do not impose the equilibrium zero-net identity"
+  },
+  "budget": {
+    "maximum_ordinary_timestep_calls": 192,
+    "derivative_products": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 384,
+    "available_reserve_mib": 1500,
+    "prior_native_geometry_peak_mib": 223.625
+  },
+  "stopping_rule": "Stop at a failed tracer, CFL, section/storage or resting-state prerequisite, or the wall/memory budget. Retain any unresolved response instead of optimizing. No geometry derivative or energy-adequacy claim follows.",
+  "decision": "Use measured signal and budget to specify a later finite-response and derivative study. Do not require monotonic depth dependence or change scientific targets after inspection."
+}

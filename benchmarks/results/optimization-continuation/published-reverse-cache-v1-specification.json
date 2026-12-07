@@ -1,0 +1,30 @@
+{
+  "commitment": "M1 / D2, with L3–L5 cost evidence",
+  "input_specification": "published-reverse-v1-specification.json",
+  "input_specification_sha256": "f68166938545848d0cfbb84287c2ccdb16f454855f1eba661a38fd51b2c75001",
+  "compile_only": "published-reverse-compile-v1/result.json",
+  "compile_only_sha256": "f6ec2705f71a0bbf36e203875c7fac353158de89713ebae988cab8871d3bf82d",
+  "ordinary_reference": "published-reverse-v2-default/result.json",
+  "ordinary_reference_sha256": "4c69b57113e49c1c2314eaa9e2ef0cb260b23ad384c6604a2ddd63764b01a712",
+  "sources": {
+    "published_reverse_cache_v1.py": "4cbc7a96affb793cd85b2092b177ac22d8dcd6afe65c9badcbe0ba9167a131c0",
+    "published_reverse_compile_v1.py": "282218ed3be2bc44885c1c458d5bc33a7101f034bb5073530c833af5ebea1135",
+    "published_reverse_v2.py": "93f34240c6131a0ef94199576d90fbce9bb5b228c80246794e701313b80fd57d"
+  },
+  "question": "Does the exact default CUDA reverse executable become reusable across processes, and does its native checkpoint gradient agree with the two archived independent transposes?",
+  "method": "Populate an empty private JAX persistent cache with the exact cold graph. Bind its executable key and SHA-256 in a manifest. On a fresh worker, demand the same actual cache-read key and executable. Reject any cold reverse compile in that worker. Verify every ordinary and replay field plus both independently recomputed tracer-history gradients at the unchanged tolerances from the original specification.",
+  "decision": "A cache miss or source mismatch stops the worker without a second cold reverse compile. A valid hit and complete response allow a scoped correctness verdict, including failure. Report both work phases and their sum. A warmed response alone cannot establish a repeatable workflow gain or production cache adoption.",
+  "budget": {
+    "seed_timeout_seconds": 240,
+    "warm_timeout_seconds": 150,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "cache_maximum_bytes": 268435456,
+    "cache_minimum_compile_seconds": 5,
+    "reverse_compilations": 1,
+    "reverse_executions": 1,
+    "native_steps": 3
+  }
+}

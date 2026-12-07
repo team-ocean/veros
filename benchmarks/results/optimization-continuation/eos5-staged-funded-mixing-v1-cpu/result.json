@@ -1,0 +1,434 @@
+{
+  "status": "failed",
+  "stage": "independent-physical-audit",
+  "checks": [
+    {
+      "name": "native momentum work admission",
+      "passed": true
+    },
+    {
+      "name": "same source, water and tracer chronology",
+      "passed": true
+    },
+    {
+      "name": "unchanged local turbulent and eddy donor inventories",
+      "passed": true
+    },
+    {
+      "name": "matched W-cell work volumes",
+      "passed": true
+    },
+    {
+      "name": "combine exactly one physical friction and eddy source",
+      "passed": true
+    },
+    {
+      "name": "separate localized resolved work validation",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 0",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 1",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 1",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 2",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 2",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 3",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 3",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 4",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 4",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 5",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 5",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 6",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 6",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 1",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 2",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 3",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 4",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 5",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 6",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 7",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 8",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 9",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/end",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/heat",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/end",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/heat",
+      "passed": true
+    }
+  ],
+  "root_trials": [
+    {
+      "request": 1,
+      "root_residual": 0.3899316006992766,
+      "work_consistency_gap_J": 81825324526.61574,
+      "bank_error": 2.0092474507527726e-05,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-1.npz",
+        "sha256": "8bc87819b831014971a3555402600c51ee921c31dd5360586fcecbf9c7354f40"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-1.npz",
+        "sha256": "b7428923fb992a6e96ab40daecdcbd7a67347ae96ca2b139192663ed2014cc4a"
+      }
+    },
+    {
+      "request": 2,
+      "root_residual": 0.0024984441693451593,
+      "work_consistency_gap_J": 341765764.30831665,
+      "bank_error": 1.1341920623544488e-07,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-2.npz",
+        "sha256": "2b01b8505f8507714bd9f74e4a99a766b1033014cad6e5799f1d8eb56e47fb70"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-2.npz",
+        "sha256": "3e0108621457446dfab94b65a7183911d9e77958c8d3bee2393f3735bffc2b8a"
+      }
+    },
+    {
+      "request": 3,
+      "root_residual": 3.0192683363869342e-05,
+      "work_consistency_gap_J": 3437757.898888707,
+      "bank_error": 1.37238375915945e-09,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-3.npz",
+        "sha256": "c755a8a1e9a84188a4ca8053304de1cda6a0278acc9968e17c6582e8d0bc7c20"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-3.npz",
+        "sha256": "377f228f09df101690f43e5dd0dc4336954e6304560dc5f28b97e03520ac980a"
+      }
+    },
+    {
+      "request": 4,
+      "root_residual": 4.168936821616603e-07,
+      "work_consistency_gap_J": 45951.175792366266,
+      "bank_error": 1.8949263644668035e-11,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-4.npz",
+        "sha256": "fb16d34c90649849ca171c2eee75c6d49492462543c406a564b01a919c8a3da9"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-4.npz",
+        "sha256": "6fea7b5706c1cfe38b621b86f4cd5e973cb9414b388e0dbcf1880537a49ebf29"
+      }
+    },
+    {
+      "request": 5,
+      "root_residual": 5.719520984307047e-09,
+      "work_consistency_gap_J": 636.9698559045792,
+      "bank_error": 2.599721210720652e-13,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-5.npz",
+        "sha256": "440967b6a92fbd0faf7645ee1cd41fd4646836b5ccb175731585187d899b0f59"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-5.npz",
+        "sha256": "b909750a1fb37196c0d13a00d72eaa4dcd29ab9a7acd67ae80e1e5b4e5e9c8d0"
+      }
+    },
+    {
+      "request": 6,
+      "root_residual": 7.826983505459075e-11,
+      "work_consistency_gap_J": 8.714383259415627,
+      "bank_error": 3.5575917647047956e-15,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-6.npz",
+        "sha256": "b541f6c29806ef917841c84a59b67e94e210c0a082bbb77cbda8dbc424899b81"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-6.npz",
+        "sha256": "fbf90bf1fb491ddab76404ff410c39b3cefd29ce6095aebb3345577e842c4d06"
+      }
+    },
+    {
+      "request": 7,
+      "root_residual": 1.0719203302761632e-12,
+      "work_consistency_gap_J": 0.11935800313949585,
+      "bank_error": 4.871389050055438e-17,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-7.npz",
+        "sha256": "adcad3e666fc13bc80e605efb6fc1d98ab45de02e49e10894209b05b65719069"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-7.npz",
+        "sha256": "cb6e4251fda0f03e317b0d24d9b7f8f114b8dc4eed03af4096464a2ef5138736"
+      }
+    },
+    {
+      "request": 8,
+      "root_residual": 1.5543122344752072e-14,
+      "work_consistency_gap_J": 0.0017098486423492432,
+      "bank_error": 6.126595924935255e-19,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-8.npz",
+        "sha256": "c3fc61deb668480a8b7f912ccd34e5ad083b4b3a9b2e36f604624fbe25afcc6c"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-8.npz",
+        "sha256": "5a4084f89a4b66318bb59ad4ed4b583406e858c46054a44a6f4de7ae863c4958"
+      }
+    },
+    {
+      "request": 9,
+      "root_residual": 1.221245327087673e-15,
+      "work_consistency_gap_J": 0.00012353062629699707,
+      "bank_error": 9.159536358922186e-20,
+      "bank_bound": 1.2189963292697473e-17,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-9.npz",
+        "sha256": "5cf5f1bd937ad9fae74852dacffcd9f6df87442d471ea0ea6cd3f74d39d07d58"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-9.npz",
+        "sha256": "5a2a47edbb08a4a1d750c0b7984ec7be44fc5ad5d13dd4dc20be535354965bb9"
+      }
+    }
+  ],
+  "native_conditionals": 15,
+  "native_JVP_products": 7,
+  "root_iterates": 9,
+  "physical_roots": 1,
+  "MP_event_references": 0,
+  "MP_event_exponentials": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "full_law_ODEs": 2,
+  "new_AD": 0,
+  "seconds": 2.4736408419994405,
+  "local_allocated_loss_J": 63239985018.86449,
+  "measured_credit_J": 63239985018.8649,
+  "local_credit_bound_J": 1.847939354864432,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-physical-inputs.npz",
+    "sha256": "0fa734cebb765bce7885be9a447f0d2d0ea12c2d007e9b3e3267ae9fd07540b4"
+  },
+  "source_stage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-current-work-v1-cpu/result.json",
+    "sha256": "dbef52b5a378a550a25eef9e5d152732285019b141ef0c5a5234c5a23b97b202"
+  },
+  "initial_conditional": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-initial-conditional.npz",
+    "sha256": "f3b98b45a723268adb4d893c1053b97495210bde4ade4fd54bbe2d33b66ed47c"
+  },
+  "initial_event": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-initial-event.npz",
+    "sha256": "b7428923fb992a6e96ab40daecdcbd7a67347ae96ca2b139192663ed2014cc4a"
+  },
+  "initial_Jacobian": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-initial-Jacobian.npz",
+    "sha256": "420b3de2450b48bf94056890026ad75794daee729c6291da21cb78c5f6d5e061"
+  },
+  "initial_condition_inf": 1.115970237570944,
+  "accepted": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-9.npz",
+    "sha256": "5cf5f1bd937ad9fae74852dacffcd9f6df87442d471ea0ea6cd3f74d39d07d58"
+  },
+  "accepted_event": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-9.npz",
+    "sha256": "5a2a47edbb08a4a1d750c0b7984ec7be44fc5ad5d13dd4dc20be535354965bb9"
+  },
+  "root_residual": 1.221245327087673e-15,
+  "tighter_work_change_J": 3.0517578125e-05,
+  "independent_ODEs": [
+    {
+      "method": "DOP853",
+      "nfev": 170,
+      "minimum_stage_energy": 1.4623898358639005e-05,
+      "comparisons": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_error": 9.486769009248164e-20
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_error": 7.453889935837843e-20
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_error": 1.0408340855860843e-17
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_error": 1.3010426069826053e-18
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_error": 3.970466940254533e-23
+        }
+      ],
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-full-law-DOP853.npz",
+        "sha256": "aaeec441dbb8a6bdd9f43f6dc9bf1e0e69a93bfc85be627483be87a332139a24"
+      }
+    },
+    {
+      "method": "RK45",
+      "nfev": 1040,
+      "minimum_stage_energy": 1.4623898343224659e-05,
+      "comparisons": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_error": 4.336808689942018e-19
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_error": 2.778268066994105e-19
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_error": 3.642919299551295e-17
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_error": 4.228388472693467e-18
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_error": 1.6543612251060553e-22
+        }
+      ],
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-full-law-RK45.npz",
+        "sha256": "3de5108aa3adfb29a3673467acf3760f3c08bcc8d31345fbb8693c28e39997c6"
+      }
+    }
+  ],
+  "physical": {
+    "accepted": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-request-9.npz",
+      "sha256": "5cf5f1bd937ad9fae74852dacffcd9f6df87442d471ea0ea6cd3f74d39d07d58"
+    },
+    "accepted_event": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/staged-funded-event-9.npz",
+      "sha256": "5a2a47edbb08a4a1d750c0b7984ec7be44fc5ad5d13dd4dc20be535354965bb9"
+    }
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_funded_mixing_v1.py\", line 415, in <module>\n    carry = audit_candidate(\n        entry,\n    ...<14 lines>...\n        label,\n    )\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_column_audit_v1.py\", line 26, in audit_column\n    [[binary_mpf(a) + binary_mpf(b) for a, b in zip(host[\"high\"][i], host[\"low\"][i])] for i in range(4)],\n                                                    ~~~~~~~~~~~~^^^\nIndexError: index 2 is out of bounds for axis 0 with size 2\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_funded_mixing_v1.py",
+    "sha256": "97f7db774a725fc7980fa2c625e8b0fe0859ef6bc49f099fbbbdd4ff6bb0b6f7"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-specification.json",
+    "sha256": "637f5c9a70916e8cbd1bfc112d753c1d668ef5ed3d86d18bf97536757f33dac7"
+  }
+}

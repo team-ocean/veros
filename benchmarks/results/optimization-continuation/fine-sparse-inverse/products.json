@@ -1,0 +1,105 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_sparse_inverse.py",
+    "sha256": "a2393e722026676c39421c64a154c309afe4d983e82b2d5814ae993bb1b5b051"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/products.json",
+    "sha256": "1f1bd0c3be531eed9025cf446e735f464919298df1066b515bb52ba15305a749"
+  },
+  "phase": "complete",
+  "shift": 1.0,
+  "dimension": 20224,
+  "new_ocean_operator_calls": 0,
+  "inverse_applications": 527,
+  "seconds": 18.72647580099874,
+  "local_factor_seconds": 1.1762549690029118,
+  "local_factor_nonzeros": 10990885,
+  "pressure_schur_seconds": 1.8127362430095673,
+  "pressure_schur_condition": 247.35187983073615,
+  "checks": [
+    {
+      "name": "random",
+      "original_equation_residual": 4.6722999030986626e-11,
+      "seconds": 0.0773157350049587,
+      "snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-inverse/random.npz",
+        "sha256": "c833e30067341d728ba9e1451a7c7f274e2925a4799be3a91a5558d0dca6dcdc"
+      }
+    },
+    {
+      "name": "saved_mode",
+      "original_equation_residual": 2.7214972393401606e-11,
+      "seconds": 0.04975294398900587,
+      "snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-inverse/saved_mode.npz",
+        "sha256": "18fd7c304fb602b3446bd5f7cdad8294bc179454b24da05d992e72c87d2471ac"
+      }
+    }
+  ],
+  "transpose_dot_relative_error": 4.011148433713423e-12,
+  "woodbury_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-inverse/woodbury.npz",
+    "sha256": "2525e047f1e59cb473533616b3c421b35ccc5dfc19ddfab55ef964ac5e074626"
+  },
+  "inverse_operator_calls": 525,
+  "maximum_inverse_residual": 9.609660436299517e-11,
+  "arnoldi_stopping": "converged",
+  "eigenpairs": [
+    {
+      "real": 0.9982546811077045,
+      "imag": 0.0,
+      "modulus": 0.9982546811077045,
+      "represented_matrix_residual": 8.284739073732467e-14
+    },
+    {
+      "real": 0.9982423051281105,
+      "imag": 2.057568162229098e-05,
+      "modulus": 0.9982423053401626,
+      "represented_matrix_residual": 8.82640475934297e-14
+    },
+    {
+      "real": 0.9982423051281105,
+      "imag": -2.057568162229098e-05,
+      "modulus": 0.9982423053401626,
+      "represented_matrix_residual": 8.82640475934297e-14
+    },
+    {
+      "real": 0.9982390634846674,
+      "imag": 0.0,
+      "modulus": 0.9982390634846674,
+      "represented_matrix_residual": 8.78205973289827e-14
+    },
+    {
+      "real": 0.9982222059170309,
+      "imag": 4.092428796913442e-05,
+      "modulus": 0.998222206755921,
+      "represented_matrix_residual": 5.030012949530444e-13
+    },
+    {
+      "real": 0.9982222059170309,
+      "imag": -4.092428796913442e-05,
+      "modulus": 0.998222206755921,
+      "represented_matrix_residual": 5.030012949530444e-13
+    },
+    {
+      "real": 0.9982265758527912,
+      "imag": 2.061681746618949e-05,
+      "modulus": 0.9982265760656953,
+      "represented_matrix_residual": 2.833178789040091e-13
+    },
+    {
+      "real": 0.9982265758527912,
+      "imag": -2.061681746618949e-05,
+      "modulus": 0.9982265760656953,
+      "represented_matrix_residual": 2.833178789040091e-13
+    }
+  ],
+  "arnoldi_seconds": 15.340348340003402,
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-inverse/eigenvectors.npz",
+    "sha256": "b28739a12d7aeaed71f3c54c4fa5b2b0e885b3fb5c5468fe5bd0aff7abda0fd3"
+  },
+  "scope": "Direct Woodbury inverse at shift one of the independently verified sparse-plus-pressure representation. Original represented-equation residuals and inverse transpose are checked. Shift-invert targets eight modes nearest one; these are not asserted to be the largest-modulus modes or independently verified native full-state eigenpairs."
+}

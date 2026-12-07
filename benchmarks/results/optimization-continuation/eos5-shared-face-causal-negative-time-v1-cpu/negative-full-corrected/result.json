@@ -1,0 +1,374 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified preceding work and shear",
+      "passed": true
+    },
+    {
+      "name": "archived implicit vertical diffusion stage",
+      "passed": true
+    },
+    {
+      "name": "finite native incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "causal half-step native viscosities verified",
+      "passed": true
+    },
+    {
+      "name": "same spatial source for initial and midpoint viscosities",
+      "passed": true
+    },
+    {
+      "name": "identical initial state and its causal midpoint only",
+      "passed": true
+    },
+    {
+      "name": "same spatial source for initial and midpoint viscosities",
+      "passed": true
+    },
+    {
+      "name": "identical initial state and its causal midpoint only",
+      "passed": true
+    },
+    {
+      "name": "average both live columns inside the native viscosity bounds",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary u",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work u",
+      "passed": true
+    },
+    {
+      "name": "periodic face work is single valued",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency u",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary v",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work v",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency v",
+      "passed": true
+    },
+    {
+      "name": "native stage work lineage from fixed incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "no registered work in dry tracer cells",
+      "passed": true
+    },
+    {
+      "name": "global mapped friction credit equals resolved kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "frozen east-west neighbor pair",
+      "passed": true
+    },
+    {
+      "name": "wet volumes and nonnegative credit at (29, 5)",
+      "passed": true
+    },
+    {
+      "name": "finite nonnegative preceding and next shear",
+      "passed": true
+    },
+    {
+      "name": "column allocation equals assigned resolved face loss",
+      "passed": true
+    },
+    {
+      "name": "unchanged stable positive domain and finite eddy donor",
+      "passed": true
+    },
+    {
+      "name": "unchanged free-length uncapped domain",
+      "passed": true
+    },
+    {
+      "name": "wet volumes and nonnegative credit at (30, 5)",
+      "passed": true
+    },
+    {
+      "name": "finite nonnegative preceding and next shear",
+      "passed": true
+    },
+    {
+      "name": "column allocation equals assigned resolved face loss",
+      "passed": true
+    },
+    {
+      "name": "unchanged stable positive domain and finite eddy donor",
+      "passed": true
+    },
+    {
+      "name": "unchanged free-length uncapped domain",
+      "passed": true
+    },
+    {
+      "name": "unique shared face with two owners and six boundary faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared wet interfaces",
+      "passed": true
+    },
+    {
+      "name": "shared work counted once and exterior shares explicitly booked",
+      "passed": true
+    }
+  ],
+  "native_friction_stage_calls": 1,
+  "new_full_steps": 0,
+  "new_AD": 0,
+  "seconds": 0.13302038099209312,
+  "averaged_columns": [
+    {
+      "index": [
+        29,
+        5
+      ],
+      "average": [
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002,
+        0.00020448121749887233,
+        0.0002,
+        0.0002,
+        0.0002,
+        0.00048534841748534233,
+        0.00047420565586401317,
+        0.0011205000693730535
+      ]
+    },
+    {
+      "index": [
+        30,
+        5
+      ],
+      "average": [
+        0.0002,
+        0.0002,
+        0.0002,
+        0.00021111990245274045,
+        0.0002,
+        0.0002,
+        0.0002,
+        0.00040333865760661786,
+        0.0002,
+        0.00045403950087950925
+      ]
+    }
+  ],
+  "mapped_minus_resolved_J": 10.686187744140625,
+  "work_error_bound_J": 32321.04271068017,
+  "native_minus_resolved_J": 4539432570165.535,
+  "mapped_work_J": 71413672580332.6,
+  "resolved_work_J": 71413672580321.9,
+  "columns": [
+    {
+      "index": [
+        29,
+        5
+      ],
+      "handoff": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-full-corrected/column-29-5.npz",
+        "sha256": "2d4b817611f5abef4d3686934fc21acc8eb9d329bc0047f5e8aaf59d84f233f2"
+      },
+      "resolved_face_loss_J": 42047339950.48368,
+      "credit_J": 42047339950.48422
+    },
+    {
+      "index": [
+        30,
+        5
+      ],
+      "handoff": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-full-corrected/column-30-5.npz",
+        "sha256": "b1afc2de3ff72939da5459f61b40a740a03e60134e82add8ba37658957a37a78"
+      },
+      "resolved_face_loss_J": 1584067681.6668334,
+      "credit_J": 1584067681.6702154
+    }
+  ],
+  "face_endpoints": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-full-corrected/face-endpoints.npz",
+    "sha256": "4bb3b76669df21a0abc6d361d2a5814351eb6ddd31637c1f5eee84883ee42394"
+  },
+  "stage": "complete",
+  "shared_face_work_verified": true,
+  "face_ledger": [
+    {
+      "axis": "u",
+      "index": [
+        28,
+        5
+      ],
+      "shared": false,
+      "loss_J": 81585682245.28627,
+      "outside_patch_J": 40792841122.643135,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 40792841122.643135
+        }
+      ]
+    },
+    {
+      "axis": "u",
+      "index": [
+        29,
+        5
+      ],
+      "shared": true,
+      "loss_J": 1452005152.146453,
+      "outside_patch_J": 0.0,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 726002576.0732265
+        },
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 726002576.0732265
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        4
+      ],
+      "shared": false,
+      "loss_J": -0.0,
+      "outside_patch_J": -0.0,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": -0.0
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        5
+      ],
+      "shared": false,
+      "loss_J": 1056992503.5346416,
+      "outside_patch_J": 528496251.7673208,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 528496251.7673208
+        }
+      ]
+    },
+    {
+      "axis": "u",
+      "index": [
+        30,
+        5
+      ],
+      "shared": false,
+      "loss_J": 956066521.3508879,
+      "outside_patch_J": 478033260.67544395,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 478033260.67544395
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        4
+      ],
+      "shared": false,
+      "loss_J": -0.0,
+      "outside_patch_J": -0.0,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": -0.0
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        5
+      ],
+      "shared": false,
+      "loss_J": 760063689.8363262,
+      "outside_patch_J": 380031844.9181631,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 380031844.9181631
+        }
+      ]
+    }
+  ],
+  "patch_work_credit_J": 43631407632.15444,
+  "inside_resolved_loss_J": 43631407632.15051,
+  "outside_patch_work_J": 42179402480.00407,
+  "union_resolved_loss_J": 85810810112.15457,
+  "ownership_bound_J": 8.824808415581863,
+  "previous_water_index": 1,
+  "scope": "One native staggered momentum stage. Two evolving tracer columns share one face; archived exterior tracer states supply prescribed boundary data.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_viscosity_predictor_momentum_v1.py",
+    "sha256": "6f32f0dd5d13755dde28550287c0e729d7007b755bacd59cfd9c1b058f761a27"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-full-corrected-specification.json",
+    "sha256": "717e6775fcb766d89ad8108d774fa6e145d7cbc708eaadc113366dd4fd3995ea"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_root_v1.py",
+    "sha256": "bddc727463804595a846b7ca38a6ae5a8cf85c33052e94631517fabd24cf8f9d"
+  },
+  "primitive_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v2.json",
+    "sha256": "cf7c743c2a05807794b2737413bbe1b35e963a8f611f5cef99983fb7c1c35550"
+  },
+  "question": "Does the coupled binary64increment solve resolve original-radius curvature without supplied reference coefficient increments?",
+  "hypothesis": "The verified compensated CN and finite-moment responses also support a scaled coupled increment root.",
+  "alternative": "Root conditioning or residual assembly reintroduces a numerical floor; repair locally before full trajectory.",
+  "physics": "Same V10native first limiting substep and fixed physical input. Native baseline and its finite root defect held fixed. Solve R(base+delta)-R(base)=0 with the specified funding change. NativeAD is initialization only; no newAD or reference coefficient seed.",
+  "controls": "Original0.001/0.0003bothsigns; ideal normalized funding changes and actual stored incomingbank differences.",
+  "response": "Coupled physical-work response, all finite physical fields, local original-radius Taylor remainders.",
+  "criteria": {
+    "minimum_Taylor_order": 1.8,
+    "scaled_increment_root_atol": 5e-16,
+    "independent_work_error_to_curvature_max": 0.01,
+    "physical_balance_specific_atol": 1e-24,
+    "transport_weighted_atol": 1e-24,
+    "tracer_inventory_atol": 1e-23,
+    "exact_constant_salt": true,
+    "original_native_full_window_gate_cleared": false
+  },
+  "independent_check": "Separate90digit augmented moment/residual-preserving roots plus finite physical budget/reference comparison.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "maximum_primitive_calls": 200,
+    "maximum_roots": 8,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on scaled root, same-branch, conservation, Taylor or cap failure. Independent root verification required before any full-window response experiment."
+}

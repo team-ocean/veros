@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_time_decision_v1.py",
+    "sha256": "5ef034fd605f96865bed9b9ebf71f4950747b55fe90ae9c2cd4a53e8edfb3a02"
+  },
+  "step_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-saved-v1.json",
+    "sha256": "eed285504669b0b502222d476173146289ef016f9128f827a1fcd1f90ac36526"
+  },
+  "hour_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-hour-saved-v1.json",
+    "sha256": "1c17f480bd46f753dce8d057689fb7e57d2827f63c9817480f8a65cbbf942aec"
+  },
+  "frozen_clock": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-clock-v1.json",
+    "sha256": "d35178629f4614469002d7ee1a4cb1203610ad233a2dcd64ccee9255f7d07e52"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_policy_v1.py",
+    "sha256": "424d61f85927253f8c4c16a0f2b74d4c4cb96d1143023340412fdc5291e21b40"
+  },
+  "source_step_gate_passes": true,
+  "source_step_summary": {
+    "initial_bank_J": 327680000000000.0,
+    "remaining_bank_J": 318330223514023.56,
+    "physical_shear_J": 32768000000000.01,
+    "BE_heat_J": 10630879616.52969,
+    "TKE_heat_J": 34193771339587.45,
+    "mixing_work_J": 7924005146389.013,
+    "PE_gain_J": 7924005146361.562,
+    "KE_change_J": -32778630879614.32,
+    "energy_residual_J": -25.21880340576172,
+    "recovery_bound_J": 6805.783103856444,
+    "PE_work_error_J": 27.451411724090576,
+    "root_maximum_error": 1.0907073855204175e-16,
+    "bank_relative_error": 2.9758646089302974e-17,
+    "historical_credit_excess_J": 21261759233.06758,
+    "negative_oracle_bound_ratio": 3124072.411449576,
+    "source_initial_bank_fraction": 0.10000000000000002,
+    "momentum_CFL": 0.0004761895354140842,
+    "maximum_native_equation_residual": 7.115835698456863e-15
+  },
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 82928061927370.25,
+        "fine_difference_J": 45805534907069.5,
+        "fine_difference_initial_bank_fraction": 0.1397873990083908,
+        "fine_pair_passed": false,
+        "coarse_recovery_floor_J": 4738446.259213023,
+        "fine_recovery_floor_J": 9428390.781567562,
+        "order_resolved": true,
+        "observed_order": 0.8563384394213295,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 178869063737174.5,
+        "fine_difference_J": 94261493914591.0,
+        "fine_difference_initial_bank_fraction": 0.28766325047177427,
+        "fine_pair_passed": false,
+        "coarse_recovery_floor_J": 4738446.259213023,
+        "fine_recovery_floor_J": 9428390.781567562,
+        "order_resolved": true,
+        "observed_order": 0.9241634365631122,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 438580021876.9026,
+        "fine_difference_J": 311460157928.73694,
+        "fine_difference_initial_bank_fraction": 0.0009505009702415068,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4738446.259213023,
+        "fine_recovery_floor_J": 9428390.781567562,
+        "order_resolved": true,
+        "observed_order": 0.49379247101184076,
+        "order_passed": false
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 2098523463577.207,
+        "fine_difference_J": 885335033308.8984,
+        "fine_difference_initial_bank_fraction": 0.0027018281045803785,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4738446.259213023,
+        "fine_recovery_floor_J": 9428390.781567562,
+        "order_resolved": true,
+        "observed_order": 1.245079177921467,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": false,
+    "resolved_orders_passed": false,
+    "hourly_comparison": {
+      "PE_gain_J": -2.161470402696966,
+      "TKE_heat_J": 11.153164744338039,
+      "BE_heat_J": 1.4724722134321193,
+      "remaining_TKE_J": -0.06658030232147805
+    },
+    "passed": false,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "source_transfer_gates": {
+    "passed": false,
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_J": 140952363858081.5,
+        "fine_difference_initial_bank_fraction": 0.43015247759424285,
+        "observed_order": 0.9047598920155028,
+        "passed": false
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_J": 140640903700123.0,
+        "fine_difference_initial_bank_fraction": 0.4292019766239105,
+        "observed_order": 0.9055516449822791,
+        "passed": false
+      }
+    ]
+  },
+  "finding": "Native new-gradient viscous work funds the coupled bank exactly once; zero-source all145field replay and independent full energy recovery pass. The same source-funded convention fails original full-hour time-accuracy gates despite conservative physical accounting.",
+  "physical_scope": "Separate process-local homogeneous linear-EOS case, energy multiplier1e4, shear amplitude2.823689614268343, original256/512/1024step common-hour levels. No default/global model change.",
+  "excluded": "Internal mixing-length cap switches are unnecessary: no internal caps engage at any declared level, with maximum fraction44.69%. Double-crediting numerical BE damping is excluded by the independently reconstructed source and total energy ledger.",
+  "interpretation": "Resolved local production timing/normalization discrepancy exists against an exact frozen constant-source energy equation. The firststep loses0.336%initial-bank energy and adds0.468%heat relative to that oracle. This does not uniquely decompose the much larger full-hour feedback error; frozen momentum viscosity and coupled evolution remain possible contributors.",
+  "preserved": "Keep all new temporal failures, old shear-primal source success, prior unsheared temporal/derivative support, original signed-energy/hourly/grid/annual failures and all35matrix classifications distinct.",
+  "next_action": "Formulate a separately versioned continuous-production mean-energy rule in a scalar/column test. Require its exact frozen-source energy identity, zero-production limit and consistent incoming/available/time-mean coefficient normalization before binding a native policy. Production can require a time-mean factor>1relative to incoming energy; do not silently relax or reinterpret the original bounded sink-only factor test. Reuse native momentum/source and unchanged full-hour accuracy gates after any reformulation.",
+  "stop": "No automatic finer timestep ladder, shear-policy AD, longer preparation, optimizer or physical adoption under the failed source-ordered convention. Reopen native continuation only after a quantitatively validated source/mean-coefficient formulation.",
+  "costs": {
+    "native_preflight": {
+      "resource_budget": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 2500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1018.08984375,
+        "seconds": 10.660665792005602
+      }
+    },
+    "preflight_verification": {
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 9.75390625,
+        "seconds": 0.208900101002655
+      }
+    },
+    "native_hour": {
+      "resource_budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1079.6171875,
+        "seconds": 91.70515003999753
+      }
+    },
+    "hour_verification": {
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 52.56640625,
+        "seconds": 20.808783811007743
+      }
+    }
+  },
+  "total_guarded_seconds": 123.38349974401353,
+  "saved_clock_seconds": 0.02189163699222263,
+  "new_native_steps": 1794,
+  "AD_calls": 0,
+  "decision": "Retain successful source accounting but reject temporal adequacy of this convention at the declared levels. Proceed to a smallest exact continuous-production/column discriminator rather than unchanged refinement."
+}

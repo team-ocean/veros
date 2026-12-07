@@ -1,0 +1,17 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_work_match_check_v1.py",
+    "sha256": "9e6772e4b23c0b21f9920b2d2566a6c89f3e61ec27069ef7841395daa4b98503"
+  },
+  "matched": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-native-match-v2-result.json",
+    "sha256": "0636c131895ba913d4117ea3e0427ef6a246499d3b0a60f457babf6b467ea3b1"
+  },
+  "cross_program_energy_tolerance_m2_s2": 1e-10,
+  "prediction_energy_tolerance_m2_s2": 2e-11,
+  "cross_program_power_tolerance": 2e-07,
+  "timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "Do the matched pre-intervention states agree and does the native bounded surface policy recover the frozen-predicted work allocation, positive raw TKE at both witnesses, and zero surface correction?"
+}

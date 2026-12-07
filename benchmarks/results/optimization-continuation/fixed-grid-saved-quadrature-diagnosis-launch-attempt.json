@@ -1,0 +1,13 @@
+{
+  "status": "launch_error",
+  "exit_status": 1,
+  "error": "ModuleNotFoundError: No module named 'benchmarks'",
+  "phase": "Before guard import or any numerical diagnostic",
+  "new_model_steps": 0,
+  "new_AD_calls": 0,
+  "saved_arrays_read": 0,
+  "producer_guard_path": "benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis_guard.py",
+  "producer_guard_sha256": "381328e31c4460346f3c2737b8a60b2c76724227aecbe07a726b51791bfc3579",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 env/veros-verification/bin/python benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis_guard.py",
+  "correction": "Relaunch the unchanged frozen producer/guard with repository root in PYTHONPATH."
+}

@@ -1,0 +1,116 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive_tke_diffusion_forward_comparison.py",
+    "sha256": "17c29256e8faf377464d114ce0430297a59451cc112ae63a74ba77081cc6cad9"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-annual-gpu/result.json",
+      "sha256": "d7356e178f4bfcc7ae3b14f82ad308e9e597609bf9e98b023159f80f1101f5cb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-diffusion-annual-resume/result.json",
+      "sha256": "07fed506be4ddf00875c3911d82cae933166a111a18f50c60ba91f9c050b5b02"
+    }
+  ],
+  "states": [
+    {
+      "step": 360,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-annual-gpu/consistent-pressure-fixed-annual-gpu-state-360-base.npz",
+      "sha256": "a349877cdb6687a7273bf93f7a2deb17cad332bb3c16fa368b5245d3bad87857",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 360,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-diffusion-annual-resume/state-360-base.npz",
+      "sha256": "709588614287a16b93d211eba22fab9269277b48092175835ac2dcdc38b08a8f",
+      "actual_time_seconds": 62208000.0,
+      "actual_iteration": 720
+    }
+  ],
+  "changed_physical_sources": [
+    "veros/core/positive_tke_diffusion.py",
+    "veros/core/tke.py"
+  ],
+  "config": {
+    "setup": "global_4deg",
+    "physics": "default",
+    "mode": "study",
+    "steps": 360,
+    "spinup_steps": 360,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 16,
+    "disk_checkpoints": 0,
+    "device": "gpu"
+  },
+  "tracers": {
+    "temp": {
+      "volume_rms_difference": 0.005237457868415515,
+      "maximum_absolute_wet_difference": 0.6626067164699467
+    },
+    "salt": {
+      "volume_rms_difference": 0.0013608072009462463,
+      "maximum_absolute_wet_difference": 0.2652883537108224
+    }
+  },
+  "energies": {
+    "tke": {
+      "old": {
+        "minimum_wet_value": -0.005529342070022764,
+        "maximum_wet_value": 0.0012446093332582847,
+        "negative_volume_fraction": 0.5352831061499227,
+        "signed_volume_mean": -3.996672224154385e-05,
+        "positive_part_volume_mean": 2.1369455780352143e-06,
+        "negative_magnitude_volume_mean": 4.210366781957907e-05
+      },
+      "new": {
+        "minimum_wet_value": -0.011316689566226758,
+        "maximum_wet_value": 0.0007402824294630558,
+        "negative_volume_fraction": 0.5334688703860289,
+        "signed_volume_mean": -4.732599301577899e-05,
+        "positive_part_volume_mean": 2.118263388782985e-06,
+        "negative_magnitude_volume_mean": 4.944425640456198e-05
+      }
+    },
+    "eke": {
+      "old": {
+        "minimum_wet_value": 6.57824742561098e-06,
+        "maximum_wet_value": 0.06503735030333944,
+        "negative_volume_fraction": 0.0,
+        "signed_volume_mean": 0.001138458144103014,
+        "positive_part_volume_mean": 0.001138458144103014,
+        "negative_magnitude_volume_mean": 0.0
+      },
+      "new": {
+        "minimum_wet_value": 6.57847084906181e-06,
+        "maximum_wet_value": 0.06503991095048474,
+        "negative_volume_fraction": 0.0,
+        "signed_volume_mean": 0.0011383054631776445,
+        "positive_part_volume_mean": 0.0011383054631776445,
+        "negative_magnitude_volume_mean": 0.0
+      }
+    }
+  },
+  "observations": {
+    "heat": {
+      "old": 1206.7180150927793,
+      "new": 1206.7053314891723,
+      "difference": -0.012683603607001714,
+      "relative_difference": -1.0510826430337602e-05
+    },
+    "amoc": {
+      "old": 17.73489130542958,
+      "new": 17.68054428085601,
+      "difference": -0.05434702457356977,
+      "relative_difference": -0.003064412611140802
+    }
+  },
+  "adopted": false,
+  "ocean_steps": 0,
+  "seconds": 0.5390654360089684,
+  "scope": "Matched fresh 360-day preparation plus annual zero-control response in two unadopted coupled-TKE models. Verify identical settings, geometry and controls; quantify the additional positive-diffusion change. This is a forward-model comparison, not physical validation, a stock-model comparison or proof of nonnegative TKE/EKE."
+}

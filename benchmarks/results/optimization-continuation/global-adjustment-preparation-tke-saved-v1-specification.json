@@ -1,0 +1,14 @@
+{
+  "commitment": "A2",
+  "question": "Did the original saved steady preparation approach a nonnegative-TKE state as its root residual fell?",
+  "inputs": {
+    "preparation": {"path": "global-equilibrium-forward-preparation-deterministic-gpu/result.json", "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"},
+    "phase": {"path": "global-adjustment-phase-zero-v2-decision.json", "sha256": "afbec88eb543071896d0fdd8ab173099b33d7db3ffa540eea99098badade256c"}
+  },
+  "producer_sha256": "dc13a2bc289a6dd6147586d11caf1e752bc197429c330db51a7708c68d618d34",
+  "method": "Verify all eleven archived iteration states and unchanged phase input vectors. Recompute the exact original scaled residual, retain its dominant field, and use the independently checked phase-zero layout and wet mask to measure current-slot negativity and distance to nonnegativity in the packed infinity norm. Cross-check the final saved state and map against the independent replay. Record persistent wet positions across the available samples.",
+  "decision": "If the residual falls while distance to nonnegativity grows, the saved preparation does not establish movement toward a physically admissible root. Otherwise report the observed change and retain the original absolute root and physical gates. No inference about unobserved iterates or alternative physics.",
+  "tke_scale": 0.001,
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0
+}

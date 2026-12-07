@@ -1,0 +1,26 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Running model setup
+Diffusion grid factor delta_iso1 = 0.004910569907130814
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-grid-final-scales/physics/veros/state.py", line 218, in __getattr__
+    var = orig_getattr("__metadata__")[attr]
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'hfacW'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_trajectory_initial_map_gate.py", line 89, in <module>
+    derivatives = {name: np.asarray(getattr(tangent.variables, name)) for name in fields}
+                                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-grid-final-scales/physics/veros/state.py", line 220, in __getattr__
+    return orig_getattr(attr)
+AttributeError: 'VerosVariables' object has no attribute 'hfacW'. Did you mean: 'hfacT'?

@@ -1,0 +1,42 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_symmetric_tracer_time_v1.py",
+    "sha256": "c6125be2dcd967cbffab13a196df2d4c15b25aa6adaf68bae358ae311465db79"
+  },
+  "startup_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-v1-cpu/result.json",
+    "sha256": "b62cb774066b81f65cd53a1cd9482957110912dc34bd679d05d356fa7223ad23"
+  },
+  "startup_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-saved-v1-cpu/result.json",
+    "sha256": "8cab6cf475816de65ed313a37a1f7a8630520036b5d3ccc6d69240e09b41d92f"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    }
+  ],
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "effect_shift_limit_J": 35.8576027387391,
+  "question": "Does symmetric half-transport/full-mixing/half-transport remove the demonstrated frozen-tracer ordering discrepancy?",
+  "hypothesis": "A symmetric RK2/CN split reduces the same frozen stratification-response time shift below the original35.8576J allowance.",
+  "alternative": "Symmetric placement is insufficient even in the smallest calibrated tracer submodel; reject before changing the coupled caller.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "criteria": "Same original35.8576J allowance, stable stratification, original1e-12forced inventory and464.8836JCNPEwork bound. Diagnostic component success never clears failed full response.",
+  "stop_rule": "At most six frozen tracer maps, no native/AD/energy ODE/implicitroot calls. Stop first conservation/PE/stability miss. Only a passing component supports a separately specified coupled implementation; preserve full original and Euler-startup failures.",
+  "frozen_ordering_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-frozen-tracer-time-v1-cpu/result.json",
+    "sha256": "7649e01f08a3c033d873fbbe6d426c70881f1886e3c753ea921c12696f785254"
+  },
+  "PE_recovery_bound_J": 464.8836089478129
+}

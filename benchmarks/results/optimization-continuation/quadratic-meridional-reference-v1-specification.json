@@ -1,0 +1,111 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_meridional_reference_v1.py",
+    "sha256": "ab157d797a1c3a0ac4ec20535513120af1b7444e0dbf87ea668f658c997d9f26"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_thermodynamics_v1.py",
+      "sha256": "12b45178abdb4840283bcd7899272b9a8ff3af1f045c689d5f308a3206c9f81c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_reference_v1.py",
+      "sha256": "e2b1e046a1734ce7ca750a2496176bbd598ee129b9d2ef4634b827fbf5694776"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_physical_v1.py",
+      "sha256": "e32d7ef63e0d7a27836077831c1620f44632a5983712223b9e4d7f887a913085"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_symmetric_saved_reference_v1.py",
+      "sha256": "c3ef7b1a50d472dbb466cabd341169c1278a89dea11dc9ad769190be717975b2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_capped_saved_reference_v1.py",
+      "sha256": "77a74d5db692026f5459bb9508151109b2392fe13eea775f565ca3211b1d0a0a"
+    }
+  ],
+  "construction_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_row_reference_v1.py",
+    "sha256": "0140d55d546ecf824b28c3ae21942499a0af263ae06b6e885234e83ec4da12b5"
+  },
+  "meridional_domain_m": 200000.0,
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_physical_v1.py",
+    "sha256": "e32d7ef63e0d7a27836077831c1620f44632a5983712223b9e4d7f887a913085"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "points": [
+    {
+      "control": 1.0,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/native-report.json",
+        "sha256": "1bec9d7a95783612cd5a02f7c79db5c50aff499d5dd484bdfa8d4f40330a2077"
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/independent-audit/result.json",
+        "sha256": "8f2e82a84751596b3b66d0f4c2337ab50cb634b9ef836432c4787cbf10e66711"
+      }
+    },
+    {
+      "control": 1.001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/case-1-report.json",
+        "sha256": "60ce73a7123e772e914fdd687d8880162224cd0ce5c1480d738780603af40151"
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/case-1-audit/result.json",
+        "sha256": "6367ecc5cbf4d625a27ea8f8c8bda13bea57e97c615403987c1326ee90fb1fe7"
+      }
+    }
+  ],
+  "priority_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-decision-v1.json",
+    "sha256": "e9818dd705f3eee3b0d22df10f02a7448de102145294e462b752d4977af89d63"
+  },
+  "effect_budget_J": 20.373741152299484,
+  "question": "Does the admitted nonlinear meridional useful effect survive the prescribed fixed-domain two-to-four-row sine continuation?",
+  "hypothesis": "Preserved incoming mode energy and physical inventories retain the useful response within the frozen nonlinear1percentbudget.",
+  "alternative": "Nonlinear stratification/cap/source/funding feedback is underresolved on two rows and exceeds that budget.",
+  "physics": "Accepted quadraticEOS2zero-forcing64x2x4oneHcase. Ny4sineVcontinuation matches existing shared face,closedwalls and actual nested continuity. No new amplitude,profile,EOScoefficient or physical source.",
+  "response": "Coarse/fine useful mixing-work effect from meridional amplitudes1and1.001. Accepted coarse nativepoints/audits reused. Only two missing finer scalar roots.",
+  "independent_checks": "Exact coarse generalized-data calibration,initialmodeenergy/inventories and continuity,original nonlinear physical/inventory/source/root/cap/strictstore/finiteconversion checks,independent DOP853/RK45moments and .01Jpointwork.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "local_roots": 2,
+    "conditional_integrations": 66,
+    "maximum_fixed_point_iterations": 32
+  },
+  "cost_basis": "Prior nonlinear512root1.66s120MiB; prior1024pairedreference3.73s193MiB. Two missing1024nonlinear roots bounded90s1500MiB.",
+  "stop_rule": "Stop first source,calibration,input,root,physical,moment,precision or resource miss. Scientific pairedscreenfailure stops native expansion. No repeatedcoarseODE,newgrid,radius,tolerance,ADorlongerrollout."
+}

@@ -1,0 +1,46 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_work_timing_v1.py",
+    "sha256": "fb2b5c96815a5b6c43253c1485c1e50d32875511a7d89b257d7be6b344d7e54e"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_preceding_shear_events_v2.py",
+      "sha256": "f3d075acd49a6bad807838ce891b8091d15388fe047f64a85138376b22426b0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    }
+  ],
+  "candidate_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/result.json",
+    "sha256": "edaa2ffb858cc0c7d62a57e3d378c76d03c9d3bea39a8a2f34885e102096a56e"
+  },
+  "refinement": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/result.json",
+    "sha256": "a22a7529165737a19fed012b5daf02e07cb8d7ea030636bd6e6652a8bf06a22a"
+  },
+  "question": "Does delivering the same volume-integrated friction at its actual relative times account for the remaining averaged-viscosity mixing miss?",
+  "hypothesis": "Timing and its associated physical background allocation account for more than half of the remaining positive response discrepancy.",
+  "alternative": "Timing alone has little effect or does not admit a physical trajectory. Address another input before building coupled time-dependent roots.",
+  "method": "Use the independently measured fine early/late power ratio in each eastern layer to schedule the original averaged-work credit. Keep source total, finite eddy rate, preceding shear, tracer and turbulence mean coefficients identical. Check each half against two full-law integrations.",
+  "criteria": "Original event domain, nonnegative stage source and background support, source-total consistency and independent moments/work precision. The half-shortfall rule is only a diagnostic. The original 1 percent causal mixing-response gate remains.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_conditionals": 4,
+    "independent_ODEs": 8,
+    "roots": 0
+  },
+  "stop_rule": "Stop on first physical or numerical miss. A successful dominant timing diagnosis admits a physical matched-mean root experiment.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-timing-v1-sources.zip",
+    "sha256": "6c192293221891df762911e89a1388478d9e12aae415db214547f1cf19c8cb5d"
+  }
+}

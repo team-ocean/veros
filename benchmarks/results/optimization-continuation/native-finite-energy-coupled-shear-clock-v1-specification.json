@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "question": "Is production-first timing locally equivalent to exact continuous production when source, buoyancy and coefficients are frozen?",
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-hour-saved-v1.json",
+    "sha256": "1c17f480bd46f753dce8d057689fb7e57d2827f63c9817480f8a65cbbf942aec"
+  },
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "hypothesis": "The implemented production-first convention differs materially from the exact frozen linear source-loss equation despite exact energy accounting.",
+  "competing": "The discrepancy is at numerical recovery scale; the large full-hour failure instead requires another coupled mechanism.",
+  "method": "Use only the saved firststep arrays. Independently reconstruct N2 and native source-first bank/factor, then solve dE/dt=P-(gamma+kappaNom*N2/Eold)E exactly for both endpoint E and mean E. Compare work/heat/remaining energy and factor normalization. No alternate native trajectory is claimed.",
+  "criteria": "Reproduce the native bank at original rtol1e-11; exact frozen linear identity<=500binary64eps. Report resolved discrepancy versus1000eps and all old temporal gate failures unchanged; no replacement full-hour criterion.",
+  "budget": {
+    "new_model_steps": 0,
+    "AD_calls": 0,
+    "maximum_saved_frames": 3,
+    "timeout_seconds": 30,
+    "process_memory_mib": 800
+  },
+  "stopping": "No native simulation, newtimelevel, tolerance waiver or physical adoption. A constant-production formulation requires a separate native-policy specification and original full-response/time validation.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_clock_v1.py",
+    "sha256": "ef3be5d988a6b69fc24c1754b009c34ba797be8340713d95e786ba7cd61b9ec2"
+  }
+}

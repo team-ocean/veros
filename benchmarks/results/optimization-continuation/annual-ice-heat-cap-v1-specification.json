@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_v1.py",
+    "sha256": "5f8063a095f4bdf7bf0a8fffc01a6ff7f7edc3e829308c5ec1adccecdb5f6ea1"
+  },
+  "crossing_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v2.json",
+    "sha256": "504bb2ad88ee945be9a181c29d2c585b19636df0c53675c9147b55a5f029a283"
+  },
+  "question": "Can a separately specified sensibleheat cap remove the diagnosed finite surfaceforcing jump while retaining the oldfullywarm/cold and isolated sourcebudget limits?",
+  "physics": "Frozen candidate only: capacity=max(T-Tfreeze,0)*topthickness/dt; coolingfraction=min(1,capacity/(-rawheat)) on cooling, otherwise1. Apply samefraction to rawsalinityrestoring. Sameoriginalfreezingthreshold, scalarconstants and86400stimestep. Researchheat/salt fields must be identicallyzero; no nativephysics/core modification.",
+  "competing_explanation": "A full coupled discontinuity may remain even if this frozen-source jump is bounded; nativecoupled budget/response tests are mandatory before adoption. Zeroheat/capacity kinks and global heat-input changes remain explicit.",
+  "independent_checks": "12scalar cases against80digit Decimalavailable/requestedenergy oracle with lossless inputconversion; isolated stock/sign/fraction bounds; two temperaturecontinuity probes and fullfrozen globalapplications. Original annualfailures unchanged.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "decision": "Pass permits only a newcoupled one-step frozenstate pilot; it cannot replace original annualcase, branch/Taylor failures or physicalnoise/priors. Failure rejects or repairs thislocalcandidate before anyocean run."
+}

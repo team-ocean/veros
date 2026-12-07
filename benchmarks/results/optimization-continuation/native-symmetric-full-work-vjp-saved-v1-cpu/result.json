@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "complete_physical_work_adjoint_and_replay_verified": true,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_full_work_vjp_saved_v1.py",
+    "sha256": "57919bd1db307bb1b8f3c94e95c120420440f48dec7fbb9201ef29cb1a0f06f6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-work-vjp-saved-v1-specification.json",
+    "sha256": "241d77252a290654e79c6075b1b22cfc6f68420d553f0dfa7bf60554b3c4f283"
+  },
+  "native_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-work-vjp-v1-cpu/result.json",
+    "sha256": "2b3b3f025d2d81d9571d05e6f499d54bb53c058ec45b002a84f499e348b9d007"
+  },
+  "complete_input_cotangent_fields": 164,
+  "complete_cotangents_finite": true,
+  "raw_returned_gradient_bitwise_exact": true,
+  "complete_checkpoint_replay_fields": 176,
+  "replay_bitwise_exact": true,
+  "reverse_work_gradient_J": 4007309.226656293,
+  "forward_work_gradient_J": 4007309.2266562916,
+  "independent_actual_FD_work_gradients_J": [
+    4007309.2041015625,
+    4007308.7565104165
+  ],
+  "forward_reverse_absolute_error_J": 1.4879333321005106e-09,
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.10631707600259688,
+  "scope": "Independent saved-array complete164-field input contraction and176-field exact replay. Physical work/original circulation direction only; arbitrary empty-energy controls and normalized RK error-diagnostic precision remain unsupported. No new native or derivative evaluation."
+}

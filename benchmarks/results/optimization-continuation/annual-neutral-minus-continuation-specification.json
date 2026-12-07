@@ -1,0 +1,67 @@
+{
+  "question": "Complete the missing negative response of the resource-stopped neutral-stencil investigation using its compatible saved baseline.",
+  "hypothesis": "The neutral stencil uses density-derivative/temperature/salinity contractions rather than the Nsqr sign. Compensated gradients near cancellation could change its actual predicate and response at tiny scales.",
+  "competing_explanation": "Identical reconstructed neutral predicates exclude this branch switching for the tested pair; continuous conditioning, limiter branches and other arithmetic remain separate.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "scales": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+    "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "prior_evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-activity-verification.json",
+      "sha256": "613727767dd95767084cb1ef868322d0a63a10053b813d7f87abd880a0ba84c3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-activity-verification.json",
+      "sha256": "b655b79c8c7957a7f7fee38063340b29c4c786076d2d50e0cfe41e801ebb3b76"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-verification.json",
+      "sha256": "7e52d9f51dc9597f98ce4fe006a3b2f8e9c3c16dda26244e964c9317a9668650"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-forward-opt0-verification.json",
+      "sha256": "e2e4f2bf004c82392e8939e62b9c6a7d2d4c7587a417c52bc15985ac25bf68ff"
+    }
+  ],
+  "evidence_reuse": "Verify prior completed baseline/positive reports, hashes and source compatibility; restore the exact original day360 state for the missing minus ray, and reuse original baseline schedules/tracer inputs. Original timeout remains authoritative.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_minus_continuation.py",
+    "sha256": "e10d4708ca24da06ff62465cd045fe69a934809554a1571cdf5d4dd76c6eff98"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_minus_continuation_guard.py",
+    "sha256": "8449c372553367f9680854afaee6d959c9169de28e01f2feae2ccfa1573982b4"
+  },
+  "recording": "A separately executed source-audited neutral prekernel exports its16 slope-input pairs without insertion in the native timestep. Record packed vertical<0 and horizontal!=0 masks, minimum stable denominator, native coefficient parity, original observation replay. Stream baseline current T/S only; reconstruct exact baseline inputs for the first relevant changed stencil.",
+  "criteria": "Restore instrumented AST to original exactly. Every standalone coefficient must match native output under original primal rtol1e-10 atol1e-9; record bitwise equality separately. Every original observation bitwise. A changed reconstructed predicate is only a candidate mechanism; observer scope cannot establish an unobserved original intermediate uniquely.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 7000,
+    "maximum_new_forward_steps": 360,
+    "maximum_neutral_observations": 361,
+    "maximum_baseline_tracer_archive_bytes": 0,
+    "AD_calls": 0
+  },
+  "stopping_rule": "Run serially. Stop source/observer/native coefficient/primal replay/nonfinite/resource failure. No ablation, scale fishing, changed physics, tolerance, noisy fit or original gate promotion.",
+  "partial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu/result.json",
+    "sha256": "4b0a63f180f4e47e65d81587ebbac8b72d71b08e2f26123dec5d7a431a6a2052"
+  },
+  "partial_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu-guard.json",
+    "sha256": "552f175b3c061e5536a360702b442bd99b3eef2b62064ab6fbccfa652f3c9983"
+  },
+  "continuation_reason": "Original300s guard stopped with two complete trajectories and partial negative response. Baseline archive writing cost127s; completed schedules and163MB tracer archive can be reused. No full negative carry checkpoint was saved, so its unsaved prefix must be recomputed. This run evaluates only the missing negative response with cached compilation and no new baseline archive."
+}

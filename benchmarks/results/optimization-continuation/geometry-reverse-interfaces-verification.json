@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_reverse_interfaces_verification.py",
+    "sha256": "01d4d9b35e5282d15d2ed8a52bde947ff07527ca3df47fa8903e1d97d15636ee"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-only-reverse-released-gpu/result.json",
+      "sha256": "e7a130997608d4a3d7c60d6749b5894f71d906c25f9b62b6eb4af2bfb9f71658"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-only-reverse-released-gpu-guard.json",
+      "sha256": "089e1747f25fd673398787c107f4ddec02923b839e3506a5183e1e4a434f03f4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-visible-reverse-released-gpu/result.json",
+      "sha256": "1bd213bdd5f974645ae965a7fb7d71f8c413a9b44a569410ac64fdf2da1d1d8a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-visible-reverse-released-gpu-guard.json",
+      "sha256": "718442903dfed2fe431d7daa44fcae275e277b73fccc91cbfb9a5ad0ae4453cc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-full-scalar-reverse-gpu/result.json",
+      "sha256": "5d1aa9c84b394c02c3300032cef20cd3f611fb93005f28bc0e78342d79a47b54"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-full-scalar-reverse-gpu-guard.json",
+      "sha256": "7c54b2f44deaa7e72bda9a154b1b207730e7bcedd9b927840b234cc0abf1a3e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-input-fields-gpu/result.json",
+      "sha256": "a7062a67b5fa1342b16b31baad12495df2ab31de13b6b0a5ff184708840758ff"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-unique-gpu/result.json",
+      "sha256": "c40a817534d9b8f8e8748e2e5f5f84e42939ddde76fdedd24e71a866ee97b5dd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-cell-finite-difference-gpu/result.json",
+      "sha256": "11d77d9772cc9bf31bf311606a1c9d8a52fae71f4fda418a86ea7b7ead2edd0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    }
+  ],
+  "native_primal_bitwise_fields": 124,
+  "visible_and_full_scalar_gradient_match_original_fields": 124,
+  "original_full_adjoint": -2.5354200107695535,
+  "original_cell_adjoint": -0.007911168135138893,
+  "restricted_salt_adjoint": -1.778152335841722,
+  "restricted_cell_adjoint": -0.008040711191639016,
+  "restricted_salt_transpose_matches": true,
+  "restricted_cell_transpose_matches": true,
+  "visible_full_transpose_matches": false,
+  "full_scalar_transpose_matches": false,
+  "maximum_salt_gradient_difference": 0.0002294187130665315,
+  "selected_entry_fd_supports_restricted_reverse": true,
+  "production_change_adopted": false,
+  "original_full_gate_cleared": false,
+  "completed_case": false,
+  "scope": "All three forms return exact native primals. Full-state visible-primal VJP and full-state scalar-objective gradient reproduce every byte of the failing checkpoint carry gradient. Restricting differentiation to salinity passes the physical-salinity ray and the independently FD-validated selected entry. Objective construction and primal materialization alone do not resolve the full-state failure. Different active input sets remain a controlled distinction; no unique primitive or production remedy is established."
+}

@@ -1,0 +1,40 @@
+{
+  "status": "measured",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "groups": [
+    {
+      "group": 0,
+      "native_norm": 3.0915254237756855e-05,
+      "reference_error": 3.4897892824862596e-10,
+      "tolerance": 7.183050847551371e-08,
+      "passed": true
+    },
+    {
+      "group": 1,
+      "native_norm": 1.2127650434582833e-05,
+      "reference_error": 4.996649954353591e-10,
+      "tolerance": 3.425530086916567e-08,
+      "passed": true
+    },
+    {
+      "group": 2,
+      "native_norm": 5.127997255008744,
+      "reference_error": 1.3215163102185338e-10,
+      "tolerance": 0.010256004510017487,
+      "passed": true
+    },
+    {
+      "group": 3,
+      "native_norm": 0.5232021790278908,
+      "reference_error": 3.614464168137759e-10,
+      "tolerance": 0.0010464143580557817,
+      "passed": true
+    }
+  ],
+  "all_four_pass": true,
+  "epsilon": 6e-06,
+  "decision": "This separate revised-scale case covers four groups at day120 only. The original \u00b13e-6/\u00b11e-6 Taylor failure remains; this does not pass a full-year or fitting gate.",
+  "seconds": 0.0334292029729113
+}

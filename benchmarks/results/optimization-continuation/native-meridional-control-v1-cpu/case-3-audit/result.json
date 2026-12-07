@@ -1,0 +1,357 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "complete native capture measured",
+      "passed": true
+    },
+    {
+      "name": "original mean-viscosity constitutive root tolerance",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative capped trajectory/coefficient and stable state",
+      "passed": true
+    },
+    {
+      "name": "actual constitutive geometric cap enforced in new active regime",
+      "passed": true
+    },
+    {
+      "name": "original local energy/work/nonlinear-heat bank identity",
+      "passed": true
+    },
+    {
+      "name": "original nonnegative finite background remains feasible",
+      "passed": true
+    },
+    {
+      "name": "original CNmixing PEwork recovery",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original face-to-energy-source conservative mapping",
+      "passed": true
+    },
+    {
+      "name": "original global friction/mixing/energy/background/heat recovery",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative temp reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative salt reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative u reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative v reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative nmid reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative production reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative end reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative mean reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative target reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative heat reference",
+      "passed": true
+    },
+    {
+      "name": "original fullnative constitutive root",
+      "passed": true
+    },
+    {
+      "name": "independent maximal feasible finite-background selection",
+      "passed": true
+    },
+    {
+      "name": "no hidden surface energy correction",
+      "passed": true
+    },
+    {
+      "name": "original fullnative physical energy bank identity",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative fullnative energy stores",
+      "passed": true
+    },
+    {
+      "name": "original native work debits exactly once",
+      "passed": true
+    },
+    {
+      "name": "original finitebackground debit",
+      "passed": true
+    },
+    {
+      "name": "exact periodic background ownership",
+      "passed": true
+    },
+    {
+      "name": "independent incoming full512node upwind operator",
+      "passed": true
+    },
+    {
+      "name": "independent full512node joint energy operator",
+      "passed": true
+    },
+    {
+      "name": "original conservative full512node energy transport",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained temp",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained salt",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained u",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained v",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained tke",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained Nsqr",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained w",
+      "passed": true
+    },
+    {
+      "name": "independent symmetric half-transport premix temp",
+      "passed": true
+    },
+    {
+      "name": "actual CN mixing tendency temp",
+      "passed": true
+    },
+    {
+      "name": "independent final symmetric half-transport temp",
+      "passed": true
+    },
+    {
+      "name": "effective full-step tracer transport diagnostic temp",
+      "passed": true
+    },
+    {
+      "name": "original complete forced tracer inventory temp",
+      "passed": true
+    },
+    {
+      "name": "independent symmetric half-transport premix salt",
+      "passed": true
+    },
+    {
+      "name": "actual CN mixing tendency salt",
+      "passed": true
+    },
+    {
+      "name": "independent final symmetric half-transport salt",
+      "passed": true
+    },
+    {
+      "name": "effective full-step tracer transport diagnostic salt",
+      "passed": true
+    },
+    {
+      "name": "original complete forced tracer inventory salt",
+      "passed": true
+    },
+    {
+      "name": "independent native linear EOS/stratification",
+      "passed": true
+    },
+    {
+      "name": "independent actual mixing-stage stratification",
+      "passed": true
+    },
+    {
+      "name": "independent pre-mixing stratification",
+      "passed": true
+    },
+    {
+      "name": "consistent actual mixing midpoint",
+      "passed": true
+    },
+    {
+      "name": "final actual dynamic enthalpy",
+      "passed": true
+    },
+    {
+      "name": "actual RK-stage enthalpy transport diagnostic",
+      "passed": true
+    },
+    {
+      "name": "actual RK-stage native advection dissipation diagnostic",
+      "passed": true
+    },
+    {
+      "name": "native hydrostatic quadrature",
+      "passed": true
+    },
+    {
+      "name": "native friction-stage ownership u",
+      "passed": true
+    },
+    {
+      "name": "native explicit/pressure momentum u",
+      "passed": true
+    },
+    {
+      "name": "native friction-stage ownership v",
+      "passed": true
+    },
+    {
+      "name": "native explicit/pressure momentum v",
+      "passed": true
+    },
+    {
+      "name": "original actual native mixing PEwork recovery",
+      "passed": true
+    },
+    {
+      "name": "independent complete transport-versus-mixing PE split",
+      "passed": true
+    },
+    {
+      "name": "original fullnative energy/source recovery",
+      "passed": true
+    },
+    {
+      "name": "independent native incoming continuity",
+      "passed": true
+    },
+    {
+      "name": "independent native endpoint continuity",
+      "passed": true
+    },
+    {
+      "name": "original endpoint native free-surface kinematics",
+      "passed": true
+    },
+    {
+      "name": "original closed total native surface volume",
+      "passed": true
+    },
+    {
+      "name": "original global native budget including surface energy",
+      "passed": true
+    },
+    {
+      "name": "original point work .01Jreference budget",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_RK45_integrations": 1,
+  "seconds": 0.20544948798487894,
+  "independent_physical": {
+    "root_residual": 3.8828125179353625e-15,
+    "physical_bank_relative_error": 1.5810454741519049e-15,
+    "global_energy_residual_J": -1.3828017711639404,
+    "original_global_bound_J": 6953.086124530719,
+    "mixing_work_J": 1686347434299.3723,
+    "cap_active_initial_count": 8,
+    "cap_active_sample_count": 1056,
+    "initial_empty_energy_count": 128,
+    "floor_active_initial_count": 128,
+    "maximum_free_length_cap_ratio": 1.005955426194266,
+    "maximum_actual_length_cap_ratio": 1.0,
+    "minimum_ODE_energy": 0.0,
+    "maximum_viscosity": 4.7757356883470115
+  },
+  "native_reference_maximum_absolute_errors": {
+    "temp": 7.105427357601002e-15,
+    "salt": 0.0,
+    "u": 1.3322676295501878e-15,
+    "v": 2.7755575615628914e-17,
+    "nmid": 1.0842021724855044e-19,
+    "production": 2.168404344971009e-18,
+    "end": 8.881784197001252e-16,
+    "mean": 4.440892098500626e-16,
+    "target": 6.217248937900877e-15,
+    "heat": 5.204170427930421e-18
+  },
+  "physical_bank_relative_error": 6.132551281894169e-16,
+  "background_factor_minimum": 1.0,
+  "background_factor_maximum": 1.0,
+  "background_limited_columns": 0,
+  "minimum_physical_background": 5.680465118922504e-09,
+  "transport_before_PE_J": 3697.3993122279826,
+  "transport_after_PE_J": 616003.6924802923,
+  "complete_tracer_PE_change_J": 1686848182806.2988,
+  "free_surface_equation_error_m_s": 4.7345249478992415e-21,
+  "free_surface_equation_bound_m_s": 2.9347621494448534e-17,
+  "continuity": [
+    {
+      "label": "incoming",
+      "residual": 5.283616162682464e-22,
+      "bound": 7.313596581433757e-19
+    },
+    {
+      "label": "endpoint",
+      "residual": 5.795600774122833e-22,
+      "bound": 7.327888527884899e-19
+    }
+  ],
+  "complete_native_capped_primal_verified": true,
+  "native_fields": 176,
+  "mixing_work_J": 1686347434299.3726,
+  "reference_work_difference_J": 0.0001722574234008789,
+  "global_energy_residual_J": -0.847146739560937,
+  "original_global_recovery_bound_J": 6953.086124530719,
+  "surface_volume_rate_m3_s": -3.8441472227646045e-15,
+  "surface_volume_bound_m3_s": 2.0895204899212338e-10,
+  "free_surface_PE_change_J": 0.4239909748250494,
+  "next": "Full-state/control derivative and replay tests remain separate. No more time or physical-adoption claim from one primal interval.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v4.py",
+    "sha256": "992795b9e909827b54dccd648180e885bad0827945ac40ec3865e933e1ebe5e3"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/case-3-audit-specification.json",
+    "sha256": "dcfd2b124043066e073ec8cb853489985320579fced5d7e9886a3e8d798818e8"
+  }
+}

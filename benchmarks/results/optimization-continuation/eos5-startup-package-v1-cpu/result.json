@@ -1,0 +1,101 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "flake8",
+        "--jobs",
+        "1",
+        "benchmarks/ad_demos/prepared_column_startup.py",
+        "test/prepared_column_startup_test.py"
+      ],
+      "special_TDMA": "1",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-package-v1-cpu/check-0.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "python": "/tmp/veros-jax062-repro/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_startup_test.py",
+        "--backend",
+        "jax"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-package-v1-cpu/check-1.log",
+        "sha256": "784cc2c96b72f130791677706d2090bb740e098052052230c74d4690824eb1b3"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_startup_test.py",
+        "--backend",
+        "jax"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-package-v1-cpu/check-2.log",
+        "sha256": "259ce4e14511eee8911fbbece553ad29cb3d235b3c8252c84fc5d65c2b5a0015"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_startup_test.py",
+        "--backend",
+        "jax"
+      ],
+      "special_TDMA": "1",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-package-v1-cpu/check-3.log",
+        "sha256": "e6f1a399164c361c842710b0c787a45150b79982de8df340d4292f0697b8665d"
+      }
+    },
+    {
+      "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_startup_test.py",
+        "--backend",
+        "numpy"
+      ],
+      "special_TDMA": "0",
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-package-v1-cpu/check-4.log",
+        "sha256": "e293d6293013a07921de485291435a136a12e49843909bbadf633687f950f790"
+      }
+    }
+  ],
+  "seconds": 7.574675654992461,
+  "public_native_empty_startup_verified": true,
+  "scope": "Nativeemptyenergy/historymomentpackage,sameactualcolumn,independentfull-lawmoments/80digitstartupbounds,originalroot/physicalenergy/source/work/bankcriteria,andunsupported-inputrejections. SupportedJAX/TDMAvariants.No startupAD/laterhistory/globalclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_startup_package_v1.py",
+    "sha256": "65744b65ed0f1428ce90b72486fa63f235fe9d83cf72daf6f6b710f8c24ba1a3"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-package-v1-specification.json",
+    "sha256": "a7448f5c6f7ddc8e8b5eff49d50bbe3527d406cabbcf861b04264b1794870853"
+  }
+}

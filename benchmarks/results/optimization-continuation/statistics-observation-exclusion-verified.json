@@ -1,0 +1,30 @@
+{
+  "status": "investigated_scientific_exclusion",
+  "case": "observation_statistics",
+  "parent_report": {
+    "path": "benchmarks/results/optimization-continuation/statistics-observation/result.json",
+    "sha256": "f3ba6576c4ce9bf515d29937e2a2e9a1eb7e06074916161b0c5dcc5644735438"
+  },
+  "bound_report": {
+    "path": "benchmarks/results/optimization-continuation/statistics-information-bound.json",
+    "sha256": "d6f54869be9aeb05c031d0bf8f28b38ca1db9d4e49963d659530021d3b9a49ac"
+  },
+  "reason": "The original 20% local Gaussian variance-reduction target is excluded even with all candidate observations. Stop the remaining nonlinear ensemble; keep its original failed target, completed numerical gates and forward samples. This is not a complete matrix run.",
+  "completed_checks": 20,
+  "failed_checks": [
+    "future-transport variance reduced by 20%"
+  ],
+  "ordinary_forward_evaluations": 25,
+  "independent_baseline_reuses": 4,
+  "remaining_nonlinear_ensemble": 55,
+  "maximum_variance_reduction": 0.1753078991872662,
+  "scope": "All 48 candidate T/S mean, variance and smooth-event observations, with the original independent unit errors and local Gaussian prior. Removing the 12-observation selection budget provides a lower variance bound. No nonlinear posterior or global ocean claim.",
+  "verification_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-information-bound-verification.json",
+    "sha256": "703239d25b436cf17449e8bca2b41b417d0005167c9992fbd5e304f025b32742"
+  },
+  "exclusion_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-exclusion.json",
+    "sha256": "9c9a5dc56e4b40b9ea7b3efdfe814462ee732f040f8e2656c80f875a6fd4eabe"
+  }
+}

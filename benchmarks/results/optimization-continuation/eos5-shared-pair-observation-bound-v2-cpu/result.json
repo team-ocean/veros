@@ -1,0 +1,65 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "admitted two-interval roots",
+      "passed": true
+    },
+    {
+      "name": "three wet eastern faces including the shared interface",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic credit",
+      "passed": true
+    },
+    {
+      "name": "analytic pressure change agrees with archived independent pressure integration",
+      "passed": true
+    },
+    {
+      "name": "all root work witnesses resolved at existing work precision",
+      "passed": true
+    },
+    {
+      "name": "arithmetic is resolved and pressure encloses stored conversion rounding",
+      "passed": true
+    }
+  ],
+  "roots": 0,
+  "time_integrations": 0,
+  "witnesses": {
+    "0.0/1": {
+      "errors_J": {
+        "density": "0.0000030896114450763147004892143169250280605328328452264192817048453065874361032066384",
+        "pressure": "0.00048899624109226931112971540347442293190274090992370708005665561653311570592342623",
+        "turbulence": "0.000095891708861273367232634609296832268179668922862384464253008867982073047248526641"
+      },
+      "intervals_J": {
+        "density": [
+          "144956936197.41796566038855492368529951078568307497193946716715477358071829515469",
+          "144956936197.41796566038855492368529951078568307497193946736087675976820063558696"
+        ],
+        "pressure": [
+          "144956936197.41747975375890773068887028459652557706809725909007629291994334438347",
+          "144956936197.41748356845617335568887028459652557718151010813346919285533171891296"
+        ],
+        "turbulence": [
+          "144956936197.41787285829113872663276736539070316773182033107713761553574699113202",
+          "144956936197.41787285829113872663276736539070316773182033107713761553574699113202"
+        ]
+      },
+      "independent_PE_disagreement_J": "0.0000050070548061681888702845965255771815101081334691928553317189129559907718949621807"
+    }
+  },
+  "seconds": 0.11029592300474178,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_observation_bound_v2.py\", line 114, in <module>\n    velocities = arrays(case[\"velocities\"][\"full\"])\n                        ~~~~~~~~~~~~~~~~~~^^^^^^^^\nKeyError: 'full'\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_observation_bound_v2.py",
+    "sha256": "36957fc9e43920b2c692bb4ae9dd6a2c264e5f4733411375a29b90a490676324"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-observation-bound-v2-specification.json",
+    "sha256": "d39fa3e5f06668424df9578e0e038fcd5816afe0b9eed49ded15150318742c1f"
+  }
+}

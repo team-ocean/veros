@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-10-27T09:25:27.837855+00:00",
+  "hypothesis": "The independently verified one-day native reference can reach the selected full thirty-day horizon at its current resolution and timestep, with forward replay and native CFL margin.",
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-reference-gate-v2-gpu/result.json",
+    "sha256": "116d37c6d2fede994b8fc0497f70ed01212674c38555e040c76ab867f4117c8d"
+  },
+  "reference_verification": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-reference-verification.json",
+    "sha256": "40923612dad9fe4635d976880fad1df0592685695a6542fc4ebdc3b2714799c0"
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/fixed_grid_reference_thirty_day.py",
+    "sha256": "b54a430d0e7687a6402f5bfcf6b148ebfb697ba301175d0f9d876c519ddb22a2"
+  },
+  "regions_degrees": [
+    [
+      -80.0,
+      20.0,
+      15.0,
+      65.0
+    ],
+    [
+      -180.0,
+      180.0,
+      -65.0,
+      -30.0
+    ]
+  ],
+  "depth_edges_m": [
+    0.0,
+    200.0,
+    1000.0,
+    3000.0,
+    5200.0
+  ],
+  "maximum_CFL": 0.5,
+  "CFL_definition": "The horizontal U/V and partial-cell vertical W numbers used by the native CFL monitor, sampled after every fine step. This is a predeclared conservative stability screen, not an accuracy certificate.",
+  "initialization": "Restore every fine carry variable from the verified day-one snapshot on the identical model/settings/source. Require exact schema and recorded physical time, with profile replay. No new spinup or reference initialization from a candidate.",
+  "samples_days": [
+    10,
+    20,
+    30
+  ],
+  "source_and_physics_changed": false,
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "minimum_free_GPU_mib": 8000,
+    "maximum_fine_steps": 58,
+    "AD_calls": 0,
+    "candidate_calls": 0,
+    "payload_mib": 371.164,
+    "measured_one_day_peak_active_GPU_bytes": 1902121984,
+    "measured_combined_one_day_host_peak_mib": 3589.89,
+    "memory_policy": "Separate fine forward-only compilation from the later coarse adjoint. Stream snapshot copies without retaining host mirrors of GPU fields.",
+    "prefix_steps_reused": 2,
+    "prefix_guarded_seconds": 506.35
+  },
+  "stopping_rule": "Stop at native failure, any per-step CFL above 0.5, source/replay mismatch or resource cap. Preserve the failed state and all completed checkpoints. Do not change the timestep or physics within this run. A frozen reference alone does not complete coarse grid accuracy or permit an unverified optimization."
+}

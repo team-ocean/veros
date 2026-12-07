@@ -1,0 +1,28 @@
+{
+  "objective": "M1 / D3 / L4: keep distributed checkpoint replay in collective lockstep when callers supply terminal carry cotangents.",
+  "hypothesis": "Mixed presence causes different host collective sequences, even when the supplied cotangent has the correct tree and dtypes.",
+  "alternative": "The existing interface check rejects mixed presence before tracing or replay.",
+  "decision": "A mixed-rank call must raise the same explicit ValueError on every rank before any original forward observer. With rank-local seeds present on every rank, the existing checkpoint value must stay unchanged and the carry gradient must agree with a separately differentiated direct recurrence.",
+  "base_commit": "b3213d5493f06b37e675601e02895d8ac13fd2ad",
+  "base_checkpoint_git_blob": "422b47c9e58f8e7306721555902f004d2f2c9ffc",
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "mpi4py": "4.1.2",
+    "mpi4jax": "0.9.1.post2",
+    "mpich": "5.0.2",
+    "platform": "cpu",
+    "max_affinity_cpus": 4
+  },
+  "budget": {
+    "baseline_max_ranks": 2,
+    "fixed_rank_counts": [1, 2, 4],
+    "steps_per_toy_trajectory": 5,
+    "baseline_timeout_seconds": 25,
+    "fixed_timeout_seconds": 120,
+    "process_memory_mib": 4096,
+    "available_reserve_mib": 1500,
+    "ocean_simulations": 0
+  },
+  "stop": "Stop the baseline on clear preflight divergence or its cap. Require passing seeded and unseeded comparisons after the fix. Keep the result scoped to checkpoint orchestration."
+}

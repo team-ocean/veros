@@ -1,0 +1,123 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-decision-v1.json",
+    "sha256": "8764e01e6e3a82c9e9f274e1d4284277aa2dca5217287b75076cb59d2741025e"
+  },
+  "primary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/result.json",
+    "sha256": "f828f273d60d206ed9b1e3e8e2f310f35600abed8407f40ea4012db5dbf4dd34"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-guard.json",
+    "sha256": "78ffc611d4212d3c88914f527fdb153a78f8df415c8ff4f31a833f896037106c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-specification.json",
+    "sha256": "3ce48999c4c0b3cf48046b64ecd358b7ebd54b732bc66ec30278ed0b4e2b007d"
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "The verified ending state from the first corrected interval starts the actual opening quarter of the second interval. The carried changes in native wet-face velocity, friction, preceding shear, temperature, salinity, stratification and turbulence passed the independent equations and agreed with the saved positive perturbation.",
+  "physical_carry": {
+    "mechanical": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/lead1-kinematic-directions.npz",
+      "sha256": "b14486ce90ecb6fd7004844dcf2be7c589b31d7920c2a4624419c5e1f9aebd80"
+    },
+    "columns": [
+      {
+        "side": "west",
+        "root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/0.0-coarse2-lead1-west-physical-root.npz",
+          "sha256": "3ecc08333df37de1cdc8a4ecde3e7ea11419afb2c14cfae79f762c0dec72543d"
+        },
+        "derivative": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/lead1-west-implicit-derivative.npz",
+          "sha256": "029b239ace0631b093917111da3531e4d9d1a0b207e16c70aa9187f82f69e928"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/lead1-west-linear-system.npz",
+          "sha256": "9295871df2694bd85a7f9f16de673268e71f3f75cbda5032b5f0476706580a2b"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/lead1-west-tracer-carry-direction.npz",
+          "sha256": "c0bb53b327737b0d15ada25ad305fc74572f9bf3d79cec0525b2c4ec1164bcc7"
+        },
+        "work_derivative_error_J": 2.4615230165110265e-06
+      },
+      {
+        "side": "east",
+        "root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/0.0-coarse2-lead1-east-physical-root.npz",
+          "sha256": "558470a63367bf22e5e2816b062987c606eb4d59820638e65d7634c8f24fa603"
+        },
+        "derivative": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/lead1-east-implicit-derivative.npz",
+          "sha256": "da26eb62eb5569d84e8c5454a717b6f82ccf677eeb6e1cfc31291571d6c4cd81"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/lead1-east-linear-system.npz",
+          "sha256": "c865ab1920c6d28e0770c57b23e5c930141442560f46ecbeb5c8602462c6e9a0"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/lead1-east-tracer-carry-direction.npz",
+          "sha256": "e74ffa0937a246c6e2bcf300131c07e10f9203fe5a8732a7d86b7f7a41c771ce"
+        },
+        "work_derivative_error_J": -1.4040006603315438e-10
+      }
+    ]
+  },
+  "costs": {
+    "recorded_UTC": "2026-11-25T08:41:20.107288+00:00",
+    "active_minutes": 8.9,
+    "guarded_seconds": 48.92627683101455,
+    "note": "Earlier cumulative effort records remain incomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Does the inherited physical response remain accurate throughout the remaining two forecast quarters of the second interval?",
+    "stop_rule": "The first failed physical check stops propagation to the combined forecast.",
+    "caps": {
+      "timeout_seconds_per_quarter": 90,
+      "process_memory_miB": 1536,
+      "reserve_miB": 1500,
+      "new_physical_roots": 0,
+      "native_products_per_quarter": 42
+    }
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+    "branch": "codex/prepared-column-viscosity-windows",
+    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+    },
+    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

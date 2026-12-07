@@ -1,0 +1,90 @@
+FF......................................                                 [100%]
+=================================== FAILURES ===================================
+_ test_observation_inventory_requires_verified_completion_and_retains_target_failure[True] _
+
+tmp_path = PosixPath('/tmp/pytest-of-dion/pytest-30/test_observation_inventory_req0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x72df4b280180>
+verified = True
+
+    @pytest.mark.parametrize("verified", [True, False])
+    def test_observation_inventory_requires_verified_completion_and_retains_target_failure(tmp_path, monkeypatch, verified):
+        from benchmarks.ad_demos import observation_evidence, triage
+        from benchmarks.ad_demos.matrix import CASES
+    
+        monkeypatch.setattr(triage, "CASES", {"observation_statistics": CASES["observation_statistics"]})
+        directory = tmp_path / "optimization-continuation"
+        parent = directory / "statistics-observation/result.json"
+        parent.parent.mkdir(parents=True)
+        original = dict(
+            demo="observation_statistics",
+            status="error",
+            config=dict(setup="adjusted_basin", mode="study"),
+            checks=[dict(name="future-transport variance reduced by 20%", passed=False)],
+        )
+        parent.write_text(json.dumps(original))
+        child = directory / "statistics-observation-ensemble-completion/result.json"
+        child.parent.mkdir()
+        child.write_text(
+            json.dumps(
+                dict(
+                    original,
+                    status="failed",
+                    completed_case=True,
+                    parents=[dict(path=str(parent), sha256=hashlib.sha256(parent.read_bytes()).hexdigest())],
+                )
+            )
+        )
+        monkeypatch.setattr(
+            observation_evidence, "verify_observation_completion", lambda *args: dict(valid=verified, evidence=[])
+        )
+>       (row,) = inventory(tmp_path)
+        ^^^^^^
+E       ValueError: too many values to unpack (expected 1, got 3)
+
+test/ad_triage_test.py:55: ValueError
+_ test_observation_inventory_requires_verified_completion_and_retains_target_failure[False] _
+
+tmp_path = PosixPath('/tmp/pytest-of-dion/pytest-30/test_observation_inventory_req1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x72df4b280050>
+verified = False
+
+    @pytest.mark.parametrize("verified", [True, False])
+    def test_observation_inventory_requires_verified_completion_and_retains_target_failure(tmp_path, monkeypatch, verified):
+        from benchmarks.ad_demos import observation_evidence, triage
+        from benchmarks.ad_demos.matrix import CASES
+    
+        monkeypatch.setattr(triage, "CASES", {"observation_statistics": CASES["observation_statistics"]})
+        directory = tmp_path / "optimization-continuation"
+        parent = directory / "statistics-observation/result.json"
+        parent.parent.mkdir(parents=True)
+        original = dict(
+            demo="observation_statistics",
+            status="error",
+            config=dict(setup="adjusted_basin", mode="study"),
+            checks=[dict(name="future-transport variance reduced by 20%", passed=False)],
+        )
+        parent.write_text(json.dumps(original))
+        child = directory / "statistics-observation-ensemble-completion/result.json"
+        child.parent.mkdir()
+        child.write_text(
+            json.dumps(
+                dict(
+                    original,
+                    status="failed",
+                    completed_case=True,
+                    parents=[dict(path=str(parent), sha256=hashlib.sha256(parent.read_bytes()).hexdigest())],
+                )
+            )
+        )
+        monkeypatch.setattr(
+            observation_evidence, "verify_observation_completion", lambda *args: dict(valid=verified, evidence=[])
+        )
+>       (row,) = inventory(tmp_path)
+        ^^^^^^
+E       ValueError: too many values to unpack (expected 1, got 3)
+
+test/ad_triage_test.py:55: ValueError
+=========================== short test summary info ============================
+FAILED test/ad_triage_test.py::test_observation_inventory_requires_verified_completion_and_retains_target_failure[True]
+FAILED test/ad_triage_test.py::test_observation_inventory_requires_verified_completion_and_retains_target_failure[False]
+2 failed, 38 passed in 1.36s

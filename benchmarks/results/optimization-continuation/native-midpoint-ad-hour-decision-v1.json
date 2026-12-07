@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_hour_decision_v1.py",
+    "sha256": "02b31e0bb746eb8bc0f967b9efa4dddd3bce79766e55b03bd1fbd2956242242f"
+  },
+  "full_hour_products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-v1-cpu/result.json",
+    "sha256": "a68885a87bbfdcb556b59380ef446b9b6ce94c33796427e81351da7017e228b4"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-saved-v1.json",
+    "sha256": "50fe9f7c7a791f4b516e8dcc033aad3d57d19a6570eaf34dd3489a228505c056"
+  },
+  "local_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-preflight-decision-v1.json",
+    "sha256": "9da423d2a00e8dd12441671bc9210a433a1ab7989f234d6960af92140c4a1d90"
+  },
+  "native_primal_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-hour-decision-v1.json",
+    "sha256": "687e70fe09f46001fb06e943c3fee78c77f79cd4f5bda83a9099193d1a6e1531"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v2.py",
+    "sha256": "5f71da55f6bf7ae24ae1a050301fb0edf7ee5654694dfb0b505149a86fdbbc5b"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_rule_v1.py",
+    "sha256": "954185825fb70d4f766654d78bdacdaced990f4dde4e84e9b1c72bd03e7b9cc0"
+  },
+  "finding": "Complete 256-step native midpoint JVPs and full-carry checkpoint adjoint verify for three initial log controls and 92 physical features. All 36 original-scale final feature groups and 24 derived allocation comparisons pass. Independent reconstruction checks every one of 3072 ordinary perturbed transitions.",
+  "product_summary": {
+    "steps": 256,
+    "controls": 3,
+    "features": 92,
+    "original_FD_scales": [
+      0.001,
+      0.0003
+    ],
+    "final_feature_group_checks": 36,
+    "derived_allocation_checks": 24,
+    "full_carry_fields": 145,
+    "first_intermediate_group_failure": null,
+    "checkpoint_schedule": "binomial 16 RAM",
+    "authoritative_hour_counts": {
+      "forward_steps": 256,
+      "recomputed_steps": 636,
+      "reverse_steps": 256
+    },
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    }
+  },
+  "allocation_derivative_rows": [
+    "PE_gain",
+    "physical_shear",
+    "TKE_heat",
+    "remaining_TKE"
+  ],
+  "allocation_derivative_columns": [
+    "log_initial_TKE",
+    "log_initial_stratification",
+    "log_initial_zonal_shear"
+  ],
+  "allocation_derivatives_per_initial_bank": [
+    [
+      1.2185630218725447,
+      -12.849727371342668,
+      28.788401589555654
+    ],
+    [
+      4.511079552465761,
+      -58.11545709177251,
+      130.13088832538514
+    ],
+    [
+      4.364970576553868,
+      -44.974045799698644,
+      100.75940556344526
+    ],
+    [
+      -0.07245404596065211,
+      -0.29168392073119614,
+      0.5830811723842351
+    ]
+  ],
+  "marginal_extra_shear_production_partition": {
+    "mixing": 0.22122650479086745,
+    "heat": 0.7742927667680397,
+    "remaining_TKE": 0.004480728441092883
+  },
+  "stratification_mixing_derivative": {
+    "first_step": 0.011204478032984907,
+    "hour": -12.849727371342668
+  },
+  "interpretation": "In this fixture, the stratification sensitivity of cumulative mixing work changes sign between the first step and the hour. Marginal extra initial shear funds about 22.12% mixing, 77.43% heat and 0.45% remaining TKE over the hour, compared with about 94% retained TKE over the first step. These local derivatives do not yet establish accurate finite-update prediction.",
+  "scope": "Homogeneous stable uncapped positive-bank linear-EOS 2x2x4 tile at Pr=1. Full 145-field carry retained; incoming nominal tracer coefficient normalization and original tolerances unchanged. Scoped reverse-only backend optimization workaround retained.",
+  "next_action": "Separately specify ordinary +0.005/+0.01 log initial shear trials against the verified full-hour mixing-work derivative. Measure finite prediction error, Taylor curvature and numerical refinement of the +0.01 trial at original 256/512/1024 resolutions before interpreting a useful finite change. Retain original physical/temporal/derivative criteria; any finite-effect budget is explicitly scoped to this new trial.",
+  "preserved": "No default/global physical adoption, transported-bank, active-boundary or nonlinear-EOS support. Original 35 matrix outcomes, signed/coarse-hour/grid/annual and source-order/BE/solver/loader/counter failures remain. Other scoped unsheared results retain their own support.",
+  "costs": {
+    "native_products": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-v1-guard.json",
+        "sha256": "f9749ad815627cf6f8570f8626f39037af29f23fc8d4dbf2d09c43b6b3ba2af1"
+      },
+      "resource_budget": {
+        "timeout_seconds": 360,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 2152.1796875,
+        "seconds": 170.59364214897505
+      }
+    },
+    "independent_reconstruction": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-saved-v1-guard.json",
+        "sha256": "d21773b9e27a8176a3f088f67904ff609d7f394a79a662401411ab1e5830f8bd"
+      },
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 77.21484375,
+        "seconds": 48.06216394598596
+      }
+    }
+  },
+  "total_guarded_seconds": 218.655806094961,
+  "maximum_sampled_process_tree_mib": 2152.1796875,
+  "timestep_or_product_evaluations": 5247,
+  "snapshot_bytes": 125969694,
+  "independently_reconstructed_physical_pairs": 3072,
+  "decision": "Full-hour native midpoint sensitivities verified in the stated physical scope; proceed to a bounded ordinary finite-change prediction test. Goal remains active and incomplete."
+}

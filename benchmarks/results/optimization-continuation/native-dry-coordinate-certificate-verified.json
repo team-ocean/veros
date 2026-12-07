@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_dry_coordinate_certificate.py",
+    "sha256": "e121685b55397455bafb5b5c6727341008dc5a29aae89687d40237f13bd83c20"
+  },
+  "geometries": [
+    {
+      "dry_cell": true,
+      "coordinates": 912,
+      "active": 735,
+      "omitted": 177,
+      "checked_columns": 177,
+      "construct_all_omitted_columns_zero": true,
+      "native_product_omitted_rows_zero": true,
+      "native_transpose_omitted_rows_zero": true,
+      "native_dry_product_zero": true
+    },
+    {
+      "dry_cell": false,
+      "coordinates": 912,
+      "active": 777,
+      "omitted": 135,
+      "checked_columns": 135,
+      "construct_all_omitted_columns_zero": true,
+      "native_product_omitted_rows_zero": true,
+      "native_transpose_omitted_rows_zero": true,
+      "native_dry_product_zero": true
+    }
+  ],
+  "completed_case": false,
+  "seconds": 45.18284839200351,
+  "scope": "Every dry-state input basis column vanishes in native construction at the tested four-by-four partial-cell geometry. Complete four-step native products and transpose products preserve the corresponding zero support. Reopening the dry cell updates support. This verifies a fixture coordinate projection only; no reduced solver or global case is accepted."
+}

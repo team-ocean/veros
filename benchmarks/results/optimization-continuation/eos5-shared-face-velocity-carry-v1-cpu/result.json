@@ -1,0 +1,173 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified preceding work and shear",
+      "passed": true
+    },
+    {
+      "name": "archived implicit vertical diffusion stage",
+      "passed": true
+    },
+    {
+      "name": "finite native incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "verified first shared-face interval",
+      "passed": true
+    },
+    {
+      "name": "identical viscosity from the immutable incoming archive",
+      "passed": true
+    },
+    {
+      "name": "identical viscosity from the immutable incoming archive",
+      "passed": true
+    },
+    {
+      "name": "contiguous wet face",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic loss ('u', 28, 5)",
+      "passed": true
+    },
+    {
+      "name": "contiguous wet face",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic loss ('u', 29, 5)",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic loss ('v', 29, 4)",
+      "passed": true
+    },
+    {
+      "name": "contiguous wet face",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic loss ('v', 29, 5)",
+      "passed": true
+    },
+    {
+      "name": "contiguous wet face",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic loss ('u', 30, 5)",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic loss ('v', 30, 4)",
+      "passed": true
+    },
+    {
+      "name": "contiguous wet face",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic loss ('v', 30, 5)",
+      "passed": true
+    },
+    {
+      "name": "bounded carry reconstruction",
+      "passed": true
+    }
+  ],
+  "native_friction_stage_calls": 0,
+  "new_full_steps": 0,
+  "new_AD": 0,
+  "seconds": 0.12466204599331832,
+  "faces": [
+    {
+      "axis": "u",
+      "index": [
+        28,
+        5
+      ],
+      "wet_levels": 11,
+      "independent_work_J": 81688067924.0128,
+      "roundoff_bound_J": 2.3494015979058194
+    },
+    {
+      "axis": "u",
+      "index": [
+        29,
+        5
+      ],
+      "wet_levels": 10,
+      "independent_work_J": 1753930807.843604,
+      "roundoff_bound_J": 2.7341755466812243
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        4
+      ],
+      "wet_levels": 0,
+      "independent_work_J": 0.0,
+      "roundoff_bound_J": 0.0
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        5
+      ],
+      "wet_levels": 11,
+      "independent_work_J": 1266235005.9924834,
+      "roundoff_bound_J": 0.5338961552120902
+    },
+    {
+      "axis": "u",
+      "index": [
+        30,
+        5
+      ],
+      "wet_levels": 10,
+      "independent_work_J": 962586377.6251757,
+      "roundoff_bound_J": 2.653146682342301
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        4
+      ],
+      "wet_levels": 0,
+      "independent_work_J": 0.0,
+      "roundoff_bound_J": 0.0
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        5
+      ],
+      "wet_levels": 10,
+      "independent_work_J": 760114033.7548349,
+      "roundoff_bound_J": 0.55411958584202
+    }
+  ],
+  "reference_solves": 5,
+  "stage": "complete",
+  "first_face_carry_verified": true,
+  "face_endpoints": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-velocity-carry-v1-cpu/independent-first-interval-face-endpoints.npz",
+    "sha256": "a60fb46d3577d26617a2c74356960d1ff7dad40f026bb5ab24b972eae0ecb92a"
+  },
+  "scope": "First momentum endpoints reconstructed independently and checked against the saved physical face losses. No native momentum rerun.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_velocity_carry_v1.py",
+    "sha256": "53671663dae749deab24ef1caed373938456bebf29488138997069ed9ff3b276"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-velocity-carry-v1-specification.json",
+    "sha256": "f30d4a43f443998f8ad819b01ee6ef9d99e0f6c8357e22dbee6bbc1ffcd739fe"
+  }
+}

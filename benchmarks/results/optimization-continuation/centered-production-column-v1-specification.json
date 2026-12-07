@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "question": "Does midpoint constitutive/gradient timing remove the two resolved local defects while preserving physical energy and source recovery?",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_v1.py",
+    "sha256": "0908c550d4c45e819b3c73b896afb55e300931079250462710f754b8112d08e5"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1.json",
+    "sha256": "5af31a90fc8de0ed5fbe77bf7137754772e637fad3d44b68c866e434a1be7a5f"
+  },
+  "local_defect": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-local-defect-v1.json",
+    "sha256": "495ba95333e6038f61c74218a1d0379128f5fe56391cf3e8f84ae19ac1996f52"
+  },
+  "trajectory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-steps-1024.npz",
+    "sha256": "68c569a4bc6c838fcd7d8fa408b6514a0e01474722b11c906706dad9ee144f7c"
+  },
+  "physics": "Separately versioned uncapped homogeneous linear-EOS column. Crank-Nicolson momentum/tracer diffusion with common mean-energy coefficient; midpoint N for constitutive rate and buoyancy work; squared midpoint velocity gradient for physical shear. Exact constant-production energy endpoint/mean. No backward-Euler numerical heat because this separate integrator has exact midpoint kinetic work identity.",
+  "response": "Complete physical column and integrated P/W/heat in six isolated saved-anchor steps plus zero-source control. Preserve old backward-Euler map and all original failures.",
+  "controls": "No parameter changes. Same original local timesteps14.0625/7.03125s and saved0/1800/3600s anchors. Zero-source control changes only velocities to0.",
+  "observations": "All physical fields, midpoint constitutive factors, meanE, physical production and root residuals saved.",
+  "unchanged_criteria": {
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "bank_relative_roundoff_eps": 500,
+    "root_residual": 1e-10,
+    "full_hour_fine_bank_fraction": 0.01,
+    "full_hour_minimum_resolved_order": 0.8
+  },
+  "independent_checks": "Longdouble dense CN equations, independently reconstructed midpoint source/N/constitutive functions, matrix-exponential endpoint/mean, full energy identity. Independent DOP853 continuous endpoint must show local bank defect at most half the old defect for each of six steps before full-hour admission. Pilot passes establish no native behavior or derivative support.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_column_steps": 7,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on unsupported cap, unstable N, root/physical failure or no local improvement. No automatic full-hour run without independent pilot verification."
+}

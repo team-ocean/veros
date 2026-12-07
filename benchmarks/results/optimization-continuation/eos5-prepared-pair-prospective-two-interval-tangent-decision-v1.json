@@ -1,0 +1,157 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-coupled-tangent-decision-v1.json",
+    "sha256": "1f77d3fa5d69b4356767670ab1fe8a3b0c541ee3d8f40b6a49d76e30140d7af8"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-v1-cpu/result.json",
+    "sha256": "c0c490f0c393a75fe527ba971c0c4720ab91d54d9dabea3f7f4940154b17461b"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-v1-guard.json",
+    "sha256": "2684a44a650277716e65d566fdfd349d0e6df95aa117c72bba92958c73da43b8"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-v1-specification.json",
+    "sha256": "d39ced99c38a58f4198558ff8577913f0c46428283a5d91b7d0222c38d68ef29"
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals.",
+      "here": false
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals.",
+      "here": false
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps.",
+      "here": false
+    },
+    {
+      "done": true,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": false
+    }
+  ],
+  "scope": "Reusable forward and directional derivative of two actual consecutive energy-funded vertical advances at the original coarse clocks for the fixed-exterior Southern Ocean pair. Each next call uses the native preceding ocean state and complete direction. Independent physical work, turbulence, shear, tracer and branch checks pass. Both original signs and radii pass centered, useful and Taylor tests at the first, second and cumulative horizons. The working pair remains a prescribed research configuration.",
+  "sensitivities_J": {
+    "west": {
+      "first": "96593374381.0000457763671875",
+      "second": "21665119986.382007598876953125",
+      "cumulative": "118258494367.382053375244140625"
+    },
+    "east": {
+      "first": "91520024.68173195421695709228515625",
+      "second": "9032232.36537172459065914154052734375",
+      "cumulative": "100552257.04710367880761623382568359375"
+    }
+  },
+  "carry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-v1-cpu/common-second-coupled-direction.npz",
+    "sha256": "682f0ed6e635d640ea20b04c62c607b743210356d0cb414cb8936d32880048be"
+  },
+  "engineering": {
+    "commit": "26922bf4d78bf56fd712244d482926222e298601",
+    "local_only": true,
+    "prior": {
+      "commit": "26922bf4d78bf56fd712244d482926222e298601",
+      "prior": {
+        "head": "70175948ede996d44e1e52102f99320a2a578b50",
+        "prior": {
+          "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+          "regression": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+            "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+          },
+          "prior": {
+            "prior": {
+              "prior": {
+                "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+                "branch": "codex/prepared-column-viscosity-windows",
+                "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+                "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+                "related_PR": "https://github.com/team-ocean/veros/pull/910",
+                "draft": {
+                  "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+                  "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+                },
+                "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+              },
+              "branch": "codex/prepared-column-prospective",
+              "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+              "local_pr_draft": {
+                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+                "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+              },
+              "regression_attempts": [
+                {
+                  "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+                  "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+                },
+                {
+                  "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+                  "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+                },
+                {
+                  "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+                  "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+                }
+              ],
+              "focused_regressions_verified": false,
+              "focused_regression_guard": null,
+              "forward_candidate_saved": true,
+              "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+            },
+            "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+            "focused_tests_verified": true,
+            "regression": {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+              "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+            },
+            "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+          },
+          "local_only": true
+        },
+        "local_pr_draft": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-momentum.md",
+          "sha256": "60f7b1763768e7def8321c8220544a4156b745a4869c18b6b4ad9fade2532e29"
+        },
+        "local_only": true
+      },
+      "local_only": true
+    },
+    "local_pr_draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-coupled-typed.md",
+      "sha256": "b9e2d1fd90cfa04806eac7cb75b23197ab1ea358aeb4db26957d95f3fb3b6d60"
+    }
+  },
+  "costs": {
+    "recorded_UTC": "2026-11-25T15:29:57.477699+00:00",
+    "guarded_seconds": 143.06581475099665,
+    "resource_budget": {
+      "timeout_seconds": 245,
+      "process_memory_mib": 1536,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1063.40625,
+      "seconds": 143.06581475099665
+    },
+    "note": "Earlier active effort was incompletely recorded."
+  },
+  "next_bounded_decision": {
+    "question": "Can one ordinary Veros step supply the state and work needed by the verified corrected pair without double-counting the vertical mixing process?",
+    "method": "Identify the native momentum and tracer insertion boundary in one already admitted short ocean run. Capture the accepted real state, face work and tracer tendency at that boundary. First test whether the candidate replaces the intended vertical update and respects the independent work budget with other native terms present.",
+    "stop_rule": "A missing or duplicated physical source, rejected state, or failed work budget stops an embedded rollout before generating further climates."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

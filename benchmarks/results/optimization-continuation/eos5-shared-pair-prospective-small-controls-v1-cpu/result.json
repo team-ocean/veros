@@ -1,0 +1,69 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [
+    {
+      "name": "initial preceding shear independently resolved",
+      "passed": true
+    },
+    {
+      "name": "both independent solvers pass both saved states",
+      "passed": true
+    },
+    {
+      "name": "original large signed trajectories admitted",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    }
+  ],
+  "cases": {
+    "-0.0003": {
+      "intervals": [],
+      "cumulative_audit": {}
+    }
+  },
+  "physical_roots": 0,
+  "momentum_stages": 0,
+  "full_law_ODEs": 0,
+  "MP_event_references": 0,
+  "MP_event_exponentials": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "seconds": 1.3912630079721566,
+  "beta": "-0.0003",
+  "using_clocks": "coarse",
+  "interval": 1,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_prospective_small_controls_v1.py\", line 439, in <module>\n    cold, flow, current = fresh_pair(cold, flow, dt, times(dt, n), f\"{key}-coarse-{n+1}\")\n                          ^^^^^^^^^^\nNameError: name 'fresh_pair' is not defined\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_prospective_small_controls_v1.py",
+    "sha256": "7d079a665a01505de35fcde1ba7a66b41ae6ec1f30beefb3ae53dc8291b4a049"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v1-specification.json",
+    "sha256": "bc26218d564c5dc5751ad146ce24a946cc6bcf467dcec6f71d399505b6eedce2"
+  }
+}

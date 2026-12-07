@@ -1,0 +1,610 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "matched physical/tangent prerequisites",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "original perturbed adaptive acceptance/step-size path",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "original perturbed adaptive acceptance/step-size path",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "original perturbed adaptive acceptance/step-size path",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "independent interval physical gates",
+      "passed": true
+    },
+    {
+      "name": "saved longdouble work matches accepted point audit",
+      "passed": true
+    },
+    {
+      "name": "original perturbed adaptive acceptance/step-size path",
+      "passed": true
+    },
+    {
+      "name": "complete163physicalfloatingcarryfieldset",
+      "passed": true
+    },
+    {
+      "name": "original full physical-carry/work signed-difference criteria",
+      "passed": true
+    },
+    {
+      "name": "original full physical-carry/work signed-difference criteria",
+      "passed": true
+    },
+    {
+      "name": "original native finite Taylor/useful-prediction criteria",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "FD": [
+    {
+      "control": 0.999,
+      "epsilon": 0.001,
+      "sign": -1,
+      "actual_work_change_J": -36469.01359510422,
+      "predicted_change_J": -36489.035138399915,
+      "remainder_J": 20.02154329569647,
+      "prediction_error_fraction": 0.0005487002662513931,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-v1-cpu/case-0-interval-3-report.json",
+        "sha256": "9499e4bbfdc45d29acb9df0eb67f60b51760a9047bc562e09f26bfa156a4b686"
+      }
+    },
+    {
+      "control": 0.9997,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "actual_work_change_J": -10944.908505916595,
+      "predicted_change_J": -10946.710541519975,
+      "remainder_J": 1.8020356033787417,
+      "prediction_error_fraction": 0.00016461891419744485,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-repair-primal-v1-cpu/result.json",
+        "sha256": "3a5523c41d9eafa63179b5e1d7f5da8de966e07e297f02c078e8e10d22ac2c23"
+      }
+    },
+    {
+      "control": 1.0003,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "actual_work_change_J": 10948.512201786041,
+      "predicted_change_J": 10946.710541519975,
+      "remainder_J": 1.801660266067059,
+      "prediction_error_fraction": 0.0001645846265171176,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-v1-cpu/case-2-interval-3-report.json",
+        "sha256": "1be173fca07cd4101ae2253c1bccf23dd400a9b22afdd16362494badf0cfad6f"
+      }
+    },
+    {
+      "control": 1.001,
+      "epsilon": 0.001,
+      "sign": 1,
+      "actual_work_change_J": 36509.05658578873,
+      "predicted_change_J": 36489.035138399915,
+      "remainder_J": 20.021447388812806,
+      "prediction_error_fraction": 0.0005486976378759565,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-v1-cpu/case-3-interval-3-report.json",
+        "sha256": "bf2cae28b572ce85528985727eb76b0e9697e97b632055ff50011fbf4471b0b3"
+      }
+    }
+  ],
+  "grouped_FD": [
+    {
+      "epsilon": 0.001,
+      "physical_field_error_to_tolerance": {
+        "time": 0.0,
+        "dxt": 0.0,
+        "dxu": 0.0,
+        "dyt": 0.0,
+        "dyu": 0.0,
+        "zt": 0.0,
+        "zw": 0.0,
+        "dzt": 0.0,
+        "dzw": 0.0,
+        "cost": 0.0,
+        "cosu": 0.0,
+        "tantr": 0.0,
+        "coriolis_t": 0.0,
+        "ht": 0.0,
+        "hu": 0.0,
+        "hv": 0.0,
+        "hur": 0.0,
+        "hvr": 0.0,
+        "beta": 0.0,
+        "area_t": 0.0,
+        "area_u": 0.0,
+        "area_v": 0.0,
+        "rho": 0.0001292746035577818,
+        "prho": 0.00012864317006151384,
+        "int_drhodT": 0.0,
+        "int_drhodS": 0.0,
+        "Nsqr": 9.37412415516172e-07,
+        "Hd": 7.76453367593664e-05,
+        "dHd": 5.227478836481021e-08,
+        "temp": 3.6661829819938275e-05,
+        "dtemp": 2.2687190296068286e-05,
+        "salt": 0.005332684834470387,
+        "dsalt": 0.0035754558625511585,
+        "dtemp_vmix": 0.0003178540551065322,
+        "dtemp_hmix": 0.0,
+        "dsalt_vmix": 0.002497591859864028,
+        "dsalt_hmix": 0.0,
+        "dtemp_iso": 0.0,
+        "dsalt_iso": 0.0,
+        "forc_temp_surface": 0.0,
+        "forc_salt_surface": 0.0,
+        "u": 4.238831047205826e-09,
+        "v": 0.0,
+        "w": 6.380745964422853e-08,
+        "du": 4.2951473078201596e-08,
+        "dv": 0.0,
+        "du_cor": 0.0,
+        "dv_cor": 0.0,
+        "du_mix": 9.407403991015811e-06,
+        "dv_mix": 0.0,
+        "du_adv": 2.6094194863259724e-08,
+        "dv_adv": 0.0,
+        "p_hydro": 0.0001392427133416262,
+        "kappaM": 7.763115893592766e-07,
+        "kappaH": 7.697074526123609e-07,
+        "surface_taux": 0.0,
+        "surface_tauy": 0.0,
+        "forc_rho_surface": 0.0,
+        "ssh": 2.9845787103896437e-05,
+        "psi": 9.361797431282254e-05,
+        "K_gm": 0.0,
+        "K_iso": 0.0,
+        "K_diss_v": 1.2962358180643978e-08,
+        "K_diss_bot": 0.0,
+        "K_diss_h": 0.0,
+        "K_diss_gm": 0.0,
+        "P_diss_v": 3.841117896298317e-07,
+        "P_diss_nonlin": 0.0,
+        "P_diss_iso": 0.0,
+        "P_diss_skew": 0.0,
+        "P_diss_hmix": 0.0,
+        "P_diss_adv": 9.336494223277113e-10,
+        "P_diss_sources": 0.0,
+        "u_wgrid": 3.478432016602237e-09,
+        "v_wgrid": 0.0,
+        "w_wgrid": 8.172939357027907e-08,
+        "xt": 0.0,
+        "xu": 0.0,
+        "yt": 0.0,
+        "yu": 0.0,
+        "tke": 2.3152097425149616e-07,
+        "sqrttke": 2.3284734293330335e-07,
+        "dtke": 0.0,
+        "Prandtlnumber": 0.0,
+        "mxl": 1.0910783403260251e-06,
+        "forc_tke_surface": 0.0,
+        "tke_diss": 6.176861527061145e-07,
+        "tke_surf_corr": 0.0,
+        "research_background_energy": 9.014605961919393e-12,
+        "research_background_kappa": 5.804472782757042e-08,
+        "research_background_work": 1.0561497267143958e-11,
+        "research_background_factor": 0.0002318832555893943,
+        "research_boundary_pe_flux": 0.0,
+        "research_capped_mean_energy": 2.447544518163609e-07,
+        "research_capped_mean_kappa": 7.763115916924208e-07,
+        "research_capped_mean_heat": 6.176861527061145e-07,
+        "research_capped_npre": 5.798348840953724e-07,
+        "research_capped_nmid": 6.472939036279959e-07,
+        "research_capped_trial_nmid": 6.472939036279959e-07,
+        "research_capped_trial_kappa": 7.763115916924208e-07,
+        "research_capped_postmix_temp": 3.8943740079821756e-05,
+        "research_capped_postmix_salt": 0.00435758281858453,
+        "research_capped_postmix_n": 7.521470426075784e-07,
+        "research_capped_premix_temp": 3.187933607700022e-05,
+        "research_capped_premix_salt": 0.0036353260218689623,
+        "research_capped_stage_u": 4.749296216178966e-09,
+        "research_capped_stage_v": 0.0,
+        "research_capped_transport": 7.1890134603148116e-09,
+        "research_capped_root_residual": 1.9658281595831258e-10,
+        "research_capped_RK_status": 0.0,
+        "research_capped_RK_accepted": 0.0,
+        "research_capped_RK_rejected": 0.0,
+        "research_capped_minimum_stage_energy": 6.863260946235016e-11,
+        "research_pressure_provisional_u": 4.856724010395558e-09,
+        "research_pressure_provisional_v": 0.0,
+        "research_pressure_uloc": 6.838865393906228e-06,
+        "research_pressure_vloc": 0.0,
+        "research_pressure_rhs": 4.537861877770706e-05,
+        "diagnostic_averages_average_nitts": 0.0,
+        "diagnostic_energy_nitts": 0.0,
+        "diagnostic_energy_k_m": 0.0,
+        "diagnostic_energy_Hd_m": 0.0,
+        "diagnostic_energy_eke_m": 0.0,
+        "diagnostic_energy_iw_m": 0.0,
+        "diagnostic_energy_tke_m": 0.0,
+        "diagnostic_energy_dE_tot_m": 0.0,
+        "diagnostic_energy_dk_m": 0.0,
+        "diagnostic_energy_dHd_m": 0.0,
+        "diagnostic_energy_deke_m": 0.0,
+        "diagnostic_energy_diw_m": 0.0,
+        "diagnostic_energy_dtke_m": 0.0,
+        "diagnostic_energy_ke_diss_m": 0.0,
+        "diagnostic_energy_Hd_diss_m": 0.0,
+        "diagnostic_energy_eke_diss_m": 0.0,
+        "diagnostic_energy_iw_diss_m": 0.0,
+        "diagnostic_energy_tke_diss_m": 0.0,
+        "diagnostic_energy_adv_diss_m": 0.0,
+        "diagnostic_energy_wind_m": 0.0,
+        "diagnostic_energy_dHd_sources_m": 0.0,
+        "diagnostic_energy_iw_forc_m": 0.0,
+        "diagnostic_energy_tke_forc_m": 0.0,
+        "diagnostic_energy_ke_hd_m": 0.0,
+        "diagnostic_energy_ke_tke_m": 0.0,
+        "diagnostic_energy_ke_iw_m": 0.0,
+        "diagnostic_energy_tke_hd_m": 0.0,
+        "diagnostic_energy_ke_eke_m": 0.0,
+        "diagnostic_energy_hd_eke_m": 0.0,
+        "diagnostic_energy_eke_tke_m": 0.0,
+        "diagnostic_energy_eke_iw_m": 0.0,
+        "diagnostic_energy_cabb_m": 0.0,
+        "diagnostic_energy_cabb_iso_m": 0.0,
+        "diagnostic_overturning_nitts": 0.0,
+        "diagnostic_overturning_sigma": 0.0,
+        "diagnostic_overturning_zarea": 0.0,
+        "diagnostic_overturning_trans": 0.0,
+        "diagnostic_overturning_vsf_iso": 0.0,
+        "diagnostic_overturning_vsf_depth": 0.0,
+        "diagnostic_overturning_bolus_iso": 0.0,
+        "diagnostic_overturning_bolus_depth": 0.0,
+        "diagnostic_tracer_monitor_tempm1": 0.0,
+        "diagnostic_tracer_monitor_vtemp1": 0.0,
+        "diagnostic_tracer_monitor_saltm1": 0.0,
+        "diagnostic_tracer_monitor_vsalt1": 0.0
+      },
+      "maximum_physical_field_error_to_tolerance": 0.005332684834470387,
+      "worst_physical_field": "salt",
+      "other_trace_columns_error_to_tolerance": 4.188173134461302e-10,
+      "normalized_error_estimate_diagnostic_error_to_tolerance": 14385.10830579954,
+      "normalized_error_estimate_diagnostic_accuracy_claimed": false,
+      "work_FD_J": 36489035.09044647,
+      "work_error_to_tolerance": 6.570938591796104e-07
+    },
+    {
+      "epsilon": 0.0003,
+      "physical_field_error_to_tolerance": {
+        "time": 0.0,
+        "dxt": 0.0,
+        "dxu": 0.0,
+        "dyt": 0.0,
+        "dyu": 0.0,
+        "zt": 0.0,
+        "zw": 0.0,
+        "dzt": 0.0,
+        "dzw": 0.0,
+        "cost": 0.0,
+        "cosu": 0.0,
+        "tantr": 0.0,
+        "coriolis_t": 0.0,
+        "ht": 0.0,
+        "hu": 0.0,
+        "hv": 0.0,
+        "hur": 0.0,
+        "hvr": 0.0,
+        "beta": 0.0,
+        "area_t": 0.0,
+        "area_u": 0.0,
+        "area_v": 0.0,
+        "rho": 0.00038066537779800954,
+        "prho": 0.00038636152273576076,
+        "int_drhodT": 0.0,
+        "int_drhodS": 0.0,
+        "Nsqr": 2.555400054356187e-06,
+        "Hd": 0.00022209346687788347,
+        "dHd": 1.5930623271948768e-07,
+        "temp": 0.0001259567110525047,
+        "dtemp": 7.850752970196588e-05,
+        "salt": 0.015501916273496827,
+        "dsalt": 0.01097273966319634,
+        "dtemp_vmix": 0.001063966649852114,
+        "dtemp_hmix": 0.0,
+        "dsalt_vmix": 0.008007609211927428,
+        "dsalt_hmix": 0.0,
+        "dtemp_iso": 0.0,
+        "dsalt_iso": 0.0,
+        "forc_temp_surface": 0.0,
+        "forc_salt_surface": 0.0,
+        "u": 1.358040456156792e-08,
+        "v": 0.0,
+        "w": 2.1933463053712387e-07,
+        "du": 1.5245747376095674e-07,
+        "dv": 0.0,
+        "du_cor": 0.0,
+        "dv_cor": 0.0,
+        "du_mix": 3.0130030388678178e-05,
+        "dv_mix": 0.0,
+        "du_adv": 7.80597877474817e-08,
+        "dv_adv": 0.0,
+        "p_hydro": 0.00041041036211085285,
+        "kappaM": 1.7527430096375386e-06,
+        "kappaH": 1.7670223703853602e-06,
+        "surface_taux": 0.0,
+        "surface_tauy": 0.0,
+        "forc_rho_surface": 0.0,
+        "ssh": 0.00010222327033419038,
+        "psi": 0.00032133860913881204,
+        "K_gm": 0.0,
+        "K_iso": 0.0,
+        "K_diss_v": 2.0016433618438373e-08,
+        "K_diss_bot": 0.0,
+        "K_diss_h": 0.0,
+        "K_diss_gm": 0.0,
+        "P_diss_v": 8.201059309127727e-07,
+        "P_diss_nonlin": 0.0,
+        "P_diss_iso": 0.0,
+        "P_diss_skew": 0.0,
+        "P_diss_hmix": 0.0,
+        "P_diss_adv": 3.226005662983226e-09,
+        "P_diss_sources": 0.0,
+        "u_wgrid": 1.0497768918789181e-08,
+        "v_wgrid": 0.0,
+        "w_wgrid": 2.552955707421222e-07,
+        "xt": 0.0,
+        "xu": 0.0,
+        "yt": 0.0,
+        "yu": 0.0,
+        "tke": 9.254594968647749e-07,
+        "sqrttke": 9.187318941319891e-07,
+        "dtke": 0.0,
+        "Prandtlnumber": 0.0,
+        "mxl": 3.208692964491967e-06,
+        "forc_tke_surface": 0.0,
+        "tke_diss": 1.3509335095706253e-06,
+        "tke_surf_corr": 0.0,
+        "research_background_energy": 2.7698721482891337e-11,
+        "research_background_kappa": 1.7888582980804814e-07,
+        "research_background_work": 3.308694264467116e-11,
+        "research_background_factor": 0.0007130820120972351,
+        "research_boundary_pe_flux": 0.0,
+        "research_capped_mean_energy": 8.376853207123238e-07,
+        "research_capped_mean_kappa": 1.7535504152260691e-06,
+        "research_capped_mean_heat": 1.3509335095706253e-06,
+        "research_capped_npre": 1.5821688089450001e-06,
+        "research_capped_nmid": 1.617530766820392e-06,
+        "research_capped_trial_nmid": 1.617530766820392e-06,
+        "research_capped_trial_kappa": 1.7535504152260691e-06,
+        "research_capped_postmix_temp": 0.00012934383654456764,
+        "research_capped_postmix_salt": 0.012275754481789324,
+        "research_capped_postmix_n": 1.8389073977742863e-06,
+        "research_capped_premix_temp": 0.00011073610436438891,
+        "research_capped_premix_salt": 0.010101184661845663,
+        "research_capped_stage_u": 1.457910522693534e-08,
+        "research_capped_stage_v": 0.0,
+        "research_capped_transport": 2.1011261314479543e-08,
+        "research_capped_root_residual": 9.07452388618646e-05,
+        "research_capped_RK_status": 0.0,
+        "research_capped_RK_accepted": 0.0,
+        "research_capped_RK_rejected": 0.0,
+        "research_capped_minimum_stage_energy": 2.124970671494127e-10,
+        "research_pressure_provisional_u": 1.4811061645656149e-08,
+        "research_pressure_provisional_v": 0.0,
+        "research_pressure_uloc": 2.1846096234661255e-05,
+        "research_pressure_vloc": 0.0,
+        "research_pressure_rhs": 0.00015010546165651574,
+        "diagnostic_averages_average_nitts": 0.0,
+        "diagnostic_energy_nitts": 0.0,
+        "diagnostic_energy_k_m": 0.0,
+        "diagnostic_energy_Hd_m": 0.0,
+        "diagnostic_energy_eke_m": 0.0,
+        "diagnostic_energy_iw_m": 0.0,
+        "diagnostic_energy_tke_m": 0.0,
+        "diagnostic_energy_dE_tot_m": 0.0,
+        "diagnostic_energy_dk_m": 0.0,
+        "diagnostic_energy_dHd_m": 0.0,
+        "diagnostic_energy_deke_m": 0.0,
+        "diagnostic_energy_diw_m": 0.0,
+        "diagnostic_energy_dtke_m": 0.0,
+        "diagnostic_energy_ke_diss_m": 0.0,
+        "diagnostic_energy_Hd_diss_m": 0.0,
+        "diagnostic_energy_eke_diss_m": 0.0,
+        "diagnostic_energy_iw_diss_m": 0.0,
+        "diagnostic_energy_tke_diss_m": 0.0,
+        "diagnostic_energy_adv_diss_m": 0.0,
+        "diagnostic_energy_wind_m": 0.0,
+        "diagnostic_energy_dHd_sources_m": 0.0,
+        "diagnostic_energy_iw_forc_m": 0.0,
+        "diagnostic_energy_tke_forc_m": 0.0,
+        "diagnostic_energy_ke_hd_m": 0.0,
+        "diagnostic_energy_ke_tke_m": 0.0,
+        "diagnostic_energy_ke_iw_m": 0.0,
+        "diagnostic_energy_tke_hd_m": 0.0,
+        "diagnostic_energy_ke_eke_m": 0.0,
+        "diagnostic_energy_hd_eke_m": 0.0,
+        "diagnostic_energy_eke_tke_m": 0.0,
+        "diagnostic_energy_eke_iw_m": 0.0,
+        "diagnostic_energy_cabb_m": 0.0,
+        "diagnostic_energy_cabb_iso_m": 0.0,
+        "diagnostic_overturning_nitts": 0.0,
+        "diagnostic_overturning_sigma": 0.0,
+        "diagnostic_overturning_zarea": 0.0,
+        "diagnostic_overturning_trans": 0.0,
+        "diagnostic_overturning_vsf_iso": 0.0,
+        "diagnostic_overturning_vsf_depth": 0.0,
+        "diagnostic_overturning_bolus_iso": 0.0,
+        "diagnostic_overturning_bolus_depth": 0.0,
+        "diagnostic_tracer_monitor_tempm1": 0.0,
+        "diagnostic_tracer_monitor_vtemp1": 0.0,
+        "diagnostic_tracer_monitor_saltm1": 0.0,
+        "diagnostic_tracer_monitor_vsalt1": 0.0
+      },
+      "maximum_physical_field_error_to_tolerance": 0.015501916273496827,
+      "worst_physical_field": "salt",
+      "other_trace_columns_error_to_tolerance": 2.6720918359549896e-09,
+      "normalized_error_estimate_diagnostic_error_to_tolerance": 83703.44749435312,
+      "normalized_error_estimate_diagnostic_accuracy_claimed": false,
+      "work_FD_J": 36489034.51283773,
+      "work_error_to_tolerance": 8.571920081820143e-06
+    }
+  ],
+  "seconds": 0.47536448000755627,
+  "cumulative_baseline_work_J": 5045165763111.168,
+  "Taylor_orders": [
+    {
+      "sign": -1,
+      "order": 1.9999554252958192,
+      "passed": true
+    },
+    {
+      "sign": 1,
+      "order": 2.000124462900926,
+      "passed": true
+    }
+  ],
+  "positive_useful_point": {
+    "control": 1.001,
+    "epsilon": 0.001,
+    "sign": 1,
+    "actual_work_change_J": 36509.05658578873,
+    "predicted_change_J": 36489.035138399915,
+    "remainder_J": 20.021447388812806,
+    "prediction_error_fraction": 0.0005486976378759565,
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-v1-cpu/case-3-interval-3-report.json",
+      "sha256": "bf2cae28b572ce85528985727eb76b0e9697e97b632055ff50011fbf4471b0b3"
+    }
+  },
+  "native_work_gradient_J": 36489035.138399914,
+  "native_circulation_finite_prediction_verified": true,
+  "complete_physical_FD_fields": 163,
+  "complete_input_adjoint_verified": false,
+  "complete_checkpoint_replay_verified": false,
+  "decision": "The explicit ample-prefix/repaired-active three-interval map passes the original physical signed-state differences, cumulative-work Taylor and useful-prediction criteria at both original circulation scales. Full-window reverse/replay and paired time/spatial accuracy remain open. Normalized RK error diagnostic accuracy is unsupported. No broader control, branch boundary, inference or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_repaired_horizon_finite_verification_v1.py",
+    "sha256": "4a35c98459e4aacbd24cf2a9e0bdc0b9c4b363fdb4aa05b2a504aaa96330c306"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-verification-v1-specification.json",
+    "sha256": "e471cc94b4b703529f23125b3cbbcbed9a855a9bffb18b4d0d62b54858e3c449"
+  }
+}

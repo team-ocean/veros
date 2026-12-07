@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_reverse_api_source_compatibility.py",
+    "sha256": "30a2791d91b8fec375e5ecd5eb80ef578e02ac3786d9f4aae17195c46f9f786b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-selective-backend-opt0-composition-gpu/result.json",
+    "sha256": "454b2d3ae41678419b3e95cefe413260ba68536547a75b31feaf7ee5b9b36bca"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-selective-backend-opt0-composition-gpu/sources/66bee93f576e0c8ae0804bfc0eafef2794226533290adb70e9be61ecb0c0cceb.zip",
+    "sha256": "7347ae7bb7056901d03944f25c47fc8df504c72db3566ec6d534b4eaa812d5ff"
+  },
+  "changes": [
+    {
+      "path": "veros/checkpointing.py",
+      "before_sha256": "0282b57e14cce0a21759abe5b22d1b97843fd13ade6f8958a0f7f07d3384b9bf",
+      "after_sha256": "d35c8f273c138349aa5b68e52bfcd110ba3f77f79427b3999bedcafdf5857cac",
+      "default_execution_ast_restored_exactly": true
+    },
+    {
+      "path": "benchmarks/ad_demos/finite_response.py",
+      "before_sha256": "8341a63e08477cd889b56644eb3a267f3ed7fd7a6eabc6635638c3dd2938cbc8",
+      "after_sha256": "01634eed145334c78564349702e9d31d503fc54f28c471f98a6283ededf92003",
+      "default_execution_ast_restored_exactly": true
+    },
+    {
+      "path": "benchmarks/ad_demos/__main__.py",
+      "before_sha256": "212ecd328a39f347e84d71b55f9503e33122dfc054baac8d09826ecc44a8bf44",
+      "after_sha256": "2f73484a96c810ae8a0a8f290107b48a1ed1acac0ad6abb828b2fa4410dbe4a1",
+      "default_execution_ast_restored_exactly": true
+    },
+    {
+      "path": "benchmarks/ad_demos/native_reverse_regression.py",
+      "before_sha256": "861e3444ed0a930c270ec8699b3fcf03f98828eb8185a01adcb1520c101b3769",
+      "after_sha256": "93886678361fbce1a2342864d2f70c7cf2c40262baf893d7b2927bfb38c2d147",
+      "independent_oracle_and_derivative_checks_ast_unchanged": true,
+      "change": "The regression driver selects the new public compilation option and records it."
+    }
+  ],
+  "checkpoint_store_ast_unchanged": true,
+  "physical_kernel_sources_unchanged": true,
+  "scope": "The new optional API applies compiler options only to the existing reverse function. Reversing the enumerated API/metadata additions restores the complete default execution AST exactly. The native regression retains its independent oracle and derivative checks. This source compatibility proof is separate from runtime regression acceptance."
+}

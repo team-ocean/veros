@@ -1,0 +1,434 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified preceding work and shear",
+      "passed": true
+    },
+    {
+      "name": "archived implicit vertical diffusion stage",
+      "passed": true
+    },
+    {
+      "name": "verified first mixing and independent momentum endpoints",
+      "passed": true
+    },
+    {
+      "name": "unchanged paired archive lineage",
+      "passed": true
+    },
+    {
+      "name": "exact first endpoint clocks",
+      "passed": true
+    },
+    {
+      "name": "same newly generated shear in stage and scalar carry",
+      "passed": true
+    },
+    {
+      "name": "unchanged paired archive lineage",
+      "passed": true
+    },
+    {
+      "name": "exact first endpoint clocks",
+      "passed": true
+    },
+    {
+      "name": "same newly generated shear in stage and scalar carry",
+      "passed": true
+    },
+    {
+      "name": "unchanged dry face values",
+      "passed": true
+    },
+    {
+      "name": "unchanged dry face values",
+      "passed": true
+    },
+    {
+      "name": "unchanged dry face values",
+      "passed": true
+    },
+    {
+      "name": "unchanged dry face values",
+      "passed": true
+    },
+    {
+      "name": "unchanged dry face values",
+      "passed": true
+    },
+    {
+      "name": "unchanged dry face values",
+      "passed": true
+    },
+    {
+      "name": "unchanged dry face values",
+      "passed": true
+    },
+    {
+      "name": "finite native incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary u",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work u",
+      "passed": true
+    },
+    {
+      "name": "periodic face work is single valued",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency u",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary v",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work v",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency v",
+      "passed": true
+    },
+    {
+      "name": "native stage work lineage from fixed incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "no registered work in dry tracer cells",
+      "passed": true
+    },
+    {
+      "name": "global mapped friction credit equals resolved kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "frozen east-west neighbor pair",
+      "passed": true
+    },
+    {
+      "name": "both carried columns change the shared face viscosity",
+      "passed": true
+    },
+    {
+      "name": "both carried columns change the shared face viscosity",
+      "passed": true
+    },
+    {
+      "name": "positive new shared face viscosity",
+      "passed": true
+    },
+    {
+      "name": "wet volumes and nonnegative credit at (29, 5)",
+      "passed": true
+    },
+    {
+      "name": "finite nonnegative preceding and next shear",
+      "passed": true
+    },
+    {
+      "name": "column allocation equals assigned resolved face loss",
+      "passed": true
+    },
+    {
+      "name": "unchanged stable positive domain and finite eddy donor",
+      "passed": true
+    },
+    {
+      "name": "unchanged free-length uncapped domain",
+      "passed": true
+    },
+    {
+      "name": "wet volumes and nonnegative credit at (30, 5)",
+      "passed": true
+    },
+    {
+      "name": "finite nonnegative preceding and next shear",
+      "passed": true
+    },
+    {
+      "name": "column allocation equals assigned resolved face loss",
+      "passed": true
+    },
+    {
+      "name": "unchanged stable positive domain and finite eddy donor",
+      "passed": true
+    },
+    {
+      "name": "unchanged free-length uncapped domain",
+      "passed": true
+    },
+    {
+      "name": "unique shared face with two owners and six boundary faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared wet interfaces",
+      "passed": true
+    },
+    {
+      "name": "shared work counted once and exterior shares explicitly booked",
+      "passed": true
+    }
+  ],
+  "native_friction_stage_calls": 1,
+  "new_full_steps": 0,
+  "new_AD": 0,
+  "seconds": 0.1345867569980328,
+  "incoming_carries": [
+    {
+      "index": [
+        29,
+        5
+      ],
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-cpu/column-29-5-beta-column-29-5-carry.npz",
+        "sha256": "166f23f510bb86c640753686f62832c98658ba3eb1a26c6a458ea13dc50e7303"
+      }
+    },
+    {
+      "index": [
+        30,
+        5
+      ],
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-cpu/column-30-5-beta-column-30-5-carry.npz",
+        "sha256": "3ca4f4f345fb44e58c030bc1e39dfb2892f06187c5fbdbd12d6f34ba2bff0681"
+      }
+    }
+  ],
+  "mapped_minus_resolved_J": 10.68115234375,
+  "work_error_bound_J": 32321.024438987406,
+  "native_minus_resolved_J": 4539214998886.534,
+  "mapped_work_J": 71405387489464.77,
+  "resolved_work_J": 71405387489454.1,
+  "shared_viscosity": {
+    "new": [
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0002,
+      0.0002756935569015257,
+      0.00024296789487071618
+    ],
+    "separate_changes": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        -4.585750974397818e-06,
+        0.0,
+        0.0,
+        0.0,
+        -0.00014609935958633728,
+        -0.00016461701640636887
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -1.1119902452740439e-05,
+        0.0,
+        0.0,
+        0.0,
+        -0.00011588649759061833,
+        0.0
+      ]
+    ]
+  },
+  "columns": [
+    {
+      "index": [
+        29,
+        5
+      ],
+      "handoff": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v2-cpu/column-29-5.npz",
+        "sha256": "d31aa949979e0ed12e7fd6f34e423399aae79801679ba1d8ed774907b9fde8c5"
+      },
+      "resolved_face_loss_J": 37911431451.51243,
+      "credit_J": 37911431451.512596
+    },
+    {
+      "index": [
+        30,
+        5
+      ],
+      "handoff": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v2-cpu/column-30-5.npz",
+        "sha256": "e6d23a65e8abb71f4585fec56b2a59672bead8557c2ad6e85cc650dfa2932e20"
+      },
+      "resolved_face_loss_J": 1371918016.5045886,
+      "credit_J": 1371918016.505419
+    }
+  ],
+  "stage": "complete",
+  "shared_face_work_verified": true,
+  "face_ledger": [
+    {
+      "axis": "u",
+      "index": [
+        28,
+        5
+      ],
+      "shared": false,
+      "loss_J": 74005037546.30948,
+      "outside_patch_J": 37002518773.15474,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 37002518773.15474
+        }
+      ]
+    },
+    {
+      "axis": "u",
+      "index": [
+        29,
+        5
+      ],
+      "shared": true,
+      "loss_J": 1040979691.698344,
+      "outside_patch_J": 0.0,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 520489845.849172
+        },
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 520489845.849172
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        4
+      ],
+      "shared": false,
+      "loss_J": -0.0,
+      "outside_patch_J": -0.0,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": -0.0
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        5
+      ],
+      "shared": false,
+      "loss_J": 776845665.0170432,
+      "outside_patch_J": 388422832.5085216,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 388422832.5085216
+        }
+      ]
+    },
+    {
+      "axis": "u",
+      "index": [
+        30,
+        5
+      ],
+      "shared": false,
+      "loss_J": 943803685.4120184,
+      "outside_patch_J": 471901842.7060092,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 471901842.7060092
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        4
+      ],
+      "shared": false,
+      "loss_J": -0.0,
+      "outside_patch_J": -0.0,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": -0.0
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        5
+      ],
+      "shared": false,
+      "loss_J": 759052655.8988146,
+      "outside_patch_J": 379526327.9494073,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 379526327.9494073
+        }
+      ]
+    }
+  ],
+  "patch_work_credit_J": 39283349468.01802,
+  "inside_resolved_loss_J": 39283349468.01702,
+  "outside_patch_work_J": 38242369776.31867,
+  "union_resolved_loss_J": 77525719244.3357,
+  "ownership_bound_J": 8.806536722819652,
+  "previous_water_index": 1,
+  "scope": "Second native staggered momentum stage. Both stored live tracer and TKE endpoints affect the shared viscosity. Exterior tracer conditions stay prescribed.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_work_v2.py",
+    "sha256": "58a98d6a3be78c8cf77674149208f92cc8269f3ee56904054093c1487bc6ed7b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v2-specification.json",
+    "sha256": "71b37b56110c4c1ca41262be9d44cd34057333a05dbab197360b5203024fd711"
+  }
+}

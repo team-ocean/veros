@@ -1,0 +1,54 @@
+{
+  "question": "Can actual native multilevel T/S and momentum kernels conserve physical energy while limiting actual mixing fluxes against finite nonnegative W banks?",
+  "proposal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-proposal-v1.md",
+    "sha256": "9979c31a52bf090c0ccc157922c2c6b1a39272ff20232c3a587476fc6e38628b"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_primal_v1.py",
+    "sha256": "da99a83e7a91b90e0b93078243588a03f20e3ddb07c8020f4064c661de429bcb"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "prerequisite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/energy-limited-column-verification.json",
+    "sha256": "a006d362bedf124fc6df7ea02e6f8936c3b7e2916b15e6b67310f01ef4b9fdf9"
+  },
+  "scope": "Primal stage only: real native2x2x4Cartesian tile with4nonuniform layers40/60/80/120m, periodicx/closedy, linearEOS1, nativeimplicitfriction/nativeT/S solves, no background mixing or external work, no EKE/IDEMIX/neutral or horizontal momentum/tracer mixing. alpha_tke=0 and no original TKE advection. Research finite-bank policy replaces signed native energy update; no production/global adoption.",
+  "physical_convention": "Only actual new-gradient viscous work funds finite W energy; BE numerical damping is separately heat. Actual commonT/Sdiffusivity is limited percolumn against every consuming W bank. Native EOS/P_diss diagnostics follow accepted flux. Positive native dissipation removes remaining bank energy into heat. Two-column test uses nativeW horizontal divergence inside an implicit conservative solve, then exactlyone native timestep before new pressure/advection pathways are active.",
+  "control_cases": [
+    "Original unfunded native negative control, preserved as expected physical failure",
+    "One exhausted no-shear step",
+    "One active limited step",
+    "One resolved-shear-powered step",
+    "Sixteen consecutive funded homogeneous steps",
+    "One two-column conservative W-transport and full native coupled step"
+  ],
+  "root": "48bisections on log(lambda) in[-700,0], equivalent physical(0,1]. Constant positive bank and nonzero nominal diffusivity imply a positive feasible root; exhaustedzero nominalcase returns1. The interfaceMmatrix gives componentwise monotone lambda*dnew; independentdense root checks eachcolumn. Limited lambda is reduced by explicit1e-10relative feasibility margin, which retains energy in the bank, never clips or adds it. Stored original function handles only support idempotent process-local installation; no timestep data cache.",
+  "criteria": {
+    "physical_TKE": "All physical native output TKE>=0 exactly in research controls; original negative counter retained as failed physical check.",
+    "nonnegative_heat": "BE damping and TKE heat nonnegative.",
+    "kernel_reference": "Actual native T/S and momentum endpoints vs independently assembled dense conservative systems maxabs<=1e-11.",
+    "root": "Accepted commonlambda relativeerror<=1e-8 against independent log-brent dense-column root including feasibilitymargin.",
+    "complete_energy": "abs(Delta(KE+PE+TKE)+Q_BE+D)<=500eps*(sum absolute initial/final stores, transfers, heat+1J). Also verify actualPEgain=dtkappaNsqr work and KEloss=physicalshear+Q_BE under samepredeclared recovery bound.",
+    "per_W_balance": "Relative bank equation residual<=500eps, with no negative-bank clipping.",
+    "inventories": "Heat/salt relativechanges<=1e-12; transported total W energy conserved under sameweighted recovery bound."
+  },
+  "independent_validation": "Producer uses native kernels for actual evolution and independent dense4x4 systems, direct linear-EOS PE integration, velocity/W volumes, squaredvelocity BE damping, newgradient shear interpolation and log-brent roots. Archive full native inputs/outputs/settings every step for independent post-run reconstruction. No AD or temporal-accuracy claim.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3000,
+    "CPU_cores": 4,
+    "maximum_native_timesteps": 21,
+    "maximum_column_TS_solve_pairs": 4096,
+    "requested_upper_column_pairs": 4004,
+    "AD_calls": 0,
+    "new_global_preparation_steps": 0
+  },
+  "cost_basis": "Tiny4layer16wettracer-cell native fields. At most20researchsteps*50nativeT/S trials*4columns plus4column originalcounter=4004pairs. Reuse compiled funded model for16steps, clear unused case caches.120sCPU/1500MiB cap from nativeproposal; no concurrent numerical worker.",
+  "stopping_rule": "Stop source, native, independent kernel/root/energy/positivity/resource failure at first occurrence, preserving all completed cases and explicit negativecontrol. No automatic budget increase or physical parameter adjustment. A pass admits later native root/transport derivatives, active-boundary and timestep-resolution stages, not adoption or whole-goal completion."
+}

@@ -1,0 +1,85 @@
+{
+  "status": "native_generated_source_Prandtl_events_verified_before_temporal_reference_test",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-feedback-decision-v1.json",
+    "sha256": "7f782a4bf37c0159f2b6fef9181335870c2c71baf7319126d217470ea2eee706"
+  },
+  "history_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-history-v1-cpu/result.json",
+    "sha256": "7e95f3fb85d369699420ac3a6a2dd2c6940b072fe627897b6cba1d62f63ab431"
+  },
+  "affine_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-affine-check-v1-cpu/result.json",
+    "sha256": "8d70978e55d4344e875aa46724d33a1009dbe5f3a5636a0a31da2210c2d284e3"
+  },
+  "mapping_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-history-mapping-v1-cpu/result.json",
+    "sha256": "7cf30ca72e39758cad3f6ae0aeaa366305b186a1b0535de0f65e9036ed1ac304"
+  },
+  "verified": {
+    "endpoint_Pr_minimum": 5.082408747741143,
+    "intermediate_endpoint_nodes": 1,
+    "native_coefficient_boundary_cases": 161,
+    "maximum_coefficient_error": 1.979939514206927e-19,
+    "maximum_source_limited_endpoint_heat_ratio": 1.0551311424626664,
+    "mapping_relative_error": 4.075602863292421e-17,
+    "event_relative_gap": 7.977067215764715e-15,
+    "zero_history_compatibility": [
+      {
+        "moment": "end",
+        "passed": true
+      },
+      {
+        "moment": "mean",
+        "passed": true
+      },
+      {
+        "moment": "mean_mu",
+        "passed": true
+      },
+      {
+        "moment": "mean_kh",
+        "passed": true
+      },
+      {
+        "moment": "heat",
+        "passed": true
+      }
+    ],
+    "controlled_history_heat_moment_relative_change": 0.030610534347620136
+  },
+  "interpretation": "Generatedpreviousfriction activates a nativeintermediatePrbranch. Exactlinear/constantthermalbranches reproducearchivednativecoefficients andsupporthistory-awareeventmapping at originalaccuracy. Source-limitedendpointheatcoefficient changes5.51percentatone depth;controlledmappingheatmomentchanges3.06percent. Those are eligibility/constitutive diagnostics,not a newphysicaltrajectory or measuredtimeerror.",
+  "scope": "No newcoupledroot/ODE/native/AD or temporalclaim. Actualprior-source input preservedratherthanresettingzero orfreezingPr10. Validatedfree-length/uncapped/monotonebranch domain remains explicit.",
+  "cost": {
+    "activation_start_utc": "2026-11-16T17:31:31+00:00",
+    "recorded_utc": "2026-11-16T17:48:28.300217+00:00",
+    "activation_minutes": 16.955003616666666,
+    "scientific_cycles": 3,
+    "guarded_seconds": 2.485083317005774,
+    "earlier_aggregate_active_effort": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "Does the accepted actual-column allocation survive uniform time halving with the native source history carried forward?",
+    "physics": "Same actual170E/54Scolumn and physical law. Acceptedcoarse1800ssource/86400stracer reused. Two fine900s/43200sroots,actualT/S/U/V/TKE/EKE carried betweenhalves with compensatedtracer/velocityfields. Prior-sourcezero only atinitialization;secondhalf receivesactualM*meanviscosity fromfirsthalf. NativePrbranches supportedbyverifiedhistory-awareevents.",
+    "sources": "Same capturednonnegativeEKEpower,finite donor debited900seachhalf at originalpositive reserve;no surfaceinput/correction,forcing/energy scaling or backgroundrecharge. Keep physical/consumerclockratio48.",
+    "response": "Differences in cumulative mixingwork,dissipation,frictioncredit,nonlinearconversion,finiteenthalpy andfinalphysicalTKE at exactsame totalsource/tracerclocks.",
+    "original_numerical_screen_budget_J": 26721953517.79098,
+    "budget_definition": "Onepercent of initialphysicalTKE only;do not increase using donorcredit or changecriterion after observing results. This is a paired temporal screen,not convergenceorder or continuum bound.",
+    "independent_checks": "Originalphysical/root/strictcontinuousenergy/local500epsbank/inventory/finitePE464.8836J/pointwork.01J at eachhalf. Independent80digitbranch/moment/CN/pressure checks. Exactcarry/sourcehistory/clocks. ThreePErecovery bounds give1394.6508268434387Jconservativepairedallowance;mixworkpointallowance.03J. Classify separatedpass/miss,otherwise unresolved.",
+    "budget": "120s1024MiB,two newrootsonly,64requestsand128piecewisemapsperhalf,2independentMPmappingchecks,8MPCNsolves,56pressureintegrals,zero native/AD. Retrievealreadycomputedconvergedcache;no redundantobservercall.",
+    "if_passes": "Recordonlypairedtimeeligibility for this referencecase;choose one usefulcontrol/derivative or portableimplementation prerequisite. No blind furtherhalving/horizon or native/globaladoption.",
+    "if_fails": "Stop;use savedper-half allocations,Pr/sourcehistory and rootstates to identify the timing mechanism. No solver/tolerance/forcing/radius escalation or hiding the failedscreen."
+  },
+  "engineering": {
+    "new_production_increment": "None;history-awareevent/referencehelpers remain researchNumPy-longdouble. Portable nativeimplementation andderivatives missing.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "last_verified": "16successfulchecks;no mergeperformed."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_criteria": "unchanged"
+  }
+}

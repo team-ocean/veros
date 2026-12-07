@@ -1,0 +1,150 @@
+{
+  "status": "verified",
+  "checks": 66,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "columns": [
+    {
+      "i": 2,
+      "j": 2,
+      "actual_root_residual": 8.231503417758107e-07,
+      "root_trial_residual": 1.104135297398664e-11,
+      "original_physical_bank_relative_error": 6.785216941068622e-10,
+      "friction_source_endpoint_error": 1.3037531124138191e-17,
+      "native_stage_endpoint_error": 1.2942663434045709e-17,
+      "periodic_source_endpoint_error": 1.3037531124138191e-17,
+      "tracer_target_shift": 2.561079496348189e-07,
+      "native_source_target_shift": 3.182174396874776e-19,
+      "original_physical_bank_specific_error": 5.531037007525491e-11,
+      "native_source_bank_specific_error": 5.531036998716348e-11,
+      "cap": 0.3922208907755729
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "actual_root_residual": 8.231503417758107e-07,
+      "root_trial_residual": 1.104135297398664e-11,
+      "original_physical_bank_relative_error": 6.785216941068622e-10,
+      "friction_source_endpoint_error": 1.3037531124138191e-17,
+      "native_stage_endpoint_error": 1.2942663434045709e-17,
+      "periodic_source_endpoint_error": 1.3037531124138191e-17,
+      "tracer_target_shift": 2.561079496348189e-07,
+      "native_source_target_shift": 3.182174396874776e-19,
+      "original_physical_bank_specific_error": 5.531037007525491e-11,
+      "native_source_bank_specific_error": 5.531036998716348e-11,
+      "cap": 0.3922208907755729
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "actual_root_residual": 8.228252978758311e-07,
+      "root_trial_residual": 6.402056373670014e-13,
+      "original_physical_bank_relative_error": 6.831483810720669e-10,
+      "friction_source_endpoint_error": 1.3242851910552633e-16,
+      "native_stage_endpoint_error": 1.324624004234165e-16,
+      "periodic_source_endpoint_error": 1.3242851910552633e-16,
+      "tracer_target_shift": 1.2705087387586324e-06,
+      "native_source_target_shift": 4.493379518665087e-19,
+      "original_physical_bank_specific_error": 2.7429500100336784e-10,
+      "native_source_bank_specific_error": 2.74295001084683e-10,
+      "cap": 0.8734987085829035
+    },
+    {
+      "i": 3,
+      "j": 3,
+      "actual_root_residual": 8.228252978758311e-07,
+      "root_trial_residual": 6.402056373670014e-13,
+      "original_physical_bank_relative_error": 6.831483810720669e-10,
+      "friction_source_endpoint_error": 1.3242851910552633e-16,
+      "native_stage_endpoint_error": 1.324624004234165e-16,
+      "periodic_source_endpoint_error": 1.3242851910552633e-16,
+      "tracer_target_shift": 1.2705087387586324e-06,
+      "native_source_target_shift": 4.493379518665087e-19,
+      "original_physical_bank_specific_error": 2.7429500100336784e-10,
+      "native_source_bank_specific_error": 2.74295001084683e-10,
+      "cap": 0.8734987085829035
+    }
+  ],
+  "global_energy_recovery_bound_J": 6954.449923967435,
+  "global_energy_after_resolved_work_J": -817897.1067037913,
+  "direct_face_stress_work_J": 5730002063416.502,
+  "face_to_W_source_error_J": 4.76837158203125e-07,
+  "initial_continuity_residual": 2.558056044320238e-22,
+  "maximum_predictor_change": 2.8125000000000372e-05,
+  "tracer_inventory_checks": [
+    {
+      "tracer": "temp",
+      "advection_residual": 0.0,
+      "global_residual": -0.0048980714575463935
+    },
+    {
+      "tracer": "salt",
+      "advection_residual": 0.0,
+      "global_residual": 0.0
+    }
+  ],
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-stage-source-v11-change.json",
+    "sha256": "8e5fe3d35d3fc68017856a1da21de47768299a582cf3ad73afe4a26c3de2fa9e"
+  },
+  "stage_composition_admitted": false,
+  "gates": {
+    "original_root": false,
+    "original_physical_bank": false,
+    "original_spectral_friction_source": true,
+    "actual_source_spectral_replay": true,
+    "background_bank": true,
+    "tracer_mixing_PE": false,
+    "inactive_caps": true,
+    "mechanical_source_credit": true,
+    "positive_reservoirs": true,
+    "global_stage_energy": false,
+    "global_CN_kinetic_source": true,
+    "direct_face_to_W_source": true
+  },
+  "predictor_maximum_errors": {
+    "temp": 2.658463726934457e-16,
+    "salt": 0.0
+  },
+  "momentum_update_maximum_errors": {
+    "u": 1.2864312886424686e-20,
+    "v": 0.0
+  },
+  "energy_J": {
+    "source_pre": 5730002063416.502,
+    "source_native": 5730002063416.503,
+    "source_periodic": 5730002063416.502,
+    "mix_PE": 1686971289802.3057,
+    "adv_PE": 0.0,
+    "boundary": 471821760.0,
+    "work_reported": 1686500012636.0027,
+    "work_true": 1686499468042.4536,
+    "heat": 6571029473984.889,
+    "delta_E": -2527499389463.514,
+    "delta_B": -28307046.207368735,
+    "bank_defect": 273305.3324426351
+  },
+  "extra_resolved_kinetic_work_J": 4.915657044608976e-09,
+  "friction_kinetic_change_J": -5730002063414.58,
+  "friction_stress_residual_J": 1.9227561950683594,
+  "native_extra_TKE_source_J": 0.0002980232238769531,
+  "mechanical_source_credit_bound_J": 0.6361580221954657,
+  "periodic_extra_TKE_source_J": 9.5367431640625e-07,
+  "global_energy_residual_J": -817897.1067037864,
+  "decomposition_residual_J": 3.3344280495839485e-05,
+  "decision": "Stop continuation. Saved stage decomposition identifies mismatched source/stratification before any more products or trajectory.",
+  "scope": "Resolved circulation fixture under V11; independent continuity/ABhistory/denseCN/stage moments and original physical/work/inventory gates. Incoming-tracer root trial compared with actual predicted mixing state. No default/global claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_saved_v2.py",
+    "sha256": "7e5c00eb99eec3722e76e45709bcb2e82bae07cef726265023fcdb9439e9c68b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v2-specification.json",
+    "sha256": "afd811a72b611491a1d4a547d5ad1499f484bf935e22a35e69010010b7028487"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v1-cpu/result.json",
+    "sha256": "f98da59998d4393c7855c27f57a9d2e6b57843c2f649cc91164a77566b87d37b"
+  },
+  "seconds": 0.0760350459968322
+}

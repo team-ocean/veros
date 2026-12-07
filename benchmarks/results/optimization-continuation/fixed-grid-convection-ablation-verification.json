@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_convection_ablation_verification.py",
+    "sha256": "bffb09071a003fa4ac3a58a6712188a1087e36bc1298bab7156715cb69b324e8"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu/result.json",
+    "sha256": "2b33105d2a3156df53380939b3d48587483148f085de828e3ee9fd0669885150"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu-guard.json",
+    "sha256": "4f8bdf385d881a92d6e6e60d2d8ec309414740e8dd0860c35b071607f32834e4"
+  },
+  "native_baseline_fields_bitwise": 121,
+  "baseline_tangent_preserved": true,
+  "FD": [
+    {
+      "epsilon": 0.003,
+      "groups_pass": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "scalar_FD": 0.10276318616269746,
+      "scalar_JVP": 0.1023407089978221,
+      "scalar_pass": false
+    },
+    {
+      "epsilon": 0.001,
+      "groups_pass": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "scalar_FD": 0.10173670766229492,
+      "scalar_JVP": 0.1023407089978221,
+      "scalar_pass": false
+    }
+  ],
+  "isolated_convective_schedule_sufficient": false,
+  "decision": "Convective schedule switching occurs in the original failed pair, but suppressing this feedback alone does not pass the original finite-difference gates. Preserve all failures and do not adopt the prescribed schedule as a physical remedy. Other mechanisms remain open.",
+  "new_model_steps": 0,
+  "original_admission_promoted": false
+}

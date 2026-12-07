@@ -1,0 +1,133 @@
+{
+  "status": "native_surface_wind_stage_mechanical_energy_and_friction_ownership_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-decision-v1.json",
+    "sha256": "e4da976ae405ce8617946d8c52998bfba61435ffe172de6f39e64b0f3852f628"
+  },
+  "experiment": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/result.json",
+    "sha256": "df1b86e1eed730b34e5b06a161978d1ffc35bad88cc53d6d2d93a01d01934d4f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-guard.json",
+    "sha256": "6d6fc91c32657958055511f6236236b648e93530348eb49e8a968061e1316a46"
+  },
+  "verified": {
+    "design": {
+      "initial_TKE_J": 983040000000000.4,
+      "positive_wind_work_target_J": 9830400000000.004,
+      "stress_Pa": 123.77899536836233,
+      "stress_design": "Positive root of exact quadratic startup wind work at1percentinitialTKE. Negative uses same magnitude.",
+      "friction_KE_change_J": -4952155923931.346,
+      "stored_friction_credit_J": 4952155923930.575,
+      "friction_recovery_error_J": -0.769866943359375,
+      "original_component_bound_J": 6269.47867621861
+    },
+    "cases": [
+      {
+        "sign": 0,
+        "stress_Pa": 0.0,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/case-0.npz",
+          "sha256": "686b9fd55ec16a8b53f910e0e2195529ed13573726ef1150c9e49db26285a8ed"
+        },
+        "actual_wind_KE_change_J": 0.0,
+        "independent_wind_work_J": 0.0,
+        "total_mechanical_recovery_error_J": -0.769866943359375,
+        "original_component_energy_bound_J": 6269.47867621861,
+        "pressure_RHS_change_max": 0.0
+      },
+      {
+        "sign": 1,
+        "stress_Pa": 123.77899536836233,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/case-1.npz",
+          "sha256": "9054e29ae3be264d21b56b501a2fda2d05c7d0fa78ca9f9a76595b66996f2ec0"
+        },
+        "postwind_recomputed_source": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/postwind-source-1.npz",
+          "sha256": "1db2f5a848f756386392758175ddc9b6a57ae403cd5e20181f08c3f8b3e5c74b"
+        },
+        "postwind_source_credit_J": 4953739111655.482,
+        "postwind_credit_friction_residual_J": 1583187724.1365838,
+        "actual_wind_KE_change_J": 9830400000001.514,
+        "independent_wind_work_J": 9830400000000.002,
+        "total_mechanical_recovery_error_J": 0.7402095794677734,
+        "original_component_energy_bound_J": 6271.661463502865,
+        "pressure_RHS_change_max": 4.1448326252734506e-21
+      },
+      {
+        "sign": -1,
+        "stress_Pa": -123.77899536836233,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/case--1.npz",
+          "sha256": "cc22f0eb0687f27bd44759077cad8f828440976fe6642ba1cd206e169a9c780e"
+        },
+        "postwind_recomputed_source": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/postwind-source--1.npz",
+          "sha256": "f60d979a9d31f6e42aea9f99f255278581c3ce985384933527e73ad0534b5957"
+        },
+        "postwind_source_credit_J": 4950573046570.161,
+        "postwind_credit_friction_residual_J": -1582877361.18431,
+        "actual_wind_KE_change_J": -9826547365573.92,
+        "independent_wind_work_J": -9826547365572.41,
+        "total_mechanical_recovery_error_J": -2.2787599563598633,
+        "original_component_energy_bound_J": 6269.4786762186095,
+        "pressure_RHS_change_max": 4.223781818129052e-21
+      }
+    ],
+    "native_component_calls": 9,
+    "new_roots": 0,
+    "new_complete_native_intervals": 0,
+    "AD_calls": 0,
+    "maximum_total_mechanical_error_J": 2.2787599563598633,
+    "minimum_original_component_energy_bound_J": 6269.4786762186095,
+    "all_original_criteria": true
+  },
+  "interpretation": "Native surface forcing and pressure preparation give the independently predicted resolved momentum/work. Stored CNfriction production equals actual mechanical loss. Recomputing shear after the wind increment would misassign approximately1.583billionJthat friction has not removed. The accepted stored-stage convention passes;no source-code fix was needed.",
+  "scope": "One captured heated quadraticEOS2friction state and amplified0/oppositeuniformstress,otherexplicittendenciessuppressed. No coupled wind-fed mixing trajectory,wind derivative,numerical continuum/longer-horizon,backgroundbankrecharge,representativeforcing,global or physical-adoption claim.",
+  "cost": {
+    "guarded_seconds": 5.1769944810075685,
+    "peak_process_tree_MiB": 741.08203125,
+    "recorded_utc": "2026-11-16T16:08:26.690097+00:00",
+    "current_followup_window_start_utc": "2026-11-16T15:49:11+00:00",
+    "current_followup_window_minutes": 19.261501616666667,
+    "decision_cycles": 1,
+    "current_window_includes_prior_result_publication_and_PRclosure": true
+  },
+  "next_bounded_decision": {
+    "question": "Does a minimal coupled wind-forced continuation transfer newly resolved mechanical energy through subsequent friction without duplicate credit?",
+    "case": "Same heated64x2x4quadraticEOS2case,originalH. Constant positive stress from the accepted component design,not renormalized. This123.779Paamplified short-duration forcing is a mechanism experiment,not representative ocean forcing.",
+    "trajectory": "Two intervals for zero and positive wind,original startup-.5then.1phase. Reuse the accepted zero-wind first interval and its physical audit;run only zero-wind second interval and the two wind intervals. Preserve every176fieldhistory/clock and constant stress history.",
+    "checks": "Original complete nonlinear/source/bank/cap/inventory/conversion/signed-boundary/pressure/continuity/free-surface/.01Jwork criteria at each new interval. Reconstruct wind momentum increment from actual current/previous stress and ABweights. Separate wind work,other explicit momentum work and pressure work using the common friction-to-final velocity midpoint. Do not add them to TKE or recharge a bank implicitly.",
+    "causal_discriminator": "First wind interval must preserve the pre-wind friction/source ownership relative to the admitted zero-wind point;the next interval may use wind-modified incoming shear. Quantify resolved KE,source transfer,TKE,mixing,dissipation and external wind input. Include any first limiting finite-background debit without relaxing positivity.",
+    "budget": "120s2500MiB,three new complete native intervals,three independent RK45physical audits,zeroAD. No repeated accepted firstbaseline or additional horizon.",
+    "if_passes": "Record only a two-stage wind/source physical composition. Decide useful-response conditioning and the physical source/initialization gap before any further sensitivities or climate preparation.",
+    "if_fails": "Stop and diagnose saved source/stage/finite-bank/mechanical-energy ownership. No unchanged rerun,extra steps,forcing/tolerance changes or clipping."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "all16CIchecks_passed": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v7.json",
+      "sha256": "2ece5d9b0c3262ec74c7ec5fdc62cd08e9692d18cc770bab33195236668ad20a"
+    },
+    "description_update": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr887-postci-publication-v1.json",
+      "sha256": "ba412c247afbe3fc9eae177ac07c47d96758887d34ebe379de2d9b054eb89166"
+    },
+    "description": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-ad-numerical-reliability.md",
+      "sha256": "847f3e273e2a0a2b2ff15a1cf46404d55ac35b794effc4b10cc79bc592ae5639"
+    },
+    "skill": "/home/dion/.agents/skills/pr-description/SKILL.md",
+    "state": "Open/non-draft,unmerged. Only the stale CI sentence was updated;other existing description content retained.",
+    "new_production_increment": "None from this component probe. Current physical formulation remains experimental."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

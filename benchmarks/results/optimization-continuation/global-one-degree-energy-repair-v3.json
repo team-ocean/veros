@@ -1,0 +1,1618 @@
+{
+  "status": "completed_matched_horizon",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "producer_sha256": "b52cde7edebc50da1d73e7251fd40fd16e67b82bcfa7c8077e2b2ea4acfc1074",
+  "record_source_sha256": "4fc150516b01f020e4428b0c72917d5029afa821a0506d7e8334b18576831935",
+  "original_kernel_sha256": {
+    "tke": "235b14725ca1d49a6a3ade8fd3c3f8f2093399e481035e919a7076c270dbe1b0",
+    "eke": "9285bd01a9b69ae91417c72ffe0de490d0eb13b172302fc88d7ef0c614a748e7"
+  },
+  "backend": "jax",
+  "time_averaging_disabled": true,
+  "shared_immutable_initial_fills": {
+    "requested": 144,
+    "unique": 21
+  },
+  "jax": "0.11.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "enable_take_P_diss_adv_from_tke": false,
+  "steps": [
+    {
+      "eke": {
+        "integral": 34541565801.16959,
+        "maximum": 0.00019160067758554995,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 0.39353645273667626,
+      "salinity_max": 39.19164859053195,
+      "temperature_max": 30.746937768191184,
+      "tke": {
+        "integral": 383726396776.6478,
+        "maximum": 0.0011518978472138887,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 2122663.93643324,
+      "tke_floor_max": 9.831857045127327e-09,
+      "tke_surface_integral": 13550086.021735694,
+      "wave": {
+        "integral": 3248339509527.7207,
+        "maximum": 0.0559028911713746,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 0.0,
+      "zonal_velocity_max": 0.20636872241020635,
+      "step": 1,
+      "seconds": 27.245020401998772
+    },
+    {
+      "eke": {
+        "integral": 171947649760.42685,
+        "maximum": 0.0009372223504192405,
+        "minimum": -1.6070079680153245e-11,
+        "negatives": 190,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 0.4836368074391106,
+      "salinity_max": 39.19038714675365,
+      "temperature_max": 30.743266109816425,
+      "tke": {
+        "integral": 357983368273.7594,
+        "maximum": 0.08445961207502568,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 1980382.3512662738,
+      "tke_floor_max": 9.87669669420827e-09,
+      "tke_surface_integral": 13490119.051382106,
+      "wave": {
+        "integral": 6225697629309.076,
+        "maximum": 0.08908847563713784,
+        "minimum": 2.558626516026758e-13,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 150562771.73798567,
+      "zonal_velocity_max": 0.2703449195258661,
+      "step": 2,
+      "seconds": 8.303045556000143
+    },
+    {
+      "eke": {
+        "integral": 417774829232.7402,
+        "maximum": 0.001947324318719943,
+        "minimum": -6.451209502444673e-11,
+        "negatives": 187,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 0.5985550424782565,
+      "salinity_max": 39.16863725931315,
+      "temperature_max": 30.73946566241361,
+      "tke": {
+        "integral": 1902896653386.357,
+        "maximum": 0.014645388516047485,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 1801352.7695144452,
+      "tke_floor_max": 9.832731803071836e-09,
+      "tke_surface_integral": 13428421.084275879,
+      "wave": {
+        "integral": 9169170378894.957,
+        "maximum": 0.11233189540913428,
+        "minimum": 1.6448003652173515e-12,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 169434596.57779068,
+      "zonal_velocity_max": 0.3336761979677114,
+      "step": 3,
+      "seconds": 8.23230516199692
+    },
+    {
+      "eke": {
+        "integral": 784208396738.907,
+        "maximum": 0.002936107291731156,
+        "minimum": -1.2123263888163643e-10,
+        "negatives": 187,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 0.703641509517922,
+      "salinity_max": 39.14375046916622,
+      "temperature_max": 30.735678739868796,
+      "tke": {
+        "integral": 16424208828226.254,
+        "maximum": 0.08740829475446202,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 1606602.5158576563,
+      "tke_floor_max": 9.805582245690325e-09,
+      "tke_surface_integral": 13347884.605042716,
+      "wave": {
+        "integral": 12010699480732.178,
+        "maximum": 0.12746993680569502,
+        "minimum": 6.725047980137075e-12,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 226157974.4057744,
+      "zonal_velocity_max": 0.3968294224843201,
+      "step": 4,
+      "seconds": 8.272376909997547
+    },
+    {
+      "eke": {
+        "integral": 1292783424463.1248,
+        "maximum": 0.004266392917430246,
+        "minimum": -1.7451880488216816e-10,
+        "negatives": 184,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 0.7970848852705161,
+      "salinity_max": 39.14034388453115,
+      "temperature_max": 30.731882968019573,
+      "tke": {
+        "integral": 50299517633652.61,
+        "maximum": 0.19835093875049575,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 1421170.0510986447,
+      "tke_floor_max": 9.771954607595234e-09,
+      "tke_surface_integral": 13253732.421866708,
+      "wave": {
+        "integral": 14793897602318.209,
+        "maximum": 0.13635455281713404,
+        "minimum": 2.1319442316162965e-11,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 258707702.08810914,
+      "zonal_velocity_max": 0.4572364205229992,
+      "step": 5,
+      "seconds": 8.327106583994464
+    },
+    {
+      "eke": {
+        "integral": 1955999197600.5684,
+        "maximum": 0.006013933777072558,
+        "minimum": -2.2108455908349675e-10,
+        "negatives": 175,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 0.8827981095660911,
+      "salinity_max": 39.13647246251255,
+      "temperature_max": 30.728074842115383,
+      "tke": {
+        "integral": 98123307906878.8,
+        "maximum": 0.36046088468947485,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 1252444.7285503596,
+      "tke_floor_max": 9.732614004364122e-09,
+      "tke_surface_integral": 13118446.332550697,
+      "wave": {
+        "integral": 17506520987218.588,
+        "maximum": 0.14004902100150818,
+        "minimum": 5.548984271984344e-11,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 298128305.68671227,
+      "zonal_velocity_max": 0.43930539361370635,
+      "step": 6,
+      "seconds": 8.121476838998205
+    },
+    {
+      "eke": {
+        "integral": 2780077368730.129,
+        "maximum": 0.008452808984833006,
+        "minimum": -5.074931778037142e-10,
+        "negatives": 165,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 0.9599801142023686,
+      "salinity_max": 39.132666341240494,
+      "temperature_max": 30.724250966769123,
+      "tke": {
+        "integral": 131256618166456.34,
+        "maximum": 0.3762288334078067,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 1102223.441920486,
+      "tke_floor_max": 9.688343380160603e-09,
+      "tke_surface_integral": 12933635.063026585,
+      "wave": {
+        "integral": 20168973286953.164,
+        "maximum": 0.14326534244497707,
+        "minimum": 1.1982081783070164e-10,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 326296499.05319816,
+      "zonal_velocity_max": 0.42704637393056594,
+      "step": 7,
+      "seconds": 8.232439267005248
+    },
+    {
+      "eke": {
+        "integral": 3768636935661.91,
+        "maximum": 0.01121461476836682,
+        "minimum": -1.2855943934342502e-09,
+        "negatives": 159,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.0295312014398548,
+      "salinity_max": 39.12908803039831,
+      "temperature_max": 30.720408032457968,
+      "tke": {
+        "integral": 147511990865596.38,
+        "maximum": 0.3282554809655189,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 970309.376537321,
+      "tke_floor_max": 9.639977390171753e-09,
+      "tke_surface_integral": 12753295.259561336,
+      "wave": {
+        "integral": 22785882883245.625,
+        "maximum": 0.14619027327112483,
+        "minimum": 2.3371813370354226e-10,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 351997114.06708944,
+      "zonal_velocity_max": 0.4582901562417936,
+      "step": 8,
+      "seconds": 8.25039629299863
+    },
+    {
+      "eke": {
+        "integral": 4923186748314.418,
+        "maximum": 0.014213041303880805,
+        "minimum": -2.858480041536062e-09,
+        "negatives": 150,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.0923820137425861,
+      "salinity_max": 39.1258044194822,
+      "temperature_max": 30.71654269821509,
+      "tke": {
+        "integral": 153698378090277.72,
+        "maximum": 0.2696117005198656,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 858706.0878510226,
+      "tke_floor_max": 9.584517880851766e-09,
+      "tke_surface_integral": 12585346.686192274,
+      "wave": {
+        "integral": 25370176707517.633,
+        "maximum": 0.14677168208049265,
+        "minimum": 4.118975694594004e-10,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 370635468.7311624,
+      "zonal_velocity_max": 0.4874296016589194,
+      "step": 9,
+      "seconds": 8.388830242001859
+    },
+    {
+      "eke": {
+        "integral": 6243575513557.399,
+        "maximum": 0.017632094484905284,
+        "minimum": -5.5179040249891e-09,
+        "negatives": 148,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.1502957898752277,
+      "salinity_max": 39.12283788189809,
+      "temperature_max": 30.7126398043941,
+      "tke": {
+        "integral": 154622124992541.72,
+        "maximum": 0.2273484673258697,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 757949.2834402118,
+      "tke_floor_max": 9.516080994739547e-09,
+      "tke_surface_integral": 12450680.811708616,
+      "wave": {
+        "integral": 27919265571421.473,
+        "maximum": 0.1447912183944391,
+        "minimum": 6.862935359080888e-10,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 390778954.78459704,
+      "zonal_velocity_max": 0.5132842696730089,
+      "step": 10,
+      "seconds": 8.189255894998496
+    },
+    {
+      "eke": {
+        "integral": 7728347763060.012,
+        "maximum": 0.021401842361607283,
+        "minimum": -9.252013023491992e-09,
+        "negatives": 142,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.2043589617257842,
+      "salinity_max": 39.120185841871304,
+      "temperature_max": 30.708670217688127,
+      "tke": {
+        "integral": 152279118066824.84,
+        "maximum": 0.19512995609472145,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 673441.7495291883,
+      "tke_floor_max": 9.136010433776286e-09,
+      "tke_surface_integral": 12334103.909662485,
+      "wave": {
+        "integral": 30439768603342.223,
+        "maximum": 0.1459210448952492,
+        "minimum": 1.091891069182516e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 407352284.6000355,
+      "zonal_velocity_max": 0.5373352200335914,
+      "step": 11,
+      "seconds": 8.170098625007086
+    },
+    {
+      "eke": {
+        "integral": 9374891161352.066,
+        "maximum": 0.02539135360130298,
+        "minimum": -1.2815320686258195e-08,
+        "negatives": 139,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.2553257897092958,
+      "salinity_max": 39.117829818852385,
+      "temperature_max": 30.704582065767298,
+      "tke": {
+        "integral": 147695712480958.22,
+        "maximum": 0.1683302993967743,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 603743.8135811847,
+      "tke_floor_max": 9.28701349393019e-09,
+      "tke_surface_integral": 12248982.936680388,
+      "wave": {
+        "integral": 32931271345873.77,
+        "maximum": 0.14789277272358675,
+        "minimum": 1.6698212165088249e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 424269028.6741983,
+      "zonal_velocity_max": 0.5614485930236739,
+      "step": 12,
+      "seconds": 8.293630762003886
+    },
+    {
+      "eke": {
+        "integral": 11179304181921.207,
+        "maximum": 0.029601417128924445,
+        "minimum": -1.5257287729069883e-08,
+        "negatives": 138,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.3036739710854832,
+      "salinity_max": 39.116751952139246,
+      "temperature_max": 30.700243247688928,
+      "tke": {
+        "integral": 141972867290809.12,
+        "maximum": 0.14556201849641157,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 548903.7404221328,
+      "tke_floor_max": 9.273516562538054e-09,
+      "tke_surface_integral": 12182180.096352153,
+      "wave": {
+        "integral": 35396638096229.73,
+        "maximum": 0.14811909038241833,
+        "minimum": 2.4676086524419285e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 439710609.01882046,
+      "zonal_velocity_max": 0.5836382155881874,
+      "step": 13,
+      "seconds": 8.292196311995212
+    },
+    {
+      "eke": {
+        "integral": 13136626637605.244,
+        "maximum": 0.03393586283982678,
+        "minimum": -1.5283030156020278e-08,
+        "negatives": 133,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.3497846174066215,
+      "salinity_max": 39.1166995166646,
+      "temperature_max": 30.69548099805647,
+      "tke": {
+        "integral": 135790932879810.39,
+        "maximum": 0.12595128851288095,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 503914.8481304667,
+      "tke_floor_max": 9.244277481489621e-09,
+      "tke_surface_integral": 12133148.095404312,
+      "wave": {
+        "integral": 37837567952040.36,
+        "maximum": 0.16789959191919931,
+        "minimum": 3.537935867288614e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 454325798.40216196,
+      "zonal_velocity_max": 0.6037070301226618,
+      "step": 14,
+      "seconds": 8.376834434995544
+    },
+    {
+      "eke": {
+        "integral": 15241149733638.383,
+        "maximum": 0.03864842597162221,
+        "minimum": -1.022515583150459e-08,
+        "negatives": 129,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.3938359331597447,
+      "salinity_max": 39.116668892858165,
+      "temperature_max": 30.69035797117039,
+      "tke": {
+        "integral": 129517915895010.6,
+        "maximum": 0.10958075972693229,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 465295.23261238897,
+      "tke_floor_max": 9.20195677652045e-09,
+      "tke_surface_integral": 12074021.37331936,
+      "wave": {
+        "integral": 40256050887132.34,
+        "maximum": 0.1902656464542924,
+        "minimum": 4.887419041234985e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 467955292.83668256,
+      "zonal_velocity_max": 0.6216463347382896,
+      "step": 15,
+      "seconds": 8.377004508001846
+    },
+    {
+      "eke": {
+        "integral": 17486167931554.836,
+        "maximum": 0.04372760962366827,
+        "minimum": -4.846192499766939e-09,
+        "negatives": 125,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.4358643735067627,
+      "salinity_max": 39.11665278863362,
+      "temperature_max": 30.684870687017483,
+      "tke": {
+        "integral": 123415392520093.36,
+        "maximum": 0.09628347956711546,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 433826.93571618793,
+      "tke_floor_max": 9.207308845945903e-09,
+      "tke_surface_integral": 11990845.131812096,
+      "wave": {
+        "integral": 42653523886225.19,
+        "maximum": 0.21115284595703537,
+        "minimum": 6.596086522850621e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 480907357.9154885,
+      "zonal_velocity_max": 0.6387078902377431,
+      "step": 16,
+      "seconds": 8.234906293997483
+    },
+    {
+      "eke": {
+        "integral": 19864770879024.56,
+        "maximum": 0.049048407986634374,
+        "minimum": -8.944154371954175e-09,
+        "negatives": 125,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.4760346621820972,
+      "salinity_max": 39.116646314414524,
+      "temperature_max": 30.678980021913443,
+      "tke": {
+        "integral": 117617073831526.16,
+        "maximum": 0.08565513959420551,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 408646.64936752705,
+      "tke_floor_max": 9.17618244567424e-09,
+      "tke_surface_integral": 11894403.469415087,
+      "wave": {
+        "integral": 45032103318025.445,
+        "maximum": 0.23051265879392818,
+        "minimum": 7.481203020134385e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 492809438.8141953,
+      "zonal_velocity_max": 0.6548890413623593,
+      "step": 17,
+      "seconds": 8.340981968998676
+    },
+    {
+      "eke": {
+        "integral": 22369894921108.598,
+        "maximum": 0.05448593133081748,
+        "minimum": -1.2825810304925722e-08,
+        "negatives": 124,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.5144093955195788,
+      "salinity_max": 39.116646120224544,
+      "temperature_max": 30.672569470836955,
+      "tke": {
+        "integral": 112180160467682.83,
+        "maximum": 0.07728401303818193,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 384806.444203844,
+      "tke_floor_max": 9.145713758595128e-09,
+      "tke_surface_integral": 11801359.318530709,
+      "wave": {
+        "integral": 47393483594093.51,
+        "maximum": 0.24833195215940534,
+        "minimum": 8.009559905837662e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 503892153.45003355,
+      "zonal_velocity_max": 0.6692458581846488,
+      "step": 18,
+      "seconds": 8.110643214000447
+    },
+    {
+      "eke": {
+        "integral": 24994549774568.695,
+        "maximum": 0.06000858662866203,
+        "minimum": -1.5750658618032538e-08,
+        "negatives": 121,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.5509986994823868,
+      "salinity_max": 39.11664999599394,
+      "temperature_max": 30.665478154074307,
+      "tke": {
+        "integral": 107106378953474.62,
+        "maximum": 0.07062891553657699,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 363771.10558218224,
+      "tke_floor_max": 9.118929040935778e-09,
+      "tke_surface_integral": 11702830.086497093,
+      "wave": {
+        "integral": 49738176071452.92,
+        "maximum": 0.26462823847082767,
+        "minimum": 8.587085516860282e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 514813925.3642231,
+      "zonal_velocity_max": 0.6818325615745919,
+      "step": 19,
+      "seconds": 8.311938236001879
+    },
+    {
+      "eke": {
+        "integral": 27731662514502.38,
+        "maximum": 0.06566970631974466,
+        "minimum": -1.669844181678581e-08,
+        "negatives": 120,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.5858264525821482,
+      "salinity_max": 39.11665647293527,
+      "temperature_max": 30.657620945520534,
+      "tke": {
+        "integral": 102373956076492.98,
+        "maximum": 0.0652214378550261,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 348641.1364299653,
+      "tke_floor_max": 9.097633409719591e-09,
+      "tke_surface_integral": 11614857.72805672,
+      "wave": {
+        "integral": 52067621351568.66,
+        "maximum": 0.27944432541593894,
+        "minimum": 9.232605817395581e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 525051133.2266665,
+      "zonal_velocity_max": 0.6926953948678108,
+      "step": 20,
+      "seconds": 8.254067993999342
+    },
+    {
+      "eke": {
+        "integral": 30574231950958.895,
+        "maximum": 0.07139059650496665,
+        "minimum": -1.4320305710872492e-08,
+        "negatives": 116,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.6189808678681383,
+      "salinity_max": 39.11666445679875,
+      "temperature_max": 30.649887818029082,
+      "tke": {
+        "integral": 97946762242795.0,
+        "maximum": 0.0607022050669521,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 337442.4959971115,
+      "tke_floor_max": 9.083006534933118e-09,
+      "tke_surface_integral": 11527565.321214247,
+      "wave": {
+        "integral": 54383250713364.125,
+        "maximum": 0.2928428318899146,
+        "minimum": 9.999441706157492e-09,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 534613631.14928746,
+      "zonal_velocity_max": 0.7018767759234237,
+      "step": 21,
+      "seconds": 8.165958252000564
+    },
+    {
+      "eke": {
+        "integral": 33516426194445.574,
+        "maximum": 0.07710143518087223,
+        "minimum": -6.887643400054309e-09,
+        "negatives": 112,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.6505678007906543,
+      "salinity_max": 39.116673123606375,
+      "temperature_max": 30.647379382217082,
+      "tke": {
+        "integral": 93810452598292.44,
+        "maximum": 0.05681628930850895,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 329315.0246217872,
+      "tke_floor_max": 9.075779051370737e-09,
+      "tke_surface_integral": 11458655.795336396,
+      "wave": {
+        "integral": 56686521669471.1,
+        "maximum": 0.3049009321858747,
+        "minimum": 1.0924890671947245e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 543491923.7247813,
+      "zonal_velocity_max": 0.7094029009879027,
+      "step": 22,
+      "seconds": 8.240137883003626
+    },
+    {
+      "eke": {
+        "integral": 36552673169796.8,
+        "maximum": 0.08276775267549817,
+        "minimum": -1.4125060628145055e-09,
+        "negatives": 107,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.6807103421521397,
+      "salinity_max": 39.116681829069016,
+      "temperature_max": 30.645056549888285,
+      "tke": {
+        "integral": 89945679009322.62,
+        "maximum": 0.05340187661305317,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 323644.5893912973,
+      "tke_floor_max": 9.076312474548678e-09,
+      "tke_surface_integral": 11393235.420740148,
+      "wave": {
+        "integral": 58978102297489.03,
+        "maximum": 0.31570558182643216,
+        "minimum": 1.1487066656851958e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 552111202.2724884,
+      "zonal_velocity_max": 0.7152746264883831,
+      "step": 23,
+      "seconds": 8.428990717999113
+    },
+    {
+      "eke": {
+        "integral": 39678229056964.66,
+        "maximum": 0.08835215485992871,
+        "minimum": -1.5328348279162032e-09,
+        "negatives": 104,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.7095669093484287,
+      "salinity_max": 39.116690025653206,
+      "temperature_max": 30.64272816401122,
+      "tke": {
+        "integral": 86344674485394.12,
+        "maximum": 0.050355647611028405,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 318943.36902309064,
+      "tke_floor_max": 9.084613143440282e-09,
+      "tke_surface_integral": 11331470.935080662,
+      "wave": {
+        "integral": 61258823060058.875,
+        "maximum": 0.3253493761002637,
+        "minimum": 1.2176639454891354e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 560386439.8672155,
+      "zonal_velocity_max": 0.7195547704013221,
+      "step": 24,
+      "seconds": 8.354419791998225
+    },
+    {
+      "eke": {
+        "integral": 42888663406507.28,
+        "maximum": 0.0938160742918094,
+        "minimum": -1.6477028251260074e-09,
+        "negatives": 102,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.7371572222733056,
+      "salinity_max": 39.11669723438105,
+      "temperature_max": 30.64039269450179,
+      "tke": {
+        "integral": 82989459356457.1,
+        "maximum": 0.047608536844506846,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 317515.41351119155,
+      "tke_floor_max": 9.100559963296286e-09,
+      "tke_surface_integral": 11263213.692030672,
+      "wave": {
+        "integral": 63529473720792.12,
+        "maximum": 0.33392710630429057,
+        "minimum": 1.2958755410085269e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 568342716.0007383,
+      "zonal_velocity_max": 0.7404337857859423,
+      "step": 25,
+      "seconds": 8.362597340004868
+    },
+    {
+      "eke": {
+        "integral": 46179816900173.766,
+        "maximum": 0.0991136887016702,
+        "minimum": -1.7544396913314945e-09,
+        "negatives": 100,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.7635608277615555,
+      "salinity_max": 39.1167031353508,
+      "temperature_max": 30.638049087326767,
+      "tke": {
+        "integral": 79850432110103.39,
+        "maximum": 0.04511138702916699,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 318006.5665203333,
+      "tke_floor_max": 9.123663909740985e-09,
+      "tke_surface_integral": 11207120.758729411,
+      "wave": {
+        "integral": 65792339439209.16,
+        "maximum": 0.34153301302300026,
+        "minimum": 1.3739945680546507e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 575146415.5056244,
+      "zonal_velocity_max": 0.7668384981852726,
+      "step": 26,
+      "seconds": 10.062279703997774
+    },
+    {
+      "eke": {
+        "integral": 49547846042121.75,
+        "maximum": 0.10419035573965446,
+        "minimum": -1.8501977823487815e-09,
+        "negatives": 96,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.7888307857601837,
+      "salinity_max": 39.11670724566586,
+      "temperature_max": 30.635696805701606,
+      "tke": {
+        "integral": 76913717655381.58,
+        "maximum": 0.04282754892597443,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 320390.0881250594,
+      "tke_floor_max": 9.153205093348715e-09,
+      "tke_surface_integral": 11163600.996270504,
+      "wave": {
+        "integral": 68046603564972.11,
+        "maximum": 0.348258690565971,
+        "minimum": 1.421580704730727e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 582499786.1982044,
+      "zonal_velocity_max": 0.7931436271855495,
+      "step": 27,
+      "seconds": 8.498990142994444
+    },
+    {
+      "eke": {
+        "integral": 52989226214603.55,
+        "maximum": 0.10898453625879138,
+        "minimum": -1.931973304132007e-09,
+        "negatives": 93,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.8129887037842265,
+      "salinity_max": 39.1167086280819,
+      "temperature_max": 30.633335798978827,
+      "tke": {
+        "integral": 74164184299893.95,
+        "maximum": 0.04072876332598885,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 325589.6505110621,
+      "tke_floor_max": 9.188255369734378e-09,
+      "tke_surface_integral": 11132846.771869063,
+      "wave": {
+        "integral": 70294492547698.62,
+        "maximum": 0.35419156947509056,
+        "minimum": 1.471197231321535e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 588729907.8282924,
+      "zonal_velocity_max": 0.8193444064233557,
+      "step": 28,
+      "seconds": 8.451066435998655
+    },
+    {
+      "eke": {
+        "integral": 56501520611890.16,
+        "maximum": 0.11344549335545782,
+        "minimum": -1.9966292185687234e-09,
+        "negatives": 91,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.8360262882918659,
+      "salinity_max": 39.11670644560595,
+      "temperature_max": 30.630966393336923,
+      "tke": {
+        "integral": 71582755491626.33,
+        "maximum": 0.03883485042449409,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 332994.51893594523,
+      "tke_floor_max": 9.227721503340935e-09,
+      "tke_surface_integral": 11103718.176068671,
+      "wave": {
+        "integral": 72535635922564.25,
+        "maximum": 0.3594138911546787,
+        "minimum": 1.5230618239845535e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 595257898.7286177,
+      "zonal_velocity_max": 0.845430318927036,
+      "step": 29,
+      "seconds": 8.3695503669951
+    },
+    {
+      "eke": {
+        "integral": 60082463066483.305,
+        "maximum": 0.11792768405256793,
+        "minimum": -2.0409193627189924e-09,
+        "negatives": 87,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.8579186128509408,
+      "salinity_max": 39.116700380489185,
+      "temperature_max": 30.628588905790572,
+      "tke": {
+        "integral": 69159806515468.85,
+        "maximum": 0.037335438317009875,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 341509.5671011361,
+      "tke_floor_max": 9.270388679703475e-09,
+      "tke_surface_integral": 11072080.250966787,
+      "wave": {
+        "integral": 74770259576150.52,
+        "maximum": 0.3640020862924198,
+        "minimum": 1.5773053641953898e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 601776077.465462,
+      "zonal_velocity_max": 0.871386238020418,
+      "step": 30,
+      "seconds": 8.385286716002156
+    },
+    {
+      "eke": {
+        "integral": 63730043999344.02,
+        "maximum": 0.12234191940290134,
+        "minimum": -2.0615133698464494e-09,
+        "negatives": 86,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.8786627532134055,
+      "salinity_max": 39.1166900827669,
+      "temperature_max": 30.626203591713946,
+      "tke": {
+        "integral": 66886440384092.35,
+        "maximum": 0.03595568775116546,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 351705.58196690056,
+      "tke_floor_max": 9.31497244841812e-09,
+      "tke_surface_integral": 11036784.437170332,
+      "wave": {
+        "integral": 77000111712194.62,
+        "maximum": 0.36802647330825844,
+        "minimum": 1.6341314192229493e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 607436055.5377568,
+      "zonal_velocity_max": 0.8971998605014836,
+      "step": 31,
+      "seconds": 8.250937073004025
+    },
+    {
+      "eke": {
+        "integral": 67442131861176.54,
+        "maximum": 0.12636813344593772,
+        "minimum": -2.055021895659265e-09,
+        "negatives": 82,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.8982734617479318,
+      "salinity_max": 39.1166747852021,
+      "temperature_max": 30.623810690162433,
+      "tke": {
+        "integral": 64746050090177.33,
+        "maximum": 0.03468334345686987,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 365421.8568483739,
+      "tke_floor_max": 9.36017268226117e-09,
+      "tke_surface_integral": 10998502.37867664,
+      "wave": {
+        "integral": 79225182118763.2,
+        "maximum": 0.3715512017166865,
+        "minimum": 1.6937643549683243e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 613209770.9384263,
+      "zonal_velocity_max": 0.9228623449996758,
+      "step": 32,
+      "seconds": 8.517726502999722
+    },
+    {
+      "eke": {
+        "integral": 71216980393645.03,
+        "maximum": 0.1299729849314011,
+        "minimum": -2.018021649985611e-09,
+        "negatives": 79,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.9167717431199538,
+      "salinity_max": 39.11665320394426,
+      "temperature_max": 30.621410473809554,
+      "tke": {
+        "integral": 62721348979604.1,
+        "maximum": 0.03350582980395076,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 380896.2120061695,
+      "tke_floor_max": 9.404726762509712e-09,
+      "tke_surface_integral": 10956809.832557812,
+      "wave": {
+        "integral": 81444816165992.88,
+        "maximum": 0.3746343758543278,
+        "minimum": 1.7564464587554148e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 619471008.0020603,
+      "zonal_velocity_max": 0.9483637928370607,
+      "step": 33,
+      "seconds": 8.4705333660022
+    },
+    {
+      "eke": {
+        "integral": 75053584754864.62,
+        "maximum": 0.13320869255039255,
+        "minimum": -1.947079864476862e-09,
+        "negatives": 78,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.9341745611353487,
+      "salinity_max": 39.11662316488059,
+      "temperature_max": 30.61900312490655,
+      "tke": {
+        "integral": 60808594006894.06,
+        "maximum": 0.03241577253693007,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 399292.57263625396,
+      "tke_floor_max": 9.447458654553944e-09,
+      "tke_surface_integral": 10907355.904337117,
+      "wave": {
+        "integral": 83659859888509.28,
+        "maximum": 0.3773283054093438,
+        "minimum": 1.8224300113317273e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 625347132.8523899,
+      "zonal_velocity_max": 0.9736919458751523,
+      "step": 34,
+      "seconds": 8.290466738995747
+    },
+    {
+      "eke": {
+        "integral": 78950568897709.4,
+        "maximum": 0.13703362011745246,
+        "minimum": -1.838777970587823e-09,
+        "negatives": 78,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.950477291278638,
+      "salinity_max": 39.1165807775078,
+      "temperature_max": 30.616588762069956,
+      "tke": {
+        "integral": 59003564919887.734,
+        "maximum": 0.031407150406962285,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 419187.2973296377,
+      "tke_floor_max": 9.487321068175352e-09,
+      "tke_surface_integral": 10857532.464959377,
+      "wave": {
+        "integral": 85872996575869.86,
+        "maximum": 0.3796798395361458,
+        "minimum": 1.891970890237891e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 629831827.6181089,
+      "zonal_velocity_max": 0.9988317706797756,
+      "step": 35,
+      "seconds": 8.565251157997409
+    },
+    {
+      "eke": {
+        "integral": 82906542343116.23,
+        "maximum": 0.14167755658492684,
+        "minimum": -1.8216264614702383e-09,
+        "negatives": 77,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.9656510796000741,
+      "salinity_max": 39.11651842949465,
+      "temperature_max": 30.614167484020182,
+      "tke": {
+        "integral": 57304642407302.61,
+        "maximum": 0.030474339197627567,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 439995.0885330629,
+      "tke_floor_max": 9.52342835608106e-09,
+      "tke_surface_integral": 10813232.407876324,
+      "wave": {
+        "integral": 88081750049338.47,
+        "maximum": 0.38173075107432103,
+        "minimum": 1.9653205665486003e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 635820798.2546579,
+      "zonal_velocity_max": 1.023766694342887,
+      "step": 36,
+      "seconds": 10.29149271499773
+    },
+    {
+      "eke": {
+        "integral": 86920077643956.27,
+        "maximum": 0.14617508980349328,
+        "minimum": -1.8982401061575195e-09,
+        "negatives": 76,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.9796423133043914,
+      "salinity_max": 39.1164193501281,
+      "temperature_max": 30.611738650558284,
+      "tke": {
+        "integral": 55692653162180.85,
+        "maximum": 0.029613620262162747,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 459350.3326599373,
+      "tke_floor_max": 9.555078896034042e-09,
+      "tke_surface_integral": 10775687.346997693,
+      "wave": {
+        "integral": 90278561445359.95,
+        "maximum": 0.38351814534451684,
+        "minimum": 2.043064857941743e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 645947009.013846,
+      "zonal_velocity_max": 1.0484797647123314,
+      "step": 37,
+      "seconds": 8.364571878999413
+    },
+    {
+      "eke": {
+        "integral": 90989941161614.17,
+        "maximum": 0.1504845157664018,
+        "minimum": -1.9593675971865326e-09,
+        "negatives": 74,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 1.9923929320099376,
+      "salinity_max": 39.11624493578193,
+      "temperature_max": 30.6092983878043,
+      "tke": {
+        "integral": 54155260133260.305,
+        "maximum": 0.028820111288289766,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 478246.0653316056,
+      "tke_floor_max": 9.581765206507523e-09,
+      "tke_surface_integral": 10748931.053765941,
+      "wave": {
+        "integral": 92473222272328.11,
+        "maximum": 0.38507487413923835,
+        "minimum": 2.1252828979918206e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 650747391.4604155,
+      "zonal_velocity_max": 1.0729542488892259,
+      "step": 38,
+      "seconds": 8.22051846300019
+    },
+    {
+      "eke": {
+        "integral": 95114402060269.62,
+        "maximum": 0.15461425852104718,
+        "minimum": -2.0016370047594095e-09,
+        "negatives": 72,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0038419193725145,
+      "salinity_max": 39.11596206741214,
+      "temperature_max": 30.606845610702962,
+      "tke": {
+        "integral": 52690622511010.65,
+        "maximum": 0.02808597692120177,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 496162.27730214386,
+      "tke_floor_max": 9.60317859785385e-09,
+      "tke_surface_integral": 10720527.34249968,
+      "wave": {
+        "integral": 94671036652176.78,
+        "maximum": 0.3864299417959206,
+        "minimum": 2.212161133018412e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 652716148.7426388,
+      "zonal_velocity_max": 1.0971784469425816,
+      "step": 39,
+      "seconds": 8.153770049000741
+    },
+    {
+      "eke": {
+        "integral": 99291863583002.1,
+        "maximum": 0.158590459123466,
+        "minimum": -2.0213255557522346e-09,
+        "negatives": 71,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0139400878404423,
+      "salinity_max": 39.115483072440405,
+      "temperature_max": 30.60437982759901,
+      "tke": {
+        "integral": 51300489246530.64,
+        "maximum": 0.027404296326274155,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 512077.57075748814,
+      "tke_floor_max": 9.619193605461029e-09,
+      "tke_surface_integral": 10692754.491856247,
+      "wave": {
+        "integral": 96867713814290.06,
+        "maximum": 0.3876088937541165,
+        "minimum": 2.3039148688188375e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 657229100.3652391,
+      "zonal_velocity_max": 1.121148162214381,
+      "step": 40,
+      "seconds": 8.631005650997395
+    },
+    {
+      "eke": {
+        "integral": 103520995045931.27,
+        "maximum": 0.1624156646684373,
+        "minimum": -2.014358768722907e-09,
+        "negatives": 71,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0226483799038015,
+      "salinity_max": 39.114933282968686,
+      "temperature_max": 30.601900611506114,
+      "tke": {
+        "integral": 49976837816929.32,
+        "maximum": 0.026766713933843563,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 522137.0875205677,
+      "tke_floor_max": 9.629971819077554e-09,
+      "tke_surface_integral": 10663257.368773874,
+      "wave": {
+        "integral": 99062902954212.05,
+        "maximum": 0.38863418205357897,
+        "minimum": 2.4008129012543126e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 661865808.3987037,
+      "zonal_velocity_max": 1.144861019338608,
+      "step": 41,
+      "seconds": 9.13089192500047
+    },
+    {
+      "eke": {
+        "integral": 107799941684268.77,
+        "maximum": 0.16608959072785742,
+        "minimum": -1.9763111306052903e-09,
+        "negatives": 68,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.029935063098651,
+      "salinity_max": 39.11438149004829,
+      "temperature_max": 30.599407480745953,
+      "tke": {
+        "integral": 48734751541222.266,
+        "maximum": 0.026175153292822006,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 531686.2847794667,
+      "tke_floor_max": 9.6355242483873e-09,
+      "tke_surface_integral": 10638324.466389906,
+      "wave": {
+        "integral": 101254884231003.69,
+        "maximum": 0.3895255043843544,
+        "minimum": 2.503041433320859e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 667557808.5360739,
+      "zonal_velocity_max": 1.1683131114879173,
+      "step": 42,
+      "seconds": 9.464538956002798
+    },
+    {
+      "eke": {
+        "integral": 112126725885439.28,
+        "maximum": 0.1696148898988063,
+        "minimum": -1.902406432377685e-09,
+        "negatives": 61,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0357173459544735,
+      "salinity_max": 39.11385514286554,
+      "temperature_max": 30.59689985045304,
+      "tke": {
+        "integral": 47538961222110.54,
+        "maximum": 0.025630116979007096,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 538632.8264468416,
+      "tke_floor_max": 9.636193447427878e-09,
+      "tke_surface_integral": 10609912.20774672,
+      "wave": {
+        "integral": 103430715766041.62,
+        "maximum": 0.39030011510736684,
+        "minimum": 2.6107418169157818e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 680526287.2384276,
+      "zonal_velocity_max": 1.1914965743806183,
+      "step": 43,
+      "seconds": 11.657695267000236
+    },
+    {
+      "eke": {
+        "integral": 116498827597089.56,
+        "maximum": 0.17299591417890442,
+        "minimum": -1.787517145703606e-09,
+        "negatives": 59,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0420409406894446,
+      "salinity_max": 39.113356855749196,
+      "temperature_max": 30.594377011219073,
+      "tke": {
+        "integral": 46378078291844.27,
+        "maximum": 0.025134060489522915,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 543423.3265299315,
+      "tke_floor_max": 9.632358754146462e-09,
+      "tke_surface_integral": 10584908.519366361,
+      "wave": {
+        "integral": 105614241095032.17,
+        "maximum": 0.3909731080120212,
+        "minimum": 2.7242194143141606e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 680324181.7269138,
+      "zonal_velocity_max": 1.2144008388788927,
+      "step": 44,
+      "seconds": 9.340665328003524
+    },
+    {
+      "eke": {
+        "integral": 120913980715810.78,
+        "maximum": 0.1762380029603233,
+        "minimum": -1.6261687974289996e-09,
+        "negatives": 59,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0469630953299354,
+      "salinity_max": 39.11287450442793,
+      "temperature_max": 30.591838139285304,
+      "tke": {
+        "integral": 45279695893258.33,
+        "maximum": 0.024676994525776645,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 545816.9836007452,
+      "tke_floor_max": 9.624449750511764e-09,
+      "tke_surface_integral": 10565938.482421063,
+      "wave": {
+        "integral": 107803497738859.1,
+        "maximum": 0.39155767150902626,
+        "minimum": 2.8437173293623922e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 681282790.5771804,
+      "zonal_velocity_max": 1.2370121422602505,
+      "step": 45,
+      "seconds": 9.223530389004736
+    },
+    {
+      "eke": {
+        "integral": 125369590170414.78,
+        "maximum": 0.17934642559283928,
+        "minimum": -1.412536600680921e-09,
+        "negatives": 58,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.050258851967294,
+      "salinity_max": 39.11238268115513,
+      "temperature_max": 30.589282332714205,
+      "tke": {
+        "integral": 44232794814780.336,
+        "maximum": 0.02425143841368741,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 545454.729921368,
+      "tke_floor_max": 9.612917696872346e-09,
+      "tke_surface_integral": 10543938.976145603,
+      "wave": {
+        "integral": 109990246470672.17,
+        "maximum": 0.3920653176806003,
+        "minimum": 2.9694591579493353e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 686890697.3096955,
+      "zonal_velocity_max": 1.2593190236926468,
+      "step": 46,
+      "seconds": 8.855043400006252
+    },
+    {
+      "eke": {
+        "integral": 129863134871472.2,
+        "maximum": 0.18232689781857742,
+        "minimum": -1.140440171717019e-09,
+        "negatives": 58,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0519316312612443,
+      "salinity_max": 39.111834277693134,
+      "temperature_max": 30.586708663175703,
+      "tke": {
+        "integral": 43248403971927.92,
+        "maximum": 0.02385626842718966,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 542606.0933340844,
+      "tke_floor_max": 9.59821030910809e-09,
+      "tke_surface_integral": 10519935.92333657,
+      "wave": {
+        "integral": 112174707385791.47,
+        "maximum": 0.3925060869435302,
+        "minimum": 3.101648638795051e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 692427827.7120401,
+      "zonal_velocity_max": 1.2813131065920096,
+      "step": 47,
+      "seconds": 9.148803014002624
+    },
+    {
+      "eke": {
+        "integral": 134391482306027.67,
+        "maximum": 0.1851950089218244,
+        "minimum": -8.033197725225302e-10,
+        "negatives": 58,
+        "nonfinite": 0
+      },
+      "meridional_velocity_max": 2.0519948442750158,
+      "salinity_max": 39.11115240543974,
+      "temperature_max": 30.584114540341417,
+      "tke": {
+        "integral": 42295388315289.336,
+        "maximum": 0.023452032799049574,
+        "minimum": 0.0,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "tke_floor_integral": 537402.4765431923,
+      "tke_floor_max": 9.580750209494829e-09,
+      "tke_surface_integral": 10496310.020283973,
+      "wave": {
+        "integral": 114359189685822.52,
+        "maximum": 0.39288872845228784,
+        "minimum": 3.240479157310887e-08,
+        "negatives": 0,
+        "nonfinite": 0
+      },
+      "wave_dissipation_integral": 696733458.5179552,
+      "zonal_velocity_max": 1.3029866621164599,
+      "step": 48,
+      "seconds": 8.838005492994853
+    }
+  ],
+  "AD_calls": 0,
+  "matched_settings_sha256": "8cf4a5341cd7d18bc7f19e973db2d9661e1c3e0748b2c0fb3bc715ccbf134376",
+  "wet_mask_sha256": "c6f7d3bc25e4c263400d97bdc79159fde7410560d82b826a94d9a9723db4fa83",
+  "resource_budget": {
+    "timeout_seconds": 3300,
+    "process_memory_mib": 12400,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 9885.59765625,
+    "seconds": 446.262323748997
+  }
+}

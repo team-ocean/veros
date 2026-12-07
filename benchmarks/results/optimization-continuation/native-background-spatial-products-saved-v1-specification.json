@@ -1,0 +1,37 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_spatial_products_saved_v1.py",
+    "sha256": "dc3d6bf75c0364b117fd85e732170e7e5bf11df36d47e79b5830432c65f1eca3"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-v1-cpu/result.json",
+    "sha256": "f4a1264ace4455234a40a42e37e13da560875d52ee6d456d1506955086c8ef98"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-v1-guard.json",
+    "sha256": "04a6d87d985a9ebc8ac3bb83a6a308d1e835c35ab63d2598752911fbf999f970"
+  },
+  "independent_observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_candidate_forward_saved_v2.py",
+    "sha256": "111f8415cd8f42aa027c6d0574a6986f97e69ae5ffc4c53bd25a62154a60bd0c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Do independent13physical pairs, control/observer reconstruction and original finite/transpose gates verify the spatial energy response?",
+  "criteria": "All original physical/source/global energy/CN/root/cap/PE/inventory, groupedFD1e-8+0.002relative, transpose1e-5/1e-9, Taylor1.8and10percent useful prediction. Initial-energy derivative explicitly included; conservative exchange must add zero total initial energy.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on physical/control/observer/pullback/FD mismatch. Retain a verified finite Taylor/prediction miss as negative evidence; no spatial product admission then. No multistep/physics/source/global promotion."
+}

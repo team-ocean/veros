@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_relative_root_v9_probe_v1.py",
+    "sha256": "30212e5dd408928875de9e61363ad3de5ba89d5696c20c98346a3288d1f37dfa"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+    "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+  },
+  "prerequisite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-saved-v1.json",
+    "sha256": "9644cc67e4a65cdfe0039d36714dd6f3f1f085b9fe040b2ca575d369d3d4a875"
+  },
+  "question": "Does relative-bracket precision preserve strict bank criteria for original and residual-fund scales while keeping the resolved positive control exact?",
+  "hypothesis": "The unique depleted interface selects one smooth active constraint, so native products match the physical cone derivative even though the all-zero corner is nonadditive.",
+  "alternative": "A zero-root or active-selection defect extends into mixed-zero states, suppressing or misallocating feasible sensitivities.",
+  "controls": [
+    "normalized_energy_at_internal_W_interface_0",
+    "normalized_energy_at_internal_W_interface_1",
+    "normalized_energy_at_internal_W_interface_2"
+  ],
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "feature_groups": [
+    [
+      "factor",
+      0,
+      4
+    ],
+    [
+      "temperature",
+      4,
+      20
+    ],
+    [
+      "salinity",
+      20,
+      36
+    ],
+    [
+      "stratification",
+      36,
+      52
+    ],
+    [
+      "background_debit",
+      52,
+      68
+    ],
+    [
+      "background_remaining",
+      68,
+      84
+    ]
+  ],
+  "normalization": "Fixed positive incoming Nsqr for stratification, fixed scalar initial bank amplitude for debit/remaining, physical temperature/salinity and dimensionless selected factor. No division by an empty bank.",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "primal_rtol": 1e-12,
+    "primal_atol": 1e-11,
+    "factor_spacing": 3.552713678800501e-15,
+    "bank_eps_multiplier": 500
+  },
+  "independent_validation": "Dense long-double Crank-Nicolson and Brent primalroots; analytic unique-active implicit derivative of centered work, allthreebasis columns forindependent transpose; exactright derivative atmixedzeros, originaltwoforwardFDscales andpositivecentralcontrol. Remainingderivative mustbenonnegative onlyatdepletedbank; otherpositivebanks maydecrease whileordinaryvaluesstayfeasible.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "operator_evaluations": 3,
+    "AD_calls": 0,
+    "new_model_steps": 0
+  },
+  "stop_rule": "Three operator points only. Admit coupledV9test only if active500epscriterion and strictnonnegative banks pass atbothfund scales andpositivecontrol features remain exact. Preserveallpriorfailures, allzero exclusion and tinyphysicalsignal limits.",
+  "scope": "ActualnativeV6background suboperator on frozenphysicaldiffusivity andthearchived stable2x2x4linearEOSheatingstate. ThreeinternalWbanks, notdifferentheat/momentumprocesssources. Threeuniquezero cases andpositivecontrol; no completecoupledstep/globaladoption.",
+  "decision": "If all independent physical/right-JVP/VJP and originalFDgates pass, admit a bounded fullnativecoupled mixed-zero preflight. If mismatch persists, localize root derivative before repair orrejectscope. Preserve all-zero nonadditivity and every originalcriterion/failure.",
+  "prior_boundary_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-boundary-decision-v1.json",
+    "sha256": "73aa856a18d474bbc7d7baebe81d0958b3ab3cb217a3bb7499de46efa38484d8"
+  },
+  "execution_runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "jax": "0.11.2",
+    "jaxlib": "0.11.2",
+    "numpy": "2.5.3",
+    "devices": [
+      "cpu:0"
+    ]
+  },
+  "cases": [
+    {
+      "label": "empty-interface-0",
+      "point": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "directions": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "zero_interface": 0,
+      "central": false
+    },
+    {
+      "label": "empty-interface-1",
+      "point": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "directions": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "zero_interface": 1,
+      "central": false
+    },
+    {
+      "label": "empty-interface-2",
+      "point": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "directions": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "zero_interface": 2,
+      "central": false
+    },
+    {
+      "label": "positive-control",
+      "point": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "directions": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "zero_interface": null,
+      "central": true
+    }
+  ],
+  "cost_basis": "Compatible10call boundary batch measured2.078guardeds/698.21MiB. Sharedcompiled84feature response with4points/40callsincluding4VJPs;retain60s/1000MiBcap.",
+  "V6_measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/result.json",
+    "sha256": "7dfb6937987076e21b9139b05fe5f28483b52d0a31f735f7bf4662e2149f6a78"
+  },
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+    "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+  },
+  "residual_fund_control": [
+    1.0,
+    1e-14,
+    1.0
+  ],
+  "residual_V6_reference": "For thispoint the48step[0,1]search has lower0; reuse the verified zero-mixing baseline and onlyadd the declared1e-14normalizedremainingfund. This reference is labelled a V6algorithm prediction, not an additional native run."
+}

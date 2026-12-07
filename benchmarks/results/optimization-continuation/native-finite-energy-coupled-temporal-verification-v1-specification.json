@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "question": "Do complete saved common-hour coupled trajectories satisfy independent physics and unchanged temporal gates despite the terminal report serialization failure?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-v1-cpu/result.json",
+    "sha256": "a998250899482bb82c689dad5a56cd098657ea814b5182c93efc57d4ec7e4835"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-v1-cpu-guard.json",
+    "sha256": "835afa8da9a1e05ee921ae988ef0742b6713836f90401eca0675a6a8b802d47d"
+  },
+  "failed_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-v1-cpu-guard.log",
+    "sha256": "9959ff23bb11af56d268d447b11cab2ab9853bdb55fc0f2842c69d161e9ea2d7"
+  },
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria": "Reconstruct all1792pairs, all145field payload schemas, exact original initial states, clocks/slots/geometry/disabled diagnostics, independent dense tracer/root/mixing length/viscosity/dissipation/bank/PE/inventory equations, cumulative and endpointPE, then unchanged original three-level allocation gates. Preserve producer running report as historical serialization failure; terminal guard and raw complete journals determine actual process/computation status.",
+  "stopping": "Stop/preserve on any raw-data or physical failure; no model rerun, extra levels, new criteria or production adoption. Serialize NumPy scalar gate results through their native Python values.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_verification_v1.py",
+    "sha256": "4d4c220016ca5a271a656ce7b95ebf6ed220dd27986e093fb9441752d4dcc77b"
+  }
+}

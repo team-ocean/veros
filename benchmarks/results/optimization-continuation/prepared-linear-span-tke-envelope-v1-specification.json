@@ -1,0 +1,19 @@
+{
+  "commitment": "M2 / A2",
+  "question": "Can another blend of the same two saved corrections satisfy both the original linear residual threshold and the existing current-slot TKE prerequisite at any original line-search size?",
+  "span": "prepared-linear-span-v1.json",
+  "span_sha256": "13764d46f36d5833649f165e92e746d7842cad6d566ea4751ce6115541ae0978",
+  "linear_spec_sha256": "4704009488700dc99897ee6521783b44a18053292b500c29cdb2eb3bcc7f910e",
+  "prior_witness": "prepared-linear-span-tke-v1.json",
+  "prior_witness_sha256": "1544c3d36b37cc23bd9eff099cc0c06c9e6266976c7e944fa7ec0cb8aa3ef53d",
+  "producer_sha256": "8cda61eb90682e667d53eef6fd24768a89f477122c347e5cbb3df6e618e12159",
+  "method": "Take both signs of the three exact saved minimax dual support rows. These six necessary residual inequalities define an outer region of all linearly eligible coefficients. Try nonnegative combinations of two inequalities whose left-hand coefficients exactly equal the saved TKE witness slope. The right-hand combination bounds its increase uniformly. Combine that bound with the exact archived TKE state and a line-search multiplier in [0,1]. Use exact rational arithmetic on the saved binary64 values.",
+  "decision": "A strictly negative upper bound rules out this two-direction span for every original trial multiplier under the TKE prerequisite. A nonnegative bound or unavailable dual is inconclusive. The conclusion applies to the saved linear products, with no nonlinear map, new direction, root, or stability admission.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_mib": 384,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0
+  }
+}

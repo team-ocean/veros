@@ -1,0 +1,25 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v12.py",
+    "sha256": "bbfa770c5d72573f5a0326e7ee3bf550b03b15a35ba330b7fd160ee1db886ea7"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v13.py",
+    "sha256": "f80b2c6ec79e41725e3d3d60051685e62c8d581d8a46bb579ad55932dcaa9369"
+  },
+  "changes": [
+    {
+      "original": "\"\"\"Finite-background candidate coupled to the native advective tracer predictor.\"\"\"",
+      "variant": "\"\"\"Finite-background candidate with periodic background-bank continuation copies.\"\"\""
+    },
+    {
+      "original": "research_background_energy=vs.research_background_energy-s.dt_mom*vs.research_background_work)",
+      "variant": "research_background_energy=utilities.enforce_boundaries(vs.research_background_energy-s.dt_mom*vs.research_background_work,True))"
+    },
+    {
+      "original": "research predictor-stage variant",
+      "variant": "research periodic-bank variant"
+    }
+  ],
+  "numerical_change": "Enforce the existing cyclic xboundary exchange on the completed background-energy carry, as native U/V/TKEalready do. This copies authoritative physical cells to boundary copies; no clipping, work/root/closure/source/threshold change, and no physical cell modification."
+}

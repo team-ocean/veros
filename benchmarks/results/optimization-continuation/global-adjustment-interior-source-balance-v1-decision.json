@@ -1,0 +1,2330 @@
+{
+  "status": "verified_interior_source_balance",
+  "pairs": [
+    {
+      "deficit": {
+        "owned_index": [
+          14,
+          26
+        ],
+        "wet_levels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 0.0,
+        "signed_sources_j": {
+          "vertical_friction": 196597909.56996822,
+          "bottom_friction": 0.0,
+          "advective_work": 8108938117.851413,
+          "vertical_conversion": -221137350344.8603,
+          "nonlinear_eos": 108102151481.13655,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 47020237269.89034,
+          "surface_tracer": -19808312577.887543,
+          "surface_mechanical": 33710919085.092358
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            1.747517375088784e-11,
+            1.7754373326468866e-11,
+            1.0652908348806093e-09,
+            6.496365502821631e-10,
+            3.020243944944721e-08,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.580188601150407e-06,
+            -2.546755207136466e-06,
+            -7.794656638296168e-07,
+            -2.5616336338311563e-06,
+            -2.6290336159487576e-06,
+            0.0
+          ],
+          "nonlinear_eos": [
+            1.5929808238438056e-06,
+            1.3409732372221432e-06,
+            8.420581252744705e-08,
+            2.1590467127018998e-07,
+            1.710218442811857e-07,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            8.213964898345468e-08,
+            7.112377368363191e-08,
+            1.9169837402105407e-07,
+            1.0317173701499385e-06,
+            1.627164987393896e-06,
+            1.418600082078438e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -3.1093220748893607e-06
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.291622113894622e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -43806819059.2072,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -1.3117992862872342e-06,
+            "negative_raw_levels": 4
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -23998506481.319656,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -1.3117685309941703e-06,
+            "negative_raw_levels": 4
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 89036692382.40408,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 7.11945317031868e-08,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 33907516994.662334,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.74753841869259e-11,
+            "negative_raw_levels": 0
+          }
+        },
+        "independent_prescribed_work": {
+          "vertical_maximum_error_m2_s3": 4.624973599937116e-21,
+          "combined_maximum_error_m2_s3": 1.2622569352406064e-20,
+          "prescribed_diffusivity_m2_s": [
+            3.129209920873049e-05,
+            3.095793030750122e-05,
+            3.0746977859206314e-05,
+            3.0611354132481723e-05,
+            3.052294937336187e-05
+          ],
+          "independently_reconstructed_interior_work_m2_s3": [
+            -7.106790385552964e-12,
+            6.698788721757193e-10,
+            3.8625547294661706e-10,
+            1.303182756977213e-09,
+            1.3655620953582506e-09
+          ]
+        },
+        "prior_surface_external_rhs_upper_bound_j": -23998505210.42217
+      },
+      "control": {
+        "owned_index": [
+          14,
+          25
+        ],
+        "wet_levels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 32808145394.732353,
+        "signed_sources_j": {
+          "vertical_friction": 19300431884.40315,
+          "bottom_friction": 0.0,
+          "advective_work": 15535132867.303032,
+          "vertical_conversion": -234838400220.33542,
+          "nonlinear_eos": 105267000221.65584,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 151594519534.7573,
+          "surface_tracer": 1864599716.7740057,
+          "surface_mechanical": 59795996107.46491
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            6.222861849602528e-11,
+            1.2394897529335054e-10,
+            4.246223814378239e-09,
+            4.378111005048518e-09,
+            3.396336914529602e-06,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.2775197413758323e-06,
+            -2.581572851365818e-06,
+            -1.6140129398273671e-06,
+            -3.0329949168451887e-06,
+            -1.2857302013558023e-06,
+            0.0
+          ],
+          "nonlinear_eos": [
+            1.1689406621652276e-06,
+            1.5143704581310064e-06,
+            2.774744146548076e-07,
+            2.2160406024923445e-07,
+            4.8241428938557695e-08,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            2.5300322763852145e-07,
+            2.9314170335037706e-07,
+            9.35603911141568e-07,
+            2.8156985609943145e-06,
+            5.884832332147975e-06,
+            3.8031567226343677e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.837253692858056e-07
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            9.098811356013606e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": 151327425506.75513,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -7.735091249178946e-07,
+            "negative_raw_levels": 2
+          },
+          "surface_external": {
+            "rhs_equivalent_j": 149462825789.9811,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -7.735091249179436e-07,
+            "negative_raw_levels": 2
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 279034225788.66077,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 2.530775543839408e-07,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 111904573386.6004,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 6.224757228510203e-11,
+            "negative_raw_levels": 0
+          }
+        }
+      }
+    },
+    {
+      "deficit": {
+        "owned_index": [
+          23,
+          22
+        ],
+        "wet_levels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 0.0,
+        "signed_sources_j": {
+          "vertical_friction": 4929905656.979157,
+          "bottom_friction": 0.0,
+          "advective_work": 8884955524.614376,
+          "vertical_conversion": -599120515935.0095,
+          "nonlinear_eos": 111377645659.41959,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 83627979693.17368,
+          "surface_tracer": -377326604643.9961,
+          "surface_mechanical": 101692360006.84914
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            3.3415380355258434e-12,
+            2.9523474959166024e-11,
+            2.74874074655846e-09,
+            5.337935394927656e-09,
+            7.959450162248502e-07,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -8.770695611458865e-07,
+            -1.6028880202140455e-06,
+            -1.045009748224284e-06,
+            -1.180779867221941e-05,
+            -3.7998780515906814e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            3.053386609029031e-07,
+            6.559684281224663e-07,
+            3.104357310894611e-07,
+            1.3579753988275663e-06,
+            6.616546069697447e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            1.2853983648566843e-08,
+            7.442486422241766e-08,
+            2.1751050977998636e-07,
+            4.988266017327172e-07,
+            3.560826141500184e-06,
+            6.327610198519051e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -5.40560596510204e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.4568514944154883e-05
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -665934274037.9697,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -3.185692987611531e-05,
+            "negative_raw_levels": 6
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -288607669393.9735,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -2.6591012258344998e-05,
+            "negative_raw_levels": 5
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 199135200881.61636,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.2875759818972145e-08,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 106622265663.8283,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 3.3496964132260563e-12,
+            "negative_raw_levels": 0
+          }
+        },
+        "independent_prescribed_work": {
+          "vertical_maximum_error_m2_s3": 6.643914680025918e-21,
+          "combined_maximum_error_m2_s3": 6.713397851480373e-20,
+          "prescribed_diffusivity_m2_s": [
+            3.129209920873049e-05,
+            3.095793030750122e-05,
+            3.0746977859206314e-05,
+            3.0611354132481723e-05,
+            3.052294937336187e-05
+          ],
+          "independently_reconstructed_interior_work_m2_s3": [
+            3.1762827791434025e-10,
+            5.260664400498823e-10,
+            4.0809667619875903e-10,
+            5.805457374096634e-09,
+            1.7434574692271402e-08
+          ]
+        },
+        "prior_surface_external_rhs_upper_bound_j": -45056346935.53752
+      },
+      "control": {
+        "owned_index": [
+          26,
+          18
+        ],
+        "wet_levels": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 3222462432.1097302,
+        "signed_sources_j": {
+          "vertical_friction": 206195605.94272342,
+          "bottom_friction": 0.0,
+          "advective_work": 57680978875.73542,
+          "vertical_conversion": -615481718745.397,
+          "nonlinear_eos": 147124772857.44513,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 98102542968.48752,
+          "surface_tracer": -456623883427.08997,
+          "surface_mechanical": 458659878.49316096
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            3.3500430771441227e-12,
+            8.615034132068756e-11,
+            2.6294674592068287e-10,
+            1.0015748442415247e-10,
+            3.2403463102527185e-08,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -8.060918208847342e-07,
+            -1.4927406407143435e-06,
+            -1.8344426102050317e-06,
+            -1.0759545426542938e-05,
+            -4.235097388736758e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            2.687004784799046e-07,
+            4.368848059674543e-07,
+            4.281904040708908e-07,
+            2.7737265922072386e-06,
+            8.426262021507227e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            8.461880368175282e-08,
+            2.1789728862373105e-07,
+            7.386939671260717e-07,
+            1.5058302373589632e-06,
+            2.6483671843799064e-06,
+            3.3725911935050314e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -6.477727742731534e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            6.506610642207944e-08
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -765309989554.2732,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -5.989044751966488e-05,
+            "negative_raw_levels": 5
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -308686106127.18335,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -3.086411648826102e-05,
+            "negative_raw_levels": 4
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 159670839760.76855,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 2.1822845267666454e-07,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 3887317916.5456433,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 9.195635588024764e-11,
+            "negative_raw_levels": 0
+          }
+        }
+      }
+    },
+    {
+      "deficit": {
+        "owned_index": [
+          24,
+          20
+        ],
+        "wet_levels": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 0.0,
+        "signed_sources_j": {
+          "vertical_friction": 1338059599.8703606,
+          "bottom_friction": 0.0,
+          "advective_work": 9016524314.123846,
+          "vertical_conversion": -552721547482.2378,
+          "nonlinear_eos": 118694647836.82266,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 120099790258.95982,
+          "surface_tracer": -250401810475.6466,
+          "surface_mechanical": 4329356595.145855
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            9.851690941064277e-09,
+            4.5135896127658956e-09,
+            1.742716108092057e-07,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -4.634264744873395e-07,
+            -1.2063211023166043e-05,
+            -4.541039924383101e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            2.1202368039493386e-08,
+            2.5493925694108823e-06,
+            1.0137459752935605e-05,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            2.9212862968627587e-06,
+            7.232178818863139e-07,
+            2.8454243573777463e-06,
+            4.730727789372425e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            -3.534927591075589e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            6.111761752327495e-07
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -549644979352.9618,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -3.210925772976604e-05,
+            "negative_raw_levels": 3
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -299243168877.3152,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -3.185937545666288e-05,
+            "negative_raw_levels": 2
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 134783730768.09988,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 7.33113451035755e-07,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 5667416195.016208,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 4.759464491234525e-09,
+            "negative_raw_levels": 0
+          }
+        },
+        "independent_prescribed_work": {
+          "vertical_maximum_error_m2_s3": 1.2937104780329353e-21,
+          "combined_maximum_error_m2_s3": 1.2487118527100506e-19,
+          "prescribed_diffusivity_m2_s": [
+            3.0746977859206314e-05,
+            3.0611354132481723e-05,
+            3.052294937336187e-05
+          ],
+          "independently_reconstructed_interior_work_m2_s3": [
+            2.45680059137851e-10,
+            5.285454696512322e-09,
+            1.9596077495066763e-08
+          ]
+        },
+        "prior_surface_external_rhs_upper_bound_j": -95551419965.5257
+      },
+      "control": {
+        "owned_index": [
+          27,
+          21
+        ],
+        "wet_levels": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 15385314358.071535,
+        "signed_sources_j": {
+          "vertical_friction": 14403983833.236404,
+          "bottom_friction": 0.0,
+          "advective_work": 8972596714.003288,
+          "vertical_conversion": -439569904290.2393,
+          "nonlinear_eos": 129148075847.8266,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 203717160592.03253,
+          "surface_tracer": -55237497362.24657,
+          "surface_mechanical": 126720699938.41942
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            1.0893072228452956e-09,
+            4.859760683940331e-08,
+            2.20247076246368e-06,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -2.0176501530801434e-06,
+            -1.69730568945441e-05,
+            -4.463480808057611e-06,
+            0.0
+          ],
+          "nonlinear_eos": [
+            2.420038595314356e-07,
+            5.607052420508103e-06,
+            8.943563868142516e-08,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            7.317395874645219e-07,
+            2.0331260755269586e-06,
+            1.0190961449845745e-05,
+            1.1893039323738006e-05
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            -7.836065569260073e-06
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            1.7976768700941732e-05
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": 3540429631.1039124,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -9.252180167518637e-06,
+            "negative_raw_levels": 2
+          },
+          "surface_external": {
+            "rhs_equivalent_j": 58777926993.350494,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -9.25217153730935e-06,
+            "negative_raw_levels": 2
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 369199755435.7632,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 7.344611489963897e-07,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 156509998129.72742,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.1497874440792745e-09,
+            "negative_raw_levels": 0
+          }
+        }
+      }
+    },
+    {
+      "deficit": {
+        "owned_index": [
+          33,
+          19
+        ],
+        "wet_levels": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 0.0,
+        "signed_sources_j": {
+          "vertical_friction": 3090495862.009603,
+          "bottom_friction": 0.0,
+          "advective_work": 9016524314.123846,
+          "vertical_conversion": -592820412463.5605,
+          "nonlinear_eos": 187209235677.9837,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 204090636479.8951,
+          "surface_tracer": -74145459949.35114,
+          "surface_mechanical": 22772861940.0392
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            1.0576622409939639e-11,
+            5.232525894116181e-11,
+            2.6939978078201704e-10,
+            8.01321296120041e-09,
+            1.7149518488627668e-09,
+            4.765326428319504e-07,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -5.545827280771169e-07,
+            -1.0782073768212247e-06,
+            -2.084688087448682e-06,
+            -3.3996552906604617e-06,
+            -1.015193621957038e-05,
+            -2.4821308770288738e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            2.909971456718448e-07,
+            7.464236464421863e-07,
+            1.4078832406430796e-06,
+            6.856567606338573e-07,
+            2.292262393082552e-06,
+            3.914246325345727e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            4.974716528082945e-08,
+            1.648181223998034e-07,
+            8.398217000232156e-07,
+            1.406544164048327e-06,
+            1.783787644917534e-06,
+            5.547281976083874e-06,
+            8.967737252243908e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0467130075061594e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.214849678869594e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -240786118138.86023,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -1.4712199744070819e-05,
+            "negative_raw_levels": 5
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -166640658189.5091,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -1.4638208122216212e-05,
+            "negative_raw_levels": 5
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 238970518596.06778,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 4.9775628546782574e-08,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 25863357802.04884,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.0583108321232119e-11,
+            "negative_raw_levels": 0
+          }
+        },
+        "independent_prescribed_work": {
+          "vertical_maximum_error_m2_s3": 1.3334151474354806e-21,
+          "combined_maximum_error_m2_s3": 8.92279726760951e-21,
+          "prescribed_diffusivity_m2_s": [
+            3.181877667554011e-05,
+            3.129209920873049e-05,
+            3.095793030750122e-05,
+            3.0746977859206314e-05,
+            3.0611354132481723e-05,
+            3.052294937336187e-05
+          ],
+          "independently_reconstructed_interior_work_m2_s3": [
+            1.464364346736071e-10,
+            1.8432429465470529e-10,
+            3.760026926686905e-10,
+            1.507776961120409e-09,
+            4.366485459168827e-09,
+            1.1615034691634173e-08
+          ]
+        },
+        "prior_surface_external_rhs_upper_bound_j": -154090870130.7151
+      },
+      "control": {
+        "owned_index": [
+          31,
+          19
+        ],
+        "wet_levels": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 46979768222.72241,
+        "signed_sources_j": {
+          "vertical_friction": 3577114517.534993,
+          "bottom_friction": 0.0,
+          "advective_work": 106910216867.46844,
+          "vertical_conversion": -618158176229.4636,
+          "nonlinear_eos": 185920398141.22244,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 1119533873781.5068,
+          "surface_tracer": -37845217569.93991,
+          "surface_mechanical": 13322848087.621925
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            4.600760481935492e-13,
+            1.3864925363435906e-09,
+            1.4207680633944608e-09,
+            9.78423016791355e-09,
+            7.247488033415106e-09,
+            5.154350934393476e-07,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            1.2728646215878754e-06,
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -4.619042674420036e-07,
+            -1.0887358691669242e-06,
+            -2.034927746962691e-06,
+            -3.9493336362273564e-06,
+            -1.0722028901141344e-05,
+            -2.6399387698732516e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            1.7078732566977475e-07,
+            7.41556042329753e-07,
+            1.2813110045018382e-06,
+            1.1421028275289052e-06,
+            2.556054441231842e-06,
+            3.3598814879513557e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            2.2715700960273434e-08,
+            5.951296316051927e-07,
+            4.065631169610393e-06,
+            1.020608228356315e-05,
+            1.9772725711676547e-05,
+            2.4218332913150353e-05,
+            2.3409707287977775e-05
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -5.342617272779277e-06
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.880789248575491e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": 820240825818.6736,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -2.6830140735263984e-07,
+            "negative_raw_levels": 1
+          },
+          "surface_external": {
+            "rhs_equivalent_j": 858086043388.6135,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -2.6830140735263984e-07,
+            "negative_raw_levels": 1
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 1290323821476.8547,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 2.2781324966242407e-08,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 63879730827.879395,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.020479496085747e-11,
+            "negative_raw_levels": 0
+          }
+        }
+      }
+    },
+    {
+      "deficit": {
+        "owned_index": [
+          43,
+          18
+        ],
+        "wet_levels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 0.0,
+        "signed_sources_j": {
+          "vertical_friction": 291285849.4990293,
+          "bottom_friction": 0.0,
+          "advective_work": 8972596714.003288,
+          "vertical_conversion": -732945559727.5414,
+          "nonlinear_eos": 235585534900.95023,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 253386036521.91498,
+          "surface_tracer": -167305593478.24017,
+          "surface_mechanical": 30823323018.56461
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            2.929301277785381e-12,
+            7.528041141793852e-12,
+            5.835055897191847e-13,
+            1.7606173674305301e-12,
+            1.912204629167939e-12,
+            1.354759668806349e-12,
+            8.080579596113695e-12,
+            1.0142731106105691e-10,
+            3.0294800049325406e-10,
+            5.217804625345624e-11,
+            1.821082979132176e-09,
+            2.906032322693025e-09,
+            2.8496407861589873e-08,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.6830808534716267e-07,
+            -1.9156063765746606e-07,
+            -1.6560779819457545e-07,
+            -1.5540580127277285e-07,
+            -1.6847970988494684e-07,
+            -2.334331883536847e-07,
+            -3.677752841198915e-07,
+            -5.132334183500883e-07,
+            -9.514162152771239e-07,
+            -2.1009612649241006e-06,
+            -3.3143288789793006e-06,
+            -1.1254825534995535e-05,
+            -2.470175205269607e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            2.223192438717804e-08,
+            2.872229419781968e-08,
+            2.2964607271632264e-08,
+            2.742531901800766e-08,
+            3.34166987217687e-08,
+            6.473548356182569e-08,
+            1.2547501403274103e-07,
+            2.362281897534853e-07,
+            8.209488282151074e-07,
+            1.377593627688093e-06,
+            5.631561322953018e-07,
+            3.4015641559399163e-06,
+            4.307010191151543e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            2.567346107825718e-08,
+            2.443371274274154e-08,
+            2.6580802589491734e-08,
+            8.272038107932478e-08,
+            1.1684827920989907e-07,
+            8.269368703491536e-08,
+            4.161775684015614e-08,
+            1.1644841912718746e-07,
+            3.62978101311172e-07,
+            3.946998358815786e-07,
+            5.520623060039192e-07,
+            1.2207567027549936e-06,
+            7.896159218062295e-06,
+            1.3900146342848324e-05
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -2.373419621098743e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.37263800443352e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -371192376200.8493,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -1.2381891850934804e-05,
+            "negative_raw_levels": 13
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -203886782722.60916,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -1.2214115998483092e-05,
+            "negative_raw_levels": 12
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 293473242103.98193,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 2.4441351726640842e-08,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 31114608868.063637,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 5.838419418026562e-13,
+            "negative_raw_levels": 0
+          }
+        },
+        "independent_prescribed_work": {
+          "vertical_maximum_error_m2_s3": 3.806685178969033e-21,
+          "combined_maximum_error_m2_s3": 6.345964223384318e-20,
+          "prescribed_diffusivity_m2_s": [
+            0.00012712600174824792,
+            0.00012322455788374195,
+            0.00010753651519465253,
+            5.178457160452335e-05,
+            3.7912536906210286e-05,
+            3.428174579708261e-05,
+            3.268785146307318e-05,
+            3.181877667554011e-05,
+            3.129209920873049e-05,
+            3.095793030750122e-05,
+            3.0746977859206314e-05,
+            3.0611354132481723e-05,
+            3.052294937336187e-05
+          ],
+          "independently_reconstructed_interior_work_m2_s3": [
+            8.115342275675397e-11,
+            9.046574636554344e-11,
+            7.924621717882664e-11,
+            7.110026791931343e-11,
+            7.503500620275023e-11,
+            9.372094710614825e-11,
+            1.3461126115816447e-10,
+            1.538917936660293e-10,
+            7.248188170034327e-11,
+            4.0187090957476315e-10,
+            1.5284293037194433e-09,
+            4.362922988372206e-09,
+            1.1330412145239056e-08
+          ]
+        },
+        "prior_surface_external_rhs_upper_bound_j": -159699915327.4997
+      },
+      "control": {
+        "owned_index": [
+          42,
+          18
+        ],
+        "wet_levels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 140913371436.55972,
+        "signed_sources_j": {
+          "vertical_friction": 394621651.13624585,
+          "bottom_friction": 0.0,
+          "advective_work": 257641705644.95154,
+          "vertical_conversion": -727612142834.6587,
+          "nonlinear_eos": 236584828650.5315,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 276456756115.3794,
+          "surface_tracer": -117820383942.1955,
+          "surface_mechanical": 29805303726.569588
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            2.5510039766258863e-12,
+            1.1235548298849074e-11,
+            1.7373634912333835e-12,
+            1.944547744629448e-12,
+            2.3894865874968878e-12,
+            5.280978281175291e-12,
+            1.1822271041505358e-11,
+            1.0083860325583037e-10,
+            2.3528765808156477e-10,
+            2.2626238254309933e-11,
+            3.09653984237561e-09,
+            1.5052782518194198e-09,
+            4.734934468700101e-08,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06,
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.468767081702814e-07,
+            -1.8587759364035654e-07,
+            -1.7426841963215662e-07,
+            -1.5404192624305284e-07,
+            -1.7304101262878362e-07,
+            -2.3345029556708522e-07,
+            -3.7324260337962496e-07,
+            -5.155574760912229e-07,
+            -9.676222690199773e-07,
+            -2.062469812546411e-06,
+            -3.25445236205201e-06,
+            -1.138756960757971e-05,
+            -2.393232168225113e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            1.7556333291456452e-08,
+            2.8050339244485597e-08,
+            2.471066234029517e-08,
+            2.6786010350558266e-08,
+            3.62685565138925e-08,
+            6.415575488614096e-08,
+            1.1545273773741266e-07,
+            2.4465112125055e-07,
+            8.869400786451269e-07,
+            1.3551377038975814e-06,
+            4.877304794058729e-07,
+            3.4171064292999706e-06,
+            4.438977293525844e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            1.3195377227676062e-08,
+            4.0733383497090336e-08,
+            3.4520972836525013e-08,
+            1.8530615761008606e-07,
+            2.505459857864012e-07,
+            1.5437822117380636e-07,
+            7.142342034857419e-08,
+            2.389624653779712e-07,
+            6.34601139494976e-07,
+            5.567093891287064e-07,
+            5.673124446892638e-07,
+            1.2032663376517111e-06,
+            6.423763498218658e-06,
+            1.0934385812306918e-05
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.6714157919063463e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.228220420296245e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": 96364060448.2737,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -1.2900384024653921e-05,
+            "negative_raw_levels": 10
+          },
+          "surface_external": {
+            "rhs_equivalent_j": 214184444390.4692,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -1.2782232473703767e-05,
+            "negative_raw_levels": 9
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 705211758574.5964,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.3198782823846247e-08,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 171113296814.26556,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 2.5512734150307113e-12,
+            "negative_raw_levels": 0
+          }
+        }
+      }
+    },
+    {
+      "deficit": {
+        "owned_index": [
+          63,
+          24
+        ],
+        "wet_levels": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 0.0,
+        "signed_sources_j": {
+          "vertical_friction": 381865137.17976826,
+          "bottom_friction": 0.0,
+          "advective_work": 8580451182.305402,
+          "vertical_conversion": -518423938476.5233,
+          "nonlinear_eos": 159484582269.2272,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 98816240460.93675,
+          "surface_tracer": -273367599760.6869,
+          "surface_mechanical": 41277447403.17671
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            1.3370126649365805e-12,
+            2.9178397720390156e-12,
+            6.620527885773578e-12,
+            1.1863403543752273e-11,
+            1.4442312793695847e-10,
+            5.2235460582585866e-11,
+            5.980546737635059e-10,
+            4.321498482082217e-09,
+            3.733853029635728e-09,
+            3.3658555459533166e-08,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.251924347920558e-07,
+            -1.6418701167216286e-07,
+            -2.816794093142325e-07,
+            -4.273074470919039e-07,
+            -3.6308428234026697e-07,
+            -3.957794394052622e-07,
+            -3.4380546914620396e-07,
+            -3.761243200814588e-06,
+            -9.061102241262874e-06,
+            -2.50496936669254e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            2.0071536086020838e-08,
+            3.550934252052995e-08,
+            9.145709059756305e-08,
+            1.8831540753662258e-07,
+            1.3262490580710766e-07,
+            1.1753966522484056e-07,
+            3.3093585621768315e-08,
+            1.1751481604882836e-06,
+            3.3711382514486655e-06,
+            5.680694435327415e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            4.61721072091842e-09,
+            9.086559633222246e-09,
+            2.2848833890088262e-08,
+            4.123930695222612e-08,
+            7.987978838226991e-08,
+            1.251197060639186e-07,
+            5.885324357530166e-07,
+            5.587642517911836e-07,
+            5.757574662005127e-07,
+            2.63170495191384e-06,
+            3.858612195479976e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -4.055263983569246e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            6.123291345950099e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -483250951784.3844,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -2.9220809189652762e-05,
+            "negative_raw_levels": 10
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -209883352023.6975,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -1.644716818022426e-05,
+            "negative_raw_levels": 9
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 149056004183.59866,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 4.61877171845973e-09,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 41659312540.35649,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.3370918571688995e-12,
+            "negative_raw_levels": 0
+          }
+        },
+        "independent_prescribed_work": {
+          "vertical_maximum_error_m2_s3": 9.446402595355576e-22,
+          "combined_maximum_error_m2_s3": 9.826243932639926e-20,
+          "prescribed_diffusivity_m2_s": [
+            5.178457160452335e-05,
+            3.7912536906210286e-05,
+            3.428174579708261e-05,
+            3.268785146307318e-05,
+            3.181877667554011e-05,
+            3.129209920873049e-05,
+            3.095793030750122e-05,
+            3.0746977859206314e-05,
+            3.0611354132481723e-05,
+            3.052294937336187e-05
+          ],
+          "independently_reconstructed_interior_work_m2_s3": [
+            5.84004992807356e-11,
+            7.148759397447095e-11,
+            1.0567906595292614e-10,
+            1.3277335530831648e-10,
+            1.2803298696359593e-10,
+            1.5457765231899405e-10,
+            1.7261771307131792e-10,
+            1.4367194668273702e-09,
+            3.161091105453654e-09,
+            1.0760555128567283e-08
+          ]
+        },
+        "prior_surface_external_rhs_upper_bound_j": -3419270922.0731006
+      },
+      "control": {
+        "owned_index": [
+          66,
+          20
+        ],
+        "wet_levels": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 123393048597.05272,
+        "signed_sources_j": {
+          "vertical_friction": 11906368105.865425,
+          "bottom_friction": 0.0,
+          "advective_work": 233141557265.20227,
+          "vertical_conversion": -541423240521.13995,
+          "nonlinear_eos": 179674381891.30853,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 502985478123.5366,
+          "surface_tracer": -785241091270.7916,
+          "surface_mechanical": 36597216067.98334
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            1.1750980630926177e-13,
+            1.1107760905324512e-13,
+            8.027923966210365e-13,
+            1.75889123598187e-11,
+            3.187258962370367e-10,
+            1.3910064506530474e-10,
+            6.159816888053937e-09,
+            5.217011798832568e-08,
+            3.658026004281236e-08,
+            1.6271659245259097e-06,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06,
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.5865403768122277e-07,
+            -1.7821664761116503e-07,
+            -2.3303880297208119e-07,
+            -3.591853472923664e-07,
+            -4.816065255993567e-07,
+            -9.042637690786824e-07,
+            -7.232034609226895e-07,
+            -1.654314570266782e-06,
+            -5.308015957011959e-06,
+            -3.837335108425988e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            3.06534577079445e-08,
+            4.334034079310611e-08,
+            6.65489962022101e-08,
+            1.3169668600032546e-07,
+            3.1028013150227137e-07,
+            7.076465055985097e-07,
+            5.6024549390683735e-08,
+            7.910967705431864e-07,
+            4.995991730090463e-07,
+            1.43487006570886e-05,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            6.786269017554539e-09,
+            2.573168214925075e-09,
+            7.431755822504531e-09,
+            3.435723874738236e-08,
+            2.081692160368921e-07,
+            5.823281155359044e-07,
+            7.425701111721608e-07,
+            3.4106646031972518e-06,
+            5.829155809500135e-06,
+            1.3678625773574889e-05,
+            2.2783243520307057e-05
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.00011085264894478029
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.166436639955972e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -238966281740.9826,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -8.118575454797552e-05,
+            "negative_raw_levels": 5
+          },
+          "surface_external": {
+            "rhs_equivalent_j": 546274809529.8091,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -8.401047670839366e-06,
+            "negative_raw_levels": 4
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 908023668159.6404,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 2.6376799539843507e-09,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 171896632770.90152,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 8.060287736430761e-13,
+            "negative_raw_levels": 0
+          }
+        }
+      }
+    },
+    {
+      "deficit": {
+        "owned_index": [
+          64,
+          24
+        ],
+        "wet_levels": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 0.0,
+        "signed_sources_j": {
+          "vertical_friction": 124993938.61295216,
+          "bottom_friction": 0.0,
+          "advective_work": 8580451182.305402,
+          "vertical_conversion": -552583167793.6091,
+          "nonlinear_eos": 187121799698.42532,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 56651079784.14814,
+          "surface_tracer": -255348834938.46802,
+          "surface_mechanical": 11155852051.74219
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            6.840288156273915e-13,
+            1.8661832457298593e-12,
+            6.693433739802732e-12,
+            7.574990937301748e-12,
+            1.3806136691821557e-10,
+            7.502801437580353e-12,
+            4.152381875195463e-10,
+            2.1564368033764725e-09,
+            1.7112826153692171e-09,
+            4.6809173046010374e-09,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.358040165512333e-07,
+            -1.5786546845736502e-07,
+            -2.4878108906946953e-07,
+            -5.083078713040512e-07,
+            -4.203500519586377e-07,
+            -2.5684652754736966e-07,
+            -1.196164769084325e-07,
+            -2.4174532415034813e-06,
+            -1.1494990130693526e-05,
+            -2.736844068832835e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            2.2837682133901526e-08,
+            3.3701232105899804e-08,
+            7.33477494683716e-08,
+            2.731870838698325e-07,
+            1.786982753082135e-07,
+            5.3731631306217246e-08,
+            6.987635708939643e-09,
+            6.247842258316194e-07,
+            4.990499287728122e-06,
+            5.6946698488745325e-06,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            1.9389436085843164e-09,
+            3.4897746686980164e-09,
+            7.547445989954172e-09,
+            1.6884223587034456e-08,
+            6.27657892712794e-08,
+            9.472364346213117e-08,
+            5.003437128101489e-07,
+            3.661316597698879e-07,
+            2.2069077727031774e-07,
+            1.093621654611921e-06,
+            1.7909632576802122e-06
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -3.787965122709668e-05
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.6549117404938033e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -544297826076.8431,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -3.308381859531797e-05,
+            "negative_raw_levels": 10
+          },
+          "surface_external": {
+            "rhs_equivalent_j": -288948991138.37506,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -2.0324125981500697e-05,
+            "negative_raw_levels": 9
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 76512376956.80869,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 1.9397053876949442e-09,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 11280845990.355146,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 6.840880434860162e-13,
+            "negative_raw_levels": 0
+          }
+        },
+        "independent_prescribed_work": {
+          "vertical_maximum_error_m2_s3": 1.8661194619196304e-21,
+          "combined_maximum_error_m2_s3": 9.996146830458318e-20,
+          "prescribed_diffusivity_m2_s": [
+            5.178457160452335e-05,
+            3.7912536906210286e-05,
+            3.428174579708261e-05,
+            3.268785146307318e-05,
+            3.181877667554011e-05,
+            3.129209920873049e-05,
+            3.095793030750122e-05,
+            3.0746977859206314e-05,
+            3.0611354132481723e-05,
+            3.052294937336187e-05
+          ],
+          "independently_reconstructed_interior_work_m2_s3": [
+            6.275907467655995e-11,
+            6.89801313066124e-11,
+            9.746296644472795e-11,
+            1.3062265968302862e-10,
+            1.3425098703198714e-10,
+            1.1284160902070066e-10,
+            6.25715784449387e-11,
+            9.959272309119354e-10,
+            3.613606023846814e-09,
+            1.2040983799796528e-08
+          ]
+        },
+        "prior_surface_external_rhs_upper_bound_j": -55450959771.01691
+      },
+      "control": {
+        "owned_index": [
+          66,
+          20
+        ],
+        "wet_levels": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "incoming_tke_j": 123393048597.05272,
+        "signed_sources_j": {
+          "vertical_friction": 11906368105.865425,
+          "bottom_friction": 0.0,
+          "advective_work": 233141557265.20227,
+          "vertical_conversion": -541423240521.13995,
+          "nonlinear_eos": 179674381891.30853,
+          "eke_direct": 0.0,
+          "eke_via_wave_shortcut": 502985478123.5366,
+          "surface_tracer": -785241091270.7916,
+          "surface_mechanical": 36597216067.98334
+        },
+        "signed_sources_m2_s2": {
+          "vertical_friction": [
+            1.1750980630926177e-13,
+            1.1107760905324512e-13,
+            8.027923966210365e-13,
+            1.75889123598187e-11,
+            3.187258962370367e-10,
+            1.3910064506530474e-10,
+            6.159816888053937e-09,
+            5.217011798832568e-08,
+            3.658026004281236e-08,
+            1.6271659245259097e-06,
+            0.0
+          ],
+          "bottom_friction": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "advective_work": [
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06,
+            1.2728646215878754e-06,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.2728646215878754e-06
+          ],
+          "vertical_conversion": [
+            -1.5865403768122277e-07,
+            -1.7821664761116503e-07,
+            -2.3303880297208119e-07,
+            -3.591853472923664e-07,
+            -4.816065255993567e-07,
+            -9.042637690786824e-07,
+            -7.232034609226895e-07,
+            -1.654314570266782e-06,
+            -5.308015957011959e-06,
+            -3.837335108425988e-05,
+            0.0
+          ],
+          "nonlinear_eos": [
+            3.06534577079445e-08,
+            4.334034079310611e-08,
+            6.65489962022101e-08,
+            1.3169668600032546e-07,
+            3.1028013150227137e-07,
+            7.076465055985097e-07,
+            5.6024549390683735e-08,
+            7.910967705431864e-07,
+            4.995991730090463e-07,
+            1.43487006570886e-05,
+            -0.0
+          ],
+          "eke_direct": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "eke_via_wave_shortcut": [
+            6.786269017554539e-09,
+            2.573168214925075e-09,
+            7.431755822504531e-09,
+            3.435723874738236e-08,
+            2.081692160368921e-07,
+            5.823281155359044e-07,
+            7.425701111721608e-07,
+            3.4106646031972518e-06,
+            5.829155809500135e-06,
+            1.3678625773574889e-05,
+            2.2783243520307057e-05
+          ],
+          "surface_tracer": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.00011085264894478029
+          ],
+          "surface_mechanical": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.166436639955972e-06
+          ]
+        },
+        "lanes": {
+          "archived": {
+            "rhs_equivalent_j": -238966281740.9826,
+            "budget_sign": -1,
+            "minimum_raw_tke_m2_s2": -8.118575454797552e-05,
+            "negative_raw_levels": 5
+          },
+          "surface_external": {
+            "rhs_equivalent_j": 546274809529.8091,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": -8.401047670839366e-06,
+            "negative_raw_levels": 4
+          },
+          "surface_external_and_no_interior_mixing_work": {
+            "rhs_equivalent_j": 908023668159.6404,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 2.6376799539843507e-09,
+            "negative_raw_levels": 0
+          },
+          "that_plus_cold_wave_and_advective_routing": {
+            "rhs_equivalent_j": 171896632770.90152,
+            "budget_sign": 1,
+            "minimum_raw_tke_m2_s2": 8.060287736430761e-13,
+            "negative_raw_levels": 0
+          }
+        }
+      }
+    }
+  ],
+  "negative_rhs_counts": {
+    "deficit": {
+      "archived": 7,
+      "surface_external": 7,
+      "surface_external_and_no_interior_mixing_work": 0,
+      "that_plus_cold_wave_and_advective_routing": 0
+    },
+    "control": {
+      "archived": 3,
+      "surface_external": 1,
+      "surface_external_and_no_interior_mixing_work": 0,
+      "that_plus_cold_wave_and_advective_routing": 0
+    }
+  },
+  "negative_raw_tke_counts": {
+    "deficit": {
+      "archived": 7,
+      "surface_external": 7,
+      "surface_external_and_no_interior_mixing_work": 0,
+      "that_plus_cold_wave_and_advective_routing": 0
+    },
+    "control": {
+      "archived": 7,
+      "surface_external": 7,
+      "surface_external_and_no_interior_mixing_work": 0,
+      "that_plus_cold_wave_and_advective_routing": 0
+    }
+  },
+  "scope": "Read-only source terms at the original 4\u00b0 phase-zero inputs projected to nonnegative TKE. Each intervention changes only the stated terms in the frozen TKE right-hand side. The positive controls are stock comparisons rather than tests of removing prescribed diffusivity when prognostic mixing is active.",
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "host_seconds": 0.21509525799774565,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-interior-source-balance-v1-specification.json",
+    "sha256": "289fba0988a52c2d7de3121c34b5dcc0dc4f1a88ad5fccbaee3fcd601eedb895"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_interior_source_balance_v1.py",
+    "sha256": "4ab3275da5973ffaf7077449b6b0b6bba3a288db73a89d0cd76dbb2c92f32710"
+  }
+}

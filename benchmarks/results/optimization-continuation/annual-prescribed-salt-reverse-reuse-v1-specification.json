@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_reverse_reuse_v1.py",
+    "sha256": "ad6317a0892a4b30e9647b6a6c587801dbeef28fb28e51e0c8bba79d0373c746"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "source_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1.json",
+    "sha256": "1eca016b8770c29d07065deeb02e93b12e9eaee6343e5949929bd159423cc8a5"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "incoming": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+    "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "control_indices": [
+    8,
+    9,
+    4
+  ],
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "question": "Can the unchanged two-step checkpoint reverse finish within its existing360s cap when each identical graph is compiled once and explicitly reused, including memory profiling?",
+  "physics": "Sameglobal4deg geometry/linearEOSoption5/prescribedpositive mixing and existing annual controlfamily, newheatcap and imposedclimatological saltboundary only. Incoming savedpre172state cast tobinary64, then originalcontrol preparation/EOS initialization applied. NumPyreference will start from actualsaved controlledGPUinputs and parameters. No changedannual/reference admission.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "Taylor_floor": 1e-10,
+    "minimum_Taylor_order": 1.7
+  },
+  "observations": "Same64physicalweighted features; derivativeprofile checks use original firstwindow60x60Cholesky and four15level groups, plus separately declared four-scalar block at same numericalbudget. Fullseeded reverse and all172checkpoint replay.",
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "minimum_free_GPU_mib": 6500,
+    "GPU_fraction": 0.45,
+    "maximum_snapshot_bytes": 100663296,
+    "maximum_timestep_or_product_evaluations": 6,
+    "forward_steps": 2,
+    "recomputed_steps": 2,
+    "reverse_steps": 2,
+    "terminal_gradient_calls": 1,
+    "control_VJP_calls": 1,
+    "compile_calls": 3
+  },
+  "cost_basis": "Measuredsignaturediagnostic31.22s total:5.47s reverseabstracttrace,.99s firstlower,.003s identicalsecondlower. Earlierone-stepreversefinished250.76s; two-stepplainJIT timedout360s at3394.96MiB. Same6.26MBreverseIR atbothsteps excludeschangedgraph. One explicitcompile pergraph keeps360s/4000MiB cap and separatescompile fromexecution. No modelhorizon extension or repeatedFDs.",
+  "stop_rule": "Stop on any provenance/source/operator/input/IR/signature/status/finiteness/replay/transpose/resource failure. Save stage and timings before each compile/execute. If solecompile hitscap, rejectcacheexplanation and inspectcompilersettings; no unchanged longerattempt. Ifcomplete, independently verify savedfullcotangent/controltranspose/replay before gatechange.",
+  "revision": "Only process-local executable reuse in test harness. Existing CheckpointedIntegrator schedule, forward/terminal/reverse functions, reversecompileroption0, all172carry and numericalcriteria unchanged. Reuse all verified forward/FD/reference evidence. Hardassert savedreverseIRhash and all execution signatures. Compile each graph once; return same executable during memoryprofiling. No core/runtime-source edits or ADformula changes.",
+  "reused_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-gpu/result.json",
+    "sha256": "64302c5cb5b3cb6c19fa09c7d532b8153c0162f9182bde8cb97887014757429f"
+  },
+  "reused_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-guard.json",
+    "sha256": "3ecf5fd3e2cf20cdc33cc5c04d3d056957aad7143aabfec98e2b2d9bb457b372"
+  },
+  "reused_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v3-gpu/result.json",
+    "sha256": "0481166426fde0215c85f3002029bda24446718551f8a0067cb5b0762aa2259c"
+  },
+  "reused_reverse_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v3-guard.json",
+    "sha256": "73b887efd360dece84907c68a1eea8e89172f38d49509976090d39dcd0d06e28"
+  },
+  "matched_memory_basis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu-guard.json",
+    "sha256": "66bd6d7ea5766fc1281ed85f08ad8a9f567052bd70eedb2a4511dcf4b6eac553"
+  },
+  "native_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-forward-v1.json",
+    "sha256": "a5556ad6ffcc32f1c01f60bef7d77d514caee91e14f5db46e9416e89a8dee564"
+  },
+  "forward_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-saved-v1.json",
+    "sha256": "83bd1317a8e5aabe743d63d19599b12e28f557420e9a3a2d8708745e13231c07"
+  },
+  "signature_proof": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-reverse-signature-v2-gpu/result.json",
+    "sha256": "cb2ccea6c5b25bdcf431f0181375ce2264e7dbbe474d76230f1197d01ac4eaf9"
+  }
+}

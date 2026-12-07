@@ -1,0 +1,29 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_inverse_arnoldi.py", line 50, in capture
+    raise RuntimeError('Captured fine engine')
+RuntimeError: Captured fine engine
+4 [{'value_real': 0.9974292559863812, 'value_imag': 0.0, 'modulus': 0.9974292559863812, 'original_residual': 0.01329695730589783, 'resolved_unstable': False}, {'value_real': 0.9969749321484053, 'value_imag': 0.0, 'modulus': 0.9969749321484053, 'original_residual': 0.019950197412763604, 'resolved_unstable': False}, {'value_real': 0.9921565649098749, 'value_imag': 0.0, 'modulus': 0.9921565649098749, 'original_residual': 0.03831709291009378, 'resolved_unstable': False}, {'value_real': 0.9828515479442608, 'value_imag': 0.0, 'modulus': 0.9828515479442608, 'original_residual': 0.038864746483326246, 'resolved_unstable': False}]
+8 [{'value_real': 0.9979706574464743, 'value_imag': 0.0, 'modulus': 0.9979706574464743, 'original_residual': 0.009031899980127517, 'resolved_unstable': False}, {'value_real': 0.997651498519369, 'value_imag': 0.0, 'modulus': 0.997651498519369, 'original_residual': 0.014698110888744603, 'resolved_unstable': False}, {'value_real': 0.9975546748610371, 'value_imag': -0.0013081216643740774, 'modulus': 0.99755553254914, 'original_residual': 0.012621417312530508, 'resolved_unstable': False}, {'value_real': 0.9975546748610371, 'value_imag': 0.0013081216643740774, 'modulus': 0.99755553254914, 'original_residual': 0.012621417312530508, 'resolved_unstable': False}, {'value_real': 0.9961108754618037, 'value_imag': 0.0, 'modulus': 0.9961108754618037, 'original_residual': 0.035813945817623934, 'resolved_unstable': False}, {'value_real': 0.9915328761546094, 'value_imag': 0.0, 'modulus': 0.9915328761546094, 'original_residual': 0.055862121300381914, 'resolved_unstable': False}]
+12 [{'value_real': 0.9980287401684986, 'value_imag': -9.609742568556484e-05, 'modulus': 0.9980287447949763, 'original_residual': 0.010588406258783805, 'resolved_unstable': False}, {'value_real': 0.9980287401684986, 'value_imag': 9.609742568556484e-05, 'modulus': 0.9980287447949763, 'original_residual': 0.010588406258783805, 'resolved_unstable': False}, {'value_real': 0.997877676747683, 'value_imag': -0.0014795387579386258, 'modulus': 0.9978787735924086, 'original_residual': 0.006098102304410415, 'resolved_unstable': False}, {'value_real': 0.997877676747683, 'value_imag': 0.0014795387579386258, 'modulus': 0.9978787735924086, 'original_residual': 0.006098102304410415, 'resolved_unstable': False}, {'value_real': 0.9977913341567541, 'value_imag': 0.0, 'modulus': 0.9977913341567541, 'original_residual': 0.015587441195752031, 'resolved_unstable': False}, {'value_real': 0.9971427815342182, 'value_imag': -0.0009313604714417487, 'modulus': 0.9971432164930599, 'original_residual': 0.020839333550607488, 'resolved_unstable': False}]
+16 [{'value_real': 0.998142449055336, 'value_imag': 0.0, 'modulus': 0.998142449055336, 'original_residual': 0.008338635905914878, 'resolved_unstable': False}, {'value_real': 0.998039436754158, 'value_imag': -0.00018627566240534324, 'modulus': 0.9980394541375502, 'original_residual': 0.009875733503997845, 'resolved_unstable': False}, {'value_real': 0.998039436754158, 'value_imag': 0.00018627566240534324, 'modulus': 0.9980394541375502, 'original_residual': 0.009875733503997845, 'resolved_unstable': False}, {'value_real': 0.997947994515257, 'value_imag': -0.001487607128210722, 'modulus': 0.997949103277312, 'original_residual': 0.005363017149011241, 'resolved_unstable': False}, {'value_real': 0.997947994515257, 'value_imag': 0.001487607128210722, 'modulus': 0.997949103277312, 'original_residual': 0.005363017149011241, 'resolved_unstable': False}, {'value_real': 0.9977516468859428, 'value_imag': 0.0, 'modulus': 0.9977516468859428, 'original_residual': 0.017964524731957802, 'resolved_unstable': False}]

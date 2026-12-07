@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [
+    {
+      "name": "original native point independently physically verified",
+      "passed": true
+    },
+    {
+      "name": "actual incoming symmetry and zero V justify conservative two-row reduction",
+      "passed": true
+    },
+    {
+      "name": "nonnegative original smooth energy field",
+      "passed": true
+    },
+    {
+      "name": "unchanged analytic total-energy average",
+      "passed": true
+    },
+    {
+      "name": "conservative positive donor-face energy transport",
+      "passed": true
+    },
+    {
+      "name": "closed incoming projected transport",
+      "passed": false
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "local_roots": 0,
+  "conditional_integrations": 0,
+  "calibration": [],
+  "solutions": [],
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "longdouble_bits": 64
+  },
+  "seconds": 0.07029143699037377,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_reference_v1.py\", line 81, in <module>\n    data=symmetric_fixture(64,control);fine_data[control]=data;native_coefficients[control]=b['kappaM'][2:-2,2]\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_reference_v1.py\", line 47, in symmetric_fixture\n    check(abs(data['ww'][:,-1]).max()<=500*eps*abs(data['ww']).max(),'closed incoming projected transport')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_reference_v1.py\", line 29, in check\n    report['checks'].append(dict(name=name,passed=bool(okay)));save();assert bool(okay),name\n                                                                             ~~~~^^^^^^\nAssertionError: closed incoming projected transport\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_reference_v1.py",
+    "sha256": "674cf4bb34f101cc6efd709e8ff1596b9aa5687392b4dc73959d2a6d1e4fd726"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-specification.json",
+    "sha256": "bdd0c0c1d4c8840fc8e1e3e50072814949b4cf9cc9882733e6b937ca270518db"
+  }
+}

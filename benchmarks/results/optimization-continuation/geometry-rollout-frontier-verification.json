@@ -1,0 +1,196 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_rollout_frontier_verification.py",
+    "sha256": "3a778bf9b845b14bce59b75195523660e89ad01c1258bd3fc5f6872c404df190"
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/result.json",
+      "sha256": "18f6a6585b1b49ed0fa26443700cb9ac60bbda270bf418a72bd890b479fab54e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_trajectory_rollout_frontier.py",
+      "sha256": "651468749cabcc0cbcc010ec7ec63f657492e38a521c33f1fc68b62e748ed115"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-validation-resume/result.json",
+      "sha256": "3feaa19ce90c39c71d234fcd8e194858d999eba681999fcf6df78958e91688cc"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-base.npz",
+      "sha256": "4d68ff6fd2f5e2a352d8cdbc7b735b534dc5ee19c5a32c561965228cb18f723d"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "tangent",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-tangent.npz",
+      "sha256": "32104113eef8a25e56007797d215baafcd543f518234b8ccd1eb3411161aae9d"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "plus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-plus-1e-5.npz",
+      "sha256": "3230d255716017e887ab8e8a16fbf47d2bca5356ffa9e4ea8ef00a2837c1f786"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "minus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-minus-1e-5.npz",
+      "sha256": "3d816876c24fee39f26139807f8844fd8f6e68e291c4bbd73beb0c86ccfd312e"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "plus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-plus-1e-7.npz",
+      "sha256": "425a0b6be338503a2af39d52154b30d124ef85345c38dea0c1f93c5899c6fdcf"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "minus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-minus-1e-7.npz",
+      "sha256": "26e44f65717f971faded2f973e394b03d851191f7ef98d2bfa8f4cd6b534d7cc"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-base.npz",
+      "sha256": "0c72645c42a663fd50181c0fa837d4315e59973f7904ddca05a23d3383380081"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "tangent",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-tangent.npz",
+      "sha256": "1a4a5454ddfe8c062e5af1821884a45cc28acdd68caee83edeeb17569f31dadf"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "plus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-plus-1e-5.npz",
+      "sha256": "4b4e044013894ab1de85f08662932bc77991bbc2a5cbf0648dbc80e91e520d9d"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "minus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-minus-1e-5.npz",
+      "sha256": "68413c7f73d08b606167539407102a5847ad50411c8a1e4817b80b366f181d68"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "plus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-plus-1e-7.npz",
+      "sha256": "d358aa125613351156b4d39ecbacba80ded2bd8189fa85229b75cbdd1705c495"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "minus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-minus-1e-7.npz",
+      "sha256": "105a133211fe82f84a667b9bbd8ba261d931438606cdd3efda2317bdac278284"
+    }
+  ],
+  "measurements": [
+    {
+      "model": "coarse",
+      "day": 4,
+      "epsilon": 1e-05,
+      "all_prognostic_fields_passed": false,
+      "active_tke_sign_crossings": 6,
+      "largest_tke_error": {
+        "index": [
+          59,
+          33,
+          5,
+          2
+        ],
+        "base": -0.0008062217266063554,
+        "plus": -0.0008062469232780029,
+        "minus": 6.751423821794978e-07,
+        "tangent": -0.0025196693895176417,
+        "secant_error": -40.3435836136196
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "epsilon": 1e-07,
+      "all_prognostic_fields_passed": true,
+      "active_tke_sign_crossings": 0,
+      "largest_tke_error": {
+        "index": [
+          2,
+          40,
+          13,
+          2
+        ],
+        "base": -0.0035191849826136947,
+        "plus": -0.0035191855592697735,
+        "minus": -0.003519184405845552,
+        "tangent": -0.005768768655454876,
+        "secant_error": 1.6475475288326227e-06
+      }
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "epsilon": 1e-05,
+      "all_prognostic_fields_passed": false,
+      "active_tke_sign_crossings": 1,
+      "largest_tke_error": {
+        "index": [
+          86,
+          71,
+          28,
+          0
+        ],
+        "base": -0.0006084347011159109,
+        "plus": -0.0006093758429037057,
+        "minus": -0.0006077580951254605,
+        "tangent": -0.07968790236425793,
+        "secant_error": -0.0011994865480035866
+      }
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "epsilon": 1e-07,
+      "all_prognostic_fields_passed": true,
+      "active_tke_sign_crossings": 0,
+      "largest_tke_error": {
+        "index": [
+          164,
+          61,
+          28,
+          0
+        ],
+        "base": -0.000713530919281584,
+        "plus": -0.000713523043939336,
+        "minus": -0.0007135388465769536,
+        "tangent": 0.07900921587356878,
+        "secant_error": 3.972214582356748e-06
+      }
+    }
+  ],
+  "field_tolerances": {
+    "rtol": 0.002,
+    "atol": 1e-08
+  },
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scalar_thirty_day_gate_passed": false,
+  "scope": "Saved-state reconstruction verifies early paired-field mismatches and scale-dependent TKE sign crossings. Both models pass the smaller scale at the recorded boundary. These endpoint comparisons do not distinguish a local step defect from propagated incoming error or prove a unique mechanism for the failed thirty-day scalar derivative. No alternate physics is adopted.",
+  "seconds": 3.688812735999818
+}

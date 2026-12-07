@@ -1,0 +1,126 @@
+{
+  "status": "one_actual_prognostic_reference_verified_active_friction_feedback_root_still_unresolved",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-decision-v1.json",
+    "sha256": "73f57643580189c55a0bf8da6a123f2238332f7201fef81c5d9e8d33c4c0e54a"
+  },
+  "prognostic_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-prognostic-v1-cpu/result.json",
+    "sha256": "829f53d618f5b13a645f2ed31e1834337759149d22bd9806dddee37bf5f5fab4"
+  },
+  "coverage_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/result.json",
+    "sha256": "b23cbfb4e34ef4c53a5b20a859ad93dc45c4242044f172c623b053a575cb3f8e"
+  },
+  "active_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/result.json",
+    "sha256": "8548d20836c3cc4efa12f6f440c95b37656566852a19a7184aef282c5d39889c"
+  },
+  "verified": {
+    "first_column": {
+      "root_trials": 34,
+      "root_residual": 1.221245327087673e-15,
+      "local_bank_relative_error": 1.8664437228736443e-16,
+      "finite_energy_error_J": 1.8199659612006135e-05,
+      "work_reference_error_J": -9.353540335760434e-07,
+      "total_energy_residual_J": 9.756340387993866e-06,
+      "background_fraction": 0.001183380728257789,
+      "mixing_work_J": 104084062007.99408,
+      "physical_TKE_final_J": 10217578013.595123,
+      "dissipation_J": 72951803895.16083,
+      "friction_credit_J": 2207439133.9910007,
+      "finite_EKE_debit_J": 185046004782.759,
+      "mean_viscosity_minimum": 0.00019999999999999996,
+      "mean_viscosity_maximum": 0.00019999999999999996
+    },
+    "feedback_coverage": {
+      "maximum_sampled_raw_viscosity_to_floor_ratio": 0.01644156551688375,
+      "maximum_linear_equilibrium_to_floor_threshold": 0.017921713902723714,
+      "geometric_length_limits_inactive_through_threshold": true,
+      "mixing_sink_dominates_heat_floor_difference": true,
+      "native_fresh_Prandtl_is10": true,
+      "nonnegative_comparison_forcing": true,
+      "frozen_system_viscosity_activation_excluded": true,
+      "argument": "Below the viscositythreshold,uncappedbuoyancylength makes rawnu linearinE. For the minimumlength segment,combined mixing/heat loss is at least the linearcomparison loss when gamma_mix>=gamma_heat. Native geometriccaps are inactive belowthreshold. Cooperative conservativeQand nonnegativeforcing imply the positive equilibrium bounds trajectories fromzero. The bound applies only to the accepted frozenN/M/Q/EKErate,not futurechangingthermodynamics."
+    },
+    "selected_unchanged_profile": {
+      "native_index": [
+        44,
+        8
+      ],
+      "longitude": 170.0,
+      "latitude": -54.0,
+      "kbot": 2,
+      "wet_levels": 14,
+      "active_viscosity_nodes": 11,
+      "maximum_viscosity_to_floor_ratio": 50.2297766687433,
+      "positive_source_excess_proxy_W": 3679689.9162164778,
+      "minimum_incoming_TKE": 1.2804376214710387e-06,
+      "physical_incoming_TKE_J": 2672195351779.098,
+      "profiles": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/active-column.npz",
+        "sha256": "16953e7fbd3a154780c761d80f5ee4eed66ba8093a4afb79c4b0bc6a0df763e4"
+      },
+      "selection": "Maximum captured positive-friction source weighted by viscosityexcess among whole-column nonnegativeTKE/EKE,stableN,nonnegativeEKErate andPr10profiles. Prefer identical14wetlevel/kbot2geometry. All inputs unchanged;sourceproxyis not a forward prediction."
+    },
+    "active_root_failure": {
+      "completed_DOP853_conditionals": 64,
+      "requests_including_stopped_request": 65,
+      "first_and_last_residual": [
+        1.8577432992172105,
+        2.7694550592173012e-08
+      ],
+      "best_fully_saved_trial": {
+        "trial": 42,
+        "residual": 2.4867885528609804e-12,
+        "background_fraction": 0.1373165694989799,
+        "minimum_stage_energy": 0.0,
+        "rhs_calls": 2882,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-42.npz",
+          "sha256": "4cc746f68250bba0775253312ded3c97c71f00fd98a939545ec7833488cf55ee"
+        }
+      },
+      "all_completed_minimum_stage_energies_nonnegative": true,
+      "no_accepted_root": true,
+      "no_independent_physical_verification": true
+    }
+  },
+  "interpretation": "A freshzero-energyactualcolumn now passes coupled EOS5source/thermalmoments,transport/dissipation,strictall-stageenergy and original finite-energy/work criteria with explicitunequalclocks. Its rawviscosity remainsbelowfloor;the checkedfrozencomparison bound excludesactivation at anyduration for the acceptedfrozenN/M/Q/source. This doesnot establish frictioncoefficientfeedback. An unchanged170E/54SpositiveTKEprofile with11activeviscositynodes was selected without forcing/energy scaling. Its rootreachedthe64conditionalevaluationcap before1e-13iterationaccuracy;no active-feedback physicalpass isclaimed.",
+  "scope": "One actual14levelprognosticreference with viscosityfloor active,plus source-feedback coverage diagnosis and a failed bounded activeprofile root. No nativecarry/AD/globaladoption or futureclimate/uniqueness claim. Originalphysics/criteria/cases/failures retained.",
+  "cost": {
+    "activation_start_utc": "2026-11-16T16:51:51+00:00",
+    "recorded_utc": "2026-11-16T17:08:51.499985+00:00",
+    "activation_minutes": 17.008333083333333,
+    "scientific_cycles": 3,
+    "guarded_seconds": 12.631592619000003,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "previous_aggregate_active_effort": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "At the best fully saved active-profile trial,is coupled mapping accuracy or the bounded root solve the limiting obstacle?",
+    "point": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-42.npz",
+      "sha256": "4cc746f68250bba0775253312ded3c97c71f00fd98a939545ec7833488cf55ee"
+    },
+    "trial": 42,
+    "DOP853_root_residual": 2.4867885528609804e-12,
+    "method": "Exactly one independentRK45conditional at unchangedsavedmeanviscosity/thermalcoefficients,usingthe frozenv2physicalhelper and actualpositiveprofile. No DOP853/root rerun. CompareRKmoments with savedDOPmoments at original1e-11/1e-16,thencompare actual log-root residual vectors and their difference.",
+    "discriminator": "If independentmapping disagreement is muchsmaller than rootresidual,the boundedroot/Jacobian path is limiting. If it is comparableor larger,the mappingnumericalresolution/floorcrossing is limiting. Preserve any failed originalmoment criterion;onepointdoesnotprove mechanismglobally.",
+    "budget": "30s512MiB,oneRK45conditional,zero newDOP853/root/native/AD. Stop first negativephysicalstage/reference/resource miss;capture allvectors andsource/energyhistory.",
+    "next": "Use the saved discrepancy/iteration structure to choose one targeted solver or integration repair with unchangedcriteria;no automatic evaluation/tolerance escalation. If ambiguous,choose a direct mapping discriminator rather thananotherwhole root."
+  },
+  "engineering": {
+    "new_production_increment": "None. Research source/column helper remains NumPy-longdouble;activefeedbackroot and portablefloat64/JAX/derivatives remain required before a production increment.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "last_verified": "16checks successful;open/non-draft/unmerged;no mergeperformed."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_criteria": "unchanged"
+  }
+}

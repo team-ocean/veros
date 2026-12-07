@@ -1,0 +1,17 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"epsilon": 3e-08, "step": 1080, "fields": {"temp": {"tangent_norm": 30.48187074765216, "secant_norm": 30.4804735114045, "relative_error": 9.35362101442327e-05}, "salt": {"tangent_norm": 10.034432076221412, "secant_norm": 10.034365190723632, "relative_error": 4.87043441875713e-05}, "tke": {"tangent_norm": 0.007461287568108656, "secant_norm": 0.007461391636956268, "relative_error": 0.0005121605353531514}, "eke": {"tangent_norm": 0.12231863591256113, "secant_norm": 0.12231674927934667, "relative_error": 0.0006582034989126312}}, "heat": 5.2451696319622, "heat_ad": 5.245229793836141, "heat_passed": true, "amoc": -0.43715366141820294, "amoc_ad": -0.43695360680414513, "amoc_passed": true}

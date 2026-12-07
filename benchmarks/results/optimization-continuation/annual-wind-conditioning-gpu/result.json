@@ -1,0 +1,2591 @@
+{
+  "status": "measured",
+  "stage": "conditioning_complete",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_wind_conditioning_probe.py",
+    "sha256": "989c06ab790d07d423b8a964a51b9cfb3726fdc3b07ed5a62aec63d29e7fae0e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-specification.json",
+    "sha256": "fdd75e641d602e8f2a0c4cdcd729ecd202a2cebdecd82713e09590ec3f003574"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "provenance": {
+    "commit": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+    "working_tree": "M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/baseline.py\n M benchmarks/ad_demos/finite_response.py\n M benchmarks/ad_demos/provenance.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/design/shadowing-evaluation-plan.md\n M test/ad_baseline_test.py\n M test/ad_provenance_test.py\n M test/checkpointing_test.py\n M test/geometry_reference_scope_test.py\n M test/scipy_jax_residual_test.py\n M veros/checkpointing.py\n?? benchmarks/ad_demos/energy_limited_column.py\n?? benchmarks/ad_demos/fixed_grid.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/native_reverse_regression.py\n?? benchmarks/ad_demos/observation_evidence.py\n?? benchmarks/ad_demos/passage.py\n?? benchmarks/ad_demos/passage_forward.py\n?? benchmarks/ad_demos/passage_preflight.py\n?? benchmarks/ad_demos/passage_pressure.py\n?? benchmarks/ad_demos/passage_response.py\n?? benchmarks/ad_demos/passage_rest_diagnosis.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/chaotic-response-feasibility.md\n?? doc/design/geometry-study-specifications.md\n?? doc/design/global-response-feasibility-decision.md\n?? doc/design/neutral-tke-formulation-decision.md\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-completion-gates.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-goal-ledger.md\n?? doc/design/optimization-handoff.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? doc/paper/\n?? test/ad_triage_test.py\n?? test/energy_limited_column_test.py\n?? test/fixed_grid_test.py\n?? test/native_reverse_regression_test.py\n?? test/passage_forward_test.py\n?? test/passage_preflight_test.py\n?? test/passage_pressure_test.py\n?? test/passage_response_test.py\n?? test/reference_alignment_verifier_test.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "1d6853c2033a8f8803a35c4247fb751fa23c07d8a7e8fa02082995d4157ea350",
+      "veros/ocean_response.py": "fa66e12fb7f87ba9579d9419c804c6f6a95183a805029e6e70956392f1a3db13",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+      "veros/pyom_compat.py": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394",
+      "veros/remapping.py": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/tke_energy.py": "78858955a270abfd636ca48c073621fb63fb99b45f143b5ac37530a528c109ac",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "5e90b8aab725250238863b7211a1332f06bf95c5967a3ca1afacbe5b12800c39",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+      "benchmarks/ad_demos/fixed_grid.py": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/native_reverse_regression.py": "62f3bb80b2a4bbf786ddb843e9178beebe63a45da4246e92055807b2595caa9c",
+      "benchmarks/ad_demos/observation_evidence.py": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2",
+      "benchmarks/ad_demos/passage.py": "ce1e90257ec6dc8f60181b8e02712fcceef48c8a33be94bb9a3b747c036a6aca",
+      "benchmarks/ad_demos/passage_forward.py": "fef9fc1fae1700772c9b74b4b5a5a119d13529dd2ab4ed036e949697bde90a8c",
+      "benchmarks/ad_demos/passage_preflight.py": "e21dbbfdbd4c5c13e901bf6165768511ee87310b4353938bdb4392f3e791ace1",
+      "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+      "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6",
+      "benchmarks/ad_demos/passage_rest_diagnosis.py": "bd23d148a56e830df24479e31b7ab02a39cdc0a99593cb3828cdba5947311163",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/triage.py": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "2e8a4c6ebac3bb4a8ec198be94aa80772ad44b38b5a63049db2644aa7bf20fcb",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707",
+      "benchmarks/ad_demos/feasibility.py": "8b3373a4cfb8f2851c3817ecc2f2a8b1fa7e92fa791e3b6891249d2d5cadff7d",
+      "benchmarks/ad_demos/finite_response.py": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f",
+      "benchmarks/ad_demos/geometry_reference.py": "b7e0586ecc85c2678f9fa7ccd2ac1580c9a0f023da4727be2823c034fc7ce249",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "039ea5a622d714489e87a03ee93635642714fabc352f9645822680fd766b7450",
+      "benchmarks/ad_demos/grid_reference.py": "9d465310e59f972412f389e5b2ed204fbbb72481c7ce90530f9ea22a861c25f7",
+      "benchmarks/ad_demos/inverse.py": "4b45053d06539ce7623e843ae0361d550f3fecd2349c906860dda3f98d7be6ba",
+      "benchmarks/ad_demos/m1.py": "117ca5a6d1a3cdcba2648bae3d92e1db9eaf0a716026249473f77dc3a3b229c8",
+      "benchmarks/ad_demos/m2.py": "1924127645c305481f838a3d4232a5e73a638db02276f51080d5a552e9b3725d",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/nonintrusive_shadowing.py": "bd88ffb584fa11d03fb35a67e0e974f3ffc3bd0bf6c1446d92a79f86beec1488",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/provenance.py": "400e069d1f6d532bcd717bcec9cd2d03ae6ad580232ac17505e4263d6926aadb",
+      "benchmarks/ad_demos/research.py": "32482cb748163a09bb98b109f6857a621d23f3e1066bba3958043fe38d775e37",
+      "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "benchmarks/ad_demos/responses.py": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "e8063ecafa10af13f58113bcc28ac5965348d109702b2251121ca7d4c4ddb4e7"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/sources/486a53e769ebe280991f77458d0355fa5add563842aab0a4e976299236047f3c.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "gpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cuda:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cuda,cpu",
+      "JAX_COMPILATION_CACHE_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/jax-gpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "checks": [
+    {
+      "name": "all original inputs including diagnostics and parameters bitwise",
+      "passed": true,
+      "detail": {
+        "compared_fields": 172,
+        "model_fields": 125
+      }
+    },
+    {
+      "name": "all original candidate baseline observations bitwise",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "ordinary canonical wind product unchanged",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "affine-coordinate derivative unchanged",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "affine-coordinate value identity at original primal criterion",
+      "passed": true,
+      "detail": 6.821210263296962e-13
+    }
+  ],
+  "evaluations": [],
+  "FD": [],
+  "ordinary_calls": 0,
+  "new_forward_steps": 360,
+  "new_tangent_steps": 360,
+  "physical_change_adopted": false,
+  "noisy_fit_performed": false,
+  "seconds": 54.75772994093131,
+  "increment_override": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_increment_override_v2.py",
+      "sha256": "b062fe865a2f7f5142a54ca51cf85a9c4584c0a3dd4c647387544ac0931c3517"
+    },
+    "candidates": [
+      {
+        "original": {
+          "path": "/home/dion/codes/veros/veros/core/isoneutral/diffusion.py",
+          "sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f"
+        },
+        "function": "_calc_implicit_part",
+        "changed_statement_indices": [
+          15,
+          16
+        ],
+        "restoring_changed_statements_matches_original_AST": true,
+        "unchanged": "Matrices, bottom-edge diagonals, masks, surface-source additions, dry fallback, boundary exchange and final-minus-initial diagnostics.",
+        "variant": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/increment_redi.py",
+          "sha256": "89f81a9ee5f5e45a4e2ccebcc4eb85b3bec888c52ddb24f419b41ce6432e194c"
+        }
+      },
+      {
+        "original": {
+          "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+          "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+        },
+        "function": "vertmix_tempsalt",
+        "changed_statement_indices": [
+          18,
+          21,
+          22,
+          25
+        ],
+        "restoring_changed_statements_matches_original_AST": true,
+        "unchanged": "Matrices, bottom-edge diagonals, masks, surface-source additions, dry fallback, boundary exchange and final-minus-initial diagnostics.",
+        "variant": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/increment_vertical.py",
+          "sha256": "bd2366cb318d9e2c8496b8e8e487a30dfd4674a1a702ccd5f3cab1c68dcc1025"
+        }
+      }
+    ],
+    "production_source_changed": false,
+    "scope": "Research increment arithmetic on the ideal conservative backward-Euler equations. Rounded assembled diagonals need not retain exact row sums, so bitwise identity or exact equivalence to the rounded absolute-tracer linear system is not claimed."
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/fixed-profile-reference.npz",
+    "sha256": "ed2914aacf86eb5c2809bae225bb199a18dccd6a780c497659d0f0415cb74c90"
+  },
+  "threshold_samples": [
+    {
+      "input_step": 1,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": null,
+      "estimated_negative_switch_magnitude": null
+    },
+    {
+      "input_step": 2,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": null,
+      "estimated_negative_switch_magnitude": null
+    },
+    {
+      "input_step": 3,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 16.39686254145245,
+      "estimated_negative_switch_magnitude": 5.628980685549644
+    },
+    {
+      "input_step": 4,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 8.302048595023138,
+      "estimated_negative_switch_magnitude": 4.825163561191551
+    },
+    {
+      "input_step": 5,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.14726984183520958,
+      "estimated_negative_switch_magnitude": 4.208773228810819
+    },
+    {
+      "input_step": 6,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 3.9666303876512874,
+      "estimated_negative_switch_magnitude": 0.7720973145631721
+    },
+    {
+      "input_step": 7,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 1.2854495476790604,
+      "estimated_negative_switch_magnitude": 1.0513494784059052
+    },
+    {
+      "input_step": 8,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 1.7927457669512343,
+      "estimated_negative_switch_magnitude": 0.8593814581201544
+    },
+    {
+      "input_step": 9,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.81369634974947,
+      "estimated_negative_switch_magnitude": 0.0067832971818259
+    },
+    {
+      "input_step": 10,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.5836908267295922,
+      "estimated_negative_switch_magnitude": 0.2876467480795975
+    },
+    {
+      "input_step": 11,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.1161453812701087,
+      "estimated_negative_switch_magnitude": 0.34530045353305117
+    },
+    {
+      "input_step": 12,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.09206233214024269,
+      "estimated_negative_switch_magnitude": 0.015590438478063977
+    },
+    {
+      "input_step": 13,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.022143565529841574,
+      "estimated_negative_switch_magnitude": 0.1437850957069279
+    },
+    {
+      "input_step": 14,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.24147667787344765,
+      "estimated_negative_switch_magnitude": 0.03233565301457248
+    },
+    {
+      "input_step": 15,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.3736189861333027,
+      "estimated_negative_switch_magnitude": 0.12873544960167954
+    },
+    {
+      "input_step": 16,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05112373802131816,
+      "estimated_negative_switch_magnitude": 0.17313928318547006
+    },
+    {
+      "input_step": 17,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.16148541095901525,
+      "estimated_negative_switch_magnitude": 0.2496562957042571
+    },
+    {
+      "input_step": 18,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.07503886544298018,
+      "estimated_negative_switch_magnitude": 0.06535195081093223
+    },
+    {
+      "input_step": 19,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.027728961572433253,
+      "estimated_negative_switch_magnitude": 0.05259616770235043
+    },
+    {
+      "input_step": 20,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05556583321020928,
+      "estimated_negative_switch_magnitude": 0.0691702481430676
+    },
+    {
+      "input_step": 21,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.07854795827710864,
+      "estimated_negative_switch_magnitude": 0.04193703773376828
+    },
+    {
+      "input_step": 22,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0743882907770123,
+      "estimated_negative_switch_magnitude": 0.07812629442112821
+    },
+    {
+      "input_step": 23,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.1271957127170807,
+      "estimated_negative_switch_magnitude": 0.03412282616734401
+    },
+    {
+      "input_step": 24,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.2129832070461234,
+      "estimated_negative_switch_magnitude": 0.12392901756569956
+    },
+    {
+      "input_step": 25,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.053824950258490295,
+      "estimated_negative_switch_magnitude": 0.14042233164560053
+    },
+    {
+      "input_step": 26,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.22315944632478982,
+      "estimated_negative_switch_magnitude": 0.005097825187161339
+    },
+    {
+      "input_step": 27,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.20037246204692688,
+      "estimated_negative_switch_magnitude": 0.042913537655954605
+    },
+    {
+      "input_step": 28,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.023327422945043603,
+      "estimated_negative_switch_magnitude": 0.027602852401460827
+    },
+    {
+      "input_step": 29,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0319468358905686,
+      "estimated_negative_switch_magnitude": 0.03272273772911492
+    },
+    {
+      "input_step": 30,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.019294921581175607,
+      "estimated_negative_switch_magnitude": 0.037753684287588
+    },
+    {
+      "input_step": 31,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05945758439824941,
+      "estimated_negative_switch_magnitude": 0.06697812929329997
+    },
+    {
+      "input_step": 32,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06813502333864332,
+      "estimated_negative_switch_magnitude": 0.13218441563978453
+    },
+    {
+      "input_step": 33,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.016669451221509004,
+      "estimated_negative_switch_magnitude": 0.1387542342202404
+    },
+    {
+      "input_step": 34,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.001983258038489822,
+      "estimated_negative_switch_magnitude": 0.04140398496688782
+    },
+    {
+      "input_step": 35,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.004642134581502799,
+      "estimated_negative_switch_magnitude": 0.05555434008238997
+    },
+    {
+      "input_step": 36,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.11456958276175595,
+      "estimated_negative_switch_magnitude": 0.03906658528189984
+    },
+    {
+      "input_step": 37,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.055820670779418914,
+      "estimated_negative_switch_magnitude": 0.0418740197861793
+    },
+    {
+      "input_step": 38,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.003945778834646537,
+      "estimated_negative_switch_magnitude": 0.003721136325170502
+    },
+    {
+      "input_step": 39,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.009453814251311176,
+      "estimated_negative_switch_magnitude": 0.037422624080855685
+    },
+    {
+      "input_step": 40,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0353209168109458,
+      "estimated_negative_switch_magnitude": 0.03879533666511048
+    },
+    {
+      "input_step": 41,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03245859348350205,
+      "estimated_negative_switch_magnitude": 0.059735672613751546
+    },
+    {
+      "input_step": 42,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02561928571065931,
+      "estimated_negative_switch_magnitude": 0.02504437569487962
+    },
+    {
+      "input_step": 43,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011128096445156502,
+      "estimated_negative_switch_magnitude": 0.018925659170334636
+    },
+    {
+      "input_step": 44,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.054522813615469415,
+      "estimated_negative_switch_magnitude": 0.004387090518477461
+    },
+    {
+      "input_step": 45,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05280411318480199,
+      "estimated_negative_switch_magnitude": 0.0015948382221455096
+    },
+    {
+      "input_step": 46,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08906855815594868,
+      "estimated_negative_switch_magnitude": 0.03819890013257083
+    },
+    {
+      "input_step": 47,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0003248544304339158,
+      "estimated_negative_switch_magnitude": 0.009735266530010882
+    },
+    {
+      "input_step": 48,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.045494747410593124,
+      "estimated_negative_switch_magnitude": 0.10835200425673049
+    },
+    {
+      "input_step": 49,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0029095578563321004,
+      "estimated_negative_switch_magnitude": 0.12557085133567836
+    },
+    {
+      "input_step": 50,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.009482615855537705,
+      "estimated_negative_switch_magnitude": 0.002349616395493997
+    },
+    {
+      "input_step": 51,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012820483141120803,
+      "estimated_negative_switch_magnitude": 0.02945875915179061
+    },
+    {
+      "input_step": 52,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.11964950703723734,
+      "estimated_negative_switch_magnitude": 0.00035815849721566813
+    },
+    {
+      "input_step": 53,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08484997259592837,
+      "estimated_negative_switch_magnitude": 0.05096201387315773
+    },
+    {
+      "input_step": 54,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.10383997048874856,
+      "estimated_negative_switch_magnitude": 0.14541120478147948
+    },
+    {
+      "input_step": 55,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.14438051617945996,
+      "estimated_negative_switch_magnitude": 0.017990531630857592
+    },
+    {
+      "input_step": 56,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.1396188999825523,
+      "estimated_negative_switch_magnitude": 0.0024963543536815594
+    },
+    {
+      "input_step": 57,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06674498586076226,
+      "estimated_negative_switch_magnitude": 0.04074328152842905
+    },
+    {
+      "input_step": 58,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012766760799397738,
+      "estimated_negative_switch_magnitude": 0.017096909866031268
+    },
+    {
+      "input_step": 59,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08993918102885648,
+      "estimated_negative_switch_magnitude": 0.03998989646326641
+    },
+    {
+      "input_step": 60,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.12669480939846195,
+      "estimated_negative_switch_magnitude": 0.07509099378267418
+    },
+    {
+      "input_step": 61,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.041267853646274055,
+      "estimated_negative_switch_magnitude": 0.11039835634407376
+    },
+    {
+      "input_step": 62,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04780727585752417,
+      "estimated_negative_switch_magnitude": 0.030686858261720455
+    },
+    {
+      "input_step": 63,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08322414570519525,
+      "estimated_negative_switch_magnitude": 0.027481851286476663
+    },
+    {
+      "input_step": 64,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011126579025439003,
+      "estimated_negative_switch_magnitude": 0.1411391438545048
+    },
+    {
+      "input_step": 65,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0030732111729933633,
+      "estimated_negative_switch_magnitude": 0.1030074181643115
+    },
+    {
+      "input_step": 66,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.01588435000907399,
+      "estimated_negative_switch_magnitude": 0.02049343403008844
+    },
+    {
+      "input_step": 67,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00129795763705128,
+      "estimated_negative_switch_magnitude": 0.0030540458358110064
+    },
+    {
+      "input_step": 68,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.017785986913797614,
+      "estimated_negative_switch_magnitude": 0.022212424565871105
+    },
+    {
+      "input_step": 69,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.027266408581753613,
+      "estimated_negative_switch_magnitude": 0.0037199146137921425
+    },
+    {
+      "input_step": 70,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0005780644873985206,
+      "estimated_negative_switch_magnitude": 0.012685953554704815
+    },
+    {
+      "input_step": 71,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04909470583321783,
+      "estimated_negative_switch_magnitude": 0.015672037287777402
+    },
+    {
+      "input_step": 72,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0002556069854227167,
+      "estimated_negative_switch_magnitude": 0.05297298992875866
+    },
+    {
+      "input_step": 73,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05118339312472998,
+      "estimated_negative_switch_magnitude": 0.009312164739706245
+    },
+    {
+      "input_step": 74,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011000211058420346,
+      "estimated_negative_switch_magnitude": 0.11424837592803512
+    },
+    {
+      "input_step": 75,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.041242538186085254,
+      "estimated_negative_switch_magnitude": 0.18713550682852217
+    },
+    {
+      "input_step": 76,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.009271087203260468,
+      "estimated_negative_switch_magnitude": 0.06331282619277859
+    },
+    {
+      "input_step": 77,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.023576482172969555,
+      "estimated_negative_switch_magnitude": 0.016549041916147894
+    },
+    {
+      "input_step": 78,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012979084651419266,
+      "estimated_negative_switch_magnitude": 0.045048353443728074
+    },
+    {
+      "input_step": 79,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0017473101295952028,
+      "estimated_negative_switch_magnitude": 0.027083570682229444
+    },
+    {
+      "input_step": 80,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02909094767985334,
+      "estimated_negative_switch_magnitude": 0.009745648244115416
+    },
+    {
+      "input_step": 81,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06602483349972033,
+      "estimated_negative_switch_magnitude": 0.014418472773518511
+    },
+    {
+      "input_step": 82,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06681768362066298,
+      "estimated_negative_switch_magnitude": 0.11661272144544994
+    },
+    {
+      "input_step": 83,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.048478834479102534,
+      "estimated_negative_switch_magnitude": 0.08713409046731894
+    },
+    {
+      "input_step": 84,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03895147079697996,
+      "estimated_negative_switch_magnitude": 0.05127574173474633
+    },
+    {
+      "input_step": 85,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03901881483506017,
+      "estimated_negative_switch_magnitude": 0.017507544182763207
+    },
+    {
+      "input_step": 86,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.016598246142239415,
+      "estimated_negative_switch_magnitude": 0.13800747873821687
+    },
+    {
+      "input_step": 87,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0712749471616732,
+      "estimated_negative_switch_magnitude": 0.014801395634163663
+    },
+    {
+      "input_step": 88,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.10494277859256693,
+      "estimated_negative_switch_magnitude": 0.009215636636589487
+    },
+    {
+      "input_step": 89,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04526952166137799,
+      "estimated_negative_switch_magnitude": 0.004508607066844857
+    },
+    {
+      "input_step": 90,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05361748890577297,
+      "estimated_negative_switch_magnitude": 0.08098585324072725
+    },
+    {
+      "input_step": 91,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.028216383319904673,
+      "estimated_negative_switch_magnitude": 0.02591532719536092
+    },
+    {
+      "input_step": 92,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.016105879108960205,
+      "estimated_negative_switch_magnitude": 0.0662093720387955
+    },
+    {
+      "input_step": 93,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0066919456827331,
+      "estimated_negative_switch_magnitude": 0.12076093117145313
+    },
+    {
+      "input_step": 94,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.010320717811274548,
+      "estimated_negative_switch_magnitude": 0.0591240371327999
+    },
+    {
+      "input_step": 95,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.020153369250632103,
+      "estimated_negative_switch_magnitude": 0.019785857190676288
+    },
+    {
+      "input_step": 96,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0041896373153640296,
+      "estimated_negative_switch_magnitude": 0.01667677741449359
+    },
+    {
+      "input_step": 97,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.006459559759796285,
+      "estimated_negative_switch_magnitude": 0.04764008641271328
+    },
+    {
+      "input_step": 98,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.007187939090886335,
+      "estimated_negative_switch_magnitude": 0.004624998976757406
+    },
+    {
+      "input_step": 99,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.037632933010134074,
+      "estimated_negative_switch_magnitude": 0.05549021356059289
+    },
+    {
+      "input_step": 100,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0356947147686995,
+      "estimated_negative_switch_magnitude": 0.08728216976989345
+    },
+    {
+      "input_step": 101,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.017629731134803237,
+      "estimated_negative_switch_magnitude": 0.008579297162569865
+    },
+    {
+      "input_step": 102,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002336411610246035,
+      "estimated_negative_switch_magnitude": 0.04148580561562886
+    },
+    {
+      "input_step": 103,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.030762946553006557,
+      "estimated_negative_switch_magnitude": 0.04304641462745778
+    },
+    {
+      "input_step": 104,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.053403829737267976,
+      "estimated_negative_switch_magnitude": 0.014353427425227725
+    },
+    {
+      "input_step": 105,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.07512537651968458,
+      "estimated_negative_switch_magnitude": 0.08988491421479938
+    },
+    {
+      "input_step": 106,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02624348624657534,
+      "estimated_negative_switch_magnitude": 0.010456523995592479
+    },
+    {
+      "input_step": 107,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04438892108060763,
+      "estimated_negative_switch_magnitude": 0.02093442472025289
+    },
+    {
+      "input_step": 108,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.039792912117232994,
+      "estimated_negative_switch_magnitude": 0.01194179635479539
+    },
+    {
+      "input_step": 109,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04914015185609168,
+      "estimated_negative_switch_magnitude": 0.07057879353675622
+    },
+    {
+      "input_step": 110,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012488365580528045,
+      "estimated_negative_switch_magnitude": 0.0531640757145798
+    },
+    {
+      "input_step": 111,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0002189228151518897,
+      "estimated_negative_switch_magnitude": 0.010630585529569712
+    },
+    {
+      "input_step": 112,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03565595248929516,
+      "estimated_negative_switch_magnitude": 0.04192393988168951
+    },
+    {
+      "input_step": 113,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.030888327861506224,
+      "estimated_negative_switch_magnitude": 0.12397657390695367
+    },
+    {
+      "input_step": 114,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06578080777411628,
+      "estimated_negative_switch_magnitude": 0.013778700211987837
+    },
+    {
+      "input_step": 115,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0002641659543741774,
+      "estimated_negative_switch_magnitude": 0.14875879716888907
+    },
+    {
+      "input_step": 116,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04160432101018101,
+      "estimated_negative_switch_magnitude": 0.0362843987244735
+    },
+    {
+      "input_step": 117,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03944033938213613,
+      "estimated_negative_switch_magnitude": 0.01218834858985508
+    },
+    {
+      "input_step": 118,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0274717397595295,
+      "estimated_negative_switch_magnitude": 0.09704195649443222
+    },
+    {
+      "input_step": 119,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02126190544941993,
+      "estimated_negative_switch_magnitude": 0.021567761953014138
+    },
+    {
+      "input_step": 120,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.019439874060278264,
+      "estimated_negative_switch_magnitude": 0.05592666790077125
+    },
+    {
+      "input_step": 121,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0039014684766316087,
+      "estimated_negative_switch_magnitude": 0.00815105211111147
+    },
+    {
+      "input_step": 122,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012691903346820008,
+      "estimated_negative_switch_magnitude": 0.027396711769312264
+    },
+    {
+      "input_step": 123,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0034962714077696653,
+      "estimated_negative_switch_magnitude": 0.0063202567599091285
+    },
+    {
+      "input_step": 124,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.001291804873680381,
+      "estimated_negative_switch_magnitude": 0.01083632833034928
+    },
+    {
+      "input_step": 125,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.006113162811732082,
+      "estimated_negative_switch_magnitude": 0.0201328952768193
+    },
+    {
+      "input_step": 126,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.020539031820435344,
+      "estimated_negative_switch_magnitude": 0.0015817202161188034
+    },
+    {
+      "input_step": 127,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.004311399461429137,
+      "estimated_negative_switch_magnitude": 0.01663093116123532
+    },
+    {
+      "input_step": 128,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05871031250981985,
+      "estimated_negative_switch_magnitude": 0.007794492404266236
+    },
+    {
+      "input_step": 129,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03494401763008301,
+      "estimated_negative_switch_magnitude": 0.023682138755644906
+    },
+    {
+      "input_step": 130,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.013114644159753785,
+      "estimated_negative_switch_magnitude": 0.0011702480405786676
+    },
+    {
+      "input_step": 131,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.018726825398408416,
+      "estimated_negative_switch_magnitude": 0.006652742299913072
+    },
+    {
+      "input_step": 132,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.035377989517112005,
+      "estimated_negative_switch_magnitude": 0.02432109654561286
+    },
+    {
+      "input_step": 133,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06965651192971056,
+      "estimated_negative_switch_magnitude": 0.06337668237813845
+    },
+    {
+      "input_step": 134,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.055767951064602445,
+      "estimated_negative_switch_magnitude": 0.034478471322528854
+    },
+    {
+      "input_step": 135,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.021011568261096878,
+      "estimated_negative_switch_magnitude": 0.1869579336876493
+    },
+    {
+      "input_step": 136,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0009043624169728201,
+      "estimated_negative_switch_magnitude": 0.10500613513825105
+    },
+    {
+      "input_step": 137,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.013899658202409385,
+      "estimated_negative_switch_magnitude": 0.02572952015571872
+    },
+    {
+      "input_step": 138,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.013916513511556775,
+      "estimated_negative_switch_magnitude": 0.08482146446648015
+    },
+    {
+      "input_step": 139,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03777346930752626,
+      "estimated_negative_switch_magnitude": 0.03626933418572061
+    },
+    {
+      "input_step": 140,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.005355738521816762,
+      "estimated_negative_switch_magnitude": 0.059735712176469544
+    },
+    {
+      "input_step": 141,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.021914000291292222,
+      "estimated_negative_switch_magnitude": 0.0012815424636559
+    },
+    {
+      "input_step": 142,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0017391897820968622,
+      "estimated_negative_switch_magnitude": 0.005978997218250774
+    },
+    {
+      "input_step": 143,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002705013528443827,
+      "estimated_negative_switch_magnitude": 0.029853549835137026
+    },
+    {
+      "input_step": 144,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.038077045837545544,
+      "estimated_negative_switch_magnitude": 0.005189128774655162
+    },
+    {
+      "input_step": 145,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.017476156929231917,
+      "estimated_negative_switch_magnitude": 0.00943219502102169
+    },
+    {
+      "input_step": 146,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.004956632728625872,
+      "estimated_negative_switch_magnitude": 0.0014910492580850782
+    },
+    {
+      "input_step": 147,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.036858335828354946,
+      "estimated_negative_switch_magnitude": 0.0059821431836920135
+    },
+    {
+      "input_step": 148,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0015573321853366,
+      "estimated_negative_switch_magnitude": 0.11240369721710194
+    },
+    {
+      "input_step": 149,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03849661475326348,
+      "estimated_negative_switch_magnitude": 0.0011900491926266365
+    },
+    {
+      "input_step": 150,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.005523363514325383,
+      "estimated_negative_switch_magnitude": 0.041122865858789236
+    },
+    {
+      "input_step": 151,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02808290642683022,
+      "estimated_negative_switch_magnitude": 0.042066956315751844
+    },
+    {
+      "input_step": 152,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.024160447130905836,
+      "estimated_negative_switch_magnitude": 0.005545932764764813
+    },
+    {
+      "input_step": 153,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06531120129353121,
+      "estimated_negative_switch_magnitude": 0.011933344740436272
+    },
+    {
+      "input_step": 154,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03573940577765891,
+      "estimated_negative_switch_magnitude": 0.05512940768666117
+    },
+    {
+      "input_step": 155,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04458350118524503,
+      "estimated_negative_switch_magnitude": 0.12333545826291042
+    },
+    {
+      "input_step": 156,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.016877565529475426,
+      "estimated_negative_switch_magnitude": 0.008188022503383068
+    },
+    {
+      "input_step": 157,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02396264030227821,
+      "estimated_negative_switch_magnitude": 0.014639485281254342
+    },
+    {
+      "input_step": 158,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.051321504088299726,
+      "estimated_negative_switch_magnitude": 0.022755712208283704
+    },
+    {
+      "input_step": 159,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.008256269201908275,
+      "estimated_negative_switch_magnitude": 0.02922314761158925
+    },
+    {
+      "input_step": 160,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.005616965004575937,
+      "estimated_negative_switch_magnitude": 0.0006049149707596774
+    },
+    {
+      "input_step": 161,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0027258887734184904,
+      "estimated_negative_switch_magnitude": 0.012861386702151619
+    },
+    {
+      "input_step": 162,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03587862657166296,
+      "estimated_negative_switch_magnitude": 0.047744205195678534
+    },
+    {
+      "input_step": 163,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012971297153947342,
+      "estimated_negative_switch_magnitude": 0.04131617595838716
+    },
+    {
+      "input_step": 164,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.020961423062013578,
+      "estimated_negative_switch_magnitude": 0.028760212991089544
+    },
+    {
+      "input_step": 165,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.000798135561048439,
+      "estimated_negative_switch_magnitude": 0.01825547779478967
+    },
+    {
+      "input_step": 166,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0065006158412124464,
+      "estimated_negative_switch_magnitude": 0.019301690019893233
+    },
+    {
+      "input_step": 167,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.015700837233710595,
+      "estimated_negative_switch_magnitude": 0.013353075382423639
+    },
+    {
+      "input_step": 168,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.01728692022510155,
+      "estimated_negative_switch_magnitude": 0.01935461273453478
+    },
+    {
+      "input_step": 169,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.016092915336850207,
+      "estimated_negative_switch_magnitude": 0.0418354968890333
+    },
+    {
+      "input_step": 170,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.046199463643346574,
+      "estimated_negative_switch_magnitude": 0.0044164833625840606
+    },
+    {
+      "input_step": 171,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.014027346235624273,
+      "estimated_negative_switch_magnitude": 0.002704356284784716
+    },
+    {
+      "input_step": 172,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0060850195391476125,
+      "estimated_negative_switch_magnitude": 0.005229684560369328
+    },
+    {
+      "input_step": 173,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06682022377775136,
+      "estimated_negative_switch_magnitude": 0.013001571510693338
+    },
+    {
+      "input_step": 174,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02774020433659143,
+      "estimated_negative_switch_magnitude": 0.0031992387687385785
+    },
+    {
+      "input_step": 175,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.01340077611813462,
+      "estimated_negative_switch_magnitude": 0.019930852796667307
+    },
+    {
+      "input_step": 176,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.018627128102059735,
+      "estimated_negative_switch_magnitude": 0.008478979792001127
+    },
+    {
+      "input_step": 177,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0012302575329572142,
+      "estimated_negative_switch_magnitude": 0.017858245454363954
+    },
+    {
+      "input_step": 178,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03781852645766742,
+      "estimated_negative_switch_magnitude": 0.016559491230564462
+    },
+    {
+      "input_step": 179,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002652087490600959,
+      "estimated_negative_switch_magnitude": 0.009268709206718477
+    },
+    {
+      "input_step": 180,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.022534937684953217,
+      "estimated_negative_switch_magnitude": 0.012776055815935902
+    },
+    {
+      "input_step": 181,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.013555030934755892,
+      "estimated_negative_switch_magnitude": 0.06693124370146493
+    },
+    {
+      "input_step": 182,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.015466563513755485,
+      "estimated_negative_switch_magnitude": 0.009512513332103336
+    },
+    {
+      "input_step": 183,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.019969115369515643,
+      "estimated_negative_switch_magnitude": 0.000642462066500555
+    },
+    {
+      "input_step": 184,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03622511390615688,
+      "estimated_negative_switch_magnitude": 0.051849809260303824
+    },
+    {
+      "input_step": 185,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0503186249165113,
+      "estimated_negative_switch_magnitude": 0.05085851587809984
+    },
+    {
+      "input_step": 186,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.025267269991025895,
+      "estimated_negative_switch_magnitude": 0.04151746914955082
+    },
+    {
+      "input_step": 187,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.018404589826608034,
+      "estimated_negative_switch_magnitude": 0.06730944513819256
+    },
+    {
+      "input_step": 188,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0013893359961022627,
+      "estimated_negative_switch_magnitude": 0.00881926438273902
+    },
+    {
+      "input_step": 189,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0043606919874739514,
+      "estimated_negative_switch_magnitude": 0.001483777132547125
+    },
+    {
+      "input_step": 190,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06001572104087412,
+      "estimated_negative_switch_magnitude": 0.0023575884694311024
+    },
+    {
+      "input_step": 191,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.024664285509737347,
+      "estimated_negative_switch_magnitude": 0.01623942108073288
+    },
+    {
+      "input_step": 192,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06996596561774299,
+      "estimated_negative_switch_magnitude": 0.022387131429324796
+    },
+    {
+      "input_step": 193,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.007606253091955288,
+      "estimated_negative_switch_magnitude": 0.024596807715317557
+    },
+    {
+      "input_step": 194,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.000765105176871376,
+      "estimated_negative_switch_magnitude": 0.036245432898613934
+    },
+    {
+      "input_step": 195,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02055451050366742,
+      "estimated_negative_switch_magnitude": 0.00791512601950822
+    },
+    {
+      "input_step": 196,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08035870509534575,
+      "estimated_negative_switch_magnitude": 0.008051063005362666
+    },
+    {
+      "input_step": 197,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.028645294620667065,
+      "estimated_negative_switch_magnitude": 0.029354774499966263
+    },
+    {
+      "input_step": 198,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0026747475763218625,
+      "estimated_negative_switch_magnitude": 0.006776398467415823
+    },
+    {
+      "input_step": 199,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012982036273577417,
+      "estimated_negative_switch_magnitude": 0.003946041264240855
+    },
+    {
+      "input_step": 200,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.029160501829046927,
+      "estimated_negative_switch_magnitude": 0.003636804151637517
+    },
+    {
+      "input_step": 201,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.017298307337336026,
+      "estimated_negative_switch_magnitude": 0.007718302877554089
+    },
+    {
+      "input_step": 202,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0031709425202173834,
+      "estimated_negative_switch_magnitude": 0.04725483267243109
+    },
+    {
+      "input_step": 203,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.07261411841048472,
+      "estimated_negative_switch_magnitude": 0.005539491384392428
+    },
+    {
+      "input_step": 204,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04960518279555752,
+      "estimated_negative_switch_magnitude": 0.03660301412605836
+    },
+    {
+      "input_step": 205,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.006189017283425571,
+      "estimated_negative_switch_magnitude": 0.00033238230565408287
+    },
+    {
+      "input_step": 206,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.050484656829595416,
+      "estimated_negative_switch_magnitude": 0.06583257896250012
+    },
+    {
+      "input_step": 207,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06406949090494507,
+      "estimated_negative_switch_magnitude": 0.005181632879510003
+    },
+    {
+      "input_step": 208,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05212974535616113,
+      "estimated_negative_switch_magnitude": 0.0009925247770214984
+    },
+    {
+      "input_step": 209,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04782016522742301,
+      "estimated_negative_switch_magnitude": 0.05647275455185218
+    },
+    {
+      "input_step": 210,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00886677488342623,
+      "estimated_negative_switch_magnitude": 0.014687694381804239
+    },
+    {
+      "input_step": 211,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.003895054040900816,
+      "estimated_negative_switch_magnitude": 0.08190648674389055
+    },
+    {
+      "input_step": 212,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.016763420720338075,
+      "estimated_negative_switch_magnitude": 0.028736513542093965
+    },
+    {
+      "input_step": 213,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00940143856569252,
+      "estimated_negative_switch_magnitude": 0.022592101225157
+    },
+    {
+      "input_step": 214,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0005716450639681809,
+      "estimated_negative_switch_magnitude": 0.013123378736342818
+    },
+    {
+      "input_step": 215,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.008318356561509171,
+      "estimated_negative_switch_magnitude": 0.0015277361891160707
+    },
+    {
+      "input_step": 216,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.042129401399852134,
+      "estimated_negative_switch_magnitude": 0.019621259523140876
+    },
+    {
+      "input_step": 217,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00017207915048301006,
+      "estimated_negative_switch_magnitude": 0.02621569222492804
+    },
+    {
+      "input_step": 218,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04212140926997715,
+      "estimated_negative_switch_magnitude": 0.016074598559521633
+    },
+    {
+      "input_step": 219,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.01226293497844517,
+      "estimated_negative_switch_magnitude": 0.004258262945243311
+    },
+    {
+      "input_step": 220,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.021877393983850236,
+      "estimated_negative_switch_magnitude": 0.005229876111161581
+    },
+    {
+      "input_step": 221,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.023374100375930493,
+      "estimated_negative_switch_magnitude": 0.005769349003190482
+    },
+    {
+      "input_step": 222,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.003981191166726798,
+      "estimated_negative_switch_magnitude": 0.020327658573184963
+    },
+    {
+      "input_step": 223,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.013328082898263937,
+      "estimated_negative_switch_magnitude": 0.0018076473983222594
+    },
+    {
+      "input_step": 224,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.009324250980194126,
+      "estimated_negative_switch_magnitude": 0.020141216180513746
+    },
+    {
+      "input_step": 225,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0311100104361356,
+      "estimated_negative_switch_magnitude": 0.021325614735894956
+    },
+    {
+      "input_step": 226,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.013774344068913268,
+      "estimated_negative_switch_magnitude": 0.021964878130836862
+    },
+    {
+      "input_step": 227,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02048527577387641,
+      "estimated_negative_switch_magnitude": 2.295495449549989e-05
+    },
+    {
+      "input_step": 228,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011363287622097753,
+      "estimated_negative_switch_magnitude": 0.04373007598588774
+    },
+    {
+      "input_step": 229,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.003422282220554694,
+      "estimated_negative_switch_magnitude": 0.008507018648416657
+    },
+    {
+      "input_step": 230,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.018077746717982755,
+      "estimated_negative_switch_magnitude": 0.049772860429982815
+    },
+    {
+      "input_step": 231,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.058472730596933864,
+      "estimated_negative_switch_magnitude": 0.007533382330316974
+    },
+    {
+      "input_step": 232,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0035239089703137743,
+      "estimated_negative_switch_magnitude": 0.0470002869638103
+    },
+    {
+      "input_step": 233,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08367989599599715,
+      "estimated_negative_switch_magnitude": 0.013695337806817115
+    },
+    {
+      "input_step": 234,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.016139550413113043,
+      "estimated_negative_switch_magnitude": 0.019524986837995483
+    },
+    {
+      "input_step": 235,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011750013639129033,
+      "estimated_negative_switch_magnitude": 0.016504470306452378
+    },
+    {
+      "input_step": 236,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.044296237304146155,
+      "estimated_negative_switch_magnitude": 0.029031079334948265
+    },
+    {
+      "input_step": 237,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.015731948251941904,
+      "estimated_negative_switch_magnitude": 0.03763586707049396
+    },
+    {
+      "input_step": 238,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.01730206945299722,
+      "estimated_negative_switch_magnitude": 0.019371805031276567
+    },
+    {
+      "input_step": 239,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.026592031081808038,
+      "estimated_negative_switch_magnitude": 0.03728917386997306
+    },
+    {
+      "input_step": 240,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002612278498368074,
+      "estimated_negative_switch_magnitude": 0.06716679230713211
+    },
+    {
+      "input_step": 241,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.01824480839666364,
+      "estimated_negative_switch_magnitude": 0.021425426336855652
+    },
+    {
+      "input_step": 242,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.013044428673945818,
+      "estimated_negative_switch_magnitude": 0.013629911624550305
+    },
+    {
+      "input_step": 243,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011777429731870905,
+      "estimated_negative_switch_magnitude": 0.01638388007138024
+    },
+    {
+      "input_step": 244,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.009507337297650988,
+      "estimated_negative_switch_magnitude": 0.02011047613634106
+    },
+    {
+      "input_step": 245,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0057885839732658515,
+      "estimated_negative_switch_magnitude": 0.02012681754319909
+    },
+    {
+      "input_step": 246,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.014160178452979937,
+      "estimated_negative_switch_magnitude": 0.0018484548253023193
+    },
+    {
+      "input_step": 247,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.009011485376517879,
+      "estimated_negative_switch_magnitude": 0.020172907184949886
+    },
+    {
+      "input_step": 248,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.006016516943439802,
+      "estimated_negative_switch_magnitude": 0.02050990446897016
+    },
+    {
+      "input_step": 249,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.005031763935078379,
+      "estimated_negative_switch_magnitude": 0.0002841898020344541
+    },
+    {
+      "input_step": 250,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.005943828375326172,
+      "estimated_negative_switch_magnitude": 0.0007390876654517718
+    },
+    {
+      "input_step": 251,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.008585418762394015,
+      "estimated_negative_switch_magnitude": 0.005823926508276523
+    },
+    {
+      "input_step": 252,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0034661285894133807,
+      "estimated_negative_switch_magnitude": 0.05266015545711478
+    },
+    {
+      "input_step": 253,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.003883375209891454,
+      "estimated_negative_switch_magnitude": 0.011873670906867577
+    },
+    {
+      "input_step": 254,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 9.682619584925543e-05,
+      "estimated_negative_switch_magnitude": 0.00237601060713627
+    },
+    {
+      "input_step": 255,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0016296777144374536,
+      "estimated_negative_switch_magnitude": 0.007029451642784053
+    },
+    {
+      "input_step": 256,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.003002168518725109,
+      "estimated_negative_switch_magnitude": 0.0003313194947135246
+    },
+    {
+      "input_step": 257,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0016481815089864965,
+      "estimated_negative_switch_magnitude": 0.00512482037556079
+    },
+    {
+      "input_step": 258,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.003335302032825132,
+      "estimated_negative_switch_magnitude": 0.006411806202910892
+    },
+    {
+      "input_step": 259,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03794218331098498,
+      "estimated_negative_switch_magnitude": 0.0007457445158607952
+    },
+    {
+      "input_step": 260,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0002255783246400189,
+      "estimated_negative_switch_magnitude": 0.00694102181545314
+    },
+    {
+      "input_step": 261,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.025654140879177913,
+      "estimated_negative_switch_magnitude": 0.004958853427851727
+    },
+    {
+      "input_step": 262,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05323314452643044,
+      "estimated_negative_switch_magnitude": 0.011582347803363289
+    },
+    {
+      "input_step": 263,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0014585974141269212,
+      "estimated_negative_switch_magnitude": 0.01905875301308455
+    },
+    {
+      "input_step": 264,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.057164023574046846,
+      "estimated_negative_switch_magnitude": 0.007639189972637101
+    },
+    {
+      "input_step": 265,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02445676625958485,
+      "estimated_negative_switch_magnitude": 0.034020057359478446
+    },
+    {
+      "input_step": 266,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.010026737963040828,
+      "estimated_negative_switch_magnitude": 0.01164901017826244
+    },
+    {
+      "input_step": 267,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.004212513065328295,
+      "estimated_negative_switch_magnitude": 0.037122170241904395
+    },
+    {
+      "input_step": 268,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.004724322561247418,
+      "estimated_negative_switch_magnitude": 0.04752330005813906
+    },
+    {
+      "input_step": 269,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0008301065772287686,
+      "estimated_negative_switch_magnitude": 0.0031201981053825766
+    },
+    {
+      "input_step": 270,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.07047781848862471,
+      "estimated_negative_switch_magnitude": 0.024295307391502017
+    },
+    {
+      "input_step": 271,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02757233439176135,
+      "estimated_negative_switch_magnitude": 0.021185198603547204
+    },
+    {
+      "input_step": 272,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.019202208828229286,
+      "estimated_negative_switch_magnitude": 0.03868117611638584
+    },
+    {
+      "input_step": 273,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04646070015824325,
+      "estimated_negative_switch_magnitude": 0.031220282861247277
+    },
+    {
+      "input_step": 274,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.010411828881659693,
+      "estimated_negative_switch_magnitude": 0.015092262003141026
+    },
+    {
+      "input_step": 275,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002642244884398588,
+      "estimated_negative_switch_magnitude": 0.017992224985973526
+    },
+    {
+      "input_step": 276,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002513151580161608,
+      "estimated_negative_switch_magnitude": 0.028432365612259154
+    },
+    {
+      "input_step": 277,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0027089043797801056,
+      "estimated_negative_switch_magnitude": 0.021227673678360787
+    },
+    {
+      "input_step": 278,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0012026795935373197,
+      "estimated_negative_switch_magnitude": 0.01884158850572857
+    },
+    {
+      "input_step": 279,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.010743426421200034,
+      "estimated_negative_switch_magnitude": 0.047457066684179275
+    },
+    {
+      "input_step": 280,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02977909569244001,
+      "estimated_negative_switch_magnitude": 0.011237152383191245
+    },
+    {
+      "input_step": 281,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0045699008222566005,
+      "estimated_negative_switch_magnitude": 0.03671199468935144
+    },
+    {
+      "input_step": 282,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05873479958900584,
+      "estimated_negative_switch_magnitude": 0.0010379753098286664
+    },
+    {
+      "input_step": 283,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00736627195845603,
+      "estimated_negative_switch_magnitude": 0.04681996432446569
+    },
+    {
+      "input_step": 284,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.024931949028278094,
+      "estimated_negative_switch_magnitude": 0.04212885629315049
+    },
+    {
+      "input_step": 285,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05868936211101673,
+      "estimated_negative_switch_magnitude": 0.04236850026535683
+    },
+    {
+      "input_step": 286,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02177721356395429,
+      "estimated_negative_switch_magnitude": 0.02159138717473686
+    },
+    {
+      "input_step": 287,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05426622358569369,
+      "estimated_negative_switch_magnitude": 0.004294307941287314
+    },
+    {
+      "input_step": 288,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002005161161393635,
+      "estimated_negative_switch_magnitude": 0.0018731166646519474
+    },
+    {
+      "input_step": 289,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.017733367462705256,
+      "estimated_negative_switch_magnitude": 0.06639283487589559
+    },
+    {
+      "input_step": 290,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0006069508462606818,
+      "estimated_negative_switch_magnitude": 0.01658942418461655
+    },
+    {
+      "input_step": 291,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.004328722758241683,
+      "estimated_negative_switch_magnitude": 0.00505166698558193
+    },
+    {
+      "input_step": 292,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.010600130518821985,
+      "estimated_negative_switch_magnitude": 0.08547548043103424
+    },
+    {
+      "input_step": 293,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00014899805377960052,
+      "estimated_negative_switch_magnitude": 0.08182446745734004
+    },
+    {
+      "input_step": 294,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04968306543359953,
+      "estimated_negative_switch_magnitude": 0.003679175421404875
+    },
+    {
+      "input_step": 295,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011027448413274294,
+      "estimated_negative_switch_magnitude": 0.049182961777723334
+    },
+    {
+      "input_step": 296,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0696034165709112,
+      "estimated_negative_switch_magnitude": 0.025234039402527407
+    },
+    {
+      "input_step": 297,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.020148602616015317,
+      "estimated_negative_switch_magnitude": 0.05680464581885486
+    },
+    {
+      "input_step": 298,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03177270210669756,
+      "estimated_negative_switch_magnitude": 0.0024192051483280653
+    },
+    {
+      "input_step": 299,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.051606277967518405,
+      "estimated_negative_switch_magnitude": 0.023658864912344497
+    },
+    {
+      "input_step": 300,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.002048924944873528,
+      "estimated_negative_switch_magnitude": 0.0651755258652698
+    },
+    {
+      "input_step": 301,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.11282489467960796,
+      "estimated_negative_switch_magnitude": 0.031993772004188126
+    },
+    {
+      "input_step": 302,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06478240500980152,
+      "estimated_negative_switch_magnitude": 0.05497577379108093
+    },
+    {
+      "input_step": 303,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.030667251315732832,
+      "estimated_negative_switch_magnitude": 0.042167968003970394
+    },
+    {
+      "input_step": 304,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.09673723758448172,
+      "estimated_negative_switch_magnitude": 0.042564534024463536
+    },
+    {
+      "input_step": 305,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05118425242403309,
+      "estimated_negative_switch_magnitude": 0.06323849027082544
+    },
+    {
+      "input_step": 306,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.10293723934612328,
+      "estimated_negative_switch_magnitude": 0.006336962853311427
+    },
+    {
+      "input_step": 307,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.040838749949863126,
+      "estimated_negative_switch_magnitude": 0.02723057814474577
+    },
+    {
+      "input_step": 308,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08528825710213156,
+      "estimated_negative_switch_magnitude": 0.015238790161637508
+    },
+    {
+      "input_step": 309,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.041983440112887856,
+      "estimated_negative_switch_magnitude": 0.01597525685691715
+    },
+    {
+      "input_step": 310,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.025570393653555023,
+      "estimated_negative_switch_magnitude": 0.0010144354655965933
+    },
+    {
+      "input_step": 311,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03372432261840205,
+      "estimated_negative_switch_magnitude": 0.0037406209822382405
+    },
+    {
+      "input_step": 312,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.017384040494931488,
+      "estimated_negative_switch_magnitude": 0.007336027269969252
+    },
+    {
+      "input_step": 313,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.04651322275573863,
+      "estimated_negative_switch_magnitude": 0.013278351396016632
+    },
+    {
+      "input_step": 314,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0056727436899314775,
+      "estimated_negative_switch_magnitude": 0.011766400841054627
+    },
+    {
+      "input_step": 315,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0053098609283400554,
+      "estimated_negative_switch_magnitude": 0.017942420391959993
+    },
+    {
+      "input_step": 316,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08517040092714848,
+      "estimated_negative_switch_magnitude": 0.0030309975221904663
+    },
+    {
+      "input_step": 317,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.017423957666354066,
+      "estimated_negative_switch_magnitude": 0.015225105486276229
+    },
+    {
+      "input_step": 318,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06243870784529703,
+      "estimated_negative_switch_magnitude": 0.05935618869597715
+    },
+    {
+      "input_step": 319,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.054170085552205705,
+      "estimated_negative_switch_magnitude": 0.006976356210744463
+    },
+    {
+      "input_step": 320,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.019325780731896117,
+      "estimated_negative_switch_magnitude": 0.030645113064235886
+    },
+    {
+      "input_step": 321,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00993223202053389,
+      "estimated_negative_switch_magnitude": 0.01284419134903724
+    },
+    {
+      "input_step": 322,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06108022165814436,
+      "estimated_negative_switch_magnitude": 0.004113360045766453
+    },
+    {
+      "input_step": 323,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.053325630299368425,
+      "estimated_negative_switch_magnitude": 0.04738345847439782
+    },
+    {
+      "input_step": 324,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.018428521558856402,
+      "estimated_negative_switch_magnitude": 0.0058317125735511495
+    },
+    {
+      "input_step": 325,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.019224086684625115,
+      "estimated_negative_switch_magnitude": 0.0002961876776951687
+    },
+    {
+      "input_step": 326,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012582373497462529,
+      "estimated_negative_switch_magnitude": 0.01024316500269039
+    },
+    {
+      "input_step": 327,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0413095895213333,
+      "estimated_negative_switch_magnitude": 0.04735435684828321
+    },
+    {
+      "input_step": 328,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.06816820755948393,
+      "estimated_negative_switch_magnitude": 0.0615485083336889
+    },
+    {
+      "input_step": 329,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03261897415260794,
+      "estimated_negative_switch_magnitude": 0.03355373098409362
+    },
+    {
+      "input_step": 330,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.009460439553366482,
+      "estimated_negative_switch_magnitude": 0.004820854282228153
+    },
+    {
+      "input_step": 331,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.09192371234108915,
+      "estimated_negative_switch_magnitude": 0.026269917664642494
+    },
+    {
+      "input_step": 332,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.08089316405552581,
+      "estimated_negative_switch_magnitude": 0.07336625140572142
+    },
+    {
+      "input_step": 333,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.01956803827807077,
+      "estimated_negative_switch_magnitude": 0.0032381363659936173
+    },
+    {
+      "input_step": 334,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05213303831465206,
+      "estimated_negative_switch_magnitude": 0.013104782267273593
+    },
+    {
+      "input_step": 335,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.07246557112647548,
+      "estimated_negative_switch_magnitude": 0.053488123985985625
+    },
+    {
+      "input_step": 336,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05198767440606575,
+      "estimated_negative_switch_magnitude": 0.06933109647389585
+    },
+    {
+      "input_step": 337,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03176605085152469,
+      "estimated_negative_switch_magnitude": 0.007271235879136489
+    },
+    {
+      "input_step": 338,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.011934397178376325,
+      "estimated_negative_switch_magnitude": 0.01379450854009721
+    },
+    {
+      "input_step": 339,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02576573362816044,
+      "estimated_negative_switch_magnitude": 0.007484332002270409
+    },
+    {
+      "input_step": 340,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.025360951040949764,
+      "estimated_negative_switch_magnitude": 0.022405339310581827
+    },
+    {
+      "input_step": 341,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0016809791113981776,
+      "estimated_negative_switch_magnitude": 0.06700257903143068
+    },
+    {
+      "input_step": 342,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.05586637345740266,
+      "estimated_negative_switch_magnitude": 0.018834623135727303
+    },
+    {
+      "input_step": 343,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.021748939244849455,
+      "estimated_negative_switch_magnitude": 0.06217263359756281
+    },
+    {
+      "input_step": 344,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.026947535425496397,
+      "estimated_negative_switch_magnitude": 0.009683252150781092
+    },
+    {
+      "input_step": 345,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.012091205785926158,
+      "estimated_negative_switch_magnitude": 0.04444600397934776
+    },
+    {
+      "input_step": 346,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0006926623971109904,
+      "estimated_negative_switch_magnitude": 0.00046694650636270007
+    },
+    {
+      "input_step": 347,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.007548084131264024,
+      "estimated_negative_switch_magnitude": 0.001366086998053535
+    },
+    {
+      "input_step": 348,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.056539034417757685,
+      "estimated_negative_switch_magnitude": 0.011435314965909072
+    },
+    {
+      "input_step": 349,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03708363332367936,
+      "estimated_negative_switch_magnitude": 0.0030300303182944147
+    },
+    {
+      "input_step": 350,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00747813733205144,
+      "estimated_negative_switch_magnitude": 0.06695284338259513
+    },
+    {
+      "input_step": 351,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0016286300958536061,
+      "estimated_negative_switch_magnitude": 0.0056621350106936365
+    },
+    {
+      "input_step": 352,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0065488822749946805,
+      "estimated_negative_switch_magnitude": 0.05080867415448017
+    },
+    {
+      "input_step": 353,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.00661143197242443,
+      "estimated_negative_switch_magnitude": 0.0038653075074784366
+    },
+    {
+      "input_step": 354,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.0012012461406759737,
+      "estimated_negative_switch_magnitude": 0.01779958425085054
+    },
+    {
+      "input_step": 355,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.004558407748397764,
+      "estimated_negative_switch_magnitude": 0.002139500920572373
+    },
+    {
+      "input_step": 356,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.07216695343178389,
+      "estimated_negative_switch_magnitude": 0.011544540912127576
+    },
+    {
+      "input_step": 357,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.021812631896717744,
+      "estimated_negative_switch_magnitude": 0.0711707902448087
+    },
+    {
+      "input_step": 358,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.03436474990740087,
+      "estimated_negative_switch_magnitude": 0.01678944021156252
+    },
+    {
+      "input_step": 359,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.008343915519810674,
+      "estimated_negative_switch_magnitude": 0.009287890163339365
+    },
+    {
+      "input_step": 360,
+      "exact_zero_Nsqr_with_nonzero_product": 0,
+      "estimated_positive_switch": 0.02217245986062187,
+      "estimated_negative_switch_magnitude": 0.11475017186253979
+    }
+  ],
+  "boundaries": [
+    {
+      "relative_day": 120,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/boundary-120.npz",
+        "sha256": "16d4b45d0e09660c5e17cbc14852ba61a6795b72f5478b69890d3d0f2703b9f3"
+      }
+    },
+    {
+      "relative_day": 240,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/boundary-240.npz",
+        "sha256": "60d50985db47a50611eaa80024931bc1a66edcbd840543ccaf4d8681ca9822c9"
+      }
+    },
+    {
+      "relative_day": 360,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/boundary-360.npz",
+        "sha256": "0f1cf11a1fd889ebb6e83be972020b70c159b23e62fb0a2ecdf3f1df65e6fb43"
+      }
+    }
+  ],
+  "observer_precision": {
+    "original_group_errors": [
+      1.2509361467626508e-13,
+      8.835698571426744e-13,
+      1.0000904728998206e-13,
+      1.7421405882851952e-12,
+      2.1678008293852704e-13,
+      1.3103970906997613e-12,
+      2.1342517727252108e-13,
+      8.444790774086836e-13,
+      1.1982674459382343e-13,
+      1.3591332132319409e-12,
+      9.666643207875272e-14,
+      1.5904106220306325e-12
+    ],
+    "centered_group_errors": [
+      3.965037279745361e-15,
+      1.6146575981844579e-15,
+      1.741833831609823e-14,
+      3.913914557768752e-15,
+      2.9963554692607522e-15,
+      4.399334537342786e-15,
+      3.1003799437194026e-14,
+      7.300557284306173e-15,
+      3.904373393624127e-15,
+      2.604119776979038e-15,
+      9.106185121272116e-15,
+      2.6907566217368632e-15
+    ],
+    "improvement": [
+      31.54916482507794,
+      547.2180963544047,
+      5.741595178315749,
+      445.11461928242915,
+      72.34791905114318,
+      297.86256979930556,
+      6.883839437320169,
+      115.67323486715725,
+      30.69039062439608,
+      521.9165513226242,
+      10.615469682572037,
+      591.0644646129439
+    ],
+    "weak_first_two_groups_improve_at_least5": true
+  },
+  "linearization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/wind-centered-linearization.npz",
+    "sha256": "826d388264db7434b002e64af8aa172aecec5feaa10b320615a68df804de1b44"
+  },
+  "conditioning_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/baseline-Nsqr-and-wind-products.npz",
+    "sha256": "1d12bddef1c62fc727057d1e5e4513b21fa97f3ca06db38794359820c2fcb6ed"
+  },
+  "centered_FD_preflight_admitted": true,
+  "physical_observation_changed": false,
+  "decision": "The affine centering keeps the same physical profiles, covariance, likelihood and exact derivative. Only if independent extended-arithmetic weak-group precision improves>=5x is a separately admitted centered evaluation at the already tested tiny wind pair justified. Estimated Nsqr thresholds are local linear diagnostics, not certified branch radii or a physical-policy adoption. Every old failure remains.",
+  "device_memory": {
+    "num_allocs": 223911,
+    "bytes_in_use": 305377536,
+    "peak_bytes_in_use": 534774784,
+    "largest_alloc_size": 181499648,
+    "bytes_limit": 8113881088,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 536870912,
+    "pool_bytes": 1071644672,
+    "peak_pool_bytes": 1071644672
+  }
+}

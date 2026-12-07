@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_advection_operator_v1.py",
+    "sha256": "89a19668e86a5e65ecf919611976fef27756b58cf6b771f6562974584b42ed30"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "directional_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v2.json",
+    "sha256": "70ba2d9abdbed99dc2ef68e69fd1aa678015f9e56d390a5dc091308e350b7720"
+  },
+  "directional_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_directional_advection_v2.py",
+    "sha256": "13d26241c54549f180770e5dbe86c0d8eee9fa9ddf47e22f27ce9ded3fdeb7fb"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    }
+  ],
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "question": "Does applying different momentum-advection operators to the same mapped velocity field or the evolved velocity-state difference dominate the full-window shear mismatch?",
+  "hypothesis": "Same-field directional operator differences dominate the accumulated advection discrepancy.",
+  "alternative": "Mapped velocity-state differences dominate, indicating dynamical feedback amplification rather than a large instantaneous same-field discrepancy.",
+  "physics": "Unchanged savedfixed-density192step h2/h4 trajectories. Sharedverticalgrid. Normal U/Vface transports map on coincident odd-indexed finefaces with exact transverse occupiedarea weights. Tvolumesmustmatch and occupiedcontinuitymustcommute underareaweightedWmapping. Evaluate both operators on fine saved velocities and its conservative coarse mapping; compareactualcoarse saved advection.",
+  "response": "Exact ABperstep difference=R(Afine(ufine))-Acoarse(Rufine)+Acoarse(Rufine)-Acoarse(ucoarse), separately for zonal/meridional/vertical components. Fullwindow signed projections onto measuredshear and actualadvection discrepancy. Reference-asymmetric partition, not a continuum or bug test.",
+  "criteria": "Reuse fullwindowdirectional reconstruction and original1e-10/1e-12 identitytolerances. Facegeometry matches1e-14, continuitycommutes1e-10/1e-12, cumulativevelocity1e-10/1e-11, signedprojection1e-8. Original10%gate unchanged; no scientificpromotion.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_steps": 192,
+    "maximum_archive_bytes": 20000000
+  },
+  "cost_basis": "Full384step independent directional/mixing reconstruction completed4.145guardeds/302.66MiB. This192fine-state mapping/evaluation needs no matrixsolves or oceancompilation. Same60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance, geometry, continuity or decomposition mismatch. Ifoperator contribution dominates, test its analytic filtering/flux-consistency identity; ifstate dominates, quantify earlyfeedbackgrowth before selecting a trajectory intervention. Do not infer a bug, delete directionalphysics or run an automaticfinerladder."
+}

@@ -1,0 +1,36 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_jax062_reproduction_v1.py",
+    "sha256": "ece850d912e9c73037a0b8c8af717aaa00a01b650b83ef53a554073d91fc1126"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix",
+  "python": "/tmp/veros-jax062-repro/bin/python",
+  "node": "test/continuity_test.py::test_native_continuity_matches_exact_equation_and_closed_volume[float64-False-full-False]",
+  "commit": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/transport.py",
+      "sha256": "ee454efe26fb5c9060ad0788964c0ffd32954cd057ff8a35c9a9f118a1378955"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/test/continuity_test.py",
+      "sha256": "173a96d9ac3e8db5c63d26a1fd54d48c0121ad80a74669a506f871d979265dd7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    }
+  ],
+  "CI_job": "https://github.com/team-ocean/veros/actions/runs/43778895589/job/133011366360",
+  "question": "Does the existing surface-residual failure reproduce under JAX0.6.2with the original published code and accuracy checks?",
+  "hypothesis": "Old numerical-runtime lowering exposes a failure in represented compensated division/accumulation.",
+  "alternative": "The failure needs a different CPU,Pythonpatchorbroadsuiteinteraction.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 2500,
+    "pytest_cases": 1,
+    "native_model_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "One targeted existingcase only. Preserve pass/fail/log. No unchanged retry or tolerance change. A reproduced failure permits a local arithmetic discriminator."
+}

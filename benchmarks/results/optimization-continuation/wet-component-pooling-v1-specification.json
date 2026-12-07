@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_pooling_v1.py",
+    "sha256": "18d1735c5975d3eb1bcc537aea259d16c075867ee6a9d2e0befaf086b402488c"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/bathymetry_helpers.py",
+      "sha256": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/wet_geometry_test.py",
+      "sha256": "9f4401cc87a4ef69d7cfc84b4208697f6fb0c49571bbaea7783524210e38e0b5"
+    }
+  ],
+  "question": "Does a local opening joining two basins alter prognostic-history inventories in a third basin whose wet geometry and isolation are unchanged?",
+  "hypothesis": "The explicit domain-pooling convention conserves global inventories but proportionally dilutes the untouched third basin.",
+  "alternative": "The existing event remap preserves the untouched component as well as global inventories.",
+  "physics": "Existing8x10x4partial-cell fixture with two land walls, three basins, no forcing/timesteps. Zero-depthcontrol and75mopening through firstwallonly. AllavailableT/S/momentum/tendencyhistories are nonzero and vary bybasin/history. No defaultpolicy or scientificcriteria changed.",
+  "opening_depths_m": [
+    0.0,
+    75.0
+  ],
+  "criteria": "Preserve original global inventory rtol1e-12/atol1e-3. Independent face-connectivity floodfill verifies 3to2components and untouchedremote geometry. Separatelocalityquestion uses same inventory numerical tolerances, with independent declared domain-poolingfactor fromsavedvolume geometry. Independent saved-array verifier required before conclusion.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 2000,
+    "reserve_mib": 1500,
+    "maximum_geometry_calls": 2,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_archive_bytes": 16777216
+  },
+  "cost_basis": "Two small geometry-only evaluations on the already used wet-geometry unit fixture. No new integration, pressure solve or parameter sweep.90s/2000MiB cap includes CPUJAX setup/compilation; previouscompatibleCPUJAXsmallstatework fit this resourceclass.",
+  "stop_rule": "Stop on provenance/setup/status/connectivity/remotegeometry/globalinventory/expectedfactor/resource failure. A measured remote change is a physical-sufficiency counterexample tocomponentlocality, not a failure of the explicitly documented domain-pooling implementation. Preserveoldpolicy andclassifications; decide component-scoped alternative or restriction before common-ocean study."
+}

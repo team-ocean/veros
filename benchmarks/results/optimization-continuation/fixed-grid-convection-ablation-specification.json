@@ -1,0 +1,56 @@
+{
+  "created_utc": "2026-10-27T13:04:31.631852+00:00",
+  "version": 1,
+  "question": "Is changing the binary convective diffusivity schedule sufficient to explain the thirty-day grid finite-difference discrepancy at the original 0.003 and 0.001 scales?",
+  "hypothesis": "The recorded 7/14 changed interface-steps in the +/-0.001 responses trigger finite T/S mixing changes. Prescribing the unperturbed schedule may restore ordinary-difference agreement while preserving the exact baseline and its tangent. A failed controlled derivative gate shows this isolated activity change is insufficient at that scale.",
+  "activity": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/result.json",
+    "sha256": "7ee3a335af647cb95d0a3cadfe8132eb36e8be27617f9b41a9a1af965d55d448"
+  },
+  "activity_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-verification.json",
+    "sha256": "393aaf39824d17d7796b11b621f84fba0ef654c5d49590ec75aaf720f8344ad9"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_convection_ablation.py",
+    "sha256": "59ca1f50ed40fc0f8f373d91a4924cbb70d944548611937b2bb19e5e84c40c32"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_convection_ablation_guard.py",
+    "sha256": "69c6678aef29cbeae2b14d749342dc87b88a10fae1cd4b53cb4e862e9ad26822"
+  },
+  "coordinate": 0.05,
+  "FD_scales": [
+    0.003,
+    0.001
+  ],
+  "runtime_change": "In tke.set_tke_diffusivities replace only the predicate vs.Nsqr[...,vs.tau]<0.0 by baseline_convective_masks[vs.itt - baseline_initial_iteration]. Reconstruct the complete predicate from saved baseline Nsqr, including dry entries. Require exact restored AST identity. No file in veros is modified.",
+  "timing": "Check input time0/itt0 and the30 saved input slot indices before tracing. Fixed schedule remains discrete prescribed data; no gradient through it. No prognostic TKE is enabled.",
+  "criteria": {
+    "baseline_native_fields": "All121 fields bitwise equal to original parent admission-ordinary.npz",
+    "baseline_profiles": "bitwise",
+    "baseline_profile_JVP_rtol": 1e-05,
+    "baseline_profile_JVP_atol": 1e-09,
+    "FD_group_rtol": 0.002,
+    "FD_group_atol": 1e-08,
+    "scalar_FD_rtol": 0.002,
+    "scalar_FD_atol": 1e-08,
+    "required": "All four profile groups and scalar objective pass at both original scales",
+    "CFL_maximum": 0.5
+  },
+  "budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 8000,
+    "ordinary_calls": 5,
+    "maximum_ordinary_steps": 240,
+    "maximum_tangent_steps": 30,
+    "adjoint_calls": 0,
+    "fine_allocations": 0,
+    "previous_activity_guard_seconds": 21.422483999980614
+  },
+  "scope": "A separately versioned conditional attribution model with prescribed convective diffusivity activity. This is not an adopted physical formulation. Original numerical admission, all original failures, and matrix classifications remain unchanged regardless of the result.",
+  "stopping_rule": "Run serially after the parent pressure experiment. Stop immediately on hash/source/native/CFL/resource failure or any baseline replay/JVP failure. Retain every scale outcome; do not stop after a failed conditional scale when the baseline remains valid. No fitting, extra scales or physical adoption."
+}

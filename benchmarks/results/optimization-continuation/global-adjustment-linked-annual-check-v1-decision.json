@@ -1,0 +1,173 @@
+{
+  "status": "verified_linked_seasonal_run",
+  "ordinary_steps_in_verifier": 0,
+  "AD_calls": 0,
+  "rollout_status": "observed_seasonal_transfer_failure",
+  "verified_native_steps": 176,
+  "annual_residual": null,
+  "original_root_residual_threshold": 1e-10,
+  "monthly_observables": [
+    {
+      "end_day": 30,
+      "revised": {
+        "heat": 1215.0290591891721,
+        "acc": 127.65892097120572,
+        "amoc": 11.733336651536597
+      },
+      "difference_from_legacy": {
+        "heat": 0.041060017565541784,
+        "acc": 0.0285476909087663,
+        "amoc": -0.00993620776657167
+      },
+      "difference_from_projected_fixed_diffusivity": {
+        "heat": 0.007068111464832327,
+        "acc": 0.01605355018375576,
+        "amoc": 0.030528201245843434
+      }
+    },
+    {
+      "end_day": 60,
+      "revised": {
+        "heat": 1210.7054795765264,
+        "acc": 129.92824742687273,
+        "amoc": 12.891876923517277
+      },
+      "difference_from_legacy": {
+        "heat": 0.025716264543461875,
+        "acc": 0.1014343451955142,
+        "amoc": -0.0428892839711601
+      },
+      "difference_from_projected_fixed_diffusivity": {
+        "heat": -0.013157875768911254,
+        "acc": 0.06380220156964356,
+        "amoc": 0.039881033416017786
+      }
+    },
+    {
+      "end_day": 90,
+      "revised": {
+        "heat": 1211.432395748034,
+        "acc": 132.00750077958705,
+        "amoc": 11.915026903181177
+      },
+      "difference_from_legacy": {
+        "heat": -0.00238927388591037,
+        "acc": 0.12690694046654016,
+        "amoc": -0.05497238686551498
+      },
+      "difference_from_projected_fixed_diffusivity": null
+    },
+    {
+      "end_day": 120,
+      "revised": {
+        "heat": 1216.6093752012187,
+        "acc": 131.53025861732888,
+        "amoc": 12.7682061675836
+      },
+      "difference_from_legacy": {
+        "heat": -0.04132112334400517,
+        "acc": 0.1285416128570489,
+        "amoc": -0.1257934802878662
+      },
+      "difference_from_projected_fixed_diffusivity": null
+    },
+    {
+      "end_day": 150,
+      "revised": {
+        "heat": 1225.2633051476573,
+        "acc": 130.96640999505206,
+        "amoc": 12.88446236618158
+      },
+      "difference_from_legacy": {
+        "heat": -0.1303975932457888,
+        "acc": 0.11423248891350113,
+        "amoc": -0.10586489428128942
+      },
+      "difference_from_projected_fixed_diffusivity": null
+    }
+  ],
+  "sampled_source_budgets": [
+    {
+      "step": 1,
+      "forcing_day": 0,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 4.0653244659516474e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0007202301113731209,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6445488829001730.0,
+      "finite_enthalpy_closure_defect_j": -5936.831041533849,
+      "native_eke_isoneutral_charge_j": -6491818730868767.0,
+      "prior_witness_finite_charge_m2_s2": -1.2015241347216176e-06
+    },
+    {
+      "step": 31,
+      "forcing_day": 30,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 5.200700980978468e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0013121379854929103,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6287897231249749.0,
+      "finite_enthalpy_closure_defect_j": 17727.64599772333,
+      "native_eke_isoneutral_charge_j": -6290549398255033.0,
+      "prior_witness_finite_charge_m2_s2": -1.057499067909448e-06
+    },
+    {
+      "step": 69,
+      "forcing_day": 68,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 2.8831104170734534e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0005871723807505881,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6166735834644332.0,
+      "finite_enthalpy_closure_defect_j": 34600.807381907594,
+      "native_eke_isoneutral_charge_j": -6166434609194558.0,
+      "prior_witness_finite_charge_m2_s2": -9.708292876552127e-07
+    },
+    {
+      "step": 91,
+      "forcing_day": 90,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 3.802513859341161e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0024222960162104787,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6123605371046074.0,
+      "finite_enthalpy_closure_defect_j": 787.157439999748,
+      "native_eke_isoneutral_charge_j": -6122140753880306.0,
+      "prior_witness_finite_charge_m2_s2": -1.0169645931502206e-06
+    }
+  ],
+  "scope": "The matched fixed-diffusivity comparison shares the projected initial state and other research changes. The longer legacy series uses its original initialization and closure, so its differences reflect the combined intervention. Neither comparison is an independent climate or sensitivity reference.",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-linked-annual-check-v1-specification.json",
+    "sha256": "c41d6fcaa4831a0a21df46ed8a6c78343ee7b3b97102c859ab520c1344e2b077"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_linked_annual_check_v1.py",
+    "sha256": "09467c00ddf10ac6082ef2a63166f4b2e48d6b6e3a2a94547d412801bfb6afb7"
+  },
+  "host_seconds": 3.324206322009559
+}

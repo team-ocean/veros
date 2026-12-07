@@ -1,0 +1,28 @@
+{
+  "status": "specified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/result.json",
+    "sha256": "49aa6495a087b03f30746fcbce82d00976d4e956e0e51a92acbf2f5547174665"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification_guard.py",
+    "sha256": "4d88db7562d4b605bfeb9d37e7f4a09cd1489a66df334c16c8af8cdd464f1a6f"
+  },
+  "question": "Do the completed native energy products/FDs and all saved physical endpoints verify independently despite the exactzero reporting projection failure?",
+  "method": "No producer import/execution. Use independent longdouble dense pivoted solves, conservative face work, physical new-gradient shear/W interpolation, nativeWbank/dissipation equation, actualKE/PE/inventories and two-column transport. Root each column independently, establish unique active-interface gaps and positive logfactor slopes, compare savedcompleteJVP/VJP and all36groupFDs under originalcriteria.",
+  "projection": "Only for physicalreconstruction define acceptedfactor1 where nominalkappaM/Pr=0, because actualkappaH=0 and no flux depends on that factor. Preserve original4NaNs and failedreport. CompletedAD/ordinary arrays are reused; missing1e-12corner remains unrun.",
+  "criteria": "Originalproduct1e-5/1e-9 andprimal1e-10/1e-9; originalFDgroup1e-8+2e-3norm. Independentphysicalbounds follow priorprimal500epsweightedenergy andbankbounds, dense1e-12/1e-11 androot1e-8. Strictactivegap andpositiveconstraintslope must exceed1000eps at allFDpoints. Featureprojection reconstruction may differ at elementarymean/division roundoff<=1e-12; FD uses verifiedprimarysavedfeatures.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "physical_saved_endpoints": 14,
+    "model_steps": 0,
+    "AD_calls": 0
+  },
+  "stopping_rule": "SerialsavedCPUonly. Stop source/hash/nonfinite/independentidentity/budget failure and preserveattempt. Do not rerun native/AD evidence or promote global adoption."
+}

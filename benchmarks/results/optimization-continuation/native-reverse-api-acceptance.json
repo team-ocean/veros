@@ -1,0 +1,137 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_reverse_api_acceptance.py",
+    "sha256": "01433c77e9e37e7b857afc297ffff8152db0e2053cb731788ba4eaa4d8a4e20e"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-reverse-regression-original/result.json",
+      "sha256": "f6c8230e79fed3d26b98a407be73fcd978df417eec3a82a21adfa79f8897754c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-api-regression-artifacts/test_full_native_reverse_match0/native-reverse.json",
+      "sha256": "3bf0c241d63886f7d26bbef269a752b3c8dab099e4cba7646a2abd629f01aa2c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-reverse-api-source-compatibility-v2.json",
+      "sha256": "fda7244944b8a122e8f87e83aabe3527722c781191dc1236094d70c543dbf8a4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-device-checkpoint-verification.json",
+      "sha256": "39ec9cdbb47273bca8f49fb5a476e6a1b0a35d1e6d291e03616739d5c073a852"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-api-regressions-guard.json",
+      "sha256": "6c835b7cf6cea3f5da6b092349f51eba9b3fa536f062d844f3ae57e1ca9259ca"
+    }
+  ],
+  "test_source_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-api-regression-test-source.py",
+    "sha256": "c51b6b8f1c99e3b2d5adbcfc417e6f135aaa560b8a710777ab486a93855f67d6"
+  },
+  "current_test_source": {
+    "path": "test/native_reverse_regression_test.py",
+    "sha256": "ce6ed03a684fe1507a2bfeefe92388a479ee21bf92347a7c7af4b869b741f768"
+  },
+  "tests": [
+    {
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-api-support-regressions.log",
+        "sha256": "045bd45a71b0ade19762ea985d13c79db9d44f4c2f4423be68ea1470cfc5ef96"
+      },
+      "passed": 64
+    },
+    {
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-api-checkpoint-regressions.log",
+        "sha256": "6e514dbcbe06e0fdf7e96262aa6f8ea3ac824fe5119ddaf18c77fd78336da12a"
+      },
+      "passed": 22
+    },
+    {
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-api-native-regressions.log",
+        "sha256": "495b5b05a6d9565d9206e1d5d17c325195ff658f6a9e2aa7e0397310349fdfbb"
+      },
+      "passed": 1
+    },
+    {
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-api-cli-scope-regressions.log",
+        "sha256": "929642694e55350e00d92be99760243d9d08a35e56e24dc7e63f10d6bf18e189"
+      },
+      "passed": 2
+    }
+  ],
+  "total_targeted_test_passes": 89,
+  "negative_samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "independent_dense_transpose": -44734.17371010546,
+      "native_adjoint": -44734.223996481924,
+      "passed": true
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "independent_dense_transpose": -51136.33736803076,
+      "native_adjoint": -50960.86613347721,
+      "passed": false
+    }
+  ],
+  "positive_samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "independent_dense_transpose": -44734.17371010546,
+      "native_adjoint": -44734.17371010545,
+      "passed": true
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "independent_dense_transpose": -51136.33736803076,
+      "native_adjoint": -51136.33736803075,
+      "passed": true
+    }
+  ],
+  "public_reverse_compiler_options": {
+    "xla_backend_optimization_level": 0
+  },
+  "reverse_only_workaround_implemented": true,
+  "default_compilation_policy_changed": false,
+  "physical_equations_changed": false,
+  "unique_compiler_transformation_identified": false,
+  "resource_budget": {
+    "timeout_seconds": 600.0,
+    "process_memory_mib": 4000.0,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2161.58984375,
+    "seconds": 160.10369867400732
+  },
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "The optional public reverse compilation API passes a new native regression whose unmodified negative control fails independently. Its numerical oracle and checks are unchanged. Source-compatible public API use and prototype GPU checkpoints also pass the complete saved thirty-day inverse composition. This establishes a scoped workaround, not a default-policy fix, a unique compiler diagnosis, useful finite geometry updates, or a completed matrix cell."
+}

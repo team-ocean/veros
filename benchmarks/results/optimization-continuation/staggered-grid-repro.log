@@ -1,0 +1,35 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+___ test_positive_widths_with_negative_staggered_spacing_are_rejected[False] ___
+test/remapping_test.py:260: in test_positive_widths_with_negative_staggered_spacing_are_rejected
+    assert int(updated.failure_code) == 5
+E   AssertionError: assert 0 == 5
+E    +  where 0 = int(Array(0, dtype=int32))
+E    +    where Array(0, dtype=int32) = IntegrationState(variables=VerosVariables(\n    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,\n    t...rayImpl'> with shape (), dtype float64\n)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32)).failure_code
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+___ test_positive_widths_with_negative_staggered_spacing_are_rejected[True] ____
+test/remapping_test.py:260: in test_positive_widths_with_negative_staggered_spacing_are_rejected
+    assert int(updated.failure_code) == 5
+E   AssertionError: assert 0 == 5
+E    +  where 0 = int(Array(0, dtype=int32))
+E    +    where Array(0, dtype=int32) = IntegrationState(variables=VerosVariables(\n    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,\n    t...rayImpl'> with shape (), dtype float64\n)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32)).failure_code
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/remapping_test.py::test_positive_widths_with_negative_staggered_spacing_are_rejected[False]
+FAILED test/remapping_test.py::test_positive_widths_with_negative_staggered_spacing_are_rejected[True]
+2 failed in 5.68s
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/staggered_grid_repro.py", line 14, in <module>
+    seconds=time.perf_counter()-start, provenance=collect(dict(device='cpu')),
+                                                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/provenance.py", line 68, in collect
+    if config["setup"] == "global_4deg":
+       ~~~~~~^^^^^^^^^
+KeyError: 'setup'

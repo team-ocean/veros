@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_matched_time_saved_v1.py",
+    "sha256": "8b751e52f2a15c8a4213c1e03ae3a5cd69602692b295eaebc85a347839f8d697"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-matched-time-v1-cpu/result.json",
+    "sha256": "d02a6976fa2fe331772d6bf97950efb3789005e4e7b6d144f79102cc7feb5c8d"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-matched-time-v1-guard.json",
+    "sha256": "08b958a802b7b90424fc74cc44956f54feb15a0ee3b262179a89501962468f60"
+  },
+  "independent_observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_candidate_forward_saved_v2.py",
+    "sha256": "111f8415cd8f42aa027c6d0574a6986f97e69ae5ffc4c53bd25a62154a60bd0c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Does the same-horizon finer circulation response pass the original1percent numerical-contamination and10percent useful-prediction criteria?",
+  "criteria": "Original physical/source/free-surface/CN/moment/root/bank/PE/inventory/caps; groupedFD1e-8+0.002relative, transpose1e-5/1e-9, Taylor1.8and10percent useful prediction. All208observations and eight step/cumulative allocations.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Report any verified original time/useful miss without admitting the screen. No fine ADor longer model run.",
+  "retained_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v1-guard.json",
+    "sha256": "db5a9fd9932274af52ed8c7ac322bafa4a46d6880e0d77ca088c05a8abb9ffda"
+  },
+  "stage_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v3.py",
+    "sha256": "aaa323082344eca16d981ddd94fdddb095d346d55ab1b346cd17d43e0daee5ca"
+  },
+  "stage_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-saved-v3-specification.json",
+    "sha256": "e3f88fa31cf0021184a2a61b39209dec6598f52499e975c14aa6abfb4b5ee75d"
+  },
+  "independent_reuse": "ASTreuse of stage audit with explicit pair selection, actual circulation amplitude and completed6evaluation parent count. Independent analytic observer formulas changed only to reconstruct actual pre-mixing stratification. All model/criteria unchanged.",
+  "independent_analytic_helpers": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_products_saved_v1.py",
+    "sha256": "c5b4bbb7bd3a59e984403fbac08d6368de980e4f7342460bff016c627907db59"
+  },
+  "oracle_adaptations": "Reuse independent stage/trajectory oracle; counts12ordinary/0AD, six fine states, first four ample background stages followed by unique limiting/depleted bank2. Pair selection/native free-surface and all original physical/observer criteria unchanged. Exact same complete coarse/fine inputs required.",
+  "three_step_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_three_step_saved_v1.py",
+    "sha256": "8fe657a553d7dd4d3578696480cd49211b14faeb2a049956070cfcb5c1d7354a"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_paired_time_saved_v1.py",
+    "sha256": "8ab515346b59cc76f82e567c809519cfb392ea3a7f45caf31ca2ad2b37cf57c6"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-cpu/result.json",
+    "sha256": "46dfd34b3afd201423c7049b95f3e9ccf6887b3c4437d26f5aa746571d096de3"
+  },
+  "native_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-guard.json",
+    "sha256": "73ffb1b1ff71f767e171cee7d54f5b1f4ee0a0bde7a6791877c530e5ff4b9697"
+  },
+  "horizon_seconds": 0.87890625,
+  "frozen_prediction_J": 3585.7602738739124,
+  "effect_shift_limit_J": 35.8576027387391,
+  "question": "Does independent saved-array work integration confirm the original paired time screen for the symmetric native map?",
+  "hypothesis": "The194.9995Jshift is a genuine discrete response change rather than workscalar/cancellation error.",
+  "alternative": "Saved-array integration disagrees within original .01Jwork precision and invalidates the producer decision.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "criteria": "Original35.8576027387391Jallowance and .01Jindependent work checks, complete176-field carry, exact audit bindings, all original physical checks. Prior full-map failures retained.",
+  "stop_rule": "Saved states only. No new physical or reference integration; preserve original failed time criterion.",
+  "original_failure_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-saved-v1-cpu/result.json",
+    "sha256": "1fa391437192b8f158a3a454f6f59fe248a213d379aaad3e46422b8586656c21"
+  }
+}

@@ -1,0 +1,18 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"epsilon": 0.0001, "remove_crossing_tke_perturbations": false, "scalar": {"heat": {"transported_incoming_secant": 0.10705977152803034, "outgoing_secant": 0.10705977047109627, "passed": true}, "amoc": {"transported_incoming_secant": -0.0071005484233355835, "outgoing_secant": -0.007100547110283628, "passed": true}}, "fields": {"temp": {"relative_error": 2.9530960996760946e-06, "secant_norm": 0.8177303268673336, "product_norm": 0.8177314744766231}, "salt": {"relative_error": 2.6882830509524425e-07, "secant_norm": 0.9607539878151223, "product_norm": 0.9607539962390014}, "tke": {"relative_error": 1.7947555881428445, "secant_norm": 0.0024860991035093767, "product_norm": 0.0012096434284965072}}}
+{"epsilon": 0.0001, "remove_crossing_tke_perturbations": true, "scalar": {"heat": {"transported_incoming_secant": 0.10705977152803034, "outgoing_secant": 0.10705977047109627, "passed": true}, "amoc": {"transported_incoming_secant": -0.0071005484233355835, "outgoing_secant": -0.007100547110283628, "passed": true}}, "fields": {"temp": {"relative_error": 2.9530960996760946e-06, "secant_norm": 0.8177303268673336, "product_norm": 0.8177314744766231}, "salt": {"relative_error": 2.6882830509524425e-07, "secant_norm": 0.9607539878151223, "product_norm": 0.9607539962390014}, "tke": {"relative_error": 3.271886144039658e-05, "secant_norm": 0.0012096426587666386, "product_norm": 0.0012096434285239447}}}

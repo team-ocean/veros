@@ -1,0 +1,51 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_spatial_reference_v1.py",
+    "sha256": "87035142b5682c4da002503f2e5ae00ddd255cc21e17b3cc2cdbe9433412a6ce"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_v1.py",
+    "sha256": "d333d6b9ed7bae533f448ddb5d909b2c66e2050e7ef2fe9c0136272268a51454"
+  },
+  "native_TKE_source": {
+    "path": "/home/dion/codes/veros/veros/core/tke.py",
+    "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+  },
+  "spatial_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py",
+    "sha256": "460c9759e7c7ba072fd2cb12608e7a7bce1b4a0fc16aad79f76851da2756fea5"
+  },
+  "coarse_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v2.json",
+    "sha256": "5c367bbd692ee29c3e99f397986322cd4c03c1563b470f99311aa6afca048659"
+  },
+  "coarse_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-coupled-reference-v2-guard.json",
+    "sha256": "6e98bef17d35b04b9d023e27c40738186aa19de1c93a3a4f7b569892fdcda7e7"
+  },
+  "nx": 64,
+  "controls": [
+    1.0,
+    1.001
+  ],
+  "root_iteration_relative_tolerance": 1e-13,
+  "frozen32cell_effect_J": 3596.062255859375,
+  "maximum_effect_relative_spatial_fraction": 0.01,
+  "maximum_point_work_error_J": 0.01,
+  "maximum_effect_work_error_J": 0.02,
+  "question": "Does the actual capped reference circulation response survive32to64cellrefinement under a frozen1percentfinite-effect spatial budget and independent .01Jwork accuracy?",
+  "hypothesis": "After resolving the known coarse circulation quadrature and enforcing actual caps, remaining spatial contamination is below1percentof the32cellusefuleffect.",
+  "alternative": "Residual grid/cap/source representation or nonlinear integration precision still contaminates the useful response; stop and isolate before native work.",
+  "physics": "Unchanged capped moment model, declared smooth energy/velocity/domain/verticalgeometry, actual original+.001circulationcontrol, one .87890625sinterval and ample finite background. No control/profile renormalization,energy clipping or source/heat-law changes.2verified32cellroots reused,2new64cellroots only.",
+  "criteria": "Original positivity/root500epsbank/source/global,CNPE/inventory,and1e-11/1e-16independentmoment criteria. Work arithmetic<=.01Jperpointand<=.02Jresponse; spatial shift<=1percentof frozen32cellfiniteeffect. This separately declared reference screen clears no original inactive-cap,old spatial or derivative criterion.",
+  "budget": {
+    "maximum_new_local_roots": 2,
+    "maximum_fixed_point_iterations": 32,
+    "maximum_moment_solves": 67,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 120,
+    "process_memory_mib": 500
+  },
+  "stop_rule": "Stop first coarse-reproduction/convergence/physical/root/independentmoment/effectprecision failure; no changed control,field or threshold. Spatial failure parks native expansion pending one targeted discriminator."
+}

@@ -1,0 +1,17 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____ test_full_cell_energy_remap_coupled_records_and_checkpoint_pullback ______
+test/wgrid_coupled_remapping_test.py:79: in test_full_cell_energy_remap_coupled_records_and_checkpoint_pullback
+    result = driver.value_and_grad(candidate, n_steps=2, ram_checkpoints=2)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: CheckpointedIntegrator.value_and_grad() got an unexpected keyword argument 'ram_checkpoints'
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+=========================== short test summary info ============================
+FAILED test/wgrid_coupled_remapping_test.py::test_full_cell_energy_remap_coupled_records_and_checkpoint_pullback
+1 failed in 25.72s

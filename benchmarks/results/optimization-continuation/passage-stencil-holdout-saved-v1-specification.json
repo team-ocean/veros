@@ -1,0 +1,17 @@
+{
+  "commitment": "G3",
+  "question": "Does the calibrated coarse-stencil correction work on the archived coarse velocities and held-out times?",
+  "endpoint_transfer": {"path": "passage-stencil-transfer-saved-v1-decision.json", "sha256": "7b55d6231936caa9d27c06e15050a98b06507a66b7bc72f037fcb88f14ef2d74"},
+  "identity": {"path": "passage-flux-identity-order-decision-v1.json", "sha256": "de285ab7b98d48d38d720cb9adb207546444eb2c64670d9049690460335673c2"},
+  "history_verification": {"path": "passage-transport-history-v1-verification.json", "sha256": "c48bb1e7ce7dd7c95ced5feb5b75bdd980b024b073fb8dc88fb9e892a9f5ca33"},
+  "storage_verification": {"path": "passage-transport-storage-v1-verification.json", "sha256": "9cb2091c58ebd7c607cd220cbc8f884e048f278a6fca5274c5104e991a2a82a6"},
+  "producer_sha256": "a412d90c6fc680b0d58834bf7c476879e802342f4d46eccb39b7f8164a9ab8bf",
+  "training_end_seconds": 7200,
+  "comparison_fraction": 0.1,
+  "method": "Reconstruct both indicators from existing velocities and occupied continuity on the same staggered geometry. Run the independent finite-volume operator on the archived coarse velocity and on the restricted fine velocity, with a second 10 km restriction in each lane. Require exact agreement with the saved areas and independent 5 km operator controls in all 192 steps. Accumulate the original Adams-Bashforth directional advection differences and map the scaled shear correction back to 5 km. Use the frozen early-time scale factor and the measured net-storage correction for both lanes. Compare the 96 held-out steps, both final-hour integrals, and the original endpoint. Reproduce the earlier fine-conditioned endpoint.",
+  "decision": "If only the fine-conditioned comparison passes the endpoint and both hour integrals, park transfer to the native coarse input. If neither passes, park this time-independent scalar formula. If the coarse lane passes, look for a held-out physical case and a way to predict storage without fine observations before another native run. Original coupled spatial and fitting gates are unchanged.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0,
+  "timeout_seconds": 45,
+  "memory_mib": 700
+}

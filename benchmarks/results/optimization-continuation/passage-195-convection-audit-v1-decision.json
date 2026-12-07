@@ -1,0 +1,121 @@
+{
+  "status": "verified_native_convective_diffusivity_activity",
+  "baseline_convective_cell_steps": 39990,
+  "comparisons": {
+    "194.9": {
+      "changed_steps": 4,
+      "changed_cell_steps": 8,
+      "unique_changed_interfaces": 8,
+      "first_step": 43,
+      "last_step": 188,
+      "new_convective_cell_steps": 4,
+      "former_convective_cell_steps": 4,
+      "changed_interface_x_range_m": [
+        68750.0,
+        86250.0
+      ],
+      "first_changed_cells": [
+        {
+          "step": 43,
+          "index": [
+            27,
+            8,
+            30
+          ],
+          "physical_face_m": [
+            68750.0,
+            42500.0,
+            -25.0
+          ],
+          "current_Nsqr_s_minus_2": -3.7561900058483994e-10,
+          "baseline_convective": false,
+          "trial_convective": true
+        },
+        {
+          "step": 43,
+          "index": [
+            27,
+            15,
+            30
+          ],
+          "physical_face_m": [
+            68750.0,
+            77500.0,
+            -25.0
+          ],
+          "current_Nsqr_s_minus_2": -3.7561900058483994e-10,
+          "baseline_convective": false,
+          "trial_convective": true
+        }
+      ]
+    },
+    "195.1": {
+      "changed_steps": 5,
+      "changed_cell_steps": 10,
+      "unique_changed_interfaces": 10,
+      "first_step": 11,
+      "last_step": 182,
+      "new_convective_cell_steps": 6,
+      "former_convective_cell_steps": 4,
+      "changed_interface_x_range_m": [
+        73750.0,
+        96250.0
+      ],
+      "first_changed_cells": [
+        {
+          "step": 11,
+          "index": [
+            38,
+            6,
+            30
+          ],
+          "physical_face_m": [
+            96250.0,
+            32500.0,
+            -25.0
+          ],
+          "current_Nsqr_s_minus_2": -9.406606177640363e-10,
+          "baseline_convective": false,
+          "trial_convective": true
+        },
+        {
+          "step": 11,
+          "index": [
+            38,
+            17,
+            30
+          ],
+          "physical_face_m": [
+            96250.0,
+            87500.0,
+            -25.0
+          ],
+          "current_Nsqr_s_minus_2": -9.406606177640363e-10,
+          "baseline_convective": false,
+          "trial_convective": true
+        }
+      ]
+    }
+  },
+  "coefficient_ratio": 10000.0,
+  "all_endpoints_and_west_histories_bitwise": true,
+  "identical_convective_schedules": false,
+  "ordinary_steps": 576,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "original_coupled_gate_passes": false,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-195-convection-audit-v1/result.json",
+    "sha256": "b02f01dc9c81388ca5fc365f4f17ad44b2f55083a74c6d0e365fe9ed8f79e349"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-195-convection-audit-v1-guard.json",
+    "sha256": "550f601ab408beabd20e25d7c08941034cdc0eabfc2499fa43d6c73ff8c0ccab"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_195_convection_audit_v1_verify.py",
+    "sha256": "75d649e8276fbe6d714a29d957b0bee674b06193b7043d014599aebef936d9b3"
+  },
+  "guarded_seconds": 38.14907540299828,
+  "host_seconds": 0.06607607699697837
+}

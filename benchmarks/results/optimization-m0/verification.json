@@ -1,0 +1,32 @@
+{
+  "tests": {
+    "command": [
+      "env/veros-verification/bin/python",
+      "-m",
+      "pytest",
+      "test/ad_baseline_test.py",
+      "test/ad_demo_test.py",
+      "test/ad_matrix_test.py",
+      "--backend",
+      "jax",
+      "-q"
+    ],
+    "passed": 27,
+    "seconds": 8.23
+  },
+  "numerical_scope": "M0 smoke and supporting investigations; scientific failures remain ordinary failures",
+  "core_numerics_changed": false,
+  "artifact_integrity": {
+    "passed": true,
+    "measurement_reports": 72,
+    "source_archives": 17,
+    "matrix_cells": 35,
+    "global_attempts": 30,
+    "diagnostic_cases": 7,
+    "assets": 2
+  },
+  "formatting": true,
+  "flake8": true,
+  "python_compilation": true,
+  "whitespace": true
+}

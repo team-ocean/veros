@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_day120_saved_v1.py",
+    "sha256": "75ed7492586a99db6944e8958afa710febfe79e92b933b945456f8dfdc42644a"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-saved-v1.json",
+    "sha256": "5d8bab538e133d500a58217e8863d889def6b397b2701ddb447760537f3c0231"
+  },
+  "baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-decision-v1.json",
+    "sha256": "7f9db9210f568b0033ada8fae5708012ccc5d1802249ca9a3a303fbcc09aeb54"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/result.json",
+      "sha256": "e9ed072da8bf4ef520bb3e96ff87f8848e270b1636dfca0675423a0cb6ed5f3c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-v1-cpu/result.json",
+      "sha256": "d1d2e2a868dfd106586abd02093806d5f35547813c1816f9d0138298579f13ba"
+    }
+  ],
+  "verifications": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1.json",
+      "sha256": "cfd565a21f8dbb54759bdb602e2358b0cbfefddb84f5d9d77d3d857528cb3bc4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-saved-v1.json",
+      "sha256": "b8d596fe3fc040a80ff01fdc8e0ca4340577c90ff8743977555626ce8a3437b2"
+    }
+  ],
+  "question": "Does the changed-source wind sensitivity predict the first-window ordinary response at the original \u00b13e-6 radius?",
+  "criteria": "Unchanged original group budget: error <= 1e-8 + .002 times native tangent norm in each of four 15-feature profiles whitened with the first 60x60 original Cholesky block, plus a separate four-feature unwhitened scalar block. Preserve extended subtraction and triangular arithmetic. Independently cross-check triangular solve with SciPy and backward residual. One-radius Taylor remainders are diagnostics only.",
+  "scope": "One original radius and first observation window only. No changed covariance/noise/priors, original-case repair, complete neutral branch, full annual derivative, two-radius Taylor, reverse or useful-change acceptance.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Saved-data calculation only, reusing independently verified original controlled inputs, extended ordinary paths and native column. Compatible reference audits took about four seconds with 507 MiB; no numerical integration.",
+  "stop_rule": "Stop on provenance, input/radius mismatch, verification, shape, precision or whitening failure. Failed derivative groups are scientific results, preserved without extending; all-group pass admits the exact saved wind paths toward later annual windows only."
+}

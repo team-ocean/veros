@@ -1,0 +1,754 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_local_defect_verification.py",
+    "sha256": "f099167838bbffff72be4a4dcceab66878e84a2b88aafe93e76b2c2be3e27e4e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu-guard.json",
+    "sha256": "6ac5432323c82e0be22f50feead71989b29d96096b4f73604298055d34c845e8"
+  },
+  "initial_zero_step_driver_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-gpu/result.json",
+    "sha256": "af1c7fd757830d000dda9ed3e6aa249abd06843834a81d8fc51b3d6bacddaafa"
+  },
+  "baseline_and_perturbed_boundaries_bitwise": true,
+  "original_global_product_matches": true,
+  "profile_threshold_crossings": [
+    {
+      "threshold": 1e-12,
+      "first_relative_step": 1,
+      "remainder": 7.62325329103874e-12
+    },
+    {
+      "threshold": 1e-10,
+      "first_relative_step": 14,
+      "remainder": 1.0198069057376956e-10
+    },
+    {
+      "threshold": 1e-09,
+      "first_relative_step": 250,
+      "remainder": 1.1498858461098994e-09
+    }
+  ],
+  "annual_remainder_norm": 1.2568552860048982e-09,
+  "complete_input_snapshots": [
+    {
+      "input_step": 1,
+      "profile_remainder_threshold": 1e-12,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-1-threshold-1e-12.npz",
+        "sha256": "3405c3eaff1565de0200bb376bda9854eb4a4f0f14abed15259ce56e6a80bb93"
+      },
+      "variable_field_counts": {
+        "baseline": 125,
+        "plus": 125,
+        "minus": 125,
+        "tangent": 125
+      },
+      "diagnostic_fields": {
+        "baseline": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "plus": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "minus": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "tangent": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        }
+      }
+    },
+    {
+      "input_step": 14,
+      "profile_remainder_threshold": 1e-10,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-14-threshold-1e-10.npz",
+        "sha256": "0c926a945613de6e63f8f4d4f1c22ca2be8d26207e0436309e695d44f88f77a3"
+      },
+      "variable_field_counts": {
+        "baseline": 125,
+        "plus": 125,
+        "minus": 125,
+        "tangent": 125
+      },
+      "diagnostic_fields": {
+        "baseline": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "plus": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "minus": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "tangent": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        }
+      }
+    },
+    {
+      "input_step": 250,
+      "profile_remainder_threshold": 1e-09,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-250-threshold-1e-09.npz",
+        "sha256": "9822328e8d31c9fac43a0e6750be86dea28518d243ec67bbdb5a4f4765a5b8da"
+      },
+      "variable_field_counts": {
+        "baseline": 125,
+        "plus": 125,
+        "minus": 125,
+        "tangent": 125
+      },
+      "diagnostic_fields": {
+        "baseline": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "plus": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "minus": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        },
+        "tangent": {
+          "averages": [
+            "average_nitts"
+          ],
+          "energy": [
+            "nitts",
+            "k_m",
+            "Hd_m",
+            "eke_m",
+            "iw_m",
+            "tke_m",
+            "dE_tot_m",
+            "dk_m",
+            "dHd_m",
+            "deke_m",
+            "diw_m",
+            "dtke_m",
+            "ke_diss_m",
+            "Hd_diss_m",
+            "eke_diss_m",
+            "iw_diss_m",
+            "tke_diss_m",
+            "adv_diss_m",
+            "wind_m",
+            "dHd_sources_m",
+            "iw_forc_m",
+            "tke_forc_m",
+            "ke_hd_m",
+            "ke_tke_m",
+            "ke_iw_m",
+            "tke_hd_m",
+            "ke_eke_m",
+            "hd_eke_m",
+            "eke_tke_m",
+            "eke_iw_m",
+            "cabb_m",
+            "cabb_iso_m"
+          ],
+          "overturning": [
+            "nitts",
+            "sigma",
+            "zarea",
+            "trans",
+            "vsf_iso",
+            "vsf_depth",
+            "bolus_iso",
+            "bolus_depth"
+          ],
+          "tracer_monitor": [
+            "tempm1",
+            "vtemp1",
+            "saltm1",
+            "vsalt1"
+          ]
+        }
+      }
+    }
+  ],
+  "maximum_marginal_remainder": 1.9315046389346197e-09,
+  "maximum_marginal_remainder_relative_step": 340,
+  "scope": "Independent observation/error-curve reconstruction and full native/diagnostic snapshot schema audit. Per-field local product metrics remain diagnostic measurements requiring selected one-step replay before a causal or numerical-error-bound claim.",
+  "annual_admission_promoted": false,
+  "new_ocean_steps": 0
+}

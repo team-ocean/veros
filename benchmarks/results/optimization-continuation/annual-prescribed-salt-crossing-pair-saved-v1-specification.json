@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_crossing_pair_saved_v1.py",
+    "sha256": "54bf769503b5bf50e070ab8d1c2ab514499cb6ea4bfbc23423219077c7c11c67"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/result.json",
+    "sha256": "22546e82d123fdfe9a85fe97d15a27bd151ee06eba4a8bfd2237db9690d47f8f"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-guard.json",
+    "sha256": "ebd0132be5ff3ae114a1df88c6a1bdae96af217fd4e2d85a70bcd7b2c7fb65b6"
+  },
+  "forcing_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "question": "Independently reconstruct source, physicalbalances, all80savedlinear systems and the actual two-day crossing-pair separation without another model call.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Previous26step savedaudit took12.85s/568.77MiB, thisfourstep audit holds6LPstates forpair comparison;60s/1500MiB includes retainedfullstates andresidualworkspaces.",
+  "criteria": "Original128epsLDsource/linear backwarderror,500epsLDglobalT/SandlocalTbudgets,full172schema/clocks/status,positivewetsalinity,originalindependent64featureprojection. Existingmechanism localtemperatureseparation bound10 atboth1/2days. No annualcriterion changes."
+}

@@ -1,0 +1,39 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_saved_tke_demand_v1.py",
+    "sha256": "6fb1308b04a4f47b3cc505fcc5b5e1f54684305a4c8398a3a6f490991fbfff14"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-decision-v1.json",
+    "sha256": "c841007efbb2b69ca4092cd9a88fe79d5c78cf39de72ad862408fd455bca3fc6"
+  },
+  "admissibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-admissibility-reconstruction.json",
+    "sha256": "b56e2505103f9d1d4cd86f82e3cb9bdff7ae07699ab5e2aa6069fdb683bb6244"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "question": "Which exact captured native source/debit branches dominate where global physicalTKEis unavailable?",
+  "hypothesis": "More than half of endpoint negative-energy deficit lies in incoming-stable/nonpositive-energy cells,and vertical mixing supplies more than half their positive debit.",
+  "alternative": "Other source/sink branches,stability groups or unavailable stage evidence are the main obstacle.",
+  "physics": "Immutable defaultglobal_4degstep3600snapshot,exact archivedEKE/noIDEMIX/cabbelingflags andincoming/endpoint histories. No replacement initial condition,clipping,physicalsource orrun.",
+  "response": "Deficit-weighted stability/energy groups and native signed source/positive demand/supply accounting. Half-share thresholds prioritize a diagnostic;they do not replace any original scientific acceptance criterion.",
+  "controls": "No perturbed control or model call.",
+  "observations": "No observational inference.",
+  "independent_checks": "Full archivedsourcehashes,statehash,retained deficitquadrature,original independentTKE/EKEbudgets,andseparately summed signed termpartition versusoriginalRHS. Wvolumesinclude surfacehalfcell;surfaceflux/correctionseparate. Save one exact selectedcolumn.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "roots": 0,
+    "AD_calls": 0,
+    "states": 1
+  },
+  "stop_rule": "Stop hash/branch/phase/quadrature/missingfield/originalbudget mismatch. No globalintegration,newphysicalsource,policy sweep,clipping orunchangedrerun. Snapshot cannot establish accumulated cause."
+}

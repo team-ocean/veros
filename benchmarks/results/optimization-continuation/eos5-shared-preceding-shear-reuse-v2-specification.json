@@ -1,0 +1,88 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_corrector_tangent_v1.py",
+      "sha256": "3df1c08f85e734a11a98f6fa50a0f42053caca56ff74854f253ea57177f1dc7e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_preceding_shear_reuse_v2.py",
+      "sha256": "fae9b2479fa35c3668415e1bda0c15316cae338ff361d33710a3fa0839ef8eaf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "63ae00f3fe4fbaa539a23c393c46223e3d15c453ace7f71e7edb4ce9ed647e89"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear/test/prepared_column_preceding_shear_test.py",
+      "sha256": "0c88f7956e86f0590faeafc42efd25afd3d2c1ed1145342abbb5a8727ab950d1"
+    }
+  ],
+  "compiled_diffusion": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+    "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+  },
+  "corrector_tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-corrector-tangent-v1-cpu/result.json",
+    "sha256": "d407426317e5f94976c1a52eb316ff483610957f4d8eaabb061207171278782b"
+  },
+  "finite_controls": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/result.json",
+    "sha256": "9f052e1bc644bff3999c941e4aa5f7946569fbc30b009b86f10a29badfde3f2f"
+  },
+  "bilateral": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-bilateral-v1-cpu/result.json",
+    "sha256": "a90d0f6ef793697dd142019fcacd13a1bd4b7539b8cac161db704fde0e390141"
+  },
+  "east": {
+    "0.0": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-work-root-v1-cpu/result.json",
+      "sha256": "d265544e632d0fad590291c8f9b93d38f5fd9e96a72cfb4fbbce3c47611b4be7"
+    },
+    "0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-work-root-v1-cpu/result.json",
+      "sha256": "d265544e632d0fad590291c8f9b93d38f5fd9e96a72cfb4fbbce3c47611b4be7"
+    },
+    "-0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-full-scheduled/result.json",
+      "sha256": "cd56e3486fac1ad34161dcc46bd2f12ba82c9cf5a931833fee76944d9388b891"
+    }
+  },
+  "work_tangents": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-full-work-tangent-v1-cpu/result.json",
+    "sha256": "350b27c95c6cdf2cc4bf036b41bc473d2429e35a9f4adbc9446687edd9cd1d8f"
+  },
+  "areas": [
+    80439040663.42943,
+    80439040663.42943
+  ],
+  "question": "Can the supported solver structure reproduce the preceding-shear stages and differentiate their measured mixing work through both phases?",
+  "hypothesis": "The only physics change needed in the event law is fixed incoming squared shear. The verified directional branch logic and continuous-event reverse can be reused.",
+  "alternative": "The solver changes branch identity, moments, or the two-phase reverse derivative, indicating an event or handoff rule cannot be shared.",
+  "criteria": "Require all original staged values, event thresholds/times and 1e-13 root residual. Retain 1e-11 relative plus 1e-16 absolute phase moments and original .01 J work and adjoint accuracy. Oracle uses the independently validated archived roots and augmented variational evolution.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1536,
+    "phases": 20,
+    "forward_products": 2,
+    "reverse_products": 2,
+    "new_roots": 0
+  },
+  "stop_rule": "First miss stops before admitting a public engineering increment. Passing allows a focused local commit for the reusable integrator.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_preceding_shear_reuse_v2.py",
+    "sha256": "4c8e643feca396eecbd879667a79002694e71fc0f7c0ea61ef10c21bbb3ab992"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-preceding-shear-reuse-v2-sources.zip",
+    "sha256": "fd43eca6c86733b4a29167083802f3063229e9d1171c7e78d2825135726c7de6"
+  }
+}

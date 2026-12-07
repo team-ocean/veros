@@ -1,0 +1,134 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified preceding work and shear",
+      "passed": true
+    },
+    {
+      "name": "archived implicit vertical diffusion stage",
+      "passed": true
+    },
+    {
+      "name": "accepted first interval",
+      "passed": true
+    },
+    {
+      "name": "preceding shear from the exact saved momentum stage",
+      "passed": true
+    },
+    {
+      "name": "carried state at exact first endpoint",
+      "passed": true
+    },
+    {
+      "name": "same complete wet face layers",
+      "passed": true
+    },
+    {
+      "name": "same complete wet face layers",
+      "passed": true
+    },
+    {
+      "name": "native dry face unchanged",
+      "passed": true
+    },
+    {
+      "name": "same complete wet face layers",
+      "passed": true
+    },
+    {
+      "name": "finite native incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary u",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work u",
+      "passed": true
+    },
+    {
+      "name": "periodic face work is single valued",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency u",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary v",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work v",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency v",
+      "passed": true
+    },
+    {
+      "name": "native stage work lineage from fixed incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "no registered work in dry tracer cells",
+      "passed": true
+    },
+    {
+      "name": "global mapped friction credit equals resolved kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "same four wet levels",
+      "passed": true
+    },
+    {
+      "name": "nonnegative physically owned local friction source",
+      "passed": true
+    },
+    {
+      "name": "retained preceding shear",
+      "passed": true
+    }
+  ],
+  "native_friction_stage_calls": 1,
+  "new_full_steps": 0,
+  "new_AD": 0,
+  "seconds": 0.11157279799954267,
+  "incoming_carry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-audit-v2-cpu/staged-funded-beta-staged-funded-carry.npz",
+    "sha256": "8ba8f0b75c426158feb996eba7183bf1a48167dbda8682466f613103db79a065"
+  },
+  "mapped_minus_resolved_J": 10.679153442382812,
+  "work_error_bound_J": 32321.01785864539,
+  "native_minus_resolved_J": 4538304904973.917,
+  "mapped_work_J": 71384559869370.3,
+  "resolved_work_J": 71384559869359.62,
+  "stage": "complete",
+  "fixed_current_work_verified": true,
+  "handoff": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-current-work-v1-cpu/fixed-friction-work.npz",
+    "sha256": "f1307bf21700cf30dbf9d66950c37a3f0a9667b6f96c68d372f8d7de1cf951cc"
+  },
+  "friction_rate": [
+    1.8305543928725952e-11,
+    8.625670114933272e-10,
+    1.853325180960301e-08,
+    0.0
+  ],
+  "local_work_J": 48373567519.18355,
+  "local_work_roundoff_bound_J": 5.660736504203031,
+  "previous_water_index": 1,
+  "scope": "Second isolated momentum stage on the carried coastal column and its wet faces. Neighboring tracer columns are prescribed from the archive.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_carried_current_work_v1.py",
+    "sha256": "38d5ddd383940317f97db17293f090cc1216a85557dfd14fb0e7b4ba41e3834f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-current-work-v1-specification.json",
+    "sha256": "29a1204a360cd72bed124e484b4cfe7633e2667109d90a90a1634f968fdceff0"
+  }
+}

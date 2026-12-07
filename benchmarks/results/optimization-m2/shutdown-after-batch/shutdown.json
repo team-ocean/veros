@@ -1,0 +1,72 @@
+{
+  "status": "shutdown_accepted",
+  "requested_action": "Power off after the active seasonal closure audit ends",
+  "watcher_pid": 132242,
+  "source_snapshot": "/home/dion/codes/veros/.cache/optimization-debug/resume/shutdown_after_seasonal_batch.py",
+  "source_sha256": "7fcbf65a5851161329563495f8f71144af213675bf8b0f24eb95b14c3b026857",
+  "workers": [
+    {
+      "pid": 126703,
+      "created": 1792004883.77,
+      "command": [
+        "env/veros-verification/bin/python",
+        ".cache/optimization-debug/resume/seasonal_closure_resume_guard.py"
+      ]
+    },
+    {
+      "pid": 130472,
+      "created": 1792007286.2,
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        ".cache/optimization-debug/resume/seasonal_closure_resume.py",
+        "audit"
+      ]
+    }
+  ],
+  "updated_utc": "2026-10-14T20:00:53.723860+00:00",
+  "batch_index": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/seasonal-closure-resume/execution-index.json",
+    "sha256": "a1ecbef267d69f672a792765f7410de6ad3a0ba9e2ae8bb4c8fba016bb145bb8",
+    "result": {
+      "current": null,
+      "results": [
+        {
+          "stage": "reference",
+          "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/reference.json",
+          "status": "passed",
+          "resource_budget": {
+            "timeout_seconds": 14400,
+            "process_memory_mib": 6500,
+            "available_reserve_mib": 1500,
+            "sampled_peak_process_tree_mib": 2576.83984375,
+            "seconds": 2402.2367083960053
+          }
+        },
+        {
+          "stage": "audit",
+          "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/audit.json",
+          "status": "passed",
+          "resource_budget": {
+            "timeout_seconds": 14400,
+            "process_memory_mib": 9000,
+            "available_reserve_mib": 1500,
+            "sampled_peak_process_tree_mib": 5344.828125,
+            "seconds": 762.2354813239945
+          }
+        }
+      ],
+      "producer": {
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/seasonal_closure_resume_guard.py",
+        "sha256": "41fddcb39972d46d01f0670388565ce9d76f90e18948185ab455416aeacd76b9"
+      }
+    }
+  },
+  "artifact_verification": {
+    "returncode": 0,
+    "output": "{\n  \"json_reports\": 366,\n  \"source_archives\": 149,\n  \"unignored_reports\": [],\n  \"errors\": []\n}\n",
+    "stderr": ""
+  },
+  "returncode": 0,
+  "stdout": "",
+  "stderr": ""
+}

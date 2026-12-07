@@ -1,0 +1,77 @@
+{
+  "status": "verified",
+  "checks": 137,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "cases": [
+    {
+      "label": "baseline",
+      "maximum_root_residual": 4.824953204403056e-16,
+      "maximum_physical_bank_relative_error": 9.710376539859325e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 5.96344780921936,
+      "original_global_recovery_bound_J": 6954.449924205879,
+      "mixing_work_J": 1686471467481.7048,
+      "maximum_native_reference_endpoint_error": 5.551115123125783e-17,
+      "maximum_operator_error": 8.11960489282052e-21
+    },
+    {
+      "label": "useful",
+      "maximum_root_residual": 3.827677713494166e-16,
+      "maximum_physical_bank_relative_error": 6.24171433000309e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 8.321099996566772,
+      "original_global_recovery_bound_J": 6954.460844709895,
+      "mixing_work_J": 1686471476178.6335,
+      "maximum_native_reference_endpoint_error": 2.7755575615628914e-17,
+      "maximum_operator_error": 9.350449644299425e-21
+    }
+  ],
+  "free_surface_equation_error_m_s": 2.226511120037944e-19,
+  "free_surface_equation_bound_m_s": 1.778133144932686e-17,
+  "surface_volume_rate_m3_s": 0.0,
+  "free_surface_PE_change_J": 7.835445298249309e-23,
+  "global_energy_including_surface_after_resolved_work_J": 8.321099996566772,
+  "unused_outer_W_halo_error_m_s": 0.0,
+  "independent_tracer_advection_maximum_errors": {
+    "temp": 3.3881317890172014e-21,
+    "salt": 1.0293480788004131e-19
+  },
+  "endpoint_continuity_residual": 4.4973809904508115e-21,
+  "initial_continuity_residual": 4.4973809904508115e-21,
+  "maximum_predictor_change": 2.8153125000000313e-05,
+  "tracer_inventory_checks": [
+    {
+      "tracer": "temp",
+      "advection_residual": 0.0,
+      "global_residual": -0.012359619309108894
+    },
+    {
+      "tracer": "salt",
+      "advection_residual": 0.0,
+      "global_residual": 0.0
+    }
+  ],
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-v14-change.json",
+    "sha256": "4455e52e68a03d2cb242de25376d5b67147fa89c092cb0c97e237ce2c02d40ee"
+  },
+  "two_point_native_joint_transport_admitted": true,
+  "first_interval_circulation_response_J": 8696.9287109375,
+  "reference_response_J": 8696.9287109375,
+  "decision": "Native two-point first-interval states reproduce the independently coupled conservative transport calculation and original physical gates. A separately specified derivative test can proceed.",
+  "scope": "Two original first-interval inputs on2x2x4research grid; exact joint transport timing, native upwind spatial generator, no default/explicitABadvection, derivative, multi-step, spatial convergence or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v4.py",
+    "sha256": "dcaa77a97ca2284b8b6b14e7a77e2e986bcee881418b8ce50ca591bcff874132"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-saved-v4-specification.json",
+    "sha256": "3c5b157efe6feb771d2e640119b68cb5e8d927cfa70ba7226f8865a681e0ed16"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "seconds": 0.06572828400385333
+}

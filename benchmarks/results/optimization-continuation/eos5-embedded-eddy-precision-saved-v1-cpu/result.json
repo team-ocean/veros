@@ -1,0 +1,130 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "keep both native failures",
+      "passed": true
+    },
+    {
+      "name": "preserve the failed energy and exact-observation checks",
+      "passed": true
+    },
+    {
+      "name": "the retained observation change is within the original representability check",
+      "passed": true
+    },
+    {
+      "name": "the retained observation change is within the original representability check",
+      "passed": true
+    },
+    {
+      "name": "the retained observation change is within the original representability check",
+      "passed": true
+    },
+    {
+      "name": "the retained observation change is within the original representability check",
+      "passed": true
+    },
+    {
+      "name": "the retained observation change is within the original representability check",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical delta",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical rhs",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical coefficient",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical width",
+      "passed": true
+    },
+    {
+      "name": "reference uses the actual wet volumes",
+      "passed": true
+    },
+    {
+      "name": "independent extended-precision physical donor and receiver close",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical delta",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical rhs",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical coefficient",
+      "passed": true
+    },
+    {
+      "name": "both implicit systems share identical width",
+      "passed": true
+    },
+    {
+      "name": "reference uses the actual wet volumes",
+      "passed": true
+    },
+    {
+      "name": "independent extended-precision physical donor and receiver close",
+      "passed": true
+    },
+    {
+      "name": "both native executions fail the unchanged work limit",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 0.24440547500853427,
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "original_measured_J": -0.012000282035602326,
+      "exact_physical_J": -1.9487821377635085e-68,
+      "rounded_coefficients_J": -0.01097722213962581,
+      "implicit_storage_J": -0.01500491633043652,
+      "measured_native_J": -0.015673506547076978,
+      "coefficient_rounding_J": -0.01097722213962581,
+      "solver_and_storage_rounding_J": -0.004027694190810711,
+      "handling_and_rate_rounding_J": -0.0006685902166404593
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "original_measured_J": -0.0025480425695693417,
+      "exact_physical_J": -8.258779319889962e-69,
+      "rounded_coefficients_J": 0.003489615102696746,
+      "implicit_storage_J": 0.0010786185409094313,
+      "measured_native_J": -0.0025480425695693417,
+      "coefficient_rounding_J": 0.003489615102696746,
+      "solver_and_storage_rounding_J": -0.0024109965617873145,
+      "handling_and_rate_rounding_J": -0.003626661110478773
+    }
+  ],
+  "eddy_precision_cause_verified": true,
+  "original_signed_opening_accepted": false,
+  "scope": "Saved-only exact reconstruction of the two physical eddy equations at the rejected signed opening. Both retained native executions miss the original work limit. The observer changed one ordinary stock entry and its rate at their rounding scales. Exact physical assembly, rounded assembly, native solve and final stock are compared without accepting the signed opening.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_eddy_precision_saved_v1.py",
+    "sha256": "6b047142b901cd131822df7a800e57d1f79a48a316a7e2b7c89f626dc79e64dc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-saved-v1-specification.json",
+    "sha256": "debd85eea9aabd761ee3602377bacac33a6b2673b8f709418c503b3cdf7d6d7e"
+  }
+}

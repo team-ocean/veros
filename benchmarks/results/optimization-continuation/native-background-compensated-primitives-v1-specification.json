@@ -1,0 +1,50 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_primitives_v1.py",
+    "sha256": "5627aecc9dea0929676f9c801ab27bbd2036b6baa9013f1951c91f0f14d93dff"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-v1.json",
+    "sha256": "7aece2fde7a4bf0299cb3c30f2e2c78ac08214d3a4ea06e3f210183c36d53363"
+  },
+  "reference_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-saved-v1.json",
+    "sha256": "93d64a6d12b345c51e7f8c98e52c7e6f41b6c714deae038a5359e2b21b861349"
+  },
+  "question": "Can binary64 finite-response primitives resolve original-radius physical-work curvature at the first limiting substep without subtracting large states?",
+  "hypothesis": "Separately carrying finite changes removes cancellation in CN tracer and exact energy moments.",
+  "alternative": "Block/CN response arithmetic remains insufficient, requiring a primitive repair or higher-precision representation before coupled integration.",
+  "physics": "Unchanged homogeneous four-layer physical column at V10native step3. Native baseline coefficients held fixed. Root coefficient differences supplied by verified70/90digit ideal local roots. Fixed physical input/forcing; linearEOS, CN tracer/momentum, same shear source/conservative Wtransport/exact finite energy endpoint and mean.",
+  "controls": "Limiting background fund; original sign+- and epsilon0.001/0.0003. Supplied coefficient differences, not a newly solved response.",
+  "response": "Finite physical work and all tracer/momentum/TKE endpoint/mean changes.",
+  "criteria": {
+    "original_minimum_Taylor_order": 1.8,
+    "primitive_response_error_to_resolved_reference_curvature_max": 0.01,
+    "physical_balance_specific_atol": 1e-24,
+    "transport_weighted_atol": 1e-24,
+    "tracer_inventory_atol": 1e-23,
+    "exact_zero": true,
+    "exact_constant_salt": true,
+    "original_native_gate_cleared": false
+  },
+  "independent_check": "Separate90digit direct augmented-series moments and frozen CN evaluate at native baseline and native baseline+exactbinary64supplied delta. Compare finite changes, energy/transport/inventory balances and original reference curvature.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "maximum_primitive_calls": 5,
+    "maximum_18x18_exponentials": 5,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on zero/salt/conservation mismatch or original-radius reference error above1percent of measured curvature. Only passing primitives admit coupled increment root, then full-window response; no direct native Taylor promotion.",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+      "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+      "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+    }
+  ]
+}

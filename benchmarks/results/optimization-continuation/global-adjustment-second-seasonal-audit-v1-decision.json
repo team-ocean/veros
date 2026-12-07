@@ -1,0 +1,499 @@
+{
+  "status": "verified_second_seasonal_cycle",
+  "first_cycle_residual": {
+    "maximum": 22.09503899183187,
+    "worst_field": "salt",
+    "fields": [
+      {
+        "field": "dHd",
+        "maximum_scaled": 0.5832913461732228,
+        "maximum_physical": 6.751057247375263e-06
+      },
+      {
+        "field": "temp",
+        "maximum_scaled": 5.485095086559145,
+        "maximum_physical": 5.485095086559145
+      },
+      {
+        "field": "dtemp",
+        "maximum_scaled": 0.03972344256314429,
+        "maximum_physical": 4.597620667030589e-07
+      },
+      {
+        "field": "salt",
+        "maximum_scaled": 22.09503899183187,
+        "maximum_physical": 2.2095038991831872
+      },
+      {
+        "field": "dsalt",
+        "maximum_scaled": 0.26348124245405535,
+        "maximum_physical": 3.0495514172923073e-07
+      },
+      {
+        "field": "u",
+        "maximum_scaled": 0.29931325302263717,
+        "maximum_physical": 0.02993132530226372
+      },
+      {
+        "field": "v",
+        "maximum_scaled": 0.39028620600713343,
+        "maximum_physical": 0.03902862060071335
+      },
+      {
+        "field": "w",
+        "maximum_scaled": 0.00434142628660637,
+        "maximum_physical": 4.34142628660637e-05
+      },
+      {
+        "field": "du",
+        "maximum_scaled": 0.0327910140770852,
+        "maximum_physical": 1.8217230042825112e-06
+      },
+      {
+        "field": "dv",
+        "maximum_scaled": 0.04190831106429806,
+        "maximum_physical": 2.3282395035721143e-06
+      },
+      {
+        "field": "psi",
+        "maximum_scaled": 0.07671276614422406,
+        "maximum_physical": 0.30685106457689626
+      },
+      {
+        "field": "K_diss_v",
+        "maximum_scaled": 20.365455205792134,
+        "maximum_physical": 2.3571128710407562e-07
+      },
+      {
+        "field": "tke",
+        "maximum_scaled": 0.9282646254121686,
+        "maximum_physical": 0.0009282646254121686
+      },
+      {
+        "field": "dtke",
+        "maximum_scaled": 0.05795717739796433,
+        "maximum_physical": 6.708006643282908e-10
+      },
+      {
+        "field": "eke",
+        "maximum_scaled": 16.863540391256137,
+        "maximum_physical": 0.01686354039125614
+      },
+      {
+        "field": "deke",
+        "maximum_scaled": 1.1440953579866617,
+        "maximum_physical": 1.3241844421141918e-08
+      }
+    ]
+  },
+  "second_cycle_residual": {
+    "maximum": 27.3959964102718,
+    "worst_field": "eke",
+    "fields": [
+      {
+        "field": "dHd",
+        "maximum_scaled": 0.2052527328375648,
+        "maximum_physical": 2.375610333768111e-06
+      },
+      {
+        "field": "temp",
+        "maximum_scaled": 4.379327219470051,
+        "maximum_physical": 4.379327219470051
+      },
+      {
+        "field": "dtemp",
+        "maximum_scaled": 0.017530412359974018,
+        "maximum_physical": 2.02898291203403e-07
+      },
+      {
+        "field": "salt",
+        "maximum_scaled": 11.443966158188061,
+        "maximum_physical": 1.1443966158188061
+      },
+      {
+        "field": "dsalt",
+        "maximum_scaled": 0.058079433249897394,
+        "maximum_physical": 6.722156626145532e-08
+      },
+      {
+        "field": "u",
+        "maximum_scaled": 0.20496838894545893,
+        "maximum_physical": 0.020496838894545896
+      },
+      {
+        "field": "v",
+        "maximum_scaled": 0.2918048879230146,
+        "maximum_physical": 0.029180488792301465
+      },
+      {
+        "field": "w",
+        "maximum_scaled": 0.0015132197931852131,
+        "maximum_physical": 1.5132197931852132e-05
+      },
+      {
+        "field": "du",
+        "maximum_scaled": 0.01600998981669794,
+        "maximum_physical": 8.894438787054412e-07
+      },
+      {
+        "field": "dv",
+        "maximum_scaled": 0.008982897229297189,
+        "maximum_physical": 4.990498460720661e-07
+      },
+      {
+        "field": "psi",
+        "maximum_scaled": 0.07257255363627925,
+        "maximum_physical": 0.290290214545117
+      },
+      {
+        "field": "K_diss_v",
+        "maximum_scaled": 11.401260430936096,
+        "maximum_physical": 1.3195903276546408e-07
+      },
+      {
+        "field": "tke",
+        "maximum_scaled": 0.2628298512942877,
+        "maximum_physical": 0.00026282985129428773
+      },
+      {
+        "field": "dtke",
+        "maximum_scaled": 0.007548476230573017,
+        "maximum_physical": 8.736662303903955e-11
+      },
+      {
+        "field": "eke",
+        "maximum_scaled": 27.3959964102718,
+        "maximum_physical": 0.027395996410271798
+      },
+      {
+        "field": "deke",
+        "maximum_scaled": 0.8626370181299662,
+        "maximum_physical": 9.984224746874609e-09
+      }
+    ]
+  },
+  "original_root_residual_threshold": 1e-10,
+  "residual_spatial_support": {
+    "temp": {
+      "maximum_owned_index": [
+        70,
+        17,
+        13
+      ],
+      "history_slot": 2,
+      "depth_m": -65.0,
+      "values_by_year": [
+        12.133065990685868,
+        6.675870402350896,
+        2.296543182880846
+      ],
+      "change_first_at_second_maximum": -5.457195588334971,
+      "change_second_at_maximum": -4.379327219470051,
+      "second_wet_current_p95": 0.20974198754767384,
+      "second_wet_current_volume_weighted_rms": 0.08567802325853327,
+      "cells_in_both_upper_percentiles": 205,
+      "cells_in_second_upper_percentile": 285
+    },
+    "salt": {
+      "maximum_owned_index": [
+        77,
+        31,
+        13
+      ],
+      "history_slot": 2,
+      "depth_m": -65.0,
+      "values_by_year": [
+        34.84388188600119,
+        37.04335261582591,
+        38.187749231644716
+      ],
+      "change_first_at_second_maximum": 2.199470729824718,
+      "change_second_at_maximum": 1.1443966158188061,
+      "second_wet_current_p95": 0.03351457563081433,
+      "second_wet_current_volume_weighted_rms": 0.013529037457981152,
+      "cells_in_both_upper_percentiles": 125,
+      "cells_in_second_upper_percentile": 285
+    },
+    "eke": {
+      "maximum_owned_index": [
+        31,
+        25,
+        13
+      ],
+      "history_slot": 0,
+      "depth_m": -65.0,
+      "values_by_year": [
+        0.029888740519044523,
+        0.0302299978693099,
+        0.0576259942795817
+      ],
+      "change_first_at_second_maximum": 0.0003412573502653768,
+      "change_second_at_maximum": 0.027395996410271798,
+      "second_wet_current_p95": 0.00044933248353968034,
+      "second_wet_current_volume_weighted_rms": 0.0002174109181060736,
+      "cells_in_both_upper_percentiles": 101,
+      "cells_in_second_upper_percentile": 285,
+      "global_current_inventory_j_by_year": [
+        1.28622966029681e+18,
+        1.3173994605916823e+18,
+        1.331587130827285e+18
+      ]
+    }
+  },
+  "original_tracer_witness_budgets": {
+    "temp": {
+      "owned_index": [
+        70,
+        17,
+        13
+      ],
+      "initial": 6.6822418024139445,
+      "second_annual_end": 2.3040275851461236,
+      "change": -4.378214217267821,
+      "process_increments": {
+        "advection": -7.849022244085089,
+        "isoneutral_and_skew": 3.1649596358413783,
+        "vertical_mixing": 0.3058483909758958
+      },
+      "independently_recovered_defect": -7.105427357601002e-15,
+      "maximum_step_budget_defect": 1.0547118733938987e-15
+    },
+    "salt": {
+      "owned_index": [
+        77,
+        31,
+        13
+      ],
+      "initial": 36.91961111745808,
+      "second_annual_end": 38.015882138178284,
+      "change": 1.0962710207202022,
+      "process_increments": {
+        "advection": 4.526007603889429,
+        "isoneutral_and_skew": -2.9924467361294296,
+        "vertical_mixing": -0.4372898470398425
+      },
+      "independently_recovered_defect": 4.529709940470639e-14,
+      "maximum_step_budget_defect": 1.0075273948473296e-14
+    }
+  },
+  "month_matched_second_minus_first": [
+    {
+      "end_day": 30,
+      "difference_by_quantity": {
+        "heat": -2.938359149702592,
+        "acc": -0.9875481026292761,
+        "amoc": 0.14785097834866434
+      }
+    },
+    {
+      "end_day": 60,
+      "difference_by_quantity": {
+        "heat": -2.689586020881052,
+        "acc": -1.0764600921613692,
+        "amoc": -0.18686886833142502
+      }
+    },
+    {
+      "end_day": 90,
+      "difference_by_quantity": {
+        "heat": -2.511204695403194,
+        "acc": -1.117238741158559,
+        "amoc": -0.09274540373147566
+      }
+    },
+    {
+      "end_day": 120,
+      "difference_by_quantity": {
+        "heat": -2.4261898343595476,
+        "acc": -1.123375766553437,
+        "amoc": -0.13788863939890206
+      }
+    },
+    {
+      "end_day": 150,
+      "difference_by_quantity": {
+        "heat": -2.3995436027930737,
+        "acc": -1.1310500656724116,
+        "amoc": -0.17588847482137915
+      }
+    },
+    {
+      "end_day": 180,
+      "difference_by_quantity": {
+        "heat": -2.3859598028450364,
+        "acc": -1.1600983922977264,
+        "amoc": -0.11099717668871101
+      }
+    },
+    {
+      "end_day": 210,
+      "difference_by_quantity": {
+        "heat": -2.401595372906513,
+        "acc": -1.21736540024051,
+        "amoc": -0.12618417468038068
+      }
+    },
+    {
+      "end_day": 240,
+      "difference_by_quantity": {
+        "heat": -2.438996797407526,
+        "acc": -1.2937773915658113,
+        "amoc": -0.14800361526315164
+      }
+    },
+    {
+      "end_day": 270,
+      "difference_by_quantity": {
+        "heat": -2.476123686103847,
+        "acc": -1.3529661265686173,
+        "amoc": -0.07675735558752628
+      }
+    },
+    {
+      "end_day": 300,
+      "difference_by_quantity": {
+        "heat": -2.50038436941486,
+        "acc": -1.3897076549229723,
+        "amoc": -0.05040523161590471
+      }
+    },
+    {
+      "end_day": 330,
+      "difference_by_quantity": {
+        "heat": -2.5216112137725304,
+        "acc": -1.432985284498443,
+        "amoc": -0.13678379319516587
+      }
+    },
+    {
+      "end_day": 360,
+      "difference_by_quantity": {
+        "heat": -2.553496497661172,
+        "acc": -1.4445118579758685,
+        "amoc": -0.10283392978943873
+      }
+    }
+  ],
+  "sampled_source_budgets": [
+    {
+      "step": 1,
+      "forcing_day": 0,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 5.397592095501835e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.011704371672271258,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6352600951188844.0,
+      "finite_enthalpy_closure_defect_j": 19376.551930334652,
+      "native_eke_isoneutral_charge_j": -6355471603884926.0,
+      "prior_witness_finite_charge_m2_s2": -2.0651131482187997e-05
+    },
+    {
+      "step": 31,
+      "forcing_day": 30,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 4.034966805122053e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0021104474638066195,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6283419981312304.0,
+      "finite_enthalpy_closure_defect_j": -10970.466664498817,
+      "native_eke_isoneutral_charge_j": -6285550021903658.0,
+      "prior_witness_finite_charge_m2_s2": -3.2310383850917725e-06
+    },
+    {
+      "step": 91,
+      "forcing_day": 90,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 3.847616669716558e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0021603296712051083,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6110070056601021.0,
+      "finite_enthalpy_closure_defect_j": -35650.47722232656,
+      "native_eke_isoneutral_charge_j": -6108667015106025.0,
+      "prior_witness_finite_charge_m2_s2": -1.0110147713939818e-06
+    },
+    {
+      "step": 181,
+      "forcing_day": 180,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 4.173744683200198e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.008284408760894901,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6680378225631834.0,
+      "finite_enthalpy_closure_defect_j": 19471.20077769202,
+      "native_eke_isoneutral_charge_j": -6684478093346826.0,
+      "prior_witness_finite_charge_m2_s2": -1.7644394953900053e-06
+    },
+    {
+      "step": 271,
+      "forcing_day": 270,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 4.685488108613356e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.013806423879576292,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6701486499570240.0,
+      "finite_enthalpy_closure_defect_j": 4025.560778100975,
+      "native_eke_isoneutral_charge_j": -6700110647667147.0,
+      "prior_witness_finite_charge_m2_s2": -1.466210425584092e-06
+    },
+    {
+      "step": 360,
+      "forcing_day": 359,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 2.5032059758345326e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.012605551560503324,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6370395407889299.0,
+      "finite_enthalpy_closure_defect_j": -11684.548531406326,
+      "native_eke_isoneutral_charge_j": -6373745791431976.0,
+      "prior_witness_finite_charge_m2_s2": -2.2542372446104772e-05
+    }
+  ],
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "scope": "Two same-phase maps of the same revised model. The first cycle includes initial TKE projection and the second uses the resulting endpoint. The budget at the tracer witnesses is local and does not attribute the global annual residual.",
+  "host_seconds": 3.8321787689928897,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-second-seasonal-audit-v1-specification.json",
+    "sha256": "e61a47996d04118fb216385e1bf6d7eb3a7e12e3e56c4ab60fc70dd6255e4caf"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_second_seasonal_audit_v1.py",
+    "sha256": "a477b50e8a00e21ac6aab6c09132c894852b6e9aac2068a7ac83c36763d45ac0"
+  }
+}

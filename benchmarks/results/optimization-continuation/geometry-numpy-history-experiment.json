@@ -1,0 +1,42 @@
+{
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_numpy_history_probe.py",
+    "sha256": "67a3a64c670a926a685ee3aa287a1864096c01469295546da86d76dd09d6ce9b"
+  },
+  "hypothesis": "The full-state reverse discrepancy extends to previous T/S tendency histories, whose only nonidentity native dependency is the linear Adams-Bashforth update. An ordinary source-verified post-momentum NumPy suffix can supply an independent finite-difference comparison without GPU compilation.",
+  "competing_explanation": "Cross-backend primal differences, sensitivity conditioning or another input-specific mechanism prevent the NumPy suffix from discriminating the gradients.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "finite_difference_rtol": 1e-05,
+    "finite_difference_atol": 1e-09,
+    "epsilons": [
+      3e-08,
+      1e-08
+    ],
+    "history_indices": {
+      "dtemp": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "dsalt": [
+        82,
+        33,
+        12,
+        0
+      ]
+    }
+  },
+  "budget": {
+    "maximum_suffix_calls": 9,
+    "maximum_pressure_solves": 0,
+    "maximum_AD_products": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 384,
+    "available_reserve_mib": 1500
+  },
+  "stopping_rule": "Stop on failed source/snapshot/AST prerequisite or cross-backend primal gate, or wall/memory budget. Preserve every FD comparison; do not interpret this independent CPU configuration as a completed GPU remedy.",
+  "scope": "Diagnostic narrowing and scope extension for saved history gradients. The required native GPU checkpoint-window and complete-objective experiment remains unchanged and unlaunched."
+}

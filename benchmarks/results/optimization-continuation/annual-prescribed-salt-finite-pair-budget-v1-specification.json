@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_finite_pair_budget_v1.py",
+    "sha256": "5a0d092cf7801fe95387091f4f17af53b3ac955be16581ae4bef8d27094e7c3a"
+  },
+  "prediction_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-saved-v1.json",
+    "sha256": "6bf856f7cb38702a9b6fc0e9f012c962a0b15ceaf73c309c3654784b19993084"
+  },
+  "budget_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "question": "Which saved staged terms account for the local finite-pair tangent error, and how does the capped surface source interact with the previous-day residual?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Same local stagedTidentity and500eps(inputdtype)recovery bounds, with propagatednative tangent arithmetic. No new acceptancecriterion. Existing verifiedfinite-pair groups reused withoutrepeat.",
+  "cost_basis": "Two-day savedpredictionaudit took2.28s/815.30MiB; thissmaller targetedlocalbudget calculation reuses allsavedarrays andhas30s/1500MiB cap."
+}

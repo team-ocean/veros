@@ -1,0 +1,11 @@
+{
+  "status": "error",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_native_geometry_preflight.py",
+    "sha256": "609f64c87f99036db2d28564978ff73a242c0712bb5747329204b25de6f9d228"
+  },
+  "scope": "CUDA availability and small native masked tridiagonal primal/JVP/VJP/finite-difference verification. No ocean geometry, GPU speedup or global memory fit is inferred.",
+  "seconds": 0.24146554600156378,
+  "error": "AssertionError: ",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_native_geometry_preflight.py\", line 32, in <module>\n    assert jax.default_backend() == \"gpu\"\n           ~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py\", line 1030, in default_backend\n    return get_backend(None).platform\n           ~~~~~~~~~~~^^^^^^\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py\", line 959, in get_backend\n    return _get_backend_uncached(platform)\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py\", line 938, in _get_backend_uncached\n    bs = backends()\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py\", line 845, in backends\n    assert _default_backend is not None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

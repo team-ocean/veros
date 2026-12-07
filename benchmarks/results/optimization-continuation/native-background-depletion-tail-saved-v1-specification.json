@@ -1,0 +1,30 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_tail_saved_v1.py",
+    "sha256": "17834e84842d2a6faf9e8682f10f94d0554c797d42b945ab97df171963eac27d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/result.json",
+    "sha256": "7dab266767219e2fdcaa2e94d25ae5f363938f0e7fbc3affd50d49a0513089e3"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-guard.json",
+    "sha256": "6eed904bd6ba44067c3a4c3e3a7a3f7fc1eab079d72f85cf144c32fca1bc081f"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "question": "Which actual saved depletion-tail steps satisfy every unchanged physical criterion?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-specification.json",
+    "sha256": "29cba46005de5eb9098cba074e01023b0b6b056cd81f2de3ee8d69e07937d093"
+  },
+  "decision_rule": "Audit chronological prefix through first failed physical criterion; classify a verified scientific failure separately from verifier/source errors."
+}

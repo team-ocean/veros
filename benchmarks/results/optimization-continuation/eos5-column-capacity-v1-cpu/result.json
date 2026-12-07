@@ -1,0 +1,63 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "accepted finite source and independent full-profile demand",
+      "passed": true
+    },
+    {
+      "name": "identical actualcolumn inputs andEOSchain",
+      "passed": true
+    },
+    {
+      "name": "exact declared capturedsource branches andclocks",
+      "passed": true
+    },
+    {
+      "name": "independent finitecredit quadrature",
+      "passed": true
+    },
+    {
+      "name": "retained independent full-profile pointwork precision",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "roots": 0,
+  "seconds": 0.020631138002499938,
+  "necessary_energy_capacity_bound_verified": true,
+  "full_profile_buoyancy_work_J": 40048019555432.45,
+  "finite_mechanical_EKE_credit_J": 187253443916.75,
+  "finite_credit_fraction_of_full_profile_work": 0.004675722944490756,
+  "finite_budget_shortfall_lower_bound_J": 39860766111514.16,
+  "unlimited_redistribution_cannot_fund_full_profile": true,
+  "generous_legacy_accounting_bound_J": 1931713821382.4631,
+  "generous_fraction_of_full_profile_work": 0.048234940025153605,
+  "generous_shortfall_lower_bound_J": 38116305734049.98,
+  "even_generous_legacy_credits_insufficient": true,
+  "generous_positive_parts_J": {
+    "vertical_friction": 3935723299.9959784,
+    "vertical_mixing_release": 0.0,
+    "advection_release": 0.0,
+    "nonlinear_conversion": 237805369460.72028,
+    "EKE_transfer": 185046004782.75934,
+    "EKE_direct": 0.0,
+    "bottom_friction": 0.0,
+    "signed_dissipation_release": 0.0,
+    "surface_TKE_input": 30606662408.51415,
+    "surface_correction": 1474320061430.4734
+  },
+  "initial_positive_TKE_accounting_J": 0.0,
+  "source_reference_allowance_J": 1.534546290564324,
+  "full_work_reference_allowance_J": 0.01,
+  "scope": "Necessary accounting bounds for one selected actual-profileclosedmixing demand and frozen1800ssourceclock. Unlimitedredistributioncannotcreate missingtotalenergy. Generouscomparison also grants every capturedpositivelegacysource/correction/conversion andpositivepartofincomingTKE for accounting only;no clipping,newstate orphysicalsourceadoption performed. Does not bound newboundaryinputs,changedsourcepowers,EKEwithdrawal beyond capturedrate,energyimportfromothercolumns or future evolution. Full-workenergyusesnewclosedCNEOS5probe,not reconstructedactualglobaltracerstep or proof of historicalcause.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_capacity_v1.py",
+    "sha256": "9ced22762c25e05665e34966bcc3f66b9bf5d7eaeb34a74987ab54dec6f46205"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-capacity-v1-specification.json",
+    "sha256": "c4abacf82f10670d7a3c5b0f5498a7c563ddbbc77d7e4d1b0e14a0c90a668bb2"
+  }
+}

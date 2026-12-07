@@ -1,0 +1,156 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+{
+  "seconds": 10.035461889987346,
+  "cases": [
+    {
+      "partial_cells": false,
+      "scalars": [
+        {
+          "flux_scale": 3431507.0421963725,
+          "flux_relative_inventory_residual": 8.292278792355682e-19,
+          "scheme": "upwind",
+          "field": "constant",
+          "maximum_tendency": 3.970466940254533e-22,
+          "top_layer_maximum": 3.970466940254533e-22,
+          "interior_maximum": 1.0587911840678754e-22,
+          "inventory_tendency": 2.845501307182415e-12,
+          "relative_inventory_residual": 2.845501307182415e-12,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/False-upwind-constant.npz",
+            "sha256": "99d06ea1251cfb1b77481a11af32d39fa4f0ccfbda0a29135115d50f35626db4"
+          }
+        },
+        {
+          "flux_scale": 3546813.8007077053,
+          "flux_relative_inventory_residual": 4.615665087534671e-18,
+          "scheme": "upwind",
+          "field": "random",
+          "maximum_tendency": 1.2847559012139954e-06,
+          "top_layer_maximum": 1.2847559012139954e-06,
+          "interior_maximum": 4.872401517220808e-07,
+          "inventory_tendency": -1.6370904631912708e-11,
+          "relative_inventory_residual": 1.5948086591383244e-17,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/False-upwind-random.npz",
+            "sha256": "e4474582d00bf6f4bc239165bfa1de11e656608fd0ae12e11f4eb94c3fd840f4"
+          }
+        },
+        {
+          "flux_scale": 3431507.0421963725,
+          "flux_relative_inventory_residual": 8.292278792355682e-19,
+          "scheme": "superbee",
+          "field": "constant",
+          "maximum_tendency": 3.970466940254533e-22,
+          "top_layer_maximum": 3.970466940254533e-22,
+          "interior_maximum": 1.0587911840678754e-22,
+          "inventory_tendency": 2.845501307182415e-12,
+          "relative_inventory_residual": 2.845501307182415e-12,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/False-superbee-constant.npz",
+            "sha256": "99d06ea1251cfb1b77481a11af32d39fa4f0ccfbda0a29135115d50f35626db4"
+          }
+        },
+        {
+          "flux_scale": 3568812.2802820276,
+          "flux_relative_inventory_residual": 4.332368506902227e-18,
+          "scheme": "superbee",
+          "field": "random",
+          "maximum_tendency": 1.276799709978534e-06,
+          "top_layer_maximum": 1.276799709978534e-06,
+          "interior_maximum": 4.951451558071028e-07,
+          "inventory_tendency": -1.546140993013978e-11,
+          "relative_inventory_residual": 1.5267791143788692e-17,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/False-superbee-random.npz",
+            "sha256": "1f5449aeb770aecc359632a84e82656060e1c71bc5af865199db8d147ee38651"
+          }
+        }
+      ],
+      "column_transport": {
+        "nominal_u_error": 2.220446049250313e-16,
+        "nominal_v_error": 2.220446049250313e-16,
+        "occupied_u_error": 2.220446049250313e-16,
+        "occupied_v_error": 2.220446049250313e-16,
+        "surface_w_maximum": 2.0328790734103208e-20
+      }
+    },
+    {
+      "partial_cells": true,
+      "scalars": [
+        {
+          "flux_scale": 3379063.7630191343,
+          "flux_relative_inventory_residual": 1.2533544890811579e-18,
+          "scheme": "upwind",
+          "field": "constant",
+          "maximum_tendency": 4.235164736271502e-22,
+          "top_layer_maximum": 4.235164736271502e-22,
+          "interior_maximum": 5.293955920339377e-23,
+          "inventory_tendency": 4.235164736271502e-12,
+          "relative_inventory_residual": 4.235164736271502e-12,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/True-upwind-constant.npz",
+            "sha256": "440fd62a92fe08d0029b67fc1ffc5c26cef49da398cf8f13e63d29fae0b288d5"
+          }
+        },
+        {
+          "flux_scale": 3488835.237358804,
+          "flux_relative_inventory_residual": 4.431682460833181e-18,
+          "scheme": "upwind",
+          "field": "random",
+          "maximum_tendency": 1.271057074930798e-06,
+          "top_layer_maximum": 1.271057074930798e-06,
+          "interior_maximum": 4.680359605617673e-07,
+          "inventory_tendency": 1.546140993013978e-11,
+          "relative_inventory_residual": 1.5463578838305754e-17,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/True-upwind-random.npz",
+            "sha256": "b704732ecb65d1ec08171018ee510334214839d382aff3b1692eca455ab46c6f"
+          }
+        },
+        {
+          "flux_scale": 3379063.7630191343,
+          "flux_relative_inventory_residual": 1.2533544890811579e-18,
+          "scheme": "superbee",
+          "field": "constant",
+          "maximum_tendency": 4.235164736271502e-22,
+          "top_layer_maximum": 4.235164736271502e-22,
+          "interior_maximum": 5.293955920339377e-23,
+          "inventory_tendency": 4.235164736271502e-12,
+          "relative_inventory_residual": 4.235164736271502e-12,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/True-superbee-constant.npz",
+            "sha256": "440fd62a92fe08d0029b67fc1ffc5c26cef49da398cf8f13e63d29fae0b288d5"
+          }
+        },
+        {
+          "flux_scale": 3509363.868059279,
+          "flux_relative_inventory_residual": 2.5916226870936867e-18,
+          "scheme": "superbee",
+          "field": "random",
+          "maximum_tendency": 1.2617188362249574e-06,
+          "top_layer_maximum": 1.2617188362249574e-06,
+          "interior_maximum": 4.719535716705867e-07,
+          "inventory_tendency": 9.094947017729282e-12,
+          "relative_inventory_residual": 9.209353503377123e-18,
+          "snapshot": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/True-superbee-random.npz",
+            "sha256": "29ecc8542852dc258429e3e10e9a3c9978521911c3cc0263dd8ebc7b591d80cb"
+          }
+        }
+      ],
+      "column_transport": {
+        "nominal_u_error": 0.530672921536645,
+        "nominal_v_error": 0.6668794267919294,
+        "occupied_u_error": 2.220446049250313e-16,
+        "occupied_v_error": 2.220446049250313e-16,
+        "surface_w_maximum": 2.710505431213761e-20
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "scheduled tracer", "beta": 0.0, "physical_roots": 1, "momentum_stages": 0, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py\", line 375, in <module>\n    physical, end = independent_audit(solved, c, settings, phase_audit, G, F, pe, (0.0, 0.0))\n                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py\", line 191, in independent_audit\n    check(\n    ~~~~~^\n        all(same(trace[prefix + f], v) for f, v in independent.items()),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"original independent physical ODE \" + method,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py\", line 71, in check\n    assert value, name\n           ^^^^^\nAssertionError: original independent physical ODE DOP853\n"}

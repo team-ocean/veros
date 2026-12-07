@@ -1,0 +1,7 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+{"status": "failed", "stage": "admission", "native_evaluations": 0, "AD_calls": 0, "complete_native_physical_work_VJP_verified": null, "physical_work_derivative_J": null, "seconds": 4.112068055997952, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_active_background_work_vjp_v1.py\", line 52, in <module>\n    before=restore(baseline['initial'],prepared.pack(model.state),report['carry_schema']);report['initial'],schema=snapshot(OUT/'initial.npz',before);check(schema==report['carry_schema'],'complete input schema');actual=read(report['initial']);old=read(baseline['initial']);check(actual.keys()==old.keys() and all(np.array_equal(actual[n],old[n]) for n in old),'exact176field original input')\n                                                                                                                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py\", line 63, in snapshot\n    assert report[\"snapshot_bytes\"] <= SPEC[\"budget\"][\"maximum_snapshot_bytes\"]\n                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'maximum_snapshot_bytes'\n"}

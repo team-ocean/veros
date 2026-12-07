@@ -1,0 +1,74 @@
+.F.F.F......FF                                                           [100%]
+=================================== FAILURES ===================================
+_ test_friction_work_matches_energy_diagnostic[rayleigh_friction-K_diss_bot-False-True] _
+test/friction_energy_test.py:80: in test_friction_work_matches_energy_diagnostic
+    np.testing.assert_allclose(dissipated, work, rtol=1e-10, atol=1e-10)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-10
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 1260.40729779
+E   Max relative difference among violations: 0.20651488
+E    ACTUAL: array(7363.63488)
+E    DESIRED: array(6103.227582)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_ test_friction_work_matches_energy_diagnostic[linear_bottom_friction-K_diss_bot-False-True] _
+test/friction_energy_test.py:80: in test_friction_work_matches_energy_diagnostic
+    np.testing.assert_allclose(dissipated, work, rtol=1e-10, atol=1e-10)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-10
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 2520.81459559
+E   Max relative difference among violations: 0.48408763
+E    ACTUAL: array(7728.16638)
+E    DESIRED: array(5207.351784)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_ test_friction_work_matches_energy_diagnostic[quadratic_bottom_friction-K_diss_bot-False-True] _
+test/friction_energy_test.py:80: in test_friction_work_matches_energy_diagnostic
+    np.testing.assert_allclose(dissipated, work, rtol=1e-10, atol=1e-10)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-10
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 33.85296963
+E   Max relative difference among violations: 0.48540353
+E    ACTUAL: array(103.59488)
+E    DESIRED: array(69.74191)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_ test_friction_work_matches_energy_diagnostic[harmonic_friction-K_diss_h-True-False] _
+test/friction_energy_test.py:80: in test_friction_work_matches_energy_diagnostic
+    np.testing.assert_allclose(dissipated, work, rtol=1e-10, atol=1e-10)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-10
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 73.62046523
+E   Max relative difference among violations: 0.14281525
+E    ACTUAL: array(441.873947)
+E    DESIRED: array(515.494412)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_ test_friction_work_matches_energy_diagnostic[harmonic_friction-K_diss_h-True-True] _
+test/friction_energy_test.py:80: in test_friction_work_matches_energy_diagnostic
+    np.testing.assert_allclose(dissipated, work, rtol=1e-10, atol=1e-10)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-10
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 58.07639459
+E   Max relative difference among violations: 0.14173751
+E    ACTUAL: array(351.669718)
+E    DESIRED: array(409.746113)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/friction_energy_test.py::test_friction_work_matches_energy_diagnostic[rayleigh_friction-K_diss_bot-False-True]
+FAILED test/friction_energy_test.py::test_friction_work_matches_energy_diagnostic[linear_bottom_friction-K_diss_bot-False-True]
+FAILED test/friction_energy_test.py::test_friction_work_matches_energy_diagnostic[quadratic_bottom_friction-K_diss_bot-False-True]
+FAILED test/friction_energy_test.py::test_friction_work_matches_energy_diagnostic[harmonic_friction-K_diss_h-True-False]
+FAILED test/friction_energy_test.py::test_friction_work_matches_energy_diagnostic[harmonic_friction-K_diss_h-True-True]
+5 failed, 9 passed in 23.03s

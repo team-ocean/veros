@@ -1,0 +1,68 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_reduced_arnoldi.py",
+    "sha256": "86865aef6ba62e27bac96fdfb31b0f23112af4d4a47fc6872ea06875c8db54c3"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-arnoldi/eigenvectors.npz",
+    "sha256": "6b66aabf0e8f00b04dffcba90e6e288c70b5c06cbbb9da8222789f4da8a3a6fb"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 1608,
+  "seconds": 23.704316287999973,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "layout_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "reduction_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_reduced_coordinates.py",
+    "sha256": "d411cfb0b3cd74e2ccf9090572911254d155a6480bd4465c7de2ce8326a8eacf"
+  },
+  "full_dimension": 76032,
+  "reduced_dimension": 20544,
+  "candidate_kinematic_error": 7.640497222370837e-09,
+  "inactive_nilpotence": [
+    {
+      "trial": 0,
+      "three_step_norm_ratio": 0.0
+    },
+    {
+      "trial": 1,
+      "three_step_norm_ratio": 0.0
+    }
+  ],
+  "reduced_operator_calls": 1599,
+  "arnoldi_stopping": "iteration_limit",
+  "arnoldi_seconds": 9.822002804998192,
+  "eigenpairs": [],
+  "original_stability_gate_passed": false,
+  "scope": "Largest-modulus Arnoldi in 20544 retained coordinates after native no-feedback and three-step nilpotence checks for discarded histories, with current w reconstructed by continuity. Requested four eigenpairs with ncv=80, tolerance 1e-10, maxiter=20 and 1800-product budget. Every returned vector is lifted and checked against the original 76032-coordinate Jacobian and unchanged residual/branch gates. No stability acceptance follows from unresolved or missing eigenpairs."
+}

@@ -1,0 +1,63 @@
+{
+  "status": "prepared_not_run",
+  "question": "Do the separately specified \u00b16e-6 wind paths satisfy the unchanged four day-120 profile-group tolerances against the native tangent?",
+  "hypothesis": "The wider controlled pair maintains local profile agreement while making the eventual annual Taylor remainder resolvable above the original floor.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_day120_pair_v1.py",
+    "sha256": "3949fc5a9e58e576d06805fda9afe46bfecac436197b4071078a5034aecc7b90"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_day120_pair_v1_guard.py",
+    "sha256": "2299297f1079e8ef4894637c67f791d4bdc1223185601d8491972a40ccfe750c"
+  },
+  "native_product": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-gpu/JVP-2.npz",
+    "sha256": "be9632d3821778016c2ee79120c6b5cc76f0995df28754ebb1b4d5d074ae296e"
+  },
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  },
+  "original_failed_taylor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-full-response-saved-v1.json",
+    "sha256": "6d6141a2dc5683eb2ba0d66c5e8e77cabc44eba75a9aa9fe1e5cf222396670c3"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criterion": "Each original whitened group error <=1e-8+0.002 times native tangent norm. Four groups at one revised scale do not satisfy any original annual Taylor, native correction or fit gate.",
+  "scope": "Separate revised-scale research case; \u00b13e-6/\u00b11e-6 original Taylor failure is preserved.",
+  "plus": {
+    "parent": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-plus-prefix-v1-cpu/result.json",
+      "sha256": "27390beeb1ff28e108bc15f7363337535a466040e02165fd5f85518f1a554478"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-plus-prefix-saved-v1.json",
+      "sha256": "aa4044b514bcd37c2c94048995977edd4b160be49560228d6197280dfc34f403"
+    },
+    "resume_checkpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-firststep-v1-cpu/plus-6e-6-endpoint.npz",
+      "sha256": "d52ee76fc1dceded3d3c802b06092745429e4b97d0b54053fdaf69917323774d"
+    }
+  },
+  "minus": {
+    "parent": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-prefix-v1-cpu/result.json",
+      "sha256": "9fbe7e3039ca263f84efff814cff805673dd1c6481bfbc6067cc1acde656aa78"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-prefix-saved-v1.json",
+      "sha256": "259446e1a8009d570cdbaf886fc1f624937c0a7f50bd52896f07ba22f926010f"
+    },
+    "resume_checkpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-firststep-v1-cpu/minus-6e-6-endpoint.npz",
+      "sha256": "492f0db96e708f3431b24e5137034977edc4f69167d739c342a15f60cb395508"
+    }
+  }
+}

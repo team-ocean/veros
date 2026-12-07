@@ -1,0 +1,129 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/terminal_overturning_scale_preflight.py",
+    "sha256": "06e1bd2fcaee3c97e622a85f3263b87c06200fc6c7311517cf5fa826c5fcd7d0"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/result.json",
+      "sha256": "60172a637543f33071f34d229aebaef717f7dbf5b80840eb930fe045035ecb7f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-scale-audit/result.json",
+      "sha256": "d00579e49831dabe3a79f025ae5bbbfc22ff39e6e5f7ef2a8957a5d6d237ab36"
+    }
+  ],
+  "constraint_value": -1.328238083127573,
+  "directional_jvp": 1.121807204058065,
+  "samples": [
+    {
+      "epsilon": 0.01,
+      "amoc_plus": 13.271368246023316,
+      "amoc_minus": 13.293134697462591,
+      "central_difference": 1.0883225719637402,
+      "remainder": 0.00020548678816609788,
+      "matched": false
+    },
+    {
+      "epsilon": 0.003,
+      "amoc_plus": 13.279188652974788,
+      "amoc_minus": 13.285766747561617,
+      "central_difference": 1.0963490978047237,
+      "remainder": 0.00017324331123187882,
+      "matched": false
+    },
+    {
+      "epsilon": 0.001,
+      "amoc_plus": 13.281446967861534,
+      "amoc_minus": 13.283556389275864,
+      "central_difference": 1.0547107071650075,
+      "remainder": 0.00018794378986118697,
+      "matched": false
+    },
+    {
+      "epsilon": 0.0003,
+      "amoc_plus": 13.282037698433943,
+      "amoc_minus": 13.282755903558316,
+      "central_difference": 1.1970085406224722,
+      "remainder": 6.590680570798938e-06,
+      "matched": false
+    },
+    {
+      "epsilon": 0.0001,
+      "amoc_plus": 13.28226876946296,
+      "amoc_minus": 13.282494808177232,
+      "central_difference": 1.1301935713614597,
+      "remainder": 1.1890763434863473e-07,
+      "matched": false
+    },
+    {
+      "epsilon": 3e-05,
+      "amoc_plus": 13.282345458408743,
+      "amoc_minus": 13.282414331491646,
+      "central_difference": 1.1478847150433087,
+      "remainder": 1.7186508657733387e-06,
+      "matched": false
+    },
+    {
+      "epsilon": 1e-05,
+      "amoc_plus": 13.282370411629005,
+      "amoc_minus": 13.282391925248275,
+      "central_difference": 1.0756809635026343,
+      "remainder": 7.984253147018464e-07,
+      "matched": false
+    },
+    {
+      "epsilon": 3e-06,
+      "amoc_plus": 13.28237831936255,
+      "amoc_minus": 13.282384191440027,
+      "central_difference": 0.9786795794515986,
+      "remainder": 8.535084316046593e-07,
+      "matched": false
+    },
+    {
+      "epsilon": 1e-06,
+      "amoc_plus": 13.282379710023111,
+      "amoc_minus": 13.282381951317562,
+      "central_difference": 1.120647225683058,
+      "remainder": 5.54584417820012e-10,
+      "matched": true
+    },
+    {
+      "epsilon": 1e-07,
+      "amoc_plus": 13.282380719106301,
+      "amoc_minus": 13.282380943455573,
+      "central_difference": 1.1217463580237563,
+      "remainder": 1.1291105327153375e-11,
+      "matched": true
+    },
+    {
+      "epsilon": 3e-08,
+      "amoc_plus": 13.282380797621581,
+      "amoc_minus": 13.282380864924223,
+      "central_difference": 1.1217106946996107,
+      "remainder": 6.643248688459739e-14,
+      "matched": true
+    }
+  ],
+  "taylor_orders": [
+    0.14176791234584998,
+    -0.07413525148681142,
+    2.7828587984217763,
+    3.6546695563656026,
+    -2.218445352151607,
+    0.6978380437559762,
+    -0.05541154211934393,
+    6.680147072071133,
+    1.6912312043600555,
+    null
+  ],
+  "finite_difference_matches": 3,
+  "finite_difference_plateau_passed": true,
+  "taylor_passed": false,
+  "completed_case": false,
+  "full_control_gradient_verified": false,
+  "ocean_steps": 0,
+  "seconds": 0.00022116099717095494,
+  "scope": "Reuse all retained signed forcing curves and the independent streamed overturning tangent to screen the original scalar plateau/Taylor criteria before a new gradient campaign. This is a directional preflight; it supplies no full overturning control gradient or checkpoint adjoint. The matching plateau does not clear the failed Taylor criterion. Preserve every original scale."
+}

@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_concurrent_v1.py",
+    "sha256": "bf622e2c1b46ca51d525868f6db48af1b615d6b7f73a5a58626e5f16d0b60af0"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v5.py",
+    "sha256": "14640325d992c7648c9eebcb85e3be84345930c5a4a5c1b739bbac2d80019202"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "V4_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "V4_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/result.json",
+    "sha256": "99d925beceb9fa890ca856717fbf32ff588c5b26f5e1857338f28bb7a74194cb"
+  },
+  "V4_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-saved-v1.json",
+    "sha256": "934c01c27682334f14f27f9fac7c859a0789ab94c98ffe8720e1be28336aaf89"
+  },
+  "spectral_oracle_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "boundary_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-decision-v1.json",
+    "sha256": "5da209b95091f3cf29d81086646ed056701d750853af8a9dbe5cc1e96ed9a356"
+  },
+  "question": "Can concurrent transported physical TKE and finite background funds pay separate contributions to actual centered native mixing without a duplicate work charge?",
+  "hypothesis": "The physical midpoint source/transport/loss balance and finite background debit jointly recover actual PE work plus signed boundary input.",
+  "alternative": "Concurrent coupling selects an inconsistent diffusivity, overdraws a bank or misattributes PE/shear/heat despite passing each separate mechanism.",
+  "dt_seconds": 14.0625,
+  "trials": [
+    {
+      "label": "ample-heating",
+      "background_specific_energy": 1e-06,
+      "surface_temperature_flux": 0.0001
+    },
+    {
+      "label": "ample-cooling",
+      "background_specific_energy": 1e-06,
+      "surface_temperature_flux": -0.0001
+    },
+    {
+      "label": "limited-heating",
+      "background_specific_energy": 1e-08,
+      "surface_temperature_flux": 0.0001
+    },
+    {
+      "label": "limited-cooling",
+      "background_specific_energy": 1e-08,
+      "surface_temperature_flux": -0.0001
+    }
+  ],
+  "physics": "New V5research extension of unchanged V4. Flat homogeneous stable linear-EOS2x2x4, alpha_tke1, centered native tracer/friction fluxes and coupled physical-bank moments. Background tracer diffusivity2e-5has no associated momentum/TKE production; a separate nontransported/nonrecharged Wbank pays its exact centered PE work. Signed surface tracer PE input is external. One column-wide background factor selected by48feasible bisections; no safety padding or reservoir clipping. Outer physical root32iterations unchanged. Primal pilot only; active-limiter derivatives unvalidated.",
+  "controls": "Every trial restores the exact original V4mixed-empty sheared150field input plus declared background bank and surface forcing. Positive physical-bank and background-work contributions are concurrent; one initially empty physical interface receives native transport.",
+  "criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "independent_validation": "NumPy long-double dense CN tracer/friction equations, independent midpoint staggered source and forced-linear weighted-spectral endpoint/mean moments. Reconstruct physical/background work separately, each per-interface bank, maximal feasible factor, exact finite PE/boundary input, heat/KE and full energy/inventories. No native or JAX calculations in verifier.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "native_steps": 4,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 16777216
+  },
+  "stop_rule": "Stop on provenance, native status, nonfinite fields, call/storage/resource cap or independent physics mismatch. Retain all failures. No hour/global or AD run before primal admission.",
+  "decision_rule": "All physical, actual-flux, bank, boundary and V4control checks admit a separately specified next composition. Any failure selects a concrete solver/accounting repair or parks this formulation. A short pilot does not clear original temporal, derivative or adoption gates.",
+  "scope": "Four14.0625snative concurrent-bank primal steps on exact mixed-empty sheared input. No longer-horizon, active-limiter products, nonlinear/convective or global acceptance; background initial funds have no inferred physical source.",
+  "prerequisite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-bank-saved-v1.json",
+    "sha256": "2d56805fabd666ac99113bc4c7c2311fea97919741d12065af1852bcec2c8451"
+  }
+}

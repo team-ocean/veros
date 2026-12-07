@@ -1,0 +1,117 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "completedpointwiseinterpretation",
+      "passed": true
+    },
+    {
+      "name": "certifiedsavedcandidateinterval",
+      "passed": true
+    },
+    {
+      "name": "historicalPrandtlisonclampedbranches",
+      "passed": true
+    },
+    {
+      "name": "propagationbodyunchangedforcertificatereuse",
+      "passed": true
+    },
+    {
+      "name": "recordedcertificateownsbranchconfinement",
+      "passed": true
+    },
+    {
+      "name": "independentphysicaleventandfulllawreferences",
+      "passed": true
+    }
+  ],
+  "comparisons": [],
+  "new_roots": 0,
+  "new_native_calls": 0,
+  "new_trajectories": 0,
+  "new_AD": 0,
+  "new_pressure_integrals": 0,
+  "seconds": 0.03231550299824448,
+  "historical_Pr": [
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+  ],
+  "recorded_segment_Pr": [
+    [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ]
+  ],
+  "same_clamped_branch_every_segment": true,
+  "stage": "complete",
+  "historical_shear_interval_identity_verified": true,
+  "identity_argument": "On each interval the saved certificate confines every energy coordinate to its recorded constitutive branch, up to the retained event tolerance. The recorded Prandtl branch is 1 or 10 and equals the independently reconstructed historical-shear Prandtl number at every node. Thus both laws use the same raw-viscosity/Prandtl thermal function throughout each visited branch. Background funding applies the same function to that identical raw thermal rate. Viscosity, heat, transport, supplied power and incoming energy are unchanged. The piecewise affine energy equations and all integrated moments coincide on the accepted interval. This uses the existing independent event and full-law checks; no second physical integration is needed.",
+  "physical_interpretation": "The current-viscosity diagnostic is not an exact reconstruction of preceding shear in this active-column state. Its thermal mixing nevertheless agrees with use of the recorded preceding shear because Prandtl limits suppress that distinction throughout the verified interval.",
+  "decision": "No changed-law physical root is needed for this interval. Retain the surrogate interpretation; broader adoption needs evidence where this clipping equivalence is absent.",
+  "scope": "Oneacceptedactive-columnconditional900s43200sintervalwithfrozenpreparedcoefficientsandactualincominghistory. Thisdoesnotassertcontinuous-shearrecovery,identityforotherstates/controls,higherresolutionorbroaderphysicaladoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_historical_shear_identity_v1.py",
+    "sha256": "aa6aef1824de470628959e7765efbb10b4e742e4231fa71b8ca0f9671d204f05"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-historical-shear-identity-v1-specification.json",
+    "sha256": "2fe32c4efea12c499f7b1a399a46df1b845bb8f92ccd0d38db17c7babf430e27"
+  }
+}

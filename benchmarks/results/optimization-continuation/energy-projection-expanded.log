@@ -1,0 +1,13 @@
+..........F.                                                             [100%]
+=================================== FAILURES ===================================
+_ test_neutral_projected_work_matches_the_frozen_tracer_functional[True-False] _
+test/partial_neutral_test.py:206: in test_neutral_projected_work_matches_the_frozen_tracer_functional
+    assert abs(actual - expected) < 1e-10 * scale
+E   assert 9.18108771785775e-08 < (1e-10 * 857.5597690462042)
+E    +  where 9.18108771785775e-08 = abs((0.13044067918088226 - 0.13044077099175944))
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+Diffusion grid factor delta_iso1 = 3.333333333333333
+=========================== short test summary info ============================
+FAILED test/partial_neutral_test.py::test_neutral_projected_work_matches_the_frozen_tracer_functional[True-False]
+1 failed, 11 passed in 28.62s

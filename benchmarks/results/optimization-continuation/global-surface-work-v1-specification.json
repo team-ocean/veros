@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_surface_work_v1.py",
+    "sha256": "7ce8fc2c606beaf817ea47589501ccf5b24cadce55fed7a04a93c87db6d7d56c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-background-work-v2.json",
+    "sha256": "a969f2127ecd8c5a5f8a55e65fafcd42b79a6d43d60e8f91ac0e64e768a2deed"
+  },
+  "question": "Does a remaining surface buoyancy drain spread negative TKE below the clipped surface after interior background work is funded?",
+  "hypothesis": "All residual negative columns are driven by negative net surface source; remaining interior RHS is nonnegative.",
+  "alternative": "Other residual interior sources or a reconstruction error remain.",
+  "independence": "Tridiagonal Thomas solves compared with original native endpoints and independently dense-verified background-only results. Reuse verified stored nonlinear-work fields; no native routines or EOS calls.",
+  "criteria": "Retain original -1e-12 sign threshold and 1e-13/1e-20 reconstruction tolerances. Require all remaining interior sources nonnegative, every residual negative column to have negative surface RHS, and no negative value or surface clipping after consuming surface work is funded.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 512,
+    "available_reserve_mib": 1500,
+    "new_ocean_calls": 0,
+    "AD_calls": 0
+  },
+  "decision_rule": "If the surface source explains all residual deficits, require explicit surface-work accounting alongside interior background work before selecting a native replacement pilot. Otherwise locate the remaining source or operator discrepancy. Neither outcome admits a global integration.",
+  "stop_rule": "Stop on provenance, native reconstruction, prior dense-result or source-sign mismatch; retain failures.",
+  "scope": "One saved first-day substep in both matched geometries. No coupled physical remedy or global adoption."
+}

@@ -1,0 +1,139 @@
+{
+  "status": "measured",
+  "seconds": 0.721476404999521,
+  "source": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early_tke_branch_audit.py",
+  "source_sha256": "16df4f68d079ab66da076ae0b8884a7bc3c970c5121719bed93dc190c0a1f8bb",
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/early-defect/products.json",
+    "sha256": "0cb9343792e48f383b222c225fb06e72968138a06760848a14ea29287480e8e5"
+  },
+  "snapshots": {
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-base.npz": "27a0ddef15e1c6437b8d2587c3a409727efe225fab0d486e2bbf9f613ad76b4c",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-0.npz": "aa1caf8b239b5a9ba1e2b0241c1767c4d3dcb3fd1c8f62f98e462562d020a9a4",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-0.npz": "772157bbfc71d4454f22d3e4b2a0e12892cd484f7d231f3b4f96115212c5a159",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-1.npz": "424bf054e4e6d6f955f582880b2e46355855b91b394ec8050e3d4982a12fc431",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-1.npz": "a8fddfa9e39acfd34501874dfe88fc1281541df223bd496389e405fefc1d1b20",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-2.npz": "e311eca85a40ae23d5075d2e8e2ed31eadce708c796f2340452c6178521ca20f",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-2.npz": "155077edc8e35f246495eb17a545641322290fe7484b1615047e01940dbdc392",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-3.npz": "1af0ea4a9ba5b718377504c06a3b2823b971321db434fb61b939cf5eabc82e6c",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-3.npz": "5dd903c5c8b3d348adcf85a53a7b39c37f79c90af6fc5f5ac1add20f30d32b2f",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-base.npz": "e369529275ef8035bfb0dbecb6434ef03f502c2770cba83dc15ee84b93a5f9d9",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-0.npz": "a715ec983d7f1b1dd1f0e7b37d97ef61ff4831406053d0a3b607925f4d9adbf3",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-0.npz": "2f2098df83da3b99c11163bcf0b3994553c1cacd22b01eab7b6b5d66e794c7c5",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-1.npz": "d3a3c20809acd5f5a72fda9441d2cc38a63716178d73f01b3633c2a0583b6f91",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-1.npz": "53cb6ffbfb712017732393d32a498d5cdbf62bb675766cf0623ba01f4d727e69",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-2.npz": "2aeca66175f154812fcf010400c450b27e47e407da1420c6bc78dfcf3a9646d3",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-2.npz": "f7df204ed26056079c4932782db2a361f8011fb4e0440de9fa5f7b6fbf9be4ce",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-3.npz": "42f8cc8039fe30fcb184f2e346bcc718a4aada8d9676539c90bec8f9d3df4ccf",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-3.npz": "6c933eb899381870e53acf3af43ae24109a54821d00c0b3748cf25eace9d880a",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-base.npz": "4a6159958a5519fe979c477ee17de88c5dca375c6eecd077df1e8f8e5905c226",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-0.npz": "4ce28ce1fd122c8549b2e2abc075838ab147bff71267cf6a07726956a20cd504",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-0.npz": "06f01bc3e989724da2d1aa760f60d49443ab6fd4e2ea5b4ae8487d0d47b6601d",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-1.npz": "dfef8329b751d11580432d135d4826b1441655562fc8cf1220b09aa01496488e",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-1.npz": "2442ca1e1e1b0aaf92324070ae249b19851716814e3416686f017fc53415967c",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-2.npz": "19a8d185a77f4642cd47121a62b2823062c2dda18380aed78aacf9caf2828b54",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-2.npz": "3c142e86dda04fc6b71118990456fd0ad578dc27165bdf2eea2cd222da4c2247",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-3.npz": "1d565a1b1e760916aa99a27c5d817706ac82bab3431b0096cd11ae9b1b112c97",
+    "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-3.npz": "b069a8d882bf6a211dc559aed363abd109a741bed5f62e96a21c5550cbe9b012"
+  },
+  "branches": [
+    {
+      "day": 1,
+      "epsilon": 0.0001,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 1,
+      "epsilon": 1e-05,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 1,
+      "epsilon": 1e-06,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 1,
+      "epsilon": 1e-07,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 2,
+      "epsilon": 0.0001,
+      "positivity_branch_crossings": 2,
+      "points": [
+        {
+          "interior_index": [
+            21,
+            5,
+            14
+          ],
+          "base": 6.370387780300133e-13,
+          "plus": 2.565678906299726e-12,
+          "minus": -1.2916012488918827e-12,
+          "tangent": 1.9286407486939216e-08,
+          "predicted_crossing_control_radius": 3.303045310337951e-05
+        },
+        {
+          "interior_index": [
+            52,
+            8,
+            14
+          ],
+          "base": -8.374230740227022e-13,
+          "plus": 6.699729734129434e-14,
+          "minus": -1.7418442585137227e-12,
+          "tangent": 9.044204721700771e-09,
+          "predicted_crossing_control_radius": 9.259222892349832e-05
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "epsilon": 1e-05,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 2,
+      "epsilon": 1e-06,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 2,
+      "epsilon": 1e-07,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 3,
+      "epsilon": 0.0001,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 3,
+      "epsilon": 1e-05,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 3,
+      "epsilon": 1e-06,
+      "positivity_branch_crossings": 0,
+      "points": []
+    },
+    {
+      "day": 3,
+      "epsilon": 1e-07,
+      "positivity_branch_crossings": 0,
+      "points": []
+    }
+  ],
+  "interpretation": "At day two only the 1e-4 pair straddles two TKE positivity branches before day-three diffusivities use sqrt(max(0,tke)). This provides a concrete finite-perturbation mechanism consistent with the preserved incoming-secant defect. It does not identify the unique cause of the ten-year scalar mismatch or prove a globally usable perturbation radius."
+}

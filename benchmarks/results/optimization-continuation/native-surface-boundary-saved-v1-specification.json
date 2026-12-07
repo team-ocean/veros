@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_surface_boundary_saved_v1.py",
+    "sha256": "2fd6ba5c280c3224259df2f6877ba1f99c891edf04b990bbe97bfad1fde0bde3"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-v1-cpu/result.json",
+    "sha256": "c97ac26b05964ee6a412919445d707e33075333e034639a926562a6643bea2e0"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-v1-guard.json",
+    "sha256": "4720174e99b93ec6fea512a8873288c29f302dcaed54ff6b7aec6ae2a78b640f"
+  },
+  "question": "Independently recover tracer, EOS, internal/boundary PE work and both TKE source classifications for all six native cases.",
+  "criteria": "Unchanged frozen parent equation, inventory, original absolute PE and 500eps energy-recovery criteria. Zero-diffusivity candidate must be exactly zero-TKE/no-clipping. Background deficit must remain explicit.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_calls": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on any provenance, equation or budget mismatch; preserve failures and version repairs."
+}

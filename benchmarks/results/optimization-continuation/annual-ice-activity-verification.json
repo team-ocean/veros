@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_activity_verification.py",
+    "sha256": "bada88b840bd0cda9788dcb33ba283c816fa249bcfb08445064d7d54bf989578"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-activity-gpu/result.json",
+    "sha256": "615a39a1c56dcf3f79618b81c5fb82d8fa13228553d2267fd2e5ada4d544eb2c"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-activity-gpu-guard.json",
+    "sha256": "ba5fde2170dee32001b390ed70e75cd72d0c44c3b4a94720aaf493cc89f092b3"
+  },
+  "trajectories": [
+    {
+      "label": "baseline",
+      "active_ice_cell_steps": 5477,
+      "changed_ice_cell_steps": 0,
+      "heat_flux_relative_error": 1.2381651116965206e-15,
+      "salt_flux_relative_error": 3.8945987312242964e-16,
+      "original_observations_bitwise": true
+    },
+    {
+      "label": "plus",
+      "active_ice_cell_steps": 5477,
+      "changed_ice_cell_steps": 0,
+      "heat_flux_relative_error": 1.2118211729514833e-15,
+      "salt_flux_relative_error": 3.906619098283309e-16,
+      "original_observations_bitwise": true
+    },
+    {
+      "label": "minus",
+      "active_ice_cell_steps": 5477,
+      "changed_ice_cell_steps": 0,
+      "heat_flux_relative_error": 1.2381651119002792e-15,
+      "salt_flux_relative_error": 3.906619097074111e-16,
+      "original_observations_bitwise": true
+    }
+  ],
+  "decision": "Annual ice activity is identical for the original vertical +/-1e-6 pair. Independent monthly forcing reconstruction excludes this switch as its Taylor-floor mechanism. Preserve original admission failure and investigate remaining arithmetic/conditioning hypotheses.",
+  "annual_admission_promoted": false,
+  "new_model_steps": 0
+}

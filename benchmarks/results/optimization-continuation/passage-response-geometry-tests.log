@@ -1,0 +1,164 @@
+FFF..................                                                    [100%]
+=================================== FAILURES ===================================
+________ test_equal_physical_opening_and_analytic_initial_inventory[1] _________
+
+refinement = 1
+
+    @pytest.mark.parametrize("refinement", (1, 2))
+    def test_equal_physical_opening_and_analytic_initial_inventory(refinement):
+        from benchmarks.ad_demos.passage_response import simulation
+    
+>       model = simulation(175, refinement=refinement)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/passage_response_test.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+benchmarks/ad_demos/passage_response.py:115: in simulation
+    model.setup()
+veros/veros.py:205: in setup
+    settings.check_setting_conflicts(self.state.settings)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+settings = VerosSettings(
+    identifier = 'two_reservoir_passage_response_v2',
+    description = '',
+    nx = 12,
+    ny = 12,
+ ... 0.0,
+    kappaH_min = 0.0,
+    enable_kappaH_profile = False,
+    enable_Prandtl_tke = True,
+    Prandtl_tke0 = 10.0
+)
+
+    def check_setting_conflicts(settings):
+        if settings.enable_partial_cells:
+            unsupported = (
+                "enable_streamfunction",
+                "enable_idemix",
+                "enable_TEM_friction",
+                "enable_biharmonic_friction",
+                "enable_biharmonic_mixing",
+            )
+            enabled = [name for name in unsupported if getattr(settings, name)]
+            if enabled:
+                raise ValueError(f"Partial cells do not support these options: {', '.join(enabled)}")
+            from veros import runtime_settings, runtime_state
+    
+            if runtime_settings.backend != "jax" or runtime_state.proc_num != 1:
+>               raise ValueError("Partial cells currently require serial JAX execution")
+E               ValueError: Partial cells currently require serial JAX execution
+
+veros/settings.py:176: ValueError
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend numpy on cpu
+ Runtime settings are now locked
+
+Running model setup
+________ test_equal_physical_opening_and_analytic_initial_inventory[2] _________
+
+refinement = 2
+
+    @pytest.mark.parametrize("refinement", (1, 2))
+    def test_equal_physical_opening_and_analytic_initial_inventory(refinement):
+        from benchmarks.ad_demos.passage_response import simulation
+    
+>       model = simulation(175, refinement=refinement)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/passage_response_test.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+benchmarks/ad_demos/passage_response.py:115: in simulation
+    model.setup()
+veros/veros.py:205: in setup
+    settings.check_setting_conflicts(self.state.settings)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+settings = VerosSettings(
+    identifier = 'two_reservoir_passage_response_v2',
+    description = '',
+    nx = 24,
+    ny = 24,
+ ... 0.0,
+    kappaH_min = 0.0,
+    enable_kappaH_profile = False,
+    enable_Prandtl_tke = True,
+    Prandtl_tke0 = 10.0
+)
+
+    def check_setting_conflicts(settings):
+        if settings.enable_partial_cells:
+            unsupported = (
+                "enable_streamfunction",
+                "enable_idemix",
+                "enable_TEM_friction",
+                "enable_biharmonic_friction",
+                "enable_biharmonic_mixing",
+            )
+            enabled = [name for name in unsupported if getattr(settings, name)]
+            if enabled:
+                raise ValueError(f"Partial cells do not support these options: {', '.join(enabled)}")
+            from veros import runtime_settings, runtime_state
+    
+            if runtime_settings.backend != "jax" or runtime_state.proc_num != 1:
+>               raise ValueError("Partial cells currently require serial JAX execution")
+E               ValueError: Partial cells currently require serial JAX execution
+
+veros/settings.py:176: ValueError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+__________ test_uniform_tracers_are_compatible_with_partial_geometry ___________
+
+    def test_uniform_tracers_are_compatible_with_partial_geometry():
+        from benchmarks.ad_demos.passage_response import simulation
+    
+>       model = simulation(175, contrast_k=0, vertical_gradient=0)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/passage_response_test.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+benchmarks/ad_demos/passage_response.py:115: in simulation
+    model.setup()
+veros/veros.py:205: in setup
+    settings.check_setting_conflicts(self.state.settings)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+settings = VerosSettings(
+    identifier = 'two_reservoir_passage_response_v2',
+    description = '',
+    nx = 12,
+    ny = 12,
+ ... 0.0,
+    kappaH_min = 0.0,
+    enable_kappaH_profile = False,
+    enable_Prandtl_tke = True,
+    Prandtl_tke0 = 10.0
+)
+
+    def check_setting_conflicts(settings):
+        if settings.enable_partial_cells:
+            unsupported = (
+                "enable_streamfunction",
+                "enable_idemix",
+                "enable_TEM_friction",
+                "enable_biharmonic_friction",
+                "enable_biharmonic_mixing",
+            )
+            enabled = [name for name in unsupported if getattr(settings, name)]
+            if enabled:
+                raise ValueError(f"Partial cells do not support these options: {', '.join(enabled)}")
+            from veros import runtime_settings, runtime_state
+    
+            if runtime_settings.backend != "jax" or runtime_state.proc_num != 1:
+>               raise ValueError("Partial cells currently require serial JAX execution")
+E               ValueError: Partial cells currently require serial JAX execution
+
+veros/settings.py:176: ValueError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/passage_response_test.py::test_equal_physical_opening_and_analytic_initial_inventory[1]
+FAILED test/passage_response_test.py::test_equal_physical_opening_and_analytic_initial_inventory[2]
+FAILED test/passage_response_test.py::test_uniform_tracers_are_compatible_with_partial_geometry
+3 failed, 18 passed in 1.41s

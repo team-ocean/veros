@@ -1,0 +1,17 @@
+{
+  "status": "failed",
+  "checks": 6,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "roots_solved": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_continuum_cap_v1.py\", line 21, in <module>\n    check(abs(maximum-old['maximum_internal_cap_fraction'])<=500*np.finfo(float).eps*max(1,maximum),'saved discrete cap reproduced by independent quadrature')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_continuum_cap_v1.py\", line 9, in check\n    def check(okay,name):result['checks']+=1;assert bool(okay),name\n                                                    ~~~~^^^^^^\nAssertionError: saved discrete cap reproduced by independent quadrature\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_continuum_cap_v1.py",
+    "sha256": "f1d599dd9a9eb7116a7370da3b5aa287aca7091fa8dd60342a6637da3e77cf3d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v1-specification.json",
+    "sha256": "12b26e8bfdc3f826d744c06e30186b1aa1c909737c4f5c42b68079ccb3fc51b4"
+  },
+  "seconds": 0.01660470900242217
+}

@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_transport_current_completion.py",
+    "sha256": "c90720a83d8e34ab5cbe81a32442c473a0325ae9c40828b4e68848f58744c56f"
+  },
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-preflight-corrected/products.json",
+    "sha256": "aa55c5978d43078882faed967b2efc62822b32bdbd1fe87ce5f7c1a81e7d76c0"
+  },
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-correction-scaled/products.json",
+    "sha256": "06cd919f5260cfb52f7ebf785f646b4e5da41dc82ee1c2ed17d6e811869e56cf"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-transport-current-verification.json",
+    "sha256": "497331402bfce2542c90ce8b33109eef445eb3326d9b6f9fe596c5ec34d9c7f8"
+  },
+  "pyom": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-pyom-runtime-verification.json",
+    "sha256": "f138e9334f4bf621d276bd893b981ab73ec680161715c7287a2d48d8f54cc3e1"
+  },
+  "global_diagnostic": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-global-frontier/products.json",
+    "sha256": "09a2f726f21772974ae0e048b650803391f5e85ffa04667e799431c66a0a9994"
+  },
+  "production_advection": {
+    "path": "/home/dion/codes/veros/veros/core/advection.py",
+    "sha256": "604232e4cb27976577dbbd9c745abe9640ce9c7912f9bd3d9db859a8cff1b724"
+  },
+  "pyom_compatibility": {
+    "path": "/home/dion/codes/veros/veros/pyom_compat.py",
+    "sha256": "a8812c7e994fbae8b321f454c96047b295d50e79e4a57e08448ff7aaeee5f5cf"
+  },
+  "fortran_libraries": [
+    {
+      "path": "/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "eea5e5601dd1cddfff4e5f3de67fe5c5d889e5ec8359cd8df60ee92b084badb9"
+    },
+    {
+      "path": "/home/dion/codes/veros/env/verification-work/fortran/usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.1",
+      "sha256": "3037aa528bd93990919f3f1b3d2a42e56bd1ff24ff7fb837ffe4eb604c25e1f0"
+    },
+    {
+      "path": "/home/dion/codes/veros/env/verification-work/fortran/usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.1",
+      "sha256": "4be5ab222fc4061b5d7ceac873a91b2b7e7d6a8e5506b30f45f8196082aae340"
+    },
+    {
+      "path": "/home/dion/codes/veros/env/verification-work/fortran/usr/lib/x86_64-linux-gnu/libgfortran.so.5.0.0",
+      "sha256": "67faab0feef3cc4b20d98daffda4de59f6816ab565b044da096487f4075fccdf"
+    }
+  ],
+  "pyom_execution": {
+    "fork_plugin_disabled": true,
+    "UCX_TLS": "self",
+    "surface_reference_velocity_factor": 2,
+    "reference_grid": [
+      70,
+      60,
+      50
+    ],
+    "note": "Serial self-transport avoids sandbox network/socket initialization; no MPI model decomposition is verified."
+  },
+  "native_tests": {
+    "passed": 10,
+    "skipped": 2,
+    "skip_scope": "The two geometry-fraction tests apply to the partial-cell fixture."
+  },
+  "pyom_tests": {
+    "passed": 3
+  },
+  "pyom_source_equivalence": "AST identical to the tested source; formatting only.",
+  "global_early_tke_relative_error": 8.007081726355908,
+  "new_ocean_operator_calls": 0,
+  "scope": "Shared W-grid transport correction and its component verification. Native energy kernels reproduce the baseline constant-field defect and pass after correction. The independent global diagnostic remains unresolved at day four; no ten-year derivative acceptance, current-source global matrix pass, partial-cell turbulence support, or geometry case completion is inferred."
+}

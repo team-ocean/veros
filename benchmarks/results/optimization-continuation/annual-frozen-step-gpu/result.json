@@ -1,0 +1,3057 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_frozen_step_probe.py",
+    "sha256": "6be5ebb3679e07bc5e04f29e4cc65c2075be8707908aab296a5a1de3d8d0c2d7"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-specification.json",
+    "sha256": "6b081c64318c4bb3ce0204f2f20766a1fa330c3af97e747951c8664f85ba4fc0"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "frame": {
+    "input_step": 250,
+    "profile_remainder_threshold": 1e-09,
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-250-threshold-1e-09.npz",
+      "sha256": "9822328e8d31c9fac43a0e6750be86dea28518d243ec67bbdb5a4f4765a5b8da"
+    },
+    "variable_field_counts": {
+      "baseline": 125,
+      "plus": 125,
+      "minus": 125,
+      "tangent": 125
+    },
+    "diagnostic_fields": {
+      "baseline": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "plus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "minus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "tangent": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      }
+    }
+  },
+  "provenance": {
+    "commit": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+    "working_tree": "M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/baseline.py\n M benchmarks/ad_demos/finite_response.py\n M benchmarks/ad_demos/provenance.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/design/shadowing-evaluation-plan.md\n M test/ad_baseline_test.py\n M test/ad_provenance_test.py\n M test/checkpointing_test.py\n M test/geometry_reference_scope_test.py\n M test/scipy_jax_residual_test.py\n M veros/checkpointing.py\n?? benchmarks/ad_demos/energy_limited_column.py\n?? benchmarks/ad_demos/fixed_grid.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/native_reverse_regression.py\n?? benchmarks/ad_demos/observation_evidence.py\n?? benchmarks/ad_demos/passage.py\n?? benchmarks/ad_demos/passage_forward.py\n?? benchmarks/ad_demos/passage_preflight.py\n?? benchmarks/ad_demos/passage_pressure.py\n?? benchmarks/ad_demos/passage_response.py\n?? benchmarks/ad_demos/passage_rest_diagnosis.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/chaotic-response-feasibility.md\n?? doc/design/geometry-study-specifications.md\n?? doc/design/global-response-feasibility-decision.md\n?? doc/design/neutral-tke-formulation-decision.md\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-completion-gates.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-goal-ledger.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? doc/paper/\n?? test/ad_triage_test.py\n?? test/energy_limited_column_test.py\n?? test/fixed_grid_test.py\n?? test/native_reverse_regression_test.py\n?? test/passage_forward_test.py\n?? test/passage_preflight_test.py\n?? test/passage_pressure_test.py\n?? test/passage_response_test.py\n?? test/reference_alignment_verifier_test.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "1d6853c2033a8f8803a35c4247fb751fa23c07d8a7e8fa02082995d4157ea350",
+      "veros/ocean_response.py": "fa66e12fb7f87ba9579d9419c804c6f6a95183a805029e6e70956392f1a3db13",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+      "veros/pyom_compat.py": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394",
+      "veros/remapping.py": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/tke_energy.py": "78858955a270abfd636ca48c073621fb63fb99b45f143b5ac37530a528c109ac",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "5e90b8aab725250238863b7211a1332f06bf95c5967a3ca1afacbe5b12800c39",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+      "benchmarks/ad_demos/fixed_grid.py": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/native_reverse_regression.py": "62f3bb80b2a4bbf786ddb843e9178beebe63a45da4246e92055807b2595caa9c",
+      "benchmarks/ad_demos/observation_evidence.py": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2",
+      "benchmarks/ad_demos/passage.py": "ce1e90257ec6dc8f60181b8e02712fcceef48c8a33be94bb9a3b747c036a6aca",
+      "benchmarks/ad_demos/passage_forward.py": "fef9fc1fae1700772c9b74b4b5a5a119d13529dd2ab4ed036e949697bde90a8c",
+      "benchmarks/ad_demos/passage_preflight.py": "e21dbbfdbd4c5c13e901bf6165768511ee87310b4353938bdb4392f3e791ace1",
+      "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+      "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6",
+      "benchmarks/ad_demos/passage_rest_diagnosis.py": "bd23d148a56e830df24479e31b7ab02a39cdc0a99593cb3828cdba5947311163",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/triage.py": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "2e8a4c6ebac3bb4a8ec198be94aa80772ad44b38b5a63049db2644aa7bf20fcb",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707",
+      "benchmarks/ad_demos/feasibility.py": "8b3373a4cfb8f2851c3817ecc2f2a8b1fa7e92fa791e3b6891249d2d5cadff7d",
+      "benchmarks/ad_demos/finite_response.py": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f",
+      "benchmarks/ad_demos/geometry_reference.py": "b7e0586ecc85c2678f9fa7ccd2ac1580c9a0f023da4727be2823c034fc7ce249",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "039ea5a622d714489e87a03ee93635642714fabc352f9645822680fd766b7450",
+      "benchmarks/ad_demos/grid_reference.py": "9d465310e59f972412f389e5b2ed204fbbb72481c7ce90530f9ea22a861c25f7",
+      "benchmarks/ad_demos/inverse.py": "4b45053d06539ce7623e843ae0361d550f3fecd2349c906860dda3f98d7be6ba",
+      "benchmarks/ad_demos/m1.py": "117ca5a6d1a3cdcba2648bae3d92e1db9eaf0a716026249473f77dc3a3b229c8",
+      "benchmarks/ad_demos/m2.py": "1924127645c305481f838a3d4232a5e73a638db02276f51080d5a552e9b3725d",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/nonintrusive_shadowing.py": "bd88ffb584fa11d03fb35a67e0e974f3ffc3bd0bf6c1446d92a79f86beec1488",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/provenance.py": "400e069d1f6d532bcd717bcec9cd2d03ae6ad580232ac17505e4263d6926aadb",
+      "benchmarks/ad_demos/research.py": "32482cb748163a09bb98b109f6857a621d23f3e1066bba3958043fe38d775e37",
+      "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "benchmarks/ad_demos/responses.py": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "e8063ecafa10af13f58113bcc28ac5965348d109702b2251121ca7d4c4ddb4e7"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/sources/486a53e769ebe280991f77458d0355fa5add563842aab0a4e976299236047f3c.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "gpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cuda:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cuda,cpu",
+      "JAX_COMPILATION_CACHE_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/jax-gpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "checks": [
+    {
+      "name": "all125 frozen input fields replay bitwise",
+      "passed": true,
+      "detail": [
+        {
+          "field": "tau",
+          "bitwise": true
+        },
+        {
+          "field": "taup1",
+          "bitwise": true
+        },
+        {
+          "field": "taum1",
+          "bitwise": true
+        },
+        {
+          "field": "time",
+          "bitwise": true
+        },
+        {
+          "field": "itt",
+          "bitwise": true
+        },
+        {
+          "field": "dxt",
+          "bitwise": true
+        },
+        {
+          "field": "dxu",
+          "bitwise": true
+        },
+        {
+          "field": "dyt",
+          "bitwise": true
+        },
+        {
+          "field": "dyu",
+          "bitwise": true
+        },
+        {
+          "field": "zt",
+          "bitwise": true
+        },
+        {
+          "field": "zw",
+          "bitwise": true
+        },
+        {
+          "field": "dzt",
+          "bitwise": true
+        },
+        {
+          "field": "dzw",
+          "bitwise": true
+        },
+        {
+          "field": "cost",
+          "bitwise": true
+        },
+        {
+          "field": "cosu",
+          "bitwise": true
+        },
+        {
+          "field": "tantr",
+          "bitwise": true
+        },
+        {
+          "field": "coriolis_t",
+          "bitwise": true
+        },
+        {
+          "field": "kbot",
+          "bitwise": true
+        },
+        {
+          "field": "ht",
+          "bitwise": true
+        },
+        {
+          "field": "hu",
+          "bitwise": true
+        },
+        {
+          "field": "hv",
+          "bitwise": true
+        },
+        {
+          "field": "hur",
+          "bitwise": true
+        },
+        {
+          "field": "hvr",
+          "bitwise": true
+        },
+        {
+          "field": "beta",
+          "bitwise": true
+        },
+        {
+          "field": "area_t",
+          "bitwise": true
+        },
+        {
+          "field": "area_u",
+          "bitwise": true
+        },
+        {
+          "field": "area_v",
+          "bitwise": true
+        },
+        {
+          "field": "maskT",
+          "bitwise": true
+        },
+        {
+          "field": "maskU",
+          "bitwise": true
+        },
+        {
+          "field": "maskV",
+          "bitwise": true
+        },
+        {
+          "field": "maskW",
+          "bitwise": true
+        },
+        {
+          "field": "maskZ",
+          "bitwise": true
+        },
+        {
+          "field": "rho",
+          "bitwise": true
+        },
+        {
+          "field": "prho",
+          "bitwise": true
+        },
+        {
+          "field": "int_drhodT",
+          "bitwise": true
+        },
+        {
+          "field": "int_drhodS",
+          "bitwise": true
+        },
+        {
+          "field": "Nsqr",
+          "bitwise": true
+        },
+        {
+          "field": "Hd",
+          "bitwise": true
+        },
+        {
+          "field": "dHd",
+          "bitwise": true
+        },
+        {
+          "field": "temp",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp",
+          "bitwise": true
+        },
+        {
+          "field": "salt",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_iso",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_iso",
+          "bitwise": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "bitwise": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "bitwise": true
+        },
+        {
+          "field": "u",
+          "bitwise": true
+        },
+        {
+          "field": "v",
+          "bitwise": true
+        },
+        {
+          "field": "w",
+          "bitwise": true
+        },
+        {
+          "field": "du",
+          "bitwise": true
+        },
+        {
+          "field": "dv",
+          "bitwise": true
+        },
+        {
+          "field": "du_cor",
+          "bitwise": true
+        },
+        {
+          "field": "dv_cor",
+          "bitwise": true
+        },
+        {
+          "field": "du_mix",
+          "bitwise": true
+        },
+        {
+          "field": "dv_mix",
+          "bitwise": true
+        },
+        {
+          "field": "du_adv",
+          "bitwise": true
+        },
+        {
+          "field": "dv_adv",
+          "bitwise": true
+        },
+        {
+          "field": "p_hydro",
+          "bitwise": true
+        },
+        {
+          "field": "kappaM",
+          "bitwise": true
+        },
+        {
+          "field": "kappaH",
+          "bitwise": true
+        },
+        {
+          "field": "surface_taux",
+          "bitwise": true
+        },
+        {
+          "field": "surface_tauy",
+          "bitwise": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "bitwise": true
+        },
+        {
+          "field": "psi",
+          "bitwise": true
+        },
+        {
+          "field": "dpsi",
+          "bitwise": true
+        },
+        {
+          "field": "land_map",
+          "bitwise": true
+        },
+        {
+          "field": "isle",
+          "bitwise": true
+        },
+        {
+          "field": "psin",
+          "bitwise": true
+        },
+        {
+          "field": "dpsin",
+          "bitwise": true
+        },
+        {
+          "field": "line_psin",
+          "bitwise": true
+        },
+        {
+          "field": "isle_boundary_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_south_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_north_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_east_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_west_mask",
+          "bitwise": true
+        },
+        {
+          "field": "K_gm",
+          "bitwise": true
+        },
+        {
+          "field": "K_iso",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_v",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_bot",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_h",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_gm",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_v",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_iso",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_skew",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_adv",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_sources",
+          "bitwise": true
+        },
+        {
+          "field": "u_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "v_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "w_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "xt",
+          "bitwise": true
+        },
+        {
+          "field": "xu",
+          "bitwise": true
+        },
+        {
+          "field": "yt",
+          "bitwise": true
+        },
+        {
+          "field": "yu",
+          "bitwise": true
+        },
+        {
+          "field": "K_11",
+          "bitwise": true
+        },
+        {
+          "field": "K_22",
+          "bitwise": true
+        },
+        {
+          "field": "K_33",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_ez",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_nz",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_bx",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_by",
+          "bitwise": true
+        },
+        {
+          "field": "B1_gm",
+          "bitwise": true
+        },
+        {
+          "field": "B2_gm",
+          "bitwise": true
+        },
+        {
+          "field": "sss_clim",
+          "bitwise": true
+        },
+        {
+          "field": "sst_clim",
+          "bitwise": true
+        },
+        {
+          "field": "qnec",
+          "bitwise": true
+        },
+        {
+          "field": "qnet",
+          "bitwise": true
+        },
+        {
+          "field": "taux",
+          "bitwise": true
+        },
+        {
+          "field": "tauy",
+          "bitwise": true
+        },
+        {
+          "field": "research_heat_mean",
+          "bitwise": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "bitwise": true
+        },
+        {
+          "field": "research_wind_mean",
+          "bitwise": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "bitwise": true
+        },
+        {
+          "field": "research_salt_mean",
+          "bitwise": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "bitwise": true
+        },
+        {
+          "field": "research_heat_input",
+          "bitwise": true
+        },
+        {
+          "field": "research_salt_input",
+          "bitwise": true
+        },
+        {
+          "field": "research_closure_scale",
+          "bitwise": true
+        },
+        {
+          "field": "research_closure_state",
+          "bitwise": true
+        }
+      ]
+    },
+    {
+      "name": "actual-plus observation replay bitwise",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "actual-minus observation replay bitwise",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "baseline selected observation replay bitwise",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "tangent context all125 primal fields bitwise",
+      "passed": true,
+      "detail": [
+        {
+          "field": "tau",
+          "bitwise": true
+        },
+        {
+          "field": "taup1",
+          "bitwise": true
+        },
+        {
+          "field": "taum1",
+          "bitwise": true
+        },
+        {
+          "field": "time",
+          "bitwise": true
+        },
+        {
+          "field": "itt",
+          "bitwise": true
+        },
+        {
+          "field": "dxt",
+          "bitwise": true
+        },
+        {
+          "field": "dxu",
+          "bitwise": true
+        },
+        {
+          "field": "dyt",
+          "bitwise": true
+        },
+        {
+          "field": "dyu",
+          "bitwise": true
+        },
+        {
+          "field": "zt",
+          "bitwise": true
+        },
+        {
+          "field": "zw",
+          "bitwise": true
+        },
+        {
+          "field": "dzt",
+          "bitwise": true
+        },
+        {
+          "field": "dzw",
+          "bitwise": true
+        },
+        {
+          "field": "cost",
+          "bitwise": true
+        },
+        {
+          "field": "cosu",
+          "bitwise": true
+        },
+        {
+          "field": "tantr",
+          "bitwise": true
+        },
+        {
+          "field": "coriolis_t",
+          "bitwise": true
+        },
+        {
+          "field": "kbot",
+          "bitwise": true
+        },
+        {
+          "field": "ht",
+          "bitwise": true
+        },
+        {
+          "field": "hu",
+          "bitwise": true
+        },
+        {
+          "field": "hv",
+          "bitwise": true
+        },
+        {
+          "field": "hur",
+          "bitwise": true
+        },
+        {
+          "field": "hvr",
+          "bitwise": true
+        },
+        {
+          "field": "beta",
+          "bitwise": true
+        },
+        {
+          "field": "area_t",
+          "bitwise": true
+        },
+        {
+          "field": "area_u",
+          "bitwise": true
+        },
+        {
+          "field": "area_v",
+          "bitwise": true
+        },
+        {
+          "field": "maskT",
+          "bitwise": true
+        },
+        {
+          "field": "maskU",
+          "bitwise": true
+        },
+        {
+          "field": "maskV",
+          "bitwise": true
+        },
+        {
+          "field": "maskW",
+          "bitwise": true
+        },
+        {
+          "field": "maskZ",
+          "bitwise": true
+        },
+        {
+          "field": "rho",
+          "bitwise": true
+        },
+        {
+          "field": "prho",
+          "bitwise": true
+        },
+        {
+          "field": "int_drhodT",
+          "bitwise": true
+        },
+        {
+          "field": "int_drhodS",
+          "bitwise": true
+        },
+        {
+          "field": "Nsqr",
+          "bitwise": true
+        },
+        {
+          "field": "Hd",
+          "bitwise": true
+        },
+        {
+          "field": "dHd",
+          "bitwise": true
+        },
+        {
+          "field": "temp",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp",
+          "bitwise": true
+        },
+        {
+          "field": "salt",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_iso",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_iso",
+          "bitwise": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "bitwise": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "bitwise": true
+        },
+        {
+          "field": "u",
+          "bitwise": true
+        },
+        {
+          "field": "v",
+          "bitwise": true
+        },
+        {
+          "field": "w",
+          "bitwise": true
+        },
+        {
+          "field": "du",
+          "bitwise": true
+        },
+        {
+          "field": "dv",
+          "bitwise": true
+        },
+        {
+          "field": "du_cor",
+          "bitwise": true
+        },
+        {
+          "field": "dv_cor",
+          "bitwise": true
+        },
+        {
+          "field": "du_mix",
+          "bitwise": true
+        },
+        {
+          "field": "dv_mix",
+          "bitwise": true
+        },
+        {
+          "field": "du_adv",
+          "bitwise": true
+        },
+        {
+          "field": "dv_adv",
+          "bitwise": true
+        },
+        {
+          "field": "p_hydro",
+          "bitwise": true
+        },
+        {
+          "field": "kappaM",
+          "bitwise": true
+        },
+        {
+          "field": "kappaH",
+          "bitwise": true
+        },
+        {
+          "field": "surface_taux",
+          "bitwise": true
+        },
+        {
+          "field": "surface_tauy",
+          "bitwise": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "bitwise": true
+        },
+        {
+          "field": "psi",
+          "bitwise": true
+        },
+        {
+          "field": "dpsi",
+          "bitwise": true
+        },
+        {
+          "field": "land_map",
+          "bitwise": true
+        },
+        {
+          "field": "isle",
+          "bitwise": true
+        },
+        {
+          "field": "psin",
+          "bitwise": true
+        },
+        {
+          "field": "dpsin",
+          "bitwise": true
+        },
+        {
+          "field": "line_psin",
+          "bitwise": true
+        },
+        {
+          "field": "isle_boundary_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_south_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_north_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_east_mask",
+          "bitwise": true
+        },
+        {
+          "field": "line_dir_west_mask",
+          "bitwise": true
+        },
+        {
+          "field": "K_gm",
+          "bitwise": true
+        },
+        {
+          "field": "K_iso",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_v",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_bot",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_h",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_gm",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_v",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_iso",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_skew",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_adv",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_sources",
+          "bitwise": true
+        },
+        {
+          "field": "u_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "v_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "w_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "xt",
+          "bitwise": true
+        },
+        {
+          "field": "xu",
+          "bitwise": true
+        },
+        {
+          "field": "yt",
+          "bitwise": true
+        },
+        {
+          "field": "yu",
+          "bitwise": true
+        },
+        {
+          "field": "K_11",
+          "bitwise": true
+        },
+        {
+          "field": "K_22",
+          "bitwise": true
+        },
+        {
+          "field": "K_33",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_ez",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_nz",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_bx",
+          "bitwise": true
+        },
+        {
+          "field": "Ai_by",
+          "bitwise": true
+        },
+        {
+          "field": "B1_gm",
+          "bitwise": true
+        },
+        {
+          "field": "B2_gm",
+          "bitwise": true
+        },
+        {
+          "field": "sss_clim",
+          "bitwise": true
+        },
+        {
+          "field": "sst_clim",
+          "bitwise": true
+        },
+        {
+          "field": "qnec",
+          "bitwise": true
+        },
+        {
+          "field": "qnet",
+          "bitwise": true
+        },
+        {
+          "field": "taux",
+          "bitwise": true
+        },
+        {
+          "field": "tauy",
+          "bitwise": true
+        },
+        {
+          "field": "research_heat_mean",
+          "bitwise": true
+        },
+        {
+          "field": "research_heat_seasonal",
+          "bitwise": true
+        },
+        {
+          "field": "research_wind_mean",
+          "bitwise": true
+        },
+        {
+          "field": "research_wind_seasonal",
+          "bitwise": true
+        },
+        {
+          "field": "research_salt_mean",
+          "bitwise": true
+        },
+        {
+          "field": "research_salt_seasonal",
+          "bitwise": true
+        },
+        {
+          "field": "research_heat_input",
+          "bitwise": true
+        },
+        {
+          "field": "research_salt_input",
+          "bitwise": true
+        },
+        {
+          "field": "research_closure_scale",
+          "bitwise": true
+        },
+        {
+          "field": "research_closure_state",
+          "bitwise": true
+        }
+      ]
+    },
+    {
+      "name": "selected composed tangent matches localized series",
+      "passed": true,
+      "detail": 0.0
+    }
+  ],
+  "cases": [
+    {
+      "label": "baseline",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/baseline.npz",
+        "sha256": "843bf5476d2cf9d7dca7638089b408b8dbd9be721485f223ec8af5428374aa8d"
+      },
+      "value": [
+        36.617351738536,
+        39.73099958932016,
+        44.37367377053957,
+        51.6931867622283,
+        60.122959004797956,
+        72.70511240451391,
+        85.90104903350154,
+        104.60954874777372,
+        135.35764989463155,
+        180.32525905275492,
+        233.5721959091197,
+        276.2877563817455,
+        308.129383327882,
+        328.3055675890312,
+        411.3902359573399,
+        1744.6059484788418,
+        1745.1919579672835,
+        1746.077132740444,
+        1747.2858676949688,
+        1748.4550105289873,
+        1750.265724359872,
+        1752.7210353656894,
+        1756.0765014658994,
+        1758.2329213029566,
+        1766.4076659207744,
+        1780.850600953584,
+        1795.1159536469415,
+        1805.2787506125035,
+        1803.0652086088714,
+        1788.7707492282225,
+        4.491848461078779,
+        7.213415413390859,
+        14.560113133394877,
+        22.238795843632776,
+        29.276881972638375,
+        37.12744967695424,
+        43.3430786088823,
+        52.80401241113594,
+        72.53553173971304,
+        96.67779717059746,
+        121.41787518706715,
+        142.14940544619535,
+        154.94491139608428,
+        157.43162590674564,
+        151.1058991462692,
+        1735.371163314431,
+        1735.3956991289756,
+        1735.8855341575663,
+        1736.2376728481272,
+        1736.342326975594,
+        1734.900401105557,
+        1731.9100728396404,
+        1727.0735421481297,
+        1724.027765069581,
+        1724.9299988706855,
+        1727.5861421276236,
+        1729.878234255795,
+        1729.6734923687584,
+        1726.8344654822986,
+        1723.2392588287485,
+        1229.111769681921,
+        12.794424525892387,
+        156.82014458498142,
+        20.216204461906063
+      ]
+    },
+    {
+      "label": "actual-plus",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/actual-plus.npz",
+        "sha256": "eb4ea8b9ad0c636843c24e9ed04cc388b42be98cba019cfefedc239ffa2d2a1f"
+      },
+      "value": [
+        36.617351739845404,
+        39.73099959110201,
+        44.37367377331369,
+        51.69318676543473,
+        60.12295901063342,
+        72.70511241282385,
+        85.9010490510702,
+        104.6095487923503,
+        135.35764994360537,
+        180.325259189799,
+        233.57219586692298,
+        276.2877566807819,
+        308.1293833289827,
+        328.30556976852824,
+        411.39023374324677,
+        1744.6059484790385,
+        1745.1919579675664,
+        1746.0771327408243,
+        1747.28586769542,
+        1748.4550105299863,
+        1750.2657243622061,
+        1752.7210353690532,
+        1756.0765014671488,
+        1758.2329213196044,
+        1766.4076659692134,
+        1780.8506009530693,
+        1795.1159537139808,
+        1805.2787503931577,
+        1803.0652077412988,
+        1788.7707494357123,
+        4.49184846288279,
+        7.213415416358778,
+        14.560113135414351,
+        22.238795845275675,
+        29.276881974491946,
+        37.127449677808436,
+        43.343078614319026,
+        52.80401244065975,
+        72.53553175485729,
+        96.67779722370656,
+        121.41787520918243,
+        142.14940564608776,
+        154.9449114933654,
+        157.43162609129885,
+        151.1058999577553,
+        1735.3711633143766,
+        1735.3956991291568,
+        1735.8855341576027,
+        1736.2376728479699,
+        1736.3423269741324,
+        1734.9004011029833,
+        1731.9100728363599,
+        1727.073542148538,
+        1724.027765079125,
+        1724.9299988799835,
+        1727.586142128281,
+        1729.8782342378927,
+        1729.67349229001,
+        1726.8344651441655,
+        1723.2392588984699,
+        1229.111770328563,
+        12.794424586480915,
+        156.82014452955087,
+        20.216204553498095
+      ]
+    },
+    {
+      "label": "actual-minus",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/actual-minus.npz",
+        "sha256": "90695e7548848f60d376ffce90c0e9c7ba2fdc1f637a57f216851ba885026d5f"
+      },
+      "value": [
+        36.61735173722401,
+        39.7309995875381,
+        44.373673767763506,
+        51.693186759022076,
+        60.122958998959845,
+        72.70511239619928,
+        85.90104901593091,
+        104.60954870319617,
+        135.35764984566066,
+        180.3252589157158,
+        233.57219595134265,
+        276.28775608268893,
+        308.12938332671774,
+        328.30556540952676,
+        411.39023817141356,
+        1744.605948478645,
+        1745.1919579669127,
+        1746.0771327399566,
+        1747.2858676945154,
+        1748.4550105279493,
+        1750.265724357408,
+        1752.7210353623263,
+        1756.0765014646101,
+        1758.232921286315,
+        1766.4076658723527,
+        1780.8506009540906,
+        1795.1159535799384,
+        1805.2787508318336,
+        1803.0652094762295,
+        1788.770749020715,
+        4.491848459271943,
+        7.213415410422863,
+        14.56011313137868,
+        22.23879584198505,
+        29.276881970782433,
+        37.12744967611204,
+        43.34307860343314,
+        52.80401238161612,
+        72.53553172456714,
+        96.67779711748658,
+        121.41787516495629,
+        142.1494052463119,
+        154.9449112987759,
+        157.43162572186205,
+        151.10589833513816,
+        1735.371163314485,
+        1735.395699128733,
+        1735.8855341574294,
+        1736.2376728482766,
+        1736.3423269770149,
+        1734.9004011080033,
+        1731.9100728429196,
+        1727.0735421476843,
+        1724.027765060044,
+        1724.9299988613984,
+        1727.5861421269447,
+        1729.878234273734,
+        1729.673492447487,
+        1726.8344658200854,
+        1723.2392587588545,
+        1229.1117690352569,
+        12.794424465305726,
+        156.82014464061237,
+        20.21620437032743
+      ]
+    },
+    {
+      "label": "ray-plus-3e-06",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-plus-3e-06.npz",
+        "sha256": "8df6442677c5befd500f3767ecfdd0a13a0eaecdce6788bdb4854ba32a64d323"
+      },
+      "value": [
+        36.617351742469324,
+        39.73099959466724,
+        44.373673778865744,
+        51.69318677184684,
+        60.12295902231047,
+        72.70511242945058,
+        85.9010490862135,
+        104.60954888150845,
+        135.35765004155303,
+        180.3252594638913,
+        233.57219578251204,
+        276.2877572788671,
+        308.12938333132166,
+        328.3055741275269,
+        411.3902293151067,
+        1744.6059484794664,
+        1745.1919579683256,
+        1746.0771327417938,
+        1747.2858676962765,
+        1748.4550105321557,
+        1750.2657243670337,
+        1752.721035375851,
+        1756.0765014698075,
+        1758.232921352966,
+        1766.4076660660405,
+        1780.8506009520734,
+        1795.1159538480927,
+        1805.2787499545148,
+        1803.0652060066516,
+        1788.7707498507402,
+        4.491848466495484,
+        7.213415422294621,
+        14.560113139446262,
+        22.238795848577876,
+        29.27688197818895,
+        37.12744967951437,
+        43.34307862520747,
+        52.80401249970021,
+        72.53553178514653,
+        96.67779732993539,
+        121.4178752534091,
+        142.14940604586138,
+        154.94491168798925,
+        157.43162645978987,
+        151.10590158184667,
+        1735.3711633143014,
+        1735.3956991296684,
+        1735.885534157871,
+        1736.2376728476245,
+        1736.3423269713774,
+        1734.9004010979932,
+        1731.9100728298736,
+        1727.0735421495142,
+        1724.0277650982807,
+        1724.929998898538,
+        1727.5861421296422,
+        1729.8782342021334,
+        1729.6734921325751,
+        1726.8344644685512,
+        1723.2392590386858,
+        1229.1117716219333,
+        12.794424707664914,
+        156.8201444183423,
+        20.216204736673973
+      ]
+    },
+    {
+      "label": "ray-minus-3e-06",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-minus-3e-06.npz",
+        "sha256": "27e96aacfb3891a8012da569633ce29f65f56a3c6bf8164c3028b6f6089ff0f5"
+      },
+      "value": [
+        36.617351734602686,
+        39.73099958397307,
+        44.37367376221339,
+        51.693186752609755,
+        60.12295898728543,
+        72.70511237957722,
+        85.9010489807896,
+        104.60954861403899,
+        135.35764974771,
+        180.32525864161863,
+        233.5721960357273,
+        276.28775548462386,
+        308.12938332444224,
+        328.3055610505355,
+        411.39024259957296,
+        1744.6059484782172,
+        1745.1919579662408,
+        1746.077132739094,
+        1747.2858676936607,
+        1748.4550105258186,
+        1750.2657243527096,
+        1752.7210353555286,
+        1756.0765014619903,
+        1758.2329212529469,
+        1766.4076657755093,
+        1780.8506009550947,
+        1795.1159534457904,
+        1805.2787512704929,
+        1803.0652112110906,
+        1788.7707486057036,
+        4.491848455662075,
+        7.213415404487096,
+        14.560113127343485,
+        22.238795838687665,
+        29.276881967087803,
+        37.12744967439411,
+        43.34307859255712,
+        52.80401232257166,
+        72.53553169427956,
+        96.67779701125959,
+        121.41787512072518,
+        142.1494048465293,
+        154.9449111041789,
+        157.43162535138566,
+        151.10589671393444,
+        1735.3711633145604,
+        1735.3956991282819,
+        1735.8855341572614,
+        1736.2376728486304,
+        1736.342326979811,
+        1734.90040111312,
+        1731.9100728494077,
+        1727.073542146746,
+        1724.0277650408814,
+        1724.929998842833,
+        1727.5861421256043,
+        1729.8782343094554,
+        1729.6734926049417,
+        1726.8344664956828,
+        1723.2392586193164,
+        1229.1117677419093,
+        12.794424344119967,
+        156.82014475162063,
+        20.216204187138207
+      ]
+    },
+    {
+      "label": "ray-plus-1e-06",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-plus-1e-06.npz",
+        "sha256": "3d78240d6dbfa39fe99761716115d2f8d7ba23a97146f69139b0d13451b96bce"
+      },
+      "value": [
+        36.61735173984711,
+        39.73099959110252,
+        44.37367377331495,
+        51.693186765434476,
+        60.122959010635455,
+        72.70511241282613,
+        85.90104905107219,
+        104.60954879235197,
+        135.35764994360537,
+        180.3252591898004,
+        233.57219586691716,
+        276.28775668078606,
+        308.1293833290286,
+        328.30556976852966,
+        411.39023374326206,
+        1744.6059484790496,
+        1745.1919579676314,
+        1746.0771327408938,
+        1747.2858676954047,
+        1748.4550105300436,
+        1750.2657243622593,
+        1752.7210353690766,
+        1756.0765014672018,
+        1758.2329213196265,
+        1766.4076659691964,
+        1780.8506009530809,
+        1795.1159537139927,
+        1805.2787503931743,
+        1803.065207741465,
+        1788.7707494357282,
+        4.491848462884348,
+        7.213415416358778,
+        14.560113135412001,
+        22.238795845281146,
+        29.27688197448856,
+        37.12744967780762,
+        43.343078614324014,
+        52.804012440657374,
+        72.53553175485756,
+        96.6777972237101,
+        121.41787520918113,
+        142.14940564608406,
+        154.94491149338592,
+        157.43162609135084,
+        151.10589995776778,
+        1735.3711633143878,
+        1735.3956991292066,
+        1735.8855341576677,
+        1736.2376728479599,
+        1736.3423269741884,
+        1734.9004011030356,
+        1731.9100728363846,
+        1727.0735421485917,
+        1724.0277650791477,
+        1724.9299988799696,
+        1727.5861421282964,
+        1729.8782342379081,
+        1729.67349229003,
+        1726.8344651444213,
+        1723.2392588986695,
+        1229.1117703285915,
+        12.794424586483272,
+        156.82014452943508,
+        20.216204553495437
+      ]
+    },
+    {
+      "label": "ray-minus-1e-06",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-minus-1e-06.npz",
+        "sha256": "b3d44a67fd466feb0a9b7b558a59d406ad69c41fba4ecdc82d61a5439977d3ae"
+      },
+      "value": [
+        36.617351737224894,
+        39.730999587537795,
+        44.37367376776418,
+        51.69318675902212,
+        60.12295899896045,
+        72.70511239620167,
+        85.90104901593088,
+        104.60954870319547,
+        135.3576498456577,
+        180.32525891570944,
+        233.57219595132221,
+        276.28775608270496,
+        308.1293833267355,
+        328.3055654095325,
+        411.39023817141754,
+        1744.6059484786335,
+        1745.191957966936,
+        1746.0771327399939,
+        1747.2858676945325,
+        1748.455010527931,
+        1750.2657243574845,
+        1752.7210353623027,
+        1756.0765014645963,
+        1758.2329212862867,
+        1766.4076658723527,
+        1780.850600954088,
+        1795.1159535798915,
+        1805.2787508318336,
+        1803.0652094762781,
+        1788.7707490207158,
+        4.491848459273211,
+        7.213415410422938,
+        14.560113131377744,
+        22.238795841984405,
+        29.27688197078818,
+        37.12744967610086,
+        43.343078603440574,
+        52.80401238161451,
+        72.53553172456854,
+        96.67779711748481,
+        121.41787516495319,
+        142.1494052463067,
+        154.94491129878256,
+        157.43162572188285,
+        151.10589833513063,
+        1735.371163314474,
+        1735.395699128744,
+        1735.8855341574647,
+        1736.237672848295,
+        1736.3423269769999,
+        1734.9004011080779,
+        1731.9100728428964,
+        1727.0735421476686,
+        1724.0277650600144,
+        1724.929998861401,
+        1727.5861421269508,
+        1729.8782342736818,
+        1729.6734924474865,
+        1726.8344658201333,
+        1723.2392587588809,
+        1229.1117690352505,
+        12.794424465301915,
+        156.82014464052784,
+        20.216204370317282
+      ]
+    },
+    {
+      "label": "ray-plus-3e-07",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-plus-3e-07.npz",
+        "sha256": "d90e8863f5f6055828b11a51be8055767e416dab48b6184ddeed09743fdc0819"
+      },
+      "value": [
+        36.61735173892933,
+        39.73099958985487,
+        44.3736737713722,
+        51.69318676319015,
+        60.1229590065492,
+        72.70511240700758,
+        85.90104903877275,
+        104.6095487611472,
+        135.35764990932367,
+        180.32525909386862,
+        233.57219589645894,
+        276.28775647145767,
+        308.12938332822597,
+        328.30556824288067,
+        411.3902352931165,
+        1744.6059484789043,
+        1745.1919579673881,
+        1746.0771327405794,
+        1747.2858676950991,
+        1748.4550105293042,
+        1750.2657243605886,
+        1752.7210353667058,
+        1756.0765014662898,
+        1758.2329213079574,
+        1766.4076659353013,
+        1780.850600953433,
+        1795.1159536670566,
+        1805.2787505467047,
+        1803.0652083486493,
+        1788.7707492904738,
+        4.4918484616204495,
+        7.213415414281235,
+        14.560113134000012,
+        22.238795844127285,
+        29.276881973193433,
+        37.12744967721026,
+        43.343078610514816,
+        52.80401241999236,
+        72.53553174425639,
+        96.67779718653128,
+        121.41787519370135,
+        142.14940550616194,
+        154.94491142527474,
+        157.43162596215421,
+        151.10589938968093,
+        1735.371163314418,
+        1735.3956991290445,
+        1735.8855341575963,
+        1736.2376728480772,
+        1736.3423269751725,
+        1734.900401104801,
+        1731.910072838664,
+        1727.0735421482684,
+        1724.0277650724508,
+        1724.9299988734713,
+        1727.5861421278257,
+        1729.8782342504285,
+        1729.6734923451393,
+        1726.8344653809393,
+        1723.2392588497196,
+        1229.1117698759224,
+        12.79442454406975,
+        156.82014456831752,
+        20.216204489383017
+      ]
+    },
+    {
+      "label": "ray-minus-3e-07",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-minus-3e-07.npz",
+        "sha256": "76b0e2040a49147b808b4ce206b13e73ec304ea0349abe51af359623ef9d639a"
+      },
+      "value": [
+        36.61735173814267,
+        39.73099958878545,
+        44.373673769706954,
+        51.693186761266425,
+        60.12295900304669,
+        72.70511240202025,
+        85.90104902823036,
+        104.60954873440024,
+        135.35764987993937,
+        180.32525901164132,
+        233.57219592178043,
+        276.28775629203335,
+        308.1293833275381,
+        328.3055669351816,
+        411.3902366215632,
+        1744.6059484787793,
+        1745.1919579671794,
+        1746.077132740309,
+        1747.2858676948374,
+        1748.45501052867,
+        1750.2657243591557,
+        1752.7210353646738,
+        1756.0765014655078,
+        1758.2329212979555,
+        1766.4076659062484,
+        1780.8506009537346,
+        1795.1159536268265,
+        1805.2787506783027,
+        1803.0652088690936,
+        1788.7707491659708,
+        4.491848460537109,
+        7.213415412500482,
+        14.560113132789734,
+        22.23879584313826,
+        29.276881972083313,
+        37.127449676698234,
+        43.34307860724977,
+        52.80401240227952,
+        72.53553173516968,
+        96.6777971546637,
+        121.41787518043293,
+        142.14940538622878,
+        154.9449113668938,
+        157.4316258513136,
+        151.1058989028896,
+        1735.371163314444,
+        1735.3956991289056,
+        1735.885534157536,
+        1736.2376728481775,
+        1736.3423269760158,
+        1734.9004011063137,
+        1731.9100728406177,
+        1727.0735421479917,
+        1724.027765066711,
+        1724.9299988679002,
+        1727.5861421274215,
+        1729.8782342611605,
+        1729.6734923923768,
+        1726.8344655836518,
+        1723.2392588077812,
+        1229.1117694879197,
+        12.794424507715533,
+        156.82014460164535,
+        20.21620443442983
+      ]
+    },
+    {
+      "label": "ray-plus-1e-07",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-plus-1e-07.npz",
+        "sha256": "73aeea7c8f22e398a31dd0c0a788cf8432312a48a88020f673109b4783e0d967"
+      },
+      "value": [
+        36.61735173866711,
+        39.730999589498396,
+        44.373673770817106,
+        51.693186762548905,
+        60.1229590053817,
+        72.70511240534512,
+        85.90104903525861,
+        104.60954875223153,
+        135.3576498995289,
+        180.32525906645947,
+        233.57219590489947,
+        276.2877564116495,
+        308.12938332799666,
+        328.3055678069811,
+        411.39023573593204,
+        1744.6059484788627,
+        1745.1919579673183,
+        1746.077132740489,
+        1747.2858676950118,
+        1748.4550105290928,
+        1750.2657243601107,
+        1752.7210353660287,
+        1756.0765014660294,
+        1758.2329213046232,
+        1766.407665925617,
+        1780.8506009535336,
+        1795.1159536536466,
+        1805.2787505905708,
+        1803.065208522131,
+        1788.7707492489724,
+        4.491848461259337,
+        7.213415413687652,
+        14.560113133596586,
+        22.23879584379761,
+        29.276881972823396,
+        37.127449677039586,
+        43.343078609426456,
+        52.80401241408809,
+        72.53553174122746,
+        96.67779717590874,
+        121.41787518927855,
+        142.14940546618425,
+        154.94491140581448,
+        157.43162592521767,
+        151.10589922740272,
+        1735.371163314427,
+        1735.3956991289983,
+        1735.885534157576,
+        1736.2376728481106,
+        1736.3423269754535,
+        1734.900401105305,
+        1731.9100728393153,
+        1727.0735421481763,
+        1724.0277650705373,
+        1724.9299988716139,
+        1727.5861421276911,
+        1729.8782342540062,
+        1729.673492360886,
+        1726.8344654485122,
+        1723.239258835737,
+        1229.1117697465882,
+        12.794424531951785,
+        156.82014457942682,
+        20.216204471065474
+      ]
+    },
+    {
+      "label": "ray-minus-1e-07",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/ray-minus-1e-07.npz",
+        "sha256": "f1c6a0d4edf029d566a15c99ade874b5f738c0dadde709e366b506250860d547"
+      },
+      "value": [
+        36.61735173840489,
+        39.730999589141916,
+        44.37367377026203,
+        51.69318676190767,
+        60.1229590042142,
+        72.70511240368268,
+        85.90104903174449,
+        104.6095487433159,
+        135.3576498897341,
+        180.3252590390504,
+        233.57219591333995,
+        276.28775635184144,
+        308.1293833277674,
+        328.30556737108134,
+        411.39023617874756,
+        1744.6059484788204,
+        1745.1919579672485,
+        1746.077132740399,
+        1747.2858676949252,
+        1748.4550105288815,
+        1750.2657243596332,
+        1752.721035365351,
+        1756.0765014657686,
+        1758.2329213012895,
+        1766.4076659159325,
+        1780.8506009536345,
+        1795.1159536402365,
+        1805.2787506344368,
+        1803.065208695612,
+        1788.770749207471,
+        4.491848460898222,
+        7.213415413094067,
+        14.560113133193159,
+        22.238795843467937,
+        29.276881972453353,
+        37.127449676868906,
+        43.34307860833813,
+        52.80401240818379,
+        72.53553173819859,
+        96.67779716528621,
+        121.41787518485577,
+        142.1494054262065,
+        154.94491138635408,
+        157.43162588827082,
+        151.105899065139,
+        1735.3711633144353,
+        1735.3956991289522,
+        1735.8855341575563,
+        1736.2376728481443,
+        1736.3423269757347,
+        1734.900401105809,
+        1731.9100728399662,
+        1727.0735421480836,
+        1724.027765068624,
+        1724.929998869757,
+        1727.586142127556,
+        1729.8782342575832,
+        1729.6734923766307,
+        1726.8344655160831,
+        1723.2392588217583,
+        1229.111769617254,
+        12.794424519833553,
+        156.82014459053605,
+        20.216204452747498
+      ]
+    }
+  ],
+  "FD": [
+    {
+      "epsilon": 3e-06,
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        8.177329821210598e-08,
+        4.392266139853902e-07,
+        2.889731414231721e-07,
+        5.481697336990878e-07
+      ],
+      "group_norms": [
+        11.849916573627542,
+        2.955292761417173,
+        1.7435799556638807,
+        1.1180018034852393
+      ],
+      "profile_remainder": 7.52965424077529e-09,
+      "previous_scale_order": null,
+      "field_remainders": {
+        "temp": {
+          "positive_remainder_max": 7.00291083297172e-08,
+          "negative_remainder_max": 7.001141618028173e-08,
+          "even_remainder_max": 7.002026225499947e-08,
+          "odd_remainder_max": 8.846074717736626e-12,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "salt": {
+          "positive_remainder_max": 4.3751075023474234e-09,
+          "negative_remainder_max": 4.373989944177988e-09,
+          "even_remainder_max": 4.374548723262706e-09,
+          "odd_remainder_max": 5.587790847178176e-13,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "rho": {
+          "positive_remainder_max": 1.5488678588697332e-09,
+          "negative_remainder_max": 1.5484802968641923e-09,
+          "even_remainder_max": 1.5486740778669628e-09,
+          "odd_remainder_max": 1.937810027704409e-13,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "Nsqr": {
+          "positive_remainder_max": 4.779481577762613e-13,
+          "negative_remainder_max": 4.778264531889737e-13,
+          "even_remainder_max": 4.778873054826175e-13,
+          "odd_remainder_max": 6.08522936437909e-17,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            2
+          ]
+        },
+        "K_33": {
+          "positive_remainder_max": 8.794216996173011e-10,
+          "negative_remainder_max": 8.79186200962541e-10,
+          "even_remainder_max": 8.793039502899211e-10,
+          "odd_remainder_max": 1.1774932738005145e-13,
+          "maximum_location": [
+            16,
+            7,
+            13
+          ]
+        },
+        "Ai_ez": {
+          "positive_remainder_max": 2.971396257764475e-10,
+          "negative_remainder_max": 2.959676847756112e-10,
+          "even_remainder_max": 2.9655365527602937e-10,
+          "odd_remainder_max": 5.859705004181447e-13,
+          "maximum_location": [
+            15,
+            7,
+            13,
+            1,
+            1
+          ]
+        },
+        "Ai_nz": {
+          "positive_remainder_max": 1.8234484001460105e-11,
+          "negative_remainder_max": 1.830246168321745e-11,
+          "even_remainder_max": 1.8268472842338777e-11,
+          "odd_remainder_max": 3.39888408786722e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            1
+          ]
+        },
+        "Ai_bx": {
+          "positive_remainder_max": 2.971396257764475e-10,
+          "negative_remainder_max": 2.959676847756112e-10,
+          "even_remainder_max": 2.9655365527602937e-10,
+          "odd_remainder_max": 5.859705004181447e-13,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            0
+          ]
+        },
+        "Ai_by": {
+          "positive_remainder_max": 1.8234484001460105e-11,
+          "negative_remainder_max": 1.830246168321745e-11,
+          "even_remainder_max": 1.8268472842338777e-11,
+          "odd_remainder_max": 3.39888408786722e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            1,
+            0
+          ]
+        },
+        "psi": {
+          "positive_remainder_max": 2.8196573287342375e-07,
+          "negative_remainder_max": 2.593485825264086e-07,
+          "even_remainder_max": 2.0302832126617432e-07,
+          "odd_remainder_max": 1.0548856235748083e-07,
+          "maximum_location": [
+            23,
+            16,
+            2
+          ]
+        },
+        "Hd": {
+          "positive_remainder_max": 4.6133828885546866e-10,
+          "negative_remainder_max": 3.91483524313234e-10,
+          "even_remainder_max": 4.264109065843513e-10,
+          "odd_remainder_max": 1.3712584131473369e-10,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "epsilon": 1e-06,
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        2.087031759748977e-07,
+        6.402306476312692e-07,
+        1.3389577922967726e-07,
+        1.4763219058661957e-06
+      ],
+      "group_norms": [
+        11.849916573627542,
+        2.955292761417173,
+        1.7435799556638807,
+        1.1180018034852393
+      ],
+      "profile_remainder": 8.365933716179079e-10,
+      "previous_scale_order": 2.0000379468424136,
+      "field_remainders": {
+        "temp": {
+          "positive_remainder_max": 7.780381019362366e-09,
+          "negative_remainder_max": 7.77973129038027e-09,
+          "even_remainder_max": 7.780056154871318e-09,
+          "odd_remainder_max": 3.248644910480887e-13,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "salt": {
+          "positive_remainder_max": 4.86067224786583e-10,
+          "negative_remainder_max": 4.860618191435981e-10,
+          "even_remainder_max": 4.860645219650905e-10,
+          "odd_remainder_max": 1.2481656184463052e-13,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "rho": {
+          "positive_remainder_max": 1.7207559170540415e-10,
+          "negative_remainder_max": 1.7208022325209887e-10,
+          "even_remainder_max": 1.720779074787515e-10,
+          "odd_remainder_max": 9.947945203770772e-14,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "Nsqr": {
+          "positive_remainder_max": 5.310141483518969e-14,
+          "negative_remainder_max": 5.310154713722275e-14,
+          "even_remainder_max": 5.310148098620622e-14,
+          "odd_remainder_max": 9.034885582776495e-18,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            2
+          ]
+        },
+        "K_33": {
+          "positive_remainder_max": 9.770509610624471e-11,
+          "negative_remainder_max": 9.769644931537765e-11,
+          "even_remainder_max": 9.770077271081118e-11,
+          "odd_remainder_max": 1.1369436572652116e-13,
+          "maximum_location": [
+            16,
+            7,
+            13
+          ]
+        },
+        "Ai_ez": {
+          "positive_remainder_max": 3.297167983619237e-11,
+          "negative_remainder_max": 3.292840221311316e-11,
+          "even_remainder_max": 3.2950041024652765e-11,
+          "odd_remainder_max": 3.348901146714336e-14,
+          "maximum_location": [
+            15,
+            7,
+            13,
+            1,
+            1
+          ]
+        },
+        "Ai_nz": {
+          "positive_remainder_max": 2.0285581413237556e-12,
+          "negative_remainder_max": 2.031082707929069e-12,
+          "even_remainder_max": 2.0298204246264122e-12,
+          "odd_remainder_max": 1.1309028172706696e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            1
+          ]
+        },
+        "Ai_bx": {
+          "positive_remainder_max": 3.297167983619237e-11,
+          "negative_remainder_max": 3.292840221311316e-11,
+          "even_remainder_max": 3.2950041024652765e-11,
+          "odd_remainder_max": 3.348901146714336e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            0
+          ]
+        },
+        "Ai_by": {
+          "positive_remainder_max": 2.0285581413237556e-12,
+          "negative_remainder_max": 2.031082707929069e-12,
+          "even_remainder_max": 2.0298204246264122e-12,
+          "odd_remainder_max": 1.1309028172706696e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            1,
+            0
+          ]
+        },
+        "psi": {
+          "positive_remainder_max": 2.829750937599629e-07,
+          "negative_remainder_max": 3.053034050206488e-07,
+          "even_remainder_max": 2.5890767574310303e-07,
+          "odd_remainder_max": 1.1449836430799804e-07,
+          "maximum_location": [
+            52,
+            27,
+            2
+          ]
+        },
+        "Hd": {
+          "positive_remainder_max": 2.7540264071942423e-10,
+          "negative_remainder_max": 2.8994833591651937e-10,
+          "even_remainder_max": 2.2919266484677792e-10,
+          "odd_remainder_max": 1.5769479170396617e-10,
+          "maximum_location": [
+            2,
+            7,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "epsilon": 3e-07,
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        2.611578466414851e-07,
+        3.254795300366404e-06,
+        5.630004876284726e-07,
+        5.751322432704701e-06
+      ],
+      "group_norms": [
+        11.849916573627542,
+        2.955292761417173,
+        1.7435799556638807,
+        1.1180018034852393
+      ],
+      "profile_remainder": 7.576681487774257e-11,
+      "previous_scale_order": null,
+      "field_remainders": {
+        "temp": {
+          "positive_remainder_max": 7.002911401610793e-10,
+          "negative_remainder_max": 7.001235329528351e-10,
+          "even_remainder_max": 7.002073365569572e-10,
+          "odd_remainder_max": 9.908667190612664e-14,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "salt": {
+          "positive_remainder_max": 4.375141398677755e-11,
+          "negative_remainder_max": 4.3737713067363586e-11,
+          "even_remainder_max": 4.374456352707057e-11,
+          "odd_remainder_max": 1.414801174070567e-13,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "rho": {
+          "positive_remainder_max": 1.5494110706718943e-11,
+          "negative_remainder_max": 1.5485996661631275e-11,
+          "even_remainder_max": 1.549005368417511e-11,
+          "odd_remainder_max": 1.0660064407266359e-13,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "Nsqr": {
+          "positive_remainder_max": 4.784298161769575e-15,
+          "negative_remainder_max": 4.782593388025268e-15,
+          "even_remainder_max": 4.783445774897421e-15,
+          "odd_remainder_max": 1.0239468338672385e-17,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            2
+          ]
+        },
+        "K_33": {
+          "positive_remainder_max": 8.794152091150646e-12,
+          "negative_remainder_max": 8.792044947401485e-12,
+          "even_remainder_max": 8.793098519276066e-12,
+          "odd_remainder_max": 1.0679611165927439e-13,
+          "maximum_location": [
+            16,
+            7,
+            13
+          ]
+        },
+        "Ai_ez": {
+          "positive_remainder_max": 2.965138523469271e-12,
+          "negative_remainder_max": 2.965808941450962e-12,
+          "even_remainder_max": 2.9654737324601166e-12,
+          "odd_remainder_max": 2.4250882741017214e-14,
+          "maximum_location": [
+            15,
+            7,
+            13,
+            1,
+            1
+          ]
+        },
+        "Ai_nz": {
+          "positive_remainder_max": 1.82625375644846e-13,
+          "negative_remainder_max": 1.8274138983361957e-13,
+          "even_remainder_max": 1.826833827392328e-13,
+          "odd_remainder_max": 1.0965023080445659e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            1
+          ]
+        },
+        "Ai_bx": {
+          "positive_remainder_max": 2.965138523469271e-12,
+          "negative_remainder_max": 2.965808941450962e-12,
+          "even_remainder_max": 2.9654737324601166e-12,
+          "odd_remainder_max": 2.4250882741017214e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            0
+          ]
+        },
+        "Ai_by": {
+          "positive_remainder_max": 1.82625375644846e-13,
+          "negative_remainder_max": 1.8274138983361957e-13,
+          "even_remainder_max": 1.826833827392328e-13,
+          "odd_remainder_max": 1.0965023080445659e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            1,
+            0
+          ]
+        },
+        "psi": {
+          "positive_remainder_max": 2.3007530345828253e-07,
+          "negative_remainder_max": 2.75156779219049e-07,
+          "even_remainder_max": 2.0209699869155884e-07,
+          "odd_remainder_max": 1.0369981636500908e-07,
+          "maximum_location": [
+            2,
+            13,
+            2
+          ]
+        },
+        "Hd": {
+          "positive_remainder_max": 3.001719248799117e-10,
+          "negative_remainder_max": 2.531397529381978e-10,
+          "even_remainder_max": 2.582964953035116e-10,
+          "odd_remainder_max": 1.5560017361016562e-10,
+          "maximum_location": [
+            64,
+            5,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "epsilon": 1e-07,
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        1.2712981510986387e-06,
+        6.288845988332885e-06,
+        8.792634786427465e-07,
+        9.931109176833717e-06
+      ],
+      "group_norms": [
+        11.849916573627542,
+        2.955292761417173,
+        1.7435799556638807,
+        1.1180018034852393
+      ],
+      "profile_remainder": 8.854495613326687e-12,
+      "previous_scale_order": null,
+      "field_remainders": {
+        "temp": {
+          "positive_remainder_max": 7.786911248255785e-11,
+          "negative_remainder_max": 7.771754218841159e-11,
+          "even_remainder_max": 7.779332733548472e-11,
+          "odd_remainder_max": 7.578514707313091e-14,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "salt": {
+          "positive_remainder_max": 4.86358003705991e-12,
+          "negative_remainder_max": 4.842433733423059e-12,
+          "even_remainder_max": 4.853006885241484e-12,
+          "odd_remainder_max": 6.748643705464373e-14,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "rho": {
+          "positive_remainder_max": 1.7283412630859785e-12,
+          "negative_remainder_max": 1.7097973995732063e-12,
+          "even_remainder_max": 1.7190693313295924e-12,
+          "odd_remainder_max": 5.67909433258754e-14,
+          "maximum_location": [
+            16,
+            7,
+            14,
+            2
+          ]
+        },
+        "Nsqr": {
+          "positive_remainder_max": 5.357021252465695e-16,
+          "negative_remainder_max": 5.249228851521114e-16,
+          "even_remainder_max": 5.303125051993405e-16,
+          "odd_remainder_max": 8.288620047451792e-18,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            2
+          ]
+        },
+        "K_33": {
+          "positive_remainder_max": 9.778632795483183e-13,
+          "negative_remainder_max": 9.759615177158737e-13,
+          "even_remainder_max": 9.76912398632096e-13,
+          "odd_remainder_max": 1.29562350067407e-13,
+          "maximum_location": [
+            16,
+            7,
+            13
+          ]
+        },
+        "Ai_ez": {
+          "positive_remainder_max": 3.2873851003834646e-13,
+          "negative_remainder_max": 3.3048947899910104e-13,
+          "even_remainder_max": 3.2961399451872375e-13,
+          "odd_remainder_max": 3.512185780806215e-14,
+          "maximum_location": [
+            15,
+            7,
+            13,
+            1,
+            1
+          ]
+        },
+        "Ai_nz": {
+          "positive_remainder_max": 2.0277665792416586e-14,
+          "negative_remainder_max": 2.0326779657882233e-14,
+          "even_remainder_max": 2.030222272514941e-14,
+          "odd_remainder_max": 6.2433823265153005e-15,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            1
+          ]
+        },
+        "Ai_bx": {
+          "positive_remainder_max": 3.2873851003834646e-13,
+          "negative_remainder_max": 3.3048947899910104e-13,
+          "even_remainder_max": 3.2961399451872375e-13,
+          "odd_remainder_max": 3.512185780806215e-14,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            0,
+            0
+          ]
+        },
+        "Ai_by": {
+          "positive_remainder_max": 2.0277665792416586e-14,
+          "negative_remainder_max": 2.0326779657882233e-14,
+          "even_remainder_max": 2.030222272514941e-14,
+          "odd_remainder_max": 6.2433823265153005e-15,
+          "maximum_location": [
+            16,
+            7,
+            13,
+            1,
+            0
+          ]
+        },
+        "psi": {
+          "positive_remainder_max": 2.926068560513487e-07,
+          "negative_remainder_max": 2.9971430140409566e-07,
+          "even_remainder_max": 2.9616057872772217e-07,
+          "odd_remainder_max": 9.724501613076614e-08,
+          "maximum_location": [
+            2,
+            13,
+            2
+          ]
+        },
+        "Hd": {
+          "positive_remainder_max": 2.537484149318068e-10,
+          "negative_remainder_max": 2.607122974905633e-10,
+          "even_remainder_max": 2.4010660126805305e-10,
+          "odd_remainder_max": 1.3548614320441196e-10,
+          "maximum_location": [
+            22,
+            5,
+            2,
+            2
+          ]
+        }
+      }
+    }
+  ],
+  "ordinary_steps": 260,
+  "tangent_steps": 1,
+  "physical_change_adopted": false,
+  "noisy_fit_performed": false,
+  "seconds": 80.80612148006912,
+  "tangent": {
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/tangent.npz",
+      "sha256": "ab11c7920e3c95d39aa4e74264579fdf0c2897d7126b1528bae47ffb9273f3ca"
+    },
+    "value": [
+      0.0013111068922582682,
+      0.0017823613912265656,
+      0.0027753914443476944,
+      0.0032061797721268906,
+      0.005837509598560367,
+      0.008312223859442745,
+      0.017570653543871523,
+      0.04457825164476476,
+      0.04897383295888913,
+      0.13704546090199052,
+      -0.04220255422228768,
+      0.2990405329663582,
+      0.001146574673003337,
+      2.179498541825453,
+      -2.2140777046058426,
+      0.00020821701664248734,
+      0.00034743442181613284,
+      0.0004498939800776249,
+      0.00043592899644990136,
+      0.0010562793843710532,
+      0.0023872580444423237,
+      0.0033870547425883485,
+      0.001302792466659722,
+      0.016669833235910498,
+      0.048421880924127705,
+      -0.0005036250595056356,
+      0.06705036532846761,
+      -0.21932967186560243,
+      -0.8674066125401411,
+      0.20750613358343084,
+      0.0018055685058113568,
+      0.002967920925634279,
+      0.0020171297078755476,
+      0.001648368688519262,
+      0.0018501928439105286,
+      0.0008533768943790095,
+      0.005441725893648707,
+      0.029521426662624636,
+      0.015144497479478148,
+      0.053112633419827894,
+      0.022113983221599864,
+      0.19988867951191372,
+      0.09730171243182074,
+      0.18473409507191033,
+      0.8113186601684388,
+      -4.310838805808023e-05,
+      0.00023116493310557372,
+      0.0001015152572656647,
+      -0.0001676324008344213,
+      -0.0014055295800152023,
+      -0.002521149238091443,
+      -0.0032557673040988283,
+      0.00046136822500996214,
+      0.009566527946153137,
+      0.009284231177608031,
+      0.0006729754329489298,
+      -0.01788706043669292,
+      -0.07872796930758864,
+      -0.3378551677858611,
+      0.06989504149854711,
+      0.6466706893861762,
+      0.060590813134907294,
+      -0.05554639086628372,
+      0.09158928265206087
+    ]
+  },
+  "decision": "Interpret frozen one-step full-state ray scaling separately from the original annual parameter curve. Verified local derivatives do not promote annual admission; use retained field locations and curvature/odd remainders to select the next mechanism test.",
+  "device_memory": {
+    "num_allocs": 58363,
+    "bytes_in_use": 706742528,
+    "peak_bytes_in_use": 847161856,
+    "largest_alloc_size": 87371008,
+    "bytes_limit": 8113881088,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0,
+    "largest_free_block_bytes": 255982592,
+    "pool_bytes": 1071644672,
+    "peak_pool_bytes": 1071644672
+  }
+}

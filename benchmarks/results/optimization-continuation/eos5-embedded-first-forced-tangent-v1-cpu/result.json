@@ -1,0 +1,270 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "matching signed work and independent donor change",
+      "passed": true
+    },
+    {
+      "name": "accepted zero-control first step",
+      "passed": true
+    },
+    {
+      "name": "same admitted surface and conservative eddy inputs",
+      "passed": true
+    },
+    {
+      "name": "same original selected original turbulence control",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "the prospective opening uses the exact live original turbulence perturbation",
+      "passed": true
+    },
+    {
+      "name": "the prospective opening uses the exact live original turbulence perturbation",
+      "passed": true
+    },
+    {
+      "name": "same original forced column prerequisites",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "exact real native opening for each staggered face",
+      "passed": true
+    },
+    {
+      "name": "one accepted ten-root advance",
+      "passed": true
+    },
+    {
+      "name": "same independently checked west inputs",
+      "passed": true
+    },
+    {
+      "name": "same independently checked west output",
+      "passed": true
+    },
+    {
+      "name": "same independently checked west event",
+      "passed": true
+    },
+    {
+      "name": "same independently checked east inputs",
+      "passed": true
+    },
+    {
+      "name": "same independently checked east output",
+      "passed": true
+    },
+    {
+      "name": "same independently checked east event",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first west donor stock at 0.001",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first west donor stock at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first east donor stock at 0.001",
+      "passed": true
+    },
+    {
+      "name": "reconstructed first east donor stock at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "independently verified work for 0",
+      "passed": true
+    },
+    {
+      "name": "independently verified work for -0.001",
+      "passed": true
+    },
+    {
+      "name": "independently verified work for -0.0003",
+      "passed": true
+    },
+    {
+      "name": "independently verified work for 0.0003",
+      "passed": true
+    },
+    {
+      "name": "independently verified work for 0.001",
+      "passed": true
+    },
+    {
+      "name": "one independent derivative and one fixed-donor comparison",
+      "passed": true
+    }
+  ],
+  "physical_roots": 10,
+  "full_coupled_products": 2,
+  "seconds": 91.51485830199817,
+  "columns": [],
+  "first_work_checks": {
+    "varying_donor": {
+      "west": {
+        "slope_J": "118810075984.0431976318359375",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "2.0001902054199423429129038278451287661149457242696413881418586794016729538681602",
+          "-1": "1.9998030800510098462528688492580212382004481494410076175687492323906317569022109"
+        }
+      },
+      "east": {
+        "slope_J": "95593411.43995560705661773681640625",
+        "accepted": true,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": true,
+          "Taylor -1": true
+        },
+        "Taylor_order_lower_bound": {
+          "1": "1.9960043371198695275991980083447063199961003140497962215252348996547269193311479",
+          "-1": "1.9956070023119418046492041240206289008460339411195118306873457156050262010747103"
+        }
+      }
+    },
+    "fixed_donor": {
+      "west": {
+        "slope_J": "118518212729.2389678955078125",
+        "accepted": false,
+        "checks": {
+          "centered 0.001": false,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": false,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": false,
+          "Taylor -1": false
+        },
+        "Taylor_order_lower_bound": {
+          "1": "1.1050767753811920801981799822104544938905573877299685313367192940340365039995486",
+          "-1": "0.86271777752142460683012836069812812166586407270145066196357135068578675249441633"
+        }
+      },
+      "east": {
+        "slope_J": "95403120.96497227251529693603515625",
+        "accepted": false,
+        "checks": {
+          "centered 0.001": true,
+          "resolved and useful 0.001": true,
+          "resolved and useful -0.001": true,
+          "centered 0.0003": true,
+          "resolved and useful 0.0003": true,
+          "resolved and useful -0.0003": true,
+          "Taylor 1": false,
+          "Taylor -1": false
+        },
+        "Taylor_order_lower_bound": {
+          "1": "1.1256941695021858591592543928626873913178542231494107658155014064009407230067848",
+          "-1": "0.82408118896764398622027366424152896933929704935346497482711275094883572198650894"
+        }
+      }
+    }
+  },
+  "first_corrected_direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-v1-cpu/first-corrected-direction.npz",
+    "sha256": "cb6f2acd53217731354eea09da2d4b24f308bd8f157b8f41859daf6d5bfdc09b"
+  },
+  "first_embedded_mixing_tangent_accepted": true,
+  "two_step_mixing_tangent_accepted": false,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-v1-specification.json",
+    "sha256": "6242aef0f6b9edbc6bae7a5bd3a7f28ccaa9551035e074969e07c1d7d92ac209"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_forced_tangent_v1.py",
+    "sha256": "a470670d30fb34fb80586c28d9ac8666d12e07f0e66035f6cb8519f96b766074"
+  }
+}

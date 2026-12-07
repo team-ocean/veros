@@ -1,0 +1,233 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "description": "verified work allocation used as the physical baseline",
+      "passed": true
+    },
+    {
+      "description": "unchanged wet zonal face",
+      "passed": true
+    },
+    {
+      "description": "nine shared active interfaces at the retained phase",
+      "passed": true
+    },
+    {
+      "description": "eastern budget uses the physical half-face measure",
+      "passed": true
+    },
+    {
+      "description": "finite incoming coefficients",
+      "passed": true
+    },
+    {
+      "description": "free length and uncapped in the original signed range",
+      "passed": true
+    },
+    {
+      "description": "unchanged viscosity floor branch in the signed range",
+      "passed": true
+    },
+    {
+      "description": "free length and uncapped in the original signed range",
+      "passed": true
+    },
+    {
+      "description": "unchanged viscosity floor branch in the signed range",
+      "passed": true
+    },
+    {
+      "description": "free length and uncapped in the original signed range",
+      "passed": true
+    },
+    {
+      "description": "unchanged viscosity floor branch in the signed range",
+      "passed": true
+    },
+    {
+      "description": "free length and uncapped in the original signed range",
+      "passed": true
+    },
+    {
+      "description": "unchanged viscosity floor branch in the signed range",
+      "passed": true
+    },
+    {
+      "description": "free length and uncapped in the original signed range",
+      "passed": true
+    },
+    {
+      "description": "unchanged viscosity floor branch in the signed range",
+      "passed": true
+    },
+    {
+      "description": "matches archived native applied viscosity",
+      "passed": true
+    },
+    {
+      "description": "native baseline recovers the retained eastern work",
+      "passed": true
+    },
+    {
+      "description": "independent 80-digit kinetic work variation",
+      "passed": true
+    },
+    {
+      "description": "independent differentiated interface power",
+      "passed": true
+    },
+    {
+      "description": "resolved work credited once at beta=0.0",
+      "passed": true
+    },
+    {
+      "description": "resolved work credited once at beta=0.001",
+      "passed": true
+    },
+    {
+      "description": "resolved work credited once at beta=-0.001",
+      "passed": true
+    },
+    {
+      "description": "resolved work credited once at beta=0.0003",
+      "passed": true
+    },
+    {
+      "description": "resolved work credited once at beta=-0.0003",
+      "passed": true
+    },
+    {
+      "description": "original centered work difference 0.001",
+      "passed": true
+    },
+    {
+      "description": "original centered work difference 0.0003",
+      "passed": true
+    },
+    {
+      "description": "work response resolved at beta=0.001",
+      "passed": true
+    },
+    {
+      "description": "original useful prediction error at beta=0.001",
+      "passed": true
+    },
+    {
+      "description": "work response resolved at beta=0.0003",
+      "passed": true
+    },
+    {
+      "description": "original useful prediction error at beta=0.0003",
+      "passed": true
+    },
+    {
+      "description": "both Taylor remainders numerically resolved",
+      "passed": true
+    },
+    {
+      "description": "original signed Taylor order",
+      "passed": true
+    },
+    {
+      "description": "work response resolved at beta=-0.001",
+      "passed": true
+    },
+    {
+      "description": "original useful prediction error at beta=-0.001",
+      "passed": true
+    },
+    {
+      "description": "work response resolved at beta=-0.0003",
+      "passed": true
+    },
+    {
+      "description": "original useful prediction error at beta=-0.0003",
+      "passed": true
+    },
+    {
+      "description": "both Taylor remainders numerically resolved",
+      "passed": true
+    },
+    {
+      "description": "original signed Taylor order",
+      "passed": true
+    },
+    {
+      "description": "bounded work response",
+      "passed": true
+    }
+  ],
+  "trials": {
+    "0.0": {
+      "work_J": 876965403.921802
+    },
+    "0.001": {
+      "work_J": 877615619.4920108
+    },
+    "-0.001": {
+      "work_J": 876315837.6927338
+    },
+    "0.0003": {
+      "work_J": 877160400.3825479
+    },
+    "-0.0003": {
+      "work_J": 876770465.9017546
+    }
+  },
+  "native_face_solves": 5,
+  "directional_products": 1,
+  "new_roots": 0,
+  "seconds": 0.9121957269962877,
+  "east_map_weight": 0.5,
+  "east_face_work_response_verified": true,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v1-cpu/result.json",
+    "sha256": "4386763e8226e286e7dba99a5fcb2f4a4b33103ba7173f8be960355aa313d7f2"
+  },
+  "output": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-response-v1-cpu/eastern-work-response.npz",
+    "sha256": "7d2a823d4d34715639f820e5e212a18fdd87239926815ab1b35836befdbb1291"
+  },
+  "native_work_slope_J": 649890791.5981896,
+  "reference_work_slope_J": 649890791.5981897,
+  "predictions": [
+    {
+      "beta": 0.001,
+      "predicted_J": 649890.7915981896,
+      "actual_J": 650215.5702087879,
+      "relative_error": 0.0004997433642652906
+    },
+    {
+      "beta": 0.0003,
+      "predicted_J": 194967.23747945688,
+      "actual_J": 194996.46074581146,
+      "relative_error": 0.00014988808751870912
+    },
+    {
+      "beta": -0.001,
+      "predicted_J": -649890.7915981896,
+      "actual_J": -649566.2290682793,
+      "relative_error": 0.0004994108765754109
+    },
+    {
+      "beta": -0.0003,
+      "predicted_J": -194967.23747945688,
+      "actual_J": -194938.02004742622,
+      "relative_error": 0.00014985816288090673
+    }
+  ],
+  "Taylor_orders": [
+    2.000193491437719,
+    1.999806545970651
+  ],
+  "scope": "First staggered momentum stage with only western incoming TKE changed. The eastern work response reaches its tracer cell through the shared face.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_work_response_v1.py",
+    "sha256": "90289448462b3086e95824142d6dfa3a6e7d80bd33494a3f87d40365d106ab80"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-response-v1-specification.json",
+    "sha256": "b204e4e57e0c583b3072058731614aca1519d45496aa6d05c328af73d5094a96"
+  }
+}

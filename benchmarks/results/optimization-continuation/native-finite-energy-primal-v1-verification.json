@@ -1,0 +1,388 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_primal_v1_verification.py",
+    "sha256": "c52b59c5b25247337ca8c8f12b88c6164b61d260a18e3798c1547206b51fb24d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/result.json",
+    "sha256": "60688edac1014ddee7a5303282e8fbcb692ffc5876b53218104dc69de8fc5114"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu-guard.json",
+    "sha256": "6feded98a0d38e70acb5b8da6627cce7602af67968b8a183af009f4f198706ea"
+  },
+  "native_timesteps": 21,
+  "research_timesteps": 20,
+  "negative_native_control": {
+    "minimum_specific_TKE": -1.2063451689640835e-06,
+    "nonnegative_physical_TKE_passed": false,
+    "negative_bank_deficit_J": 6990018311.052759
+  },
+  "research_results": [
+    {
+      "label": "exhausted-1",
+      "minimum_specific_TKE": 0.0,
+      "incremental_energy_residual_J": 0.0,
+      "recovery_bound_J": 464.87934014295934,
+      "PE_gain_minus_flux_work_J": 0.0,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 0.0,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 0.0,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "limited-1",
+      "minimum_specific_TKE": 1.7510293184542703e-17,
+      "incremental_energy_residual_J": 5.17451424524188,
+      "recovery_bound_J": 464.8836089478129,
+      "PE_gain_minus_flux_work_J": 5.1745156813412905,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 7.105471623647253e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 5467696891.924346,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        0.12529846694127184,
+        0.12529846694127184
+      ]
+    },
+    {
+      "label": "shear_powered-1",
+      "minimum_specific_TKE": 3.456212379168606e-08,
+      "incremental_energy_residual_J": -23.375901117920876,
+      "recovery_bound_J": 3608.1230875115552,
+      "PE_gain_minus_flux_work_J": -25.29309083521366,
+      "KE_loss_minus_shear_and_BE_J": -1.9171258553933512,
+      "native_equation_maximum_residual": 7.105740124312645e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 421371388291.16,
+      "BE_heat_J": 3501927.868308519,
+      "TKE_heat_J": 228732225427.15857,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "funded-1",
+      "minimum_specific_TKE": 2.9264554825027386e-08,
+      "incremental_energy_residual_J": -26.926075876690447,
+      "recovery_bound_J": 464.8842161078187,
+      "PE_gain_minus_flux_work_J": -26.926076728850603,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 7.105458634272166e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 10731414933.991198,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "funded-2",
+      "minimum_specific_TKE": 2.434799648354341e-10,
+      "incremental_energy_residual_J": -1.631349096467602,
+      "recovery_bound_J": 464.8746092709991,
+      "PE_gain_minus_flux_work_J": -1.6313490805769106,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 2.0952825654022228e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 195629048.9556337,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "funded-3",
+      "minimum_specific_TKE": 1.6990606319425137e-12,
+      "incremental_energy_residual_J": -29.81552425994778,
+      "recovery_bound_J": 464.8744935416297,
+      "PE_gain_minus_flux_work_J": -29.815524259870017,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 7.105427365029705e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 4871025.818212406,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "funded-4",
+      "minimum_specific_TKE": 1.185644590182027e-14,
+      "incremental_energy_residual_J": 21.40617912362167,
+      "recovery_bound_J": 464.8744916354275,
+      "PE_gain_minus_flux_work_J": 21.40617912362069,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 7.105427357613254e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 145398.64551794907,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "label": "funded-5",
+      "minimum_specific_TKE": 8.273707646475408e-17,
+      "incremental_energy_residual_J": 7.153227682859956,
+      "recovery_bound_J": 464.8744915927004,
+      "PE_gain_minus_flux_work_J": 7.1532276828593995,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 7.10542735760559e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 4722.251340758018,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "funded-6",
+      "minimum_specific_TKE": 5.77358837430714e-19,
+      "incremental_energy_residual_J": 61.316393053000496,
+      "recovery_bound_J": 464.8744915915028,
+      "PE_gain_minus_flux_work_J": 61.3163930530005,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 7.105427357601085e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 159.00622907934383,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "label": "funded-7",
+      "minimum_specific_TKE": 4.028946167820523e-21,
+      "incremental_energy_residual_J": 0.061364371849400294,
+      "recovery_bound_J": 464.8744915914587,
+      "PE_gain_minus_flux_work_J": 0.0613643718494004,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 1.4287283279632046e-16,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 5.435670834012109,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "label": "funded-8",
+      "minimum_specific_TKE": 2.8114936796379526e-23,
+      "incremental_energy_residual_J": 0.0009095155866721225,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": 0.0009095155866721424,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 2.1174484783931932e-18,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 0.18700284911741602,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "label": "funded-9",
+      "minimum_specific_TKE": 1.9619266134102056e-25,
+      "incremental_energy_residual_J": 1.253597864910883e-05,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": 1.253597864910887e-05,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 3.117063596006635e-20,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 0.006450635000160138,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "label": "funded-10",
+      "minimum_specific_TKE": 1.3690786731211546e-27,
+      "incremental_energy_residual_J": -2.631182955950011e-07,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": -2.6311829559499824e-07,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 6.11499865987807e-22,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 0.00022276429246178203,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "funded-11",
+      "minimum_specific_TKE": 9.553753949731868e-30,
+      "incremental_energy_residual_J": -3.846068996229219e-09,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": -3.846068996229605e-09,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 8.947622766388353e-24,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 7.696534408322832e-06,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "funded-12",
+      "minimum_specific_TKE": 1.087175783518943e-40,
+      "incremental_energy_residual_J": -1.9675350646701094e-11,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": -1.9675350646704725e-11,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 4.5743359264343075e-26,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 2.660047540530694e-07,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        0.34938888860857314,
+        0.34938888860857314
+      ]
+    },
+    {
+      "label": "funded-13",
+      "minimum_specific_TKE": 1.0963049621028844e-50,
+      "incremental_energy_residual_J": -2.1497017864744235e-18,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": -2.1497027219907105e-18,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 5.005833283876669e-33,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 9.194177572559588e-09,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.1786149572981981e-06,
+        1.1786149572981981e-06
+      ]
+    },
+    {
+      "label": "funded-14",
+      "minimum_specific_TKE": 1.1089827912103108e-60,
+      "incremental_energy_residual_J": -1.6244728631290417e-24,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": -1.6709054244179312e-24,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 4.5117185471768434e-39,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 3.1778687074019483e-10,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.1835531158943952e-11,
+        1.1835531158943953e-11
+      ]
+    },
+    {
+      "label": "funded-15",
+      "minimum_specific_TKE": 1.1155203254191124e-70,
+      "incremental_energy_residual_J": 3.7155348635909656e-28,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": -4.6071070565108935e-30,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 1.328112982301431e-44,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 1.0986421322627372e-11,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.1903768346702394e-16,
+        1.1903768346702394e-16
+      ]
+    },
+    {
+      "label": "funded-16",
+      "minimum_specific_TKE": 1.136578082771431e-80,
+      "incremental_energy_residual_J": 2.908924588002481e-30,
+      "recovery_bound_J": 464.87449159145746,
+      "PE_gain_minus_flux_work_J": -2.2108313853948974e-35,
+      "KE_loss_minus_shear_and_BE_J": -0.0,
+      "native_equation_maximum_residual": 6.55922312215197e-50,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 0.0,
+      "BE_heat_J": 0.0,
+      "TKE_heat_J": 3.805610778464111e-13,
+      "transport_energy_error_J": 0.0,
+      "accepted_factor_range": [
+        1.1938803578822622e-21,
+        1.1938803578822622e-21
+      ]
+    },
+    {
+      "label": "two_column_transport",
+      "minimum_specific_TKE": 7.535676170974173e-08,
+      "incremental_energy_residual_J": -39.78504401445389,
+      "recovery_bound_J": 3608.1831971520587,
+      "PE_gain_minus_flux_work_J": -40.24494856595993,
+      "KE_loss_minus_shear_and_BE_J": -0.4593982397909713,
+      "native_equation_maximum_residual": 7.107001695142737e-15,
+      "maximum_advective_increment": 0.0,
+      "physical_shear_J": 1264030127080.7698,
+      "BE_heat_J": 31514172.307567447,
+      "TKE_heat_J": 686140831901.945,
+      "transport_energy_error_J": -3.4691765904426575e-06,
+      "accepted_factor_range": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "original_native_failure_preserved": true,
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "decision": "The actual native linear-EOS multilevel formulation passes this primal energy prerequisite, including16consecutive homogeneous steps andoneconservative two-column transport step. Physical new-gradient work and BE damping are distinct. Root/transport derivative, active-boundary, temporal-resolution and broader physical-work pathways remain open; no default/global TKE adoption follows."
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_baseline_prefix_saved_v1.py",
+    "sha256": "0ac998de1b47693331842e8f946714dbfb7a08f1546f05a479b62d34e8fcc8e2"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-v1-cpu/result.json",
+    "sha256": "bfe59ed8893bd14e5d76c4643f6d3dc315e3d1abda10c7733272da3eb6afde1d"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-v1-guard.json",
+    "sha256": "72bca4d634c59759ddfcfabad9767122ca7858967a5a3348246193abebfe763a"
+  },
+  "budget_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "question": "Independently verify the120day extended baseline prefix before any continuation.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Original daily primalrtol1e-10/atol1e-9,128epsLDsource/linear backward bounds,500epsLPphysicalrecovery. Complete172field schemas andlossless63mantissa observations. All2400selectedlinear samples and120localcolumnbudgets reconstructed; globalbudgets independently reconstructed forfullysavedadjacentstates only. No acceptancecriterion change.",
+  "scope": "Baselineprefix only, no full-year or modelderivative acceptance. Native/reference source/convection branch differences recorded diagnostically. FullunsavedTDMA/globalinventory values retain frozen-source runtime scope. Verifiedday120checkpoint admitsnext boundedsegment.",
+  "cost_basis": "Reference225MBcompressedoutputs include120smallsource frames and2400smalllinearsamples. Nativeannual635MBsaved audit took5.39s/819.67MiB.120s/1500MiB cap accommodatesdense source/linear checks and retainedcompleteLPstates."
+}

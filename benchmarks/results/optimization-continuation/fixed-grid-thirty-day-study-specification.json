@@ -1,0 +1,101 @@
+{
+  "created_utc": "2026-10-27T09:40:02.712613+00:00",
+  "question": "Can the declared one-dimensional placement of fifteen positive vertical widths reduce thirty-day regional T/S profile discrepancy against a frozen independent refined trajectory while preserving the physical domain and forcing law?",
+  "hypothesis": "The fixed-coordinate scientific objective and native checkpoint products may remain valid at thirty days. The prior one-day result and static grid invariants do not decide this longer response or its useful finite changes.",
+  "reference": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-gpu/result.json",
+    "sha256": "2dcd5b76fd787fadcba69b719da16113296c636735bbf97597eca5854201b1ee"
+  },
+  "reference_verification": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-verification.json",
+    "sha256": "155cfd66cbcbb776c02d3d86328865a3421882ecc1d84893c5487cac2bbc6be2"
+  },
+  "native_reference_gate": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-reference-verification.json",
+    "sha256": "40923612dad9fe4635d976880fad1df0592685695a6542fc4ebdc3b2714799c0"
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/fixed_grid_thirty_day_study.py",
+    "sha256": "98960498ee5e0dd4cf538d17724571e0e10a48fdd7845b98136deb45a7a69eab"
+  },
+  "physical_scope": "Same prescribed-positive-mixing global model, frozen physical bathymetry, fixed surface salinity-restoring conductance, fixed monthly forcing data and conservative initial remap as the verified one-day study. No prognostic TKE/EKE/IDEMIX. Candidate count and reference depth remain 15 and 5200 m. No physical-model default changes.",
+  "regions_degrees": [
+    [
+      -80.0,
+      20.0,
+      15.0,
+      65.0
+    ],
+    [
+      -180.0,
+      180.0,
+      -65.0,
+      -30.0
+    ]
+  ],
+  "depth_edges_m": [
+    0.0,
+    200.0,
+    1000.0,
+    3000.0,
+    5200.0
+  ],
+  "comparison_units": {
+    "temperature_K": 0.05,
+    "salinity_g_kg": 0.02
+  },
+  "objective": "Mean squared discrepancy of the sixteen fixed-coordinate T/S means at day 30. The independent reference is fixed before any candidate evaluation and is never differentiated.",
+  "baseline_coordinate": 0.0,
+  "audit_coordinate": 0.05,
+  "bounds": [
+    -0.25,
+    0.25
+  ],
+  "FD_scales": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "maximum_CFL": 0.5,
+  "numerical_criteria": {
+    "native_endpoint_rtol": 1e-10,
+    "native_endpoint_atol": 1e-09,
+    "objective_primal_rtol": 1e-10,
+    "objective_primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "FD_rtol": 0.002,
+    "FD_atol": 1e-08,
+    "full_profile_groups": "Four tracer/region groups, each containing four fixed depth intervals, scaled by the declared comparison units. Require both the scalar objective and every profile group at two adjacent configured scales.",
+    "fitted_point": "Repeat native checkpoint, JVP, endpoint replay, full-profile and objective finite differences, and an independent ordinary trajectory.",
+    "boundary_derivatives": "Centered verification differences may extend the search interval by at most 0.01 solely to test a boundary derivative; native geometry admissibility and CFL screens still apply."
+  },
+  "scientific_criterion": {
+    "relative_frozen_reference_score_reduction": 0.05,
+    "optimizer": "Bounded scalar search, with endpoints and all feasible evaluated candidates retained. No global optimality or continuum accuracy certificate.",
+    "noisy_data": false,
+    "original_matrix_classifications_changed": false
+  },
+  "budget": {
+    "timeout_seconds": 1500,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 9500,
+    "maximum_active_GPU_bytes": 6442450944,
+    "GPU_allocator_fraction": 0.8,
+    "maximum_ordinary_response_calls": 36,
+    "optimizer_evaluations": 16,
+    "maximum_tangent_sweeps": 2,
+    "maximum_checkpoint_sweeps": 2,
+    "ram_checkpoint_slots": 16,
+    "checkpoint_location": "gpu",
+    "maximum_coarse_forward_steps_excluding_tangents_and_checkpoint_replay": 1080,
+    "fine_model_allocations": 0,
+    "measured_prior_one_day_guard_seconds": 506.35,
+    "measured_prior_combined_one_day_host_peak_mib": 3589.89,
+    "reference_preparation_guarded_seconds": 80.34,
+    "memory_policy": "Coarse model only. Frozen fine profiles are read from the verified reference report. Store full gradients and endpoint snapshots using temporary nonaliasing copies, avoiding retained host mirrors."
+  },
+  "stopping_rule": "Stop at native, CFL, source, transpose, replay or full-profile/ordinary-difference failure. Run no fitting before numerical admission. If admitted, report the finite scientific outcome even when its 5% target fails. A scientific target miss does not establish infeasibility. Preserve all failed scales, intermediate evidence and resource stops; do not alter criteria or rerun unchanged excluded targets."
+}

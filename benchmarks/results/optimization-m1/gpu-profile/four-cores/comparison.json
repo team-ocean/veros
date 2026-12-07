@@ -1,0 +1,25 @@
+{
+  "cpu_seconds": 19.41333254100755,
+  "gpu_seconds": 7.259514825011138,
+  "speedup": 2.6741914589282163,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gpu_host_affinity": [
+    0,
+    1,
+    6,
+    7
+  ],
+  "observations": {
+    "max_error": 1.6231265220767455e-09,
+    "relative_l2_error": 1.6825543009516842e-13
+  },
+  "directional_derivatives": {
+    "max_error": 8.102838178203342e-09,
+    "relative_l2_error": 1.3235005319868784e-09
+  }
+}

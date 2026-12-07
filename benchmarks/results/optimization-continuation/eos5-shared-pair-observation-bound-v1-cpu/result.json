@@ -1,0 +1,42 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "admitted two-interval roots",
+      "passed": true
+    },
+    {
+      "name": "three wet eastern faces including the shared interface",
+      "passed": true
+    },
+    {
+      "name": "independent face kinetic credit",
+      "passed": true
+    },
+    {
+      "name": "analytic pressure change agrees with archived independent pressure integration",
+      "passed": true
+    },
+    {
+      "name": "all root work witnesses resolved at existing work precision",
+      "passed": true
+    },
+    {
+      "name": "outward arithmetic narrower than per-root work resolution",
+      "passed": false
+    }
+  ],
+  "roots": 0,
+  "time_integrations": 0,
+  "witnesses": {},
+  "seconds": 0.10796285899414215,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_observation_bound_v1.py\", line 133, in <module>\n    check(\n    ~~~~~^\n        all(v < mp.mpf(\"1e-15\") for v in widths.values()),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"outward arithmetic narrower than per-root work resolution\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_observation_bound_v1.py\", line 50, in check\n    assert value, name\n           ^^^^^\nAssertionError: outward arithmetic narrower than per-root work resolution\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_observation_bound_v1.py",
+    "sha256": "c4261c54c48dfac1c86091e6c9d9f72aa3da1ef1816cacdd18460b4f5f448382"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-observation-bound-v1-specification.json",
+    "sha256": "364a6a9cc9935e81e0612724e655c47968cbfb9afc149f22a6c17efb5707c688"
+  }
+}

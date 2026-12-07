@@ -1,0 +1,16 @@
+{
+  "commitment": "M1 / D4",
+  "parent": "published-inverse-bounded-allocation-v1-decision.json",
+  "parent_sha256": "0cd3ef83aa1353c68a7f7274314439fcda18672639211ccccad5bc9823d09777",
+  "producer_sha256": "b0fda44390f64e09df6879342ecffd30e739713827d067b25b0b98ed9986e915",
+  "question": "Does the isolated bounded allocation replace the focal legacy jump with a continuous response, and do its native products conserve work?",
+  "path": "1e-05",
+  "diagnostic_tke_offsets_j_per_kg": [1e-9, 1e-10, 1e-11],
+  "method": "Freeze the published positive signed path's day-17 inputs and total work. Vary only the focal incoming recipient energy. Check the existing allocator's JVP against independent implicit differentiation of the monotone rate equation at the recorded input, zero, and a negative input. At zero verify that native JVP selects the inactive branch. Compare its two finite one-sided responses against independently derived limits. These are isolated recipient-energy offsets, separate from the original geometry-control radii.",
+  "jvp_rtol": 2e-10,
+  "jvp_atol": 2e-16,
+  "one_sided_rtol_at_smallest_offset": 1e-5,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "budget": {"timeout_seconds": 30, "process_memory_mib": 1300, "reserve_mib": 1500}
+}

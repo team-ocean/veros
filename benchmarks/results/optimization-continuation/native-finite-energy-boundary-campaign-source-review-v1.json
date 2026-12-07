@@ -1,0 +1,71 @@
+{
+  "status": "reviewed_source_only",
+  "created_utc": "2026-10-31T00:44:45.699806+00:00",
+  "reviewed_versions": [
+    {
+      "producer": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v1.py",
+        "sha256": "8e131e6094ce01162a13c12104cbb61dc578540ac538abe3093e865745b3d40d"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v1_guard.py",
+        "sha256": "4fefa06cd7b1459182591e59788ea6c1f528425801e65498eafbc5de735c8623"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v1-specification.json",
+        "sha256": "92fa67405aea2d8f5d642cd2606e0f68f9aa23cce71d8aafe2add9983fbffc17"
+      }
+    },
+    {
+      "producer": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v2.py",
+        "sha256": "b1480088c34215a6f017fdebd3555aacf1f3f9cc1a096a0168a318667bb3e762"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v2_guard.py",
+        "sha256": "42d630cba33ca5bceefb910de33f39b02129e673c52cc904c87a243623dfaa6e"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-specification.json",
+        "sha256": "52354c5df3efa67e69dad3370605575cbc2184e7310919079a9d9a75072a421c"
+      }
+    }
+  ],
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "numerical_saved_analysis_calls": 0,
+  "frozen_files_modified": false,
+  "findings": [
+    {
+      "topic": "physical_source",
+      "assessment": "OldpositiveTKE andfixedPr1 determine nominal\u03ba beforemomentum. Nativeorder computesmomentum beforetracermixing andbankintegration. Homogeneouscolumnfriction islinearinu; physicalnew-gradient work isquadraticina. NumericalBEheat isseparate andnotfunding."
+    },
+    {
+      "topic": "source_and_runtime",
+      "assessment": "V1 exactcurrentcriticalsource andoriginalsettings gates remain. V2 additionally checks versions/runtime/Python/executable/platform/devices/nativeextension equality againstoriginalprimalbeforepolicyinstallation/setup."
+    },
+    {
+      "topic": "funded_label",
+      "assessment": "A fundedcolumn has no bindingconsumingconstraint. V2 uses tightest_inactive_interface/gap forfundedside summaries. Limitedside retains active_interface andpositivelogfactorconstraint slope. Fourequalcolumnthresholds aregloballytied;uniqueverticalinterfaceonly."
+    },
+    {
+      "topic": "independent_auditor_transport",
+      "assessment": "Inherited independentauditor includes ahardcodedtwo-columntransport identity. Inthisuniformbankfixturethat identity reducesexactly to unchangedbank; policytransport0 andunchangedfulloldbank areexplicitlychecked. Do notreuse thisargument forunequalbanks."
+    },
+    {
+      "topic": "ordinary_before_AD",
+      "assessment": "All4frozenordinaryamplitudes and8ordinaryFDstates undergo independentroot/physical/branchchecks beforeanyAD. ADresponsehasonescalarlogshearcontrol and84features; completeVJP means all84cotangents tothatonescalarcontrol,notfull-stateVJP."
+    },
+    {
+      "topic": "counts",
+      "assessment": "12ordinary+4AD=16declarednativeevaluations;inherited conservativecolumnpairaccounting2400+960=3360<=4096. Hardwall120s/process2000MiB/reserve1500unchanged. Columnpaircounts areinheritedconservativealgorithmicaccounting,notnewinstrumentedprimitivecallmeasurements."
+    },
+    {
+      "topic": "claim_limits",
+      "assessment": "Hourlyphysicalallocation remainsinadequate. Anyacceptedresultsverifythepreserved3600sconstraineddiscretemaponly;no uniquederivativeattransition,physicalkink,refinedtimeboundary,nonlinearEOS/globalclosure oradoptionclaim."
+    }
+  ],
+  "substantive_unresolved_blockers": [],
+  "execution_admission": "Sourcepreparedonly. Rootserialhandoffrequired; no numericaljob launchedbythisreview."
+}

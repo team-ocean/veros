@@ -1,0 +1,23 @@
+{
+  "status": "failed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_ocean_mpi_verification.py",
+    "sha256": "c412dca059524c1600495de1fb5758576ceb7a95925434676c8e7ab4e2a5dca5"
+  },
+  "source_sha256": {
+    "test/distributed/integration_kernel.py": "63993bfacee78dda4d0bfad0815cabf06261046458e9841995fc7ef8bb74f8b5",
+    "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+    "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+    "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+    "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+    "veros/core/tke_energy.py": "4763828ff5a9374ca04f225bc51a6bdde29b2c4b1b098aafa5ac3c6c0febae9d",
+    "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+    "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+    "test/distributed/tke_energy_mpi_test.py": "131b580fb8dde12887b33dbd162f005240d652993be2348be119840c7236bda6",
+    "test/distributed/tke_energy_kernel.py": "864d9e13d8a731797ab679188bc7c203e4b00c7c7b440b07263fb782bfafe590",
+    "test/tke_energy_test.py": "178ba8f7632bb7ef268f01d8a254da86b66224f8538cf10704b99dd74a24d1ba"
+  },
+  "scope": "Full positive-policy ocean timestep on one and two ranks: compiled/ordinary forward parity, control and runtime-mixing derivatives, checkpoint replay, diagnostics and partition independence. This is a small three-step ACC pressure-solver case, not a global scientific horizon.",
+  "returncode": 1,
+  "seconds": 51.45581195400155
+}

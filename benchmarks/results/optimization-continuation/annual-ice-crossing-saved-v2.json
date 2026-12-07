@@ -1,0 +1,553 @@
+{
+  "status": "verified",
+  "checks": 481,
+  "native_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "days": [
+    {
+      "input_step": 151,
+      "temperature_before": "-1.3024416264926966585",
+      "margin_before": "0.4975583735073033859",
+      "ice_before": false,
+      "raw_heat_flux": "-3.5801439773216801802e-05",
+      "masked_heat_flux": "-3.5801439773216801802e-05",
+      "budget": {
+        "temperature_before": "-1.3024416264926966585",
+        "temperature_after": "-1.3546997207193468546",
+        "surface_change": "-0.05225809422665019606",
+        "terms": {
+          "advection": "0.0065385530754292760236",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0020052191331354793722",
+          "vertical_surface": "-0.06080186643521495217"
+        },
+        "surface_residual": "7.1489580748262948617e-19",
+        "surface_bound": "2.0201326429019213848e-16",
+        "column_maximum_absolute_residual": 7.148958074826295e-19
+      }
+    },
+    {
+      "input_step": 152,
+      "temperature_before": "-1.3546997207193468546",
+      "margin_before": "0.44530027928065318984",
+      "ice_before": false,
+      "raw_heat_flux": "-3.5371943061431605666e-05",
+      "masked_heat_flux": "-3.5371943061431605666e-05",
+      "budget": {
+        "temperature_before": "-1.3546997207193468546",
+        "temperature_after": "-1.4057234865498291988",
+        "surface_change": "-0.05102376583048234425",
+        "terms": {
+          "advection": "0.006933815766421266002",
+          "horizontal": "0.0",
+          "neutral_skew": "0.002070089005304293956",
+          "vertical_surface": "-0.06002767060220790495"
+        },
+        "surface_residual": "7.4200086179476709702e-19",
+        "surface_bound": "2.0759515973883322586e-16",
+        "column_maximum_absolute_residual": 7.420008617947671e-19
+      }
+    },
+    {
+      "input_step": 153,
+      "temperature_before": "-1.4057234865498291988",
+      "margin_before": "0.3942765134501708456",
+      "ice_before": false,
+      "raw_heat_flux": "-3.494936494240162645e-05",
+      "masked_heat_flux": "-3.494936494240162645e-05",
+      "budget": {
+        "temperature_before": "-1.4057234865498291988",
+        "temperature_after": "-1.4555003529489015611",
+        "surface_change": "-0.049776866399072362303",
+        "terms": {
+          "advection": "0.0073564621326320704964",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0021327728137760712",
+          "vertical_surface": "-0.059266101345480504733"
+        },
+        "surface_residual": "7.3183646642771549296e-19",
+        "surface_bound": "2.1304459801074908466e-16",
+        "column_maximum_absolute_residual": 7.318364664277155e-19
+      }
+    },
+    {
+      "input_step": 154,
+      "temperature_before": "-1.4555003529489015611",
+      "margin_before": "0.3444996470510984833",
+      "ice_before": false,
+      "raw_heat_flux": "-3.4533686092150095715e-05",
+      "masked_heat_flux": "-3.4533686092150095715e-05",
+      "budget": {
+        "temperature_before": "-1.4555003529489015611",
+        "temperature_after": "-1.5040444005594092987",
+        "surface_change": "-0.04854404761050773757",
+        "terms": {
+          "advection": "0.007779964665871613561",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0021931056127995208299",
+          "vertical_surface": "-0.058517117889178872785"
+        },
+        "surface_residual": "8.199278929421627282e-19",
+        "surface_bound": "2.1836021173064078784e-16",
+        "column_maximum_absolute_residual": 8.199278929421627e-19
+      }
+    },
+    {
+      "input_step": 155,
+      "temperature_before": "-1.5040444005594092987",
+      "margin_before": "0.29595559944059074572",
+      "ice_before": false,
+      "raw_heat_flux": "-3.4124771905926813416e-05",
+      "masked_heat_flux": "-3.4124771905926813416e-05",
+      "budget": {
+        "temperature_before": "-1.5040444005594092987",
+        "temperature_after": "-1.5513671555891072257",
+        "surface_change": "-0.047322755029697927045",
+        "terms": {
+          "advection": "0.0082067702369974785704",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0022509533901323882122",
+          "vertical_surface": "-0.057780478656827794653"
+        },
+        "surface_residual": "8.2670415652019713093e-19",
+        "surface_bound": "2.235435013330907035e-16",
+        "column_maximum_absolute_residual": 8.267041565201971e-19
+      }
+    },
+    {
+      "input_step": 156,
+      "temperature_before": "-1.5513671555891072257",
+      "margin_before": "0.24863284441089281867",
+      "ice_before": false,
+      "raw_heat_flux": "-3.3722499799376435982e-05",
+      "masked_heat_flux": "-3.3722499799376435982e-05",
+      "budget": {
+        "temperature_before": "-1.5513671555891072257",
+        "temperature_after": "-1.597480582965683825",
+        "surface_change": "-0.04611342737657659924",
+        "terms": {
+          "advection": "0.008636347134159924761",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0023061865942399805339",
+          "vertical_surface": "-0.057055961104976505444"
+        },
+        "surface_residual": "9.080193194566099635e-19",
+        "surface_bound": "2.285956923638383812e-16",
+        "column_maximum_absolute_residual": 9.0801931945661e-19
+      }
+    },
+    {
+      "input_step": 157,
+      "temperature_before": "-1.597480582965683825",
+      "margin_before": "0.20251941703431621943",
+      "ice_before": false,
+      "raw_heat_flux": "-3.3326746239171601744e-05",
+      "masked_heat_flux": "-3.3326746239171601744e-05",
+      "budget": {
+        "temperature_before": "-1.597480582965683825",
+        "temperature_after": "-1.6423982101778710691",
+        "surface_change": "-0.04491762721218724413",
+        "terms": {
+          "advection": "0.009067017255727132003",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0023586949187761360179",
+          "vertical_surface": "-0.056343339386690513147"
+        },
+        "surface_residual": "9.961107459710571987e-19",
+        "surface_bound": "2.3351805757656946707e-16",
+        "column_maximum_absolute_residual": 9.961107459710572e-19
+      }
+    },
+    {
+      "input_step": 158,
+      "temperature_before": "-1.6423982101778710691",
+      "margin_before": "0.1576017898221289753",
+      "ice_before": false,
+      "raw_heat_flux": "-3.2937382034386055748e-05",
+      "masked_heat_flux": "-3.2937382034386055748e-05",
+      "budget": {
+        "temperature_before": "-1.6423982101778710691",
+        "temperature_after": "-1.6869316414023551042",
+        "surface_change": "-0.044533431224484035043",
+        "terms": {
+          "advection": "0.0085845184039815774175",
+          "horizontal": "0.0",
+          "neutral_skew": "0.002523967892027538614",
+          "vertical_surface": "-0.055641917520493152098"
+        },
+        "surface_residual": "1.0232158002831948096e-18",
+        "surface_bound": "2.3831198816608820773e-16",
+        "column_maximum_absolute_residual": 1.0232158002831948e-18
+      }
+    },
+    {
+      "input_step": 159,
+      "temperature_before": "-1.6869316414023551042",
+      "margin_before": "0.11306835859764494026",
+      "ice_before": false,
+      "raw_heat_flux": "-3.2550920242203828667e-05",
+      "masked_heat_flux": "-3.2550920242203828667e-05",
+      "budget": {
+        "temperature_before": "-1.6869316414023551042",
+        "temperature_after": "-1.7299523390117698935",
+        "surface_change": "-0.043020697609414789353",
+        "terms": {
+          "advection": "0.009352463008226059547",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0025731518542214356956",
+          "vertical_surface": "-0.054946312471862285547"
+        },
+        "surface_residual": "9.520650327138335811e-19",
+        "surface_bound": "2.4306489480377839952e-16",
+        "column_maximum_absolute_residual": 9.520650327138336e-19
+      }
+    },
+    {
+      "input_step": 160,
+      "temperature_before": "-1.7299523390117698935",
+      "margin_before": "0.070047660988230150904",
+      "ice_before": false,
+      "raw_heat_flux": "-3.2172065218354550906e-05",
+      "masked_heat_flux": "-3.2172065218354550906e-05",
+      "budget": {
+        "temperature_before": "-1.7299523390117698935",
+        "temperature_after": "-1.772629320024404579",
+        "surface_change": "-0.042676981012634685516",
+        "terms": {
+          "advection": "0.00885783342152639777",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0027291579875658116129",
+          "vertical_surface": "-0.05426397242172689597"
+        },
+        "surface_residual": "1.0706496453294356286e-18",
+        "surface_bound": "2.4765522872830227994e-16",
+        "column_maximum_absolute_residual": 1.0706496453294356e-18
+      }
+    },
+    {
+      "input_step": 161,
+      "temperature_before": "-1.772629320024404579",
+      "margin_before": "0.027370679975595465388",
+      "ice_before": false,
+      "raw_heat_flux": "-3.1795853321268890278e-05",
+      "masked_heat_flux": "-3.1795853321268890278e-05",
+      "budget": {
+        "temperature_before": "-1.772629320024404579",
+        "temperature_after": "-1.8146331148776114687",
+        "surface_change": "-0.042003794853206889693",
+        "terms": {
+          "advection": "0.00870005383996576096",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0028826555072579733742",
+          "vertical_surface": "-0.053586504200430624977"
+        },
+        "surface_residual": "9.486769009248163798e-19",
+        "surface_bound": "2.5220882502947246412e-16",
+        "column_maximum_absolute_residual": 9.486769009248164e-19
+      }
+    },
+    {
+      "input_step": 162,
+      "temperature_before": "-1.8146331148776114687",
+      "margin_before": "-0.014633114877611424305",
+      "ice_before": true,
+      "raw_heat_flux": "-3.1423631098999238986e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8146331148776114687",
+        "temperature_after": "-1.8017214860335167572",
+        "surface_change": "0.012911628844094711526",
+        "terms": {
+          "advection": "0.008525909830713135053",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0030331482931255703175",
+          "vertical_surface": "0.0013525707202560052159"
+        },
+        "surface_residual": "9.39359538505019076e-19",
+        "surface_bound": "2.5095302516571965085e-16",
+        "column_maximum_absolute_residual": 9.39359538505019e-19
+      }
+    },
+    {
+      "input_step": 163,
+      "temperature_before": "-1.8017214860335167572",
+      "margin_before": "-0.001721486033516712779",
+      "ice_before": true,
+      "raw_heat_flux": "-3.1279339767126332278e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8017214860335167572",
+        "temperature_after": "-1.7891016148214759706",
+        "surface_change": "0.012619871212040786575",
+        "terms": {
+          "advection": "0.0083556550125403707935",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0029157241971225308556",
+          "vertical_surface": "0.0013484920023778839858"
+        },
+        "surface_residual": "9.402065714522733764e-19",
+        "surface_bound": "2.4955314356141025198e-16",
+        "column_maximum_absolute_residual": 9.402065714522734e-19
+      }
+    },
+    {
+      "input_step": 164,
+      "temperature_before": "-1.7891016148214759706",
+      "margin_before": "0.010898385178524073796",
+      "ice_before": false,
+      "raw_heat_flux": "-3.1132839931461072265e-05",
+      "masked_heat_flux": "-3.1132839931461072265e-05",
+      "budget": {
+        "temperature_before": "-1.7891016148214759706",
+        "temperature_after": "-1.8305770605567854972",
+        "surface_change": "-0.04147544573530952659",
+        "terms": {
+          "advection": "0.008144877929707360865",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0028016784725102229167",
+          "vertical_surface": "-0.052422002137527111323"
+        },
+        "surface_residual": "9.486769009248163798e-19",
+        "surface_bound": "2.538684992433067274e-16",
+        "column_maximum_absolute_residual": 9.698527246061739e-19
+      }
+    },
+    {
+      "input_step": 165,
+      "temperature_before": "-1.8305770605567854972",
+      "margin_before": "-0.030577060556785452794",
+      "ice_before": true,
+      "raw_heat_flux": "-3.0764114341869305382e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8305770605567854972",
+        "temperature_after": "-1.8183358939402628681",
+        "surface_change": "0.012241166616522629112",
+        "terms": {
+          "advection": "0.007924297658304965332",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0029450371554476909953",
+          "vertical_surface": "0.0013718318027699718132"
+        },
+        "surface_residual": "9.715467905006824889e-19",
+        "surface_bound": "2.5268167122005478618e-16",
+        "column_maximum_absolute_residual": 9.918755812347857e-19
+      }
+    },
+    {
+      "input_step": 166,
+      "temperature_before": "-1.8183358939402628681",
+      "margin_before": "-0.018335893940262823682",
+      "ice_before": true,
+      "raw_heat_flux": "-3.061515075431238583e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8183358939402628681",
+        "temperature_after": "-1.8055326500796097525",
+        "surface_change": "0.012803243860653115574",
+        "terms": {
+          "advection": "0.008697153932161518922",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0027383804338719219572",
+          "vertical_surface": "0.0013677094946196737164"
+        },
+        "surface_residual": "9.79170087025971192e-19",
+        "surface_bound": "2.5135448127611569953e-16",
+        "column_maximum_absolute_residual": 9.791700870259712e-19
+      }
+    },
+    {
+      "input_step": 167,
+      "temperature_before": "-1.8055326500796097525",
+      "margin_before": "-0.005532650079609708108",
+      "ice_before": true,
+      "raw_heat_flux": "-3.0467480590147640383e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8055326500796097525",
+        "temperature_after": "-1.7934250282902413384",
+        "surface_change": "0.01210762178936841411",
+        "terms": {
+          "advection": "0.008109962262329112827",
+          "horizontal": "0.0",
+          "neutral_skew": "0.002633695387527718805",
+          "vertical_surface": "0.0013639641395115814941"
+        },
+        "surface_residual": "9.834052517622426937e-19",
+        "surface_bound": "2.4996635079525751906e-16",
+        "column_maximum_absolute_residual": 9.834052517622427e-19
+      }
+    },
+    {
+      "input_step": 168,
+      "temperature_before": "-1.7934250282902413384",
+      "margin_before": "0.0065749717097587060018",
+      "ice_before": false,
+      "raw_heat_flux": "-3.0316001781693184417e-05",
+      "masked_heat_flux": "-3.0316001781693184417e-05",
+      "budget": {
+        "temperature_before": "-1.7934250282902413384",
+        "temperature_after": "-1.8340267789432478375",
+        "surface_change": "-0.040601750653006499063",
+        "terms": {
+          "advection": "0.007867467342274294369",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0025262844649318482785",
+          "vertical_surface": "-0.05099550246021264258"
+        },
+        "surface_residual": "8.673617379884035472e-19",
+        "surface_bound": "2.5418258326592615586e-16",
+        "column_maximum_absolute_residual": 9.75781955236954e-19
+      }
+    },
+    {
+      "input_step": 169,
+      "temperature_before": "-1.8340267789432478375",
+      "margin_before": "-0.03402677894324779306",
+      "ice_before": true,
+      "raw_heat_flux": "-2.9952169142689201946e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8340267789432478375",
+        "temperature_after": "-1.8223591247341986435",
+        "surface_change": "0.01166765420904919393",
+        "terms": {
+          "advection": "0.00762451979751572875",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0026559417217173142808",
+          "vertical_surface": "0.0013871926898161500387"
+        },
+        "surface_residual": "8.605854744103691445e-19",
+        "surface_bound": "2.5305569043696135198e-16",
+        "column_maximum_absolute_residual": 9.766289881842083e-19
+      }
+    },
+    {
+      "input_step": 170,
+      "temperature_before": "-1.8223591247341986435",
+      "margin_before": "-0.02235912473419859913",
+      "ice_before": true,
+      "raw_heat_flux": "-2.979802533540618131e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8223591247341986435",
+        "temperature_after": "-1.8110082069401393178",
+        "surface_change": "0.0113509177940593257525",
+        "terms": {
+          "advection": "0.0074102006749733440698",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0025567985939090477047",
+          "vertical_surface": "0.0013839185251769331236"
+        },
+        "surface_residual": "8.546562437795890421e-19",
+        "surface_bound": "2.517906808328352744e-16",
+        "column_maximum_absolute_residual": 1.0109338225480075e-18
+      }
+    },
+    {
+      "input_step": 171,
+      "temperature_before": "-1.8110082069401393178",
+      "margin_before": "-0.011008206940139273378",
+      "ice_before": true,
+      "raw_heat_flux": "-2.9641663738979410709e-05",
+      "masked_heat_flux": "0.0",
+      "budget": {
+        "temperature_before": "-1.8110082069401393178",
+        "temperature_after": "-1.8000002616985554806",
+        "surface_change": "0.011007945241583837236",
+        "terms": {
+          "advection": "0.007166517887764482704",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0024606222041332069285",
+          "vertical_surface": "0.0013808051496861467556"
+        },
+        "surface_residual": "8.478799802015546394e-19",
+        "surface_bound": "2.5056001185963292532e-16",
+        "column_maximum_absolute_residual": 9.639234939753938e-19
+      }
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v2-specification.json",
+    "sha256": "56fd1908dae082e95b3b17931d398734f21878a767ba23b9b775cc3f56456e8a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/result.json",
+    "sha256": "a531a66f13e5fd6cafc1f8d52edefab34e46f4bc1553f2a9f79045ac7d0aed53"
+  },
+  "crossing": {
+    "cell": [
+      14,
+      6
+    ],
+    "input_step": 172,
+    "baseline_temperature": "-1.8000002616985554806",
+    "negative_temperature": "-1.7999999945995178721",
+    "threshold_native_binary64_promoted": "-1.8000000000000000444",
+    "baseline_margin": "-2.616985554361418373e-07",
+    "negative_margin": "5.400482172351547816e-09",
+    "temperature_difference": "2.670990376084933851e-07",
+    "baseline_raw_heat_flux": "-2.9482999557522244389e-05",
+    "negative_raw_heat_flux": "-2.9483000612748087176e-05",
+    "baseline_applied_heat_flux": "0.0",
+    "negative_applied_heat_flux": "-2.9483000612748087176e-05",
+    "raw_flux_at_threshold": "-2.948300059141244927e-05",
+    "isolated_surface_forcing_difference_K_per_day": "-0.050946625058828694637",
+    "forcing_increment_over_temperature_difference": 190740.5789065586,
+    "baseline_surface_salt_flux": "0.0",
+    "negative_surface_salt_flux": "-3.6979254322536397028e-06"
+  },
+  "latest_completed_step": {
+    "baseline": {
+      "temperature_before": "-1.8110082069401393178",
+      "temperature_after": "-1.8000002616985554806",
+      "surface_change": "0.011007945241583837236",
+      "terms": {
+        "advection": "0.007166517887764482704",
+        "horizontal": "0.0",
+        "neutral_skew": "0.0024606222041332069285",
+        "vertical_surface": "0.0013808051496861467556"
+      },
+      "surface_residual": "8.478799802015546394e-19",
+      "surface_bound": "2.5056001185963292532e-16",
+      "column_maximum_absolute_residual": 9.639234939753938e-19
+    },
+    "negative": {
+      "temperature_before": "-1.8110079319553120881",
+      "temperature_after": "-1.7999999945995178721",
+      "surface_change": "0.011007937355794216003",
+      "terms": {
+        "advection": "0.007166511143562882551",
+        "horizontal": "0.0",
+        "neutral_skew": "0.0024606213317921923329",
+        "vertical_surface": "0.0013808048804391403379"
+      },
+      "surface_residual": "7.809643773684649126e-19",
+      "surface_bound": "2.5055998204571821705e-16",
+      "column_maximum_absolute_residual": 9.829817352886155e-19
+    },
+    "temperature_increment_difference": "-7.885789621232992819e-09",
+    "term_differences": {
+      "advection": "-6.7442016001529246324e-09",
+      "horizontal": "0.0",
+      "neutral_skew": "-8.723410145956505228e-10",
+      "vertical_surface": "-2.6924700641771381893e-10"
+    }
+  },
+  "baseline_complete": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+    "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+  },
+  "negative_complete": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/failed-current-carry.npz",
+    "sha256": "99421b80934801e12902478f36ecc45f6f4a6ae0e50e0c0326d37c26f63442de"
+  },
+  "decision": "Exactbaseline replay and independent forcing/budget reconstruction verify a true scalar temperature-threshold crossing in the recorded model. Both unmasked fluxes cool; the simple ice switch suppresses cooling only on the baseline. Its finite forcing jump is not a changed heat-sign predicate. No unique attribution of the upstream wind-induced temperature difference or neutralbranch identity follows. Original revisedbranch/Taylor failures remain; the rejected path was not advanced.",
+  "scope": "21baseline nativecalls in producer; this saved verifier has zero model/AD/GPUcalls. All daily T/S inventories, surfaceforcing, ownedice/eligibility and T/S profile replay independently reconstructed. Convection/remaining transport observation agreement uses frozen-source runtime monitors and archived arrays. Local stagedTbudgets at the crossing independently recover both saved states. Isolated surfaceforcing impulse is not a fullmodel forecast or global physicalice claim.",
+  "seconds": 1.9761018520002835
+}

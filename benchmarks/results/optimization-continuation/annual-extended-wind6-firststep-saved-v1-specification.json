@@ -1,0 +1,35 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct the two saved revised-scale \u00b16e-6 mean-wind first-step control, forcing, physical projection and tracer-budget checks.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_firststep_saved_v1.py",
+    "sha256": "2a5d683ecadc6c8be26a8c5dfbb8357e8d314f8c0a71a2825f8c5eb42b6f9045"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_firststep_saved_v1_guard.py",
+    "sha256": "5cfb05801322185876ee98ae184fd80c9dcc05cc7593dddaa5b2fb17a8ecd1a8"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-firststep-v1-cpu/result.json",
+    "sha256": "821020fa600623f2002d8775c2ba336fa6776816ac053528d095c3b59a03eef4"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-firststep-v1-cpu-guard.json",
+    "sha256": "6f58ffcd451f3cf45d65536a5389b4e49f7b313a9208f32b8844e600290050d3"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-firststep-v1-specification.json",
+    "sha256": "2d116df75683934f814ba2f6513d970905bc84a8f428630f7b7a18b3d40db25c"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Reconstruct both saved revised-scale wind inputs, actual stress, independent physical projections and tracer budgets. Solver records are runtime monitors, not raw-system reconstruction. The original failed Taylor gate and original scales remain unchanged; no full-year or fit claim.",
+  "stopping": "Preserve every failed check and prior result. Do not rerun native steps merely to fill evidence gaps."
+}

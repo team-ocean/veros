@@ -1,0 +1,28 @@
+{
+  "question": "Recover and independently verify completed common-hour trajectories after terminal JSON serialization failure; no model rerun.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_recovery_v3.py",
+    "sha256": "5ea74dfaeb56a3192288b3d0b5de9752a412008b330d58ac50ef70b50646b80d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/result.json",
+    "sha256": "67c5ea133a8e5e47cb0158bf77ed19328e0976097d88702ed1e6f1037154425f"
+  },
+  "failed_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu-guard.json",
+    "sha256": "20dfc6221bfcb422ffe1273ba58377270481077520558297475d0e0d9c2c3140"
+  },
+  "failed_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu-guard.log",
+    "sha256": "5f80798868e99f6d3fb29365e94e22f4eb8eff076910e303d05bd7c8725dbc44"
+  },
+  "criteria": "Same frozen one-percentage-point fine pair,0.1%initialbankrecoverybound and>=0.8orderabovefloor; reconstruct all1792 physicalpairs/full145payloads, initial/source/runtime/clocklineage and preservedhourlyallocation. Convert onlyNumPyJSONscalarrepresentations, no numericalformula/gate change.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "model_steps": 0,
+    "AD_calls": 0
+  },
+  "stopping": "Stop any hash/payload/source/physical failure and preservefailedreport. No ocean/ADcall or newtimestepallowed."
+}

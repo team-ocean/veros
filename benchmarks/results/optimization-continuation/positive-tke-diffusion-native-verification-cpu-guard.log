@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "passed", "checks": [{"name": "native independent reference", "passed": true, "error_max": 6.661338147750939e-16}, {"name": "positive homogeneity through 1e-100", "passed": true}, {"name": "native JVP/VJP/finite differences", "passed": true, "relative_errors": [1.3558977007886526e-10, 1.3053641962074683e-09]}], "seconds": 4.195002660999307}

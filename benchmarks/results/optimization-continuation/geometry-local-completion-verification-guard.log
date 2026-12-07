@@ -1,0 +1,27 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_local_completion_verification.py", line 94, in <module>
+    code = pytest.main(["-q", "test/ad_triage_test.py", "test/geometry_reference_scope_test.py", "--tb=short"], plugins=[Progress()])
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 201, in main
+    return _main(args=args, plugins=plugins, prog="pytest.main()")
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 223, in _main
+    config = _prepareconfig(new_args, plugins, prog=prog)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 409, in _prepareconfig
+    pluginmanager.register(plugin)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 571, in register
+    plugin_name = super().register(plugin, name)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 168, in register
+    self._verify_hook(hook, hookimpl)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 343, in _verify_hook
+    raise PluginValidationError(
+    ...<5 lines>...
+    )
+pluggy._manager.PluginValidationError: Plugin '125678555406960' for hook 'pytest_runtest_logreport'
+hookimpl definition: pytest_runtest_logreport(item)
+Argument(s) {'item'} are declared in the hookimpl but can not be found in the hookspec

@@ -1,0 +1,135 @@
+{
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "version": 1,
+  "mode": "hour",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_hour_v1.py",
+    "sha256": "54ecd562e50db8d8b750ca8e1cda5027f5a0723b936cde726cbb52f79f2d1f5a"
+  },
+  "output_directory": "native-wbank-hour-v1-cpu",
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+    "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+  },
+  "oracle_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "mechanism_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-saved-v1.json",
+    "sha256": "934c01c27682334f14f27f9fac7c859a0789ab94c98ffe8720e1be28336aaf89"
+  },
+  "allocation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_hour_v1.py",
+    "sha256": "fdba7bb014cb6d13cb923af3ba50be53173ad70a9ce73401112c4bbddd2d623d"
+  },
+  "gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "levels": [
+    256,
+    512,
+    1024
+  ],
+  "pilot_end_step": 17,
+  "question": "Does exact native transported-bank mixing/source/heat allocation pass the original common-hour temporal gates at256/512/1024steps?",
+  "hypothesis": "The independently verified near-third-order local mechanism retains second-order full-hour allocation despite evolving stratification/shear. Alternative: nonlinear feedback, root or constitutive-scope evolution breaks original1%bank/order0.8 gates.",
+  "physics": "Same native homogeneous stable uncapped linear-EOS tile. Native default alpha_tke1 transport at14.0625s, actual neighboring-viscosity/dzt stencil and half surface Wvolume, exact frozen matrix source/loss moments; all4Wviscosities selected as A(Nmid)*mean energy. Native TDMA and pressure remain active; existing no-transport/allzero controls included. No core source file edited.",
+  "response": "Exactly one physical hour at original14.0625/7.03125/3.515625s, same full145field mixed-empty input, V4coupled source/transport means. Reuse17verifiedprefix pairs, compute1775new native steps, retain all complete states and independent per-pair physics/source/energy monitors.",
+  "unchanged_criteria": {
+    "root_residual": 1e-10,
+    "bank_relative_roundoff_eps": 500,
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "native_dense_equation_rtol": 1e-12,
+    "native_dense_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "internal_caps": "inactive",
+    "full_hour": "Original256/512/1024hour temporal/source1%bank and resolved order0.8 gates remain required before horizon expansion; no hour claim in this local experiment."
+  },
+  "admission": {
+    "remaining_native_steps": 1775,
+    "maximum_remaining_guarded_seconds": 300,
+    "forecast": "15s startup allowance +1775*max(2*mean observed full-capture/audit cycle, maximum observed cycle)+3*measured setup/compile seconds. Existing15.14smechanism guard informs startup allowance; no numerical criterion changes."
+  },
+  "independent_checks": "Saved-only spectral/native reconstruction covers all1792transitions, reusing17already independent-verified prefix pairs. Original unchanged fine allocation/recovery gates and additional physical shear/KE gates; full source/root/PE/inventory/history/diagnostic closure. No single3600scomparison rerun or transported-bank AD. Existing coarse failures remain.",
+  "budget": {
+    "timeout_seconds": 300,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_new_native_steps": 1775,
+    "reused_native_steps": 17,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 268435456
+  },
+  "stop_rule": "Stop at first physical/root/source/cap/status/runtime/resource failure and preserve every state/journal. At completion judge unchanged original1%bank/order0.8 allocation/source gates. Passing independent common-hour accuracy admits separately specified physical products with observers valid at initially empty interfaces. A verified failed gate remains failed; no global/default/coarse-hour support follows.",
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-saved-v1.json",
+    "sha256": "9506cef7adf37a35dabc23dbc181aad9c11fcded7a9a9d76df3db87c80486d50"
+  },
+  "measured_cost_admission": {
+    "proof": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-saved-v1.json",
+      "sha256": "9506cef7adf37a35dabc23dbc181aad9c11fcded7a9a9d76df3db87c80486d50"
+    },
+    "conservative_projected_remaining_seconds": 167.58228436237187
+  }
+}

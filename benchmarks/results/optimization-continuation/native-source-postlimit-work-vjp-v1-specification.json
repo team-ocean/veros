@@ -1,0 +1,128 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_work_vjp_v1.py",
+    "sha256": "f5bd6808e00e29cb02152a1062f093b8d27c03ea704cbc4e35d4c7133106a8d5"
+  },
+  "jvp": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-jvp-v2-cpu/result.json",
+    "sha256": "f2db96812cf8afa8f2117f6d019ef3776a99254890b5d9f2da36c06832967784"
+  },
+  "finite_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-saved-v1-cpu/result.json",
+    "sha256": "ef8884c2062c07beb7221fa00d9a4894e8931ebcda3d782c9de4adb73275597b"
+  },
+  "finite_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-finite-v1-cpu/result.json",
+    "sha256": "875a65b5d4331c7b8dd38b94b6b58cdc43fc059d4ce3d41dd5784d786c00e77a"
+  },
+  "fixture_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+    "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v18.py",
+      "sha256": "77dc54716cdffe21f42fc192472224a2094b8fb462f7e90d6fa622595f494333"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v5.py",
+      "sha256": "492f6854770e978c25e2ac18c89eb91f989a55cc225297cd7181666691651ac5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_simulation_v4.py",
+      "sha256": "a0e13a1f39b071dc747e4c4eed226e27c0c1e69fa0e5d37d1f44e410ef79ed8e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_moments_v2.py",
+      "sha256": "b02ab5cce8b66cf05c4885f1d271a91d20e8c33a2044ab5e3cf86fa7cf732c41"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v3.py",
+      "sha256": "062babd421d15baabb676fafc65af3643a757f35bd1562b37ea58404b94be515"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_tangent_checks_v1.py",
+      "sha256": "6047bfa1b298d97868147eeae9e68a6ca7211e0d49f9f4d4cc11cf9943cb598d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v2.py",
+      "sha256": "67883983fbbcc3c979bab6747e2caa07f3efeac86a7184b2cd2e0e26fd1f6614"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+      "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+      "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v19.py",
+      "sha256": "d6e1737afc78a4bd7c67fbab0c6648db2d0ca555f93e05f4cc6af4fc9c6ea7d7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_moments_v3.py",
+      "sha256": "41b17c4c77b47782365759aa01afd242899f5f5508e5bb485abd206f5e92c45f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v6.py",
+      "sha256": "65f005b58f08fedadd24630a911a121ee3030b92bec79d7a524acc724f0d7c0b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v4.py",
+      "sha256": "992795b9e909827b54dccd648180e885bad0827945ac40ec3865e933e1ebe5e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v4.py",
+      "sha256": "f9600a169f80eb174f99ca1309ce65b955b74d8bbd2c8205a4989dc57de7fb94"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v7.py",
+      "sha256": "a24e4127dd4cfbb389147bcf3bde44ec28e1bc84b586ae814482ce3cae5d5829"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/compensated_face_prefix_v2.py",
+      "sha256": "110dca8d8d9574f45a217666807c31675f7b209385bc120118fe236bc1982217"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_tangent_checks_v2.py",
+      "sha256": "eedcd77b469f0fab12546d27e61042ea1f3c0c2ba59c677633513d855dccaade"
+    }
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "physical_work_value_J": 0.01
+  },
+  "reverse_compiler_options": {},
+  "question": "Can complete-input reverse differentiation recover the checked circulation response after the first limiting background debit?",
+  "hypothesis": "The frozen implicit funding/source map supports all164finite input cotangents and exact176fieldreplay at nearly depleted background stores.",
+  "alternative": "Reverse conditioning,implicit funding or checkpoint replay fails despite the accepted directional derivative.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_MiB": 6000,
+    "native_requests": 1,
+    "reverse_requests": 1,
+    "forward_steps": 1,
+    "recomputed_steps": 1,
+    "reverse_steps": 1,
+    "maximum_snapshot_bytes": 268435456
+  },
+  "cost_basis": "Three prior same-size/source full-input reverses92.7\u201392.9s and3166\u20133184MiB. One changed-input reverse bounded180s6000MiB. No compiler or physical criterion changes.",
+  "stop_rule": "Capture raw endpoint and164cotangents before checking. One forward,recompute,reverse only. Stop first nonfinite,replay,value,count or original contraction/difference miss. No unchanged retry or source/control/tolerance change.",
+  "scope": "Only fourth interval at its exact accepted ordinary input,with propagated original control direction and signed actual fourth-work differences. Whole4Hreverse composition remains open;3Hreverse retains its separate scope."
+}

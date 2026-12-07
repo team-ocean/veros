@@ -1,0 +1,191 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_trajectory_deterministic_gpu_serial_compile.py",
+    "sha256": "4240807bce0177a28a1a8725472a12f51b004db7b5b44dcb472011cf66e2bc0b"
+  },
+  "events": [
+    {
+      "phase": "launch",
+      "seconds": 8.666497888043523e-05,
+      "rss_mib": 181.05078125,
+      "available_mib": 5026.4765625
+    },
+    {
+      "phase": "response_vjp_start",
+      "seconds": 39.131113125011325,
+      "rss_mib": 1376.15625,
+      "available_mib": 4084.578125
+    },
+    {
+      "phase": "checkpoint_start",
+      "seconds": 60.3807986889733,
+      "rss_mib": 1271.49609375,
+      "available_mib": 4209.390625,
+      "n_steps": 10,
+      "schedule": "<veros.checkpointing.BinomialSchedule object at 0x7843f7393b60>"
+    },
+    {
+      "phase": "checkpoint_return",
+      "seconds": 79.9464528359822,
+      "rss_mib": 2418.0,
+      "available_mib": 3137.890625,
+      "n_steps": 10,
+      "statistics": {
+        "ram_saves": 1,
+        "disk_saves": 0,
+        "ram_restores": 10,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 1,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 64278128,
+        "peak_disk_bytes": 0,
+        "forward_steps": 10,
+        "recomputed_steps": 55,
+        "reverse_steps": 10,
+        "state_bytes": 64278128,
+        "adjoint_bytes": 63914136,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 64278144,
+          "output_bytes": 64279616,
+          "alias_bytes": 0,
+          "temporary_bytes": 28129224,
+          "generated_code_bytes": 5496
+        },
+        "reverse_memory": {
+          "argument_bytes": 116792552,
+          "output_bytes": 64242414,
+          "alias_bytes": 0,
+          "temporary_bytes": 809371240,
+          "generated_code_bytes": 21934
+        },
+        "memory_profile_signatures": 2
+      }
+    },
+    {
+      "phase": "checkpoint_start",
+      "seconds": 80.66124135296559,
+      "rss_mib": 2418.46875,
+      "available_mib": 3139.21875,
+      "n_steps": 10,
+      "schedule": "<veros.checkpointing.BinomialSchedule object at 0x7843f63f1a90>"
+    },
+    {
+      "phase": "checkpoint_return",
+      "seconds": 83.08352363097947,
+      "rss_mib": 2432.078125,
+      "available_mib": 3144.41796875,
+      "n_steps": 10,
+      "statistics": {
+        "ram_saves": 1,
+        "disk_saves": 0,
+        "ram_restores": 10,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 1,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 64278128,
+        "peak_disk_bytes": 0,
+        "forward_steps": 10,
+        "recomputed_steps": 55,
+        "reverse_steps": 10,
+        "state_bytes": 64278128,
+        "adjoint_bytes": 63914136,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 64278144,
+          "output_bytes": 64279616,
+          "alias_bytes": 0,
+          "temporary_bytes": 28129224,
+          "generated_code_bytes": 5496
+        },
+        "reverse_memory": {
+          "argument_bytes": 116792552,
+          "output_bytes": 64242414,
+          "alias_bytes": 0,
+          "temporary_bytes": 809371240,
+          "generated_code_bytes": 21934
+        },
+        "memory_profile_signatures": 2
+      }
+    },
+    {
+      "phase": "checkpoint_start",
+      "seconds": 83.10041986900615,
+      "rss_mib": 2432.078125,
+      "available_mib": 3144.18359375,
+      "n_steps": 10,
+      "schedule": "<veros.checkpointing.BinomialSchedule object at 0x7843f63f07d0>"
+    },
+    {
+      "phase": "checkpoint_return",
+      "seconds": 85.33817550900858,
+      "rss_mib": 2495.9609375,
+      "available_mib": 3056.37890625,
+      "n_steps": 10,
+      "statistics": {
+        "ram_saves": 1,
+        "disk_saves": 0,
+        "ram_restores": 10,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 1,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 64278128,
+        "peak_disk_bytes": 0,
+        "forward_steps": 10,
+        "recomputed_steps": 55,
+        "reverse_steps": 10,
+        "state_bytes": 64278128,
+        "adjoint_bytes": 63914136,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 64278144,
+          "output_bytes": 64279616,
+          "alias_bytes": 0,
+          "temporary_bytes": 28129224,
+          "generated_code_bytes": 5496
+        },
+        "reverse_memory": {
+          "argument_bytes": 116792552,
+          "output_bytes": 64242414,
+          "alias_bytes": 0,
+          "temporary_bytes": 809371240,
+          "generated_code_bytes": 21934
+        },
+        "memory_profile_signatures": 2
+      }
+    },
+    {
+      "phase": "response_vjp_return",
+      "seconds": 120.77924225496827,
+      "rss_mib": 2776.35546875,
+      "available_mib": 2630.78515625
+    },
+    {
+      "phase": "worker_return",
+      "seconds": 290.7171113619697,
+      "rss_mib": 2421.515625,
+      "available_mib": 2739.05078125
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+diff --git a/benchmarks/ad_demos/prepared_pair.py b/benchmarks/ad_demos/prepared_pair.py
+index 195dc10c8069acdad3467abcba6ca3f8007646bf..dd9da995bb1a6f735c261e3b34e61a465f45a079 100644
+--- a/benchmarks/ad_demos/prepared_pair.py
++++ b/benchmarks/ad_demos/prepared_pair.py
+@@ -233,22 +233,21 @@ def _solve_column(col, clocks, settings, friction, work, i, guess):
+         diagonal = jnp.zeros_like(N).at[:-1].add(-upper).at[1:].add(-lower)
+         Q = jnp.diag(diagonal) + jnp.diag(upper, 1) + jnp.diag(lower, -1)
+         M = jnp.zeros_like(N)
+-        E = fields["energy"]
+-        means = {key: jnp.zeros_like(E) for key in MOMENT_FIELDS[1:]}
+-        traces = {}
+-        ok = jnp.bool_(True)
+-        for phase in range(phase_count):
++
++        def advance_phase(carry, forcing):
++            energy, means, ok = carry
++            funded_fraction, rate = forcing
+             event = integrate_preceding_shear(
+                 N,
+                 Q,
+                 M,
+                 fields["bg"],
+-                fraction[phase],
++                funded_fraction,
+                 ratio,
+-                E,
++                energy,
+                 fields["preceding_shear"],
+                 fields["h"],
+-                fields["source_schedule"][phase],
++                rate,
+                 fields["dt_mom"] / phase_count,
+                 fields["ck"],
+                 fields["ce"],
+@@ -256,12 +255,19 @@ def _solve_column(col, clocks, settings, friction, work, i, guess):
+                 fields["mu_floor"],
+                 fields["mu_max"],
+             )
+-            E = event["end"]
+             means = {key: means[key] + event[key] for key in means}
+-            traces.update({f"phase{phase}_{key}": value for key, value in event.items()})
+             ok = ok & (event["status"] == 0) & event["continuous_branch_certified"]
++            return (event["end"], means, ok), event
++
++        energy = fields["energy"]
++        initial = (energy, {key: jnp.zeros_like(energy) for key in MOMENT_FIELDS[1:]}, jnp.bool_(True))
+         if phase_count == 1:
+-            traces = event
++            (E, means, ok), traces = advance_phase(initial, (fraction[0], fields["source_schedule"][0]))
++        else:
++            (E, means, ok), events = jax.lax.scan(advance_phase, initial, (fraction, fields["source_schedule"]))
++            traces = {
++                f"phase{phase}_{key}": values[phase] for key, values in events.items() for phase in range(phase_count)
++            }
+         means = {key: value / phase_count for key, value in means.items()}
+         return dict(
+             end=E,

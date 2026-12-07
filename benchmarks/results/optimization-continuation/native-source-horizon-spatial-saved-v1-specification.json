@@ -1,0 +1,19 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_horizon_spatial_saved_v1.py",
+    "sha256": "1b8434666d5a3199168b9dc80e133fea117bd335dd1e461d6cbfdd412ac611a2"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v1-cpu/result.json",
+    "sha256": "6b4cc0e793dd272e8fae97c033719429b8b5c31342b0a3222b7f7c7c933e2b31"
+  },
+  "question": "Do saved arrays independently reconstruct the full native spatial effect and its unchanged numerical-budget decision?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Saved arrays only; stop first source,physical capture,replay,history,input,work or decision mismatch. No criterion change or model rerun."
+}

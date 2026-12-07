@@ -1,0 +1,92 @@
+{
+  "status": "returned",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_remaining_stages.py",
+    "sha256": "95ac5ab52a961e4dfedf9b0242993f98f4d1d7e451f176330433030835717713"
+  },
+  "prior_pid": 192590,
+  "prior_created": 1792597123.09,
+  "stages": [
+    {
+      "producer": "checkpoint_bulk_transfer_pilot_gpu",
+      "timeout": 120,
+      "memory": 4000,
+      "status": "returned",
+      "plan_sha256": "04d3e0b5ba319ba4232d6817c0c1cc82011dfbf69db74de8aba0f53f779d9937",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-transfer-pilot-gpu-guard.json",
+      "guard_sha256": "342a0b5dcf8e435498993824039b7e980a6b50fe7f1c31ed40204a9b8938318e"
+    },
+    {
+      "producer": "geometry_trajectory_current_grid_audit",
+      "timeout": 1800,
+      "memory": 9000,
+      "status": "returned",
+      "plan_sha256": "04d3e0b5ba319ba4232d6817c0c1cc82011dfbf69db74de8aba0f53f779d9937",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-current-grid-audit-guard.json",
+      "guard_sha256": "a2335cf57f23f834086e0b5f0e10ca37d75583934515ee3fbe44113c87834e8d"
+    },
+    {
+      "producer": "checkpoint_bulk_native_adjoint_gpu",
+      "timeout": 900,
+      "memory": 6000,
+      "status": "returned",
+      "plan_sha256": "52ee903d9d2268be7c2c15d3fd1f7e2c5a32911d3334f310e4ca27c9420f1102",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-native-adjoint-gpu-guard.json",
+      "guard_sha256": "08287a21bfe6ba3a3ab83c373dc7fcc27fef1aa9f265956c11e14e06590a7fb6"
+    },
+    {
+      "producer": "geometry_trajectory_current_grid_audit_expanded_memory",
+      "timeout": 1800,
+      "memory": 11000,
+      "status": "returned",
+      "plan_sha256": "dbcd2c8563e9c988c1e6686cda41551e42984b61958c0a0e19febdfb5acb31e1",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-current-grid-audit-expanded-memory-guard.json",
+      "guard_sha256": "f05a2304a88a045ed1d3dd0460d8d4457fe2569456139380d28737723e2b8d88"
+    },
+    {
+      "producer": "global_seasonal_forward_preparation_gpu",
+      "timeout": 600,
+      "memory": 4000,
+      "status": "returned",
+      "plan_sha256": "dbcd2c8563e9c988c1e6686cda41551e42984b61958c0a0e19febdfb5acb31e1",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-forward-preparation-gpu-guard.json",
+      "guard_sha256": "0f97d8727dd907374a6cf519b054d7ae9369fa0d54d55adc7a3b55cdde65e443"
+    },
+    {
+      "producer": "global_seasonal_prepared_product_audit_gpu",
+      "timeout": 600,
+      "memory": 5000,
+      "status": "returned",
+      "plan_sha256": "dbcd2c8563e9c988c1e6686cda41551e42984b61958c0a0e19febdfb5acb31e1",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-prepared-product-audit-gpu-guard.json",
+      "guard_sha256": "d0d588cae534f65491d20a294795f503628fca1499a2a21b82ce5e8d8157ff09"
+    },
+    {
+      "producer": "global_fine_checkpoint_vjp_gpu_current",
+      "timeout": 600,
+      "memory": 11000,
+      "status": "returned",
+      "plan_sha256": "dbcd2c8563e9c988c1e6686cda41551e42984b61958c0a0e19febdfb5acb31e1",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-fine-checkpoint-vjp-gpu-current-guard.json",
+      "guard_sha256": "048a40d9f31ce47155911897c98ed639e4bd5bce52366d0ba05ff78c066b8f5b"
+    },
+    {
+      "producer": "global_geometry_equilibrium_gpu_current",
+      "timeout": 1800,
+      "memory": 11000,
+      "status": "returned",
+      "plan_sha256": "dbcd2c8563e9c988c1e6686cda41551e42984b61958c0a0e19febdfb5acb31e1",
+      "returncode": 0,
+      "guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-geometry-equilibrium-gpu-current-guard.json",
+      "guard_sha256": "5b5dd022ef691dd8924ad28215faa99c295166daecbc4de4180917eac669f1b4"
+    }
+  ],
+  "seconds": 10064.878054676003
+}

@@ -1,0 +1,182 @@
+{
+  "status": "failed",
+  "stage": "independent native boundary balances",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "use the exact first native small positive control",
+      "passed": true
+    },
+    {
+      "name": "the independently diagnosed signed eddy system",
+      "passed": true
+    },
+    {
+      "name": "independently admitted replacement and conservative eddy transfer",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "the native clock rotation carries the equation-of-state density",
+      "passed": true
+    },
+    {
+      "name": "the native clock rotation carries the equation-of-state enthalpy",
+      "passed": true
+    },
+    {
+      "name": "the native clock rotation carries the equation-of-state stability",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the signed compensated eddy solve uses its exact measured physical inputs",
+      "passed": true
+    },
+    {
+      "name": "the signed compensated eddy solve uses its exact measured physical inputs",
+      "passed": true
+    },
+    {
+      "name": "native rotation retains both parts of the signed donor",
+      "passed": true
+    },
+    {
+      "name": "the paired donor update leaves all exterior eddies unchanged",
+      "passed": true
+    },
+    {
+      "name": "independent native signed eddy debit agrees with the actual TKE credit",
+      "passed": true
+    },
+    {
+      "name": "independent native signed eddy debit agrees with the actual TKE credit",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/velocity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/viscosity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/S",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_S",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure and other momentum terms are active",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": false
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 20.054052852006862,
+  "completed_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-live-v1-cpu/accepted-signed-state.npz",
+    "sha256": "24aa6397bc44b5cc725aface42a74b7ef6c6f2e03278ad2f8fae261946899d08"
+  },
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-live-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "7440f78d88b4e89c521ba103fc2e2129f55f325e86ed7fd9b34693f90f30a8ed"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_signed_live_v1.py\", line 643, in <module>\n    check(np.array_equal(opening[\"K_diss_v\"][i], actual[\"credit\"][i]), \"the owner work survives later native terms\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_signed_live_v1.py\", line 45, in check\n    assert value, name\n           ^^^^^\nAssertionError: the owner work survives later native terms\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_signed_live_v1.py",
+    "sha256": "cfee9db1e2ae1cb693e22bf1d53bd8d21b93467181b302eebb5cdba9974c5426"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-live-v1-specification.json",
+    "sha256": "ea77917d958ea6acdbc7d0918cd483dcae8b7edb66fa3e45ad4b587ae1a423b6"
+  }
+}

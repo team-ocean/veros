@@ -1,0 +1,319 @@
+{
+  "status": "verified_split_restart_lane_summary",
+  "matching_hybrids": [
+    "restore_geometry"
+  ],
+  "native_steps": 40,
+  "native_products": 0,
+  "guarded_seconds": 68.0249821410107,
+  "sampled_peak_process_tree_mib": 1991.40625,
+  "l4_cumulative_guarded_seconds": 243.32206055900315,
+  "lanes": {
+    "reference": {
+      "day10_matches": 137,
+      "failure_code": 0,
+      "day20_mismatches": [],
+      "day20_matches": 137,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "salt": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "tke": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "u": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "v": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "w": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "psi": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        }
+      },
+      "normalized_observation_max_absolute": 0.0
+    },
+    "standard_hdf5": {
+      "day10_matches": 79,
+      "failure_code": 0,
+      "day20_mismatches": [
+        "Ai_bx",
+        "Ai_by",
+        "Ai_ez",
+        "Ai_nz",
+        "B1_gm",
+        "B2_gm",
+        "Hd",
+        "K_33",
+        "K_diss_h",
+        "K_diss_v",
+        "K_gm",
+        "L_rhines",
+        "L_rossby",
+        "Nsqr",
+        "P_diss_adv",
+        "P_diss_iso",
+        "P_diss_nonlin",
+        "P_diss_skew",
+        "P_diss_v",
+        "Prandtlnumber",
+        "dHd",
+        "deke",
+        "dsalt",
+        "dsalt_iso",
+        "dsalt_vmix",
+        "dtemp",
+        "dtemp_iso",
+        "dtemp_vmix",
+        "dtke",
+        "du",
+        "du_adv",
+        "du_cor",
+        "du_mix",
+        "dv",
+        "dv_adv",
+        "dv_cor",
+        "dv_mix",
+        "eke",
+        "eke_diss_iw",
+        "eke_len",
+        "forc_rho_surface",
+        "forc_salt_surface",
+        "forc_temp_surface",
+        "hfacT",
+        "hfacU",
+        "hfacV",
+        "ht",
+        "hu",
+        "hur",
+        "hv",
+        "hvr",
+        "int_drhodS",
+        "int_drhodT",
+        "kappaH",
+        "kappaM",
+        "mxl",
+        "p_hydro",
+        "prho",
+        "psi",
+        "rho",
+        "salt",
+        "sqrteke",
+        "sqrttke",
+        "ssh",
+        "temp",
+        "tke",
+        "tke_diss",
+        "tke_surf_corr",
+        "u",
+        "u_wgrid",
+        "v",
+        "v_wgrid",
+        "w",
+        "w_wgrid"
+      ],
+      "day20_matches": 63,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 1.0555112339716288e-11,
+          "rms": 1.2474933943354407e-13
+        },
+        "salt": {
+          "max_absolute": 3.907985046680551e-12,
+          "rms": 1.0668476031756663e-13
+        },
+        "tke": {
+          "max_absolute": 7.046614810754526e-14,
+          "rms": 5.961472631629572e-16
+        },
+        "u": {
+          "max_absolute": 6.290801213282293e-14,
+          "rms": 1.9250461193697355e-15
+        },
+        "v": {
+          "max_absolute": 2.2820634271170093e-13,
+          "rms": 3.22840860687937e-15
+        },
+        "w": {
+          "max_absolute": 1.7661822796378318e-16,
+          "rms": 1.1365939518874786e-17
+        },
+        "psi": {
+          "max_absolute": 1.6768808563938364e-12,
+          "rms": 2.297977690176727e-13
+        }
+      },
+      "normalized_observation_max_absolute": 4.028777311759768e-12
+    },
+    "restore_geometry": {
+      "day10_matches": 87,
+      "failure_code": 0,
+      "day20_mismatches": [],
+      "day20_matches": 137,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "salt": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "tke": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "u": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "v": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "w": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "psi": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        }
+      },
+      "normalized_observation_max_absolute": 0.0
+    },
+    "restore_omitted_fields": {
+      "day10_matches": 129,
+      "failure_code": 0,
+      "day20_mismatches": [
+        "Ai_bx",
+        "Ai_by",
+        "Ai_ez",
+        "Ai_nz",
+        "B1_gm",
+        "B2_gm",
+        "Hd",
+        "K_33",
+        "K_diss_h",
+        "K_diss_v",
+        "K_gm",
+        "L_rhines",
+        "L_rossby",
+        "Nsqr",
+        "P_diss_adv",
+        "P_diss_iso",
+        "P_diss_nonlin",
+        "P_diss_skew",
+        "P_diss_v",
+        "Prandtlnumber",
+        "dHd",
+        "deke",
+        "dsalt",
+        "dsalt_iso",
+        "dsalt_vmix",
+        "dtemp",
+        "dtemp_iso",
+        "dtemp_vmix",
+        "dtke",
+        "du",
+        "du_adv",
+        "du_cor",
+        "du_mix",
+        "dv",
+        "dv_adv",
+        "dv_cor",
+        "dv_mix",
+        "eke",
+        "eke_diss_iw",
+        "eke_len",
+        "forc_rho_surface",
+        "forc_salt_surface",
+        "forc_temp_surface",
+        "hfacT",
+        "hfacU",
+        "hfacV",
+        "ht",
+        "hu",
+        "hur",
+        "hv",
+        "hvr",
+        "int_drhodS",
+        "int_drhodT",
+        "kappaH",
+        "kappaM",
+        "mxl",
+        "p_hydro",
+        "prho",
+        "psi",
+        "rho",
+        "salt",
+        "sqrteke",
+        "sqrttke",
+        "ssh",
+        "temp",
+        "tke",
+        "tke_diss",
+        "tke_surf_corr",
+        "u",
+        "u_wgrid",
+        "v",
+        "v_wgrid",
+        "w",
+        "w_wgrid"
+      ],
+      "day20_matches": 63,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 1.0555112339716288e-11,
+          "rms": 1.2474933943354407e-13
+        },
+        "salt": {
+          "max_absolute": 3.907985046680551e-12,
+          "rms": 1.0668476031756663e-13
+        },
+        "tke": {
+          "max_absolute": 7.046614810754526e-14,
+          "rms": 5.961472631629572e-16
+        },
+        "u": {
+          "max_absolute": 6.290801213282293e-14,
+          "rms": 1.9250461193697355e-15
+        },
+        "v": {
+          "max_absolute": 2.2820634271170093e-13,
+          "rms": 3.22840860687937e-15
+        },
+        "w": {
+          "max_absolute": 1.7661822796378318e-16,
+          "rms": 1.1365939518874786e-17
+        },
+        "psi": {
+          "max_absolute": 1.6768808563938364e-12,
+          "rms": 2.297977690176727e-13
+        }
+      },
+      "normalized_observation_max_absolute": 4.028777311759768e-12
+    }
+  },
+  "sources": {
+    "published-geometry-hdf5-split-v1-specification.json": "c966a78db87a7916dff11ca93dade1ba12e10836d91dea25f0420415e159e495",
+    "published-geometry-hdf5-split-v1/result.json": "d2bb24d29537806ca7a13f8d82645996d4df2ca028d0bcd943631110c43c03be",
+    "published-geometry-hdf5-split-v1-guard.json": "4a8173355ae5edc266e14573eccba7a6c19ee45dfeb2f412f82343acfc2d4f46",
+    "published-geometry-hdf5-v1-decision.json": "e55970109aeb3910da42729a24963b6197ed61d8400f0df188c7d31bbeaeca19"
+  },
+  "verifier_sha256": "c506d581e5b454af44b777c3a4dcd8bee22d9410c81a21e21abe35ff5703b6f4",
+  "scope": "One matched positive geometry path and build. The verifier checks lane counts and the original control outcomes. The producer measures wet-field differences on device endpoints; endpoint arrays for the hybrid lanes are not retained."
+}

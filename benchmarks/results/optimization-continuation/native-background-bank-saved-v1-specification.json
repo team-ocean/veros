@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_bank_saved_v1.py",
+    "sha256": "d0b8c6d21de18c2ae79c1118a44af34a1e8110ad8fb3995ee3af197c6b1fa008"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-bank-v1-cpu/result.json",
+    "sha256": "25753956e60882d03abc2585c05d98b5072664a96a3f2a770f454960e8320682"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-bank-v1-guard.json",
+    "sha256": "a873285ec78a82a256a2f688b4c337ad7066924a3dca647e1c5e17b61285f3bf"
+  },
+  "question": "Independently admit or reject the finite background bank using actual centered flux, finite PE, signed boundary input, exact reservoir signs and the original V4control.",
+  "criteria": "Unchanged frozen parent physical/root/bank/native/PE/inventory criteria; independent maximal factor error bounded by48bisection spacing plus original500eps. No padding, clipping or changed radii.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on provenance, equation, bank, sign, independent maximum-flux or established-control mismatch. Retain failure and version repairs."
+}

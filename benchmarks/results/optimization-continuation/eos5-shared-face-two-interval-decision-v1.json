@@ -1,0 +1,518 @@
+{
+  "status": "two_live_shared_face_intervals_verified_and_pr_ci_terminal",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-decision-v1.json",
+    "sha256": "23cae33cd5f52f6c118aa5519bddef718ba9c9420ca5ca658506abe683d89098"
+  },
+  "results": {
+    "eos5-shared-face-work-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v1-cpu/result.json",
+      "sha256": "4386763e8226e286e7dba99a5fcb2f4a4b33103ba7173f8be960355aa313d7f2"
+    },
+    "eos5-shared-face-mixing-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-cpu/result.json",
+      "sha256": "8e84eda4ae33f175d24ff6190ba196b1c03feeb2311b742c24ad794ab78e27fb"
+    },
+    "eos5-shared-face-velocity-carry-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-velocity-carry-v1-cpu/result.json",
+      "sha256": "f0a55d12cec8df31910cb3d909b0eb91db3d817587f2beffb9d2fe27087a3a7b"
+    },
+    "eos5-shared-face-work-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v2-cpu/result.json",
+      "sha256": "07911d0bf5fba0d0994bb47d9a74f544757a887ff21b1b4d762d46af01537cb6"
+    },
+    "eos5-shared-face-mixing-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v2-cpu/result.json",
+      "sha256": "919e94fc323353cfb3971b22c12ab607a29de197290d15974520cb42d6e0a7f8"
+    }
+  },
+  "completed_milestone": "Verify reverse differentiation through upward mixing-threshold crossings.",
+  "completed_checklist": [
+    {
+      "done": true,
+      "step": "Reproduce the upward crossings in a saved physical column and verify the mixing calculation independently."
+    },
+    {
+      "done": true,
+      "step": "Check the forward and reverse derivatives through those crossings and retain the downward-crossing regression."
+    },
+    {
+      "done": true,
+      "step": "Save the verified repair in the existing experimental Veros interface."
+    },
+    {
+      "done": true,
+      "step": "Verify the published commit on the remote compatibility matrix."
+    }
+  ],
+  "milestone": "Verify a predictable mixing response across the shared velocity face of two actual ocean columns.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Advance both adjacent columns with independently owned shared and boundary work."
+    },
+    {
+      "done": false,
+      "here": true,
+      "step": "Check how changing turbulence in one column alters the work delivered to the other."
+    },
+    {
+      "done": false,
+      "step": "Check the resulting finite change in mixing against the coupled prediction."
+    },
+    {
+      "done": false,
+      "step": "Test whether the cross-column response survives time refinement before broader embedding."
+    }
+  ],
+  "verified": {
+    "columns": [
+      [
+        29,
+        5
+      ],
+      [
+        30,
+        5
+      ]
+    ],
+    "first_work": [
+      {
+        "axis": "u",
+        "index": [
+          28,
+          5
+        ],
+        "shared": false,
+        "loss_J": 81688067924.0124,
+        "outside_patch_J": 40844033962.0062,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": 40844033962.0062
+          }
+        ]
+      },
+      {
+        "axis": "u",
+        "index": [
+          29,
+          5
+        ],
+        "shared": true,
+        "loss_J": 1753930807.8463352,
+        "outside_patch_J": 0.0,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": 876965403.9231676
+          },
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": 876965403.9231676
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          29,
+          4
+        ],
+        "shared": false,
+        "loss_J": -0.0,
+        "outside_patch_J": -0.0,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": -0.0
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          29,
+          5
+        ],
+        "shared": false,
+        "loss_J": 1266235005.9926581,
+        "outside_patch_J": 633117502.9963291,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": 633117502.9963291
+          }
+        ]
+      },
+      {
+        "axis": "u",
+        "index": [
+          30,
+          5
+        ],
+        "shared": false,
+        "loss_J": 962586377.6233102,
+        "outside_patch_J": 481293188.8116551,
+        "owners": [
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": 481293188.8116551
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          30,
+          4
+        ],
+        "shared": false,
+        "loss_J": -0.0,
+        "outside_patch_J": -0.0,
+        "owners": [
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": -0.0
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          30,
+          5
+        ],
+        "shared": false,
+        "loss_J": 760114033.7544963,
+        "outside_patch_J": 380057016.87724817,
+        "owners": [
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": 380057016.87724817
+          }
+        ]
+      }
+    ],
+    "second_work": [
+      {
+        "axis": "u",
+        "index": [
+          28,
+          5
+        ],
+        "shared": false,
+        "loss_J": 74005037546.30948,
+        "outside_patch_J": 37002518773.15474,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": 37002518773.15474
+          }
+        ]
+      },
+      {
+        "axis": "u",
+        "index": [
+          29,
+          5
+        ],
+        "shared": true,
+        "loss_J": 1040979691.698344,
+        "outside_patch_J": 0.0,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": 520489845.849172
+          },
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": 520489845.849172
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          29,
+          4
+        ],
+        "shared": false,
+        "loss_J": -0.0,
+        "outside_patch_J": -0.0,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": -0.0
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          29,
+          5
+        ],
+        "shared": false,
+        "loss_J": 776845665.0170432,
+        "outside_patch_J": 388422832.5085216,
+        "owners": [
+          {
+            "column": [
+              29,
+              5
+            ],
+            "allocated_loss_J": 388422832.5085216
+          }
+        ]
+      },
+      {
+        "axis": "u",
+        "index": [
+          30,
+          5
+        ],
+        "shared": false,
+        "loss_J": 943803685.4120184,
+        "outside_patch_J": 471901842.7060092,
+        "owners": [
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": 471901842.7060092
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          30,
+          4
+        ],
+        "shared": false,
+        "loss_J": -0.0,
+        "outside_patch_J": -0.0,
+        "owners": [
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": -0.0
+          }
+        ]
+      },
+      {
+        "axis": "v",
+        "index": [
+          30,
+          5
+        ],
+        "shared": false,
+        "loss_J": 759052655.8988146,
+        "outside_patch_J": 379526327.9494073,
+        "owners": [
+          {
+            "column": [
+              30,
+              5
+            ],
+            "allocated_loss_J": 379526327.9494073
+          }
+        ]
+      }
+    ],
+    "both_viscosities_change_face": {
+      "new": [
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002,
+        0.0002756935569015257,
+        0.00024296789487071618
+      ],
+      "separate_changes": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          -4.585750974397818e-06,
+          0.0,
+          0.0,
+          0.0,
+          -0.00014609935958633728,
+          -0.00016461701640636887
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          -1.1119902452740439e-05,
+          0.0,
+          0.0,
+          0.0,
+          -0.00011588649759061833,
+          0.0
+        ]
+      ]
+    },
+    "first_budget": {
+      "residual_J": -0.0013566017150878906,
+      "bound_J": 929.7672178956258,
+      "inside_momentum_loss_J": 44092432478.537766,
+      "exterior_work_J": 42338501670.69144,
+      "turbulent_change_J": -281147016830.4933,
+      "eddy_change_J": -395677369915.9746,
+      "heat_J": 395177320457.3508,
+      "conversion_J": -29982306172.537056,
+      "finite_enthalpy_J": 295757192595.1164,
+      "face_loss_J": 44092432478.537766
+    },
+    "second_budget": {
+      "residual_J": -0.00012952089309692383,
+      "bound_J": 929.7672178956258,
+      "inside_momentum_loss_J": 39283349468.01702,
+      "exterior_work_J": 38242369776.31867,
+      "turbulent_change_J": -60788835762.91525,
+      "eddy_change_J": -395677369915.9746,
+      "heat_J": 251949017308.2188,
+      "conversion_J": -23056100155.80447,
+      "finite_enthalpy_J": 220744437682.88345,
+      "face_loss_J": 39283349468.01702
+    },
+    "cumulative_budget": {
+      "residual_J": -0.0014759330561107716,
+      "bound_J": 1859.5344357912516,
+      "inside_momentum_loss_J": 83375781946.55478,
+      "turbulent_change_J": -341935852593.4085,
+      "eddy_change_J": -791354739831.9492,
+      "heat_J": 647126337765.5697,
+      "conversion_J": -53038406328.34152,
+      "finite_enthalpy_J": 516501630277.9999
+    }
+  },
+  "interpretation": "Both archived columns advance two intervals. In the second momentum calculation, each carried column changes the shared face viscosity and the total work is allocated once, with exterior shares tracked separately. All original checks pass for each column and the independently integrated cumulative patch energy closes. The first stage omitted outgoing velocities from its artifact. Five independent wet-face solutions recovered them at the original work accuracy while preserving both dry faces.",
+  "scope": "Prescribed vertical momentum, tracer and turbulent mixing with two evolving columns and fixed exterior tracer data. The prognostic cross-column response, coupled advection and full Veros rollout remain open.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T07:46:31.009159+00:00",
+    "guards": {
+      "eos5-shared-face-work-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 237.2265625,
+        "seconds": 1.03719331100001
+      },
+      "eos5-shared-face-mixing-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 890.484375,
+        "seconds": 10.637593541003298
+      },
+      "eos5-shared-face-velocity-carry-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 236.57421875,
+        "seconds": 1.0394179969953257
+      },
+      "eos5-shared-face-work-v2": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 237.46484375,
+        "seconds": 1.0376307529950282
+      },
+      "eos5-shared-face-mixing-v2": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 876.38671875,
+        "seconds": 11.899911448999774
+      }
+    },
+    "total_guarded_seconds": 25.651747050993436,
+    "effort": "Approximately six to eight active minutes across the two resumptions. Long inactive gap excluded; earlier cumulative effort records are incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "CI_snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-ci-v9.json",
+      "sha256": "58ec9e9824f19cabe5c4f97d5026e5a880f3ac87717cd1e4f256c6491451bc2f"
+    },
+    "success": 16,
+    "running": 0,
+    "PR_description": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-events-upward-ci-terminal.md",
+      "sha256": "489a8791144fc42ca9a12c6e11824f3a2bdf61d9ed806d4a018c9c84e28bdd81"
+    },
+    "candidate": "Stage ownership is verified research. A portable Veros coupling and cross-column derivative remain to be verified before a focused new increment."
+  },
+  "next_bounded_decision": {
+    "question": "Does the selected shared velocity face transfer a resolvable, independently predictable work response from western incoming TKE to the eastern column?",
+    "hypothesis": "The western TKE perturbation changes physical viscosity on a shared active interface. The resulting change in momentum work assigned east agrees with independent variational and finite checks.",
+    "alternative": "The viscosity floor, small response, or loss of signed Taylor scaling blocks useful cross-column predictions at this face. Retain the failure before running more coupled roots.",
+    "inputs": "Same exact archived initial pair, native applied midpoint stress calculation, nine shared interfaces and verified prior work. Change only western incoming positive TKE uniformly by exp(beta). Use the original signed perturbations \u00b10.001 and \u00b10.0003.",
+    "method": "Differentiate the shared native tridiagonal momentum solve and its assigned eastern work in one control direction. Compare to an independent high-precision state variation and to signed physical face solves. Freeze eastern water, all exterior sources, masks and the clock.",
+    "criteria": "Retain original 500 eps physical source check, 0.01 J independent work-derivative precision, centered difference 1e-8+0.002 norm, resolved Taylor order at least 1.8 and useful prediction error within 10%.",
+    "budget": {
+      "timeout_seconds": 60,
+      "process_memory_MiB": 1536,
+      "original_scale_pairs": 2,
+      "physical_face_solves": 5,
+      "native_directional_products": 1,
+      "independent_high_precision_variations": 1,
+      "full_column_roots": 0
+    },
+    "stop_rule": "First source or derivative miss stops and determines the next analysis. A resolved pass admits the complete mixing-response check without adding intervals prematurely."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

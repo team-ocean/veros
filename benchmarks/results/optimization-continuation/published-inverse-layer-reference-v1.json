@@ -1,0 +1,36 @@
+{
+  "status": "verified_historical_layer_tangent",
+  "day": 20,
+  "level_bottom_up": 4,
+  "baseline_level_center_m": -2495.0,
+  "tracer_tangent_k": -0.1576003987589959,
+  "volume_weight_tangent_k": 2.0062834994235236e-05,
+  "historical_tangent_k": -0.15758033592400164,
+  "comparison": [
+    {
+      "radius": 1e-05,
+      "published_centered_k": -0.13858114654637618
+    },
+    {
+      "radius": 3e-06,
+      "published_centered_k": -0.15357659277102803
+    }
+  ],
+  "linearized_observation_oracle_k": -0.15758033592398552,
+  "source_frame": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-public-device-checkpoint-composition-gpu/tangent-20.npz",
+    "sha256": "6ec3b5b099ee899b45c2ce017de8421bc83590fa4abcca32804a85225eb20611"
+  },
+  "source_sha256": {
+    "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+    "veros/integration.py": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394",
+    "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141"
+  },
+  "parent": {
+    "path": "published-inverse-loss-partition-v1.json",
+    "sha256": "28b1974b14864445c7766a91afb29a20aa1098ff54b5c8637d59e40b3ddc540f"
+  },
+  "producer_sha256": "cb17b713d003982856380f561713623546c89f81bad10c8111d02414a32a9df6",
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0
+}

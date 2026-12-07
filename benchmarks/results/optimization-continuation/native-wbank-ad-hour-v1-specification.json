@@ -1,0 +1,156 @@
+{
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "dt_seconds": 14.0625,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+    "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+  },
+  "oracle_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "control_family_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_preflight_saved_v1.py",
+    "sha256": "1f9462dc2749223e79db9d083659e966c88100a93c9d856b33bf84e0073adf85"
+  },
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "features": "156features: T16,Sminus3516,TKE/1e-616,active kappaH12 divided by fixed positive-reference A(Nref)*Eref,U16,V16,dt*shear source16/Eref,dt*PEwork16/Eref,dt*TKEheat16/Eref,dt*native Wtransport divergence16/Eref. Reference is frozen original nonempty profile, independent of controls. This absolute physical observer is distinct from old incoming-nominal factors, which are undefined at the empty interface.",
+  "unchanged_criteria": {
+    "group_difference_atol": 1e-08,
+    "group_difference_rtol": 0.002,
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "root_residual": 1e-10,
+    "bank_relative_roundoff_eps": 500,
+    "native_dense_equation_rtol": 1e-12,
+    "native_dense_equation_atol": 1e-11
+  },
+  "normalization_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-v1-cpu/initial.npz",
+    "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+  },
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_ad_hour_v1.py",
+    "sha256": "3b4e76894204a9c3d7484c3a97538d75b9cfc4aee19cb8f1bd54be653413bd0d"
+  },
+  "preflight_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-saved-v1.json",
+    "sha256": "9c512232b263261469e84d102ec8069e292c08ee696801e4c3f8187e399babc1"
+  },
+  "physics_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v2.json",
+    "sha256": "7e56ecb3099b0adf94ea141fd1ddd5ebaf199170867f6d171acb389a6764626f"
+  },
+  "response_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_ad_preflight_v1.py",
+    "sha256": "0f2c107912347caaa324def17632a7eed17908368a058a62bd0ed3e291831231"
+  },
+  "original_checkpoint_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-decision-v1.json",
+    "sha256": "01936213ae9f83193f115d1d3979b78c63248461300e2cd2f8ec7a591d02036c"
+  },
+  "checkpoint_counts": {
+    "1": {
+      "forward_steps": 1,
+      "recomputed_steps": 1,
+      "reverse_steps": 1
+    },
+    "256": {
+      "forward_steps": 256,
+      "recomputed_steps": 636,
+      "reverse_steps": 256
+    }
+  },
+  "reverse_compiler_options": {
+    "xla_backend_optimization_level": 0
+  },
+  "steps": 256,
+  "question": "Do exact native transported-bank one-hour physical sensitivities pass complete checkpoint contractions and ordinary perturbations under the original criteria?",
+  "hypothesis": "The locally verified coupled-bank root remains differentiable in the chosen three-control family over256steps. Alternative: accumulated composition/conditioning or checkpoint reverse compilation causes disagreement despite correct local products and primal hour accuracy.",
+  "physics": "Same native homogeneous stable uncapped linear-EOS tile. Native default alpha_tke1 transport at14.0625s, actual neighboring-viscosity/dzt stencil and half surface Wvolume, exact frozen matrix source/loss moments; all4Wviscosities selected as A(Nmid)*mean energy. Native TDMA and pressure remain active; existing no-transport/allzero controls included. No core source file edited.",
+  "controls": "Initial logTKE amplitude, logcentered temperature stratification and logzonal shear. Mixed-empty pattern stays fixed under both perturbation signs. Recompute initial EOS/rho/Hd/Nsqr from controlled fields. No alpha perturbation or global/signed boundary claim.",
+  "response": "Exact256step one-hour156terminal physical features in the local preflight units. Source/work/heat/import blocks describe the final native step; cumulative global PE/shear/heat/remaining-bank derivatives follow independent endpoint budgets. No cumulative per-interface import derivative claim.",
+  "independent_checks": "Full145field canonical/reverse replay, three full-carry propagated JVPs, complete carry checkpoint contractions at1and256steps, originalFDgroups and calibrated spectral/native physical reconstruction for all3072ordinary perturbed transitions. Independent LDobserver differentiation, analytic initial control directions and cumulative global allocation comparisons; no model/AD calls in verifier.",
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_canonical_steps": 256,
+    "maximum_timestep_JVP_products": 768,
+    "maximum_ordinary_FD_steps": 3072,
+    "maximum_ordinary_FD_responses": 12,
+    "maximum_checkpoint_sweeps": 2,
+    "maximum_control_JVP_products": 3,
+    "maximum_terminal_JVP_products": 3,
+    "maximum_control_VJP_products": 2,
+    "maximum_snapshot_bytes": 268435456,
+    "maximum_timestep_or_product_evaluations": 5247
+  },
+  "cost_basis": "Prior V2three-control full-hour AD170.59guarded seconds/2152MiB. V4local products27.58s/1560MiB versus prior23.07s/1388MiB; V4primal original-resolution hour82.41s/1194MiB. A360s/3000MiB cap includes changed coupled9x9matrix/16variable root products, source validation and checkpoint replay.",
+  "stop_rule": "First require one-step complete checkpoint contraction and authoritative counts before hour tangents/reverse/FDwork. Stop on any nonfinite/replay/count/transpose/physical/group/resource failure, preserving all states and measurements. Do not inherit or relax prior policy criteria. Passing independent exact-hour gates admits a separately specified useful finite-change test only; signed/nonlinear/global adoption remains open."
+}

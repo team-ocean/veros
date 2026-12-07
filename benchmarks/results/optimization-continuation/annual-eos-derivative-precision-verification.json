@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_eos_derivative_decimal_v2_verification.py",
+    "sha256": "17d405c316b020b34e6a1ee0e87b3c67f98b6932cc60cd333b9e164045051a35"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/result.json",
+    "sha256": "d46aff3f7964d59c50d7ee80f8c56ccb6244d4680fc8c8a7261f785d54ec5d3c"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu-guard.json",
+    "sha256": "d73e2683319d33cab800daab1536f3bad58396efc9329cf4443795c5e6836433"
+  },
+  "samples": [
+    {
+      "relative_step": 1,
+      "derivative": "T",
+      "original_max_error": 3.8650181145849505e-15,
+      "stable_max_error": 1.9168694409543718e-16,
+      "maximum_improvement": 20.163178733031675
+    },
+    {
+      "relative_step": 1,
+      "derivative": "S",
+      "original_max_error": 1.0520609990821717e-14,
+      "stable_max_error": 9.316007167081697e-16,
+      "maximum_improvement": 11.293046261274368
+    },
+    {
+      "relative_step": 120,
+      "derivative": "T",
+      "original_max_error": 4.202584460988312e-15,
+      "stable_max_error": 2.086276030405232e-16,
+      "maximum_improvement": 20.143952189164608
+    },
+    {
+      "relative_step": 120,
+      "derivative": "S",
+      "original_max_error": 1.1340808934307e-14,
+      "stable_max_error": 8.487134606216529e-16,
+      "maximum_improvement": 13.362353091466531
+    },
+    {
+      "relative_step": 240,
+      "derivative": "T",
+      "original_max_error": 3.8978965454655734e-15,
+      "stable_max_error": 2.116633691234826e-16,
+      "maximum_improvement": 18.41554616468178
+    },
+    {
+      "relative_step": 240,
+      "derivative": "S",
+      "original_max_error": 1.1406240535416501e-14,
+      "stable_max_error": 9.339859614876378e-16,
+      "maximum_improvement": 12.212432526554066
+    },
+    {
+      "relative_step": 254,
+      "derivative": "T",
+      "original_max_error": 3.880061419728187e-15,
+      "stable_max_error": 2.0418237413333262e-16,
+      "maximum_improvement": 19.002920483207223
+    },
+    {
+      "relative_step": 254,
+      "derivative": "S",
+      "original_max_error": 1.1581122345838413e-14,
+      "stable_max_error": 1.001206496181739e-15,
+      "maximum_improvement": 11.567166603497753
+    },
+    {
+      "relative_step": 360,
+      "derivative": "T",
+      "original_max_error": 4.604091630514007e-15,
+      "stable_max_error": 2.2364380312944743e-16,
+      "maximum_improvement": 20.586716761604652
+    },
+    {
+      "relative_step": 360,
+      "derivative": "S",
+      "original_max_error": 1.1282749907970402e-14,
+      "stable_max_error": 9.821245379459942e-16,
+      "maximum_improvement": 11.488105094662473
+    }
+  ],
+  "independent_decimal_digits": 70,
+  "independent_reference_checks": 20,
+  "reference_scalar_coefficients": "Same Python binary64 scalar folds as source producer, then70digit arithmetic and two centered-difference scales",
+  "maximum_extended_complex_step_reference_error": 1.892875264043702e-19,
+  "new_ocean_steps": 0,
+  "admission_decision": "Both stable-anomaly derivatives improve every sampled maximum error by at least a factor11. A separately admitted process-local native test is justified. This does not prove that EOS arithmetic causes the annual floor or adopt changed production derivatives."
+}

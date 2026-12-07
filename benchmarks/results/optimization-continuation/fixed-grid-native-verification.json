@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+    "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-native-preflight-gpu/result.json",
+      "sha256": "aaad9dbc77fecd1639f83211048be983aed3aac2dd949f396d15b8ad6be95827"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-native-preflight-gpu-guard.json",
+      "sha256": "860cbd1a046a3f7ccae271825735fa501431dae9d5a7996268d8672085a4199b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-observation-tests.log",
+      "sha256": "86cc3dcd44e2c98944d215b53e1f7498b1c3afac37fa106e1e05e6df72c8834a"
+    }
+  ],
+  "unit_test_source": {
+    "path": "test/fixed_grid_test.py",
+    "sha256": "e9be2ff02d69884e1bf2edf69e6309d6083e74bbf681f1a0895f16c0751a1168"
+  },
+  "candidates": [
+    {
+      "coordinate": -0.25,
+      "independently_integrated_profile_error": 4.263256414560601e-14,
+      "maximum_history_inventory_error": 1.2135269428610311e-16
+    },
+    {
+      "coordinate": -0.1,
+      "independently_integrated_profile_error": 8.881784197001252e-15,
+      "maximum_history_inventory_error": 6.599285236243395e-16
+    },
+    {
+      "coordinate": 0.0,
+      "independently_integrated_profile_error": 7.105427357601002e-15,
+      "maximum_history_inventory_error": 3.7186743058636215e-19
+    },
+    {
+      "coordinate": 0.05,
+      "independently_integrated_profile_error": 2.842170943040401e-14,
+      "maximum_history_inventory_error": 1.6833824141531425e-17
+    },
+    {
+      "coordinate": 0.1,
+      "independently_integrated_profile_error": 4.973799150320701e-14,
+      "maximum_history_inventory_error": 2.1947897298452363e-17
+    },
+    {
+      "coordinate": 0.25,
+      "independently_integrated_profile_error": 3.552713678800501e-14,
+      "maximum_history_inventory_error": 1.5842972467377993e-16
+    }
+  ],
+  "new_ocean_steps": 0,
+  "resource_budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1411.7890625,
+    "seconds": 136.88293873798102
+  },
+  "seconds": 1.2487699519842863,
+  "scope": "Saved global geometries and all nine histories independently retain domain and inventories. NumPy long-double cell-by-cell polynomial quadrature and independently clipped spherical areas reproduce the JAX fixed-depth observations. Producer checks verify uniform-state flux and constant observations. This is a static native observation preflight, not an independently refined finite-horizon scientific result."
+}

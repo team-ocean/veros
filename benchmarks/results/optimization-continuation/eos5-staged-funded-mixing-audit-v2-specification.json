@@ -1,0 +1,64 @@
+{
+  "first_step": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-first-step-v1-cpu/result.json",
+    "sha256": "d408985e26ca3e1fa972c4587406ade36cecd41a44c996db029fe671f35fed84"
+  },
+  "selection": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-cpu/result.json",
+    "sha256": "79519fd040fc3f6e6823809003912c902e97b6cfb054324a85d6ca34cc8a3b39"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "EOS_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "criteria": "All original physical/moment/source/inventory/work/PE checks unchanged. New actual-column scope retains original1percent temporal fraction; budgets frozen now from saved per-model coarse mixing work. No promotion or replacement of original active-column absolute budgets. Both time screens must pass and contrast remain resolved before judging robustness. Finite control prediction gates still open. Originalroot1e-13,moments1e-11/1e-16,mapping/events1e-13,strictpositiveTKE/nonnegativeEKE,bank/source500eps,inventory1e-12,independentwork.01J,PE/global464.8836089478129J. No controlresponseclaimfrompreconditionerAD. Existing tolerances retained with local source compared to physical staggered kinetic loss. Independent T/S CN, moments, pressure/conversion, finite donor and work.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_funded_mixing_audit_v2.py",
+    "sha256": "995238b8309e6ed3e2acf1d57df77ff85c07d2263e37495dfbfa2a5fa90cef43"
+  },
+  "saved_solve": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-v1-cpu/result.json",
+    "sha256": "8a08203bde4906e277424ed5a16fee08c2d7e5cd817d4a76140c015bc765519c"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_column_audit_v2.py",
+      "sha256": "cfc2aecae4c56e9d63aed1d8d9e6a80993f6c35bf3929ea823269880645dbd3e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v2.py",
+      "sha256": "6e99ee29c888a3fde881003035279c09827d3879fcfbd9f74b9df00cc396971a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    }
+  ],
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "changed_dependency": "Use the two carried tracer fields when forming high-precision incoming and endpoint snapshots. The original failed audit incorrectly looped over the old four-field collocated column. No native solution, trajectory, criterion, source or clock changed.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "MP_CN_solves": 2,
+    "MP_event_references": 1,
+    "pressure_integrals": 8,
+    "MP_work_density_evaluations": 12,
+    "new_physical_roots": 0,
+    "new_native_momentum": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "Stop at first physical audit miss. Preserve the original root and coding failure.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-audit-v2-sources.zip",
+    "sha256": "37741dfbde38ef76ef4a0a087d71a9321727bf4766403fb6116e76e3924a34fb"
+  }
+}

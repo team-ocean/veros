@@ -1,0 +1,198 @@
+{
+  "status": "corrected_bilateral_tangent_and_original_larger_controls_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-bilateral-predictor-decision-v1.json",
+    "sha256": "3390445e8f29efa9ac0ff73de7343aeae945cbb1cfe0a837f28c75c6afee3520"
+  },
+  "results": {
+    "eos5-shared-full-work-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-full-work-tangent-v1-cpu/result.json",
+      "sha256": "350b27c95c6cdf2cc4bf036b41bc473d2429e35a9f4adbc9446687edd9cd1d8f"
+    },
+    "eos5-shared-corrector-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-corrector-tangent-v1-cpu/result.json",
+      "sha256": "d407426317e5f94976c1a52eb316ff483610957f4d8eaabb061207171278782b"
+    }
+  },
+  "reporter": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/publish_shared_scheduled_tangent.py",
+    "sha256": "ad60933709838b067a7b765b6bf31729b783519fa11df437b3583624ff13b0fb"
+  },
+  "milestone": "Verify the corrected shared-face response through both live columns.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Resolve the signed eastern response at matched time with causal work timing."
+    },
+    {
+      "done": true,
+      "step": "Advance both columns with scheduled work and verify their combined energy budget."
+    },
+    {
+      "done": false,
+      "step": "Differentiate the predictor and correction and test the original finite controls.",
+      "here": true
+    },
+    {
+      "done": false,
+      "step": "Verify a reusable calculation before a coupled Veros rollout."
+    }
+  ],
+  "controls": {
+    "west": {
+      "slope_J": 96793283672.97159,
+      "centered_original_fields": {
+        "end": {
+          "error": 1.1421012805484893e-12,
+          "bound": 2.413556698426894e-08
+        },
+        "mean": {
+          "error": 2.9561552210914115e-12,
+          "bound": 4.583564153952486e-08
+        },
+        "mean_mu": {
+          "error": 1.1459253683397102e-10,
+          "bound": 1.397702744835872e-06
+        },
+        "mean_kh": {
+          "error": 4.546724856537662e-12,
+          "bound": 6.408607804780073e-08
+        },
+        "heat": {
+          "error": 5.338208130289403e-15,
+          "bound": 1.0064778657055355e-08
+        },
+        "work": {
+          "error": 16313.692228212953,
+          "bound": 193586567.34594318
+        },
+        "N": {
+          "error": 7.734108468175039e-16,
+          "bound": 1.0008943262458038e-08
+        },
+        "cn_delta": {
+          "error": 2.9435878942355395e-11,
+          "bound": 3.5181008213612556e-07
+        }
+      },
+      "signed_large": {
+        "0.001": {
+          "actual_J": 96842177.28051758,
+          "expected_J": 96793283.67297159,
+          "error_fraction": 0.0005051342995158969,
+          "remainder_J": 48893.607545989995
+        },
+        "-0.001": {
+          "actual_J": -96744422.69281006,
+          "expected_J": -96793283.67297159,
+          "error_fraction": 0.0005047972163710508,
+          "remainder_J": 48860.98016152954
+        }
+      }
+    },
+    "east": {
+      "slope_J": 196352520.2077492,
+      "centered_original_fields": {
+        "end": {
+          "error": 1.7016616225589092e-15,
+          "bound": 1.0019143630423474e-08
+        },
+        "mean": {
+          "error": 4.195651002795172e-15,
+          "bound": 1.0049947270631962e-08
+        },
+        "mean_mu": {
+          "error": 8.579515664554392e-15,
+          "bound": 1.0105922755292979e-08
+        },
+        "mean_kh": {
+          "error": 1.0341041585527771e-14,
+          "bound": 1.0123103289390273e-08
+        },
+        "heat": {
+          "error": 1.1184774039842923e-17,
+          "bound": 1.0000133159839792e-08
+        },
+        "work": {
+          "error": 32.93861311265209,
+          "bound": 392705.0404155084
+        },
+        "N": {
+          "error": 8.116676931024634e-18,
+          "bound": 1.0000088409660889e-08
+        },
+        "cn_delta": {
+          "error": 2.2156341606820762e-13,
+          "bound": 1.263712548810085e-08
+        }
+      },
+      "signed_large": {
+        "0.001": {
+          "actual_J": 196450.9807434082,
+          "expected_J": 196352.52020774918,
+          "error_fraction": 0.0005014477815453544,
+          "remainder_J": 98.46053565901519
+        },
+        "-0.001": {
+          "actual_J": -196254.1255493164,
+          "expected_J": -196352.52020774918,
+          "error_fraction": 0.0005011122766780686,
+          "remainder_J": 98.39465843278168
+        }
+      }
+    }
+  },
+  "scope": "Prescribed pair and west log-TKE control. Independent face and variational power reproduce both corrected tracer derivatives. All original fields and useful signed work prediction pass at \u00b10.001. The original smaller physical trials and Taylor slopes remain open.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T08:24:04.131915+00:00",
+    "activation_start_UTC": "2026-11-24T08:09:51+00:00",
+    "active_minutes": 14.2,
+    "guards": {
+      "eos5-shared-full-work-tangent-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 707.625,
+        "seconds": 1.663014113000827
+      },
+      "eos5-shared-corrector-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 911.10546875,
+        "seconds": 7.935508807990118
+      }
+    },
+    "total_guarded_seconds": 35.25285476898716,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "success": 16,
+    "candidate": "The public event repair is in PR910. The coupled scheduling experiment needs the corrected finite derivative and a reusable implementation before PR assessment."
+  },
+  "next_bounded_decision": {
+    "question": "Does the corrected physical response retain the original Taylor order and useful prediction as the west initial TKE control shrinks?",
+    "method": "Run the two original nonlinear \u00b10.0003 trajectories from the same archive. For each sign run native half-step friction, solve both half-step tracer roots, obtain native midpoint viscosity, apply corrected full momentum and solve both timed mixing roots. Retain the original finite eddy debit, signed schedule, energy audits and fixed exterior. Reuse the archived \u00b10.001 and zero runs.",
+    "criteria": "Same energy, event, residual and independent physical criteria. Check every original centered field, resolved 500 eps remainders, Taylor order \u22651.8 at each sign, and signed useful prediction within 10%.",
+    "cap": {
+      "timeout_seconds": 240,
+      "process_memory_mib": 1536,
+      "maximum_native_momentum_stages": 6,
+      "new_prescribed_roots": 8,
+      "root_iterates_each": 16,
+      "new_controls": [
+        -0.0003,
+        0.0003
+      ]
+    },
+    "stop_rule": "The first original admission or Taylor failure stops the readiness claim. A pass completes the derivative and finite-control checklist item; only then assess a reusable implementation."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

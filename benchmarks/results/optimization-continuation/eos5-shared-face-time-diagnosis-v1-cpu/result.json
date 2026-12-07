@@ -1,0 +1,57 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified causal matched-time miss",
+      "passed": true
+    },
+    {
+      "name": "verified physical work at both resolutions",
+      "passed": true
+    },
+    {
+      "name": "same shared wind-free velocity face",
+      "passed": true
+    },
+    {
+      "name": "held western viscosity increments stay inside original physical bounds",
+      "passed": true
+    },
+    {
+      "name": "80-digit independent midpoint work reproduces both native results",
+      "passed": true
+    },
+    {
+      "name": "lost refined work is resolved and positive",
+      "passed": true
+    },
+    {
+      "name": "bounded independent midpoint diagnosis",
+      "passed": true
+    }
+  ],
+  "face_solves": 4,
+  "new_native_stages": 0,
+  "column_roots": 0,
+  "seconds": 0.055140279000625014,
+  "midpoint_viscosity_diagnosis_verified": true,
+  "coarse_shared_work_response_J": 650215.5702087879,
+  "first_half_shared_work_response_J": 325287.461820364,
+  "second_half_shared_work_response_J": 54116.37449323442,
+  "refined_exterior_work_response_J": 1.4442452261204288,
+  "missing_work_response_J": 270811.7338951895,
+  "recovered_if_held_J": 271036.2039986461,
+  "recovery_fraction": 1.000828878794238,
+  "refined_second_half_west_only_response_J": 54193.406044534735,
+  "feedback_and_velocity_residual_J": -77.03155130031365,
+  "dominant_attenuation": true,
+  "scope": "One held western viscosity increment counterfactual and its isolated work balance. Both model clocks, causal fields, and retained time miss remain unchanged.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_time_diagnosis_v1.py",
+    "sha256": "9d127a3291a601b5d72befc89c4de47e5d5bdae3b1fd391fed337b07035b7eec"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-time-diagnosis-v1-specification.json",
+    "sha256": "95952dc1a7fcbc7a7e011ee7c898114a76402cec126708585348e0ab4b4b2ca0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "pairs_checked": 256,
+  "FD": [],
+  "native_steps": 0,
+  "AD_calls": 0,
+  "error": "AssertionError: independent terminal observer",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_hour_saved_v2.py\", line 71, in <module>\n    check(np.allclose(values,np.array(response['features'],dtype=LD),rtol=1e-12,atol=1e-11),'independent terminal observer');observations[(response['digits'],response['epsilon'],response['sign'])]=values.astype(LD)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_hour_saved_v2.py\", line 12, in check\n    def check(value,name):assert bool(value),name\n                                 ~~~~^^^^^^^\nAssertionError: independent terminal observer\n",
+  "seconds": 0.23312746599913226
+}

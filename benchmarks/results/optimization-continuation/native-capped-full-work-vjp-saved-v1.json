@@ -1,0 +1,27 @@
+{
+  "status": "verified_physical_native_work_adjoint_and_exact_replay",
+  "producer": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/verify_native_full_vjp_saved.py",
+    "sha256": "28cdaf878d9f59849c36d3aae1876b35a5b6a537caa9ee398abe20aac810be16"
+  },
+  "native_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-work-vjp-v3-cpu/result.json",
+    "sha256": "563f81969091bfb61e062a993b7e65d5d65aab6a1398dfff144516105b948ee3"
+  },
+  "native_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-jvp-saved-v2.json",
+    "sha256": "eb1705023dc9ce4970e708ae6be61e807925ff731ae773942215d3b477b2b60b"
+  },
+  "complete_input_cotangent_fields": 161,
+  "complete_cotangents_finite": true,
+  "raw_returned_gradient_bitwise_exact": true,
+  "complete_checkpoint_replay_fields": 173,
+  "replay_bitwise_exact": true,
+  "reverse_work_gradient_J": 3585760.2738739005,
+  "forward_work_gradient_J": 3585760.2738739126,
+  "independent_work_gradient_J": 3585760.2738739136,
+  "forward_reverse_absolute_error_J": 1.2178134056739509e-08,
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "scope": "Independentsaved-arraycomplete161fieldcontractionand173fieldreplayverification,original physicalmixing-workobjective/circulationdirection. StrictJVPnormalizederror-traceparityfailureretained; error-tracederivativeaccuracyandotherphysicalcontrolclasses notpromoted."
+}

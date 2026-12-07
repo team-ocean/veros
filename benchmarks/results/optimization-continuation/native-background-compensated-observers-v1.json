@@ -1,0 +1,1278 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "checks": 3569,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "observer_calls": 888,
+  "inactive_state_checks": 296,
+  "cases": [
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-0-0.001--1.npz",
+        "sha256": "ad72bd5c4a0016242430660f0c6b23cc83c220f3f57f1ba792bea084d762577f"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-0-0.001-1.npz",
+        "sha256": "22165789d00ecf9955a0d2fa6a077519dd35821c5dc289c89cd24a81fcabce04"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-0-0.0003--1.npz",
+        "sha256": "7ebf907dda1a8f72c72ad819345e0e7c40f03607c43534e790fe663f5d0f051e"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-0-0.0003-1.npz",
+        "sha256": "040b5018701786cf9e3c6452a162e170e05dbfcf2677f69ff27537fc16b385f1"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-1-0.001--1.npz",
+        "sha256": "9dc5adef47b94de4efa652f3ed74451710637ec1270f962c41fc92b4acc193ac"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-1-0.001-1.npz",
+        "sha256": "61a541e7c9d31609316210957d82ca8102833090d59b20b180ba684a13866cb9"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-1-0.0003--1.npz",
+        "sha256": "9c1bb3ba7e3d3932ba165af931e585098bdecac83627429ef5126ab74b391b9f"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-1-0.0003-1.npz",
+        "sha256": "cfb8129abbca5401c27df21950e7d29d2083517ec965f231230fe86c6bea6bf7"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-2-0.001--1.npz",
+        "sha256": "020e9a7255534d32e44db32a4b80cc4bd24fc4f7a113adb8addb94d1d23eee33"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-2-0.001-1.npz",
+        "sha256": "5c1e05c0bff9e682aef3e715dfcd76e37ef11608a7c5f139b51e106a14e51890"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-2-0.0003--1.npz",
+        "sha256": "a84a428d954bb2bfe0c5d1ceec62388822d446d90491925789df89814446506e"
+      }
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/ideal-direction-2-0.0003-1.npz",
+        "sha256": "605713be8e161512479a8102609069b3dbdf69e16531addbd2ba2bc13dc25157"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-0-0.001--1.npz",
+        "sha256": "3a13759818f7e87db257c77a2ccde62a2a826966e4ffb7f8e779eb46e8a64008"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.001,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-0-0.001-1.npz",
+        "sha256": "17541ccd690a39fc15e07c7a62053a81b201fcc67af8309468073fc50486af53"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-0-0.0003--1.npz",
+        "sha256": "d5d3800610921d92f8251e46fe59dffd8f7c75f1a21b5d04dcb90a5362c507ad"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-0-0.0003-1.npz",
+        "sha256": "dcfae1e37b7768a6b46db63d30613203b0cc45dde581aa390e2aef426b267722"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-1-0.001--1.npz",
+        "sha256": "1e6ce729923125eb61196c9fa2163b423725fb20281eeddf9e8f6b5f899f533d"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.001,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-1-0.001-1.npz",
+        "sha256": "1e04664aac385a4064f09a981ad18b2a9840a3ee0954d1469b28039b83f422f8"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-1-0.0003--1.npz",
+        "sha256": "52ae50e25108788f397bcfb73dd3f26fe223f10e4fe9b4709f186fd1b86352c0"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-1-0.0003-1.npz",
+        "sha256": "9f1cb04eb7d11c8faeb1d5482aec2270070f6ffaa14987548591a1dcff668572"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-2-0.001--1.npz",
+        "sha256": "eab76a2475db6d0891a9b9b37f16966a540860f78c6b9e01311dc8d24bd32694"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.001,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-2-0.001-1.npz",
+        "sha256": "db74688138eb48d1b4e9350a09a4516d1113f1071e9d2be8e1cd7774f1c7de90"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-2-0.0003--1.npz",
+        "sha256": "fb93d16754eaa615ce6fdbe132292c6f8f6f35865a96dbe0fe3f85af0f21aa70"
+      }
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "data": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-cpu/actual_input-direction-2-0.0003-1.npz",
+        "sha256": "fcb2ceba2f213b3e9c31be61c944f81cd29d1999a87177585b8fba9a8a73c5e1"
+      }
+    }
+  ],
+  "initial_physical_energy_J": 327680000000000.06,
+  "FD": [
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.001,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        2.0566510556827293e-25,
+        0.0,
+        1.402656500643169e-20,
+        7.266016560778164e-25,
+        4.681589246760332e-26,
+        0.0,
+        6.320580801299493e-26,
+        1.548697547658031e-26,
+        5.4220104407869e-26,
+        1.1115346137957612e-27,
+        8.354511935954594e-19,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.402656500643165e-12,
+        7.266016560778165e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299493e-18,
+        1.548697547658031e-18,
+        5.422010440786899e-18,
+        1.1115346137957612e-19,
+        2.0886227624317425e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        4.049813560733011e-27,
+        2.214884526734012e-25,
+        1.2423715567269495e-25,
+        6.182627212001059e-26,
+        2.4552030334428732e-27,
+        3.542502488071345e-26,
+        3.9474838441308844e-26,
+        1.9516292577422997e-24
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        2.0566510556827293e-25,
+        0.0,
+        1.402656500643169e-20,
+        7.266016560778164e-25,
+        4.681589246760332e-26,
+        0.0,
+        6.320580801299493e-26,
+        1.548697547658031e-26,
+        5.4220104407869e-26,
+        1.1115346137957612e-27,
+        8.354511935954594e-19,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.402656500643165e-12,
+        7.266016560778165e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299493e-18,
+        1.548697547658031e-18,
+        5.422010440786899e-18,
+        1.1115346137957612e-19,
+        2.0886227624317425e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        4.049813560733011e-27,
+        2.214884526734012e-25,
+        1.2423715567269495e-25,
+        6.182627212001059e-26,
+        2.4552030334428732e-27,
+        3.542502488071345e-26,
+        3.9474838441308844e-26,
+        1.9483980834745144e-24
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.001,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.903258515484599e-24
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.896796166949029e-24
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.001,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        1.0254579953077168e-22,
+        0.0,
+        2.7769645470094458e-18,
+        5.611811167688652e-23,
+        2.044819244207498e-24,
+        0.0,
+        3.2348068875456267e-24,
+        7.050428153648071e-25,
+        4.127721107643565e-24,
+        1.3310761285774503e-25,
+        9.259879992516966e-17,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        9.785572420547224e-15,
+        0.0,
+        4.941695529021766e-13,
+        5.429934939565249e-15,
+        2.042636600110263e-16,
+        0.0,
+        3.224344512994701e-16,
+        7.047015127818887e-17,
+        4.120734986419712e-16,
+        1.3310131230877046e-17,
+        2.454421791985877e-14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        1.552902353097598e-22,
+        1.4322179941958184e-23,
+        5.153722957117497e-24,
+        1.3837503801790395e-23,
+        1.2340308912553332e-25,
+        9.721593629807178e-24,
+        5.156954131385282e-24,
+        1.1386658119675272e-23
+      ]
+    },
+    {
+      "family": "ideal",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        1.3262456843838937e-22,
+        0.0,
+        3.766655098770599e-18,
+        1.0019536401282501e-22,
+        3.249701663228881e-24,
+        0.0,
+        8.375461108486463e-24,
+        2.4562639780314778e-24,
+        8.542541853993128e-24,
+        2.205005731736993e-25,
+        1.8528663028348938e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        1.2655879861839081e-14,
+        0.0,
+        6.702880913984673e-13,
+        9.6948078183425e-15,
+        3.2462329252594424e-16,
+        0.0,
+        8.348372254591947e-16,
+        2.4550749307541184e-16,
+        8.528083698658621e-16,
+        2.2049013594452528e-17,
+        4.9112034227110245e-14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        6.348611201344487e-23,
+        2.570560688736567e-23,
+        1.2613696547866726e-23,
+        2.031358482799901e-23,
+        2.1855864695691265e-25,
+        1.2320871379848686e-23,
+        2.0925084558177372e-23,
+        5.816113682013476e-26
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.001,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        2.0566510556827293e-25,
+        0.0,
+        1.402656500643169e-20,
+        7.266016560778164e-25,
+        4.681589246760332e-26,
+        0.0,
+        6.320580801299493e-26,
+        1.548697547658031e-26,
+        5.4220104407869e-26,
+        1.1115346137957612e-27,
+        2.1374351941324604e-13,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.402656500643165e-12,
+        7.266016560778165e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299493e-18,
+        1.548697547658031e-18,
+        5.422010440786899e-18,
+        1.1115346137957612e-19,
+        5.343574626394585e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        4.049813560733011e-27,
+        2.214884526734012e-25,
+        1.2423715567269495e-25,
+        6.182627212001059e-26,
+        2.4552030334428732e-27,
+        3.542502488071345e-26,
+        3.9474838441308844e-26,
+        5.341638359009084e-21
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 0,
+      "epsilon": 0.0003,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        2.0566510556827293e-25,
+        0.0,
+        1.402656500643169e-20,
+        7.266016560778164e-25,
+        4.681589246760332e-26,
+        0.0,
+        6.320580801299493e-26,
+        1.548697547658031e-26,
+        5.4220104407869e-26,
+        1.1115346137957612e-27,
+        6.198340452575767e-14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        2.0566510556827294e-17,
+        0.0,
+        1.402656500643165e-12,
+        7.266016560778165e-17,
+        4.681589246760332e-18,
+        0.0,
+        6.320580801299493e-18,
+        1.548697547658031e-18,
+        5.422010440786899e-18,
+        1.1115346137957612e-19,
+        1.5495812391908436e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        4.049813560733011e-27,
+        2.214884526734012e-25,
+        1.2423715567269495e-25,
+        6.182627212001059e-26,
+        2.4552030334428732e-27,
+        3.542502488071345e-26,
+        3.9474838441308844e-26,
+        1.5515355663823249e-21
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.001,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.137435194116133e-13,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.343574626353766e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0683276718018169e-20
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 1,
+      "epsilon": 0.0003,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.19834045201273e-14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5495812390500846e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1030711327646498e-21
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.001,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        2.5642294923156514e-20,
+        0.0,
+        3.028111802015073e-16,
+        1.796788926742062e-20,
+        5.707060638484311e-22,
+        0.0,
+        1.738090431697101e-21,
+        2.6008947298860124e-22,
+        9.103061188674024e-22,
+        2.5443306009965944e-23,
+        2.0165524776324612e-13,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        2.4469508760744675e-12,
+        0.0,
+        5.388619948177188e-11,
+        1.7385558210717688e-12,
+        5.700968910694465e-14,
+        0.0,
+        1.7324689050551839e-13,
+        2.599635668634889e-14,
+        9.087654360714048e-14,
+        2.544210167016787e-15,
+        5.345069644297722e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        2.174151182276721e-20,
+        2.4354265185092517e-21,
+        8.947783938222293e-22,
+        1.2935109530218995e-21,
+        2.3820633220670926e-23,
+        2.652622417718726e-22,
+        2.1395207489443057e-20,
+        1.0689848926478844e-20
+      ]
+    },
+    {
+      "family": "actual_input",
+      "direction": 2,
+      "epsilon": 0.0003,
+      "group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "group_errors": [
+        7.47274927686319e-21,
+        0.0,
+        8.343852062359137e-17,
+        5.0988763775498085e-21,
+        1.6295118548470627e-22,
+        0.0,
+        4.953475395018885e-22,
+        7.223915279644592e-23,
+        2.5166874454988153e-22,
+        7.124452482583958e-24,
+        5.820124421643527e-14,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "group_error_to_tolerance": [
+        7.130972654554557e-13,
+        0.0,
+        1.484814650434892e-11,
+        4.933624130903341e-13,
+        1.6277725106769453e-14,
+        0.0,
+        4.937454310387523e-14,
+        7.220418270824709e-15,
+        2.512427980501472e-14,
+        7.124115251971675e-16,
+        1.542680922873191e-11,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "allocation_errors": [
+        6.362259681451612e-21,
+        6.738646247208847e-22,
+        2.43870454480392e-22,
+        3.5146936539120824e-22,
+        6.617571118169057e-24,
+        6.155003278186629e-23,
+        6.163697560347672e-21,
+        3.089752232432839e-21
+      ]
+    }
+  ],
+  "feature_group_checks_per_family": 90,
+  "allocation_checks_per_family": 48,
+  "feature_groups": [
+    [
+      "temperature",
+      0,
+      16
+    ],
+    [
+      "salinity",
+      16,
+      32
+    ],
+    [
+      "physical_TKE",
+      32,
+      48
+    ],
+    [
+      "total_diffusivity",
+      48,
+      60
+    ],
+    [
+      "u",
+      60,
+      76
+    ],
+    [
+      "v",
+      76,
+      92
+    ],
+    [
+      "shear_source",
+      92,
+      108
+    ],
+    [
+      "total_work",
+      108,
+      124
+    ],
+    [
+      "heat",
+      124,
+      140
+    ],
+    [
+      "physical_import",
+      140,
+      156
+    ],
+    [
+      "background_remaining",
+      156,
+      172
+    ],
+    [
+      "background_diffusivity",
+      172,
+      184
+    ],
+    [
+      "background_work",
+      184,
+      200
+    ],
+    [
+      "background_factor",
+      200,
+      204
+    ],
+    [
+      "boundary_PE_flux",
+      204,
+      208
+    ]
+  ],
+  "physical_Taylor_orders": [
+    {
+      "family": "ideal",
+      "sign": -1,
+      "order": 1.9995254436517145
+    },
+    {
+      "family": "ideal",
+      "sign": 1,
+      "order": 2.0010128263342835
+    },
+    {
+      "family": "actual_input",
+      "sign": -1,
+      "order": 2.017849618061249
+    },
+    {
+      "family": "actual_input",
+      "sign": 1,
+      "order": 1.9586493113740218
+    }
+  ],
+  "scope": "Original208observations/eight allocations for the residual-preserving compensated physical map, all3funding controls. Inactive controls use independently checked exact native carry invariance. Physical work target uses direct physical component, preserving original audit convention and avoiding total-minus-background cancellation. Ordinary-native Taylor failure retained.",
+  "original_ordinary_native_Taylor_gate_cleared": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_observers_v1.py",
+    "sha256": "4a9cf3d6e768dad0d7f829dbfe1394c8cae0adef6bdd19c47ec35990f0503af9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-specification.json",
+    "sha256": "65e420baa3fb3b1afda706e3efdcae47c2db53777d76378245e37c7dc3058bdc"
+  },
+  "seconds": 3.1754351560084615
+}

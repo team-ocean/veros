@@ -1,0 +1,43 @@
+{
+  "question": "Does actual native implicit tracer increment arithmetic reduce absolute-tracer roundoff against the conservative backward-Euler equation?",
+  "hypothesis": "Absolute tracer solves inject rounding errors at the10\u201335unit baseline into small gradients. An actual wet-flux increment RHS preserves constants and reduces near-constant errors, potentially relevant to neutral-gradient-conditioned annual responses.",
+  "competing_explanation": "No material native precision gain occurs for both kernels/tracers, so do not run another annual experiment under this hypothesis.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "CPU_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-verification.json",
+    "sha256": "95ca850bcef7030dcd5471a106e5325a970a4f2d587ccbc7ddca984c6e38252d"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_increment_preflight.py",
+    "sha256": "3182628e94162346d336b2b31788e6a5421de7ee2058ba768db4e90eee4788ca"
+  },
+  "override": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_increment_override.py",
+    "sha256": "85de92c56ddd9ef3b74a224f14ee79e3fbd40da829489f169236a38ae26c95ab"
+  },
+  "scope": "Only isolated ACTUAL native Redi and vertical T/S kernels on the archived day250 geometry/masks/coefficients. Manufactured constant, near-constant and gradient-plus-surface-forcing tracers. No full timestep, preparation integration, physics adoption or original-case promotion.",
+  "reference": "Independent NumPy longdouble finite-volume column matrices and Thomas solves, plus independently reconstructed binary64 assembled-matrix residuals. Matrix arithmetic may differ from hidden compiled intermediates; no such identity claimed.",
+  "criteria": "Both candidate kernels preserve all wet constants bitwise, preserve dry fallback, and all near-constant T/S RMS errors improve at least2x versus actual original native kernels before any annual admission. Candidate max error<=max(1e-13,2*originalmax) for each case. Preserve all errors and failed checks.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 2500,
+    "reserve_mib": 1500,
+    "native_kernel_calls": 32,
+    "full_ocean_steps": 0,
+    "new_preparation_steps": 0,
+    "AD_calls": 0
+  },
+  "cost_basis": "CPU full setup previously11s; isolated native kernels are far smaller than full annual products. Six kernel compilations/threecases and actual TDMA solves should fit120s at2500MiB. Serial numerical execution.",
+  "stopping_rule": "Stop input/source/native/nonfinite/resource or prerequisite failure and preserve artifacts. If precision gate fails, no full annual run under this hypothesis. A pass admits only a new full-response comparison with fresh product and original thresholds, not source adoption."
+}

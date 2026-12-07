@@ -1,0 +1,114 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_active_coordinate_count.py",
+    "sha256": "ff606ef3a5bcee69ac419b77824fe04e9f81a316e90f50b039bb98477470d332"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-saved-product-gpu-current/result.json",
+      "sha256": "8adf9a32e5bad1960ab0efeda9b1edf026fff475116452d2f81619e2c4a8f31d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-storage-preflight.json",
+      "sha256": "4e551bf0d41f4561b5bfa03707f50373c39a6ac5d8910dac7ff957cd09b17e9a"
+    }
+  ],
+  "geometry_snapshot": {
+    "step": 30,
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-saved-product-gpu-current/step-30.npz",
+    "sha256": "a521ed6e78fd46a27d4924616f7072d434bbf1af65df88b1350755167e0577e7"
+  },
+  "fields": [
+    {
+      "name": "dHd",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "temp",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "dtemp",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "salt",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "dsalt",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "u",
+      "full": 162000,
+      "active": 79509
+    },
+    {
+      "name": "v",
+      "full": 162000,
+      "active": 77580
+    },
+    {
+      "name": "w",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "du",
+      "full": 162000,
+      "active": 79509
+    },
+    {
+      "name": "dv",
+      "full": 162000,
+      "active": 77580
+    },
+    {
+      "name": "psi",
+      "full": 10800,
+      "active": 6960
+    },
+    {
+      "name": "K_diss_v",
+      "full": 54000,
+      "active": 28499
+    },
+    {
+      "name": "tke",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "dtke",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "eke",
+      "full": 162000,
+      "active": 85497
+    },
+    {
+      "name": "deke",
+      "full": 162000,
+      "active": 85497
+    }
+  ],
+  "full_coordinates": 2332800,
+  "active_coordinates": 1204607,
+  "inactive_coordinates": 1128193,
+  "full_basis_bytes": 2258150400,
+  "active_basis_bytes": 1166059576,
+  "reduction_fraction": 0.48362182784636487,
+  "new_ocean_steps": 0,
+  "allocated_state_vectors": 0,
+  "completed_case": false,
+  "scope": "Exact support counts at the saved physical geometry. Native partial-cell pack/unpack project dry coordinates to zero, suggesting a storage reduction. No reduced solver, native zero-complement certificate, fine-grid support count or case acceptance is supplied here."
+}

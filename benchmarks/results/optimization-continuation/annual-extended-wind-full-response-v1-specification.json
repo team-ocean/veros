@@ -1,0 +1,208 @@
+{
+  "status": "prepared_not_run",
+  "question": "Do both original mean-wind finite-difference scales pass all twelve profile-group and original Taylor criteria over the independently verified 360-day extended ordinary reference?",
+  "hypothesis": "The observed binary64 wind floor is dominated by ordinary-response precision; a wider independent forward reference will resolve all groups and the original Taylor decision.",
+  "competing_explanation": "One or more full-year groups or the unchanged Taylor rule still fail, or branch/source comparability limits the result.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_full_response_v1.py",
+    "sha256": "f4a754e88da8c9cf6e261976deed9dafe0f4af552ca0382fa9ad5eafaa963519"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_full_response_v1_guard.py",
+    "sha256": "a3ddc60daff96ca9e4b3d4d0d5ef05576cd5d7a72617dd5132c6e7b07cc1e36e"
+  },
+  "native_product": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-gpu/JVP-2.npz",
+    "sha256": "be9632d3821778016c2ee79120c6b5cc76f0995df28754ebb1b4d5d074ae296e"
+  },
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criterion": "At both original \u00b13e-6 and \u00b11e-6 scales, each of twelve original whitened profile-group errors must be <=1e-8+0.002 times the native JVP group norm. Taylor remainder is the maximum of plus/minus full whitened first-order remainders; require order >=1.7 when both exceed 1e-10, or maximum remainder <=1e-10. Preserve original covariance, noise, priors and every original failure.",
+  "branches": "Independently count stored convection/ice differences both against corresponding archived native perturbations and against the extended baseline on owned wet support; no claim for unsaved neutral branches.",
+  "limits": "Separate wider ordinary arithmetic versus native increment tangent. A pass is scoped derivative evidence, not native binary64 correction, native full-objective reverse, useful-change or fitted-point admission. No fitting or production support follows automatically.",
+  "baseline": [
+    {
+      "day": 120,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-v1-cpu/result.json",
+        "sha256": "c37decc1343c15eb6cc6d603ebe55fdfec79cc1d035949c05db699d6bfe82f65"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-saved-v1.json",
+        "sha256": "6bd7ef13a23dbd7ec2093cffa38621102ccf790ff51e8e52882fb450af8668cc"
+      }
+    },
+    {
+      "day": 240,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v1-cpu/result.json",
+        "sha256": "8a5a9e3c65f18864286b35ea9a6fd97631bfac332526f4e3a69b5f985a67ffd1"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v1.json",
+        "sha256": "5c8d0cf775b4342e472c29c01e2410b2ec6915fc269a8e433bd2b29d770a3846"
+      }
+    },
+    {
+      "day": 360,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v2-cpu/result.json",
+        "sha256": "9a32fd81b618ec0e72df161b737b9768d530a7d9d0349d8c285c7a8af1ceaa47"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v2.json",
+        "sha256": "4b6eda827d7740a1b21a6c25efd466922e6f7ae3e01c65cccae53894aaaa165a"
+      }
+    }
+  ],
+  "plus3": [
+    {
+      "day": 120,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus3-prefix-v1-cpu/result.json",
+        "sha256": "19fb109f7dd35c0ec940a741dca2e4826e463bebcfecc97e523ec3521c74da60"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus3-prefix-saved-v1.json",
+        "sha256": "102c19ed8c4f2e57e630b6b553b13b958fa7d388f45231ece397edcfdaab924d"
+      }
+    },
+    {
+      "day": 240,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus3-continuation-v1-cpu/result.json",
+        "sha256": "6e239cefe760f7dddcdf2bb81baeedbde81fd85903d75e6d7a672deb7a065c78"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus3-continuation-saved-v1.json",
+        "sha256": "3386ef98b7f7dc1630f4832d5b217d9cd01bd98f5358bd78c8b88d293c986762"
+      }
+    },
+    {
+      "day": 360,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus3-continuation-v2-cpu/result.json",
+        "sha256": "02d982f3b3111983e28d18d8b208be7c7156f06942812f591ce25a4b65a14e06"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus3-continuation-saved-v2.json",
+        "sha256": "13fe2b3cc5dd4c0807ca14f858909989a48515a0c66619edbc5333ea2985325d"
+      }
+    }
+  ],
+  "minus3": [
+    {
+      "day": 120,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus3-prefix-v1-cpu/result.json",
+        "sha256": "e9b37fc35ac540b05fdfe73455c955e58aec5bc78f4201327a61587e0ef46ec4"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus3-prefix-saved-v1.json",
+        "sha256": "d8934c8ec88ed99ce54dadbcd3bcc0fda029e05c9b34fb04f29886027877761d"
+      }
+    },
+    {
+      "day": 240,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus3-continuation-v1-cpu/result.json",
+        "sha256": "04b1113873648b615efcf01a9a8f91b2dbbf48f731aa61796bdbcafb68238190"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus3-continuation-saved-v1.json",
+        "sha256": "9a2c5dfb20b779a446774a1590920e1c3c370885a9db06a864ffcc7d673a5a04"
+      }
+    },
+    {
+      "day": 360,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus3-continuation-v2-cpu/result.json",
+        "sha256": "91fe256b5f239dd9edee6dd2597e07d9c9c34635eea674c2926508b867115b2f"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus3-continuation-saved-v2.json",
+        "sha256": "64f88410b92bd7096b74f3159030e3dcdd7625c8b1d4570f5abbad36df090a72"
+      }
+    }
+  ],
+  "plus1": [
+    {
+      "day": 120,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-prefix-v1-cpu/result.json",
+        "sha256": "fb8300e5cb9a139f072b746ae05db844a28788f879e2f7edaf0b6c70c76b9a5d"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-prefix-saved-v1.json",
+        "sha256": "30c0f6e8435d45e9ab9f646f37433e76a446fcbb8d7917de1493ba2a4928fbc8"
+      }
+    },
+    {
+      "day": 240,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-continuation-v1-cpu/result.json",
+        "sha256": "6492a27f482caefb65a6d7990dc3b0904b6d003ed1c039c2c43272aae87c7a70"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-continuation-saved-v1.json",
+        "sha256": "596a8ed45fe23214a1f71054fe2de5f50d12e732f524826430064f30dbd2122d"
+      }
+    },
+    {
+      "day": 360,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-continuation-v2-cpu/result.json",
+        "sha256": "94ace4325e7f7072142ae4a8b6f976272b0ce8f5fbbdc61697ebc6de66919f7c"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-continuation-saved-v2.json",
+        "sha256": "59910421b0e1fabceb335d3ba67a159c3049ec9f2e0d97a3b7b31a38886e1c86"
+      }
+    }
+  ],
+  "minus1": [
+    {
+      "day": 120,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/result.json",
+        "sha256": "a1ba33f2632269cd123236ca6dd86344aea7b18b537ff46b0f3aef2e141651f0"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-saved-v1.json",
+        "sha256": "5ebcdfcd0a1e70843f8f623ce28f11104d75a42bb5823fd395e7a858cb437d52"
+      }
+    },
+    {
+      "day": 240,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-continuation-v1-cpu/result.json",
+        "sha256": "304434d2a9bf63d1cfa52158a0d06c1f09a325c76c787c3459b2c81ddbf22339"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-continuation-saved-v1.json",
+        "sha256": "f51da75284568a47bdf10d87511b5b3e6a6c043f72daedca5ce178e0adb24936"
+      }
+    },
+    {
+      "day": 360,
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-continuation-v2-cpu/result.json",
+        "sha256": "9be7dac697d6fcde31009b3f88edd8d26e368d9620909f5eda3ddcadfd9f9afa"
+      },
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-continuation-saved-v2.json",
+        "sha256": "97370fe247f846f0ab71f7158de9a7c8ef092836cbe2f66ddbb7515957dc29e8"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "resource_stop",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "producer_sha256": "5094037ddd3909caca1346176037523f5491620d011d0d81f8364ff2f45bca2a",
+  "record_source_sha256": "4fc150516b01f020e4428b0c72917d5029afa821a0506d7e8334b18576831935",
+  "original_kernel_sha256": {
+    "tke": "235b14725ca1d49a6a3ade8fd3c3f8f2093399e481035e919a7076c270dbe1b0",
+    "eke": "9285bd01a9b69ae91417c72ffe0de490d0eb13b172302fc88d7ef0c614a748e7"
+  },
+  "backend": "numpy",
+  "time_averaging_disabled": true,
+  "shared_immutable_initial_fills": {
+    "requested": 0,
+    "unique": 0
+  },
+  "jax": "0.11.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "enable_take_P_diss_adv_from_tke": false,
+  "steps": [],
+  "AD_calls": 0,
+  "stop_reason": "process_memory_limit",
+  "returncode": -15,
+  "resource_budget": {
+    "timeout_seconds": 1800,
+    "process_memory_mib": 11000,
+    "available_reserve_mib": 1800,
+    "sampled_peak_process_tree_mib": 11016.6484375,
+    "seconds": 107.86985179300245
+  }
+}

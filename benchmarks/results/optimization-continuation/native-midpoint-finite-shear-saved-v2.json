@@ -1,0 +1,163 @@
+{
+  "status": "verified",
+  "checks": 335457,
+  "physical_pairs_checked": 2048,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "levels": [
+    {
+      "label": "half-256",
+      "steps": 256,
+      "log_shear_change": 0.005,
+      "allocation": {
+        "PE_gain_J": 887853711216770.6,
+        "TKE_heat_J": 3140255989261308.5,
+        "physical_shear_J": 3723849432180987.5,
+        "BE_heat_J": 0.0,
+        "KE_change_J": -3723849432180954.0,
+        "independent_recovery_bound_J": 1570424.668745189,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 23419731702158.227
+      },
+      "maximum_internal_cap_fraction": 0.47678905021503315
+    },
+    {
+      "label": "full-256",
+      "steps": 256,
+      "log_shear_change": 0.01,
+      "allocation": {
+        "PE_gain_J": 937776756404932.4,
+        "TKE_heat_J": 3314986647415954.0,
+        "physical_shear_J": 3949146067559812.5,
+        "BE_heat_J": 0.0,
+        "KE_change_J": -3949146067559783.0,
+        "independent_recovery_bound_J": 1577199.8021353646,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 24062663739297.047
+      },
+      "maximum_internal_cap_fraction": 0.4945428055684624
+    },
+    {
+      "label": "full-512",
+      "steps": 512,
+      "log_shear_change": 0.01,
+      "allocation": {
+        "PE_gain_J": 937778861418987.4,
+        "TKE_heat_J": 3314994014966521.0,
+        "physical_shear_J": 3949150700612506.0,
+        "BE_heat_J": 0.0,
+        "KE_change_J": -3949150700612341.5,
+        "independent_recovery_bound_J": 3153487.245855289,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 24057824226974.98
+      },
+      "maximum_internal_cap_fraction": 0.4945406979300959
+    },
+    {
+      "label": "full-1024",
+      "steps": 1024,
+      "log_shear_change": 0.01,
+      "allocation": {
+        "PE_gain_J": 937779387606297.2,
+        "TKE_heat_J": 3314995856622756.5,
+        "physical_shear_J": 3949151858411282.0,
+        "BE_heat_J": 0.0,
+        "KE_change_J": -3949151858410971.5,
+        "independent_recovery_bound_J": 6306063.0131077785,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 24056614182019.395
+      },
+      "maximum_internal_cap_fraction": 0.4945401708509032
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_finite_shear_saved_v2.py",
+    "sha256": "4cb7ff055cd1f72e9307a54b9a1ba32a75ab32e533bc97554ff53e7bfa112035"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-saved-v2-specification.json",
+    "sha256": "6a14f6749e6856cc81541a4035f6234d65e9d822af3385099301e21ba5c308fa"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v2-cpu/result.json",
+    "sha256": "c45266a5081fdd0842f6fd10b9f937b7495f73b20311579aa2bcb379b6e494f9"
+  },
+  "prediction": [
+    {
+      "log_shear_change": 0.005,
+      "predicted_change_per_initial_bank": 0.14394200794777828,
+      "achieved_change_per_initial_bank": 0.14678552208691598,
+      "absolute_remainder_per_initial_bank": 0.0028435141391376945,
+      "error_fraction_of_predicted_change": 0.019754581582391937,
+      "direction_passes": true,
+      "finite_budget_passes": true
+    },
+    {
+      "log_shear_change": 0.01,
+      "predicted_change_per_initial_bank": 0.28788401589555657,
+      "achieved_change_per_initial_bank": 0.2991385652636791,
+      "absolute_remainder_per_initial_bank": 0.011254549368122573,
+      "error_fraction_of_predicted_change": 0.03909404047012353,
+      "direction_passes": true,
+      "finite_budget_passes": true
+    }
+  ],
+  "Taylor_order": 1.984761409373077,
+  "original_temporal_source_gates": [
+    {
+      "quantity": "PE_gain_J",
+      "fine_difference_initial_bank_fraction": 1.6057962337493897e-06,
+      "order_resolved": true,
+      "observed_order": 2.0001815056963435,
+      "passed": true
+    },
+    {
+      "quantity": "TKE_heat_J",
+      "fine_difference_initial_bank_fraction": 5.6202888046264646e-06,
+      "order_resolved": true,
+      "observed_order": 2.000181264923601,
+      "passed": true
+    },
+    {
+      "quantity": "BE_heat_J",
+      "fine_difference_initial_bank_fraction": 0.0,
+      "order_resolved": false,
+      "observed_order": null,
+      "passed": true
+    },
+    {
+      "quantity": "remaining_TKE_J",
+      "fine_difference_initial_bank_fraction": 3.6927641466856e-06,
+      "order_resolved": true,
+      "observed_order": 1.9998010268659219,
+      "passed": true
+    },
+    {
+      "quantity": "physical_shear_J",
+      "fine_difference_initial_bank_fraction": 3.5333214599609374e-06,
+      "order_resolved": true,
+      "observed_order": 2.0005785542990973,
+      "passed": true
+    },
+    {
+      "quantity": "KE_change_J",
+      "fine_difference_initial_bank_fraction": 3.5333210144042968e-06,
+      "order_resolved": true,
+      "observed_order": 2.000578694187009,
+      "passed": true
+    }
+  ],
+  "original_temporal_source_gates_pass": true,
+  "numerical_effect_error_per_initial_bank": 6.335676410675056e-06,
+  "numerical_effect_budget_passes": true,
+  "finite_trial_passes": true,
+  "finite_trial_criteria": {
+    "maximum_prediction_error_fraction": 0.1,
+    "maximum_numerical_error_fraction": 0.01,
+    "minimum_Taylor_order": 1.8,
+    "justification": "Separate new finite-trial budget: 10% of the predicted response for a roughly1% physical control change, with timestep contamination below1% of that response. This is not a changed derivative criterion or an uncertainty/adoption gate."
+  },
+  "scope": "Separate finite initial-shear trial in the homogeneous stable uncapped positive-bank midpoint hour. Original derivative and temporal criteria unchanged. The new 10% finite-effect budget applies only to this stated trial; no optimizer fit, uncertainty scale, global or physical adoption is established.",
+  "decision": "Read finite_trial_passes for the separately declared useful finite-change prediction decision. A verified negative outcome preserves the failed trial; further physics scope remains unresolved.",
+  "seconds": 26.26170336198993
+}

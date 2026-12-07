@@ -1,0 +1,335 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "retained paired time miss and independently resolved average-work diagnostic",
+      "passed": true
+    },
+    {
+      "name": "0.0 momentum passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "0.0 mixing passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "original paired allocation budget",
+      "passed": true
+    },
+    {
+      "name": "0.001 momentum passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "native predictor recovers independent averaged face response",
+      "passed": true
+    },
+    {
+      "name": "0.001 mixing passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "original paired allocation budget",
+      "passed": true
+    },
+    {
+      "name": "original paired mixing-response time criterion",
+      "passed": false
+    }
+  ],
+  "cases": {
+    "0.0": {
+      "runs": [
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-momentum-specification.json",
+            "sha256": "733fc279e05245752384c519b8ec5d59db59a37122ad78fe2be8b1097341dc3f"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-momentum.log",
+            "sha256": "bce637d83a468d8e2c6b7bb7148bc3b02fc671e536385649e5cca5c3c7ddd55a"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-momentum/result.json",
+            "sha256": "b3c1ae8c8cb7934059c2ca887c4772f8d84e28191ced4c6d877651487a3233ad"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing-specification.json",
+            "sha256": "3d2c0f1c6e7efa1d509109c106ef86d2a0dd43e84f9ff067a6d0c863e143eed7"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing.log",
+            "sha256": "a0123fdc4e6f46e4385093ce69434ffc991e60a7573fa7f3769f7bdfe68317b6"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing/result.json",
+            "sha256": "e2f9dfe151722994ea342977a2ba55d96b0ccbe13574db00c35c735ef72cc611"
+          }
+        }
+      ],
+      "east_shared_work_J": 726381551.1863046,
+      "east_physical": {
+        "accepted": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing/column-30-5-request-7.npz",
+          "sha256": "0c5913198d5546798be1d9d8b3f9f989de8e501950a985d3c155ac833bcaaaae"
+        },
+        "accepted_event": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing/column-30-5-event-7.npz",
+          "sha256": "fa1e323e148d680cd56fe1e2d80378a5df22c6ffbd815983496fa3eb1e2e144f"
+        },
+        "independent_moments": [
+          {
+            "moment": "end",
+            "passed": true,
+            "maximum_absolute_error": 2.4710736811866297e-21,
+            "maximum_original_tolerance_fraction": 1.721445739966075e-05
+          },
+          {
+            "moment": "mean",
+            "passed": true,
+            "maximum_absolute_error": 7.278790674215768e-21,
+            "maximum_original_tolerance_fraction": 3.067277307127316e-05
+          },
+          {
+            "moment": "mean_mu",
+            "passed": true,
+            "maximum_absolute_error": 2.1880525830961323e-19,
+            "maximum_original_tolerance_fraction": 5.9059639578641985e-05
+          },
+          {
+            "moment": "mean_kh",
+            "passed": true,
+            "maximum_absolute_error": 2.071918983795923e-20,
+            "maximum_original_tolerance_fraction": 8.287916705343986e-05
+          },
+          {
+            "moment": "heat",
+            "passed": true,
+            "maximum_absolute_error": 2.0732024550426563e-23,
+            "maximum_original_tolerance_fraction": 2.0656404038356215e-07
+          }
+        ],
+        "relative_mapping_error": 1.3813462044260459e-15,
+        "event_gap": 3.7227555567758657e-16,
+        "event_reference": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing/column-30-5-beta-column-30-5-80digit-moments.npz",
+          "sha256": "e45a5b56283a2ca80a68d7be2544acb5339fbc843948fa073975eaa905d1a5fe"
+        },
+        "local_bank_error": 1.4889251025954498e-20,
+        "local_bank_bound": 4.7680807596612e-18,
+        "transport_error_J": 1.3067619875073433e-08,
+        "transport_bound_J": 3.7802607902679646e-05,
+        "minimum_zeroenergy_support": 3.2294577064555034e-24,
+        "CN_reference": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing/column-30-5-beta-column-30-5-80digit-CN.npz",
+          "sha256": "ece9e1f3086b8563cb2ba5b959732cda87ffdd5def06d2cebd31c16af62da7ef"
+        },
+        "CN_checks": [
+          {
+            "field": "T",
+            "maximum_absolute_error": 1.844059577272566e-20,
+            "passed": true,
+            "inventory_relative_error": 5.847613993156708e-22
+          },
+          {
+            "field": "S",
+            "maximum_absolute_error": 5.80418083730601e-22,
+            "passed": true,
+            "inventory_relative_error": 3.6953697104176524e-26
+          }
+        ],
+        "source_error_J": 0.001960105262696743,
+        "source_bound_J": 2.970737990318033,
+        "mixing_work_J": 144942847385.49167,
+        "CN_mixing_work_J": 144942847385.4917,
+        "dissipation_J": 176830584208.90024,
+        "friction_credit_J": 1584446658.2270238,
+        "finite_enthalpy_change_J": 131326693322.62057,
+        "nonlinear_pressure_conversion_J": -13616154062.870615,
+        "physical_TKE_final_J": 134492844507.73508,
+        "finite_energy_error_J": 0.0005157022007174116,
+        "carry_energy_error_J": -6.564604770942773e-06,
+        "total_energy_error_J": 0.0015439810029797929,
+        "independent_work_error_J": -1.4523042271267195e-05,
+        "independent_observer_work_error_J": -5.7155264446865336e-05,
+        "endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing/column-30-5-beta-column-30-5-carry.npz",
+          "sha256": "a786b57563779d4010e2a0e280f097345c0543957ae18cf33085be48c3e3f5b4"
+        }
+      },
+      "allocation_shifts_J": {
+        "mixing_work_J": -17037494.057403564,
+        "dissipation_J": -7057948.439788818,
+        "friction_credit_J": -129190.54460287094,
+        "finite_enthalpy_change_J": -14745836.422149658,
+        "nonlinear_pressure_conversion_J": 2291657.63580513,
+        "physical_TKE_final_J": 23966251.95272827
+      },
+      "allocation_bound_J": 1450119519.6491144,
+      "allocation_passed": true
+    },
+    "0.001": {
+      "runs": [
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-momentum-specification.json",
+            "sha256": "ab0818f9efe8298c15cc4c6a24d3822b60094ef46f13348a352819f0e09aa74c"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-momentum.log",
+            "sha256": "4f8921d547cc52a1d76a5b75aef899ab223f4721fc790c903ed4cbd6084f4445"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-momentum/result.json",
+            "sha256": "8475ad4728c6fe4b512cea378f85cad9a39fe52307f4ed76c7aeb90899d0a501"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing-specification.json",
+            "sha256": "d38e5abd19d9d8c46a5fcc295ca6fae73521a38eedfd41da1851fd0970053df1"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing.log",
+            "sha256": "16172a4eef231a382c962706bd8d4b4be9c79464e4e18f8ab6e59517a1b43b7f"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing/result.json",
+            "sha256": "d4310ba2c0c75843719efb0342f92c9794a4b0bb925732932ff5aa18c0f8cb69"
+          }
+        }
+      ],
+      "east_shared_work_J": 726760906.8872435,
+      "shared_work_effect_J": 379355.70093894005,
+      "candidate_work_error_J": 0.0012851620558649302,
+      "east_physical": {
+        "accepted": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing/column-30-5-request-7.npz",
+          "sha256": "7cc1599d493f7294891e8bb9b303e82e5ed47a9c4c0629988df0aaa2c445546b"
+        },
+        "accepted_event": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing/column-30-5-event-7.npz",
+          "sha256": "89ba14676cf6290b3b8362623efd28385a1cef2d02f765aeecbd83a0b1c5c3a5"
+        },
+        "independent_moments": [
+          {
+            "moment": "end",
+            "passed": true,
+            "maximum_absolute_error": 1.8612491350470805e-21,
+            "maximum_original_tolerance_fraction": 1.525509089454886e-05
+          },
+          {
+            "moment": "mean",
+            "passed": true,
+            "maximum_absolute_error": 3.6088446729144736e-21,
+            "maximum_original_tolerance_fraction": 2.576951532179271e-05
+          },
+          {
+            "moment": "mean_mu",
+            "passed": true,
+            "maximum_absolute_error": 3.068234913578244e-19,
+            "maximum_original_tolerance_fraction": 8.842604411834173e-05
+          },
+          {
+            "moment": "mean_kh",
+            "passed": true,
+            "maximum_absolute_error": 3.4859292264327187e-20,
+            "maximum_original_tolerance_fraction": 7.96345829910246e-05
+          },
+          {
+            "moment": "heat",
+            "passed": true,
+            "maximum_absolute_error": 4.323054098710827e-24,
+            "maximum_original_tolerance_fraction": 4.319732467389736e-08
+          }
+        ],
+        "relative_mapping_error": 1.0321320418698353e-15,
+        "event_gap": 1.4364387474173735e-15,
+        "event_reference": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing/column-30-5-beta-column-30-5-80digit-moments.npz",
+          "sha256": "f2188d4ade6af3e6b7791d1793247b726db041a87a062d4a2503ef58d409bec2"
+        },
+        "local_bank_error": 9.210656120777963e-21,
+        "local_bank_bound": 4.7680807596612e-18,
+        "transport_error_J": 1.9630533643066883e-08,
+        "transport_bound_J": 3.780250838500588e-05,
+        "minimum_zeroenergy_support": 3.170690724460159e-24,
+        "CN_reference": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing/column-30-5-beta-column-30-5-80digit-CN.npz",
+          "sha256": "8a64cdc8f6d0caac1d4285517a31ccbc85ed12eafc4a80ec4ead2dd6c5b67275"
+        },
+        "CN_checks": [
+          {
+            "field": "T",
+            "maximum_absolute_error": 3.467182342742612e-20,
+            "passed": true,
+            "inventory_relative_error": 2.2877463846569697e-21
+          },
+          {
+            "field": "S",
+            "maximum_absolute_error": 3.138216123851674e-21,
+            "passed": true,
+            "inventory_relative_error": 1.25281528285941e-24
+          }
+        ],
+        "source_error_J": 0.0039481084095314145,
+        "source_bound_J": 2.970737948200929,
+        "mixing_work_J": 144943019360.5514,
+        "CN_mixing_work_J": 144943019360.55136,
+        "dissipation_J": 176830717837.87827,
+        "friction_credit_J": 1584826015.3760688,
+        "finite_enthalpy_change_J": 131326841370.18994,
+        "nonlinear_pressure_conversion_J": -13616177990.362576,
+        "physical_TKE_final_J": 134492918260.84644,
+        "finite_energy_error_J": -0.0011618935477243177,
+        "carry_energy_error_J": 1.1872873459226199e-05,
+        "total_energy_error_J": 0.005166416705797743,
+        "independent_work_error_J": -4.286006166776337e-07,
+        "independent_observer_work_error_J": 3.2592372588888774e-05,
+        "endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.001-mixing/column-30-5-beta-column-30-5-carry.npz",
+          "sha256": "b8d12d49038b468afc0f782d67474cc218672818bbc9f8e7692927a4ae05fa72"
+        }
+      },
+      "allocation_shifts_J": {
+        "mixing_work_J": -17061982.050964355,
+        "dissipation_J": -7076989.544464111,
+        "friction_credit_J": -129238.67611670494,
+        "finite_enthalpy_change_J": -14766932.38041687,
+        "nonlinear_pressure_conversion_J": 2295049.669189453,
+        "physical_TKE_final_J": 24009732.919433594
+      },
+      "allocation_bound_J": 1450119519.6491144,
+      "allocation_passed": true,
+      "predicted_mixing_effect_J": 171975.0597229004,
+      "fine_effect_J": 196463.05326843262,
+      "response_shift_J": -24487.993545532227,
+      "response_budget_J": 2953.7127321848784,
+      "response_allowance_J": 2789.301653686877,
+      "relative_shift": 0.12464426841658437,
+      "response_passed": false
+    }
+  },
+  "native_stages": 2,
+  "physical_roots": 4,
+  "seconds": 22.33632291101094,
+  "beta": "0.001",
+  "stage": "matched-time-accuracy",
+  "case_label": "0.001",
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_viscosity_predictor_v1.py\", line 148, in <module>\n    check(case[\"response_passed\"], \"original paired mixing-response time criterion\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_viscosity_predictor_v1.py\", line 45, in check\n    assert condition, name\n           ^^^^^^^^^\nAssertionError: original paired mixing-response time criterion\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_viscosity_predictor_v1.py",
+    "sha256": "c444dd09d33079fe2eb5295a898557999d36cfbd9e7dd6387763dd1db6447278"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-specification.json",
+    "sha256": "9a98bca251b7d7d44e8f33bc85830fcecc56504f255bc9cac906dc2bf77b04c4"
+  }
+}

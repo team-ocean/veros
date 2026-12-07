@@ -1,0 +1,41 @@
+{
+  "status": "running",
+  "stage": "fixed-viscosity-friction forecast",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "reuse the captured native state from the independently accepted replay",
+      "passed": true
+    },
+    {
+      "name": "retain the first prefix stop failure",
+      "passed": true
+    },
+    {
+      "name": "retained state exactly reproduces the verified tracer and equation-of-state carry",
+      "passed": true
+    },
+    {
+      "name": "reuse the verified material combined momentum response",
+      "passed": true
+    },
+    {
+      "name": "retain the original five wet face supports",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 11.09707320999587,
+  "accepted_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-v1-cpu/accepted-state.npz",
+    "sha256": "e63babd8c568872a0bfbca74bc15e526f5ba1dbf9bc3fc2e3f4a69ca85515c6f"
+  }
+}

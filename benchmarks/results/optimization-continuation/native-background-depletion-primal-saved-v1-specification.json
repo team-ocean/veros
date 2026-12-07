@@ -1,0 +1,29 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_primal_saved_v1.py",
+    "sha256": "9201805a7cb1107257015b4ca8e494ac879dec10298e3078f1977883f046713a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-primal-v1-cpu/result.json",
+    "sha256": "311b0d9b0a81d55e28fe349b6df3e0c540ea1247a9f62db1b824ff108e54ddbd"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-primal-v1-guard.json",
+    "sha256": "6f1b2517e9a85af6a46a594c12da9867f8f75c4d750f0dbd0c2737a09dbafdfc"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "question": "Does the saved second native pair satisfy all unchanged physical gates?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-specification.json",
+    "sha256": "29cba46005de5eb9098cba074e01023b0b6b056cd81f2de3ee8d69e07937d093"
+  }
+}

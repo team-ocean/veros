@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_no_remat_verification.py",
+    "sha256": "96fa99a642842366217d4d6e771be80c876202f52abef30e94f1b1156c8c8d80"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-jvp-gpu/result.json",
+      "sha256": "a6e87ce76f2907e0b1560f0ef0d6768b96df4bd69a24a0017a990b45270f9674"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-jvp-gpu-guard.json",
+      "sha256": "8ccee2362dfd42a9c5daf2dbacdbce6a59568de020b30fce0be5d6c774d01611"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-reverse-gpu/result.json",
+      "sha256": "dcf42fb021ea4294f98b17c3e4845b182838d3b3befaa644d79cf88cfec8d990"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-reverse-gpu-guard.json",
+      "sha256": "58e6da185e451a924e80cf1ae94be8f2118a40eaf14ba0c5eb0d00ac6a0048bc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+      "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-capture-gpu/result.json",
+      "sha256": "b4d4fc75a16ff54aa6bc063d3a6f0b7588380016903229e178d7aa40ecd0dfb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-unique-gpu/result.json",
+      "sha256": "c40a817534d9b8f8e8748e2e5f5f84e42939ddde76fdedd24e71a866ee97b5dd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    }
+  ],
+  "step_rematerialization": false,
+  "native_ordinary_bitwise_fields": 124,
+  "native_full_tangent_bitwise_fields": 124,
+  "native_cell_tangent_bitwise_fields": 124,
+  "original_carry_gradient_bitwise_fields": 124,
+  "full_jvp_contraction": -2.5353567590306003,
+  "full_adjoint_contraction": -2.5354200107695535,
+  "cell_jvp_contraction": -0.008040711191639016,
+  "cell_adjoint_contraction": -0.007911168135138893,
+  "full_transpose_matches": false,
+  "cell_transpose_matches": false,
+  "guarded_seconds": 174.68333764298586,
+  "peak_process_tree_mib": 2137.86328125,
+  "production_change_adopted": false,
+  "original_full_gate_cleared": false,
+  "completed_case": false,
+  "scope": "The existing public per-step checkpoint=False option preserves the native ordinary state, full and selected-entry JVPs, and all saved carry-gradient bytes. Both strict transpose failures remain. Disabling per-step rematerialization is not a remedy on this tested configuration. No broader cause or full trajectory acceptance is established."
+}

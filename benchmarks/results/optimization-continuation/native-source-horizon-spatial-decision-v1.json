@@ -1,0 +1,82 @@
+{
+  "status": "native64to128paired_spatial_screen_passes_original32to64failure_retained",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-reverse-decision-v1.json",
+    "sha256": "1a9be8f1a45e48726eaa9ba0b28811467eab24cd0dbf8b8c1ce22c4cfbc87483"
+  },
+  "question": "Does fixed-domain spatial refinement preserve the original time-accurate useful circulation response through its first funding limit?",
+  "map": "Same V19instantaneous-viscosity production and compensated-continuity arithmetic,original64x2x4tile and physical field continuation. Original controls1and1.001,3H=2.63671875s.32and128cellruns change only domain discretization and dimension/scope declarations.",
+  "coarse_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-spatial-coarse-decision-v1.json",
+    "sha256": "e0fc398e648deab7f7ff447ed42648e65be41ca97d5f47d642ab4de7724eb86a"
+  },
+  "coarse_saved": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-saved-v1-cpu/result.json",
+    "sha256": "390493937752622c8ac33f66ac55c8f414e3353def088ccb951f273dbad6f18f"
+  },
+  "finer_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v3-cpu/result.json",
+    "sha256": "b971654f5696fcdefdf20d92c1638cb6f01a9ac4644e1309b08cd38241bed650"
+  },
+  "finer_saved": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-saved-v2-cpu/result.json",
+    "sha256": "ba7015fd8454b2b162d6481575549fb1147c8618696e2ea7b6e82639b1894865"
+  },
+  "verified": {
+    "effects_J": {
+      "32": 36505.64564085007,
+      "64": 36445.3722486496,
+      "128": 36430.139971256256
+    },
+    "coarse32to64_shift_J": -60.27339220046997,
+    "coarse32to64_passed": false,
+    "finer64to128_shift_J": -15.232277393341064,
+    "finer64to128_passed": true,
+    "unchanged_effect_limit_J": 35.8576027387391,
+    "conservative_point_work_allowance_J": 0.12,
+    "observed_three_grid_order": 1.9843896055286145,
+    "interpretation": "A paired native64to128screen passes the original frozen budget. The32to64screen remains failed. Observed order is descriptive and does not certify continuum error or joint space/time convergence.",
+    "independent_physics": "All12new256/1024nodeintervals pass original independent source,CN,root,moments,TKE/background-energy,tracer,enthalpy,pressure,momentum,continuity,free-surface,global-volume and .01Jpoint-work equations. Six accepted512node64intervals reused. All176histories connect exactly. Initial domain,total energy,bank,tracer inventories,mode kinetic energy,coincident-face velocities and smooth cell averages preserved.",
+    "dimension_proof": "Original176field64initial/endpoint replay is bitwise. Versioned exact source transformations contain only extent/shape declarations,scope guards,imports and descriptive metadata; physical/adaptive algorithms unchanged. Trial trace512rows remains trial count,not node count."
+  },
+  "retained_failure": {
+    "failed_batch": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v2-cpu/result.json",
+      "sha256": "9aa89b89b1c892f4ea2c8cff329943c465701f861b8cc6b737e17085500b01ba"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v2-guard.json",
+      "sha256": "8c24927ba4468b4c49458f928362ab6777479daa25fa8ddd4eb3650fec0053c2"
+    },
+    "cause": "Standalone audit_producer checksum was stale after pre-run descriptive-metadata edit. The same sources list already held the correct hash. First128native interval completed and was captured; checksum assertion stopped before launching audit.",
+    "requested_audit_counter_is_not_executed_count": true,
+    "actual_native_steps_before_stop": 1,
+    "actual_independent_audits_before_stop": 0,
+    "recovered_saved_audit": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-spatial-128-audit-recovery-v1-cpu/result.json",
+      "sha256": "8f3abdf44cd3c5521bb30cd52ab8a0970d01386cbc7acfe905afba410800a5f7"
+    },
+    "recovery": "Corrected duplicate checksum in a new audit specification. Original failed source/spec/result preserved. Saved first128endpoint independently passes,then only five missing native intervals are computed. No physical source or criterion changes,no native rerun."
+  },
+  "cost": {
+    "recorded_utc": "2026-11-16T01:09:14.444403+00:00",
+    "activation_start_utc": "2026-11-16T00:49:20+00:00",
+    "active_minutes": 19.907406716666667,
+    "decision_stages": 6,
+    "guarded_seconds": 121.65941001000465,
+    "peak_process_tree_MiB": 1920.30078125,
+    "new_native_steps": 13,
+    "breakdown": "One64bitwise replay,six32steps,one128step in stoppedbatch,five missing128continuations. Twelve actual independent physical audits; two saved-only verifications; no AD.",
+    "unique_accepted64intervals_reused": 6
+  },
+  "scientific_status": "Frozen64cellresponse now has separately passing cumulative tangent/original signed163fieldfinite/Taylor/useful prediction,complete input reverse/replay,paired time and64to128paired spatial evidence through first funding limit. Original32coarsefailure,oldermapfailures,uncapped/adoption and long-term failures remain. This is a linear-EOS flat fully wet research tile,not general-ocean or physical-adoption support.",
+  "next_question": "Immediately after the first limiting background debit,can one further original64cellinterval preserve strict nonnegative stores and original circulation prediction? Reuse the five original-control176fieldendpoints and164fieldbaseline tangent. Admit one post-limit ordinary interval per original control,with independent physical audits,before any extra reverse/time/spatial computation. Stop on first physical miss. This tests the nearly depleted bank branch directly,not a blind longer integration.",
+  "engineering": "No new production increment. Dimension extensions and experimental physics remain research-only. Human-authored continuity26ea2512is already in PR887; last exact-headCI14success/2running. No merge.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan": "unchanged",
+    "scientific_acceptance": "unchanged"
+  }
+}

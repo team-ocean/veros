@@ -1,0 +1,36 @@
+.F.F                                                                     [100%]
+=================================== FAILURES ===================================
+_______ test_enthalpy_advection_preserves_occupied_inventory[False-True] _______
+test/energy_projection_test.py:277: in test_enthalpy_advection_preserves_occupied_inventory
+    assert abs(float(jnp.sum(contribution))) < 1e-12 * float(jnp.sum(jnp.abs(contribution)))
+E   AssertionError: assert 1179773.3600993636 < (1e-12 * 32749968.963742845)
+E    +  where 1179773.3600993636 = abs(1179773.3600993636)
+E    +    where 1179773.3600993636 = float(Array(1179773.36009936, dtype=float64))
+E    +      where Array(1179773.36009936, dtype=float64) = <function sum at 0x71f97409bed0>(Array([[[ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [-2.55409207e+04,  5.08....74961452e+05],\n        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          4.81307730e+02]]], dtype=float64))
+E    +        where <function sum at 0x71f97409bed0> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   32749968.963742845 = float(Array(32749968.96374284, dtype=float64))
+E    +    where Array(32749968.96374284, dtype=float64) = <function sum at 0x71f97409bed0>(Array([[[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00],\n        [2.55409207e+04, 5.08042835e+04, 3.6...9e+05, 3.74961452e+05],\n        [0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 4.81307730e+02]]],      dtype=float64))
+E    +      where <function sum at 0x71f97409bed0> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +      and   Array([[[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00],\n        [2.55409207e+04, 5.08042835e+04, 3.6...9e+05, 3.74961452e+05],\n        [0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 4.81307730e+02]]],      dtype=float64) = <PjitFunction of <function abs at 0x71f973f28e00>>(Array([[[ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [-2.55409207e+04,  5.08....74961452e+05],\n        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          4.81307730e+02]]], dtype=float64))
+E    +        where <PjitFunction of <function abs at 0x71f973f28e00>> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.abs
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_______ test_enthalpy_advection_preserves_occupied_inventory[True-True] ________
+test/energy_projection_test.py:277: in test_enthalpy_advection_preserves_occupied_inventory
+    assert abs(float(jnp.sum(contribution))) < 1e-12 * float(jnp.sum(jnp.abs(contribution)))
+E   AssertionError: assert 1108654.152469832 < (1e-12 * 42414422.153266475)
+E    +  where 1108654.152469832 = abs(1108654.152469832)
+E    +    where 1108654.152469832 = float(Array(1108654.15246983, dtype=float64))
+E    +      where Array(1108654.15246983, dtype=float64) = <function sum at 0x71f97409bed0>(Array([[[ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [ 8.12022772e+03, -2.28....06317770e+05],\n        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n         -3.18553927e+03]]], dtype=float64))
+E    +        where <function sum at 0x71f97409bed0> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   42414422.153266475 = float(Array(42414422.15326647, dtype=float64))
+E    +    where Array(42414422.15326647, dtype=float64) = <function sum at 0x71f97409bed0>(Array([[[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00],\n        [8.12022772e+03, 2.28579713e+04, 1.8...6e+05, 3.06317770e+05],\n        [0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 3.18553927e+03]]],      dtype=float64))
+E    +      where <function sum at 0x71f97409bed0> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +      and   Array([[[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00],\n        [8.12022772e+03, 2.28579713e+04, 1.8...6e+05, 3.06317770e+05],\n        [0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 3.18553927e+03]]],      dtype=float64) = <PjitFunction of <function abs at 0x71f973f28e00>>(Array([[[ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [ 8.12022772e+03, -2.28....06317770e+05],\n        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n         -3.18553927e+03]]], dtype=float64))
+E    +        where <PjitFunction of <function abs at 0x71f973f28e00>> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.abs
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/energy_projection_test.py::test_enthalpy_advection_preserves_occupied_inventory[False-True]
+FAILED test/energy_projection_test.py::test_enthalpy_advection_preserves_occupied_inventory[True-True]
+2 failed, 2 passed in 11.62s

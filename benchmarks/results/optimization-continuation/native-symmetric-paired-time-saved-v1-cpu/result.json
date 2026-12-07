@@ -1,0 +1,231 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "five new native intervals terminal and captured",
+      "passed": true
+    },
+    {
+      "name": "both changed coarse intervals independently satisfy original physical criteria",
+      "passed": true
+    },
+    {
+      "name": "coarse audit binds exact new physical interval",
+      "passed": true
+    },
+    {
+      "name": "new coarse work scalar matches independently integrated arrays",
+      "passed": true
+    },
+    {
+      "name": "both changed coarse intervals independently satisfy original physical criteria",
+      "passed": true
+    },
+    {
+      "name": "coarse audit binds exact new physical interval",
+      "passed": true
+    },
+    {
+      "name": "new coarse work scalar matches independently integrated arrays",
+      "passed": true
+    },
+    {
+      "name": "all176 coarse and fine initial fields bitwise equal",
+      "passed": true
+    },
+    {
+      "name": "all176 fields carried without reset",
+      "passed": true
+    },
+    {
+      "name": "all original independent halfstep physical criteria verified",
+      "passed": true
+    },
+    {
+      "name": "audit bound to exact captured interval",
+      "passed": true
+    },
+    {
+      "name": "independent longdouble physical work matches saved scalar within .01J",
+      "passed": true
+    },
+    {
+      "name": "all original independent halfstep physical criteria verified",
+      "passed": true
+    },
+    {
+      "name": "audit bound to exact captured interval",
+      "passed": true
+    },
+    {
+      "name": "independent longdouble physical work matches saved scalar within .01J",
+      "passed": true
+    },
+    {
+      "name": "same original final physical time",
+      "passed": true
+    },
+    {
+      "name": "all176 coarse and fine initial fields bitwise equal",
+      "passed": true
+    },
+    {
+      "name": "all176 fields carried without reset",
+      "passed": true
+    },
+    {
+      "name": "all original independent halfstep physical criteria verified",
+      "passed": true
+    },
+    {
+      "name": "audit bound to exact captured interval",
+      "passed": true
+    },
+    {
+      "name": "independent longdouble physical work matches saved scalar within .01J",
+      "passed": true
+    },
+    {
+      "name": "all original independent halfstep physical criteria verified",
+      "passed": true
+    },
+    {
+      "name": "audit bound to exact captured interval",
+      "passed": true
+    },
+    {
+      "name": "independent longdouble physical work matches saved scalar within .01J",
+      "passed": true
+    },
+    {
+      "name": "same original final physical time",
+      "passed": true
+    },
+    {
+      "name": "changed startup coarse response reproduced from full arrays",
+      "passed": true
+    },
+    {
+      "name": "fine response reproduced independently within .01J",
+      "passed": true
+    },
+    {
+      "name": "independent original1percent decision agrees",
+      "passed": true
+    },
+    {
+      "name": "symmetric physical work decomposition reconstructs time difference",
+      "passed": true
+    },
+    {
+      "name": "symmetric physical work decomposition reconstructs time difference",
+      "passed": true
+    },
+    {
+      "name": "control-difference decomposition reconstructs failed response screen",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "seconds": 0.19444427599955816,
+  "stage": "complete",
+  "paired_time_screen_passed": true,
+  "coarse_effect_J": 4009.512927532196,
+  "fine_effect_J": 3993.7875162363052,
+  "effect_shift_J": -15.725411295890808,
+  "original_effect_shift_limit_J": 35.8576027387391,
+  "effect_shift_fraction_of_frozen_prediction": 0.0043855166254328825,
+  "per_interval": [
+    {
+      "control": 1.0,
+      "halfstep": 0,
+      "work_J": 843752051975.8348,
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-cpu/baseline-fine0-audit/result.json",
+        "sha256": "cbbdb74a86ddc56e64fb559fa43ce8d816e5a5a9d9ea77768a38aaaf19bb69ed"
+      },
+      "global_energy_residual_J": 0.24591791770278676,
+      "original_global_bound_J": 6951.496928629252
+    },
+    {
+      "control": 1.0,
+      "halfstep": 1,
+      "work_J": 842594177012.2539,
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-cpu/baseline-fine1-audit/result.json",
+        "sha256": "ac058618c4420814329ab14d995713cfcd8a4b092839141c32a308176998c1c1"
+      },
+      "global_energy_residual_J": 0.8766807846086565,
+      "original_global_bound_J": 6950.391659532
+    },
+    {
+      "control": 1.001,
+      "halfstep": 0,
+      "work_J": 843752052971.7395,
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-cpu/useful-fine0-audit/result.json",
+        "sha256": "087cf3dc8b849b499bbff906e7d535878828f79fa36ba7fc0994ecd729fc9ddf"
+      },
+      "global_energy_residual_J": -0.4931331637843162,
+      "original_global_bound_J": 6951.502388582435
+    },
+    {
+      "control": 1.001,
+      "halfstep": 1,
+      "work_J": 842594180010.1367,
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-cpu/useful-fine1-audit/result.json",
+        "sha256": "16b341f245a387044270c188430eca2159d5028c081057f2da2878767e9dee78"
+      },
+      "global_energy_residual_J": 0.507555563461751,
+      "original_global_bound_J": 6950.397119487485
+    }
+  ],
+  "symmetric_decomposition": [
+    {
+      "control": 1.0,
+      "coefficient_term_J": 2058641.037313205,
+      "stratification_term_J": -168964.44266619778,
+      "direct_time_difference_J": 1889676.59464705
+    },
+    {
+      "control": 1.001,
+      "coefficient_term_J": 2058625.150736558,
+      "stratification_term_J": -168964.28150084615,
+      "direct_time_difference_J": 1889660.869235754
+    }
+  ],
+  "response_decomposition": {
+    "coefficient_term_J": -15.88657664693892,
+    "stratification_term_J": 0.16116535163018852,
+    "direct_time_difference_J": -15.725411295890808
+  },
+  "actual_histories": [
+    {
+      "control": 1.0,
+      "initial_previous_temp_tendency_zero": true,
+      "initial_previous_momentum_tendency_zero": true,
+      "first_actual_temp_tendency_max": 3.136542335495405e-05,
+      "second_previous_temp_tendency_exactly_first": true
+    },
+    {
+      "control": 1.001,
+      "initial_previous_temp_tendency_zero": true,
+      "initial_previous_momentum_tendency_zero": true,
+      "first_actual_temp_tendency_max": 3.139678877940039e-05,
+      "second_previous_temp_tendency_exactly_first": true
+    }
+  ],
+  "decision": "The complete symmetric-tracer native map passes the original paired1%time-effect allowance with all physical audits and complete176-field carry verified. Original AB and Euler-startup failures remain retained. This paired screen is not a continuum-time bound or validation of the new map derivative.",
+  "decomposition_scope": "Exact algebraic allocation between coefficient and stratification changes. Both are coupled outcomes; these terms do not establish a causal AB-startup mechanism. The recorded nonstationary startup histories motivate a separate bounded counterfactual only if it can distinguish startup from the coupled temporal scheme.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_paired_time_saved_v1.py",
+    "sha256": "8ab515346b59cc76f82e567c809519cfb392ea3a7f45caf31ca2ad2b37cf57c6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-saved-v1-specification.json",
+    "sha256": "1048e173218b6a63cb8376baf542a21e24b8647f0849c040eb979dbeaf1cc08b"
+  }
+}

@@ -1,0 +1,60 @@
+F.                                                                       [100%]
+=================================== FAILURES ===================================
+________________ test_tke_energy_partition_independence[numpy] _________________
+
+backend = 'numpy'
+
+    @pytest.mark.parametrize("backend", ("numpy", "jax"))
+    def test_tke_energy_partition_independence(backend):
+        pytest.importorskip("mpi4py")
+        if backend == "jax":
+            pytest.importorskip("mpi4jax")
+        launcher = shutil.which("mpiexec")
+        if launcher is None:
+            installed = Path(sys.executable).with_name("mpiexec")
+            if not installed.exists():
+                pytest.skip("requires mpiexec")
+            launcher = str(installed)
+        kernel = Path(__file__).with_name("tke_energy_kernel.py")
+        environment = dict(os.environ, PYTHONPATH=str(kernel.parents[2]), JAX_PLATFORMS="cpu",
+                           VEROS_DEVICE="cpu", VEROS_USE_SPECIAL_TDMA="0", UCX_TLS="tcp,self",
+                           OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1")
+        results = []
+        for ranks in (1, 2, 4):
+>           completed = subprocess.run([launcher, "-n", str(ranks), sys.executable, str(kernel), backend],
+                                       env=environment, capture_output=True, text=True, timeout=90)
+
+test/distributed/tke_energy_mpi_test.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.14/subprocess.py:557: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.14/subprocess.py:1221: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.14/subprocess.py:2154: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['/home/dion/codes/veros/env/veros-verification...>
+endtime = 115060.53797418, orig_timeout = 90
+stdout_seq = [b'Importing core modules\n', b' Using computational backend numpy on cpu\n', b' Runtime settings are now locked\n\n']
+stderr_seq = [b'Traceback (most recent call last):\n  File "/home/dion/codes/veros/test/distributed/tke_energy_kernel.py", line 81,...^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: unexpected array size: new_size=1, got array with arr_size=0\n\n']
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['/home/dion/codes/veros/env/veros-verification/bin/mpiexec', '-n', '4', '/home/dion/codes/veros/env/veros-verification/bin/python', '/home/dion/codes/veros/test/distributed/tke_energy_kernel.py', 'numpy']' timed out after 90 seconds
+
+/usr/lib/python3.14/subprocess.py:1268: TimeoutExpired
+=========================== short test summary info ============================
+FAILED test/distributed/tke_energy_mpi_test.py::test_tke_energy_partition_independence[numpy]
+1 failed, 1 passed in 110.29s (0:01:50)

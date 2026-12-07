@@ -1,0 +1,99 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_active_candidate_root_v1.py",
+    "sha256": "d2f8fbb8b2cfd682f7ee683fefa6bce396634efedf613cdc4e052b06bc7c4367"
+  },
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_candidate_history_events_v1.py",
+      "sha256": "31e116d199dd5309f7d6c7aa4adff8143497e7dcd41f534b590a7e70e420dc16"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_candidate_history_reference_v1.py",
+      "sha256": "1781273f83266fa7cc6f189e8a938ee118dc092b1bc90b473654926dc32caab9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_candidate_history_ode_v1.py",
+      "sha256": "677662c5048212168742fa9a4c8c4938b7c83f073b53de6423afabaa7a482ce4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "5c0118cc79fb22aa134010fb4f5062caf3b856d9afb80a150bd670e5ed5aeac2"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_physical_column_audit_v2.py",
+      "sha256": "24aa66c39e644c086129219396a2cf95bc2c133d9e3adf6e77cfb5cf41fd8bd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "branch_screen": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-floor-history-screen-v1-cpu/result.json",
+    "sha256": "f5e2a7d27469ad6b46babc8aa3413fce2a67d674b5ba68363ef143c9fc8ef200"
+  },
+  "native_conditional": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-v1-cpu/result.json",
+    "sha256": "706e87ebbd7fd7a9bfc643ea6548eea50c002403df402c76fe1ff18abae3cd80"
+  },
+  "old_implicit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-implicit-v1-cpu/result.json",
+    "sha256": "1d0c5bc69c7ea0d97c3e2309206bdeb097b92032b6dc568e4a87a1c4176efcbf"
+  },
+  "native_AD": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/result.json",
+    "sha256": "ba0e946528ddfc156711d0ea392f7f4937dda410b29ea48fd2afd783ead137c9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-physical-solve-decision-v1.json",
+    "sha256": "c216ac8c73c22db09f7658404c959caf4502f105108ed01136d0aef8f2843fff"
+  },
+  "question": "Canthespecifiedphysical-viscosityhistorylawretainoriginalphysicalandprecisioncriteriaintheactualactive-columnconditionalroot?",
+  "hypothesis": "Thechangeisolatedtobelow-floorhistorycanbehandledbytheexistingcontinuousaffineeventalgorithmwithfloor-Prandtlbranchbounds,andthephysicalrootremainsenergyconsistent.",
+  "alternative": "Newbranchcrossings,constitutiveevents,rootconditioningorphysicalbudgetsbreaktheexistingcriteria;stopbeforeresponseclaims.",
+  "physics": "Sameactual170E54S14-levelacceptedsecond900s43200shalf,unchangedincomingT/S/U/V/TKE/EKE/generatedhistoryandpowers. OnlyRiusesprevious/max(mu_floor,raw). No alteredcontrol,source,seed,clockorenergycriterion.",
+  "method": "Separate research event kernel,derivedfromunchangedpublicalgorithm:floor-normalizedRi,Prandtlintermediateconstantthermalbranchonlyabovetheviscosityfloor,andfloor-basedminimumPrandtl/thermalcrossingbounds. Existing27x27nativeJacobianisafixedrootpreconditioneronly,notacandidatederivative.",
+  "criteria": "Original16rootcalls,root1e-13,tighterwork.01J,moments1e-11/1e-16,mapping/events1e-13,strictpositiveenergy,backgroundsupport,bank/source500eps,inventory1e-12,work.01J,PE/global464.8836089478129J. Twocompleteindependentfull-lawODEconditionaltrajectoriescheckmomentswithoutusingeventtimes. MP80propagationandsurfacealgebra,CN,EOS/pressureandphysicalsourcechecksremainindependent.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_conditionals": 16,
+    "physical_roots": 1,
+    "full_law_ODEs": 2,
+    "maximum_rhs_per_ODE": 6000,
+    "MP_event_references": 1,
+    "MP_event_exponentials": 57,
+    "MP_CN_solves": 4,
+    "pressure_integrals": 28,
+    "MP_work_density_evaluations": 52,
+    "new_AD": 0
+  },
+  "stop_rule": "Firstdomain/root/ODE/independentphysical/precision/resourcefailurestops;preservefirstfailureanddiagnoseonlythechangedlaw. No largercap,changedstate/source/control/criterion. Passadmitscandidatelocalresponse/physicaltrialsbeforebroaderactive-responseclaims.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-candidate-root-v1-sources.zip",
+    "sha256": "776be61333e0a3f44abda5efa36fb2b4c202bf9aab26183e57110319d285e9da"
+  }
+}

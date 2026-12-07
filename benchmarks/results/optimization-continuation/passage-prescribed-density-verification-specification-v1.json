@@ -1,0 +1,271 @@
+{
+  "status": "frozen_not_launched",
+  "version": 1,
+  "created_utc": "2026-10-30T16:41:56.702071+00:00",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_verification_v1.py",
+    "sha256": "0f5db98f31a4855dec7377f1b1137d715854c4504b356ef7892e327a4f277be8"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_verification_v1_guard.py",
+    "sha256": "127bcdafb501f976ab67be1f9290ddd0a7befae326f31fc27014ede5f6e3d67f"
+  },
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "experiment_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu-guard.json",
+    "sha256": "ba2297bbc23365a894bfc3af929f87738eac0598e084401b8dffc7a79d732f0d"
+  },
+  "bound_inputs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_v1.py",
+      "sha256": "c9e9cdcba64b7f07f700429167a1783afd7ffcba5fdbfdb934e4c6cf41b9400a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-specification-v1.json",
+      "sha256": "315e486c51f1a44b09b6f7cc1cc3e5dbd039fa2c77e3fd500e39250b90e08bf5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-initial.npz",
+      "sha256": "c0f2c34863b6dc3f47f6ec92d32194ffc7bd239626ee6cdfcfe823f5d0bdb6cd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-coupled-first.npz",
+      "sha256": "479bb7907c9e5b4f6bcfffd6f61addbe2e35a528fa970553382627f0db5898e0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-coupled-initial-pressure.npz",
+      "sha256": "54db03cb272c9fd07f5803bec8c8d7b134c0fc95e662e68b640bf37dc6ec06a2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-prescribed-initial-pressure.npz",
+      "sha256": "54db03cb272c9fd07f5803bec8c8d7b134c0fc95e662e68b640bf37dc6ec06a2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h2-initial.npz",
+      "sha256": "d38e942c7c65818a1d74bf94ac73ac0dd8eb70f6d655c437b3275e9f378c92e9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/h2-v2-initial.npz",
+      "sha256": "1084a290f4c35073cc96fbbe0ab0d5765c0da46f57f7d94646db7806d4d18087"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/h2-v2-endpoint.npz",
+      "sha256": "1354e8cef50e05e827c84632e2a141a8ff42e5c04095788e63fe2e18f5df03f2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h2-hydrostatic.npz",
+      "sha256": "54db03cb272c9fd07f5803bec8c8d7b134c0fc95e662e68b640bf37dc6ec06a2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h2-endpoint.npz",
+      "sha256": "db8cb94dab43a3af8927d7bdfec21f675f7c74a4052a639ae82e56c11402a9cb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-external-work-inputs.npz",
+      "sha256": "b011e8cf3895415b806cf36a753a87f12b059f80063821458ded6628c8603144"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-prescribed-first.npz",
+      "sha256": "479bb7907c9e5b4f6bcfffd6f61addbe2e35a528fa970553382627f0db5898e0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-work-velocities.npz",
+      "sha256": "49c27b4cf0cb7fb90ae611840dc4e44cbde6fa8e1314e903476528aae1823ed3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h2-endpoint.npz",
+      "sha256": "a9caa688850e73bdb148c21624279b6cf7b8669f47afadf63784cc0e8935c6b7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-initial.npz",
+      "sha256": "5eef5477d128bfa94472576037341a8ed1a091dad4b8888ec4c601bfe5a53c1c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-coupled-first.npz",
+      "sha256": "43cc72ef303b60183d9769a6ceeebd0d52bfb1094889c2c57446b6630a5aa16f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-coupled-initial-pressure.npz",
+      "sha256": "61ff478039ad4ce734ac9cf1966c7cca310f11639e4872b9d749410c2a4d2477"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-prescribed-initial-pressure.npz",
+      "sha256": "61ff478039ad4ce734ac9cf1966c7cca310f11639e4872b9d749410c2a4d2477"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h4-initial.npz",
+      "sha256": "353ba45192d0d665738f7a415ba31ec452b399ef27f6f1dd431ebc00632d4670"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/h4-v2-initial.npz",
+      "sha256": "a6f87365fe2955d16acd2cc189b9e3de595f46992d5cf56288cec39058680880"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/h4-v2-endpoint.npz",
+      "sha256": "a5d9335f33908471d6f9ae9bc85069c6945e86644bf8527a6169fa850a41e877"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h4-hydrostatic.npz",
+      "sha256": "61ff478039ad4ce734ac9cf1966c7cca310f11639e4872b9d749410c2a4d2477"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/h4-endpoint.npz",
+      "sha256": "bee3736853b7e04ab6ad116ea8b66ad9ef4295aab81c37d74d4d9b6095d9abf9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-external-work-inputs.npz",
+      "sha256": "2a1b3bb7e9b993abf0a556f212caea31189c160f577b9a57239e059115a09c52"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-prescribed-first.npz",
+      "sha256": "43cc72ef303b60183d9769a6ceeebd0d52bfb1094889c2c57446b6630a5aa16f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-work-velocities.npz",
+      "sha256": "8ad6210c5d3ed1359ade76d7eaa04b39118575e9143f8de3fe08d41477dec56f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/h4-endpoint.npz",
+      "sha256": "7e9ca62ca982a22e8f67fce4dd020baac2aae23f7d15611e2e2c24496730fde8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/independent_resolution_setup.py",
+      "sha256": "7b1dbf8b92f38b8c40009ea623f4e5bdb2960e83ce27746d74a4d2c2194cadd9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/external_density_setup.py",
+      "sha256": "daa15be3de254806767704308f9be1479d073f78471d092071d1307d4cbcb431"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front.py",
+      "sha256": "6bd8f321b004122a4775063903282488925a267b8fd544fb428d6afccb7c40be"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/physical_smooth_initialization.py",
+      "sha256": "a45df86686dfe801635438ffc18c8027a7cf220865791fc31a9d53a0a33a4740"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/experimental_prepare_forcing.py",
+      "sha256": "50cd240171ccfc4b5feaaa45dde3350e8bc6d3cf8ea493b1536fe5b7813ec61f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+      "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+      "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/prescribed_density_prepare_forcing.py",
+      "sha256": "b19bd9ed0012c670e07766da22de7f27968247984a55e9b6d2661004b9ef5f11"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-proposal-v1.json",
+      "sha256": "466a0f20d03c343e2b1fa2add7f0379f22ace59e19df1dee915d2ef97e96a890"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-source-preparation-v1.json",
+      "sha256": "b13cd081c9179f0f4fd6bbc1ab0affbb3fcf42431d61be0766573131eb79625b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_runtime_v1.py",
+      "sha256": "c4bcb7547bdcbac4d771effde6ec90a6927f7b767c63937bf690d7ae868bbfa8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_v1_guard.py",
+      "sha256": "01a802ae8d7a2aa5b0e87ee141bed3a2ec1b1bfca241674ec9717f3e9dc27869"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/result.json",
+      "sha256": "aaf0a69dc818aec1d7760adb19aea349caa3be5a0ea1321fe913553e7e57ff63"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-verification.json",
+      "sha256": "7cf7f264f5ec26d3b6ec037ff4a4f52e0318a695423def7acffad21da4be5bac"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_response.py",
+      "sha256": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/state.py",
+      "sha256": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_verification_v1.py",
+      "sha256": "0f5db98f31a4855dec7377f1b1137d715854c4504b356ef7892e327a4f277be8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_verification_v1_guard.py",
+      "sha256": "127bcdafb501f976ab67be1f9290ddd0a7befae326f31fc27014ede5f6e3d67f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_terminal_force_partition.py",
+      "sha256": "c670b1a8ca9b7e26389cf4a337939fea4b1754718ad75fdbb01fe88366692902"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/sources/486a53e769ebe280991f77458d0355fa5add563842aab0a4e976299236047f3c.zip",
+      "sha256": "bef35d38a1f8c2b5d4767ff7d5901766dbaf0a350e5f3c4ec847e3a922dd9024"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu-guard.json",
+      "sha256": "ba2297bbc23365a894bfc3af929f87738eac0598e084401b8dffc7a79d732f0d"
+    }
+  ],
+  "question": "Does saved evidence independently support the declared prescribed-pressure diagnostic and its unchanged failed spatial screen?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 768,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "acceptance": {
+    "initial_fields": 93,
+    "first_step_momentum_fields": 15,
+    "prescribed_steps": 384,
+    "ordinary_worker_steps": 386,
+    "hash_records": 384,
+    "initial_and_first_step": "Full shape/dtype/raw-byte parity; fresh coupled first-step reference is separate from archived raw forces and archived scalar sample.",
+    "source": "Exact metadata-only setup and one pressure-argument AST change; all original numerical source snapshots and identities bound.",
+    "independent_numerics": "Long-double Gaussian pressure quadrature; 384 streamed U/V midpoint signed-work increments/cumulative sums and E/W/net/paired transports; endpoint storage, inventories, time and geometric aperture.",
+    "per_step_records": "Verify 384 input density/output p_hydro hash pairs against arrays and frozen worker checks. Intermediate full density/pressure, tracers and psi were not saved; the record audit is not independent replay.",
+    "tolerances": "Saved flow/pressure/force comparisons rtol1e-10 atol1e-12 (pressure atol1e-9); signed work rtol1e-12 atol1e-6J; endpoint inventory<=1e-12; original spatial E/W/paired<=0.10 remains separate and may fail."
+  },
+  "scientific_scope": "External prescribed pressure-density work diagnostic only. No total energy closure, tracer/EOS consistency, physical adoption, original gate promotion or new trajectory.",
+  "admission": "Source prepared only. Root must release serial numerical CPU slot before launch. Preserve failures and all frozen versions.",
+  "launch": "PYTHONPATH=. env/veros-verification/bin/python benchmarks/results/optimization-continuation/passage_prescribed_density_verification_v1_guard.py"
+}

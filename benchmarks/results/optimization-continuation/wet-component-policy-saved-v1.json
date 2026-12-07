@@ -1,0 +1,228 @@
+{
+  "status": "verified_component_policy",
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "checks": 173,
+  "events": [
+    {
+      "policy": "domain",
+      "depth_m": 0.0,
+      "component_count": 3,
+      "fields": [
+        {
+          "name": "temp",
+          "maximum_field_equation_error": 5.329070518200751e-15,
+          "maximum_remote_field_change": 3.552713678800501e-15
+        },
+        {
+          "name": "salt",
+          "maximum_field_equation_error": 2.1316282072803006e-14,
+          "maximum_remote_field_change": 2.1316282072803006e-14
+        },
+        {
+          "name": "u",
+          "maximum_field_equation_error": 3.2526065174565133e-19,
+          "maximum_remote_field_change": 3.2526065174565133e-19
+        },
+        {
+          "name": "v",
+          "maximum_field_equation_error": 4.336808689942018e-19,
+          "maximum_remote_field_change": 4.336808689942018e-19
+        },
+        {
+          "name": "du",
+          "maximum_field_equation_error": 3.2526065174565133e-19,
+          "maximum_remote_field_change": 3.2526065174565133e-19
+        },
+        {
+          "name": "dv",
+          "maximum_field_equation_error": 4.336808689942018e-19,
+          "maximum_remote_field_change": 4.336808689942018e-19
+        },
+        {
+          "name": "dtemp",
+          "maximum_field_equation_error": 3.2526065174565133e-19,
+          "maximum_remote_field_change": 3.2526065174565133e-19
+        },
+        {
+          "name": "dsalt",
+          "maximum_field_equation_error": 3.2526065174565133e-19,
+          "maximum_remote_field_change": 3.2526065174565133e-19
+        },
+        {
+          "name": "dHd",
+          "maximum_field_equation_error": 3.2526065174565133e-19,
+          "maximum_remote_field_change": 3.2526065174565133e-19
+        }
+      ]
+    },
+    {
+      "policy": "domain",
+      "depth_m": 75.0,
+      "component_count": 2,
+      "fields": [
+        {
+          "name": "temp",
+          "maximum_field_equation_error": 4.360227456867705e-15,
+          "maximum_remote_field_change": 0.04878504672897499
+        },
+        {
+          "name": "salt",
+          "maximum_field_equation_error": 2.27977359212872e-14,
+          "maximum_remote_field_change": 0.11227414330218011
+        },
+        {
+          "name": "u",
+          "maximum_field_equation_error": 3.653888376218238e-19,
+          "maximum_remote_field_change": 1.1111111111111478e-05
+        },
+        {
+          "name": "v",
+          "maximum_field_equation_error": 4.336808689942018e-19,
+          "maximum_remote_field_change": 4.336808689942018e-19
+        },
+        {
+          "name": "du",
+          "maximum_field_equation_error": 3.653888376218238e-19,
+          "maximum_remote_field_change": 1.1111111111111478e-05
+        },
+        {
+          "name": "dv",
+          "maximum_field_equation_error": 4.336808689942018e-19,
+          "maximum_remote_field_change": 4.336808689942018e-19
+        },
+        {
+          "name": "dtemp",
+          "maximum_field_equation_error": 2.9789089963749675e-19,
+          "maximum_remote_field_change": 2.8037383177573075e-06
+        },
+        {
+          "name": "dsalt",
+          "maximum_field_equation_error": 2.9789089963749675e-19,
+          "maximum_remote_field_change": 2.8037383177573075e-06
+        },
+        {
+          "name": "dHd",
+          "maximum_field_equation_error": 2.9789089963749675e-19,
+          "maximum_remote_field_change": 2.8037383177573075e-06
+        }
+      ]
+    },
+    {
+      "policy": "components",
+      "depth_m": 0.0,
+      "component_count": 3,
+      "fields": [
+        {
+          "name": "temp",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "salt",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "u",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "v",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "du",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dv",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dtemp",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dsalt",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dHd",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        }
+      ]
+    },
+    {
+      "policy": "components",
+      "depth_m": 75.0,
+      "component_count": 2,
+      "fields": [
+        {
+          "name": "temp",
+          "maximum_field_equation_error": 1.4085954624931674e-15,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "salt",
+          "maximum_field_equation_error": 5.2284565565940966e-15,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "u",
+          "maximum_field_equation_error": 6.170105625155544e-20,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "v",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "du",
+          "maximum_field_equation_error": 6.170105625155544e-20,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dv",
+          "maximum_field_equation_error": 0.0,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dtemp",
+          "maximum_field_equation_error": 3.5893021139900977e-20,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dsalt",
+          "maximum_field_equation_error": 3.5893021139900977e-20,
+          "maximum_remote_field_change": 0.0
+        },
+        {
+          "name": "dHd",
+          "maximum_field_equation_error": 3.5893021139900977e-20,
+          "maximum_remote_field_change": 0.0
+        }
+      ]
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-cpu/result.json",
+    "sha256": "2e54eb15c7635230e66994a7be9071274e5372e9203fd8cf2702c09e6c86a33a"
+  },
+  "legacy_default_exact": true,
+  "other_remap_and_integration_paths_preserved": true,
+  "component_equations_verified": true,
+  "untouched_basin_exact": true,
+  "scope": "Independent long-double field/inventory pooling equations over four retained geometry events, union-find topology, complete legacy output replay and syntax-tree isolation of the explicit new option. Fixed-concentration bathymetry and other integration/remapping paths unchanged. No pressure/dynamical, water-mass/energy, continuum-passage or full-response derivative adoption follows from this saved audit.",
+  "seconds": 0.13677923099749023
+}

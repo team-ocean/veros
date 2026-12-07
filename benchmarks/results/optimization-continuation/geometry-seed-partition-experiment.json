@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-10-26T21:40:03.287506+00:00",
+  "hypothesis": "The full-state transpose discrepancy is concentrated in one or more thermodynamic output seed groups; fixed executable seed partitioning identifies affected paths independently of differentiated input activity.",
+  "prior_evidence": [
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-history-probe-verification.json",
+      "sha256": "3ea94ea2e869111851824963b4065004ca75559ef9f176f376f0752aa7d9f45c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-backend-execution-verification.json",
+      "sha256": "9bbb92f6c76ca9468f6b674a22b6ccb8d6bcdda816142e78da4aef05f9adbc74"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-inverse-backend-opt0-composition-gpu/result.json",
+      "sha256": "64880981f9e50f94e3d72741d051daae208ff1cd1b5173ddf1176e2151479c17"
+    }
+  ],
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_seed_partition_gpu.py",
+    "sha256": "c0997593b3d184a05539b8f47a6e5f3ec1de57a0afdcf9437e03325258195a17"
+  },
+  "discriminating_outcomes": {
+    "concentrated": "A single output group accounts for most mismatch in both independently validated history entries and/or native dot product. Reduce that operation before code changes.",
+    "distributed": "Several groups fail, or additive decomposition itself fails. Compare executable arithmetic or shared suffix operators; do not adopt a speculative local fix."
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "reproduce_original_full_gradient_bitwise": true,
+    "one_reverse_executable": true,
+    "seed_partitions": 8,
+    "full_seed_calls": 1,
+    "original_physics_and_execution": true,
+    "ordinary_history_reference": "Saved source-verified NumPy two-scale suffix differences; no new finite differences."
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_reverse_calls": 9,
+    "prior_one_step_seconds": 150,
+    "prior_one_step_peak_mib": 2212
+  },
+  "stopping_rule": "Preserve all results. Stop at source incompatibility, nonmatching original gradient, 600 seconds, 4000 MiB, or 1500 MiB reserve. Do not overlap ocean numerical jobs. Numerical mismatches are diagnostic outcomes and do not justify tolerance changes.",
+  "completed_capability": false
+}

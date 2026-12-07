@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_energy_remap_completion.py",
+    "sha256": "3c8ca8e539a290f21cdd3c766691f0063c47887f887dcfba0eb689fd704182c1"
+  },
+  "eke_integral": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-eke-diffusivity-verification.json",
+    "sha256": "3659e87acf433082069ce5300e5fbec945143055bb7dcd41b3f1ca586d7cc1d0"
+  },
+  "eke_pyom": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-eke-diffusivity-pyom-verification.json",
+    "sha256": "b67006f6344d4eb9a4ec97def71597ac878f2d76887e30eafe23c987c7c98607"
+  },
+  "remapping": {
+    "initial": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-remapping-corrected-verification.json",
+      "sha256": "afc596da772fb9e04cb4da78be1d443fc412052a6724980b2e6a68574c873e8a"
+    },
+    "selective_volume_rerun": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-remapping-volume-verification.json",
+      "sha256": "ce68c77e0f4130d687fe9fd11b520de1c8292f856b7c160f52b9db2c60fe8a29"
+    },
+    "unchanged_passing_tests": 18,
+    "rerun_tests": 2
+  },
+  "public_full_cell_coupled": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-coupled-remapping-corrected-verification.json",
+    "sha256": "2f646d8fcc9e070f198aedb1030efdd4dfdd855c0cef71e561391f9021bb7766"
+  },
+  "native_partial_cell_coupled": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-partial-coupled-corrected-verification.json",
+    "sha256": "251b5258d8b397ed08b8b9c4f6cdb3f5f21f997f583307291cf3785db213fbe4"
+  },
+  "existing_regressions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-remapping-existing-verification.json",
+    "sha256": "b8896ffd973e0318c3905aa04aa73a397806bc9ce4ec062df46c0e29b29dc819"
+  },
+  "current_core_sources": {
+    "veros/core/eke.py": {
+      "path": "/home/dion/codes/veros/veros/core/eke.py",
+      "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+    },
+    "veros/core/geometry.py": {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    "veros/remapping.py": {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "dc04d3e5f32a130c047c9cd8afc65479976c16c79edc702b26bcc22962090d2c"
+    },
+    "veros/integration.py": {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "29fc2f953305ba3dde89f6d5f3a9d7058424ac0a8aa730c897b8dbdbf472a413"
+    }
+  },
+  "verified": {
+    "eke_geometry_tests": 12,
+    "native_remap_tests": 20,
+    "public_full_cell_coupled_replay_tests": 1,
+    "allocated_partial_cell_coupled_replay_tests": 2,
+    "existing_fixed_mixing_regressions": 9,
+    "original_pyom_diffusivity_cases": 1
+  },
+  "convention": "TKE/EKE and all their stored tendencies conserve occupied-W inventories. Moving levels can change covered W depth, so the energy remap uses relative-depth inventory stretching. Newly wet columns receive the same conservative domain pooling policy. Lagged K_diss_v conserves nominal-W work, and density, continuity, and active diffusivities rebuild after remapping. EKE stratification clips native dzw weights by occupied/native W fractions.",
+  "reuse": "The two original constant-energy tests did not move an admissible full-cell grid. The corrected test checks geometry status and a nonzero W-volume change. Its selective rerun passes; all other test ASTs, dependencies, and core numerical sources match the eighteen passing checks.",
+  "retained_failures": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-remapping-verification-guard.json",
+      "sha256": "f3da9c01b29abb30d644874fe3c6d6d4b60e867d84a2cdb9807f8b10aa97ac28"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-remapping-corrected-verification-guard.json",
+      "sha256": "f2ef5e6a38f77887575cbf6bcfa6f561d97c66643634d886b1e46a1b7d6346a3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-coupled-remapping-verification-guard.json",
+      "sha256": "171797729f9c4f3426e9ff4a065a512ca1b5619db8f84b35ae5fba2d10e48cf0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-partial-coupled-verification-guard.json",
+      "sha256": "6ef5d17321f7bc0726b0d80c9a6944263035958d2446d3907c52199312ac4f9d"
+    }
+  ],
+  "failure_scope": "Fixture failures concerned shallow columns with unchanged covered depth, an inadmissible full-cell level movement, inconsistent cyclic halos, an incorrect checkpoint keyword, and a shadowed fixture helper. No original matrix criterion was relaxed.",
+  "full_cell_energy_vertical_grid_support": true,
+  "complete_partial_cell_turbulence_support": false,
+  "public_turbulence_guards_removed": false,
+  "remaining": [
+    "Coupled partial-cell verification under declared nonlinear-EOS and neutral/skew turbulence settings",
+    "Coupled newly wet and realized-channel energy verification",
+    "Public setup acceptance before removing TKE/EKE guards",
+    "Setup-specific geometry references and all five geometry matrix cases"
+  ],
+  "new_ocean_operator_calls": 0
+}

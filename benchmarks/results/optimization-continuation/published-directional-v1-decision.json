@@ -1,0 +1,48 @@
+{
+  "status": "verified_one_step_geometry_direction",
+  "public_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "rtol": 1e-05,
+  "atol": 1e-09,
+  "bitwise_fields": 137,
+  "floating_fields": 124,
+  "jvp": -2.5356443283157866,
+  "vjp": -2.535644328315811,
+  "transpose_error": 2.44e-14,
+  "radius_comparisons": [
+    {
+      "radius": 0.0003,
+      "centered": -2.535639652188033,
+      "jvp_error": 4.676127753433333e-06,
+      "vjp_error": 4.676127777833333e-06,
+      "passes": true
+    },
+    {
+      "radius": 0.0001,
+      "centered": -2.535642767276287,
+      "jvp_error": 1.5610394995126485e-06,
+      "vjp_error": 1.5610395239126484e-06,
+      "passes": true
+    }
+  ],
+  "centered_change": 3.1150882539206847e-06,
+  "centered_change_limit": 6.3393608207894665e-06,
+  "saved_native_step_count": 9,
+  "guarded_seconds": 321.7689222400004,
+  "guarded_seconds_by_worker": [
+    225.47045684800105,
+    96.29846539199934
+  ],
+  "peak_process_mib": 3348.578125,
+  "sources": {
+    "published-directional-ordinary-v1-specification.json": "c07d8b29548995e1f2331699a18d15b92b05cdaa5ec481f3bfed2ce5c4b85531",
+    "published-directional-v1-specification.json": "26530598ac18731f01674ae17848a9d7fa4e2f293a2ac70c08041e0e5637357d",
+    "published-directional-v1/result.json": "3fd3e27d54a99e45c291101a92677569179f9ef34ae128a489e29dc20f695a1b",
+    "published-directional-v1-guard.json": "a3c4e98e62083971c21a1001dcc04816d9400169950d6b427e0867235e442ff7",
+    "published-directional-ordinary-v1/result.json": "7f66063ad098a6051645871524eede2a8355e369c59afb7661b3b95f15a8f87b",
+    "published-directional-ordinary-v1-guard.json": "c4bef8bdc22e49cfe89c99b58e6f11aa1762b97852b77115b751b2831460f5b9",
+    "geometry-native-step-finite-difference-gpu/result.json": "20699d61135e3559317f741428263c198e3a0619a1eae3aa8a68a0900ca6f135",
+    "published-reverse-cache-v2-decision.json": "f3d9d88fabdc95b52a1a5ea0115a9df88a3b5260f2a4b8a27b122ba13d903e0a"
+  },
+  "original_timeout_preserved": true,
+  "scope": "One global four-geometry-control direction on one native CUDA timestep, using the fixed historical terminal weights. The original source result and longer-horizon gates retain their previous decisions."
+}

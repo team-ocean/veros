@@ -1,0 +1,49 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 19 items
+
+test/wet_geometry_test.py::test_opening_preserves_signed_histories_and_nonnegative_tracers Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+PASSED
+test/wet_geometry_test.py::test_channel_rest_and_discrete_realization_match_independent_setup Running model setup
+Running model setup
+PASSED
+test/wet_geometry_test.py::test_opening_geometry_products_and_checkpoint_chain Running model setup
+PASSED
+test/wet_geometry_test.py::test_new_wet_forcing_and_channel_declarations_require_repreparation Running model setup
+PASSED
+test/remapping_test.py::test_moving_levels_preserve_each_history_inventory_and_constant_fields PASSED
+test/remapping_test.py::test_remap_jvp_vjp_and_finite_differences_at_coincident_interfaces PASSED
+test/remapping_test.py::test_conservative_projection_between_different_vertical_level_counts PASSED
+test/remapping_test.py::test_volume_change_retains_column_inventories_and_has_resolved_products PASSED
+test/remapping_test.py::test_bathymetry_inventory_policy_trajectory_and_checkpoint_pullback Running model setup
+PASSED
+test/remapping_test.py::test_vertical_grid_operator_budgets_derivatives_rest_and_replay Running model setup
+PASSED
+test/remapping_test.py::test_vertical_restoring_targets_follow_physical_coordinates_and_hook_changes_require_reprepare Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+PASSED
+test/partial_friction_test.py::test_partial_horizontal_stress_dissipates_and_conserves_free_slip_momentum[False-False] Running model setup
+PASSED
+test/partial_friction_test.py::test_partial_horizontal_stress_dissipates_and_conserves_free_slip_momentum[False-True] Running model setup
+PASSED
+test/partial_friction_test.py::test_partial_horizontal_stress_dissipates_and_conserves_free_slip_momentum[True-False] Running model setup
+PASSED
+test/partial_friction_test.py::test_partial_horizontal_stress_dissipates_and_conserves_free_slip_momentum[True-True] Running model setup
+PASSED
+test/partial_friction_test.py::test_full_cell_horizontal_friction_matches_ordinary_rollout Running model setup
+Running model setup
+PASSED
+test/statistical_response_test.py::test_periodic_statistics_differentiate_orbit_adjustment_and_event_thresholds PASSED
+test/statistical_response_test.py::test_statistical_api_requires_an_explicit_supported_estimator PASSED
+test/statistical_response_test.py::test_periodic_statistics_do_not_publish_an_unstable_or_unresolved_orbit PASSED
+
+======================== 19 passed in 76.47s (0:01:16) =========================

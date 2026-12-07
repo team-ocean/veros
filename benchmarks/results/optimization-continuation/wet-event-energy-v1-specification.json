@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_event_energy_v1.py",
+    "sha256": "62ac19d2fcdc7ff0310fb69a06784d2ea0c15ceadad8e3e25de8e951ce7fc69d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/result.json",
+    "sha256": "8c2fa24ba25df5d0e517e8f161b6e8d036982ae2951ad786dc79eaa47ca2347d"
+  },
+  "parent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-saved-v1.json",
+    "sha256": "90bd01d9462c3ba31a2d81372a7a5189517d5d608e8bf0fa2b034c47b7ab9d34"
+  },
+  "sources": {
+    "linear_eos": {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    "native_energy": {
+      "path": "/home/dion/codes/veros/veros/diagnostics/energy.py",
+      "sha256": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6"
+    },
+    "density_rebuild": {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    "geometry": {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    "fixture": {
+      "path": "/home/dion/codes/veros/test/bathymetry_helpers.py",
+      "sha256": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+    },
+    "settings": {
+      "path": "/home/dion/codes/veros/veros/settings.py",
+      "sha256": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a"
+    }
+  },
+  "question": "Does the retained closed-water event also conserve mechanical energy without external work or dissipation transfers?",
+  "hypothesis": "Momentum-inventory remapping changes kinetic second moments and water-volume closure changes surface energy; native dynamic enthalpy does not cancel them.",
+  "alternative": "The full native KE/Hd/surface diagnostic closes to roundoff in each history, allowing an unforced energetic preflight.",
+  "physics": "Same frozen8x10x4three-basin events, opening0/75m,zero/nonzero historyseeds. Compute native horizontalKE and dynamicenthalpy at native nominaldepths, separately linearsurfaceenergy rho0*g*A*eta\u00b2/2. Independently calculate reference-density geometrical potential rho0*g*A*(eta\u00b2-H\u00b2)/2; this is NOT total variable-density physical energy or sediment/excavator work. No adopted variable-volume tracerphysics.",
+  "pressure_seeds_m": {
+    "zero": [
+      0,
+      0,
+      0
+    ],
+    "history": [
+      0.2,
+      -0.1,
+      0.4
+    ]
+  },
+  "criteria": "500eps(binary64) absolute input-sum backward bounds for energy differences. Independent linearEOS/Hd equations and occupied-cell interval integrals; analytic constant-area surface/column formulas; datum-invariance using independently verified water closure; independent velocity-field/second-moment remap prediction. All3histories and remote/zeroopening controls. Original campaigncriteria unchanged.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Prior ten saved-event independent audit0.415guardeds/41.08MiB; same small retained arrays, no numericaloceanworker.",
+  "stop_rule": "Stop on provenance or identity failure. If energy changes exceed backward bounds, reject unforced zero-work event and quantify needed work/dissipation conventions before a trajectory. If closed, admit supported energetic preflight only. Do not force energy preservation by changing geometry, erase prior failures, or call a residual-assigned work physical validation."
+}

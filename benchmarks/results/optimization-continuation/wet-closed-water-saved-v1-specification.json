@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_closed_water_saved_v1.py",
+    "sha256": "85302db610237829fcfff3924123f1d318b6295b03360944b2ccad26ebbbafc6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/result.json",
+    "sha256": "8c2fa24ba25df5d0e517e8f161b6e8d036982ae2951ad786dc79eaa47ca2347d"
+  },
+  "legacy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-cpu/result.json",
+    "sha256": "2e54eb15c7635230e66994a7be9071274e5372e9203fd8cf2702c09e6c86a33a"
+  },
+  "before_wet_geometry": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/wet-closed-water-before/veros/wet_geometry.py",
+    "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+  },
+  "current_wet_geometry": {
+    "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+    "sha256": "eb53e2cc4255d2baf561055b7d6e5d7f2a7f6a7e1f5d916e1cf489709af3855c"
+  },
+  "question": "Do independent long-double storage and pressure equations verify the native closed-water option and unchanged prior maps?",
+  "criteria": "Reuse frozen event specification criteria unchanged. Separate NumPy union-find and long-double volume/pressure sums; all three histories per target component. Original tracer/momentum rtol1e-12/atol1e-3. Exact complete archived legacy arrays and non-pressure fields.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "stop_rule": "Retain any failure; no dynamics or original passage adoption from saved-array verification alone."
+}

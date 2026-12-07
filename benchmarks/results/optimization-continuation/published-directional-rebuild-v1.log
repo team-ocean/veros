@@ -1,0 +1,36 @@
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python: /home/dion/codes/veros/env/veros-verification/bin/python (found suitable version "3.14.4", minimum required is "3.12") found components: Interpreter Development.Module
+-- Performing Test NB_HAS_MTLS_GNU2
+-- Performing Test NB_HAS_MTLS_GNU2 - Success
+-- The CUDA compiler identification is NVIDIA 13.5.37 with host compiler GNU 15.2.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (3.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/veros-published-reverse-build-20261130
+[1/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/nb_internals.cpp.o
+[2/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/nb_func.cpp.o
+[3/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/nb_enum.cpp.o
+[4/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/nb_type.cpp.o
+[5/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/nb_static_property.cpp.o
+[6/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/nb_ndarray.cpp.o
+[7/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/nb_datetime.cpp.o
+[8/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/common.cpp.o
+[9/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/error.cpp.o
+[10/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/implicit.cpp.o
+[11/15] Building CXX object CMakeFiles/nanobind-static-ps.dir/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/nanobind/src/trampoline.cpp.o
+[12/15] Linking CXX static library libnanobind-static-ps.a
+[13/15] Building CUDA object CMakeFiles/tdma_cuda_.dir/veros/core/special/cuda_tdma_kernels.cu.o
+[14/15] Building CXX object CMakeFiles/tdma_cuda_.dir/veros/core/special/tdma_cuda.cpp.o
+[15/15] Linking CXX shared module tdma_cuda_.cpython-314-x86_64-linux-gnu.so

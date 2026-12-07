@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "seconds": 0.1921666309935972,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_companion_preconditioner.py",
+    "sha256": "b77f5156305e5bdfe63c4e2c840bc6d2a91a63efe4a2a81a7fcda624f392ed7c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "model_equation_relative_residual": 1.718599639812148e-13,
+  "metrics": {
+    "interior_block_condition": 11534.120716527768,
+    "unmatched_block_condition": 2438.3078572761615,
+    "coupled_velocity_cells": 2280,
+    "unmatched_u_cells": 120,
+    "unmatched_v_cells": 152
+  },
+  "direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-companion-direction.npz",
+    "sha256": "f2474da635a99f7190da742d375b08a802dda05fdeb8f6abf6b828c84406d332"
+  },
+  "direction_norm": 0.2947782956311652,
+  "new_ocean_operator_calls": 0,
+  "new_inverse_solves": 0,
+  "scope": "Exact complex inverse of an approximate local history/Coriolis/drag/restoring model. This verifies its algebra only. Native shifted-equation reduction and spectrum coverage remain unassessed."
+}

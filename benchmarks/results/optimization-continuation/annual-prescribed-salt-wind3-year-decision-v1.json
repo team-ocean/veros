@@ -1,0 +1,559 @@
+{
+  "status": "verified_groups_with_Taylor_obstruction",
+  "question": "Does the separate prescribed-salt/heat-cap annual wind sensitivity predict independent ordinary responses at the original \u00b13e-6 radius?",
+  "answer": "All twelve annual profile groups and all three separate scalar groups pass.",
+  "previous_baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-decision-v1.json",
+    "sha256": "7f9db9210f568b0033ada8fae5708012ccc5d1802249ca9a3a303fbcc09aeb54"
+  },
+  "first_window_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-day120-saved-v1.json",
+    "sha256": "56f427fbe05295276bec081812fe78292c2962eb9f15cdb615ee255750fd133b"
+  },
+  "annual_comparison": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-saved-v2.json",
+    "sha256": "df22fcd219b316d69f319c83c03be16e85edb2b1618cf036fe2bb5804704955c"
+  },
+  "retained_failed_comparison": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-saved-v1.json",
+    "sha256": "a9ae3d6c78ce4a894d850a23888e3f20b883836426c133635a0bb6477a1400c0"
+  },
+  "path_verifications": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1.json",
+      "sha256": "cfd565a21f8dbb54759bdb602e2358b0cbfefddb84f5d9d77d3d857528cb3bc4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-saved-v1.json",
+      "sha256": "bc78f9da7ba19e3091d52df1f80d2553b6dbb309d46147dbf2518a22bf14c930"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-saved-v1.json",
+      "sha256": "b8d596fe3fc040a80ff01fdc8e0ca4340577c90ff8743977555626ce8a3437b2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-saved-v1.json",
+      "sha256": "9e72abf3c22074f82c63820a32caef17a6f17e68dc1683c9e03e623020d6592d"
+    }
+  ],
+  "epsilon": 3e-06,
+  "controls_verified_at_this_radius": [
+    "wind_mean"
+  ],
+  "observation_days": [
+    120,
+    240,
+    360
+  ],
+  "all_fifteen_groups_pass": true,
+  "maximum_group_budget_fraction": 0.022261000869066454,
+  "failed_groups": [],
+  "groups": [
+    {
+      "day": 120,
+      "group": 0,
+      "kind": "whitened_profile",
+      "native_norm": 3.091461111750731e-05,
+      "reference_error": 7.142260156778417e-10,
+      "limit": 7.182922223501462e-08,
+      "budget_fraction": 0.009943390634817114,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 1,
+      "kind": "whitened_profile",
+      "native_norm": 1.2127759641118637e-05,
+      "reference_error": 7.625621445122066e-10,
+      "limit": 3.4255519282237276e-08,
+      "budget_fraction": 0.022261000869066454,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 2,
+      "kind": "whitened_profile",
+      "native_norm": 5.127997083846769,
+      "reference_error": 4.845862132061348e-11,
+      "limit": 0.010256004167693539,
+      "budget_fraction": 4.724902654901249e-09,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 3,
+      "kind": "whitened_profile",
+      "native_norm": 0.5232021071702975,
+      "reference_error": 8.756886338067439e-10,
+      "limit": 0.0010464142143405948,
+      "budget_fraction": 8.36847036102778e-07,
+      "passed": true
+    },
+    {
+      "day": 120,
+      "group": 4,
+      "kind": "separate_scalar",
+      "native_norm": 2.731327529145126,
+      "reference_error": 9.511357147731649e-10,
+      "limit": 0.005462665058290252,
+      "budget_fraction": 1.741156934616926e-07,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 0,
+      "kind": "whitened_profile",
+      "native_norm": 0.001306758536820436,
+      "reference_error": 2.189040254242653e-10,
+      "limit": 2.623517073640872e-06,
+      "budget_fraction": 8.343914648913418e-05,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 1,
+      "kind": "whitened_profile",
+      "native_norm": 0.00043409979735181393,
+      "reference_error": 6.111027265927126e-10,
+      "limit": 8.781995947036279e-07,
+      "budget_fraction": 0.0006958585841740746,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 2,
+      "kind": "whitened_profile",
+      "native_norm": 1.9055203504129261,
+      "reference_error": 2.0396400547050807e-08,
+      "limit": 0.0038110507008258525,
+      "budget_fraction": 5.351910050063338e-06,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 3,
+      "kind": "whitened_profile",
+      "native_norm": 0.24194049050861616,
+      "reference_error": 2.981654425127794e-09,
+      "limit": 0.0004838909810172323,
+      "budget_fraction": 6.161830953864402e-06,
+      "passed": true
+    },
+    {
+      "day": 240,
+      "group": 4,
+      "kind": "separate_scalar",
+      "native_norm": 2.9105511889930136,
+      "reference_error": 1.8389662004067447e-09,
+      "limit": 0.005821112377986027,
+      "budget_fraction": 3.1591319338916205e-07,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 0,
+      "kind": "whitened_profile",
+      "native_norm": 0.01208315987891851,
+      "reference_error": 1.792106834944158e-09,
+      "limit": 2.4176319757837023e-05,
+      "budget_fraction": 7.412653592005982e-05,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 1,
+      "kind": "whitened_profile",
+      "native_norm": 0.0031767270606871526,
+      "reference_error": 1.2822526016575386e-09,
+      "limit": 6.363454121374306e-06,
+      "budget_fraction": 0.00020150260804907203,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 2,
+      "kind": "whitened_profile",
+      "native_norm": 3.7413427632789737,
+      "reference_error": 1.0068787007627882e-07,
+      "limit": 0.0074826955265579476,
+      "budget_fraction": 1.3456096097845025e-05,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 3,
+      "kind": "whitened_profile",
+      "native_norm": 0.5118598081912917,
+      "reference_error": 1.233548370924407e-08,
+      "limit": 0.0010237296163825833,
+      "budget_fraction": 1.2049552451976843e-05,
+      "passed": true
+    },
+    {
+      "day": 360,
+      "group": 4,
+      "kind": "separate_scalar",
+      "native_norm": 3.013585144398224,
+      "reference_error": 1.2790424112027536e-09,
+      "limit": 0.006027180288796449,
+      "budget_fraction": 2.122124028014039e-07,
+      "passed": true
+    }
+  ],
+  "one_radius_Taylor_profile_remainders": [
+    "1.986842915594142128e-10",
+    "1.980774625420408456e-10"
+  ],
+  "Taylor_obstruction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-taylor-obstruction-v1.json",
+    "sha256": "0d7cf7b7670514bc95bcf53fdea465034e37113103f3762d2cd03308574e0630"
+  },
+  "unchanged_Taylor_gate_can_pass": false,
+  "second_radius_measured": false,
+  "remainder_decomposition": {
+    "even_response_norm": "1.9838086586035865642e-10",
+    "odd_derivative_mismatch_norm": "3.1064493342168013384e-13",
+    "odd_over_even": "0.0015659016915489458039",
+    "group_contributions": [
+      {
+        "day": 120,
+        "profile_group": 0,
+        "even_norm": 1.531256497586379e-15,
+        "odd_norm": 2.1426780470335267e-15,
+        "plus_remainder_norm": 1.5033325638519489e-15,
+        "minus_remainder_norm": 3.4075830953539677e-15,
+        "even_squared_fraction": 5.957942755803348e-11
+      },
+      {
+        "day": 120,
+        "profile_group": 1,
+        "even_norm": 1.785721060109956e-15,
+        "odd_norm": 2.2876864335366166e-15,
+        "plus_remainder_norm": 2.0781910272757298e-15,
+        "minus_remainder_norm": 3.5391722054127394e-15,
+        "even_squared_fraction": 8.102661167001536e-11
+      },
+      {
+        "day": 120,
+        "profile_group": 2,
+        "even_norm": 2.3809655332808404e-12,
+        "odd_norm": 1.4537586410322005e-16,
+        "plus_remainder_norm": 2.3809704943833604e-12,
+        "minus_remainder_norm": 2.3809605810442923e-12,
+        "even_squared_fraction": 0.000144047808128961
+      },
+      {
+        "day": 120,
+        "profile_group": 3,
+        "even_norm": 4.2831839195593675e-13,
+        "odd_norm": 2.627065901407564e-15,
+        "plus_remainder_norm": 4.2945700262627644e-13,
+        "minus_remainder_norm": 4.271929021193985e-13,
+        "even_squared_fraction": 4.66158796443995e-06
+      },
+      {
+        "day": 240,
+        "profile_group": 0,
+        "even_norm": 1.6941981802554321e-15,
+        "odd_norm": 6.567120762733257e-16,
+        "plus_remainder_norm": 1.1528663672846213e-15,
+        "minus_remainder_norm": 2.2965312080161277e-15,
+        "even_squared_fraction": 7.293380287827711e-11
+      },
+      {
+        "day": 240,
+        "profile_group": 1,
+        "even_norm": 1.9587006597912957e-15,
+        "odd_norm": 1.8333081797779796e-15,
+        "plus_remainder_norm": 2.7500269618915524e-15,
+        "minus_remainder_norm": 2.613887147962785e-15,
+        "even_squared_fraction": 9.748472621205374e-11
+      },
+      {
+        "day": 240,
+        "profile_group": 2,
+        "even_norm": 1.3924802511491069e-11,
+        "odd_norm": 6.118920163939837e-14,
+        "plus_remainder_norm": 1.398381513997312e-11,
+        "minus_remainder_norm": 1.3865808751598625e-11,
+        "even_squared_fraction": 0.004926954210255768
+      },
+      {
+        "day": 240,
+        "profile_group": 3,
+        "even_norm": 9.36495925024283e-12,
+        "odd_norm": 8.94496327529374e-15,
+        "plus_remainder_norm": 9.361412523284325e-12,
+        "minus_remainder_norm": 9.368513175048049e-12,
+        "even_squared_fraction": 0.002228497858098127
+      },
+      {
+        "day": 360,
+        "profile_group": 0,
+        "even_norm": 3.0885397653218655e-14,
+        "odd_norm": 5.376320504829732e-15,
+        "plus_remainder_norm": 3.458098210057786e-14,
+        "minus_remainder_norm": 2.7744925620655824e-14,
+        "even_squared_fraction": 2.4238560927396543e-08
+      },
+      {
+        "day": 360,
+        "profile_group": 1,
+        "even_norm": 1.2818381600983085e-14,
+        "odd_norm": 3.8467578049735e-15,
+        "plus_remainder_norm": 1.511774023203287e-14,
+        "minus_remainder_norm": 1.1387310272134837e-14,
+        "even_squared_fraction": 4.175099497501605e-09
+      },
+      {
+        "day": 360,
+        "profile_group": 2,
+        "even_norm": 1.9652515601932549e-10,
+        "odd_norm": 3.0206361022968385e-13,
+        "plus_remainder_norm": 1.9682356300051902e-10,
+        "minus_remainder_norm": 1.9622676022772837e-10,
+        "even_squared_fraction": 0.9813789457988668
+      },
+      {
+        "day": 360,
+        "profile_group": 3,
+        "even_norm": 2.1103905334511955e-11,
+        "odd_norm": 3.700645112772703e-14,
+        "plus_remainder_norm": 2.1139884963602453e-11,
+        "minus_remainder_norm": 2.106792926266341e-11,
+        "even_squared_fraction": 0.011316864012000947
+      }
+    ],
+    "largest_even_group": {
+      "day": 360,
+      "profile_group": 2,
+      "even_norm": 1.9652515601932549e-10,
+      "odd_norm": 3.0206361022968385e-13,
+      "plus_remainder_norm": 1.9682356300051902e-10,
+      "minus_remainder_norm": 1.9622676022772837e-10,
+      "even_squared_fraction": 0.9813789457988668
+    },
+    "interpretation": "At this fixed symmetric radius, the even response dominates the first-order remainder. The odd component measures central-difference disagreement with the native column. This does not establish asymptotic quadratic scaling or identify a physical stage."
+  },
+  "reference_values": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-reference-values-v2.npz",
+    "sha256": "af2a2b5622561f12e1f3c8d92b1e2024ec5fc7b021c69603fd6580bc853b969d"
+  },
+  "branch_differences_vs_native_baseline": {
+    "plus": {
+      "cooling": 0,
+      "capacity_limited": 0,
+      "empty_capacity": 0,
+      "old_ice": 0,
+      "eligible": 0,
+      "convection": 0
+    },
+    "minus": {
+      "cooling": 0,
+      "capacity_limited": 0,
+      "empty_capacity": 0,
+      "old_ice": 0,
+      "eligible": 0,
+      "convection": 0
+    }
+  },
+  "branch_scope": "Six captured source/convection predicates versus native baseline on owned support; independent ordinary baseline has the same captured bits. Full neutral branch identity remains unverified. No original-case branch promotion.",
+  "reference_scope": "Private 63-mantissa-bit ordinary arithmetic versus the native binary64 column, using the same core, exact archived GPU pressure operator, control inputs and physical source. The independently verified native/extended baseline agrees through all 360 days. No perturbed native ordinary trajectories were run in this experiment; differences from native baseline measure the perturbation rather than certifying perturbed primal accuracy.",
+  "coverage": {
+    "ordinary_paths": 2,
+    "complete_days_per_path": 360,
+    "ordinary_step_calls": 720,
+    "independent_daily_source_checks": 720,
+    "independent_local_temperature_budgets": 720,
+    "selected_linear_systems": 14400,
+    "independent_full_global_inventory_transitions_per_path": 5,
+    "other_global_inventories": "Frozen-source runtime monitors.",
+    "unsaved_full_TDMA": "Frozen-source runtime pivot/backward-error monitors."
+  },
+  "annual_acceptance": {
+    "baseline_values_verified": true,
+    "wind_groups_at_3e_minus6_verified": true,
+    "wind_groups_at_1e_minus6_verified": null,
+    "all_three_model_derivatives_verified": null,
+    "two_radius_Taylor_verified": false,
+    "full_objective_reverse_verified": null,
+    "useful_changes_verified": null,
+    "neutral_branch_identity_verified": false,
+    "fitting_admitted": false
+  },
+  "cost": {
+    "guarded_seconds": 681.2182954059899,
+    "peak_process_tree_mib": 891.96875,
+    "ordinary_step_calls": 720,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-guard.json",
+          "sha256": "a7104a084b3fe6ade2e25ea1e0ff6b2b5006623483d7f0a7f43ff2530bffc050"
+        },
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 832.6640625,
+          "seconds": 110.69163079300051
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1-guard.json",
+          "sha256": "dd3d9e3464d5a32c51df82662a971022f088e1d84becbed531f95d8b1319d517"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 506.44140625,
+          "seconds": 3.9355710090021603
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-guard.json",
+          "sha256": "d48b62ff4c0ecfc93f5fed4f7e8c27387a74b234a08ba05079ff1e81ccf65c85"
+        },
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 887.94921875,
+          "seconds": 217.77785406600015
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-saved-v1-guard.json",
+          "sha256": "989a5f358f91402e9947f8cbb5bdf574293fc548ac4ddec61a32cede658bc683"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 766.23046875,
+          "seconds": 7.03965257400705
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-v1-guard.json",
+          "sha256": "d533b516306bdb8a65cb0c7b2c92a3c5dc8c0e702ed84e634138a0f93dee6184"
+        },
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 837.015625,
+          "seconds": 110.27097184499871
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-saved-v1-guard.json",
+          "sha256": "b2de2c4a656b1f87c922035bf0f6f1c290ca2dd80dbf6701fc9872c588ae85f5"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 506.48046875,
+          "seconds": 3.9327683039955446
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-v1-guard.json",
+          "sha256": "05beb1f539dddfac4d99ce98b72946d66ccebfbea28a80badb3ee6b6a9cfd2be"
+        },
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 891.96875,
+          "seconds": 219.29203928700008
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-saved-v1-guard.json",
+          "sha256": "fc4e1c806c15a1f40f4a33fd3a1e2fe31a7ba7eb5f4a9cbfbf3522ce0c61ec6c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 766.0546875,
+          "seconds": 7.03821918599715
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-day120-saved-v1-guard.json",
+          "sha256": "06d23f6ee2a6f5e5084452b2f808526c4374debaaba0e990f68a3f5f29e97291"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 7.671875,
+          "seconds": 0.20609637599409325
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-saved-v2-guard.json",
+          "sha256": "fc19a713fceffdb6b081a8cb524c3af004915f251520ba9fc0ba2dca8f0acf46"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 69.32421875,
+          "seconds": 0.4129902279964881
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-taylor-obstruction-v1-guard.json",
+          "sha256": "78a9677f7af35ae3e368a4dce9938dcda08bfefb11381ead0d984dfa1c2cd7fc"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 8.59375,
+          "seconds": 0.20712641599675408
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-saved-v1-guard.json",
+          "sha256": "8d111072dc4beda61062777bc83a526e6161e114a34c39c25177e431adfd07a2"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 68.56640625,
+          "seconds": 0.4133753220012295
+        },
+        "retained_reporting_failure": "Path helper rejected string after all group calculations; zero new model calls."
+      }
+    ]
+  },
+  "next_action": "Localize the dominant even Southern-temperature response using the saved 360-day ordinary observation series and retained full adjacent states, separating when it grows from which physical stage produces it. Do not integrate the second wind radius for admission: the fixed first-radius remainder mathematically excludes the unchanged Taylor rule. Reopen that run only if corrected independent evidence changes the fixed remainder or a separately justified response/source is specified. Keep criteria fixed. Full neutral identity, remaining controls, reverse and useful changes remain unverified; fitting is not admitted.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "original_annual_Taylor": false,
+    "original_revised_wind6_branch_gate": false,
+    "plan_core_noise_priors": "unchanged",
+    "model_physics_inference_adoption": false
+  }
+}

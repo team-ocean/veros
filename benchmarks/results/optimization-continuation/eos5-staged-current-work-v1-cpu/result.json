@@ -1,0 +1,102 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified preceding work and shear",
+      "passed": true
+    },
+    {
+      "name": "archived implicit vertical diffusion stage",
+      "passed": true
+    },
+    {
+      "name": "finite native incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary u",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work u",
+      "passed": true
+    },
+    {
+      "name": "periodic face work is single valued",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency u",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary v",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work v",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency v",
+      "passed": true
+    },
+    {
+      "name": "native stage work lineage from fixed incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "no registered work in dry tracer cells",
+      "passed": true
+    },
+    {
+      "name": "global mapped friction credit equals resolved kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "same four wet levels",
+      "passed": true
+    },
+    {
+      "name": "nonnegative physically owned local friction source",
+      "passed": true
+    },
+    {
+      "name": "retained preceding shear",
+      "passed": true
+    }
+  ],
+  "native_friction_stage_calls": 1,
+  "new_full_steps": 0,
+  "new_AD": 0,
+  "seconds": 0.1105464730062522,
+  "mapped_minus_resolved_J": 10.679885864257812,
+  "work_error_bound_J": 32321.04264183257,
+  "native_minus_resolved_J": 4539437186564.48,
+  "mapped_work_J": 71414292704369.67,
+  "resolved_work_J": 71414292704358.98,
+  "stage": "complete",
+  "fixed_current_work_verified": true,
+  "handoff": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-current-work-v1-cpu/fixed-friction-work.npz",
+    "sha256": "283f4c66aad8393d00855401046642464d57254de129e22aa2c55aa4dab4265d"
+  },
+  "friction_rate": [
+    2.2977662637288073e-11,
+    8.347238209228522e-10,
+    2.5305931727416933e-08,
+    0.0
+  ],
+  "local_work_J": 63239985018.8649,
+  "local_work_roundoff_bound_J": 5.685519691380621,
+  "previous_water_index": 1,
+  "scope": "Native momentum predictor at declared prescribed clocks. Preceding shear and newly produced work are separate.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_current_work_v1.py",
+    "sha256": "3d088652eeba49e6482e0e295fd21ae93dceab60529883c412243744c383b306"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-current-work-v1-specification.json",
+    "sha256": "1e160a19de3f469ef297b316b05f076304e549f5a4c48feafec6c9285a3f72e8"
+  }
+}

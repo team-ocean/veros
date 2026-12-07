@@ -1,0 +1,22 @@
+F....                                                                    [100%]
+=================================== FAILURES ===================================
+__ test_fallback_preserves_absolute_and_small_rhs_accuracy[100000000.0-1e-10] __
+test/scipy_jax_residual_test.py:55: in test_fallback_preserves_absolute_and_small_rhs_accuracy
+    np.testing.assert_allclose(transpose, 4 * amplitude, rtol=1e-12, atol=0)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-12, atol=0
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 0.04000002
+E   Max relative difference among violations: 1.00000054e-10
+E    ACTUAL: array(4.e+08)
+E    DESIRED: array(4.e+08)
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+=========================== short test summary info ============================
+FAILED test/scipy_jax_residual_test.py::test_fallback_preserves_absolute_and_small_rhs_accuracy[100000000.0-1e-10]
+1 failed, 4 passed in 1.69s

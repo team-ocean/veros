@@ -1,0 +1,21 @@
+{
+  "status": "original32to64spatial_screen_failed_physical_checks_pass",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-reverse-decision-v1.json",
+    "sha256": "1a9be8f1a45e48726eaa9ba0b28811467eab24cd0dbf8b8c1ce22c4cfbc87483"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v1-cpu/result.json",
+    "sha256": "6b4cc0e793dd272e8fae97c033719429b8b5c31342b0a3222b7f7c7c933e2b31"
+  },
+  "saved": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-saved-v1-cpu/result.json",
+    "sha256": "390493937752622c8ac33f66ac55c8f414e3353def088ccb951f273dbad6f18f"
+  },
+  "shift_J": -60.27339220046997,
+  "unchanged_limit_J": 35.8576027387391,
+  "point_precision_allowance_J": 0.12,
+  "interpretation": "Original useful response is not stable at32cells relative to64cells through3H. All physical gates pass; original discrete derivatives and paired time remain valid. No continuum or64resolution acceptance follows.",
+  "next_hypothesis": "Same limiting interval and proportion of limited columns on both grids,with smoothly growing per-interval shifts. First/second-order spatial error would predict15\u201330Jfor64to128against35.857603J. One preregistered finer pair distinguishes this forecast from slow/nonasymptotic spatial response.",
+  "stop": "One missing128pair through3Honly. Failed finer screen stops refinement for a mechanism discriminator. No tolerance/control change or additional doubling."
+}

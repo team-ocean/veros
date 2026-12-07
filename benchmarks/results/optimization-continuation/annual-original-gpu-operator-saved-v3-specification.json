@@ -1,0 +1,45 @@
+{
+  "status": "prepared_not_executed",
+  "question": "Verify completed originalGPUoperator rawarrays and source lineage without rerunning constructor after V2 JSONsettings failure.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_saved_v3.py",
+    "sha256": "563245c564f9a5e678273823d29c5713c9d4f3783ff7b59580482b63a938d823"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_saved_v3_guard.py",
+    "sha256": "7ac310c82a16eb7ccaa68af50ef976936c108830b58fbe15368ce61e922cfb5a"
+  },
+  "primary_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-specification.json",
+    "sha256": "399120caa08351a01fc63059480b6f5343a52309c1ef563c5e82a3d564ebc69b"
+  },
+  "failed_driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/result.json",
+    "sha256": "1b1b16ef5da430125a80a35f2de54c21aa1029f5a6b95e035b408cb7ed681a3f"
+  },
+  "failed_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu-guard.json",
+    "sha256": "f33571e455401d53aead9a6743e6ae07a1fc9d8956a066edc9244d2f2c4777e2"
+  },
+  "failed_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu-guard.log",
+    "sha256": "49526fb0a371e21371dd3630e49788b0d18cdaf48db9123ab2c35c5ce9bdff22"
+  },
+  "complete_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "checks": "Hashchain,originalproductionbytes,constructor-onlyAST/no step/solve/AD,capturedGPUdispatch,currentversions vsoriginalannual,fulltuple/precision/finite,allGPUdiags+offsetsbitwiseoriginalLUoracle,boundarymaskbitwiseoriginalsavedinput,Jacobi row-scale identity and boundary rows.",
+  "preserved": "V1lockedsettings factory failure and V2finalJSONndarray failure untouched. No new constructors,modelsteps,AD,pressure solve orGPUcalls.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_steps": 0,
+    "AD_calls": 0,
+    "constructor_replays": 0,
+    "new_GPU_calls": 0
+  },
+  "stopping": "Rootserialhandoff required; stopanysavedsource/hash/shape/precision/finite/bitwise/runtime/resource failure. Retainfailedchecks; no numericalrerun."
+}

@@ -1,0 +1,138 @@
+{
+  "commitment": "M5",
+  "published_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "producer_sha256": "313f497a60452bc8446e5d52e22baba6ae15dc701c293ec321a8e6b4056ddf56",
+  "scope": "Subsequent published typed-CUDA evidence supports one geometry direction on a one-step replay. The original nonstable thirty-day inverse loss has disjoint allowable derivative intervals at the two tested fallback radii. Matched budgets trace the dominant local gap to a TKE allocation switch. Frozen allocation and column comparisons retain distinct physical and numerical prerequisites. All original case records, classifications and acceptance decisions retain their scope.",
+  "documents": [
+    {
+      "path": "doc/paper/veros-experiment-evidence.json",
+      "sha256": "d9dc02a9334e6f4caf14c5c25460ce7f6b90ff24b4d1dc46770524121bd2cb9d"
+    },
+    {
+      "path": "doc/paper/veros-experiments.md",
+      "sha256": "4968b467f9b50a73b4856c9d8a7ec2db9125e6a8a2f2e986e091937793bf19d1"
+    },
+    {
+      "path": "benchmarks/ad_demos/MATRIX.md",
+      "sha256": "dcb56ed822b206dd647a74150fd76cda42b4723229661d76d750e0835808611f"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "benchmarks/results/optimization-continuation/published-directional-v1-decision.json",
+      "status": "verified_one_step_geometry_direction",
+      "sha256": "1cf691a1240966183ae8f4a00d50592d5a07a8885ad192742b2f50be79ea7a2e"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-ordinary-v1-decision.json",
+      "status": "two_radius_derivative_excluded",
+      "sha256": "40125c5a92f16facbcb8cd5b57fd6de3ff299d19442ff98334f9ea871bd7af56"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-loss-partition-v1.json",
+      "status": "verified_observation_loss_partition",
+      "sha256": "28b1974b14864445c7766a91afb29a20aa1098ff54b5c8637d59e40b3ddc540f"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-layer-reference-v1.json",
+      "status": "verified_historical_layer_tangent",
+      "sha256": "87e99494d9ac8c137ed912d76670dfa63e72d1d17e633ccc475aaeed936c1cbe"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-layer-budget-v1-decision.json",
+      "status": "verified_layer_budget",
+      "sha256": "7403668ab29d0a541e023e357d6cbb7eb124a68e437986676eed4c2d0d7b7ff1"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-vertical-column-v1-decision.json",
+      "status": "verified_independent_column_attribution",
+      "sha256": "06dacde6eb3565575aba56d723778162b1c32d8fa6cdcdd9d1eb42c7d8030b3e"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-vertical-closure-v1-decision.json",
+      "status": "verified_local_tke_diffusivity_mechanism",
+      "sha256": "dcbd9994a26788cf77171348e2a68b36656fb7021d0dac4fb209e33c196a9c1d"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-tke-source-v1-decision.json",
+      "status": "verified_local_sign_gated_source",
+      "sha256": "8154663df325c34766e032379dedc1e91cec17784ca7027b8498442a33294655"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-tke-conservative-v1-decision.json",
+      "status": "verified_conservative_frozen_recipient_switch",
+      "sha256": "73d06a175de5ad014b76bdec571c9baadd8c64cecb7b13f5e5edeff6432fa13c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-bounded-allocation-v1-decision.json",
+      "status": "verified_domain_bounded_allocation",
+      "sha256": "0cd3ef83aa1353c68a7f7274314439fcda18672639211ccccad5bc9823d09777"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-allocation-zero-v1-decision.json",
+      "status": "verified_continuous_bounded_recipient_kink",
+      "sha256": "f3a474a26b2cc62fc35b873876ed7632199e7a340a8863de97cf0d66ebcac69a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-optional-column-v1-decision.json",
+      "status": "verified_optional_frozen_column",
+      "sha256": "631254500e8a1fc85576ca5a4019aadb94a48cfc38ab2ad10b04ffcdd990074a"
+    }
+  ],
+  "guards": [
+    {
+      "path": "benchmarks/results/optimization-continuation/published-directional-v1-guard.json",
+      "status": "resource_stop",
+      "sha256": "a3c4e98e62083971c21a1001dcc04816d9400169950d6b427e0867235e442ff7"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-directional-ordinary-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "c4bef8bdc22e49cfe89c99b58e6f11aa1762b97852b77115b751b2831460f5b9"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-ordinary-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "70b12defd40943de49f01eb981dcecc6b22114d44d505210eebfc6dd362279b8"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-weights-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "8867a992dbe16819f38495ccf78cc3c2e29b6ada521bd9cec1d3282f3c2eb48e"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-layer-budget-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "8a1f6c967b29ba613c409f10bf2ddb7959d765493efd32d4845be993242ca2f4"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-vertical-column-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "4cbd4e337e6d3e0a3640fee9a27ca80432b08068d6a6c43b2bb17791c0516b04"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-tke-source-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "f6d03d04df44a637511ce4d95d558c3ac6a5f53ecc9e7d12de3b3edaa24f8cc6"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-bounded-allocation-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "d0c5bf12ef3e09f4dc98f5d99f77c14b05ded5a4276650b87f04698a864f62e1"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-allocation-zero-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "a17a072ba0d13b1067e90f5fd9302e546f4f79628cd9e2a9b1f664c96a1d9354"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-optional-column-v1-guard.json",
+      "status": "guard_completed",
+      "sha256": "4b957c552e7bf46915556e349223c47951c35dbaa107083d10d36caf36e9d8a4"
+    }
+  ],
+  "added_sections": {
+    "veros-experiments.md": "On the published typed-CUDA build, a one-step replay with the default neutral\npolicy agrees bitwise across 137 fields. The tangent and adjoint agree on one\ngeometry direction, and both tested ordinary differences support that product.\nThe thirty-day inverse loss uses the original nonstable neutral policy. Its\ntwo fallback radii give centered differences of `-3.06858` and `-2.87498`, with\ndisjoint derivative intervals under the original tolerance.\n[One-step result](../../benchmarks/results/optimization-continuation/published-directional-v1-decision.json) \u00b7\n[Thirty-day loss](../../benchmarks/results/optimization-continuation/published-inverse-ordinary-v1-decision.json)\n\nThe largest single contribution to the loss gap comes from northern\ntemperature at day 20. Matched column budgets trace it to sign-dependent TKE\nallocation and the resulting increase in vertical diffusivity. The existing\nbounded allocation conserves total work on the frozen states. With both\noptional TKE components applied in the frozen column, focal TKE stays below\nactivation while seven wet levels still end with negative TKE. The coupled\nphysical response and thirty-day acceptance remain open.\n[Conservative source check](../../benchmarks/results/optimization-continuation/published-inverse-tke-conservative-v1-decision.json) \u00b7\n[Domain allocation](../../benchmarks/results/optimization-continuation/published-inverse-bounded-allocation-v1-decision.json) \u00b7\n[Frozen optional column](../../benchmarks/results/optimization-continuation/published-inverse-optional-column-v1-decision.json)\n\n",
+    "MATRIX.md": "The published typed-CUDA build supports a one-step checkpoint product for one\ngeometry direction under the default neutral policy. The original nonstable\nthirty-day inverse loss remains unverified after its two fallback radii fail\nto agree under the original tolerance.\n[Geometry trajectory evidence](../../doc/paper/veros-experiments.md#32-trajectory-geometry-geometry_trajectory)\n\n"
+  }
+}

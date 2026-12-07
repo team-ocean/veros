@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_sparse_jacobian.py",
+    "sha256": "5b12155d211d0de1f45b2929d81d19e1a4c732ed38b80a07cb7d8caa05063a69"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/correction.npz",
+    "sha256": "bac5f7efda27a36b0fe6ff4ca79a6320f2cb2f0de67e6acaafac46b1177f62d1"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 1169,
+  "seconds": 56.04550669599848,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "primal_max_difference": 0.0,
+  "layout_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "coordinate_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_sparse_coordinates.py",
+    "sha256": "34164c21c1d0fc2585ebb72ca6769b22cd78eeb04d1f7eeef0a3dbec00adb8e4"
+  },
+  "reduced_dimension": 20224,
+  "pressure_columns": 320,
+  "split_checks": [
+    {
+      "trial": 0,
+      "relative_split_residual": 2.8242477413278316e-16,
+      "local_pressure_output_maximum": 3.7041666511861135e-17
+    },
+    {
+      "trial": 1,
+      "relative_split_residual": 2.760579034978058e-16,
+      "local_pressure_output_maximum": 2.4522933905757326e-17
+    }
+  ],
+  "support_checks": [],
+  "preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-pressure-split-verification.json",
+    "sha256": "b4586512b94eab2334c83dd0775f1261c155a185fe017b677099f01765c3d0c9"
+  },
+  "phase": "complete",
+  "color_calls": 832,
+  "native_vjp_calls": 321,
+  "local_matrix": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/local.npz",
+    "sha256": "43f9b996e19df3705ffa18ba6a9f76aa94122de4b10bfe54c0396a34d9f7751b"
+  },
+  "local_nonzeros": 1201872,
+  "local_pressure_roundoff": 0.0,
+  "unassigned_roundoff": 0.0,
+  "local_holdouts": [
+    {
+      "trial": 0,
+      "relative_error": 5.283455675092585e-16
+    },
+    {
+      "trial": 1,
+      "relative_error": 5.612618019445053e-16
+    },
+    {
+      "trial": 2,
+      "relative_error": 5.229135107936779e-16
+    }
+  ],
+  "pressure_transpose_dot_relative_error": 7.68459876568111e-14,
+  "pressure_rows_completed": 320,
+  "pressure_rows": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/pressure.npz",
+    "sha256": "be1e984e802f8bd1c820b2ba2b60040c230525c69b4354a79f86890b4a7ad0d5"
+  },
+  "pressure_insertion": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/pressure-insertion.npz",
+    "sha256": "add6b529484272a031a3986b1abae735d9004a410fe0e78856f145a594972f69"
+  },
+  "pressure_row_mean_maximum": 4.008905295400933e-17,
+  "holdouts": [
+    {
+      "trial": 0,
+      "relative_error": 5.125333108591825e-16,
+      "maximum_absolute_error": 4.547473508864641e-13
+    },
+    {
+      "trial": 1,
+      "relative_error": 6.444000097601682e-16,
+      "maximum_absolute_error": 5.684341886080801e-13
+    },
+    {
+      "trial": 2,
+      "relative_error": 1.3748701966592246e-14,
+      "maximum_absolute_error": 7.181755190543981e-16
+    },
+    {
+      "trial": 3,
+      "relative_error": 1.2906377372682945e-14,
+      "maximum_absolute_error": 5.202882937850595e-16
+    }
+  ],
+  "layout_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/layout.npz",
+    "sha256": "f5474bdd0b8cdaf88c94698dbd8864ae59c78b9d841000b9ce76f5045a36b243"
+  },
+  "scope": "Sparse local Jacobian from 832 colored native JVPs with independent local holdouts, plus a rank-at-most-320 pressure insertion and pressure rows from native VJPs. Pressure derivatives are suppressed only in the decomposition component, while its primal remains identical. Random and saved-mode products are checked against the unchanged original reduced native operator. This verifies a linearized representation on this fixed saved basin state, not any eigenpair, branch stability, or global-model support."
+}

@@ -1,0 +1,424 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "five physical native coupled roots verified",
+      "passed": true
+    },
+    {
+      "name": "saved independent root Jacobian predicts bounded solve",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "bounded native implicit tangent solve converged",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native implicit tangent actual residual",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "finite native direct complete root/control cotangents",
+      "passed": true
+    },
+    {
+      "name": "native reverse primal parity",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "finite native combined complete root/control cotangents",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "finite native combined complete root/control cotangents",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "finite native combined complete root/control cotangents",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "finite native combined complete root/control cotangents",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "finite native combined complete root/control cotangents",
+      "passed": true
+    },
+    {
+      "name": "bounded native implicit adjoint solve converged",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native implicit adjoint actual residual",
+      "passed": true
+    },
+    {
+      "name": "native derivative budget",
+      "passed": true
+    },
+    {
+      "name": "native implicit work forward/reverse contraction",
+      "passed": true
+    },
+    {
+      "name": "native implicit work independent gradient",
+      "passed": true
+    },
+    {
+      "name": "native total coefficient independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total endpoint independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total mean_energy independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total mean_viscosity independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total mean_heat independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total temp independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total salt independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total u independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total production independent derivative",
+      "passed": true
+    },
+    {
+      "name": "native total nmid independent derivative",
+      "passed": true
+    },
+    {
+      "name": "original native coupled coefficient grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled endpoint grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled mean_energy grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled mean_viscosity grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled mean_heat grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled temp grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled salt grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled u grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled production grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled nmid grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled work differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled coefficient grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled endpoint grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled mean_energy grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled mean_viscosity grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled mean_heat grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled temp grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled salt grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled u grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled production grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled nmid grouped differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled work differences",
+      "passed": true
+    },
+    {
+      "name": "original native coupled Taylor and useful prediction criteria",
+      "passed": true
+    }
+  ],
+  "native_conditional_calls": 15,
+  "AD_calls": 15,
+  "native_ocean_steps": 0,
+  "forward_iterations": [
+    {
+      "relative_increment": 0.0032779515671009
+    },
+    {
+      "relative_increment": 1.0740742874761269e-05
+    },
+    {
+      "relative_increment": 3.5179235005328346e-08
+    },
+    {
+      "relative_increment": 1.1481263556340683e-10
+    },
+    {
+      "relative_increment": 4.4631252876362623e-13
+    }
+  ],
+  "reverse_iterations": [
+    {
+      "relative_increment": 0.0033956188183024995
+    },
+    {
+      "relative_increment": 1.1608940249429952e-05
+    },
+    {
+      "relative_increment": 4.346943796089451e-08
+    },
+    {
+      "relative_increment": 1.7606671560488346e-10
+    },
+    {
+      "relative_increment": 7.144672994159573e-13
+    }
+  ],
+  "seconds": 7.742287795001175,
+  "partial_control": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-cpu/partial-control.npz",
+    "sha256": "d589867c19551d5a3a66d9bc9493d98aec602120263b31c08138abb4397f7fbd"
+  },
+  "baseline_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-cpu/baseline-primal.npz",
+    "sha256": "d74bdff10b216fbb72b367049f842229eeacfc69ac2fc285b397c76d00d73cad"
+  },
+  "tangent_residual": 1.8511893031425376e-15,
+  "adjoint_residual": 2.9228598460043974e-15,
+  "adjoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-cpu/adjoint.npz",
+    "sha256": "f49bdeaaf26f24c23e4785750806337d2a55ce26c4e02d374753e80fbf543d25"
+  },
+  "total_derivative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-cpu/total-derivative.npz",
+    "sha256": "cbae4c7a1a91d8e4b54543f07dd65058bd1f1a73721f7bd24c6326f7089f8572"
+  },
+  "total_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-cpu/total-primal.npz",
+    "sha256": "52b4581417574884cb5b0e40ea28e1acb891723fa6b2b953ad339f0c5b72f48e"
+  },
+  "physical_work_derivative_J": 3585760.2738738446,
+  "reverse_gradient_J": 3585760.2738738446,
+  "independent_gradient_J": 3585760.2738739136,
+  "independent_group_errors_to_tolerance": {
+    "coefficient": 9.123405647533277e-13,
+    "endpoint": 1.465413589250548e-13,
+    "mean_energy": 1.7981755368152782e-13,
+    "mean_viscosity": 2.0929083198632586e-13,
+    "mean_heat": 6.799305448437173e-14,
+    "temp": 9.711869106934882e-14,
+    "salt": 8.564291517338767e-25,
+    "u": 9.455293670578699e-14,
+    "production": 9.543004615961277e-14,
+    "nmid": 1.5571360806494647e-16
+  },
+  "FD": [
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "change_J": -3583.556640625,
+      "prediction_J": -3585.7602738738447,
+      "remainder_J": 2.2036332488446497,
+      "prediction_error_fraction": 0.0006145511915284771
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "change_J": 3587.964111328125,
+      "prediction_J": 3585.7602738738447,
+      "remainder_J": 2.2038374542803503,
+      "prediction_error_fraction": 0.0006146081405211883
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "change_J": -1075.52978515625,
+      "prediction_J": -1075.7280821621534,
+      "remainder_J": 0.19829700590339494,
+      "prediction_error_fraction": 0.00018433748192650044
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "change_J": 1075.926513671875,
+      "prediction_J": 1075.7280821621534,
+      "remainder_J": 0.19843150972160506,
+      "prediction_error_fraction": 0.00018446251707287292
+    }
+  ],
+  "grouped_FD": [
+    {
+      "epsilon": 0.001,
+      "group_error_to_tolerance": {
+        "coefficient": 1.1090414713512983e-06,
+        "endpoint": 4.425426116641091e-07,
+        "mean_energy": 7.786532719584777e-07,
+        "mean_viscosity": 1.148975134809151e-06,
+        "mean_heat": 3.620064361096226e-07,
+        "temp": 4.356463049381736e-05,
+        "salt": 3.7021544516260545e-09,
+        "u": 3.269243179197199e-09,
+        "production": 3.2081169484405777e-09,
+        "nmid": 4.814660964596916e-08
+      },
+      "work_error_to_tolerance": 1.4237248177795293e-05
+    },
+    {
+      "epsilon": 0.0003,
+      "group_error_to_tolerance": {
+        "coefficient": 3.0950609692494482e-06,
+        "endpoint": 1.3869627565213499e-06,
+        "mean_energy": 2.533159135674104e-06,
+        "mean_viscosity": 3.123787541607173e-06,
+        "mean_heat": 1.1141745493817622e-06,
+        "temp": 0.0001612221138978486,
+        "salt": 3.7021544516260545e-09,
+        "u": 1.1445299993923088e-08,
+        "production": 1.2189306530696902e-08,
+        "nmid": 2.2759731153499595e-07
+      },
+      "work_error_to_tolerance": 3.125878659309555e-05
+    }
+  ],
+  "Taylor_orders": [
+    {
+      "sign": -1,
+      "order": 2.0001255914291725,
+      "passed": true
+    },
+    {
+      "sign": 1,
+      "order": 1.9996393665825538,
+      "passed": true
+    }
+  ],
+  "positive_prediction_error_fraction": 0.0006146081405211883,
+  "native_coupled_circulation_sensitivity_verified": true,
+  "scope": "One64-cell symmetric capped mean-root circulation derivative,exact native differentiated CN/source/transport/moments,implicit forward/adjoint linear solves checked by actual native residuals and independent full reference Jacobian,ten output groups and work,original five actual native nonlinear roots. Host orchestration and linear iterations; no custom_root/full-state native ocean interface,arbitrary initial empty-energy perturbations,all-observer adjoint/replay/time,long-horizon or physical-adoption claim. Original conditional native Taylor failure remains retained.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_coupled_products_v1.py",
+    "sha256": "58e7c7290039be1e95faae1dfe40ff57b08534721e2e30993e7e33e9758d3d0c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-specification.json",
+    "sha256": "45fcbed6874aea20c1e405881c201f976aa80e8c036516f045bf2129199e5f82"
+  }
+}

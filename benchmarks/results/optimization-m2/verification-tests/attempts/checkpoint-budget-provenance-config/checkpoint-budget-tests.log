@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/veros_m2_budget_test_worker.py", line 13, in <module>
+    report=dict(status='running',provenance=collect({},source_directory=root/'sources'),test_source_snapshot=str(archive),test_source_sha256={name:hashlib.sha256(Path(name).read_bytes()).hexdigest() for name in files})
+                                            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/provenance.py", line 68, in collect
+    if config["setup"] == "global_4deg":
+       ~~~~~~^^^^^^^^^
+KeyError: 'setup'

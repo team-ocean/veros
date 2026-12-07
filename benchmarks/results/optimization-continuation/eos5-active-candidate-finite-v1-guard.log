@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "verified", "stage": "complete", "active_candidate_finite_physical_prediction_verified": true, "native_conditionals": 12, "physical_roots": 4, "Taylor_orders": [{"sign": 1, "remainders_J": [231331.6679823512, 20814.99216718135], "roundoff_floor_J": 0.1450549797042414, "resolved": true, "order": 2.000193824890475, "passed": true}, {"sign": -1, "remainders_J": [231177.50340436754, 20810.8296101624], "roundoff_floor_J": 0.1450549797042414, "resolved": true, "order": 1.9998062366940468, "passed": true}], "finite_predictions": [{"beta": 0.001, "actual_change_J": 462668191.4279785, "predicted_change_J": 462436859.7599962, "relative_error": 0.0005002448725700886, "passed": true}, {"beta": 0.0003, "actual_change_J": 138751872.92016602, "predicted_change_J": 138731057.92799884, "relative_error": 0.00015003844472940078, "passed": true}, {"beta": -0.001, "actual_change_J": -462205682.2565918, "predicted_change_J": -462436859.7599962, "relative_error": 0.0004999114982407505, "passed": true}, {"beta": -0.0003, "actual_change_J": -138710247.09838867, "predicted_change_J": -138731057.92799884, "relative_error": 0.00015000844022225495, "passed": true}], "seconds": 11.023308236966841, "error": null}

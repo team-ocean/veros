@@ -1,0 +1,799 @@
+{
+  "status": "verified",
+  "checks": 179,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "matched_times": [
+    {
+      "time": 14.0625,
+      "coarse_effect": {
+        "work": -15.824837684631348,
+        "source": 74.83283805847168,
+        "heat": -60.4602108001709,
+        "transport": 0.0,
+        "remaining": 151.26336669921875,
+        "residual": -0.1454620361328125
+      },
+      "fine_effect": {
+        "work": -24.295026779174805,
+        "source": 110.12859916687012,
+        "heat": -92.6688404083252,
+        "transport": 0.0,
+        "remaining": 227.08843994140625,
+        "residual": 0.0040264129638671875
+      },
+      "effect_difference": {
+        "work": -8.470189094543457,
+        "source": 35.29576110839844,
+        "heat": -32.2086296081543,
+        "transport": 0.0,
+        "remaining": 75.8250732421875,
+        "residual": 0.1494884490966797
+      },
+      "signed_components": {
+        "shear": 35.29576110839844,
+        "heat": 32.2086296081543,
+        "physical_reservoir": -75.8250732421875,
+        "net_transport": 0.0,
+        "budget_residual": -0.1494884490966797
+      },
+      "identity_residual": 1.811981201171875e-05
+    },
+    {
+      "time": 28.125,
+      "coarse_effect": {
+        "work": -42.494747161865234,
+        "source": 236.04302215576172,
+        "heat": -162.39887619018555,
+        "transport": -2.6193447411060333e-08,
+        "remaining": 441.1632995605469,
+        "residual": -0.22668075561523438
+      },
+      "fine_effect": {
+        "work": -48.9505500793457,
+        "source": 278.9838447570801,
+        "heat": -187.30710220336914,
+        "transport": 0.0,
+        "remaining": 515.2228698730469,
+        "residual": 0.018642425537109375
+      },
+      "effect_difference": {
+        "work": -6.455802917480469,
+        "source": 42.94082260131836,
+        "heat": -24.908226013183594,
+        "transport": 2.6193447411060333e-08,
+        "remaining": 74.0595703125,
+        "residual": 0.24532318115234375
+      },
+      "signed_components": {
+        "shear": 42.94082260131836,
+        "heat": 24.908226013183594,
+        "physical_reservoir": -74.0595703125,
+        "net_transport": 2.6193447411060333e-08,
+        "budget_residual": -0.24532318115234375
+      },
+      "identity_residual": -4.193547647446394e-05
+    },
+    {
+      "time": 42.1875,
+      "coarse_effect": {
+        "work": -60.359785079956055,
+        "source": 422.6974868774414,
+        "heat": -231.66712188720703,
+        "transport": -1.3096723705530167e-08,
+        "remaining": 714.887451171875,
+        "residual": -0.16306304931640625
+      },
+      "fine_effect": {
+        "work": -64.8804759979248,
+        "source": 473.18603515625,
+        "heat": -249.56436920166016,
+        "transport": 1.964508555829525e-08,
+        "remaining": 787.4928283691406,
+        "residual": 0.13805389404296875
+      },
+      "effect_difference": {
+        "work": -4.52069091796875,
+        "source": 50.488548278808594,
+        "heat": -17.897247314453125,
+        "transport": 3.2741809263825417e-08,
+        "remaining": 72.60537719726562,
+        "residual": 0.301116943359375
+      },
+      "signed_components": {
+        "shear": 50.488548278808594,
+        "heat": 17.897247314453125,
+        "physical_reservoir": -72.60537719726562,
+        "net_transport": 3.2741809263825417e-08,
+        "budget_residual": -0.301116943359375
+      },
+      "identity_residual": -7.596652721986175e-06
+    },
+    {
+      "time": 56.25,
+      "coarse_effect": {
+        "work": -69.94250869750977,
+        "source": 633.32373046875,
+        "heat": -270.36658477783203,
+        "transport": 1.3096723705530167e-08,
+        "remaining": 973.7600708007812,
+        "residual": -0.1272430419921875
+      },
+      "fine_effect": {
+        "work": -72.57643699645996,
+        "source": 691.1795120239258,
+        "heat": -281.43970489501953,
+        "transport": 3.2741809263825417e-08,
+        "remaining": 1044.9966278076172,
+        "residual": 0.1990203857421875
+      },
+      "effect_difference": {
+        "work": -2.6339282989501953,
+        "source": 57.85578155517578,
+        "heat": -11.0731201171875,
+        "transport": 1.964508555829525e-08,
+        "remaining": 71.23655700683594,
+        "residual": 0.326263427734375
+      },
+      "signed_components": {
+        "shear": 57.85578155517578,
+        "heat": 11.0731201171875,
+        "physical_reservoir": -71.23655700683594,
+        "net_transport": 1.964508555829525e-08,
+        "budget_residual": -0.326263427734375
+      },
+      "identity_residual": 9.556388249620795e-06
+    },
+    {
+      "time": 70.3125,
+      "coarse_effect": {
+        "work": -71.7277603149414,
+        "source": 866.4896240234375,
+        "heat": -280.4235382080078,
+        "transport": 2.6193447411060333e-08,
+        "remaining": 1218.7756652832031,
+        "residual": -0.1347503662109375
+      },
+      "fine_effect": {
+        "work": -72.48659133911133,
+        "source": 931.4627685546875,
+        "heat": -284.7414855957031,
+        "transport": 2.6193447411060333e-08,
+        "remaining": 1288.377212524414,
+        "residual": 0.3136444091796875
+      },
+      "effect_difference": {
+        "work": -0.7588310241699219,
+        "source": 64.97314453125,
+        "heat": -4.3179473876953125,
+        "transport": 0.0,
+        "remaining": 69.60154724121094,
+        "residual": 0.448394775390625
+      },
+      "signed_components": {
+        "shear": 64.97314453125,
+        "heat": 4.3179473876953125,
+        "physical_reservoir": -69.60154724121094,
+        "net_transport": 0.0,
+        "budget_residual": -0.448394775390625
+      },
+      "identity_residual": -1.9073486328125e-05
+    },
+    {
+      "time": 84.375,
+      "coarse_effect": {
+        "work": -66.14993286132812,
+        "source": 1120.8505859375,
+        "heat": -263.5812683105469,
+        "transport": 1.3096723705530167e-08,
+        "remaining": 1450.6946868896484,
+        "residual": -0.1128997802734375
+      },
+      "fine_effect": {
+        "work": -65.06893157958984,
+        "source": 1192.7146301269531,
+        "heat": -261.27020263671875,
+        "transport": 6.548361852765083e-09,
+        "remaining": 1518.7539825439453,
+        "residual": 0.299774169921875
+      },
+      "effect_difference": {
+        "work": 1.0810012817382812,
+        "source": 71.86404418945312,
+        "heat": 2.311065673828125,
+        "transport": -6.548361852765083e-09,
+        "remaining": 68.05929565429688,
+        "residual": 0.4126739501953125
+      },
+      "signed_components": {
+        "shear": 71.86404418945312,
+        "heat": -2.311065673828125,
+        "physical_reservoir": -68.05929565429688,
+        "net_transport": -6.548361852765083e-09,
+        "budget_residual": -0.4126739501953125
+      },
+      "identity_residual": 7.622846169397235e-06
+    },
+    {
+      "time": 98.4375,
+      "coarse_effect": {
+        "work": -53.616214752197266,
+        "source": 1395.1178588867188,
+        "heat": -221.44107055664062,
+        "transport": 2.6193447411060333e-08,
+        "remaining": 1670.2932434082031,
+        "residual": -0.11810302734375
+      },
+      "fine_effect": {
+        "work": -50.740169525146484,
+        "source": 1473.6304016113281,
+        "heat": -212.66030883789062,
+        "transport": 0.0,
+        "remaining": 1736.7051849365234,
+        "residual": 0.3256683349609375
+      },
+      "effect_difference": {
+        "work": 2.8760452270507812,
+        "source": 78.51254272460938,
+        "heat": 8.78076171875,
+        "transport": -2.6193447411060333e-08,
+        "remaining": 66.41194152832031,
+        "residual": 0.4437713623046875
+      },
+      "signed_components": {
+        "shear": 78.51254272460938,
+        "heat": -8.78076171875,
+        "physical_reservoir": -66.41194152832031,
+        "net_transport": -2.6193447411060333e-08,
+        "budget_residual": -0.4437713623046875
+      },
+      "identity_residual": 2.286199014633894e-05
+    },
+    {
+      "time": 112.5,
+      "coarse_effect": {
+        "work": -34.52339553833008,
+        "source": 1687.9888610839844,
+        "heat": -155.52972412109375,
+        "transport": 1.3096723705530167e-08,
+        "remaining": 1878.1776123046875,
+        "residual": -0.1356201171875
+      },
+      "fine_effect": {
+        "work": -29.90677261352539,
+        "source": 1773.0259399414062,
+        "heat": -140.49868774414062,
+        "transport": 0.0,
+        "remaining": 1943.0503540039062,
+        "residual": 0.3810577392578125
+      },
+      "effect_difference": {
+        "work": 4.6166229248046875,
+        "source": 85.03707885742188,
+        "heat": 15.031036376953125,
+        "transport": -1.3096723705530167e-08,
+        "remaining": 64.87274169921875,
+        "residual": 0.5166778564453125
+      },
+      "signed_components": {
+        "shear": 85.03707885742188,
+        "heat": -15.031036376953125,
+        "physical_reservoir": -64.87274169921875,
+        "net_transport": -1.3096723705530167e-08,
+        "budget_residual": -0.5166778564453125
+      },
+      "identity_residual": -1.3096723705530167e-08
+    },
+    {
+      "time": 126.5625,
+      "coarse_effect": {
+        "work": -9.244216918945312,
+        "source": 1998.33642578125,
+        "heat": -67.29338073730469,
+        "transport": 2.6193447411060333e-08,
+        "remaining": 2074.949264526367,
+        "residual": -0.07525634765625
+      },
+      "fine_effect": {
+        "work": -2.952850341796875,
+        "source": 2089.8152923583984,
+        "heat": -46.25367736816406,
+        "transport": -6.548361852765083e-09,
+        "remaining": 2138.66650390625,
+        "residual": 0.3553314208984375
+      },
+      "effect_difference": {
+        "work": 6.2913665771484375,
+        "source": 91.47886657714844,
+        "heat": 21.039703369140625,
+        "transport": -3.2741809263825417e-08,
+        "remaining": 63.71723937988281,
+        "residual": 0.4305877685546875
+      },
+      "signed_components": {
+        "shear": 91.47886657714844,
+        "heat": -21.039703369140625,
+        "physical_reservoir": -63.71723937988281,
+        "net_transport": -3.2741809263825417e-08,
+        "budget_residual": -0.4305877685546875
+      },
+      "identity_residual": -3.0550319934263825e-05
+    },
+    {
+      "time": 140.625,
+      "coarse_effect": {
+        "work": 21.877655029296875,
+        "source": 2324.98583984375,
+        "heat": 41.946746826171875,
+        "transport": 2.6193447411060333e-08,
+        "remaining": 2261.2191162109375,
+        "residual": -0.057708740234375
+      },
+      "fine_effect": {
+        "work": 29.801483154296875,
+        "source": 2422.806625366211,
+        "heat": 68.84149169921875,
+        "transport": -3.2741809263825417e-09,
+        "remaining": 2323.827880859375,
+        "residual": 0.335784912109375
+      },
+      "effect_difference": {
+        "work": 7.923828125,
+        "source": 97.82078552246094,
+        "heat": 26.894744873046875,
+        "transport": -2.9467628337442875e-08,
+        "remaining": 62.6087646484375,
+        "residual": 0.39349365234375
+      },
+      "signed_components": {
+        "shear": 97.82078552246094,
+        "heat": -26.894744873046875,
+        "physical_reservoir": -62.6087646484375,
+        "net_transport": -2.9467628337442875e-08,
+        "budget_residual": -0.39349365234375
+      },
+      "identity_residual": -4.580583481583744e-05
+    },
+    {
+      "time": 154.6875,
+      "coarse_effect": {
+        "work": 58.496421813964844,
+        "source": 2666.8680267333984,
+        "heat": 170.8953857421875,
+        "transport": 3.2741809263825417e-08,
+        "remaining": 2437.5079650878906,
+        "residual": -0.03173828125
+      },
+      "fine_effect": {
+        "work": 68.01163482666016,
+        "source": 2770.940673828125,
+        "heat": 203.47943115234375,
+        "transport": -1.3096723705530167e-08,
+        "remaining": 2499.03564453125,
+        "residual": 0.4139404296875
+      },
+      "effect_difference": {
+        "work": 9.515213012695312,
+        "source": 104.07264709472656,
+        "heat": 32.58404541015625,
+        "transport": -4.583853296935558e-08,
+        "remaining": 61.527679443359375,
+        "residual": 0.4456787109375
+      },
+      "signed_components": {
+        "shear": 104.07264709472656,
+        "heat": -32.58404541015625,
+        "physical_reservoir": -61.527679443359375,
+        "net_transport": -4.583853296935558e-08,
+        "budget_residual": -0.4456787109375
+      },
+      "identity_residual": 3.0471739592030644e-05
+    },
+    {
+      "time": 168.75,
+      "coarse_effect": {
+        "work": 100.28445434570312,
+        "source": 3023.0000610351562,
+        "heat": 318.3147277832031,
+        "transport": 3.92901711165905e-08,
+        "remaining": 2604.413040161133,
+        "residual": -0.012237548828125
+      },
+      "fine_effect": {
+        "work": 111.3692855834961,
+        "source": 3133.1597900390625,
+        "heat": 356.5018310546875,
+        "transport": -1.3096723705530167e-08,
+        "remaining": 2664.9029541015625,
+        "residual": 0.385711669921875
+      },
+      "effect_difference": {
+        "work": 11.084831237792969,
+        "source": 110.15972900390625,
+        "heat": 38.187103271484375,
+        "transport": -5.2386894822120667e-08,
+        "remaining": 60.48991394042969,
+        "residual": 0.39794921875
+      },
+      "signed_components": {
+        "shear": 110.15972900390625,
+        "heat": -38.187103271484375,
+        "physical_reservoir": -60.48991394042969,
+        "net_transport": -5.2386894822120667e-08,
+        "budget_residual": -0.39794921875
+      },
+      "identity_residual": -6.871693767607212e-05
+    },
+    {
+      "time": 182.8125,
+      "coarse_effect": {
+        "work": 146.94223022460938,
+        "source": 3392.393341064453,
+        "heat": 483.0816345214844,
+        "transport": 5.2386894822120667e-08,
+        "remaining": 2762.373794555664,
+        "residual": -0.004364013671875
+      },
+      "fine_effect": {
+        "work": 159.56778717041016,
+        "source": 3508.5057067871094,
+        "heat": 526.7583312988281,
+        "transport": -1.3096723705530167e-08,
+        "remaining": 2821.794708251953,
+        "residual": 0.384918212890625
+      },
+      "effect_difference": {
+        "work": 12.625556945800781,
+        "source": 116.11236572265625,
+        "heat": 43.67669677734375,
+        "transport": -6.548361852765083e-08,
+        "remaining": 59.42091369628906,
+        "residual": 0.3892822265625
+      },
+      "signed_components": {
+        "shear": 116.11236572265625,
+        "heat": -43.67669677734375,
+        "physical_reservoir": -59.42091369628906,
+        "net_transport": -6.548361852765083e-08,
+        "budget_residual": -0.3892822265625
+      },
+      "identity_residual": -8.398882346227765e-05
+    },
+    {
+      "time": 196.875,
+      "coarse_effect": {
+        "work": 198.17525482177734,
+        "source": 3774.1564331054688,
+        "heat": 664.0955810546875,
+        "transport": 5.2386894822120667e-08,
+        "remaining": 2911.884796142578,
+        "residual": 0.00079345703125
+      },
+      "fine_effect": {
+        "work": 212.3030014038086,
+        "source": 3896.114288330078,
+        "heat": 713.1276245117188,
+        "transport": -3.2741809263825417e-09,
+        "remaining": 2970.3020629882812,
+        "residual": 0.381561279296875
+      },
+      "effect_difference": {
+        "work": 14.12774658203125,
+        "source": 121.95785522460938,
+        "heat": 49.03204345703125,
+        "transport": -5.566107574850321e-08,
+        "remaining": 58.417266845703125,
+        "residual": 0.380767822265625
+      },
+      "signed_components": {
+        "shear": 121.95785522460938,
+        "heat": -49.03204345703125,
+        "physical_reservoir": -58.417266845703125,
+        "net_transport": -5.566107574850321e-08,
+        "budget_residual": -0.380767822265625
+      },
+      "identity_residual": 3.0461917049251497e-05
+    },
+    {
+      "time": 210.9375,
+      "coarse_effect": {
+        "work": 253.70525360107422,
+        "source": 4167.424224853516,
+        "heat": 860.3409423828125,
+        "transport": 6.548361852765083e-08,
+        "remaining": 3053.3890075683594,
+        "residual": -0.01092529296875
+      },
+      "fine_effect": {
+        "work": 269.30860137939453,
+        "source": 4295.103424072266,
+        "heat": 914.6190185546875,
+        "transport": 3.2741809263825417e-09,
+        "remaining": 3110.8190002441406,
+        "residual": 0.356781005859375
+      },
+      "effect_difference": {
+        "work": 15.603347778320312,
+        "source": 127.67919921875,
+        "heat": 54.278076171875,
+        "transport": -6.220943760126829e-08,
+        "remaining": 57.42999267578125,
+        "residual": 0.367706298828125
+      },
+      "signed_components": {
+        "shear": 127.67919921875,
+        "heat": -54.278076171875,
+        "physical_reservoir": -57.42999267578125,
+        "net_transport": -6.220943760126829e-08,
+        "budget_residual": -0.367706298828125
+      },
+      "identity_residual": 7.623173587489873e-05
+    },
+    {
+      "time": 225.0,
+      "coarse_effect": {
+        "work": 313.28665924072266,
+        "source": 4571.30419921875,
+        "heat": 1070.9017944335938,
+        "transport": 6.875779945403337e-08,
+        "remaining": 3187.142288208008,
+        "residual": -0.026519775390625
+      },
+      "fine_effect": {
+        "work": 330.3354263305664,
+        "source": 4704.595397949219,
+        "heat": 1130.3197021484375,
+        "transport": 1.6370904631912708e-09,
+        "remaining": 3243.6343536376953,
+        "residual": 0.305877685546875
+      },
+      "effect_difference": {
+        "work": 17.04876708984375,
+        "source": 133.29119873046875,
+        "heat": 59.41790771484375,
+        "transport": -6.71207089908421e-08,
+        "remaining": 56.4920654296875,
+        "residual": 0.3323974609375
+      },
+      "signed_components": {
+        "shear": 133.29119873046875,
+        "heat": -59.41790771484375,
+        "physical_reservoir": -56.4920654296875,
+        "net_transport": -6.71207089908421e-08,
+        "budget_residual": -0.3323974609375
+      },
+      "identity_residual": 6.096803554100916e-05
+    },
+    {
+      "time": 239.0625,
+      "coarse_effect": {
+        "work": 376.66641998291016,
+        "source": 4984.9945068359375,
+        "heat": 1294.8541870117188,
+        "transport": 6.875779945403337e-08,
+        "remaining": 3313.474655151367,
+        "residual": -0.000762939453125
+      },
+      "fine_effect": {
+        "work": 395.12796783447266,
+        "source": 5123.802093505859,
+        "heat": 1359.2936096191406,
+        "transport": 0.0,
+        "remaining": 3369.0462036132812,
+        "residual": 0.3343505859375
+      },
+      "effect_difference": {
+        "work": 18.4615478515625,
+        "source": 138.80758666992188,
+        "heat": 64.43942260742188,
+        "transport": -6.875779945403337e-08,
+        "remaining": 55.57154846191406,
+        "residual": 0.335113525390625
+      },
+      "signed_components": {
+        "shear": 138.80758666992188,
+        "heat": -64.43942260742188,
+        "physical_reservoir": -55.57154846191406,
+        "net_transport": -6.875779945403337e-08,
+        "budget_residual": -0.335113525390625
+      },
+      "identity_residual": -4.584512498695403e-05
+    },
+    {
+      "time": 253.125,
+      "coarse_effect": {
+        "work": 443.6042175292969,
+        "source": 5407.703887939453,
+        "heat": 1531.3280639648438,
+        "transport": 6.220943760126829e-08,
+        "remaining": 3432.751678466797,
+        "residual": 0.019989013671875
+      },
+      "fine_effect": {
+        "work": 463.44937896728516,
+        "source": 5551.933441162109,
+        "heat": 1600.6821594238281,
+        "transport": 0.0,
+        "remaining": 3487.529556274414,
+        "residual": 0.2723388671875
+      },
+      "effect_difference": {
+        "work": 19.84516143798828,
+        "source": 144.22955322265625,
+        "heat": 69.35409545898438,
+        "transport": -6.220943760126829e-08,
+        "remaining": 54.77787780761719,
+        "residual": 0.252349853515625
+      },
+      "signed_components": {
+        "shear": 144.22955322265625,
+        "heat": -69.35409545898438,
+        "physical_reservoir": -54.77787780761719,
+        "net_transport": -6.220943760126829e-08,
+        "budget_residual": -0.252349853515625
+      },
+      "identity_residual": 6.860234134364873e-05
+    },
+    {
+      "time": 267.1875,
+      "coarse_effect": {
+        "work": 513.8667984008789,
+        "source": 5838.7252197265625,
+        "heat": 1779.4776916503906,
+        "transport": 6.548361852765083e-08,
+        "remaining": 3545.336456298828,
+        "residual": 0.044219970703125
+      },
+      "fine_effect": {
+        "work": 535.0809478759766,
+        "source": 5988.223571777344,
+        "heat": 1853.6902770996094,
+        "transport": -4.9112713895738125e-09,
+        "remaining": 3599.1224212646484,
+        "residual": 0.32989501953125
+      },
+      "effect_difference": {
+        "work": 21.214149475097656,
+        "source": 149.49835205078125,
+        "heat": 74.21258544921875,
+        "transport": -7.039488991722465e-08,
+        "remaining": 53.78596496582031,
+        "residual": 0.285675048828125
+      },
+      "signed_components": {
+        "shear": 149.49835205078125,
+        "heat": -74.21258544921875,
+        "physical_reservoir": -53.78596496582031,
+        "net_transport": -7.039488991722465e-08,
+        "budget_residual": -0.285675048828125
+      },
+      "identity_residual": -2.2958578483667225e-05
+    },
+    {
+      "time": 281.25,
+      "coarse_effect": {
+        "work": 587.2380752563477,
+        "source": 6277.348114013672,
+        "heat": 2038.5193481445312,
+        "transport": 6.548361852765083e-08,
+        "remaining": 3651.5182037353516,
+        "residual": 0.072540283203125
+      },
+      "fine_effect": {
+        "work": 609.8151016235352,
+        "source": 6431.9022216796875,
+        "heat": 2117.5667114257812,
+        "transport": -8.185452315956354e-09,
+        "remaining": 3704.1395568847656,
+        "residual": 0.380889892578125
+      },
+      "effect_difference": {
+        "work": 22.5770263671875,
+        "source": 154.55410766601562,
+        "heat": 79.04736328125,
+        "transport": -7.366907084360719e-08,
+        "remaining": 52.62135314941406,
+        "residual": 0.308349609375
+      },
+      "signed_components": {
+        "shear": 154.55410766601562,
+        "heat": -79.04736328125,
+        "physical_reservoir": -52.62135314941406,
+        "net_transport": -7.366907084360719e-08,
+        "budget_residual": -0.308349609375
+      },
+      "identity_residual": 1.5185119991656393e-05
+    },
+    {
+      "time": 295.3125,
+      "coarse_effect": {
+        "work": 663.5191268920898,
+        "source": 6722.868835449219,
+        "heat": 2307.7404174804688,
+        "transport": 6.875779945403337e-08,
+        "remaining": 3751.545211791992,
+        "residual": 0.064117431640625
+      },
+      "fine_effect": {
+        "work": 687.4403686523438,
+        "source": 6882.278015136719,
+        "heat": 2391.5559692382812,
+        "transport": -9.822542779147625e-09,
+        "remaining": 3802.8819274902344,
+        "residual": 0.3997802734375
+      },
+      "effect_difference": {
+        "work": 23.921241760253906,
+        "source": 159.4091796875,
+        "heat": 83.8155517578125,
+        "transport": -7.8580342233181e-08,
+        "remaining": 51.33671569824219,
+        "residual": 0.335662841796875
+      },
+      "signed_components": {
+        "shear": 159.4091796875,
+        "heat": -83.8155517578125,
+        "physical_reservoir": -51.33671569824219,
+        "net_transport": -7.8580342233181e-08,
+        "budget_residual": -0.335662841796875
+      },
+      "identity_residual": 7.550814189016819e-06
+    },
+    {
+      "time": 309.375,
+      "coarse_effect": {
+        "work": 742.518424987793,
+        "source": 7174.603973388672,
+        "heat": 2586.457794189453,
+        "transport": 6.220943760126829e-08,
+        "remaining": 3845.558547973633,
+        "residual": 0.069183349609375
+      },
+      "fine_effect": {
+        "work": 767.7516098022461,
+        "source": 7338.704132080078,
+        "heat": 2674.9231872558594,
+        "transport": -8.185452315956354e-09,
+        "remaining": 3895.666015625,
+        "residual": 0.363372802734375
+      },
+      "effect_difference": {
+        "work": 25.233184814453125,
+        "source": 164.10015869140625,
+        "heat": 88.46539306640625,
+        "transport": -7.039488991722465e-08,
+        "remaining": 50.10746765136719,
+        "residual": 0.294189453125
+      },
+      "signed_components": {
+        "shear": 164.10015869140625,
+        "heat": -88.46539306640625,
+        "physical_reservoir": -50.10746765136719,
+        "net_transport": -7.039488991722465e-08,
+        "budget_residual": -0.294189453125
+      },
+      "identity_residual": -7.636434020241722e-05
+    }
+  ],
+  "first_interval_effect_gap_J": -8.470189094543457,
+  "final_effect_gap_J": 25.233184814453125,
+  "gap_after_first_interval_J": 33.70337390899658,
+  "final_signed_components_J": {
+    "shear": 164.10015869140625,
+    "heat": -88.46539306640625,
+    "physical_reservoir": -50.10746765136719,
+    "net_transport": -7.039488991722465e-08,
+    "budget_residual": -0.294189453125
+  },
+  "maximum_differential_identity_residual_J": 8.398882346227765e-05,
+  "decision": "Signed budget localizes algebraic contributors only. It does not identify initial-expenditure timing causally; use a matched-time trajectory intervention if the physical budget residual is small relative to the25J discrepancy.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_budget_v1.py",
+    "sha256": "751b0acf17303252ae9d6a6daf9fddf8c28d447a540dd9bca77c4af6bd16feb4"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-budget-v1-specification.json",
+    "sha256": "8f63a8d1b40a9d6c9206e8e1654e8b33a2d73280558c05b181aa44b2821b9188"
+  },
+  "seconds": 1.1056262409838382
+}

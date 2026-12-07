@@ -1,0 +1,62 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_float64_event_v1.py",
+    "sha256": "fb3be00b00ae16bb52a632451cc9bd2a06ceff04ed64d3c9d3a1899275b92eb2"
+  },
+  "kernel": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_float64_v1.py",
+    "sha256": "a382cb2d0570617c1ce8154b280c66dfa20c89586a102b42a5fd8c4b331802a9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-decision-v1.json",
+    "sha256": "3b4f0005e358fba5e3264063b6e7b76759a488a27ef773d54450ca925fb22b98"
+  },
+  "temporal_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/result.json",
+    "sha256": "e6a4288da61820b630f778642c575bddb786fcef8cdce8fd23ea0916513fc5ae"
+  },
+  "point": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-2-request-34.npz",
+    "sha256": "9be9595dd0cac2925ac9a982b26e06599f115da7e4241d9fcdaafff626aac728"
+  },
+  "initial_carry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-1-carry.npz",
+    "sha256": "a1843aec9dc6792817660e3a9b6411f3a85654af5bb606f2b5865ef63fb4e650"
+  },
+  "independent_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v3-cpu/half-2-80digit-moments.npz",
+    "sha256": "cf4697b5d5a8e6ef9e82aa6c3b85c4a4e674bffb44f7d89536a4cce8ab76eae5"
+  },
+  "coarse_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v4-cpu/result.json",
+    "sha256": "0e1ada588d2028c36e354b79e8aabfc7bdb63dfbefc104ea792c2ce22fb7b278"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "reference_dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "question": "Can the validated history-aware event integration meet the same moment/mapping accuracy in float64 before a native/JAX port?",
+  "hypothesis": "Float64event arithmetic retains originalindependentmoment andmappingprecision on the actualhistory-awarecase.",
+  "alternative": "Matrix/event/inputrounding exceeds unchangedcriteria andrequires targetedprecisionrepair beforeJAXport.",
+  "physics": "ExactlyacceptedpreparedN/M/Q/fraction andactualpositiveenergy/generatedsource;eventkernelonlycastfloat64. Sourcepowerpreparationreused tobitwisechecksource0;no newmodel/EOS/CNstep. NativePr1/intermediate/Pr10 retained.",
+  "controls": "Representationprecision only,no physicalparameter/forcing/energychange.",
+  "observations": "No inference.",
+  "response": "Originalmoments1e-11/1e-16andmapping/event1e-13precision;positivecontinuousstate andfloat64dtype audit.",
+  "independent_checks": "Reuseverified80digitmoments;independentMPnativeeventsurfaces;record inputrounding andall-eventfloat64dtypes. No neworacletrajectory.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "prepared_integrations": 1,
+    "CN_solves": 0,
+    "EOS_calls": 0,
+    "root_evaluations": 0,
+    "ODE_integrations": 0,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop first source/provenance/branch/positiveenergy/dtype/moment/mapping/resource miss. No relaxedcriterion,easierpoint,extra integrationorforcingchange. Pass permitsoneJAXprimalcomponent;EOS/compensatedcarry/root/derivativesremainseparate."
+}

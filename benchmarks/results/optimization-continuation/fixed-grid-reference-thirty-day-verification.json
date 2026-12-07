@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_reference_thirty_day_verification.py",
+    "sha256": "f638a9d7fb640972cc24e60c5ea713f1bc8996e515a7577721c658f962311248"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-gpu/result.json",
+      "sha256": "2dcd5b76fd787fadcba69b719da16113296c636735bbf97597eca5854201b1ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-gpu-guard.json",
+      "sha256": "9ab86c0d287b7f8df2ef1d8d644ed8cd085d3c52691ceff8cf484294bfc3f808"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+      "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+    }
+  ],
+  "reference_horizon_days": 30,
+  "reused_prefix_steps": 2,
+  "new_reference_steps": 58,
+  "no_candidate_or_AD_reference_dependence": true,
+  "samples": [
+    {
+      "day": 10,
+      "independently_integrated_profile_error": 7.105427357601002e-15,
+      "horizontal_CFL": 0.06920522171955339,
+      "vertical_CFL": 0.13805557889647846
+    },
+    {
+      "day": 20,
+      "independently_integrated_profile_error": 7.105427357601002e-15,
+      "horizontal_CFL": 0.05504448343649859,
+      "vertical_CFL": 0.11605887590668729
+    },
+    {
+      "day": 30,
+      "independently_integrated_profile_error": 7.105427357601002e-15,
+      "horizontal_CFL": 0.045518451641010545,
+      "vertical_CFL": 0.1264938997409308
+    }
+  ],
+  "resource_budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1615.66796875,
+    "seconds": 80.340505397995
+  },
+  "seconds": 2.2214142449665815,
+  "new_ocean_steps": 0,
+  "coarse_thirty_day_scientific_study_completed": false,
+  "scope": "Independent fixed-region long-double profiles, clock/iteration and snapshot CFL reconstruction. All 58 reported per-step CFL screens pass. This validates the frozen reference dataset, not the missing coarse-grid objective, derivative or optimization result."
+}

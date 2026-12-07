@@ -1,0 +1,72 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_localized_probe_v1.py",
+    "sha256": "a6939eb33b81a4f1676c64b01e2caaab2ac736977f00116b4a25ed8f8621fed9"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-localized-probe-v1-sources.zip",
+    "sha256": "418ac6a4007ecd2a2fb7424d9c63f69790d26487891248e10c3605a4f9e994c2"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_crossing_aware_ode_v1.py",
+      "sha256": "8f8d3f9cccbbe91be66f7b1af0cba670a967477d0184d808b833273484ccf93c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    }
+  ],
+  "roots": {
+    "0.0": {
+      "inputs": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/0.0-four_quarters-west-solver-inputs.npz",
+        "sha256": "ea807d38d54cd1f9e81f084fac78ee5904ad0cc38e0dcd9f6b17e6794cbfef4c"
+      },
+      "root": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/0.0-four_quarters-west-physical-root.npz",
+        "sha256": "23575113740ea5034422028831cf9e82405f8687fa73665e5b8837b367dcaf9e"
+      },
+      "trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/0.0-four_quarters-west-events.npz",
+        "sha256": "7f161f88919e5bb88557237476790e083d0ed00f4b8d009f65d1062222d95bbe"
+      }
+    },
+    "0.001": {
+      "inputs": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v2-cpu/0.001-four_quarters-west-solver-inputs.npz",
+        "sha256": "887a9a7e584432cfef313dd713c479d24541859b2f93d49d651f6b9c7f4c8998"
+      },
+      "root": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v2-cpu/0.001-four_quarters-west-physical-root.npz",
+        "sha256": "f846fe7c68e49a2a7dd7cb49971793b8203ca875f83a08f8c88e7ed97fdeffe3"
+      },
+      "trace": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v2-cpu/0.001-four_quarters-west-events.npz",
+        "sha256": "72d89a6cc4dad6004d1f8116801e94619fa5e2de27e8ed82374491c674377d63"
+      }
+    }
+  },
+  "previous_stops": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/result.json",
+      "sha256": "138d06b004f1d2defd53fcd7f27606ae42ffbc0f02bfaae2420cbd5ce5d884d5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v2-cpu/result.json",
+      "sha256": "a52650d76b20460d9b73cf42c1db8699a1f18d3004c6c1bbd70cba5623b1fcc3"
+    }
+  ],
+  "question": "Do separately located crossings let both independent ODEs agree on the two saved states with the original precision?",
+  "method": "On the saved full-law states, use either DOP853 or RK45 to detect threshold crossings from its own trajectories. Reintegrate on those independently located intervals. Count discovery and reintegration in the fixed 6000 RHS budget. Confirm chronological crossing locations and all original moment limits.",
+  "alternative": "A moment or crossing remains in disagreement between independent equations and the original accepted root.",
+  "budget": {
+    "timeout_seconds": 40,
+    "process_memory_miB": 1536,
+    "observed_roots": 2,
+    "ODEs": 24,
+    "RHS_per_call": 6000,
+    "new_roots": 0
+  },
+  "stop_rule": "If either saved failure is still unresolved, stop before launching another four-phase trajectory."
+}

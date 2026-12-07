@@ -1,0 +1,13 @@
+....F
+=================================== FAILURES ===================================
+_________ test_density_anomaly_jvp_matches_analytic_eos_derivatives[0] _________
+test/density_anomaly_test.py:91: in test_density_anomaly_jvp_matches_analytic_eos_derivatives
+    _, tangent = jax.jvp(gsw.gsw_rho, args, direction)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   TypeError: primal and tangent arguments to jax.jvp do not match; dtypes must be equal, or in case of int/bool primal dtype the tangent dtype must be float0.Got primal dtype int64 and so expected tangent dtype [('float0', 'V')], but got tangent dtype int64 instead.
+E   --------------------
+E   For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+=========================== short test summary info ============================
+FAILED test/density_anomaly_test.py::test_density_anomaly_jvp_matches_analytic_eos_derivatives[0]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 4 passed in 0.55s

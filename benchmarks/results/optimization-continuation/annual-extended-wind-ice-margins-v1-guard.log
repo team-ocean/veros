@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_ice_margins_v1.py", line 48, in <module>
+    report['seconds']=time.perf_counter()-START;out=ROOT/'annual-extended-wind-ice-margins-v1.json';assert not out.exists();out.write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({k:report.get(k) for k in ('status','minimum_checkpoint_temperature_delta','minimum_checkpoint_heat_delta','error')}),flush=True)
+                                                                                                                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/usr/lib/python3.14/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.14/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/usr/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type int64 is not JSON serializable
+when serializing list item 0
+when serializing dict item 'index'
+when serializing dict item 'temperature_minus_freezing'
+when serializing dict item 'predicates'
+when serializing list item 0
+when serializing dict item 'checkpoints'

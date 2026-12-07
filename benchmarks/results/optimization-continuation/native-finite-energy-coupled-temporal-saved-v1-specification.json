@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "question": "Do all32saved coupled-energy pilot steps satisfy independently reconstructed tracer, root, energy and inventory equations?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/result.json",
+    "sha256": "16397752dafdbe6ce19b2f3890e6e7b15d2b4097d87b2fcc55e614512530979e"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-specification.json",
+    "sha256": "3ba732a6528f58b273c473d38c01f189617b2118518bfd34d894f85444cf7dfb"
+  },
+  "temporal_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+    "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+  },
+  "independent_solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria": "Original pilot tolerances unchanged. Dense pivoted long-double tracer reconstruction, independent linear EOS, reconstructed mixing length/nominal coefficients, exponential bank/dissipation identities, root residual<=1e-10, W-bank residual<=500eps, PE-work error<=464.8836089478129J and tracer inventories<=1e-12relative. Verify all145fields finite, clocks, slots, carry flags, geometry and exact98variable initial state.",
+  "stopping": "Stop and preserve first failure; no continuation or new integration until saved verification passes. Passing does not certify common-hour temporal convergence.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_saved_v1.py",
+    "sha256": "14af9c504cb7b28e7db0744668e9310764fe113a29e23b804e1dc3f412341c10"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "independently_verified_recipient_intervention",
+  "sources": {
+    "published-inverse-recipient-intervention-v1-specification.json": "20fdb7b52205d194aa11e1edb429624b15b4992027585eb03bc64a2d09bcb358",
+    "published-inverse-recipient-intervention-v1/native.json": "5b1722d550e8a1ea3816d6d4b4c5190170f4832da38684b72d08c80a237b4a56",
+    "published-inverse-recipient-intervention-v1-guard.json": "050471a7fbc1805cc64b54418b17ee2519b24c3967e8afbf1037269b68ba6d1e",
+    "published-inverse-recipient-intervention-v1/observations.npz": "376084f6f376ceadb6bd6ffe9842488d54021be2cc3439b74c35c827e7aa4720",
+    "published-inverse-switch-transfer-v1-decision.json": "cac3c5aaaf8b3a212ec0229144c6144db8ecde4ecc67a67079557dfd2995f647",
+    "published-inverse-switch-counterfactual-v1-decision.json": "e64815e4b7c54ba18d6b6c2b69a790a63106bd90d36093035899cbf5051d550c"
+  },
+  "verifier_sha256": "8c27353b224b069c3bc60d8aacf0419b149dc651d9741675ee43a30cd9207b2d",
+  "allocation": {
+    "control_power": -4481145848.060842,
+    "excluded_power": -4481145848.060842,
+    "relative_power_error": 9.113404535708443e-17,
+    "controls_reconstructed": true,
+    "control_wet_recipients": 14507,
+    "excluded_wet_recipients": 14506,
+    "excluded_volume": 89849461826639.78,
+    "recipient_volume": 4.346940025350303e+17,
+    "volume_removed_fraction": 0.00020669588561760563,
+    "focal_control_work_rate": -1.0308736310894291e-08,
+    "focal_excluded_work_rate": 0.0
+  },
+  "focal_control_day18_kappa_h": 0.00011198073293463058,
+  "focal_background_kappa_h": 5.178463141449076e-05,
+  "focal_excluded_day18_kappa_h": 5.178463141449076e-05,
+  "focal_post_allocation_tke": {
+    "control": 9.189282882419686e-06,
+    "excluded": 6.317425218936366e-08
+  },
+  "north_temperature_day20": {
+    "predicted_k": -3.217727442204e-07,
+    "measured_k": -3.2303731516015e-07,
+    "relative_error": 0.003930012601949359,
+    "passes": true
+  },
+  "original_loss_change": {
+    "predicted": 3.952621997071499e-06,
+    "measured": 3.968244944308613e-06,
+    "relative_error": 0.0039525528240972815,
+    "passes": true
+  },
+  "whitened_observation_relative_residual_by_day": {
+    "20": 0.00392953752378241,
+    "30": 0.004272438160013169
+  },
+  "measured_original_loss_change_by_day": {
+    "10": 0.0,
+    "20": 3.1033409810915375e-06,
+    "30": 8.649039632170755e-07
+  },
+  "diagnostic_large_centered_difference": -2.870164518836044,
+  "original_small_centered_difference": -2.8749754175038262,
+  "absolute_gap_reduction_fraction": 0.9751504898913528,
+  "diagnostic_interval_intersection": [
+    -2.875916361559162,
+    -2.8692369336365533
+  ],
+  "accounts_for_original_discrepancy": true,
+  "original_gate_changed": false,
+  "new_ocean_steps": 34,
+  "new_ocean_products": 0,
+  "guarded_seconds": 68.76293664399418,
+  "verification_seconds": 0.09944346101838164
+}

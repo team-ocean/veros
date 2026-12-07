@@ -1,0 +1,294 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_initial_product_verification.py",
+    "sha256": "c8de1eaa3de82bf49f42b30a533297394c07ea06ed7dd77626844ba20c1d8a23"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-grid-initial-product/result.json",
+    "sha256": "2230e5ed5b5786b1cb2d4a1d7c2868510f90039506665a64a73a5393c5a477df"
+  },
+  "samples": [
+    {
+      "epsilon": 0.01,
+      "all_groups_passed": true,
+      "groups": [
+        {
+          "group": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dzt",
+          "error": 1.6391697252096517e-05,
+          "tangent_norm": 104.11022770766947,
+          "passed": true
+        },
+        {
+          "group": "dzw",
+          "error": 1.6894192184933218e-05,
+          "tangent_norm": 101.30178858359353,
+          "passed": true
+        },
+        {
+          "group": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "hfacT",
+          "error": 2.4468663867158477e-07,
+          "tangent_norm": 0.3147116682143569,
+          "passed": true
+        },
+        {
+          "group": "hfacU",
+          "error": 2.446866363365663e-07,
+          "tangent_norm": 0.3147116562414207,
+          "passed": true
+        },
+        {
+          "group": "hfacV",
+          "error": 3.4603912368438514e-07,
+          "tangent_norm": 0.44506931485428936,
+          "passed": true
+        },
+        {
+          "group": "observations",
+          "error": 0.00013169865463719018,
+          "tangent_norm": 284.1708283704757,
+          "passed": true
+        },
+        {
+          "group": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "salt",
+          "error": 0.0020992959664721082,
+          "tangent_norm": 3655.0211383438614,
+          "passed": true
+        },
+        {
+          "group": "temp",
+          "error": 0.007109577024931779,
+          "tangent_norm": 190.2736979283081,
+          "passed": true
+        },
+        {
+          "group": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.003,
+      "all_groups_passed": true,
+      "groups": [
+        {
+          "group": "K_diss_v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dHd",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "deke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dsalt",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dtemp",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dtke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "du",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dv",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "dzt",
+          "error": 1.4752460638742307e-06,
+          "tangent_norm": 104.11022770766947,
+          "passed": true
+        },
+        {
+          "group": "dzw",
+          "error": 1.5205745701569888e-06,
+          "tangent_norm": 101.30178858359353,
+          "passed": true
+        },
+        {
+          "group": "eke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "hfacT",
+          "error": 2.202177723086538e-08,
+          "tangent_norm": 0.3147116682143569,
+          "passed": true
+        },
+        {
+          "group": "hfacU",
+          "error": 2.2021776433597636e-08,
+          "tangent_norm": 0.3147116562414207,
+          "passed": true
+        },
+        {
+          "group": "hfacV",
+          "error": 3.114349055212299e-08,
+          "tangent_norm": 0.44506931485428936,
+          "passed": true
+        },
+        {
+          "group": "observations",
+          "error": 1.3811474184330773e-05,
+          "tangent_norm": 284.1708283704757,
+          "passed": true
+        },
+        {
+          "group": "psi",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "salt",
+          "error": 0.00018893622286283418,
+          "tangent_norm": 3655.0211383438614,
+          "passed": true
+        },
+        {
+          "group": "temp",
+          "error": 0.003969566364217276,
+          "tangent_norm": 190.2736979283081,
+          "passed": true
+        },
+        {
+          "group": "tke",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "u",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "v",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        },
+        {
+          "group": "w",
+          "error": 0.0,
+          "tangent_norm": 0.0,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "initial_product_verified": true,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.20561408897629008,
+  "scope": "Independent reconstruction of paired finite differences and tangent discrepancies for sixteen packed initial prognostic fields, five geometry groups and observations. Verify the recorded per-group thresholds and two-scale decision. This verifies saved numerical arrays without replaying controls or covering the refined reference, integrated objective or original thirty-day gate."
+}

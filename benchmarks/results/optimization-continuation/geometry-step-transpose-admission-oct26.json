@@ -1,0 +1,22 @@
+{
+  "status": "waiting_for_resources",
+  "pid": 1044831,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_geometry_step_transpose_when_ready_oct26.py",
+    "sha256": "561b5af8fb76dc50d9860e94dd834ead57096c6e6f80f5eabe18e343e1b24550"
+  },
+  "child": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_native_step_transpose_modes_gpu.py",
+    "sha256": "6ea950471be8027a7c1d32fc009dc5985530abe6ef12e2907f9afcdf429b8cd1"
+  },
+  "minimum_available_mib": 5000,
+  "timeout_seconds": 600,
+  "process_memory_mib": 4000,
+  "available_reserve_mib": 1500,
+  "maximum_admission_wait_seconds": 21600,
+  "permitted_display_context": "/usr/libexec/xdg-desktop-portal-gnome",
+  "scope": "Wait for shared-host memory and absence of numerical GPU jobs, then run exactly one prepared bounded probe. Permit only the identified desktop portal context at no more than 64 MiB. Do not terminate or modify any unrelated process. Numerical tolerances and the reserve are unchanged.",
+  "seconds": 8490.494289380033,
+  "available_mib": 3193.94140625,
+  "gpu_checked": false
+}

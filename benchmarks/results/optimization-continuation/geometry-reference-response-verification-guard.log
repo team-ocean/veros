@@ -1,0 +1,64 @@
+F
+=================================== FAILURES ===================================
+___ test_geometry_reference_public_error_checkpoint_and_transformed_products ___
+test/geometry_reference_response_test.py:35: in test_geometry_reference_public_error_checkpoint_and_transformed_products
+    np.testing.assert_allclose(jax.jit(fun)(point), value, rtol=1e-12, atol=1e-12)
+                               ^^^^^^^^^^^^^^^^^^^
+E   jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 120, in evaluate
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 65, in operator_change
+E     File "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py", line 187, in geometry_coefficients
+E     File "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py", line 206, in _assemble_poisson_matrix
+E     File "/home/dion/codes/veros/veros/core/external/poisson_matrix.py", line 9, in assemble_poisson_matrix
+E     File "/home/dion/codes/veros/veros/core/external/poisson_matrix.py", line 13, in assemble_pressure_matrix
+E     File "/home/dion/codes/veros/veros/variables.py", line 964, in allocate
+E     File "/home/dion/codes/veros/veros/variables.py", line 138, in get_shape
+E   AttributeError: '_thread._local' object has no attribute 'is_dist_safe'
+E   --------------------
+E   For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+------------------------------ Captured log call -------------------------------
+ERROR    jax._src.callback:callback.py:95 jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 120, in evaluate
+    jnp.asarray([self.operator_change(carry)]),
+                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 65, in operator_change
+    current = solver.geometry_coefficients(self.coarse._make_state(carry.variables))
+  File "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py", line 187, in geometry_coefficients
+    matrix_diags, _, boundary_mask = self._assemble_poisson_matrix(state)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py", line 206, in _assemble_poisson_matrix
+    matrix_diags, offsets, boundary_mask = assemble_poisson_matrix(state)
+                                           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/veros/core/external/poisson_matrix.py", line 9, in assemble_poisson_matrix
+    return assemble_pressure_matrix(state)
+  File "/home/dion/codes/veros/veros/core/external/poisson_matrix.py", line 13, in assemble_pressure_matrix
+    main_diag = allocate(state.dimensions, ("xu", "yu"), fill=1)
+  File "/home/dion/codes/veros/veros/variables.py", line 964, in allocate
+    shape = get_shape(dimensions, grid, include_ghosts=include_ghosts, local=local)
+  File "/home/dion/codes/veros/veros/variables.py", line 138, in get_shape
+    if local and CURRENT_CONTEXT.is_dist_safe:
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_thread._local' object has no attribute 'is_dist_safe'
+=========================== short test summary info ============================
+FAILED test/geometry_reference_response_test.py::test_geometry_reference_public_error_checkpoint_and_transformed_products
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 104.40s (0:01:44)

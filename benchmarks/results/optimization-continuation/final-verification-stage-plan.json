@@ -1,0 +1,51 @@
+[
+  {
+    "producer": "global_fine_checkpoint_pullback_audit_gpu",
+    "result_path": "global-fine-checkpoint-pullback-audit-gpu/result.json",
+    "timeout": 600,
+    "memory": 11000,
+    "minimum_available_mib": 8500
+  },
+  {
+    "producer": "terminal_heat_completed_replay",
+    "result_path": "terminal-heat-completed-replay.json",
+    "timeout": 120,
+    "memory": 1200,
+    "minimum_available_mib": 3500
+  },
+  {
+    "producer": "global_equilibrium_polynomial_correction_gpu",
+    "result_path": "global-equilibrium-polynomial-correction-gpu/result.json",
+    "timeout": 300,
+    "memory": 6000,
+    "minimum_available_mib": 8000
+  },
+  {
+    "producer": "public_tke_terminal_heat_optimization",
+    "result_path": "public-tke-terminal-heat-optimization/result.json",
+    "timeout": 14400,
+    "memory": 10000,
+    "minimum_available_mib": 10500
+  },
+  {
+    "producer": "checkpoint_bulk_mpi_verification",
+    "result_path": "checkpoint-bulk-mpi-verification/result.json",
+    "timeout": 1000,
+    "memory": 4500,
+    "minimum_available_mib": 7000
+  },
+  {
+    "producer": "observation_trajectory_finite_update_scales",
+    "result_path": "observation-trajectory-finite-update-scales/result.json",
+    "timeout": 900,
+    "memory": 5000,
+    "minimum_available_mib": 7000
+  },
+  {
+    "producer": "global_seasonal_monthly_stationarity_gpu",
+    "result_path": "global-seasonal-monthly-stationarity-gpu/result.json",
+    "timeout": 900,
+    "memory": 5000,
+    "minimum_available_mib": 7000
+  }
+]

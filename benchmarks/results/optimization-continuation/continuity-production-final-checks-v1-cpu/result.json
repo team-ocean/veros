@@ -1,0 +1,48 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "label": "final-focused",
+      "backend": "jax",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "jax",
+        "test/continuity_test.py",
+        "test/pressure_transport_test.py",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-final-checks-v1-cpu/final-focused.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-final-checks-v1-cpu/final-focused.log",
+        "sha256": "294bf217c3da17152a88d0424e3c4339295fda94b64b2b1d4db922d1da488fc3"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-final-checks-v1-cpu/final-focused.xml",
+        "sha256": "5c2d80b0e1d0b6a241d944ad7b8c1cf61e251292cbf64c68a9ea1f2ce3487da5"
+      }
+    }
+  ],
+  "model_call_count_instrumented": false,
+  "seconds": 19.430180872004712,
+  "default_environment_focused_regressions_verified": true,
+  "scope": "Only the timed-out disk checkpoint case and previously unexecuted JAXPyOMmomentum comparisons,in separate fresh pytest processes. Disk group does not collect PyOMconftest and its global fork marker. Existing original assertions retained. Model call counts are not instrumented. No full-suite or remote CIclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_production_final_checks_v1.py",
+    "sha256": "a9492981304f5ab3b85d88fe8a29a680d8b89f494b9679dea76ad13313d64f5a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-final-checks-v1-specification.json",
+    "sha256": "6fd33a7c15e008c61bfcdce3a36d71de83452c8b1540c6bb21d142cc5ff9f4a4"
+  }
+}

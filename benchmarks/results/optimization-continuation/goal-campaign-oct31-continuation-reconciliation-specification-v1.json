@@ -1,0 +1,199 @@
+{
+  "status": "prepared_not_run",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal_campaign_oct31_continuation_reconciliation_v1.py",
+    "sha256": "d7345e8b64bbab6a48ba0fd7efcbef8f5798ba91b740c96eac52e9912cab22a6"
+  },
+  "previous_campaign": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct29-31-reconciliation-v2.json",
+    "sha256": "939b1d58a9ac82ccaafb0a7cb4dc5ccc8cc001bce6f3bd4df95274ddfb376519"
+  },
+  "initial_index": {
+    "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+    "sha256": "88dae714511fec02a85fd2f2a98ee43bf23c09cd925423847f00f40dc949f65d"
+  },
+  "ledger": {
+    "path": "/home/dion/codes/veros/doc/design/optimization-goal-ledger.md",
+    "sha256": "13c46ef3993cdd5d03651d7f30ffbdca1aeb921cac718cd3c5471d9e6d78e29f"
+  },
+  "frozen_inputs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct29-31-reconciliation-v2-archives/veros-experiment-evidence-after.json",
+      "sha256": "88dae714511fec02a85fd2f2a98ee43bf23c09cd925423847f00f40dc949f65d"
+    }
+  ],
+  "evidence": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-saved-verification.json",
+        "sha256": "2d5e66c8c935f277473a7a7be895cc6457c31b96b1a16fede19ffe582f4818de"
+      },
+      "required_status": "passed",
+      "role": "independent_saved_verification"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-conditioning-diagnosis.json",
+        "sha256": "4259307f27b207de64d8e1cc6f21bfb4b014fcac012cdc830f7c34ac4268531b"
+      },
+      "required_status": "measured",
+      "role": "saved_conditioning_diagnosis"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-v1.json",
+        "sha256": "8ff77caf7d8b8d9ac585bcb4acfb75eab887d4d7064c5f025cbbd75eb7204f28"
+      },
+      "required_status": "verified_saved_prediction",
+      "role": "saved_boundary_prediction"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-verification-v1.json",
+        "sha256": "60116e2a41243fc1480db5c326fcead2aab1d27f9e5dac9fe5ebf6f36c6bcdeb"
+      },
+      "required_status": "verified",
+      "role": "independent_saved_verification"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-saved-v1.json",
+        "sha256": "6bd7ef13a23dbd7ec2093cffa38621102ccf790ff51e8e52882fb450af8668cc"
+      },
+      "required_status": "verified",
+      "role": "independent_saved_verification"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v1.json",
+        "sha256": "5c8d0cf775b4342e472c29c01e2410b2ec6915fc269a8e433bd2b29d770a3846"
+      },
+      "required_status": "verified",
+      "role": "independent_saved_verification"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v2.json",
+        "sha256": "4b6eda827d7740a1b21a6c25efd466922e6f7ae3e01c65cccae53894aaaa165a"
+      },
+      "required_status": "verified",
+      "role": "independent_saved_verification"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-lineage-v1.json",
+        "sha256": "30992aadfc18da7124fa6eddae08fb58e819884a366b72b1404e527dde67c9f3"
+      },
+      "required_status": "measured",
+      "role": "saved_lineage_comparison"
+    }
+  ],
+  "guards": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu-guard.json",
+        "sha256": "0c64b3d998e3f110f935e0c13846ed4677052408f5985bad40fe0216905cb025"
+      },
+      "category": "grid"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-saved-verification-guard.json",
+        "sha256": "b046f98d734309a10ceb89bbe70923646c6091916bd1806c2c2b89b79d5a5607"
+      },
+      "category": "grid"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-conditioning-diagnosis-guard.json",
+        "sha256": "baf69f2d6ed2bb093e6c7a21e11f177efd836cabb8e7fcc24eb1d10c49b93a0d"
+      },
+      "category": "grid"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-v1-guard.json",
+        "sha256": "6f61fc18916732f4f29554cccc103f58f7e8b410405a13fed9b62ce00dbf3f85"
+      },
+      "category": "energy"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu-guard.json",
+        "sha256": "04b9ccabb185020435309b36ca2b5f5022cd9047e6783e2f11e54fa3b77ae0d9"
+      },
+      "category": "energy"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-verification-v1-guard.json",
+        "sha256": "1d23a2b3c63f405904f5f94d211ff20a64721c7c1ba7e9b9d70f0ed3468555d4"
+      },
+      "category": "energy"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-v1-cpu-guard.json",
+        "sha256": "a8338001e3faa034770c496a20f35c9efdb6a0e5f2acba3ac04dbdfde0de1338"
+      },
+      "category": "annual"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-saved-v1-guard.json",
+        "sha256": "0e707cba9e3267aff110c4e21771484ac71a31fc09e8ec3c917afa5612d1a92a"
+      },
+      "category": "annual"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v1-cpu-guard.json",
+        "sha256": "91349192b3571db9d71b77b3186377baae0decf8efb23b87a5bae957c70e7b4d"
+      },
+      "category": "annual"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v1-guard.json",
+        "sha256": "80fbb92160cf97e8bca9b9815bfaa2829e017551d2e578320b661a002047579c"
+      },
+      "category": "annual"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v2-cpu-guard.json",
+        "sha256": "3834a89b88ce24ca4791a85e1f1bbe1b7e2a0c7b4ee5f182fda47fb68da5a5be"
+      },
+      "category": "annual"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v2-guard.json",
+        "sha256": "90cebc2081b626a60a5b6656e95aa92c5ec7249bbae1dcfcb9747762a8adb2ba"
+      },
+      "category": "annual"
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-lineage-v1-guard.json",
+        "sha256": "c23b0b0504abbd90e4e094e2230433d4e467117124caa5de9dab554b5ec48e46"
+      },
+      "category": "annual"
+    }
+  ],
+  "preserved_failed_attempts": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu/result.json",
+        "sha256": "184cf6ffbbe3ce1153df7f0102979dc931e7c4bfb3f2d9544c814890abedff2a"
+      },
+      "explanation": "All original candidate finite-difference scales fail; matching native products and finite target do not waive the original stop-before-fit gate."
+    }
+  ],
+  "index_scope": "The subsequent evidence slice verifies the original-grid candidate derivative failure, a limited-scope energy boundary experiment and a 360-day extended ordinary baseline. Saved convection lineage matches on recorded wet interfaces. Perturbed wind responses, full annual derivative admission, original grid fitting and global physical adoption remain open. All original criteria, matrix classifications and historical failures remain unchanged.",
+  "cost_scope": "Incremental wall seconds for unique terminal guarded workers in this slice only; not total project elapsed time or GPU-hours. Historical prior guards are checked and excluded from this count.",
+  "initial_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct29-31-reconciliation-v1-initial-attempt.json",
+    "sha256": "36cda9f9151b7c473ea86d4d3d99b41ed73fcd674a89dd8ee22211c115905361"
+  }
+}

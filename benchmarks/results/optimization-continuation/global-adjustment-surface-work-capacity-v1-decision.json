@@ -1,0 +1,68 @@
+{
+  "status": "verified_frozen_surface_work_capacity",
+  "step": 176,
+  "total_requested_power_w": 103783260795.39023,
+  "original_surface_fraction": 0.05609171058681437,
+  "original_surface_clamp_j": 15638319.584841533,
+  "original_negative_raw_levels": 2,
+  "outcomes": {
+    "incoming_stock": {
+      "capacity_over_requested_power": 16.31052270638791,
+      "rate_m2_s3": 4.79872160483661e-10,
+      "signed_power_defect_w": 1.1473894119262695e-06,
+      "surface_fraction": 0.0448465595167845,
+      "minimum_rhs_m2_s2": 5.915720247400267e-10,
+      "minimum_raw_tke_m2_s2": 4.103306089121831e-10,
+      "negative_raw_levels": 0
+    },
+    "nonadvection_rhs": {
+      "capacity_over_requested_power": 32.584258574378424,
+      "rate_m2_s3": 2.1812089031534144e-10,
+      "signed_power_defect_w": 5.37186861038208e-06,
+      "surface_fraction": 0.02576627480470798,
+      "minimum_rhs_m2_s2": 2.5506043653343664e-12,
+      "minimum_raw_tke_m2_s2": 1.7693580453030566e-12,
+      "negative_raw_levels": 0
+    }
+  },
+  "witnesses": [
+    {
+      "owned_index": [
+        70,
+        35,
+        14
+      ],
+      "incoming_tke_m2_s2": 5.8275808091775595e-09,
+      "source_rhs_without_numerical_advection_work_m2_s2": 7.875431373967174e-07,
+      "original_advection_charge_m2_s2": 8.447125950120405e-07,
+      "original_raw_tke_m2_s2": -3.4449035368902153e-09,
+      "incoming_stock_capped_charge_m2_s2": 5.7885274548709975e-09,
+      "incoming_stock_capped_raw_tke_m2_s2": 4.7470048402931154e-08
+    },
+    {
+      "owned_index": [
+        72,
+        35,
+        14
+      ],
+      "incoming_tke_m2_s2": 7.68427032901017e-09,
+      "source_rhs_without_numerical_advection_work_m2_s2": 8.255213217992905e-07,
+      "original_advection_charge_m2_s2": 8.447125950120405e-07,
+      "original_raw_tke_m2_s2": -1.2546782244218275e-09,
+      "incoming_stock_capped_charge_m2_s2": 7.616512306553154e-09,
+      "incoming_stock_capped_raw_tke_m2_s2": 5.524942178352265e-08
+    }
+  ],
+  "host_seconds": 0.08612657400954049,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "scope": "The same saturating stock weight is applied to surface and interior cells for the positive work demand. All other source fields and the native inverse are held fixed. This is a feasibility comparison, without a native seasonal replay or a changed acceptance gate.",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-capacity-v1-specification.json",
+    "sha256": "0ea41707964e2f936b34badbb4adf01ec3a35c8dcb96594313cd664c9eb9f867"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_work_capacity_v1.py",
+    "sha256": "8e6fe207a5ecad80bd3d89cdcd321b2c098d3ffcd7f2db5c2b684d59163607e8"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "bidirectionalintervalcertification",
+      "passed": true
+    },
+    {
+      "name": "originalindependentmomentsmappingandeventprecision",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/end",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/heat",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/end",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/heat",
+      "passed": true
+    }
+  ],
+  "root_trials": [],
+  "native_conditionals": 1,
+  "native_JVP_products": 0,
+  "root_iterates": 0,
+  "physical_roots": 0,
+  "MP_event_references": 1,
+  "MP_event_exponentials": 2,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "full_law_ODEs": 2,
+  "new_AD": 0,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v2-cpu/frozen_rejected_trial-inputs.npz",
+    "sha256": "3fd64597ea8e947b8140729e5fc77519a1024043e67740a5f9f6dfdb9c106604"
+  },
+  "accepted": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v2-cpu/frozen_rejected_trial-conditional.npz",
+    "sha256": "66af8d9a061dfc5d3422f7972b25cfefc3ba532b369487a8aa8739352831b71a"
+  },
+  "accepted_event": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v2-cpu/frozen_rejected_trial-events.npz",
+    "sha256": "a685cf891ce46e0459728ba5fdb691e6b30d505fb34114078f87304b7e42b79a"
+  },
+  "seconds": 1.1930765620054444,
+  "independent_moments": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 2.89824447493926e-20,
+      "maximum_original_tolerance_fraction": 5.7495279765419636e-05
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 3.262086840206262e-20,
+      "maximum_original_tolerance_fraction": 5.4143408857212104e-05
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 5.008056730147826e-18,
+      "maximum_original_tolerance_fraction": 9.190094080894834e-05
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 4.574375861153623e-19,
+      "maximum_original_tolerance_fraction": 8.270122004356576e-05
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 1.3157609050664881e-23,
+      "maximum_original_tolerance_fraction": 1.3120636936713847e-07
+    }
+  ],
+  "relative_mapping_error": 9.23656562222439e-16,
+  "event_gap": 2.316687614868482e-19,
+  "event_segments": 2,
+  "ODEs": [
+    {
+      "method": "DOP853",
+      "nfev": 398,
+      "minimum_stage_energy": 1.839294954621502e-06,
+      "comparisons": [
+        {
+          "moment": "end",
+          "passed": true
+        },
+        {
+          "moment": "mean",
+          "passed": true
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true
+        },
+        {
+          "moment": "heat",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "method": "RK45",
+      "nfev": 1214,
+      "minimum_stage_energy": 1.839294954621502e-06,
+      "comparisons": [
+        {
+          "moment": "end",
+          "passed": true
+        },
+        {
+          "moment": "mean",
+          "passed": true
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true
+        },
+        {
+          "moment": "heat",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "bidirectional_frozen_trial_verified": true,
+  "scope": "Theunchangedrejectedtrialnowhascertifiedupwardbackgroundcrossingandoriginalindependentmoment/mapping/eventprecision.Nophysicalrootorcontrolresponseclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_bidirectional_trial_v2.py",
+    "sha256": "0195de653617b4232b7de910e0a70289165792df11de4b87d7589dc702884525"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v2-specification.json",
+    "sha256": "971f7edd6fa9ac73e6ae09957e649e454ae1f42cde74ecdeb022977eca3ece90"
+  }
+}

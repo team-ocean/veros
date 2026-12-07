@@ -1,0 +1,119 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_row_reference_v1.py",
+    "sha256": "0140d55d546ecf824b28c3ae21942499a0af263ae06b6e885234e83ec4da12b5"
+  },
+  "dimension_changes": [
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+        "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_capped_saved_reference_v1.py",
+        "sha256": "77a74d5db692026f5459bb9508151109b2392fe13eea775f565ca3211b1d0a0a"
+      },
+      "original": "assert (nx, ny, nz) == (64, 2, 4)",
+      "replacement": "assert nx == 64 and ny in (2,4) and nz == 4"
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+        "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_symmetric_saved_reference_v1.py",
+        "sha256": "c3ef7b1a50d472dbb466cabd341169c1278a89dea11dc9ad769190be717975b2"
+      },
+      "original": "from capped_saved_state_reference_v1 import",
+      "replacement": "from meridional_capped_saved_reference_v1 import"
+    }
+  ],
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+      "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_capped_saved_reference_v1.py",
+      "sha256": "77a74d5db692026f5459bb9508151109b2392fe13eea775f565ca3211b1d0a0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_symmetric_saved_reference_v1.py",
+      "sha256": "c3ef7b1a50d472dbb466cabd341169c1278a89dea11dc9ad769190be717975b2"
+    }
+  ],
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+    "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "iteration_relative_tolerance": 1e-13,
+  "point_work_J": 0.01,
+  "effect_budget_J": 35.8576027387391,
+  "meridional_domain_m": 200000.0,
+  "points": [
+    {
+      "control": 1.0,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/native-report.json",
+        "sha256": "d4670cb480ffafe853902edf64f5c99b05c8a3f6ac97d15abfa2469b207e8a23"
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/independent-audit/result.json",
+        "sha256": "6f7ca33e22d2873cbbea44f27ea908a6886a0777f50f8623a39de53f47048f52"
+      }
+    },
+    {
+      "control": 1.001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v2-cpu/case-3-report.json",
+        "sha256": "7b1ce3f82268db47664b6d2a7743cd7b888415f9f15ac8b7b79c47e372a903ae"
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v2-cpu/case-3-audit/result.json",
+        "sha256": "5b28c1848414ded2763152c1bee3c5d3d71bbde165303bba549f37c3b91a4b78"
+      }
+    }
+  ],
+  "question": "Does the original zonal useful response remain stable under a fixed-domain sine meridional continuation from two to four rows?",
+  "hypothesis": "Preserved mode energy and smooth nested flow retain the useful effect within the unchanged numerical budget.",
+  "alternative": "Meridional source/transport/stratification feedback is underresolved on two rows and exceeds the original effect budget.",
+  "physics": "Original stable linearEOS finite-energy source map,oneH=.87890625s,Nx64Nz4. Vnorthfaces follow sin(pi*y/Ly)times the captured existing vertical/xmode,exact old internalface and closedwalls. Other physical fields repeated acrossY;dyhalved. Actual longdoublefinite-volume W reconstructed. One explicitly chosen smooth continuation,not a unique continuum interpretation.",
+  "response": "Original zonal control1to1.001physicalmixing-workeffect on Ny2andNy4. Coarse native endpoints/calibration reused; finer scalar reference roots only.",
+  "independent_checks": "Original physical/root/local/global energy/forcedinventory/cap/positivity criteria and independent DOP853/RK45moments at1e-11/1e-16with .01Jwork. Full old/new snapshot-data parity calibrates unchanged Ny2oracle without duplicate integration. Initial domain,energy,banks,tracer,U/VmodeKEandnestedcontinuity must match original500epsilonrule.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "local_roots": 2,
+    "conditional_integrations": 66,
+    "maximum_fixed_point_iterations": 32
+  },
+  "cost_basis": "Prior independent spatial roots converge in few fixed-point iterations. Only two1024nodefiner roots with dual integrators;90s1500MiBbounds,no native compile or AD.",
+  "stop_rule": "Stop first source/calibration/invariant/root/physical/moment/precision miss or cap. No unchanged retry,new tolerance,control,extraYresolution,nativeNy4orlongerrollout. A failed paired screen stays failed."
+}

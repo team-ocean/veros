@@ -1,0 +1,55 @@
+{
+  "question": "Does matched physical stratification at zero contrast and zero tracer mixing remain at rest on partial and whole-cell passage grids?",
+  "hypothesis": "Actual partial-cell temperature centers combined with nominal pressure integration can produce a spurious horizontal pressure gradient.",
+  "competing_explanation": "The failed driven-flow refinement is caused entirely by resolved transient dynamics and has no hydrostatic rest defect.",
+  "discriminating_result": "Reconstruct pressure from archived density independently. A coarse-only initial acceleration with whole-cell rest identifies a partial-cell pressure inconsistency, without explaining all driven-flow spatial dependence.",
+  "evidence_reuse": "V1 zero-mixing rest uses whole nominal-center cells, V2 exact rest uses uniform tracers. Neither tests physical stratification with partial centers. Existing failed flow refinements remain authoritative.",
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-verification.json",
+      "sha256": "a5e6d0a7083baf09a7696e2ae1687e06551f92bb0f3e1d9b69419cb6d1ff45f4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan-baseline-publication.json",
+      "sha256": "6b2a434c35c4a251a6f8666479cccd80af6b9a9c32e1b60d37842b0eccafb67e"
+    }
+  ],
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_response.py",
+      "sha256": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    }
+  ],
+  "initialization": "Same analytic physical T/S cell averages as V2, reservoir contrast 0, vertical gradient 0.002 K/m; diffusivity set to 0 before preparing the integrator. Original settings unchanged otherwise.",
+  "horizon_hours": 4,
+  "refinements": [
+    1,
+    2,
+    4
+  ],
+  "depth_m": 175,
+  "rest_speed_tolerance_m_s": 1e-12,
+  "rest_temperature_tolerance_k": 1e-12,
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "maximum_ordinary_steps": 336,
+    "derivative_products": 0
+  },
+  "stopping_rule": "Preserve every failed rest criterion; continue matched controls to discriminate partial/whole scope unless nonfinite or resource stop. No optimization or threshold change.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_stratified_rest.py",
+    "sha256": "4a54092efc27465457cd9edf42dc69e3f6e23974e43f7c1f0cc4749f258c4ccd"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_stratified_rest_guard.py",
+    "sha256": "22ce6568c287e0b516f12f6615f335f78ebb196f371c20c1d68662462770b42f"
+  },
+  "prior_driver_failure": "Initial driver stopped before timesteps because KernelOutput is a named tuple; archive preserves that source and report. Use _asdict() for snapshot iteration, with unchanged equations and criteria.",
+  "second_driver_failure": "Named tuple acceleration access corrected to getattr. Stopped before timesteps; archived separately."
+}

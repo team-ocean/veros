@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "stage": "independent-capped-RK45",
+  "checks": [
+    {
+      "name": "complete native capture measured",
+      "passed": true
+    },
+    {
+      "name": "original mean-viscosity constitutive root tolerance",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative capped trajectory/coefficient and stable state",
+      "passed": true
+    },
+    {
+      "name": "actual constitutive geometric cap enforced in new active regime",
+      "passed": true
+    },
+    {
+      "name": "original local energy/work/nonlinear-heat bank identity",
+      "passed": true
+    },
+    {
+      "name": "original nonnegative finite background remains feasible",
+      "passed": true
+    },
+    {
+      "name": "original finite dynamic-enthalpy recovery including separate nonlinear conversion",
+      "passed": true
+    },
+    {
+      "name": "independent centered nonlinear enthalpy-flux identity",
+      "passed": false
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_RK45_integrations": 1,
+  "seconds": 0.17543704097624868,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_surface_audit_v1.py\", line 26, in <module>\n    nx,ny,nz=64,2,4;r=(slice(2,-2),slice(2,-2));t0,t1,tm=int(a['tau']),int(b['tau']),int(a['taum1']);dt=L(s['dt_mom']);rho=L(s['rho_0']);g=L(s['grav']);eps=L(np.finfo(float).eps);bt=L(1.67e-4);bs=L(.78e-3);h=a['dzt'].astype(L);width=a['dzw'].astype(L).copy();width[-1]/=2;area=a['area_t'][r].astype(L);vol=area[...,None]*h;wv=area[...,None]*width;data=from_snapshot(a,s);limits=np.array([40.,100.,160.,80.]);k=b['kappaM'][r].reshape(-1,nz);report['stage']='independent-capped-RK45';report['reference_RK45_integrations']=1;save();v=conditional(data,s,k,cn,limits,method='RK45');physical_summary=physical(data,s,k,v,crit,limits);report['independent_physical']=physical_summary\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_surface_physical_v1.py\", line 11, in physical\n    check(abs(pe-np.sum(energy['flux_by_column']))<=L(crit['PE_recovery_bound_J']),'independent centered nonlinear enthalpy-flux identity')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_surface_audit_v1.py\", line 17, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: independent centered nonlinear enthalpy-flux identity\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_surface_audit_v1.py",
+    "sha256": "ea53b702e9e0e0a9808298e723f2ba0810ecd70a63eedcfd06fcf64411c8e766"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v1-cpu/case-0-audit-specification.json",
+    "sha256": "7aa5818e5735514aaafd14f8c2141df72294701a7faacb58abf71e695d087189"
+  }
+}

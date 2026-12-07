@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_products_v2.py",
+    "sha256": "80c222c23c36a97ca5db876a073abbb30778d3963f6fd4edb75b717a7b975582"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v5.py",
+    "sha256": "14640325d992c7648c9eebcb85e3be84345930c5a4a5c1b739bbac2d80019202"
+  },
+  "prerequisite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-saved-v1.json",
+    "sha256": "9644cc67e4a65cdfe0039d36714dd6f3f1f085b9fe040b2ca575d369d3d4a875"
+  },
+  "question": "Does the actual V5 background limiter provide correct smooth-branch products when funds, physical diffusivity or signed heat forcing changes?",
+  "hypothesis": "Feasible bisection may erase sensitivity of its selected factor to the work budget.",
+  "alternative": "Its products already match independent implicit linearized CN and original-scale ordinary differences.",
+  "controls": [
+    "log_background_funds",
+    "log_frozen_physical_diffusivity",
+    "log_signed_temperature_flux_amplitude"
+  ],
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "feature_groups": [
+    [
+      "factor",
+      0,
+      4
+    ],
+    [
+      "temperature",
+      4,
+      20
+    ],
+    [
+      "salinity",
+      20,
+      36
+    ],
+    [
+      "stratification",
+      36,
+      52
+    ],
+    [
+      "background_debit",
+      52,
+      68
+    ],
+    [
+      "background_remaining",
+      68,
+      84
+    ]
+  ],
+  "normalization": "Fixed positive incoming Nsqr for stratification, fixed scalar initial bank amplitude for debit/remaining, physical temperature/salinity and dimensionless selected factor. No division by an empty bank.",
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "primal_rtol": 1e-12,
+    "primal_atol": 1e-11,
+    "factor_spacing": 3.552713678800501e-15,
+    "bank_eps_multiplier": 500
+  },
+  "independent_validation": "NumPy long-double dense CN, analytic implicit active-constraint linearization and Brent ordinary roots for every saved perturbation. Verify ample/active branch identity, actual features, all grouped products and transpose independently.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "operator_evaluations": 68,
+    "AD_calls": 16,
+    "new_model_steps": 0,
+    "maximum_saved_bytes": 16777216
+  },
+  "stop_rule": "Stop on provenance, operator exception, nonfinite result or resource cap; preserve all failures. Scientific product-gate failures are recorded measured outcomes, not driver exceptions.",
+  "decision_rule": "If V5 matches independent products, admit native composition preflight. If sensitivity is suppressed, retain that failure and add a separate scalar-implicit-root policy version with unchanged primal search, then repeat the identical preflight.",
+  "scope": "Four saved concurrent columns,84features,3controls and strictly active/ample branches of the background suboperator. Frozen physical coefficients are input controls, not the full coupled timestep. No boundary/transition, full-native, temporal or global acceptance.",
+  "retained_loader_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v1-cpu/result.json",
+    "sha256": "c7154d0f5ac7521b838d3a1c33dd93f9536aed70650dd6cebe9cfe0b606108ab"
+  },
+  "repair": "Use ordinary module import so native decorators can resolve its registered module. No operator, controls, observations, criteria or budgets changed."
+}

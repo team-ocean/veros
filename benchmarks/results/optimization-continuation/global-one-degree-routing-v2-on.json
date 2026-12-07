@@ -1,0 +1,120 @@
+{
+  "status": "resource_stop",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "producer_sha256": "6406016e9ea1195f8465ababf01e3a28d9dc5d768b6e68de1d97095ceaaf3f7a",
+  "record_source_sha256": "4fc150516b01f020e4428b0c72917d5029afa821a0506d7e8334b18576831935",
+  "original_kernel_sha256": {
+    "tke": "3cdaf2b85c77edae9f9a5c333fd504541dd53b5141c17a79de3758e3b84d2334",
+    "eke": "e7a0915fd64eed5a43fc14eff69e7c61a872ad7d20057a5f37df5bdf811e03ff"
+  },
+  "native_cpu_tdma_sha256": "7cda78920df72ba04c9471b5f4495a0fb1e49e8011d47273727d7df4911b8f95",
+  "time_averaging_disabled": true,
+  "shared_immutable_initial_fills": {
+    "requested": 135,
+    "unique": 21
+  },
+  "jax": "0.11.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "enable_take_P_diss_adv_from_tke": true,
+  "steps": [
+    {
+      "step": 1,
+      "seconds": 28.995883940995554,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2932576,
+          0,
+          0
+        ],
+        "final_maximum": 0.0011576220605739823,
+        "final_minimum": -0.00016130856957491293,
+        "interior_negative_rhs": 2964342,
+        "interior_negative_rhs_without_both_vertical_terms": 313,
+        "interior_negative_rhs_without_vertical_conversion": 45767,
+        "interior_nonzero_advection_work": 0,
+        "negatives": [
+          0,
+          2972029,
+          2940331,
+          2932576,
+          2932576
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.1084788431521115e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.961364802244745e-07,
+          "P_diss_v": 0.00017020391913351516,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.0,
+          -0.00017068897082530814,
+          -0.00016130856957491293,
+          -0.00016130856957491293,
+          -0.00016130856957491293
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.00019609932647286028,
+        "final_minimum": 1.2924643347567588e-118,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.0,
+          0.0,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    }
+  ],
+  "AD_calls": 0,
+  "matched_settings_sha256": "b3597b8918222ef82719be38bfb6bbc99ad385a2e1978af408b17f9f66313a0c",
+  "wet_mask_sha256": "c6f7d3bc25e4c263400d97bdc79159fde7410560d82b826a94d9a9723db4fa83",
+  "stop_reason": "available_memory_reserve",
+  "returncode": -15,
+  "resource_budget": {
+    "timeout_seconds": 1100,
+    "process_memory_mib": 10500,
+    "available_reserve_mib": 1800,
+    "sampled_peak_process_tree_mib": 9926.7265625,
+    "seconds": 48.39586292199965
+  }
+}

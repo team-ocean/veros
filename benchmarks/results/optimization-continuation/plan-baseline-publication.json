@@ -1,0 +1,186 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan_baseline_publication.py",
+    "sha256": "d07f334314b3002440429a2a0c403c3347c8e5eeeb472979ba38bcb37a920888"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/bounded-plan-completion-audit.json",
+      "sha256": "291cd0a86f30451e029417326af3b280f607c5e6f3353fcf7f0f20aa9abb84ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan-baseline-revalidation-v2/result.json",
+      "sha256": "40121fc0dc055c4e07c2265704774073af035bd0cee062cebc3911900de67f4c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan-baseline-revalidation-v2/native-artifacts/test_full_native_reverse_match0/native-reverse.json",
+      "sha256": "a0624473e8d54a3cf112a9a5a88eae3dc0b59a3b5ec8d67d12209a5929f29a2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+      "sha256": "c1a66817c88c0e503a5979731e89ebe04d6b67515e31a018824fc780b2022377"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan-baseline-revalidation/support.json",
+      "sha256": "320d53a96d17983336c6393ad1e207e7af966916c93d59386e7146a4d357389e"
+    }
+  ],
+  "test_passes": {
+    "support": 64,
+    "checkpoint": 24,
+    "native": 5
+  },
+  "total_test_passes": 93,
+  "native_sources_verified": 140,
+  "native_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan-baseline-revalidation-v2/native-artifacts/test_full_native_reverse_match0/sources/e6d187595aa9761755bb9b39ea86b6b2edca906b09a445658a22e76ba7ffbf81.zip",
+    "sha256": "6d9bf2805f521771237d1dcfc45d89539cfa05b833780ffbcf736a6c00ec744d"
+  },
+  "changed_preexisting_modules": [
+    "benchmarks/ad_demos/triage.py"
+  ],
+  "added_evidence_index_entries": 36,
+  "other_preexisting_module_bytes_unchanged": true,
+  "native_samples_identical_to_accepted_workaround": true,
+  "current_paper_linked_report_hashes_verified": 148,
+  "case_count": 35,
+  "original_matrix_classifications_unchanged": true,
+  "remaining_capabilities_explicit": true,
+  "historical_bounded_commitments": [
+    {
+      "commitment": "native reverse",
+      "outcome": "Implemented optional reverse-only compilation remedy and GPU checkpoints; native regression and full thirty-day composition accepted. Unique compiler transformation and broader callers remain open.",
+      "evidence": [
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json",
+          "sha256": "ff4bcbc9e00e65734435697ebc9577a8a2acc23784a75984eff7976d315d92d8"
+        },
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-public-device-checkpoint-verification.json",
+          "sha256": "8d6ea2bca03c3d0ded9640b893bbf98edf5e56a54beec59651685dc1e104534a"
+        }
+      ]
+    },
+    {
+      "commitment": "physical formulation",
+      "outcome": "Adoption and further unchanged ten-year optimization deferred at failed nonnegative-energy/work admissibility. No default-policy adoption.",
+      "evidence": [
+        {
+          "path": "/home/dion/codes/veros/doc/design/neutral-tke-formulation-decision.md",
+          "sha256": "5f2d16ee1f40589b11821a14e2e3f98d7d986a680d42877184fdeb49cb2a54b6"
+        },
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-admissibility-reconstruction.json",
+          "sha256": "b56e2505103f9d1d4cd86f82e3cb9bdff7ae07699ab5e2aa6069fdb683bb6244"
+        }
+      ]
+    },
+    {
+      "commitment": "noisy prediction",
+      "outcome": "Bounded annual admission and unchanged-prior finite-change investigation completed; noisy fitting and withheld prediction deferred at the preserved Taylor/admission failure.",
+      "evidence": [
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pilot-final-verification.json",
+          "sha256": "d6828f87152b45c3ec40ba28a6103faa3b2161ee69ab6e77ad8a61b09caa1138"
+        }
+      ]
+    },
+    {
+      "commitment": "fixed-domain grid",
+      "outcome": "Thirty-day independent-reference admission completed; native products pass but ordinary profile/objective differences fail. Unchanged fitting deferred; one ice-mask hypothesis excluded.",
+      "evidence": [
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-verification.json",
+          "sha256": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+        },
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-ice-gate-verification.json",
+          "sha256": "08b029648302e9a4397f75098e1eae42e8ad784172b4515d28d0b211e7277526"
+        }
+      ]
+    },
+    {
+      "commitment": "physical passage",
+      "outcome": "Four-hour native derivatives, useful finite depths and matched physical realizations verified. Optimization deferred at failed spatial-refinement gates.",
+      "evidence": [
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-verification.json",
+          "sha256": "a5e6d0a7083baf09a7696e2ae1687e06551f92bb0f3e1d9b69419cb6d1ff45f4"
+        }
+      ]
+    },
+    {
+      "commitment": "global adjustment and chaos",
+      "outcome": "Bounded global root/orbit and sampling investigations retain failed residual/drift gates; unchanged campaigns deferred. No global adjusted or chaotic estimator claimed.",
+      "evidence": [
+        {
+          "path": "/home/dion/codes/veros/doc/design/global-response-feasibility-decision.md",
+          "sha256": "d22030f6b4e3bd502bfbb5ff811786b9eddf147408ffa78750ad58a1fdf7fba4"
+        },
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/prepared-linear-verification.json",
+          "sha256": "a2becdbfd5e41ef83f21913dc324fcd84f175015e03c1300e3ce74d96c0d9540"
+        },
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-sampling-reconstruction.json",
+          "sha256": "b89bfd57e398c285ca5dd78f4ce393a0404dc783860781b3515dd388094811c8"
+        }
+      ]
+    },
+    {
+      "commitment": "M5 synthesis",
+      "outcome": "All 35 original cases retained with scoped support, failures and limitations. Current audit/paper references reconciled; 146 linked report hashes checked.",
+      "evidence": [
+        {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-grid-final-reconciliation.json",
+          "sha256": "548030ca61443411fe4ae3b8684506351613e9e32a9f6e49383dd5685ae9165e"
+        },
+        {
+          "path": "/home/dion/codes/veros/doc/design/optimization-completion-gates.md",
+          "sha256": "12502029b7039246376a3715eb691836206b28c7a178830b704646ff8f2ee76c"
+        },
+        {
+          "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+          "sha256": "5bf0449a161efd0be8bf5c1e0c524c9330dbfae48a3838eca38a54aeefb5e298"
+        }
+      ]
+    }
+  ],
+  "current_documents": [
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-implementation-plan.md",
+      "sha256": "104477cfc736b55b1952830b25c1f0aa238f4e3699654e363a8354e32abeea89"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-completion-gates.md",
+      "sha256": "26b50611a05cc5aebe3c34af8fbde9a59dce146bfeb4b849d44b2e69007cb9f8"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-capabilities.md",
+      "sha256": "c17ab012f2ba415855204782eba0f7d08ba95171bc267d6f239043539ce9090e"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-continuation.md",
+      "sha256": "f2eb6b8e0953f9d1911b3a79d7868eba7a89d803d96922c42219f6d41142d9f3"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/paper/veros-experiments.md",
+      "sha256": "5ae6b6356aa02dafce97dab8a523eaa164e79cb7828bb7aa518a0463b94a652a"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/paper/evidence-notes.md",
+      "sha256": "71c9c4ed24f036f69b52129521cf11a606c354cad3a16819979f69303230b251"
+    }
+  ],
+  "changed_test": {
+    "path": "/home/dion/codes/veros/test/ad_baseline_test.py",
+    "sha256": "02d8ff52084e2c94ae245bcaafafd1abeade084cd9f0db50afbd5a072314fa82"
+  },
+  "new_guarded_validation_seconds_including_failed_suite": 364.62345723598264,
+  "maximum_sampled_process_tree_mib": 2822.8828125,
+  "historical_guarded_worker_hours": 80.04505479142594,
+  "resource_scope": "New validation costs are separate from the historical campaign ledger. No matched workflow performance claim.",
+  "next_justified_experiment": "Matched stratified zero-mixing rest and pressure-gradient check before passage refinement or optimization.",
+  "scope": "The selected bounded commitments have verified results or recorded deferrals. The native workaround is scoped, noisy fitting was not performed, passage refinement fails, and global adjusted/chaotic capabilities remain unsupported. Historical document references retain their snapshot meaning."
+}

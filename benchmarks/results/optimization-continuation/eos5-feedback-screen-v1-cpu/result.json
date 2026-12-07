@@ -1,0 +1,72 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "accepted coupledphysicalroot",
+      "passed": true
+    },
+    {
+      "name": "actual savedtrajectory never crosses viscosityfloor",
+      "passed": true
+    },
+    {
+      "name": "independent positive linearcomparison equilibrium",
+      "passed": true
+    },
+    {
+      "name": "selected incomingprofile independentlyreproduces nativeviscosity",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "new_ODE_integrations": 0,
+  "new_roots": 0,
+  "seconds": 0.0897106739867013,
+  "feedback_coverage": {
+    "maximum_sampled_raw_viscosity_to_floor_ratio": 0.01644156551688375,
+    "maximum_linear_equilibrium_to_floor_threshold": 0.017921713902723714,
+    "geometric_length_limits_inactive_through_threshold": true,
+    "mixing_sink_dominates_heat_floor_difference": true,
+    "native_fresh_Prandtl_is10": true,
+    "nonnegative_comparison_forcing": true,
+    "frozen_system_viscosity_activation_excluded": true,
+    "argument": "Below the viscositythreshold,uncappedbuoyancylength makes rawnu linearinE. For the minimumlength segment,combined mixing/heat loss is at least the linearcomparison loss when gamma_mix>=gamma_heat. Native geometriccaps are inactive belowthreshold. Cooperative conservativeQand nonnegativeforcing imply the positive equilibrium bounds trajectories fromzero. The bound applies only to the accepted frozenN/M/Q/EKErate,not futurechangingthermodynamics."
+  },
+  "eligible_same14level_columns": 39,
+  "eligible_other_resolved_columns": 113,
+  "selected_active_column": {
+    "native_index": [
+      44,
+      8
+    ],
+    "longitude": 170.0,
+    "latitude": -54.0,
+    "kbot": 2,
+    "wet_levels": 14,
+    "active_viscosity_nodes": 11,
+    "maximum_viscosity_to_floor_ratio": 50.2297766687433,
+    "positive_source_excess_proxy_W": 3679689.9162164778,
+    "minimum_incoming_TKE": 1.2804376214710387e-06,
+    "physical_incoming_TKE_J": 2672195351779.098,
+    "profiles": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/active-column.npz",
+      "sha256": "16953e7fbd3a154780c761d80f5ee4eed66ba8093a4afb79c4b0bc6a0df763e4"
+    },
+    "selection": "Maximum captured positive-friction source weighted by viscosityexcess among whole-column nonnegativeTKE/EKE,stableN,nonnegativeEKErate andPr10profiles. Prefer identical14wetlevel/kbot2geometry. All inputs unchanged;sourceproxyis not a forward prediction."
+  },
+  "saved_feedback_coverage_and_candidate_verified": true,
+  "source_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "scope": "Saved acceptedroot coverage and a rigorous frozen-linearcomparison bound where its sufficientconditions hold. One archivedglobalprofile selection with unchangednonnegativeenergy/forcing/metrics,not a newphysicalrun or proofsourcefeedbackpasses. No changedforcing,radius,clipping,longerhorizon or native/globaladoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_feedback_screen_v1.py",
+    "sha256": "71b9ed567a63dbe9991313593f29dbee2ee05219cd24caae0ed7374430bae907"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-specification.json",
+    "sha256": "97f56b95aab726dd3515987170bebd447f9cbdb77efa32e6e85693fd614a79e8"
+  }
+}

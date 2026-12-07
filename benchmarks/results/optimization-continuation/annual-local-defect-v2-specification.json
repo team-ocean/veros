@@ -1,0 +1,104 @@
+{
+  "question": "Where do the original annual tiny-pair Taylor defects enter the native trajectory, and are they local or propagated?",
+  "hypothesis": "Time-resolved one-step residuals can distinguish a localized update/active-set defect from accumulated small arithmetic errors amplified by the annual map.",
+  "competing_explanation": "The coupled tangent context fails comparison with the original Jacobian, leaving this diagnostic composition unverified; preserve that failure before interpretation.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "scales": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+    "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "prior_evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-verification.json",
+      "sha256": "05c37e5141617f6bd01089f2bafaccf48d0aaa08e7754e7ababbf71a172b8915"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-verification.json",
+      "sha256": "7e52d9f51dc9597f98ce4fe006a3b2f8e9c3c16dda26244e964c9317a9668650"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-forward-opt0-verification.json",
+      "sha256": "e2e4f2bf004c82392e8939e62b9c6a7d2d4c7587a417c52bc15985ac25bf68ff"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-activity-verification.json",
+      "sha256": "b655b79c8c7957a7f7fee38063340b29c4c786076d2d50e0cfe41e801ebb3b76"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-activity-verification.json",
+      "sha256": "613727767dd95767084cb1ef868322d0a63a10053b813d7f87abd880a0ba84c3"
+    }
+  ],
+  "evidence_reuse": "Reuse exact day360 full preparation, old Jacobian/covariance and saved +/-1e-6 responses. Completed aggregate exclusions do not locate the first local defect; no time-resolved residual series or complete discriminating input snapshots exists.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_local_defect_v2_probe.py",
+    "sha256": "b1f311f662ac6f2c29c1fb22d182eb0d83bfcfe0892b5774d6f5537bc8ec4f7f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_local_defect_v2_guard.py",
+    "sha256": "acfdaab9316634cf845596c7fe5aff8ed263cbbf074ab9137d303728c7fa1ecf"
+  },
+  "epsilon": 1e-06,
+  "fields": [
+    "temp",
+    "salt",
+    "rho",
+    "Nsqr",
+    "u",
+    "v",
+    "w",
+    "du",
+    "dv",
+    "dtemp",
+    "dsalt",
+    "K_11",
+    "K_22",
+    "K_33",
+    "Ai_ez",
+    "Ai_nz",
+    "Ai_bx",
+    "Ai_by",
+    "kappaH",
+    "psi",
+    "Hd",
+    "forc_temp_surface",
+    "forc_salt_surface"
+  ],
+  "products": "At each baseline step linearize the unchanged public numerical step. Stream3 tangent actions: original vertical-control tangent and actual plus/minus full-state/parameter differences. Independently advance3 ordinary carries. Local residual=actual next-state difference minus one-step action on actual input difference. Global residual=actual difference minus epsilon times propagated control tangent. No reverse products.",
+  "observation_reporting": "Per-day marginal covariance whitened profile residual/even/odd norms; this is a localization metric, not a revised annual acceptance test. Per-field raw maxima retain separate units and are not ranked as physical importance.",
+  "snapshot_thresholds": [
+    1e-12,
+    1e-10,
+    1e-09
+  ],
+  "snapshots": "At first marginal crossings, archive complete baseline/plus/minus native input carry and floating tangent fields, runtime parameters, failure flags and iteration histories. float0 leaves reconstruct from the template. At most3 input frames and512MiB compressed, with no averaged-state substitution.",
+  "criteria": "At original120/240/360 boundaries, every baseline and perturbed observation must match bitwise; propagated global product must match original full Jacobian rtol1e-5 atol1e-9. Native solver/nonfinite/status gates retained. No gate promotion from algebraic residual identities.",
+  "budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "maximum_ordinary_steps": 1080,
+    "maximum_tangent_actions": 1080,
+    "maximum_complete_snapshots": 3,
+    "maximum_snapshot_bytes": 536870912,
+    "reverse_calls": 0
+  },
+  "cost_basis": "Prior annual3-column checkpoint/Jacobian study cost666s; a single streamed LU tangent and5ordinary responses cost127s. This separate full-state3-ray localization reserves900s and4GiB for compilation/live states.",
+  "stopping_rule": "Stop source/native/nonfinite/snapshot-budget/resource failure. Compare original endpoint values/product before attributing defects. Retain all failed annual scales; no fitting, physics change, extra scales or noise/prior/tolerance change.",
+  "initial_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-gpu/result.json",
+    "sha256": "af1c7fd757830d000dda9ed3e6aa249abd06843834a81d8fc51b3d6bacddaafa"
+  },
+  "initial_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-gpu-guard.json",
+    "sha256": "1d47d61ed274005bdd28de95059193110e305f56920f516f9e44110c83c70a16"
+  },
+  "driver_correction": "Initial setup assertion incorrectly assumed disabled diagnostic output meant an empty diagnostic carry. Native pack retains diagnostic variables even when output is disabled. V2 archives all diagnostic fields with model variables and failure/iteration flags; no diagnostic is removed, and no dynamics, numerical criterion or budget changes. Initial0-step failure source/report remain unchanged."
+}

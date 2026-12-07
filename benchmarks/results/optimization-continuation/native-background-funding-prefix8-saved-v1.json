@@ -1,0 +1,53 @@
+{
+  "status": "verified",
+  "checks": 7681,
+  "physical_pairs": 58,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "coarse_effect_J": 742.518424987793,
+  "four_prefix_effect_J": 781.055305480957,
+  "eight_prefix_effect_J": 773.6701202392578,
+  "four_to_eight_change_J": -7.385185241699219,
+  "four_to_eight_fraction_of_prediction": 0.00993829928363236,
+  "threshold_J": 7.431035261598602,
+  "four_prefix_resolution_pass": true,
+  "coarse_prediction_error_for_eight_prefix_fraction": 0.04113369537802732,
+  "observed_gap_ratio": 0.587717322339841,
+  "observed_order": null,
+  "geometric_remaining_error_estimate_at_eight_J": null,
+  "physics": [
+    {
+      "label": "baseline",
+      "physical_work_J": 137112803685039.98,
+      "initial_background_factor": 1.0,
+      "maximum_physical_bank_relative_error": 2.7665788515793195e-16,
+      "maximum_background_bank_relative_error": 1.9566867563955534e-15,
+      "energy_residual_J": -101.95639982074499
+    },
+    {
+      "label": "funding-plus",
+      "physical_work_J": 137112803685813.66,
+      "initial_background_factor": 1.0,
+      "maximum_physical_bank_relative_error": 3.889457791669761e-16,
+      "maximum_background_bank_relative_error": 1.7887371844000816e-15,
+      "energy_residual_J": 238.75492701679468
+    }
+  ],
+  "finite_point_admitted": false,
+  "decision": "Four initial substeps pass this paired discriminator only; still require a finer reference and all original finite/Taylor/time gates.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_prefix8_saved_v1.py",
+    "sha256": "953931df28faadd7ea1493cf72f8712c0cbc643f6e7900c026bf7caa3d435b28"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix8-saved-v1-specification.json",
+    "sha256": "dc84a28f52acd2b26bcb935e4e16471dbc01f6ff8ff2a67b143f95b10289d69e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix8-v1-cpu/result.json",
+    "sha256": "75f64fe9afa5e214c9e6b5bd62c3b5f6448af64867f58dab44756e949ada441b"
+  },
+  "seconds": 0.9836034110048786,
+  "scope": "Original physical_work_J target, original+0.001point, first-interval4to8refinement and unchanged coarse remainder. First fully funded branch explicitly checked. Inferred order spans a branch transition and is descriptive only, not a certified error bound."
+}

@@ -1,0 +1,127 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "benchmarks/results/optimization-continuation/periodic_moment_products.py", line 43, in solve
+    self.cache[key]=dict(earlier['root_metadata'],**restored,observations=observations,residual=residual)
+                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'observations'
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/periodic_variance_stage.py", line 3, in <module>
+    runpy.run_path(sys.argv[0],run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "benchmarks/results/optimization-continuation/periodic_moment_products.py", line 66, in <module>
+    value,gradient=function.value_and_grad(point)
+                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/finite_response.py", line 254, in value_and_grad
+    values = self.response.values(z, heldout=self.heldout)
+  File "/home/dion/codes/veros/benchmarks/ad_demos/responses.py", line 142, in values
+    result = self.adjusted(
+        z,
+    ...<4 lines>...
+        diagnostics=False,
+    )
+  File "/home/dion/codes/veros/benchmarks/ad_demos/responses.py", line 90, in adjusted
+    return self.ocean.prepared.statistical_response(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        carry,
+        ^^^^^^
+    ...<16 lines>...
+        diagnostics=diagnostics,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/veros/integration.py", line 418, in statistical_response
+    return periodic_statistics(
+        self,
+    ...<10 lines>...
+        diagnostics=diagnostics,
+    )
+  File "/home/dion/codes/veros/veros/statistics.py", line 29, in periodic_statistics
+    result = prepared.periodic_response(
+        carry,
+    ...<8 lines>...
+        diagnostics=diagnostics,
+    )
+  File "/home/dion/codes/veros/veros/integration.py", line 369, in periodic_response
+    return response(
+        self,
+    ...<10 lines>...
+        diagnostics=diagnostics,
+    )
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 563, in response
+    observations = engine.transformed(inputs, shape)(inputs)
+  File "/home/dion/codes/veros/veros/adjustment.py", line 282, in observations
+    return jax.pure_callback(
+           ~~~~~~~~~~~~~~~~~^
+        lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+    out_flat = pure_callback_p.bind(
+        *flat_args,
+    ...<3 lines>...
+        vmap_method=vmap_method,
+    )
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/periodic_variance_stage.py", line 3, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "benchmarks/results/optimization-continuation/periodic_moment_products.py", line 66, in <module>
+  File "/home/dion/codes/veros/benchmarks/ad_demos/finite_response.py", line 254, in value_and_grad
+  File "/home/dion/codes/veros/benchmarks/ad_demos/responses.py", line 142, in values
+  File "/home/dion/codes/veros/benchmarks/ad_demos/responses.py", line 90, in adjusted
+  File "/home/dion/codes/veros/veros/integration.py", line 418, in statistical_response
+  File "/home/dion/codes/veros/veros/statistics.py", line 29, in periodic_statistics
+  File "/home/dion/codes/veros/veros/integration.py", line 369, in periodic_response
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 563, in response
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1325, in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 77, in _flatten_fun_nokwargs
+  File "/home/dion/codes/veros/veros/adjustment.py", line 282, in observations
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+  File "benchmarks/results/optimization-continuation/periodic_moment_products.py", line 43, in solve
+TypeError: dict() got multiple values for keyword argument 'observations'
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

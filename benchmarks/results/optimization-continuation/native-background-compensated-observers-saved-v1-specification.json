@@ -1,0 +1,25 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_observers_saved_v1.py",
+    "sha256": "e1bc7d40077cc57d9289c799e12acb363367d3b6ca1a74f15715287fc285f422"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1.json",
+    "sha256": "f58279f62ab8f49f53151cd38100089e9d8b62ac16a92061f7f73f6d8aa24248"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-guard.json",
+    "sha256": "6be0fa2a07c7fc347d86762f6aa75181703535023546e75a5c562d7a570d0ecd"
+  },
+  "question": "Do separate90digit conditional observations verify all208finite changes and cumulative allocations and original native product gates?",
+  "criteria": "Unchanged FDabsolute1e-8+relative0.002, Taylororder1.8, usefulprediction10percent. Independent finite observer group/alloc response relative2e-12+absolute1e-65. Original ordinary-native failure remains separate.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1200,
+    "conditional_moment_pairs": 296,
+    "reference_roots": 0,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on original observer/allocation/Taylor/prediction or independent diagnostic mismatch. Only complete success admits separately scoped native checkpoint/transpose; no scheme/time/range adoption."
+}

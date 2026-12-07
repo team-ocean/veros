@@ -1,0 +1,230 @@
+{
+  "status": "verified_frozen_source",
+  "cases": [
+    {
+      "label": "actual_baseline",
+      "temperature": "-1.8000002616985554806",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "-0.0",
+      "salt": "-0.0",
+      "fraction": "0.0",
+      "surface_heat_increment": "-0.0"
+    },
+    {
+      "label": "actual_negative",
+      "temperature": "-1.7999999945995178721",
+      "raw_heat": "-2.9483000612748087176e-05",
+      "raw_salt": "-3.6979254322536397028e-06",
+      "heat": "-3.1252790349256642454e-12",
+      "salt": "-3.9199025153306814334e-13",
+      "fraction": "1.0600274632746613974e-07",
+      "surface_heat_increment": "-5.400482172351547816e-09"
+    },
+    {
+      "label": "threshold",
+      "temperature": "-1.8000000000000000444",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "-0.0",
+      "salt": "-0.0",
+      "fraction": "0.0",
+      "surface_heat_increment": "-0.0"
+    },
+    {
+      "label": "cold",
+      "temperature": "-1.8100000000000000444",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "-0.0",
+      "salt": "-0.0",
+      "fraction": "0.0",
+      "surface_heat_increment": "-0.0"
+    },
+    {
+      "label": "half_stock",
+      "temperature": "-1.7745266883823008253",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "-1.4741499778761122188e-05",
+      "salt": "-1.8489633065680728796e-06",
+      "fraction": "0.49999999999999999978",
+      "surface_heat_increment": "-0.02547331161769921914"
+    },
+    {
+      "label": "fully_funded",
+      "temperature": "-1.6981067535292031678",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "-2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0",
+      "surface_heat_increment": "-0.0509466232353984383"
+    },
+    {
+      "label": "cold_warming",
+      "temperature": "-1.8100000000000000444",
+      "raw_heat": "2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0",
+      "surface_heat_increment": "0.0509466232353984383"
+    },
+    {
+      "label": "cold_zero_heat",
+      "temperature": "-1.8100000000000000444",
+      "raw_heat": "0.0",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0",
+      "surface_heat_increment": "0.0"
+    },
+    {
+      "label": "threshold_warming",
+      "temperature": "-1.8000000000000000444",
+      "raw_heat": "2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0",
+      "surface_heat_increment": "0.0509466232353984383"
+    },
+    {
+      "label": "threshold_zero_heat",
+      "temperature": "-1.8000000000000000444",
+      "raw_heat": "0.0",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0",
+      "surface_heat_increment": "0.0"
+    },
+    {
+      "label": "warm_warming",
+      "temperature": "-1.7900000000000000444",
+      "raw_heat": "2.9482999557522244389e-05",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0",
+      "surface_heat_increment": "0.0509466232353984383"
+    },
+    {
+      "label": "warm_zero_heat",
+      "temperature": "-1.7900000000000000444",
+      "raw_heat": "0.0",
+      "raw_salt": "-3.6979266131361457608e-06",
+      "heat": "0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0",
+      "surface_heat_increment": "0.0"
+    }
+  ],
+  "native_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_v1.py",
+    "sha256": "5f8063a095f4bdf7bf0a8fffc01a6ff7f7edc3e829308c5ec1adccecdb5f6ea1"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-v1-specification.json",
+    "sha256": "0234ac073fbd4964242bdb84de08208deaabdccd036dede13f1603025724bc82"
+  },
+  "crossing_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v2.json",
+    "sha256": "504bb2ad88ee945be9a181c29d2c585b19636df0c53675c9147b55a5f029a283"
+  },
+  "arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-v1-arrays.npz",
+    "sha256": "ed6a10c61b71cc0071e238ac96be9deee8d0fac8fd818940d0eca4ee61f75ea6"
+  },
+  "continuity": [
+    {
+      "delta_K": "1e-09",
+      "heat_difference": "-5.787037037128155315e-13",
+      "heat_difference_bound": "1.1574074074074074074e-12"
+    },
+    {
+      "delta_K": "1e-12",
+      "heat_difference": "-5.7870370139131782424e-16",
+      "heat_difference_bound": "1.1574074074074074074e-15"
+    }
+  ],
+  "application": [
+    {
+      "label": "baseline",
+      "changed_owned_heat_cells": 5,
+      "changed_owned_indices": [
+        [
+          6,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          36,
+          6
+        ],
+        [
+          68,
+          4
+        ],
+        [
+          70,
+          4
+        ]
+      ],
+      "additional_ocean_heat_input_W": "23607835293002.765211",
+      "local_heat": "-0.0",
+      "local_salt": "-0.0",
+      "local_fraction": "0.0",
+      "local_surface_increment": "-0.0"
+    },
+    {
+      "label": "negative",
+      "changed_owned_heat_cells": 6,
+      "changed_owned_indices": [
+        [
+          6,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          36,
+          6
+        ],
+        [
+          68,
+          4
+        ],
+        [
+          70,
+          4
+        ]
+      ],
+      "additional_ocean_heat_input_W": "34797220289279.18932",
+      "local_heat": "-3.1252790349256642454e-12",
+      "local_salt": "-3.9199025153306814334e-13",
+      "local_fraction": "1.0600274632746613974e-07",
+      "local_surface_increment": "-5.400482172351547816e-09"
+    }
+  ],
+  "original_surface_impulse_difference": "-0.050946625058828694637",
+  "candidate_surface_impulse_difference": "-5.400482172351547816e-09",
+  "impulse_reduction_factor": 9433717.848316655,
+  "scope": "Separate frozen-source candidate, not original model repair/adoption. Samefreezingthreshold; cooling capped by surface sensibleheat above threshold for one86400sstep, rawsalt scaled by samefraction. Fixedzero researchheat/salt controls, partialcells off, strictlynegative heat around diagnosedevent. Continuous/Lipschitz in temperature there; kinks at exhausted/fullstock and salt behavior at zeroheat remain. No fullmap/annual derivative or branchgate clearance.",
+  "decision": "Candidate removes the finite temperature-threshold cooling jump while retaining warm/fullstock and ice/cold limits and the isolated sensibleheat budget. It changes surfacephysics and globalheat input. Before any annual use, independently verify a separate coupled one-step frozen-state pilot, its heat/salt inventories and response bounds. Original annualTaylor/branch failures and allnative source/core remain unchanged.",
+  "seconds": 0.5761801460030256
+}

@@ -1,0 +1,91 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/terminal_objective_checkpoint_cost.py",
+    "sha256": "f6149a47d61fc2f75b2bb407e10ae3bacba8f05cb87e373d34457b79588eaaef"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-objective/result.json",
+    "sha256": "60172a637543f33071f34d229aebaef717f7dbf5b80840eb930fe045035ecb7f"
+  },
+  "source_sha256": {
+    "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+    "benchmarks/ad_demos/responses.py": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+    "benchmarks/ad_demos/finite_response.py": "efff444b8865732d57b73a38b23c966567d76e09e7a4b267cf61315d3323f7c8"
+  },
+  "rows": [
+    {
+      "ram_slots": 4,
+      "disk_slots": 0,
+      "direct_forward_and_recomputed_steps": 46160,
+      "generic_scalar_forward_and_recomputed_steps": 41775,
+      "known_observation_seed_forward_and_recomputed_steps": 38175,
+      "selected": "segmented",
+      "reverse_steps": 3600,
+      "raw_checkpoint_capacity_bytes": 252548192
+    },
+    {
+      "ram_slots": 8,
+      "disk_slots": 0,
+      "direct_forward_and_recomputed_steps": 25231,
+      "generic_scalar_forward_and_recomputed_steps": 26820,
+      "known_observation_seed_forward_and_recomputed_steps": 23220,
+      "selected": "direct",
+      "reverse_steps": 3600,
+      "raw_checkpoint_capacity_bytes": 505096384
+    },
+    {
+      "ram_slots": 16,
+      "disk_slots": 0,
+      "direct_forward_and_recomputed_steps": 17132,
+      "generic_scalar_forward_and_recomputed_steps": 23625,
+      "known_observation_seed_forward_and_recomputed_steps": 20025,
+      "selected": "direct",
+      "reverse_steps": 3600,
+      "raw_checkpoint_capacity_bytes": 1010192768
+    },
+    {
+      "ram_slots": 32,
+      "disk_slots": 0,
+      "direct_forward_and_recomputed_steps": 13831,
+      "generic_scalar_forward_and_recomputed_steps": 20994,
+      "known_observation_seed_forward_and_recomputed_steps": 17394,
+      "selected": "direct",
+      "reverse_steps": 3600,
+      "raw_checkpoint_capacity_bytes": 2020385536
+    },
+    {
+      "ram_slots": 64,
+      "disk_slots": 0,
+      "direct_forward_and_recomputed_steps": 12845,
+      "generic_scalar_forward_and_recomputed_steps": 17931,
+      "known_observation_seed_forward_and_recomputed_steps": 14331,
+      "selected": "direct",
+      "reverse_steps": 3600,
+      "raw_checkpoint_capacity_bytes": 4040771072
+    },
+    {
+      "ram_slots": 84,
+      "disk_slots": 0,
+      "direct_forward_and_recomputed_steps": 10716,
+      "generic_scalar_forward_and_recomputed_steps": 17865,
+      "known_observation_seed_forward_and_recomputed_steps": 14265,
+      "selected": "direct",
+      "reverse_steps": 3600,
+      "raw_checkpoint_capacity_bytes": 5303512032
+    },
+    {
+      "ram_slots": 96,
+      "disk_slots": 0,
+      "direct_forward_and_recomputed_steps": 10728,
+      "generic_scalar_forward_and_recomputed_steps": 17910,
+      "known_observation_seed_forward_and_recomputed_steps": 14310,
+      "selected": "direct",
+      "reverse_steps": 3600,
+      "raw_checkpoint_capacity_bytes": 6061156608
+    }
+  ],
+  "ocean_steps": 0,
+  "seconds": 0.10152003400435206,
+  "scope": "Validated action counts for a 3600-step affine terminal objective at fixed RAM-slot budgets. The generic scalar path runs values(), the VJP's canonical traversal, and checkpoint segment forwards. A known observation seed avoids values(). Reverse step counts are equal; modeled work compares forward and recomputed steps without treating them as measured wall time. Boundary carries, executable memory and disk I/O are outside raw checkpoint payloads. Four slots favor the segmented path; the verified 84-slot configuration favors the direct path."
+}

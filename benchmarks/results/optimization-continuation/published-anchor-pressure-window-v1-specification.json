@@ -1,0 +1,28 @@
+{
+  "commitment": "D3 / M1",
+  "question": "Do the same old-momentum pressure derivatives pass over day 10 to day 20, and do the diagnosed TKE recipient and diffusivity branches match across both centered pairs?",
+  "one_step_spec": "published-anchor-pressure-v1-specification.json",
+  "one_step_spec_sha256": "dc79ad64e682719762a0255030e7b1d9ba21fc2f369a3ab120cbe1ffb3e85eb2",
+  "one_step_decision": "published-anchor-pressure-v1-decision.json",
+  "one_step_decision_sha256": "3d30e5e11d9c6182c8c9a5769bb8d752c2679b42600c0bb21846f453db7157a0",
+  "tke_event": "published-inverse-vertical-closure-v1-decision.json",
+  "tke_event_sha256": "dcbd9994a26788cf77171348e2a68b36656fb7021d0dac4fb209e33c196a9c1d",
+  "producer_sha256": "7f3805f57d1cb4437d8642fc2a25ff1ce853c18d78e862e8dc002945ac1f828f",
+  "end_day": 20,
+  "published_path": "1e-05",
+  "focal_index": [86, 27, 4],
+  "ram_checkpoints": 4,
+  "schedule_counts": {"forward_steps": 10, "recomputed_steps": 17, "reverse_steps": 10},
+  "method": "Restore all 137 archived day-10 model fields. Reproduce the archived day-20 hashes and the saved days 17 to 20 focal TKE and diffusivity. Run eight ordinary trajectories at the unchanged one-step directions and amplitudes and the two centered scales. Check geometry and solver status at every step. Save input TKE signed margins on the owned wet interior recipient support and reconstructed uncapped tracer diffusivity relative to the background on owned wet W cells before comparing signed predicates. Save focal values and terminal pressure fields. Require exact ordinary and checkpointed day-20 hashes and the exact verified cache key with no cold reverse compilation. Compare both ordinary derivative scales against the native reverse and test their adjacent agreement against one quarter of the original tolerance.",
+  "decision": "Record numerical agreement and tracked branch agreement separately. A numerical failure with changed tracked predicates warrants investigating the switch before inferring an adjoint defect. A failure with tracked predicates unchanged still needs conditioning or other branch evidence. A paired pass supports this ten-day pressure-response slice with the sampled directions, physics and source. It does not certify the thirty-day finite inverse or all native branches, including neutral-slope branches.",
+  "budget": {
+    "timeout_seconds": 265,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "maximum_forward_steps": 117,
+    "maximum_reverse_calls": 10,
+    "maximum_payload_bytes": 83886080
+  }
+}

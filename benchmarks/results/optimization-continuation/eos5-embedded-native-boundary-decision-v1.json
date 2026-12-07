@@ -1,0 +1,180 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-decision-v1.json",
+    "sha256": "a3859cdc4642edb8beff9f0a8710dd536f491ec6b1989fd8a355c62b68145286"
+  },
+  "runs": {
+    "native-boundary-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-v1-cpu/result.json",
+        "sha256": "b1ce410d44dc840af695d693d62d0f500d07eab5c28fb551704ad212ab730d31"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-v1-guard.json",
+        "sha256": "4503caeb25d64d923b51f55f8f42a65f36e9959492bcbf09b01bfd9b57bfd90b"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-v1-specification.json",
+        "sha256": "dab71991ed84285f506da4a9bb8444585bfdf0934935441cbe1e1641e9adc1f2"
+      }
+    },
+    "native-exchange-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-cpu/result.json",
+        "sha256": "206ab8f7c60534a9cf4e78f7dabd924375b8cf6f1a60e2474a1f798e92114bb6"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-guard.json",
+        "sha256": "335576d0cd7146677f4ca8a6bf6683cc0dca3699371e3c53570c879aa5027a73"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-specification.json",
+        "sha256": "e9a50687a7075096d3b10dcb8a3eff4bb857a54c6e2b098fb5d93e015089016d"
+      }
+    },
+    "paired-eddy-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v1-cpu/result.json",
+        "sha256": "d45904dc12e4aba43351ba4bec89565c55c1fb1e43b931021c8964c19f4c06fb"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v1-guard.json",
+        "sha256": "9eec8ef774a607f9690852a61c8cca4ec0821be4d0b6d4e251852ab1bc14d6ac"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v1-specification.json",
+        "sha256": "787ca800ee6d25abbb8563551c0dc278903e3e4d109934fc11a66c49587abcd9"
+      }
+    },
+    "paired-eddy-v2": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-cpu/result.json",
+        "sha256": "9d891034244cc5e34860d4af9eb406cf1744856954ecc97ba11b5aa5fdf0e476"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-guard.json",
+        "sha256": "105f59bab6fc41f6b4a7159787d713ee4ce4ac5e50d41e648ab0f4d38d61ad4b"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-specification.json",
+        "sha256": "8e244680e2b8ffc1c53806ea2249c8c64def69d387709e9e58205cfff4cbd653"
+      }
+    }
+  },
+  "milestone": "Verify a short embedded Veros rollout.",
+  "checklist": [
+    {
+      "step": "Measure the native momentum, tracer, and turbulence boundaries in one ordinary step.",
+      "done": true
+    },
+    {
+      "step": "Close the eddy-to-turbulence energy transfer at the native clocks.",
+      "done": true
+    },
+    {
+      "step": "Verify the corrected vertical solve with the measured surface fluxes and retained turbulence sources.",
+      "done": false,
+      "here": true
+    },
+    {
+      "step": "Run one embedded step, then a short rollout with independent energy and response checks.",
+      "done": false
+    }
+  ],
+  "scope": "Archived global-4-degree ordinary clocks on CPU. Native pressure and nonvertical fluxes are active. The legacy native eddy rate multiplies different donor and receiver clocks. A two-column research intervention changes donor damping so the new receiver rate closes the paired stock. Interior/exterior scope and original work tolerances hold in one otherwise native step. Prepared mixing and an embedded rollout remain unverified here.",
+  "engineering": {
+    "prior": {
+      "commit": "26922bf4d78bf56fd712244d482926222e298601",
+      "local_only": true,
+      "prior": {
+        "commit": "26922bf4d78bf56fd712244d482926222e298601",
+        "prior": {
+          "head": "70175948ede996d44e1e52102f99320a2a578b50",
+          "prior": {
+            "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+            "regression": {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+              "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+            },
+            "prior": {
+              "prior": {
+                "prior": {
+                  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+                  "branch": "codex/prepared-column-viscosity-windows",
+                  "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+                  "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+                  "related_PR": "https://github.com/team-ocean/veros/pull/910",
+                  "draft": {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+                    "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+                  },
+                  "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+                },
+                "branch": "codex/prepared-column-prospective",
+                "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                "local_pr_draft": {
+                  "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+                  "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+                },
+                "regression_attempts": [
+                  {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+                    "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+                  },
+                  {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+                    "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+                  },
+                  {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+                    "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+                  }
+                ],
+                "focused_regressions_verified": false,
+                "focused_regression_guard": null,
+                "forward_candidate_saved": true,
+                "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+              },
+              "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+              "focused_tests_verified": true,
+              "regression": {
+                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+                "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+              },
+              "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+            },
+            "local_only": true
+          },
+          "local_pr_draft": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-momentum.md",
+            "sha256": "60f7b1763768e7def8321c8220544a4156b745a4869c18b6b4ad9fade2532e29"
+          },
+          "local_only": true
+        },
+        "local_only": true
+      },
+      "local_pr_draft": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-coupled-typed.md",
+        "sha256": "b9e2d1fd90cfa04806eac7cb75b23197ab1ea358aeb4db26957d95f3fb3b6d60"
+      }
+    },
+    "disposition": "The local eddy intervention is research evidence. No isolated change to Veros is ready until the corrected vertical calculation uses the same debit."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-25T21:10:16.673716+00:00",
+    "guarded_seconds": 54.34661540601519,
+    "note": "Active effort was incompletely recorded. Both ordinary steps and the failed setup are retained."
+  },
+  "next_bounded_decision": {
+    "question": "Can the measured surface tracer fluxes and retained turbulence sources feed the corrected vertical solve at the original native clocks?",
+    "method": "Use both actual prevertical columns, their finite paired eddy credit, resolved staggered friction and the retained surface and advective energy terms. Solve the column roots with explicit surface flux and independent inventory, calorimetry and work checks. Retain native exterior and do not alter step ordering.",
+    "stop_rule": "First physical domain, work or inventory miss stops before embedding the coupled update."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

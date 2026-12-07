@@ -1,0 +1,46 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_coverage_v1.py", line 293, in <module>
+    worker(specification, Path(sys.argv[1]))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_coverage_v1.py", line 226, in worker
+    wet, donor, heat, salt, wind, tolerance, work, controls = independent_surface(spec, phase, final, native, eos, rho)
+                                                              ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_coverage_v1.py", line 207, in independent_surface
+    np.testing.assert_allclose(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        (heat + salt_work)[wet], archived[wet], rtol=spec["relative_tolerance"], atol=spec["absolute_tolerance_w_m2"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=2e-09, atol=1e-14
+
+Mismatched elements: 3 / 2320 (0.129%)
+Mismatch at indices:
+ [102]: 8.04547114313033e-06 (ACTUAL), 8.045471104146262e-06 (DESIRED)
+ [951]: -4.841297730882275e-05 (ACTUAL), -4.8412977122157393e-05 (DESIRED)
+ [1292]: -1.6371232555598906e-06 (ACTUAL), -1.6371232800815402e-06 (DESIRED)
+Max absolute difference among violations: 1.86665353e-13
+Max relative difference among violations: 1.49784991e-08
+ ACTUAL: array([-0.000905,  0.000377,  0.000215, ..., -0.000486,  0.      ,
+        0.      ], shape=(2320,))
+ DESIRED: array([-0.000905,  0.000377,  0.000215, ..., -0.000486,  0.      ,
+        0.      ], shape=(2320,))

@@ -1,0 +1,7 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+{"status": "failed", "stage": "JVP-0", "seconds": 7.43174085393548, "native_evaluations": 2, "AD_calls": 1, "error": "NotImplementedError: Batching rule for 'tdma' not implemented"}

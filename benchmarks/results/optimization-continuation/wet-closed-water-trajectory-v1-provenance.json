@@ -1,0 +1,15 @@
+{
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-trajectory-v1-specification.json",
+    "sha256": "2276f70f8ba44e41f34040c45844644689fabbb737eea47352c288008a77ea0d"
+  },
+  "actual_driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_closed_water_trajectory_v1.py",
+    "sha256": "78cda7087141cd0b28560be407e5523e45dd7768189ed2a82066adadfa547e69"
+  },
+  "inherited_producer_field": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_closed_water_tests_v1.py",
+    "sha256": "cbac62585b60c6248d33419068a83f4fb8a0971b3b0f33e31dee34856c36a281"
+  },
+  "qualification": "The frozen trajectory specification inherited the tests harness producer reference. The actual executed driver is recorded here; its only harness changes select the trajectory specification and output stem. Frozen source checks, requested target, incremental result and JUnit cover the executed trajectory case."
+}

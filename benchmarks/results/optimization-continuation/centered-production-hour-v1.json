@@ -1,0 +1,51 @@
+{
+  "status": "measured",
+  "levels": [
+    {
+      "steps": 256,
+      "dt_seconds": 14.0625,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-256.npz",
+        "sha256": "98a3dbd89bba23023878ffa1024c71bf4403f32a8b8c21884c22b5f8f526cc86"
+      }
+    },
+    {
+      "steps": 512,
+      "dt_seconds": 7.03125,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-512.npz",
+        "sha256": "b8672b9046628807057bf5f5d60381231655bdf3f373e30252fff9c992fd6832"
+      }
+    },
+    {
+      "steps": 1024,
+      "dt_seconds": 3.515625,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-1024.npz",
+        "sha256": "16309ef9a065987d51dcd90443524d0a20849b65412c0b63b2fcc566335dcd1c"
+      }
+    },
+    {
+      "steps": 1,
+      "dt_seconds": 3600.0,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-1.npz",
+        "sha256": "0ce694fac2cde5ecdc5505679c1168b3c5eced1baeaf4d30ee0e450d40492d5c"
+      }
+    }
+  ],
+  "new_column_steps": 1792,
+  "reused_column_steps": 1,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_hour_v1.py",
+    "sha256": "e7a7379592bd2aafba3161fae4b0a22323b14253578e483273454819120cdd89"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-specification.json",
+    "sha256": "3ddd6356f7aa93eebf53ea3b39b1ca6ee72c45da2f47dc4ccbc60221edf2971a"
+  },
+  "decision": "Full-hour midpoint column completes at original resolutions; independent full physical reconstruction and unchanged temporal/source gates determine admission.",
+  "seconds": 1.7076012829929823
+}

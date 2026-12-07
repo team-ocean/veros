@@ -1,0 +1,28 @@
+{
+  "status": "failed",
+  "checks": 5,
+  "maximum_errors": {
+    "aligned topology blocks q2": 0.0,
+    "aligned topology blocks q4": 0.0,
+    "5km geometry control hfacT": 0.0,
+    "5km geometry control hfacU": 0.0,
+    "5km geometry control hfacV": 0.0
+  },
+  "samples": [],
+  "comparisons": [],
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "error": "TypeError: numpy boolean subtract, the `-` operator, is not supported, use the bitwise_xor, the `^` operator, or the logical_xor function instead.",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_static_order_v1.py\", line 35, in <module>\n    for n in ('hfacT','hfacU','hfacV','maskT','maskU','maskV','maskW','dzt','dzw','zt','zw','dxt','dyt','dxu','dyu','area_t','area_u','area_v','cost','cosu','xu','yu','xt','yt'):require('5km geometry control '+n,grids[2][n],original[n],rtol=0,atol=0)\n                                                                                                                                                                                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_static_order_v1.py\", line 13, in require\n    a,b=np.asarray(a),np.asarray(b);err=float(np.max(abs(a-b)));r['checks']+=1;r['maximum_errors'][n]=max(err,r['maximum_errors'].get(n,0));assert np.allclose(a,b,rtol=rtol,atol=atol),n\n                                                         ~^~\nTypeError: numpy boolean subtract, the `-` operator, is not supported, use the bitwise_xor, the `^` operator, or the logical_xor function instead.\n",
+  "seconds": 0.21874036200460978
+}

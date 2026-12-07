@@ -1,0 +1,157 @@
+"""Inspect a saved refined eigenmode without rebuilding training trajectories."""
+
+from pathlib import Path
+import hashlib
+import json
+import sys
+import time
+
+root = Path(__file__).parent
+directory = root / "fine-companion-correction"
+assert not (directory / "products.json").exists()
+directory.mkdir(exist_ok=True)
+frozen = root / "statistics-perturbation-resume"
+manifest = json.loads((frozen / "physics-manifest.json").read_text())
+physics = (frozen / "physics").resolve()
+for name, digest in {**manifest["physics_source_sha256"], **manifest["native_extensions"]}.items():
+    assert hashlib.sha256((physics / name).read_bytes()).hexdigest() == digest
+sys.path.insert(0, str(physics))
+from benchmarks.ad_demos.baseline import configure
+
+configure("cpu")
+import jax
+import jax.numpy as jnp
+import numpy as np
+from benchmarks.ad_demos.research_ocean import ResearchOcean
+from benchmarks.ad_demos.matrix import CASES
+from veros.ocean_response import OceanMap
+
+
+def reference(path):
+    return dict(path=str(path.resolve()), sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+
+
+parent = root / "fine-projected-correction/products.json"
+prior = json.loads(parent.read_text())
+assert prior["status"] == "measured"
+assert {name: digest for name, digest in prior["provenance"]["source_sha256"].items()
+        if name.startswith("veros/")} == manifest["physics_source_sha256"]
+snapshot = Path(prior["iterations"][0]["snapshot"]["path"])
+assert reference(snapshot)["sha256"] == prior["iterations"][0]["snapshot"]["sha256"]
+with np.load(snapshot) as data:
+    state, inputs = data["state"], data["inputs"]
+    vector, old_image = data["vector"], data["mapped_vector"]
+started = time.perf_counter()
+report = dict(
+    status="running", producer=reference(Path(__file__)), parent=reference(parent), snapshot=reference(snapshot),
+    frozen_manifest=reference(frozen / "physics-manifest.json"),
+    current_model_sources=[reference(Path(name)) for name in (
+        "benchmarks/ad_demos/research_ocean.py", "benchmarks/ad_demos/adjusted_basin.py")],
+    new_reference_training_steps=0, new_inverse_solves=0, new_ocean_operator_calls=0,
+)
+output = directory / "products.json"
+
+
+def save():
+    report["seconds"] = time.perf_counter() - started
+    output.write_text(json.dumps(report, indent=2) + "\n")
+
+
+save()
+# The Cartesian basin has uniform aligned cells. Saved dynamic inputs restore
+# every floating field; this setup supplies only matching shapes and discrete masks.
+ocean = ResearchOcean(prior["config"], CASES["closure_equilibrium"])
+settings = dict(ocean.sim.state.settings.items())
+settings.update(nx=16, ny=20, nz=8, dt_tracer=10800.0, dt_mom=150.0)
+fine = type(ocean.sim)(override=settings)
+fine.setup()
+prepared = fine.prepare_integrator(record_diagnostics=(), checkpoint=True)
+adapter = OceanMap(prepared, {}, lambda c: jnp.zeros(1))
+assert state.size == adapter.state.size == 76032
+carry, parameters = adapter.inputs.unpack(inputs)
+np.testing.assert_array_equal(adapter.inputs.pack((carry, parameters)), inputs)
+mapped = np.asarray(adapter.mapping(state, inputs))
+report["new_ocean_operator_calls"] += 1
+report["root_residual"] = float(np.max(abs(state - mapped)))
+assert report["root_residual"] < 1e-11
+save()
+zero = jnp.zeros_like(inputs)
+image = (np.asarray(adapter.product(state, inputs, vector.real, zero))
+         + 1j * np.asarray(adapter.product(state, inputs, vector.imag, zero)))
+report["new_ocean_operator_calls"] += 2
+report["saved_image_relative_difference"] = float(np.linalg.norm(image - old_image) / np.linalg.norm(old_image))
+np.testing.assert_allclose(image, old_image, rtol=1e-9, atol=1e-11)
+value = np.vdot(vector, image) / np.vdot(vector, vector)
+residual = image - value * vector
+report["candidate"] = dict(real=float(value.real), imag=float(value.imag), modulus=float(abs(value)),
+                           original_residual=float(np.linalg.norm(residual) / np.linalg.norm(vector)))
+
+from fine_companion_preconditioner import build
+from scipy.sparse.linalg import LinearOperator, lgmres
+layout_parent = root / "fine-mode-layout/products.json"
+layout = json.loads(layout_parent.read_text())
+layout_path = Path(layout["layout_snapshot"]["path"])
+assert reference(layout_path)["sha256"] == layout["layout_snapshot"]["sha256"]
+with np.load(layout_path) as data:
+    arrays = {name: data[name] for name in data.files}
+np.testing.assert_array_equal(arrays["state"], state)
+np.testing.assert_array_equal(arrays["inputs"], inputs)
+preconditioner, _, metrics = build(layout, arrays, value)
+report.update(layout_parent=reference(layout_parent), preconditioner_source=reference(Path(__file__).parent / "fine_companion_preconditioner.py"),
+              preconditioner_metrics=metrics)
+# The approximate eigenvector is excluded from both the correction operator
+# and preconditioner; its complementary gauge has eigenvalue one.
+def project(v):
+    return v - vector * np.vdot(vector, v)
+
+def native(v):
+    real = np.asarray(adapter.product(state, inputs, v.real, zero))
+    imaginary = np.asarray(adapter.product(state, inputs, v.imag, zero))
+    report["new_ocean_operator_calls"] += 2
+    return real + 1j * imaginary
+
+calls = [0]
+def apply(v):
+    calls[0] += 1
+    p = project(v)
+    return project(value * p - native(p)) + vector * np.vdot(vector, v)
+
+def approximate_inverse(v):
+    return project(preconditioner(project(v))) + vector * np.vdot(vector, v)
+
+rhs = project(residual)
+direction = approximate_inverse(rhs)
+direction_image = apply(direction)
+coefficient = np.vdot(direction_image, rhs) / np.vdot(direction_image, direction_image)
+report["one_direction_original_equation_residual"] = float(np.linalg.norm(coefficient * direction_image - rhs) / np.linalg.norm(rhs))
+save()
+operator = LinearOperator((state.size, state.size), matvec=apply, dtype=np.complex128)
+precondition = LinearOperator((state.size, state.size), matvec=approximate_inverse, dtype=np.complex128)
+iterations = []
+begin = time.perf_counter()
+def iteration(solution):
+    iterations.append(dict(iteration=len(iterations)+1, seconds=time.perf_counter()-begin, operator_calls=calls[0]))
+solution, info = lgmres(operator, rhs, M=precondition, rtol=1e-9, atol=0, inner_m=30, outer_k=10, maxiter=4,
+                        callback=iteration)
+correction = project(solution)
+defect = project(value * correction - native(correction)) - rhs
+error = float(np.max(abs(defect)) / np.max(abs(rhs)))
+report["correction"] = dict(inner_info=int(info), original_projected_equation_residual=error,
+                            orthogonality=float(abs(np.vdot(vector, correction)) / max(np.linalg.norm(correction), 1e-30)),
+                            operator_calls=calls[0], iterations=iterations, seconds=time.perf_counter()-begin)
+if info == 0 and np.isfinite(error) and error < 1e-5:
+    candidate = (vector + correction) / np.linalg.norm(vector + correction)
+    mapped = native(candidate)
+    eigenvalue = np.vdot(candidate, mapped)
+    eigen_residual = float(np.linalg.norm(mapped - eigenvalue * candidate))
+    report["corrected_candidate"] = dict(real=float(eigenvalue.real), imag=float(eigenvalue.imag), modulus=float(abs(eigenvalue)),
+                                          original_residual=eigen_residual, resolved=bool(eigen_residual < min(1e-5, max(0,1-abs(eigenvalue)))))
+else:
+    candidate, mapped = vector, image
+report["status"] = "measured"
+report["scope"] = "One projected original-equation Jacobi-Davidson correction with a new local Coriolis/drag/history/restoring preconditioner, bounded to four outer LGMRES iterations. Every native product uses the revalidated frozen physical map. Passing one candidate would not certify dominant-spectrum coverage."
+target = directory / "correction.npz"
+np.savez_compressed(target, state=state, inputs=inputs, vector=candidate, mapped_vector=mapped, correction=correction)
+report["snapshot"] = reference(target)
+save()
+print(json.dumps(dict(seconds=report["seconds"], one_direction=report["one_direction_original_equation_residual"], correction=report["correction"], candidate=report.get("corrected_candidate"))))

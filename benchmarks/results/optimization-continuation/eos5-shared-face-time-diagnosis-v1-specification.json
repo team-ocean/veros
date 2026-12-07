@@ -1,0 +1,39 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_time_diagnosis_v1.py",
+    "sha256": "9d127a3291a601b5d72befc89c4de47e5d5bdae3b1fd391fed337b07035b7eec"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "time_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/result.json",
+    "sha256": "a22a7529165737a19fed012b5daf02e07cb8d7ea030636bd6e6652a8bf06a22a"
+  },
+  "coarse_work_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-response-v1-cpu/result.json",
+    "sha256": "fac9222862e0510e19a7732d37558f6617b5a1242faa2e14ffca0cc86497f4d2"
+  },
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "independent_face_solves": 4,
+    "native_stages": 0,
+    "column_roots": 0
+  },
+  "question": "Does attenuation of the western viscosity perturbation at the midpoint account for most of the lost friction work response?",
+  "hypothesis": "Holding the signed western viscosity increment at its initial value while keeping the midpoint water and eastern viscosity as computed recovers more than half of the resolved work shortfall.",
+  "alternative": "The unchanged viscosity counterfactual recovers less than half. Other components of the staggered handoff or refining the momentum clock dominate.",
+  "criteria": "First reproduce both native midpoint budgets within original 500 eps allowance. This diagnostic uses the half-shortfall criterion only to separate contributors, without changing the original matched-response requirement.",
+  "stop_rule": "First independent replay failure stops. The counterfactual cannot replace the original failed causal case.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-time-diagnosis-v1-sources.zip",
+    "sha256": "634778928c5a5d794d648ca7a25a69db1f1e0333ffe746ecce07b70ac054c2d7"
+  }
+}

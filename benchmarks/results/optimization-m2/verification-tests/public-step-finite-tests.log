@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+collecting ... collected 24 items
+
+test/ad_finite_test.py::test_surface_redistribution_balances_applied_flux_and_has_two_sided_products PASSED [  4%]
+test/ad_finite_test.py::test_adjusted_validation_audits_stability_once_and_checks_changed_state_products PASSED [  8%]
+test/ad_finite_test.py::test_response_products_against_direct_ad[False-local] PASSED [ 12%]
+test/ad_finite_test.py::test_response_products_against_direct_ad[False-trajectory] PASSED [ 16%]
+test/ad_finite_test.py::test_response_products_against_direct_ad[True-local] PASSED [ 20%]
+test/ad_finite_test.py::test_response_products_against_direct_ad[True-trajectory] PASSED [ 25%]
+test/ad_finite_test.py::test_finite_difference_sweep_resolves_local_branch_without_relaxing_tolerance PASSED [ 29%]
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[False-False] PASSED [ 33%]
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[False-True] PASSED [ 37%]
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[True-False] PASSED [ 41%]
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[True-True] PASSED [ 45%]
+test/ad_finite_test.py::test_inverse_respects_active_domain_and_records_stopping PASSED [ 50%]
+test/ad_finite_test.py::test_dense_inverse_retains_weak_independent_columns PASSED [ 54%]
+test/ad_finite_test.py::test_exact_inverse_ends_starts_only_after_converged_zero_loss PASSED [ 58%]
+test/ad_finite_test.py::test_zero_loss_stopping_certifies_exact_fit_without_masking_other_failures[False] PASSED [ 62%]
+test/ad_finite_test.py::test_zero_loss_stopping_certifies_exact_fit_without_masking_other_failures[True] PASSED [ 66%]
+test/ad_finite_test.py::test_regularized_inverse_matches_map_while_exact_twin_recovers_truth PASSED [ 70%]
+test/ad_finite_test.py::test_feasibility_restoration_and_constrained_optimality PASSED [ 75%]
+test/ad_finite_test.py::test_correlated_observation_covariance_and_cost PASSED [ 79%]
+test/ad_finite_test.py::test_constrained_boundary_search_is_independent_of_observation_scale[0.047] PASSED [ 83%]
+test/ad_finite_test.py::test_constrained_boundary_search_is_independent_of_observation_scale[1] PASSED [ 87%]
+test/ad_finite_test.py::test_constrained_boundary_search_is_independent_of_observation_scale[1000] PASSED [ 91%]
+test/ad_finite_test.py::test_scientific_ocean_objective_matches_direct_ad[default] 

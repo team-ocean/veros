@@ -1,0 +1,102 @@
+{
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    }
+  ],
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "version": 1,
+  "status": "frozen_before_run",
+  "question": "Can actual resolved viscous work fund coupled TKE while numerical BE momentum damping remains heat?",
+  "hypothesis": "Native new-gradient shear work matches the independent fixed-viscosity column prediction and enters available TKE exactly once, preserving coupled roots, nonnegative banks and the full energy ledger.",
+  "competing": "Native momentum/source interpolation differs from the predictor, or mixing/bank/source clocks and transfers fail the original root/energy criteria.",
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-v1-cpu/result.json",
+    "sha256": "577a56efd171c1cdd1b0aef96907d13bb8728aa4cc6b2ae7bb2662390c0f4834"
+  },
+  "reference_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-saved-v1.json",
+    "sha256": "54da6e75b6a57a4e71a333f71b561051869c721ebc0535aefa0129b8d3932ce8"
+  },
+  "prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-prediction-v1.json",
+    "sha256": "55ae2e362101100dba5d67bd6a7fd290122f7024929f8e444ee8419e8f1de5e0"
+  },
+  "shear_source_lineage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "unsheared_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "dt_seconds": 14.0625,
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "target_initial_bank_source_fraction": 0.1,
+  "method": "Separate process-local physical policy: available E=Eold+dt*native new-gradient viscous production, applied before frozen-rate exponential mixing/dissipation. Nominal kappaM/kappaH and gamma are still selected from incoming Eold. Reuse exact native momentum/tracer kernels, EOS, flat Wvolumes and original physics. One zero-shear bitwise control then one predicted-shear native step. Capture all145fields and the credited source evaluated on the identical new-velocity slot.",
+  "criteria": "All145zero-shear initial/endpoint fields bitwise to independently verified unsheared case. Positive-case initial fields unchanged except declared Uprofile. Native momentum/tracer dense solves rtol1e-12/atol1e-11; credited owned Wsource matches independent interpolation and target10%bank withinrtol1e-10. Original root<=1e-10, perWbank<=500binary64eps, PE-work<=464.8836089478129J, tracer inventories<=1e-12relative, nonnegative banks/sinks and strict factors retained. Full KE+PE+TKE+TKEheat+BEheat residual uses original500epsbulk-state recovery formula. Kdissv historical work must equal physical shear+2BEheat; its excess must exceed100recoverybounds to make double-credit detectable.",
+  "independent": "Independent longdouble dense native columns, staggered new-gradient shear interpolation, linearEOS, coupled root/bank/dissipation, allKE/PE/TKE increments, old-gradient negative accounting oracle and inventories from saved raw fields. No producer assertion alone establishes pass.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 2500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4000,
+    "CPU_cores": 4,
+    "maximum_native_steps": 2,
+    "maximum_column_TS_solve_pairs": 2048,
+    "maximum_snapshot_bytes": 16777216,
+    "AD_calls": 0
+  },
+  "cost_basis": "Saved native firststep8.33s/948.54MiB; two same-size cases with source kernel compilation bounded90s/2500MiB. No larger integration.",
+  "stopping": "Stop/preserve source/runtime/zero-control/physical/native prediction/root/resource failure. Only independent success can admit a separately specified time-refinement or derivative stage. No production/default change, unsupported transport, nonlinearEOS, active-boundary or global adoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_primal_v1.py",
+    "sha256": "843171087929ffd38538fd5eb1582d909a49a002c9c3b73cae42389366c33702"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_policy_v1.py",
+    "sha256": "424d61f85927253f8c4c16a0f2b74d4c4cb96d1143023340412fdc5291e21b40"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_primal_v1_guard.py",
+    "sha256": "e3c312937b1e57c0e35848b816eb2bbb24e76b03b9fb9b433f28f709505da795"
+  }
+}

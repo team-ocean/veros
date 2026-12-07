@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_transport_column_v1.py",
+    "sha256": "9e36aed603cf5ca6b1c92a896bfc23286597d569dc42f0566978449a297a50df"
+  },
+  "boundary_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-saved-v1.json",
+    "sha256": "942dd410e30d3a304a939a1b3b1979746124eef1bcc9957706d606c81822a46f"
+  },
+  "native_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-v1-cpu/result.json",
+    "sha256": "a68885a87bbfdcb556b59380ef446b9b6ce94c33796427e81351da7017e228b4"
+  },
+  "no_transport_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-v1-cpu/result.json",
+    "sha256": "d4ff1bc0a33638b5aeabb67c61b1d6bdb8b4fb170c7f200f406dee49f6c0cc52"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "native_tke_stencil": {
+    "path": "/home/dion/codes/veros/veros/core/tke.py",
+    "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+  },
+  "native_settings": {
+    "path": "/home/dion/codes/veros/veros/settings.py",
+    "sha256": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "dt_seconds": 14.0625,
+  "alpha_tke": 1.0,
+  "empty_interface": 1,
+  "recipient_interface": 2,
+  "fixed_point_iterations": 32,
+  "question": "Can actual native vertical TKE transport supply an initially empty interior bank and fund concurrent physical mixing, preserving positivity and complete energy accounting?",
+  "hypothesis": "Coupled matrix energy means allow incoming transport to fund mixing during the step, retaining local order3. Endpoint-only transport can conserve total bank but has a first-order splitting defect and leaves the initially empty interface inactive during mixing. Native binding is admitted only if unchanged physics and independently resolved local order verify.",
+  "physics": "Existing stable uncapped homogeneous linear-EOS four-layer native geometry/shear. Change only alpha_tke from0 to native default1, erase Wbank1 and transfer its weighted energy to Wbank2. No external work/forcing/horizontal transport. Native Wconductance alpha*(k_i+k_i+1)/(2*dzt_i+1), widths dzw with half surface cell. All four Wviscosities use A(Nmid)*mean energy because the surface coefficient now enters transport.",
+  "controls": "No optimization or AD. Six fixed column pilots: original/no-transport, mixed-empty/no-transport full+half, mixed-empty/coupled transport full+half, all-zero/coupled. Preserve selected V3no-transport physical/active-interface endpoint, without overwriting its unused incoming surface diagnostic.",
+  "response": "T/S/U/V/TKE/Nsqr endpoints, mean coefficients and energy, actual physical CN shear source, transport flux divergence, PEwork and heat; delayed-transport controls and independent continuous local defects at original14.0625/7.03125s.",
+  "unchanged_criteria": {
+    "root_residual": 1e-10,
+    "bank_relative_roundoff_eps": 500,
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "native_dense_equation_rtol": 1e-12,
+    "native_dense_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "internal_caps": "inactive",
+    "full_hour": "Original256/512/1024hour temporal/source1%bank and resolved order0.8 gates remain required before horizon expansion; no hour claim in this local experiment."
+  },
+  "local_admission": {
+    "minimum_coupled_local_order": 2.8,
+    "maximum_delayed_transport_local_order": 2.3,
+    "reference_error_fraction_of_smaller_defect": 0.01,
+    "interpretation": "New method-discriminator on local energy defect only; does not replace any original temporal gate."
+  },
+  "independent_checks": "Independent longdouble finite-volume face-flux generator from native stencil, native dense CN solvers, physical midpoint source and EOS/PE recovery. Radau continuous solution cross-checks producerDOP853; separate forced-linear ODE accumulation checks expm endpoint/mean. Exact zero/no-transport controls, original physical endpoint parity, per-interface transport/source/work/heat identity and weighted transport conservation.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 2500,
+    "CPU_cores": 4,
+    "maximum_column_steps": 6,
+    "maximum_matrix_moments": 256,
+    "maximum_continuous_rhs_calls": 2000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "cost_basis": "Six4bank pilots/198small9x9matrix exponentials and one32stateDOP853 reference. Prior native7step boundary batch10.36guarded seconds; this column-only reference has60s/1000MiB cap.",
+  "stop_rule": "Stop on invalid buoyancy, root, positivity, caps, budget, source or recovery check. Preserve local-order failure even if physics verifies. Passing both independent physical and local-order discriminators admits one native mixed-empty transport mechanism binding only. Otherwise isolate transport clock/mean coefficient or coupled root before a native run; no larger homogeneous horizon or global preparation."
+}

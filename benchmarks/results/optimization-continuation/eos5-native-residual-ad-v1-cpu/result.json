@@ -1,0 +1,237 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "acceptednativecomposedprimal",
+      "passed": true
+    },
+    {
+      "name": "nativeCPUfloat64runtime",
+      "passed": true
+    },
+    {
+      "name": "finitenativepreparedtangent",
+      "passed": true
+    },
+    {
+      "name": "unchangedacceptednativeprimalafterAD",
+      "passed": true
+    },
+    {
+      "name": "finiteconsistentnativepreparedreverse",
+      "passed": true
+    },
+    {
+      "name": "originalnativepreparedtransposecriterion",
+      "passed": true
+    },
+    {
+      "name": "originalindependentnativepreparedfinite-differencecriterion",
+      "passed": true
+    },
+    {
+      "name": "originalnativepreparedTaylorcriterion",
+      "passed": true
+    },
+    {
+      "name": "boundednativepreparedADandordinarycalls",
+      "passed": true
+    }
+  ],
+  "native_JVP_evaluations": 1,
+  "native_VJP_evaluations": 1,
+  "ordinary_prepared_integrations": 4,
+  "root_evaluations": 0,
+  "new_MP_solves_or_integrations": 0,
+  "full_native_steps": 0,
+  "seconds": 4.6626091299986,
+  "direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/direction.npz",
+    "sha256": "ecf8a44a302e7c4f01cd3ac1bdb27933a4ea4f2199013e7faa45d8bf571b8ab9"
+  },
+  "JVP_compilation_seconds": 1.6027416590077337,
+  "JVP_execution_seconds": 0.016782760008936748,
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/native-JVP-primal.npz",
+    "sha256": "7594e475e221f7b814bb0aee8c7e4b3f88dd629270ebb45af717b6c2b3f31a01"
+  },
+  "tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/native-JVP-tangent.npz",
+    "sha256": "9fa743cd5433ca26e313a429e546508c1c256731aa5dbd8603351f9f5ce3cc8c"
+  },
+  "VJP_compilation_seconds": 2.654038027016213,
+  "VJP_execution_seconds": 0.020189767004922032,
+  "reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/native-VJP.npz",
+    "sha256": "28151bf17ea2c00f1d7121f637c774832edeec583305eb5b73c0bf76f67eb0f3"
+  },
+  "transpose": {
+    "forward": -0.20942840981084024,
+    "reverse": -0.20942840981084013,
+    "error": 1.1030401852324401e-16,
+    "bound": 2.0952840981084022e-06
+  },
+  "ordinary_cases": [
+    {
+      "alpha": 0.001,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/ordinary-0.001.npz",
+        "sha256": "7fc20a8085c0f5fee3b57a2430fa7b8cedc8238103152ac9f469ac405b82ef5d"
+      }
+    },
+    {
+      "alpha": -0.001,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/ordinary--0.001.npz",
+        "sha256": "927e380709861b7bcb86d770f054ccf800bf5b8b39ebef0468c7d5a15e8fd2ef"
+      }
+    },
+    {
+      "alpha": 0.0003,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/ordinary-0.0003.npz",
+        "sha256": "614e80f94e150394c76082fed074d07f1ffac78ef5d2c3a8d5d275f29b39de00"
+      }
+    },
+    {
+      "alpha": -0.0003,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/ordinary--0.0003.npz",
+        "sha256": "37ab0a58bb87e417369b3d38f00f341359a8d7946c552a26365a6955c3ed9216"
+      }
+    }
+  ],
+  "original_finite_difference_comparisons": [
+    {
+      "radius": 0.001,
+      "field": "residual",
+      "error": 1.0420597718052704e-10,
+      "bound": 0.0020000182589191367,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "field": "end",
+      "error": 3.1263681515254683e-16,
+      "bound": 1.0005519998846776e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "field": "mean",
+      "error": 2.322212737912168e-16,
+      "bound": 1.0003717359272817e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "field": "mean_mu",
+      "error": 1.1226147037149252e-13,
+      "bound": 1.2154626951806031e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "field": "mean_kh",
+      "error": 1.1182778950249832e-14,
+      "bound": 1.0215462695180604e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "field": "heat",
+      "error": 9.310155592554564e-19,
+      "bound": 1.0000015393579239e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "field": "phi",
+      "error": 2.0810227429083825e-11,
+      "bound": 0.0004188668196216805,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "field": "residual",
+      "error": 9.54059053981382e-12,
+      "bound": 0.0020000182589191367,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "field": "end",
+      "error": 9.575749277519951e-17,
+      "bound": 1.0005519998846776e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "field": "mean",
+      "error": 3.0601566730056234e-17,
+      "bound": 1.0003717359272817e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "field": "mean_mu",
+      "error": 8.467182533385717e-15,
+      "bound": 1.2154626951806031e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "field": "mean_kh",
+      "error": 4.85317519471151e-16,
+      "bound": 1.0215462695180604e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "field": "heat",
+      "error": 6.385455150609049e-20,
+      "bound": 1.0000015393579239e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "field": "phi",
+      "error": 1.8064872650070188e-12,
+      "bound": 0.0004188668196216805,
+      "passed": true
+    }
+  ],
+  "original_Taylor_comparisons": [
+    {
+      "sign": 1,
+      "remainders": [
+        7.000030158789401e-11,
+        6.297220772605192e-12
+      ],
+      "roundoff_floor": 1.1102230246251552e-13,
+      "order": 2.000370068931112,
+      "passed": true
+    },
+    {
+      "sign": -1,
+      "remainders": [
+        6.995868091241532e-11,
+        6.298304598787693e-12
+      ],
+      "roundoff_floor": 1.1102230246251552e-13,
+      "order": 1.999733133973089,
+      "passed": true
+    }
+  ],
+  "native_prepared_residual_AD_direction_verified": true,
+  "scope": "One27dimensionalmean-log-coefficientdirectionthroughnativeCN/EOS/M/Q/fundingandnativeevents,onefullreversecontraction,originalindependentNumPy-longdoubleordinaryFD/Taylorcriteria. Fourordinarypointsareconditionalmeanmaps,notselfconsistentphysicalrootupdates. No newroot,independent80digitcoupledvariationalreference,implicitcontrol/fullVerosstep/globalorinferenceclaim. CapturedCN/preparationtangentspermitnextindependentvariationwithoutrepeatingAD.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_residual_ad_v1.py",
+    "sha256": "560337c5e58f16b68b98a20ab6b81f6c5d0a7b51e08d4ffe715b3f6f5ed205e2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-specification.json",
+    "sha256": "50540f620a25e4271c973a06e6b8222df4c20994af071f4708b23944f8150456"
+  }
+}

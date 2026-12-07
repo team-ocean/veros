@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_failure_matrix_audit.py",
+    "sha256": "fd1318212804ba32e993b84288c8f9fdf9f6ce905c2c6c96a64421c96dfdc50d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-solver-failure-recovery/result.json",
+    "sha256": "ad9d3f6a96057dfe54d32a9b146e2fe18458df9ea0b4327f367048d3dfd8b26b"
+  },
+  "before": {
+    "case": "minus-1-before",
+    "step": 862,
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-solver-failure-recovery/state-862-minus-1-before.npz",
+    "sha256": "c00b080e64fa017414f4b4ac4d4e7dcb4ea33c52d481231fc8682318a6cc4624"
+  },
+  "failed": {
+    "case": "minus-1-failed",
+    "step": 863,
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-solver-failure-recovery/state-863-minus-1-failed.npz",
+    "sha256": "93e9f83448cb86d1ffbd05083d78995a80f68bbaf2aca5e86540ddc830370f7d"
+  },
+  "coefficients": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-solver-failure-recovery/pressure-coefficients.npz",
+    "sha256": "12d2c702603079b83e5a6c2b4b793ac99e49e68d7ec876a6fa8d1230038b13c9"
+  },
+  "problem": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-failure-matrix-audit/problem.npz",
+    "sha256": "2be1feac3752a74fdf8f2cba193e52d5410867a913bf323eb34d32507f3aa85c"
+  },
+  "native_residual": 1.0166295461674571e-08,
+  "direct_residual": 1.527868641702835e-13,
+  "rhs_norm": 109.3799726615498,
+  "physical_tolerance": 1e-08,
+  "original_inner_tolerance": 1.093799726615498e-06,
+  "restored_identity_row_count": 2093,
+  "solution_difference_norm": 4.267919246788948e-08,
+  "ocean_steps": 0,
+  "scope": "Independent NumPy reconstruction from saved post-tendency fields and preconditioned coefficients. Restore identity rows changed by subsequent cyclic ghost enforcement. The stored interior solution fails the physical gate but meets the old inner gate; sparse LU resolves the same problem well below the unchanged physical gate.",
+  "seconds": 0.38364657601050567
+}

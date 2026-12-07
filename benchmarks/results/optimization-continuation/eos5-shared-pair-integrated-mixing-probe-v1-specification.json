@@ -1,0 +1,28 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_integrated_mixing_probe_v1.py",
+    "sha256": "fa82053b419dfc31e081ddfc342e760bce3c27d5f94adaaac2529d2cdc257a53"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-integrated-mixing-probe-v1-sources.zip",
+    "sha256": "f14bddf409366aff2d1aced792549e1770fa23c199a3710fa8a50dd66003db68"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-integrated-phase-work-v1-cpu/result.json",
+    "sha256": "ae1ed2bfdaada917f72e9e0f220d692dcfa1d257d31869ef140667e1eedba920"
+  },
+  "question": "Does a direct stratification weight, thermal diffusivity or prior shear account for the otherwise resolved remaining response difference?",
+  "method": "Reaggregate the saved coarse phases and fine half phases at equal times and exact archived geometry. Apply the algebraically symmetric two-factor work partition. Inspect whether using the coarse shear at the original fine stratification changes clipped Prandtl. Independently check observed work and energy ledger to original .01 J.",
+  "criteria": "No changes to the original response, physics or pressure limits. Reaggregated work and energy agree within original .01 J; partition is diagnostic, not an independently controlled solution.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_miB": 1536,
+    "new_roots": 0,
+    "momentum_stages": 0
+  },
+  "stop_rule": "A non-recovered remainder stops before attributing cause. A closed partition guides one controlled prospective correction."
+}

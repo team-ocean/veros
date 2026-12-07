@@ -1,0 +1,84 @@
+{
+  "status": "failed",
+  "stage": "half-1-root",
+  "checks": [
+    {
+      "name": "pinned80digitreference",
+      "passed": true
+    },
+    {
+      "name": "acceptedcoarsephysicalpoint reused",
+      "passed": true
+    },
+    {
+      "name": "archivedEOScoefficients",
+      "passed": true
+    },
+    {
+      "name": "strict incomingphysical/donor stores",
+      "passed": true
+    },
+    {
+      "name": "exact carriedsource/tracerclocks",
+      "passed": true
+    },
+    {
+      "name": "strictfiniteEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "actualfinitedonorwithdrawalidentity",
+      "passed": true
+    },
+    {
+      "name": "exact firsthalfinputlineage",
+      "passed": true
+    },
+    {
+      "name": "originalrootiterationaccuracy withoutobserverreevaluation",
+      "passed": false
+    }
+  ],
+  "halves": [
+    {
+      "phase": 1,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v2-cpu/initial-carry.npz",
+        "sha256": "7239e406f21fa8714270ebe420656dce3eb90624b3f66a712abf28a5d7d04715"
+      },
+      "root_requests": 34,
+      "piecewise_evaluations": 32,
+      "trials": [],
+      "root_residual": 0.18195054988307047,
+      "root_solver_success": true,
+      "root_message": "The solution converged.",
+      "accepted_fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-1.npz",
+        "sha256": "0401dd097bb4303a01431f20bb1f528936d3e42aa9043b9ef685bf895c4e6c9e"
+      },
+      "reused_root": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/result.json",
+        "sha256": "9ab9f370c8e00cfed9131698ce78324790d349106cd8c6a67f8cfcf90391cb84"
+      }
+    }
+  ],
+  "root_requests": 34,
+  "piecewise_evaluations": 32,
+  "MP_mapping_checks": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.03225791399017908,
+  "reused_root_requests": 34,
+  "reused_piecewise_evaluations": 32,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_temporal_v2.py\", line 49, in <module>\n    check(np.max(abs(res))<=1e-13,'originalrootiterationaccuracy withoutobserverreevaluation');reference,comparisons,relative,event_gap=reference_mapping(v,E0,data,s,bg,900.);report['MP_mapping_checks']+=1;entry.update(independent_moments=comparisons,relative_mapping_error=max(relative),event_gap=event_gap,reference=snapshot('half-'+str(phase)+'-80digit-moments',reference));save();check(all(c['passed'] for c in comparisons) and max(relative)<=1e-13 and event_gap<=1e-13,'originalindependentmoment/mapping/eventaccuracy');check(v['monotonicity_certified'] and v['stage_minimum']>=0 and np.all(v['end']>=0),'strictcontinuousphysicalenergy');flow=L(900)*(v['Q'].astype(L)@v['mean'].astype(L));source=L(900)*v['M'].astype(L)*v['mean_mu'].astype(L);work=L(43200)*kh.astype(L)*v['N'].astype(L);heat=L(900)*v['heat'].astype(L);bank=v['end'].astype(L)-E0-flow-source-debit+work+heat;scale=np.max(E0+source+debit+np.maximum(flow,0));entry['local_bank_relative_error']=float(np.max(abs(bank))/scale);check(np.max(abs(bank))<=500*eps*scale,'originallocal500epsenergybank');check(abs(np.sum(flow*weights))<=500*eps*np.sum(abs(flow*weights)),'conservativeverticalenergytransport');check(np.all(v['source0'][:-1]-L(48)*L(v['fraction'])*bg[:-1]*v['N'][:-1]>=0),'selfconsistentbackgroundsupportatzeroenergy')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_temporal_v2.py\", line 25, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: originalrootiterationaccuracy withoutobserverreevaluation\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_temporal_v2.py",
+    "sha256": "e64a6980b8fd9c39b8ef8b73176f4709269017592a9ec2b15f337f8cf13bc62b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v2-specification.json",
+    "sha256": "eb4f9a4c4357e7241cdceb14308c1ccdc34fc6611b0b4897e532fd7abe69a504"
+  }
+}

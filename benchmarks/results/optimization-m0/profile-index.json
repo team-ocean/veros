@@ -1,0 +1,953 @@
+{
+  "count": 30,
+  "statuses": {
+    "measured": 20,
+    "resource_stop": 1,
+    "error": 9
+  },
+  "profiles": [
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 21.025980157006416,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 1760.75390625,
+        "seconds": 21.677642694005044
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent-finite_difference-forcing.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "forcing",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 40.71610815200256,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2461.45703125,
+        "seconds": 41.359261969002546
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent-finite_difference-initial.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "initial",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 40.91416911898705,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2374.0078125,
+        "seconds": 41.55956302100094
+      },
+      "failed_checks": [
+        "finite difference 0.001",
+        "finite difference 0.0001"
+      ]
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent-finite_difference-parameters.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "parameters",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 40.897288089006906,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2356.70703125,
+        "seconds": 41.564665104000596
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 29.91605043099844,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2423.05078125,
+        "seconds": 30.509121608993155
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat"
+      },
+      "status": "resource_stop",
+      "error": null,
+      "stop_reason": "available_memory_reserve",
+      "seconds": 10.834900738002034,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 4345.9375,
+        "seconds": 49.59665392500756
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p30-tangent-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 48.77078295699903,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2676.265625,
+        "seconds": 49.39733183100179
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 26.848840574995847,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2023.1875,
+        "seconds": 27.504867269992246
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 34.79141517399694,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2239.5859375,
+        "seconds": 35.54936152799928
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 22.93738441300229,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 1932.875,
+        "seconds": 23.694536694005365
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 21.033018065005308,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 1832.09375,
+        "seconds": 21.678336483993917
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h1-p30-tangent-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 48.73461855499772,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2579.28515625,
+        "seconds": 49.39445162699849
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 26.825825927997357,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2043.55078125,
+        "seconds": 27.512566017001518
+      },
+      "failed_checks": [
+        "finite-difference scale agreement"
+      ]
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 34.69468246099132,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2196.34765625,
+        "seconds": 35.3597236390051
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 22.142632507006056,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 1999.32421875,
+        "seconds": 22.883913062003558
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h1-p0-checkpoint-tangent-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "checkpoint",
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.502259663990117,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 958.84375,
+        "seconds": 8.028127208002843
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.682168150000507,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 953.62890625,
+        "seconds": 8.229900250007631
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.566205255992827,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 960.078125,
+        "seconds": 8.029518155992264
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.521800736009027,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 955.93359375,
+        "seconds": 8.029373290002695
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.515107314000488,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 949.3203125,
+        "seconds": 8.032995777000906
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.558023359000799,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 956.2578125,
+        "seconds": 8.03138592200412
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.625027162997867,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 951.04296875,
+        "seconds": 8.029179612000007
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.588912035993417,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 945.37109375,
+        "seconds": 8.034142610995332
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "seconds": 7.647324823003146,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 960.6796875,
+        "seconds": 8.03021388000343
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-heat-h1-p0-tangent-finite_difference-nonstable.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "nonstable",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 41.425426587986294,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2520.37109375,
+        "seconds": 42.162178470985964
+      },
+      "failed_checks": []
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-heat-h1-p0-tangent-finite_difference-surface.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "surface",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 41.375605727997026,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2517.14453125,
+        "seconds": 41.963536940995255
+      },
+      "failed_checks": [
+        "finite difference 0.001",
+        "finite difference 0.0001"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-finite_difference-nonstable.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "nonstable",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 27.318053016002523,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2051.00390625,
+        "seconds": 27.919429107001633
+      },
+      "failed_checks": [
+        "finite-difference scale agreement"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-finite_difference-surface.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "surface",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 27.040464734003763,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 1937.984375,
+        "seconds": 27.71929903200362
+      },
+      "failed_checks": [
+        "finite-difference scale agreement"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-tangent-finite_difference-fdscan.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001,
+          1e-05,
+          1e-06
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 54.9956128920021,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2827.43359375,
+        "seconds": 55.65769394399831
+      },
+      "failed_checks": [
+        "finite difference 0.001",
+        "finite difference 0.0001",
+        "finite difference 1e-05",
+        "finite difference 1e-06"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-tangent-finite_difference-nonstable-fdscan.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "nonstable",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001,
+          1e-05,
+          1e-06
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "seconds": 55.964311682007974,
+      "resource_budget": {
+        "timeout_seconds": 600.0,
+        "process_memory_mib": 5500,
+        "available_reserve_mib": 3000,
+        "sampled_peak_process_tree_mib": 2807.44921875,
+        "seconds": 56.657595511002
+      },
+      "failed_checks": [
+        "finite difference 0.001"
+      ]
+    }
+  ]
+}

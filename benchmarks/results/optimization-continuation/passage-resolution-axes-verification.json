@@ -1,0 +1,102 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_resolution_axes_verification.py",
+    "sha256": "54ddd976cafff195c41c07c8d623c58e6d40c8a3445ca2b1142dddcbdde84039"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/result.json",
+    "sha256": "117cd0bef3c6a859350869f3eb48f5069da90cb6554f66ab4dbf73313adf2f34"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu-guard.json",
+    "sha256": "ae95a3eab39eb4baac7589f134737d840f0c65fca7d8749da9783bcef76c1e8e"
+  },
+  "runs": [
+    {
+      "horizontal_refinement": 2,
+      "vertical_refinement": 2,
+      "paired_exchange_sv": 0.330665821067161,
+      "excavation_volume_m3": 70000000000.0,
+      "entrance_area_m2": 7000000.0,
+      "initial_inventory": [
+        97359750000000.0,
+        372050000000000.0
+      ]
+    },
+    {
+      "horizontal_refinement": 2,
+      "vertical_refinement": 4,
+      "paired_exchange_sv": 0.3363527385350494,
+      "excavation_volume_m3": 70000000000.0,
+      "entrance_area_m2": 7000000.0,
+      "initial_inventory": [
+        97359750000000.0,
+        372050000000000.0
+      ]
+    },
+    {
+      "horizontal_refinement": 4,
+      "vertical_refinement": 2,
+      "paired_exchange_sv": 0.5822958553940113,
+      "excavation_volume_m3": 70000000000.0,
+      "entrance_area_m2": 7000000.0,
+      "initial_inventory": [
+        97359750000000.0,
+        372050000000000.0
+      ]
+    },
+    {
+      "horizontal_refinement": 4,
+      "vertical_refinement": 4,
+      "paired_exchange_sv": 0.5926055429216095,
+      "excavation_volume_m3": 70000000000.0,
+      "entrance_area_m2": 7000000.0,
+      "initial_inventory": [
+        97359750000000.0,
+        372050000000000.0
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "axis": "horizontal",
+      "relative_errors": [
+        0.4007056045312025,
+        0.4321343385770528,
+        0.4321343385770528
+      ],
+      "passes_ten_percent": false
+    },
+    {
+      "axis": "horizontal",
+      "relative_errors": [
+        0.40148113652903816,
+        0.43241715749604037,
+        0.43241715749604037
+      ],
+      "passes_ten_percent": false
+    },
+    {
+      "axis": "vertical",
+      "relative_errors": [
+        0.015585221627043865,
+        0.016907599720035436,
+        0.016907599720035436
+      ],
+      "passes_ten_percent": true
+    },
+    {
+      "axis": "vertical",
+      "relative_errors": [
+        0.016859128350588826,
+        0.017397217509593856,
+        0.017397217509593856
+      ],
+      "passes_ten_percent": true
+    }
+  ],
+  "decision": "At common75s timestep, horizontal refinement changes paired exchange43.2%, while vertical refinement changes it1.69-1.74%. Horizontal resolution dominates these tested pairs after correcting partial-cell rest. This attributes the measured refinement effect without resolving the continuum flow or uniquely identifying its physical mechanism. No optimization admitted.",
+  "new_ocean_steps": 0,
+  "original_failures_retained": true
+}

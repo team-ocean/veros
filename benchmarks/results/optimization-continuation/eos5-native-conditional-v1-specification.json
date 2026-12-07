@@ -1,0 +1,69 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_conditional_v1.py",
+    "sha256": "fa58ad1e335d7eb6e813b1249a7f757144268589a15af5a8532952bb82e25b7f"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_conditional_v1.py",
+      "sha256": "e0d3bb72b4ea3299d659881c637ec0821c499e3c1c3a21bec9e0417178f916c8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_cn_carry_v1.py",
+      "sha256": "2ef9e7814763982e59b7aaa657f074893bc6b3f7f9b5a8b2c826d241d5458bc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_stability_v2.py",
+      "sha256": "8da152280deb3bcc035f7bc125d84d5fe5f8552a02793d2c4baa90771a594c14"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py",
+      "sha256": "ebf6a4589c72fba139659e668a057eebfa7e1432e025cf084a7a2fd429871cd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "native_CN": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-cpu/result.json",
+    "sha256": "1eac81c3dc89c42cd8424affa1eff9da857d7304aa36e01d197018da8ff1ae90"
+  },
+  "native_EOS": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v2-cpu/result.json",
+    "sha256": "467a330977bf58e72bab9958a8d158b2678f00d8df2e1f75d95c3603f8130eb6"
+  },
+  "event_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/result.json",
+    "sha256": "0540a6269e0d8bf77278bfee057567f4a0e6c08089bff33560360244e24b880c"
+  },
+  "question": "Doesonecomposednativeconditionalmapretainacceptedactual-columnrootandphysicalprecision?",
+  "hypothesis": "VerifiednativeCN/EOSpiecescomposewithmidpointM/conservativeQ/backgroundfundingandnativeeventswithoutlosingcoupledmeanaccuracy.",
+  "alternative": "Fusion/lineage/preparation/meanfeedbackerrorsbreakoriginalroot/bank/moment/workcriteria;diagnosecompositionbeforeAD.",
+  "physics": "Unchangedacceptedsecondhalf,inputmeanmu/kh,sourcehistory,finiteEKErate,900s/43200sclocks;no newroot orcontrolpoint.",
+  "criteria": "Originalroot/mapping/events1e-13,moments1e-11/1e-16,positiveenergy,local500epsbank,strictbackgroundsupport,conservativetransport,resolvedKEsource500eps,independent.01Jwork. RequirebitwiseCNlineageforreusedEOSoracle.",
+  "independent_checks": "Reuse80digitmoments/CN/EOS/pressureevidence. Reusedscalar80digitnativeeventsurfaceformulaatnewcompiledthresholds;no newMPmatrixsolve/exponential,densityevaluationorpressureintegral.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "native_conditional_compilations": 1,
+    "native_conditional_evaluations": 1,
+    "CN_maps": 1,
+    "EOS_maps": 1,
+    "event_maps": 1,
+    "root": 0,
+    "parameter_AD": 0,
+    "new_MP_solves_or_integrations": 0,
+    "scalar_MP_event_surface_checks": 56,
+    "full_native_steps": 0
+  },
+  "stop_rule": "Firstlineage/root/moment/bank/source/event/work/resourcefailure. No newrootstart,physics/clock/radius/tolerancechange. Ifpass,nextonecoupledmean-residualdirectionalderivativebeforefullcolumncontrolclaims."
+}

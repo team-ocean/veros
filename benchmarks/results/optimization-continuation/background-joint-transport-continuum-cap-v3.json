@@ -1,0 +1,64 @@
+{
+  "status": "verified",
+  "checks": 7,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "roots_solved": 0,
+  "continuum_inactive_cap_gate_passed": false,
+  "declared_horizontal_factor_maximum": 6.633475869747847,
+  "critical_horizontal_factors": [
+    6.5530800000000005,
+    null,
+    39.31848,
+    78.63696000000002
+  ],
+  "geometric_length_limits_m": [
+    40.0,
+    100.0,
+    160.0,
+    80.0
+  ],
+  "continuum_initial_cap_fractions": [
+    1.0061155051113038,
+    0.0,
+    0.41074493497087583,
+    0.29044052885593374
+  ],
+  "maximum_continuum_initial_cap_fraction": 1.0061155051113038,
+  "limiting_interface": 0,
+  "peak_energy": 0.13266951739495694,
+  "cap_activation_energy": 0.1310616,
+  "peak_uncapped_viscosity": 1.4658630843521994,
+  "peak_native_capped_viscosity": 1.4569530803424353,
+  "peak_native_to_uncapped_viscosity_ratio": 0.9939216669654373,
+  "saved_discrete_caps": [
+    {
+      "nx": 2,
+      "maximum_initial_cap_fraction": 0.8734987085829031,
+      "maximum_mean_cap_fraction": 0.8731189083385424,
+      "reconstructed_combined_cap_fraction": 0.8734987085829031,
+      "saved_initial_or_mean_cap_fraction": 0.8734987085829035,
+      "horizontal_factor_maximum": 4.999999999999997
+    },
+    {
+      "nx": 8,
+      "maximum_initial_cap_fraction": 0.968092727797705,
+      "maximum_mean_cap_fraction": 0.9683283884744368,
+      "reconstructed_combined_cap_fraction": 0.9683283884744368,
+      "saved_initial_or_mean_cap_fraction": 0.9683283884744368,
+      "horizontal_factor_maximum": 6.1415697058481635
+    }
+  ],
+  "native_mixing_length_floor": 1e-12,
+  "decision": "Park this fixed smooth continuum continuation under the uncapped joint-moment model; further grid refinement cannot retain the original inactive-cap assumption.",
+  "scope": "Analytic initial upper-cap bound for the exact previously declared squared-sine field, original vertical profile/stratification/geometry and strict<1criterion. No new grid integration, roots or AD. Saved2/8cellinitial-or-mean caps reproduced with quadrature, conditional CNand previously verified constitutive root coefficients. No new roots, moments or model steps. Native capped coefficient shown only at the continuum peak; full capped mixing/heat/transport evolution and floor at initially empty cells remain unverified.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_continuum_cap_v3.py",
+    "sha256": "9ca671342d9a0fcd5b707e0cd6e194d875bd0d975fb63f4bf3fa6d34d8b74965"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v3-specification.json",
+    "sha256": "43ae711ffe5dbe01e98d2b91cfea9bf5c8638552b209666f058bcd91eb180a19"
+  },
+  "seconds": 0.027856688997417223
+}

@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_ad_hour_decision_v1.py",
+    "sha256": "256b96fcd9dada6169022ff35709e431c08d3a8af4a6763cc9c5141eb22abede"
+  },
+  "native_hour_products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-v1-cpu/result.json",
+    "sha256": "7113999285481f579345a02f80a15a3a9638f86aee1b275db14fafc62f443d65"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-saved-v1.json",
+    "sha256": "f39c52f93eb45a5ddb3ac46849beffba9772cb472daa6c125ad5dda7e34390ad"
+  },
+  "transient_curvature": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-import-curvature-v1.json",
+    "sha256": "4769a665d8fe7e1f5b19d65d1b6c71ad12c7d9a25c8a93cd6bb7cc19dae6626f"
+  },
+  "local_product_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-decision-v1.json",
+    "sha256": "b16f4b39b3bc4c22a552be3124cb12e028ca19ad9284803b71bf64b07287d086"
+  },
+  "native_primal_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-decision-v1.json",
+    "sha256": "e0e8e4cb97c61f5b190fd0e6b77df1952f61762ea24ecd73c8d053cc7460ea96"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "finding": "Exact256step native transported-bank sensitivities verify for three initial logcontrols and156terminal physical features. Complete-carry checkpoint contractions, all60original-scale final feature groups and24cumulative global allocation comparisons pass; all3072ordinary perturbed native transitions independently reconstruct.",
+  "checkpoint": {
+    "schedule": "binomial16RAM",
+    "full_carry_fields": 145,
+    "counts": {
+      "forward_steps": 256,
+      "recomputed_steps": 636,
+      "reverse_steps": 256
+    },
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    }
+  },
+  "allocation_derivative_rows": [
+    "PE_gain",
+    "physical_shear",
+    "TKE_heat",
+    "remaining_TKE"
+  ],
+  "allocation_derivative_columns": [
+    "log_initial_TKE",
+    "log_initial_stratification",
+    "log_initial_zonal_shear"
+  ],
+  "allocation_derivatives_per_initial_bank": [
+    [
+      1.7520879150257302,
+      -15.633675794038366,
+      32.62798790130754
+    ],
+    [
+      7.17169195065507,
+      -74.88756985656903,
+      156.138372574753
+    ],
+    [
+      6.242250019640948,
+      -54.73447152395222,
+      114.22146711255978
+    ],
+    [
+      0.17735401598839237,
+      -4.519422538578444,
+      9.288917560885672
+    ]
+  ],
+  "marginal_extra_shear_production_partition": {
+    "mixing": 0.20896841284602558,
+    "heat": 0.7315400130603704,
+    "remaining_TKE": 0.05949157409360405
+  },
+  "stratification_mixing_derivative_per_initial_bank": {
+    "first_step": 0.011867701924408358,
+    "hour": -15.633675794038366
+  },
+  "auxiliary_transient_limit": {
+    "failures": [
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 101,
+        "group": 9,
+        "error": 3.428259338787315e-06,
+        "norm": 0.0016328339418331813
+      },
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 102,
+        "group": 9,
+        "error": 3.6605891629577406e-06,
+        "norm": 0.0013616240813133702
+      },
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 103,
+        "group": 9,
+        "error": 3.9040527122504185e-06,
+        "norm": 0.0012166034823742388
+      },
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 104,
+        "group": 9,
+        "error": 4.159242928293737e-06,
+        "norm": 0.0012445379908334814
+      },
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 105,
+        "group": 9,
+        "error": 4.426775390784783e-06,
+        "norm": 0.0014374875130109572
+      },
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 106,
+        "group": 9,
+        "error": 4.707288374794456e-06,
+        "norm": 0.001743702048828011
+      },
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 107,
+        "group": 9,
+        "error": 5.0014428777520624e-06,
+        "norm": 0.002116846029345342
+      },
+      {
+        "control": 2,
+        "epsilon": 0.001,
+        "step": 108,
+        "group": 9,
+        "error": 5.30992260898477e-06,
+        "norm": 0.0025297788991195526
+      }
+    ],
+    "time_minutes": [
+      23.671875,
+      25.3125
+    ],
+    "original_coarse_scale_still_failed": true,
+    "finer_scale_passes": true,
+    "maximum_quadratic_vector_residual_fraction": 0.0003474646321545674,
+    "maximum_Richardson_original_budget_fraction": 3.6267424937733124e-05,
+    "interpretation": "Only auxiliary imported-energy groups for logshear at0.001fail at steps101-108. Saved vector errors follow epsilon squared and Richardson agrees with the tangent, supporting finite-step truncation near a small transient sensitivity. No original failure is replaced or relabeled; exact-hour final gates are distinct and passed."
+  },
+  "interpretation": "The stratification sensitivity of cumulative mixing work changes sign between the first step and the hour. Marginal extra shear production over the hour funds about20.90%mixing,73.15%heat and5.95%remaining TKE in this fixture. Correct final sensitivities coexist with a limited transient linearization range.",
+  "scope": "Homogeneous stable uncapped linear-EOS native V4mixed-empty tile atalpha_tke1; full145carry and fixed positive-reference physical observer. Source/work/heat/import blocks describe the terminal step. Cumulative global allocations use endpoint energy budgets; no cumulative per-interface import derivative or every-clock coarse-scale pass is claimed. No signed/nonlinear/global adoption.",
+  "next_action": "Separately specify ordinary+0.005/+0.01log initial shear trials against the verified one-hour mixing-work derivative, preserving the exact mixed-empty input and V4policy. Use the prior finite-shear trial10%prediction/1%numerical-effect budgets only as explicitly declared new V4trial criteria; original derivative and1%bank/order0.8temporal/source gates remain unchanged. Refine the larger trial at original256/512/1024levels and compare both radii/Taylor remainder. Reuse baseline physics and AD evidence, require independent native imported-bank/source/PE/heat recovery, and preserve every failed radius. This targets exact-hour mixing usefulness, not the failed transient import windows.",
+  "preserved": "Original implementation plan, scientific acceptance criteria,35matrix outcomes and all earlier work/failures unchanged. Keep transient0.001import failures, original coarse/signed/BE/source-order/grid/annual/solver/loader/counter/reporting failures and V2/V3scopes. No core native source changes or default/global adoption.",
+  "costs": {
+    "native_complete_hour_products": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-v1-guard.json",
+        "sha256": "1aafe006105135fffc5596150af5e935eb82fbe2ba2027863e334670df057e2b"
+      },
+      "resource_budget": {
+        "timeout_seconds": 360,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 2273.16015625,
+        "seconds": 224.66616637501284
+      }
+    },
+    "independent_hour_reconstruction": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-saved-v1-guard.json",
+        "sha256": "021e874b2fcf12613e7cb3dc8e7cd5ea42c44dd6b1a1897c8cabba3fe6864df1"
+      },
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 54.4921875,
+        "seconds": 50.54044296500001
+      }
+    },
+    "saved_transient_discriminator": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-import-curvature-v1-guard.json",
+        "sha256": "4fa4fc4358d50af28688f19bcf4c4afae1a08724f29477ff8221d0936df95c0e"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 51.29296875,
+        "seconds": 0.8261999229999901
+      }
+    }
+  },
+  "total_guarded_seconds": 276.03280926301284,
+  "maximum_sampled_process_tree_mib": 2273.16015625,
+  "timestep_or_product_evaluations": 5247,
+  "snapshot_bytes": 127259365,
+  "independently_reconstructed_physical_pairs": 3072,
+  "decision": "Exact-hour native transported-bank derivatives verified; auxiliary transient coarse-scale limitations retained and explained by saved-data curvature evidence. Proceed to a separately specified useful finite-hour change. Goal remains active and incomplete."
+}

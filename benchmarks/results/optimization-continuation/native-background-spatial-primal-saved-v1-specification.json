@@ -1,0 +1,31 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_spatial_primal_saved_v1.py",
+    "sha256": "7b56e9ac7e32eb1c6a32320f62a36fa0a3f579f32eb68322066c5f7695583b60"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/result.json",
+    "sha256": "1e82d1850d2ea5093a62c56ffbbeeeb8f05238199615a18280709acf9acba1e3"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-guard.json",
+    "sha256": "dbc0df457f80e0ac74490eda03c51220f6b8e6bfb7d4595828090a6d7af56a72"
+  },
+  "audit_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "audit_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-pair-audit-v1-transform.json",
+    "sha256": "694e6cc5cf0ecb9c2643ca91d16dd12a5362eff922bcdeb198df0e48b8ec7904"
+  },
+  "question": "Does the nonuniform native point close all original physical budgets and global staggered stress work?",
+  "criteria": "All original CN/Wbank/root/cap/spectral-moment/PE/inventory thresholds unchanged. Global face-volume KE/source transfer and whole energy replace homogeneous per-column KE assertions. Direct face stress->Wsource500epsilon relative identity.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "No spatial JVP/VJPor longer run unless independent primal/source/global energy audit passes. Preserve any failed physical pair for attribution."
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "question": "Independently verify native resolved-shear production, coupled rate roots and the full energy ledger from saved firststep arrays.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu-guard.json",
+    "sha256": "8393c611fe85fdfe854eec45a9a2eae1648ac803e75cc41c0860f8e533718a89"
+  },
+  "criteria": "All primary physical/model/tolerance criteria unchanged; independent staggered source and longdouble dense momentum/tracer solves, coupled source-funded root and bank/dissipation, absolute PEbound, full KE/PE/TKE/BEheat recovery, inventories, target10%production and the separately detectable old-gradient double-credit negative oracle.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "stopping": "Preserve first source/field/momentum/source/root/energy failure. No native rerun, clipping retune, longer run, derivative or physical-adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_saved_v1.py",
+    "sha256": "dc14e139b1f4ddf389521327ba9c560412318bbe119a25c5bb355feaa67cc1bc"
+  }
+}

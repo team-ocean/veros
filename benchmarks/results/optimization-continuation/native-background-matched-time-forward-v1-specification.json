@@ -1,0 +1,117 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_matched_time_forward_v1.py",
+    "sha256": "64743be64aa221720975a96cfd85b14bdc07c76ca1237dc8ba2cb55bc296f36a"
+  },
+  "candidate_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-saved-v1.json",
+    "sha256": "79aeaa77cfac4b8d30fbb3798d8b5e7200e6b6b4f807e1da258fd1324f780bf8"
+  },
+  "coarse_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+    "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+  },
+  "coarse_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-history-v1.json",
+    "sha256": "c31d9aab613a6279b2897d3eec296891a9a82aa9159da5747a17fb948488103d"
+  },
+  "coarse_response_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-history-saved-v1.json",
+    "sha256": "f176c17271c05a4e851e532376547435cf917eb43f1b8a89d5d2b4bc3b0ab2ea"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+    "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "question": "Is the useful physical mixing-work effect stable under uniform halving of both phases over the full selected horizon?",
+  "hypothesis": "The37step useful response is time-resolved within the original1percent numerical-effect limit.",
+  "alternative": "Prefix-only selection missed a consequential bulk or depletion timing effect; full halving changes the finite response above1percent.",
+  "physics": "Unchanged V10finite physical/background-bank homogeneous linearEOS tile, source/geometry/forcing/initial state. Uniform time halving only:32prefix+42coarse steps. Same309.375s horizon.",
+  "controls": "Only original normalized initial fund2, point(1,1,1), useful+0.001fund2. Same exact stored input map; no new scales.",
+  "prefix_steps": 32,
+  "n_steps": 74,
+  "prefix_dt_seconds": 0.439453125,
+  "dt_seconds": 7.03125,
+  "epsilon": 0.001,
+  "background_reference": 1e-08,
+  "criteria": {
+    "maximum_numerical_error_fraction": 0.01,
+    "maximum_prediction_error_fraction": 0.1,
+    "original_minimum_Taylor_order": 1.8,
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002
+  },
+  "independent_check": "Audit all74native physical pairs at original criteria, then reuse compensated finite responses and90digit absolute-root/observer machinery for single useful point. Compare finer/coarse effect against frozen37step prediction; distinguish arithmetic from timestep error.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000,
+    "native_evaluations": 148,
+    "AD_calls": 74,
+    "control_AD_calls": 1,
+    "maximum_snapshot_bytes": 67108864,
+    "maximum_saved_bytes": 67108864
+  },
+  "stop_rule": "Stop on source/runtime/settings/initial-state mismatch, physical/tangent/ordinary-parity or budget failure. Independent physical and useful-response verification required. If time gate fails, use saved paired energy allocations before more refinements. No original ordinary-native failure or scheme/global gate promotion."
+}

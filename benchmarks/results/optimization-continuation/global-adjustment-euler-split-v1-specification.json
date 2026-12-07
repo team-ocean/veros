@@ -1,0 +1,15 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_split_v1.py",
+    "sha256": "604782203e77c656ffd8d71cb93d3d329fc10117876bd506be3fa4ed90174ae0"
+  },
+  "rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1-result.json",
+    "sha256": "69be57d5a17796476d9773b6fac72551a30b0898a5f4b9e5b6c5c5eb369cd20b"
+  },
+  "timeout_seconds": 30,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "Would the archived transport increment also exhaust the input stock on which the fluxes were calculated? Reconstruct the source matrix and its physical increments at any offending level.",
+  "scope": "A comparison of two stocks at the same frozen tendency. It does not evaluate a different flux law, infer a general CFL bound, or pass any global preparation gate."
+}

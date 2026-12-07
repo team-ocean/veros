@@ -1,0 +1,32 @@
+{
+  "question": "Does differentiating the existing stable density-anomaly formula materially reduce EOS derivative arithmetic error at archived annual neutral inputs?",
+  "hypothesis": "The current analytic drho/dT and drho/dS form differences of larger density terms. Derivatives of the stable anomaly polynomial may reduce cancellation entering neutral slopes without changing the mathematical EOS.",
+  "competing_explanation": "The stable formulation does not materially improve sampled extended-precision error; do not integrate another annual response under this hypothesis.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "neutral": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu/result.json",
+    "sha256": "4b0a63f180f4e47e65d81587ebbac8b72d71b08e2f26123dec5d7a431a6a2052"
+  },
+  "precision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/result.json",
+    "sha256": "d5c44ce1fea700138724a97555f378c43873553bdd57b1362066bc69f2d7fcc1"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_eos_derivative_precision.py",
+    "sha256": "9c518f32ec179c37a81738d84947c8d6e79ee96ce497ec33f4b8dde2ced10f0a"
+  },
+  "reuse": "Five archived baseline T/S inputs and exact existing EOS coefficients. No preparation, integration, model changes or AD.",
+  "reference": "Independent complex-step derivative of stable anomaly rational formula using NumPy clongdouble arithmetic and original binary64 constants. Report separate original-extended formula differences and wet-only error norms. No full-response inference.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria": "Compare maximum and RMS wet derivative errors at all five preselected frames. Require at least a factor2 maximum-error improvement for both derivatives on all frames before a candidate ocean study; otherwise reject as supported remedy. Preserve numerical and original scientific gates.",
+  "stopping_rule": "Run serially with no GPU job. Stop source/hash/resource/nonfinite wet reference failure. This analysis alone adopts no source and admits no inference."
+}

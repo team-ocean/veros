@@ -1,0 +1,243 @@
+{
+  "status": "native_time_screens_failed_tracer_ordering_mechanism_supported_component_remedy_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-sensitivity-decision-v1.json",
+    "sha256": "6442c00a1667f26e47b607b09a24e5f8e3b7bfdbdd20ac713b23644b0529167b"
+  },
+  "question": "Is the native circulation mixing response numerically stable over the original horizon, and does startup or tracer ordering explain a failed screen?",
+  "original_time_screen": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-v1-cpu/result.json",
+      "sha256": "18d73744c215a4edab54a70421de6fc1906dd8d9545e27d88398d758837703a0"
+    },
+    "independent_saved_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-saved-v1-cpu/result.json",
+      "sha256": "1fa391437192b8f158a3a454f6f59fe248a213d379aaad3e46422b8586656c21"
+    },
+    "same_horizon_seconds": 0.87890625,
+    "coarse_step_seconds": 0.87890625,
+    "fine_step_seconds": 0.439453125,
+    "controls": [
+      1.0,
+      1.001
+    ],
+    "all173_initial_fields_bitwise_equal": true,
+    "all173_fields_carried_between_halfsteps": true,
+    "coarse_effect_J": 3587.9638262987137,
+    "fine_effect_J": 3782.9633840322495,
+    "effect_shift_J": 194.99955773353577,
+    "original_allowed_shift_J": 35.8576027387391,
+    "shift_fraction_of_frozen_prediction": 0.054381649312787446,
+    "passed": false,
+    "physical_intervals_verified": 4
+  },
+  "consistent_startup": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-v1-cpu/result.json",
+      "sha256": "b62cb774066b81f65cd53a1cd9482957110912dc34bd679d05d356fa7223ad23"
+    },
+    "independent_saved_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-saved-v1-cpu/result.json",
+      "sha256": "8cab6cf475816de65ed313a37a1f7a8630520036b5d3ccc6d69240e09b41d92f"
+    },
+    "method": "Current/previous tendency weights 1/0 at itt0, followed by original 1.6/-0.6 AB weighting. Initial saved fields and all scientific tolerances unchanged. This is a separate numerical map, not warmstarting or replacing original failure.",
+    "coarse_effect_J": 3817.9000755548477,
+    "fine_effect_J": 3897.9915204048157,
+    "effect_shift_J": 80.09144484996796,
+    "shift_fraction_of_frozen_prediction": 0.02233597305249867,
+    "reduction_of_shift_fraction": 0.5892737102541954,
+    "original_allowed_shift_J": 35.8576027387391,
+    "passed": false,
+    "physical_intervals_verified": 6,
+    "decision": "Startup contributes but is insufficient to clear the original 1% allowance. Park startup-only repair; no unchanged rerun or blind further refinement."
+  },
+  "independent_oracle": {
+    "calibration": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-time-oracle-calibration-v1-cpu/result.json",
+      "sha256": "2b416205b12c40bb5a2df8d8422af5d360e9aef44362ef036d9e87d31860b75d"
+    },
+    "current_state_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    "physical_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_physical_reference_v1.py",
+      "sha256": "8902c1b4f49881e8cbecc2a99bdab702029eb746259d75ed0ce293eca856db9f"
+    },
+    "auditor": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_current_state_audit_v1.py",
+      "sha256": "0c5101c7c525c43fdc4cd5355962b1715544e73146e3ca1bc3326d1999792bba"
+    },
+    "scope": "Full 512-node current-state and AB-history NumPy CN/face-transfer generator plus independent SciPy RK45 capped moments. Both U/V source and kinetic work included. All original thresholds retained. Calibrated once on the already accepted native coarse baseline, then every actual carried interval verified. Adjacent actual pressure snapshots define free-surface increments; overwritten initial PSI guess histories are not interpreted as physical past pressure.",
+    "physical_intervals_including_calibration": 11
+  },
+  "tracer_ordering": {
+    "algebraic_decomposition": {
+      "coefficient_term_J": -130.50652106385678,
+      "stratification_term_J": 210.59796579598333,
+      "direct_time_difference_J": 80.09144484996796
+    },
+    "frozen_model_report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-frozen-tracer-time-v1-cpu/result.json",
+      "sha256": "7649e01f08a3c033d873fbbe6d426c70881f1886e3c753ea921c12696f785254"
+    },
+    "frozen_model_prediction_J": 210.33180475234985,
+    "measured_stratification_component_J": 210.59796579598333,
+    "prediction_error_J": -0.26616104363347404,
+    "scope": "At the saved initial velocity and saved coarse mean coefficient for each original control, a separate central-advection/CN tracer submodel predicts the stratification contribution of the failed startup-corrected screen. The actual coefficient contribution partly cancels it. This is evidence for a specific ordering mechanism in that component, not a causal decomposition of the complete coupled response."
+  },
+  "symmetric_component": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-symmetric-tracer-time-v1-cpu/result.json",
+      "sha256": "933f9a6575a1952429d972616a6afd722a159c2b378cab79ce7b4416b221903f"
+    },
+    "method": "RK2 half tracer advection / full CN mixing with surface forcing / RK2 half tracer advection. Same frozen velocity and coarse coefficient, original initial tracers and fixed horizon.",
+    "time_effect_shift_J": -0.04050636291503906,
+    "original_frozen_ordering_shift_J": 210.33180475234985,
+    "original_allowance_J": 35.8576027387391,
+    "passed": true,
+    "inventory_and_CN_PE_work_verified": true,
+    "scope": "Frozen tracer component only. No evolving native energy/source/coefficient/root/pressure caller, derivative or continuum validation. No production improvement claimed."
+  },
+  "scientific_decision": "The one-interval native derivative remains correct for its recorded discrete map, but its useful response fails the original paired time-accuracy screen. Consistent startup helps and remains insufficient. A calibrated frozen tracer model identifies transport/mixing ordering as a substantial stratification error and a symmetric component removes it. The actionable next step is a complete physical baseline of that separately declared coupled caller before any paired time, derivative, longer or inference claims.",
+  "limits": [
+    "Original zero-history AB and separate Euler-startup full time screens both fail; neither can be promoted by the frozen component result.",
+    "A paired time screen is not a continuum bound. No new controls, derivative validation, longer horizon, geometry, annual inference or physical adoption result follows.",
+    "The new internal RK error-estimate diagnostic still has its prior strict primal/FD accuracy failures. Physical circulation sensitivities and exact replay retain their previous limited scope.",
+    "Original D4 physical-policy adoption, source/heat feedback, coarse spatial/inactive-cap failures, I2 annual gates and I5 stationarity remain unresolved and preserved."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T10:35:46.404380+00:00",
+    "activation_start_utc": "2026-11-15T10:13:27+00:00",
+    "active_agent_minutes": 22.32340633333333,
+    "decision_cycles": 7,
+    "guarded_seconds": 55.2805400150246,
+    "maximum_sampled_process_tree_MiB": 1633.67578125,
+    "native_intervals": 10,
+    "native_operator_evaluations": 10,
+    "AD_calls": 0,
+    "independent_RK45_audits": 11,
+    "frozen_tracer_maps": 12,
+    "components": [
+      {
+        "stem": "native-capped-time-oracle-calibration-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-time-oracle-calibration-v1-guard.json",
+          "sha256": "4b2720783df7343010a28402ae3f7c2e3e88c977ba09867e3d799e692367e09c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 90.22265625,
+          "seconds": 0.6222083920001751
+        }
+      },
+      {
+        "stem": "native-capped-paired-time-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-v1-guard.json",
+          "sha256": "67f5586b2b1658a45a381afb602f3228bf1f2960737e75054154d60b70402407"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1363.60546875,
+          "seconds": 17.034232770005474
+        }
+      },
+      {
+        "stem": "native-capped-paired-time-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-paired-time-saved-v1-guard.json",
+          "sha256": "d1644ff0cf4eaca1e8f5db63dea3ee41258d491072389fcc3d361109ddd5ef4d"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 72.6875,
+          "seconds": 0.41420700900198426
+        }
+      },
+      {
+        "stem": "native-capped-startup-time-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-v1-guard.json",
+          "sha256": "f5a159b3b2d76a74d3995d0fc3be14d1e1ccaff0a1e0a3a077976d2418effb5f"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1633.67578125,
+          "seconds": 35.96677184700093
+        }
+      },
+      {
+        "stem": "native-capped-startup-time-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-saved-v1-guard.json",
+          "sha256": "70f5c539ef02d470f98022bc9e06276efcbb1d32c0b2dec966b872a77d9b2b0d"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 72.63671875,
+          "seconds": 0.4137700470018899
+        }
+      },
+      {
+        "stem": "native-capped-frozen-tracer-time-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-frozen-tracer-time-v1-guard.json",
+          "sha256": "340bf708ed31452b11222a7384a998284480bedea2272fe2cab1ccbfcd64c0fa"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 72.109375,
+          "seconds": 0.41379274100472685
+        }
+      },
+      {
+        "stem": "native-capped-symmetric-tracer-time-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-symmetric-tracer-time-v1-guard.json",
+          "sha256": "93eb08b8543a3b4fe24987e072c66e7d3ff4a247ce14c33e8f656bc4495f8fc0"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.1171875,
+          "seconds": 0.41555720900942106
+        }
+      }
+    ]
+  },
+  "engineering": {
+    "saved": "Independent full-state oracle and component remedy retained as frozen research artifacts. No production source changes in this cycle.",
+    "new_commit_or_PR": false,
+    "missing": "The symmetric tracer component must be embedded consistently in the complete coupled research caller and pass the original physical/time/derivative gates. A supported solver/interface is still missing for production extraction.",
+    "existing_pressure_PR": "https://github.com/team-ocean/veros/pull/887",
+    "existing_head": "bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+    "remote_observation_utc": "2026-11-15T10:33:29+00:00",
+    "remote_checks_passed": 14,
+    "remote_JAX_jobs_running": [
+      132751813738,
+      132751813361
+    ],
+    "merge": "not requested or performed"
+  },
+  "next_action": "Build a separate research caller with symmetric half tracer transport / full CN mixing / half tracer transport, retaining all original physical source, energy, background, pressure and geometry assumptions. First run only one baseline interval at the original 0.87890625 s horizon, no AD, at most one native incoming operator and one independent RK45 audit, 120 s and 4000 MiB. Preserve all 173 original input fields exactly; add only the stage observers needed to capture actual pre-mixing and post-mixing tracers/stratification and post-transport endpoint. Use the actual mixing-stage stratification consistently in the implicit root, physical work, energy moments and background debit. Separate both conservative tracer-transport PE changes from the CN mixing PE change in the independent global budget; do not debit post-transport PE as mixing or use final endpoint stratification in a different mixing stage. Extend the saved-state oracle for the explicitly declared symmetric scheme before this native call, retaining original CN/moment/root/bank/strict positivity/inventory/PE/global/source/pressure/continuity/free-surface thresholds and .01 J independent work accuracy. Require complete native field and observer consistency, including enthalpy/advection diagnostics; do not leave them describing the old tracer map. Stop the first physical/stage/reference failure and repair it before more calls. A passing baseline permits a separately specified baseline/useful paired time screen, still at the original 35.8576027387391 J allowance. Neither a component success nor this new scheme erases either recorded full-map time failure, establishes continuum accuracy, validates new-map derivatives, or permits longer runs/inference.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "original_plan_criteria_cases_failures": "unchanged"
+  }
+}

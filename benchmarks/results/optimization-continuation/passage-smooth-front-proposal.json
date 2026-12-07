@@ -1,0 +1,131 @@
+{
+  "status": "proposed",
+  "question": "Does resolving a finite physical initial pressure-front width remove most of the measured horizontal passage-response dependence?",
+  "hypothesis": "The original discontinuous reservoir/ridge temperature fronts maintain resolution-dependent pressure acceleration over the short four-hour adjustment. A smooth fixed40km front resolves the imposed pressure gradient on both tested horizontal grids and should reduce their transport mismatch.",
+  "competing_explanations": [
+    "Horizontal advection, ridge-sidewall geometry or wave adjustment remains underresolved even for a well-resolved initial pressure gradient.",
+    "The transient transport depends on other nonlinear or numerical effects not determined by the original front width."
+  ],
+  "why_new": "The axis study already isolates horizontal43.2% versus vertical1.69-1.74% errors at common75s. Another unchanged all-axis refinement adds less discrimination. This explicitly changes only physical initial front shape while retaining its integrated heat and all dynamics; it does not replace original failed criteria.",
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-verification.json",
+      "sha256": "7cb246fb352dfb5aa12cb003c483d146fd7710c8035fe7ef33390748b97d22d4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/result.json",
+      "sha256": "117cd0bef3c6a859350869f3eb48f5069da90cb6554f66ab4dbf73313adf2f34"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu-guard.json",
+      "sha256": "ae95a3eab39eb4baac7589f134737d840f0c65fca7d8749da9783bcef76c1e8e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-verification.json",
+      "sha256": "004d0944eff35d82a2e8f57a3ca27268f3e4a135fda4af20b563e07b5156bc20"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-diagnosis.json",
+      "sha256": "fa1a335f3efebb9bcd5507df8582a9a3d596d907c0c985e7c7ba1ab9d481a944"
+    }
+  ],
+  "source_dependencies": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_response.py",
+      "sha256": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+      "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+      "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_resolution_axes.py",
+      "sha256": "942303a4843618344c7b7cff6289ad3eb6eff30215c7b9c17a993656018fda93"
+    }
+  ],
+  "physical_specification": {
+    "version": "smooth_front_passage_v1",
+    "domain_m": [
+      120000,
+      120000,
+      800
+    ],
+    "sill_depth_m": 175,
+    "ridge_x_m": [
+      60000,
+      70000
+    ],
+    "aperture_y_m": [
+      40000,
+      80000
+    ],
+    "horizontal_refinements": [
+      2,
+      4
+    ],
+    "vertical_refinement": 2,
+    "dt_seconds": 75,
+    "horizon_hours": 4,
+    "physics": "Same linear EOS, energy-disabled process-local shared-face pressure candidate and mixing as V3/axis study. No new production setting or physical-policy adoption.",
+    "temperature_k": "10 + A(x) +0.002*z, initialized using exact horizontal and occupied-vertical cell averages in all tracer histories.",
+    "front": {
+      "left_m": 45000,
+      "width_m": 40000,
+      "right_m": 85000,
+      "amplitude": "A=-0.5 for x<=45000; A=6*t^5-15*t^4+10*t^3-0.5 for t=(x-45000)/40000 in(0,1); A=+0.5 for x>=85000.",
+      "antiderivative": "P(x)=40000*(q^6-3*q^5+2.5*q^4+max(t-1,0))-x/2, q=clip(t,0,1). Horizontal cell average is [P(x_right)-P(x_left)]/dx.",
+      "exact_inventory_equivalence": "The anomaly difference from the original two-step field is antisymmetric about65km, supported on45-85km. Wet cross-section/column depth on that support is symmetric about65km, including ridge60-70km. Its volume integral is therefore zero; total initial heat and salt match the original analytic physical inventories."
+    },
+    "momentum": "Zero initial velocity and surface pressure. Distinct fixed-basin initial-value problems only; no excavation-event redistribution."
+  },
+  "saved_reuse": {
+    "sharp_controls": "Reuse h2v2/h4v2 from the axis study, with unchanged source/pressure/helper/runtime hashes and exact full-carry replay compatibility. Do not rerun the original sharp integrations.",
+    "new_runs": "Only h2v2 and h4v2 smooth40km trajectories; no derivative, inverse solve, noisy inference, optimization or further resolution ladder."
+  },
+  "independent_validation": [
+    "Independently integrate the C2 physical anomaly in long-double cell-by-cell quadrature; compare every initialized temperature average to5e-14K. Verify full3-history volume inventories against analytic targets and original axis inventories at relative1e-13.",
+    "Verify identical physical domain, bathymetry, opening volume7e10m3 and entrance area7e6m2; archive all initial fields. All preexisting dynamics AST/source bytes remain unchanged apart from the recorded process-local pressure override and initialization.",
+    "Reconstruct initial hydrostatic face forces from the analytic separable linear density profile independently of the helper. Native-versus-independent finite-volume pressure gradients require rtol1e-12,atol1e-12m/s2. Archive raw hydrostatic forces before the free-surface projection.",
+    "Independently reconstruct endpoint eastward/westward/paired transports, tracer inventories and free-surface storage from saved native arrays.",
+    "Report the complete transport time series and compare smooth versus retained sharp front mismatch at common75s and vertical25m; preserve both outcomes."
+  ],
+  "precomputed_no_model_front_accuracy": {
+    "method": "Exact analytic horizontal volume averages differenced over dx; compare with exact A_prime at common faces. This determines initial forcing resolution only, not transient dynamics.",
+    "dx5000_max_gradient_error_over_max_exact": 0.020572916666666715,
+    "dx2500_max_gradient_error_over_max_exact": 0.006770833333333328,
+    "dx5000_gradient_l2_relative_error": 0.02535211524683832,
+    "dx2500_gradient_l2_relative_error": 0.006775944919739891
+  },
+  "numerical_prerequisites": {
+    "finite_native_fields": true,
+    "CFL_maximum": 0.5,
+    "tracer_inventory_relative_maximum": 1e-12,
+    "section_storage": "abs(net+west_storage)<=1e-5*max(E,W,abs(storage),1e-6Sv)",
+    "physical_cell_average_tolerance_k": 5e-14
+  },
+  "scientific_decision": {
+    "smooth_pair_gate": "Retain the10% E/W/paired mismatch screen as a separate revised-model scientific outcome. A pass supports resolved response only for this smooth-front pair and remains conditional on untested finer resolution.",
+    "mechanism_support": "A materially smaller smooth-front mismatch, alongside independently resolved initial pressure gradients, supports front-width resolution as a contributor to original failure. It does not prove a unique cause, continuum convergence or original-step correctness.",
+    "negative_outcome": "A failed smooth-front pair shows that removing the initial discontinuity at40km is insufficient. Preserve failure and use saved forces/time histories to select a different mechanism before further runs.",
+    "no_adoption": "No optimizer and no original matrix promotion regardless of outcome. Original sharp-front refinement and energetic-adoption gates remain unchanged."
+  },
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_gpu_mib": 7000,
+    "maximum_active_gpu_bytes": 2147483648,
+    "new_setups": 2,
+    "new_forward_steps": 384,
+    "AD_calls": 0,
+    "optimization_calls": 0
+  },
+  "resource_basis": "Axis worker completed3new192-step trajectories including a64-layer setup in55.66guarded seconds at1107.5MiB host and176.0MB peak active GPU buffers. New study uses2trajectories at32layers and no larger horizontal extent;180s wall cap allows compilation. Match actual runtime and recheck live jobs/memory before launch.",
+  "stopping": "Stop on any source/reuse/analytic-inventory/native/CFL/storage prerequisite or resource limit. Preserve partial results. After2trajectories evaluate the stated question, update canonical evidence and select a new hypothesis; no automatic wider-front tuning, finer-grid run or repeated unchanged failed experiment.",
+  "preparation_before_execution": "Implement and test exact physical-cell-average initialization; archive producer, guard, specification, native source snapshot and runtime. This proposal performs zero model/product calls and supplies no completed experimental result."
+}

@@ -1,0 +1,105 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned_fine_density_sparse_inverse.py",
+    "sha256": "0b9cbe51bde502986c0de9dbc0a1bf5ebb36407c5fd0470f51691531de1addcc"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-density-sparse-jacobian/products.json",
+    "sha256": "d67043ee8589c70ec345d6758baff59fe48ae1537207497319acd271eb92f715"
+  },
+  "phase": "complete",
+  "shift": 1.0,
+  "dimension": 20224,
+  "new_ocean_operator_calls": 0,
+  "inverse_applications": 466,
+  "seconds": 10.19560488199977,
+  "local_factor_seconds": 0.9398699979997218,
+  "local_factor_nonzeros": 10956457,
+  "pressure_schur_seconds": 1.6762306729997363,
+  "pressure_schur_condition": 247.27078139025937,
+  "checks": [
+    {
+      "name": "random",
+      "original_equation_residual": 3.1451478514554303e-11,
+      "seconds": 0.03905803099996774,
+      "snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-density-sparse-inverse/random.npz",
+        "sha256": "09995f6a3103bd0d1dbb55205e0042f9733b8d67ec4908c92705055e48767fee"
+      }
+    },
+    {
+      "name": "saved_mode",
+      "original_equation_residual": 4.834573788604051e-11,
+      "seconds": 0.030599314000028244,
+      "snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-density-sparse-inverse/saved_mode.npz",
+        "sha256": "6d176b5ab1c45498bf872c3fc6ba9d902bf213d8583bdb6b56e39451489738b5"
+      }
+    }
+  ],
+  "transpose_dot_relative_error": 2.2262860326197255e-11,
+  "woodbury_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-density-sparse-inverse/woodbury.npz",
+    "sha256": "520d1f32dc43716af312b7bddf9ec574d36d60b845a71eb5df427e98cca2c089"
+  },
+  "inverse_operator_calls": 464,
+  "maximum_inverse_residual": 9.915811861035894e-11,
+  "arnoldi_stopping": "converged",
+  "eigenpairs": [
+    {
+      "real": 0.9982547135818102,
+      "imag": 0.0,
+      "modulus": 0.9982547135818102,
+      "represented_matrix_residual": 8.693964933343882e-14
+    },
+    {
+      "real": 0.9982423594735867,
+      "imag": 1.9811969153183918e-05,
+      "modulus": 0.9982423596701894,
+      "represented_matrix_residual": 9.790758089619346e-14
+    },
+    {
+      "real": 0.9982423594735867,
+      "imag": -1.9811969153183918e-05,
+      "modulus": 0.9982423596701894,
+      "represented_matrix_residual": 9.790758089619346e-14
+    },
+    {
+      "real": 0.9982390464164936,
+      "imag": 0.0,
+      "modulus": 0.9982390464164936,
+      "represented_matrix_residual": 8.497094336612388e-14
+    },
+    {
+      "real": 0.9982222451899538,
+      "imag": 3.927034375997702e-05,
+      "modulus": 0.998222245962407,
+      "represented_matrix_residual": 1.675286562400009e-13
+    },
+    {
+      "real": 0.9982222451899538,
+      "imag": -3.927034375997702e-05,
+      "modulus": 0.998222245962407,
+      "represented_matrix_residual": 1.675286562400009e-13
+    },
+    {
+      "real": 0.9982266291063441,
+      "imag": 1.9912464055096916e-05,
+      "modulus": 0.9982266293049494,
+      "represented_matrix_residual": 5.316611165585889e-13
+    },
+    {
+      "real": 0.9982266291063441,
+      "imag": -1.9912464055096916e-05,
+      "modulus": 0.9982266293049494,
+      "represented_matrix_residual": 5.316611165585889e-13
+    }
+  ],
+  "arnoldi_seconds": 7.357949966999968,
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-density-sparse-inverse/eigenvectors.npz",
+    "sha256": "f811d917186ecd8628c0985de70b610a28bdab1b259220d3029b2a830a5940e3"
+  },
+  "scope": "Direct Woodbury inverse at shift one of the independently verified sparse-plus-pressure representation. Original represented-equation residuals and inverse transpose are checked. Shift-invert targets eight modes nearest one; these are not asserted to be the largest-modulus modes or independently verified native full-state eigenpairs."
+}

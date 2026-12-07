@@ -1,0 +1,22 @@
+{
+  "commitment": "G3",
+  "question": "Can the along-passage refinement preserve the original fixed-density forcing and geometry without inspecting a later fine velocity or storage value?",
+  "anisotropic_stencils": {"path": "passage-anisotropic-stencil-saved-v1-decision.json", "sha256": "4e82fcc2f48b5c60d244f603a84d46685798ca178800b842d24ad47dcc74d901"},
+  "identity": {"path": "passage-flux-identity-order-decision-v1.json", "sha256": "de285ab7b98d48d38d720cb9adb207546444eb2c64670d9049690460335673c2"},
+  "producer_sha256": "b0d04dda9cc4af6bcfbac5d0db9fe94e2cac874e93ad46431f929ef2eb406981",
+  "dx_m": 2500,
+  "dy_m": 5000,
+  "dz_m": 25,
+  "domain_m": [120000, 120000, 800],
+  "ridge_m": [60000, 70000],
+  "gap_m": [40000, 80000],
+  "opening_depth_m": 175,
+  "front_m": [45000, 85000],
+  "vertical_gradient_k_per_m": 0.002,
+  "maximum_absolute_errors": {"temp": 5e-14, "salt": 0, "rho": 1e-13, "hfacT": 0, "p_hydro": 1e-12, "du": 1e-15},
+  "method": "Construct the documented fixed physical domain on 2.5 by 5 km cells. Integrate the compact horizontal front by Gaussian quadrature, apply the preserved linear EOS, and integrate its hydrostatic pressure analytically in height. Verify the fine archive has identical paired transverse values, verify both square initial tracer inventories, and compare the candidate's geometry, forcing, coordinates and pressure with the conservative transverse restriction. Save the independently reconstructed owned fields for a native setup and first-step comparison.",
+  "decision": "If any saved geometry, forcing or inventory check fails, withhold native admission. If they pass, compare the actual anisotropic setup and first coupled and prescribed-density steps independently against this oracle before any full native trajectory. The source and physics requirements of the original case stay in force.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0,
+  "maximum_payload_bytes": 1000000
+}

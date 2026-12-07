@@ -1,0 +1,18 @@
+{
+  "resource_budget": {
+    "timeout_seconds": 200,
+    "process_memory_mib": 4096,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2141.01953125,
+    "seconds": 129.61224356800085
+  },
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/published_inverse_vertical_column_v1.py",
+    "--worker",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/published-inverse-vertical-column-v1/result.json"
+  ],
+  "public_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "admission_free_gpu_mib": 8556,
+  "gpu_extension_sha256": "546e51b5ba9091ece05bdb81ec062786cd342725613b16b6a307dda5fe38453c"
+}

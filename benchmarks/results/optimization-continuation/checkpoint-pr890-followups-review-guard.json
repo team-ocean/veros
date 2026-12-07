@@ -1,0 +1,22 @@
+{
+  "resource_budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 4096,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3438.73046875,
+    "seconds": 14.126060570000163
+  },
+  "commit": "f69ab3ac2891ea2a7bd8992ea0c07f91a13ee811",
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "--backend",
+    "jax",
+    "test/checkpointing_test.py",
+    "test/distributed/checkpointing_mpi_test.py",
+    "-k",
+    "distributed_checkpoint_replay or terminal_cotangent or unsupported_derivative or zero_steps"
+  ]
+}

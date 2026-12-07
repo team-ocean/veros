@@ -1,0 +1,25 @@
+{
+  "status": "failed",
+  "checks": 2,
+  "maximum_errors": {
+    "initial W": 0.0,
+    "endpoint history W": 4.671386704107466e-18
+  },
+  "runs": [],
+  "comparisons": [],
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "error": "TypeError: The numpy boolean negative, the `-` operator, is not supported, use the `~` operator or the logical_not function instead.",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_directional_advection_v1.py\", line 56, in <module>\n    eu,ev,ew=(end[n][...,slot].astype(LD) for n in ('u','v','w'));require('endpoint history W',reconstruct_w(a,eu,ev),ew);parts=directional(a,eu,ev,ew,face);require('terminal directional sum versus independent total',sum(parts.values()),helper.advection_section(end,slot,face));require('terminal raw force histories',sum(parts.values())+hydro,end['du'][face,2:-2,:,slot])\n                                                                                                                                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_directional_advection_v1.py\", line 26, in directional\n    factor=-a['maskU'][i,2:-2]/(hu[i,2:-2]*a['area_u'][i,2:-2,None].astype(LD))\n           ^^^^^^^^^^^^^^^^^^^\nTypeError: The numpy boolean negative, the `-` operator, is not supported, use the `~` operator or the logical_not function instead.\n",
+  "seconds": 0.1042684139974881
+}

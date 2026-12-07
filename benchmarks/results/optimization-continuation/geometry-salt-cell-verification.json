@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_salt_cell_verification.py",
+    "sha256": "fed8440c11af6cf056efc5dc78778411645096e4ac63e220be316d069fa03e03"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-input-fields-gpu/result.json",
+      "sha256": "a7062a67b5fa1342b16b31baad12495df2ab31de13b6b0a5ff184708840758ff"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-input-fields-gpu-guard.json",
+      "sha256": "5ef458e12f1bc04159daba3e3197f6f017efcef0f10d9f2dfd9fbe0bcfed1b23"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-unique-gpu/result.json",
+      "sha256": "c40a817534d9b8f8e8748e2e5f5f84e42939ddde76fdedd24e71a866ee97b5dd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-unique-gpu-guard.json",
+      "sha256": "0e1b1e9fa7fb7a5a249034805e71ea29d48a1061208ebe3ec92744b78ab1b6ad"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-gpu/result.json",
+      "sha256": "4c6a7343f03c494d0af9fb1a3883c095329f7af7ed5b25fd22869d14cca9f575"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-cell-finite-difference-gpu/result.json",
+      "sha256": "11d77d9772cc9bf31bf311606a1c9d8a52fae71f4fda418a86ea7b7ead2edd0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-cell-finite-difference-gpu-guard.json",
+      "sha256": "d2ae9759d437b832206a8ce0d261a80e218af24badce175f9ef121e67e7c6676"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-post-momentum-capture-gpu/result.json",
+      "sha256": "b27d7b28455506dc5394cfe61f31779280b21fa08dc966414991da4d61a02783"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-post-momentum-capture-gpu-guard.json",
+      "sha256": "02c10293974da84e95855e73227f19dd40800c8abef9af7285686a4a85e0fd82"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-thermo-suffix-propagated-salt-gpu/result.json",
+      "sha256": "c8a6161ee46258c5ad1f1b5e188763f5bf231dfc83ca57df6fe74ae37f0fc986"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-thermo-suffix-propagated-salt-gpu-guard.json",
+      "sha256": "5e364fd26d46f9273f98fdd698a8f960cda65ac7f1077c86f7729940b47f0fa8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-thermo-suffix-salt-gpu/result.json",
+      "sha256": "fa8bf5800ec4f01ff4e364e178c350709eda35816cc36e91f921a6338be81e9c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-thermo-suffix-salt-gpu-guard.json",
+      "sha256": "54e3d1ba4795fa993bffd7d805d2f32ef6dccaf4ce7a65e3329e7e9171dacee0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    }
+  ],
+  "active_input_fields": 21,
+  "field_jvp_products": 23,
+  "field_additivity_gap": -1.3766765505351941e-14,
+  "salt_input_gap": -6.591336901173861e-05,
+  "localization_jvp_products": 45,
+  "selected_index": [
+    87,
+    29,
+    4,
+    1
+  ],
+  "longitude": 342.0,
+  "latitude": 30.0,
+  "depth": -2495.0,
+  "selected_jvp_contraction": -0.008040711191639016,
+  "selected_checkpoint_contraction": -0.007911168135138893,
+  "selected_transpose_matches": false,
+  "selected_gap": 0.00012954305650012335,
+  "ordinary_fd_supports": "jvp",
+  "ordinary_fd_scales": [
+    0.0003,
+    0.0001
+  ],
+  "fd_new_ocean_steps": 11,
+  "corrected_localization_scalar_repeatability": true,
+  "rejected_prior_leaf_references": [
+    "split_12_0"
+  ],
+  "prefix_primal_bitwise_equal": true,
+  "prefix_nonzero_tangent_fields": [
+    "salt"
+  ],
+  "prefix_suffix_ast_reconstructs_native_method": true,
+  "suffix_primal_and_tangent_bitwise_equal": true,
+  "suffix_reverse_completed": false,
+  "original_full_gate_cleared": false,
+  "completed_case": false,
+  "scope": "Independently reconstruct the forward-only input decomposition, single-entry salinity counterexample and ordinary FD discrimination. Reject the overwritten earlier leaf reference. Verify unchanged native prefix/suffix syntax, actual prefix tangent including signed zeros, and full suffix primal/tangent replay. The suffix reverse remains resource-stopped, so no unique primitive cause or complete trajectory is accepted."
+}

@@ -1,0 +1,96 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+_____________ test_native_energy_advection_preserves_constant[tke] _____________
+
+energy_state = VerosState(
+    settings = VerosSettings(
+        identifier = 'bathymetry_basin',
+        description = '',
+        n...acer_monitor': <veros.diagnostics.tracer_monitor.TracerMonitor object at 0x7f312a90a0d0>},
+    plugin_interfaces = ()
+)
+name = 'tke'
+
+    @pytest.mark.parametrize("name", ("tke", "eke"))
+    def test_native_energy_advection_preserves_constant(energy_state, name):
+        from veros.core import tke, eke
+        from veros.routines import tracing_context
+    
+        state, vs = energy_state, energy_state.variables
+        module = tke if name == "tke" else eke
+        with tracing_context():
+            result = getattr(module, "integrate_" + name + "_kernel")(state)
+>       np.testing.assert_allclose(getattr(result, name)[2:-2, 2:-2, :, vs.taup1], vs.maskW[2:-2, 2:-2], atol=1e-14)
+E       AssertionError: 
+E       Not equal to tolerance rtol=1e-07, atol=1e-14
+E       
+E       Mismatched elements: 58 / 320 (18.1%)
+E       First 5 mismatches are at indices:
+E        [0, 1, 3]: 0.9999881744315934 (ACTUAL), True (DESIRED)
+E        [0, 2, 3]: 0.9997975578899432 (ACTUAL), True (DESIRED)
+E        [0, 4, 3]: 1.000363953572029 (ACTUAL), True (DESIRED)
+E        [0, 5, 3]: 0.9999617316567635 (ACTUAL), True (DESIRED)
+E        [0, 6, 3]: 0.9996724417851739 (ACTUAL), True (DESIRED)
+E       Max absolute difference among violations: 0.00036395
+E       Max relative difference among violations: 0.00036395
+E        ACTUAL: array([[[1.      , 1.      , 1.      , 1.      ],
+E               [0.      , 1.      , 1.      , 0.999988],
+E               [0.      , 0.      , 1.      , 0.999798],...
+E        DESIRED: array([[[ True,  True,  True,  True],
+E               [False,  True,  True,  True],
+E               [False, False,  True,  True],...
+
+test/wgrid_transport_test.py:156: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+_____________ test_native_energy_advection_preserves_constant[eke] _____________
+
+energy_state = VerosState(
+    settings = VerosSettings(
+        identifier = 'bathymetry_basin',
+        description = '',
+        n...acer_monitor': <veros.diagnostics.tracer_monitor.TracerMonitor object at 0x7f312a90a0d0>},
+    plugin_interfaces = ()
+)
+name = 'eke'
+
+    @pytest.mark.parametrize("name", ("tke", "eke"))
+    def test_native_energy_advection_preserves_constant(energy_state, name):
+        from veros.core import tke, eke
+        from veros.routines import tracing_context
+    
+        state, vs = energy_state, energy_state.variables
+        module = tke if name == "tke" else eke
+        with tracing_context():
+            result = getattr(module, "integrate_" + name + "_kernel")(state)
+>       np.testing.assert_allclose(getattr(result, name)[2:-2, 2:-2, :, vs.taup1], vs.maskW[2:-2, 2:-2], atol=1e-14)
+E       AssertionError: 
+E       Not equal to tolerance rtol=1e-07, atol=1e-14
+E       
+E       Mismatched elements: 58 / 320 (18.1%)
+E       First 5 mismatches are at indices:
+E        [0, 1, 3]: 0.9999881744315934 (ACTUAL), True (DESIRED)
+E        [0, 2, 3]: 0.9997975578899432 (ACTUAL), True (DESIRED)
+E        [0, 4, 3]: 1.000363953572029 (ACTUAL), True (DESIRED)
+E        [0, 5, 3]: 0.9999617316567635 (ACTUAL), True (DESIRED)
+E        [0, 6, 3]: 0.9996724417851739 (ACTUAL), True (DESIRED)
+E       Max absolute difference among violations: 0.00036395
+E       Max relative difference among violations: 0.00036395
+E        ACTUAL: array([[[1.      , 1.      , 1.      , 1.      ],
+E               [0.      , 1.      , 1.      , 0.999988],
+E               [0.      , 0.      , 1.      , 0.999798],...
+E        DESIRED: array([[[ True,  True,  True,  True],
+E               [False,  True,  True,  True],
+E               [False, False,  True,  True],...
+
+test/wgrid_transport_test.py:156: AssertionError
+=========================== short test summary info ============================
+FAILED test/wgrid_transport_test.py::test_native_energy_advection_preserves_constant[tke]
+FAILED test/wgrid_transport_test.py::test_native_energy_advection_preserves_constant[eke]
+2 failed in 10.38s

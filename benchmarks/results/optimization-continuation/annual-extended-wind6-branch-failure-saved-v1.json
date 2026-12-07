@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "checks": 13,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/result.json",
+    "sha256": "8908f463b5ec0a926b722fb139567585261fb1545cf94034d950fa361b57d53b"
+  },
+  "input_step": 172,
+  "changes": {
+    "convection": 0,
+    "ice": 1
+  },
+  "indices": {
+    "convection": [],
+    "ice": [
+      [
+        14,
+        6
+      ]
+    ]
+  },
+  "actual_ice": false,
+  "baseline_ice": true,
+  "temperature_C": -1.799999994599518,
+  "wet": true,
+  "completed_prior_steps": 51,
+  "decision": "The separately specified -6e-6 path fails its predeclared baseline ice-activity gate before step172, at the same recorded cell/day as the older -1e-5 mask change. The saved baseline retains only the daily predicate at this time, so this does not identify the continuous crossing mechanism or establish a neutral-slope diagnosis. Do not continue the unchanged revised case or alter the original failed Taylor gate.",
+  "seconds": 0.07017850095871836
+}

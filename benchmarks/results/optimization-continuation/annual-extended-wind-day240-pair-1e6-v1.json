@@ -1,0 +1,76 @@
+{
+  "status": "measured",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "groups": [
+    {
+      "group": 0,
+      "native_norm": 3.0915254237756855e-05,
+      "reference_error": 1.1130012048104638e-09,
+      "native_ordinary_error": 5.646298642761042e-07,
+      "tolerance": 7.183050847551371e-08,
+      "passed": true
+    },
+    {
+      "group": 1,
+      "native_norm": 1.2127650434582833e-05,
+      "reference_error": 1.0894437923131414e-09,
+      "native_ordinary_error": 9.653640774744222e-07,
+      "tolerance": 3.425530086916567e-08,
+      "passed": true
+    },
+    {
+      "group": 2,
+      "native_norm": 5.127997255008744,
+      "reference_error": 1.974925154101133e-10,
+      "native_ordinary_error": 1.6887594976070233e-07,
+      "tolerance": 0.010256004510017487,
+      "passed": true
+    },
+    {
+      "group": 3,
+      "native_norm": 0.5232021790278908,
+      "reference_error": 2.794500406515952e-09,
+      "native_ordinary_error": 7.446658224098203e-07,
+      "tolerance": 0.0010464143580557817,
+      "passed": true
+    },
+    {
+      "group": 4,
+      "native_norm": 0.0013068014203339966,
+      "reference_error": 8.406244965855584e-10,
+      "native_ordinary_error": 3.977555320628167e-07,
+      "tolerance": 2.623602840667993e-06,
+      "passed": true
+    },
+    {
+      "group": 5,
+      "native_norm": 0.00043410867290321427,
+      "reference_error": 1.8401657584864131e-09,
+      "native_ordinary_error": 9.006328810277657e-07,
+      "tolerance": 8.782173458064286e-07,
+      "passed": true
+    },
+    {
+      "group": 6,
+      "native_norm": 1.4850804904500976,
+      "reference_error": 3.0220238974869023e-09,
+      "native_ordinary_error": 1.056802106291909e-06,
+      "tolerance": 0.002970170980900195,
+      "passed": true
+    },
+    {
+      "group": 7,
+      "native_norm": 0.2194933839381709,
+      "reference_error": 2.166440751676604e-09,
+      "native_ordinary_error": 6.158046505955614e-07,
+      "tolerance": 0.00043899676787634176,
+      "passed": true
+    }
+  ],
+  "all_eight_pass": true,
+  "epsilon": 1e-06,
+  "decision": "This covers eight of twelve original profile groups at one original scale. It does not pass the adjacent-scale, day360, annual Taylor or fitting gates; preserve native binary64 failures and arithmetic-scope limits.",
+  "seconds": 0.02545641001779586
+}

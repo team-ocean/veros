@@ -1,0 +1,472 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_useful_changes.py",
+    "sha256": "74c18187dc27408f62282885c571e4f9ccbdb9133045cc29f4180dbe29a7eaad"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-useful-changes-specification.json",
+    "sha256": "7be0b4081036ebf16c5d19fc5cb39e0d5641e5efc21bc808475ee4b2e9dad733"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+      "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+      "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2.json",
+      "sha256": "ca9ca1194466e58f0c3c9b880b1afd330c56add3eb67adb5cde6ca9132c307c2"
+    }
+  ],
+  "scientific_baseline_coordinate": 0.0,
+  "scientific_baseline_value": 0.21650592926655957,
+  "linearization_coordinate": 0.05,
+  "linearization_value": 0.22164086121421422,
+  "native_scalar_gradient": 0.10234070899782209,
+  "original_bounds": [
+    -0.25,
+    0.25
+  ],
+  "original_target_relative_reduction": 0.05,
+  "trials": [
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 0,
+      "coordinate": 0.0,
+      "duplicate_coordinate": false,
+      "value": 0.21650592926655957,
+      "independently_reconstructed_score": 0.2165059292665595,
+      "coordinate_delta": -0.05,
+      "actual_score_change": -0.0051349319476546584,
+      "first_order_predicted_score_change": -0.005117035449891105,
+      "prediction_residual": -1.789649776355335e-05,
+      "prediction_residual_relative_to_achieved_change": 0.003485245363714594,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.0016532108680976946,
+      "score_of_linearly_predicted_profiles": 0.2167361207752168,
+      "relative_improvement_from_original_coordinate_zero": 0.0,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": true,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 1,
+      "coordinate": 0.05,
+      "duplicate_coordinate": false,
+      "value": 0.22164086121421422,
+      "independently_reconstructed_score": 0.22164086121421422,
+      "coordinate_delta": 0.0,
+      "actual_score_change": 0.0,
+      "first_order_predicted_score_change": 0.0,
+      "prediction_residual": 0.0,
+      "prediction_residual_relative_to_achieved_change": null,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.0,
+      "score_of_linearly_predicted_profiles": 0.22164086121421422,
+      "relative_improvement_from_original_coordinate_zero": -0.023717280931057516,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": false,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 2,
+      "coordinate": 0.060000000000000005,
+      "duplicate_coordinate": false,
+      "value": 0.22217379536125648,
+      "independently_reconstructed_score": 0.22217379536125645,
+      "coordinate_delta": 0.010000000000000002,
+      "actual_score_change": 0.0005329341470422522,
+      "first_order_predicted_score_change": 0.001023407089978221,
+      "prediction_residual": -0.0004904729429359689,
+      "prediction_residual_relative_to_achieved_change": 0.9203256080663249,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.04530803794588964,
+      "score_of_linearly_predicted_profiles": 0.22267276010466264,
+      "relative_improvement_from_original_coordinate_zero": -0.026178803111293503,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": false,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 3,
+      "coordinate": 0.04,
+      "duplicate_coordinate": false,
+      "value": 0.22039280644985854,
+      "independently_reconstructed_score": 0.22039280644985854,
+      "coordinate_delta": -0.010000000000000002,
+      "actual_score_change": -0.0012480547643556883,
+      "first_order_predicted_score_change": -0.001023407089978221,
+      "prediction_residual": -0.0002246476743774672,
+      "prediction_residual_relative_to_achieved_change": 0.1799982507125336,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.02075210366187095,
+      "score_of_linearly_predicted_profiles": 0.2206259459246381,
+      "relative_improvement_from_original_coordinate_zero": -0.01795275167043342,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": true,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 4,
+      "coordinate": 0.053000000000000005,
+      "duplicate_coordinate": false,
+      "value": 0.2216467027639248,
+      "independently_reconstructed_score": 0.2216467027639248,
+      "coordinate_delta": 0.0030000000000000027,
+      "actual_score_change": 5.8415497105890335e-06,
+      "first_order_predicted_score_change": 0.0003070221269934665,
+      "prediction_residual": -0.0003011805772828775,
+      "prediction_residual_relative_to_achieved_change": 51.558335065937136,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.027821924166526405,
+      "score_of_linearly_predicted_profiles": 0.22194864760326427,
+      "relative_improvement_from_original_coordinate_zero": -0.02374426194599044,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": false,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 5,
+      "coordinate": 0.047,
+      "duplicate_coordinate": false,
+      "value": 0.22105881603797206,
+      "independently_reconstructed_score": 0.2210588160379721,
+      "coordinate_delta": -0.0030000000000000027,
+      "actual_score_change": -0.000582045176242163,
+      "first_order_predicted_score_change": -0.0003070221269934665,
+      "prediction_residual": -0.0002750230492486965,
+      "prediction_residual_relative_to_achieved_change": 0.4725115171030499,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.025405590524044386,
+      "score_of_linearly_predicted_profiles": 0.22133460334924276,
+      "relative_improvement_from_original_coordinate_zero": -0.021028924181596187,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": true,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 6,
+      "coordinate": 0.051000000000000004,
+      "duplicate_coordinate": false,
+      "value": 0.22144636552293073,
+      "independently_reconstructed_score": 0.22144636552293073,
+      "coordinate_delta": 0.0010000000000000009,
+      "actual_score_change": -0.00019449569128349165,
+      "first_order_predicted_score_change": 0.00010234070899782218,
+      "prediction_residual": -0.0002968364002813138,
+      "prediction_residual_relative_to_achieved_change": 1.5261849675047718,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.027420625503133664,
+      "score_of_linearly_predicted_profiles": 0.22174328684124295,
+      "relative_improvement_from_original_coordinate_zero": -0.02281894206365398,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": true,
+      "predicted_and_achieved_change_same_sign": false
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+        "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+      },
+      "entry_index": 7,
+      "coordinate": 0.049,
+      "duplicate_coordinate": false,
+      "value": 0.2211860336646554,
+      "independently_reconstructed_score": 0.2211860336646554,
+      "coordinate_delta": -0.0010000000000000009,
+      "actual_score_change": -0.00045482754955883387,
+      "first_order_predicted_score_change": -0.00010234070899782218,
+      "prediction_residual": -0.0003524868405610117,
+      "prediction_residual_relative_to_achieved_change": 0.7749900833907513,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.032561402983752374,
+      "score_of_linearly_predicted_profiles": 0.22153860542319426,
+      "relative_improvement_from_original_coordinate_zero": -0.021616518374116822,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": true,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+        "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+      },
+      "entry_index": 0,
+      "coordinate": 0.05,
+      "duplicate_coordinate": true,
+      "value": 0.22164086121421422,
+      "independently_reconstructed_score": 0.22164086121421422,
+      "coordinate_delta": 0.0,
+      "actual_score_change": 0.0,
+      "first_order_predicted_score_change": 0.0,
+      "prediction_residual": 0.0,
+      "prediction_residual_relative_to_achieved_change": null,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 0.0,
+      "score_of_linearly_predicted_profiles": 0.22164086121421422,
+      "relative_improvement_from_original_coordinate_zero": -0.023717280931057516,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": false,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+        "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+      },
+      "entry_index": 1,
+      "coordinate": 0.050001000000000004,
+      "duplicate_coordinate": false,
+      "value": 0.2216409635589372,
+      "independently_reconstructed_score": 0.2216409635589372,
+      "coordinate_delta": 1.000000000001e-06,
+      "actual_score_change": 1.0234472297421249e-07,
+      "first_order_predicted_score_change": 1.0234070899792444e-07,
+      "prediction_residual": 4.0139762880429416e-12,
+      "prediction_residual_relative_to_achieved_change": 3.9220158806373746e-05,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 3.707959686499838e-10,
+      "score_of_linearly_predicted_profiles": 0.22164096355501728,
+      "relative_improvement_from_original_coordinate_zero": -0.023717753642005013,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": false,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+        "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+      },
+      "entry_index": 2,
+      "coordinate": 0.049999,
+      "duplicate_coordinate": false,
+      "value": 0.22164075887197732,
+      "independently_reconstructed_score": 0.22164075887197732,
+      "coordinate_delta": -1.000000000001e-06,
+      "actual_score_change": -1.023422369073046e-07,
+      "first_order_predicted_score_change": -1.0234070899792444e-07,
+      "prediction_residual": -1.5279093801510598e-12,
+      "prediction_residual_relative_to_achieved_change": 1.4929411612675104e-05,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 1.4114249760521944e-10,
+      "score_of_linearly_predicted_profiles": 0.221640758873581,
+      "relative_improvement_from_original_coordinate_zero": -0.023716808231592612,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": true,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+        "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+      },
+      "entry_index": 3,
+      "coordinate": 0.050000300000000004,
+      "duplicate_coordinate": false,
+      "value": 0.22164089192239433,
+      "independently_reconstructed_score": 0.22164089192239433,
+      "coordinate_delta": 3.000000000016878e-07,
+      "actual_score_change": 3.070818010986187e-08,
+      "first_order_predicted_score_change": 3.070221269951936e-08,
+      "prediction_residual": 5.967410342510234e-12,
+      "prediction_residual_relative_to_achieved_change": 0.00019432640818052948,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 5.512468284564372e-10,
+      "score_of_linearly_predicted_profiles": 0.22164089191642206,
+      "relative_improvement_from_original_coordinate_zero": -0.023717422766342144,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": false,
+      "predicted_and_achieved_change_same_sign": true
+    },
+    {
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+        "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+      },
+      "entry_index": 4,
+      "coordinate": 0.0499997,
+      "duplicate_coordinate": false,
+      "value": 0.22164083052092684,
+      "independently_reconstructed_score": 0.22164083052092684,
+      "coordinate_delta": -3.000000000016878e-07,
+      "actual_score_change": -3.069328738392052e-08,
+      "first_order_predicted_score_change": -3.070221269951936e-08,
+      "prediction_residual": 8.925315598840925e-12,
+      "prediction_residual_relative_to_achieved_change": 0.00029079047438615793,
+      "prediction_residual_fraction_of_five_percent_scientific_effect": 8.244869439905437e-10,
+      "score_of_linearly_predicted_profiles": 0.22164083051202166,
+      "relative_improvement_from_original_coordinate_zero": -0.02371713916455942,
+      "original_five_percent_target_passes": false,
+      "achieved_decrease_from_linearization": true,
+      "predicted_and_achieved_change_same_sign": true
+    }
+  ],
+  "best_saved_trial": {
+    "source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+      "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+    },
+    "entry_index": 0,
+    "coordinate": 0.0,
+    "duplicate_coordinate": false,
+    "value": 0.21650592926655957,
+    "independently_reconstructed_score": 0.2165059292665595,
+    "coordinate_delta": -0.05,
+    "actual_score_change": -0.0051349319476546584,
+    "first_order_predicted_score_change": -0.005117035449891105,
+    "prediction_residual": -1.789649776355335e-05,
+    "prediction_residual_relative_to_achieved_change": 0.003485245363714594,
+    "prediction_residual_fraction_of_five_percent_scientific_effect": 0.0016532108680976946,
+    "score_of_linearly_predicted_profiles": 0.2167361207752168,
+    "relative_improvement_from_original_coordinate_zero": 0.0,
+    "original_five_percent_target_passes": false,
+    "achieved_decrease_from_linearization": true,
+    "predicted_and_achieved_change_same_sign": true
+  },
+  "all_original_larger_scale_failures": [
+    {
+      "epsilon": 0.01,
+      "difference": 0.08904944556989702,
+      "objective_passes": false,
+      "groups_pass": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "group_errors": [
+        [
+          0.08206516275903418,
+          0.20002716518576424
+        ],
+        [
+          0.07162386208452115,
+          0.008821919664269345
+        ]
+      ],
+      "group_norms": [
+        [
+          0.34910385283549916,
+          0.9016372965428538
+        ],
+        [
+          0.5626796926900478,
+          0.3275001047595693
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-FD-0.01.npz",
+        "sha256": "a7fad427fa699c5d56bc702f003c9b5644fd1a9989980177b8053ae81ffbc85e"
+      }
+    },
+    {
+      "epsilon": 0.003,
+      "difference": 0.09798112099212535,
+      "objective_passes": false,
+      "groups_pass": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "group_errors": [
+        [
+          0.19638153144545856,
+          0.5476818028053384
+        ],
+        [
+          0.16185684752605398,
+          0.2219109775890633
+        ]
+      ],
+      "group_norms": [
+        [
+          0.34910385283549916,
+          0.9016372965428538
+        ],
+        [
+          0.5626796926900478,
+          0.3275001047595693
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-FD-0.003.npz",
+        "sha256": "38a1e7c80cca5baafb2a64df004de29aad497d1ae1b5625f964efb3be7f49af5"
+      }
+    },
+    {
+      "epsilon": 0.001,
+      "difference": 0.1301659291376711,
+      "objective_passes": false,
+      "groups_pass": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "group_errors": [
+        [
+          0.48468699824647443,
+          1.7719320103940164
+        ],
+        [
+          0.39389598761166106,
+          0.7295266902973555
+        ]
+      ],
+      "group_norms": [
+        [
+          0.34910385283549916,
+          0.9016372965428538
+        ],
+        [
+          0.5626796926900478,
+          0.3275001047595693
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-FD-0.001.npz",
+        "sha256": "10c0f2c0f1c171907570aabd70ca670bbc0fbe16fcdb6734136310abfa4ff221"
+      }
+    }
+  ],
+  "endpoint_bound_trials_completed": false,
+  "optimization_performed": false,
+  "fitted_point_verified": false,
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "new_optimizer_calls": 0,
+  "seconds": 0.007383930962532759,
+  "scope": "Pure saved-response interpretation. Reuse originalcoordinate0 scientificbaseline, \u00b1.25bounds, frozen target,5%criterion. Narrow local derivative acceptance and ordinary finite-step usefulness are separate. All larger failed derivative scales remainfailed. Bestsavedtrial is an admissible observed trial, not an optimized or globallybestgrid; no boundendpoint runs, fit, fittedpointproduct validation, physicaladoption orcontinuumclaim. Errorconvergenceorder not inferred."
+}

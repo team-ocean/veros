@@ -1,0 +1,185 @@
+{
+  "status": "verified",
+  "checks": 892,
+  "physical_pairs": 0,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "stepwise_full_carry_propagation_admitted": true,
+  "feature_group_comparisons": 90,
+  "products": [
+    {
+      "case": "positive-funding",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "feature_groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "transpose_error": 6.647514570051749e-18
+    },
+    {
+      "case": "positive-funding",
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "feature_groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "transpose_error": 2.1955093992831465e-17
+    },
+    {
+      "case": "positive-funding",
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "feature_groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "transpose_error": 1.1729712253577551e-17
+    },
+    {
+      "case": "actual-zero",
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "feature_groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "transpose_error": 4.831475931138529e-18
+    },
+    {
+      "case": "actual-zero",
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "feature_groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "transpose_error": 1.825525407922468e-17
+    },
+    {
+      "case": "actual-zero",
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "feature_groups_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "transpose_error": 4.512991542970912e-18
+    }
+  ],
+  "maximum_product_absolute_error": 2.710505431213761e-20,
+  "maximum_transpose_error": 2.1955093992831465e-17,
+  "decision": "Admit this stepwise tangent mechanism for a bounded22step initial-funding test. Longer-window physical/FD/allocation and full checkpoint gates remain required.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_streamed_preflight_saved_v2.py",
+    "sha256": "d6215740ab9adf8fa3f03678e3648c0056923a061bd81eb212b74baa994e5b83"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-saved-v2-specification.json",
+    "sha256": "8dca8c21ea3ec51074caaa68b36fbc6b67eed287127f54d3f9b5427a105cc586"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-v2-cpu/result.json",
+    "sha256": "c25d74d34e22dee68978594e92493ea371c8f74352a538d1801edecb7d534a86"
+  },
+  "seconds": 0.32381742500001565,
+  "scope": "Mechanism parity on both admitted local2step maps, including exact depletion; no22step sensitivity claim."
+}

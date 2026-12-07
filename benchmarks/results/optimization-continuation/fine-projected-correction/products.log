@@ -1,0 +1,26 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_projected_correction.py", line 62, in capture
+    raise RuntimeError('Captured fine engine')
+RuntimeError: Captured fine engine
+{'inner_info': 4, 'inner_original_projected_residual': 0.7733006445789544, 'orthogonality_error': 1.3594172930015367e-17, 'operator_calls': 124, 'seconds': 16.140907460001472, 'snapshot': {'path': 'benchmarks/results/optimization-continuation/fine-projected-correction/correction.npz', 'sha256': 'bac5f7efda27a36b0fe6ff4ca79a6320f2cb2f0de67e6acaafac46b1177f62d1'}}

@@ -1,0 +1,112 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_local_v1.py",
+    "sha256": "fd45dc30aeb82e34252fee9313e438840ffd4a07156f3f65bebbbb33db439bae"
+  },
+  "native_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+    "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/baseline-step-2.npz",
+    "sha256": "09a1d36e0429b525546877bf37ce1279e6b72fcd67f832bfa2dd3a998497afaa"
+  },
+  "endpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/baseline-step-3.npz",
+    "sha256": "748c4c08bfc9acfc8d78d2c1d0e0cb9dde101f97c398321e0a6c376e41f525bd"
+  },
+  "rays": [
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.001--1-step-2.npz",
+        "sha256": "8d7412955c1c6066da75fdd1bca7989231a58b56363905500bf2b196873b9030"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.001--1-step-3.npz",
+        "sha256": "928dc841b3b69b01010ccfa3ebb3ba311dd3790fbd8af8ba342490a721623df5"
+      }
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.001-1-step-2.npz",
+        "sha256": "a8d9be3d319a27529032bc29f7750a000524d335a1df10bd2a41514971a8fdd9"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.001-1-step-3.npz",
+        "sha256": "a2172a548be2191f69a11b55188e664ea41fdd52ccf5c4ab48cb9b92e7919562"
+      }
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.0003--1-step-2.npz",
+        "sha256": "ce6af009e85143ecb96b80b66e3c715ac9176d1d0e954295a9e991ffca66a403"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.0003--1-step-3.npz",
+        "sha256": "58a66c385804419917fec3d75a6d9930c316f398f2696cfd24fa22887c7ef857"
+      }
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.0003-1-step-2.npz",
+        "sha256": "4e1a7e04040c6f142e9fdf677414d24c5dcdf5e515b4ae86b6246ee53a1290cb"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/FD-2-0.0003-1-step-3.npz",
+        "sha256": "61f20456d2ee781c16bb823be8868199983eb3b265566aeab68e4d9df5bf49cc"
+      }
+    }
+  ],
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+      "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+      "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+    }
+  ],
+  "question": "Does a70digit conditional coupled-column reference recover the correct local derivative and quadratic curvature at the original failed native Taylor radii?",
+  "hypothesis": "The weak-response native Taylor failure is caused by arithmetic resolution; the same mathematical local closure has the expected derivative/curvature.",
+  "alternative": "The independent closure disagrees with native primal or AD, requiring equation/primitive correction before more integration.",
+  "background_reference": 1e-08,
+  "decimal_precision": 70,
+  "reference_control_derivative_radius": "1e-7",
+  "physics": "Same four all-mean physical viscosities, homogeneous midpoint shear source, CN momentum/tracers, linearEOS, conservative native-Wtransport and exact forced-linear TKE endpoint/mean. Unique background interface2constraint solved as equality. Native input Nsqr retained as stored; ideal exact root replaces finite bracket only in this independent reference.",
+  "criteria": {
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "native_energy_rtol": 1e-11,
+    "native_energy_atol": 1e-16,
+    "derivative_relative": 0.002,
+    "minimum_Taylor_order": 1.8,
+    "normalized_root_residual": "1e-48",
+    "physical_balance_absolute": "1e-45"
+  },
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1000,
+    "maximum_root_solves": 11,
+    "maximum_residual_evaluations": 2500,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Verify homogeneous physical profiles, frozen source/runtime inputs, series calibration and baseline native agreement before rays. Stop on root/positivity/physical/native/derivative mismatch or budget. No full trajectory, adoption or replacement of native full37step Taylor failure."
+}

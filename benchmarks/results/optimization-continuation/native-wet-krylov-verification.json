@@ -1,0 +1,178 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wet_krylov_verification.py",
+    "sha256": "1521600c0490fb58c5f51a40c9ea77cb097a3346b33d8af5fe3e635564a439ab"
+  },
+  "geometries": [
+    {
+      "dry_cell": true,
+      "coordinates": 912,
+      "active": 735,
+      "omitted": 177,
+      "checked_columns": 0,
+      "solves": [
+        {
+          "transpose": false,
+          "full_residual": 3.9386122430606655e-10,
+          "reduced_residual": 3.9391282192251957e-10,
+          "solution_maximum_difference": 1.9133999940024182e-15,
+          "diagnostics": {
+            "transpose": false,
+            "residual": 3.9391282192251957e-10,
+            "info": 0,
+            "attempts": [
+              {
+                "method": "GMRES",
+                "residual": 3.9391282192251957e-10,
+                "info": 0
+              }
+            ],
+            "state_coordinates": 912,
+            "krylov_coordinates": 735
+          }
+        },
+        {
+          "transpose": true,
+          "full_residual": 8.396909327153718e-10,
+          "reduced_residual": 8.397569511589784e-10,
+          "solution_maximum_difference": 1.540412762623955e-14,
+          "diagnostics": {
+            "transpose": true,
+            "residual": 8.397569511589784e-10,
+            "info": 0,
+            "attempts": [
+              {
+                "method": "GMRES",
+                "residual": 8.397569511589784e-10,
+                "info": 0
+              }
+            ],
+            "state_coordinates": 912,
+            "krylov_coordinates": 735
+          }
+        }
+      ],
+      "stability": {
+        "full_radius": 0.40960000000000396,
+        "reduced_radius": 0.4096000000000006,
+        "full_error": 4.1962886436319255e-15,
+        "reduced_error": 1.1287136307182445e-15,
+        "diagnostics": {
+          "requested_eigenpairs": 4,
+          "arnoldi_vectors": 120,
+          "max_iterations": 1000,
+          "state_coordinates": 912,
+          "krylov_coordinates": 735,
+          "omitted_zero_eigenvalues": 177,
+          "stopping": "converged",
+          "operator_calls": 122,
+          "eigenvalues": [
+            [
+              0.3978455128544981,
+              0.0
+            ],
+            [
+              0.39358048381742244,
+              0.0
+            ],
+            [
+              0.4096000000000006,
+              0.0
+            ],
+            [
+              0.40959999999999946,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "dry_cell": false,
+      "coordinates": 912,
+      "active": 777,
+      "omitted": 135,
+      "checked_columns": 0,
+      "solves": [
+        {
+          "transpose": false,
+          "full_residual": 5.022758864473038e-10,
+          "reduced_residual": 5.023686651977605e-10,
+          "solution_maximum_difference": 1.9422397717905326e-15,
+          "diagnostics": {
+            "transpose": false,
+            "residual": 5.023686651977605e-10,
+            "info": 0,
+            "attempts": [
+              {
+                "method": "GMRES",
+                "residual": 5.023686651977605e-10,
+                "info": 0
+              }
+            ],
+            "state_coordinates": 912,
+            "krylov_coordinates": 777
+          }
+        },
+        {
+          "transpose": true,
+          "full_residual": 5.765214957671731e-10,
+          "reduced_residual": 5.768992207661337e-10,
+          "solution_maximum_difference": 1.458360342210252e-14,
+          "diagnostics": {
+            "transpose": true,
+            "residual": 5.768992207661337e-10,
+            "info": 0,
+            "attempts": [
+              {
+                "method": "GMRES",
+                "residual": 5.768992207661337e-10,
+                "info": 0
+              }
+            ],
+            "state_coordinates": 912,
+            "krylov_coordinates": 777
+          }
+        }
+      ],
+      "stability": {
+        "full_radius": 0.40960000000000063,
+        "reduced_radius": 0.4096000000000015,
+        "full_error": 9.071256237358595e-16,
+        "reduced_error": 1.732540892147718e-15,
+        "diagnostics": {
+          "requested_eigenpairs": 4,
+          "arnoldi_vectors": 120,
+          "max_iterations": 1000,
+          "state_coordinates": 912,
+          "krylov_coordinates": 777,
+          "omitted_zero_eigenvalues": 135,
+          "stopping": "converged",
+          "operator_calls": 122,
+          "eigenvalues": [
+            [
+              0.4096000000000015,
+              0.0
+            ],
+            [
+              0.4095999999999998,
+              0.0
+            ],
+            [
+              0.3910949292686095,
+              0.0
+            ],
+            [
+              0.3887073356698717,
+              0.0
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "completed_case": false,
+  "seconds": 46.11044288199628,
+  "scope": "Full and reduced four-step native linear, transpose and stability solves agree at closed and opened partial-cell geometries, retaining the full native residual gates. This verifies the reduced solver on this fixture; no global case is accepted."
+}

@@ -1,0 +1,101 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "first": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/result.json",
+    "sha256": "0c248f0d57cf40642767780daafbf517d094cb0f3d5791856ad7e9f180410980"
+  },
+  "second": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/result.json",
+    "sha256": "2d03f8f7053055cdd28fdef17e1e52720d9be2e66418fdb4d35eef49584a02ab"
+  },
+  "cumulative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-energy-audit-v1-cpu/result.json",
+    "sha256": "31daa09ad2d8641f26120c323867fc00e74b67edbb1b0f04c1978f917da76a40"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_viscosity_work_replay_v1.py",
+      "sha256": "2540a8942e1b23403c6e6b7b4f1cfb9e9aa0354af916c224bb10dc595f7e1172"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_prepared_pair_prospective_replay_v1.py",
+      "sha256": "0c6c2f449bc112581f55d2c408ed26e53866b1068ff58dbd1328c99af398c395"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective/benchmarks/ad_demos/prepared_pair.py",
+      "sha256": "723845b43ad4085ba192596458df04ff2edce4a66b0f36d61aab4741f57c161c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "a4b593059264ff1884c8fd867abfb0e083a990582aeb9235d25b05ca0990d2cf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_replay_v1.py",
+      "sha256": "0ee06c10eebe804daa5818d628860d036dc8af2f7bbdf06bdaaf077b4bdaf4f6"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_prepared_pair_prospective_signed_v1.py",
+      "sha256": "7e9cdb9910029d6d72bb36d3f9b64b9a0bdd50d59eb68af3ffe2a82e3101092f"
+    }
+  ],
+  "original_controls": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-original-controls-decision-v1.json",
+    "sha256": "ee800404f7e2a866dfb56dad1c15de71afafb44e973cf35fa02dd3ce33de1cbf"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_signed_v1.py",
+    "sha256": "1d3e80ef552e86762e8e58ec8da5e56119fce524270b1f72145a08e27e8654a8"
+  },
+  "controls": [
+    -0.001,
+    0.001
+  ],
+  "baseline_proof": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-baseline-decision-v1.json",
+    "sha256": "ab49dfe9d1adc3a609b016a085a089a2dd2bb91b6579f924eed68628d14a5f5c"
+  },
+  "negative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-negative-v1-cpu/result.json",
+    "sha256": "ef167eef6e3f33467e6534ab5a06144ab6e2866c3650804333ccbe042c18bfa0"
+  },
+  "question": "Does the reusable advance reproduce the same two physical intervals for both original signs?",
+  "method": "Regenerate both original large signed trajectories at the coarse clock with the tested reusable entry point. Compare each short forecast, full forecast, work phase and corrected state against the independent signed reference values. Preserve the exact inherited velocity and thermodynamic state.",
+  "criteria": "Same original branch, moment, and 0.01 J independent physical work bounds, exact face velocities, and 16-iterate limit. No new physics or perturbation scale.",
+  "budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 1200,
+    "reserve_miB": 1500,
+    "physical_roots": 40,
+    "momentum_stages": 48,
+    "macro_intervals": 4
+  },
+  "stop_rule": "First signed physical, state or derivative-related reference miss stops before implementation of a reusable trajectory derivative.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-signed-v1-sources.zip",
+    "sha256": "a16e30167c2a35e0b768229e747b295b83456c0bffafe0330d6c37bd5eea59ca"
+  }
+}

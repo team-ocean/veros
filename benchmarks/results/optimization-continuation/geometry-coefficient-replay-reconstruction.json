@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_coefficient_replay_reconstruction.py",
+    "sha256": "159e2674800e1f750a940ba577af9646d0d5f7838aa1da70f9428325e0d8234a"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-transpose-observer-verification.json",
+      "sha256": "3d72680579ddbdbffe471abfb39215a85e4febd8425b97e4e043081d4dc44dd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-observer-gpu/result.json",
+      "sha256": "0dbd435d2742cae659b0da58f6f7894464b8a7e400d7555abe94f52364957600"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-mixing-construction-reduction-gpu/result.json",
+      "sha256": "bfdea645ccc63a35fd0b6a847be805e821ded18940d718e9b358715e9653a21b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-jvp-gpu/result.json",
+      "sha256": "ca5dfc4b5611cbdfbfac3c89e499c90cb692b73430d7848e6b1c72697217ee8c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-seed-partition-gpu/result.json",
+      "sha256": "524c9b844dc9e97e5e7198fc2d685e03804359299e13a7f7b4f90ebfcb7728b7"
+    }
+  ],
+  "observer_gradient_replay_bitwise": true,
+  "changed_effective_redi_coefficients": 6409,
+  "coefficient_counting_threshold": 1e-12,
+  "flattened_native_interior_shape": [
+    90,
+    40,
+    15
+  ],
+  "changed_flat_index_modulo_four_counts": [
+    0,
+    6409,
+    0,
+    0
+  ],
+  "all_substantial_changes_decrease_coefficient": true,
+  "maximum_coefficient_difference": 0.0024114913758167523,
+  "diagonal_reconstruction_maximum_error": 2.220446049250313e-16,
+  "upper_reconstruction_maximum_error": 1.3877787807814457e-17,
+  "samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "observed_matrix_derivative": -602.3063542265411,
+      "original_native_tracer_gradient": -602.306354226541,
+      "ordinary_matrix_derivative": -602.09133229843
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "observed_matrix_derivative": -21.871767922830394,
+      "original_native_tracer_gradient": -21.871767922830387,
+      "ordinary_matrix_derivative": -22.144508668192515
+    }
+  ],
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.06080729904351756,
+  "scope": "Observed native Redi transpose operands consistently represent a different effective diffusivity. Their independently solved history derivatives reproduce the wrong native tracer gradients. All substantial coefficient changes occur at flattened interior index modulo four equal to one. This regular lane pattern narrows compiled execution diagnosis but does not identify a compiler pass or prove whether K33 calculation or matrix construction first differs."
+}

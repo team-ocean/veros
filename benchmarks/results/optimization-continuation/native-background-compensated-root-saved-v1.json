@@ -1,0 +1,420 @@
+{
+  "status": "verified",
+  "checks": 381,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "reference_root_solves": 8,
+  "reference_evaluations": 272,
+  "coupled_increment_root_admitted": true,
+  "trials": [
+    {
+      "family": "ideal",
+      "epsilon": 0.001,
+      "sign": -1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "2.423538484685413779395E-83",
+      "reference_change_J_decimal": "1.129621810703092382365380238046534477839403068948981131609788122741045427974415",
+      "response_error_J_decimal": "4.83314383907123803974022932136129143868390211877258954572025585E-16",
+      "error_to_curvature_ratio": 6.780005230234396e-05,
+      "coefficient_increment_relative_error": 2.5321267809034202e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880826048549E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.459489826256472e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 2.8652287990562536e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 1.496480376745497e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 2.2089298907689955e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 3.836221153133302e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 6.126505472497916e-16
+        }
+      ]
+    },
+    {
+      "family": "ideal",
+      "epsilon": 0.001,
+      "sign": 1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "2.388213479172593578548E-83",
+      "reference_change_J_decimal": "-1.129621810688835331891637276329978777004030675066101530493547193766706006457172",
+      "response_error_J_decimal": "-4.9705890608548239396976682215558898469506452806233293993542828E-17",
+      "error_to_curvature_ratio": 6.972815408205439e-06,
+      "coefficient_increment_relative_error": 3.784406647013126e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880826048550E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 2.624529586570354e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 4.3906067191599873e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 1.4930715860121183e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.194243708561065e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 6.980214499186964e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 7.791411677427052e-16
+        }
+      ]
+    },
+    {
+      "family": "ideal",
+      "epsilon": 0.0003,
+      "sign": -1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "1.57456059689706929E-87",
+      "reference_change_J_decimal": "0.338886543209430706159811559608629177047757532115824112367316483719047439949538",
+      "response_error_J_decimal": "-2.6613510324658550525738744165416605362367316483719047439949538E-17",
+      "error_to_curvature_ratio": 4.148202614797392e-05,
+      "coefficient_increment_relative_error": 2.5147846036692687e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880822771874E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 2.7236007530537815e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 2.498338697701327e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 1.0232400786019427e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 4.625438619094352e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 3.128637178240232e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 6.098015338310352e-16
+        }
+      ]
+    },
+    {
+      "family": "ideal",
+      "epsilon": 0.0003,
+      "sign": 1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "1.55298916455434332E-87",
+      "reference_change_J_decimal": "-0.338886543208147571617174693192340571555736385008728111384743738917804801459949",
+      "response_error_J_decimal": "-2.3179567248343970488634464420655334388615256261082195198540051E-17",
+      "error_to_curvature_ratio": 3.6129597447878075e-05,
+      "coefficient_increment_relative_error": 4.92844772372644e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880822771872E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.885548894923408e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 1.2355616950693706e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 2.472677441002334e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 2.0479812875906703e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 2.3903221513951735e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 1.7052457792382935e-16
+        }
+      ]
+    },
+    {
+      "family": "actual_input",
+      "epsilon": 0.001,
+      "sign": -1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "2.423541443026064719440E-83",
+      "reference_change_J_decimal": "1.129621810703065007328427019080302825969176562073900973782623379695841444845277",
+      "response_error_J_decimal": "1.02775721497176525035101456372496411526217376620304158555154723E-16",
+      "error_to_curvature_ratio": 1.4472924598272558e-05,
+      "coefficient_increment_relative_error": 1.5127137655467544e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880826048553E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 3.80739477008538e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 2.2769609062896333e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.584536993984054e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 5.762904366454864e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 4.887833156387099e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 7.145539540036865e-16
+        }
+      ]
+    },
+    {
+      "family": "actual_input",
+      "epsilon": 0.001,
+      "sign": 1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "2.388214207977493953764E-83",
+      "reference_change_J_decimal": "-1.129621810688621076602422157488456055240782710544776407040294427287180553417871",
+      "response_error_J_decimal": "1.90093251852853847726898344966404151407040294427287180553417871E-16",
+      "error_to_curvature_ratio": 2.5888775326446986e-05,
+      "coefficient_increment_relative_error": 1.9285989652935363e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880826048551E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 4.120438992861364e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 3.242170687800057e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 3.0983257451763485e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 2.6972239947437762e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 7.472287386154691e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 6.308718237916646e-16
+        }
+      ]
+    },
+    {
+      "family": "actual_input",
+      "epsilon": 0.0003,
+      "sign": -1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "1.55984507729990053E-87",
+      "reference_change_J_decimal": "0.338886543209441199923976867502484373664163814385134565045543731795933375882879",
+      "response_error_J_decimal": "2.6741058306434728302145696415107052934954456268204066624117121E-17",
+      "error_to_curvature_ratio": 4.100949392783364e-05,
+      "coefficient_increment_relative_error": 3.226649308213633e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880822771872E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 1.727211103516981e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 1.085949781690673e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 1.131833851155202e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 1.7050063663851581e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 2.485818763740167e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 2.272140915742216e-16
+        }
+      ]
+    },
+    {
+      "family": "actual_input",
+      "epsilon": 0.0003,
+      "sign": 1,
+      "iterations": 3,
+      "normalized_reference_residual_decimal": "1.58229084690442515E-87",
+      "reference_change_J_decimal": "-0.338886543208158065381339921620595539573325323673278078151409287579442287493742",
+      "response_error_J_decimal": "-1.87556438421418503587480889153865784421848590712420557712506258E-16",
+      "error_to_curvature_ratio": 0.00029720640023743467,
+      "coefficient_increment_relative_error": 5.19727348402806e-15,
+      "limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880822771876E-24",
+      "fields": [
+        {
+          "field": "temp",
+          "relative_error": 2.565778869530562e-16
+        },
+        {
+          "field": "salt",
+          "relative_error": 0.0
+        },
+        {
+          "field": "u",
+          "relative_error": 1.586933678799274e-16
+        },
+        {
+          "field": "v",
+          "relative_error": 0.0
+        },
+        {
+          "field": "Nsqr",
+          "relative_error": 2.2007213660562738e-16
+        },
+        {
+          "field": "energy",
+          "relative_error": 2.388099968393832e-16
+        },
+        {
+          "field": "mean",
+          "relative_error": 2.772015645295543e-16
+        },
+        {
+          "field": "production",
+          "relative_error": 2.247444053328121e-16
+        }
+      ]
+    }
+  ],
+  "maximum_response_error_J": 4.833143839071238e-16,
+  "maximum_error_to_curvature_ratio": 0.00029720640023743467,
+  "local_Taylor_orders": [
+    {
+      "family": "ideal",
+      "sign": -1,
+      "order": 2.000175370826925
+    },
+    {
+      "family": "ideal",
+      "sign": 1,
+      "order": 1.9999396387637427
+    },
+    {
+      "family": "actual_input",
+      "sign": -1,
+      "order": 1.983388803968364
+    },
+    {
+      "family": "actual_input",
+      "sign": 1,
+      "order": 2.038473738390454
+    }
+  ],
+  "independent_precision": 90,
+  "decision": "Coupled binary64increment solves preserve the native baseline reserve and resolve original-radius local curvature. Admit a full selected37step compensated-response experiment; original native Taylor/reverse/adoption gates remain failed or unadmitted.",
+  "scope": "Independent90digit augmented moments and absolute residual-preserving roots, initialized at baseline without producer increments. Shared frozen CN/root equations. Conditional first limiting native substep only.",
+  "original_full37step_native_Taylor_gate_cleared": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_root_saved_v1.py",
+    "sha256": "b798dac4cce2a8622af3a201a9e4df5293ad5c0cba591414a63f0b5d456a169b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-saved-v1-specification.json",
+    "sha256": "69afc62410c51ddf8cdcd1002f1ea8c01a05ec9997baa5158583745d7ba75212"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-v1.json",
+    "sha256": "e06cc72d6c28da8369302a6087852287d216a3d64eee918c1e492fea8cd1ee78"
+  },
+  "seconds": 0.2011777260049712
+}

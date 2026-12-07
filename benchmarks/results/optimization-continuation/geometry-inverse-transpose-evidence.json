@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_inverse_transpose_evidence.py",
+    "sha256": "5442607e5754f26ca40861e1f30b31a75ed1c346ef12841ee4fde72f43ebd623"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-deterministic-gpu-serial-compile/result.json",
+      "sha256": "be0c7d9598b97e2282d5cd56c17a55136a18d68b5374f4c3a4967621f2c5ddc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-deterministic-gpu-serial-compile-guard.json",
+      "sha256": "0a79db7bdbda61601b9ecc81026d5f71546dbd4b6d722b763fcd9a2f8e636469"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-contractions.json",
+      "sha256": "11aedb1e07e8ea83be0c2feacd635d86d6cc24172ea7b41de687391897939a70"
+    }
+  ],
+  "failed_gate": "forward/reverse directional derivative",
+  "original_rtol": 1e-05,
+  "original_atol": 1e-09,
+  "loss_jvp": -2.5194621897901315,
+  "loss_vjp": -2.5229610866411996,
+  "loss_transpose_gap": -0.0034988968510680785,
+  "window_transpose_gap_sum": -0.0034988968510687446,
+  "gap_accounting_residual": 6.661338147750939e-16,
+  "initial_control_pullback_difference": 1.3322676295501878e-15,
+  "bitwise_endpoint_fields_per_window": [
+    124,
+    124,
+    124
+  ],
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Verify the terminal full-case numerical failure and bind saved tangents, cotangents and contraction results. Window discrepancies account for the loss transpose gap; initial control contraction and checkpoint endpoint replay agree. This does not identify a unique timestep primitive or accept the case."
+}

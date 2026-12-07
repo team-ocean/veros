@@ -1,0 +1,27 @@
+{
+  "commitment": "D3 / A2",
+  "question": "Can the original phase-zero global adjustment map be reproduced independently of the day-10 geometry trajectory, and which state transformations does a transpose reference need to include?",
+  "parent": "global-equilibrium-prepared-linear-gpu/result.json",
+  "parent_sha256": "9818aa400a115e6a2220e22c7047b289e579c580ef1da5f84214ba5f160a3ad0",
+  "producer_sha256": "c2f6d4d83c5f0c33d02ac9b92a1012690ca1693ae9bdf59137d3fbe0aeeeeda9",
+  "method": "Restore only the source snapshot, CUDA extensions, forcing assets, settings and packed iteration-3600 state of the original steady adjustment audit. Run one OceanMap mapping using the existing phase-zero input vector. Require bitwise match of its packed output and equal original residual. Save the pre-step histories, masks, pressure inputs and gauge, rebuilt density fields, and phase-zero wind stresses. Independently reconstruct scaled histories, gauge and forcing from saved data, retaining the exact original finite-difference and root decisions. Report complete TKE slot support separately from padding and quantify negative current-slot TKE before and after the map.",
+  "decision": "If native replay or independent reconstruction fails, retain the discrepancy and withhold the archive as a phase-matched reference. If they pass, admit the ordinary phase-zero mapping as a reference for this exact caller and preparation only. An expensive transpose stage requires a separate hypothesis and does not change the root, physical, or implicit-inference gates.",
+  "budget": {
+    "maximum_ocean_steps": 1,
+    "maximum_ocean_products": 0,
+    "timeout_seconds": 160,
+    "memory_mib": 5000,
+    "reserve_mib": 1500,
+    "payload_bytes": 32000000
+  },
+  "snapshot_sha256": "42b21e257579b139033e5324ae7c44cddac23407cebd139b07e8bb9f332c9398",
+  "interrupted_attempt": {
+    "launcher_exit": 143,
+    "guard_result_present": false,
+    "native_result_present": false,
+    "source": "global-adjustment-phase-zero-v1-specification.json",
+    "log": "global-adjustment-phase-zero-v1-guard.log",
+    "log_sha256": "ec7ce459fd2c77fdd8d3e5f7e5b956098c844ae480910b595d5611ec5a0c5fb6",
+    "observed_completed_steps": null
+  }
+}

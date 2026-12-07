@@ -1,0 +1,119 @@
+{
+  "status": "omitted_TKE_transport_resolved_and_positive_coupled_reference_verified_native_implementation_pending",
+  "question": "Does the short moving-water fixture expose omitted turbulence-energy transport, and can it be recoupled without violating original energy/mixing criteria?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-three-step-circulation-decision-v1.json",
+    "sha256": "3dcc160433f5eaf6b91ba165d157391fddc9466193ebc1047f7e34db1c855d21"
+  },
+  "diagnostic": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-screen-v1.json",
+      "sha256": "bf718eb3abd9dbff002086abba7e808b8c90e98e8852b152f115cdc01a783858"
+    },
+    "operator": "Native conservative Wgrid upwind spatial flux, independently reconstructed by donor-face generator and flux divergence. Centered and upwind-diffusive pieces separately recorded.",
+    "points": "Saved first interval at baseline and original+.001circulation control; no new native steps or AD.",
+    "projection_maximum_error": 5.551115123125783e-16,
+    "operator_maximum_divergence_error": 8.271806125530277e-25,
+    "baseline_energy_redistribution_J": 12603205568.293676,
+    "baseline_centered_redistribution_J": 691200000.0000014,
+    "baseline_upwind_diffusion_redistribution_J": 12394405568.293676,
+    "diffusive_to_centered_magnitude_ratio": 17.93172101894336,
+    "conditional_constitutive_root_residual": 0.006394809379438204,
+    "original_root_limit": 1e-10,
+    "conditional_response_shift_J": -246.4794921875,
+    "scope": "Frozen-coefficient diagnostic only. No recoupled trajectory or physical-adoption inference. Most exchange in this2cellfixture is tied to upwind diffusion; no spatial-accuracy claim."
+  },
+  "coupled_reference": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-reference-v1.json",
+      "sha256": "08b20d625f9e83888b436da2e48204d6345256a435a247e701bd71a13056404c"
+    },
+    "solutions": 4,
+    "residual_evaluations": 146,
+    "native_steps": 0,
+    "native_AD_calls": 0,
+    "method": "Dense native-form CNtracer/friction/source and joint conservative16node energy generator; exact affine exponential moments, complex-step Jacobian local roots, and separate ODEendpoint/mean/root checks. Background remains ample at these first-interval points.",
+    "maximum_root_residual": 2.640671775484974e-16,
+    "maximum_physical_bank_relative_error": 1.3855082214972673e-16,
+    "maximum_global_energy_residual_J": 5.881634712219238,
+    "minimum_original_global_recovery_bound_J": 6954.4499241036265,
+    "first_interval_responses_J": {
+      "omitted": 8943.136962890625,
+      "native_upwind": 8696.9287109375
+    },
+    "transport_response_shift_J": -246.208251953125,
+    "shift_fraction_of_no_transport_response": 0.027530412759500543,
+    "maximum_viscosity_shift_fraction": 0.0064426222247864675,
+    "original_physical_criteria_passed": true
+  },
+  "scientific_decision": "Omitted conservative TKEadvection is active at the existing point and changes its first-interval circulation response in a recoupled reference. A nearby positive, energy-consistent root exists at both original inputs. This makes a bounded native implementation test actionable; simply extending the no-advection trajectory cannot establish that physics.",
+  "limits": [
+    "Reference first interval only, same two original inputs. No native implementation, sensitivity, time accuracy, longer trajectory or physical adoption is newly admitted.",
+    "Native upwind spatial flux is used, with exact joint moment time integration as a separately declared research formulation. Native explicit ABtransport timing is not being validated.",
+    "The coarse periodic2celltest is dominated by upwind-diffusive exchange. Spatial resolution and a more discriminating flow remain necessary before physical interpretation.",
+    "Local converged positive roots do not establish global uniqueness. No threshold change, clipping or new energy supply is introduced.",
+    "V13three-step response and paired time screen remain valid only for their no-TKEadvection model. Original funding Taylor failure and all35case classifications persist."
+  ],
+  "cost": {
+    "guarded_seconds": 1.2405255459998443,
+    "peak_process_tree_mib": 74.5703125,
+    "native_steps": 0,
+    "native_AD_calls": 0,
+    "conditional_moment_solves": 6,
+    "reference_local_roots": 4,
+    "residual_evaluations": 146,
+    "components": [
+      {
+        "stem": "background-tke-transport-screen-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-screen-v1-guard.json",
+          "sha256": "fdb23bfc9da4bd2869fb869c8c8b13ba41c5ae337578bbdf0c64fcb4f38e8905"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 66.30078125,
+          "seconds": 0.6206715959997382
+        }
+      },
+      {
+        "stem": "background-tke-transport-reference-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-reference-v1-guard.json",
+          "sha256": "05b4e36faabf5e5c1cbedc43c23993728f900eb140eb73f3d1adf9d6ed19b61f"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 74.5703125,
+          "seconds": 0.6198539500001061
+        }
+      }
+    ],
+    "separate_CI_compatibility_guarded_seconds": 1.0447640880011022
+  },
+  "engineering": {
+    "storage_contribution": "Saved in existing draft PR881as17fe0884; no new research-policy PRclaim.",
+    "test_runner_fix": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-pytest-compatibility-publication-v1.json",
+      "sha256": "0d9022239cb0f5fff52f923cc7ac8cadef3b2a5b89244d0c1f0bb15f3e9154b6"
+    },
+    "latest_head": "0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "NumPy_CI": "both pass",
+    "JAX_CI": "two jobs still running"
+  },
+  "ledger_reassessment": "D4native conservative-transport implementation is newly actionable. D5/I2/I5/A1and G2/G3/G4remain unchanged; no inference/annual/global/geometry restart follows.",
+  "next_action": "Implement one separately versioned native research interval with conservative TKEtransport, using the verified full16unknown coupled reference as the target. Reuse native Wvelocity projection and upwind spatial flux operator on incoming velocity; put that conservative generator into joint endpoint/mean TKEenergy moments, with the existing CNtracer/friction/source, finite background bank, rates and constitutive root. Exact moment timing is a declared research alternative to native explicit ABtransport, not a default replacement. Preserve V13and all prior evidence. Use exactly the saved baseline and original+.001circulation initial inputs. Freeze sources/runtime/physics/response and max2native steps, noAD,120s3000MiB before running. Capture complete carry and operator diagnostics needed to compare every physical coefficient/state/source/work and all original root/bank/PE/inventory/cap/positivity/global budgets against the independent reference. Handle halo ownership explicitly; record complete carry schema. Stop first mismatch and repair without clipping or new scales/tolerances. Derivatives, time/spatial accuracy and longer/source/global adoption remain subsequent gates. Keep checking draft PR881head0ad4905aJAXjobs for attributable failures; no merge.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_prior_evidence": "unchanged and retained"
+  }
+}

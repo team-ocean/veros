@@ -1,0 +1,32 @@
+................FF                                                       [100%]
+=================================== FAILURES ===================================
+_ test_energy_diagnostic_uses_native_velocity_and_occupied_tracer_volumes[False] _
+test/friction_energy_test.py:145: in test_energy_diagnostic_uses_native_velocity_and_occupied_tracer_volumes
+    np.testing.assert_allclose(result.k_m, kinetic, rtol=1e-12, atol=1e-9)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-12, atol=1e-09
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 97229812.98467422
+E   Max relative difference among violations: 0.26408103
+E    ACTUAL: array(4.654116e+08)
+E    DESIRED: array(3.681817e+08)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_ test_energy_diagnostic_uses_native_velocity_and_occupied_tracer_volumes[True] _
+test/friction_energy_test.py:145: in test_energy_diagnostic_uses_native_velocity_and_occupied_tracer_volumes
+    np.testing.assert_allclose(result.k_m, kinetic, rtol=1e-12, atol=1e-9)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-12, atol=1e-09
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 1.60250178e+08
+E   Max relative difference among violations: 0.52513257
+E    ACTUAL: array(4.654116e+08)
+E    DESIRED: array(3.051614e+08)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/friction_energy_test.py::test_energy_diagnostic_uses_native_velocity_and_occupied_tracer_volumes[False]
+FAILED test/friction_energy_test.py::test_energy_diagnostic_uses_native_velocity_and_occupied_tracer_volumes[True]
+2 failed, 16 passed, 9 deselected in 28.52s

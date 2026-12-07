@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_hour_decision_v1.py",
+    "sha256": "04675b77ae9776b0aa071080778d784ced927236f6e43ddf8669b860406b8d4e"
+  },
+  "independent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-saved-v1.json",
+    "sha256": "a6400a00f8565ca407d81cb00e31441ab13e61ba51812d8db21e0cbcf2fa720a"
+  },
+  "local_preflight_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-preflight-saved-v1.json",
+    "sha256": "ae84b3b5403ec8aa1d124984f2f23051d7d546182e17c9edacc9626da2522fdd"
+  },
+  "primary_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-specification.json",
+    "sha256": "7f2cce7c667b7f4fb6524bdd7277c90e89a8c5b1bfdd11e3886fd07897450844"
+  },
+  "preserved_counter_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v1-cpu/result.json",
+    "sha256": "f47db50e5b53387cb1e058b41524ce43f261d9de515fc610233cd09ef9f99c11"
+  },
+  "finding": "Complete256step nonlinear one-hour sensitivities pass for the original two log controls and60outputfeatures. Both seeded complete-carry checkpoint contractions and all16original final FDgroup gates pass. All auxiliary saved intermediate feature gates also pass, with2048ordinary physical FDpairs independently reconstructed.",
+  "physical_scope": "Amplified initial energy1e4, homogeneous unsheared linear-EOS tile, dt14.0625s; prior temporal refinement realizes1.130%stratification change. Same model and all original physical/product/finite-scale tolerances.",
+  "replay_scope": "All145initial/canonical/checkpoint endpoint fields verified from raw arrays. Per-step canonical replay is a frozen-source audited runtime monitor against the independently verified ordinary trajectory.",
+  "completed": "Scoped full-hour derivative-composition prerequisite (D3-D5) for this research case, not original matrix promotion.",
+  "remaining": "Useful optimizer-scale prediction, resolved shear production, transported banks, nonlinear EOS, active boundaries, global root uniqueness and production adoption remain open for the coupled policy. Original signed-energy, hourly, grid and annual failures are unchanged.",
+  "FD": [
+    {
+      "control": 0,
+      "epsilon": 0.001,
+      "final": {
+        "step": 256,
+        "errors": [
+          3.2278029643847874e-08,
+          3.397261056138977e-10,
+          6.085631343796587e-15,
+          1.376339783157934e-10
+        ],
+        "norms": [
+          0.19429347474068157,
+          8.848017457236512e-16,
+          2.3210271432018455e-08,
+          0.0007753064991792808
+        ],
+        "groups_pass": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "control": 0,
+      "epsilon": 0.0003,
+      "final": {
+        "step": 256,
+        "errors": [
+          2.8285633674140997e-09,
+          6.043093603360598e-10,
+          5.530991971133418e-16,
+          1.2763538098132662e-11
+        ],
+        "norms": [
+          0.19429347474068157,
+          8.848017457236512e-16,
+          2.3210271432018455e-08,
+          0.0007753064991792808
+        ],
+        "groups_pass": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "control": 1,
+      "epsilon": 0.001,
+      "final": {
+        "step": 256,
+        "errors": [
+          6.564565273951148e-06,
+          9.61198171623931e-11,
+          9.403955318804258e-12,
+          3.1356644532670335e-09
+        ],
+        "norms": [
+          39.38728226577059,
+          1.1989635270357571e-15,
+          3.0659560513818294e-07,
+          0.09891923240388198
+        ],
+        "groups_pass": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "control": 1,
+      "epsilon": 0.0003,
+      "final": {
+        "step": 256,
+        "errors": [
+          5.909251224629274e-07,
+          4.4876221983129137e-10,
+          8.463545933787197e-13,
+          2.8260635140917367e-10
+        ],
+        "norms": [
+          39.38728226577059,
+          1.1989635270357571e-15,
+          3.0659560513818294e-07,
+          0.09891923240388198
+        ],
+        "groups_pass": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "transpose": [
+    {
+      "steps": 1,
+      "gradient": [
+        -8266.555165505828,
+        568.9146813891347
+      ],
+      "independent_contractions": [
+        -8266.555165505828,
+        568.9146813891346
+      ],
+      "forward_seed_product": [
+        -8266.555165505826,
+        568.9146813891343
+      ]
+    },
+    {
+      "steps": 256,
+      "gradient": [
+        0.021795395883435653,
+        -5.155730137956688
+      ],
+      "independent_contractions": [
+        0.021795395883435653,
+        -5.155730137956689
+      ],
+      "forward_seed_product": [
+        0.021795395883435754,
+        -5.155730137956696
+      ]
+    }
+  ],
+  "next_physical_prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-prediction-v1.json",
+    "sha256": "55ae2e362101100dba5d67bd6a7fd290122f7024929f8e444ee8419e8f1de5e0"
+  },
+  "next_action": "Separately specify and implement a process-local coupled-rate shear case that credits only actual native new-gradient viscous work to available TKE. Keep BE momentum damping as heat. Use predicted amplitude2.823689614268343 at the same first14.0625s step, targeting10%initial-bank production. Require native momentum/source parity to the fixed-viscosity prediction and independent KE/PE/TKE/work/heat/root/inventory checks before any longer flow or derivative run.",
+  "counter_repair": "V1omitted the primal recomputed in each reverse product from expected statistics and stopped after1step, before the complete hour. V2uses authoritative validate_schedule counts (1/1/1 and256/636/256 forward/recomputed/reverse) and saves measurements before assertions. The original V1report remains preserved; scientific/model criteria are unchanged.",
+  "costs": {
+    "local_preflight": {
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 2500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1299.1328125,
+        "seconds": 21.99195496199536
+      }
+    },
+    "local_verification": {
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.59375,
+        "seconds": 0.4167925249930704
+      }
+    },
+    "preserved_counter_failure": {
+      "resource_budget": {
+        "timeout_seconds": 360,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1794.11328125,
+        "seconds": 27.216126265004277
+      }
+    },
+    "complete_hour": {
+      "resource_budget": {
+        "timeout_seconds": 360,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1937.06640625,
+        "seconds": 129.3135896659951
+      }
+    },
+    "independent_complete_hour": {
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 47.5625,
+        "seconds": 25.649414141997113
+      }
+    }
+  },
+  "total_guarded_seconds": 204.58787755998492,
+  "decision": "Proceed to smallest resolved-shear energy-source composition after freezing its separate physical policy and experiment. No optimizer, decadal/global preparation or physical adoption is admitted."
+}

@@ -1,0 +1,89 @@
+{
+  "historical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "forced_pair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-pair-v2-cpu/result.json",
+    "sha256": "f248e6ec135dd9a14d7b43677874cb8a4ba1f38bff53f4f991cf3e2b516bf72d"
+  },
+  "paired_boundary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-cpu/result.json",
+    "sha256": "9d891034244cc5e34860d4af9eb406cf1744856954ecc97ba11b5aa5fdf0e476"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_storage_discriminator_v1.py",
+    "sha256": "13cebd68711d216bcb0cf4a89486d3abaf523f6f3b767da8816044d999413bc9"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_full_step_replay_v1.py",
+      "sha256": "9b95291377c2c3cf0955d8ad47b25e5353525f8e5e73e8a5d8517bacdcb205bb"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_full_step_audit.py.txt",
+      "sha256": "7b086cd3c29351f08f779864984a122946d447017608e00f54a931013a978bf6"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_full_step_saved_audit.py",
+      "sha256": "364542e4bfcddc952997191f26410696eabc3b6661c8fc8a19a1dc971b8e4aff"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_full_step_saved_audit_v1.py",
+      "sha256": "245c8a668956917c763281a5497c8e29674b5de3e07b65e93fa5b8c4ee584135"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_storage_discriminator_body.py.txt",
+      "sha256": "3dd52ee0bac0455cc523076e0fe73336bab580809305efcbc566fd49ad8b3a48"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_storage_discriminator.py",
+      "sha256": "473518214c9a01e4f4c019903909b8dfe78f30b5730d4777e1ec5fc7a8e226cb"
+    }
+  ],
+  "original_replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-cpu/result.json",
+    "sha256": "0aebb264e15981be13127d2fd7036512bc1cff6ec7628a461dedcd22bc8e5e1e"
+  },
+  "original_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-guard.json",
+    "sha256": "3d5cac05172f136936de83ee9bcf3a936a5e5ecbf979e0fa9d076044494b0405"
+  },
+  "original_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-guard.log",
+    "sha256": "ed1d81e22aed7a597e5bca676b38470ff2bcbca58b6c37410410430767dc6798"
+  },
+  "question": "Does native single-part storage explain the original pressure-energy failure, and does preserving the low part restore the full physical observers?",
+  "method": "Compare the actual retained T/S arrays and those same arrays with the lost compensation reattached. Use original independent pressure enthalpy, density mixing work and exact tracer inventory observers for both represented states. No model steps.",
+  "criteria": "Preserve the original pressure-energy allowance, .01 J work, and tracer inventory. A diagnostic positive does not claim a passing native rollout.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_mib": 768,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "physical_roots": 0
+  },
+  "stop_rule": "If restored compensation fails, diagnose other native boundary differences before changing the storage interface.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-storage-discriminator-v1-sources.zip",
+    "sha256": "0b5afa41ff68567e20dd972c25b6e6847e0af3bf0ddfb45dfd122c4ca5388e66"
+  },
+  "failed_storage_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-saved-audit-v1-cpu/result.json",
+    "sha256": "29f71611c1c828113fd4defd12a4ce24b3d948f9324fba5726e8f2f73b4bae0e"
+  }
+}

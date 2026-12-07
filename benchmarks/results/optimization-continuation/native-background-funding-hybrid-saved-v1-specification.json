@@ -1,0 +1,28 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_hybrid_saved_v1.py",
+    "sha256": "8b44d5c66932c427b5545c6d70c6e7c5375bbee6ae742f0c987edea03af92e23"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-v1-cpu/result.json",
+    "sha256": "57be5a8fdf8735f7938b9d27a689f130b9798573dbfd2f1c0c1850d90449b0ce"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-hybrid-v1-guard.json",
+    "sha256": "cb3cd0574a5368ba1adbabee0d8230606ab176d73f6704bd89c7adb069590a7c"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "question": "Does the matched first-interval intervention isolate the physical funding-effect timing discrepancy?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 42,
+    "reused_prefix_pairs": 4
+  },
+  "decision_rule": "Independent42physical pairs and exact fine-prefix carry. Compare hybrid physical-work effect with coarse/fine effects at threshold1percent of original predicted743.103526J. No forced attribution, finite-point or new scheme admission."
+}

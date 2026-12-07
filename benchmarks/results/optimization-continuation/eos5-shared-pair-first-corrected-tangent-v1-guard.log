@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "independent scheduled variation", "pair_work_slope_J": null, "pair_positive_secant_J": null, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_first_corrected_tangent_v1.py\", line 472, in <module>\n    for base, pos in zip(nominal[\"columns\"], positive[\"columns\"])\n                                             ~~~~~~~~^^^^^^^^^^^\nKeyError: 'columns'\n"}

@@ -1,0 +1,76 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_residual_ad_v1.py",
+    "sha256": "560337c5e58f16b68b98a20ab6b81f6c5d0a7b51e08d4ffe715b3f6f5ed205e2"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_conditional_v2.py",
+      "sha256": "c8c357522bbbe59a3c139f1ca9faf3baf187320ea89d95e2345aafdb297712d6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_cn_carry_v1.py",
+      "sha256": "2ef9e7814763982e59b7aaa657f074893bc6b3f7f9b5a8b2c826d241d5458bc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_stability_v2.py",
+      "sha256": "8da152280deb3bcc035f7bc125d84d5fe5f8552a02793d2c4baa90771a594c14"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py",
+      "sha256": "ebf6a4589c72fba139659e668a057eebfa7e1432e025cf084a7a2fd429871cd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_reverse_v1.py",
+      "sha256": "1bfd94a658656fc28ccb910c8369e6df07bb60b77312fb0b158c8ce11a84cab9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_piecewise_column_v2.py",
+      "sha256": "bd182a91ab9f2c4d81d68fa10afdc6ae4f74b84254791fd8315436d8aa395782"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_float64_v2.py",
+      "sha256": "371f51e86d1e155f54c370ced8ef7b32b8ce6a43bbff9b3cbf90eeb3a1f80c68"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "native_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-v1-cpu/result.json",
+    "sha256": "706e87ebbd7fd7a9bfc643ea6548eea50c002403df402c76fe1ff18abae3cd80"
+  },
+  "question": "Doesnativeconditionalmean-residualADincludeCN/EOS/shear/transport/fundingdependencecorrectlyinonefixeddirection?",
+  "hypothesis": "NativepreparedforwardADandcontinuous-eventreversecomposecorrectly;independentordinaryNumPy-longdoublemapspredictoriginalsignedchanges.",
+  "alternative": "MissingTDMA/EOS/branch/fundingderivativesorprecisionbreakoriginaltranspose/FD/Taylorchecks.",
+  "physics": "Sameacceptedsecondhalfandmeanbasepoint;qlogscalesall14muand13nontopkh. Onefixeddirectioncos(.37+.43j),unitmax;cotangentsin(.19+.71j),unit2norm. No newroot/controltrajectory. Finiteconditionalpointsarenotselfconsistentphysicalupdates.",
+  "criteria": "Originalprimalmoment1e-11/1e-16/root1e-13,transpose1e-5/1e-9,FD1e-8+.002normatbothsignedradii.001/.0003,Taylor>=1.8aboveroundoff. Independent80digitcoupledvariationremainsanextgate.",
+  "observer": "Normalizedconditionalmixingworkplusonefixedroot-residualcontraction,withNdependenceincluded.",
+  "independent_checks": "FourordinaryNumPylongdoubleCN/EOSpreparationsandseparatefloat64eventintegrations;zero nativeADoracles. SavedderivativesincludeallpreparationandCNfieldsforlatervariationalreference.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "native_JVP_compilations": 1,
+    "native_JVP_evaluations": 1,
+    "native_VJP_compilations": 1,
+    "native_VJP_evaluations": 1,
+    "ordinary_prepared_integrations": 4,
+    "root": 0,
+    "new_MP_solves_or_integrations": 0,
+    "full_native_steps": 0
+  },
+  "stop_rule": "Firstcompile/nonfinite/branch/primal/transpose/FD/Taylor/resourcefailure;no radius/direction/physics/tolerancechange. Ifpass,nextindependent80digitpreparationandcoupledvariationalequation,beforeimplicitrootcontrolAD."
+}

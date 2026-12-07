@@ -1,0 +1,38 @@
+{
+  "commitment": "M3 / G3",
+  "question": "Does the location dependence found in coupled smooth-front endpoints transfer to the saved fixed-density response through its final hour? How does the advection-off comparison change that conclusion?",
+  "competing_explanations": "The midpoint can be systematically easier to match, or its one-time coupled agreement can reflect that configuration or time only. The advection-off comparison tests the role of momentum advection within the saved prescribed-force configurations.",
+  "coupled_reference": "passage-aligned-section-v2.json",
+  "coupled_reference_sha256": "a809b633922219c51671e803ef2e3ab5837b7acfac810af166b33e71904e1f3a",
+  "sections_m": [60000, 65000, 70000],
+  "horizon_steps": 192,
+  "dt_seconds": 75,
+  "final_window_steps": 48,
+  "relative_error_gate": 0.1,
+  "oracle_rtol": 1e-12,
+  "oracle_atol_sv": 1e-12,
+  "parents": {
+    "prescribed_density": {
+      "report": "passage-prescribed-density-v1-gpu/result.json",
+      "report_sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070",
+      "verification": "passage-prescribed-density-verification-v1.json",
+      "verification_sha256": "3f943a2a773aeb00af5286d702f2c4e73c050327e6de9c3d220eb82af306a60e"
+    },
+    "prescribed_density_without_advection": {
+      "report": "passage-noadv-v2-gpu/result.json",
+      "report_sha256": "9fdf4f787f0fa7ebb89d4722f5ae88f6d0092cb58c7cbf6b69b0c2022d0ab1e3",
+      "verification": "passage-noadv-verification-v2.json",
+      "verification_sha256": "003c3e01633609f8fc7efd293da4a3465e79a8a81b7c4f334c9cef60388792cb"
+    }
+  },
+  "validation": "Verify report and array hashes, unchanged prescribed inputs and the same aligned wet geometry, 192 saved native west observations per run, algebraically independent east/west flux integrals, and bitwise terminal velocities. At zero reference flux keep the absolute comparison at the archive verification floor.",
+  "decision": "Report the fraction of final-hour steps and the final contiguous run passing all three original-scale directional tests separately at each cut. Transfer of location-sensitive agreement requires every final-hour midpoint to pass while at least one entrance fails at each of those steps. Advection-off results only constrain the diagnostic. An outcome on these retained paths cannot establish persistence on the absent coupled history or authorize changing the original entrance criterion.",
+  "budget": {
+    "timeout_seconds": 25,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "ad_calls": 0,
+    "gpu_calls": 0
+  }
+}

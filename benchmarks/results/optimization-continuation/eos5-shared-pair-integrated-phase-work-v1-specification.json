@@ -1,0 +1,189 @@
+{
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired",
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "EOS_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "controls": [
+    0.0,
+    0.001
+  ],
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/benchmarks/ad_demos/prepared_pair.py",
+      "sha256": "9ab1438df447ce9794de2f7ad888d3a7c66b12ee89e52c54d865c26f45c82a3c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "63ae00f3fe4fbaa539a23c393c46223e3d15c453ace7f71e7edb4ce9ed647e89"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_column_audit_v2.py",
+      "sha256": "cfc2aecae4c56e9d63aed1d8d9e6a80993f6c35bf3929ea823269880645dbd3e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_scheduled_audit_v1.py",
+      "sha256": "9ee072da8b86134205c3d5481ae36daadedd4ab460be9f6f26b96a4be606f23d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v2.py",
+      "sha256": "6e99ee29c888a3fde881003035279c09827d3879fcfbd9f74b9df00cc396971a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_carry_v1.py",
+      "sha256": "1a89554771af12a806b88975a34dd746dc79c73dcd845eafc88f6f34679561d8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_pair_observation_v1.py",
+      "sha256": "272337ef9635275eb3b568f3507af5b5e2d5dd64860a4dbd3c83236f4972fa27"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_refinement_v2.py",
+      "sha256": "91d84e4bdbd47f8a25a0db638c537ac4e2a562fd87aa69df940cbb733e68619f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_v2.py",
+      "sha256": "a6b0b117342aec4a99ea3fab920c4dd95b1eecb16b6924ff7d7651da5d822234"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_quarter_predictor_v1.py",
+      "sha256": "8f4abfa3196b9558d447c13b53ca38ab9f2a465397d46164febc3b6fae5d49db"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_predictor_v1.py",
+      "sha256": "ee6f34831bcde3fef3c5f59330e04b65d5799e03abce7a5fe3eee3ba63952911"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_quarter_schedule_v1.py",
+      "sha256": "37359bd89050c278f3ed52f654c525ebb6d2f274ef6d15070f6e0620bedff4ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_schedule_v1.py",
+      "sha256": "fabb1b26ee2a063f31996adf0fbd6b059ab5d8c67da0dbcdc66b45be3aeae445"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_quarter_schedule_v2.py",
+      "sha256": "80491914da07155ed2d964dfb9179ac5d49bbd95df92eb4955496b260b76b0ac"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py",
+      "sha256": "07d06d9c0e8e610ad5a979b18412dc7d6bf0110a0ed799e0b095ffbdb78b2967"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_quarter_shape_v2.py",
+      "sha256": "51915bfa806824adb8ef732b5656e588dd3365fdd2169b7cd714d1f775766fd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v2.py",
+      "sha256": "841955fdd58977351d1d555b3dea1edfa5bd27120788d2546cedb7fbde15f77e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_crossing_aware_ode_v1.py",
+      "sha256": "8f8d3f9cccbbe91be66f7b1af0cba670a967477d0184d808b833273484ccf93c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_quarter_shape_v3.py",
+      "sha256": "271fd24852cc77e0e086e9f7a092c78f0ce20fa953d2f673ad26cf1402edd9fc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v3.py",
+      "sha256": "01432832fdd1753a0805fabff8465d5245ac99257af4296da0e6c2a25b475635"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_quarter_self_refine_v1.py",
+      "sha256": "f53668085cf0c7fd0be7224ab6df9009bc0e1631749dd8510ea71d1086669dd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_self_refine_v1.py",
+      "sha256": "fa134e83d14b4ac2362fcd3e700fcd48037b34a3f9c3fb3747e101e1bc8d0bad"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_integrated_phase_work_v1.py",
+      "sha256": "a9caf639bd3a0f8a92fc048de002cc2d98ec18748d92ed71a47867b11b779e10"
+    }
+  ],
+  "independent_crossing_probe": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-localized-probe-v1-cpu/result.json",
+    "sha256": "1c694a6e471592ed5b00082148c1c73ed88f75aa080e8ff242d7ad0c25650a30"
+  },
+  "full_clock": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v3-cpu/result.json",
+    "sha256": "c5d8e3bc6ca237fe376a4227f836b80cb20f6c87e9a1c729a882264c697ef315"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_integrated_phase_work_v1.py",
+    "sha256": "863b9291f36210d1c8e4d4e312f3b315977a67f924cff11b66ae58504aca05be"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-timing-decision-v1.json",
+    "sha256": "944c22b99fbf6103d3a855c3b9474d4dd0589e204969cdc44f969189544c0ccf"
+  },
+  "diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-mean-viscosity-probe-v1-cpu/result.json",
+    "sha256": "9fa0f8e1faa2f8f6fa0796fa285f7d3b9f68cd5051543c86d3364b39c5dff28d"
+  },
+  "half_clock": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-self-refine-v1-cpu/result.json",
+    "sha256": "ef4701f989cedbdd48d58d4de3d60a7c3faea47b732f0b4a43b88df7c645408e"
+  },
+  "original_budget": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-time-decision-v1.json",
+    "sha256": "98f5ab18435f30595b5c95943465ba062e8d84df8d24fed6824670c240fa4d82"
+  },
+  "question": "Does time-integrating the viscosity of the forecast preserve the tracer mixing response when the same resolved momentum work is applied chronologically?",
+  "alternative": "Even when integrated means recover total work, its temporal distribution or the coupled tracer trajectory still causes a resolved mismatch.",
+  "method": "Take exact per-phase mean viscosities from the physically accepted prior forecasts at each resolution. Hold those means fixed and advance native momentum sequentially with each phase. Supply measured work in each tracer phase. On fine clocks carry the recomputed momentum, thermodynamics, turbulence, shear and eddy energy into the second step. Do not use saved end values as new incoming fields.",
+  "criteria": "By actual baseline and +.001, retain original support, nonnegative work, 16 iterates, pressure and independent crossing checks, paired energy and .01 J witness precision. Report both original frozen and one-percent response thresholds. This is a conditional diagnostic; its completion cannot establish prospective time-refinement acceptance.",
+  "budget": {
+    "timeout_seconds": 150,
+    "process_memory_miB": 1536,
+    "provisional_viscosity_trajectories_reused": 6,
+    "momentum_stages": 24,
+    "new_physical_roots": 12,
+    "root_iterates_each": 16,
+    "independent_ODEs": 96
+  },
+  "stop_rule": "First physical miss stops. A response miss remains a scientific result and guides a coupled correction instead of repeating the same predictor. A local pass permits a fully causal single-entry test.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-integrated-phase-work-v1-sources.zip",
+    "sha256": "33849ff1a9c38dd87c0ede9c301e00449fc7d7e475b784215ac72e7a5be594c5"
+  }
+}

@@ -1,0 +1,143 @@
+diff --git a/doc/tutorial/differentiation.rst b/doc/tutorial/differentiation.rst
+index cc01a4a7b..d6122f626 100644
+--- a/doc/tutorial/differentiation.rst
++++ b/doc/tutorial/differentiation.rst
+@@ -147,6 +147,12 @@ do not reconnect derivatives to the computation that produced the file.
+ Changing restart paths, the identifier, or description does not require
+ repreparation.
+ 
++An observation taken immediately after a restart read may depend on derived
++fields that the restart file omits. For example, meridional heat transport in
++the research examples uses the Gent--McWilliams streamfunction ``B1_gm``.
++Save the observation or its derived inputs if you need that value at the
++restart time.
++
+ Dynamic physical parameters
+ ---------------------------
+ 
+@@ -359,7 +365,9 @@ below the surface. Land depths must be zero. The lower bound preserves at least
+ completely. Invalid depths set failure code 4 and freeze the trajectory.
+ Geometry persists through continuation, installation, restart output, and
+ adjoint checkpoint replay.
+-Restart reads require the same reference grid and wet-cell indices.
++Restart reads require the same reference grid and wet-cell indices. The
++partial-cell reader checks the wet-cell indices against the saved fractions
++before restoring state.
+ 
+ ``with_bathymetry`` preserves tracer concentrations, velocities, and tendency
+ histories. Construct depth-dependent initial profiles or balanced velocities
+diff --git a/test/bathymetry_test.py b/test/bathymetry_test.py
+index 06f9ce2e1..c3e07b6b3 100644
+--- a/test/bathymetry_test.py
++++ b/test/bathymetry_test.py
+@@ -319,7 +319,9 @@ def test_restart_preserves_candidate_geometry(tmp_path):
+         object.__setattr__(runtime_settings, "diskless_mode", True)
+     basin.prepared.install(basin.initial)
+     restart.read_restart(basin.sim.state)
+-    for name in ("hfacT", "hfacU", "hfacV", "ht", "hu", "hv", "hur", "hvr", "temp", "u"):
++    for name in ("hfacT", "hfacU", "hfacV", "ht", "hu", "hv", "hur", "hvr"):
++        np.testing.assert_array_equal(basin.sim.state.variables.get(name), final.variables.get(name), err_msg=name)
++    for name in ("temp", "u"):
+         np.testing.assert_allclose(
+             basin.sim.state.variables.get(name), final.variables.get(name), rtol=1e-12, atol=1e-12, err_msg=name
+         )
+@@ -329,6 +331,39 @@ def test_restart_preserves_candidate_geometry(tmp_path):
+     np.testing.assert_allclose(resumed.variables.psi, reference.variables.psi, rtol=1e-12, atol=1e-12)
+ 
+ 
++@pytest.mark.parametrize("cyclic", (False, True))
++def test_restart_rejects_mismatched_wet_indices(tmp_path, cyclic):
++    import h5py
++    from bathymetry_helpers import make_simulation
++    from veros import restart
++    from veros.io_tools import hdf5 as h5tools
++
++    indices = np.ones((8, 10), dtype=int)
++    indices[2, 4] = 2
++    source = make_simulation(bottom_indices=indices, cyclic_x=cyclic).state
++    destination = make_simulation(cyclic_x=cyclic).state
++    filename = str(tmp_path / "topology.h5")
++    with source.settings.unlock(), destination.settings.unlock():
++        source.settings.restart_output_filename = source.settings.restart_input_filename = filename
++        destination.settings.restart_input_filename = filename
++    object.__setattr__(runtime_settings, "diskless_mode", False)
++    try:
++        restart.write_restart(source, force=True)
++        h5tools._wait_for_disk(filename)
++    finally:
++        object.__setattr__(runtime_settings, "diskless_mode", True)
++
++    with h5py.File(filename, "r+") as store:
++        store.attrs.pop("veros_reference_dzt", None)
++    expected = destination.variables.hfacT, destination.variables.temp
++    with pytest.raises(RuntimeError, match="different wet-cell indices"):
++        restart.read_restart(destination)
++    for array, expected_array in zip((destination.variables.hfacT, destination.variables.temp), expected, strict=True):
++        np.testing.assert_array_equal(array, expected_array)
++    restart.read_restart(source)
++    np.testing.assert_array_equal(source.variables.hfacT > 0, source.variables.maskT)
++
++
+ @pytest.mark.parametrize("storage", ("ram", "disk"))
+ def test_checkpointed_depth_control_gradient(tmp_path, storage):
+     import jax
+diff --git a/veros/core/geometry.py b/veros/core/geometry.py
+index d50152ae9..4718ad1cf 100644
+--- a/veros/core/geometry.py
++++ b/veros/core/geometry.py
+@@ -45,6 +45,14 @@ def bathymetry_geometry(state, depth):
+     full_depth = npx.sum(vs.maskT * vs.dzt, axis=2)
+     bottom = npx.arange(settings.nz) == vs.kbot[..., None] - 1
+     hfacT = npx.where(bottom, 1 + (depth - full_depth)[..., None] / vs.dzt, 1) * vs.maskT
++    return geometry_from_fractions(state, hfacT)
++
++
++@veros_kernel
++def geometry_from_fractions(state, hfacT):
++    """Derive open faces and column metrics from tracer-cell fractions."""
++    vs = state.variables
++    settings = state.settings
+     hfacT = utilities.enforce_boundaries(hfacT, settings.enable_cyclic_x)
+     hfacU = update(hfacT, at[:-1], npx.minimum(hfacT[:-1], hfacT[1:])) * vs.maskU
+     hfacV = update(hfacT, at[:, :-1], npx.minimum(hfacT[:, :-1], hfacT[:, 1:])) * vs.maskV
+diff --git a/veros/restart.py b/veros/restart.py
+index 799d9423d..c4327b5a7 100644
+--- a/veros/restart.py
++++ b/veros/restart.py
+@@ -1,6 +1,8 @@
+ import os
+ import math
+ 
++import numpy as np
++
+ from veros import logger, runtime_settings, runtime_state
+ from veros.io_tools import hdf5 as h5tools
+ from veros.signals import do_not_disturb
+@@ -92,6 +94,13 @@ def read_restart(state):
+         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}
+         _, restart_data = read_from_h5(state.dimensions, restart_vars, infile, "core", settings.enable_cyclic_x)
+ 
++        if settings.enable_partial_cells and "hfacT" in restart_data:
++            interior = (slice(2, -2), slice(2, -2))
++            stored_wet = np.asarray(restart_data["hfacT"])[interior] > 0
++            active_wet = np.asarray(state.variables.maskT)[interior]
++            if not np.array_equal(stored_wet, active_wet):
++                raise RuntimeError(f"Restart file {restart_filename} has different wet-cell indices")
++
+         for key in restart_vars.keys():
+             try:
+                 var_data = restart_data[key]
+@@ -113,11 +122,9 @@ def read_restart(state):
+             setattr(state.variables, key, var_data)
+ 
+         if settings.enable_partial_cells:
+-            from veros.core.geometry import bathymetry_geometry
+-            from veros.core.operators import numpy as npx
++            from veros.core.geometry import geometry_from_fractions
+ 
+-            depth = npx.sum(state.variables.hfacT * state.variables.dzt, axis=2)
+-            state.variables.update(bathymetry_geometry(state, depth))
++            state.variables.update(geometry_from_fractions(state, state.variables.hfacT))
+ 
+         # diagnostic restarts
+         for diag_name, diagnostic in state.diagnostics.items():

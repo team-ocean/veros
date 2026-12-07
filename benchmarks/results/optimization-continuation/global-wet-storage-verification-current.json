@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_wet_storage_verification.py",
+    "sha256": "7debf46c5e4fd90be28e7b1b0d643b42d427814a8e72ea8d1dcdd21572d2a50f"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-wet-krylov-geometry-storage/result.json",
+      "sha256": "dc969dcbc75bd42fd23fe0dde8ef059b9a680d1dc4dbc885bd17a3d71d756f36"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-saved-product-gpu-current/result.json",
+      "sha256": "8adf9a32e5bad1960ab0efeda9b1edf026fff475116452d2f81619e2c4a8f31d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/result.json",
+      "sha256": "18f6a6585b1b49ed0fa26443700cb9ac60bbda270bf418a72bd890b479fab54e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-storage-preflight.json",
+      "sha256": "4e551bf0d41f4561b5bfa03707f50373c39a6ac5d8910dac7ff957cd09b17e9a"
+    }
+  ],
+  "snapshots": [
+    {
+      "step": 30,
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-saved-product-gpu-current/step-30.npz",
+      "sha256": "a521ed6e78fd46a27d4924616f7072d434bbf1af65df88b1350755167e0577e7"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-base.npz",
+      "sha256": "0c72645c42a663fd50181c0fa837d4315e59973f7904ddca05a23d3383380081"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-base.npz",
+      "sha256": "4d68ff6fd2f5e2a352d8cdbc7b735b534dc5ee19c5a32c561965228cb18f723d"
+    }
+  ],
+  "fields": [
+    {
+      "name": "dHd",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "temp",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "dtemp",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "salt",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "dsalt",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "u",
+      "active": 660024,
+      "full": 1296000
+    },
+    {
+      "name": "v",
+      "active": 652308,
+      "full": 1296000
+    },
+    {
+      "name": "w",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "du",
+      "active": 660024,
+      "full": 1296000
+    },
+    {
+      "name": "dv",
+      "active": 652308,
+      "full": 1296000
+    },
+    {
+      "name": "psi",
+      "active": 27840,
+      "full": 43200
+    },
+    {
+      "name": "K_diss_v",
+      "active": 227992,
+      "full": 432000
+    },
+    {
+      "name": "tke",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "dtke",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "eke",
+      "active": 683976,
+      "full": 1296000
+    },
+    {
+      "name": "deke",
+      "active": 683976,
+      "full": 1296000
+    }
+  ],
+  "active_coordinates": 9720256,
+  "wet_basis_bytes": 9409207808,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Independent NumPy topology reconstruction matches every mask in the preserved complete refined trajectory state. Using the same fixed refined grid and the baseline saved native depth independently reproduces the geometry-only native fine-support count. No refined remap, derivative, root or solver-memory acceptance is implied."
+}

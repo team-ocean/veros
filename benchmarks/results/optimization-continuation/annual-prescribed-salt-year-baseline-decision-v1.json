@@ -1,0 +1,176 @@
+{
+  "status": "verified_baseline",
+  "question": "Does the separate prescribed-salt/heat-cap model have a stable annual native response and an independently verified ordinary baseline?",
+  "previous_local_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-decision-v1.json",
+    "sha256": "9c46b98a2a9d341e3101da89da6127575fd6b0dc4aaaa86a6d1a68b749cbfcf0"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-saved-v1.json",
+    "sha256": "5d8bab538e133d500a58217e8863d889def6b397b2701ddb447760537f3c0231"
+  },
+  "prefix_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-saved-v1.json",
+    "sha256": "51481753694d8e0749600e511637ee5644cf70f269bceef2d5963d95a1161502"
+  },
+  "continuation_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-saved-v1.json",
+    "sha256": "7121e1576dfb4ba4aba7b57f0e357cea392bf06b9f4aecbcb8b2152ce88d661c"
+  },
+  "reference_window_values": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-reference-values-v1.npz",
+    "sha256": "75935fe9d551c442215f03702ead539b7d7e00d626a728cc580bee6b4b5ec977"
+  },
+  "native_forward": {
+    "steps": 360,
+    "controls": 3,
+    "observation_windows": [
+      120,
+      240,
+      360
+    ],
+    "complete_floating_fields_per_column": 153,
+    "independent_observer_differentials": 9,
+    "model_derivative_accuracy_verified": false
+  },
+  "ordinary_reference": {
+    "complete_days": 360,
+    "mantissa_bits": 63,
+    "maximum_daily_observation_difference": 2.0683399437615435e-10,
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "all_daily_checks_pass": true,
+    "selected_linear_systems_verified": 7200,
+    "branch_differences_vs_native": {
+      "cooling": 0,
+      "capacity_limited": 0,
+      "empty_capacity": 0,
+      "old_ice": 0,
+      "eligible": 0,
+      "convection": 0
+    },
+    "branch_scope": "Six captured source/convection predicates on owned support. This does not certify all neutral branches or any original branch gate."
+  },
+  "physical_scope": "Same original frozen 360-day preparation, control family, settings, covariance and priors. New boundary applies during the response only. It is imposed climatological salinity restoring and a sensible-heat cap, without latent ice/freshwater or closed mechanical mixing energy. Original core and absolute-tracer stepping remain unchanged.",
+  "coverage": {
+    "native_independent_full_global_inventory_transitions": 4,
+    "reference_independent_full_global_inventory_transitions": 5,
+    "reference_local_temperature_budgets": 360,
+    "reference_source_days": 360,
+    "other_global_inventories": "Recorded frozen-source runtime monitors.",
+    "unsaved_full_TDMA_systems": "Recorded frozen-source pivot/backward-error monitors; selected samples reconstructed independently."
+  },
+  "changed_vs_original_native_profile_noise_RMS": 0.02925385502863011,
+  "model_contrast_qualification": "Diagnostic profile difference between two source formulations at the original observation windows. No adequacy threshold or original-case promotion is inferred.",
+  "source_only_contrast": {
+    "total_heat_input_difference_J": "1.6531293247681132289e+21",
+    "equivalent_global_salinity_input_difference_g_kg": "1.9031131206403090975e-06",
+    "qualification": "Original-mask forcing evaluated on the changed-source trajectory. These integrated source-only contrasts are not full coupled model-response differences."
+  },
+  "annual_acceptance": {
+    "baseline_values_verified": true,
+    "all_three_model_derivatives_verified": null,
+    "finite_differences_verified": null,
+    "Taylor_verified": null,
+    "full_objective_reverse_verified": null,
+    "useful_changes_verified": null,
+    "fitting_admitted": false
+  },
+  "cost": {
+    "guarded_seconds": 562.8961837130046,
+    "peak_process_tree_mib": 2070.25,
+    "ordinary_reference_calls": 360,
+    "native_ordinary_primal_steps": 360,
+    "native_shared_linearization_primal_steps": 360,
+    "native_timestep_JVP_columns": 1080,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-guard.json",
+          "sha256": "80ec24e02f655f038b4b0dae2bd0d628e2194fd113457ba3fdab67346da8372d"
+        },
+        "resource_budget": {
+          "timeout_seconds": 900,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2070.25,
+          "seconds": 214.6261151889994
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-saved-v1-guard.json",
+          "sha256": "682d09ac00c43b6a54f2497b4cbd778bb80ae931c005d10a17b5f6fdde55aa87"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 819.671875,
+          "seconds": 5.387036191001243
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-v1-guard.json",
+          "sha256": "72bca4d634c59759ddfcfabad9767122ca7858967a5a3348246193abebfe763a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 834.44921875,
+          "seconds": 111.89466402000107
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-prefix-saved-v1-guard.json",
+          "sha256": "2fe0e6e6361a6204ddafdc931bc2e58db518057aa7e9dc7ab5f8ce36e5ce5af0"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 507.625,
+          "seconds": 3.9337331709975842
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-guard.json",
+          "sha256": "cacddf843508b9b13bc26a5e76a9c19cc20ffe88cabf9960011b63fe7e34a6a6"
+        },
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 891.03515625,
+          "seconds": 220.01661300200067
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-saved-v1-guard.json",
+          "sha256": "9ac9cda5b0e288d9324a8473592f8ec1dc10bdea236b15a0e7a498917f4294a7"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 766.1640625,
+          "seconds": 7.038022140004614
+        }
+      }
+    ]
+  },
+  "next_action": "Measure independent ordinary wind plus/minus3e-6 paths from the already saved controlled native inputs. Start with their first120-day windows; compare the four whitened profile groups and separate scalar block against the saved native wind column using the unchanged1e-8+0.002norm budget. If an early group fails, localize that failure before extending. Otherwise continue those exact checkpoints to days240/360. The original1e-6 pair, all other controls, full Taylor decision, full-objective reverse and useful-change gates remain required before fitting. Reuse the complete extended baseline and preserve all original failures.",
+  "preserved": {
+    "goal": "active",
+    "original_annual_Taylor": false,
+    "original_revised_wind6_branch_gate": false,
+    "original_cases": 35,
+    "plan_core_noise_priors": "unchanged",
+    "annual_model_inference_adoption": false
+  }
+}

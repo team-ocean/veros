@@ -1,0 +1,32 @@
+{
+  "current": "perturbation_equilibrium",
+  "results": [
+    {
+      "case": "estimation_equilibrium",
+      "status": "passed",
+      "path": "benchmarks/results/optimization-m2/current-verification/estimation_equilibrium.json",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 4015.59375,
+        "seconds": 3215.7675850919914
+      }
+    },
+    {
+      "case": "calibration_equilibrium",
+      "status": "passed",
+      "path": "benchmarks/results/optimization-m2/current-verification/calibration_equilibrium.json",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 4020.2421875,
+        "seconds": 2223.1006562740076
+      }
+    }
+  ],
+  "resource_scheduling": "Exclusive shared memory lock per case; constrained setup regression batch passed."
+}

@@ -1,0 +1,197 @@
+{
+  "status": "measured",
+  "stage": "wind_day360_complete",
+  "native_calls_requested": 240,
+  "native_calls_completed": 240,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "cases": [],
+  "saved_bytes": 413299919,
+  "checks": 87734,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_plus_continuation_v1.py",
+    "sha256": "85742804edbdaccecc706f8a52dae508a5bd3f76f2337a18180118148eb64177"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-specification.json",
+    "sha256": "a00df6f7992b9d65c54f4983dd265acc4446540a0a6f9911a398e7eba07e829f"
+  },
+  "seconds": 217.37299019900092,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+      "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+    },
+    "source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/prescribed_salt_forcing_kernel.py",
+      "sha256": "7fd469c3e9e7e99f7cbc7a8892c099883630607a69e03aa773f8b2e97d9b3570"
+    },
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    "changed": "Only ice-source assignments; prescribed salt restoring is independent of thermal cooling gate.",
+    "scope": "Process-local research policy. No latent-heat/ice/freshwater reservoir. Heat capacity kinks remain; zero research heat/salt control fields required in this pilot."
+  },
+  "runtime": {
+    "versions": {
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "mantissa_bits": 63,
+    "itemsize": 16,
+    "CPU_affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "origin_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-2-3e-06-1.npz",
+    "sha256": "b18dfc29208a4ad9b076782e423fba6cecc6aa892576525f5aafcc59640b64d9"
+  },
+  "controlled_input": {
+    "control": 2,
+    "control_name": "wind_mean",
+    "epsilon": 3e-06,
+    "sign": 1,
+    "controls": [
+      0.0,
+      0.0,
+      3e-06
+    ],
+    "initial": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-initial-2-3e-06-1.npz",
+      "sha256": "b18dfc29208a4ad9b076782e423fba6cecc6aa892576525f5aafcc59640b64d9"
+    },
+    "parameters": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-2-3e-06-1.npz",
+      "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+    }
+  },
+  "resume_input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/checkpoint-120.npz",
+    "sha256": "4e00bbdb21ba8adf27a590d377a5ce4f23b86ab524761ecd111d7f270eae36eb"
+  },
+  "predecessor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/result.json",
+    "sha256": "e9ed072da8bf4ef520bb3e96ff87f8848e270b1636dfca0675423a0cb6ed5f3c"
+  },
+  "predecessor_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1.json",
+    "sha256": "cfd565a21f8dbb54759bdb602e2358b0cbfefddb84f5d9d77d3d857528cb3bc4"
+  },
+  "parameters": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/FD-parameters-2-3e-06-1.npz",
+    "sha256": "f35337c36b11f677e82e7d6be4a5f93241f8d777b53187d70e7111de111db2ee"
+  },
+  "initial_extended": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/initial-extended.npz",
+    "sha256": "4e00bbdb21ba8adf27a590d377a5ce4f23b86ab524761ecd111d7f270eae36eb"
+  },
+  "island_sha256": "92b234e3fcddccb370a50fedf40e58290067612f37c332e185d371f692803c06",
+  "callback_sha256": "a8599592474203c67ec78dc9dcd3d4b8791f3b92e448eae285f7b06a071e1115",
+  "checkpoints": [
+    {
+      "day": 121,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-121.npz",
+        "sha256": "e4eb997cd236e345b4e3064097262a244305ca9eb0ffdae1ce3697029620f00e"
+      }
+    },
+    {
+      "day": 150,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-150.npz",
+        "sha256": "05a7dd125b562a74c3dc27b0546ad429f10c5423c8c9081a4af46de152d62cbc"
+      }
+    },
+    {
+      "day": 180,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-180.npz",
+        "sha256": "e96028272cbe7a8d41c598c108200be747296eccb5f91ceec1440cd195f9073e"
+      }
+    },
+    {
+      "day": 210,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-210.npz",
+        "sha256": "c599a66f5604f71e254a7e9c443141cab491758c460713cdfdf5061647c41a68"
+      }
+    },
+    {
+      "day": 239,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-239.npz",
+        "sha256": "3d4ada6024be4cca0665c437d25fd869841723d0bf67297c233a4fb0afa82e2e"
+      }
+    },
+    {
+      "day": 240,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-240.npz",
+        "sha256": "1690504e4bb6bdda4285147a2073c0d52ecee5599cb19ee0b007cb15fc414147"
+      }
+    },
+    {
+      "day": 270,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-270.npz",
+        "sha256": "dc912fd84d7deb55b9bd62a25db0eb27ccabc0752ead67c11e30ee5224c00e88"
+      }
+    },
+    {
+      "day": 300,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-300.npz",
+        "sha256": "496eedd9d456c4f7e042e6b553281bac44a8cf05326e6a82ff19cf852d3f37db"
+      }
+    },
+    {
+      "day": 330,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-330.npz",
+        "sha256": "4491971e1a97d742bc92e497a9a25c93e56212e798b4a4f708e1820c152782e2"
+      }
+    },
+    {
+      "day": 359,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-359.npz",
+        "sha256": "c1e5804a53745aa8ad8f9cbdd76d4f11693136087ceff729e4ec0c4815bc9af4"
+      }
+    },
+    {
+      "day": 360,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-360.npz",
+        "sha256": "1b9c4bfe3a4ce8166efdefe4ee31f442bab0e827beb462de9a3a8e84234451fc"
+      }
+    }
+  ],
+  "start_day": 120,
+  "last_day": 360,
+  "last_primal_difference": 9.039847465322493e-06,
+  "journal_progress_path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/journal.jsonl",
+  "journal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/journal.jsonl",
+    "sha256": "fce772ca67ce725629cc32a3dc8f2aadfd33da3939f00dd7b136e5617a431ca8"
+  },
+  "observations": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/daily-observations.npz",
+    "sha256": "ba5971065af3693c821026a609a8aea261e998bb3c641647c5554b116e15c785"
+  },
+  "final_checkpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/checkpoint-360.npz",
+    "sha256": "1b9c4bfe3a4ce8166efdefe4ee31f442bab0e827beb462de9a3a8e84234451fc"
+  },
+  "scope": "Days 121 through 360 of one original-radius wind path, restarted without loss from its independently verified full 172-field day-120 checkpoint. First-window five-group comparison admits this continuation. Daily source, observations and physical monitors retained. Differences from native baseline describe the perturbation, not perturbed primal accuracy. Independent saved audit and full-year paired comparison required. No two-radius, Taylor, reverse or fitting acceptance."
+}

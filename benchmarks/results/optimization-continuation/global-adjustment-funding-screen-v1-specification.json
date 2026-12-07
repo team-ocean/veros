@@ -1,0 +1,45 @@
+{
+  "commitment": "C3 / A2",
+  "question": "Does any currently verified energy-limited column scope cover the measured zero-stock negative-source problem at the archived global witness?",
+  "projected_replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1-decision.json",
+    "sha256": "f7661318b450038b3fcb7c418db2ee3af3cc02767cfa55be71a4ff1bb589e008"
+  },
+  "implicit_partition": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-column-v1-decision.json",
+    "sha256": "85f7b272b6a3a0b041ddf41073bf4050e86b1ba48081c96cc0d10f5945c714a6"
+  },
+  "phase_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/native.json",
+    "sha256": "4f2a655c2314ac974d65ba8934eb8aef7c01aed6171217f54b803408d3374be0"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "fresh_column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-decision-v1.json",
+    "sha256": "6cd5e20bd9edb6df73e51103474fe82846a180eb9f3c45bdba8b31566a7b0165"
+  },
+  "local_bank": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-bank-decision-v1.json",
+    "sha256": "0324eff2e116ba3c0222a188510ef4e0b2fa704b72882227ffb29b6eed43b444"
+  },
+  "transported_bank": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-decision-v1.json",
+    "sha256": "18219c8ee9ce3d555f0711a41fdb7715b09aeef4fb80acc1d887b564ce31b39e"
+  },
+  "first_day_screen": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-work-funding-decision-v1.json",
+    "sha256": "1da14e53c91117fd111c264dcdc61dbc067d88d05ebd54de9cb5d43c97b4aaa2"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_funding_screen_v1.py",
+    "sha256": "2fbd4f4cfbec88bccbb6642ab6c9477f53ba28e5ea1f7df19fc65dec2beeee53"
+  },
+  "method": "Use the projected-replay coefficients and occupied W volume for both columns. Measure the sum of incoming energy and net source terms; a negative sum excludes conservative redistribution and damping alone at the unchanged terms. Compute a same-matrix algebraic bound on retaining the diagnosed conversion debit. Compare the verified scope of the existing laws without transferring source amounts, metadata or branch assumptions.",
+  "decision": "A negative frozen ledger requires a closed change to sources or resolved work before any positivity claim. Do not prescribe an external reservoir or count the algebraic bound as a physical model. Preserve all earlier root and closure scope decisions.",
+  "maximum_ordinary_steps": 0,
+  "maximum_AD_calls": 0,
+  "maximum_host_seconds": 30
+}

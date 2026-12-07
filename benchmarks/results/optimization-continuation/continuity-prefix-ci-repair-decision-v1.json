@@ -1,0 +1,164 @@
+{
+  "status": "focused_old_runtime_continuity_repair_published_new_CI_pending",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-contribution-v1.json",
+    "sha256": "9f5bd4cbc966d7681b5fda2033cba50d9cd75dd695a7bd88e77855a7d0902a87"
+  },
+  "scientific_milestone": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-decision-v1.json",
+    "sha256": "d2231e01ad4ec9a3f87461b1ece15b965d954f40b14bf3f47eb8907c254ae033"
+  },
+  "question": "Can the published continuity contribution retain its original small-surface accuracy under the older supported JAX runtime?",
+  "old_head": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "old_CI": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v3.json",
+    "sha256": "11d0831c791e90bcf3e42e72381f78141ea813de2b6cea911f83bb1db73ba4b6"
+  },
+  "old_failed_job": "https://github.com/team-ocean/veros/actions/runs/43778895589/job/133011366360",
+  "old_failed_log": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr887-jax310-full-v1.log",
+    "sha256": "8bf16a861f161d29bcdf0b16d7f6a109dee5675e470005e04bd00e2cd7c0fa0e"
+  },
+  "reproduction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-jax062-reproduction-v1-cpu/result.json",
+    "sha256": "255dee786a509c64dacb0fb45e024330134888b5541d2c5a2cb6cf754c5b0533"
+  },
+  "targeted_correction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-jax062-prefix-fix-v1-cpu/result.json",
+    "sha256": "937a91c430f8c0b895c101d9a6872c55e9288fa9120d396c34e34e39868b92de"
+  },
+  "commit": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+  "author": "Dion Häfner <mail@dionhaefner.de>",
+  "PR": "https://github.com/team-ocean/veros/pull/887",
+  "publication": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr887-ci-repair-publication-v1.json",
+    "sha256": "49025476611662fef324c3ca3011be73b5c14b99480530a95e12a3486784ccb5"
+  },
+  "description": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-numerical-reliability-ci-repair-v1.md",
+    "sha256": "adc141b76ebd362bcf7ded72f8372edc69025a408f2984558b6e68da6750aa6e"
+  },
+  "patch": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/continuity-ci-repair-cc35f539.patch",
+    "sha256": "96097b3d3e3950f80959eb2f69563d5032b05136a3fc639f503e96130a624b48"
+  },
+  "change": "Accumulate compensated vertical face-transport prefixes before horizontal metric division. Full-cell masks stay inside accumulation and partial-cell Wmask stays after accumulation. Only integrate_continuity changes; all other top-level transport functions are AST-identical. Four high/low face pairs are carried as two-dimensional arrays. No physics,tolerance,API,setting or test change.",
+  "scope_correction": "The targeted prefix-fix probe inherits a stale no-source-change sentence and source_commit26ea2512denotes its base. Its recorded source hashes identify the changed working-tree bytes; those exact bytes are committed incc35f539and retained separately. This primary record supersedes that descriptive sentence without altering the frozen probe.",
+  "validation": {
+    "focused": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-runtime-regressions-v1-cpu/result.json",
+      "sha256": "60196293d7ef8ca9ba8fcc4cb80731c0b7e5e57fbe85fe14ecd55886bd81ec7e"
+    },
+    "old_JAX062_passed": 29,
+    "current_JAX0112_passed": 29,
+    "NumPy_passed": 20,
+    "NumPy_skipped": 9,
+    "matching_CI_numerical_versions": [
+      "jax0.6.2",
+      "jaxlib0.6.2",
+      "numpy2.2.6",
+      "scipy1.15.3"
+    ],
+    "local_Python": "3.10.21",
+    "CI_Python": "3.10.22",
+    "saved_scientific_outputs": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-saved-v1-cpu/result.json",
+      "sha256": "16aee7030a1083241d41f49801dddb3e189c7a8aa8167392c2d070df6d19820b"
+    },
+    "saved_outputs_bitwise_per_backend": 4,
+    "native_and_checkpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/result.json",
+      "sha256": "80201280d88c8522915305f5e127ed6afa234fc30d9c2c36ec7abf69ca3ec40b"
+    },
+    "PyOM_momentum_per_backend": 3,
+    "disk_checkpoint_depth_gradient": 1,
+    "Black": "passed in-process formatter check",
+    "flake8": "passed --jobs1",
+    "whitespace": "passed",
+    "unchanged_functions": [
+      "_two_sum",
+      "_two_product",
+      "_weighted_sum",
+      "_subtract_pair",
+      "_scale_pair",
+      "_divide_pair",
+      "preserve_transport"
+    ]
+  },
+  "source_retention": [
+    {
+      "actual": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/veros/core/transport.py",
+        "sha256": "b4e8d3f690c9f70e21162f7d747ed67ef9011a5eed75c60d67dcae1aac1d65f5"
+      },
+      "retained": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-ci-source-v1/veros/core/transport.py",
+        "sha256": "b4e8d3f690c9f70e21162f7d747ed67ef9011a5eed75c60d67dcae1aac1d65f5"
+      }
+    },
+    {
+      "actual": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/veros/core/momentum.py",
+        "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+      },
+      "retained": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-ci-source-v1/veros/core/momentum.py",
+        "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+      }
+    },
+    {
+      "actual": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/test/continuity_test.py",
+        "sha256": "173a96d9ac3e8db5c63d26a1fd54d48c0121ad80a74669a506f871d979265dd7"
+      },
+      "retained": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-ci-source-v1/test/continuity_test.py",
+        "sha256": "173a96d9ac3e8db5c63d26a1fd54d48c0121ad80a74669a506f871d979265dd7"
+      }
+    },
+    {
+      "actual": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/test/pressure_transport_test.py",
+        "sha256": "002a5d0d064d6833759649df729d6608ff453fd286865d2d4c8713b9bc516529"
+      },
+      "retained": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-ci-source-v1/test/pressure_transport_test.py",
+        "sha256": "002a5d0d064d6833759649df729d6608ff453fd286865d2d4c8713b9bc516529"
+      }
+    }
+  ],
+  "new_CI_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v4.json",
+    "sha256": "e7753d06eab18b222d09b9cc09dd82d6d959149f9226c0806d3f3e55f914c279"
+  },
+  "new_CI_latest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v5.json",
+    "sha256": "bf2e831511f86b0632b4de041593668ffc86f2243d9714dbf0e573c701480754"
+  },
+  "review": {
+    "tidy_scope": "One-file15-insertion/11-deletion isolated commit; original worktrees and campaign artifacts excluded.",
+    "coupling": "Whole-repository code/doc/test search found the existing momentum caller and two test uses; no API rename or stale prose remained.",
+    "YAGNI": "No backend-version branch,new setting,global helper or full3Dprefix allocation.",
+    "reuse": "Existing error-free arithmetic reused; all pressure helpers remain AST-identical. New local pair-add handles the four face carries.",
+    "simplification": "One scan retains full-cell and partial-cell mask order; no speculative abstraction or unrelated refactor.",
+    "deslop": "Only changed docstring remains one line. Zero em-dash or sentence-splice additions. Existing one-line arithmetic explanation remains necessary. New face/carry names reviewed and no duplicated prose added."
+  },
+  "cost": {
+    "recorded_utc": "2026-11-16T07:44:51.195441+00:00",
+    "observed_repair_window_start_utc": "2026-11-16T07:00:24+00:00",
+    "observed_repair_window_minutes": 44.453257349999994,
+    "guarded_seconds": 125.57431402002112,
+    "peak_process_tree_MiB": 1976.1953125,
+    "pytest_groups": 6,
+    "remote_CI_compute_not_included": true,
+    "isolated_environment_install_not_in_guarded_time": true
+  },
+  "next_action": "Poll existing exact-headcc35f539JAXjobs133154695448and133154695377; no unchanged rerun. Inspect any actual new failure before further scientific expansion. Pending is not remote acceptance. No merge.",
+  "preserved": {
+    "root_core_and102source_hashes": true,
+    "old_pressure_worktree": "bae1c8b3",
+    "old_continuity_worktree": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+    "repair_worktree": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "goal": "active"
+  }
+}

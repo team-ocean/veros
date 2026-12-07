@@ -1,0 +1,12 @@
+{
+  "commitment": "M1 / D3",
+  "question": "Does the localized diffusivity gap arise at the interface above the target layer from changed TKE and activation above the background diffusivity floor?",
+  "column_decision": "published-inverse-vertical-column-v1-decision.json",
+  "column_decision_sha256": "06dacde6eb3565575aba56d723778162b1c32d8fa6cdcdd9d1eb42c7d8030b3e",
+  "tke_source_sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+  "method": "Reconstruct the TKE diffusivity calculation at all saved levels and compare to the native phases. Freeze the one identified interface to its same-day baseline in the independent column problems and compare the remaining signed three-day gap. In the day-18 larger positive input replace only the local TKE with its baseline value, and compare the result to the background diffusivity floor. Attribute the original input effect only if both isolated replacements agree. Preserve the actual stiffness, input fields and trajectories as observations.",
+  "decision": "If holding the interface removes at least 95 percent of the signed three-day gap, and replacing only that TKE returns the day-18 diffusivity to its independent background floor, report the verified local mechanism and keep the upstream TKE source open. Otherwise retain just the independent column attribution. No changed ocean trajectory or derivative gate follows.",
+  "minimum_gap_removal_fraction": 0.95,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0
+}

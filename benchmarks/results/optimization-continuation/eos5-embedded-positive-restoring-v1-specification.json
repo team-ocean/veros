@@ -1,0 +1,97 @@
+{
+  "historical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "transport_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-second-opening-v1-cpu/result.json",
+    "sha256": "7c3c49a3132d27c2e17d050ad9bd85386b3d8807e9b3ad54bad750cd6ee1897b"
+  },
+  "sources_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-second-eddy-v1-cpu/result.json",
+    "sha256": "6ba2673e1fa721a857a6f20bbe28a777c493504eba79b6de51a63b6d8a86979b"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "radii": [
+    67108864,
+    134217728
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_positive_restoring_v1.py",
+    "sha256": "1ff9d4fbb9ef2290f1fa671884701299d60fb02b38bbebdca94282e68cfd5eb6"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_storage_discriminator_v2.py",
+      "sha256": "fe454ac27af3b5cfa7a9c0bd8066ee6ceeb08fdd8e3879eecbb72e2830f98d79"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-feedback-v1-specification.json",
+      "sha256": "664bc7dfac978e6a6800b9c9cde5977d6d7a70c77a240776a51e6d13e8befacd"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_surface_feedback_v2.py.txt",
+      "sha256": "a45a6fc39275a821755b8b8d3559ff4e833bf2cbc9ec420557365610373b0f35"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_surface_feedback_v2.py",
+      "sha256": "bed4928303f2c706fae0a279fbea634d7ee592f6d823f041eb6545b56615743f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/tools/setup.py",
+      "sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_surface_feedback_v2.py",
+      "sha256": "eb24bf614788563e33737a13151ac9e39292e0639b8184df1919b68ab8287f7d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v2-specification.json",
+      "sha256": "8e58a3e7a5c50a9795af87761a4e2f9cd84afa9936467d721e135ca5fd4896f0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_positive_forcing_pressure.py",
+      "sha256": "47d5026c4ff214b3578b11a71577d8b4a6824bfb4160227dbe2685b6f64902ae"
+    }
+  ],
+  "feedback": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-second-feedback-v1-cpu/result.json",
+    "sha256": "38754677324e54bd40bd1bc3da1159779c86f131b8c949fa38623632a07f26eb"
+  },
+  "previous_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v1-cpu/result.json",
+    "sha256": "35ea268e92dd4e07ebb5f9f86641b1d325723a2407a8d2b4f58e53dc1a9f576b"
+  },
+  "question": "Can the existing surface forcing input retain the restoring feedback at the positive opening?",
+  "method": "Evaluate the exact heat and salt restoring correction at the measured signed opening. Confirm the ice-free branch, compare against both native centered radii and check the pressure work lost to rounding on the existing input.",
+  "criteria": "Original .01 J work precision. Preserve the observed native material surface effect, decide whether rounding the corrected flux meets this precision in both columns, and stop before the next live step.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_mib": 768,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "accepted_corrected_steps": 0,
+    "new_physical_column_roots": 0
+  },
+  "stop_rule": "If ordinary rounding erases work above the original floor, retain a separate surface increment when forming the vertical tracer right-hand side.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-positive-restoring-v1-sources.zip",
+    "sha256": "83c517e6787b5d8b79bea99c929044fb466fdf1c35c7ba6f1327a427646df709"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-second-opening-decision-v1.json",
+    "sha256": "c06c81a0160e87773349978f50d57371363534a15adfd6c54ccbed8c927c8a6f"
+  }
+}

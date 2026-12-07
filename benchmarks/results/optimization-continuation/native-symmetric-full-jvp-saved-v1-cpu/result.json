@@ -1,0 +1,786 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "retained failure is postcapture independent checker, not a nonfinite native derivative",
+      "passed": true
+    },
+    {
+      "name": "complete finite captured native tangent",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity tau",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity taup1",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity taum1",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity time",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity itt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dxt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dxu",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dyt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dyu",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity zt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity zw",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dzt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dzw",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity cost",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity cosu",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity tantr",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity coriolis_t",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity kbot",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity ht",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity hu",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity hv",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity hur",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity hvr",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity beta",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity area_t",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity area_u",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity area_v",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity maskT",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity maskU",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity maskV",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity maskW",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity maskZ",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity rho",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity prho",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity int_drhodT",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity int_drhodS",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity Nsqr",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity Hd",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dHd",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity temp",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dtemp",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity salt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dsalt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dtemp_vmix",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dtemp_hmix",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dsalt_vmix",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dsalt_hmix",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dtemp_iso",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dsalt_iso",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity forc_temp_surface",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity forc_salt_surface",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity u",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity v",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity w",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity du",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dv",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity du_cor",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dv_cor",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity du_mix",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dv_mix",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity du_adv",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dv_adv",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity p_hydro",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity kappaM",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity kappaH",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity surface_taux",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity surface_tauy",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity forc_rho_surface",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity ssh",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity psi",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity K_gm",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity K_iso",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity K_diss_v",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity K_diss_bot",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity K_diss_h",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity K_diss_gm",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity P_diss_v",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity P_diss_nonlin",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity P_diss_iso",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity P_diss_skew",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity P_diss_hmix",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity P_diss_adv",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity P_diss_sources",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity u_wgrid",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity v_wgrid",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity w_wgrid",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity xt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity xu",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity yt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity yu",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity tke",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity sqrttke",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity dtke",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity Prandtlnumber",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity mxl",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity forc_tke_surface",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity tke_diss",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity tke_surf_corr",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_background_energy",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_background_kappa",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_background_work",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_background_factor",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_boundary_pe_flux",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_mean_energy",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_mean_kappa",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_mean_heat",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_npre",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_nmid",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_trial_nmid",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_trial_kappa",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_postmix_temp",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_postmix_salt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_postmix_n",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_premix_temp",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_premix_salt",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_stage_u",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_stage_v",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_transport",
+      "passed": true
+    },
+    {
+      "name": "unchanged physical adaptive path",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_root_residual",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_RK_status",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_RK_accepted",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_RK_rejected",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_capped_minimum_stage_energy",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_pressure_provisional_u",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_pressure_provisional_v",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_pressure_uloc",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_pressure_vloc",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity research_pressure_rhs",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_averages_average_nitts",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_nitts",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_k_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_Hd_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_eke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_iw_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_tke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_dE_tot_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_dk_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_dHd_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_deke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_diw_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_dtke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_ke_diss_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_Hd_diss_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_eke_diss_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_iw_diss_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_tke_diss_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_adv_diss_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_wind_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_dHd_sources_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_iw_forc_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_tke_forc_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_ke_hd_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_ke_tke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_ke_iw_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_tke_hd_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_ke_eke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_hd_eke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_eke_tke_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_eke_iw_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_cabb_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_energy_cabb_iso_m",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_nitts",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_sigma",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_zarea",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_trans",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_vsf_iso",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_vsf_depth",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_bolus_iso",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_overturning_bolus_depth",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_tracer_monitor_tempm1",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_tracer_monitor_vtemp1",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_tracer_monitor_saltm1",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity diagnostic_tracer_monitor_vsalt1",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity carry_failure_code",
+      "passed": true
+    },
+    {
+      "name": "original physical primal parity carry_failed_iteration",
+      "passed": true
+    },
+    {
+      "name": "complex dtype correction preserves ordinary pretransport bitwise",
+      "passed": true
+    },
+    {
+      "name": "independent complex tracer direction premix temp",
+      "passed": true
+    },
+    {
+      "name": "independent complex tracer direction premix salt",
+      "passed": true
+    },
+    {
+      "name": "independent complex tracer direction postmix temp",
+      "passed": true
+    },
+    {
+      "name": "independent complex tracer direction postmix salt",
+      "passed": true
+    },
+    {
+      "name": "independent complex tracer direction endpoint temp",
+      "passed": true
+    },
+    {
+      "name": "independent complex tracer direction endpoint salt",
+      "passed": true
+    },
+    {
+      "name": "actual native implicit tangent residual",
+      "passed": true
+    },
+    {
+      "name": "original differentiated physical source/transport/work/heat balance",
+      "passed": true
+    },
+    {
+      "name": "original primal root/RK/positivity status",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "seconds": 0.3208934220019728,
+  "strict_error_trace_parity_passed": false,
+  "error_trace_maximum_difference": 1.4982133258873003e-09,
+  "independent_tracer_chain_error_to_tolerance": {
+    "premix_temp": 8.272588466419182e-13,
+    "premix_salt": 5.1174513860482526e-11,
+    "postmix_temp": 8.287989805171266e-13,
+    "postmix_salt": 5.115893958942726e-11,
+    "endpoint_temp": 7.313671882768437e-13,
+    "endpoint_salt": 1.0233345128768677e-10
+  },
+  "physical_work_derivative_J": 4007309.2266562916,
+  "implicit_tangent_residual": 9.39889007351323e-16,
+  "directional_energy_residual_J": 4.173370143689681e-06,
+  "directional_energy_bound_J": 0.0010333645597380306,
+  "stage": "complete",
+  "symmetric_native_JVP_staged_checks_verified": true,
+  "scope": "Saved176-field primal and164floating tangents only; no new native/AD/energy integration. Corrected independent complex flux checks all six tracer stages, actual implicit tangent residual and directional energy identity. Full-control finite differences/Taylor/useful prediction and complete reverse/replay remain unverified. Normalized RK error diagnostic accuracy remains unsupported; original failed checker retained.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_full_jvp_saved_v1.py",
+    "sha256": "c219f6dbdc919dc591bc16b1d0176154712a04737f7dd35a3533a19cadde28a6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-jvp-saved-v1-specification.json",
+    "sha256": "31ee3bb2e6d670ffa548eeb45cf92c42a7257dd4dc7f69614c32ff9229abeef8"
+  }
+}

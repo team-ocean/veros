@@ -1,0 +1,61 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "command": [
+        "-m",
+        "flake8",
+        "--jobs",
+        "1",
+        "benchmarks/ad_demos/prepared_column_events.py",
+        "test/prepared_column_events_test.py"
+      ],
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-package-check-v2-cpu/check-0.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_events_test.py",
+        "--backend",
+        "jax"
+      ],
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-package-check-v2-cpu/check-1.log",
+        "sha256": "103cc1fe4e5d276d6967f4d8574d14cfa64c1976ddee2357c43c7e5946a8fd5f"
+      }
+    },
+    {
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "test/prepared_column_events_test.py",
+        "--backend",
+        "numpy"
+      ],
+      "returncode": 0,
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-package-check-v2-cpu/check-2.log",
+        "sha256": "9ab0bfc69828bade02f152e94215c87eea8f64fff0dc5bd1f9a650305f9ea3bd"
+      }
+    }
+  ],
+  "seconds": 6.174868352012709,
+  "self_contained_component_package_verified": true,
+  "scope": "Onlyisolatedcomponent,compactindependentreferencefixture,focusedtestsandREADME. Newdomainvalidationandsharedcoefficienthelperretainfrozenactual-columnphysical/derivativecriteria. JAXtestsandNumPyskipbehaviorchecked;no broaderVerosstep/adoptionclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_package_check_v2.py",
+    "sha256": "8f4f0b7aa648e057297e200415d536be62cf43b777d083e6535ccf43385060c0"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-package-check-v2-specification.json",
+    "sha256": "e4fac6b31403e2f1e0e704abf7e3d3264d522863bd338dea0af8701278a11572"
+  }
+}

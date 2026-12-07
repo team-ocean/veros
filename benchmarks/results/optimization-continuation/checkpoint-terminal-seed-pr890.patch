@@ -1,0 +1,113 @@
+From 944317878ce98060b6af76a2bd982c123fce249a Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Dion=20H=C3=A4fner?= <mail@dionhaefner.de>
+Date: Mon, 30 Nov 2026 01:30:49 +0100
+Subject: [PATCH] fix: validate terminal cotangent presence across MPI ranks
+
+---
+ test/distributed/checkpointing_kernel.py | 37 +++++++++++++++++++++++-
+ veros/checkpointing.py                   |  9 ++++--
+ 2 files changed, 43 insertions(+), 3 deletions(-)
+
+diff --git a/test/distributed/checkpointing_kernel.py b/test/distributed/checkpointing_kernel.py
+index e9d053cc9..6a4a05c77 100644
+--- a/test/distributed/checkpointing_kernel.py
++++ b/test/distributed/checkpointing_kernel.py
+@@ -75,11 +75,18 @@ def record_loss(records):
+ input_values = [{"forcing": jnp.array(0.02 * index, dtype="float64")} for index in range(steps)]
+ 
+ 
+-def reference(carry, parameters):
++def local_seed_objective(carry):
++    return 0.2 * (1 + rst.proc_rank) * jnp.sum(carry.variables["x"][2:-2, 2:-2])
++
++
++def reference(carry, parameters, *, with_seed=False):
+     value = jnp.array(0.0)
+     for inputs in input_values:
+         carry, records = prepared.step(carry, parameters=parameters, step_inputs=inputs)
+         value = value + record_loss(records)
++    if with_seed:
++        with tracing_context():
++            value = value + global_sum(local_seed_objective(carry))
+     return value + terminal(carry, parameters=parameters)
+ 
+ 
+@@ -134,6 +141,19 @@ with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
+     gradient = derivative(initial)
+     np.testing.assert_allclose(result.gradient.variables["x"], gradient.variables["x"], rtol=1e-11, atol=1e-11)
+ 
++    # Each rank supplies its own seed for the downstream global objective.
++    seed = jax.grad(lambda carry: rst.proc_num * local_seed_objective(carry), allow_int=True)(result.final)
++    seeded_result = driver.value_and_grad(
++        initial, n_steps=steps, parameters=parameters, step_inputs=input_values, terminal_cotangent=seed
++    )
++    seeded_derivative = serial_compile(
++        jax.grad(lambda c: reference(c, parameters, with_seed=True) / rst.proc_num, allow_int=True), initial
++    )
++    np.testing.assert_allclose(seeded_result.value, result.value)
++    np.testing.assert_allclose(
++        seeded_result.gradient.variables["x"], seeded_derivative(initial).variables["x"], rtol=1e-11, atol=1e-11
++    )
++
+     # Check rank-local parameters by perturbing one rank at a time.
+     local_parameters = {"scale": parameters["scale"] + 0.01 * rst.proc_rank}
+     local_result = driver.value_and_grad(
+@@ -170,6 +190,21 @@ with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
+     assert not list(Path(directory).iterdir())
+     # Schedule divergence is rejected before numerical collectives.
+     if rst.proc_num > 1:
++        observer_calls.clear()
++        try:
++            driver.value_and_grad(
++                initial,
++                n_steps=steps,
++                parameters=parameters,
++                step_inputs=input_values,
++                terminal_cotangent=seed if rst.proc_rank == 0 else None,
++                observer=lambda index, carry: observer_calls.append(index),
++            )
++        except ValueError as error:
++            assert "terminal cotangent" in str(error)
++        else:
++            raise AssertionError("inconsistent terminal cotangent presence was accepted")
++        assert not observer_calls
+         try:
+             driver.value_and_grad(
+                 initial,
+diff --git a/veros/checkpointing.py b/veros/checkpointing.py
+index 66f2078cb..e829f0763 100644
+--- a/veros/checkpointing.py
++++ b/veros/checkpointing.py
+@@ -510,7 +510,8 @@ class CheckpointedIntegrator:
+ 
+         ``terminal_cotangent`` adds a prescribed final-carry cotangent to the
+         terminal objective gradient. This supports response VJPs and composition
+-        of observation windows without retaining a trajectory's AD tape.
++        of observation windows without retaining a trajectory's AD tape. With MPI,
++        all ranks must supply a cotangent or all must omit it.
+         """
+         import jax
+         import jax.numpy as jnp
+@@ -561,6 +562,7 @@ class CheckpointedIntegrator:
+                 input_storage,
+                 None if checkpoint_device is None else checkpoint_device.platform,
+                 step_inputs is not None,
++                terminal_cotangent is not None,
+                 repr([(name, np.asarray(parameters[name]).tolist()) for name in shared_parameters]),
+                 repr(getattr(self.prepared, "_configuration", None)),
+                 repr(getattr(self.prepared, "_runtime_configuration", None)),
+@@ -577,7 +579,10 @@ class CheckpointedIntegrator:
+             )
+             signatures = self._comm.allgather(signature)
+             if any(item != signatures[0] for item in signatures):
+-                raise ValueError("MPI ranks must agree on configuration, schedules, input storage, and shared controls")
++                raise ValueError(
++                    "MPI ranks must agree on configuration, schedules, input storage, shared controls, "
++                    "and terminal cotangent presence"
++                )
+         inputs = None if step_inputs is None else iter(step_inputs)
+ 
+         def read_inputs():
+-- 
+2.53.0
+

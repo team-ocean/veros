@@ -1,0 +1,65 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py",
+    "sha256": "460c9759e7c7ba072fd2cb12608e7a7bce1b4a0fc16aad79f76851da2756fea5"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "physical_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-saved-v4.json",
+    "sha256": "6a8efc1c16e6936b4f1a102dc7cad65df2da4670562f2901ea6420fe1a611d9e"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-reference-v1.json",
+    "sha256": "08b20d625f9e83888b436da2e48204d6345256a435a247e701bd71a13056404c"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "unperturbed_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/spatial-initial.npz",
+    "sha256": "3f9953e3b052147a73eb175af59e357f9b319f9c1d224005af0680f27d8b9749"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "controls": [
+    1.0,
+    1.001
+  ],
+  "resolutions": [
+    2,
+    4
+  ],
+  "frozen_coarse_prediction_J": 8692.189109036091,
+  "maximum_spatial_response_fraction": 0.01,
+  "maximum_coarse_work_discrepancy_J": 0.01,
+  "maximum_ODE_work_discrepancy_J": 0.01,
+  "question": "Is the original first-interval joint-transport circulation response robust to2to4cellrefinement for a nonnegative smooth physical continuation that reproduces the saved coarse data?",
+  "hypothesis": "Coarse upwind/flow quadrature effects dominate and change the response beyond an effect-relative1percent screen.",
+  "alternative": "The same original useful circulation response survives this one explicit refinement; only further spatial testing becomes justified.",
+  "physics": "FixedLx200km,Ly200km,actual original vertical metrics and0.87890625sinterval; ysymmetry reduced exactly. Uface=u_background+lambda*mode*cos(2pi*x/L),Wfrom finite-volume continuity. Nonnegative horizontal TKEcell averages of(c+d*sin(2pi*x/L))**2times original left-column vertical profile,c*d=pi/2,c**2+d**2/2=3,c>d>0. This matches actual1:5coarsecontrast and preserves mean3/totalTKE, including exactly zero original second vertical energy level. V14native spatial upwindgenerator, joint moments/CN/source/rates/ample finite bank unchanged. Initial mode kinetic energy quadrature tracked separately; same velocity control is not renormalized.",
+  "independent_check": "Reproduce saved coarse physical fields, tracer advection, reduced native conservative operator, solved coefficient/tracer/energy endpoint and actual work before finer roots. All4roots retain original physical criteria; independent DOP853endpoint/mean/root and<=.01Jwork agreement; exact initialTKEintegral and positive continuum horizontal factor. 1percenteffect-relative spatial screen declared before run, using original one-step ADprediction as denominator; separate from earlier time screen. One smooth continuation only, no unique continuum claim.",
+  "budget": {
+    "maximum_local_roots": 4,
+    "maximum_residual_evaluations": 256,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 120,
+    "process_memory_mib": 500
+  },
+  "stop_rule": "Stop first coarse reproduction/original physical/positive/root/ODE/effectprecision gate failure, before any additional resolution or native work. A failed spatial screen is preserved as verified negative science.",
+  "input_description_correction": "Prior resume/next-action prose said3:5. Authoritative initial snapshots show1:5and an exactly empty level. The actual stored state is preserved; no numerical result is changed by this correction."
+}

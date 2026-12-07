@@ -1,0 +1,36 @@
+{
+  "status": "verified_discriminator_not_native_fix",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_pressure_capture_saved_v1.py",
+    "sha256": "880985ac90c8770818283c60dd5c125a4f12804876501df1124e90de42b34795"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-capture-saved-v1-specification.json",
+    "sha256": "bbdf18b6ae17a03a7d9acf42f40f2e5b37988b51753168c5eb839f6c351cde19"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v2-cpu/result.json",
+    "sha256": "9e08e6aefaf47547e0bbf6f1f734a2104cdc4e1da1f7019f66719dba0e9f8029"
+  },
+  "original_fields_bitwise_exact": 168,
+  "maximum_components_m_s": {
+    "pressure": 3.331769810419048e-23,
+    "forcing": 1.701667635870349e-23,
+    "transport": 2.1609352891956277e-17,
+    "velocity_update": 2.187309176316972e-17,
+    "vertical_velocity": 8.784639687619828e-20
+  },
+  "actual_surface_error_m_s": 3.1839137610213234e-17,
+  "original_surface_bound_m_s": 2.786177006052035e-17,
+  "reconstruction_error_m_s": 1.4710456713719254e-20,
+  "candidate_surface_error_m_s": 1.1373029026613753e-20,
+  "candidate_maximum_velocity_change_m_s": 1.0306967952733448e-15,
+  "decomposition": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-capture-saved-v1-cpu/decomposition.npz",
+    "sha256": "18542c19e65d39f8325e0929778e8f09ad6dbd52217c9bce86e0afeed44935a5"
+  },
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.036684755999885965,
+  "decision": "Exact native intermediates and168bitwise-originalfields identify transport assembly/update rounding,not pressure solve convergence,as dominant. Preserving the actually consumed provisional transport through the barotropic update predicts the unchanged free-surface gate. Next test a native accurate weighted-transport accumulator/correction in isolation before any timestep change; no relaxed tolerance or pressure-iteration rerun."
+}

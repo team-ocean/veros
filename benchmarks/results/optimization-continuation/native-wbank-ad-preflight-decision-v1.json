@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_ad_preflight_decision_v1.py",
+    "sha256": "0f91c0136a58c45f19cc8cb31f46dfa41d06349f74ab557ccccec8ad113b4d88"
+  },
+  "local_products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-v1-cpu/result.json",
+    "sha256": "71a694131bff0007c282174ceeac7966f1e469dcdd7010f22528495800949db0"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-saved-v1.json",
+    "sha256": "9c512232b263261469e84d102ec8069e292c08ee696801e4c3f8187e399babc1"
+  },
+  "native_hour_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-decision-v1.json",
+    "sha256": "e0e8e4cb97c61f5b190fd0e6b77df1952f61762ea24ecd73c8d053cc7460ea96"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "finding": "Native coupled-bank local JVPs and a complete seeded VJP verify for three initial logcontrols and156physical features, including imported energy. All60original-scale groups and36derived allocation/import comparisons pass, with13independently reconstructed native physical pairs and exact145field baseline replay.",
+  "product_summary": {
+    "JVPs": 3,
+    "VJPs": 1,
+    "controls": 3,
+    "features": 156,
+    "FD_scales": [
+      0.001,
+      0.0003
+    ],
+    "feature_group_checks": 60,
+    "derived_allocation_checks": 36,
+    "maximum_transpose_absolute_error": 1.4650503032953566e-12,
+    "maximum_group_budget_fraction": 0.007489777194624477,
+    "maximum_allocation_FD_error_per_initial_bank": 1.7087607226797322e-07
+  },
+  "allocation_derivative_rows": [
+    "PE_gain",
+    "physical_shear",
+    "TKE_heat",
+    "remaining_TKE",
+    "empty_interface_import",
+    "actual_mixing_work"
+  ],
+  "allocation_derivative_columns": [
+    "log_initial_TKE",
+    "log_initial_stratification",
+    "log_initial_zonal_shear"
+  ],
+  "allocation_derivatives_per_initial_bank": [
+    [
+      0.026953926184169766,
+      0.011867701924408358,
+      0.0027940285361810376
+    ],
+    [
+      0.09137670786610384,
+      -0.05123749332745454,
+      0.19272391743745956
+    ],
+    [
+      0.10470563510793854,
+      0.04642694175331976,
+      0.009782017505474394
+    ],
+    [
+      0.9597171465739952,
+      -0.1095321370051924,
+      0.18014787139580415
+    ],
+    [
+      0.0013488164185856207,
+      -0.00041898513089844635,
+      0.00013985653058354213
+    ],
+    [
+      0.02695392618416979,
+      0.011867701924418056,
+      0.002794028536181033
+    ]
+  ],
+  "empty_interface_import_J": 221056819115.669,
+  "empty_interface_import_log_sensitivities": [
+    1.9993961996298701,
+    -0.621075831281928,
+    0.20731406579063857
+  ],
+  "interpretation": "Along this fixed-pattern initial family, the local fractional sensitivity of imported energy is1.9994to initial TKE, -0.6211to stratification and0.2073to zonal shear. Ordinary differences confirm the response of both transported energy and its mean-coefficient feedback. These are local derivatives, with no useful finite-step or full-hour sensitivity inference.",
+  "scope": "One14.0625snative V4step, homogeneous stable uncapped linear-EOS mixed-empty tile atalpha_tke1. Fixed positive-reference scales keep coefficient/source/work/heat/import observations defined at the empty interface. Original T/S/TKE/U/V units and original numeric budgets retained; incoming-nominal factor semantics remain separate. Full145field captures preserved. No arbitrary-boundary Frechet or global adoption claim.",
+  "next_action": "Specify exact256step one-hour products for the same three initial logcontrols and156terminal physical features, retaining fixed positive-reference normalization. Reuse native_midpoint_ad_hour_v1.py full145carry/binomial16RAM/counter machinery and the new preflight control/observer. Keep source/work/heat/import blocks as terminal-step quantities; derive cumulative global PE/source/heat/remaining-bank sensitivities through the exact endpoint budgets, without claiming cumulative per-interface import products. Stage firststep complete checkpoint contraction before the hour; use original1e-3/3e-4groups and independent physics for3072ordinary perturbed native transitions. Authoritative counts include all reverse-primal recomputations. Existing scoped reverse-only compiler workaround needs validation in this changed composition. Admit by measured resource caps; no inheritance of V2products.",
+  "preserved": "Original implementation plan, all scientific criteria,35matrix classifications and all prior work/failures unchanged. Native V4hour primal accuracy remains verified in its own scope; complete-hour transported-bank AD and finite-step usefulness remain open. Keep V2/V3support, signed/coarse/BE/source-order/grid/annual/solver/loader/counter/reporting failures and no default/global adoption.",
+  "costs": {
+    "native_local_products": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-v1-guard.json",
+        "sha256": "aa7188c129021f413f8e044ab93b8daada0bdcea84e6c42e6f2a7d5bee09d4c3"
+      },
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1560.09375,
+        "seconds": 27.582519952004077
+      }
+    },
+    "independent_reconstruction": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-saved-v1-guard.json",
+        "sha256": "44833450bd8010fa8f67de4806280a76b28e716c7fbd028979f9265f2808e802"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 41.89453125,
+        "seconds": 0.41325436599436216
+      }
+    }
+  },
+  "total_guarded_seconds": 27.99577431799844,
+  "maximum_sampled_process_tree_mib": 1560.09375,
+  "native_or_product_evaluations": 17,
+  "ordinary_native_physical_pairs": 13,
+  "AD_calls": 4,
+  "decision": "Local native transported-bank physical sensitivities verified; proceed to separately specified complete-hour checkpoint products. Goal remains active and incomplete."
+}

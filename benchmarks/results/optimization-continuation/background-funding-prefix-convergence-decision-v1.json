@@ -1,0 +1,249 @@
+{
+  "status": "verified_selective_prefix_candidate_for_derivative_validation",
+  "question": "Can refining only the initial funding interval resolve the original physical mixing-effect discrepancy sufficiently to select a research candidate?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-funding-timing-decision-v1.json",
+    "sha256": "4aabed4ffdc96527287b38fd34056e3300c42f0b4a2b2ccee1ccee676e8b97c6"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+    "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+  },
+  "target": "physical_work_J",
+  "funding_increment": 0.001,
+  "horizon_seconds": 309.375,
+  "first_interval_seconds": 14.0625,
+  "remainder_steps": 21,
+  "remainder_dt_seconds": 14.0625,
+  "predicted_effect_reference_J": 743.1035261598602,
+  "original_numerical_contamination_fraction": 0.01,
+  "refinement_effects": [
+    {
+      "initial_substeps": 1,
+      "effect_J": 742.518424987793,
+      "first_ample_steps": 0
+    },
+    {
+      "initial_substeps": 2,
+      "effect_J": 768.4894256591797,
+      "first_ample_steps": 0
+    },
+    {
+      "initial_substeps": 4,
+      "effect_J": 781.055305480957,
+      "first_ample_steps": 0,
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix4-saved-v1.json",
+        "sha256": "5def0e4dba6e3b652a8b4d084511a6c33939070343b679cd6897d1a6d9bf4f02"
+      }
+    },
+    {
+      "initial_substeps": 8,
+      "effect_J": 773.6701202392578,
+      "first_ample_steps": 1,
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix8-saved-v1.json",
+        "sha256": "68be311eacbfc6a83731940622c8cd60e1c2bfa74ee47d3d87edc9695f89f787"
+      }
+    },
+    {
+      "initial_substeps": 16,
+      "effect_J": 778.0636520385742,
+      "first_ample_steps": 2,
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix16-saved-v1.json",
+        "sha256": "d059e38e5a3c57792a1791f93772cfdfd37746161af0813d62bab211d87cf5bc"
+      }
+    },
+    {
+      "initial_substeps": 32,
+      "effect_J": 775.6893692016602,
+      "first_ample_steps": 4,
+      "verification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix32-saved-v1.json",
+        "sha256": "b31342b6c4b4dd02cf37ee89ecac5621535a9c31052c4124b78914409879ab60"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "from_substeps": 2,
+      "to_substeps": 4,
+      "change_J": 12.565879821777344,
+      "fraction_of_prediction": 0.01690999891591701,
+      "pass_threshold": false
+    },
+    {
+      "from_substeps": 4,
+      "to_substeps": 8,
+      "change_J": -7.385185241699219,
+      "fraction_of_prediction": 0.00993829928363236,
+      "pass_threshold": true
+    },
+    {
+      "from_substeps": 8,
+      "to_substeps": 16,
+      "change_J": 4.393531799316406,
+      "fraction_of_prediction": 0.005912408762236512,
+      "pass_threshold": true
+    },
+    {
+      "from_substeps": 16,
+      "to_substeps": 32,
+      "change_J": -2.3742828369140625,
+      "fraction_of_prediction": 0.0031950902577244597,
+      "pass_threshold": true
+    }
+  ],
+  "branch_evidence": "First4prefix case factor~0.579 is limited.8prefix first step ample,16prefix first2ample,32prefix first4ample; following step independently unique-limited interface2. All independent CN/spectral moment/source/bank/heat/PE/inventory criteria unchanged.",
+  "interpretation": "Refinement changes sign as depletion falls in different substeps. The apparent order1.047from1/2/4does not provide a valid monotone error forecast after the fully-funded branch appears. Direct16to32comparison is0.3195percent of original predicted physical effect, below1percent.",
+  "selected_candidate": {
+    "initial_substeps": 16,
+    "initial_dt_seconds": 0.87890625,
+    "remainder_steps": 21,
+    "remainder_dt_seconds": 14.0625,
+    "total_steps": 37,
+    "effect_J": 778.0636520385742,
+    "reference_initial_substeps": 32,
+    "reference_effect_J": 775.6893692016602,
+    "difference_J": 2.3742828369140625,
+    "fraction_of_prediction": 0.0031950902577244597,
+    "admitted_for_derivative_validation": true,
+    "scheme_admitted": false,
+    "finite_point_admitted": false,
+    "full_candidate_AD_verified": false
+  },
+  "decision": "Select the fixed16prefix/21coarse-remainder research candidate for full sensitivity/Taylor/checkpoint validation only. It passes the original1percent paired initial-refinement screen against32prefix substeps. No further subdivision is authorized by this evidence alone.",
+  "limits": [
+    "The32prefix result is a finer initial-interval reference with the same coarse remainder, not a full uniform-time or certified continuum reference.",
+    "No candidate derivative, complete variable-timestep checkpoint, cumulative-objective reverse, Taylor/range or adopted scheme claim.",
+    "Original coarse funding point still fails its recorded time-resolution screen; original35case classifications and all prior failures remain.",
+    "All-zero/multiple-empty derivative exclusions, physical funding-source interpretation and nonlinear/hour/global limits remain."
+  ],
+  "cost": {
+    "guarded_seconds": 75.60565439899801,
+    "peak_process_tree_mib": 1264.26171875,
+    "new_native_steps": 288,
+    "AD_calls": 0,
+    "new_independent_physical_pairs": 288,
+    "components": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix4-v1-guard.json",
+          "sha256": "9b114b35d69ad91f46b7fef3d326650680ae20c39e0847585e3839a666f90e56"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1225.8515625,
+          "seconds": 16.672334006987512
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix4-saved-v1-guard.json",
+          "sha256": "af0b3a821be5b449a10234a65cba6d720154ee1441c183cc864acca14d4c3a6f"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 87.3125,
+          "seconds": 1.2454032029781956
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix8-v1-guard.json",
+          "sha256": "8ddda5f5db5660275b8f8e675e22d5c61915aa4b9ca5e68c678c42188565bf28"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1189.4453125,
+          "seconds": 16.906554982997477
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix8-saved-v1-guard.json",
+          "sha256": "3019b839cb68f86fe6c7e4f4551a986016f79ae7b7ae04a3aa7f902a576c3a38"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 89.05859375,
+          "seconds": 1.4524222509935498
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix16-v1-guard.json",
+          "sha256": "18c9e25bdbb77fc26c8cd35430f2a19591d7e391b168f1f1867780cf70dc0cb4"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1264.26171875,
+          "seconds": 17.461308699013898
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix16-saved-v1-guard.json",
+          "sha256": "7e59b3ab6e04f6037545ae18fd9bc91c6d66c14fd2cd865ef8c1db649f97ce00"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 89.609375,
+          "seconds": 1.6605733050091658
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix32-v1-guard.json",
+          "sha256": "611546425c6c1e367e1a0d8194849d889b6180c0d6d4a428f1bd46106e78b220"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1221.38671875,
+          "seconds": 18.132009085995378
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix32-saved-v1-guard.json",
+          "sha256": "7aff0800e8b9b19bd75249c1001df9a95a42b0af32c20c438ed17bbd519b60ee"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 89.69921875,
+          "seconds": 2.0750488650228363
+        }
+      }
+    ]
+  },
+  "next_action": "Freeze the16prefix/21remainder candidate for derivative validation at the same309.375shorizon and original3initial-funding controls. Propagate full carry tangents using ordinary state at each phase; compare original centralFDscales0.001and0.0003 for all208finalfeatures and whole-window allocations. Reuse baseline/+0.001candidate states and the32prefix reference. Only after forward/physical gates pass, compose two fixed-timestep checkpoint segments using existing terminal_cotangent to transmit the complete carry adjoint across the timestep transition. Preserve original finite/Taylor/time gates; no scheme or useful-point admission yet.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all102_core_plan_hashes_exact": true,
+    "all_prior_work_evidence_and_failures": "retained",
+    "I2_G2_G3_G4": "unchanged"
+  }
+}

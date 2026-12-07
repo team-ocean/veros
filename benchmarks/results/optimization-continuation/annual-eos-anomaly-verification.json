@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_eos_anomaly_verification.py",
+    "sha256": "d2c2b42f3a4299e2de6c16647e0b2e95802c304804837354b95bd7a3851e623b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-anomaly-v2-gpu/result.json",
+    "sha256": "15d83f57d7dcecb52409caf07d43e6d3b0a5690336599b901c7e98b00283b703"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-anomaly-v2-gpu-guard.json",
+    "sha256": "2ee2eb8e5efad56d6fec27f1a607a3b5757810be05743d8d6ab13fde7ca1df1f"
+  },
+  "initial_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-anomaly-gpu/result.json",
+    "sha256": "eaa4d403d396fcfabe4e963f97dafbf3bd4f2c5af8b0a6e0f9fcc1b116fa10b5"
+  },
+  "precision_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-verification.json",
+    "sha256": "cdd5a2cb45e922e51b595cc7e2f60c355ce40f8c30150ef55079c526e097f374"
+  },
+  "checks": [
+    {
+      "name": "all original inputs including diagnostics and parameters bitwise",
+      "passed": true,
+      "detail": {
+        "compared_fields": 172,
+        "model_fields": 125
+      }
+    },
+    {
+      "name": "native stable anomaly derivative improves sampled T",
+      "passed": true,
+      "detail": {
+        "max_error": 1.9564428202500928e-16,
+        "required_upper_bound": 1.9400307098640934e-15
+      }
+    },
+    {
+      "name": "native stable anomaly derivative improves sampled S",
+      "passed": true,
+      "detail": {
+        "max_error": 9.993091423798894e-16,
+        "required_upper_bound": 5.790561172919206e-15
+      }
+    },
+    {
+      "name": "candidate and original baseline observations",
+      "passed": true,
+      "detail": 9.606537787476555e-12
+    },
+    {
+      "name": "candidate tangent primal replay",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "candidate vertical product and original product",
+      "passed": true,
+      "detail": 1.21984533585362e-10
+    }
+  ],
+  "samples": [
+    {
+      "epsilon": 3e-06,
+      "all12_groups_pass": true,
+      "remainder_norm": 1.2853831272135962e-09,
+      "order": null,
+      "even_norm": 1.0578851125311248e-09,
+      "odd_norm": 4.839717697898982e-10
+    },
+    {
+      "epsilon": 1e-06,
+      "all12_groups_pass": true,
+      "remainder_norm": 1.2625151100144254e-09,
+      "order": 0.016339683383326992,
+      "even_norm": 7.917580643478434e-10,
+      "odd_norm": 5.181080996402199e-10
+    }
+  ],
+  "baseline_whitened_change": 1.2025372592133461e-11,
+  "tangent_whitened_change": 7.706132305622718e-10,
+  "annual_Taylor_gate_passed": false,
+  "production_sources_changed": false,
+  "noisy_fit_performed": false,
+  "new_ocean_steps": 0,
+  "decision": "The sampled EOS precision improvement is insufficient to resolve the full annual Taylor floor. Preserve all original and candidate failures; stop this candidate as a stand-alone annual remedy. No production adoption, noisy fit or matrix promotion follows."
+}

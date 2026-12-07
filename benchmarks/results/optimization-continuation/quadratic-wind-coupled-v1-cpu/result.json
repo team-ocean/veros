@@ -1,0 +1,283 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "accepted first zero-wind interval",
+      "passed": true
+    },
+    {
+      "name": "original settings except prescribed startup/subsequent phase",
+      "passed": true
+    },
+    {
+      "name": "all176fields/history/clock preserved except designed initial stress",
+      "passed": true
+    },
+    {
+      "name": "three missing native intervals only",
+      "passed": true
+    },
+    {
+      "name": "original native root/RK and strict stores",
+      "passed": true
+    },
+    {
+      "name": "original exact physical clock",
+      "passed": true
+    },
+    {
+      "name": "independent mechanical-work partition and one friction credit",
+      "passed": true
+    },
+    {
+      "name": "all original complete nonlinear physical gates",
+      "passed": true
+    },
+    {
+      "name": "original settings except prescribed startup/subsequent phase",
+      "passed": true
+    },
+    {
+      "name": "all176fields/history/clock preserved except designed initial stress",
+      "passed": true
+    },
+    {
+      "name": "three missing native intervals only",
+      "passed": true
+    },
+    {
+      "name": "original native root/RK and strict stores",
+      "passed": true
+    },
+    {
+      "name": "original exact physical clock",
+      "passed": true
+    },
+    {
+      "name": "independent mechanical-work partition and one friction credit",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics research_capped_stage_u",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics research_capped_stage_v",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics K_diss_v",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics P_diss_v",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics P_diss_nonlin",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics research_background_work",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics research_background_energy",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics research_capped_postmix_temp",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics research_capped_postmix_salt",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics research_capped_nmid",
+      "passed": true
+    },
+    {
+      "name": "first wind stage retains accepted friction/source/thermodynamics kappaM",
+      "passed": true
+    },
+    {
+      "name": "all original complete nonlinear physical gates",
+      "passed": true
+    },
+    {
+      "name": "original settings except prescribed startup/subsequent phase",
+      "passed": true
+    },
+    {
+      "name": "all176fields/history/clock preserved except designed initial stress",
+      "passed": true
+    },
+    {
+      "name": "three missing native intervals only",
+      "passed": true
+    },
+    {
+      "name": "original native root/RK and strict stores",
+      "passed": true
+    },
+    {
+      "name": "original exact physical clock",
+      "passed": true
+    },
+    {
+      "name": "independent mechanical-work partition and one friction credit",
+      "passed": true
+    },
+    {
+      "name": "all original complete nonlinear physical gates",
+      "passed": true
+    },
+    {
+      "name": "exactly three new intervals/audits,noAD",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 3,
+  "operator_evaluations": 3,
+  "reference_RK45_integrations": 3,
+  "AD_calls": 0,
+  "snapshot_bytes": 1455873,
+  "timing": {
+    "snapshot_seconds": 0.10994890693109483
+  },
+  "intervals": [
+    {
+      "label": "zero-second",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/zero-second-report.json",
+        "sha256": "51ab522a0f53dcdfa9c817bca9877f22f75982ab00ffe1cf40dec502563c21da"
+      },
+      "mechanical": {
+        "wind_work_J": 0.0,
+        "other_explicit_work_J": -1331805.835557413,
+        "pressure_work_J": -3.815096569766047,
+        "actual_extra_KE_J": -1331809.9662975483,
+        "friction_KE_change_J": -4926528207448.239,
+        "incoming_KE_J": 2.8230269674887944e+16,
+        "final_KE_J": 2.822534314534869e+16,
+        "mechanical_partition_error_J": -0.3156435654617778,
+        "original_component_bound_J": 6268.379076887586,
+        "momentum_increment_maximum_error": 1.0415961644242168e-15,
+        "stored_friction_credit_J": 4926528207448.488,
+        "friction_credit_error_J": 0.24896574020385742,
+        "physical_TKE_change_J": -4795324140280.779,
+        "physical_TKE_initial_J": 978215847728950.9,
+        "physical_TKE_final_J": 973420523588670.1,
+        "dissipated_TKE_J": 7772617356516.125
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/zero-second-audit/result.json",
+        "sha256": "4a5748582b481a2a8e15445ff0f7e9c88c2562e3d87bf5f0e26ab0d9bf588c81"
+      },
+      "audit_specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/zero-second-audit-specification.json",
+        "sha256": "db76367198567293bbaf2fb77563aaef8388725bc4f3c9bfdefdc33d205076ea"
+      },
+      "mixing_work_J": 1949234991213.1184,
+      "background_limited_columns": 128,
+      "minimum_physical_background": 6.72084247699335e-24,
+      "global_energy_residual_J": 1.766178490379467,
+      "original_global_bound_J": 7610.024179181155
+    },
+    {
+      "label": "wind-first",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-first-report.json",
+        "sha256": "dea4dba9aad3193676e9b37249c7c975f5cb36d28527366eb890a62e8416b6d7"
+      },
+      "mechanical": {
+        "wind_work_J": 9830400000000.002,
+        "other_explicit_work_J": 786473.5031223155,
+        "pressure_work_J": -0.4239675512403198,
+        "actual_extra_KE_J": 9830400786472.705,
+        "friction_KE_change_J": -4952155923931.346,
+        "incoming_KE_J": 2.8235221830025404e+16,
+        "final_KE_J": 2.8240100074887944e+16,
+        "mechanical_partition_error_J": -0.3774144994345545,
+        "original_component_bound_J": 6271.6614636774975,
+        "momentum_increment_maximum_error": 1.1527620384369335e-15,
+        "stored_friction_credit_J": 4952155923930.575,
+        "friction_credit_error_J": -0.7698674201965332,
+        "physical_TKE_change_J": -4824152271049.44,
+        "physical_TKE_initial_J": 983040000000000.4,
+        "physical_TKE_final_J": 978215847728950.9,
+        "dissipated_TKE_J": 7816093543799.459
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-first-audit/result.json",
+        "sha256": "f1050d251b371c10f024b6ee05c307af8e703ca1406a4d1a5841c6e31104d8a8"
+      },
+      "audit_specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-first-audit-specification.json",
+        "sha256": "e072add2d5d0e817c239accfc33a731ed81c6508754eac1de699e1a7dc0577ac"
+      },
+      "mixing_work_J": 1960214651180.5625,
+      "background_limited_columns": 0,
+      "minimum_physical_background": 3.5723898533005163e-09,
+      "global_energy_residual_J": -0.947769690502215,
+      "original_global_bound_J": 7612.1262068396145
+    },
+    {
+      "label": "wind-second",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-second-report.json",
+        "sha256": "5e8dcb3806a92705bc4fb788e8fd80a0182fe1245b15e92d95e56e96a2d434b9"
+      },
+      "mechanical": {
+        "wind_work_J": 9832669295066.475,
+        "other_explicit_work_J": -1334612.703597042,
+        "pressure_work_J": -3.8158048533787494,
+        "actual_extra_KE_J": 9832667960449.924,
+        "friction_KE_change_J": -4929701458752.96,
+        "incoming_KE_J": 2.8240100074887944e+16,
+        "final_KE_J": 2.824500304138964e+16,
+        "mechanical_partition_error_J": -0.03045810520231501,
+        "original_component_bound_J": 6272.745155340822,
+        "momentum_increment_maximum_error": 1.2131984489995685e-15,
+        "stored_friction_credit_J": 4929701458752.427,
+        "friction_credit_error_J": -0.5325336456298828,
+        "physical_TKE_change_J": -4792167788998.203,
+        "physical_TKE_initial_J": 978215847728950.9,
+        "physical_TKE_final_J": 973423679939952.6,
+        "dissipated_TKE_J": 7772630501220.883
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-second-audit/result.json",
+        "sha256": "eeb53d4ca2cd178ca542249ea46182cfa17bc2125e88e9ea815599a1672f86a3"
+      },
+      "audit_specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-cpu/wind-second-audit-specification.json",
+        "sha256": "8044918edbffe9c66c4f0de7b12ebcc998204e6f7e11938ca55cb4d36806ee7c"
+      },
+      "mixing_work_J": 1949238746529.7834,
+      "background_limited_columns": 128,
+      "minimum_physical_background": 6.2878651251101244e-24,
+      "global_energy_residual_J": 0.8074089917473244,
+      "original_global_bound_J": 7612.207319183999
+    }
+  ],
+  "seconds": 37.23736307898071,
+  "two_interval_wind_source_composition_verified": true,
+  "second_interval_wind_effect": {
+    "mixing_work_J": 3755316.6650390625,
+    "friction_credit_J": 3173251303.9384766,
+    "TKE_change_J": 3156351282.576172,
+    "dissipation_J": 13144704.7578125
+  },
+  "scope": "Two original short intervals,amplified constant uniform stress,heated64x2x4quadraticEOS2. Forward physical/source composition only;no derivative,continuum,long-term,representative wind,inference or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_wind_coupled_v1.py",
+    "sha256": "e552329d6de439ea97ff7cce9b184bb772f3a9ea9f4328a6400d6cbfb6149da7"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-v1-specification.json",
+    "sha256": "e1d925c64a1bcfeb1d51425a86b66e175f81233532e388c14011479702210407"
+  }
+}

@@ -1,0 +1,20 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+E1130 09:14:03.588929  120190 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_reverse for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1130 09:14:33.545308  120162 slow_operation_alarm.cc:140] The operation took 2m29.956424931s
+
+********************************
+[Compiling module jit_reverse for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+{"status": "measured", "phase": "complete", "producer_sha256": "282218ed3be2bc44885c1c458d5bc33a7101f034bb5073530c833af5ebea1135", "seconds": 227.2592476400023, "setup_seconds": 38.71833090600194, "terminal_trace_seconds": 0.016238719999819295, "reverse_trace_seconds": 7.699025814999914, "variables": 137, "parameter_leaves": 2, "reverse_lowering_seconds": 1.4802951580022636, "stablehlo_sha256": "6470c3c459496f862c1f9a2166e39c0fa788fb8abec1d523ab9c01762d07165c", "stablehlo_bytes": 6833221, "stablehlo_accounting_seconds": 0.2108809609999298, "native_trajectory_steps": 0, "reverse_executions": 0, "compile_seconds": 178.864185593, "compile_cpu_seconds": 137.17577513700002, "compiler_worker_peak_mib": 2701.3671875, "reverse_compilations": 1}
+Saved reverse executable {"cache_key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6", "sha256": "6c6399bbcf9bd07cf512c0eaf36bf388f5b51bcec0d35da4fe0e341a3993f0f1", "bytes": 8184588}

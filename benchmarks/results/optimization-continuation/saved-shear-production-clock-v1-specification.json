@@ -1,0 +1,36 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved_shear_production_clock_v1.py",
+    "sha256": "c81cd7166dc3b2301b619a3cabdd9e5b3ead98292c076876346aa18cad282dcc"
+  },
+  "time_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-v1-cpu/result.json",
+    "sha256": "783a51d26b43eae3229efafdaa163469b46e3ae39affdb3432283ffff979cb43"
+  },
+  "time_saved": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-saved-v1-cpu/result.json",
+    "sha256": "9573d77e7a9758b3af35baa7be6d365a4696336f33d7dde0ac7c4167c1bf005f"
+  },
+  "question": "Does the time placement of saved shear production directly explain the first-block timestep discrepancy?",
+  "hypothesis": "Replacing only the constant coarse source by its two saved fine rates moves the useful effect toward the fine effect.",
+  "alternative": "Its direct contribution is negligible or opposite,leaving stratification/coefficient clocks or coupled feedback unresolved.",
+  "criteria": {
+    "moment_rtol": 1e-11,
+    "moment_atol": 1e-16,
+    "point_work_J": 0.01
+  },
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "reference_piece_integrations": 8,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "CN_roots": 0
+  },
+  "stop_rule": "Stop first integration,nonnegative-energy,independent precision or input identity miss. No native/AD rerun or altered campaign state/control/criterion.",
+  "scope": "Diagnostic hybrid with fixed coarse full transport and midpoint stratification. Fine source rates are observed stages,not independent new coupled roots. No repaired physical-model or adoption claim.",
+  "previous_clock_isolation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-energy-advection-clock-v1-cpu/result.json",
+    "sha256": "dff1999a67180a25665f8ce5b9c6bdc49c6fd75c2da223878a468d11fcebaa78"
+  }
+}

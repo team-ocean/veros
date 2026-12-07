@@ -1,0 +1,68 @@
+From beada8f34ccb4fca5920ca1cacc31e726f60cfd9 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Dion=20H=C3=A4fner?= <mail@dionhaefner.de>
+Date: Sat, 5 Dec 2026 01:36:50 +0100
+Subject: [PATCH] Reject nonpositive vertical grid spacing during setup
+
+---
+ test/vertical_grid_setup_test.py | 35 ++++++++++++++++++++++++++++++++
+ veros/core/numerics.py           |  2 ++
+ 2 files changed, 37 insertions(+)
+ create mode 100644 test/vertical_grid_setup_test.py
+
+diff --git a/test/vertical_grid_setup_test.py b/test/vertical_grid_setup_test.py
+new file mode 100644
+index 000000000..6b5c41690
+--- /dev/null
++++ b/test/vertical_grid_setup_test.py
+@@ -0,0 +1,35 @@
++import numpy as np
++import pytest
++
++
++def calculate_grid(widths):
++    from veros.core.numerics import calc_grid
++    from veros.core.operators import numpy as npx
++    from veros.state import get_default_state
++
++    state = get_default_state()
++    with state.settings.unlock():
++        state.settings.nx = state.settings.ny = 4
++        state.settings.nz = len(widths)
++        state.settings.coord_degree = False
++    state.initialize_variables()
++    with state.variables.unlock():
++        state.variables.dxt = npx.full_like(state.variables.dxt, 2500)
++        state.variables.dyt = npx.full_like(state.variables.dyt, 5000)
++        state.variables.dzt = npx.asarray(widths, dtype=state.variables.dzt.dtype)
++        calc_grid(state)
++    return state.variables
++
++
++def test_positive_layer_widths_can_produce_nonpositive_center_spacing():
++    widths = (25,) * 25 + (20, 5) + (25,) * 6
++    with pytest.raises(ValueError, match=r"spacings \(dzw\) must be finite and positive"):
++        calculate_grid(widths)
++
++
++@pytest.mark.parametrize("widths", [(5,) * 160, (35, 30, 25, 20)])
++def test_valid_vertical_grids_are_initialized(widths):
++    variables = calculate_grid(widths)
++    assert np.all(np.asarray(variables.dzw) > 0)
++    assert variables.zw[-1] == 0
++    assert variables.zw[0] - variables.dzt[0] == -sum(widths)
+diff --git a/veros/core/numerics.py b/veros/core/numerics.py
+index 10cda6501..29e0b0b04 100644
+--- a/veros/core/numerics.py
++++ b/veros/core/numerics.py
+@@ -155,6 +155,8 @@ def calc_grid(state):
+     calc_grid_spacings(state)
+ 
+     vs = state.variables
++    if not npx.all(npx.isfinite(vs.dzw) & (vs.dzw > 0)):
++        raise ValueError("Vertical tracer-center spacings (dzw) must be finite and positive. Check the layer widths (dzt).")
+     vs.update(calc_grid_metrics_kernel(state))
+ 
+ 
+-- 
+2.53.0
+

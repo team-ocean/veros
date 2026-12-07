@@ -1,0 +1,107 @@
+diff --git a/doc/tutorial/differentiation.rst b/doc/tutorial/differentiation.rst
+index 8d2456187..0e23a68ac 100644
+--- a/doc/tutorial/differentiation.rst
++++ b/doc/tutorial/differentiation.rst
+@@ -147,6 +147,10 @@ do not reconnect derivatives to the computation that produced the file.
+ Changing restart paths, the identifier, or description does not require
+ repreparation.
+ 
++New restart files record the vertical layer widths. Set up the matching
++vertical grid before reading the file. Older files without this metadata
++rely on the setup to supply the matching widths.
++
+ Dynamic physical parameters
+ ---------------------------
+ 
+diff --git a/test/remapping_test.py b/test/remapping_test.py
+index 9598ac439..8f09780a0 100644
+--- a/test/remapping_test.py
++++ b/test/remapping_test.py
+@@ -8,6 +8,54 @@ from veros.remapping import remap_cell_averages, remap_column_inventories
+ pytestmark = pytest.mark.usefixtures("jax_backend")
+ 
+ 
++def test_vertical_grid_restart_rejects_mismatched_widths(tmp_path):
++    import h5py
++    import jax.numpy as jnp
++    from bathymetry_helpers import BathymetryBasin
++    from veros import restart, runtime_settings
++    from veros.io_tools import hdf5 as h5tools
++
++    diskless = runtime_settings.diskless_mode
++    solver = runtime_settings.linear_solver
++    object.__setattr__(runtime_settings, "diskless_mode", True)
++    object.__setattr__(runtime_settings, "linear_solver", "scipy_jax")
++    try:
++        basin = BathymetryBasin()
++        prepared, original = basin.prepared, basin.initial
++        mapped = prepared.with_vertical_grid(original, widths=jnp.array([80.0, 120.0, 85.0, 115.0]))
++        prepared.check_status(mapped)
++        prepared.install(mapped)
++        state = basin.sim.state
++        filename = str(tmp_path / "remapped.h5")
++        with state.settings.unlock():
++            state.settings.restart_input_filename = state.settings.restart_output_filename = filename
++        object.__setattr__(runtime_settings, "diskless_mode", False)
++        restart.write_restart(state, force=True)
++        h5tools._wait_for_disk(filename)
++
++        prepared.install(original)
++        with pytest.raises(RuntimeError, match="vertical layer widths"):
++            restart.read_restart(state)
++        np.testing.assert_array_equal(state.variables.temp, original.variables.temp)
++        np.testing.assert_array_equal(state.variables.dzt, original.variables.dzt)
++
++        prepared.install(prepared.replace_variables(mapped, temp=original.variables.temp))
++        restart.read_restart(state)
++        np.testing.assert_array_equal(state.variables.temp, mapped.variables.temp)
++        np.testing.assert_array_equal(state.variables.dzt, mapped.variables.dzt)
++
++        with h5py.File(filename, "r+") as store:
++            np.testing.assert_array_equal(store.attrs["veros_reference_dzt"], mapped.variables.dzt)
++            del store.attrs["veros_reference_dzt"]
++        prepared.install(original)
++        restart.read_restart(state)
++        np.testing.assert_array_equal(state.variables.temp, mapped.variables.temp)
++        np.testing.assert_array_equal(state.variables.dzt, original.variables.dzt)
++    finally:
++        object.__setattr__(runtime_settings, "diskless_mode", diskless)
++        object.__setattr__(runtime_settings, "linear_solver", solver)
++
++
+ def test_moving_levels_preserve_each_history_inventory_and_constant_fields():
+     import jax
+     import jax.numpy as jnp
+diff --git a/veros/restart.py b/veros/restart.py
+index 799d9423d..7e52cc1f4 100644
+--- a/veros/restart.py
++++ b/veros/restart.py
+@@ -1,6 +1,8 @@
+ import os
+ import math
+ 
++import numpy as np
++
+ from veros import logger, runtime_settings, runtime_state
+ from veros.io_tools import hdf5 as h5tools
+ from veros.signals import do_not_disturb
+@@ -88,6 +90,10 @@ def read_restart(state):
+     logger.info(f"Reading restart data from {restart_filename}")
+ 
+     with h5tools.threaded_io(restart_filename, "r") as infile, state.variables.unlock():
++        reference_widths = infile.attrs.get("veros_reference_dzt")
++        if reference_widths is not None and not np.array_equal(reference_widths, np.asarray(state.variables.dzt)):
++            raise RuntimeError(f"Restart file {restart_filename} has different vertical layer widths")
++
+         # core restart
+         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}
+         _, restart_data = read_from_h5(state.dimensions, restart_vars, infile, "core", settings.enable_cyclic_x)
+@@ -172,6 +178,8 @@ def write_restart(state, force=False):
+     logger.info(f"Writing restart file {restart_filename}")
+ 
+     with h5tools.threaded_io(restart_filename, "w") as outfile:
++        outfile.attrs["veros_reference_dzt"] = np.asarray(vs.dzt)
++
+         # core restart
+         vs = state.variables
+         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}

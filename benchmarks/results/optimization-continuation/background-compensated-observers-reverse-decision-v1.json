@@ -1,0 +1,235 @@
+{
+  "status": "full_compensated_observers_and_native_cumulative_adjoint_verified_time_gate_open",
+  "question": "Do the original full observers and native cumulative checkpoint adjoint support the compensated full-horizon physical response?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-compensated-history-decision-v1.json",
+    "sha256": "abf90a92e5ef19b0079476f0e1d96c3c047f13a65b7891a20c1399ac233039fe"
+  },
+  "observers": {
+    "measurement": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1.json",
+      "sha256": "f58279f62ab8f49f53151cd38100089e9d8b62ac16a92061f7f73f6d8aa24248"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-saved-v1.json",
+      "sha256": "120d0bded0392961c30547f5c5fa3cd3dea0b84329e28e391331ff9380c6942f"
+    },
+    "original_controls": 3,
+    "features": 208,
+    "physical_steps": 37,
+    "actual_input_feature_group_checks": 90,
+    "actual_input_allocation_checks": 48,
+    "separate_ideal_feature_group_checks": 90,
+    "separate_ideal_allocation_checks": 48,
+    "exact_inactive_full_carry_states": 296,
+    "conditional90digit_moment_pairs": 296,
+    "maximum_observer_relative_error": 1.3181308606397427e-14,
+    "original_radius_Taylor_orders": [
+      {
+        "family": "ideal",
+        "sign": -1,
+        "order": 1.9983968208556415
+      },
+      {
+        "family": "ideal",
+        "sign": 1,
+        "order": 2.0021551457113325
+      },
+      {
+        "family": "actual_input",
+        "sign": -1,
+        "order": 2.016739962577691
+      },
+      {
+        "family": "actual_input",
+        "sign": 1,
+        "order": 1.9597702548924054
+      }
+    ],
+    "positive_prediction_error_fraction": 5.630550345435043e-12,
+    "physical_work_target_convention": "Direct physical kappaM*Nmid component, matching original independent physical audit; total/background feature differences retained separately."
+  },
+  "native_adjoint": {
+    "measurement": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v2-cpu/result.json",
+      "sha256": "405613472e30307b1a4ec24eef25b8c710ade26660d6620ee6ab69d63db37929"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-saved-v1.json",
+      "sha256": "79aeaa77cfac4b8d30fbb3798d8b5e7200e6b6b4f807e1da258fd1324f780bf8"
+    },
+    "objective": "Cumulative physical mixing work over16fine+21coarse steps,309.375s, scaled by1e6J",
+    "initial_funding_gradient_scaled": [
+      -1.145029362359579e-17,
+      0.0,
+      0.777747915258177
+    ],
+    "independent_direct_forward_gradient_scaled": [
+      -1.1608072152906355e-17,
+      0.0,
+      0.777747915258177
+    ],
+    "maximum_transpose_error_scaled": 6.776263578034403e-17,
+    "maximum_control_pullback_error_scaled": 2.190088388420719e-17,
+    "complete_replayed_states": 37,
+    "fields_per_state": 150,
+    "checkpoint_counts": {
+      "fine": {
+        "forward_steps": 16,
+        "recomputed_steps": 40,
+        "reverse_steps": 16
+      },
+      "coarse": {
+        "forward_steps": 21,
+        "recomputed_steps": 48,
+        "reverse_steps": 21
+      }
+    },
+    "checkpoint_policy": "FourRAMslots per sequential segment, no disk; reverse-only XLAoptimizationlevel0; coarse complete carry cotangent seeds fine segment.",
+    "all_floating_cotangents_finite": true,
+    "seed_transfer_exact": true
+  },
+  "interface_failure": {
+    "measurement": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v1-cpu/result.json",
+      "sha256": "5369fee5bccbb7dfe5f2177e2c527b2c705e1ac7aa57fa7fad81ad5717722d2c"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v1-guard.json",
+      "sha256": "59eba51e517f613a3ea776366071c7cdaec207e1626ce3cfb990cd3a9eb75107"
+    },
+    "cause": "API rejected the coarse cotangent tree at the independently prepared fine template.",
+    "fix": "Research driver checks every floating field key/shape/dtype and transfers all saved numerical cotangents exactly into the canonical fine terminal-cotangent tree. No core API change or omitted floating field.",
+    "reuse": "Completed21step coarse adjoint, original-forward states, recording probes and value reused without integration. Only16step fine adjoint resumed."
+  },
+  "scientific_decision": "Original observer/energy allocation products and the full selected cumulative native sensitivity now agree with independently verified compensated finite responses. Numerical-response representation and cumulative reverse composition are verified for this research candidate. Next determine whether its predicted physical effect is stable under full-schedule timestep halving.",
+  "scope": "Homogeneous linearEOS native V10finite physical/background-bank tile; all3normalized initial funds at(1,1,1), original radii, complete native150field carry. Revised residual-preserving finite-response evaluation is distinct from ordinary binary64perturbed native integration.",
+  "limits": [
+    "Original ordinary-native positive37step Taylor order0.283remains failed. No original case is promoted or acceptance threshold changed.",
+    "Complete-carry cotangents are computed and finite; their contraction is verified for the3declared initial funds and cumulative physical-work objective, not all possible initial-field perturbations.",
+    "The new test is cumulative work, not a new37step random final208feature checkpoint contraction. Earlier22step final-feature checkpoint evidence remains scoped separately.",
+    "V10matched-time response, broader useful finite range, source interpretation, multiple-zero/tied cases, signed deficits, nonlinear/hour/global adoption remain open.",
+    "Prior32prefix-only time selection is not a full uniformly halved native schedule reference."
+  ],
+  "ledger_reassessment": "The new D4cumulative reverse result makes a full matched-time finite-effect screen actionable. Original D5annual/geometry failures, I2annual/wind failures, I5stationarity, A1global preparation and G2/G3/G4physical/spatial decisions remain unchanged. No noisy inference, annual/global rerun or new radius is admitted.",
+  "cost": {
+    "guarded_seconds": 164.42939013699652,
+    "peak_process_tree_mib": 2588.203125,
+    "includes_failed_interface_attempt": true,
+    "completed_checkpoint_segments": 2,
+    "original_native_forward_steps": 37,
+    "checkpoint_recomputed_steps": 88,
+    "checkpoint_reverse_steps": 37,
+    "preflight_native_steps": 4,
+    "native_step_applications_including_adjoint_replay": 129,
+    "new_native_JVP_calls": 0,
+    "control_VJP_calls": 1,
+    "components": [
+      {
+        "stem": "native-background-compensated-observers-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1.json",
+          "sha256": "f58279f62ab8f49f53151cd38100089e9d8b62ac16a92061f7f73f6d8aa24248"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-v1-guard.json",
+          "sha256": "6be0fa2a07c7fc347d86762f6aa75181703535023546e75a5c562d7a570d0ecd"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1200,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 52.14453125,
+          "seconds": 3.3276621909753885
+        }
+      },
+      {
+        "stem": "native-background-compensated-observers-saved-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-saved-v1.json",
+          "sha256": "120d0bded0392961c30547f5c5fa3cd3dea0b84329e28e391331ff9380c6942f"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-saved-v1-guard.json",
+          "sha256": "9c262c815560e0b70259f36e97cb300e641f53829418a365a4898b184e8f02cf"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1200,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 57.9296875,
+          "seconds": 1.2479024390049744
+        }
+      },
+      {
+        "stem": "native-background-compensated-reverse-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v1-cpu/result.json",
+          "sha256": "5369fee5bccbb7dfe5f2177e2c527b2c705e1ac7aa57fa7fad81ad5717722d2c"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v1-guard.json",
+          "sha256": "59eba51e517f613a3ea776366071c7cdaec207e1626ce3cfb990cd3a9eb75107"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2588.203125,
+          "seconds": 83.09468967601424
+        }
+      },
+      {
+        "stem": "native-background-compensated-reverse-v2",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v2-cpu/result.json",
+          "sha256": "405613472e30307b1a4ec24eef25b8c710ade26660d6620ee6ab69d63db37929"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v2-guard.json",
+          "sha256": "d154b940e902d8deca41d0b561889a99d34629d977a388bd10dac2e1dd99e5e0"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2551.1953125,
+          "seconds": 74.88192129100207
+        }
+      },
+      {
+        "stem": "native-background-compensated-reverse-saved-v1",
+        "measurement": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-saved-v1.json",
+          "sha256": "79aeaa77cfac4b8d30fbb3798d8b5e7200e6b6b4f807e1da258fd1324f780bf8"
+        },
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-saved-v1-guard.json",
+          "sha256": "2525844414882e61d9be12f71fe55ca5e6ac47cf69ecf30a4a44cfb9ea8edda4"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 47.94140625,
+          "seconds": 1.8772145399998408
+        }
+      }
+    ]
+  },
+  "next_action": "Test full matched timestep sensitivity of the selected finite physical effect, rather than prefix-only refinement. Freeze V10same initial point/funding change+0.001in limiting normalized fund2, same309.375s horizon and physics. Uniformly halve both phases:32steps0.439453125s plus42steps7.03125s=74steps. Reuse current37step compensated effect/prediction. Produce one native finer baseline with one funding-direction fullcarry tangent, preserving ordinary states separately from JVP candidate primals as in the verified stream; maximum148native/product requests,74ADcalls. Reuse/generalize compensated response and independent90digit conditional/root machinery for the single useful finer point, including native tiny-bank/empty branches and all physical/bank/inventory gates. Compare effect shift to unchanged1percent of current predicted physical effect; preserve10percent finite prediction criterion. Freeze specification, source/runtime hashes and caps before work; target180s/3000MiB per native worker. If it fails, retain failed time admission and localize the finite energy/source/heat/remaining-bank time discrepancy from saved paired histories before any new scale/horizon/fit. Prefix32-only screen is not a substitute for this full-schedule halving.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_scientific_criteria": "unchanged",
+    "all102_core_plan_hashes_exact": true,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all_prior_evidence_and_failures": "retained"
+  }
+}

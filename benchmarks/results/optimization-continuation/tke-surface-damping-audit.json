@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke_surface_damping_audit.py",
+    "sha256": "7609dcab20aa7082b02c7af786d23668eab4047d7249131ed7b6ae91bfb6b83e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early-field-frontier/products.json",
+    "sha256": "759c56f3854feb7c50a22be441e85d8c02e1cb191db4b5c15803c4b1b8fd9c0e"
+  },
+  "native_attribution": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-error-attribution.json",
+    "sha256": "c728a935017d85a125ba1a3c1a68ccad53b9f9f53d92be6238f8f2376403b87b"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early-field-frontier/sources/e42cce1638f516809bb74ca5b440bcfeaf9b6c841b4d3e4b6a06b33b7b975f77.zip",
+    "sha256": "91bdea01168bf26cc3af5405158046ff935bc602eb1328e289ebd709a61ce9e1"
+  },
+  "snapshots": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early-field-frontier/state-3-base.npz",
+      "sha256": "b8178eb76c2afa34c2e9c3b93e84049f5476cc407382f7880860fde39df43604"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early-field-frontier/state-4-base.npz",
+      "sha256": "195eeee49db2abae49e1487a20bc42c300d1e2ee91aaae2551300b029b20fb13"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early-field-frontier/state-3-plus.npz",
+      "sha256": "dfef8329b751d11580432d135d4826b1441655562fc8cf1220b09aa01496488e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early-field-frontier/state-3-minus.npz",
+      "sha256": "2442ca1e1e1b0aaf92324070ae249b19851716814e3416686f017fc53415967c"
+    }
+  ],
+  "scope": "Independent NumPy reconstruction of the worst saved day-three/four surface-error amplification. This isolates a local mechanism; it neither establishes a ten-year remedy nor adopts different physics.",
+  "new_ocean_evaluations": 0,
+  "early_mixing_length_floor": {
+    "max_primal_change": 1.0000007932831068e-08,
+    "max_directional_change": 0.0,
+    "supported_remedy": false
+  },
+  "damping_reconstruction": {
+    "interior_index": [
+      60,
+      11,
+      13
+    ],
+    "saved_surface_energy": 6.57538732851329e-23,
+    "surface_input_error": -4.829288928313294e-19,
+    "sqrt_directional_error": -2.977779415460683e-08,
+    "mixing_length": 1e-08,
+    "raw_implicit_surface_energy": -8.874623999815478e-05,
+    "damping_rate_directional_error": -2.084445590822478,
+    "matrix_condition_number": 7.572506788217,
+    "predicted_interior_error": -0.0011678403798534667,
+    "native_interior_error": -0.0011678403798534667,
+    "absolute_reconstruction_error": 0.0,
+    "constrained_surface_coefficient_contribution": 0.0
+  },
+  "next_gate": "If pursuing an implicit surface constraint, first verify its energy correction, active-set consistency and native one-step derivative. No long trajectory is justified by this column audit alone.",
+  "seconds": 1.2212998189934297
+}

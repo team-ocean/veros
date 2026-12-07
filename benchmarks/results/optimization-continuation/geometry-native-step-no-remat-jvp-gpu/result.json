@@ -1,0 +1,3273 @@
+{
+  "status": "measured",
+  "config": {
+    "setup": "global_4deg",
+    "mode": "study",
+    "physics": "default",
+    "device": "gpu",
+    "steps": null,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 1,
+    "disk_checkpoints": 0,
+    "gradient_finer_scales": [
+      4e-10,
+      3e-10
+    ],
+    "execution_variant": "deterministic_serial_compile",
+    "xla_flags": " --xla_gpu_deterministic_ops=true --xla_gpu_force_compilation_parallelism=1",
+    "allocator_fraction": "0.90",
+    "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-jvp-gpu",
+    "step_rematerialization": false
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_native_step_no_remat_jvp_gpu.py",
+    "sha256": "5327914bda1c2c55ad8b96b26e42001a4b6ebb829ffaa468341e8de087a50102"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+    "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+  },
+  "provenance": {
+    "commit": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+    "working_tree": "M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/baseline.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M test/ad_baseline_test.py\n M test/geometry_reference_scope_test.py\n M test/scipy_jax_residual_test.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/observation_evidence.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/chaotic-response-feasibility.md\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-completion-gates.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? test/ad_triage_test.py\n?? test/reference_alignment_verifier_test.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "1d6853c2033a8f8803a35c4247fb751fa23c07d8a7e8fa02082995d4157ea350",
+      "veros/ocean_response.py": "fa66e12fb7f87ba9579d9419c804c6f6a95183a805029e6e70956392f1a3db13",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+      "veros/pyom_compat.py": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "0282b57e14cce0a21759abe5b22d1b97843fd13ade6f8958a0f7f07d3384b9bf",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394",
+      "veros/remapping.py": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/tke_energy.py": "78858955a270abfd636ca48c073621fb63fb99b45f143b5ac37530a528c109ac",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "5e90b8aab725250238863b7211a1332f06bf95c5967a3ca1afacbe5b12800c39",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/observation_evidence.py": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/triage.py": "a627d76a540d21a68c246a798e9e4cf695e6bbcf5bf69760603d683dc350d27d",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "212ecd328a39f347e84d71b55f9503e33122dfc054baac8d09826ecc44a8bf44",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707",
+      "benchmarks/ad_demos/feasibility.py": "8b3373a4cfb8f2851c3817ecc2f2a8b1fa7e92fa791e3b6891249d2d5cadff7d",
+      "benchmarks/ad_demos/finite_response.py": "8341a63e08477cd889b56644eb3a267f3ed7fd7a6eabc6635638c3dd2938cbc8",
+      "benchmarks/ad_demos/geometry_reference.py": "b7e0586ecc85c2678f9fa7ccd2ac1580c9a0f023da4727be2823c034fc7ce249",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "039ea5a622d714489e87a03ee93635642714fabc352f9645822680fd766b7450",
+      "benchmarks/ad_demos/grid_reference.py": "9d465310e59f972412f389e5b2ed204fbbb72481c7ce90530f9ea22a861c25f7",
+      "benchmarks/ad_demos/inverse.py": "4b45053d06539ce7623e843ae0361d550f3fecd2349c906860dda3f98d7be6ba",
+      "benchmarks/ad_demos/m1.py": "117ca5a6d1a3cdcba2648bae3d92e1db9eaf0a716026249473f77dc3a3b229c8",
+      "benchmarks/ad_demos/m2.py": "1924127645c305481f838a3d4232a5e73a638db02276f51080d5a552e9b3725d",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/nonintrusive_shadowing.py": "bd88ffb584fa11d03fb35a67e0e974f3ffc3bd0bf6c1446d92a79f86beec1488",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/provenance.py": "daa266f05c2e1b369a8b38180ffaff372f8ab1c2fe8c4f3c28adc8831c3f4edd",
+      "benchmarks/ad_demos/research.py": "32482cb748163a09bb98b109f6857a621d23f3e1066bba3958043fe38d775e37",
+      "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "benchmarks/ad_demos/responses.py": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "e8063ecafa10af13f58113bcc28ac5965348d109702b2251121ca7d4c4ddb4e7"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-jvp-gpu/sources/976a34b2557b48b87a29a4fe6af8f6cc4e8e53d51e9991524c3d44b04f918d34.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "gpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cuda:0"
+    ],
+    "cpu_affinity": [
+      10,
+      11
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cuda,cpu",
+      "JAX_COMPILATION_CACHE_DIR": ".cache/optimization-debug/resume/jax-gpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "modes": [],
+  "completed_case": false,
+  "scope": "Use the existing public integrator API with per-step rematerialization disabled, retaining identical numerical physics. Verify the ordinary state, full physical tangent and localized salinity tangent against source-bound native measurements before a matching checkpoint reverse. No production policy or complete trajectory is accepted.",
+  "seconds": 37.60784865199821,
+  "actual_step_rematerialization": false,
+  "jvp_contraction": -2.5353567590306003,
+  "original_ordinary_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-capture-gpu/result.json",
+    "sha256": "b4d4fc75a16ff54aa6bc063d3a6f0b7588380016903229e178d7aa40ecd0dfb6"
+  },
+  "ordinary_original_comparisons": [
+    {
+      "field": "time",
+      "sha256": "687faa659d464b12ead532987927b71ce58856478fa99cc30f72236d7e0de91c",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dxt",
+      "sha256": "30c83daf1d8665ab757a6ab196a1f29fffec18936360566b85e095d9811f2504",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dxu",
+      "sha256": "30c83daf1d8665ab757a6ab196a1f29fffec18936360566b85e095d9811f2504",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dyt",
+      "sha256": "2b7c9c4e087cd196e231139653fbbf6883dad3ad7b0848e4692facdeca4fc896",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dyu",
+      "sha256": "2b7c9c4e087cd196e231139653fbbf6883dad3ad7b0848e4692facdeca4fc896",
+      "bitwise_equal": true
+    },
+    {
+      "field": "zt",
+      "sha256": "723d43eddcb485550b9625db593e74b2d4a12c30c493ff078ab5990c8f296a3e",
+      "bitwise_equal": true
+    },
+    {
+      "field": "zw",
+      "sha256": "d525b0fdcf470cda55b020e9ff996bec916ff4418a3dfa509956b1f72fe97ba0",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dzt",
+      "sha256": "f6b2c5104c1777284c6813efdb2b3e787303e92a6908f52a66bda942a79d1588",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dzw",
+      "sha256": "55140005df8d835fe3f5e866f6dd1456b87dad18df591c34483fac19a2906704",
+      "bitwise_equal": true
+    },
+    {
+      "field": "cost",
+      "sha256": "f3805b2a1e99c3e510f9639bd077003e8e6bcf18337361227c7a5b03166ef084",
+      "bitwise_equal": true
+    },
+    {
+      "field": "cosu",
+      "sha256": "3ff9e64fddb70bc38db7d7ca6bf1c0452b57b1e0f2ffa8457dd32f8068444418",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tantr",
+      "sha256": "f29ff2a398085ec00073fae3d732ebeb8049479a7aeb2826c18ff02117dde5bc",
+      "bitwise_equal": true
+    },
+    {
+      "field": "coriolis_t",
+      "sha256": "824789d058d957a81972394acd522d01ced8c1532cec9d674da70c648cfe6842",
+      "bitwise_equal": true
+    },
+    {
+      "field": "ht",
+      "sha256": "25b310ecc37bf86659a26ebff29f5a1c976108a1e0092e4c61047d3616649291",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hfacT",
+      "sha256": "412041d3d0f509da131f216355cbad63c45c692d839e0fc4611ca89d23f3389d",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hfacU",
+      "sha256": "f3377c63f88f3f893342c07d220375e49f51d5308741b28fb290fd1815f82540",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hfacV",
+      "sha256": "1ee3f74a07d9fa0c1c1507bf3e333efe71a955147db9ff7106ff19b1bbe745a0",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hu",
+      "sha256": "fe820e086f93947c375f82dd80f5dd155414ea7d74048a99f285f536330affda",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hv",
+      "sha256": "a5e1281f8a798dc2c029e0acb0d91a4549f22eede8224cc78ac5a746d49a249f",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hur",
+      "sha256": "3329753b1d2db0baedd8e40dd533239481d34edd39af2b39d28646ef08b48b1d",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hvr",
+      "sha256": "8e4b1d8431a745ae4937919e8a3f60b5f8eca15a00d1161ccc2e992d54a80fd0",
+      "bitwise_equal": true
+    },
+    {
+      "field": "beta",
+      "sha256": "efbe88602bb00040be382d7550f2f4b9c969c132f0f372b1704b8648ba30373c",
+      "bitwise_equal": true
+    },
+    {
+      "field": "area_t",
+      "sha256": "687538996e1edba9b97e1282f3cb0cbc4210a27173d7eaeb05ef3d8cd67d86e4",
+      "bitwise_equal": true
+    },
+    {
+      "field": "area_u",
+      "sha256": "687538996e1edba9b97e1282f3cb0cbc4210a27173d7eaeb05ef3d8cd67d86e4",
+      "bitwise_equal": true
+    },
+    {
+      "field": "area_v",
+      "sha256": "ae08891a62670d6815fc986e1123b43560d2588926ab943cae8a2725bff5cb81",
+      "bitwise_equal": true
+    },
+    {
+      "field": "rho",
+      "sha256": "43576e9749d5b8b2890b5ba0190d92bed1ee692070dfab723513d0d047f51069",
+      "bitwise_equal": true
+    },
+    {
+      "field": "prho",
+      "sha256": "16cb5f1e478af761faf5bb5f51a3e2fffb435163b6abe1e45fd9c7203047dad6",
+      "bitwise_equal": true
+    },
+    {
+      "field": "int_drhodT",
+      "sha256": "742e55c47126aab40982d9ed7be8df05c6b55c1d8ed9f7199f9f2fdf6b46e238",
+      "bitwise_equal": true
+    },
+    {
+      "field": "int_drhodS",
+      "sha256": "35f514fe19e20593e7042e138ebc9d4bb6656e005e838d1bf358b7344ea96a7c",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Nsqr",
+      "sha256": "d2cad38a5e0118916d9a2f9a3412ca5c0dc31b8caf6d08e56e547cff711db426",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Hd",
+      "sha256": "c78b37b13e9edccd480a49d60d5f3b4f999fe3890e2ac6b38459e4a303bbad98",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dHd",
+      "sha256": "ce0c2760f2515f546cf7a78219c155b6aaf46318c6e399fa140876567a106181",
+      "bitwise_equal": true
+    },
+    {
+      "field": "temp",
+      "sha256": "72342c7c16c4e48641a695b33b614493d9ae05b6bdc91424d7f5a7f03f03f7eb",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp",
+      "sha256": "5129c167d2b9be6e0b912451b9335f65043c29dde5a7be6c88d424dee6a79385",
+      "bitwise_equal": true
+    },
+    {
+      "field": "salt",
+      "sha256": "a1ed83347a518237d9d499345a9747b399dad8ab0215308d01c46152385b7c3c",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt",
+      "sha256": "01d49d15933f30defcaa4a084c312d8f018449b8a6e172b990dbbf1a5e74cc80",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp_vmix",
+      "sha256": "5533077f36b7896bb76cc2b43a872d9c5756f87f9faf3101994383b74816ea28",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp_hmix",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt_vmix",
+      "sha256": "6f9a216278f4a361784cb09846f69f86841e69863d72912c05fa5001d4e54ecd",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt_hmix",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp_iso",
+      "sha256": "1b8ceaf73179ea1a543aee22c79f61662befe7e61a2da75fc36f1ab1850ce139",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt_iso",
+      "sha256": "eefc8acb9718c7f581111a8e99fd6b47ac4ac9030bf250bfd4fc88a6981284e9",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_temp_surface",
+      "sha256": "1898b3626b0b2f7d0a26b986e64d2fdbdbe9a13135be15b18c8be9c7e92ea5d5",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_salt_surface",
+      "sha256": "dc7a9365a076a9a8912049d0264fe55010b48f0744f7a104ca5456c18436aee0",
+      "bitwise_equal": true
+    },
+    {
+      "field": "u",
+      "sha256": "5518cd71ee528ee1056aedf99ca1d3dfe27964cb4a675108744986d5a3943110",
+      "bitwise_equal": true
+    },
+    {
+      "field": "v",
+      "sha256": "7ac2575f90475052c20dadb03f3051aa8a9e2e75e802755d7af731bcbaf99b28",
+      "bitwise_equal": true
+    },
+    {
+      "field": "w",
+      "sha256": "f5da3725e6de8e715a3a7f418ffe6e7364d6ed78d6b3d10ee4b25e355a3aac6e",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du",
+      "sha256": "b182e7a41654efff999bf9c38857eab561fc4b24b2747320f5ed520a9d03420f",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv",
+      "sha256": "9f4bf3ec968bd202961dc2ecc9a4c867be0cfed188b4ac8ef23039412c766719",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du_cor",
+      "sha256": "36d147152af0ceb8d69b0a6bd160278f5781b96a2aaf118e37f24f24e57524b3",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv_cor",
+      "sha256": "bec1fcc649dbb90d9cb593fdb694b276b60e59a896819c7fe880f27b07b24c62",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du_mix",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv_mix",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du_adv",
+      "sha256": "e4b99120176b5f3f216d8da1f9a90c9a00599e1e964e32a2f8f7a1f2a51d5cd4",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv_adv",
+      "sha256": "165423ddeb9c2b1da3d040c9ae85ba24aac7933ac1b1dc6db32a7aca21a5427a",
+      "bitwise_equal": true
+    },
+    {
+      "field": "p_hydro",
+      "sha256": "e4e5f9f6d6fc5061b15037a9d58de7761baa800367fcb6ede464cd0d0bb85663",
+      "bitwise_equal": true
+    },
+    {
+      "field": "kappaM",
+      "sha256": "b634eaa416cc870c46f76edcd9074af3b35267ab3afd1079d5eedee24f9e190d",
+      "bitwise_equal": true
+    },
+    {
+      "field": "kappaH",
+      "sha256": "88205d412c9b5959f9b6917a8186477cd5e43278bf4672f30a9ca8622aabd0c4",
+      "bitwise_equal": true
+    },
+    {
+      "field": "surface_taux",
+      "sha256": "c43ef85241d775c8f048583e88c973b76817edb102f127ab88222607e4ca0c39",
+      "bitwise_equal": true
+    },
+    {
+      "field": "surface_tauy",
+      "sha256": "81b686577e26b9913ee5c7e514dc2f08d992793e0c9f60a4cb02545c09aa3486",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_rho_surface",
+      "sha256": "bfe5072c2086abea67cf7dd619838038c0c2267e6cf0be00756e3a829a7ca05f",
+      "bitwise_equal": true
+    },
+    {
+      "field": "ssh",
+      "sha256": "6a963bcd85c5d2340f8d8f44f586e8b524c312663a60a63aba879d2520f8253c",
+      "bitwise_equal": true
+    },
+    {
+      "field": "psi",
+      "sha256": "f1b9b0664fbf054c28ab54826a1c6987dbdad8bd92b18afcca6faef101b36cea",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_gm",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_iso",
+      "sha256": "970ce326d9fdbe0bf0ad7f64bbc71ccebcd97cea3ce9961fbf09565e43e0c4f4",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_v",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_bot",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_h",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_gm",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_v",
+      "sha256": "9b5178ee399392eab100e68dd02c9078cbb0535ff8c8b86f1c6737a92eaab91f",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_nonlin",
+      "sha256": "c78d35b68ecb46d924015967034cc83822911a6e0874c740ce3484e9f725aef2",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_iso",
+      "sha256": "91873a7330f1ee1d4190a97c856f15d4c06a9709066e935e4ca0fc5dc82f337d",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_skew",
+      "sha256": "aa61a757e3e183d8c024057ba55010bd0bd49694e26785e0ff95d7627772e857",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_hmix",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_adv",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_sources",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "u_wgrid",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "v_wgrid",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "w_wgrid",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "xt",
+      "sha256": "53845d16d78620f7811c5c7c26ea71ec32732da580a95590d44514fe5ebb7a5e",
+      "bitwise_equal": true
+    },
+    {
+      "field": "xu",
+      "sha256": "e816b62fd9502ab8f57e300f8f08841f8980a2eab89a77c157e3bfc3f1a012b9",
+      "bitwise_equal": true
+    },
+    {
+      "field": "yt",
+      "sha256": "2afbaa8f3024d3f301076a60f9782aa2624e2db640692bb577491d47c0a16608",
+      "bitwise_equal": true
+    },
+    {
+      "field": "yu",
+      "sha256": "581af07e94b0ec15bfedcb780949d8e4a545a96594b3efcc1239f4f6c776b02f",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_11",
+      "sha256": "cd9cca91c7d0731bb5d3b046eb478666924d97c279fcca2af6f714e0c64dec9d",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_22",
+      "sha256": "585faa7d0060032738d452773268fdc3f4fabe1c8b2d30b6fb1cc9b74973f341",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_33",
+      "sha256": "4b84b1bdad70bd255228061a28cdc7441209219b7f8320500e7cdf005783ba97",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_ez",
+      "sha256": "4d1eee41914d2912046e4a0bb2da2ab56ce4550e338166557e799aca45d44995",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_nz",
+      "sha256": "a2ed9d02baeae7646953e61f1b9b34fe9183a6f507d9464b16d9a4cd080ddce1",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_bx",
+      "sha256": "51a0a2a7d18cd25d747782042d886326d3e70fdbb6a9c0d04fc045483eb34d3e",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_by",
+      "sha256": "b8d5a7ecd3b1786b16c15780cbfe3804747ee4d64b58944f1f65d9bc985a1cce",
+      "bitwise_equal": true
+    },
+    {
+      "field": "B1_gm",
+      "sha256": "0f10f6313958fc02c3e1a8fe4647655f755c89774a1eb0937f1f4ab9992a8494",
+      "bitwise_equal": true
+    },
+    {
+      "field": "B2_gm",
+      "sha256": "52a7abbd3529809fa9c674c04c01c0f9aa42e5f828bdc9aa320954bffd52dd3d",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tke",
+      "sha256": "e6cc992bb1ec105def47efc31fa1eb57e288072bd639b859433c115710739b84",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sqrttke",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtke",
+      "sha256": "03d665701711128628c74e448347c9c888f9d75404214e4a2155826f8af08b0b",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Prandtlnumber",
+      "sha256": "3c1086d820e79e80f6a32bb40c81c347d94cd73551802b4314bee2924990b82d",
+      "bitwise_equal": true
+    },
+    {
+      "field": "mxl",
+      "sha256": "1914998a6664ee78561d2c753e18478d144cc35f137465f08a9cd2d86c0d4aeb",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_tke_surface",
+      "sha256": "dbba83bcbe32d10089c7f3c03362e79069271cc46bf27bb4edc56035cbb52899",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tke_diss",
+      "sha256": "eeb9ac713230304db9ae0efe6f4ff2025d8e1b1d11e1d4a5c85110c9c7634223",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tke_surf_corr",
+      "sha256": "1ba02fde8e22ce8b0a8a91df218e37ea066c1384ee768e9d4ec292ddddf5c533",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke",
+      "sha256": "56b7fde038bf057cb79c0bf74667ba4f086651fff71c093516b4313e0daee823",
+      "bitwise_equal": true
+    },
+    {
+      "field": "deke",
+      "sha256": "03d665701711128628c74e448347c9c888f9d75404214e4a2155826f8af08b0b",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sqrteke",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "L_rossby",
+      "sha256": "dfbe712fa998f90c9dc104515fccfb40c84de06aca473edfe6b572cc641a43e6",
+      "bitwise_equal": true
+    },
+    {
+      "field": "L_rhines",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke_len",
+      "sha256": "cf8b84dde867a0a432a53dddc60cba19829cdbf72a7923094daf32e7313d3d54",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke_diss_iw",
+      "sha256": "41b56a032b260ff7cfd45ca3807ea88ffdd57c638423a41eafdf092617d239a2",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke_diss_tke",
+      "sha256": "16395f53f2b30140c39b5921b4253a5cae17ea8e5f85444e328f0fff2ae97675",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sss_clim",
+      "sha256": "f35d4075df1c8b47dac589327d66f37d4d2ed052c4c8b44ef9166d1073644d86",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sst_clim",
+      "sha256": "fbd6b8b06a490038e07eb6d4b97bac3eebcebe3bc4984da4269c7eb2f6ea547f",
+      "bitwise_equal": true
+    },
+    {
+      "field": "qnec",
+      "sha256": "9ebbb56b69a9283f7a276b4c9b7a0f016b10024d44d278a95be87b6ac916400f",
+      "bitwise_equal": true
+    },
+    {
+      "field": "qnet",
+      "sha256": "c09fb97ba544283516aa2c3cc0469fe97bd587e4c0991968893b5805815cf69e",
+      "bitwise_equal": true
+    },
+    {
+      "field": "taux",
+      "sha256": "bb8799d71fd7b9ce7035109f5790dad7856c05bfc1013a567c6bdc6d2764cccd",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tauy",
+      "sha256": "0934289a8110df83fef0924bf40f82d1cd3825de0c8d433f8f1f18673f16bb07",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_heat_mean",
+      "sha256": "2dd05395e69dcf0aa5d56279ecb8cb64570edb75cbc289bf2eeaf6b9b1cb55e4",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_heat_seasonal",
+      "sha256": "05db0aca40996ebdf6a2a11c485dc2c312c42696bbbfc02f2561fa7e12c5f778",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_wind_mean",
+      "sha256": "ff91f0ffe5c8ce63dd7c21dc393953f33937acb932d98149ac3452a3a4e14def",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_wind_seasonal",
+      "sha256": "ff91f0ffe5c8ce63dd7c21dc393953f33937acb932d98149ac3452a3a4e14def",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_salt_mean",
+      "sha256": "f6d2c101d8621da88756ea6865ba0c34c67e085e0ee9eb9fc51a96f20d54e974",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_salt_seasonal",
+      "sha256": "05db0aca40996ebdf6a2a11c485dc2c312c42696bbbfc02f2561fa7e12c5f778",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_heat_input",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_salt_input",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_closure_scale",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_closure_state",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "bitwise_equal": true
+    }
+  ],
+  "original_jvp_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+    "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+  },
+  "tangent_original_comparisons": [
+    {
+      "field": "time",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dxt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dxu",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dyt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dyu",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "zt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "zw",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dzt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dzw",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "cost",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "cosu",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "tantr",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "coriolis_t",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "ht",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "hfacT",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "hfacU",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "hfacV",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "hu",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "hv",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "hur",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "hvr",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "beta",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "area_t",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "area_u",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "area_v",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "rho",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "prho",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "int_drhodT",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "int_drhodS",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "Nsqr",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "Hd",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dHd",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "temp",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dtemp",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "salt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dsalt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dtemp_vmix",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dtemp_hmix",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dsalt_vmix",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dsalt_hmix",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dtemp_iso",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dsalt_iso",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "forc_temp_surface",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "forc_salt_surface",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "u",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "v",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "w",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "du",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dv",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "du_cor",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dv_cor",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "du_mix",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dv_mix",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "du_adv",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dv_adv",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "p_hydro",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "kappaM",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "kappaH",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "surface_taux",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "surface_tauy",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "forc_rho_surface",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "ssh",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "psi",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_gm",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_iso",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_diss_v",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_diss_bot",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_diss_h",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_diss_gm",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "P_diss_v",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "P_diss_nonlin",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "P_diss_iso",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "P_diss_skew",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "P_diss_hmix",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "P_diss_adv",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "P_diss_sources",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "u_wgrid",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "v_wgrid",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "w_wgrid",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "xt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "xu",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "yt",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "yu",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_11",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_22",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "K_33",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "Ai_ez",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "Ai_nz",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "Ai_bx",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "Ai_by",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "B1_gm",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "B2_gm",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "tke",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "sqrttke",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "dtke",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "Prandtlnumber",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "mxl",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "forc_tke_surface",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "tke_diss",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "tke_surf_corr",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "eke",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "deke",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "sqrteke",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "L_rossby",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "L_rhines",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "eke_len",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "eke_diss_iw",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "eke_diss_tke",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "sss_clim",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "sst_clim",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "qnec",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "qnet",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "taux",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "tauy",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_heat_mean",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_heat_seasonal",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_wind_mean",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_wind_seasonal",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_salt_mean",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_salt_seasonal",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_heat_input",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_salt_input",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_closure_scale",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "field": "research_closure_state",
+      "bitwise_equal": true,
+      "maximum_absolute_difference": 0.0
+    }
+  ],
+  "ordinary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-jvp-gpu/ordinary.npz",
+    "sha256": "6c717606137707e0ae3fa1a78c8040ba19e2c92f0d669238b154f191e0562817"
+  },
+  "jvp_primal_comparisons": [
+    {
+      "field": "time",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dxt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dxu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dyt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dyu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "zt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "zw",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dzt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dzw",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "cost",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "cosu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tantr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "coriolis_t",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "ht",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hfacT",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hfacU",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hfacV",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hur",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hvr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "beta",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "area_t",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "area_u",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "area_v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "rho",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "prho",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "int_drhodT",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "int_drhodS",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Nsqr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Hd",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dHd",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "temp",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "salt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp_vmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp_hmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt_vmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt_hmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_temp_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_salt_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "u",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "w",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du_cor",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv_cor",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du_mix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv_mix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du_adv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv_adv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "p_hydro",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "kappaM",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "kappaH",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "surface_taux",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "surface_tauy",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_rho_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "ssh",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "psi",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_bot",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_h",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_nonlin",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_skew",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_hmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_adv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_sources",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "u_wgrid",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "v_wgrid",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "w_wgrid",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "xt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "xu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "yt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "yu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_11",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_22",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_33",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_ez",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_nz",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_bx",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_by",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "B1_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "B2_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sqrttke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Prandtlnumber",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "mxl",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_tke_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tke_diss",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tke_surf_corr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "deke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sqrteke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "L_rossby",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "L_rhines",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke_len",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke_diss_iw",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke_diss_tke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sss_clim",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sst_clim",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "qnec",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "qnet",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "taux",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tauy",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_heat_mean",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_heat_seasonal",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_wind_mean",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_wind_seasonal",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_salt_mean",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_salt_seasonal",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_heat_input",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_salt_input",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_closure_scale",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_closure_state",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    }
+  ],
+  "full_tangent_original_bitwise_equal": true,
+  "ordinary_original_bitwise_equal": true,
+  "phase": "complete",
+  "cell_primal_comparisons": [
+    {
+      "field": "time",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dxt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dxu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dyt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dyu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "zt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "zw",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dzt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dzw",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "cost",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "cosu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tantr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "coriolis_t",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "ht",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hfacT",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hfacU",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hfacV",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hur",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "hvr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "beta",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "area_t",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "area_u",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "area_v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "rho",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "prho",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "int_drhodT",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "int_drhodS",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Nsqr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Hd",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dHd",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "temp",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "salt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp_vmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp_hmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt_vmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt_hmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtemp_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dsalt_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_temp_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_salt_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "u",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "w",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du_cor",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv_cor",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du_mix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv_mix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "du_adv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dv_adv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "p_hydro",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "kappaM",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "kappaH",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "surface_taux",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "surface_tauy",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_rho_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "ssh",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "psi",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_bot",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_h",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_diss_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_v",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_nonlin",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_iso",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_skew",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_hmix",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_adv",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "P_diss_sources",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "u_wgrid",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "v_wgrid",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "w_wgrid",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "xt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "xu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "yt",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "yu",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_11",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_22",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "K_33",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_ez",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_nz",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_bx",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Ai_by",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "B1_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "B2_gm",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sqrttke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "dtke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "Prandtlnumber",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "mxl",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "forc_tke_surface",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tke_diss",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tke_surf_corr",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "deke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sqrteke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "L_rossby",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "L_rhines",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke_len",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke_diss_iw",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "eke_diss_tke",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sss_clim",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "sst_clim",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "qnec",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "qnet",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "taux",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "tauy",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_heat_mean",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_heat_seasonal",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_wind_mean",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_wind_seasonal",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_salt_mean",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_salt_seasonal",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_heat_input",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_salt_input",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_closure_scale",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    },
+    {
+      "field": "research_closure_state",
+      "bitwise_equal": true,
+      "maximum_relative_error": 0.0
+    }
+  ],
+  "cell_tangent_original_comparisons": [
+    {
+      "field": "time",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dxt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dxu",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dyt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dyu",
+      "bitwise_equal": true
+    },
+    {
+      "field": "zt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "zw",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dzt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dzw",
+      "bitwise_equal": true
+    },
+    {
+      "field": "cost",
+      "bitwise_equal": true
+    },
+    {
+      "field": "cosu",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tantr",
+      "bitwise_equal": true
+    },
+    {
+      "field": "coriolis_t",
+      "bitwise_equal": true
+    },
+    {
+      "field": "ht",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hfacT",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hfacU",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hfacV",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hu",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hv",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hur",
+      "bitwise_equal": true
+    },
+    {
+      "field": "hvr",
+      "bitwise_equal": true
+    },
+    {
+      "field": "beta",
+      "bitwise_equal": true
+    },
+    {
+      "field": "area_t",
+      "bitwise_equal": true
+    },
+    {
+      "field": "area_u",
+      "bitwise_equal": true
+    },
+    {
+      "field": "area_v",
+      "bitwise_equal": true
+    },
+    {
+      "field": "rho",
+      "bitwise_equal": true
+    },
+    {
+      "field": "prho",
+      "bitwise_equal": true
+    },
+    {
+      "field": "int_drhodT",
+      "bitwise_equal": true
+    },
+    {
+      "field": "int_drhodS",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Nsqr",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Hd",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dHd",
+      "bitwise_equal": true
+    },
+    {
+      "field": "temp",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp",
+      "bitwise_equal": true
+    },
+    {
+      "field": "salt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp_vmix",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp_hmix",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt_vmix",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt_hmix",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtemp_iso",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dsalt_iso",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_temp_surface",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_salt_surface",
+      "bitwise_equal": true
+    },
+    {
+      "field": "u",
+      "bitwise_equal": true
+    },
+    {
+      "field": "v",
+      "bitwise_equal": true
+    },
+    {
+      "field": "w",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du_cor",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv_cor",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du_mix",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv_mix",
+      "bitwise_equal": true
+    },
+    {
+      "field": "du_adv",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dv_adv",
+      "bitwise_equal": true
+    },
+    {
+      "field": "p_hydro",
+      "bitwise_equal": true
+    },
+    {
+      "field": "kappaM",
+      "bitwise_equal": true
+    },
+    {
+      "field": "kappaH",
+      "bitwise_equal": true
+    },
+    {
+      "field": "surface_taux",
+      "bitwise_equal": true
+    },
+    {
+      "field": "surface_tauy",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_rho_surface",
+      "bitwise_equal": true
+    },
+    {
+      "field": "ssh",
+      "bitwise_equal": true
+    },
+    {
+      "field": "psi",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_gm",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_iso",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_v",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_bot",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_h",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_diss_gm",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_v",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_nonlin",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_iso",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_skew",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_hmix",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_adv",
+      "bitwise_equal": true
+    },
+    {
+      "field": "P_diss_sources",
+      "bitwise_equal": true
+    },
+    {
+      "field": "u_wgrid",
+      "bitwise_equal": true
+    },
+    {
+      "field": "v_wgrid",
+      "bitwise_equal": true
+    },
+    {
+      "field": "w_wgrid",
+      "bitwise_equal": true
+    },
+    {
+      "field": "xt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "xu",
+      "bitwise_equal": true
+    },
+    {
+      "field": "yt",
+      "bitwise_equal": true
+    },
+    {
+      "field": "yu",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_11",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_22",
+      "bitwise_equal": true
+    },
+    {
+      "field": "K_33",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_ez",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_nz",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_bx",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Ai_by",
+      "bitwise_equal": true
+    },
+    {
+      "field": "B1_gm",
+      "bitwise_equal": true
+    },
+    {
+      "field": "B2_gm",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tke",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sqrttke",
+      "bitwise_equal": true
+    },
+    {
+      "field": "dtke",
+      "bitwise_equal": true
+    },
+    {
+      "field": "Prandtlnumber",
+      "bitwise_equal": true
+    },
+    {
+      "field": "mxl",
+      "bitwise_equal": true
+    },
+    {
+      "field": "forc_tke_surface",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tke_diss",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tke_surf_corr",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke",
+      "bitwise_equal": true
+    },
+    {
+      "field": "deke",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sqrteke",
+      "bitwise_equal": true
+    },
+    {
+      "field": "L_rossby",
+      "bitwise_equal": true
+    },
+    {
+      "field": "L_rhines",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke_len",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke_diss_iw",
+      "bitwise_equal": true
+    },
+    {
+      "field": "eke_diss_tke",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sss_clim",
+      "bitwise_equal": true
+    },
+    {
+      "field": "sst_clim",
+      "bitwise_equal": true
+    },
+    {
+      "field": "qnec",
+      "bitwise_equal": true
+    },
+    {
+      "field": "qnet",
+      "bitwise_equal": true
+    },
+    {
+      "field": "taux",
+      "bitwise_equal": true
+    },
+    {
+      "field": "tauy",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_heat_mean",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_heat_seasonal",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_wind_mean",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_wind_seasonal",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_salt_mean",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_salt_seasonal",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_heat_input",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_salt_input",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_closure_scale",
+      "bitwise_equal": true
+    },
+    {
+      "field": "research_closure_state",
+      "bitwise_equal": true
+    }
+  ],
+  "cell_jvp_contraction": -0.008040711191639016,
+  "cell_tangent_original_bitwise_equal": true,
+  "cell_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-unique-gpu/result.json",
+    "sha256": "c40a817534d9b8f8e8748e2e5f5f84e42939ddde76fdedd24e71a866ee97b5dd"
+  },
+  "tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-no-remat-jvp-gpu/step-jvp.npz",
+    "sha256": "60d444be993e29b73a807caa692ce5c193acbb7db2bd03c6c45ca5745303f89a"
+  },
+  "new_ocean_steps": 3,
+  "jvp_primal_bitwise_equal": true
+}

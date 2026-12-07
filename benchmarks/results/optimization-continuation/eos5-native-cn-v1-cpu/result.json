@@ -1,0 +1,146 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "pinnedindependent80digitdependency",
+      "passed": true
+    },
+    {
+      "name": "acceptedphysicalandtemporalscope",
+      "passed": true
+    },
+    {
+      "name": "incominghigh/lowexactlypreservesacceptedcarry",
+      "passed": true
+    },
+    {
+      "name": "nativeCPUfloat64runtime",
+      "passed": true
+    },
+    {
+      "name": "finitefourfieldnativeincrements",
+      "passed": true
+    },
+    {
+      "name": "originalCNandinventory T",
+      "passed": true
+    },
+    {
+      "name": "originalCNandinventory S",
+      "passed": true
+    },
+    {
+      "name": "originalCNandinventory U",
+      "passed": true
+    },
+    {
+      "name": "originalCNandinventory V",
+      "passed": true
+    },
+    {
+      "name": "originalresolvedKE/source500eps",
+      "passed": true
+    },
+    {
+      "name": "archivedindependentEOScoefficients",
+      "passed": true
+    },
+    {
+      "name": "originalfiniteenthalpycarrybound",
+      "passed": true
+    },
+    {
+      "name": "boundedindependentcalls",
+      "passed": true
+    }
+  ],
+  "native_CN_compilations": 1,
+  "native_CN_evaluations": 1,
+  "MP_CN_solves": 4,
+  "pressure_integrals": 28,
+  "event_integrations": 0,
+  "root_evaluations": 0,
+  "AD_calls": 0,
+  "full_native_steps": 0,
+  "seconds": 2.504573056998197,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-cpu/inputs.npz",
+    "sha256": "e46554feda1a482efa2cb3a71a0ae8d25f15adff13fb45d6c8229fbb0b77c142"
+  },
+  "compilation_seconds": 0.13931990700075403,
+  "execution_seconds": 0.00040613298187963665,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-cpu/native-CN.npz",
+    "sha256": "23c0281f59bb38984a4a0ba6a1c9a5057218e0f77b83847684f18795b707a2dd"
+  },
+  "original_CN_comparisons": [
+    {
+      "field": "T",
+      "passed": true,
+      "maximum_absolute_error": 2.939548928163953e-20,
+      "original_tolerance_fraction": 1.8059764017767152e-09
+    },
+    {
+      "field": "S",
+      "passed": true,
+      "maximum_absolute_error": 2.706889495316121e-21,
+      "original_tolerance_fraction": 6.120154463191875e-11
+    },
+    {
+      "field": "U",
+      "passed": true,
+      "maximum_absolute_error": 7.996741405061238e-23,
+      "original_tolerance_fraction": 7.913834959020037e-12
+    },
+    {
+      "field": "V",
+      "passed": true,
+      "maximum_absolute_error": 1.5538541274169718e-21,
+      "original_tolerance_fraction": 1.551997242497875e-10
+    }
+  ],
+  "inventory_checks": [
+    {
+      "field": "T",
+      "relative_error": 1.1477549435895666e-22,
+      "passed": true
+    },
+    {
+      "field": "S",
+      "relative_error": 1.794858080846518e-24,
+      "passed": true
+    },
+    {
+      "field": "U",
+      "relative_error": 1.6993182808218744e-23,
+      "passed": true
+    },
+    {
+      "field": "V",
+      "relative_error": 1.529428042856686e-20,
+      "passed": true
+    }
+  ],
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-cpu/80digit-CN.npz",
+    "sha256": "bc9e5dccee2cd528e0b6406af9d710a67d224d418f3cf20ddc470a0be7aa0d2c"
+  },
+  "KE_change_J": -895498107.4225003,
+  "resolved_source_J": 895498107.4225003,
+  "source_error_J": -8.140131071019454e-08,
+  "original_source_bound_J": 134.13543008705108,
+  "native_finite_enthalpy_J": 1116858615212.47,
+  "reference_finite_enthalpy_J": 1116858615212.47,
+  "carry_energy_error_J": 2.214163156253175e-05,
+  "native_residual_CN_carry_verified": true,
+  "scope": "OnecompilednativeVerosTDMAfourfieldresidualCNmapatacceptedsecondhalf,alloldhigh/lowbitsretained,originalCN/inventory/resolvedKEsource/finiteenthalpycarrycriteria. No newevent/root/fullVerosteporAD. CommonpressureEOS5preparationandindependent.01Jbuoyancyworkremainrequiredbeforecoupledderivativeclaims.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_cn_v1.py",
+    "sha256": "96726f020c60261426426a978e935b87521c5846492a319ad42f80193de18331"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-specification.json",
+    "sha256": "29a8b6785f7d368bc96434a04679202c51cb0ad05ffb96cbebbbad8cccc3f5f9"
+  }
+}

@@ -1,0 +1,11 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Loaded the verified reverse cache entry {"key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6", "load_seconds": 18.64192462199935, "cached_compile_seconds": 172}
+{"status": "passed", "samples": [{"field": "dtemp", "index": [87, 29, 5, 0], "independent_dense_transpose": -44734.17371010546, "native_adjoint": -44734.17371010545, "passed": true}, {"field": "dsalt", "index": [82, 33, 12, 0], "independent_dense_transpose": -51136.33736803076, "native_adjoint": -51136.33736803075, "passed": true}], "cache": [{"key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6", "load_seconds": 18.64192462199935, "cached_compile_seconds": 172}]}

@@ -1,0 +1,62 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "packed_layout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-residual-fields.json",
+    "sha256": "78b5f62e370808c92364e7543a98f78457aea5a7cbff5e19868c03c3aae489dd"
+  },
+  "forcing": {
+    "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+    "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+    "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+    "present": true,
+    "bytes": 843269,
+    "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+    "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+  },
+  "atmospheric": {
+    "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+    "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+    "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+    "present": true,
+    "bytes": 903426,
+    "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+    "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+  },
+  "relative_tolerance": 2e-09,
+  "absolute_tolerance_w_m2": 1e-14,
+  "commitment": "A2",
+  "hypothesis": "The focal deficit is part of a broader boundary imbalance among the columns whose archived integrated TKE RHS is already certified negative.",
+  "competing_explanation": "Wind input exceeds the heat and salt work at most of the certified columns, so the focal boundary case describes only a minority of that support.",
+  "verification": "Decode the exact archived state and input vector with the matching archived source, verify the saved phase fields and two native columns, and independently reconstruct forcing from the checksummed assets with archived coastal donors and controls. Compare native boundary work against specific-volume quadrature at every wet cell and compare its sign relative to wind within the previously certified support.",
+  "decision": "Frequent surface shortages support testing an explicit boundary energy balance as a prerequisite to global adjustment. Sparse shortages call for attribution of other volumetric sources before a boundary-only change. The surface coverage alone cannot predict a modified full column RHS.",
+  "budget": {
+    "timeout_seconds": 120,
+    "memory_mib": 2600,
+    "reserve_mib": 1500,
+    "ordinary_steps": 0,
+    "AD_calls": 0
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_coverage_v1.py",
+    "sha256": "b8dd92296e20fa2be835ff4fe827751ed386da9cdb8f472cafb5135a80c4aadd"
+  },
+  "deficit_support": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-funding-coverage-v2-decision.json",
+    "sha256": "5240849a1133e96021aef19ec30fd3bba6cbdab86c63011d7340f6a4665c35d4"
+  },
+  "two_column_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-boundary-work-v3-decision.json",
+    "sha256": "e2c3c3689deab460e475a4ae0f3d8e2542c416a3b5685395d56c9cc770e78721"
+  }
+}

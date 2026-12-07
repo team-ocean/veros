@@ -1,0 +1,187 @@
+{
+  "status": "verified",
+  "checks": 1223,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "groups": [
+    {
+      "day": 1,
+      "group": 0,
+      "native_norm": 0.00017347209274705955,
+      "secant_error": 1.0779999213982019e-10,
+      "limit": 3.569441854941191e-07,
+      "error_over_limit": 0.00030200797917633054,
+      "passed": true
+    },
+    {
+      "day": 1,
+      "group": 1,
+      "native_norm": 5.7822754184485455e-05,
+      "secant_error": 3.635737317353966e-10,
+      "limit": 1.2564550836897091e-07,
+      "error_over_limit": 0.002893646867723477,
+      "passed": true
+    },
+    {
+      "day": 1,
+      "group": 2,
+      "native_norm": 2.4072499779378287,
+      "secant_error": 6.118629468337438e-05,
+      "limit": 0.004814509955875657,
+      "error_over_limit": 0.01270872741860306,
+      "passed": true
+    },
+    {
+      "day": 1,
+      "group": 3,
+      "native_norm": 0.18739463320016078,
+      "secant_error": 7.538248803274387e-06,
+      "limit": 0.0003747992664003216,
+      "error_over_limit": 0.020112762961555036,
+      "passed": true
+    },
+    {
+      "day": 1,
+      "group": 4,
+      "native_norm": 2.7800329820386893,
+      "secant_error": 1.3722899906691498e-11,
+      "limit": 0.005560075964077378,
+      "error_over_limit": 2.46811374437195e-09,
+      "passed": true
+    },
+    {
+      "day": 2,
+      "group": 0,
+      "native_norm": 0.00017513901797551736,
+      "secant_error": 9.617587879981904e-11,
+      "limit": 3.6027803595103474e-07,
+      "error_over_limit": 0.0002669490482425364,
+      "passed": true
+    },
+    {
+      "day": 2,
+      "group": 1,
+      "native_norm": 5.782269545281722e-05,
+      "secant_error": 3.7071953386458096e-10,
+      "limit": 1.2564539090563444e-07,
+      "error_over_limit": 0.002950522348591431,
+      "passed": true
+    },
+    {
+      "day": 2,
+      "group": 2,
+      "native_norm": 2.2628692254179437,
+      "secant_error": 9.611771040561547e-06,
+      "limit": 0.004525748450835887,
+      "error_over_limit": 0.002123797012798246,
+      "passed": true
+    },
+    {
+      "day": 2,
+      "group": 3,
+      "native_norm": 0.14139703441465873,
+      "secant_error": 2.425061564409981e-06,
+      "limit": 0.00028280406882931746,
+      "error_over_limit": 0.008575058960249947,
+      "passed": true
+    },
+    {
+      "day": 2,
+      "group": 4,
+      "native_norm": 2.7823218396130684,
+      "secant_error": 4.63198614798826e-11,
+      "limit": 0.005564653679226136,
+      "error_over_limit": 8.32394325864394e-09,
+      "passed": true
+    }
+  ],
+  "local_temperature": [
+    {
+      "day": 1,
+      "actual_change_K": "2.5341323725439155595e-07",
+      "predicted_change_K": "2.588106086857812349e-07",
+      "prediction_error_K": "5.397371431389678945e-09",
+      "absolute_error_K": 5.397371431389679e-09,
+      "relative_error": 0.021298695718769696,
+      "same_sign": true
+    },
+    {
+      "day": 2,
+      "actual_change_K": "-8.076175333961849168e-09",
+      "predicted_change_K": "-8.107811959948107039e-09",
+      "prediction_error_K": "-3.1636625986257871557e-11",
+      "absolute_error_K": 3.163662598625787e-11,
+      "relative_error": 0.0039172782509091725,
+      "same_sign": true
+    }
+  ],
+  "source_residual": [
+    {
+      "day": 1,
+      "actual_local_heat_flux_change": "-3.1252790349256642454e-12",
+      "predicted_local_heat_flux_change": "-0.0",
+      "local_unpredicted_source_increment_K": "-5.400482172351547816e-09",
+      "maximum_owned_unpredicted_source_increment_K": 5.400482172351548e-09
+    },
+    {
+      "day": 2,
+      "actual_local_heat_flux_change": "-1.4665117896666156561e-10",
+      "predicted_local_heat_flux_change": "-1.4977465780427152238e-10",
+      "local_unpredicted_source_increment_K": "5.3973714313900052947e-09",
+      "maximum_owned_unpredicted_source_increment_K": 5.397371431390005e-09
+    }
+  ],
+  "primal": [
+    {
+      "day": 1,
+      "inventory": {
+        "temp": {
+          "residual": 457.2073605451733,
+          "bound": 1074034.6655127306,
+          "retained_AB_advection": 0.005728444084525108
+        },
+        "salt": {
+          "residual": 1808.3649610871216,
+          "bound": 10237422.392451933,
+          "retained_AB_advection": -0.04277557076420635
+        }
+      },
+      "maximum_observation_difference": 3.775313395237845e-12,
+      "profile_remainder_norm": 3.6989344773975944e-10
+    },
+    {
+      "day": 2,
+      "inventory": {
+        "temp": {
+          "residual": 473.56721948459744,
+          "bound": 1074008.5415736083,
+          "retained_AB_advection": -0.004841554909944534
+        },
+        "salt": {
+          "residual": 1797.2313161368947,
+          "bound": 10237421.540256852,
+          "retained_AB_advection": 0.06850404781289399
+        }
+      },
+      "maximum_observation_difference": 7.629785692131463e-12,
+      "profile_remainder_norm": 5.947784785838722e-11
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_finite_pair_saved_v1.py",
+    "sha256": "88d978cc19079ebd7f621a0166de0352659ca33ac6ac159bfa61bc97673327ec"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-saved-v1-specification.json",
+    "sha256": "a82db68d26e89dbfa69f364b5cfedea036785cada91d00f084a50141e6ee2bbc"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-jvp-v1-gpu/result.json",
+    "sha256": "8665b0ea202c41b231e181ed59ebbb5fbc51032c50fb2c81ac3c2223b7948a5d"
+  },
+  "conditional_group_budgets_pass": true,
+  "maximum_error_over_group_limit": 0.020112762961555036,
+  "scope": "One fixed actual incoming-pair line at existing-6e-6coordinate, not annualwindgradient or originalcentralFD/Taylor criterion. Independent direction/parameter reconstruction, native172primal and153tangent schemas, physicalobserver differential, originalprimal/sourceinventory budgets and10conditional finiteprediction group checks. LocalTerrors/source residuals diagnostic only, no inventedlocalrelative gate. Four LPordinaryendpoints reused; no model/AD/GPUcalls.",
+  "seconds": 1.9686240720038768
+}

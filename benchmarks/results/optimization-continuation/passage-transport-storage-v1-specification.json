@@ -1,0 +1,23 @@
+{
+  "commitment": "G3 / M3",
+  "question": "Can a single net-flow constraint from the saved free-surface storage replace the laterally varying depth-mean velocity difference in the time-resolved transport attribution?",
+  "history": {
+    "path": "passage-transport-history-v1-decision.json",
+    "sha256": "44625cab274c9743f8e179ebfb3aa73fb3f9a59719fff5073f5903257c646835"
+  },
+  "verification": {
+    "path": "passage-transport-history-v1-verification.json",
+    "sha256": "c48bb1e7ce7dd7c95ced5feb5b75bdd980b024b073fb8dc88fb9e892a9f5ca33"
+  },
+  "producer_sha256": "00469571875a96224277a8395f1b88dfc040e635d03c9434d3df3cccd2e3496b",
+  "method": "Recover the coarse face velocities and match the earlier same-field and normal-footprint shear series. Check conservation of each archived storage record against the transport reconstructed from the velocities. At each clock distribute the storage difference uniformly by occupied face area with no fitted parameters. Compare storage alone, storage with the full same-field shear, and storage with only the normal-footprint shear. Use the same nonzero-denominator rule, four one-hour windows, full-window RMS, and original endpoint comparison scale as the history study.",
+  "decision": "A scalar storage term is sufficient for these saved metrics only if the combined diagnostic reaches the endpoint and all four one-hour comparisons at the original 10 percent scale. Report simultaneous sample counts and RMS errors independently of that decision. If the combined diagnostic falls short, retain the unresolved role of the lateral depth-mean structure. If only the full shear comparison meets the scale, the normal-footprint part alone is insufficient with this scalar term.",
+  "scope": "Same fixed-density saved trajectories and coincident passage face. The absolute magnitude at each time is conditioned on both measured reservoir storage records and the existing shear terms. This is diagnostic sufficiency and does not forecast storage on an unseen grid, change the coupled spatial threshold, or admit fitting or integration.",
+  "budget": {
+    "timeout_seconds": 45,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0
+  }
+}

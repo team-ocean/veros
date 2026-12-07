@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v1.py",
+    "sha256": "ad9528bc0f351cf92790078c5a4aca5507ce4c79cce0a1125467e7e3b8401864"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/result.json",
+    "sha256": "a531a66f13e5fd6cafc1f8d52edefab34e46f4bc1553f2a9f79045ac7d0aed53"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-guard.json",
+    "sha256": "e2952455cff7c891aa63f897d43d7406aba473c782a78d1dd0789afd69771cf3"
+  },
+  "question": "Does exact baseline/negative comparison verify a temperature-threshold crossing with finite cooling-force jump, and which saved thermal terms accompany it?",
+  "criteria": "Original physicalinventory500eps, exact source/runtime/172carry/clock/archivedreplay, independently recomputed surfaceforcing within128longdoubleeps, local stagedTbalance500longdoubleeps. No windscale or originalTaylor/branch criterion changes.",
+  "independent_checks": "Reconstruct all21daily T/S inventories, complete surfaceheat/saltforcing, ownedwetice/eligibility, regionalT/Sprofiles, and final local stagedthermalbudgets for baseline and savedfailednegative state. Preserve source-runtime monitor scope for fullconvection/transport replay. Compare scalar rawcooling and actual threshold; isolated dt*flux/h is diagnostic only.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  }
+}

@@ -1,0 +1,46 @@
+"""One native composed conditional map at the accepted actual-column means."""
+import os
+os.environ['JAX_PLATFORMS']='cpu'
+from pathlib import Path
+import json,hashlib,time,traceback,sys
+import numpy as np
+sys.path.insert(0,'/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps')
+import mpmath as mp
+from benchmarks.ad_demos.baseline import configure
+configure('cpu')
+import jax
+import jax.numpy as jnp
+from eos5_jax_conditional_v1 import conditional
+from eos5_column_reference_v2 import exact
+B=Path(__file__).resolve().parent;SP=B/'eos5-native-conditional-v1-specification.json';SPEC=json.loads(SP.read_text());OUT=B/'eos5-native-conditional-v1-cpu';OUT.mkdir(exist_ok=False);START=time.perf_counter();L=np.longdouble;report=dict(status='running',stage='admission',checks=[],native_conditional_compilations=0,native_conditional_evaluations=0,CN_maps=0,EOS_maps=0,event_maps=0,root_evaluations=0,parameter_AD_calls=0,new_MP_solves_or_integrations=0,MP_event_surface_checks=0,full_native_steps=0)
+def ref(p):p=Path(p);return dict(path=str(p),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+def checked(v):assert ref(v['path'])==v;return Path(v['path'])
+def load(v):return json.loads(checked(v).read_text())
+def arrays(v):
+ with np.load(checked(v),allow_pickle=False) as z:return {n:z[n] for n in z.files}
+def save():report['seconds']=time.perf_counter()-START;(OUT/'result.json').write_text(json.dumps(report,indent=2)+'\n')
+def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name
+def snapshot(name,values):p=OUT/(name+'.npz');np.savez_compressed(p,**values);return ref(p)
+try:
+ checked(SPEC['producer'])
+ for x in SPEC['sources']:checked(x)
+ cn_parent=load(SPEC['native_CN']);eos_parent=load(SPEC['native_EOS']);check(cn_parent['native_residual_CN_carry_verified'] and eos_parent['native_common_pressure_stability_verified'],'acceptednativepreparationparts');cspec=load(cn_parent['specification']);temporal=load(cspec['temporal_result']);tspec=load(temporal['specification']);historical=load(tspec['historical_parent']);s=historical['response_settings'];coarse=load(tspec['coarse_result']);base=arrays(coarse['accepted_root']);profile=arrays(coarse['selected_column']['profiles']);point=arrays(cspec['point']);before=arrays(cspec['initial']);old=arrays(cn_parent['inputs']);prior_cn=arrays(cn_parent['fields']);compiled_parent=load(SPEC['event_primal']);compiled_args=arrays(compiled_parent['compiled_inputs']);width=old['d'].copy();width[-1]/=2;host=dict(high=old['high'],low=old['low'],mu=point['input_mu'].astype(float),kh=point['input_kh'].astype(float),h=old['h'],d=old['d'],pressure=base['pressure'].astype(float),width=width,bg=base['bg'].astype(float),energy=compiled_args['energy'],previous=compiled_args['previous'],eke_rate=compiled_args['eke_rate'],dt_mom=np.asarray(900.),dt_tracer=np.asarray(43200.),gravity=np.asarray(s['grav']),rho0=np.asarray(s['rho_0']),ck=np.asarray(s['c_k']),ce=np.asarray(s['c_eps']),mxl_min=np.asarray(s['mxl_min']),mu_floor=np.asarray(s['kappaM_min']),mu_max=np.asarray(s['kappaM_max']),alpha_tke=np.asarray(s['alpha_tke']));names=tuple(host);report['inputs']=snapshot('inputs',host);check(jax.default_backend()=='cpu' and bool(jax.config.jax_enable_x64),'nativeCPUfloat64runtime');report['stage']='compiling-composed-conditional';save();args=tuple(jnp.asarray(host[k]) for k in names);started=time.perf_counter();compiled=jax.jit(conditional).lower(*args).compile();report['native_conditional_compilations']=1;report['compilation_seconds']=time.perf_counter()-started;started=time.perf_counter();values=compiled(*args);jax.block_until_ready(values);report.update(native_conditional_evaluations=1,CN_maps=1,EOS_maps=1,event_maps=1,execution_seconds=time.perf_counter()-started);actual={group:({k:np.asarray(v) for k,v in data.items()} if isinstance(data,dict) else np.asarray(data)) for group,data in values.items()};report['fields']={k:snapshot(k,v if isinstance(v,dict) else dict(residual=v)) for k,v in actual.items()};check(all(np.array_equal(actual['cn'][k],prior_cn[k]) for k in prior_cn),'bitwiseCNlineageforindependentreferencereuse');event=actual['event'];z=actual['prepared'];check(int(event['status'])==0 and bool(event['continuous_branch_certified']) and np.all(event['end']>0),'strictpositiveacceptednativeeventmap');report['root_residual']=float(np.max(abs(actual['residual'])));save();check(report['root_residual']<=1e-13,'originalrootiterationaccuracyatunchangedacceptedmeans');oracle=arrays(temporal['halves'][1]['reference']);mp.mp.dps=80;comparisons=[];relative=[]
+ for key in ('end','mean','mean_mu','mean_kh','heat'):
+  true=[mp.mpf(str(x)) for x in oracle[key]];errors=[abs(exact(event[key][j])-true[j]) for j in range(len(true))];bounds=[mp.mpf('1e-16')+mp.mpf('1e-11')*abs(x) for x in true];comparisons.append(dict(moment=key,passed=all(x<=y for x,y in zip(errors,bounds)),maximum_absolute_error=float(max(errors)),original_tolerance_fraction=float(max(x/y for x,y in zip(errors,bounds)))))
+  if key in ('mean_mu','mean_kh'):
+   for j in range(len(true) if key=='mean_mu' else len(true)-1):relative.append(float(abs(mp.log(exact(event[key][j])/true[j]))))
+ report.update(original_moment_comparisons=comparisons,relative_mapping_error=max(relative));save();check(all(x['passed'] for x in comparisons) and max(relative)<=1e-13,'originalindependentmoment/mappingcriteria');event_errors=[];count=int(event['segment_count'])
+ for si in range(count):
+  for j in range(len(width)):
+   target=event['segment_event_threshold'][si,j]
+   if target<=0:continue
+   N=exact(z['N'][j]);previous=exact(host['previous'][j]);a=exact(host['ck'])*mp.sqrt(2/N);bg=exact(host['bg'][j]);pmin=max(1,min(10,exact(6.6)*N*exact(1e-12)/previous)) if previous>0 else mp.mpf(10);candidates=[exact(host['mu_floor'])/a]
+   if pmin<10:middle=previous/(exact(6.6)*N);candidates.extend((pmin*middle/a,10*middle/a));heatcross=(pmin if bg<=middle else 10)*bg/a
+   else:heatcross=10*bg/a
+   if j<len(width)-1:candidates.append(heatcross)
+   boundary=min((x for x in candidates if x>0),key=lambda x:abs(x-exact(target)));event_errors.append(float(abs(exact(event['energy_path'][si+1,j])-boundary)/boundary));report['MP_event_surface_checks']+=1
+ report['maximum_event_gap']=max(event_errors,default=0.);save();check(report['maximum_event_gap']<=1e-13,'originalindependentnativeeventsurfaces');rho=L(s['rho_0']);area=L(profile['area_t']);weight=rho*area*width.astype(L);flow=L(900)*(z['Q'].astype(L)@event['mean'].astype(L));source=L(900)*z['M'].astype(L)*event['mean_mu'].astype(L);debit=L(900)*host['eke_rate'].astype(L);work=L(43200)*host['kh'].astype(L)*z['N'].astype(L);heat=L(900)*event['heat'].astype(L);bank=event['end'].astype(L)-host['energy'].astype(L)-flow-source-debit+work+heat;scale=np.max(host['energy'].astype(L)+source+debit+np.maximum(flow,0));bank_bound=500*L(np.finfo(float).eps)*scale;transport_error=abs(np.sum(flow*weight));transport_bound=500*L(np.finfo(float).eps)*np.sum(abs(flow*weight));support=z['source0'][:-1].astype(L)-L(48)*L(z['fraction'])*host['bg'][:-1].astype(L)*z['N'][:-1].astype(L);report.update(local_bank_max_error=float(np.max(abs(bank))),local_bank_bound=float(bank_bound),transport_error_J=float(transport_error),transport_bound_J=float(transport_bound),minimum_zeroenergy_background_support=float(np.min(support)));save();check(np.max(abs(bank))<=bank_bound and transport_error<=transport_bound and np.all(support>=0),'original500epsbank/conservativetransport/strictbackgroundsupport');KE=L(cn_parent['KE_change_J']);credit=np.sum(source*weight);report.update(native_resolved_credit_J=float(credit),resolved_source_error_J=float(KE+credit));save();check(abs(KE+credit)<=L(cn_parent['original_source_bound_J']),'originalresolvedKE/sourcecriterion');Nref=arrays(eos_parent['reference']);truth=[mp.mpf(str(x)) for x in Nref['Nmid']];workref=sum(exact(weight[j])*43200*exact(host['kh'][j])*truth[j] for j in range(len(width)-1));workactual=sum(exact(weight[j])*43200*exact(host['kh'][j])*exact(z['N'][j]) for j in range(len(width)-1));report['independent_work_error_J']=float(workactual-workref);save();check(abs(workactual-workref)<=mp.mpf('.01'),'originalindependentpointworkprecision');check(report['native_conditional_evaluations']==1 and report['MP_event_surface_checks']<=56,'oneconditionalandboundedscalareventalgebra');report.update(status='verified',stage='complete',native_composed_conditional_verified=True,scope='Onefullynativepreparedconditionalmapatunchangedacceptedactual-columnmeans;originalroot,moment,mapping,event,bank,backgroundsupport,resolvedKEsourceandworkcriteriapass. NativeCNcarryisbitwisecompatiblewithindependentlyvalidatedparts. No newroot/parameterADorindependentODE/exp/CN/density/pressurecalculations. Fullnativeenthalpy/conversiondiagnosticsandcoupled/control/fullVerosstepderivativesremainunverified.')
+except Exception:report.update(status='failed',error=traceback.format_exc())
+finally:report.update(producer=ref(__file__),specification=ref(SP));save()
+print(json.dumps({k:report.get(k) for k in ('status','stage','native_composed_conditional_verified','root_residual','relative_mapping_error','maximum_event_gap','independent_work_error_J','seconds','error')}))
+if report['status']!='verified':raise SystemExit(1)

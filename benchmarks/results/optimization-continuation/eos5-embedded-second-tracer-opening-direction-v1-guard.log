@@ -1,0 +1,17 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"status": "failed", "stage": "original signed tracer and enthalpy work contractions", "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v1.py\", line 243, in <module>\n    comparisons = compare_tracer_and_work(definition, scope, primal, slopes, updated, shifted_slopes)\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v1.py\", line 147, in compare_tracer_and_work\n    check(tracer_error <= mp.mpf(\".01\") + mp.mpf(\".002\") * abs(observed_work),\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n          f\"original signed transported tracer pressure work {(x, y)} {radius}\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v1.py\", line 55, in check\n    assert value, name\n           ^^^^^\nAssertionError: original signed transported tracer pressure work (30, 5) 0.0003\n", "comparisons": null}

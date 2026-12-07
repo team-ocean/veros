@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "launcher": {
+    "path": "/home/dion/codes/veros/env/veros-verification/bin/mpiexec",
+    "sha256": "18e436afe968b4534a93555c10db82622375d3457f8827f9147d3f960e211a9e"
+  },
+  "ranks": [
+    {
+      "ranks": 1,
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/mpiexec",
+        "-n",
+        "1",
+        "/bin/true"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "ranks": 2,
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/mpiexec",
+        "-n",
+        "2",
+        "/bin/true"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "ranks": 4,
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/mpiexec",
+        "-n",
+        "4",
+        "/bin/true"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    }
+  ],
+  "seconds": 0.014835229994787369,
+  "new_ocean_steps": 0,
+  "scope": "Executable and local process-launch preflight only. No MPI initialization, JAX recurrence, checkpoint, distributed derivative or ocean acceptance is inferred."
+}

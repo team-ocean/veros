@@ -1,0 +1,184 @@
+{
+  "verified": true,
+  "first_embedded_mixing_tangent_accepted": true,
+  "two_step_mixing_tangent_accepted": false,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-native-direction-decision-v1.json",
+    "sha256": "68eba1c9d89f319ca74a21f9f41da0c014a7fd9779c37927f7720f56050c6466"
+  },
+  "milestone": "Verify a short embedded Veros rollout.",
+  "checklist": [
+    {
+      "step": "Measure the native momentum, tracer, and turbulence boundaries in one ordinary step.",
+      "done": true
+    },
+    {
+      "step": "Close the eddy-to-turbulence energy transfer at the native clocks.",
+      "done": true
+    },
+    {
+      "step": "Verify the corrected vertical solve with the measured surface fluxes and retained turbulence sources.",
+      "done": true,
+      "here": false
+    },
+    {
+      "step": "Run one embedded step, then a short rollout with independent energy and response checks.",
+      "done": false,
+      "here": true
+    }
+  ],
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-v1-cpu/result.json",
+    "sha256": "df3482af333766ced15b95fcb6f3bffaf32d809fb7b11913701a466eb22d8862"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-v1-guard.json",
+    "sha256": "d3c1293200dbc0ceb3a15b0e11edd946bf3b5a6aaf4f6e22209320f68c5270c7"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-v1-specification.json",
+    "sha256": "6242aef0f6b9edbc6bae7a5bd3a7f28ccaa9551035e074969e07c1d7d92ac209"
+  },
+  "first_corrected_direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-forced-tangent-v1-cpu/first-corrected-direction.npz",
+    "sha256": "cb6f2acd53217731354eea09da2d4b24f308bd8f157b8f41859daf6d5bfdc09b"
+  },
+  "scope": "One exact replay of the admitted forced pair supplies all roots. Varying the independently differentiated eddy supply passes the original first-step centered, resolved and useful Taylor remainder and convergence checks in both columns. The fixed-supply comparison fails in both columns. These are the first-step mixing derivatives. The native rotation and transport, second opening and differentiated work over two evolving steps require separate verification.",
+  "cost": {
+    "recorded_UTC": "2026-11-28T01:16:53.980194+00:00",
+    "guarded_seconds": 92.04363789899799,
+    "active_effort_records_complete": false
+  },
+  "engineering": {
+    "prior": {
+      "prior": {
+        "parent": {
+          "commit": "5dad1d2cb94aa6c1182b01f082df6eccecb48ae0",
+          "local_pr_draft": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-native-forcing.md",
+            "sha256": "ace882def0fe2c4c39210d9b7bb3ca05e6718c5735a7369434b5c7df8c5bd3b0"
+          },
+          "focused_regressions": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-native-forcing-regressions-v1.json",
+            "sha256": "213d914eb1aa727d24cd18e7654c8e1efa0b5faecbd49d56c75119d380f50a17"
+          },
+          "prior": {
+            "prior": {
+              "commit": "26922bf4d78bf56fd712244d482926222e298601",
+              "local_only": true,
+              "prior": {
+                "commit": "26922bf4d78bf56fd712244d482926222e298601",
+                "prior": {
+                  "head": "70175948ede996d44e1e52102f99320a2a578b50",
+                  "prior": {
+                    "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+                    "regression": {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+                      "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+                    },
+                    "prior": {
+                      "prior": {
+                        "prior": {
+                          "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+                          "branch": "codex/prepared-column-viscosity-windows",
+                          "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+                          "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+                          "related_PR": "https://github.com/team-ocean/veros/pull/910",
+                          "draft": {
+                            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+                            "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+                          },
+                          "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+                        },
+                        "branch": "codex/prepared-column-prospective",
+                        "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                        "local_pr_draft": {
+                          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+                          "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+                        },
+                        "regression_attempts": [
+                          {
+                            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+                            "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+                          },
+                          {
+                            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+                            "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+                          },
+                          {
+                            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+                            "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+                          }
+                        ],
+                        "focused_regressions_verified": false,
+                        "focused_regression_guard": null,
+                        "forward_candidate_saved": true,
+                        "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+                      },
+                      "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                      "focused_tests_verified": true,
+                      "regression": {
+                        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+                        "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+                      },
+                      "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+                    },
+                    "local_only": true
+                  },
+                  "local_pr_draft": {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-momentum.md",
+                    "sha256": "60f7b1763768e7def8321c8220544a4156b745a4869c18b6b4ad9fade2532e29"
+                  },
+                  "local_only": true
+                },
+                "local_only": true
+              },
+              "local_pr_draft": {
+                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-coupled-typed.md",
+                "sha256": "b9e2d1fd90cfa04806eac7cb75b23197ab1ea358aeb4db26957d95f3fb3b6d60"
+              }
+            },
+            "disposition": "The local eddy intervention is research evidence. No isolated change to Veros is ready until the corrected vertical calculation uses the same debit."
+          },
+          "local_only": true
+        },
+        "replay_runner": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/run_embedded_common_control.py",
+          "sha256": "1466e6cec4c8a6613e219ee5218677d6108753c9352b19ea2f1bda74630f10f8"
+        },
+        "shared_first_builder": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_common_first_control.py",
+          "sha256": "128022031562df49a16be814e5d7b1c447444787e97fa703f5cbb6cf7584c7f2"
+        },
+        "local_only": true
+      },
+      "prepared_pair_draft_pr": "https://github.com/team-ocean/veros/pull/919",
+      "prepared_pair_published_head": "846c25493301c53ddc7716f5c9d0793dff495655",
+      "protected_snapshot_verifier": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/freeze_campaign_sources.py",
+        "sha256": "8619559191925fd6493d9d418b007cc45daf241a61a50d6fdfff7a516c0a00f2"
+      },
+      "guarded_shared_runner": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/run_embedded_common_control_v2.py",
+        "sha256": "c5f266d469aef2ae36c663e35ac49605345873034e968201f98bb88b3007c876"
+      }
+    },
+    "eddy_direction_patch": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-first-tangent-v1/prepared-pair-eddy-tangent.patch",
+      "sha256": "2842c1ce46eb21ec395b747b9d40f683f542a07020006365b268ab400ff3a316"
+    },
+    "tested_against": "5dad1d2cb",
+    "portability_condition": "Test the stock-limited debit branch and review on the intended native forcing base before public review."
+  },
+  "next_bounded_decision": {
+    "question": "Which first-step sensitivities are ready to seed the second native opening?",
+    "method": "Use the verified independent prepared carry and the signed native time-rotation outputs to test the actual tracer, turbulent and eddy stocks, and the corrected momentum. Separate exact carry from increments added by native dynamics before propagating directions.",
+    "stop_rule": "If a carried direction differs materially from the actual rotated state, identify the missing native update before using it as input to the second mixing derivative."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

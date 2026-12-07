@@ -1,0 +1,1966 @@
+{
+  "status": "prepared_not_launched",
+  "question": "Can a complete ordinary NumPy reference preserve frozen native equations/carry/forcing while extending state and solver arithmetic?",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_v1.py",
+    "sha256": "6d5c88cb80feb504da2a0ed579b2acbde6bcd5443ff03588faaf0e1727d73462"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v1.py",
+    "sha256": "96a2df9a44bd6f874303468f6175435af70b1cb51b3ba6224dda1f0e463c82f9"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_v1_guard.py",
+    "sha256": "ccb9df1e92558e23ec220aa4e1cda57a083d12dab42ab982bf1088b812473b0d"
+  },
+  "source_review": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-reference-source-feasibility-v3.md",
+    "sha256": "cfc8c4ef6721a3a2461f9e849d3a72fed4050c42407f03bed2288c71e1243565"
+  },
+  "preserved_review_error": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-reference-source-feasibility-v2.md",
+    "sha256": "480159ee706fb02570a35d5840e2ac591478967edc94700e1c2be826152ae3f7"
+  },
+  "prior_proposal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-forward-reference-feasibility-v1.json",
+    "sha256": "ff6e2d23965fdec1c155505befa292b26643172baca6c77ffdb4d50420a96d9c"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "frozen_step": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/result.json",
+    "sha256": "d7c75539ff4fccf3950c6e3a2849a06e0d0ca5832d17ee0abc69e0c9aa061ac6"
+  },
+  "frozen_step_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-verification.json",
+    "sha256": "444d19c8f0c2ba6970e96214ea3f9eb597f7690e512fae7fd503c3b9e194f32a"
+  },
+  "complete_CPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-cpu/CPU-pressure-operator.npz",
+    "sha256": "e38fdae10a498a3a45ee45ffdbe7eadc545c32e40b33f6e4d001101f8b178688"
+  },
+  "CPU_operator_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-cpu/result.json",
+    "sha256": "5785d6850ea4b9c721653fd19eb9e6949a20b57f5cfb390dfed4d758a32a12c5"
+  },
+  "GPU_operator_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-gpu/result.json",
+    "sha256": "6b41fe57fa26058b0805aeb03afa0a56daa8d1d4dde06738931e3221f4411622"
+  },
+  "GPU_diagonal_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-gpu/pressure-0.npz",
+    "sha256": "f63a16cf7a0fbc6952b3e4a07d48714490d4eca3f950c21a5595b9b5419f7209"
+  },
+  "operator_lineage": {
+    "fixed": "Exact complete archived CPUA64,offsets,mask,rhs_scale used by verified CPU curvature response; geometry from original full GPU input.",
+    "original_GPU_bitwise_claim": false,
+    "CPU_vs_GPU_maximum_relative_diagonal_difference": 3.506698636125667e-16,
+    "missing_GPU_archive_fields": [
+      "boundary_mask",
+      "rhs_scale"
+    ],
+    "scope": "Qualify CPU operator composition. Optional separately admitted zero-model original-GPU constructor replay can recover fullGPUcoefficients before annual reference; no silent substitution."
+  },
+  "actual_input": {
+    "input_step": 250,
+    "profile_remainder_threshold": 1e-09,
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-250-threshold-1e-09.npz",
+      "sha256": "9822328e8d31c9fac43a0e6750be86dea28518d243ec67bbdb5a4f4765a5b8da"
+    },
+    "variable_field_counts": {
+      "baseline": 125,
+      "plus": 125,
+      "minus": 125,
+      "tangent": 125
+    },
+    "diagnostic_fields": {
+      "baseline": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "plus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "minus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "tangent": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      }
+    }
+  },
+  "actual_endpoint_lineage": [
+    {
+      "label": "baseline",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/baseline.npz",
+        "sha256": "843bf5476d2cf9d7dca7638089b408b8dbd9be721485f223ec8af5428374aa8d"
+      },
+      "value": [
+        36.617351738536,
+        39.73099958932016,
+        44.37367377053957,
+        51.6931867622283,
+        60.122959004797956,
+        72.70511240451391,
+        85.90104903350154,
+        104.60954874777372,
+        135.35764989463155,
+        180.32525905275492,
+        233.5721959091197,
+        276.2877563817455,
+        308.129383327882,
+        328.3055675890312,
+        411.3902359573399,
+        1744.6059484788418,
+        1745.1919579672835,
+        1746.077132740444,
+        1747.2858676949688,
+        1748.4550105289873,
+        1750.265724359872,
+        1752.7210353656894,
+        1756.0765014658994,
+        1758.2329213029566,
+        1766.4076659207744,
+        1780.850600953584,
+        1795.1159536469415,
+        1805.2787506125035,
+        1803.0652086088714,
+        1788.7707492282225,
+        4.491848461078779,
+        7.213415413390859,
+        14.560113133394877,
+        22.238795843632776,
+        29.276881972638375,
+        37.12744967695424,
+        43.3430786088823,
+        52.80401241113594,
+        72.53553173971304,
+        96.67779717059746,
+        121.41787518706715,
+        142.14940544619535,
+        154.94491139608428,
+        157.43162590674564,
+        151.1058991462692,
+        1735.371163314431,
+        1735.3956991289756,
+        1735.8855341575663,
+        1736.2376728481272,
+        1736.342326975594,
+        1734.900401105557,
+        1731.9100728396404,
+        1727.0735421481297,
+        1724.027765069581,
+        1724.9299988706855,
+        1727.5861421276236,
+        1729.878234255795,
+        1729.6734923687584,
+        1726.8344654822986,
+        1723.2392588287485,
+        1229.111769681921,
+        12.794424525892387,
+        156.82014458498142,
+        20.216204461906063
+      ]
+    },
+    {
+      "label": "actual-plus",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/actual-plus.npz",
+        "sha256": "eb4ea8b9ad0c636843c24e9ed04cc388b42be98cba019cfefedc239ffa2d2a1f"
+      },
+      "value": [
+        36.617351739845404,
+        39.73099959110201,
+        44.37367377331369,
+        51.69318676543473,
+        60.12295901063342,
+        72.70511241282385,
+        85.9010490510702,
+        104.6095487923503,
+        135.35764994360537,
+        180.325259189799,
+        233.57219586692298,
+        276.2877566807819,
+        308.1293833289827,
+        328.30556976852824,
+        411.39023374324677,
+        1744.6059484790385,
+        1745.1919579675664,
+        1746.0771327408243,
+        1747.28586769542,
+        1748.4550105299863,
+        1750.2657243622061,
+        1752.7210353690532,
+        1756.0765014671488,
+        1758.2329213196044,
+        1766.4076659692134,
+        1780.8506009530693,
+        1795.1159537139808,
+        1805.2787503931577,
+        1803.0652077412988,
+        1788.7707494357123,
+        4.49184846288279,
+        7.213415416358778,
+        14.560113135414351,
+        22.238795845275675,
+        29.276881974491946,
+        37.127449677808436,
+        43.343078614319026,
+        52.80401244065975,
+        72.53553175485729,
+        96.67779722370656,
+        121.41787520918243,
+        142.14940564608776,
+        154.9449114933654,
+        157.43162609129885,
+        151.1058999577553,
+        1735.3711633143766,
+        1735.3956991291568,
+        1735.8855341576027,
+        1736.2376728479699,
+        1736.3423269741324,
+        1734.9004011029833,
+        1731.9100728363599,
+        1727.073542148538,
+        1724.027765079125,
+        1724.9299988799835,
+        1727.586142128281,
+        1729.8782342378927,
+        1729.67349229001,
+        1726.8344651441655,
+        1723.2392588984699,
+        1229.111770328563,
+        12.794424586480915,
+        156.82014452955087,
+        20.216204553498095
+      ]
+    },
+    {
+      "label": "actual-minus",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/actual-minus.npz",
+        "sha256": "90695e7548848f60d376ffce90c0e9c7ba2fdc1f637a57f216851ba885026d5f"
+      },
+      "value": [
+        36.61735173722401,
+        39.7309995875381,
+        44.373673767763506,
+        51.693186759022076,
+        60.122958998959845,
+        72.70511239619928,
+        85.90104901593091,
+        104.60954870319617,
+        135.35764984566066,
+        180.3252589157158,
+        233.57219595134265,
+        276.28775608268893,
+        308.12938332671774,
+        328.30556540952676,
+        411.39023817141356,
+        1744.605948478645,
+        1745.1919579669127,
+        1746.0771327399566,
+        1747.2858676945154,
+        1748.4550105279493,
+        1750.265724357408,
+        1752.7210353623263,
+        1756.0765014646101,
+        1758.232921286315,
+        1766.4076658723527,
+        1780.8506009540906,
+        1795.1159535799384,
+        1805.2787508318336,
+        1803.0652094762295,
+        1788.770749020715,
+        4.491848459271943,
+        7.213415410422863,
+        14.56011313137868,
+        22.23879584198505,
+        29.276881970782433,
+        37.12744967611204,
+        43.34307860343314,
+        52.80401238161612,
+        72.53553172456714,
+        96.67779711748658,
+        121.41787516495629,
+        142.1494052463119,
+        154.9449112987759,
+        157.43162572186205,
+        151.10589833513816,
+        1735.371163314485,
+        1735.395699128733,
+        1735.8855341574294,
+        1736.2376728482766,
+        1736.3423269770149,
+        1734.9004011080033,
+        1731.9100728429196,
+        1727.0735421476843,
+        1724.027765060044,
+        1724.9299988613984,
+        1727.5861421269447,
+        1729.878234273734,
+        1729.673492447487,
+        1726.8344658200854,
+        1723.2392587588545,
+        1229.1117690352569,
+        12.794424465305726,
+        156.82014464061237,
+        20.21620437032743
+      ]
+    }
+  ],
+  "control_lineage": {
+    "selected_controls": [
+      8,
+      9,
+      4
+    ],
+    "saved_direction": [
+      0,
+      1,
+      0
+    ],
+    "actual_pair": "Originalverticalmixing\u00b11e-6, NOTwind",
+    "endpoint_proof": "annual_frozen_step_probe restores plus/pp,minus/pm directly from the same frame and ordinary(...) archives actual-plus/actual-minus BEFORE separate full-state ray tests.",
+    "no_wind_or_annual_derivative_claim": true
+  },
+  "source_inventory": [
+    "veros/runtime.py",
+    "veros/backend.py",
+    "veros/state.py",
+    "veros/variables.py",
+    "veros/routines.py",
+    "veros/veros.py",
+    "veros/integration.py",
+    "veros/core/operators.py",
+    "veros/core/utilities.py",
+    "veros/core/external/solve_stream.py",
+    "veros/core/external/solvers/__init__.py",
+    "veros/core/external/solvers/scipy.py",
+    "veros/core/external/solvers/scipy_jax.py",
+    "veros/core/external/poisson_matrix.py",
+    "veros/core/external/streamfunction_init.py",
+    "veros/core/external/line_integrals.py",
+    "veros/core/thermodynamics.py",
+    "veros/core/isoneutral/diffusion.py",
+    "veros/core/isoneutral/isoneutral.py",
+    "veros/core/friction.py",
+    "veros/core/density/gsw.py",
+    "veros/setups/global_4deg/global_4deg.py",
+    "veros/diagnostics/base.py",
+    "veros/tools/setup.py",
+    "benchmarks/ad_demos/research_ocean.py",
+    "benchmarks/ad_demos/finite_response.py",
+    "benchmarks/ad_demos/responses.py"
+  ],
+  "source_details": {
+    "veros/runtime.py": {
+      "path": "/home/dion/codes/veros/veros/runtime.py",
+      "sha256": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "declaration_lines": {
+        "_default_mpi_comm": [
+          18
+        ],
+        "parse_two_ints": [
+          30
+        ],
+        "parse_choice": [
+          34
+        ],
+        "parse_bool": [
+          47
+        ],
+        "parse_optional_bool": [
+          54
+        ],
+        "check_mpi_comm": [
+          58
+        ],
+        "set_loglevel": [
+          68
+        ],
+        "set_log_all_processes": [
+          76
+        ],
+        "RuntimeSettings": [
+          117
+        ],
+        "RuntimeState": [
+          170
+        ],
+        "validate": [
+          35
+        ],
+        "__init__": [
+          120
+        ],
+        "update": [
+          139
+        ],
+        "__setattr__": [
+          145,
+          209
+        ],
+        "__repr__": [
+          162
+        ],
+        "proc_rank": [
+          176
+        ],
+        "proc_num": [
+          187
+        ],
+        "proc_idx": [
+          198
+        ],
+        "backend_module": [
+          204
+        ]
+      },
+      "original_annual_sha256": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "original_annual_source_identical": true
+    },
+    "veros/backend.py": {
+      "path": "/home/dion/codes/veros/veros/backend.py",
+      "sha256": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "declaration_lines": {
+        "init_jax_config": [
+          10
+        ],
+        "get_backend_module": [
+          55
+        ],
+        "get_curent_device_name": [
+          69
+        ],
+        "device_callback": [
+          78
+        ],
+        "callback": [
+          82
+        ]
+      },
+      "original_annual_sha256": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "original_annual_source_identical": true
+    },
+    "veros/state.py": {
+      "path": "/home/dion/codes/veros/veros/state.py",
+      "sha256": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "declaration_lines": {
+        "make_namedtuple": [
+          16
+        ],
+        "StrictContainer": [
+          23
+        ],
+        "Lockable": [
+          115
+        ],
+        "StaticDictProxy": [
+          137
+        ],
+        "VerosSettings": [
+          164
+        ],
+        "VerosVariables": [
+          193
+        ],
+        "DistSafeVariableWrapper": [
+          259
+        ],
+        "VerosState": [
+          330
+        ],
+        "get_default_state": [
+          454
+        ],
+        "veros_state_pytree_flatten": [
+          474
+        ],
+        "veros_state_pytree_unflatten": [
+          479
+        ],
+        "veros_settings_pytree_flatten": [
+          494
+        ],
+        "veros_settings_pytree_unflatten": [
+          501
+        ],
+        "veros_variables_pytree_flatten": [
+          514
+        ],
+        "veros_variables_pytree_unflatten": [
+          526
+        ],
+        "dist_safe_wrapper_pytree_flatten": [
+          541
+        ],
+        "dist_safe_wrapper_pytree_unflatten": [
+          557
+        ],
+        "resize_dimension": [
+          572
+        ],
+        "__init__": [
+          29,
+          138,
+          165,
+          196,
+          260,
+          333
+        ],
+        "__setattr__": [
+          49,
+          127,
+          174,
+          229,
+          280
+        ],
+        "__contains__": [
+          58
+        ],
+        "fields": [
+          61
+        ],
+        "values": [
+          64
+        ],
+        "items": [
+          67
+        ],
+        "update": [
+          70
+        ],
+        "get": [
+          92
+        ],
+        "todict": [
+          95
+        ],
+        "__repr__": [
+          98,
+          160,
+          326,
+          354
+        ],
+        "unlock": [
+          119
+        ],
+        "__len__": [
+          142
+        ],
+        "__iter__": [
+          145
+        ],
+        "__getitem__": [
+          148
+        ],
+        "__setitem__": [
+          151
+        ],
+        "_with_parameters": [
+          182
+        ],
+        "__getattr__": [
+          215,
+          270
+        ],
+        "_get_expected_shape": [
+          255,
+          323
+        ],
+        "_gather_variables": [
+          292
+        ],
+        "_scatter_variables": [
+          307
+        ],
+        "initialize_variables": [
+          368
+        ],
+        "var_meta": [
+          376
+        ],
+        "variables": [
+          380
+        ],
+        "settings": [
+          387
+        ],
+        "_manifest_dimensions": [
+          390
+        ],
+        "dimensions": [
+          403
+        ],
+        "diagnostics": [
+          408
+        ],
+        "plugin_interfaces": [
+          412
+        ],
+        "to_xarray": [
+          415
+        ]
+      },
+      "original_annual_sha256": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "original_annual_source_identical": true
+    },
+    "veros/variables.py": {
+      "path": "/home/dion/codes/veros/veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "declaration_lines": {
+        "Variable": [
+          4
+        ],
+        "_get_psi_mask": [
+          111
+        ],
+        "get_fill_value": [
+          119
+        ],
+        "get_shape": [
+          128
+        ],
+        "remove_ghosts": [
+          165
+        ],
+        "manifest_metadata": [
+          941
+        ],
+        "allocate": [
+          958
+        ],
+        "__init__": [
+          5
+        ],
+        "__repr__": [
+          48
+        ]
+      },
+      "original_annual_sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "original_annual_source_identical": true
+    },
+    "veros/routines.py": {
+      "path": "/home/dion/codes/veros/veros/routines.py",
+      "sha256": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f",
+      "declaration_lines": {
+        "RoutineStack": [
+          13
+        ],
+        "_RoutineContext": [
+          47
+        ],
+        "tracing_context": [
+          58
+        ],
+        "nullcontext": [
+          69
+        ],
+        "enter_routine": [
+          74
+        ],
+        "_get_func_name": [
+          117
+        ],
+        "_is_method": [
+          121
+        ],
+        "veros_routine": [
+          133
+        ],
+        "VerosRoutine": [
+          179
+        ],
+        "veros_kernel": [
+          263
+        ],
+        "VerosKernel": [
+          295
+        ],
+        "is_veros_routine": [
+          394
+        ],
+        "__init__": [
+          14,
+          48,
+          182,
+          298
+        ],
+        "stack_level": [
+          20
+        ],
+        "append": [
+          23
+        ],
+        "pop": [
+          31
+        ],
+        "inner_decorator": [
+          162,
+          284
+        ],
+        "__call__": [
+          192,
+          331
+        ],
+        "__get__": [
+          251
+        ],
+        "__repr__": [
+          256,
+          390
+        ]
+      },
+      "original_annual_sha256": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f",
+      "original_annual_source_identical": true
+    },
+    "veros/veros.py": {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "declaration_lines": {
+        "VerosSetup": [
+          11
+        ],
+        "print_profile_summary": [
+          519
+        ],
+        "__init__": [
+          36
+        ],
+        "set_parameter": [
+          53
+        ],
+        "set_initial_conditions": [
+          69
+        ],
+        "set_grid": [
+          83
+        ],
+        "set_coriolis": [
+          102
+        ],
+        "set_topography": [
+          116
+        ],
+        "set_forcing": [
+          132
+        ],
+        "set_diagnostics": [
+          150
+        ],
+        "after_timestep": [
+          164
+        ],
+        "_ensure_setup_done": [
+          170
+        ],
+        "setup": [
+          174
+        ],
+        "_step_dynamics": [
+          254
+        ],
+        "step": [
+          321
+        ],
+        "prepare_integrator": [
+          347
+        ],
+        "run_compiled": [
+          366
+        ],
+        "run": [
+          387
+        ],
+        "_run_eager": [
+          426
+        ],
+        "_timing_summary": [
+          466
+        ]
+      },
+      "original_annual_sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "original_annual_source_identical": true
+    },
+    "veros/integration.py": {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394",
+      "declaration_lines": {
+        "CompiledCompatibilityError": [
+          32
+        ],
+        "compilation_reasons": [
+          36
+        ],
+        "PreparedIntegrator": [
+          79
+        ],
+        "run_compiled": [
+          835
+        ],
+        "__init__": [
+          93
+        ],
+        "_diagnostic_signature": [
+          214
+        ],
+        "_diagnostic_output_signature": [
+          228
+        ],
+        "check_configuration": [
+          234
+        ],
+        "pack": [
+          262
+        ],
+        "replace_variables": [
+          274
+        ],
+        "install": [
+          281
+        ],
+        "validate_parameters": [
+          293
+        ],
+        "equilibrium_response": [
+          318
+        ],
+        "periodic_response": [
+          359
+        ],
+        "statistical_response": [
+          401
+        ],
+        "with_tracer_closure": [
+          450
+        ],
+        "reference_tracer_tendencies": [
+          481
+        ],
+        "with_vertical_grid": [
+          500
+        ],
+        "grid_reference_error": [
+          507
+        ],
+        "with_wet_geometry": [
+          523
+        ],
+        "bathymetry_bounds": [
+          547
+        ],
+        "with_bathymetry": [
+          559
+        ],
+        "validate_step_inputs": [
+          590
+        ],
+        "_make_state": [
+          620
+        ],
+        "_make_diagnostic": [
+          630
+        ],
+        "_empty_records": [
+          636
+        ],
+        "_update_diagnostics": [
+          646
+        ],
+        "_step": [
+          693
+        ],
+        "step": [
+          735
+        ],
+        "advance": [
+          740,
+          698
+        ],
+        "check_status": [
+          777
+        ],
+        "write_records": [
+          791
+        ],
+        "write_host_diagnostics": [
+          809
+        ],
+        "finalize": [
+          675
+        ],
+        "sample": [
+          657
+        ],
+        "diagnose": [
+          707
+        ]
+      },
+      "original_annual_sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394",
+      "original_annual_source_identical": true
+    },
+    "veros/core/operators.py": {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "declaration_lines": {
+        "Index": [
+          7
+        ],
+        "noop": [
+          15
+        ],
+        "safe_sqrt": [
+          19
+        ],
+        "stable_divide": [
+          25
+        ],
+        "make_writeable": [
+          31
+        ],
+        "update_numpy": [
+          53
+        ],
+        "update_add_numpy": [
+          59
+        ],
+        "update_multiply_numpy": [
+          65
+        ],
+        "solve_tridiagonal_numpy": [
+          71
+        ],
+        "fori_numpy": [
+          95
+        ],
+        "scan_numpy": [
+          102
+        ],
+        "solve_tridiagonal_jax": [
+          118
+        ],
+        "update_jax": [
+          174
+        ],
+        "update_add_jax": [
+          178
+        ],
+        "update_multiply_jax": [
+          182
+        ],
+        "flush_jax": [
+          186
+        ],
+        "__getitem__": [
+          11
+        ],
+        "compute_primes": [
+          153
+        ],
+        "backsubstitution": [
+          165
+        ],
+        "_stable_divide_jvp": [
+          215
+        ]
+      },
+      "original_annual_sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "original_annual_source_identical": true
+    },
+    "veros/core/utilities.py": {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "declaration_lines": {
+        "enforce_boundaries": [
+          8
+        ],
+        "pad_z_edges": [
+          25
+        ],
+        "create_water_masks": [
+          39
+        ],
+        "solve_implicit": [
+          52
+        ]
+      },
+      "original_annual_sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "original_annual_source_identical": true
+    },
+    "veros/core/external/solve_stream.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_stream.py",
+      "sha256": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "declaration_lines": {
+        "solve_streamfunction": [
+          19
+        ],
+        "prepare_forcing": [
+          33
+        ],
+        "barotropic_velocity_update": [
+          101
+        ],
+        "compute_p_hydro": [
+          44
+        ]
+      },
+      "original_annual_sha256": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "original_annual_source_identical": true
+    },
+    "veros/core/external/solvers/__init__.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/__init__.py",
+      "sha256": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "declaration_lines": {
+        "memoize": [
+          6
+        ],
+        "_get_solver_class": [
+          19
+        ],
+        "get_linear_solver": [
+          58
+        ],
+        "get_compiled_solver": [
+          65
+        ],
+        "_get_linear_solver": [
+          89
+        ],
+        "inner": [
+          10
+        ],
+        "_get_best_solver": [
+          22
+        ]
+      },
+      "original_annual_sha256": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "original_annual_source_identical": true
+    },
+    "veros/core/external/solvers/scipy.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy.py",
+      "sha256": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "declaration_lines": {
+        "SciPySolver": [
+          12
+        ],
+        "gather_variables": [
+          133
+        ],
+        "scatter_variables": [
+          146
+        ],
+        "__init__": [
+          30
+        ],
+        "_scipy_solver": [
+          42
+        ],
+        "solve": [
+          66
+        ],
+        "_jacobi_preconditioner": [
+          87
+        ],
+        "_assemble_poisson_matrix": [
+          101
+        ]
+      },
+      "original_annual_sha256": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "original_annual_source_identical": true
+    },
+    "veros/core/external/solvers/scipy_jax.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py",
+      "sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "declaration_lines": {
+        "solve_kernel": [
+          10
+        ],
+        "JAXSciPySolver": [
+          36
+        ],
+        "__init__": [
+          54
+        ],
+        "_set_coefficients": [
+          61
+        ],
+        "prepare_compiled": [
+          141
+        ],
+        "solve": [
+          159,
+          96
+        ],
+        "geometry_coefficients": [
+          188
+        ],
+        "_jacobi_preconditioner": [
+          195
+        ],
+        "_assemble_poisson_matrix": [
+          206
+        ],
+        "linear_solve": [
+          68
+        ],
+        "matmul": [
+          72
+        ],
+        "fallback": [
+          116
+        ]
+      },
+      "original_annual_sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "original_annual_source_identical": true
+    },
+    "veros/core/external/poisson_matrix.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/poisson_matrix.py",
+      "sha256": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "declaration_lines": {
+        "assemble_poisson_matrix": [
+          5
+        ],
+        "assemble_pressure_matrix": [
+          12
+        ],
+        "assemble_streamfunction_matrix": [
+          110
+        ]
+      },
+      "original_annual_sha256": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "original_annual_source_identical": true
+    },
+    "veros/core/external/streamfunction_init.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/streamfunction_init.py",
+      "sha256": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "declaration_lines": {
+        "get_isleperim": [
+          11
+        ],
+        "streamfunction_init": [
+          29
+        ],
+        "island_integrals": [
+          93
+        ],
+        "boundary_masks": [
+          125
+        ]
+      },
+      "original_annual_sha256": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "original_annual_source_identical": true
+    },
+    "veros/core/external/line_integrals.py": {
+      "path": "/home/dion/codes/veros/veros/core/external/line_integrals.py",
+      "sha256": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "declaration_lines": {
+        "line_integrals": [
+          9
+        ],
+        "loop_body": [
+          63
+        ]
+      },
+      "original_annual_sha256": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "original_annual_source_identical": true
+    },
+    "veros/core/thermodynamics.py": {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "declaration_lines": {
+        "advect_tracer": [
+          12
+        ],
+        "advect_temperature": [
+          52
+        ],
+        "advect_salinity": [
+          63
+        ],
+        "calc_eq_of_state": [
+          74
+        ],
+        "advect_temp_salt_enthalpy": [
+          121
+        ],
+        "vertmix_tempsalt": [
+          252
+        ],
+        "surf_densityf": [
+          308
+        ],
+        "diag_P_diss_v": [
+          325
+        ],
+        "thermodynamics": [
+          398
+        ]
+      },
+      "original_annual_sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "original_annual_source_identical": true
+    },
+    "veros/core/isoneutral/diffusion.py": {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/diffusion.py",
+      "sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "declaration_lines": {
+        "_calc_tracer_fluxes": [
+          10
+        ],
+        "_calc_explicit_part": [
+          135
+        ],
+        "_calc_implicit_part": [
+          163
+        ],
+        "isoneutral_diffusion_tracer": [
+          193
+        ],
+        "isoneutral_diffusion_kernel": [
+          231
+        ],
+        "isoneutral_diffusion": [
+          307
+        ],
+        "isoneutral_skew_diffusion": [
+          319
+        ]
+      },
+      "original_annual_sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "original_annual_source_identical": true
+    },
+    "veros/core/isoneutral/isoneutral.py": {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "declaration_lines": {
+        "dm_taper": [
+          11
+        ],
+        "neutral_slope": [
+          19
+        ],
+        "isoneutral_diffusion_pre": [
+          35
+        ],
+        "isoneutral_diag_streamfunction_kernel": [
+          252
+        ],
+        "isoneutral_diag_streamfunction": [
+          277
+        ],
+        "check_isoneutral_slope_crit": [
+          292
+        ]
+      },
+      "original_annual_sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "original_annual_source_identical": true
+    },
+    "veros/core/friction.py": {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "declaration_lines": {
+        "explicit_vert_friction": [
+          11
+        ],
+        "implicit_vert_friction": [
+          95
+        ],
+        "_cell_dissipation": [
+          214
+        ],
+        "rayleigh_friction": [
+          222
+        ],
+        "linear_bottom_friction": [
+          244
+        ],
+        "quadratic_bottom_friction": [
+          327
+        ],
+        "_partial_horizontal_fluxes": [
+          388
+        ],
+        "harmonic_friction": [
+          404
+        ],
+        "biharmonic_friction": [
+          708
+        ],
+        "momentum_sources": [
+          1018
+        ],
+        "friction": [
+          1040
+        ]
+      },
+      "original_annual_sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "original_annual_source_identical": true
+    },
+    "veros/core/density/gsw.py": {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "declaration_lines": {
+        "gsw_rho": [
+          66
+        ],
+        "gsw_drhodT": [
+          132
+        ],
+        "gsw_drhodS": [
+          222
+        ],
+        "gsw_drhodP": [
+          304
+        ],
+        "gsw_dyn_enthalpy": [
+          378
+        ],
+        "gsw_dHdT": [
+          440
+        ],
+        "gsw_dHdS": [
+          605
+        ]
+      },
+      "original_annual_sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "original_annual_source_identical": true
+    },
+    "veros/setups/global_4deg/global_4deg.py": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "declaration_lines": {
+        "GlobalFourDegreeSetup": [
+          13
+        ],
+        "set_forcing_kernel": [
+          227
+        ],
+        "set_parameter": [
+          32
+        ],
+        "_read_forcing": [
+          101
+        ],
+        "set_grid": [
+          107
+        ],
+        "set_coriolis": [
+          117
+        ],
+        "set_topography": [
+          125
+        ],
+        "set_initial_conditions": [
+          156
+        ],
+        "set_forcing": [
+          204
+        ],
+        "set_diagnostics": [
+          209
+        ],
+        "after_timestep": [
+          222
+        ]
+      },
+      "original_annual_sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "original_annual_source_identical": true
+    },
+    "veros/diagnostics/base.py": {
+      "path": "/home/dion/codes/veros/veros/diagnostics/base.py",
+      "sha256": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "declaration_lines": {
+        "VerosDiagnostic": [
+          11
+        ],
+        "__init__": [
+          26
+        ],
+        "initialize": [
+          30
+        ],
+        "diagnose": [
+          35
+        ],
+        "output": [
+          40
+        ],
+        "finalize": [
+          44
+        ],
+        "write_finalized": [
+          48
+        ],
+        "initialize_variables": [
+          56
+        ],
+        "get_output_file_name": [
+          71
+        ],
+        "initialize_output": [
+          77
+        ],
+        "write_output": [
+          107
+        ]
+      },
+      "original_annual_sha256": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "original_annual_source_identical": true
+    },
+    "veros/tools/setup.py": {
+      "path": "/home/dion/codes/veros/veros/tools/setup.py",
+      "sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "declaration_lines": {
+        "interpolate": [
+          8
+        ],
+        "fill_holes": [
+          55
+        ],
+        "get_periodic_interval": [
+          88
+        ],
+        "make_cyclic": [
+          126
+        ],
+        "get_coastline_distance": [
+          149
+        ],
+        "get_uniform_grid_steps": [
+          220
+        ],
+        "get_stretched_grid_steps": [
+          243
+        ],
+        "get_vinokur_grid_steps": [
+          308
+        ],
+        "as_floatarray": [
+          40
+        ],
+        "normalize_sum": [
+          297
+        ],
+        "approximate_sinc_inverse": [
+          364
+        ],
+        "approximate_sinhc_inverse": [
+          389
+        ],
+        "spherical_distance": [
+          198
+        ]
+      },
+      "original_annual_sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "original_annual_source_identical": true
+    },
+    "benchmarks/ad_demos/research_ocean.py": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "declaration_lines": {
+        "closure_law": [
+          28
+        ],
+        "balanced_surface_flux": [
+          35
+        ],
+        "ResearchOcean": [
+          44
+        ],
+        "__init__": [
+          45
+        ],
+        "balance": [
+          228
+        ],
+        "fraction": [
+          236
+        ],
+        "volume": [
+          241
+        ],
+        "upper_fraction": [
+          246
+        ],
+        "controls": [
+          253
+        ],
+        "observe": [
+          320
+        ],
+        "advance": [
+          355
+        ],
+        "check_controls": [
+          361
+        ],
+        "Simulation": [
+          88
+        ],
+        "build_grid_reference": [
+          89
+        ],
+        "build_tracer_reference": [
+          94
+        ],
+        "set_parameter": [
+          100
+        ],
+        "set_initial_conditions": [
+          110
+        ],
+        "wet_geometry_channel": [
+          117
+        ],
+        "rebuild_wet_forcing": [
+          125
+        ],
+        "set_forcing": [
+          134
+        ],
+        "set_diagnostics": [
+          165
+        ]
+      },
+      "original_annual_sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "original_annual_source_identical": true
+    },
+    "benchmarks/ad_demos/finite_response.py": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/finite_response.py",
+      "sha256": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f",
+      "declaration_lines": {
+        "checkpoint_compilation_options": [
+          14
+        ],
+        "checkpoint_storage_options": [
+          19
+        ],
+        "add_cotangents": [
+          27
+        ],
+        "tangent_codec": [
+          33
+        ],
+        "FiniteResponse": [
+          52
+        ],
+        "ObservationFunction": [
+          270
+        ],
+        "TerminalFeature": [
+          320
+        ],
+        "MappedObservationFunction": [
+          370
+        ],
+        "ControlObjective": [
+          408
+        ],
+        "value_and_grad": [
+          441,
+          282,
+          337,
+          379,
+          424
+        ],
+        "jvp": [
+          451,
+          129,
+          289,
+          386,
+          430
+        ],
+        "forward_value_and_grad": [
+          459
+        ],
+        "pack": [
+          42
+        ],
+        "unpack": [
+          45
+        ],
+        "__init__": [
+          53,
+          273,
+          325,
+          373,
+          418
+        ],
+        "activate": [
+          75
+        ],
+        "specifications": [
+          94
+        ],
+        "controls": [
+          102
+        ],
+        "windows": [
+          106
+        ],
+        "values": [
+          111
+        ],
+        "jacobian": [
+          153,
+          296,
+          399,
+          437
+        ],
+        "vjp": [
+          202,
+          311,
+          365,
+          392,
+          433
+        ],
+        "__call__": [
+          276,
+          376,
+          421
+        ],
+        "map_controls": [
+          279
+        ],
+        "evaluate": [
+          463
+        ],
+        "step": [
+          174
+        ],
+        "observe": [
+          182
+        ]
+      },
+      "original_annual_sha256": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f",
+      "original_annual_source_identical": true
+    },
+    "benchmarks/ad_demos/responses.py": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/responses.py",
+      "sha256": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+      "declaration_lines": {
+        "Response": [
+          9
+        ],
+        "__init__": [
+          10
+        ],
+        "finite_provider": [
+          30
+        ],
+        "function": [
+          37
+        ],
+        "terminal_feature": [
+          42
+        ],
+        "jvp": [
+          69
+        ],
+        "vjp": [
+          76
+        ],
+        "full": [
+          83
+        ],
+        "adjusted": [
+          89
+        ],
+        "values": [
+          138
+        ],
+        "forward_statistics": [
+          179
+        ],
+        "check_adjustment": [
+          217
+        ],
+        "validate": [
+          250
+        ],
+        "audit": [
+          386
+        ],
+        "replay": [
+          50
+        ],
+        "advance": [
+          187
+        ]
+      },
+      "original_annual_sha256": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+      "original_annual_source_identical": true
+    }
+  },
+  "implementation": {
+    "native_ordinary": "UnchangedVerosSetup.step/_step_dynamics with native equations and time-index rotation; no tracingcontext,ResearchOcean constructor,prepare_integrator,assets/setup/spinup or AD.",
+    "dtype": "Explicitprivateprocess-localruntimefloat_type slot bypass; every defaultscratch and variable assignment usesNumPyfloat128(longdouble), require eps widerthanfloat64 and verify allfloatingfullcarrydtype. No publicsupport or productionedit.",
+    "callback": "CopiedResearchOcean.set_forcingAST + balanced_surface_flux, bindingjnp=NumPy and replacingonly chainedweights.at zeroingwithnativeupdate. Copied4observationmethodswithlocaljax.numpy imports removed,bindingjnp=NumPy. InactiveTKEbranchpreserved/guardedFalse.",
+    "TDMA": "Nativeutilities bottom substitutions retained; replaceoperators.solve_tridiagonal andutilities importedbinding by longdoublemaskedThomas,positivepivots,fullcomponentwisebackwardresidual<=128epsLD; threewetcolumnpivoteddenseoraclespercall; constant/singlewet/dry controls.",
+    "island": "Onlynpx.linalg.solve(vs.line_psin[1:,1:],line_forc[1:]) replacedbylongdoublepivoteddenseelimination, exact ASTreverse proof. Archivedpsin,line_psin,islandgaugefixed.",
+    "barotropic": "Fixed completeA64/coefficientcastlossless; source-equivalentstencil and independentCSRactioncheck, normalizedbinary64LUinitial/correction preconditioner, extendedresidual/update, max6corrections,128epsLDcomponentwisebackward gate andoriginalphysicalresidualgate. Binary64shadow usesfixedA64 LU/nativeTDMA/island.",
+    "physics": "Original absolute tracer kernels and all original binary64 scalar constants. No increment/advection/closure/EOS policy override."
+  },
+  "native_calls": [
+    {
+      "label": "binary64-baseline",
+      "source": "frozenbaseline",
+      "arithmetic": "binary64"
+    },
+    {
+      "label": "extended-baseline",
+      "source": "frozenbaseline",
+      "arithmetic": "longdouble"
+    },
+    {
+      "label": "extended-actual-vertical-plus",
+      "source": "actualvertical+1e-6",
+      "arithmetic": "longdouble"
+    },
+    {
+      "label": "extended-actual-vertical-minus",
+      "source": "actualvertical-1e-6",
+      "arithmetic": "longdouble"
+    },
+    {
+      "label": "extended-baseline-next-step",
+      "source": "reuseextendedbaselineendpoint",
+      "arithmetic": "longdouble"
+    }
+  ],
+  "criteria": {
+    "initial": "Exact all archived model/diagnostic/parameter/flag payloads, lossless floating roundtrip; schema/count derived from actual metadata; no fixed110/33 counts.",
+    "source": "All productionveros sources exact originalannual parent; generatedASTsources archived; oneislandcall reverseASTidentity.",
+    "primal": "Originalobservationcriterion rtol1e-10,atol1e-9 for first4cases, exact nonfloatingpayloads vs archivedendpoint; all125nativefielddifferences retained. No bitwisecrossprecisionclaim or invented nativefieldtolerance.",
+    "physical": "Finitefullcarry/sanity,status; T/S inventory includes actual retained ABadvection and surfaceflux with500eps(inputdtype) recoverybound; no newglobalnonlinearEOSenergyclaim. All linear residuals and sampled dense oracle comparisons mandatory.",
+    "branches": "Store nativeconvection, exactnativeicepredicate andeligible masks beforeeachcall; preserve everydifference and records, inspectbeforeannualadmission.",
+    "scientific": "NoannualFDinpreflight. Future originalwind fullbaseline\u00b13e-6/\u00b11e-6,1800ordinarysteps,12profilegroups,FD1e-8+2e-3norm, originalTaylor/replay/productcriteria unchanged; whiteningtriangle/projections/differencesmuststayextendeduntilreporting. No noise/prior/physicschange."
+  },
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "maximum_native_calls": 5,
+    "AD_calls": 0,
+    "maximum_pressure_corrections_per_solve": 6,
+    "maximum_saved_bytes": 536870912
+  },
+  "cost_admission": "Resource-admission proposal only. Freeze and inspect before rootserialhandoff. Record all5calltimes inclsetup,factorization,pressure,TDMA,island,native timers,projection,validation andIO; use measuredmaximumextendedstepcost*1800 +5restorations +observer/IO/validation margin to request annualbudget. No annual stage is automatically admitted.",
+  "stopping": "Firstsource/input/dtype/positivepivot/linearresidual/primal/nonfinite/inventory/storage/time/memory failure stops nativework; preserve allcompletedinput/endpoints/sourcevariants/report/log. No repeatingpriorfailedfloat64experiment orchangingphysics/scales/criteria."
+}

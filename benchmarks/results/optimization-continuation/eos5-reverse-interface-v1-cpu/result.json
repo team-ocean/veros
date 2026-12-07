@@ -1,0 +1,30 @@
+{
+  "status": "failed",
+  "stage": "compiling-reverse",
+  "checks": [
+    {
+      "name": "original forward andfinite gates",
+      "passed": true
+    },
+    {
+      "name": "CPUfloat64reverse runtime",
+      "passed": true
+    }
+  ],
+  "reverse_attempts": 1,
+  "compiled_reverse_evaluations": 0,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "native_steps": 0,
+  "seconds": 0.41079613199690357,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_reverse_interface_v1.py\", line 24, in objective\n    def objective(*values):return jnp.sum(event_moments(*values)['mean_kh'])\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py\", line 30, in event_moments\n    c=jax.lax.while_loop(condition,body,(jnp.int32(0),jnp.zeros((),dtype=dtype),energy,means,pending,status,jnp.bool_(False),times,path,events,durations,Prtrace,jnp.bool_(True)));count,elapsed,end,means,pending,status,finished,times,path,events,durations,Prtrace,all_decreasing=c;status=jnp.where((status==0)&~finished,6,status);status=jnp.where((status==0)&~jnp.all(jnp.sqrt(2*end/N)>mxl_min),7,status);minimum=jnp.min(jnp.where(jnp.arange(max_segments+1)[:,None]<=count,path,jnp.inf));return dict(end=end,mean=means[0]/total,mean_mu=means[1]/total,mean_kh=means[2]/total,heat=means[3]/total,segment_count=count,segment_dt=durations,segment_event_threshold=events,segment_Pr=Prtrace,energy_path=path,times=times,status=status,continuous_branch_certified=status==0,monotonicity_certified=(status==0)&all_decreasing,stage_minimum=minimum)\njax._src.source_info_util.JaxStackTraceBeforeTransformation: ValueError: Reverse-mode differentiation does not work for lax.while_loop or lax.fori_loop with dynamic start/stop values. Try using lax.scan, or using fori_loop with static start/stop.\n\nThe preceding stack trace is the source of the JAX operation that, once transformed by JAX, triggered the following exception.\n\n--------------------\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_reverse_interface_v1.py\", line 25, in <module>\n    report.update(stage='compiling-reverse',reverse_attempts=1);save();started=time.perf_counter();compiled=jax.jit(jax.value_and_grad(objective,argnums=tuple(range(16)))).lower(*args).compile();report['compilation_seconds']=time.perf_counter()-started;value,gradient=compiled(*args);jax.block_until_ready((value,gradient));report['compiled_reverse_evaluations']=1;check(all(np.isfinite(np.asarray(x)).all() for x in gradient),'finite fullinputreverse');np.savez_compressed(OUT/'reverse.npz',value=np.asarray(value),**dict(zip(names,map(np.asarray,gradient))));report.update(status='interface_available_not_independently_verified',stage='complete',fields=ref(OUT/'reverse.npz'))\n                                                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^\nValueError: Reverse-mode differentiation does not work for lax.while_loop or lax.fori_loop with dynamic start/stop values. Try using lax.scan, or using fori_loop with static start/stop.\n--------------------\nFor simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_reverse_interface_v1.py",
+    "sha256": "a2656a8a5109c5cd59703f21e3b2905266ddf9e373d6fbb3821052239a67a9e2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-reverse-interface-v1-specification.json",
+    "sha256": "fbf963aa3731295ba45e6e52cf9998efaf40ab8335bc414726c3e447b3c89b99"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-signed-decision-v2.json",
+    "sha256": "82e3744ea16414ed0b4da237eba3ec1e6b7c4799c0043bd6a287924ef8ff52f6"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-tracer-tangent-v1-cpu/result.json",
+    "sha256": "3ab9f379edd2d76ed1789b65e89012591b69f62e059ff6f61f8c251e3b9b4d72"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-tracer-tangent-v1-guard.json",
+    "sha256": "440d6bfe7ce535b3138044150137cc8b9f7de2142be98f0e0d9cd59f4ef747f9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-tracer-tangent-v1-specification.json",
+    "sha256": "8b363bad22a4fd54d074abe6a4eaca12e47567970e2c5fc35f94f9c12061939a"
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "The reusable tracer derivative differentiates the same accepted residual as the forward calculation. It reproduces the independent variation of the eastern corrected column in the second interval with inherited temperature, salinity, turbulent energy, squared shear and all eight work variations. Existing forward regressions pass. The momentum, forecast and full trajectory derivative remain open.",
+  "engineering": {
+    "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+    "regression": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+      "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+    },
+    "prior": {
+      "prior": {
+        "prior": {
+          "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+          "branch": "codex/prepared-column-viscosity-windows",
+          "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+          "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+          "related_PR": "https://github.com/team-ocean/veros/pull/910",
+          "draft": {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+            "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+          },
+          "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+        },
+        "branch": "codex/prepared-column-prospective",
+        "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+        "local_pr_draft": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+          "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+        },
+        "regression_attempts": [
+          {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+            "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+          },
+          {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+            "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+          },
+          {
+            "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+            "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+          }
+        ],
+        "focused_regressions_verified": false,
+        "focused_regression_guard": null,
+        "forward_candidate_saved": true,
+        "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+      },
+      "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+      "focused_tests_verified": true,
+      "regression": {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+        "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+      },
+      "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+    },
+    "local_only": true
+  },
+  "costs": {
+    "UTC": "2026-11-25T15:16:29.726023+00:00",
+    "guarded_seconds": 6.2867310529982205,
+    "forward_regression_seconds": 53.50802215299336,
+    "note": "Active effort was incompletely recorded."
+  },
+  "next_bounded_decision": {
+    "question": "Can the native resolved momentum step supply its work and squared-shear variation with inherited velocities?",
+    "method": "Differentiate the same staggered velocity solve and friction allocation used by the reusable forward pair. Verify one actual retained carried quarter against the independently solved velocity, work and shear directions. Keep the original work bound and fixed exterior.",
+    "stop_rule": "A failed original velocity, work or shear check stops before coupling the momentum and tracer derivatives."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

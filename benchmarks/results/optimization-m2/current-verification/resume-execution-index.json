@@ -1,0 +1,48 @@
+{
+  "current": null,
+  "results": [
+    {
+      "case": "tests-current",
+      "path": "benchmarks/results/optimization-m2/verification-tests/tests-current.json",
+      "status": "passed",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 7200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 4882.171875,
+        "seconds": 2368.58118242
+      }
+    },
+    {
+      "case": "calibration_seasonal",
+      "path": "benchmarks/results/optimization-m2/current-verification/calibration_seasonal.json",
+      "status": "passed",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 4997.13671875,
+        "seconds": 1743.156169634
+      }
+    },
+    {
+      "case": "observation_equilibrium",
+      "path": "benchmarks/results/optimization-m2/current-verification/observation_equilibrium.json",
+      "status": "failed",
+      "failed_checks": [
+        "future-transport variance reduced by 20%"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 4075.88671875,
+        "seconds": 3580.763799288
+      }
+    }
+  ],
+  "status": "rescheduled",
+  "next_index": "benchmarks/results/optimization-m2/current-verification/resume-gpu-priority-execution-index.json"
+}

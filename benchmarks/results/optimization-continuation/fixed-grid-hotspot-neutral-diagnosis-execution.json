@@ -1,0 +1,61 @@
+{
+  "status": "verified",
+  "command": "PYTHONPATH=/home/dion/codes/veros OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 env/veros-verification/bin/python benchmarks/results/optimization-continuation/fixed_grid_hotspot_neutral_diagnosis_guard.py",
+  "exit_status": 0,
+  "session": "Synchronous terminal tool call, no live session",
+  "complete_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis-guard.log",
+    "sha256": "046344e019beae261fb0ea4c796c8fcb9d36c7e94ad1b6a4ff403943192b6759"
+  },
+  "artifacts": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_hotspot_neutral_diagnosis.py",
+      "sha256": "d4434b368b158da2b96203d5628d04d25a6ada0c92b602ecdf43671644eb1e8f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_hotspot_neutral_diagnosis_guard.py",
+      "sha256": "2db737f1164dd8c77717c56282aef7eb478cf79bdefcf5cf8a984ba96d882cb7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis-specification.json",
+      "sha256": "08d1bc60466e7453237ed09666e7dff71e111428ee32184c28813a04ce5066e6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis.json",
+      "sha256": "8c58a8415682a24bab23827a51e128cedb6c27f8720d04d418f5a2d801bfd4fb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis-guard.json",
+      "sha256": "eb90bb4558b480acc292efe21460afbb6cac508f6c8771b4e9faae8b23d145a0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis-guard.log",
+      "sha256": "046344e019beae261fb0ea4c796c8fcb9d36c7e94ad1b6a4ff403943192b6759"
+    }
+  ],
+  "resource_budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 67.69921875,
+    "seconds": 0.40311181894503534
+  },
+  "producer_seconds": 0.24035561503842473,
+  "environment": {
+    "python": "3.14.4",
+    "numpy": "2.5.3"
+  },
+  "new_model_steps": 0,
+  "new_AD_calls": 0,
+  "GPU_calls": 0,
+  "original_gate": "Thirty-day original and frozen-convection FD admissions remain failed; no original support promotion.",
+  "source_compatibility": {
+    "original_hashes_verified": 139,
+    "manifest_extensions": {
+      "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+      "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+      "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+    },
+    "whole_maps_identical": false
+  }
+}

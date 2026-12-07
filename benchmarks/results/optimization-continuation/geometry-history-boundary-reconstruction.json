@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_history_boundary_reconstruction.py",
+    "sha256": "42608aee1532a045a7588c50811efc3ab2cd6bd9106ce8a2c1141f87cd0eeb02"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-reverse-released-gpu/result.json",
+      "sha256": "6661758ba6991d9a90a9c91fd4dda65f9065af52874573607d0e832cd1c260a6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-post-momentum-capture-gpu/result.json",
+      "sha256": "b27d7b28455506dc5394cfe61f31779280b21fa08dc966414991da4d61a02783"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-numpy-history-probe-guard.json",
+      "sha256": "c73b1162787978f44ca4b464898a944b9e21955f5982eed37c28396c8dbc05bb"
+    }
+  ],
+  "sources": [
+    {
+      "path": "veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "veros/settings.py",
+      "sha256": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a"
+    },
+    {
+      "path": "veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    }
+  ],
+  "previous_history_reads": [
+    "vs.dtemp[:, :, :, vs.taum1]",
+    "vs.dsalt[:, :, :, vs.taum1]"
+  ],
+  "dt_tracer": 86400.0,
+  "ab_eps": 0.1,
+  "history_coefficient": -51840.0,
+  "samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "terminal_identity_seed": 0.0,
+      "original_history_gradient": -578.3457056542838,
+      "backend_opt0_history_gradient": -578.1336038074112,
+      "original_effective_boundary_cotangent": 0.011156360062775537,
+      "backend_opt0_effective_boundary_cotangent": 0.01115226859196395,
+      "effective_boundary_difference": 4.091470811587103e-06
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "terminal_identity_seed": 0.0,
+      "original_history_gradient": -22.304755182892375,
+      "backend_opt0_history_gradient": -22.79437781251468,
+      "original_effective_boundary_cotangent": 0.0004302614811514733,
+      "backend_opt0_effective_boundary_cotangent": 0.00043970636212412576,
+      "effective_boundary_difference": -9.444880972652467e-06
+    }
+  ],
+  "new_ocean_steps": 0,
+  "independent_history_finite_differences_available": false,
+  "production_remedy_adopted": false,
+  "scope": "The tendency histories enter the native thermodynamic update through a linear Adams-Bashforth term plus their retained identity outputs. Saved reverse executions therefore imply different effective cotangents at that boundary, narrowing the next comparison to the thermodynamic suffix. This algebra neither identifies the responsible numerical transformation nor independently validates either history gradient. Earlier reverse execution can still alter later arithmetic. The attempted independent NumPy suffix is resource-stopped before a baseline or FD result.",
+  "seconds": 0.05407558899605647
+}

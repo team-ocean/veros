@@ -1,0 +1,158 @@
+{
+  "status": "verified_frozen_surface_debit_screen",
+  "columns": {
+    "focal": {
+      "levels": [
+        12,
+        13,
+        14
+      ],
+      "old_tke_zero": true,
+      "mechanical_surface_input_w_m2": 0.00018423975907380297,
+      "vertical_surface_debit_w_m2": 0.0008901483333082609,
+      "lanes": {
+        "archived": {
+          "rhs_m2_s2": [
+            -1.0422144565901662e-05,
+            -2.713399024075701e-05,
+            -2.9358532336169814e-05
+          ],
+          "implicit_m2_s2": [
+            -1.0445455000173478e-05,
+            -2.70649312865603e-05,
+            -2.9344464360627003e-05
+          ],
+          "integrated_rhs_equivalent_j": -587136212886.6981,
+          "negative_interior_levels_after_existing_surface_clamp": 2,
+          "surface_clamp_work_equivalent_j": 201814277993.20648,
+          "additional_interior_floor_work_equivalent_j": 385321934893.4917,
+          "surface_only_funding_required_w_m2": 21.006012170515415,
+          "surface_only_funding_critical_level": 12
+        },
+        "interior_debit_removed": {
+          "rhs_m2_s2": [
+            4.401621605406624e-07,
+            2.9714646309522692e-06,
+            -2.9358532336169814e-05
+          ],
+          "implicit_m2_s2": [
+            4.433694995788273e-07,
+            2.7300834434556293e-06,
+            -2.916171438386407e-05
+          ],
+          "integrated_rhs_equivalent_j": -174880445099.91144,
+          "negative_interior_levels_after_existing_surface_clamp": 0,
+          "surface_clamp_work_equivalent_j": 200557429200.1792,
+          "additional_interior_floor_work_equivalent_j": 0.0,
+          "surface_only_funding_required_w_m2": 0.0005842000407194223,
+          "surface_only_funding_critical_level": 14
+        },
+        "cold_wave_routing": {
+          "rhs_m2_s2": [
+            5.929656756285355e-09,
+            2.930678342997355e-07,
+            -3.5452997589900225e-05
+          ],
+          "implicit_m2_s2": [
+            5.975869630384399e-09,
+            3.8923937275073256e-08,
+            -3.5235305204340544e-05
+          ],
+          "integrated_rhs_equivalent_j": -241969458075.88593,
+          "negative_interior_levels_after_existing_surface_clamp": 0,
+          "surface_clamp_work_equivalent_j": 242328079064.39218,
+          "additional_interior_floor_work_equivalent_j": 0.0,
+          "surface_only_funding_required_w_m2": 0.0007058729971831469,
+          "surface_only_funding_critical_level": 14
+        }
+      },
+      "owned_index": [
+        23,
+        23
+      ]
+    },
+    "comparison": {
+      "levels": [
+        12,
+        13,
+        14
+      ],
+      "old_tke_zero": false,
+      "mechanical_surface_input_w_m2": 0.0002702716226043265,
+      "vertical_surface_debit_w_m2": 1.9779219157277952e-05,
+      "lanes": {
+        "archived": {
+          "rhs_m2_s2": [
+            1.8542389251886427e-06,
+            8.886475013994365e-06,
+            2.617044383418463e-05
+          ],
+          "implicit_m2_s2": [
+            2.8462481782407144e-07,
+            1.6406187694414948e-06,
+            4.819329018791264e-06
+          ],
+          "integrated_rhs_equivalent_j": 232785428333.26117,
+          "negative_interior_levels_after_existing_surface_clamp": 0,
+          "surface_clamp_work_equivalent_j": 0.0,
+          "additional_interior_floor_work_equivalent_j": 0.0,
+          "surface_only_funding_required_w_m2": 0.0,
+          "surface_only_funding_critical_level": null
+        },
+        "interior_debit_removed": {
+          "rhs_m2_s2": [
+            3.589347702231074e-06,
+            9.556886314730812e-06,
+            2.617044383418463e-05
+          ],
+          "implicit_m2_s2": [
+            5.506596551824362e-07,
+            1.764140051513122e-06,
+            4.81946934377374e-06
+          ],
+          "integrated_rhs_equivalent_j": 268206142757.73917,
+          "negative_interior_levels_after_existing_surface_clamp": 0,
+          "surface_clamp_work_equivalent_j": 0.0,
+          "additional_interior_floor_work_equivalent_j": 0.0,
+          "surface_only_funding_required_w_m2": 0.0,
+          "surface_only_funding_critical_level": null
+        },
+        "cold_wave_routing": {
+          "rhs_m2_s2": [
+            2.8662698830442237e-07,
+            1.7007212169926036e-06,
+            1.7395460825435664e-05
+          ],
+          "implicit_m2_s2": [
+            4.4010740980175084e-08,
+            3.169955074402556e-07,
+            3.2025231358310706e-06
+          ],
+          "integrated_rhs_equivalent_j": 116078539649.15132,
+          "negative_interior_levels_after_existing_surface_clamp": 0,
+          "surface_clamp_work_equivalent_j": 0.0,
+          "additional_interior_floor_work_equivalent_j": 0.0,
+          "surface_only_funding_required_w_m2": 0.0,
+          "surface_only_funding_critical_level": null
+        }
+      },
+      "owned_index": [
+        33,
+        11
+      ]
+    }
+  },
+  "scope": "The archived surface density flux, viscosity, matrix, and other prognostic inputs are held fixed. The same interventions in the positive-stock comparison are algebraic only. Surface-only funding is an equivalent flux at these fixed inputs. This calculation does not advance the global state.",
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-debit-v1-specification.json",
+    "sha256": "3f0fe3e2bd397b60b052a8ec76055b675013d7ffe076099f68db2efaa3d76a63"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_debit_v1.py",
+    "sha256": "baeae6a70fa509030ff17e506ee31fcaef407de7e34dff42c8e22e700dc1ea3b"
+  },
+  "host_seconds": 0.14425723599561024
+}

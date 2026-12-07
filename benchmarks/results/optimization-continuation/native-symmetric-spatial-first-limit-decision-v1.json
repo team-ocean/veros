@@ -1,0 +1,298 @@
+{
+  "status": "symmetric_paired_spatial_screen_and_coherent_first_limiting_physical_trajectory_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-response-decision-v1.json",
+    "sha256": "153abe78f716d09ec7ea16e19276ffbd9cfad1c1ee36a7f4c7c15b2d9b672596"
+  },
+  "question": "Does the changed symmetric response retain spatial accuracy and physical consistency through the first limiting background-energy debit?",
+  "paired_spatial": {
+    "reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v2-cpu/result.json",
+      "sha256": "e7b8f3c9ce2023937dec1072fbe6d2decc68028ec626fdd73933307ccae8655d"
+    },
+    "independent_saved": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-saved-v1-cpu/result.json",
+      "sha256": "0dcc0b6de4ab3cd01d40aec013660d1f0182bb9e2745abf70105fd5ddf5dee2b"
+    },
+    "resolutions": [
+      32,
+      64
+    ],
+    "same_domain_m": [
+      200000,
+      200000
+    ],
+    "horizon_seconds": 0.87890625,
+    "controls": [
+      1.0,
+      1.001
+    ],
+    "coarse_effect_J": 4016.4869067668915,
+    "fine_effect_J": 4009.512935757637,
+    "effect_shift_J": 6.973971009254456,
+    "original_allowed_shift_J": 35.8576027387391,
+    "point_precision_allowance_J": 0.04,
+    "passed": true,
+    "calibrated_native_points": 2,
+    "missing_coarse_roots": 2,
+    "root_iterations": [
+      6,
+      6
+    ],
+    "conditional_integrations": 16,
+    "scope": "Same continuous smooth input fields/domain/banks/forcing and exact vertical quadrature. Actual initial ysymmetry/zeroV and both full512native operator blocks verified before reduced reference. New64reference matches both accepted native stage fields and .01Jwork.32roots use independentRK45/DOP853and original physical criteria. No full-native32or continuum bound."
+  },
+  "projection_precision_fix": {
+    "failed_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-cpu/result.json",
+      "sha256": "a82245f61cfcd0e7b5849f8eef103cb1726c5849a90f3ba2218a30646ab1f594"
+    },
+    "independent80digit_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-cpu/result.json",
+      "sha256": "b0eec76d4ced284cde7462bb4134b3af3ed6763a9f1624898bbd9c015e30a43a"
+    },
+    "arithmetic_helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/accurate_spatial_projection_v1.py",
+      "sha256": "99062fbea1fdcef45f114024a75eac05fed7895da91f9bf99d084c7915889414"
+    },
+    "version_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v2-change.json",
+      "sha256": "b880887ae33a653f9c18461674021e1eb7909fa54ac55076e0409dc78ffdadb2"
+    },
+    "maximum_decimal_error_m_s": 9.656175598699089e-24,
+    "scope": "Independent occupied-transport projection accumulates before final face rounding. The original64baseline reference closure miss2.84196e-17against2.78581e-17m/s is retained. Corrected same-input projection1.13687e-17matches80digit direct depth-integral arithmetic. All original fields,500epsilonclosure and operator tolerances unchanged; no native model change."
+  },
+  "coherent_trajectory": {
+    "native_continuation": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-cpu/result.json",
+      "sha256": "294f76e833593f77cf6dd8bc12824623247f13ce3fdd9d7978a8ac8bb752a00d"
+    },
+    "corrected_final_audit": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-saved-v2-cpu/result.json",
+      "sha256": "100e9a9bd9df8f41f3a2d27aae59d0ed587e289d5fc65450fcb8917707b09211"
+    },
+    "independent_saved": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-verification-v1-cpu/result.json",
+      "sha256": "2131de5c1a35e997dda7a252c6c13c20f955ef32a2beeb93a65859f996c6416d"
+    },
+    "reused_prefix": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+      "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+    },
+    "total_horizon_seconds": 2.63671875,
+    "new_native_intervals": 2,
+    "complete_carried_fields": 176,
+    "original_initial_fields": 173,
+    "first_limiting_interval": 3,
+    "background_limited_columns": 128,
+    "background_coefficient_fraction_range": [
+      0.3151563212810444,
+      0.31805093142544294
+    ],
+    "minimum_physical_background": 6.462348535570529e-26,
+    "minimum_binding_interface_gap": 3.314492069823934e-09,
+    "unique_vertical_binding_interfaces": true,
+    "cumulative_physical_mixing_work_J": 5045165763111.168,
+    "last_global_energy_residual_J": 8.964535592472327,
+    "last_original_global_bound_J": 6947.308047711888,
+    "cap_active_initial_counts": [
+      8,
+      8,
+      8
+    ],
+    "scope": "All176state/history fields transferred exactly. Accepted Euler momentum prefix then original AB momentum; no state/source/geometry reset. Both continued intervals independently pass original roots/moments,source/bank/strict nonnegative stores,tracer/PE/global/pressure/continuity/free-surface and .01Jwork. A physical baseline only; longer-window sensitivities/finite prediction/replay/time/spatial remain unverified. All three initial states still have8active capped cells; cap release not demonstrated."
+  },
+  "background_oracle": {
+    "calibration": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-background-calibration-v1-cpu/result.json",
+      "sha256": "1120e3da2ed46eafba4d51dfd592f254900ee35a00c61be53392a30800c034b5"
+    },
+    "initial_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-background-oracle-v1-change.json",
+      "sha256": "495caed734d403823339e2ed4921abe7bde510ece40d312b89eec04f77f27c91"
+    },
+    "corrected_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-background-oracle-v2-change.json",
+      "sha256": "6d0ce1c1cf744a0da5cc7c19e2c3eca1d8c8bdb7ff7ffe587a502893cfb6109c"
+    },
+    "independent_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+      "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+    },
+    "scope": "Independent current-state maximal feasible fraction replaces the ample-only assumption. Original nonnegative store and constitutive cap bounds retained; initial ample/active case-identity assertions are not universal conditions on an evolved state. Native selector and physics unchanged."
+  },
+  "retained_first_limit_checker_failure": {
+    "native_driver_status": "failed",
+    "native_guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-guard.json",
+      "sha256": "befee9935e8b5f40ab86886de036665f040e5eeb811e2a33eae38e1bc1a7f6f2"
+    },
+    "failed_third_audit": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-cpu/interval-3-audit/result.json",
+      "sha256": "84234431cc47a2235981dec02acb2d1ea071265c4a9a267a91551ae332b4d26f"
+    },
+    "cause": "Independent64-bisection chose feasible fractions using double debit products, while its physical validator recomputed longdouble products.48reference nodes then showed sub-ULPnegative balances, minimum-1.7347366850172138e-25. Native stored balances remained nonnegative; minimum6.462348535570529e-26and bank identity error2.836870032919594e-25against original4.716345151929443e-22bound.",
+    "repair": "Use the same longdouble debit product in independent feasibility selection and physical validation. No safety factor, clipping, store reset or tolerance change. One new changed-reference RK45audit verifies the existing saved native third interval; no native rerun.",
+    "interpretation": "Original failed driver flag and pre-updatefirst_limit_observed=false remain frozen. Corrected independent audit and complete saved-state chain establish the actual first limiter from raw states, not that failed summary flag."
+  },
+  "scientific_decision": "The changed symmetric map now has its own original-allowance paired spatial screen in addition to its existing one-interval physical/sensitivity/finite/replay/time acceptance. Its baseline continues coherently through the first limiting finite-background debit with all original physical criteria. The next unresolved dependency is the cumulative derivative through that active constraint, not more unchanged one-step or grid evidence.",
+  "limits": [
+    "Paired spatial/time screens concern one interval; neither is a continuum error bound.",
+    "Three-interval physical baseline is not a whole-horizon derivative, useful finite change, replay or numerical-accuracy certificate.",
+    "No cap-release crossing demonstrated:8initially active capped nodes remain in each captured interval.",
+    "Known normalizedRKerror-diagnostic strict primal/FD accuracy failures remain unsupported. All raw fields and prior failures retained.",
+    "Original source/heat-feedback interpretation, other controls/nonlinearEOS/geometry, annual/inference/stationarity/global adoption gates unchanged."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T18:12:12.057133+00:00",
+    "activation_start_utc": "2026-11-15T17:40:51+00:00",
+    "active_window_minutes": 31.350952216666666,
+    "guarded_seconds": 18.46933194999292,
+    "maximum_sampled_process_tree_MiB": 1367.0546875,
+    "decision_stages": 8,
+    "new_native_intervals": 2,
+    "native_operator_evaluations": 2,
+    "AD_calls": 0,
+    "missing_spatial_roots": 2,
+    "spatial_conditional_integrations": 16,
+    "additional_full_state_RK45_audits": 4,
+    "retained_failures": [
+      "reference_projected_closure_before_roots",
+      "independent_background_debit_precision_after_native_capture"
+    ],
+    "components": [
+      {
+        "stem": "native-symmetric-spatial-reference-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-guard.json",
+          "sha256": "dea164e32e6deda74cb0c23c54d97094224878f2bf2c511471460d3d5a7e4124"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1024,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 68.6875,
+          "seconds": 0.4137985370034585
+        }
+      },
+      {
+        "stem": "native-symmetric-spatial-projection-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-guard.json",
+          "sha256": "7d71e61db336a5666442643ca3c0d402bd90d3096b500f675b5cc3ee070bbd92"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 9.265625,
+          "seconds": 0.20758372599084396
+        }
+      },
+      {
+        "stem": "native-symmetric-spatial-reference-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v2-guard.json",
+          "sha256": "749de02c030328d4ea3700c432f81533fffd8ffd648271337e5494ec13bc22a3"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1024,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 104.40234375,
+          "seconds": 0.8292463120014872
+        }
+      },
+      {
+        "stem": "native-symmetric-spatial-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-saved-v1-guard.json",
+          "sha256": "5e6cc15f07c461e28c861f5ce239a416112edd19773e56883744d79440d93bf3"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 8.21484375,
+          "seconds": 0.20695842600252945
+        }
+      },
+      {
+        "stem": "native-symmetric-background-calibration-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-background-calibration-v1-guard.json",
+          "sha256": "8c3168094746a1313cf947038f7b76b33e1e5850e95fa1ed00520d9146bfe031"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 113.07421875,
+          "seconds": 0.6210121979966061
+        }
+      },
+      {
+        "stem": "native-symmetric-first-limit-primal-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-guard.json",
+          "sha256": "befee9935e8b5f40ab86886de036665f040e5eeb811e2a33eae38e1bc1a7f6f2"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1367.0546875,
+          "seconds": 15.362547149998136
+        }
+      },
+      {
+        "stem": "native-symmetric-first-limit-saved-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-saved-v2-guard.json",
+          "sha256": "25d4e8b9809125639fba3d1a2afada128b9edb712431396c88b523b0c6382b51"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 112.9609375,
+          "seconds": 0.6209966169990366
+        }
+      },
+      {
+        "stem": "native-symmetric-first-limit-verification-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-verification-v1-guard.json",
+          "sha256": "04fe7c8229b0590bfd750d876ecdcc1607171f2bb62533f1ebd1053e5a464b44"
+        },
+        "resource_budget": {
+          "timeout_seconds": 15,
+          "process_memory_mib": 512,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 8.5390625,
+          "seconds": 0.20718898400082253
+        }
+      }
+    ]
+  },
+  "engineering": {
+    "saved": "Accurate independent occupied-face projection, finite-background current-state oracle and matching feasibility/debit precision retained as versioned research artifacts. No native kernel changes or new public API.",
+    "new_production_commit_or_PR": false,
+    "missing": "A supported reference/integration interface and production regression contract are still missing. Reference-only roundoff repairs do not establish a new production behavior defect.",
+    "existing_pressure_CI": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-transport-ci-v1.json",
+      "sha256": "410cc6bf77b615f9007e0a40df641ce7618e6d4ced83fc9ffeef6b424bfeccff"
+    },
+    "existing_pressure_PR": "https://github.com/team-ocean/veros/pull/887",
+    "existing_head": "bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+    "all16checks_verified_at_recorded_head": true,
+    "merge": "not requested or performed"
+  },
+  "next_action": "One coherent cumulative-work circulation tangent through the accepted3interval horizon2.63671875s, not another ordinary trajectory or longer run. Reuse the already validated first-interval native JVP primal and all164floating tangents from native-symmetric-full-jvp-v1, with its corrected saved verifier and original full-control FD/VJP evidence. Restore that exact captured primal/tangent into the default-AB post-startup prepared template; copy all176carried fields/flags exactly and prove the seed transfer preserves every floating tangent, with integer tangents zero. This is reuse of the validated derivative of the original initial control, not a new perturbed-input/control definition. Two new native JVP steps maximum, one control-seed construction,120s4000MiB, no new ordinary native/energy integration and no interval4. Capture each full primal/tangent before assertions, compare ordinary accepted trajectory at original physical/moment tolerances and preserve the known unsupported normalized RK error diagnostic. Accumulate actual physical mixing-work derivatives from all3intervals, including the saved first contribution. Require all164floating tangents finite, actual implicit kappa-minus-mean derivative residual<=1e-12, differentiated physical bank/source/transport/work/heat identity including the nonzero incoming energy tangent, and the background bank derivative identity at the original500epsilon scale. Independently check both symmetric tracer stages with NumPy complex arithmetic using the actual incoming state/velocity/coefficient/background tangents. For the active third-interval scalar funding constraint, use the recorded unique limiting vertical interface and an independent implicit derivative calculation to verify the funding-factor tangent; prove ample fractions have zero derivative and no relevant branch ambiguity. Stop first physical/primal/finite/root/selector/energy mismatch; repair from saved captures when possible. A passing forward product does not clear whole-horizon signed FD/Taylor/useful-prediction,full reverse/replay or paired time/spatial criteria, all still required before a longer response claim.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "original_plan_criteria_cases_failures": "unchanged"
+  }
+}

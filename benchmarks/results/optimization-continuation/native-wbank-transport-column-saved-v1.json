@@ -1,0 +1,239 @@
+{
+  "status": "verified",
+  "checks": 121,
+  "cases": [
+    {
+      "label": "original-no-transport",
+      "alpha_tke": 0.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 0.0,
+      "physical": {
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 319227251378902.75,
+        "PE_gain_J": 8358334399110.988,
+        "actual_mixing_work_J": 8358334399041.555,
+        "physical_shear_J": 32546162409765.434,
+        "TKE_heat_J": 32640576631821.15,
+        "KE_change_J": -32546162409763.242,
+        "net_transport_J": 0.0,
+        "independent_recovery_bound_J": 6805.710254702736,
+        "maximum_internal_cap_fraction": 0.3916921112760472,
+        "root_residual": 6.979443029418516e-17,
+        "bank_relative_error": 6.124412845171558e-17,
+        "per_interface_import_J": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_interface_work_J": [
+          837783631483.7727,
+          2514482454080.9595,
+          5006068313476.822,
+          0.0
+        ]
+      }
+    },
+    {
+      "label": "empty-no-transport",
+      "alpha_tke": 0.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 0.0,
+      "physical": {
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 314510149043979.06,
+        "PE_gain_J": 8843772071156.97,
+        "actual_mixing_work_J": 8843772071189.613,
+        "physical_shear_J": 30012360263588.266,
+        "TKE_heat_J": 34338439148419.594,
+        "KE_change_J": -30012360263585.18,
+        "net_transport_J": 0.0,
+        "independent_recovery_bound_J": 6805.3750517464305,
+        "maximum_internal_cap_fraction": 0.3918707503714844,
+        "root_residual": 2.0982073481768716e-16,
+        "bank_relative_error": 7.484012385807295e-17,
+        "per_interface_import_J": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_interface_work_J": [
+          837321198440.4713,
+          0.0,
+          8006450872749.142,
+          0.0
+        ]
+      }
+    },
+    {
+      "label": "empty-no-transport-half",
+      "alpha_tke": 0.0,
+      "dt_seconds": 7.03125,
+      "root_residual": 0.0,
+      "physical": {
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 321005771633912.25,
+        "PE_gain_J": 4462684045542.49,
+        "actual_mixing_work_J": 4462684045491.558,
+        "physical_shear_J": 15147141910016.857,
+        "TKE_heat_J": 17358686230613.113,
+        "KE_change_J": -15147141910027.744,
+        "net_transport_J": 0.0,
+        "independent_recovery_bound_J": 6804.211079458102,
+        "maximum_internal_cap_fraction": 0.3912551461085886,
+        "root_residual": 1.1736903895356733e-16,
+        "bank_relative_error": 1.3937323299462236e-16,
+        "per_interface_import_J": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_interface_work_J": [
+          417856724468.84125,
+          0.0,
+          4044827321022.716,
+          0.0
+        ]
+      }
+    },
+    {
+      "label": "empty-coupled",
+      "alpha_tke": 1.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 3.748745962037035e-15,
+      "physical": {
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 314510777481808.6,
+        "PE_gain_J": 8841199050347.908,
+        "actual_mixing_work_J": 8841199050412.043,
+        "physical_shear_J": 30008344086472.605,
+        "TKE_heat_J": 34336367554252.004,
+        "KE_change_J": -30008344086462.883,
+        "net_transport_J": -7.450580596923828e-09,
+        "independent_recovery_bound_J": 6805.374891523896,
+        "maximum_internal_cap_fraction": 0.3918052454899193,
+        "root_residual": 3.904211533509534e-15,
+        "bank_relative_error": 8.325582191046491e-17,
+        "per_interface_import_J": [
+          -21415821761.14682,
+          221056819115.669,
+          -330769242400.70337,
+          131128245046.18115
+        ],
+        "per_interface_work_J": [
+          837043383205.4418,
+          2900603778.0094733,
+          8001255063428.591,
+          0.0
+        ]
+      }
+    },
+    {
+      "label": "empty-coupled-half",
+      "alpha_tke": 1.0,
+      "dt_seconds": 7.03125,
+      "root_residual": 0.0,
+      "physical": {
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 321005884941323.94,
+        "PE_gain_J": 4462022128872.266,
+        "actual_mixing_work_J": 4462022128865.417,
+        "physical_shear_J": 15146072617042.19,
+        "TKE_heat_J": 17358165546852.887,
+        "KE_change_J": -15146072617038.36,
+        "net_transport_J": 1.4901161193847656e-08,
+        "independent_recovery_bound_J": 6804.2110342302485,
+        "maximum_internal_cap_fraction": 0.3912229634129935,
+        "root_residual": 1.8027811246724283e-16,
+        "bank_relative_error": 1.9198527579312707e-17,
+        "per_interface_import_J": [
+          -10657443065.060219,
+          112526245932.97324,
+          -168750174668.54367,
+          66881371800.63064
+        ],
+        "per_interface_work_J": [
+          417788245999.7832,
+          727121719.738884,
+          4043506761145.895,
+          0.0
+        ]
+      }
+    },
+    {
+      "label": "all-zero",
+      "alpha_tke": 1.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 0.0,
+      "physical": {
+        "initial_bank_J": 0.0,
+        "remaining_TKE_J": 0.0,
+        "PE_gain_J": 0.0,
+        "actual_mixing_work_J": 0.0,
+        "physical_shear_J": 0.0,
+        "TKE_heat_J": 0.0,
+        "KE_change_J": 0.0,
+        "net_transport_J": 0.0,
+        "independent_recovery_bound_J": 6730.265290203592,
+        "maximum_internal_cap_fraction": 0.0,
+        "root_residual": 0.0,
+        "bank_relative_error": 0.0,
+        "per_interface_import_J": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_interface_work_J": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "linear_rhs_calls": 5729,
+  "continuous_rhs_calls": 1351,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_transport_column_saved_v1.py",
+    "sha256": "05cf3b1693b705987cf5ec51fbd2ec91e572b758690eb3fa248f9068ff9a5b25"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-saved-v1-specification.json",
+    "sha256": "d36e45b5424f51fb541c220511c7819f047a1403279c2a13f9a8790ed25bd1b2"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-v1.json",
+    "sha256": "c9f8bda27564ef2ad6d8072545808b140861f30658bfe835ac5e3808f682ae1e"
+  },
+  "coupled_local_order": 2.971500801679399,
+  "delayed_transport_local_order": 2.0526637543784068,
+  "local_errors": [
+    {
+      "dt_seconds": 14.0625,
+      "coupled_bank_error_norm_J": 3780991660.2380624,
+      "late_bank_error_norm_J": 7607612967.882775
+    },
+    {
+      "dt_seconds": 7.03125,
+      "coupled_bank_error_norm_J": 482053062.1647244,
+      "late_bank_error_norm_J": 1833728559.479596
+    }
+  ],
+  "independent_reference_bank_discrepancy_J": [
+    0.3257976461719485,
+    0.2319462935962997
+  ],
+  "reference_precision_passes": true,
+  "native_binding_admitted": true,
+  "empty_interface_import_J": 221056819115.669,
+  "empty_interface_work_J": 2900603778.0094733,
+  "scope": "Six homogeneous native-stencil column pilots only. All four mean Wcoefficients are coupled because native transport uses the surface link. Original zero-transport physical control preserved. No native transported-bank step, full-hour temporal/product or global support follows.",
+  "decision": "Read native_binding_admitted for unchanged physical checks plus separately declared resolved local-order discriminator. Coupled energy means permit imported TKE to fund actual mixing; endpoint-only transport preserves total bank but misses this within-step flux.",
+  "seconds": 0.3792008580057882
+}

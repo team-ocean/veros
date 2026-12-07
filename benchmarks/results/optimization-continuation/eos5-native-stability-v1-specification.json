@@ -1,0 +1,42 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_stability_v1.py",
+    "sha256": "07160000e21745f15f5002050a3f70d7d19ea43afde1ddf69010c8437c45c8bc"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_stability_v1.py",
+      "sha256": "c87a02e2658f7de52d955fc3dd3b80718535a2cc2e13816ce64f6596b8f8e3ae"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "native_CN": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-cpu/result.json",
+    "sha256": "1eac81c3dc89c42cd8424affa1eff9da857d7304aa36e01d197018da8ff1ae90"
+  },
+  "question": "Can nativeEOS5common-pressurestratificationpreservetheoriginal.01Jmixing-workprecision?",
+  "hypothesis": "StableanomalyEOSandlinearhigh/lowrepresentationcorrectionsretainneededverticaldensitydifferenceprecision.",
+  "alternative": "Nativefloat64densityevaluation/subtractionlosesworkprecisionevenwithcarriedlowparts;changethedensity-differencemethodbeforecoupledcomposition.",
+  "physics": "SameacceptedoldcarryandnativeCNendpoint,inputmeanthermalcoefficientand900s/43200sclocks. No ordinaryphysicalstate/controlchange.",
+  "criteria": "StrictpositiveNsqr;originalindependentpointwork.01J. Roundedendpointdiagnosticretainedbutprimaryuseshigh/lowcorrections. No coupledroot/parameterderivativeorfullphysicalgateclaim.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "native_EOS_compilations": 1,
+    "native_EOS_evaluations": 1,
+    "lowpart_JVPs": 4,
+    "MP_density_evaluations": 52,
+    "CN": 0,
+    "event_integrations": 0,
+    "root": 0,
+    "full_native_steps": 0
+  },
+  "stop_rule": "Firstnative/reference/work/resourcefailure. Ifprecisionmisses,diagnoseEOSdifferencearithmeticatthissamepoint;no tolerance/physical/radiuschange. Ifpasses,nextcomposepreparedN/M/Q/fractionwithacceptedmean-mixingmapbeforecoupledderivatives."
+}

@@ -1,0 +1,129 @@
+{
+  "status": "returned",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_final_verification_stages.py",
+    "sha256": "972b1818047bca052811cc1c73a58555051ce03d525aec2de371e323d894c4f3"
+  },
+  "stages": [
+    {
+      "producer": "global_fine_checkpoint_pullback_audit_gpu",
+      "result_path": "global-fine-checkpoint-pullback-audit-gpu/result.json",
+      "timeout": 600,
+      "memory": 11000,
+      "minimum_available_mib": 8500,
+      "status": "returned",
+      "plan_sha256": "ad460c57ef846b6c96c390a373f8cf31085683c28ea639590b4ab63c7334eeed",
+      "available_memory_mib": 8504.0,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-fine-checkpoint-pullback-audit-gpu-guard.json",
+        "sha256": "d497672d597669266c96e4413477d79261b72c5e5d0ab5691328b0971a78e9d2"
+      },
+      "numerical_status": "passed"
+    },
+    {
+      "producer": "public_tke_terminal_heat_optimization",
+      "result_path": "public-tke-terminal-heat-optimization/result.json",
+      "timeout": 14400,
+      "memory": 10000,
+      "minimum_available_mib": 10500,
+      "status": "returned",
+      "plan_sha256": "ad460c57ef846b6c96c390a373f8cf31085683c28ea639590b4ab63c7334eeed",
+      "available_memory_mib": 10789.4609375,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-heat-optimization-guard.json",
+        "sha256": "478bcbad7924a529ca86679becd0fa0cab4e3533e6bc5df0de3a7ff448cb29f0"
+      },
+      "numerical_status": "passed"
+    },
+    {
+      "producer": "terminal_heat_completed_replay",
+      "result_path": "terminal-heat-completed-replay.json",
+      "timeout": 120,
+      "memory": 1200,
+      "minimum_available_mib": 3500,
+      "status": "returned",
+      "plan_sha256": "c843884595cf2b87bfbe23a1a4659e24a9ccd6bb71c6c6d0f55322745f6adba2",
+      "available_memory_mib": 11416.171875,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/terminal-heat-completed-replay-guard.json",
+        "sha256": "f2df66d9ec696499688df85e1be0767ba0b29857d7c851800df6ce46de2ff4e5"
+      }
+    },
+    {
+      "producer": "global_equilibrium_polynomial_correction_gpu",
+      "result_path": "global-equilibrium-polynomial-correction-gpu/result.json",
+      "timeout": 300,
+      "memory": 6000,
+      "minimum_available_mib": 8000,
+      "status": "returned",
+      "plan_sha256": "c843884595cf2b87bfbe23a1a4659e24a9ccd6bb71c6c6d0f55322745f6adba2",
+      "available_memory_mib": 11240.8671875,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-polynomial-correction-gpu-guard.json",
+        "sha256": "6df5b7c987d2049b69a885faf58ac71da4b1abfc77eb592c9cd35918ce3ae434"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "checkpoint_bulk_mpi_verification",
+      "result_path": "checkpoint-bulk-mpi-verification/result.json",
+      "timeout": 1000,
+      "memory": 4500,
+      "minimum_available_mib": 7000,
+      "status": "returned",
+      "plan_sha256": "c843884595cf2b87bfbe23a1a4659e24a9ccd6bb71c6c6d0f55322745f6adba2",
+      "available_memory_mib": 11428.5625,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-mpi-verification-guard.json",
+        "sha256": "a847f52562ae2152785601692ac88dc4d76e227b46bad42ad4c02595632153c2"
+      },
+      "numerical_status": "passed"
+    },
+    {
+      "producer": "observation_trajectory_finite_update_scales",
+      "result_path": "observation-trajectory-finite-update-scales/result.json",
+      "timeout": 900,
+      "memory": 5000,
+      "minimum_available_mib": 7000,
+      "status": "returned",
+      "plan_sha256": "c843884595cf2b87bfbe23a1a4659e24a9ccd6bb71c6c6d0f55322745f6adba2",
+      "available_memory_mib": 11245.25390625,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/observation-trajectory-finite-update-scales-guard.json",
+        "sha256": "bd5108fd021cb221a27728b58ac882ff8207f927f4f0a829fe44ba8c326a865d"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "global_seasonal_monthly_stationarity_gpu",
+      "result_path": "global-seasonal-monthly-stationarity-gpu/result.json",
+      "timeout": 900,
+      "memory": 5000,
+      "minimum_available_mib": 7000,
+      "status": "returned",
+      "plan_sha256": "c843884595cf2b87bfbe23a1a4659e24a9ccd6bb71c6c6d0f55322745f6adba2",
+      "available_memory_mib": 11442.375,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-monthly-stationarity-gpu-guard.json",
+        "sha256": "e70aedb6de01d0d68f628ecd19b528614981b9e436032bc817da7262a5553859"
+      },
+      "numerical_status": "error"
+    }
+  ],
+  "seconds": 5729.091049654002,
+  "pending": null
+}

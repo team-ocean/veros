@@ -1,0 +1,56 @@
+{
+  "status": "verified_one_step_samples",
+  "commit": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "seed": {
+    "seconds": 229.40506079999977,
+    "result": "published-reverse-cache-v2-seed/result.json",
+    "cache_key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6",
+    "sha256": "6c6399bbcf9bd07cf512c0eaf36bf388f5b51bcec0d35da4fe0e341a3993f0f1",
+    "bytes": 8184588
+  },
+  "warm": {
+    "seconds": 120.56044343100075,
+    "result": "published-reverse-cache-v2-warm/result.json",
+    "sha256": "5d79da38333e43f210ef2aa9e424f053c0650ef317e7a3ce1dc56148ef2d0bf1",
+    "cache_load": {
+      "key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6",
+      "load_seconds": 18.64192462199935,
+      "cached_compile_seconds": 172
+    }
+  },
+  "initial_preflight": {
+    "seconds": 3.953592612997454,
+    "cause": "missing filelock for the configured LRU byte cap"
+  },
+  "total_guarded_seconds": 353.919096843998,
+  "samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "independent_dense_transpose": -44734.17371010546,
+      "native_adjoint": -44734.17371010545,
+      "passed": true
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "independent_dense_transpose": -51136.33736803076,
+      "native_adjoint": -51136.33736803075,
+      "passed": true
+    }
+  ],
+  "replay_fields": 137,
+  "legacy_optimization_disabled_samples_bitwise_equal": true,
+  "retained_cache_entry": "/home/dion/codes/veros/build/optimization-published-reverse-cache-v2/jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6-cache",
+  "scope": "Default CUDA compilation on the published typed-CUDA stack, with the verified cache entry. The exact selected one-step samples and replay pass. The legacy default failure is preserved. Repeated workflow speed, wider derivative coverage and a unique explanation of the legacy discrepancy remain open."
+}

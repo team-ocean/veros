@@ -1,0 +1,41 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_matched_time_saved_v1.py",
+    "sha256": "c7da9fcb71e059effed451d06df5c2720cec8ba97cec542a6998f8feba96c17e"
+  },
+  "native_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-forward-v1-cpu/result.json",
+    "sha256": "06f94b099771dd6fa6863a3700345a9f29b89069e5999b6cbea9c346346beab9"
+  },
+  "native_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-forward-v1-guard.json",
+    "sha256": "115844e184cdc8b7ca2fe8cdf054f54730e942516772bcf0418c545d36af5323"
+  },
+  "response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-response-v1.json",
+    "sha256": "e88cd5744583b2ba6b8e6ce6642ab4b112855629aa948242cf4f9b519e25f111"
+  },
+  "response_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-response-v1-guard.json",
+    "sha256": "f9c93bd541e124b8b41e6a26f07e94b7b6f28186ac65b72630dbca180f92e05f"
+  },
+  "native_audit_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "coarse_reference_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-history-saved-v1.json",
+    "sha256": "f176c17271c05a4e851e532376547435cf917eb43f1b8a89d5d2b4bc3b0ab2ea"
+  },
+  "question": "Do original independent physical budgets and90digit finite-response replay confirm the useful-effect time screen under full schedule halving?",
+  "criteria": "Original native physical criteria unchanged. Time effect<=1percent of frozen37step prediction, useful prediction<=10percent, independent finite work precision1e-8J, original finite fields relative2e-12,90digit absolute roots1e-60, nonnegative banks and exact physical/tracer/transport identities with baseline residuals.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1200,
+    "maximum_reference_roots": 74,
+    "maximum_reference_evaluations": 3000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Reject numerical verification on source/runtime/physical/root/field/precision mismatch. Retain verified scientific time miss as negative result. No continuum bound,74step fullproducts/reverse or original case/scheme promotion."
+}

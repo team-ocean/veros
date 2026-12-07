@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_plus_continuation_saved_v1.py",
+    "sha256": "5e4a0d11db347f7e5e2fcdb623b5aeb8cce62ef57b9ebde32f275efa580d8021"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/result.json",
+    "sha256": "1db58e88961b7c1b29e0d49ba92459d5a56e0ff151d28f0948fecf38a00f5796"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-guard.json",
+    "sha256": "d48b62ff4c0ecfc93f5fed4f7e8c27387a74b234a08ba05079ff1e81ccf65c85"
+  },
+  "budget_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "question": "Independently reconstruct the resumed original-radius wind path through day 360 before its full-year paired comparison.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Unchanged source, linear backward, inventory, schema, precision and physical-observation criteria. Verify exact full 172-field extended restart from the audited day-120 path and unchanged controlled inputs/parameters. Differences from the native baseline describe the perturbation, not perturbed native/reference accuracy.",
+  "scope": "One wind path, 240 resumed steps. All daily sources/local temperature budgets and 4800 selected systems independently reconstructed, full global inventories at 120/121, 239/240 and 359/360; other global inventories/unsaved TDMA retain runtime scope. A full-year paired comparison is still required. No two-radius/Taylor/reverse or inference acceptance.",
+  "cost_basis": "Identical baseline continuation saved audit measured 7.04 seconds / 766.16 MiB. Retain the 120-second / 1500-MiB saved-audit cap."
+}

@@ -1,0 +1,3382 @@
+{
+  "status": "verified_native_evidence",
+  "checks": 6410,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "source_days": [
+    {
+      "day": 1,
+      "maximum_heat_error_fraction": 0.0002442065917692244,
+      "maximum_salt_error_fraction": 0.004802905199981556,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 14268406764902.617,
+      "salt_source_mean_contrast_g_kg": 3.758899051446428e-07
+    },
+    {
+      "day": 2,
+      "maximum_heat_error_fraction": 0.0003170920953911142,
+      "maximum_salt_error_fraction": 0.004798233143865703,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 12118582318617.8,
+      "salt_source_mean_contrast_g_kg": 3.0821108721307517e-07
+    },
+    {
+      "day": 3,
+      "maximum_heat_error_fraction": 0.000457187403644202,
+      "maximum_salt_error_fraction": 0.004251419863858029,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 19411309124412.594,
+      "salt_source_mean_contrast_g_kg": 2.2000453285300928e-07
+    },
+    {
+      "day": 4,
+      "maximum_heat_error_fraction": 0.0003719494972455596,
+      "maximum_salt_error_fraction": 0.00457883162844788,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 32585803522394.066,
+      "salt_source_mean_contrast_g_kg": 1.8000118652631817e-07
+    },
+    {
+      "day": 5,
+      "maximum_heat_error_fraction": 0.0002738495494265143,
+      "maximum_salt_error_fraction": 0.004768756303564604,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 48223556478762.72,
+      "salt_source_mean_contrast_g_kg": 1.68637605437072e-07
+    },
+    {
+      "day": 6,
+      "maximum_heat_error_fraction": 0.00038082085118436624,
+      "maximum_salt_error_fraction": 0.004705072654980324,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 49182147398779.18,
+      "salt_source_mean_contrast_g_kg": 1.1592939706013245e-07
+    },
+    {
+      "day": 7,
+      "maximum_heat_error_fraction": 0.00030236775550965066,
+      "maximum_salt_error_fraction": 0.0048873481314101845,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 48373032851542.836,
+      "salt_source_mean_contrast_g_kg": 1.0839753412931888e-07
+    },
+    {
+      "day": 8,
+      "maximum_heat_error_fraction": 0.0004506643088524177,
+      "maximum_salt_error_fraction": 0.004348540771080486,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38042173489392.55,
+      "salt_source_mean_contrast_g_kg": 1.2399557776089229e-07
+    },
+    {
+      "day": 9,
+      "maximum_heat_error_fraction": 0.00026457039472689206,
+      "maximum_salt_error_fraction": 0.004651949307470498,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 36578752299880.47,
+      "salt_source_mean_contrast_g_kg": 1.221101230166975e-07
+    },
+    {
+      "day": 10,
+      "maximum_heat_error_fraction": 0.0005652740893105528,
+      "maximum_salt_error_fraction": 0.004351895999654752,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 36232894126692.71,
+      "salt_source_mean_contrast_g_kg": 1.1455751677733283e-07
+    },
+    {
+      "day": 11,
+      "maximum_heat_error_fraction": 0.0003438481640074927,
+      "maximum_salt_error_fraction": 0.0043742435671526615,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 35888254573336.875,
+      "salt_source_mean_contrast_g_kg": 1.0729481547052782e-07
+    },
+    {
+      "day": 12,
+      "maximum_heat_error_fraction": 0.0003276643985244716,
+      "maximum_salt_error_fraction": 0.004941581729312414,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 44437477846771.016,
+      "salt_source_mean_contrast_g_kg": 1.0031114688381411e-07
+    },
+    {
+      "day": 13,
+      "maximum_heat_error_fraction": 0.00024470222417041673,
+      "maximum_salt_error_fraction": 0.0043773884688555285,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 47327186238628.086,
+      "salt_source_mean_contrast_g_kg": 9.35956236619934e-08
+    },
+    {
+      "day": 14,
+      "maximum_heat_error_fraction": 0.00029923632364738047,
+      "maximum_salt_error_fraction": 0.004788561551136626,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 50057795333749.25,
+      "salt_source_mean_contrast_g_kg": 9.25349246203976e-08
+    },
+    {
+      "day": 15,
+      "maximum_heat_error_fraction": 0.0003340840047172838,
+      "maximum_salt_error_fraction": 0.004638318630392707,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 49003788917537.586,
+      "salt_source_mean_contrast_g_kg": 8.762869125776573e-08
+    },
+    {
+      "day": 16,
+      "maximum_heat_error_fraction": 0.000711335431682374,
+      "maximum_salt_error_fraction": 0.004401781083219572,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 43758282219991.7,
+      "salt_source_mean_contrast_g_kg": 8.290391416126292e-08
+    },
+    {
+      "day": 17,
+      "maximum_heat_error_fraction": 0.00043613173031702466,
+      "maximum_salt_error_fraction": 0.004818109384326198,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38598123022600.59,
+      "salt_source_mean_contrast_g_kg": 1.1727408261326309e-07
+    },
+    {
+      "day": 18,
+      "maximum_heat_error_fraction": 0.00043242342986658057,
+      "maximum_salt_error_fraction": 0.004327753507376545,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39422698430258.055,
+      "salt_source_mean_contrast_g_kg": 1.4037942677629815e-07
+    },
+    {
+      "day": 19,
+      "maximum_heat_error_fraction": 0.00028517476491358453,
+      "maximum_salt_error_fraction": 0.00439598807081916,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 40017915454831.33,
+      "salt_source_mean_contrast_g_kg": 1.3544965840859637e-07
+    },
+    {
+      "day": 20,
+      "maximum_heat_error_fraction": 0.0002803460523056242,
+      "maximum_salt_error_fraction": 0.004748842437926091,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39682956504748.15,
+      "salt_source_mean_contrast_g_kg": 1.3069248053154013e-07
+    },
+    {
+      "day": 21,
+      "maximum_heat_error_fraction": 0.0003317414915429601,
+      "maximum_salt_error_fraction": 0.004991083562487595,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39581405056586.66,
+      "salt_source_mean_contrast_g_kg": 1.2610153167757034e-07
+    },
+    {
+      "day": 22,
+      "maximum_heat_error_fraction": 0.0003298748570616914,
+      "maximum_salt_error_fraction": 0.004777526049971965,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39254318395660.3,
+      "salt_source_mean_contrast_g_kg": 1.2167019258577195e-07
+    },
+    {
+      "day": 23,
+      "maximum_heat_error_fraction": 0.0004065472631085569,
+      "maximum_salt_error_fraction": 0.004381947285703565,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38948706651777.14,
+      "salt_source_mean_contrast_g_kg": 1.1739085794500291e-07
+    },
+    {
+      "day": 24,
+      "maximum_heat_error_fraction": 0.00047391116952295463,
+      "maximum_salt_error_fraction": 0.004761879088187741,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38653077791672.45,
+      "salt_source_mean_contrast_g_kg": 1.1325562918592619e-07
+    },
+    {
+      "day": 25,
+      "maximum_heat_error_fraction": 0.00022844861570339218,
+      "maximum_salt_error_fraction": 0.004769096577871276,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38271773884255.02,
+      "salt_source_mean_contrast_g_kg": 1.0926579550387991e-07
+    },
+    {
+      "day": 26,
+      "maximum_heat_error_fraction": 0.00027969734017167824,
+      "maximum_salt_error_fraction": 0.0048583425233071215,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 37830006992652.01,
+      "salt_source_mean_contrast_g_kg": 1.054075411332986e-07
+    },
+    {
+      "day": 27,
+      "maximum_heat_error_fraction": 0.0002313237321672377,
+      "maximum_salt_error_fraction": 0.004437467650928703,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 37899803349883.44,
+      "salt_source_mean_contrast_g_kg": 1.0164284012844423e-07
+    },
+    {
+      "day": 28,
+      "maximum_heat_error_fraction": 0.00036887122252204197,
+      "maximum_salt_error_fraction": 0.0046505439513182525,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 37381522215875.805,
+      "salt_source_mean_contrast_g_kg": 9.801381778849255e-08
+    },
+    {
+      "day": 29,
+      "maximum_heat_error_fraction": 0.00035018427511251563,
+      "maximum_salt_error_fraction": 0.004451802498467445,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 55766632687092.0,
+      "salt_source_mean_contrast_g_kg": 6.445318628612032e-08
+    },
+    {
+      "day": 30,
+      "maximum_heat_error_fraction": 0.00026914889875578397,
+      "maximum_salt_error_fraction": 0.004652841367975772,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 50424157474035.89,
+      "salt_source_mean_contrast_g_kg": 6.194163346578227e-08
+    },
+    {
+      "day": 31,
+      "maximum_heat_error_fraction": 0.00018489348361765498,
+      "maximum_salt_error_fraction": 0.004535900498830489,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 46250832084967.836,
+      "salt_source_mean_contrast_g_kg": 5.9529680483093226e-08
+    },
+    {
+      "day": 32,
+      "maximum_heat_error_fraction": 0.0003878218680153888,
+      "maximum_salt_error_fraction": 0.004662713021989762,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39432459935716.72,
+      "salt_source_mean_contrast_g_kg": 5.797590290173254e-08
+    },
+    {
+      "day": 33,
+      "maximum_heat_error_fraction": 0.00038669840185437567,
+      "maximum_salt_error_fraction": 0.004912351730350617,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 61349852574840.76,
+      "salt_source_mean_contrast_g_kg": 4.254105755411726e-08
+    },
+    {
+      "day": 34,
+      "maximum_heat_error_fraction": 0.0002959324616590978,
+      "maximum_salt_error_fraction": 0.004782514018975341,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 60818820395144.28,
+      "salt_source_mean_contrast_g_kg": 4.124172888586955e-08
+    },
+    {
+      "day": 35,
+      "maximum_heat_error_fraction": 0.00025712475016296887,
+      "maximum_salt_error_fraction": 0.004630277430875724,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 60810664751998.31,
+      "salt_source_mean_contrast_g_kg": 3.999761259739738e-08
+    },
+    {
+      "day": 36,
+      "maximum_heat_error_fraction": 0.0002456069653737344,
+      "maximum_salt_error_fraction": 0.005026201569161285,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 59590805045902.79,
+      "salt_source_mean_contrast_g_kg": 3.605457194376103e-08
+    },
+    {
+      "day": 37,
+      "maximum_heat_error_fraction": 0.00037578790750419515,
+      "maximum_salt_error_fraction": 0.00488942688922469,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 58549834477544.0,
+      "salt_source_mean_contrast_g_kg": 3.513120725836982e-08
+    },
+    {
+      "day": 38,
+      "maximum_heat_error_fraction": 0.00026245359992030425,
+      "maximum_salt_error_fraction": 0.005090438998761578,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 57512277620315.02,
+      "salt_source_mean_contrast_g_kg": 3.425035861962421e-08
+    },
+    {
+      "day": 39,
+      "maximum_heat_error_fraction": 0.00026782801866360203,
+      "maximum_salt_error_fraction": 0.0046549947268912035,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 56481613891203.516,
+      "salt_source_mean_contrast_g_kg": 3.3410024195563424e-08
+    },
+    {
+      "day": 40,
+      "maximum_heat_error_fraction": 0.00041021048991299504,
+      "maximum_salt_error_fraction": 0.00495570845309976,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 59528054190504.03,
+      "salt_source_mean_contrast_g_kg": 3.2608184549651534e-08
+    },
+    {
+      "day": 41,
+      "maximum_heat_error_fraction": 0.00026223564947698113,
+      "maximum_salt_error_fraction": 0.004900831833556452,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 62797404739259.53,
+      "salt_source_mean_contrast_g_kg": 3.1842820059233204e-08
+    },
+    {
+      "day": 42,
+      "maximum_heat_error_fraction": 0.00034076212747115997,
+      "maximum_salt_error_fraction": 0.004359892081432209,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 60940887304898.89,
+      "salt_source_mean_contrast_g_kg": 3.111195259870036e-08
+    },
+    {
+      "day": 43,
+      "maximum_heat_error_fraction": 0.00025412624268400486,
+      "maximum_salt_error_fraction": 0.004626658170176332,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 59538350445685.66,
+      "salt_source_mean_contrast_g_kg": 3.041370689901496e-08
+    },
+    {
+      "day": 44,
+      "maximum_heat_error_fraction": 0.0005238171089459356,
+      "maximum_salt_error_fraction": 0.005113934888197093,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 58060968885722.445,
+      "salt_source_mean_contrast_g_kg": 2.974614800383495e-08
+    },
+    {
+      "day": 45,
+      "maximum_heat_error_fraction": 0.00026292344381846557,
+      "maximum_salt_error_fraction": 0.004346312316690074,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 56734029284673.414,
+      "salt_source_mean_contrast_g_kg": 2.9107311109920313e-08
+    },
+    {
+      "day": 46,
+      "maximum_heat_error_fraction": 0.0002035371050158887,
+      "maximum_salt_error_fraction": 0.00474284776333181,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 55404105308692.68,
+      "salt_source_mean_contrast_g_kg": 1.8761157985422575e-08
+    },
+    {
+      "day": 47,
+      "maximum_heat_error_fraction": 0.00023947626574672136,
+      "maximum_salt_error_fraction": 0.0048107161637548565,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 54071178729993.41,
+      "salt_source_mean_contrast_g_kg": 1.8125314145424515e-08
+    },
+    {
+      "day": 48,
+      "maximum_heat_error_fraction": 0.00032232845808913236,
+      "maximum_salt_error_fraction": 0.004734701566456329,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 52736282788373.11,
+      "salt_source_mean_contrast_g_kg": 1.751133935458979e-08
+    },
+    {
+      "day": 49,
+      "maximum_heat_error_fraction": 0.00016705370338667414,
+      "maximum_salt_error_fraction": 0.004090580403879655,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 51400041380919.09,
+      "salt_source_mean_contrast_g_kg": 1.691761377224133e-08
+    },
+    {
+      "day": 50,
+      "maximum_heat_error_fraction": 0.0002784452637965459,
+      "maximum_salt_error_fraction": 0.004599925042779413,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 51969231057130.625,
+      "salt_source_mean_contrast_g_kg": 1.6342576453554383e-08
+    },
+    {
+      "day": 51,
+      "maximum_heat_error_fraction": 0.0003319289028464302,
+      "maximum_salt_error_fraction": 0.0048796125266927755,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 48728420242967.664,
+      "salt_source_mean_contrast_g_kg": 1.5949542208844315e-08
+    },
+    {
+      "day": 52,
+      "maximum_heat_error_fraction": 0.00022694603242688852,
+      "maximum_salt_error_fraction": 0.004975828874501336,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 47399523368538.516,
+      "salt_source_mean_contrast_g_kg": 6.9552075512673e-09
+    },
+    {
+      "day": 53,
+      "maximum_heat_error_fraction": 0.0002756336589772131,
+      "maximum_salt_error_fraction": 0.004792809041741221,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 44691638950617.58,
+      "salt_source_mean_contrast_g_kg": -2.4769492114625387e-09
+    },
+    {
+      "day": 54,
+      "maximum_heat_error_fraction": 0.0001734321783300097,
+      "maximum_salt_error_fraction": 0.004655780018339098,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 43370835111107.055,
+      "salt_source_mean_contrast_g_kg": -2.9884877811374308e-09
+    },
+    {
+      "day": 55,
+      "maximum_heat_error_fraction": 0.0002212376371814483,
+      "maximum_salt_error_fraction": 0.004585587817605376,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 42057615614113.38,
+      "salt_source_mean_contrast_g_kg": -3.4725045770171676e-09
+    },
+    {
+      "day": 56,
+      "maximum_heat_error_fraction": 0.0002882160732250766,
+      "maximum_salt_error_fraction": 0.004917561942269501,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 40753533844170.33,
+      "salt_source_mean_contrast_g_kg": -3.930149404529536e-09
+    },
+    {
+      "day": 57,
+      "maximum_heat_error_fraction": 0.00019081856206435612,
+      "maximum_salt_error_fraction": 0.004825737094083504,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39459773555879.35,
+      "salt_source_mean_contrast_g_kg": -1.0332795683044477e-08
+    },
+    {
+      "day": 58,
+      "maximum_heat_error_fraction": 0.0003228122357358018,
+      "maximum_salt_error_fraction": 0.004824928571145321,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38176053232621.63,
+      "salt_source_mean_contrast_g_kg": -1.0705501610685628e-08
+    },
+    {
+      "day": 59,
+      "maximum_heat_error_fraction": 0.00031167651830497575,
+      "maximum_salt_error_fraction": 0.004255200093822812,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 36901308514604.03,
+      "salt_source_mean_contrast_g_kg": -1.1056328249973735e-08
+    },
+    {
+      "day": 60,
+      "maximum_heat_error_fraction": 0.0003159245371184877,
+      "maximum_salt_error_fraction": 0.004521823755836727,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 31793607969278.645,
+      "salt_source_mean_contrast_g_kg": -1.8991293267660554e-08
+    },
+    {
+      "day": 61,
+      "maximum_heat_error_fraction": 0.00018818992982528427,
+      "maximum_salt_error_fraction": 0.00505226068769925,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 30437981007477.035,
+      "salt_source_mean_contrast_g_kg": -1.9574214003729786e-08
+    },
+    {
+      "day": 62,
+      "maximum_heat_error_fraction": 0.0002072443546377412,
+      "maximum_salt_error_fraction": 0.0047528249610348456,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 28029980688996.043,
+      "salt_source_mean_contrast_g_kg": -1.667870534264448e-08
+    },
+    {
+      "day": 63,
+      "maximum_heat_error_fraction": 0.0003009462009250768,
+      "maximum_salt_error_fraction": 0.004816512524864952,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 25967368062534.566,
+      "salt_source_mean_contrast_g_kg": -1.3866701137679071e-08
+    },
+    {
+      "day": 64,
+      "maximum_heat_error_fraction": 0.00016342836017667917,
+      "maximum_salt_error_fraction": 0.004224830240863973,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 24070784673665.652,
+      "salt_source_mean_contrast_g_kg": -1.1138120204233362e-08
+    },
+    {
+      "day": 65,
+      "maximum_heat_error_fraction": 0.00022709550249235287,
+      "maximum_salt_error_fraction": 0.004522830730383458,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 22228514509122.934,
+      "salt_source_mean_contrast_g_kg": -4.730850822105047e-09
+    },
+    {
+      "day": 66,
+      "maximum_heat_error_fraction": 0.00018592837892945883,
+      "maximum_salt_error_fraction": 0.004769768791908545,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 20293922056182.09,
+      "salt_source_mean_contrast_g_kg": 3.592882074159632e-09
+    },
+    {
+      "day": 67,
+      "maximum_heat_error_fraction": 0.00016972682728719706,
+      "maximum_salt_error_fraction": 0.004112725475430366,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 18600071422786.285,
+      "salt_source_mean_contrast_g_kg": -3.4901630152678276e-09
+    },
+    {
+      "day": 68,
+      "maximum_heat_error_fraction": 0.0001458317923361033,
+      "maximum_salt_error_fraction": 0.004494371329017107,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 16676054260172.4,
+      "salt_source_mean_contrast_g_kg": -1.6825619679325453e-09
+    },
+    {
+      "day": 69,
+      "maximum_heat_error_fraction": 0.00020472003689456965,
+      "maximum_salt_error_fraction": 0.004615210198209774,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 14748046032964.428,
+      "salt_source_mean_contrast_g_kg": -2.8041661859351328e-09
+    },
+    {
+      "day": 70,
+      "maximum_heat_error_fraction": 0.0002848313677177276,
+      "maximum_salt_error_fraction": 0.004652210629562131,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 12821324885583.78,
+      "salt_source_mean_contrast_g_kg": -3.888307818320242e-09
+    },
+    {
+      "day": 71,
+      "maximum_heat_error_fraction": 0.0002574895039328968,
+      "maximum_salt_error_fraction": 0.004575412189504552,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 11294101960191.98,
+      "salt_source_mean_contrast_g_kg": -4.935745247597597e-09
+    },
+    {
+      "day": 72,
+      "maximum_heat_error_fraction": 0.00027940568963484726,
+      "maximum_salt_error_fraction": 0.004803337005232821,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 10027485772851.277,
+      "salt_source_mean_contrast_g_kg": -5.947133243995482e-09
+    },
+    {
+      "day": 73,
+      "maximum_heat_error_fraction": 0.00018352574606328166,
+      "maximum_salt_error_fraction": 0.004937574057188343,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 8760301738495.676,
+      "salt_source_mean_contrast_g_kg": -6.923086650524241e-09
+    },
+    {
+      "day": 74,
+      "maximum_heat_error_fraction": 0.00018624596410406094,
+      "maximum_salt_error_fraction": 0.0046557878940770205,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 8984868133870.535,
+      "salt_source_mean_contrast_g_kg": 4.081723098705937e-09
+    },
+    {
+      "day": 75,
+      "maximum_heat_error_fraction": 0.00020335215713379915,
+      "maximum_salt_error_fraction": 0.004393336304907572,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 8409075416222.204,
+      "salt_source_mean_contrast_g_kg": 3.504373643291308e-09
+    },
+    {
+      "day": 76,
+      "maximum_heat_error_fraction": 0.00025313107223564853,
+      "maximum_salt_error_fraction": 0.004622441846612887,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7975521008415.804,
+      "salt_source_mean_contrast_g_kg": 2.9437264847451966e-09
+    },
+    {
+      "day": 77,
+      "maximum_heat_error_fraction": 0.0001886593202910341,
+      "maximum_salt_error_fraction": 0.00428263152047608,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7393060402027.028,
+      "salt_source_mean_contrast_g_kg": 2.4002753242943997e-09
+    },
+    {
+      "day": 78,
+      "maximum_heat_error_fraction": 0.00014868810792955536,
+      "maximum_salt_error_fraction": 0.004532963063147344,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7121274459286.498,
+      "salt_source_mean_contrast_g_kg": 1.874414527369049e-09
+    },
+    {
+      "day": 79,
+      "maximum_heat_error_fraction": 0.00018514314699211607,
+      "maximum_salt_error_fraction": 0.00473686352342478,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6410728495675.135,
+      "salt_source_mean_contrast_g_kg": 1.3664096514609568e-09
+    },
+    {
+      "day": 80,
+      "maximum_heat_error_fraction": 0.0002344074021095966,
+      "maximum_salt_error_fraction": 0.004861505860553836,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 5862736514460.504,
+      "salt_source_mean_contrast_g_kg": 8.763692660325249e-10
+    },
+    {
+      "day": 81,
+      "maximum_heat_error_fraction": 0.00016994128702070498,
+      "maximum_salt_error_fraction": 0.0040403534978630294,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 5311122585130.107,
+      "salt_source_mean_contrast_g_kg": 4.0422793506836866e-10
+    },
+    {
+      "day": 82,
+      "maximum_heat_error_fraction": 0.00019474507500974843,
+      "maximum_salt_error_fraction": 0.0047835223902743095,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 4900419965894.792,
+      "salt_source_mean_contrast_g_kg": -5.026236045304285e-11
+    },
+    {
+      "day": 83,
+      "maximum_heat_error_fraction": 0.00019197655218894255,
+      "maximum_salt_error_fraction": 0.004420741022842265,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 4540154353143.077,
+      "salt_source_mean_contrast_g_kg": -4.87531760834891e-10
+    },
+    {
+      "day": 84,
+      "maximum_heat_error_fraction": 0.00021689350492460512,
+      "maximum_salt_error_fraction": 0.004837005862431375,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 4178312383532.134,
+      "salt_source_mean_contrast_g_kg": -9.081832237530695e-10
+    },
+    {
+      "day": 85,
+      "maximum_heat_error_fraction": 0.00027594956267011915,
+      "maximum_salt_error_fraction": 0.004647253228689282,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 3814340210442.9756,
+      "salt_source_mean_contrast_g_kg": -1.3129751924377633e-09
+    },
+    {
+      "day": 86,
+      "maximum_heat_error_fraction": 0.00046583156481962693,
+      "maximum_salt_error_fraction": 0.004767289698430444,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 3448270356482.8735,
+      "salt_source_mean_contrast_g_kg": -1.702797339073434e-09
+    },
+    {
+      "day": 87,
+      "maximum_heat_error_fraction": 0.0004210073664538845,
+      "maximum_salt_error_fraction": 0.004892734838019059,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 3086305714443.3677,
+      "salt_source_mean_contrast_g_kg": -2.0786408994529805e-09
+    },
+    {
+      "day": 88,
+      "maximum_heat_error_fraction": 0.0004424979292632329,
+      "maximum_salt_error_fraction": 0.004738418228883275,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2737821848153.358,
+      "salt_source_mean_contrast_g_kg": -2.441565315071984e-09
+    },
+    {
+      "day": 89,
+      "maximum_heat_error_fraction": 0.00034064700930949075,
+      "maximum_salt_error_fraction": 0.004583489929741436,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2416704179072.1875,
+      "salt_source_mean_contrast_g_kg": -2.7926625522887394e-09
+    },
+    {
+      "day": 90,
+      "maximum_heat_error_fraction": 0.0003255651446075032,
+      "maximum_salt_error_fraction": 0.004615625765313927,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2187841215496.336,
+      "salt_source_mean_contrast_g_kg": -3.1330227785950804e-09
+    },
+    {
+      "day": 91,
+      "maximum_heat_error_fraction": 0.0001418810484702022,
+      "maximum_salt_error_fraction": 0.004478375062330185,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1960419228505.4893,
+      "salt_source_mean_contrast_g_kg": -3.4637007446628385e-09
+    },
+    {
+      "day": 92,
+      "maximum_heat_error_fraction": 0.0002105487917639558,
+      "maximum_salt_error_fraction": 0.005102484784887506,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1296243189367.0188,
+      "salt_source_mean_contrast_g_kg": -2.1683006978887644e-09
+    },
+    {
+      "day": 93,
+      "maximum_heat_error_fraction": 0.000256320264175571,
+      "maximum_salt_error_fraction": 0.0045506138712631565,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 866443777426.8341,
+      "salt_source_mean_contrast_g_kg": -9.189882968307523e-10
+    },
+    {
+      "day": 94,
+      "maximum_heat_error_fraction": 0.00035669924389472623,
+      "maximum_salt_error_fraction": 0.004662929076842432,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 487185328422.872,
+      "salt_source_mean_contrast_g_kg": 2.871041615717297e-10
+    },
+    {
+      "day": 95,
+      "maximum_heat_error_fraction": 0.00021315018926201397,
+      "maximum_salt_error_fraction": 0.004643128447029807,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 105629088636.87083,
+      "salt_source_mean_contrast_g_kg": 1.4512258980883367e-09
+    },
+    {
+      "day": 96,
+      "maximum_heat_error_fraction": 0.00030037465725878056,
+      "maximum_salt_error_fraction": 0.004511693311884167,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7.20634477354609,
+      "salt_source_mean_contrast_g_kg": 2.5747468919802936e-09
+    },
+    {
+      "day": 97,
+      "maximum_heat_error_fraction": 0.0002788546802452761,
+      "maximum_salt_error_fraction": 0.004629422968264142,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 8.244646400004068,
+      "salt_source_mean_contrast_g_kg": -3.47500842864568e-10
+    },
+    {
+      "day": 98,
+      "maximum_heat_error_fraction": 0.00028895097361604624,
+      "maximum_salt_error_fraction": 0.004306539227648057,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7.358545017497949,
+      "salt_source_mean_contrast_g_kg": 3.313731092627237e-10
+    },
+    {
+      "day": 99,
+      "maximum_heat_error_fraction": 0.00029967374248878506,
+      "maximum_salt_error_fraction": 0.004368011850700241,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 13.527180640353864,
+      "salt_source_mean_contrast_g_kg": 9.862400423778286e-10
+    },
+    {
+      "day": 100,
+      "maximum_heat_error_fraction": 0.0002677562545463222,
+      "maximum_salt_error_fraction": 0.0047304486500563065,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -14.544418344611527,
+      "salt_source_mean_contrast_g_kg": -7.5200350440987705e-19
+    },
+    {
+      "day": 101,
+      "maximum_heat_error_fraction": 0.0002800344166686147,
+      "maximum_salt_error_fraction": 0.004429474455725684,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 17.462657350223374,
+      "salt_source_mean_contrast_g_kg": 1.0313577548877604e-18
+    },
+    {
+      "day": 102,
+      "maximum_heat_error_fraction": 0.00036736746676072464,
+      "maximum_salt_error_fraction": 0.004673614321274695,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 29807563288.075905,
+      "salt_source_mean_contrast_g_kg": -8.880660154952024e-19
+    },
+    {
+      "day": 103,
+      "maximum_heat_error_fraction": 0.00031655639289602323,
+      "maximum_salt_error_fraction": 0.004582103538419834,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 69586417914.52774,
+      "salt_source_mean_contrast_g_kg": 7.89048750246959e-19
+    },
+    {
+      "day": 104,
+      "maximum_heat_error_fraction": 0.0003617571566601593,
+      "maximum_salt_error_fraction": 0.0048841449183796865,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 22476382756.182644,
+      "salt_source_mean_contrast_g_kg": -7.856039158905538e-19
+    },
+    {
+      "day": 105,
+      "maximum_heat_error_fraction": 0.0003201510572495957,
+      "maximum_salt_error_fraction": 0.004858567435896919,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 14.952897530216767,
+      "salt_source_mean_contrast_g_kg": 8.786777683180222e-19
+    },
+    {
+      "day": 106,
+      "maximum_heat_error_fraction": 0.0003568585052089016,
+      "maximum_salt_error_fraction": 0.0049697946726677475,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1.0866561083832629,
+      "salt_source_mean_contrast_g_kg": -2.0029269936827164e-23
+    },
+    {
+      "day": 107,
+      "maximum_heat_error_fraction": 0.00024720362122205723,
+      "maximum_salt_error_fraction": 0.004802561448707393,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.2593353337676465,
+      "salt_source_mean_contrast_g_kg": -7.97986501259463e-20
+    },
+    {
+      "day": 108,
+      "maximum_heat_error_fraction": 0.00028901334329533906,
+      "maximum_salt_error_fraction": 0.0048161758052012405,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.47860233339137476,
+      "salt_source_mean_contrast_g_kg": 2.5649744263802536e-20
+    },
+    {
+      "day": 109,
+      "maximum_heat_error_fraction": 0.0002888686230901021,
+      "maximum_salt_error_fraction": 0.004402437959593253,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.24098330275919924,
+      "salt_source_mean_contrast_g_kg": -4.058410390663811e-20
+    },
+    {
+      "day": 110,
+      "maximum_heat_error_fraction": 0.00030648714334395697,
+      "maximum_salt_error_fraction": 0.004825068511000754,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.33319595939313074,
+      "salt_source_mean_contrast_g_kg": 4.97154001759846e-20
+    },
+    {
+      "day": 111,
+      "maximum_heat_error_fraction": 0.0002864230022918799,
+      "maximum_salt_error_fraction": 0.0046146800703717175,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1.8291754356666692,
+      "salt_source_mean_contrast_g_kg": 1.5307562021253053e-20
+    },
+    {
+      "day": 112,
+      "maximum_heat_error_fraction": 0.00028031397461269504,
+      "maximum_salt_error_fraction": 0.004621241612288427,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.8697481000970437,
+      "salt_source_mean_contrast_g_kg": 7.472418081246241e-20
+    },
+    {
+      "day": 113,
+      "maximum_heat_error_fraction": 0.0003646095360159644,
+      "maximum_salt_error_fraction": 0.0045195094289064205,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.6046642549742555,
+      "salt_source_mean_contrast_g_kg": -5.564827300278696e-23
+    },
+    {
+      "day": 114,
+      "maximum_heat_error_fraction": 0.00030180491833314995,
+      "maximum_salt_error_fraction": 0.0049416819484691035,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.5847466500865768,
+      "salt_source_mean_contrast_g_kg": -1.7050044708068248e-20
+    },
+    {
+      "day": 115,
+      "maximum_heat_error_fraction": 0.00036798632260867924,
+      "maximum_salt_error_fraction": 0.004669426070425784,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.8295001253688489,
+      "salt_source_mean_contrast_g_kg": 2.781336619371496e-20
+    },
+    {
+      "day": 116,
+      "maximum_heat_error_fraction": 0.0003324620385894969,
+      "maximum_salt_error_fraction": 0.0047607396793567965,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.15999295301769254,
+      "salt_source_mean_contrast_g_kg": -1.6764137118961253e-20
+    },
+    {
+      "day": 117,
+      "maximum_heat_error_fraction": 0.0003483941757822411,
+      "maximum_salt_error_fraction": 0.0041354106938502775,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.9099190814807206,
+      "salt_source_mean_contrast_g_kg": 2.925856843643818e-20
+    },
+    {
+      "day": 118,
+      "maximum_heat_error_fraction": 0.00035555803754464866,
+      "maximum_salt_error_fraction": 0.00495506356089161,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1.7084815497266732,
+      "salt_source_mean_contrast_g_kg": 4.196682309479077e-20
+    },
+    {
+      "day": 119,
+      "maximum_heat_error_fraction": 0.0003147223773568947,
+      "maximum_salt_error_fraction": 0.004598827276432764,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.8108056428405308,
+      "salt_source_mean_contrast_g_kg": 6.4451145413542425e-21
+    },
+    {
+      "day": 120,
+      "maximum_heat_error_fraction": 0.000441800751881286,
+      "maximum_salt_error_fraction": 0.004635008230091863,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1.4158174012623603,
+      "salt_source_mean_contrast_g_kg": -6.026428322156873e-22
+    },
+    {
+      "day": 121,
+      "maximum_heat_error_fraction": 0.00023738932718414817,
+      "maximum_salt_error_fraction": 0.004512118751455998,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.4213067786802111,
+      "salt_source_mean_contrast_g_kg": 3.3137416335552765e-23
+    },
+    {
+      "day": 122,
+      "maximum_heat_error_fraction": 0.00024096025724133852,
+      "maximum_salt_error_fraction": 0.004420917883263503,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2.59923105410359,
+      "salt_source_mean_contrast_g_kg": 1.7597659757499264e-19
+    },
+    {
+      "day": 123,
+      "maximum_heat_error_fraction": 0.0002617429375438837,
+      "maximum_salt_error_fraction": 0.004458403908799623,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 3.358927096292387,
+      "salt_source_mean_contrast_g_kg": 9.151500660455079e-20
+    },
+    {
+      "day": 124,
+      "maximum_heat_error_fraction": 0.0002416908991571071,
+      "maximum_salt_error_fraction": 0.004751053470064413,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 3.04707120468521,
+      "salt_source_mean_contrast_g_kg": 2.214618300411597e-19
+    },
+    {
+      "day": 125,
+      "maximum_heat_error_fraction": 0.00024269141095261288,
+      "maximum_salt_error_fraction": 0.004667107707889029,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7.941966069100788,
+      "salt_source_mean_contrast_g_kg": 3.453325959772819e-19
+    },
+    {
+      "day": 126,
+      "maximum_heat_error_fraction": 0.00026191010118245973,
+      "maximum_salt_error_fraction": 0.004915260287577633,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6.894596910655018,
+      "salt_source_mean_contrast_g_kg": 6.591338798523983e-19
+    },
+    {
+      "day": 127,
+      "maximum_heat_error_fraction": 0.00028818947289036044,
+      "maximum_salt_error_fraction": 0.004990139832745731,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 9.510136405200354,
+      "salt_source_mean_contrast_g_kg": 3.343590455050476e-19
+    },
+    {
+      "day": 128,
+      "maximum_heat_error_fraction": 0.00023349553316695887,
+      "maximum_salt_error_fraction": 0.00465481172400867,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7.188918698229562,
+      "salt_source_mean_contrast_g_kg": 4.338964678065299e-19
+    },
+    {
+      "day": 129,
+      "maximum_heat_error_fraction": 0.0002692021647991651,
+      "maximum_salt_error_fraction": 0.00497176151407943,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 14.60803618250719,
+      "salt_source_mean_contrast_g_kg": 8.659095275075943e-19
+    },
+    {
+      "day": 130,
+      "maximum_heat_error_fraction": 0.00030638944049661375,
+      "maximum_salt_error_fraction": 0.004588776286840515,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -15.055231708111375,
+      "salt_source_mean_contrast_g_kg": -7.231187884391877e-19
+    },
+    {
+      "day": 131,
+      "maximum_heat_error_fraction": 0.00024162812063319665,
+      "maximum_salt_error_fraction": 0.004623952146210778,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 17.240880769203475,
+      "salt_source_mean_contrast_g_kg": 1.0347098262902752e-18
+    },
+    {
+      "day": 132,
+      "maximum_heat_error_fraction": 0.00029316019888698977,
+      "maximum_salt_error_fraction": 0.005144023968560314,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -12.990221714331105,
+      "salt_source_mean_contrast_g_kg": -7.786423155090514e-19
+    },
+    {
+      "day": 133,
+      "maximum_heat_error_fraction": 0.00021635236519786346,
+      "maximum_salt_error_fraction": 0.0047220902630553925,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 15.323158395446773,
+      "salt_source_mean_contrast_g_kg": 7.478818682999583e-19
+    },
+    {
+      "day": 134,
+      "maximum_heat_error_fraction": 0.0003457630810964028,
+      "maximum_salt_error_fraction": 0.004864703137349368,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -13.159388110189552,
+      "salt_source_mean_contrast_g_kg": -7.948309068958851e-19
+    },
+    {
+      "day": 135,
+      "maximum_heat_error_fraction": 0.0002740520707120675,
+      "maximum_salt_error_fraction": 0.00486327824556076,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 15.964048114327412,
+      "salt_source_mean_contrast_g_kg": 8.384090925014706e-19
+    },
+    {
+      "day": 136,
+      "maximum_heat_error_fraction": 0.0003671105878631861,
+      "maximum_salt_error_fraction": 0.004480012984689922,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6319773709079.515,
+      "salt_source_mean_contrast_g_kg": -4.1876675116329537e-22
+    },
+    {
+      "day": 137,
+      "maximum_heat_error_fraction": 0.00024595946805820224,
+      "maximum_salt_error_fraction": 0.004820548601165019,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 12834743034653.08,
+      "salt_source_mean_contrast_g_kg": 6.6916629353738045e-09
+    },
+    {
+      "day": 138,
+      "maximum_heat_error_fraction": 0.0002814609304691455,
+      "maximum_salt_error_fraction": 0.004773680051634569,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 10404294137389.533,
+      "salt_source_mean_contrast_g_kg": 1.12678479685507e-08
+    },
+    {
+      "day": 139,
+      "maximum_heat_error_fraction": 0.0002484985260868277,
+      "maximum_salt_error_fraction": 0.004829216675765459,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 10180165998141.691,
+      "salt_source_mean_contrast_g_kg": 1.098594514242607e-08
+    },
+    {
+      "day": 140,
+      "maximum_heat_error_fraction": 0.00024127174079062246,
+      "maximum_salt_error_fraction": 0.004623661583572673,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 10664163375733.262,
+      "salt_source_mean_contrast_g_kg": 1.0716012611700328e-08
+    },
+    {
+      "day": 141,
+      "maximum_heat_error_fraction": 0.0002575675266407666,
+      "maximum_salt_error_fraction": 0.0050162915887405814,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 9988750797159.69,
+      "salt_source_mean_contrast_g_kg": 1.0456757016087858e-08
+    },
+    {
+      "day": 142,
+      "maximum_heat_error_fraction": 0.00040188342091788433,
+      "maximum_salt_error_fraction": 0.0043648853134587665,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 9492429075700.262,
+      "salt_source_mean_contrast_g_kg": 1.0207046779820697e-08
+    },
+    {
+      "day": 143,
+      "maximum_heat_error_fraction": 0.00024826833624405246,
+      "maximum_salt_error_fraction": 0.004602881167736123,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 16145342099250.84,
+      "salt_source_mean_contrast_g_kg": 9.965835536015217e-09
+    },
+    {
+      "day": 144,
+      "maximum_heat_error_fraction": 0.00037922067684062976,
+      "maximum_salt_error_fraction": 0.004769681793951778,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 15374716288213.39,
+      "salt_source_mean_contrast_g_kg": 1.7297883504598494e-08
+    },
+    {
+      "day": 145,
+      "maximum_heat_error_fraction": 0.0002645273675901717,
+      "maximum_salt_error_fraction": 0.0045700909877443826,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 15057734688969.756,
+      "salt_source_mean_contrast_g_kg": 1.67249994390719e-08
+    },
+    {
+      "day": 146,
+      "maximum_heat_error_fraction": 0.00033976121399869594,
+      "maximum_salt_error_fraction": 0.004763386696005074,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 14928470811716.56,
+      "salt_source_mean_contrast_g_kg": 1.6172260803812013e-08
+    },
+    {
+      "day": 147,
+      "maximum_heat_error_fraction": 0.00045667228136651443,
+      "maximum_salt_error_fraction": 0.004591196081190345,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 18874257437608.316,
+      "salt_source_mean_contrast_g_kg": 1.5638187393230527e-08
+    },
+    {
+      "day": 148,
+      "maximum_heat_error_fraction": 0.00042722049209155584,
+      "maximum_salt_error_fraction": 0.004807389249278685,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 20995952684287.08,
+      "salt_source_mean_contrast_g_kg": 4.254030359583545e-08
+    },
+    {
+      "day": 149,
+      "maximum_heat_error_fraction": 0.0002806034590401121,
+      "maximum_salt_error_fraction": 0.004766739264354502,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 32924510222966.027,
+      "salt_source_mean_contrast_g_kg": 4.235978367497453e-08
+    },
+    {
+      "day": 150,
+      "maximum_heat_error_fraction": 0.0003997879050827586,
+      "maximum_salt_error_fraction": 0.004470980557104304,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 44275830361195.22,
+      "salt_source_mean_contrast_g_kg": 4.218280451945144e-08
+    },
+    {
+      "day": 151,
+      "maximum_heat_error_fraction": 0.00020992371940975924,
+      "maximum_salt_error_fraction": 0.005025761168631858,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 42831496115322.96,
+      "salt_source_mean_contrast_g_kg": 5.0692682017223284e-08
+    },
+    {
+      "day": 152,
+      "maximum_heat_error_fraction": 0.00025466837681798013,
+      "maximum_salt_error_fraction": 0.004780966193622082,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 62389802834470.46,
+      "salt_source_mean_contrast_g_kg": 4.364813804184052e-08
+    },
+    {
+      "day": 153,
+      "maximum_heat_error_fraction": 0.00040559469788257416,
+      "maximum_salt_error_fraction": 0.004416249868195479,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 60604365154403.125,
+      "salt_source_mean_contrast_g_kg": 6.8882117021494535e-09
+    },
+    {
+      "day": 154,
+      "maximum_heat_error_fraction": 0.0002227539513551839,
+      "maximum_salt_error_fraction": 0.0050044016072414085,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 51680214893562.39,
+      "salt_source_mean_contrast_g_kg": 4.472305013859855e-09
+    },
+    {
+      "day": 155,
+      "maximum_heat_error_fraction": 0.00027168658161278385,
+      "maximum_salt_error_fraction": 0.004548999527695189,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 72938431509393.94,
+      "salt_source_mean_contrast_g_kg": -7.539255693962444e-09
+    },
+    {
+      "day": 156,
+      "maximum_heat_error_fraction": 0.0002826463773274837,
+      "maximum_salt_error_fraction": 0.004337250720869502,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 76977931854822.4,
+      "salt_source_mean_contrast_g_kg": -2.061592832620142e-08
+    },
+    {
+      "day": 157,
+      "maximum_heat_error_fraction": 0.00026438961742051697,
+      "maximum_salt_error_fraction": 0.004751285642704271,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 82189728881896.05,
+      "salt_source_mean_contrast_g_kg": -1.5412853433151387e-08
+    },
+    {
+      "day": 158,
+      "maximum_heat_error_fraction": 0.0002517619843613867,
+      "maximum_salt_error_fraction": 0.004566308137309455,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 75425069631899.08,
+      "salt_source_mean_contrast_g_kg": -1.7987224023120032e-08
+    },
+    {
+      "day": 159,
+      "maximum_heat_error_fraction": 0.00019835443438220998,
+      "maximum_salt_error_fraction": 0.004309172488589896,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 84696395421072.55,
+      "salt_source_mean_contrast_g_kg": -2.050208836311803e-08
+    },
+    {
+      "day": 160,
+      "maximum_heat_error_fraction": 0.00025426587989606957,
+      "maximum_salt_error_fraction": 0.0043585417516484445,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 83533147084203.02,
+      "salt_source_mean_contrast_g_kg": -2.2952313464748628e-08
+    },
+    {
+      "day": 161,
+      "maximum_heat_error_fraction": 0.00030799146479490165,
+      "maximum_salt_error_fraction": 0.004483645495902722,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 96025597099382.0,
+      "salt_source_mean_contrast_g_kg": -2.5340776928713492e-08
+    },
+    {
+      "day": 162,
+      "maximum_heat_error_fraction": 0.0002984365635654814,
+      "maximum_salt_error_fraction": 0.004506426448150454,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 108811403608722.92,
+      "salt_source_mean_contrast_g_kg": -2.766824086207334e-08
+    },
+    {
+      "day": 163,
+      "maximum_heat_error_fraction": 0.00020955391584877737,
+      "maximum_salt_error_fraction": 0.004619813602812329,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 108584082434758.75,
+      "salt_source_mean_contrast_g_kg": -3.7455259877970455e-08
+    },
+    {
+      "day": 164,
+      "maximum_heat_error_fraction": 0.0003058573829353913,
+      "maximum_salt_error_fraction": 0.004472337873358857,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 100730909340459.97,
+      "salt_source_mean_contrast_g_kg": -3.888348200498952e-08
+    },
+    {
+      "day": 165,
+      "maximum_heat_error_fraction": 0.0002836830153456214,
+      "maximum_salt_error_fraction": 0.004712175529362663,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 99141232096482.03,
+      "salt_source_mean_contrast_g_kg": -4.083005825741662e-08
+    },
+    {
+      "day": 166,
+      "maximum_heat_error_fraction": 0.0002723263301354906,
+      "maximum_salt_error_fraction": 0.004579210491808447,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 104067148199293.66,
+      "salt_source_mean_contrast_g_kg": -4.271689854924611e-08
+    },
+    {
+      "day": 167,
+      "maximum_heat_error_fraction": 0.00025498893823167523,
+      "maximum_salt_error_fraction": 0.004540712327009153,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 100103982917638.6,
+      "salt_source_mean_contrast_g_kg": -5.159923180859066e-08
+    },
+    {
+      "day": 168,
+      "maximum_heat_error_fraction": 0.0002571105919266176,
+      "maximum_salt_error_fraction": 0.004751599362734016,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 98066452386310.39,
+      "salt_source_mean_contrast_g_kg": -4.6348296819604956e-08
+    },
+    {
+      "day": 169,
+      "maximum_heat_error_fraction": 0.0002622627521832183,
+      "maximum_salt_error_fraction": 0.004156218597046692,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 96346815502285.89,
+      "salt_source_mean_contrast_g_kg": -4.8401999729256704e-08
+    },
+    {
+      "day": 170,
+      "maximum_heat_error_fraction": 0.0002136688821725851,
+      "maximum_salt_error_fraction": 0.004563464163511031,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 109718595887284.33,
+      "salt_source_mean_contrast_g_kg": -5.0108890860794195e-08
+    },
+    {
+      "day": 171,
+      "maximum_heat_error_fraction": 0.0002051015038284026,
+      "maximum_salt_error_fraction": 0.00450956293466811,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 118398877658935.4,
+      "salt_source_mean_contrast_g_kg": -5.7741519010377594e-08
+    },
+    {
+      "day": 172,
+      "maximum_heat_error_fraction": 0.00020768774015118502,
+      "maximum_salt_error_fraction": 0.004944160254742481,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 124966057985457.17,
+      "salt_source_mean_contrast_g_kg": -6.253675216863403e-08
+    },
+    {
+      "day": 173,
+      "maximum_heat_error_fraction": 0.00033316094342679474,
+      "maximum_salt_error_fraction": 0.004303553933107737,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 124710904749821.97,
+      "salt_source_mean_contrast_g_kg": -7.483226036633237e-08
+    },
+    {
+      "day": 174,
+      "maximum_heat_error_fraction": 0.0002791076012371438,
+      "maximum_salt_error_fraction": 0.005132338281146587,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 126288047959931.86,
+      "salt_source_mean_contrast_g_kg": -9.231214779920399e-08
+    },
+    {
+      "day": 175,
+      "maximum_heat_error_fraction": 0.0003036111018804349,
+      "maximum_salt_error_fraction": 0.004509454675839932,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 128241399297107.94,
+      "salt_source_mean_contrast_g_kg": -8.546831999350144e-08
+    },
+    {
+      "day": 176,
+      "maximum_heat_error_fraction": 0.0003884470864897074,
+      "maximum_salt_error_fraction": 0.004310791202730501,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 118044154108768.42,
+      "salt_source_mean_contrast_g_kg": -9.284235181219212e-08
+    },
+    {
+      "day": 177,
+      "maximum_heat_error_fraction": 0.00022292451424113158,
+      "maximum_salt_error_fraction": 0.004910410456913102,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 142629930853393.75,
+      "salt_source_mean_contrast_g_kg": -9.692044618365085e-08
+    },
+    {
+      "day": 178,
+      "maximum_heat_error_fraction": 0.00033637616310747966,
+      "maximum_salt_error_fraction": 0.004979920143087648,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 145505436176449.5,
+      "salt_source_mean_contrast_g_kg": -7.936868005935184e-08
+    },
+    {
+      "day": 179,
+      "maximum_heat_error_fraction": 0.0002536812887591738,
+      "maximum_salt_error_fraction": 0.004345412549201482,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 149833564580149.75,
+      "salt_source_mean_contrast_g_kg": -8.257612090232462e-08
+    },
+    {
+      "day": 180,
+      "maximum_heat_error_fraction": 0.00025596593324192106,
+      "maximum_salt_error_fraction": 0.0045429380472683505,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 163589250625364.84,
+      "salt_source_mean_contrast_g_kg": -8.567308819229837e-08
+    },
+    {
+      "day": 181,
+      "maximum_heat_error_fraction": 0.00018769493625238497,
+      "maximum_salt_error_fraction": 0.004583863377636162,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 177302068064024.06,
+      "salt_source_mean_contrast_g_kg": -8.868503888654575e-08
+    },
+    {
+      "day": 182,
+      "maximum_heat_error_fraction": 0.00021440204869060885,
+      "maximum_salt_error_fraction": 0.004676599894182578,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 188960977005291.94,
+      "salt_source_mean_contrast_g_kg": -1.1217512615330525e-07
+    },
+    {
+      "day": 183,
+      "maximum_heat_error_fraction": 0.00032480566452238667,
+      "maximum_salt_error_fraction": 0.0046429417013903315,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 195570597758911.34,
+      "salt_source_mean_contrast_g_kg": -1.5809468031260224e-07
+    },
+    {
+      "day": 184,
+      "maximum_heat_error_fraction": 0.00027691872758107874,
+      "maximum_salt_error_fraction": 0.005092520682229772,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 180779307160570.94,
+      "salt_source_mean_contrast_g_kg": -1.3160192958468524e-07
+    },
+    {
+      "day": 185,
+      "maximum_heat_error_fraction": 0.0002479680470894471,
+      "maximum_salt_error_fraction": 0.004910988177324474,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 175615325996639.06,
+      "salt_source_mean_contrast_g_kg": -1.323358251204775e-07
+    },
+    {
+      "day": 186,
+      "maximum_heat_error_fraction": 0.0002187064647747389,
+      "maximum_salt_error_fraction": 0.004920269875273779,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 181823747882777.28,
+      "salt_source_mean_contrast_g_kg": -1.269210625057384e-07
+    },
+    {
+      "day": 187,
+      "maximum_heat_error_fraction": 0.00020068495211937685,
+      "maximum_salt_error_fraction": 0.003945119559578735,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 183761861056737.5,
+      "salt_source_mean_contrast_g_kg": -1.310254391419547e-07
+    },
+    {
+      "day": 188,
+      "maximum_heat_error_fraction": 0.00018575358074039448,
+      "maximum_salt_error_fraction": 0.0041589086869257275,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 194824513366903.97,
+      "salt_source_mean_contrast_g_kg": -1.2514493926395483e-07
+    },
+    {
+      "day": 189,
+      "maximum_heat_error_fraction": 0.00019805147597285562,
+      "maximum_salt_error_fraction": 0.004800699161748393,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 204813729886455.9,
+      "salt_source_mean_contrast_g_kg": -1.1945078718466938e-07
+    },
+    {
+      "day": 190,
+      "maximum_heat_error_fraction": 0.0002560918092097536,
+      "maximum_salt_error_fraction": 0.004915784031174557,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 199022856840536.22,
+      "salt_source_mean_contrast_g_kg": -1.1589561736636962e-07
+    },
+    {
+      "day": 191,
+      "maximum_heat_error_fraction": 0.00021152699840984874,
+      "maximum_salt_error_fraction": 0.004457546388007253,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 195938060141636.7,
+      "salt_source_mean_contrast_g_kg": -1.0857640690913913e-07
+    },
+    {
+      "day": 192,
+      "maximum_heat_error_fraction": 0.0002622732138942472,
+      "maximum_salt_error_fraction": 0.0047241639454530734,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 190179583383146.38,
+      "salt_source_mean_contrast_g_kg": -9.257356008091786e-08
+    },
+    {
+      "day": 193,
+      "maximum_heat_error_fraction": 0.0002240083322048651,
+      "maximum_salt_error_fraction": 0.004476882449905412,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 196251445850508.1,
+      "salt_source_mean_contrast_g_kg": -9.781722445132631e-08
+    },
+    {
+      "day": 194,
+      "maximum_heat_error_fraction": 0.00031568651718607465,
+      "maximum_salt_error_fraction": 0.005022001454139117,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 188983351899142.03,
+      "salt_source_mean_contrast_g_kg": -9.907249293922927e-08
+    },
+    {
+      "day": 195,
+      "maximum_heat_error_fraction": 0.0002147726096835887,
+      "maximum_salt_error_fraction": 0.004750518825721797,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 186036319286404.9,
+      "salt_source_mean_contrast_g_kg": -9.187895198203002e-08
+    },
+    {
+      "day": 196,
+      "maximum_heat_error_fraction": 0.00028918689798348437,
+      "maximum_salt_error_fraction": 0.004703153550138627,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 207925958561339.4,
+      "salt_source_mean_contrast_g_kg": -7.516481916077244e-08
+    },
+    {
+      "day": 197,
+      "maximum_heat_error_fraction": 0.00019916369749455978,
+      "maximum_salt_error_fraction": 0.004948857515297424,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 225606699016489.03,
+      "salt_source_mean_contrast_g_kg": -5.908298302669671e-08
+    },
+    {
+      "day": 198,
+      "maximum_heat_error_fraction": 0.00023462545645901978,
+      "maximum_salt_error_fraction": 0.004945641366238213,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 224742994424253.4,
+      "salt_source_mean_contrast_g_kg": -5.3979654155004124e-08
+    },
+    {
+      "day": 199,
+      "maximum_heat_error_fraction": 0.0002278018746216107,
+      "maximum_salt_error_fraction": 0.004728631039812227,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 229169760414496.2,
+      "salt_source_mean_contrast_g_kg": -4.909855737257076e-08
+    },
+    {
+      "day": 200,
+      "maximum_heat_error_fraction": 0.00021023210239273823,
+      "maximum_salt_error_fraction": 0.004307969570109669,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 219465089034288.44,
+      "salt_source_mean_contrast_g_kg": -5.271495723150275e-08
+    },
+    {
+      "day": 201,
+      "maximum_heat_error_fraction": 0.00017145149199142618,
+      "maximum_salt_error_fraction": 0.0049123911834959505,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 234457344858883.16,
+      "salt_source_mean_contrast_g_kg": -3.9926172975000824e-08
+    },
+    {
+      "day": 202,
+      "maximum_heat_error_fraction": 0.000358339602186387,
+      "maximum_salt_error_fraction": 0.004881213866618007,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 245175960923821.12,
+      "salt_source_mean_contrast_g_kg": -4.6058487443011586e-08
+    },
+    {
+      "day": 203,
+      "maximum_heat_error_fraction": 0.0002483410862957401,
+      "maximum_salt_error_fraction": 0.004596159157568673,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 239416900309594.06,
+      "salt_source_mean_contrast_g_kg": -5.178440567702132e-08
+    },
+    {
+      "day": 204,
+      "maximum_heat_error_fraction": 0.00023501945838800488,
+      "maximum_salt_error_fraction": 0.004477056508957784,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 246254015512842.9,
+      "salt_source_mean_contrast_g_kg": -6.030695864545399e-08
+    },
+    {
+      "day": 205,
+      "maximum_heat_error_fraction": 0.00029588461284142794,
+      "maximum_salt_error_fraction": 0.0038309838115025995,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 243884504226274.25,
+      "salt_source_mean_contrast_g_kg": -5.745477393279503e-08
+    },
+    {
+      "day": 206,
+      "maximum_heat_error_fraction": 0.0002320960016499211,
+      "maximum_salt_error_fraction": 0.005198838660646674,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 250101665381976.16,
+      "salt_source_mean_contrast_g_kg": -5.473144916521939e-08
+    },
+    {
+      "day": 207,
+      "maximum_heat_error_fraction": 0.00020746671861924694,
+      "maximum_salt_error_fraction": 0.004782745083532461,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 252621806100426.1,
+      "salt_source_mean_contrast_g_kg": -5.2131086285288214e-08
+    },
+    {
+      "day": 208,
+      "maximum_heat_error_fraction": 0.00017642250346352274,
+      "maximum_salt_error_fraction": 0.0048276493956708535,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 252624660604471.03,
+      "salt_source_mean_contrast_g_kg": -6.01012287623643e-08
+    },
+    {
+      "day": 209,
+      "maximum_heat_error_fraction": 0.0003221334292735553,
+      "maximum_salt_error_fraction": 0.004723994792725878,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 252053686810597.3,
+      "salt_source_mean_contrast_g_kg": -5.8128885511244765e-08
+    },
+    {
+      "day": 210,
+      "maximum_heat_error_fraction": 0.00038201846758350065,
+      "maximum_salt_error_fraction": 0.004778361109630184,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 250027380584066.72,
+      "salt_source_mean_contrast_g_kg": -5.625261414797346e-08
+    },
+    {
+      "day": 211,
+      "maximum_heat_error_fraction": 0.00017793887991484708,
+      "maximum_salt_error_fraction": 0.004979355044956359,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 247834870956170.16,
+      "salt_source_mean_contrast_g_kg": -6.040741214762568e-08
+    },
+    {
+      "day": 212,
+      "maximum_heat_error_fraction": 0.00022122999776126608,
+      "maximum_salt_error_fraction": 0.004801213788990968,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 237440238605907.72,
+      "salt_source_mean_contrast_g_kg": -5.812832359653271e-08
+    },
+    {
+      "day": 213,
+      "maximum_heat_error_fraction": 0.00019418579174452558,
+      "maximum_salt_error_fraction": 0.004607469590522562,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 225848616179114.94,
+      "salt_source_mean_contrast_g_kg": -5.601096498162401e-08
+    },
+    {
+      "day": 214,
+      "maximum_heat_error_fraction": 0.00020053610314078123,
+      "maximum_salt_error_fraction": 0.0044124828942071715,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 219283899358064.4,
+      "salt_source_mean_contrast_g_kg": -5.3798930623348356e-08
+    },
+    {
+      "day": 215,
+      "maximum_heat_error_fraction": 0.00016558011898321726,
+      "maximum_salt_error_fraction": 0.004630022149654767,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 212731163317375.8,
+      "salt_source_mean_contrast_g_kg": -5.1790609345809236e-08
+    },
+    {
+      "day": 216,
+      "maximum_heat_error_fraction": 0.0001472594681588344,
+      "maximum_salt_error_fraction": 0.004936068507636231,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 208573778411748.0,
+      "salt_source_mean_contrast_g_kg": -4.987199165720143e-08
+    },
+    {
+      "day": 217,
+      "maximum_heat_error_fraction": 0.0001399556625416758,
+      "maximum_salt_error_fraction": 0.005042841848392167,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 204122543874498.3,
+      "salt_source_mean_contrast_g_kg": -4.803359354149395e-08
+    },
+    {
+      "day": 218,
+      "maximum_heat_error_fraction": 0.00022223957855307667,
+      "maximum_salt_error_fraction": 0.004365763043351335,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 187471350045495.12,
+      "salt_source_mean_contrast_g_kg": -4.490649728519179e-08
+    },
+    {
+      "day": 219,
+      "maximum_heat_error_fraction": 0.00018062694372965028,
+      "maximum_salt_error_fraction": 0.0049380218092658235,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 181123469797909.4,
+      "salt_source_mean_contrast_g_kg": -4.3299365287669624e-08
+    },
+    {
+      "day": 220,
+      "maximum_heat_error_fraction": 0.00019821589148140629,
+      "maximum_salt_error_fraction": 0.005122973961618048,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 181564989373403.8,
+      "salt_source_mean_contrast_g_kg": -4.434467786180261e-08
+    },
+    {
+      "day": 221,
+      "maximum_heat_error_fraction": 0.00017108990630278556,
+      "maximum_salt_error_fraction": 0.004449161341061588,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 172068453142915.8,
+      "salt_source_mean_contrast_g_kg": -3.4410451149846e-08
+    },
+    {
+      "day": 222,
+      "maximum_heat_error_fraction": 0.0003299334196102015,
+      "maximum_salt_error_fraction": 0.00477771510467936,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 165556887243295.75,
+      "salt_source_mean_contrast_g_kg": -3.212663533532748e-08
+    },
+    {
+      "day": 223,
+      "maximum_heat_error_fraction": 0.00030221520652850924,
+      "maximum_salt_error_fraction": 0.004403513583884776,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 159403908471718.22,
+      "salt_source_mean_contrast_g_kg": -2.989973720391365e-08
+    },
+    {
+      "day": 224,
+      "maximum_heat_error_fraction": 0.00024051914788090443,
+      "maximum_salt_error_fraction": 0.0049823450817018744,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 154291944933217.66,
+      "salt_source_mean_contrast_g_kg": -2.8615523850727907e-08
+    },
+    {
+      "day": 225,
+      "maximum_heat_error_fraction": 0.00017385493920516883,
+      "maximum_salt_error_fraction": 0.0048401536778921615,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 146266866844712.03,
+      "salt_source_mean_contrast_g_kg": -2.8477696571413407e-08
+    },
+    {
+      "day": 226,
+      "maximum_heat_error_fraction": 0.00015966225310070167,
+      "maximum_salt_error_fraction": 0.004664717965359616,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 141076350652820.72,
+      "salt_source_mean_contrast_g_kg": -2.698901055709152e-08
+    },
+    {
+      "day": 227,
+      "maximum_heat_error_fraction": 0.00019431281815081248,
+      "maximum_salt_error_fraction": 0.004811852792844141,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 135325290621117.69,
+      "salt_source_mean_contrast_g_kg": -2.5542225110821936e-08
+    },
+    {
+      "day": 228,
+      "maximum_heat_error_fraction": 0.00024320638818546328,
+      "maximum_salt_error_fraction": 0.0046916366422739735,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 123289219232537.44,
+      "salt_source_mean_contrast_g_kg": -2.924240625587646e-08
+    },
+    {
+      "day": 229,
+      "maximum_heat_error_fraction": 0.00018550071648307432,
+      "maximum_salt_error_fraction": 0.004955351878699354,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 114098671471651.84,
+      "salt_source_mean_contrast_g_kg": -3.082892428285451e-08
+    },
+    {
+      "day": 230,
+      "maximum_heat_error_fraction": 0.00015631063586215823,
+      "maximum_salt_error_fraction": 0.004769358536979924,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 108688107784522.58,
+      "salt_source_mean_contrast_g_kg": -2.9469879774469845e-08
+    },
+    {
+      "day": 231,
+      "maximum_heat_error_fraction": 0.0002959645396409552,
+      "maximum_salt_error_fraction": 0.004874042058962966,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 109384107010679.97,
+      "salt_source_mean_contrast_g_kg": -1.992489271589517e-08
+    },
+    {
+      "day": 232,
+      "maximum_heat_error_fraction": 0.0003485861345132992,
+      "maximum_salt_error_fraction": 0.0043029080887099155,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 102510937432018.25,
+      "salt_source_mean_contrast_g_kg": -1.86485137431216e-08
+    },
+    {
+      "day": 233,
+      "maximum_heat_error_fraction": 0.0001493849683543906,
+      "maximum_salt_error_fraction": 0.004829789265856621,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 97467118078303.17,
+      "salt_source_mean_contrast_g_kg": -1.741599707509578e-08
+    },
+    {
+      "day": 234,
+      "maximum_heat_error_fraction": 0.00018560105943471965,
+      "maximum_salt_error_fraction": 0.004520845291040457,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 92717644090415.48,
+      "salt_source_mean_contrast_g_kg": -1.6226717157856524e-08
+    },
+    {
+      "day": 235,
+      "maximum_heat_error_fraction": 0.00024478568023459654,
+      "maximum_salt_error_fraction": 0.004926187715457904,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 88251318712349.84,
+      "salt_source_mean_contrast_g_kg": -1.5085888307734512e-08
+    },
+    {
+      "day": 236,
+      "maximum_heat_error_fraction": 0.00018172030405699783,
+      "maximum_salt_error_fraction": 0.004552049089026638,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 83911398538337.06,
+      "salt_source_mean_contrast_g_kg": -1.399727564080937e-08
+    },
+    {
+      "day": 237,
+      "maximum_heat_error_fraction": 0.00019508356627849505,
+      "maximum_salt_error_fraction": 0.004499519259992498,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 79839561389884.92,
+      "salt_source_mean_contrast_g_kg": -1.2964491758462517e-08
+    },
+    {
+      "day": 238,
+      "maximum_heat_error_fraction": 0.00016827533303787358,
+      "maximum_salt_error_fraction": 0.004822167446405896,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 75830527597960.72,
+      "salt_source_mean_contrast_g_kg": -1.1989967560328151e-08
+    },
+    {
+      "day": 239,
+      "maximum_heat_error_fraction": 0.00013269220185157312,
+      "maximum_salt_error_fraction": 0.00491457703296005,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 72111793835231.62,
+      "salt_source_mean_contrast_g_kg": -2.9204334527174128e-08
+    },
+    {
+      "day": 240,
+      "maximum_heat_error_fraction": 0.00019047831330105527,
+      "maximum_salt_error_fraction": 0.004925935185674616,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 69034229567187.68,
+      "salt_source_mean_contrast_g_kg": -3.931111966857115e-08
+    },
+    {
+      "day": 241,
+      "maximum_heat_error_fraction": 0.00011711462306220421,
+      "maximum_salt_error_fraction": 0.004680860506496026,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 65591511713787.28,
+      "salt_source_mean_contrast_g_kg": -5.3257059670437504e-08
+    },
+    {
+      "day": 242,
+      "maximum_heat_error_fraction": 0.0001229933762606433,
+      "maximum_salt_error_fraction": 0.004735641717162356,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 61296583602074.98,
+      "salt_source_mean_contrast_g_kg": -5.156587965488084e-08
+    },
+    {
+      "day": 243,
+      "maximum_heat_error_fraction": 0.0002518182365163107,
+      "maximum_salt_error_fraction": 0.004608872745685222,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 57259076066726.07,
+      "salt_source_mean_contrast_g_kg": -4.862605529768692e-08
+    },
+    {
+      "day": 244,
+      "maximum_heat_error_fraction": 0.00013951308049309815,
+      "maximum_salt_error_fraction": 0.0047020143849302466,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 54428120215444.72,
+      "salt_source_mean_contrast_g_kg": -4.579058791962395e-08
+    },
+    {
+      "day": 245,
+      "maximum_heat_error_fraction": 0.00013256651958502483,
+      "maximum_salt_error_fraction": 0.004658069826387148,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 53169407401692.555,
+      "salt_source_mean_contrast_g_kg": -2.882898724935056e-08
+    },
+    {
+      "day": 246,
+      "maximum_heat_error_fraction": 0.00012196837521240698,
+      "maximum_salt_error_fraction": 0.004712834047887825,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 48739001075074.74,
+      "salt_source_mean_contrast_g_kg": -2.570396372210419e-08
+    },
+    {
+      "day": 247,
+      "maximum_heat_error_fraction": 0.0001382095402527503,
+      "maximum_salt_error_fraction": 0.004484861425641284,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 45219138546611.484,
+      "salt_source_mean_contrast_g_kg": -1.2071891524162922e-08
+    },
+    {
+      "day": 248,
+      "maximum_heat_error_fraction": 0.00020108597494434503,
+      "maximum_salt_error_fraction": 0.004440156634077877,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 43982435935469.18,
+      "salt_source_mean_contrast_g_kg": -1.3004389384871022e-08
+    },
+    {
+      "day": 249,
+      "maximum_heat_error_fraction": 0.0001672383960796094,
+      "maximum_salt_error_fraction": 0.004486666606821003,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39544451485539.72,
+      "salt_source_mean_contrast_g_kg": -6.112576532621414e-09
+    },
+    {
+      "day": 250,
+      "maximum_heat_error_fraction": 0.00018693887618657202,
+      "maximum_salt_error_fraction": 0.005011751040690807,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 36261466793015.48,
+      "salt_source_mean_contrast_g_kg": 1.730119829321587e-10
+    },
+    {
+      "day": 251,
+      "maximum_heat_error_fraction": 0.00012807557997072066,
+      "maximum_salt_error_fraction": 0.004906873216323752,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 32393676776421.66,
+      "salt_source_mean_contrast_g_kg": 1.4558049128878517e-08
+    },
+    {
+      "day": 252,
+      "maximum_heat_error_fraction": 0.00021211004793830258,
+      "maximum_salt_error_fraction": 0.005250181971098274,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 28682846444971.69,
+      "salt_source_mean_contrast_g_kg": 6.156415654934853e-09
+    },
+    {
+      "day": 253,
+      "maximum_heat_error_fraction": 0.00016600475290461998,
+      "maximum_salt_error_fraction": 0.004963675168020215,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 25384454157522.875,
+      "salt_source_mean_contrast_g_kg": 8.14924355067764e-09
+    },
+    {
+      "day": 254,
+      "maximum_heat_error_fraction": 0.00020257241281038802,
+      "maximum_salt_error_fraction": 0.004907063702161904,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 22255970459480.12,
+      "salt_source_mean_contrast_g_kg": 8.864635965950051e-09
+    },
+    {
+      "day": 255,
+      "maximum_heat_error_fraction": 0.00014802987414005184,
+      "maximum_salt_error_fraction": 0.00443290533556995,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 19183558620492.383,
+      "salt_source_mean_contrast_g_kg": 8.497700918087714e-09
+    },
+    {
+      "day": 256,
+      "maximum_heat_error_fraction": 0.00016466235215586286,
+      "maximum_salt_error_fraction": 0.0047656036923073115,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 16296983077891.826,
+      "salt_source_mean_contrast_g_kg": 1.0478349436297858e-08
+    },
+    {
+      "day": 257,
+      "maximum_heat_error_fraction": 0.00013957316823504746,
+      "maximum_salt_error_fraction": 0.004726462127596901,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 13618192157725.318,
+      "salt_source_mean_contrast_g_kg": 1.239431678233986e-08
+    },
+    {
+      "day": 258,
+      "maximum_heat_error_fraction": 0.00015642796480270664,
+      "maximum_salt_error_fraction": 0.003955318164332799,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 11103427079558.248,
+      "salt_source_mean_contrast_g_kg": 1.4250082027545353e-08
+    },
+    {
+      "day": 259,
+      "maximum_heat_error_fraction": 0.0001668727728290455,
+      "maximum_salt_error_fraction": 0.004490174124205731,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 8618612121547.455,
+      "salt_source_mean_contrast_g_kg": 2.1688647253256644e-08
+    },
+    {
+      "day": 260,
+      "maximum_heat_error_fraction": 0.00028423194242983585,
+      "maximum_salt_error_fraction": 0.004994104100566988,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6324567248459.325,
+      "salt_source_mean_contrast_g_kg": 2.337865745650787e-08
+    },
+    {
+      "day": 261,
+      "maximum_heat_error_fraction": 0.00017573906001783874,
+      "maximum_salt_error_fraction": 0.004703279061325782,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 4207955573071.6924,
+      "salt_source_mean_contrast_g_kg": 2.356640421034371e-08
+    },
+    {
+      "day": 262,
+      "maximum_heat_error_fraction": 0.00025985813715707326,
+      "maximum_salt_error_fraction": 0.005082517367012672,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2346931806768.888,
+      "salt_source_mean_contrast_g_kg": 2.4988246858041557e-08
+    },
+    {
+      "day": 263,
+      "maximum_heat_error_fraction": 0.0002179036550897573,
+      "maximum_salt_error_fraction": 0.004633106666323833,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1122011994933.3523,
+      "salt_source_mean_contrast_g_kg": 2.3460630095286484e-08
+    },
+    {
+      "day": 264,
+      "maximum_heat_error_fraction": 0.00023823875875350815,
+      "maximum_salt_error_fraction": 0.004452811959195707,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 549087631783.6916,
+      "salt_source_mean_contrast_g_kg": 2.4558121586051978e-08
+    },
+    {
+      "day": 265,
+      "maximum_heat_error_fraction": 0.00027134890458790716,
+      "maximum_salt_error_fraction": 0.004141064310817563,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 218007778152.00085,
+      "salt_source_mean_contrast_g_kg": 8.263170351965452e-09
+    },
+    {
+      "day": 266,
+      "maximum_heat_error_fraction": 0.0002741812895642802,
+      "maximum_salt_error_fraction": 0.004419219706387519,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -1.8221845748980732,
+      "salt_source_mean_contrast_g_kg": 8.789682846241409e-09
+    },
+    {
+      "day": 267,
+      "maximum_heat_error_fraction": 0.00029703753209521115,
+      "maximum_salt_error_fraction": 0.004102304280684444,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.207767956076913,
+      "salt_source_mean_contrast_g_kg": 9.31501823918671e-09
+    },
+    {
+      "day": 268,
+      "maximum_heat_error_fraction": 0.00023528965968231769,
+      "maximum_salt_error_fraction": 0.004943018384969205,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -1.0147356827128153,
+      "salt_source_mean_contrast_g_kg": 9.839664884073277e-09
+    },
+    {
+      "day": 269,
+      "maximum_heat_error_fraction": 0.00031354080542717933,
+      "maximum_salt_error_fraction": 0.00438473418263061,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.5813050288886435,
+      "salt_source_mean_contrast_g_kg": 1.0363220982440409e-08
+    },
+    {
+      "day": 270,
+      "maximum_heat_error_fraction": 0.0003858808197246456,
+      "maximum_salt_error_fraction": 0.00479367018655872,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.4819577035480456,
+      "salt_source_mean_contrast_g_kg": 1.088588779107935e-08
+    },
+    {
+      "day": 271,
+      "maximum_heat_error_fraction": 0.0001685412638004338,
+      "maximum_salt_error_fraction": 0.004401172097904869,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.34868602944562554,
+      "salt_source_mean_contrast_g_kg": 8.836866815991324e-09
+    },
+    {
+      "day": 272,
+      "maximum_heat_error_fraction": 0.00020544950073804203,
+      "maximum_salt_error_fraction": 0.004749909010054562,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2.325632291569018,
+      "salt_source_mean_contrast_g_kg": 8.756174827197537e-09
+    },
+    {
+      "day": 273,
+      "maximum_heat_error_fraction": 0.00019349292801944915,
+      "maximum_salt_error_fraction": 0.0043664364361970095,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2.0353295329158905,
+      "salt_source_mean_contrast_g_kg": 8.67938507452757e-09
+    },
+    {
+      "day": 274,
+      "maximum_heat_error_fraction": 0.0001445997335821,
+      "maximum_salt_error_fraction": 0.004522704528780439,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 3.0103494206228407,
+      "salt_source_mean_contrast_g_kg": 8.605824505784193e-09
+    },
+    {
+      "day": 275,
+      "maximum_heat_error_fraction": 0.00021473110460535507,
+      "maximum_salt_error_fraction": 0.005043287176862914,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6.964764005025345,
+      "salt_source_mean_contrast_g_kg": 8.535311705377855e-09
+    },
+    {
+      "day": 276,
+      "maximum_heat_error_fraction": 0.00017425217632074526,
+      "maximum_salt_error_fraction": 0.0049391950449313255,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6.2187476564748225,
+      "salt_source_mean_contrast_g_kg": 8.467642200827535e-09
+    },
+    {
+      "day": 277,
+      "maximum_heat_error_fraction": 0.00015752656226152993,
+      "maximum_salt_error_fraction": 0.003974657738845035,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7.017054408537527,
+      "salt_source_mean_contrast_g_kg": 3.784682038635548e-19
+    },
+    {
+      "day": 278,
+      "maximum_heat_error_fraction": 0.00017314721817126284,
+      "maximum_salt_error_fraction": 0.004815470266725853,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6.423394584160848,
+      "salt_source_mean_contrast_g_kg": 4.3131240088275803e-19
+    },
+    {
+      "day": 279,
+      "maximum_heat_error_fraction": 0.00021174662881163564,
+      "maximum_salt_error_fraction": 0.004330829906134247,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 13.386152166260086,
+      "salt_source_mean_contrast_g_kg": 8.844021027301298e-19
+    },
+    {
+      "day": 280,
+      "maximum_heat_error_fraction": 0.0003158740920260836,
+      "maximum_salt_error_fraction": 0.0047804367622272664,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -14.670464470297567,
+      "salt_source_mean_contrast_g_kg": -7.477579960741896e-19
+    },
+    {
+      "day": 281,
+      "maximum_heat_error_fraction": 0.0002641944480801219,
+      "maximum_salt_error_fraction": 0.004605773916112754,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 16.469787783704785,
+      "salt_source_mean_contrast_g_kg": 1.0187871924594912e-18
+    },
+    {
+      "day": 282,
+      "maximum_heat_error_fraction": 0.00026446730994818344,
+      "maximum_salt_error_fraction": 0.0046650465946472455,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -13.399300938403861,
+      "salt_source_mean_contrast_g_kg": -8.373113909998309e-19
+    },
+    {
+      "day": 283,
+      "maximum_heat_error_fraction": 0.00016344592181789227,
+      "maximum_salt_error_fraction": 0.00459063472490404,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 13.482049570630338,
+      "salt_source_mean_contrast_g_kg": 7.652269937929436e-19
+    },
+    {
+      "day": 284,
+      "maximum_heat_error_fraction": 0.00023715827174350114,
+      "maximum_salt_error_fraction": 0.004224205594035805,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -14.401102518207919,
+      "salt_source_mean_contrast_g_kg": -8.51837586415888e-19
+    },
+    {
+      "day": 285,
+      "maximum_heat_error_fraction": 0.00022508220918386458,
+      "maximum_salt_error_fraction": 0.00492980699660229,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 13.297821083318803,
+      "salt_source_mean_contrast_g_kg": 8.698099761364841e-19
+    },
+    {
+      "day": 286,
+      "maximum_heat_error_fraction": 0.00023264276225006754,
+      "maximum_salt_error_fraction": 0.004641217737310936,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.6697398040008248,
+      "salt_source_mean_contrast_g_kg": -2.033864850677193e-21
+    },
+    {
+      "day": 287,
+      "maximum_heat_error_fraction": 0.00021542902267436485,
+      "maximum_salt_error_fraction": 0.004787132423165889,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.28259947003853286,
+      "salt_source_mean_contrast_g_kg": -7.163909579836794e-21
+    },
+    {
+      "day": 288,
+      "maximum_heat_error_fraction": 0.0002738431735218695,
+      "maximum_salt_error_fraction": 0.004637414278273937,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.561028269380407,
+      "salt_source_mean_contrast_g_kg": 7.348502594326691e-22
+    },
+    {
+      "day": 289,
+      "maximum_heat_error_fraction": 0.0002121741743089384,
+      "maximum_salt_error_fraction": 0.004495723343606272,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.14654812015411559,
+      "salt_source_mean_contrast_g_kg": 1.2123075062762602e-20
+    },
+    {
+      "day": 290,
+      "maximum_heat_error_fraction": 0.00028935992461039383,
+      "maximum_salt_error_fraction": 0.004896410073266198,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.2874153457582991,
+      "salt_source_mean_contrast_g_kg": 5.605503056098748e-20
+    },
+    {
+      "day": 291,
+      "maximum_heat_error_fraction": 0.0002492457372792837,
+      "maximum_salt_error_fraction": 0.004376607810086977,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.8640087942055423,
+      "salt_source_mean_contrast_g_kg": 1.224718238265241e-20
+    },
+    {
+      "day": 292,
+      "maximum_heat_error_fraction": 0.0003827277744308778,
+      "maximum_salt_error_fraction": 0.004951653507251219,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.896073529559718,
+      "salt_source_mean_contrast_g_kg": 3.2625319307780836e-20
+    },
+    {
+      "day": 293,
+      "maximum_heat_error_fraction": 0.0002630445914518569,
+      "maximum_salt_error_fraction": 0.0049175598231574295,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.38926129815677585,
+      "salt_source_mean_contrast_g_kg": -2.9322979426497745e-20
+    },
+    {
+      "day": 294,
+      "maximum_heat_error_fraction": 0.0004142540373842631,
+      "maximum_salt_error_fraction": 0.0041001490279136115,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.44700269168925455,
+      "salt_source_mean_contrast_g_kg": -1.4274773316503308e-20
+    },
+    {
+      "day": 295,
+      "maximum_heat_error_fraction": 0.00024142885712359898,
+      "maximum_salt_error_fraction": 0.004454858622011483,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.19933931648543388,
+      "salt_source_mean_contrast_g_kg": 5.0656198668981077e-20
+    },
+    {
+      "day": 296,
+      "maximum_heat_error_fraction": 0.00027084222259501336,
+      "maximum_salt_error_fraction": 0.0047597621585722645,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -1.694434589721503,
+      "salt_source_mean_contrast_g_kg": -1.2107154487622929e-20
+    },
+    {
+      "day": 297,
+      "maximum_heat_error_fraction": 0.0003049068099898762,
+      "maximum_salt_error_fraction": 0.004954034613331206,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.0005439957932050964,
+      "salt_source_mean_contrast_g_kg": -1.0712486281162384e-20
+    },
+    {
+      "day": 298,
+      "maximum_heat_error_fraction": 0.00033543286340029704,
+      "maximum_salt_error_fraction": 0.004634457966365415,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 0.01729249027139992,
+      "salt_source_mean_contrast_g_kg": 5.2260032221439296e-20
+    },
+    {
+      "day": 299,
+      "maximum_heat_error_fraction": 0.00032314293373948645,
+      "maximum_salt_error_fraction": 0.004440584137201321,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.46768574320770473,
+      "salt_source_mean_contrast_g_kg": 6.494837677540773e-20
+    },
+    {
+      "day": 300,
+      "maximum_heat_error_fraction": 0.0004877480145381573,
+      "maximum_salt_error_fraction": 0.0047749846543294686,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.5034934246669863,
+      "salt_source_mean_contrast_g_kg": -1.1289605741327324e-20
+    },
+    {
+      "day": 301,
+      "maximum_heat_error_fraction": 0.00020608348059946273,
+      "maximum_salt_error_fraction": 0.004890740258979335,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -0.33469016874594143,
+      "salt_source_mean_contrast_g_kg": 9.109126049280908e-24
+    },
+    {
+      "day": 302,
+      "maximum_heat_error_fraction": 0.00025906565080570355,
+      "maximum_salt_error_fraction": 0.004809387027886475,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1.3169052352795718,
+      "salt_source_mean_contrast_g_kg": 2.227239215519233e-19
+    },
+    {
+      "day": 303,
+      "maximum_heat_error_fraction": 0.0002497568252003117,
+      "maximum_salt_error_fraction": 0.004582550744049063,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 1.9560365037103826,
+      "salt_source_mean_contrast_g_kg": 1.028619670829967e-19
+    },
+    {
+      "day": 304,
+      "maximum_heat_error_fraction": 0.000273144713484568,
+      "maximum_salt_error_fraction": 0.005077849052485178,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2.5089834332577383,
+      "salt_source_mean_contrast_g_kg": 2.712436506220907e-19
+    },
+    {
+      "day": 305,
+      "maximum_heat_error_fraction": 0.0004049843274845697,
+      "maximum_salt_error_fraction": 0.0048642609233961066,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7.204313026447393,
+      "salt_source_mean_contrast_g_kg": 3.09740253082702e-19
+    },
+    {
+      "day": 306,
+      "maximum_heat_error_fraction": 0.0003103179624586052,
+      "maximum_salt_error_fraction": 0.004890956027705961,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 5.366491855736951,
+      "salt_source_mean_contrast_g_kg": 6.515887383873219e-19
+    },
+    {
+      "day": 307,
+      "maximum_heat_error_fraction": 0.0002541844837813922,
+      "maximum_salt_error_fraction": 0.004705333430654722,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 7.502963408174883,
+      "salt_source_mean_contrast_g_kg": 3.6625648334819537e-19
+    },
+    {
+      "day": 308,
+      "maximum_heat_error_fraction": 0.00020878531442174075,
+      "maximum_salt_error_fraction": 0.003948912726133394,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 6.46167303989332,
+      "salt_source_mean_contrast_g_kg": 4.33996551502811e-19
+    },
+    {
+      "day": 309,
+      "maximum_heat_error_fraction": 0.00031694229828343,
+      "maximum_salt_error_fraction": 0.004679145486825902,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 13.543474605803766,
+      "salt_source_mean_contrast_g_kg": 8.579837111824788e-19
+    },
+    {
+      "day": 310,
+      "maximum_heat_error_fraction": 0.0005694763565230655,
+      "maximum_salt_error_fraction": 0.0048567365998279655,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": -14.42437751380692,
+      "salt_source_mean_contrast_g_kg": -7.305335803905709e-19
+    },
+    {
+      "day": 311,
+      "maximum_heat_error_fraction": 0.0002544326493713262,
+      "maximum_salt_error_fraction": 0.004594474807555813,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 16.88264850816047,
+      "salt_source_mean_contrast_g_kg": 9.923489191165062e-19
+    },
+    {
+      "day": 312,
+      "maximum_heat_error_fraction": 0.0003542995922384477,
+      "maximum_salt_error_fraction": 0.004522297778292624,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 885139867824.8285,
+      "salt_source_mean_contrast_g_kg": -7.999090503314037e-19
+    },
+    {
+      "day": 313,
+      "maximum_heat_error_fraction": 0.00025531580931873485,
+      "maximum_salt_error_fraction": 0.004160267870282129,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2102427093368.8984,
+      "salt_source_mean_contrast_g_kg": 7.838475996294124e-19
+    },
+    {
+      "day": 314,
+      "maximum_heat_error_fraction": 0.0003803199835647497,
+      "maximum_salt_error_fraction": 0.004785874384828209,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2091468230282.346,
+      "salt_source_mean_contrast_g_kg": -8.217828734079738e-19
+    },
+    {
+      "day": 315,
+      "maximum_heat_error_fraction": 0.0004604697458404195,
+      "maximum_salt_error_fraction": 0.0047275025340082835,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2864253007793.9175,
+      "salt_source_mean_contrast_g_kg": 8.035557571321839e-19
+    },
+    {
+      "day": 316,
+      "maximum_heat_error_fraction": 0.0004681782334649434,
+      "maximum_salt_error_fraction": 0.004757962891098153,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2110642227572.8005,
+      "salt_source_mean_contrast_g_kg": 5.6905342929777436e-09
+    },
+    {
+      "day": 317,
+      "maximum_heat_error_fraction": 0.00031244108926553664,
+      "maximum_salt_error_fraction": 0.004771814004428764,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2118929598957.811,
+      "salt_source_mean_contrast_g_kg": 5.130811186426667e-09
+    },
+    {
+      "day": 318,
+      "maximum_heat_error_fraction": 0.00042459780142351005,
+      "maximum_salt_error_fraction": 0.004913630939113726,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2134092956113.3843,
+      "salt_source_mean_contrast_g_kg": 4.5870244551320075e-09
+    },
+    {
+      "day": 319,
+      "maximum_heat_error_fraction": 0.0002570340410159574,
+      "maximum_salt_error_fraction": 0.0044814738605634535,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2135151226264.1313,
+      "salt_source_mean_contrast_g_kg": 4.058753064895799e-09
+    },
+    {
+      "day": 320,
+      "maximum_heat_error_fraction": 0.00030143427749076593,
+      "maximum_salt_error_fraction": 0.00467844435812229,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2135341887264.752,
+      "salt_source_mean_contrast_g_kg": 3.5456672536782155e-09
+    },
+    {
+      "day": 321,
+      "maximum_heat_error_fraction": 0.00032912925687144615,
+      "maximum_salt_error_fraction": 0.005124594727631579,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2134517703610.8652,
+      "salt_source_mean_contrast_g_kg": 3.0474414702555617e-09
+    },
+    {
+      "day": 322,
+      "maximum_heat_error_fraction": 0.0003677792814824402,
+      "maximum_salt_error_fraction": 0.0041632792595894435,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2132773446541.848,
+      "salt_source_mean_contrast_g_kg": 2.563757848166641e-09
+    },
+    {
+      "day": 323,
+      "maximum_heat_error_fraction": 0.00042484716742175767,
+      "maximum_salt_error_fraction": 0.004607355435050455,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2130201257741.4778,
+      "salt_source_mean_contrast_g_kg": 2.094298371497555e-09
+    },
+    {
+      "day": 324,
+      "maximum_heat_error_fraction": 0.00048183753471519095,
+      "maximum_salt_error_fraction": 0.004662264839454737,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2126886487739.274,
+      "salt_source_mean_contrast_g_kg": 1.6387375153748026e-09
+    },
+    {
+      "day": 325,
+      "maximum_heat_error_fraction": 0.000434190145465574,
+      "maximum_salt_error_fraction": 0.004578789756628834,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2122905606429.7373,
+      "salt_source_mean_contrast_g_kg": 1.1967361083201947e-09
+    },
+    {
+      "day": 326,
+      "maximum_heat_error_fraction": 0.00034251688131148214,
+      "maximum_salt_error_fraction": 0.00477105275351397,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 2727823617520.7485,
+      "salt_source_mean_contrast_g_kg": 7.679364505857268e-10
+    },
+    {
+      "day": 327,
+      "maximum_heat_error_fraction": 0.0003645187603978734,
+      "maximum_salt_error_fraction": 0.004761698351171541,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 16693710036366.678,
+      "salt_source_mean_contrast_g_kg": 3.519587710343962e-10
+    },
+    {
+      "day": 328,
+      "maximum_heat_error_fraction": 0.00035111188998118286,
+      "maximum_salt_error_fraction": 0.004585067826290659,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 25443964887778.633,
+      "salt_source_mean_contrast_g_kg": -5.1600933910429656e-11
+    },
+    {
+      "day": 329,
+      "maximum_heat_error_fraction": 0.0004519211231690626,
+      "maximum_salt_error_fraction": 0.005014936609308318,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 25999816780507.867,
+      "salt_source_mean_contrast_g_kg": -4.431716743929153e-10
+    },
+    {
+      "day": 330,
+      "maximum_heat_error_fraction": 0.00043791210735054603,
+      "maximum_salt_error_fraction": 0.004659879896744446,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 35001726581635.32,
+      "salt_source_mean_contrast_g_kg": -8.23206890635968e-10
+    },
+    {
+      "day": 331,
+      "maximum_heat_error_fraction": 0.0002842257001193715,
+      "maximum_salt_error_fraction": 0.004292259166256725,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 37487967857619.34,
+      "salt_source_mean_contrast_g_kg": -1.1921826084697816e-09
+    },
+    {
+      "day": 332,
+      "maximum_heat_error_fraction": 0.00046010837242692316,
+      "maximum_salt_error_fraction": 0.004779694430619542,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 41374786288548.016,
+      "salt_source_mean_contrast_g_kg": -3.6457022349654757e-10
+    },
+    {
+      "day": 333,
+      "maximum_heat_error_fraction": 0.0004969641939810883,
+      "maximum_salt_error_fraction": 0.0049649402949455265,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 42813465241802.984,
+      "salt_source_mean_contrast_g_kg": -1.7141387140186698e-08
+    },
+    {
+      "day": 334,
+      "maximum_heat_error_fraction": 0.0005177941286750618,
+      "maximum_salt_error_fraction": 0.004940956622870752,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 42638579461747.83,
+      "salt_source_mean_contrast_g_kg": -1.4872703799923307e-08
+    },
+    {
+      "day": 335,
+      "maximum_heat_error_fraction": 0.0003491346059987029,
+      "maximum_salt_error_fraction": 0.0051065895375179944,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 42069756774584.24,
+      "salt_source_mean_contrast_g_kg": -1.18066286939682e-08
+    },
+    {
+      "day": 336,
+      "maximum_heat_error_fraction": 0.0005092205449138627,
+      "maximum_salt_error_fraction": 0.004189572757032951,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 46403721301440.17,
+      "salt_source_mean_contrast_g_kg": -8.83535574975111e-09
+    },
+    {
+      "day": 337,
+      "maximum_heat_error_fraction": 0.00046505898167454267,
+      "maximum_salt_error_fraction": 0.0046480510053970156,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 48135095615064.66,
+      "salt_source_mean_contrast_g_kg": -5.955634966600508e-09
+    },
+    {
+      "day": 338,
+      "maximum_heat_error_fraction": 0.0003719452825206417,
+      "maximum_salt_error_fraction": 0.0047754769073661794,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 35480734116553.09,
+      "salt_source_mean_contrast_g_kg": 8.108441238202565e-09
+    },
+    {
+      "day": 339,
+      "maximum_heat_error_fraction": 0.00019994619443528753,
+      "maximum_salt_error_fraction": 0.00450156140891331,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 35335094020973.84,
+      "salt_source_mean_contrast_g_kg": 1.431255543334485e-08
+    },
+    {
+      "day": 340,
+      "maximum_heat_error_fraction": 0.0005475202197928226,
+      "maximum_salt_error_fraction": 0.00461162899838658,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 37154708828383.13,
+      "salt_source_mean_contrast_g_kg": 2.0325297099057747e-08
+    },
+    {
+      "day": 341,
+      "maximum_heat_error_fraction": 0.0002650120614621358,
+      "maximum_salt_error_fraction": 0.004745524292423321,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 42083259524654.03,
+      "salt_source_mean_contrast_g_kg": 2.615455708702455e-08
+    },
+    {
+      "day": 342,
+      "maximum_heat_error_fraction": 0.0004799524288743963,
+      "maximum_salt_error_fraction": 0.004994089066219995,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 40731616151111.734,
+      "salt_source_mean_contrast_g_kg": 3.180744663250369e-08
+    },
+    {
+      "day": 343,
+      "maximum_heat_error_fraction": 0.0003461373340595911,
+      "maximum_salt_error_fraction": 0.004825121798884871,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39320248751180.64,
+      "salt_source_mean_contrast_g_kg": 3.729036859501849e-08
+    },
+    {
+      "day": 344,
+      "maximum_heat_error_fraction": 0.0004467324460719317,
+      "maximum_salt_error_fraction": 0.00463673793968203,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 37357252714352.02,
+      "salt_source_mean_contrast_g_kg": 4.260893991498695e-08
+    },
+    {
+      "day": 345,
+      "maximum_heat_error_fraction": 0.000311170690236614,
+      "maximum_salt_error_fraction": 0.004917113570092799,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 36519111420954.586,
+      "salt_source_mean_contrast_g_kg": 4.776809748242412e-08
+    },
+    {
+      "day": 346,
+      "maximum_heat_error_fraction": 0.00080047682455241,
+      "maximum_salt_error_fraction": 0.00465003216844219,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 35942236939073.38,
+      "salt_source_mean_contrast_g_kg": 5.2772073527869574e-08
+    },
+    {
+      "day": 347,
+      "maximum_heat_error_fraction": 0.00035410738293516935,
+      "maximum_salt_error_fraction": 0.0042443923796833035,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 40289491730619.89,
+      "salt_source_mean_contrast_g_kg": 5.762434702677169e-08
+    },
+    {
+      "day": 348,
+      "maximum_heat_error_fraction": 0.00047572626646591573,
+      "maximum_salt_error_fraction": 0.004683115459217338,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 39659509831578.03,
+      "salt_source_mean_contrast_g_kg": 6.232837717970847e-08
+    },
+    {
+      "day": 349,
+      "maximum_heat_error_fraction": 0.000395601281365256,
+      "maximum_salt_error_fraction": 0.005012037251821709,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38924205672293.3,
+      "salt_source_mean_contrast_g_kg": 6.688780883407546e-08
+    },
+    {
+      "day": 350,
+      "maximum_heat_error_fraction": 0.0003523008245754807,
+      "maximum_salt_error_fraction": 0.004559207839369382,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 38150043877493.88,
+      "salt_source_mean_contrast_g_kg": 7.130584843922689e-08
+    },
+    {
+      "day": 351,
+      "maximum_heat_error_fraction": 0.0003553731096894331,
+      "maximum_salt_error_fraction": 0.004672923343834998,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 37317164434470.97,
+      "salt_source_mean_contrast_g_kg": 7.558572082651669e-08
+    },
+    {
+      "day": 352,
+      "maximum_heat_error_fraction": 0.00049131151950042,
+      "maximum_salt_error_fraction": 0.004860688527236241,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 58155622103695.27,
+      "salt_source_mean_contrast_g_kg": 7.973073125992055e-08
+    },
+    {
+      "day": 353,
+      "maximum_heat_error_fraction": 0.00031931930607739095,
+      "maximum_salt_error_fraction": 0.00471013735542133,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 36282856426739.445,
+      "salt_source_mean_contrast_g_kg": 1.3371935470841772e-07
+    },
+    {
+      "day": 354,
+      "maximum_heat_error_fraction": 0.00041497720879660205,
+      "maximum_salt_error_fraction": 0.004604841402696471,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 34165947285825.53,
+      "salt_source_mean_contrast_g_kg": 1.6905522956349006e-07
+    },
+    {
+      "day": 355,
+      "maximum_heat_error_fraction": 0.0005237243363627783,
+      "maximum_salt_error_fraction": 0.004739776070948959,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 26879841639509.242,
+      "salt_source_mean_contrast_g_kg": 1.64121900630014e-07
+    },
+    {
+      "day": 356,
+      "maximum_heat_error_fraction": 0.0003344444503815241,
+      "maximum_salt_error_fraction": 0.004986449688593745,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 24505778062355.895,
+      "salt_source_mean_contrast_g_kg": 1.7045390287485805e-07
+    },
+    {
+      "day": 357,
+      "maximum_heat_error_fraction": 0.0005129169825641096,
+      "maximum_salt_error_fraction": 0.004292144779286398,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 22674553331403.63,
+      "salt_source_mean_contrast_g_kg": 1.7659310441041587e-07
+    },
+    {
+      "day": 358,
+      "maximum_heat_error_fraction": 0.00039137402285463143,
+      "maximum_salt_error_fraction": 0.0046998023410706035,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 27154161094976.21,
+      "salt_source_mean_contrast_g_kg": 1.755805903427826e-07
+    },
+    {
+      "day": 359,
+      "maximum_heat_error_fraction": 0.0005885504177877304,
+      "maximum_salt_error_fraction": 0.0048153207934052335,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 27123954106885.562,
+      "salt_source_mean_contrast_g_kg": 1.2086436874356073e-07
+    },
+    {
+      "day": 360,
+      "maximum_heat_error_fraction": 0.000510909996801424,
+      "maximum_salt_error_fraction": 0.004713314160904844,
+      "exact_owned_freezing_ties": 0,
+      "cooling_sign_unresolved_by_backward_bound": 0,
+      "heat_source_contrast_W": 40273423529585.88,
+      "salt_source_mean_contrast_g_kg": 1.2452139042879848e-07
+    }
+  ],
+  "sampled_inventory": [
+    {
+      "day": 1,
+      "inventory": {
+        "temp": {
+          "residual": 256.5872789248824,
+          "bound": 1074882.812965004,
+          "retained_AB_advection": -0.006208978593349457
+        },
+        "salt": {
+          "residual": 1260.5733730386128,
+          "bound": 10237299.289641172,
+          "retained_AB_advection": 0.01985339418752119
+        }
+      }
+    },
+    {
+      "day": 120,
+      "inventory": {
+        "temp": {
+          "residual": 71.74644137732685,
+          "bound": 1075350.4303123276,
+          "retained_AB_advection": -0.008465303108096123
+        },
+        "salt": {
+          "residual": 844.1180300797569,
+          "bound": 10237428.775809854,
+          "retained_AB_advection": -0.0831083144294098
+        }
+      }
+    },
+    {
+      "day": 240,
+      "inventory": {
+        "temp": {
+          "residual": 594.946941784583,
+          "bound": 1073464.2844501848,
+          "retained_AB_advection": -0.003132275305688381
+        },
+        "salt": {
+          "residual": 1963.7879682480125,
+          "bound": 10237409.507264376,
+          "retained_AB_advection": -0.08851203310769051
+        }
+      }
+    },
+    {
+      "day": 360,
+      "inventory": {
+        "temp": {
+          "residual": 257.8037466900423,
+          "bound": 1075712.0425295394,
+          "retained_AB_advection": -0.005170335061848164
+        },
+        "salt": {
+          "residual": 1216.9269443152007,
+          "bound": 10237594.609058054,
+          "retained_AB_advection": -0.07423645234666765
+        }
+      }
+    }
+  ],
+  "observer_products": [
+    {
+      "day": 120,
+      "control": 0,
+      "maximum_absolute_difference": 7.771561172376096e-16
+    },
+    {
+      "day": 120,
+      "control": 1,
+      "maximum_absolute_difference": 7.311859451242242e-16
+    },
+    {
+      "day": 120,
+      "control": 2,
+      "maximum_absolute_difference": 9.5214634787677e-16
+    },
+    {
+      "day": 240,
+      "control": 0,
+      "maximum_absolute_difference": 1.0547118733938987e-15
+    },
+    {
+      "day": 240,
+      "control": 1,
+      "maximum_absolute_difference": 8.396061623727746e-16
+    },
+    {
+      "day": 240,
+      "control": 2,
+      "maximum_absolute_difference": 9.658072952500873e-16
+    },
+    {
+      "day": 360,
+      "control": 0,
+      "maximum_absolute_difference": 6.106226635438361e-16
+    },
+    {
+      "day": 360,
+      "control": 1,
+      "maximum_absolute_difference": 7.8236028766554e-16
+    },
+    {
+      "day": 360,
+      "control": 2,
+      "maximum_absolute_difference": 8.246441723924747e-16
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_saved_v1.py",
+    "sha256": "1bb2245712ed9da2afa4519f93bd9f926f85a2d793ac7da33a0ea36d2c79b2b8"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-saved-v1-specification.json",
+    "sha256": "231893d0c57200f8de3c80045ac97b95b0a9fd003189af206f92dce44bbdd3c0"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "source_days_verified": 360,
+  "independent_full_inventory_transitions": 4,
+  "independent_observer_derivatives": 9,
+  "source_only_contrast": {
+    "total_heat_input_difference_J": "1.6531293247681132289e+21",
+    "equivalent_global_salinity_input_difference_g_kg": "1.9031131206403090975e-06",
+    "qualification": "Original-mask forcing evaluated on the changed-source trajectory. These integrated source-only contrasts are not full coupled model-response differences."
+  },
+  "original_native_profile_change_noise_RMS": 0.02925385502863011,
+  "native_original_contrast": "Diagnostic only, no adequacy or acceptance threshold.",
+  "scope": "Independent native source/predicate capture checks for360days; full172checkpoint schemas andfour complete inventory transitions; nine observer differentials from153floatingcolumns; controlledinputs andcovariance. All360nativeinventories remain runtime monitors beyond thefour fully saved transitions. Full model derivative accuracy, ordinaryreference agreement, FD/Taylor/reverse and annual inference admission remain unverified. No original case promotion.",
+  "seconds": 5.2257788729984895
+}

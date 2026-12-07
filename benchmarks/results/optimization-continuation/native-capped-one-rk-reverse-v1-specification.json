@@ -1,0 +1,43 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_one_rk_reverse_v1.py",
+    "sha256": "7cddb7186194ed13922112405e566ab220d68312d81fcd7fdc18fb80c6322a7b"
+  },
+  "original_primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+    "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+  },
+  "variants": {
+    "rolled": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_one_rk_rolled_v1.py",
+      "sha256": "4e8a7f2f78ba321bab379313b52393fd787b02473884740ddffd1bb54739fd0f"
+    },
+    "unrolled": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_one_rk_unrolled_v1.py",
+      "sha256": "79d71f9d6ddf4c7663de09b6aef8fe6cb221ca942da2946153935880cca99a22"
+    }
+  },
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-cpu/result.json",
+    "sha256": "74a5f99b9762e96c4180cd02108719f181b4c532a626c9c7f79e5734b6c6fee6"
+  },
+  "physical_RHS_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-cpu/result.json",
+    "sha256": "c5c36df9fa8180d848a01f1977cfa8f86053500a1cc36df3de07e95c30cc66e2"
+  },
+  "reverse_compiler_options": {
+    "xla_backend_optimization_level": 0
+  },
+  "question": "Does one-step reverse finiteness depend on rolled versus statically expanded RKstages at the exact original failinginput?",
+  "hypothesis": "The innerstage-loop transpose is implicated; expanding stages keeps primals but restores finitecotangents.",
+  "alternative": "Both one-step reverses agree in finiteness; isolate outerintegration or firstcommonstage/formula instead.",
+  "budget": {
+    "native_RK_reverse_calls": 2,
+    "AD_calls": 2,
+    "native_ocean_steps": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 3000
+  },
+  "criteria": "PhysicalRHSASTidentity,samecoefficients/input/step/normalizer/completeoutputseed,original1e-11/1e-16momentprimalparity; recordbitwiseandnonfinitelocations. No outputprojection,replacedphysicsoracceptancepromotion.",
+  "stop_rule": "Two reverses only. A finite reducedcase is diagnostic until full adaptiveprimal/reverse and originalcriteria pass."
+}

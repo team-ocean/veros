@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_hour_saved_v2.py",
+    "sha256": "ac1d7e014071120d7d1d9cbd75e04b29d978b30c813e97392fe0cec840a5b520"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-v1-cpu/result.json",
+    "sha256": "82e462c566f012039c5e4f7fae1864e3389c27d75832c700651ba22ee915b252"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-v1-guard.json",
+    "sha256": "8d2f65c3895f5045239fc2e63506d584e70c2e28e657e7b19d699c85b3ae323e"
+  },
+  "output_file": "native-wbank-hour-saved-v2.json",
+  "question": "Independently reconstruct all original-resolution native transported-bank hour allocation/source gates, covering1775newpairs plus17already verified prefix pairs.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "Radau-calibrated spectral/native full-carry source/root/TDMA/transport/EOS/PE/bank/history/diagnostic checks for every new transition, frozen-prefix reference reuse, independent allocations and original1%bank/order0.8 refinement/source gates. No single3600scomparison rerun; original coarse failures retained.",
+  "prior_reporting_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v1-guard.json",
+    "sha256": "621232e0375389d9eb575534701861dda7a2f0880cf70c0723ec14f346eff4f3"
+  },
+  "prior_reporting_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v1-guard.log",
+    "sha256": "bedeb25a3e7b0fe8dc6564837b34c9994b64096c28517ddc50f8f9e74414d77d"
+  },
+  "change": "Only JSON conversion of NumPy scalar values is added. V1completed numerical reconstruction but could not serialize the NumPy boolean gate flag. Preserve its guard/log/specification; no physical/operator/criterion change and no new native steps."
+}

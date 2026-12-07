@@ -1,0 +1,215 @@
+{
+  "status": "measured",
+  "integrations": 10,
+  "cases": [
+    {
+      "steps": 32,
+      "epsilon": 0.0,
+      "sign": 0,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s32-e0.0-sign0.npz",
+        "sha256": "6034f9c7d1ea052e007233d51833abdfc542f8ec7d58093c5d80dbc1ee4ec3ec"
+      }
+    },
+    {
+      "steps": 32,
+      "epsilon": 0.001,
+      "sign": -1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s32-e0.001-sign-1.npz",
+        "sha256": "0ebb842a2e8fb3d0a08e2bf6fb12a72be1d74564fa6a1e5787ed4c315e894385"
+      },
+      "remainder_J": -8.967290283187017e-06,
+      "prediction_J": -3585.7602738739097,
+      "prediction_error_fraction": 2.5008058537887474e-09
+    },
+    {
+      "steps": 32,
+      "epsilon": 0.001,
+      "sign": 1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s32-e0.001-sign1.npz",
+        "sha256": "609aa012a5537bc1f348b86b9c02fcb89e160d672a8e2dbce602a2125ed48ef9"
+      },
+      "remainder_J": -8.890464539657273e-06,
+      "prediction_J": 3585.7602738739097,
+      "prediction_error_fraction": 2.479380622411876e-09
+    },
+    {
+      "steps": 32,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s32-e0.0003-sign-1.npz",
+        "sha256": "715c9d680b6576cd728dfcf6ddd8abdc26feb4804eeb2545b2e2aa898cf0806a"
+      },
+      "remainder_J": -7.721108128183162e-07,
+      "prediction_J": -1075.728082162173,
+      "prediction_error_fraction": 7.177564903450346e-10
+    },
+    {
+      "steps": 32,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s32-e0.0003-sign1.npz",
+        "sha256": "9f72835363d20a684d5abc255a28825a3e74e280f4bad429c5ee489db246ce0f"
+      },
+      "remainder_J": -8.258554359681762e-07,
+      "prediction_J": 1075.728082162173,
+      "prediction_error_fraction": 7.677176506429374e-10
+    },
+    {
+      "steps": 64,
+      "epsilon": 0.0,
+      "sign": 0,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s64-e0.0-sign0.npz",
+        "sha256": "2acad516a15b0e95f8bee78c45067d5365193fb748325b22f1bb32eb89d03198"
+      }
+    },
+    {
+      "steps": 64,
+      "epsilon": 0.001,
+      "sign": -1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s64-e0.001-sign-1.npz",
+        "sha256": "ea270253668b4350ed08aba4d5e26412cef1ac3680615bc8f1195d476035fa7f"
+      },
+      "remainder_J": -8.898182092083428e-06,
+      "prediction_J": -3585.7602738739097,
+      "prediction_error_fraction": 2.481532900265581e-09
+    },
+    {
+      "steps": 64,
+      "epsilon": 0.001,
+      "sign": 1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s64-e0.001-sign1.npz",
+        "sha256": "df321f1a22907ab6ff5e4ba6193851ae726fa7ebea4f4ee9f7118ed69220b379"
+      },
+      "remainder_J": -8.935608672359183e-06,
+      "prediction_J": 3585.7602738739097,
+      "prediction_error_fraction": 2.4919704581102724e-09
+    },
+    {
+      "steps": 64,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s64-e0.0003-sign-1.npz",
+        "sha256": "f51a4650c62625b4e87e7dae10de447dc6ff4217c2bf96571e7bccb049bec4ad"
+      },
+      "remainder_J": -7.721616186070648e-07,
+      "prediction_J": -1075.728082162173,
+      "prediction_error_fraction": 7.178037195561996e-10
+    },
+    {
+      "steps": 64,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "minimum_stage_energy": 0.0,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/s64-e0.0003-sign1.npz",
+        "sha256": "bc0f89c1532c34bc1827ee47219aba136aa5da5c0edd911f3917f1fb13826cbf"
+      },
+      "remainder_J": -7.57530057106214e-07,
+      "prediction_J": 1075.728082162173,
+      "prediction_error_fraction": 7.04202176802531e-10
+    }
+  ],
+  "seconds": 2.021967164000671,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_precision_v1.py",
+    "sha256": "c269e8039f79a3ca4afd06ab1e62c23d5ea45de827d1d062d53a311acaee1be6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-specification.json",
+    "sha256": "c89d1f8c0a5f6f9d030d5009c7545b9d503bf47e37016d6898985e36f2786caa"
+  },
+  "longdouble_epsilon": 1.0842021724855044e-19,
+  "Taylor_orders": [
+    {
+      "steps": 32,
+      "sign": -1,
+      "order": 2.03676589235184
+    },
+    {
+      "steps": 32,
+      "sign": 1,
+      "order": 1.973728004127801
+    },
+    {
+      "steps": 64,
+      "sign": -1,
+      "order": 2.0302853919256347
+    },
+    {
+      "steps": 64,
+      "sign": 1,
+      "order": 2.0496611906168947
+    }
+  ],
+  "refinement": [
+    {
+      "epsilon": 0.0,
+      "sign": 0,
+      "moment_maximum_difference": [
+        1.6263032587282567e-19,
+        2.439454888092385e-19,
+        3.0357660829594124e-18,
+        1.4823076576950256e-21
+      ]
+    },
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "moment_maximum_difference": [
+        2.168404344971009e-19,
+        1.3552527156068805e-19,
+        2.6020852139652106e-18,
+        1.6940658945086007e-21
+      ]
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "moment_maximum_difference": [
+        2.710505431213761e-19,
+        2.710505431213761e-19,
+        1.734723475976807e-18,
+        2.117582368135751e-21
+      ]
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "moment_maximum_difference": [
+        2.710505431213761e-19,
+        1.8973538018496328e-19,
+        1.734723475976807e-18,
+        2.117582368135751e-21
+      ]
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "moment_maximum_difference": [
+        1.8973538018496328e-19,
+        2.168404344971009e-19,
+        1.734723475976807e-18,
+        1.6940658945086007e-21
+      ]
+    }
+  ],
+  "scope": "Independent host extended-precision RK arithmetic, exact original conditional linear ray and unchanged signed scales. Fixed-step refinement is a precision diagnostic, not an adaptive native replacement or a cleared native Taylor gate. All initially empty cells are retained with no clipping."
+}

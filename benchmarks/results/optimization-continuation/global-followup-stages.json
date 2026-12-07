@@ -1,0 +1,62 @@
+{
+  "status": "returned",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_global_followup_stages.py",
+    "sha256": "79c1d8a876d58271d2e9018f9a456e7e63ef048372ad06651ebf20bce9a32a44"
+  },
+  "stages": [
+    {
+      "producer": "observation_trajectory_finite_update_smaller_scales",
+      "result_path": "observation-trajectory-finite-update-smaller-scales/result.json",
+      "timeout": 600,
+      "memory": 3000,
+      "minimum_available_mib": 4500,
+      "status": "returned",
+      "plan_sha256": "4ef3ed4e9451ce88b04c4f64fdfdc94f2671029170eb0b003465d4cd9203b721",
+      "available_memory_mib": 5471.49609375,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/observation-trajectory-finite-update-smaller-scales-guard.json",
+        "sha256": "833cf6e4d655207da4999456be42fed9fc128071a3cebd6d4126cb73761e2cb1"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "global_equilibrium_polynomial_refinement_gpu",
+      "result_path": "global-equilibrium-polynomial-refinement-gpu/result.json",
+      "timeout": 300,
+      "memory": 5000,
+      "minimum_available_mib": 5500,
+      "status": "returned",
+      "plan_sha256": "ae37cfedab33ed3ec0107948f4fbe1a356ee8c9a1bbfe2efe2d8724bcac93092",
+      "available_memory_mib": 5511.796875,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-polynomial-refinement-gpu-guard.json",
+        "sha256": "679f3e2a6efbabc1f628c6f9bdb47e96bb919162c45e8bf12c8c68ddb6eeed7b"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "global_annual_forward_reproducibility_gpu",
+      "result_path": "global-annual-forward-reproducibility-gpu/result.json",
+      "timeout": 300,
+      "memory": 4000,
+      "minimum_available_mib": 5000,
+      "status": "returned",
+      "plan_sha256": "6b229fe01143efd1cff6d74e8f948eee5a10af55e6b9875ea6591c11e6b6272d",
+      "available_memory_mib": 5540.98046875,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-annual-forward-reproducibility-gpu-guard.json",
+        "sha256": "094b3429d91465d2d9317fb60e7b4f3abe379d849f9b4078bbc6ec41745d7e29"
+      },
+      "numerical_status": "measured"
+    }
+  ],
+  "seconds": 401.37484048100305,
+  "pending": null
+}

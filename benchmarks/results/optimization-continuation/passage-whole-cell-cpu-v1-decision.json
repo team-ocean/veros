@@ -1,0 +1,85 @@
+{
+  "status": "verified_independent_whole_cell_aperture_comparison",
+  "section_passes": true,
+  "endpoint_relative_errors": {
+    "60000": {
+      "eastward": 0.05470429872165366,
+      "westward": 0.0824818974029045,
+      "paired": 0.0824818974029045
+    },
+    "65000": {
+      "eastward": 0.00225071804634368,
+      "westward": 0.0045628958221144425,
+      "paired": 0.0045628958221144425
+    },
+    "70000": {
+      "eastward": 0.0521529925502406,
+      "westward": 0.07574764468442216,
+      "paired": 0.07574764468442216
+    }
+  },
+  "endpoint_sections": {
+    "60000": {
+      "whole_sv": {
+        "eastward": 0.14671712735583542,
+        "westward": 0.09311267444641932,
+        "paired": 0.09311267444641932
+      },
+      "partial_sv": {
+        "eastward": 0.15520765317923935,
+        "westward": 0.10148320145712413,
+        "paired": 0.10148320145712413
+      },
+      "net_difference_bottom_layer_sv": -0.004389530764383171,
+      "net_difference_total_sv": -0.00011999881269914253
+    },
+    "65000": {
+      "whole_sv": {
+        "eastward": 0.15951971381873617,
+        "westward": 0.10560418569904553,
+        "paired": 0.10560418569904553
+      },
+      "partial_sv": {
+        "eastward": 0.1591614861894866,
+        "westward": 0.10512451349561458,
+        "paired": 0.10512451349561458
+      },
+      "net_difference_bottom_layer_sv": 0.0014741327424425733,
+      "net_difference_total_sv": -0.00012144457418140222
+    },
+    "70000": {
+      "whole_sv": {
+        "eastward": 0.1576385784362107,
+        "westward": 0.10435777617737381,
+        "paired": 0.10435777617737381
+      },
+      "partial_sv": {
+        "eastward": 0.16631226052013076,
+        "westward": 0.11291047902360148,
+        "paired": 0.11291047902360148
+      },
+      "net_difference_bottom_layer_sv": 0.006791350400406496,
+      "net_difference_total_sv": -0.00012097923769238748
+    }
+  },
+  "west_last_two_hour_max_relative_error": 0.09791897342015421,
+  "west_last_two_hour_count_within_10pct": 96,
+  "original_coupled_gate_passes": false,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-cpu-v1/result.json",
+    "sha256": "c5770005fcb42d132d9551a30d486b67acdd1dfb2b4a7e09666b53431a87e33c"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-cpu-v1-guard.json",
+    "sha256": "24272f4fe9e8af4b89a4e2cfbb9e5e71cca81728fe01b8667b0feda4c6e6facf"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_whole_cell_cpu_v1_verify.py",
+    "sha256": "bc265a6996ce062d009a56258d30c711f0efdc4618270ac786b563991c13d250"
+  },
+  "ordinary_steps": 192,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "guarded_seconds": 15.062609949000034,
+  "host_seconds": 0.06243223899946315
+}

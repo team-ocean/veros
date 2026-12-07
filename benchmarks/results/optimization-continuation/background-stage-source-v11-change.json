@@ -1,0 +1,33 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+    "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v11.py",
+    "sha256": "92230d2fc06afc1882a24f94f81489b5afd6c9d342eb4b559f80add25f79db76"
+  },
+  "changes": [
+    {
+      "original": "\"\"\"Native finite-background candidate with constant-preserving salinity arithmetic.\"\"\"",
+      "variant": "\"\"\"Finite-background candidate using the stored friction-stage mechanical work.\"\"\""
+    },
+    {
+      "original": "endpoint,mean=coupled_energy(vs.tke[...,vs.tau],physical_shear(state),loss,vs.kappaM,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom)",
+      "variant": "endpoint,mean=coupled_energy(vs.tke[...,vs.tau],vs.K_diss_v,loss,vs.kappaM,vs.dzt,vs.dzw,s.alpha_tke,s.dt_mom)"
+    },
+    {
+      "original": "source_convention='Squared midpoint velocity-gradient viscous work exactly once. CN kinetic work has no BE numerical heat. Momentum root selects mean coefficients before native pressure and tracer stages; audits must exclude extra stage contributions.'",
+      "variant": "source_convention='Stored K_diss_v is squared midpoint CN friction-stage work, credited to physical TKE exactly once. Later pressure/explicit momentum work is separate; no shear recomputation from mixed-stage halos. Tracer-predictor coupling remains scoped to its own validation.'"
+    },
+    {
+      "original": "scope='Homogeneous stable uncapped flat2x2x4linear-EOS research tile with finite background-work bank and signed surface tracer forcing. No wind/advection contribution. Native TDMA, pressure and complete carry remain active; no default/global policy change.'",
+      "variant": "scope='Stable uncapped flat2x2x4linear-EOS research source-stage variant with finite background-work bank and signed surface tracer forcing. Physical and derivative support follows separate configuration-specific evidence. Native TDMA, pressure and complete carry remain active; no default/global policy change.'"
+    }
+  ],
+  "counterexample": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v2.json",
+    "sha256": "ec71c27f450153b10c1f612e7781c12707cb4a3a6c1ac318a47f38683712e381"
+  },
+  "numerical_change": "Only TKEsource selection switches from recomputed post-pressure/mixed-halo shear to stored mechanical friction work. Root, tracer, pressure, momentum, background/bank, heat and AD equations unchanged."
+}

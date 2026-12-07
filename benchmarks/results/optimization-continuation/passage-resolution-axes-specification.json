@@ -1,0 +1,55 @@
+{
+  "question": "Which refinement axis controls the unresolved four-hour passage exchange after physical rest is corrected?",
+  "hypothesis": "Horizontal pressure-front/adjustment resolution dominates the all-axis dependence. At common75s timestep, holding vertical resolution fixed should preserve the large horizontal effect, while holding horizontal fixed may yield smaller vertical effects.",
+  "competing_explanation": "Vertical structure or coupled axes contribute comparably; do not attribute the all-axis failure from velocity scaling alone.",
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-study-v3-gpu/result.json",
+    "sha256": "02b7fa291492b107e38047c870836040362bfc7102070979cd66f161be6ead17"
+  },
+  "prior_evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-verification.json",
+      "sha256": "004d0944eff35d82a2e8f57a3ca27268f3e4a135fda4af20b563e07b5156bc20"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-diagnosis.json",
+      "sha256": "fa1a335f3efebb9bcd5507df8582a9a3d596d907c0c985e7c7ba1ab9d481a944"
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_resolution_axes.py",
+    "sha256": "942303a4843618344c7b7cff6289ad3eb6eff30215c7b9c17a993656018fda93"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_resolution_axes_guard.py",
+    "sha256": "1e3897b48c4b84b0950a855a29ac14a20f7338bb9ae74620f7ee5dad04cf9187"
+  },
+  "reuse": "Reuse existing4x4 response at75s only after all93 initial fields agree bitwise with the independently parametrized factory. Pressure helper/override and every preexisting numerical source must match the V3 provenance.",
+  "new_cases": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "axes": "horizontal and vertical refinements relative to12x12x16; same120km square800m basin,175m sill,10km ridge and40km aperture; common75s timestep and4h horizon.",
+  "physical_policy": "Same separate linear-EOS energy-disabled shared-face quadrature and analytic physical cell averages as V3. No profile smoothing, new flux, geometry remap or scientific-target substitution.",
+  "factory_transform": "Add one vertical_refinement keyword; change layer width and two NZ*r dimension expressions only; AST restoration to original must be exact.",
+  "criteria": "Native status/finite fields, CFL<=.5 each step, tracer inventories<=1e-12, section/storage residual<=1e-5 relative; reuse4x4 all93 initial fields bitwise. Report E/W/paired axis errors and original10% screen without promotion.",
+  "budget": {
+    "timeout_seconds": 300,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "maximum_new_forward_steps": 576,
+    "new_model_setups": 4,
+    "AD_calls": 0
+  },
+  "stopping_rule": "Run serially after annualice. Stop failed source/reuse/native/CFL/budget/storage prerequisite. No optimization or continuum-transport claim from axis attribution; all original spatial failures retained."
+}

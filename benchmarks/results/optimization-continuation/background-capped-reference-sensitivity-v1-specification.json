@@ -1,0 +1,56 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_reference_sensitivity_v1.py",
+    "sha256": "d2776e02c6669d53cac7ae76464f6d1864d507779adf0bed2c6a3ffcc36ab015"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_cs_v1.py",
+    "sha256": "1aadad92f71c41d6da75a6ec50a78620dc84c78bed4fe965f0984f0773525c3f"
+  },
+  "original_primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_v1.py",
+    "sha256": "d333d6b9ed7bae533f448ddb5d909b2c66e2050e7ef2fe9c0136272268a51454"
+  },
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped-moments-complex-extension-v1.json",
+    "sha256": "2bb32ec85a8f26ce774e8fc4152aedae707d5a7d72327ea71c335f230d01e84f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-spatial-reference-v1.json",
+    "sha256": "88c8fbd932c3b893ee69d9a73f0e702d62a532cf78f3ac72a8b28fbd370995af"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v2.py",
+    "sha256": "3ad8c87945a895c6c3c25f39ea27a94016fe74f68c4aa1e50f8b683c000c251d"
+  },
+  "complex_step": 1e-20,
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "finite_criteria": {
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "root_iteration_relative_tolerance": 1e-13,
+  "question": "Does an independently calculated implicit sensitivity of the capped64cellreference predict the original signed circulation changes?",
+  "hypothesis": "Piecewise capped energy/viscosity/heat moments retain a trustworthy local circulation response through the coupled mean-coefficient root.",
+  "alternative": "Cap-release/floor/transport/root sensitivity or integration precision breaks the original finite-difference/Taylor/useful-prediction criteria before native work.",
+  "physics": "Unchanged capped physical reference; complex extension uses real primal branch masks and preserves imaginary transport/CN/moment perturbations. Root variables256meanviscosities; circulation enters incomingU,ABtracersand conservative operator analytically. FullimplicitJacobiansolveand scalaradjoint, original4signed ordinary rays; original+.001root reused and3newroots only. No native/AD/fullcarry claim.",
+  "budget": {
+    "maximum_moment_solves": 370,
+    "maximum_fixed_point_iterations": 32,
+    "maximum_new_local_roots": 3,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 120,
+    "process_memory_mib": 500
+  },
+  "stop_rule": "Stop first real-primal/source-change/convergence/positivity/physical/moment/workprecision/FDorfinite criterion failure. No new radii,relaxed gates or native work before the reference sensitivity decision."
+}

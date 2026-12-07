@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy_annual_preflight_verification.py",
+    "sha256": "0c026f381d5730a5cfdceb3a190a0be4ad91f13088b3887bdcf405cf5197d695"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+      "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu-guard.json",
+      "sha256": "66bd6d7ea5766fc1281ed85f08ad8a9f567052bd70eedb2a4511dcf4b6eac553"
+    }
+  ],
+  "complete_Jacobian_columns": 3,
+  "native_window_lengths": [
+    120,
+    120,
+    120
+  ],
+  "native_annual_transpose_passes": true,
+  "complete_profile_FD_admission_passes": false,
+  "data_fit_performed": false,
+  "profile_FD_samples": [
+    {
+      "control": 0,
+      "epsilon": 0.003,
+      "passed_groups": 1,
+      "maximum_relative_group_error": 10.227453622194453,
+      "raw_profile_odd_remainder_norm": 0.027262548904609555,
+      "raw_profile_even_remainder_norm": 0.02714254388154643
+    },
+    {
+      "control": 0,
+      "epsilon": 0.001,
+      "passed_groups": 0,
+      "maximum_relative_group_error": 31.70857696217101,
+      "raw_profile_odd_remainder_norm": 0.027708655427127277,
+      "raw_profile_even_remainder_norm": 0.027946544437438478
+    },
+    {
+      "control": 0,
+      "epsilon": 0.0003,
+      "passed_groups": 2,
+      "maximum_relative_group_error": 0.7802490291814437,
+      "raw_profile_odd_remainder_norm": 0.0003070506574039892,
+      "raw_profile_even_remainder_norm": 0.00035903828841807046
+    },
+    {
+      "control": 0,
+      "epsilon": 0.0001,
+      "passed_groups": 5,
+      "maximum_relative_group_error": 0.12607734537425602,
+      "raw_profile_odd_remainder_norm": 1.7801078895689675e-05,
+      "raw_profile_even_remainder_norm": 1.396835705625858e-05
+    }
+  ],
+  "new_ocean_steps": 0,
+  "resource_budget": {
+    "timeout_seconds": 1200,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3137.1796875,
+    "seconds": 665.8252466649283
+  },
+  "seconds": 0.026367656071670353,
+  "scope": "Independent saved-array reconstruction. The prescribed-mixing annual tangent/adjoint agrees at the selected seed and all checkpoint observations replay exactly. The first isopycnal-control Jacobian column fails every configured all-profile finite-scale gate, so noisy fitting was stopped. Removing prognostic turbulent energy is insufficient to obtain this numerical admission. This does not identify a unique cause or show that an infinitesimal derivative is incorrect."
+}

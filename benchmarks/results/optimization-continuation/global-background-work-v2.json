@@ -1,0 +1,120 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "case": "midpoint_partial_cells",
+      "snapshots": {
+        "before": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/midpoint_partial_cells-tke-day-1-before.npz",
+          "sha256": "568a8874455a43cb45a0c643405e9b3f0080094003fb50384fdb877a3b34398d"
+        },
+        "after": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/midpoint_partial_cells-tke-day-1-after.npz",
+          "sha256": "021959051da8c35eb90d42738b50162901481bd0d9905b9404fae296f7d58c7a"
+        }
+      },
+      "owned_wet_cells": 28497,
+      "owned_wet_columns": 2319,
+      "incoming_TKE_exactly_zero": true,
+      "interior_prescribed_diffusivity_fraction": 1.0,
+      "maximum_native_column_reconstruction_error": 5.421010862427522e-20,
+      "maximum_counterfactual_matrix_residual": 1.0842021724855044e-19,
+      "original_negative_cells": 24713,
+      "original_negative_energy_J": 454912431742705.44,
+      "original_surface_clipping_input_J": 355044726091235.94,
+      "consuming_interior_background_work_J": 457390669280871.3,
+      "interior_signed_work_J": 447289670615846.8,
+      "interior_linear_signed_work_J": 699090495615467.5,
+      "interior_nonlinear_signed_work_J": -251800824999620.66,
+      "surface_signed_buoyancy_work_J": 144996755973276.28,
+      "frozen_funded_negative_cells": 2412,
+      "frozen_funded_negative_energy_J": 2167192317582.6267,
+      "frozen_funded_minimum": -1.4978259209539163e-06,
+      "frozen_funded_worst_index": [
+        32,
+        19,
+        13
+      ],
+      "frozen_funded_surface_clipping_input_J": 354525184151203.2,
+      "residual_negative_columns": 1173,
+      "original_energy_residual_J": 0.0625,
+      "counterfactual_energy_residual_J": 0.5,
+      "energy_roundoff_budget_J": 301.52625546645993,
+      "worst_residual_source_terms": {
+        "P_diss_v": 9.004386877225655e-09,
+        "P_diss_nonlin": -1.2511425617231205e-09,
+        "P_diss_adv": 0.0,
+        "K_diss_v": 0.0,
+        "eke_diss_iw": 0.0,
+        "eke_diss_tke": 0.0,
+        "K_diss_bot": 0.0
+      },
+      "worst_column_surface_buoyancy_work_J": 1524471722945.0542
+    },
+    {
+      "case": "full_cell_limit",
+      "snapshots": {
+        "before": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/full_cell_limit-tke-day-1-before.npz",
+          "sha256": "edf4d1bfa71fa1ef3fbd933183620d28ef38dd20ac1bbff268a25e0f99010cd6"
+        },
+        "after": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/full_cell_limit-tke-day-1-after.npz",
+          "sha256": "d7cf258b73499de738f3e4bd09389226a661339b199f487a887b5c3b1ce81bb6"
+        }
+      },
+      "owned_wet_cells": 28497,
+      "owned_wet_columns": 2319,
+      "incoming_TKE_exactly_zero": true,
+      "interior_prescribed_diffusivity_fraction": 1.0,
+      "maximum_native_column_reconstruction_error": 5.421010862427522e-20,
+      "maximum_counterfactual_matrix_residual": 1.0842021724855044e-19,
+      "original_negative_cells": 24712,
+      "original_negative_energy_J": 454914709025940.56,
+      "original_surface_clipping_input_J": 355044723232991.2,
+      "consuming_interior_background_work_J": 457392972011338.9,
+      "interior_signed_work_J": 447291827348663.7,
+      "interior_linear_signed_work_J": 699094151020953.8,
+      "interior_nonlinear_signed_work_J": -251802323672290.12,
+      "surface_signed_buoyancy_work_J": 144996149642892.53,
+      "frozen_funded_negative_cells": 2412,
+      "frozen_funded_negative_energy_J": 2167192293709.3916,
+      "frozen_funded_minimum": -1.4978259168047112e-06,
+      "frozen_funded_worst_index": [
+        32,
+        19,
+        13
+      ],
+      "frozen_funded_surface_clipping_input_J": 354525178978159.7,
+      "residual_negative_columns": 1173,
+      "original_energy_residual_J": 0.1875,
+      "counterfactual_energy_residual_J": 0.4375,
+      "energy_roundoff_budget_J": 301.5270203371195,
+      "worst_residual_source_terms": {
+        "P_diss_v": 9.004544544494921e-09,
+        "P_diss_nonlin": -1.2511621678934307e-09,
+        "P_diss_adv": 0.0,
+        "K_diss_v": 0.0,
+        "eke_diss_iw": 0.0,
+        "eke_diss_tke": 0.0,
+        "K_diss_bot": 0.0
+      },
+      "worst_column_surface_buoyancy_work_J": 1524471718787.2256
+    }
+  ],
+  "new_ocean_calls": 0,
+  "AD_calls": 0,
+  "repair": "Surface forcing and clipping inventory sums use owned wet surface support; V1 incorrectly included land forcing. All scientific criteria and inputs unchanged.",
+  "interior_background_funding_removes_all_frozen_deficits": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_background_work_v2.py",
+    "sha256": "9934fcbf1c5a3226f15e374143d59544ede8cce208c9ea996803df0dfc93f744"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-background-work-v2-specification.json",
+    "sha256": "9fbed1b2c0296a8967181dfd2c9f0837d3c913a5188a66b593187dd058188ece"
+  },
+  "seconds": 1.2340430730000662,
+  "scope": "Attribution of one saved zero-TKE substep. Nonlinear EOS diagnostic accounting is not exact finite PE recovery; instant source removal is not a new physical model.",
+  "decision_rule": "No residual below original sign threshold admits a native finite background-bank pilot. Residual negatives require locating remaining source funding before pilot selection. Frozen diagnostic establishes neither a coupled remedy nor global admissibility."
+}

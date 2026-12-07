@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive_tke_stock_budget_verification.py",
+    "sha256": "dc258c47e07896d6474173ddb1b3888b3aa1406f0e30daee84a217528c3102ce"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-stock-forward-validation/result.json",
+    "sha256": "c30e81b61d0556f5e6e9119b38e77870581109db9f1eabbc1a9d7619557f9c21"
+  },
+  "budgets": {
+    "production": {
+      "tke": {
+        "rate": -22814619.240855947,
+        "sources_minus_sinks": -22814619.24085498,
+        "residual": -9.685754776000977e-07,
+        "relative_residual": 4.2454159211458275e-14,
+        "passed": true
+      },
+      "eke": {
+        "rate": 436774.2123734372,
+        "sources_minus_sinks": 436774.2123732567,
+        "residual": 1.8050195649266243e-07,
+        "relative_residual": 4.1326147785102115e-13,
+        "passed": true
+      }
+    },
+    "candidate": {
+      "tke": {
+        "rate": -30843876.223100137,
+        "sources_minus_sinks": -30843876.223100185,
+        "residual": 4.842877388000488e-08,
+        "relative_residual": 1.5701260609953648e-15,
+        "passed": true
+      },
+      "eke": {
+        "rate": 555660.3009507874,
+        "sources_minus_sinks": 555660.3009506464,
+        "residual": 1.4097895473241806e-07,
+        "relative_residual": 2.5371428279326364e-13,
+        "passed": true
+      }
+    }
+  },
+  "ocean_steps": 0,
+  "seconds": 0.39964189899910707,
+  "adopted": false,
+  "scope": "Independent saved-time-level TKE/EKE source-minus-sink reconstruction. EKE subtracts isopycnal and horizontal nonlinear work when cabbeling is not stored as heat, as in the recorded native kernel. Preserve the initial reversed-branch audit; no ocean rerun or changed tolerance."
+}

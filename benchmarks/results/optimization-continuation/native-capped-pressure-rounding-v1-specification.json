@@ -1,0 +1,26 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_pressure_rounding_v1.py",
+    "sha256": "f1f1234be616af1e63fa67d92b00b2a41837b55d18ed204e9f1c5d9adea4fbad"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v1-cpu/result.json",
+    "sha256": "9bfbe02098de59b2a3cac97a3d61180c9cd81e937a823613c62a9715be9d2779"
+  },
+  "failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+    "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+  },
+  "question": "Is the original fullnative free-surface miss driven by the pressure equation or floating-point transport/velocity reconstruction?",
+  "hypothesis": "Vertical cancellation and rounded barotropic transport assembly/update dominate the3.18e-17m/s residual; tighter pressure iteration alone is not useful.",
+  "alternative": "Pressure equation residual dominates and a tighter solve is a concrete correction.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "host_saved_calculations": 9,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Unchanged500epsilon native surface/continuity bound; correction diagnostic mustpredict that bound before any new native run.",
+  "stop_rule": "One saved-state decomposition only; explicit uncertainty about unrecorded fused provisional intermediates. No pressure tolerance change,clipping,timestep/physics/criterion change or new native step."
+}

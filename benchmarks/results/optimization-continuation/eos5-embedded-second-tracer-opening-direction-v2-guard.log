@@ -1,0 +1,17 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"status": "verified", "stage": "complete diagnostic with original gates reported", "error": null, "comparisons": {"(29, 5)": {"enthalpy_storage_effect_on_zero_advective_work_J": -0.14194926586096007, "scales": {"0.001": {"tracer_pressure_work_J": 103471201.28937204, "tracer_pressure_error_J": 7504.94009160317, "tracer_limit_J": 206942.4125787441, "original_tracer_check_passed": true, "observed_minus_predicted_normalized_by_local_spacing": [595.3238187461416, 0.8800927303211964], "original_advective_check_passed": true, "advective_energy_work_J": 0.02275278507802679, "advective_energy_error_J": 0.0011561803272000244, "enthalpy_baseline_effect_on_signed_advective_work_J": -1.202314653241543e-09}, "0.0003": {"tracer_pressure_work_J": 31041118.02503248, "tracer_pressure_error_J": 2493.729866766147, "tracer_limit_J": 62082.24605006496, "original_tracer_check_passed": true, "observed_minus_predicted_normalized_by_local_spacing": [16.678234121544925, 1.388489453090258], "original_advective_check_passed": true, "advective_energy_work_J": 0.00472375333604906, "advective_energy_error_J": 0.002448936285518985, "enthalpy_baseline_effect_on_signed_advective_work_J": -3.606943959724629e-10}}}, "(30, 5)": {"enthalpy_storage_effect_on_zero_advective_work_J": -0.11407145412874747, "scales": {"0.001": {"tracer_pressure_work_J": 1059937.7669649464, "tracer_pressure_error_J": 1423.9519907784456, "tracer_limit_J": 2119.8855339298925, "original_tracer_check_passed": true, "observed_minus_predicted_normalized_by_local_spacing": [6.042536201816997, 0.6530822025569971], "original_advective_check_passed": true, "advective_energy_work_J": 0.01828430223705159, "advective_energy_error_J": 0.0009291148521186568, "enthalpy_baseline_effect_on_signed_advective_work_J": -9.661887293584345e-10}, "0.0003": {"tracer_pressure_work_J": 312528.7418148498, "tracer_pressure_error_J": 5879.773843963858, "tracer_limit_J": 625.0674836296995, "original_tracer_check_passed": false, "observed_minus_predicted_normalized_by_local_spacing": [1.6543451830728717, 0.8531758142887736], "original_advective_check_passed": true, "advective_energy_work_J": 0.0037960422600314086, "advective_energy_error_J": 0.0019679828667196653, "enthalpy_baseline_effect_on_signed_advective_work_J": -2.8985661880753034e-10}}}}}

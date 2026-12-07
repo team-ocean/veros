@@ -1,0 +1,23 @@
+{
+  "status": "error",
+  "stop_reason": null,
+  "returncode": 1,
+  "resource_budget": {
+    "timeout_seconds": 150,
+    "process_memory_mib": 3584,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2953.8515625,
+    "seconds": 140.98821319000012
+  },
+  "commit": "2994a16232ccc250ed2555f712bbf3990951b71b",
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "--backend",
+    "jax",
+    "test/component_pooling_test.py",
+    "test/wet_geometry_test.py"
+  ]
+}

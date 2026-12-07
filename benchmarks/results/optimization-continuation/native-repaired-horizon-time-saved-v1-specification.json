@@ -1,0 +1,22 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_repaired_horizon_time_saved_v1.py",
+    "sha256": "6a138e99fee21c8c251caf8118cb0f300744e0d085e8b276ba2bd5451ac91c48"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-v1-cpu/result.json",
+    "sha256": "783a51d26b43eae3229efafdaa163469b46e3ae39affdb3432283ffff979cb43"
+  },
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-verification-v1-cpu/result.json",
+    "sha256": "731130e74bdb86f762313a3e8ca5e2b95f74a460d7d197102bb8b3fddbbfe65a"
+  },
+  "horizon_seconds": 2.63671875,
+  "effect_shift_limit_J": 35.8576027387391,
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500
+  },
+  "question": "Does the saved physical cumulative work independently confirm the original same-horizon timestep decision?",
+  "scope": "No native, ODE or AD calls; original .01Jpoint work and frozen numerical-effect budget."
+}

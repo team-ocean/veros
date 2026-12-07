@@ -1,0 +1,50 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear_column_conversion_v1.py",
+    "sha256": "75b6c38652f9949ef976e0b056a3f80bbf198d8751906da05e7787ac1981791a"
+  },
+  "accepted_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/native-report.json",
+    "sha256": "d4670cb480ffafe853902edf64f5c99b05c8a3f6ac97d15abfa2469b207e8a23"
+  },
+  "accepted_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/independent-audit/result.json",
+    "sha256": "6f7ca33e22d2873cbbea44f27ea908a6886a0777f50f8623a39de53f47048f52"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "linear_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "nonlinear_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/nonlinear_eq1.py",
+    "sha256": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183"
+  },
+  "native_diagnostic": {
+    "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+    "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+  },
+  "current_research_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v19.py",
+    "sha256": "d6e1737afc78a4bd7c67fbab0c6648db2d0ca555f93e05f4cc6af4fc9c6ea7d7"
+  },
+  "question": "Does actual nonlinear density-gradient work alone recover finite centered mixing dynamic enthalpy,or is a separately evaluated nonlinear conversion necessary?",
+  "hypothesis": "Quadratic temperature dependence requires a separate nonlinear conversion; evaluating the native enthalpy derivative at the centered tracer state closes its finite identity.",
+  "alternative": "Updating only buoyancy work,or using endpoint thermodynamic coefficients,is sufficient at the retained physical bound.",
+  "physics": "Separate component experiment. One column chosen by first maximum vertically summed initial TKE in the accepted64x2x4case. Capture premixingT/SandactualkappaH. Fixed originalH,grid,areaandcoefficient. Set transport and forcing to zero; no TKEevolution or root. Compare actualsourceEOS1,temperature-quadraticEOS2andEOS2zero-mixing control.",
+  "response": "Finite dynamic-enthalpy change,buoyancy work and independently reconstructed midpoint/endpoint enthalpy-flux transfer. Nonlinear remainder requires explicit budget ownership before a coupled extension.",
+  "independent_checks": "80digitGaussian4x4CNandquadratic finite-energy difference,actualsourceASTdensity/dynamicenthalpy/thermalderivative,independent flux-summation identity,original tracer inventory and PErecovery bound. No public source or policy change.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "isolated_CNsolves": 3
+  },
+  "cost_basis": "Three4x4linear solves and80digitcomponent energy oracle only; no native setup,ODEorAD.",
+  "stop_rule": "Stop first source,captured-input,CN,density,inventory,control or finiteidentity miss. No changed EOScoefficient,profile,timestep,threshold,native rollout or broader adoption claim. If midpoint identity passes,only a separately scoped coupled native prototype is next; otherwise derive a more complete discrete conversion before native work."
+}

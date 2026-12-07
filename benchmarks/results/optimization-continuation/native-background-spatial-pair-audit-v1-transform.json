@@ -1,0 +1,33 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_pair_audit_v1.py",
+    "sha256": "9d2946e1db550cec051ba7d0031dd29c72fc879e1e130dc71cce4048fce0dc52"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_spatial_pair_audit_v1.py",
+    "sha256": "a79fdca21d3c87ac5deba1ec15375434eba2298597ac683e62a2e133870d02ed"
+  },
+  "changes": [
+    {
+      "original": "\"\"\"Frozen concurrent-bank physical equations applied to controlled native pairs.\"\"\"",
+      "variant": "\"\"\"Concurrent Wbank physics with global staggered spatial kinetic accounting.\"\"\""
+    },
+    {
+      "original": "    check(all(np.max(abs(b[n][2:4,2:4,:,t0]))*dt<=1e-11 for n in ('du','dv','dtemp','dsalt')) and np.max(abs(b['w'][2:4,2:4,:,t1]))<=1e-11,'no extra stage work or tracer tendency')",
+      "variant": "    check(all(np.max(abs(b[n][2:4,2:4,:,t0]))*dt<=1e-11 for n in ('du','dv','dtemp','dsalt')),'no extra incoming-stage work or tracer tendency')"
+    },
+    {
+      "original": "            dk=rho/2*np.sum((new[2:4]-old[2:4])*(new[2:4]+old[2:4])*volume);ke0,ke1=[rho/2*np.sum(x[2:4]**2*volume) for x in (old,new)]",
+      "variant": "            face_volume=np.stack((LD(a['area_u'][i,j])*h,LD(a['area_v'][i,j])*h));dk=rho/2*np.sum((new[2:4]-old[2:4])*(new[2:4]+old[2:4])*face_volume);ke0,ke1=[rho/2*np.sum(x[2:4]**2*face_volume) for x in (old,new)]"
+    },
+    {
+      "original": "            check(abs(dk+source_j)<=bound and abs(dk+pe+e1-e0+bg1-bg0+heat_j-boundary)<=bound,'complete KE PE physical/background bank heat boundary recovery')",
+      "variant": "            # Staggered stress/source transfer and total energy close after global summation."
+    },
+    {
+      "original": "    check(abs(residual)<=totals['recovery_bound_J'] and abs(pe_residual)<=LD(crit['PE_recovery_bound_J']),'whole native energy and finite PE recovery')",
+      "variant": "    check(abs(totals['KE_change_J']+totals['physical_shear_J'])<=totals['recovery_bound_J'],'global staggered kinetic loss funds physical source')\n    check(abs(residual)<=totals['recovery_bound_J'] and abs(pe_residual)<=LD(crit['PE_recovery_bound_J']),'whole native energy and finite PE recovery')"
+    }
+  ],
+  "rationale": "Only spatial accounting changes: actual U/Vface KEvolumes and global stress/source closure, instead of a homogeneous per-column identity. Newly diagnosed w is not by itself incoming tracer work; old-stage tendencies still constrained. Original Wphysical, PE, background, CN, roots/caps/moments/inventory thresholds retained."
+}

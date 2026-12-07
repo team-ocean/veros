@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_tracer_increment_controls_verification.py",
+    "sha256": "c50e6c5761b91052b56670c607bf18379e47837fd074600ff7a501d14e5c5f23"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-gpu/result.json",
+    "sha256": "c51728d1e414f23c91dc288a891dc43e049637d7f243702109b0d3c7a9f49873"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-gpu-guard.json",
+    "sha256": "d385e1b72749d0d978f164df5e2f463b515d02bd2a04b0550831d6ab1ffff261"
+  },
+  "candidate_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/result.json",
+    "sha256": "cc34445e9f7e82cd2eed7f5e31f548391d0ba1adf6df94c5336b50700376d515"
+  },
+  "samples": [
+    {
+      "control": 0,
+      "epsilon": 3e-06,
+      "passing_groups": 12,
+      "remainder_norm": 3.437196669493387e-09,
+      "order": null,
+      "adjacent_pair_resolved": false
+    },
+    {
+      "control": 0,
+      "epsilon": 1e-06,
+      "passing_groups": 12,
+      "remainder_norm": 3.841587754533103e-10,
+      "order": 1.9946577825592071,
+      "adjacent_pair_resolved": true
+    },
+    {
+      "control": 2,
+      "epsilon": 3e-06,
+      "passing_groups": 10,
+      "remainder_norm": 6.422584872707932e-10,
+      "order": null,
+      "adjacent_pair_resolved": false
+    },
+    {
+      "control": 2,
+      "epsilon": 1e-06,
+      "passing_groups": 9,
+      "remainder_norm": 8.384753819929999e-11,
+      "order": null,
+      "adjacent_pair_resolved": false
+    },
+    {
+      "control": 2,
+      "epsilon": 3e-07,
+      "passing_groups": 9,
+      "remainder_norm": 2.1636781818909296e-11,
+      "order": null,
+      "adjacent_pair_resolved": false
+    }
+  ],
+  "weak_early_North_Atlantic_wind_groups": [
+    {
+      "epsilon": 3e-06,
+      "first_two_group_derivative_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05
+      ],
+      "first_two_group_errors": [
+        1.7237266981529255e-07,
+        5.149814430047669e-07
+      ],
+      "first_two_group_error_times_epsilon": [
+        5.171180094458777e-13,
+        1.5449443290143006e-12
+      ],
+      "first_two_fixed_thresholds": [
+        7.18305084755137e-08,
+        3.425530086916567e-08
+      ]
+    },
+    {
+      "epsilon": 1e-06,
+      "first_two_group_derivative_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05
+      ],
+      "first_two_group_errors": [
+        6.994697814260634e-07,
+        8.137659177049206e-07
+      ],
+      "first_two_group_error_times_epsilon": [
+        6.994697814260634e-13,
+        8.137659177049205e-13
+      ],
+      "first_two_fixed_thresholds": [
+        7.18305084755137e-08,
+        3.425530086916567e-08
+      ]
+    },
+    {
+      "epsilon": 3e-07,
+      "first_two_group_derivative_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05
+      ],
+      "first_two_group_errors": [
+        1.923316976137339e-06,
+        1.9688855922079133e-06
+      ],
+      "first_two_group_error_times_epsilon": [
+        5.769950928412016e-13,
+        5.90665677662374e-13
+      ],
+      "first_two_fixed_thresholds": [
+        7.18305084755137e-08,
+        3.425530086916567e-08
+      ]
+    }
+  ],
+  "isopycnal_gate_passed": true,
+  "tiny_wind_gate_passed": false,
+  "original_criteria_preserved": true,
+  "new_ocean_steps": 0,
+  "decision": "The selected isopycnal pair passes. Tiny wind differences fail fixed per-group thresholds where early North Atlantic derivative signals are weak and error-times-amplitude is approximately an evaluation floor. Test only the already original-declared0.003/0.001 wind pair in a new bounded continuation using the saved full products. No noise/prior reduction, fitting, source adoption or native reverse admission follows yet."
+}

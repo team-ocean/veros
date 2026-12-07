@@ -1,0 +1,151 @@
+F
+=================================== FAILURES ===================================
+_ test_annual_geometry_reference_uses_native_year_and_resolved_products[seasonal] _
+test/adjusted_geometry_reference_test.py:147: in test_annual_geometry_reference_uses_native_year_and_resolved_products
+    value = objective(point)
+            ^^^^^^^^^^^^^^^^
+test/adjusted_geometry_reference_test.py:142: in objective
+    return ocean.prepared.grid_reference_error(
+veros/integration.py:530: in grid_reference_error
+    return builder(
+test/adjusted_geometry_reference_test.py:136: in <lambda>
+    ocean.sim.build_grid_reference = lambda carry, **kwargs: evaluate(ocean, carry, **kwargs)
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+benchmarks/ad_demos/geometry_reference.py:277: in evaluate
+    values = engine.forward(point, seed) if response == "statistics" and forward else engine.transformed(point)(point)
+                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+benchmarks/ad_demos/adjusted_geometry_reference.py:135: in values
+    coarse_result = self.adjusted(self.coarse, carry, parameters, 1)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+benchmarks/ad_demos/adjusted_geometry_reference.py:80: in adjusted
+    return model.periodic_response(
+veros/integration.py:385: in periodic_response
+    return response(
+veros/ocean_response.py:707: in response
+    diagnostic_values = jax.pure_callback(
+env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py:386: in pure_callback
+    out_flat = pure_callback_p.bind(
+env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py:731: in bind
+    return self.bind_with_trace(prev_trace, args, avals, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py:739: in bind_with_trace
+    return trace.process_primitive(self, args, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py:1320: in process_primitive
+    return primitive.impl(*args, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py:88: in apply_primitive
+    outs = fun(*args)
+           ^^^^^^^^^^
+E   jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+E     File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/adjusted_geometry_annual_direct_map_preflight.py", line 47, in <module>
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 201, in main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 229, in _main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 377, in pytest_cmdline_main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 330, in wrap_session
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 384, in _main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 408, in pytest_runtestloop
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 118, in pytest_runtest_protocol
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 139, in runtestprotocol
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 249, in call_and_report
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 361, in from_call
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 250, in <lambda>
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 184, in pytest_runtest_call
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 1707, in runtest
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 167, in pytest_pyfunc_call
+E     File "/home/dion/codes/veros/test/adjusted_geometry_reference_test.py", line 147, in test_annual_geometry_reference_uses_native_year_and_resolved_products
+E     File "/home/dion/codes/veros/test/adjusted_geometry_reference_test.py", line 142, in objective
+E     File "/home/dion/codes/veros/veros/integration.py", line 530, in grid_reference_error
+E     File "/home/dion/codes/veros/test/adjusted_geometry_reference_test.py", line 136, in <lambda>
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_reference.py", line 277, in evaluate
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_geometry_reference.py", line 135, in values
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_geometry_reference.py", line 80, in adjusted
+E     File "/home/dion/codes/veros/veros/integration.py", line 385, in periodic_response
+E     File "/home/dion/codes/veros/veros/ocean_response.py", line 707, in response
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+E     File "/home/dion/codes/veros/veros/backend.py", line 84, in callback
+E     File "/home/dion/codes/veros/veros/ocean_response.py", line 708, in <lambda>
+E     File "/home/dion/codes/veros/veros/adjustment.py", line 275, in diagnostics
+E     File "/home/dion/codes/veros/veros/adjustment.py", line 185, in stability
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1438, in eigs
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 852, in iterate
+E   ArpackError: ARPACK error -9999: Could not build an Arnoldi factorization. IPARAM(5) returns the size of the current Arnoldi factorization. The user is advised to check that enough workspace and array storage has been allocated.
+E   --------------------
+E   For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+------------------------------ Captured log call -------------------------------
+ERROR    jax._src.callback:callback.py:95 jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/backend.py", line 84, in callback
+    return function(*(jax.device_put(value, device) for value in args))
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 708, in <lambda>
+    device_callback(lambda u: np.asarray([engine.diagnostics(u)[name] for name in metrics], dtype=u.dtype), device),
+                                          ~~~~~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 275, in diagnostics
+    radius, error = self.stability(state, inputs) if result["converged"] else (float("inf"), float("inf"))
+                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 176, in stability
+    values, vectors = eigs(
+                      ~~~~^
+        operator,
+        ^^^^^^^^^
+    ...<5 lines>...
+        v0=np.random.default_rng(19).normal(size=state.size),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1438, in eigs
+    params.iterate()
+    ~~~~~~~~~~~~~~^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 852, in iterate
+    raise ArpackError(info=self.arpack_dict['info'],
+                      infodict=self.iterate_infodict)
+scipy.sparse.linalg._eigen.arpack.arpack.ArpackError: ARPACK error -9999: Could not build an Arnoldi factorization. IPARAM(5) returns the size of the current Arnoldi factorization. The user is advised to check that enough workspace and array storage has been allocated.
+=========================== short test summary info ============================
+FAILED test/adjusted_geometry_reference_test.py::test_annual_geometry_reference_uses_native_year_and_resolved_products[seasonal]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 17.99s
+ ** On entry to DLASCL parameter number  4 had an illegal value
+ ** On entry to DLASCL parameter number  4 had an illegal value

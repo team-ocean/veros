@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_advection_footprint_v1.py",
+    "sha256": "4ac93e65f62980f7cd196d4e4a2bd8f3101c36ec62bd5f46999375eeeb9e0cfe"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "directional_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v2.json",
+    "sha256": "70ba2d9abdbed99dc2ef68e69fd1aa678015f9e56d390a5dc091308e350b7720"
+  },
+  "directional_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_directional_advection_v2.py",
+    "sha256": "13d26241c54549f180770e5dbe86c0d8eee9fa9ddf47e22f27ce9ded3fdeb7fb"
+  },
+  "operator_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-operator-v1.json",
+    "sha256": "5c4026be69784a017638c16d21c403cc9ec87044831b7d000e3925dd6f28a816"
+  },
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "question": "Does different normal dual-volume footprint account for most of the same-field momentum-advection discrepancy?",
+  "hypothesis": "The expected narrow/wide footprint accounts for most of the97.1%same-field contribution, as a spatial-support effect rather than an algebraic inconsistency.",
+  "alternative": "The common-footprint remainder remains large, requiring nonlinear flux interpolation/covariance and geometry analysis.",
+  "physics": "Same retained192stepfine trajectory. Exact overlap ofcoarseUdualbox withthreefineUdualboxes yields1/4,1/2,1/4normalweights. Requireidenticaloccupiedverticalslab overthethreefaces and unchangedtransversearea mapping. This evaluates savednativefineforce samples on a declaredcoarse footprint, not a newtrajectory.",
+  "response": "All192ABweighted same-field operator differences split into narrow-vs-common footprint and common-footprint remainder for each direction. Fullwindow signedprojections withcancellations explicit.",
+  "criteria": "Original1e-10/1e-12identities,1e-10/1e-11cumulativeclosure,1e-8projectionclosure; exactgeometryoverlapandsharedverticalslab. Original10%criteriaunchanged.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_steps": 192,
+    "maximum_archive_bytes": 20000000
+  },
+  "cost_basis": "Previous192stepoperator mapping3.315guardeds/182.53MiB. Threefinefaceadvection evaluationsperstep withno dense solves ormodelcompilation;retain60s/1000MiBcap.",
+  "stop_rule": "Stop on provenance, overlap/slab or identity failure. Ifnormalfootprintdominates, quantifyitsnative operator supportbefore anychange; iflargecommonfootprintremainder persists, investigateproduct interpolation/covariance. Do not adoptfilteredforces, inferabug, or startanotherfinerladder."
+}

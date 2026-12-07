@@ -1,0 +1,255 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/ten_year_checkpoint_cost_audit.py",
+    "sha256": "2e6fa991d3aaa7692b8d2668ece8c66c754f49105dfc42f2b08c9f8664ead025"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-diffusion-ten-year-adjoint/result.json",
+    "sha256": "195b1764b843e0a7884de6a60bebd07abeb5e7bed2b2398967b62e8b23c0db16"
+  },
+  "checkpoint_source_sha256": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+  "state_bytes": 63137048,
+  "rows": [
+    {
+      "kind": "binomial",
+      "ram_capacity": 8,
+      "disk_interval": null,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 5340,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 8,
+        "disk": 0
+      },
+      "operations": {
+        "ram": {
+          "saves": 759,
+          "restores": 1505
+        },
+        "disk": {
+          "saves": 0,
+          "restores": 0
+        }
+      },
+      "ten_year_recomputed_steps": 16020,
+      "peak_ram_payload_mib": 481.69744873046875,
+      "peak_disk_payload_mib": 0.0,
+      "disk_saved_payload_mib": 0.0,
+      "disk_restored_payload_mib": 0.0,
+      "estimated_process_peak_mib": 4642.595520019531
+    },
+    {
+      "kind": "binomial",
+      "ram_capacity": 16,
+      "disk_interval": null,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 4275,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 16,
+        "disk": 0
+      },
+      "operations": {
+        "ram": {
+          "saves": 1023,
+          "restores": 1359
+        },
+        "disk": {
+          "saves": 0,
+          "restores": 0
+        }
+      },
+      "ten_year_recomputed_steps": 12825,
+      "peak_ram_payload_mib": 963.3948974609375,
+      "peak_disk_payload_mib": 0.0,
+      "disk_saved_payload_mib": 0.0,
+      "disk_restored_payload_mib": 0.0,
+      "estimated_process_peak_mib": 5124.29296875
+    },
+    {
+      "kind": "binomial",
+      "ram_capacity": 32,
+      "disk_interval": null,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 3398,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 32,
+        "disk": 0
+      },
+      "operations": {
+        "ram": {
+          "saves": 1132,
+          "restores": 1266
+        },
+        "disk": {
+          "saves": 0,
+          "restores": 0
+        }
+      },
+      "ten_year_recomputed_steps": 10194,
+      "peak_ram_payload_mib": 1926.789794921875,
+      "peak_disk_payload_mib": 0.0,
+      "disk_saved_payload_mib": 0.0,
+      "disk_restored_payload_mib": 0.0,
+      "estimated_process_peak_mib": 6087.6878662109375
+    },
+    {
+      "kind": "binomial",
+      "ram_capacity": 64,
+      "disk_interval": null,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 2377,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 64,
+        "disk": 0
+      },
+      "operations": {
+        "ram": {
+          "saves": 1178,
+          "restores": 1222
+        },
+        "disk": {
+          "saves": 0,
+          "restores": 0
+        }
+      },
+      "ten_year_recomputed_steps": 7131,
+      "peak_ram_payload_mib": 3853.57958984375,
+      "peak_disk_payload_mib": 0.0,
+      "disk_saved_payload_mib": 0.0,
+      "disk_restored_payload_mib": 0.0,
+      "estimated_process_peak_mib": 8014.4776611328125
+    },
+    {
+      "kind": "binomial",
+      "ram_capacity": 96,
+      "disk_interval": null,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 2370,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 96,
+        "disk": 0
+      },
+      "operations": {
+        "ram": {
+          "saves": 1187,
+          "restores": 1213
+        },
+        "disk": {
+          "saves": 0,
+          "restores": 0
+        }
+      },
+      "ten_year_recomputed_steps": 7110,
+      "peak_ram_payload_mib": 5780.369384765625,
+      "peak_disk_payload_mib": 0.0,
+      "disk_saved_payload_mib": 0.0,
+      "disk_restored_payload_mib": 0.0,
+      "estimated_process_peak_mib": 9941.267456054688
+    },
+    {
+      "kind": "periodic_disk",
+      "ram_capacity": 16,
+      "disk_interval": 120,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 3351,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 16,
+        "disk": 10
+      },
+      "operations": {
+        "ram": {
+          "saves": 1110,
+          "restores": 1260
+        },
+        "disk": {
+          "saves": 10,
+          "restores": 29
+        }
+      },
+      "ten_year_recomputed_steps": 10053,
+      "peak_ram_payload_mib": 963.3948974609375,
+      "peak_disk_payload_mib": 602.1218109130859,
+      "disk_saved_payload_mib": 1806.3654327392578,
+      "disk_restored_payload_mib": 5238.459754943848
+    },
+    {
+      "kind": "periodic_disk",
+      "ram_capacity": 16,
+      "disk_interval": 60,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 3281,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 16,
+        "disk": 20
+      },
+      "operations": {
+        "ram": {
+          "saves": 1120,
+          "restores": 1220
+        },
+        "disk": {
+          "saves": 20,
+          "restores": 59
+        }
+      },
+      "ten_year_recomputed_steps": 9843,
+      "peak_ram_payload_mib": 963.3948974609375,
+      "peak_disk_payload_mib": 1204.2436218261719,
+      "disk_saved_payload_mib": 3612.7308654785156,
+      "disk_restored_payload_mib": 10657.556053161621
+    },
+    {
+      "kind": "periodic_disk",
+      "ram_capacity": 16,
+      "disk_interval": 30,
+      "statistics": {
+        "forward_steps": 1200,
+        "recomputed_steps": 3011,
+        "reverse_steps": 1200
+      },
+      "peak_slots": {
+        "ram": 16,
+        "disk": 40
+      },
+      "operations": {
+        "ram": {
+          "saves": 1120,
+          "restores": 1160
+        },
+        "disk": {
+          "saves": 40,
+          "restores": 119
+        }
+      },
+      "ten_year_recomputed_steps": 9033,
+      "peak_ram_payload_mib": 963.3948974609375,
+      "peak_disk_payload_mib": 2408.4872436523438,
+      "disk_saved_payload_mib": 7225.461730957031,
+      "disk_restored_payload_mib": 21495.748649597168
+    }
+  ],
+  "ocean_steps": 0,
+  "seconds": 0.05968182299693581,
+  "scope": "Validated schedule actions and exact raw checkpoint payloads for three 1200-day reverse segments. Process peak estimates add payload changes to the measured 16-slot worker and are not native memory measurements. No wall-time speedup, disk bandwidth or forward-Jacobian advantage is assumed."
+}

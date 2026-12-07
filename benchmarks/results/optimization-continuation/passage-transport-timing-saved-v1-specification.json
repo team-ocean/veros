@@ -1,0 +1,11 @@
+{
+  "commitment": "G3",
+  "question": "Can different timing alone explain the simultaneous coarse-fine eastward, westward and paired transport discrepancies in the saved fixed-density passage?",
+  "history_verification": {"path": "passage-transport-history-v1-verification.json", "sha256": "c48bb1e7ce7dd7c95ced5feb5b75bdd980b024b073fb8dc88fb9e892a9f5ca33"},
+  "producer_sha256": "5b436413ba519905f88f31c1c180e8b8b93343eb14391bf1de6dd252326d5e52",
+  "comparison_fraction": 0.1,
+  "method": "Reconstruct both native flux histories from velocity, depth and face width, including the saved coarse initial state. Interpolate each coarse cell flux linearly between snapshots. Rebuild eastward, westward and paired transports continuously by splitting each interval at cell zero crossings and at every paired-flux branch change. For each defined fine observation, solve the exact interval inequalities for a simultaneous 10 percent match using any archived coarse time. Enumerate intersections of signed relative errors for the smallest endpoint discrepancy and independently bracket it with the interval test.",
+  "decision": "If any defined target has no admissible phase, a timing change within the saved interval cannot account for the differences at that comparison scale. If all targets have a phase, check whether those phases can be ordered and retain the need for independently predicted timing. The 10 percent scale is descriptive away from the original endpoint. Preserve all original same-time and coupled spatial decisions. Linear interpolation is a diagnostic of retained states.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0
+}

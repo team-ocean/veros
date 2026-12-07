@@ -1,0 +1,42 @@
+{
+  "status": "verified_native_prescribed_density_comparison",
+  "endpoint_passes": true,
+  "endpoint_relative_errors": [
+    0.00640338840964953,
+    0.006785954732003571,
+    0.006785954732003571
+  ],
+  "maximum_heldout_relative_error": 0.010848891540136857,
+  "heldout_pass_count": 96,
+  "heldout_hour_integrated_relative_errors": [
+    [
+      0.004135323236334163,
+      0.0039030931929637676,
+      0.000523976361653743
+    ],
+    [
+      0.0030844932543419696,
+      0.0032363240424600993,
+      0.0012434586571999915
+    ]
+  ],
+  "square_cpu_cuda_maximum_absolute_difference_sv": 2.2373338533394904e-14,
+  "original_coupled_gate_passes": false,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-cpu-v2/result.json",
+    "sha256": "851fed01ffc5dd9bc07d9ac0e18c65170c2962de790f5fff3f9243dec6f2378a"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-cpu-v2-guard.json",
+    "sha256": "86fde614388f0bb9ff1d0b4a06ebe4eb252a602291afe3afa158776957ba914d"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_cpu_v2_verify.py",
+    "sha256": "863ef77b9191b68a2fa2b86e8fc8f862b7b36330f86179d1e09bca0e7f8d6ad2"
+  },
+  "ordinary_steps": 384,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "guarded_seconds": 30.121745493999697,
+  "host_seconds": 0.09863504299937631
+}

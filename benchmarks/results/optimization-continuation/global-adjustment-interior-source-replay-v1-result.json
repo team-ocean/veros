@@ -1,0 +1,209 @@
+{
+  "status": "verified_cpu_source_observations",
+  "ordinary_steps": 1,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-interior-source-replay-v1-specification.json",
+    "sha256": "58988373669ba6bbc06f0ab8ae1667d1cc6d119fa1c08c3982a25f3671b9da04"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_interior_source_replay_v1.py",
+    "sha256": "30c3185a2680247f4a1124178d5b11a8242709ce175a75bd2e0d002901f465c6"
+  },
+  "observer": {
+    "original": {
+      "path": "/tmp/veros-interior-source-dk9jpqeg/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    "observer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-interior-source-replay-v1/observed_integrate_tke.py",
+      "sha256": "c78fb4854960ab5e466af243cc8c452ad2337c9385ffd15b399be9006a3830ab"
+    },
+    "restored_AST_identical": true,
+    "observed_payload_limit": 150000
+  },
+  "columns": [
+    [
+      23,
+      23
+    ],
+    [
+      33,
+      11
+    ],
+    [
+      14,
+      26
+    ],
+    [
+      14,
+      25
+    ],
+    [
+      23,
+      22
+    ],
+    [
+      26,
+      18
+    ],
+    [
+      24,
+      20
+    ],
+    [
+      27,
+      21
+    ],
+    [
+      33,
+      19
+    ],
+    [
+      31,
+      19
+    ],
+    [
+      43,
+      18
+    ],
+    [
+      42,
+      18
+    ],
+    [
+      63,
+      24
+    ],
+    [
+      66,
+      20
+    ],
+    [
+      64,
+      24
+    ]
+  ],
+  "pairs": [
+    {
+      "deficit": [
+        14,
+        26
+      ],
+      "positive_stock_control": [
+        14,
+        25
+      ],
+      "wrapped_squared_index_distance": 1
+    },
+    {
+      "deficit": [
+        23,
+        22
+      ],
+      "positive_stock_control": [
+        26,
+        18
+      ],
+      "wrapped_squared_index_distance": 25
+    },
+    {
+      "deficit": [
+        24,
+        20
+      ],
+      "positive_stock_control": [
+        27,
+        21
+      ],
+      "wrapped_squared_index_distance": 10
+    },
+    {
+      "deficit": [
+        33,
+        19
+      ],
+      "positive_stock_control": [
+        31,
+        19
+      ],
+      "wrapped_squared_index_distance": 4
+    },
+    {
+      "deficit": [
+        43,
+        18
+      ],
+      "positive_stock_control": [
+        42,
+        18
+      ],
+      "wrapped_squared_index_distance": 1
+    },
+    {
+      "deficit": [
+        63,
+        24
+      ],
+      "positive_stock_control": [
+        66,
+        20
+      ],
+      "wrapped_squared_index_distance": 25
+    },
+    {
+      "deficit": [
+        64,
+        24
+      ],
+      "positive_stock_control": [
+        66,
+        20
+      ],
+      "wrapped_squared_index_distance": 20
+    }
+  ],
+  "input_projection": {
+    "negative_coordinates_replaced": 28156,
+    "correction_linf": 15.415545203095922,
+    "extent": [
+      1684800,
+      1846800
+    ]
+  },
+  "payload": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-interior-source-replay-v1/implicit-columns.npz",
+    "sha256": "fd7fe6e4504d9529cd5cc79c76b2e62dfc4a761685528be71d0ff8c65de8bde1"
+  },
+  "cpu_gpu_column_absolute_errors": {
+    "K_diss_bot": 0.0,
+    "K_diss_v": 6.462348535570529e-27,
+    "P_diss_adv": 5.86781247029804e-22,
+    "P_diss_nonlin": 5.104221367335026e-22,
+    "P_diss_v": 9.082443125832244e-22,
+    "a": 0.0,
+    "b": 4.618527782440651e-14,
+    "b_edge": 4.618527782440651e-14,
+    "c": 0.0,
+    "eke_diss_iw": 1.737079286361358e-23,
+    "eke_diss_tke": 0.0,
+    "forcing": 9.975798187389514e-22,
+    "input_tke": 0.0,
+    "kappaM": 0.0,
+    "mxl": 6.439293542825908e-15,
+    "nominal_width": 0.0,
+    "rhs": 1.7974039140736253e-18,
+    "solution": 1.3179832659276913e-18,
+    "sqrttke": 0.0,
+    "surface_forcing": 2.6469779601696886e-23,
+    "width": 0.0
+  },
+  "scaled_cpu_gpu_map_maximum_difference": 9.438405612627321e-11,
+  "resource_budget": {
+    "timeout_seconds": 300,
+    "process_memory_mib": 3200,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2047.00390625,
+    "seconds": 29.301950883993413
+  }
+}

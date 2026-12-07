@@ -1,0 +1,57 @@
+{
+  "status": "specified",
+  "question": "Does exact conservative constant-offset decomposition improve native-source T/S advection arithmetic at an archived annual input?",
+  "hypothesis": "Transporting absolute~35salinity multiplies its large offset by face velocities before cancelling adjacent fluxes. Separating the anomaly flux and retaining c*A(ones) can reduce this roundoff without dropping continuity or changing idealSuperbee equations.",
+  "competing_explanation": "Unit-field continuity arithmetic, limiter rounding or other state updates dominate, so this decomposition does not improve the local source arithmetic sufficiently.",
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "wind_conditioning": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-verification.json",
+    "sha256": "4a0929bf24fbde785aabb7fe9dc49741af40f0d64d1d00dc475397317534c84f"
+  },
+  "wind_saved_projection": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/result.json",
+    "sha256": "cdbfe196cddde4030f697a90a1b21755de968f914ae77b3ecf108e7ffb110d59"
+  },
+  "override": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_advection_centering_override_v1.py",
+    "sha256": "eed802206bf1f116f16b43b3f2f33c876d35c565a234466ae0dd93b998cb2ea3"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_advection_centering_preflight_v1.py",
+    "sha256": "4084a757976f04538eac3e14b9b11e65ec4a004cf63a4d870932ca949ed73405"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_advection_centering_preflight_v1_guard.py",
+    "sha256": "93729a0307c35f8b049330429997569e410bdd4161ab2ca4dd89f7928f391997"
+  },
+  "frame": "Complete original native inputs immediately beforeday250;baseline and actual\u00b11e-6 vertical-mixing pair. They are archived local precision basepoints, not fresh increment-candidate/wind trajectories.",
+  "origins": {
+    "temp": 10.0,
+    "salt": 35.0
+  },
+  "translation": "A(q-c)+c*A(ones), with global scalar subtraction and ones overeveryallocatedwet/dry/haloentry. No wet-mask replacement, no divergence cancellation, no concentration/free-surface policy change.",
+  "source_audit": "Change only dtr assignment in advect_temperature and advect_salinity. Restoring it must restore complete AST. advect_tracer and direct enthalpy-advection function objects remain identical when installed.",
+  "reference": "Independent longdouble conservative face flux and divergence implementation on exact savedbinary64inputs, reproducing original Superbee limiterepsilon/sign/CFL and allwetboundaryconventions. Native-source NumPy64 operator is the measured candidate; no nativecompiledintermediateidentity asserted.",
+  "checks": [
+    "Record original and candidate errors against longdouble for3labels\u00d72tracers withSuperbee plusbaseline2ndorder controls. Admit a prospective salinity arithmetic gain only ifall3savedS tendencies improveL2atleast2fold;retainfailures.",
+    "Require extended original/centeredtranslation identity within512extendedULPs timesgrosslocalfluxscale.",
+    "Globallyconstant allocatedtracer must equalc timesfullunitresponse bitwise, preserving local continuity residual.",
+    "Archive original/centered maskedgradient and limiter/epsilonbranch metadata;changesremain numericalrisks forlaternativeproduct validation.",
+    "Evaluate centered velocity-scale FD at3e-6/1e-6 againstindependentanalyticfixed-signSuperbeevelocityderivative;thisisnotawindresponsegate."
+  ],
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "source_operator_calls": 80,
+    "independent_reference_calls": 32,
+    "maximum_npz_bytes": 100663296,
+    "model_steps": 0,
+    "AD_calls": 0,
+    "GPU_jobs": 0
+  },
+  "stopping_rule": "SerialCPUonlyafterrootreleasedslot. Stop hash/AST/nonfinite/shape/identity/resource failure, preserveeveryattempt. Noannualrun, fit, thresholdrelaxation, physics freeze orproductionadoption follows fromsourcepreflightalone."
+}

@@ -1,0 +1,174 @@
+{
+  "status": "verified_saved_subset_and_retained_Taylor_failure",
+  "producer": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/verify_native_conditional_saved.py",
+    "sha256": "5801a13594d35aaea9b9b4ce3efde56c725561cb7ab7de8eafeae154570f6b55"
+  },
+  "cases": [
+    {
+      "label": "coupled64",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v3-cpu/result.json",
+        "sha256": "c0bfa527c51a5b6d7dfdb3ef69a672b0b90ef8dbd4c417a8cf807d2fd5092a40"
+      },
+      "complete_cotangents_finite": true,
+      "transpose_error": 1.4084404289940402e-20,
+      "independent_contraction_error": 7.056264215383603e-21,
+      "JVP_reference_error_to_tolerance": [
+        1.4293983973086065e-13,
+        1.5758610178072547e-13,
+        1.9530293017252042e-13,
+        6.139711027409686e-14
+      ],
+      "maximum_bank_relative_error": 5.919462612142673e-16,
+      "grouped_FD": [
+        {
+          "epsilon": 0.001,
+          "error_to_tolerance": [
+            2.738595400060134e-07,
+            8.637483227399369e-07,
+            9.623821874535056e-07,
+            2.2684314892209846e-07
+          ]
+        },
+        {
+          "epsilon": 0.0003,
+          "error_to_tolerance": [
+            1.4541822349008747e-06,
+            2.9884301802587333e-06,
+            2.6966432472816664e-06,
+            9.491401909394493e-07
+          ]
+        }
+      ],
+      "Taylor_orders": [
+        3.6785575838751585,
+        -1.2714068486039434
+      ],
+      "native_Taylor_passed": false,
+      "FD": [
+        {
+          "epsilon": 0.001,
+          "sign": -1,
+          "remainder_J": 0.00011843432544078603,
+          "prediction_error_fraction": 3.3029069540344475e-08
+        },
+        {
+          "epsilon": 0.001,
+          "sign": 1,
+          "remainder_J": 2.0682915464975693e-05,
+          "prediction_error_fraction": 5.768069777467502e-09
+        },
+        {
+          "epsilon": 0.0003,
+          "sign": -1,
+          "remainder_J": 1.4126611995735061e-06,
+          "prediction_error_fraction": 1.3132140203443515e-09
+        },
+        {
+          "epsilon": 0.0003,
+          "sign": 1,
+          "remainder_J": 9.55879999446907e-05,
+          "prediction_error_fraction": 8.885888685973728e-08
+        }
+      ]
+    },
+    {
+      "label": "release",
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-release-products-v1-cpu/result.json",
+        "sha256": "b8058a21e5c30d8ef271e689fed493086c0c31461f6d18a5b7f5e52d1063b417"
+      },
+      "complete_cotangents_finite": true,
+      "transpose_error": 9.47525929516791e-12,
+      "independent_contraction_error": 1.6299581236594663e-07,
+      "JVP_reference_error_to_tolerance": [
+        3.1837012213578454e-06,
+        1.3580183455963598e-06,
+        0.00037450184063966987,
+        0.00020469613809809202
+      ],
+      "maximum_bank_relative_error": 7.40634560608239e-16,
+      "grouped_FD": [
+        {
+          "epsilon": 0.001,
+          "error_to_tolerance": [
+            1.0442866678429877e-05,
+            0.00106342734187754,
+            0.006725286509185589,
+            0.0005832658220945404
+          ]
+        },
+        {
+          "epsilon": 0.0003,
+          "error_to_tolerance": [
+            3.838181390386691e-06,
+            9.447179016197772e-05,
+            0.0002643501660692514,
+            0.00013384952409262407
+          ]
+        }
+      ],
+      "Taylor_orders": [
+        2.000592507051538,
+        1.9994077456964545
+      ],
+      "native_Taylor_passed": true,
+      "FD": [
+        {
+          "epsilon": 0.001,
+          "sign": -1,
+          "remainder_J": 7.3205254444122245e-09,
+          "prediction_error_fraction": 0.016401742451569244
+        },
+        {
+          "epsilon": 0.001,
+          "sign": 1,
+          "remainder_J": 7.308518703201629e-09,
+          "prediction_error_fraction": 0.016374841175354277
+        },
+        {
+          "epsilon": 0.0003,
+          "sign": -1,
+          "remainder_J": 6.58377460727794e-10,
+          "prediction_error_fraction": 0.00491701387137357
+        },
+        {
+          "epsilon": 0.0003,
+          "sign": 1,
+          "remainder_J": 6.58235876394029e-10,
+          "prediction_error_fraction": 0.0049159564655925116
+        }
+      ]
+    }
+  ],
+  "native_calls": 0,
+  "AD_calls": 0,
+  "precision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-precision-v1-cpu/result.json",
+    "sha256": "64bfcdffad797b4e0fbe1856ef17e8365278e3ceea82e729f963640e72eadbcd"
+  },
+  "precision_Taylor_orders": [
+    {
+      "steps": 32,
+      "sign": -1,
+      "order": 2.03676589235184
+    },
+    {
+      "steps": 32,
+      "sign": 1,
+      "order": 1.973728004127801
+    },
+    {
+      "steps": 64,
+      "sign": -1,
+      "order": 2.0302853919256347
+    },
+    {
+      "steps": 64,
+      "sign": 1,
+      "order": 2.0496611906168947
+    }
+  ],
+  "decision": "Original native coupled conditional Taylor failure confirmed, despite correct reference sensitivities and ordinary differences. Extended precision resolves order two on the unchanged linear input ray, supporting a rounding floor. Analytic cap-release sensitivity, complete contraction, energy balance and original finite response criteria independently verify. No outer root/full ocean gate cleared."
+}

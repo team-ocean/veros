@@ -1,0 +1,55 @@
+{
+  "status": "physical_native_JVP_verified_strict_error_trace_parity_not_met",
+  "producer": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/verify_native_full_jvp_saved_v2.py",
+    "sha256": "22553325afff44b784fbc62a9c02cbc15253cbf72b3a559489a58a20ed7419d8"
+  },
+  "raw_experiment": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-jvp-v2-cpu/result.json",
+    "sha256": "9d53c6eb2d8d83d50ba8d4265bf1845c9d5fafba8dc386bc3c4f16b2be596727"
+  },
+  "native_calls": 0,
+  "AD_calls": 0,
+  "strict_generic_primal_parity_passed": false,
+  "strict_mismatched_fields": [
+    "research_capped_trace"
+  ],
+  "physical_primal_fields_within_original_tolerances": 172,
+  "complete_floating_tangents_finite": 161,
+  "reference_group_error_to_tolerance": {
+    "kappaM": 3.1460268749340153e-12,
+    "tke": 1.87939485462618e-13,
+    "research_capped_mean_energy": 2.1758693507486003e-13,
+    "research_capped_mean_kappa": 3.1328169406785782e-12,
+    "research_capped_mean_heat": 1.0478183845100575e-12,
+    "temp": 1.8457002784425874e-11,
+    "salt": 5.231261857490786e-09,
+    "research_capped_stage_u": 9.016949147031792e-14,
+    "K_diss_v": 1.7059414454516357e-13,
+    "research_capped_nmid": 9.122929546930696e-13
+  },
+  "physical_work_derivative_J": 3585760.2738739126,
+  "independent_work_derivative_J": 3585760.2738739136,
+  "implicit_tangent_residual": 6.247230077176641e-16,
+  "directional_energy_residual_J": 9.459285138291307e-06,
+  "original_directional_energy_bound_J": 0.001033688721742277,
+  "controller": {
+    "time_step_acceptance_minimum_status_columns_bitwise_exact": [
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    "accepted": 32,
+    "rejected": 0,
+    "error_estimate_maximum_absolute_difference": 1.2138015442182083e-09,
+    "maximum_error_estimate": 2.263846918074504e-06,
+    "acceptance_threshold": 1.0,
+    "maximum_step_growth_threshold": 0.4304672100000001,
+    "error_to_growth_threshold_fraction": 5.259046137508368e-06,
+    "original_time_and_error_tolerances": "unchanged"
+  },
+  "decision": "The original strictgeneric173fieldparityexperiment remains failed onlyfor the extra normalizedRKerror-estimatediagnostic. Every physicalfield meets originaltolerances,allfloatingtangentsarefinite,andindependentphysicalcirculationsensitivity/root/energychecks pass. Exactlyidenticalacceptedtimes/sizes/decisionsanderrornormswellbelowtheoriginalstep-growth/rejectionthresholdsverifythephysicaladaptivepath. No error-trace value/tangentaccuracyorcompleteprimalbitwiseclaim. Proceedonlywiththephysicalmixingobjective andcompleteinputcotangents; retainfullcapturesand thislimitation.",
+  "scope": "One originalcirculationdirection,onecomplete native64x2x4step,normalcompilation. No changedphysicalcriteria,ADgraph,adaptation,detachment or nativecalls. OriginalconditionalTaylor/physics/time/adoptionlimits remain."
+}

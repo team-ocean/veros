@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-10-26T21:59:24.696540+00:00",
+  "hypothesis": "An identity barrier separating the two directional K33 sums from their final combination repairs native coefficient replay without callbacks or disabling backend optimization.",
+  "why_new": "The bitwise-replaying transpose observer locates wrong effective Redi matrices and one-in-four-lane changes. Observing K33 together with both directional sums changes all gradient fields to the backend-opt0 result and supplies ordinary K33 bitwise, so that observer cannot retrospectively attribute the failure. A sum boundary is the smallest newly motivated callback-free candidate.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_step_redi_sum_barrier_gpu.py",
+    "sha256": "13e95e747e5a1d9f69eb40dc715b324639caf0445a61617bcd1883b49a72678f"
+  },
+  "criteria": {
+    "all_124_ordinary_fields_bitwise": true,
+    "all_124_tangent_fields_bitwise": true,
+    "native_full_transpose_rtol": 1e-05,
+    "native_full_transpose_atol": 1e-09,
+    "all_21_active_input_rays": true,
+    "independent_history_and_salt_entry_references": true,
+    "original_compiler_flags": true
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_ordinary_calls": 1,
+    "maximum_jvp_calls": 1,
+    "maximum_reverse_calls": 1,
+    "previous_redi_observer_seconds": 155.14,
+    "previous_redi_observer_peak_mib": 2192
+  },
+  "stopping_rule": "Stop at source incompatibility, resource guard or completed comparison. Reject the candidate on failed native primal, tangent or reverse gates. Require independent AST verification and checkpoint/objective validation before production adoption. No tolerance changes.",
+  "completed_capability": false
+}

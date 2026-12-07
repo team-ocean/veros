@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_surface_boundary_decision_v1.py",
+    "sha256": "cd7577cc19737bd064d5ae99ffc5dc807d34c812ec5a845f8447cb188d30aa2f"
+  },
+  "native_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-v1-cpu/result.json",
+    "sha256": "c97ac26b05964ee6a412919445d707e33075333e034639a926562a6643bea2e0"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-saved-v1.json",
+    "sha256": "7297840af9bec618c6bed4eb35d72c89fff2a6272cea7d18abf21d45658795b3"
+  },
+  "global_source_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-work-funding-decision-v1.json",
+    "sha256": "1da14e53c91117fd111c264dcdc61dbc067d88d05ebd54de9cb5d43c97b4aaa2"
+  },
+  "finding": "For all six isolated native stable linear-EOS column compositions, exact finite PE change separates into internal mixing work plus prescribed tracer boundary PE input. The native surface buoyancy-work term equals that boundary input. A separate source-accounting candidate charges only interior work to TKE and records signed surface input explicitly. With zero interior mixing, candidate TKE and clipping are exactly zero for heating, cooling and zero forcing. Background deficits remain visible.",
+  "cases": [
+    {
+      "label": "no-mixing-zero",
+      "tracer_diffusivity": 0.0,
+      "surface_temperature_flux": 0.0,
+      "PE_change_J": 0.0,
+      "internal_work_J": 0.0,
+      "boundary_PE_input_J": 0.0,
+      "surface_diagnostic_J": 0.0,
+      "temperature_inventory_error": 0.0,
+      "legacy_remaining_TKE_J": 0.0,
+      "legacy_clipping_J": 0.0,
+      "candidate_remaining_TKE_J": 0.0,
+      "candidate_clipping_J": 0.0,
+      "legacy_explicit_boundary_budget_defect_J": 0.0,
+      "candidate_explicit_boundary_budget_defect_J": 0.0,
+      "maximum_tracer_error": 0.0,
+      "maximum_TKE_error": 0.0,
+      "legacy_minimum_TKE": 0.0,
+      "candidate_minimum_TKE": 0.0
+    },
+    {
+      "label": "no-mixing-heating",
+      "tracer_diffusivity": 0.0,
+      "surface_temperature_flux": 0.0001,
+      "PE_change_J": 966290964480.0366,
+      "internal_work_J": 0.0,
+      "boundary_PE_input_J": 966290964480.0,
+      "surface_diagnostic_J": 966290964480.0001,
+      "temperature_inventory_error": 0.0002725033740325067,
+      "legacy_remaining_TKE_J": -36233193.75488919,
+      "legacy_clipping_J": 966254731286.2452,
+      "candidate_remaining_TKE_J": 0.0,
+      "candidate_clipping_J": 0.0,
+      "legacy_explicit_boundary_budget_defect_J": -966290964479.9635,
+      "candidate_explicit_boundary_budget_defect_J": 0.03657186031341553,
+      "maximum_tracer_error": 0.0,
+      "maximum_TKE_error": 1.6543612251060553e-24,
+      "legacy_minimum_TKE": -1.1056871297300497e-08,
+      "candidate_minimum_TKE": 0.0
+    },
+    {
+      "label": "no-mixing-cooling",
+      "tracer_diffusivity": 0.0,
+      "surface_temperature_flux": -0.0001,
+      "PE_change_J": -966290964480.0366,
+      "internal_work_J": 0.0,
+      "boundary_PE_input_J": -966290964480.0,
+      "surface_diagnostic_J": -966290964480.0001,
+      "temperature_inventory_error": -0.0002725033740325067,
+      "legacy_remaining_TKE_J": 966290964480.0001,
+      "legacy_clipping_J": 0.0,
+      "candidate_remaining_TKE_J": 0.0,
+      "candidate_clipping_J": 0.0,
+      "legacy_explicit_boundary_budget_defect_J": 966290964479.9635,
+      "candidate_explicit_boundary_budget_defect_J": -0.03657186031341553,
+      "maximum_tracer_error": 0.0,
+      "maximum_TKE_error": 1.6543612251060553e-24,
+      "legacy_minimum_TKE": 0.0,
+      "candidate_minimum_TKE": 0.0
+    },
+    {
+      "label": "background-zero",
+      "tracer_diffusivity": 2e-05,
+      "surface_temperature_flux": 0.0,
+      "PE_change_J": 57977131776.58479,
+      "internal_work_J": 57977131751.102615,
+      "boundary_PE_input_J": 0.0,
+      "surface_diagnostic_J": 0.0,
+      "temperature_inventory_error": -0.01663521750905339,
+      "legacy_remaining_TKE_J": -57976044781.78268,
+      "legacy_clipping_J": 1086969.3199434953,
+      "candidate_remaining_TKE_J": -57976044781.78268,
+      "candidate_clipping_J": 1086969.3199434953,
+      "legacy_explicit_boundary_budget_defect_J": 25.482174526611175,
+      "candidate_explicit_boundary_budget_defect_J": 25.482174526611175,
+      "maximum_tracer_error": 7.105427357601002e-15,
+      "maximum_TKE_error": 1.6940658945086007e-21,
+      "legacy_minimum_TKE": -8.84611068760574e-06,
+      "candidate_minimum_TKE": -8.84611068760574e-06
+    },
+    {
+      "label": "background-heating",
+      "tracer_diffusivity": 2e-05,
+      "surface_temperature_flux": 0.0001,
+      "PE_change_J": 1024271719836.0238,
+      "internal_work_J": 57980755328.63109,
+      "boundary_PE_input_J": 966290964480.0,
+      "surface_diagnostic_J": 966290964480.0001,
+      "temperature_inventory_error": -0.0014390398594965603,
+      "legacy_remaining_TKE_J": -58015901417.20047,
+      "legacy_clipping_J": 966255818391.4308,
+      "candidate_remaining_TKE_J": -57979668223.44559,
+      "candidate_clipping_J": 1087105.1855043047,
+      "legacy_explicit_boundary_budget_defect_J": -966290964452.6075,
+      "candidate_explicit_boundary_budget_defect_J": 27.3926220536232,
+      "maximum_tracer_error": 7.105427357601002e-15,
+      "maximum_TKE_error": 1.6940658945086007e-21,
+      "legacy_minimum_TKE": -8.858273277130316e-06,
+      "candidate_minimum_TKE": -8.847216405833015e-06
+    },
+    {
+      "label": "background-cooling",
+      "tracer_diffusivity": 2e-05,
+      "surface_temperature_flux": -0.0001,
+      "PE_change_J": -908317456281.4238,
+      "internal_work_J": 57973508173.57416,
+      "boundary_PE_input_J": -966290964480.0,
+      "surface_diagnostic_J": -966290964480.0001,
+      "temperature_inventory_error": -0.016910019391691566,
+      "legacy_remaining_TKE_J": 908317456306.426,
+      "legacy_clipping_J": 0.0,
+      "candidate_remaining_TKE_J": -57972421340.119774,
+      "candidate_clipping_J": 1086833.4543826866,
+      "legacy_explicit_boundary_budget_defect_J": 966290964505.0023,
+      "candidate_explicit_boundary_budget_defect_J": 25.002109348773956,
+      "maximum_tracer_error": 7.105427357601002e-15,
+      "maximum_TKE_error": 1.6940658945086007e-21,
+      "legacy_minimum_TKE": -8.833948098081165e-06,
+      "candidate_minimum_TKE": -8.845004969378466e-06
+    }
+  ],
+  "maximum_candidate_boundary_budget_defect_J": 27.3926220536232,
+  "maximum_native_dense_tracer_error": 7.105427357601002e-15,
+  "maximum_native_dense_TKE_error": 1.6940658945086007e-21,
+  "interpretation": "In this stable fixed-volume linear-EOS discretization, prescribed boundary PE input is accounted as external tracer energy input rather than additionally charged to physical TKE. Pure stable cooling otherwise creates TKE without internal mixing, and pure heating drains/clips TKE. The separate candidate removes this boundary-only source artifact, but a finite background work supply or coupled flux limit is still required for prescribed interior mixing.",
+  "scope": "Six isolated native BE tracer/EOS/work/TKE compositions on a flat homogeneous2x2x4tile at1800s, starting from zero velocities and TKE. Native source files unchanged; only a versioned research source classification is compared. No complete integrator/replay, temporal accuracy, AD, nonlinear-EOS, convective or global physical acceptance follows. Existing V4remains unchanged.",
+  "next_action": "Specify a new research extension of the existing V4native centered-flux policy with an explicit finite background-work bank and prescribed surface tracer forcing. Keep V4source, transported physical TKE and centered internal-work accounting; separate signed boundary PE input. Start with one14.0625szero-TKE native pilot covering zero, ample and limiting background banks and opposite forcing signs. Limit actual tracer flux when background work is exhausted. Independently reconstruct native equations, finite PE and boundary input, both energy reservoirs, heat and tracer inventories. Preserve unchanged physical criteria, original failures and the existing V4implementation; do not start a global run or add ADbefore primal admission.",
+  "preserved": "Original implementation plan, scientific acceptance criteria,35matrix outcomes and historical source/energy failures unchanged. Finite+0.01/joint and transient-import failures remain failed. All prior source-funding evidence and its V1mask failure retained. Goal active and incomplete.",
+  "costs": {
+    "native-surface-boundary-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-v1-guard.json",
+        "sha256": "4720174e99b93ec6fea512a8873288c29f302dcaed54ff6b7aec6ae2a78b640f"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 684.16796875,
+      "seconds": 3.5293905389999054
+    },
+    "native-surface-boundary-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-saved-v1-guard.json",
+        "sha256": "8c6a3e74da31d862897cb6226831e99dd071e3af6ee3e751ca3fb7dc1a9487a0"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 39.2265625,
+      "seconds": 0.41926212399994256
+    }
+  },
+  "total_guarded_seconds": 3.948652662999848,
+  "maximum_sampled_process_tree_mib": 684.16796875,
+  "native_operator_calls": 37,
+  "full_model_steps": 0,
+  "AD_calls": 0,
+  "snapshot_bytes": 481662
+}

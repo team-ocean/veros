@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "checks": 134,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-full-response-v1.json",
+    "sha256": "8311252ee64ada939674e6a0db4d68409a84ace99d982b54658af063d40a61e5"
+  },
+  "samples": [
+    {
+      "epsilon": 3e-06,
+      "remainder_norm": 6.248540814523137e-10,
+      "all_groups_pass": true
+    },
+    {
+      "epsilon": 1e-06,
+      "remainder_norm": 6.940635507266217e-11,
+      "all_groups_pass": true
+    }
+  ],
+  "taylor_order": null,
+  "taylor_passed": false,
+  "original_wind_criterion_passed": false,
+  "decision": "Independent twelve-group and Taylor reconstruction on the wider ordinary reference only. Original native binary64 failures, neutral branch limits, full objective reverse, useful updates and fitted-point gates remain.",
+  "seconds": 1.1398675648961216
+}

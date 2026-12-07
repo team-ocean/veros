@@ -1,0 +1,218 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "accepted captured physical column source",
+      "passed": true
+    },
+    {
+      "name": "stable constant-salinity captured column and physical mixing coefficient",
+      "passed": true
+    },
+    {
+      "name": "independent80digitCN equation",
+      "passed": true
+    },
+    {
+      "name": "actualEOSsource matches independent nonlinear density",
+      "passed": true
+    },
+    {
+      "name": "actualEOSdynamicenthalpy matches independent formula",
+      "passed": true
+    },
+    {
+      "name": "actual nonlinear stratification remains stable",
+      "passed": true
+    },
+    {
+      "name": "original isolated tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "finite midpoint dynamic-enthalpy flux identity under original PE bound",
+      "passed": true
+    },
+    {
+      "name": "linearEOScontrol recovers original zero-conversion identity",
+      "passed": true
+    },
+    {
+      "name": "independent80digitCN equation",
+      "passed": true
+    },
+    {
+      "name": "actualEOSsource matches independent nonlinear density",
+      "passed": true
+    },
+    {
+      "name": "actualEOSdynamicenthalpy matches independent formula",
+      "passed": true
+    },
+    {
+      "name": "actual nonlinear stratification remains stable",
+      "passed": true
+    },
+    {
+      "name": "original isolated tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "finite midpoint dynamic-enthalpy flux identity under original PE bound",
+      "passed": true
+    },
+    {
+      "name": "density-gradient work alone fails nonlinear finite recovery",
+      "passed": true
+    },
+    {
+      "name": "independent80digitCN equation",
+      "passed": true
+    },
+    {
+      "name": "actualEOSsource matches independent nonlinear density",
+      "passed": true
+    },
+    {
+      "name": "actualEOSdynamicenthalpy matches independent formula",
+      "passed": true
+    },
+    {
+      "name": "actual nonlinear stratification remains stable",
+      "passed": true
+    },
+    {
+      "name": "original isolated tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "finite midpoint dynamic-enthalpy flux identity under original PE bound",
+      "passed": true
+    },
+    {
+      "name": "zero-mixing control has exactly zero conversion",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "cases": [
+    {
+      "eos": 1,
+      "zero_mixing": false,
+      "temperature": [
+        0.0032001691325059464,
+        3.997878998417714,
+        12.00787827438813,
+        23.994761494602688
+      ],
+      "finite_dynamic_enthalpy_change_J": "29077490964.365856175413750714972768584881816389928738471527696206252974837778970",
+      "buoyancy_work_J": 29077490964.330452,
+      "midpoint_enthalpy_flux_J": 29077490964.330452,
+      "nonlinear_conversion_J": 0.0,
+      "omitted_conversion_error_J": 0.0354035459458828,
+      "midpoint_finite_recovery_error_J": 0.0354035459458828,
+      "endpoint_coefficient_recovery_error_J": 0.0354035459458828,
+      "original_PE_bound_J": 464.8836089478129
+    },
+    {
+      "eos": 2,
+      "zero_mixing": false,
+      "temperature": [
+        0.0032001691325059464,
+        3.997878998417714,
+        12.00787827438813,
+        23.994761494602688
+      ],
+      "finite_dynamic_enthalpy_change_J": "8089160002.090174178277097473219833754390740529367487872834481367170430558161778",
+      "buoyancy_work_J": 40697113364.35148,
+      "midpoint_enthalpy_flux_J": 8089160002.04332,
+      "nonlinear_conversion_J": -32607953362.308163,
+      "omitted_conversion_error_J": -32607953362.261307,
+      "midpoint_finite_recovery_error_J": 0.0468544065952301,
+      "endpoint_coefficient_recovery_error_J": -19393268.733573228,
+      "original_PE_bound_J": 464.8836089478129
+    },
+    {
+      "eos": 2,
+      "zero_mixing": true,
+      "temperature": [
+        2.7136320355762645e-06,
+        4.000009045410102,
+        12.000013568029704,
+        24.00000542717893
+      ],
+      "finite_dynamic_enthalpy_change_J": "0E-257",
+      "buoyancy_work_J": 0.0,
+      "midpoint_enthalpy_flux_J": 0.0,
+      "nonlinear_conversion_J": 0.0,
+      "omitted_conversion_error_J": 0.0,
+      "midpoint_finite_recovery_error_J": 0.0,
+      "endpoint_coefficient_recovery_error_J": 0.0,
+      "original_PE_bound_J": 464.8836089478129
+    }
+  ],
+  "seconds": 0.0489725680090487,
+  "selected_column": {
+    "physical_index": [
+      16,
+      0
+    ],
+    "selection": "First maximum of captured initial vertically summed TKE,chosen before evaluating nonlinear energy.",
+    "temperature": [
+      2.7136320355762645e-06,
+      4.000009045410102,
+      12.000013568029704,
+      24.00000542717893
+    ],
+    "salt": [
+      35.0,
+      35.0,
+      35.0,
+      35.0
+    ],
+    "kappaH": [
+      1.4561649358097963,
+      0.0010847671736036978,
+      4.77575568833173,
+      0.5963384189611357
+    ],
+    "dzt": [
+      40.0,
+      60.0,
+      80.0,
+      120.0
+    ],
+    "dzw": [
+      40.0,
+      80.0,
+      80.0,
+      160.0
+    ],
+    "zt": [
+      -280.0,
+      -240.0,
+      -160.0,
+      -80.0
+    ],
+    "area_m2": 312500000.0,
+    "dt_seconds": 0.87890625
+  },
+  "input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v3-cpu/input.npz",
+    "sha256": "355028de7105d518f21b9d89375d8205ef9be9f3f1b7167121e28ad6977b3bd3"
+  },
+  "endpoint_diagnostic_sufficient": false,
+  "nonlinear_finite_conversion_discriminator_verified": true,
+  "missing_conversion_required": true,
+  "midpoint_conversion_identity_verified": true,
+  "scope": "One isolated saved stable column,zero forcing/advection,same fixed CNcoefficient; linearEOScontrol,quadratic temperatureEOS2andzero-mixing control. Finite midpoint dynamic-enthalpy conversion is a component identity,not a complete coupled nonlinear native step,physical heat-reservoir interpretation,GSW/pressure-dependentEOS,global or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear_column_conversion_v3.py",
+    "sha256": "561881c203552042ea5e1c0f07a14da9241c2cd17edbf61a2cce64cac7d7f89c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-v3-specification.json",
+    "sha256": "358961074b4e6a351bf4506b389304f31d5bf4981225d72fc941cb458f5aa24b"
+  }
+}

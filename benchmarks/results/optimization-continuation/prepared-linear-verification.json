@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/prepared_linear_verification.py",
+    "sha256": "0f531c9e317498c951560be811b6c6f71e85062807379b7ac078281a531f33ae"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-prepared-linear-gpu/result.json",
+    "sha256": "9818aa400a115e6a2220e22c7047b289e579c580ef1da5f84214ba5f160a3ad0"
+  },
+  "field_audit_arithmetic": [
+    {
+      "epsilon": 0.0001,
+      "all_fields_passed": true
+    },
+    {
+      "epsilon": 1e-05,
+      "all_fields_passed": true
+    }
+  ],
+  "methods": [
+    {
+      "degree": 1,
+      "residual": 0.11752291082937734,
+      "newton_admission": false,
+      "accepted_trial": null
+    },
+    {
+      "degree": 4,
+      "residual": 0.15291924129566178,
+      "newton_admission": false,
+      "accepted_trial": null
+    }
+  ],
+  "root_tolerance_parameter": 1e-11,
+  "root_acceptance_threshold": 1e-12,
+  "prepared_state_gate_passed": false,
+  "preparation_gate_label_correction": "The preparation report uses the 1e-11 tolerance parameter as its labelled state gate. Production root acceptance is strict residual <0.1*tolerance, hence <1e-12. The prepared candidate fails both tests, so its classification is unchanged.",
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.5770827109809034,
+  "scope": "Independent reconstruction of saved native linear residuals, accepted trial state vectors and Armijo inequalities. Derive the production root threshold from the archived solver AST. Field-audit arithmetic is checked from recorded errors; the ocean/JVP/finite differences are not independently replayed here. No root, sensitivity, spectrum, physical state or case acceptance follows."
+}

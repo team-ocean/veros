@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "error": "Historical final-verification parent records reference an earlier editable paper evidence index; its current bytes have intentionally changed.",
+  "path": "doc/paper/veros-experiment-evidence.json",
+  "current_sha256": "5bf0449a161efd0be8bf5c1e0c524c9330dbfae48a3838eca38a54aeefb5e298",
+  "decision": "Verify immutable numerical evidence parents against current bytes. Retain earlier document references as historical snapshots, and bind the refreshed reconciliation to current documents.",
+  "new_ocean_steps": 0
+}

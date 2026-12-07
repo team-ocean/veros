@@ -1,0 +1,23 @@
+Importing core modules
+ Using computational backend numpy on cpu
+ Runtime settings are now locked
+
+Running model setup
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_backend_parity.py", line 77, in <module>
+    worker(sys.argv[1])
+    ~~~~~~^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_backend_parity.py", line 55, in worker
+    simulation.setup()
+    ~~~~~~~~~~~~~~~~^^
+  File "/home/dion/codes/veros/veros/veros.py", line 223, in setup
+    self.set_grid(self.state)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/routines.py", line 236, in __call__
+    out = self.function(*args, **kwargs)
+  File "/home/dion/codes/veros/veros/setups/acc_basic/acc_basic.py", line 89, in set_grid
+    vs.dzt = ddz[::-1] / 2.5
+    ^^^^^^
+  File "/home/dion/codes/veros/veros/state.py", line 251, in __setattr__
+    raise ValueError(f"Got unexpected shape for variable {key} (expected: {expected_shape}, got: {val.shape})")
+ValueError: Got unexpected shape for variable dzt (expected: (8,), got: (15,))

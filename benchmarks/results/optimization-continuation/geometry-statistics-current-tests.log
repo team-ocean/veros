@@ -1,0 +1,73 @@
+..Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+.Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+FRunning model setup
+.Running model setup
+.Running model setup
+.Running model setup
+.Running model setup
+Running model setup
+..........
+=================================== FAILURES ===================================
+_ test_vertical_restoring_targets_follow_physical_coordinates_and_hook_changes_require_reprepare _
+
+    def test_vertical_restoring_targets_follow_physical_coordinates_and_hook_changes_require_reprepare():
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.adjusted_basin import AdjustedBasinSetup
+        from veros import runtime_settings
+        from veros.integration import CompiledCompatibilityError
+    
+        object.__setattr__(runtime_settings, "diskless_mode", True)
+        object.__setattr__(runtime_settings, "linear_solver", "scipy_jax")
+        simulation = AdjustedBasinSetup()
+        simulation.setup()
+        prepared = simulation.prepare_integrator(record_diagnostics=())
+        initial = prepared.pack(simulation.state)
+>       carry = prepared.with_vertical_grid(initial, widths=jnp.array([450.0, 510.0, 500.0, 540.0]))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/remapping_test.py:132: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+veros/integration.py:493: in with_vertical_grid
+    return vertical_grid(self, carry, widths, conserve=conserve)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x748df47dc7d0>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+widths = Array([450., 510., 500., 540.], dtype=float64)
+conserve = ('temp', 'salt', 'momentum')
+
+    def vertical_grid(prepared, carry, widths, *, conserve):
+        """Rebuild fixed-topology vertical metrics and conservatively remap a carry."""
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_initial_conditions_kernel, u_centered_grid
+        from .core.momentum import vertical_velocity_kernel
+        from .core.utilities import enforce_boundaries
+        from .routines import tracing_context
+    
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Vertical-grid changes require temp, salt, and momentum conservation")
+        settings, vs = prepared._template.settings, carry.variables
+        if any((settings.enable_tke, settings.enable_eke, settings.enable_idemix)):
+            raise ValueError("Vertical-grid remapping of turbulence energies on the W grid is not implemented")
+        forcing = getattr(prepared.simulation, "rebuild_vertical_forcing", None)
+        if (settings.enable_tempsalt_sources or settings.enable_momentum_sources) and not callable(forcing):
+            raise ValueError("Volume sources require a rebuild_vertical_forcing hook for a moving vertical grid")
+        if forcing is not None and not getattr(forcing, "supports_compilation", False):
+>           raise ValueError("rebuild_vertical_forcing must declare supports_compilation=True")
+E           ValueError: rebuild_vertical_forcing must declare supports_compilation=True
+
+veros/remapping.py:68: ValueError
+=========================== short test summary info ============================
+FAILED test/remapping_test.py::test_vertical_restoring_targets_follow_physical_coordinates_and_hook_changes_require_reprepare
+1 failed, 17 passed in 75.43s (0:01:15)

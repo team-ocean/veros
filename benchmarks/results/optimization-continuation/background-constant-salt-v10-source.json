@@ -1,0 +1,29 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+    "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+    "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+  },
+  "changes": [
+    {
+      "original": "\"\"\"Native finite-background candidate with conservative active-bank solve precision.\"\"\"",
+      "variant": "\"\"\"Native finite-background candidate with constant-preserving salinity arithmetic.\"\"\""
+    },
+    {
+      "original": "    def staggered(kappa):",
+      "variant": "    def cn_salt(state,old,kappa,mask,surface=None):\n        \"\"\"Preserve the constant tracer mode by solving a column anomaly.\"\"\"\n        reference=old[...,:1]\n        return cn(state,old-reference,kappa,mask,surface)+reference\n\n    def staggered(kappa):"
+    },
+    {
+      "original": "salt=cn(state,vs.salt[...,vs.tau],total,vs.maskT,vs.forc_salt_surface)",
+      "variant": "salt=cn_salt(state,vs.salt[...,vs.tau],total,vs.maskT,vs.forc_salt_surface)"
+    },
+    {
+      "original": "salt=cn(state,before_s,vs.kappaH,vs.maskT,vs.forc_salt_surface)",
+      "variant": "salt=cn_salt(state,before_s,vs.kappaH,vs.maskT,vs.forc_salt_surface)"
+    }
+  ],
+  "scope": "Only salinity CN calls use a smoothly state-dependent bottom-column reference. In fully wet/dry columns M*1=1; the mathematical CN equation is unchanged. No clipping/hardcoded35, no temperature/momentum/physical/root/implicit-derivative change. Variant remains restricted to original research tile."
+}

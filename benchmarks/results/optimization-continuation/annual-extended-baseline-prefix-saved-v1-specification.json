@@ -1,0 +1,40 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently verify saved baseline120dayprefix rawcheckpoints,dailyobservations,selectedsolvers and recordedmonitor/branch/cost evidence without a model/AD/GPUcall.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_baseline_prefix_saved_v1.py",
+    "sha256": "75f35b83d6871c2a5070f7146808787f1cbe1560a0967071587e19a50aabe4d9"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_baseline_prefix_saved_v1_guard.py",
+    "sha256": "2c03b91ed2efa6f55b476af0caf6106d24fb79c7594a6e804a43f705b3eab90d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-v1-cpu/result.json",
+    "sha256": "c37decc1343c15eb6cc6d603ebe55fdfec79cc1d035949c05db699d6bfe82f65"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-v1-cpu-guard.json",
+    "sha256": "a8338001e3faa034770c496a20f35c9efdb6a0e5f2acba3ac04dbdfde0de1338"
+  },
+  "scope": {
+    "raw_checkpoints": "Initial+30/60/90/120 complete172arrays(125model+45diagnostic+2flags), losslessoriginalday1payload+fixedparameters, allfloatingLD/finite, allfixedintegers/masks/geometry/climatology/islandbasis unchanged, clock/itt/three-slot schedule andexactsource/runtime/parameterprovenance.",
+    "observations": "All120savedLD64featurevectors vsoriginaldailyseries atoriginalrtol1e-10 atol1e-9; originaldailyday120 bitwiseoriginalannualboundary. Independentlyrecomputephysical64features includingGMflux fromraw4positivecheckpoints, no inventedfull125fieldday120replaycriterion.",
+    "branches": "Rawcheckpointinputstates independentlyreconstructnextstep1/31/61/91 conv/ice/eligible masks. Actualstoredpackedmasks atsteps1/14 compareoriginalnativefullinputonrelevantwetregions. Otherdailybranchmasks retainedwithoutfulloriginalscheduleidentityclaim.",
+    "solvers": "Independent exactGPUA64stencil/128epsLDbackward+originalpressurephysicalgate for5rawpressure systems,90selectedTDMAprofile matrices+5fullsmallisland matrices; rawcheckpointinteriordpsi links4pressure outputs. Runtime720TDMA/120pressure/120island monitors checkedseparately,notunsavedfullsystemreconstruction.",
+    "physical": "IndependentlyweightedglobalT/S totals/deltas at5rawcheckpoints withlongdoubledecimalrecording. Daily120T/Srecordedresidual<=boundchecks audited/sourcefunctionlineage verified; dailyrawT/S/surfacefluxinputsnotstored, so NOnewindependent120stepbudgetreconstruction andnorun tofillgap.",
+    "source": "Nativebytesoriginalannual;helper/exactGPUoperator/source-runtime/prerequisitestatushashchain, renderedcallback+islandsourcebytesidenticalverified5callpreflight. Reuseonlyindependentprojection/predicateASTfunctions, no top-levelproducer/helper/verifier import."
+  },
+  "cost": "Sum120journalnativetimers vsreport,guardwall/RSSvsadmittedcaps,savedNPZtotalsvsreport/512MiB,journalvs64MiB. No longannualcostadmission inferred.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "admission": "Source/spec/guardfrozenbeforeexecution. Awaitrootserialhandoff afterreadygridverifier; no concurrent numericalworker.",
+  "stopping": "Preservefirstfailedsource/hash/schema/dtype/finite/provenance/primal/branch/residual/monitor/cost/resourcegate in unique report; allolderfailures untouched. No ocean/ADrerun orremainingannual/windstage."
+}

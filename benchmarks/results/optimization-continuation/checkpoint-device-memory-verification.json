@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint_device_memory_verification.py",
+    "sha256": "8a82e5180884d142a92fba308cbb5c652d8b6336d3325c3d0ac0c39e39eb89f4"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-host/result.json",
+      "sha256": "df32316e916de1048bfd3339b5f91f7cac2d88d42115712ccd05c376cddbdb84"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-host-guard.json",
+      "sha256": "501641d346f7012c89d163e436a52c1de38490fc22fc9674ab676c47eabc981e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-device/result.json",
+      "sha256": "b44346afde92e23614c7421302616cdf999966a56d435bc426dbda58bbd8b1b0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-device-guard.json",
+      "sha256": "805dc86e4c7942049fc2c5be9960323f6ec3b43dd995d4ab8669c619f9a868e9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v2-host/result.json",
+      "sha256": "2e0d3bc7efed9172139a4a7e8e50ee6f272c848575552dbadcea1be85e19b92a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v2-host-guard.json",
+      "sha256": "8ec7aeaf634b57a0f2d3a370f98c42681e4bba0f9291ccf5c068674794a8d31f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v2-device/result.json",
+      "sha256": "4fb487c9647f14314173ac683563c94ed56e7d1d55d8f15f5d6eaefb15639f81"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v2-device-guard.json",
+      "sha256": "a2aabfe94c5662dffdb21064472da0aacab6b811024bf0c611581dcd81957d72"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v3-host/result.json",
+      "sha256": "910aa6624bd05cd2aac39f3af1bad7437dfc6d8e8f0207cd7092d6d38b6c87b5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v3-host-guard.json",
+      "sha256": "00ff20d79231039555e213934592e2cfddd91675450820ac0dd4509b3e0e59eb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v3-device/result.json",
+      "sha256": "ec5066613d6e8cf6a3982095456c5b98c731a183bf2fda416118d7cba07ff622"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-memory-v3-device-guard.json",
+      "sha256": "e5c1e1096e2360687fddd3b7fca20caa3f163b1c8a0e08113f2a5d10d9e0da0a"
+    }
+  ],
+  "profiles": [
+    {
+      "version": "v1",
+      "host_guarded_peak_mib": 1892.1484375,
+      "device_guarded_peak_host_mib": 1785.09375,
+      "guarded_peak_host_reduction_mib": 107.0546875,
+      "useful_peak_reduction_passes": false,
+      "host_seconds": 5.377174729015678,
+      "device_seconds": 3.72421078995103
+    },
+    {
+      "version": "v2-",
+      "host_guarded_peak_mib": 1934.58984375,
+      "device_guarded_peak_host_mib": 1791.796875,
+      "guarded_peak_host_reduction_mib": 142.79296875,
+      "useful_peak_reduction_passes": false,
+      "host_seconds": 4.967492658994161,
+      "device_seconds": 4.144473460968584
+    },
+    {
+      "version": "v3-",
+      "host_guarded_peak_mib": 1911.640625,
+      "device_guarded_peak_host_mib": 879.60546875,
+      "guarded_peak_host_reduction_mib": 1032.03515625,
+      "useful_peak_reduction_passes": true,
+      "host_seconds": 4.55383884801995,
+      "device_seconds": 3.927491159993224
+    }
+  ],
+  "exact_single_expression_store_override_verified": true,
+  "all_2192_restored_fields_bitwise": true,
+  "retained_checkpoint_host_mirror_bytes": 0,
+  "device_checkpoint_allocation_bytes": 1031459584,
+  "logical_checkpoint_bytes": 1027677056,
+  "new_ocean_steps": 0,
+  "production_change_adopted": false,
+  "completed_case": false,
+  "seconds": 0.9488220129860565,
+  "scope": "Sixteen independent native payloads fit in GPU memory and pass every bitwise restore. The corrected profile saves over one GiB of guarded peak host RAM. Earlier verification-transfer profiles fail the unchanged 750-MiB useful-peak gate and remain preserved. This verifies storage feasibility; compiler RAM and matched native/annual adjoint workflow validation remain separate."
+}

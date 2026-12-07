@@ -1,0 +1,105 @@
+{
+  "version": 2,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_finite_shear_decision_v2.py",
+    "sha256": "b37b692c186bdec1ccf75c85a62181391d578e0ca546bb53c7d5eed1fbb8d927"
+  },
+  "ordinary_trials": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v2-cpu/result.json",
+    "sha256": "c45266a5081fdd0842f6fd10b9f937b7495f73b20311579aa2bcb379b6e494f9"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-saved-v2.json",
+    "sha256": "72e37dc5deac3f510c2b496960f02d2c4436a11f4ff73001e16f98e65cb14c02"
+  },
+  "sensitivity_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-decision-v1.json",
+    "sha256": "01936213ae9f83193f115d1d3979b78c63248461300e2cd2f8ec7a591d02036c"
+  },
+  "prior_zero_step_runtime_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v1-cpu/result.json",
+    "sha256": "72aed63ba1d7780dc41c76bc0e0a97d12aabbcd440413d10cf2209e3171e57d5"
+  },
+  "finite_trial_passes": true,
+  "prediction": [
+    {
+      "log_shear_change": 0.005,
+      "predicted_change_per_initial_bank": 0.14394200794777828,
+      "achieved_change_per_initial_bank": 0.14678552208691598,
+      "absolute_remainder_per_initial_bank": 0.0028435141391376945,
+      "error_fraction_of_predicted_change": 0.019754581582391937,
+      "direction_passes": true,
+      "finite_budget_passes": true
+    },
+    {
+      "log_shear_change": 0.01,
+      "predicted_change_per_initial_bank": 0.28788401589555657,
+      "achieved_change_per_initial_bank": 0.2991385652636791,
+      "absolute_remainder_per_initial_bank": 0.011254549368122573,
+      "error_fraction_of_predicted_change": 0.03909404047012353,
+      "direction_passes": true,
+      "finite_budget_passes": true
+    }
+  ],
+  "Taylor_order": 1.984761409373077,
+  "original_temporal_source_gates_pass": true,
+  "numerical_effect_error_per_initial_bank": 6.335676410675056e-06,
+  "finite_trial_criteria": {
+    "maximum_prediction_error_fraction": 0.1,
+    "maximum_numerical_error_fraction": 0.01,
+    "minimum_Taylor_order": 1.8,
+    "justification": "Separate new finite-trial budget: 10% of the predicted response for a roughly1% physical control change, with timestep contamination below1% of that response. This is not a changed derivative criterion or an uncertainty/adoption gate."
+  },
+  "finding": "The independently reconstructed ordinary trials resolve the accuracy of the full-hour mixing-work derivative for +0.005/+0.01 log initial shear, with original-resolution refinement of the larger trial. Read finite_trial_passes for the separately declared10% finite-effect budget.",
+  "scope": "Separate finite initial-shear trial in the homogeneous stable uncapped positive-bank midpoint hour. Original derivative and temporal criteria unchanged. The new 10% finite-effect budget applies only to this stated trial; no optimizer fit, uncertainty scale, global or physical adoption is established.",
+  "next_action": "Test the nonnegative-bank boundary before expanding physical scope. Derive the small-bank feedback gain from saved initial N/shear and distinguish a removable division by incoming nominal viscosity from loss of an admissible mean-energy root. Use one native14.0625s zero-bank/strict-positive-side preflight and an independent scalar/column limit, with original physical/root/source criteria and bounded costs. An absolute-coefficient root is a candidate only if that limit is admissible; preserve the current positive-bank policy and all evidence. No longer integration, global preparation or fitting follows this finite trial alone.",
+  "preserved": "Original implementation plan, scientific criteria and35matrix outcomes unchanged. This finite-trial budget is new and local; no uncertainty-scale inference or optimizer success follows. Original signed/coarse-hour/grid/annual/BE/source-order/solver/loader/counter failures and scoped unsheared evidence remain. The zero-step CPU-affinity admission failure is preserved separately.",
+  "costs": {
+    "runtime_admission_failure": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v1-guard.json",
+        "sha256": "9cbbb20eac25f824c1dc74ac410380d779f46bc288879407668149c2c91230da"
+      },
+      "resource_budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 687.84375,
+        "seconds": 3.5205787809973117
+      }
+    },
+    "ordinary_trials": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v2-guard.json",
+        "sha256": "954dc79f06c6d97c9b0aa8164426c2fecb78d490e23e14c5b5ee6809f3bd5a07"
+      },
+      "resource_budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1120.26171875,
+        "seconds": 79.89109173900215
+      }
+    },
+    "independent_reconstruction": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-saved-v2-guard.json",
+        "sha256": "b05aab18d26ea646173ea6ea022b61bd27ecd174185203322f1a2dcbd1c31807"
+      },
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 75.9375,
+        "seconds": 26.62028913499671
+      }
+    }
+  },
+  "total_guarded_seconds": 110.03195965499617,
+  "maximum_sampled_process_tree_mib": 1120.26171875,
+  "ordinary_native_steps": 2048,
+  "AD_calls": 0,
+  "independently_reconstructed_physical_pairs": 2048,
+  "decision": "Finite shear prediction passes its explicitly scoped budget; proceed to a nonnegative-bank boundary discriminator."
+}

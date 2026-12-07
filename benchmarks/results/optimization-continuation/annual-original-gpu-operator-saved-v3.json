@@ -1,0 +1,292 @@
+{
+  "status": "verified_saved_operator",
+  "model_steps": 0,
+  "AD_calls": 0,
+  "pressure_solves": 0,
+  "constructor_replays": 0,
+  "new_GPU_calls": 0,
+  "checks": [
+    {
+      "name": "original JSON failure retained",
+      "passed": true,
+      "detail": {
+        "primary_status": "running",
+        "guard": {
+          "status": "error",
+          "stop_reason": null,
+          "returncode": 1,
+          "resource_budget": {
+            "timeout_seconds": 30,
+            "process_memory_mib": 1500,
+            "available_reserve_mib": 1500,
+            "sampled_peak_process_tree_mib": 940.83984375,
+            "seconds": 4.372661476954818
+          }
+        }
+      }
+    },
+    {
+      "name": "original zero-model failure counters",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "all production sources identical to original annual",
+      "passed": true,
+      "detail": {
+        "veros/variables.py": true,
+        "veros/backend.py": true,
+        "veros/adjustment.py": true,
+        "veros/ocean_response.py": true,
+        "veros/__init__.py": true,
+        "veros/signals.py": true,
+        "veros/settings.py": true,
+        "veros/pyom_compat.py": true,
+        "veros/plugins.py": true,
+        "veros/time.py": true,
+        "veros/state.py": true,
+        "veros/routines.py": true,
+        "veros/distributed.py": true,
+        "veros/logs.py": true,
+        "veros/restart.py": true,
+        "veros/_distributed_jax.py": true,
+        "veros/wet_geometry.py": true,
+        "veros/_version.py": true,
+        "veros/runtime.py": true,
+        "veros/timer.py": true,
+        "veros/statistics.py": true,
+        "veros/checkpointing.py": true,
+        "veros/veros.py": true,
+        "veros/progress.py": true,
+        "veros/integration.py": true,
+        "veros/remapping.py": true,
+        "veros/core/geometry.py": true,
+        "veros/core/advection.py": true,
+        "veros/core/__init__.py": true,
+        "veros/core/diffusion.py": true,
+        "veros/core/operators.py": true,
+        "veros/core/tke.py": true,
+        "veros/core/eke.py": true,
+        "veros/core/thermodynamics.py": true,
+        "veros/core/numerics.py": true,
+        "veros/core/idemix.py": true,
+        "veros/core/momentum.py": true,
+        "veros/core/friction.py": true,
+        "veros/core/tke_energy.py": true,
+        "veros/core/utilities.py": true,
+        "veros/cli/__init__.py": true,
+        "veros/cli/veros_run.py": true,
+        "veros/cli/veros_create_mask.py": true,
+        "veros/cli/veros_copy_setup.py": true,
+        "veros/cli/veros_resubmit.py": true,
+        "veros/cli/veros.py": true,
+        "veros/setups/__init__.py": true,
+        "veros/tools/setup.py": true,
+        "veros/tools/__init__.py": true,
+        "veros/tools/filelock.py": true,
+        "veros/tools/assets.py": true,
+        "veros/io_tools/__init__.py": true,
+        "veros/io_tools/netcdf.py": true,
+        "veros/io_tools/hdf5.py": true,
+        "veros/diagnostics/__init__.py": true,
+        "veros/diagnostics/snapshot.py": true,
+        "veros/diagnostics/tracer_monitor.py": true,
+        "veros/diagnostics/energy.py": true,
+        "veros/diagnostics/averages.py": true,
+        "veros/diagnostics/api.py": true,
+        "veros/diagnostics/overturning.py": true,
+        "veros/diagnostics/cfl_monitor.py": true,
+        "veros/diagnostics/base.py": true,
+        "veros/setups/global_flexible/__init__.py": true,
+        "veros/setups/global_flexible/global_flexible.py": true,
+        "veros/setups/global_4deg/__init__.py": true,
+        "veros/setups/global_4deg/global_4deg.py": true,
+        "veros/setups/acc/__init__.py": true,
+        "veros/setups/acc/acc.py": true,
+        "veros/setups/north_atlantic/__init__.py": true,
+        "veros/setups/north_atlantic/north_atlantic.py": true,
+        "veros/setups/global_1deg/__init__.py": true,
+        "veros/setups/global_1deg/global_1deg.py": true,
+        "veros/setups/acc_basic/__init__.py": true,
+        "veros/setups/acc_basic/acc_basic.py": true,
+        "veros/core/density/__init__.py": true,
+        "veros/core/density/get_rho.py": true,
+        "veros/core/density/gsw.py": true,
+        "veros/core/density/linear_eq.py": true,
+        "veros/core/density/nonlinear_eq3.py": true,
+        "veros/core/density/nonlinear_eq1.py": true,
+        "veros/core/density/nonlinear_eq2.py": true,
+        "veros/core/isoneutral/__init__.py": true,
+        "veros/core/isoneutral/diffusion.py": true,
+        "veros/core/isoneutral/isoneutral.py": true,
+        "veros/core/isoneutral/friction.py": true,
+        "veros/core/external/line_integrals.py": true,
+        "veros/core/external/__init__.py": true,
+        "veros/core/external/solve_stream.py": true,
+        "veros/core/external/island.py": true,
+        "veros/core/external/solve_pressure.py": true,
+        "veros/core/external/streamfunction_init.py": true,
+        "veros/core/external/poisson_matrix.py": true,
+        "veros/core/special/__init__.py": true,
+        "veros/core/special/tdma_.py": true,
+        "veros/core/external/solvers/__init__.py": true,
+        "veros/core/external/solvers/petsc_jax.py": true,
+        "veros/core/external/solvers/scipy.py": true,
+        "veros/core/external/solvers/scipy_jax.py": true,
+        "veros/core/external/solvers/petsc_.py": true,
+        "veros/core/external/solvers/base.py": true
+      }
+    },
+    {
+      "name": "constructor-only producer call graph",
+      "passed": true,
+      "detail": {
+        "prohibited_calls": [],
+        "native_constructor_calls": 1,
+        "source": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v2.py",
+          "sha256": "881da08898c33c22a37e093354cf3370d4f4819ef2288a000a83d04d641ecd5f"
+        },
+        "helper": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+          "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+        }
+      }
+    },
+    {
+      "name": "constructor result is source of saved tuple",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "reported GPU dispatch",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "current installed numerical versions match original annual",
+      "passed": true,
+      "detail": {
+        "jax": "0.11.2",
+        "jaxlib": "0.11.2",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1"
+      }
+    },
+    {
+      "name": "complete fixed coefficient tuple",
+      "passed": true,
+      "detail": [
+        "boundary_mask",
+        "diagonal_0",
+        "diagonal_1",
+        "diagonal_2",
+        "diagonal_3",
+        "diagonal_4",
+        "diagonal_5",
+        "diagonal_6",
+        "offsets",
+        "rhs_scale"
+      ]
+    },
+    {
+      "name": "all original GPU diagonals and offsets bitwise",
+      "passed": true,
+      "detail": {
+        "diagonal_3": true,
+        "diagonal_5": true,
+        "diagonal_0": true,
+        "diagonal_6": true,
+        "diagonal_2": true,
+        "offsets": true,
+        "diagonal_4": true,
+        "diagonal_1": true
+      }
+    },
+    {
+      "name": "mask/scale/diagonal shape and precision",
+      "passed": true,
+      "detail": {
+        "shape": [
+          94,
+          44
+        ],
+        "diagonal_count": 7
+      }
+    },
+    {
+      "name": "all coefficient arrays finite",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "name": "boundary mask equals original complete input bitwise",
+      "passed": true,
+      "detail": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-250-threshold-1e-09.npz",
+        "sha256": "9822328e8d31c9fac43a0e6750be86dea28518d243ec67bbdb5a4f4765a5b8da"
+      }
+    },
+    {
+      "name": "native Jacobi row-scale consistency",
+      "passed": true,
+      "detail": {
+        "maximum_residual": 2.4340338772299575e-16,
+        "bound": 1.7763614077628205e-15,
+        "minimum_scale": -257175949595074.6,
+        "maximum_scale": 1.0
+      }
+    },
+    {
+      "name": "fixed boundary row scale",
+      "passed": true,
+      "detail": true
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_saved_v3.py",
+    "sha256": "563245c564f9a5e678273823d29c5713c9d4f3783ff7b59580482b63a938d823"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-saved-v3-specification.json",
+    "sha256": "392d6df2d1396d007130f914be09e12b9f269c92a18b398587b98c024cb18e59"
+  },
+  "failed_driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/result.json",
+    "sha256": "1b1b16ef5da430125a80a35f2de54c21aa1029f5a6b95e035b408cb7ed681a3f"
+  },
+  "failed_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu-guard.json",
+    "sha256": "f33571e455401d53aead9a6743e6ae07a1fc9d8956a066edc9244d2f2c4777e2"
+  },
+  "failed_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu-guard.log",
+    "sha256": "49526fb0a371e21371dd3630e49788b0d18cdaf48db9123ab2c35c5ce9bdff22"
+  },
+  "complete_original_GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "runtime_lineage": {
+    "original_GPU_log": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu-guard.log",
+      "sha256": "49526fb0a371e21371dd3630e49788b0d18cdaf48db9123ab2c35c5ce9bdff22"
+    },
+    "original_source_constructor": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v2.py",
+      "sha256": "881da08898c33c22a37e093354cf3370d4f4819ef2288a000a83d04d641ecd5f"
+    },
+    "factory": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+      "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+    },
+    "numerical_versions": {
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    }
+  },
+  "decision": "The completed raw full originalGPUoperator is verified from saved evidence. V2 driver JSON serialization failure remains preserved; no constructor/model/AD/solver was rerun. Bind this exact artifact in a new ordinary-reference preflight specification. No annual derivative or public extendedprecision support follows.",
+  "seconds": 0.09608434292022139
+}

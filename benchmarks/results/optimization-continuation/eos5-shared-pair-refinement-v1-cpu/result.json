@@ -1,0 +1,130 @@
+{
+  "status": "failed",
+  "stage": "independent half-size predictor",
+  "checks": [
+    {
+      "name": "initial preceding shear independently resolved",
+      "passed": true
+    },
+    {
+      "name": "original admitted coarse trajectories and observer bounds",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "original independent physical ODE DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical ODE RK45",
+      "passed": true
+    },
+    {
+      "name": "strictfiniteEKEdonor 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "finitedonoridentity 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "originalindependentmoments/mapping/events 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "originalbank/transport/backgroundgates 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory 0.0-half1-predictor-west T",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory 0.0-half1-predictor-west S",
+      "passed": true
+    },
+    {
+      "name": "staggered resolved KE/source once 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "originalfinitePE/conversion/globalenergy 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "originalindependentphysical/observerworkprecision 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "completephysicalcarry/history/clocks 0.0-half1-predictor-west",
+      "passed": true
+    },
+    {
+      "name": "finite eddy, original root cap, and both carried clocks",
+      "passed": true
+    },
+    {
+      "name": "original independent physical ODE DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical ODE RK45",
+      "passed": false
+    }
+  ],
+  "cases": {
+    "0.0": {
+      "intervals": [
+        {
+          "phases": {},
+          "physical_budgets": {}
+        }
+      ],
+      "comparisons": {}
+    }
+  },
+  "physical_roots": 4,
+  "momentum_stages": 2,
+  "full_law_ODEs": 4,
+  "MP_event_references": 1,
+  "MP_event_exponentials": 2,
+  "MP_CN_solves": 2,
+  "pressure_integrals": 22,
+  "MP_work_density_evaluations": 40,
+  "seconds": 14.106478899993817,
+  "refined_east_witnesses": 0,
+  "beta": 0.0,
+  "refined_interval": 1,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_v1.py\", line 339, in <module>\n    entry, carry = independent_audit(state, c, settings, auditor, G, F, pe, elapsed)\n                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_v1.py\", line 187, in independent_audit\n    check(\n    ~~~~~^\n        all(same(trace[prefix + f], v) for f, v in independent.items()),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"original independent physical ODE \" + method,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_v1.py\", line 69, in check\n    assert value, name\n           ^^^^^\nAssertionError: original independent physical ODE RK45\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_v1.py",
+    "sha256": "153c35b15e6513bb299d69029e1c6f100dbf9d32392d6de52655173bdd0efa14"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-v1-specification.json",
+    "sha256": "24bb92dfdc8b29be4e09100626bc261a0cee513576b85b60917cc0c282d176e2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v2.py",
+    "sha256": "3ea978a939105f14564c76db36dd9b59c31a7911b9ef864f7dd94c7e9d848f27"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-weak-response-v1-cpu/result.json",
+    "sha256": "b1eb6b6e4fc61b08345eb4304d1fe02f74044fa7a69423c9c541b2d0a067943e"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-weak-response-v1-guard.json",
+    "sha256": "f14053e9491c53bf260dff6dff374bbb62ce2e99256065d3cd79dac584fe1c87"
+  },
+  "budget": {
+    "timeout_seconds": 40,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "model_steps": 0,
+    "AD_calls": 0
+  },
+  "scope": "Independent512pair physical audit, original frozen Jacobian/observer scales, separately declared numerical precision discriminator; original failure retained.",
+  "prior_verifier_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-weak-response-saved-v1.json",
+    "sha256": "7caa5d55d15b4620e8daa58535edba22616d3162f0be6b031448ca3169ba64f2"
+  },
+  "change": "Compare source archive bytes and all runtime/source hashes rather than distinct experiment archive paths. No physics, numerical criteria or native rerun."
+}

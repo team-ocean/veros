@@ -1,0 +1,216 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_precision_decision_v1.py",
+    "sha256": "c2bb37945047009fa6d2dd7a40962cdda68af1488773fcfced3117cacdfeb948"
+  },
+  "scientific_decision": "Independent precision-converged coupled hour differences pass the original scales, observers and numerical budgets for the weak background control. Native tangents agree with the intended physical equations. The nativebinary64 ordinary FDfailures arise from trajectory numerical precision contamination; no final frozen-moment repair is supported. The exact arithmetic site within coupled trajectory evolution is not uniquely identified.",
+  "native_binary64_original_FD_gate_passes": false,
+  "independent_highprecision_reference_passes": true,
+  "native_original_experiment_remains_failed": true,
+  "reference_scope": "Independent homogeneous V6coupled column with same linearEOS/CN/32physicalroot/48backgroundbisection/midpointsource/transport and exactforcedmoments.50digit baseline+fouroriginal-scale FDhours and70digit smaller-scale pair. Fullnative150field replay and boundary/global/nonlinear coverage are not claimed.",
+  "comparison": [
+    {
+      "digits": 50,
+      "epsilon": 0.001,
+      "physical_TKE_error": 6.040218254963291e-10,
+      "physical_TKE_relative_error": 1.6631968482576677e-07,
+      "error_over_original_budget": 8.30455079457771e-05,
+      "native_ordinary_error": 2.4971054378257226e-05,
+      "native_error_over_reference_error": 41341.31139671705,
+      "groups_pass": 15,
+      "groups": 15
+    },
+    {
+      "digits": 50,
+      "epsilon": 0.0003,
+      "physical_TKE_error": 5.268879676867153e-11,
+      "physical_TKE_relative_error": 1.4508058653697747e-08,
+      "error_over_original_budget": 7.244055936407117e-06,
+      "native_ordinary_error": 0.00011228734270396969,
+      "native_error_over_reference_error": 2131142.663913235,
+      "groups_pass": 15,
+      "groups": 15
+    },
+    {
+      "digits": 70,
+      "epsilon": 0.0003,
+      "physical_TKE_error": 5.268879676867153e-11,
+      "physical_TKE_relative_error": 1.4508058653697747e-08,
+      "error_over_original_budget": 7.244055936407117e-06,
+      "native_ordinary_error": 0.00011228734270396969,
+      "native_error_over_reference_error": 2131142.663913235,
+      "groups_pass": 15,
+      "groups": 15
+    }
+  ],
+  "precision_50_70_derivative_errors": [
+    0.0,
+    5.405758246742286e-44,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "maximum_highprecision_root_residual": "1.9216041929477435915697306952854551822570121823599E-40",
+  "baseline_limits": {
+    "maximum_recorded_error_over_local_pointwise_budget": {
+      "temp": 0.014854194691717464,
+      "salt": 0.00028421701309918,
+      "u": 20.628590833000935,
+      "v": 0.0,
+      "tke": 0.08863332881485324,
+      "Nsqr": 0.03234567750507697,
+      "background": 5.416226410122444e-07
+    },
+    "maximum_absolute_U_difference": 1.1145728437411684e-13,
+    "worst_U_pointwise_budget": {
+      "step": 209,
+      "interface": 2,
+      "absolute_error": 3.7907135138042055e-14,
+      "budget_ratio": 20.62859733664575
+    },
+    "interpretation": "The reduced reference is not bitwise native replay. Near-zero Uhas a3.79e-14difference exceeding the local pointwise absolute/relative comparison at one time; all fullhour reduced equations/energy budgets and the tested derivative groups independently pass. No fullstate nativeprimal certificate is inferred."
+  },
+  "local_attribution": {
+    "terminal_arithmetic_explains_90percent": false,
+    "maximum_local_error_reconstruction_relative_residual": 0.0009458616619489028,
+    "interpretation": "About90percent of conditional output discrepancy is carried by incomingTKE and most remainder by shearproduction. This localizes the limitation to propagated coupled trajectory inputs, not final forcedmoment arithmetic."
+  },
+  "preserved_failures": "Original native0.001/0.0003TKE failures and intermediate shear/import failures remain. New saved auditV1caught auditor transport-sign error at0pairs. V2audited256pairs then rejected four incorrectly reported producer top-work coordinates. V3reconstructs all208observers from savedstates, explicitly correcting totalwork positions111/115/119/123 to native-defined zero; no reduced/native rerun. All prior evidence stays.",
+  "next_action": "Freeze a native V6 useful-finite experiment at the existing+0.005initial logshear ray with fixed initial background funds, using the independently validated fullfourcontrol Jacobian and cumulative energy derivatives. Reuse canonical256/512/1024baselines; compare predicted versus achieved internal mixing/bank allocations. Keep original10percent finite-prediction,1percent effect-contamination and original temporal/physical gates. Do not claim admission until those checks pass. Retain failed binary64 FDrows as precision limits; no repeated optimization or global preparation.",
+  "cost": {
+    "guarded_seconds": 267.92049929199493,
+    "maximum_sampled_process_tree_mib": 54.34375,
+    "native_steps": 0,
+    "library_AD_calls": 0,
+    "independent_reduced_column_steps": 1806,
+    "independently_audited_fullhour_reduced_pairs": 1792,
+    "highprecision_frozen_endpoint_evaluations": 64,
+    "analytic_exponential_derivatives": 96,
+    "local_finite_derivative_checks": 48,
+    "stages": {
+      "native-background-precision-local-v1-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 49.859375,
+        "seconds": 0.6217341579995264
+      },
+      "native-background-precision-inputs-v1-guard.json": {
+        "timeout_seconds": 40,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 54.34375,
+        "seconds": 1.241799245999573
+      },
+      "native-background-decimal-preflight-v1-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 45.765625,
+        "seconds": 2.48096862499915
+      },
+      "native-background-decimal-hour-v1-guard.json": {
+        "timeout_seconds": 600,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 49.49609375,
+        "seconds": 261.5049293029988
+      },
+      "native-background-decimal-hour-saved-v1-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 6.6015625,
+        "seconds": 0.20710278900151025
+      },
+      "native-background-decimal-hour-saved-v2-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 45.5703125,
+        "seconds": 0.41544729299857863
+      },
+      "native-background-decimal-hour-saved-v3-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 48.2265625,
+        "seconds": 1.4485178779978014
+      }
+    }
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-decision-v1.json",
+      "sha256": "6c31903569ab952422d21e6a681050420a72b3b66f00384dd3cc5b09e9af0ce6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-precision-local-v1.json",
+      "sha256": "a446e768e2ddfb84b3871c999f8b205dc2243c7c1d1201e883d9f46db101a1b2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-precision-inputs-v1.json",
+      "sha256": "d89ae756eda51020951a27cfd9df032091806eee07bb93195d11f9b5ad9da5a9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-preflight-v1.json",
+      "sha256": "79f7a7cbe29245abadbe26d415fc3b53fd25333b1857f6bd7c9d9114c52e04cf"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-v1-cpu/result.json",
+      "sha256": "d83f6c7daf35aed457c4eecba70912f44b7af984f0c0a535ab73400dec4c94b8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-saved-v1.json",
+      "sha256": "1f3b0bf57e13d1698720bae10f310ae6cde7c74d8f7f4d6b37c0dd0a0fbff1ba"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-saved-v2.json",
+      "sha256": "ed8218118c3be6e5374be489c094bd27b8f3c48d0d9cd4f35980785d0a839510"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-saved-v3.json",
+      "sha256": "65cabe4e7a330373d83403cc53837dba2c7450fd276b042c0072d2cd20734798"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-precision-local-v1-guard.json",
+      "sha256": "2a4cb4eae44b61e3074cee861121ce4b935cbe55abbf7d9657d03c16412e0c28"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-precision-inputs-v1-guard.json",
+      "sha256": "11681164fbabe88266c52c1a9d4bbf3f9f4dc09509503ed8e1925b36cb1feeb3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-preflight-v1-guard.json",
+      "sha256": "3702c1312611147d97e1a1d5daa74b9e5a0995d25842f7d7bddc174733b701a2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-v1-guard.json",
+      "sha256": "459b2bff64c4db2e953d53b4c0bc5126b6965142650cdd60c8cd0ec24e36e0cb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-saved-v1-guard.json",
+      "sha256": "1906ad4b1467304bfa2600161af16359d30059877c476228b4b4a926d33b563c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-saved-v2-guard.json",
+      "sha256": "111108b20c56c26e315f31ac452d8e0b49523d719361db459f807df9d3228214"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-hour-saved-v3-guard.json",
+      "sha256": "21ecceb5fefd89bc0823e9a6b6568c00d41e2325094d413584bc27fce5f99bf1"
+    }
+  ],
+  "goal_state": "active and incomplete"
+}

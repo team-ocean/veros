@@ -1,0 +1,84 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/veros/integration.py", line 181, in __init__
+    jax.eval_shape(self._step, initial)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/integration.py", line 728, in _step
+    return jax.lax.cond(
+           ~~~~~~~~~~~~^
+        carry.failure_code == 0,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        carry,
+        ^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/veros/integration.py", line 701, in advance
+    self._step_dynamics(state)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/veros/routines.py", line 208, in __call__
+    self.function(*args, **kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/veros.py", line 276, in _step_dynamics
+    momentum.momentum(state)
+    ~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/veros/routines.py", line 208, in __call__
+    self.function(*args, **kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/core/momentum.py", line 326, in momentum
+    friction.friction(state)
+    ~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/veros/routines.py", line 208, in __call__
+    self.function(*args, **kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/core/friction.py", line 1050, in friction
+    vs.update(implicit_vert_friction(state))
+              ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/veros/routines.py", line 343, in __call__
+    return function(*bound_args.arguments.values())
+  File "/home/dion/codes/veros/veros/core/friction.py", line 129, in implicit_vert_friction
+    res = utilities.solve_implicit(a_tri, b_tri, c_tri, d_tri, water_mask, b_edge=b_tri_edge, edge_mask=edge_mask)
+  File "/home/dion/codes/veros/veros/routines.py", line 343, in __call__
+    return function(*bound_args.arguments.values())
+  File "/home/dion/codes/veros/veros/core/utilities.py", line 59, in solve_implicit
+    return solve_tridiagonal(a, b, c, d, water_mask, edge_mask)
+  File "/home/dion/codes/veros/veros/routines.py", line 343, in __call__
+    return function(*bound_args.arguments.values())
+  File "/home/dion/codes/veros/veros/core/operators.py", line 146, in solve_tridiagonal_jax
+    return tdma(a, b, c, d, water_mask, edge_mask)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-barrier-gpu/tdma_transpose_barrier.py", line 23, in tdma
+    solution = jax.lax.custom_linear_solve(matvec, d, solve, transpose_solve=transpose_solve)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-transpose-barrier-gpu/tdma_transpose_barrier.py", line 1, in transpose_solve
+    def tdma(a, b, c, d, interior_mask, edge_mask, device=None):
+    
+UnboundLocalError: cannot access local variable 'b' where it is not associated with a value
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_native_step_transpose_barrier_gpu.py", line 93, in <module>
+    ocean = ResearchOcean(config, CASES['geometry_trajectory'])
+  File "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py", line 171, in __init__
+    self.prepared = self.sim.prepare_integrator(record_diagnostics=(), checkpoint=True)
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/veros.py", line 358, in prepare_integrator
+    return PreparedIntegrator(
+        self,
+    ...<3 lines>...
+        fixed_parameters=fixed_parameters,
+    )
+  File "/home/dion/codes/veros/veros/integration.py", line 183, in __init__
+    raise CompiledCompatibilityError(
+        "Cannot trace the model step; forcing, hooks, and diagnostics must use JAX operations"
+    ) from error
+veros.integration.CompiledCompatibilityError: Cannot trace the model step; forcing, hooks, and diagnostics must use JAX operations

@@ -1,0 +1,19 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+1200 6.236870670780649 [(0.0001, 6.2368706710458355, 0.003931659505848535), (3e-05, 6.236870664603581, 0.013006806794865489), (1e-05, 6.236870672182703, 0.00019559437440524937), (3e-06, 6.236870679761826, 3.508714067206646e-07), (1e-06, 6.236870603970601, 3.7941732136631524e-07), (3e-07, 6.236870528179376, 1.1646527233643599e-06), (1e-07, 6.2368712860916276, 3.487368560558155e-06)]
+2400 4.729843390368058 [(0.0001, 4.729843392397015, 0.3691130289960571), (3e-05, 4.729843385575805, 0.11680580091737891), (1e-05, 4.729843396944489, 0.010839228509641603), (3e-06, 4.72984334010107, 0.0009650691659949182), (1e-06, 4.72984334010107, 0.00010707334538848662), (3e-07, 4.729843112727394, 9.637191170525217e-06), (1e-07, 4.7298442495957715, 1.215818482116116e-06)]
+3600 4.057895161630916 [(0.0001, 4.057895160940461, 0.004303004898474499), (3e-05, 4.057895159803593, 0.0031443457127756894), (1e-05, 4.057895159803593, 0.0003565280582359947), (3e-06, 4.057895201488766, 2.496035537636024e-09), (1e-06, 4.057895239384379, 2.9281776877291663e-08), (3e-07, 4.05789554254928, 5.524243725122466e-08), (1e-07, 4.057894784637028, 2.5612331363223375e-07)]

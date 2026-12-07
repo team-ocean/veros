@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_convection_activity_verification.py",
+    "sha256": "f88f89e50a2da172043ab89086390737b38e41a14730f18e4a403eac8f740a5f"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/result.json",
+      "sha256": "7ee3a335af647cb95d0a3cadfe8132eb36e8be27617f9b41a9a1af965d55d448"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu-guard.json",
+      "sha256": "c3370f3f6029e4c93dad8d5cf94467f5c7f7a13db72d28e95ac846e23214fddf"
+    }
+  ],
+  "samples": [
+    {
+      "label": "baseline",
+      "coordinate": 0.05,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/baseline.npz",
+        "sha256": "8e16779fb003b77da8d70304473f5f0b17e4fa9c342756e61e722e594862b518"
+      },
+      "full_coefficient_rule_bitwise": true,
+      "profiles_bitwise": true,
+      "per_step_changed_internal_interfaces": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "changed_interface_steps": 0,
+      "first_change": null
+    },
+    {
+      "label": "plus",
+      "coordinate": 0.051000000000000004,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/plus.npz",
+        "sha256": "2015ec4650bcbfacc039687519fe668ec9086d59d91fb85e1cd64d29f8f5891b"
+      },
+      "full_coefficient_rule_bitwise": true,
+      "profiles_bitwise": true,
+      "per_step_changed_internal_interfaces": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "changed_interface_steps": 7,
+      "first_change": {
+        "step_number": 3,
+        "input_day": 2,
+        "halo_inclusive_index": [
+          76,
+          28,
+          13
+        ],
+        "baseline_Nsqr": -3.6033321065604477e-09,
+        "changed_Nsqr": 4.0633537924111754e-08,
+        "baseline_kappaH": 1.0,
+        "changed_kappaH": 1e-05
+      }
+    },
+    {
+      "label": "minus",
+      "coordinate": 0.049,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/minus.npz",
+        "sha256": "a3306e9003302c3384e3a66636809d17991db0f696839914d7a6ea67ba809b24"
+      },
+      "full_coefficient_rule_bitwise": true,
+      "profiles_bitwise": true,
+      "per_step_changed_internal_interfaces": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "changed_interface_steps": 14,
+      "first_change": {
+        "step_number": 1,
+        "input_day": 0,
+        "halo_inclusive_index": [
+          57,
+          4,
+          11
+        ],
+        "baseline_Nsqr": -1.8924236415555136e-09,
+        "changed_Nsqr": 6.274694015247062e-09,
+        "baseline_kappaH": 1.0,
+        "changed_kappaH": 1e-05
+      }
+    }
+  ],
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "original_grid_admission_passes": false,
+  "mechanism_causally_identified": false,
+  "resource_budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1386.73046875,
+    "seconds": 21.422483999980614
+  },
+  "seconds": 0.17626571597065777,
+  "scope": "Independent saved-array reconstruction verifies exact input-slot timing, full native kappaH coefficients, bitwise profiles and 7/14 changed internal wet interface-steps. The measured 1-to-1e-5 switches are a candidate mechanism. No ablation or causal sufficiency result follows, and all original FD/Taylor failures remain failed."
+}

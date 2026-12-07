@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_advection_completion.py",
+    "sha256": "5651d16097c22f997c73b47fab617b69fb7b66daee57fe8ab4d1eae3d6414157"
+  },
+  "initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-advection-verification.json",
+    "sha256": "9fd671d572671fd3fa23ac3c465c4e9f7e052a355e3f0bcd4af761e5d4cdd7bc"
+  },
+  "selective_rerun": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-advection-budget-verification.json",
+    "sha256": "0b0a6db32254aa56b10239e8ef9ebb4e5c3d4ca1b6e453a308f82f0e8bb28917"
+  },
+  "initial_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-advection-verification-guard.log",
+    "sha256": "eee1865a9a883acc31acd3e0aa31110691f0232d56b47d21ffe4d0b234f141e5"
+  },
+  "selective_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-advection-budget-verification-guard.log",
+    "sha256": "337130fd05004d90abdce50089010698eaf78d5af08621c94bd1416b2d817e4b"
+  },
+  "pyom": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-advection-tke-pyom-verification.json",
+      "sha256": "d2c3b9f4ce9a30f6f538714e528eb3572eb53090abacd56d682e77e898f2f7a9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-advection-eke-pyom-verification.json",
+      "sha256": "9450f15f986b83c30e89cef390abb23347817f3dd4e47e2d08a0834b19f80d96"
+    }
+  ],
+  "verified": {
+    "unchanged_tests_from_initial_batch": 26,
+    "corrected_budget_cases": 8,
+    "total_distinct_native_tests": 34,
+    "original_full_cell_pyom_cases": 2
+  },
+  "test_reuse": "All production sources, numerical runtimes, and other test dependencies agree. Python ASTs of the advection test are identical outside the corrected budget test and its new face-transfer helper. The eight initial failures are exactly the eight selectively rerun cases; both constant and random fields execute in the successful rerun.",
+  "retained_failure": "The initial eight constant-field budget checks normalized roundoff by the near-zero resulting tendency. The corrected checks normalize by physical face transfers. Both reports and logs remain unchanged; no original matrix criterion changes.",
+  "physical_convention": "Native W fluxes are converted from nominal to occupied receiving volumes. Superbee Courant spacings retain native full-cell metrics and scale by donor occupied/nominal W width. The energy CFL diagnostic uses the same spacings and rejects all nonfinite fields in host and compiled paths.",
+  "complete_partial_cell_turbulence_support": false,
+  "public_turbulence_guards_removed": false,
+  "remaining": [
+    "Geometry-aware EKE diffusivity integral",
+    "Energy state, multistep-history and lagged-work remapping",
+    "Newly wet energy initialization",
+    "Coupled timestep, diagnostics and checkpoint verification",
+    "Setup-specific geometry references and all five geometry cases"
+  ],
+  "new_ocean_operator_calls": 0
+}

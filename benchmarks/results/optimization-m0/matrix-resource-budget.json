@@ -1,0 +1,28 @@
+{
+  "command": [
+    "env/veros-verification/bin/python",
+    "env/verification-work/guard.py",
+    "env/veros-verification/bin/python",
+    "-m",
+    "benchmarks.ad_demos",
+    "--demo",
+    "matrix",
+    "--mode",
+    "smoke",
+    "--output",
+    "benchmarks/results/optimization-m0/smoke",
+    "--timeout",
+    "600"
+  ],
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "process_tree_memory_mib": 5500,
+  "available_memory_reserve_mib": 3000,
+  "per_case_timeout_seconds": 600,
+  "peak_process_tree_rss_mib": 3476,
+  "exit_code": 1
+}

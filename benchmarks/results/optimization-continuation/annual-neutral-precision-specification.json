@@ -1,0 +1,36 @@
+{
+  "question": "How sensitive are archived neutral-stencil gradients and coefficients to independent extended arithmetic?",
+  "hypothesis": "Near density compensation, thermal/haline contractions may be poorly resolved in float64 despite unchanged branch schedules. Independent NumPy64/extended evaluation can quantify local arithmetic sensitivity without another ocean integration.",
+  "competing_explanation": "Predicates and coefficients agree closely at the most weakly stable sampled inputs, leaving neutral arithmetic insufficient as the annual-floor explanation.",
+  "partial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu/result.json",
+    "sha256": "4b0a63f180f4e47e65d81587ebbac8b72d71b08e2f26123dec5d7a431a6a2052"
+  },
+  "partial_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu-guard.json",
+    "sha256": "552f175b3c061e5536a360702b442bd99b3eef2b62064ab6fbccfa652f3c9983"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_precision_probe.py",
+    "sha256": "adc0a880802edd2606f822855dfa2c56812e4896c01d6c86e01804734e5c5014"
+  },
+  "reuse": "Use completed baseline schedules and streamed tracer inputs from the resource-stopped run. It is terminal at its guard; no missing negative coverage is asserted here. Select the smallest reconstructed stable denominator plus days1/120/240/360, at most5 unique frames.",
+  "method": "Strip decorators/imports from unchanged primary GSW/neutral source, retain original binary64 literal coefficients, evaluate independent NumPy float64 and longdouble operations with conservative array updates and original masks/metrics. Compare all16 source-slope pairs and coefficient fields; require a wider mantissa than float64.",
+  "scope": "Offline conditioning diagnostic, not a new physical law, complete annual error bound, stable-branch decision or noisy admission.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "maximum_frames": 5,
+    "maximum_neutral_evaluations": 10,
+    "new_ocean_steps": 0,
+    "AD_calls": 0,
+    "device": "CPU only",
+    "overlap": "Small bounded CPU analysis permitted alongside the separately guarded negative-response GPU continuation."
+  },
+  "stopping_rule": "Stop on source/input/mantissa mismatch, nonfinite output or resource cap. Do not use local extended arithmetic to promote the failed annual gate or change tolerances."
+}

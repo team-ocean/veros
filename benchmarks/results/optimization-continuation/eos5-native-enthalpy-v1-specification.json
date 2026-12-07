@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_enthalpy_v1.py",
+    "sha256": "d9c66d30360d6a963050e802d1fd8c46349def7f397bd777a79fdaa86a9a9a12"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_enthalpy_path_v1.py",
+      "sha256": "c92df6c8eb009b25830b2378a71b3e1695a7807e14797e274b6e3fa4be3af328"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "implicit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-implicit-v1-cpu/result.json",
+    "sha256": "1d0c5bc69c7ea0d97c3e2309206bdeb097b92032b6dc568e4a87a1c4176efcbf"
+  },
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-finite-v1-cpu/result.json",
+    "sha256": "5ccb8942e3811fc9444816534fe072eeb53dd4ceb52a66bf6fe8279d6de0a945"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-response-package-decision-v1.json",
+    "sha256": "42c6e0d6b366621b16f899db12fc92c12d3e0d05b1f855b49f3d019844abda07"
+  },
+  "question": "Does native finite enthalpy and nonlinear conversion retain the independently verified physical column response?",
+  "hypothesis": "Residual-form path integration retains the small physical energy changes and their derivatives through the verified mean adjustment.",
+  "alternative": "Finite-precision native enthalpy derivatives or conversion cancellation breaks physical energy response despite accurate mixing work.",
+  "physics": "Same accepted actual column and paired carry,originalsignedincomingenergytrials,times,finiteEKE/source/history,implicitmeanresponse. Only energyobservation arithmeticadded;no integration or root rerun.",
+  "observations": [
+    "finite_enthalpy",
+    "flux_enthalpy",
+    "conversion",
+    "mixing_work"
+  ],
+  "criteria": "Original finitePE/conversion/global464.8836089478129J,independentmixingwork.01J,FD1e-8+.002norm,resolvedTaylor>=1.8,+.001trialprediction<=10%. Energyvariationobserversreceiveaseparateprecisionceilingequaltoexistingenergyrecoveryceiling,notachangeorclaimofhistoricalderivativecriteria. Direct/reverseobservercontractionsmustmeettheseabsoluteprecisionceilings. Priorphysical/rootcriteriareuseimmutablevalidatedpoints.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "energy_variation_precision_J": 464.8836089478129,
+  "independent_checks": "Archived80digitEOSpressureintegralvariationofactualpairedCNendpoint,differentiateddensityunderpressureintegral;existing80digitphysicalpointenergiesandvalidatedmixingworktangent.No nativeenthalpyderivativeformulaintheoracle.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "native_program_definitions": 3,
+    "native_JVP": 1,
+    "native_VJP": 4,
+    "native_primal": 5,
+    "MP_pressure_integrals": 14,
+    "MP_density_evaluations": 40000,
+    "new_roots": 0,
+    "new_physical_maps": 0
+  },
+  "stop_rule": "Firstphysical/precision/FD/Taylor/prediction/resourcefailure stops. Diagnose same saved point;no radius,state,physics,tolerance,horizon orcapchange. Passingobserverchainalone isnotfullVerosstep orfullenthalpywhole-stateAD."
+}

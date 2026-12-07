@@ -1,0 +1,18 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_advection_work_crossing_check_v1.py",
+    "sha256": "3740b94d9840b3698c715d166b7e4090387fd9ce3ef8dd071a97d2bbbd04f8ca"
+  },
+  "short_rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-advection-work-v1-result.json",
+    "sha256": "151be5e0cdb52ad5732e9bd6322f8fbbbdc43c1337163df816ff7372cec9bef1"
+  },
+  "extended_rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-advection-work-crossing-v1-result.json",
+    "sha256": "fd226c47fe8e9f2c241a1d21d91a0bb2c3e5dee7ef71dc8aec2b90c6546bf201"
+  },
+  "host_timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "Verify the replayed prefix exactly and independently integrate signed work over the native momentum clock. Verify the implicit occupied-width column equation through any sign change."
+}

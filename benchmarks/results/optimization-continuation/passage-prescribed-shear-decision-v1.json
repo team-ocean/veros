@@ -1,0 +1,80 @@
+{
+  "status": "verified_storage_alone_excluded",
+  "question": "Does net storage or depth-mean flow account for the prescribed-density32%spatial paired-transport mismatch?",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-shear-v1-specification.json",
+    "sha256": "3295585b67e382520bce27bc2e181125b70b3084627945f625cc3e8801072c8c"
+  },
+  "independent_saved_calculation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-shear-v1.json",
+    "sha256": "388f44a313e480afdf26b37770ecd8f73359c3082a50f1b6e7ebc199b880b247"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_shear_v1.py",
+    "sha256": "539a3485096f602d65bae871892b1e2c6816b6ae23ba523e2948a92fed9ba9b7"
+  },
+  "endpoint": {
+    "step": 192,
+    "seconds": 14400,
+    "coarse": {
+      "east": 0.16540713657262865,
+      "west": 0.10720397609852253,
+      "net": 0.058203160474106126,
+      "paired": 0.10720397609852253,
+      "gross_half": 0.1363055563355756,
+      "net_absolute_half": -0.029101580237053063,
+      "shear_paired": 0.1321481877302823
+    },
+    "fine": {
+      "east": 0.122251028705412,
+      "west": 0.081216294222148,
+      "net": 0.041034734483264,
+      "paired": 0.081216294222148,
+      "gross_half": 0.10173366146378,
+      "net_absolute_half": -0.020517367241632,
+      "shear_paired": 0.09880260900068973
+    },
+    "difference": {
+      "east": 0.043156107867216645,
+      "west": 0.025987681876374524,
+      "net": 0.01716842599084212,
+      "paired": 0.025987681876374524,
+      "gross_half": 0.034571894871795586,
+      "net_absolute_half": -0.00858421299542106,
+      "shear_paired": 0.033345578729592575
+    },
+    "relative_errors": {
+      "paired": 0.3199811334076799,
+      "shear_paired": 0.3374969453424028
+    },
+    "weighted_velocity_squared_mismatch": 1924.1703027510098,
+    "barotropic_squared_mismatch": 42.122368784087506,
+    "vertical_shear_squared_mismatch": 1882.047933966922,
+    "vertical_shear_squared_fraction": 0.9781088146283805
+  },
+  "net_absolute_term_signed_fraction_of_paired_discrepancy": -0.3303185346140855,
+  "decision": "Net storage alone cannot explain the paired mismatch: its algebraic contribution opposes the observed positive discrepancy. Removing each y-column depth mean retains a33.75%separate shear-transport error, exceeding unchanged10%. Vertical shear accounts for97.81%ofarea-weighted squaredvelocity mismatch after conservativeyrestriction. Continue with a quantified vertical-momentum force discriminator.",
+  "limits": "Diagnostic projection on the retained external-density case only. It does not uniquely isolate advection, pressure, viscosity, free-surface or geometry causality; it supplies no continuum or energetic adoption and clears no original case. Earlier coupled projection results and all failures remain.",
+  "cost": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 249.05078125,
+    "seconds": 0.8276678760012146,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "next_action": "Apply the existing saved terminal momentum-force reconstruction to the prescribed-density endpoint. Reconstruct and verify complete AB, implicit vertical mixing and free-surface increments from retained histories, then project their coarse/fine differences onto the vertical-shear acceleration discrepancy. Use the source-linked earlier coupled partition as a method reference. This is an endpoint discriminator, not proof of whole-trajectory causality. Admit an advection/viscosity intervention only if its quantified contribution can explain the observed mismatch; no unchanged or automatically finer integration.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "plan_and_criteria": "unchanged",
+    "G4_physical_excavation": "Parked pending independent storage/work/dissipation model; numerical component/native-water options remain verified.",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    }
+  }
+}

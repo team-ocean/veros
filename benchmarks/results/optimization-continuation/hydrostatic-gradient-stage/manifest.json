@@ -1,0 +1,24 @@
+{
+  "status": "frozen",
+  "adopted": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/hydrostatic_gradient_stage_gpu.py",
+    "sha256": "bdc5cf5da7573755d72acc800f35c2e984ad7b58d9ddb5973c4959ec98fb77fb"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-failure-step-replay/result.json",
+    "sha256": "6f61da56d01091da285bc8435067ceae06e9946bb4b8ca03aad111c268cb4f42"
+  },
+  "primitive_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/hydrostatic-gradient-verification-cpu.json",
+    "sha256": "bee0ba1f9650363beb653b07711784f27162aa53d515b9203710b5c7b4b6b396"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/hydrostatic-gradient-stage/physics/veros/core/external/hydrostatic_gradient.py",
+    "sha256": "cc5ce218b2d4458033f5f0ef6e7f613c575e2ff35903f98f9dfb61454d06a87e"
+  },
+  "changed_existing_sources": [
+    "veros/core/external/solve_stream.py"
+  ],
+  "scope": "Equivalent hydrostatic force evaluation on wet full-cell faces, integrating horizontal density differences before differencing large pressure columns. Preserve pressure diagnostics and all physics. The parent coupled-TKE model is unadopted; full trajectory and partial-cell validation remain open."
+}

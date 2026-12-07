@@ -1,0 +1,39 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_meridional_control_saved_v1.py",
+    "sha256": "ee46a5bd9b08d9576d0497c4f1c74187b41cd9f69d1eaa158e4f2a3fd087e18c"
+  },
+  "accepted_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/result.json",
+    "sha256": "a54da60ffa48809fc37a13b2ec6ad7659dfe8429213030ce6ceb776d1cdab86b"
+  },
+  "physical_saved_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_horizon_finite_verification_v1.py",
+    "sha256": "28d075a8403a5e5f4de4c170354e636793e744074e530fc8fe44dbe00b9a1ffa"
+  },
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "question": "Do the saved meridional-control derivatives pass original full physical-field finite differences,Taylor and useful prediction?",
+  "physics": "Same accepted meridional_structural_v1withfixedaddedV,originalUcontrolandactualWcontinuity. OneH=.87890625s. Original\u00b1.001/\u00b1.0003radii and unchangedphysical/FD/Taylor/useful criteria.",
+  "response": "All163physicalfloatingendpointfields and actualmixing-workeffect. Full164tangent plus actualADprimalvolume/free-surface checked from savedarrays.",
+  "independent_checks": "Saved longdoubleworkandactualvolume/free-surface calculations extracted from frozen proven helper; all accepted NumPyCN/RK45physicalaudits retained. No native/AD/ODEcall.",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Saved arrays only. Stop first source/input/physical/work/FD/Taylor/volume/decision mismatch. No rerun,new radius or criterion change. No derivativeaccuracyclaimforcontrolV.",
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/result.json",
+    "sha256": "9529c5764b74c00b5d143e5dd21b9edfeb9c384ac4a1333f816aca2a7654acc4"
+  }
+}

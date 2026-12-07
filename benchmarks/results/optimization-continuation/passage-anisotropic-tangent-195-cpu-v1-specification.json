@@ -1,0 +1,161 @@
+{
+  "commitment": "G3",
+  "question": "At 195 m, does the native four-hour aperture tangent agree with independently initialized centered differences at all original radii?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/result.json",
+    "sha256": "aaf0a69dc818aec1d7760adb19aea349caa3be5a0ea1321fe913553e7e57ff63"
+  },
+  "source_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/sources/486a53e769ebe280991f77458d0355fa5add563842aab0a4e976299236047f3c.zip",
+    "sha256": "f6970677a69d1fecb5e65aaad693a366b8620c296f161e7dc0ea85fb566d9707"
+  },
+  "initial_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-initial-saved-v1/initial-oracle.npz",
+    "sha256": "dcde3ae3fd9c7d1cc4a92b806fee6ce7f10240ece17feee87ad6d2d478e79748"
+  },
+  "cpu_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-cpu-decision.json",
+    "sha256": "e3773945ceaa7f421a315112101da2468e47c41e22b1fae1c1313480dbadfbbc"
+  },
+  "native_v1_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_v1.py",
+    "sha256": "e39631cca2454898d112e1a78229b9f6d235a7885f55e5fda49a78f60c11c009"
+  },
+  "native_v1_verifier": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_v1_verify.py",
+    "sha256": "ae924ca011f3e5292c5c5615cec250d129119091380d9a1809e068e0ba0d9541"
+  },
+  "runtime_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_runtime_v1.py",
+    "sha256": "c4bcb7547bdcbac4d771effde6ec90a6927f7b767c63937bf690d7ae868bbfa8"
+  },
+  "worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_tangent_195_cpu_v1.py",
+    "sha256": "244877c92a6705c6daa9de7856e709d004d0ac40c04890320fb0bbc0c0d9e588"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_tangent_195_cpu_v1_guard.py",
+    "sha256": "070e1220cb1855776103e8d7d3b24faae3feafb85a15b438a088ded1430553da"
+  },
+  "spacings_m": [
+    [
+      2500,
+      2500,
+      25
+    ],
+    [
+      2500,
+      5000,
+      25
+    ]
+  ],
+  "dt_seconds": 75,
+  "steps_per_grid": 192,
+  "initial_tolerances": {
+    "temp": 5e-14,
+    "salt": 0,
+    "rho": 1e-13,
+    "hfacT": 2e-15,
+    "p_hydro": 1e-12,
+    "du": 1e-15,
+    "dv": 0,
+    "xt": 0,
+    "yt": 0
+  },
+  "square_cpu_cuda_abs_sv": 1e-10,
+  "reconstruction_abs_sv": 1e-12,
+  "comparison_fraction": 0.1,
+  "budget": {
+    "timeout_seconds": 210,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_disk_bytes": 1073741824,
+    "maximum_ordinary_steps": 1152,
+    "AD_calls": 194,
+    "optimization_calls": 0,
+    "maximum_tangent_steps": 192,
+    "reverse_calls": 0
+  },
+  "comparison": "Audit the 177.5 to 200 m topology interval and complete all ordinary trajectories before forming the tangent. Independently reconstruct and record wet velocities that change sign and all paired-selector changes. At every original radius and section require the unchanged five-observable difference criteria and unchanged paired selector for admission.",
+  "decision": "Keep all earlier failures. If any original finite-difference or topology/selector criterion fails, stop reverse and fitting work at this anchor. If all pass, the reverse and useful prediction tests remain separately required.",
+  "fixed_density_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "square_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-cpu-v2/square/initial.npz",
+    "sha256": "d1173d9ae4310a33dd3367cce353b1ddb634892fca3d2f40e489787ce6b6e3fb"
+  },
+  "archived_three_sections": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-aligned-section-v2.json",
+    "sha256": "a809b633922219c51671e803ef2e3ab5837b7acfac810af166b33e71904e1f3a"
+  },
+  "positive_fixed_density_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-cpu-v2-decision.json",
+    "sha256": "4c6784502a4c0f687a7e40a5edf9f72faa5f54221cc5576bf6a1887327f676a5"
+  },
+  "staging_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_cpu_v2_guard.py",
+    "sha256": "dc3909a90560dc8af7311ff2b538601420f3ce2956ea11166d30097dd85b58db"
+  },
+  "cuts_m": [
+    60000,
+    65000,
+    70000
+  ],
+  "storage_relative_tolerance": 1e-05,
+  "previous_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_coupled_cpu_v1.py",
+    "sha256": "70590d89dcb5e4618528b4156a7fc146e6894302a182da0ed2eb566d214e5f91"
+  },
+  "baseline_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-coupled-cpu-v1/result.json",
+    "sha256": "a54dc1250fde9d3fa6925ec83cafad12c4b04c6ae3ff5c65b5affeb590f3af28"
+  },
+  "baseline_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-coupled-cpu-v1-decision.json",
+    "sha256": "1b8c77f7215a79f07bcb042336ce9a68e40c3af9c17b479615889086aedb37b4"
+  },
+  "section_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_aligned_section_v2.py",
+    "sha256": "4dee9ebd2e9ed723bf81b126e4603936acec55dfd063336aaa2a6a339ac93eda"
+  },
+  "depths_m": [
+    155,
+    195
+  ],
+  "baseline_depth_m": 175,
+  "finite_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-finite-cpu-v1/result.json",
+    "sha256": "2a08d6462c7f553933fbc26cd92bcd19a25c68bfc9c369be8e063bba5fe2fd37"
+  },
+  "finite_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-finite-cpu-v1-decision.json",
+    "sha256": "ff4e09f13851c27489459b067873b92cedcb66d4f0a44319d67cc32ac69161cb"
+  },
+  "finite_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_finite_cpu_v1.py",
+    "sha256": "87722db55d1b5a3c227722c35ca5d271c667dd21100f35e58cfd50bed33cb03c"
+  },
+  "anchor_depth_m": 195,
+  "FD_scales_m": [
+    1,
+    0.3,
+    0.1
+  ],
+  "FD_relative_tolerance": 0.002,
+  "FD_absolute_tolerance_sv_per_m": 1e-09,
+  "previous_tangent_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_tangent_cpu_v1.py",
+    "sha256": "12ed29dfb10b5cf1685b2f1b6190fde64bf9efc599bbc72886cf37c2d822bca0"
+  },
+  "previous_tangent_verifier": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_tangent_cpu_v1_verify.py",
+    "sha256": "9b5269b006a763ae387a81bb76da7e0ec0999407940697b8a92b0a5b12e6ab4d"
+  },
+  "independent_deepening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-uniform-depth-changes-cpu-v1-decision.json",
+    "sha256": "3798cac374a8ffa0652e42aad6b2f38f36b32476ebf949161e789a26f139ef73"
+  }
+}

@@ -1,0 +1,30 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Timeout (0:00:14)!
+Thread 0x000072bbbb0e1200 [python] (most recent call first):
+  File "/tmp/veros-checkpoint-terminal-seed-baseline-20261130/veros/checkpointing.py", line 446 in _collective
+  File "/tmp/veros-checkpoint-terminal-seed-baseline-20261130/veros/checkpointing.py", line 667 in value_and_grad
+  File "test/distributed/checkpointing_kernel.py", line 195 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 287 in run_path
+  File "<string>", line 1 in <module>
+Timeout (0:00:14)!
+Thread 0x000074de20042200 [python] (most recent call first):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413 in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420 in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166 in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142 in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266 in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194 in reraise_with_filtered_traceback
+  File "/tmp/veros-checkpoint-terminal-seed-baseline-20261130/veros/checkpointing.py", line 670 in value_and_grad
+  File "test/distributed/checkpointing_kernel.py", line 195 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 98 in _run_module_code
+  File "<frozen runpy>", line 287 in run_path
+  File "<string>", line 1 in <module>
+[0]0:Return code = 0, signaled with Terminated
+[0]1:Return code = 0, signaled with Terminated

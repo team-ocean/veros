@@ -1,0 +1,177 @@
+{
+  "status": "verified",
+  "question": "Does a baseline tangent predict the actual finite crossing pair through one and two days?",
+  "previous_local_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-decision-v1.json",
+    "sha256": "0bc373bebe5d97ae8bef659160ddcb137aa03dd00342379fa4a99bbc309416b8"
+  },
+  "prediction_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-saved-v1.json",
+    "sha256": "6bf856f7cb38702a9b6fc0e9f012c962a0b15ceaf73c309c3654784b19993084"
+  },
+  "local_budget_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-budget-v1.json",
+    "sha256": "8731c75cc045908aec4049af2aa99eefe0dc640e59912a39d236edd85c14bdbc"
+  },
+  "response_definition": "A conditional straight line through the two actual saved incoming full states and parameters, using the existing -6e-6 coordinate. Initialization and history are preserved. The baseline is rounded to binary64; the incoming direction uses extended subtraction before rounding. This is not an annual wind gradient.",
+  "conditional_group_budgets": {
+    "passed": 10,
+    "total": 10,
+    "maximum_fraction_of_allowed_error": 0.020112762961555036,
+    "coordinate": -6e-06,
+    "criteria": "Existing first-window covariance, four 15-level profile groups and a separate four-scalar group. Per-coordinate error is at most 1e-8 + 0.002 times the native tangent norm. This is a one-sided finite-pair diagnostic, without a new central-difference or Taylor claim."
+  },
+  "local_temperature": [
+    {
+      "day": 1,
+      "actual_change_K": "2.5341323725439155595e-07",
+      "predicted_change_K": "2.588106086857812349e-07",
+      "prediction_error_K": "5.397371431389678945e-09",
+      "absolute_error_K": 5.397371431389679e-09,
+      "relative_error": 0.021298695718769696,
+      "same_sign": true
+    },
+    {
+      "day": 2,
+      "actual_change_K": "-8.076175333961849168e-09",
+      "predicted_change_K": "-8.107811959948107039e-09",
+      "prediction_error_K": "-3.1636625986257871557e-11",
+      "absolute_error_K": 3.163662598625787e-11,
+      "relative_error": 0.0039172782509091725,
+      "same_sign": true
+    }
+  ],
+  "source_residual": [
+    {
+      "day": 1,
+      "actual_local_heat_flux_change": "-3.1252790349256642454e-12",
+      "predicted_local_heat_flux_change": "-0.0",
+      "local_unpredicted_source_increment_K": "-5.400482172351547816e-09",
+      "maximum_owned_unpredicted_source_increment_K": 5.400482172351548e-09
+    },
+    {
+      "day": 2,
+      "actual_local_heat_flux_change": "-1.4665117896666156561e-10",
+      "predicted_local_heat_flux_change": "-1.4977465780427152238e-10",
+      "local_unpredicted_source_increment_K": "5.3973714313900052947e-09",
+      "maximum_owned_unpredicted_source_increment_K": 5.397371431390005e-09
+    }
+  ],
+  "local_error_accounting": [
+    {
+      "day": 1,
+      "incoming_actual_minus_prediction_K": "-2.0808762284537102446e-23",
+      "outgoing_actual_minus_prediction_K": "-5.397371431389678945e-09",
+      "stage_actual_finite_changes_K": {
+        "advection": "-7.1135656526933907875e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-9.090391905984348842e-10",
+        "vertical_surface": "-5.663195510848225847e-09"
+      },
+      "stage_tangent_predictions_K": {
+        "advection": "-7.113568297037398169e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-9.0903967913843617775e-10",
+        "vertical_surface": "-2.6582094653636308962e-10"
+      },
+      "stage_residuals_K": {
+        "advection": "2.644344007381569456e-15",
+        "horizontal": "0.0",
+        "neutral_skew": "4.8854000129354635094e-16",
+        "vertical_surface": "-5.3973745643118627574e-09"
+      },
+      "isolated_surface_source_residual_K": "-5.400482172351547816e-09",
+      "vertical_residual_minus_isolated_source_K": "3.1076080396850585777e-12",
+      "incoming_plus_isolated_source_K": "-5.4004821723515686248e-09",
+      "closure_K": "3.8195946087417591318e-20",
+      "closure_bound_K": "4.9879233503150646685e-16"
+    },
+    {
+      "day": 2,
+      "incoming_actual_minus_prediction_K": "-5.397371431389678945e-09",
+      "outgoing_actual_minus_prediction_K": "3.1636625986257871557e-11",
+      "stage_actual_finite_changes_K": {
+        "advection": "-7.1432551556505610366e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-8.1933611203143980636e-10",
+        "vertical_surface": "-2.5352682132058924208e-07"
+      },
+      "stage_tangent_predictions_K": {
+        "advection": "-7.1432366753201562927e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-8.5099227505743593106e-10",
+        "vertical_surface": "-2.5892419169535176043e-07"
+      },
+      "stage_residuals_K": {
+        "advection": "-1.8480330404743923327e-14",
+        "horizontal": "0.0",
+        "neutral_skew": "3.1656163025996124695e-11",
+        "vertical_surface": "5.397370374762518344e-09"
+      },
+      "isolated_surface_source_residual_K": "5.3973714313900052947e-09",
+      "vertical_residual_minus_isolated_source_K": "-1.0566274869504882032e-15",
+      "incoming_plus_isolated_source_K": "3.2634981273666211933e-22",
+      "closure_K": "-8.217290843805519146e-20",
+      "closure_bound_K": "4.9849281434028845674e-16"
+    }
+  ],
+  "meaning": "All weighted-observation groups meet their existing budgets across the actual capacity-kink crossing. The local point forecast is less accurate. The first-day miss comes almost entirely from vertical/surface forcing after the finite move activates capped cooling. On day two, the surface term cancels the previous local mismatch, leaving a small residual dominated by neutral/skew mixing. The staged identities close within their original recovery bounds. No unique upstream wind cause or neutral-branch identity is established.",
+  "cost": {
+    "guarded_seconds": 104.64426647000073,
+    "peak_process_tree_mib": 2384.62109375,
+    "timestep_JVP_products": 2,
+    "ordinary_calls": 0,
+    "reverse_calls": 0,
+    "reused_ordinary_pair_endpoints": 4,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-jvp-v1-guard.json",
+          "sha256": "ebeb6a367841ceebfdd8773cf811a0e46aa11403013587a1f036c151699374b9"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2384.62109375,
+          "seconds": 100.49995339299494
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-saved-v1-guard.json",
+          "sha256": "f9819a3afeca94378321dd12e632be0f50f7e5a2e406f9e81f94cd33c0d2dd67"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 815.296875,
+          "seconds": 2.2796115950040985
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-budget-v1-guard.json",
+          "sha256": "e81e2f34ae5f9517d83bfc01e3ee648595480f8a88c28bbf18f40b8978d4b19e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 679.1875,
+          "seconds": 1.864701482001692
+        }
+      }
+    ]
+  },
+  "next_action": "Specify the changed-source annual response from the original frozen annual initial carry. Retain the original isopycnal, vertical-mixing and wind controls, observation windows, radii 3e-6/1e-6, covariance, priors and numerical/physical criteria. Start with one coherent native annual baseline and three forward-product batch, saving complete controlled inputs, parameter sets and restart boundaries for independent ordinary references. Use measured original annual and current local costs for hard caps. Independent finite differences, Taylor decisions and full-objective reverse remain separate required stages before fitting. The changed-source case cannot replace any original failed case.",
+  "preserved": {
+    "goal": "active",
+    "original_annual_Taylor": false,
+    "original_revised_wind6_branch_gate": false,
+    "original_cases": 35,
+    "core_plan_noise_priors": "unchanged",
+    "annual_model_inference_adoption": false
+  }
+}

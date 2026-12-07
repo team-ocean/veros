@@ -1,0 +1,180 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1-specification.json",
+    "sha256": "96bce7b7cf5e7a24dc8dbe448e964fe5c62945de94ba5b9b0c86804750a790eb"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_whole_cell_step2_v1.py",
+    "sha256": "c8f72213ceeb3bc5797e5264654c676a654dfdfabe45180d5fe0988fea459892"
+  },
+  "whole": {
+    "setup_transform": {
+      "prior_factory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole_cell_setup.py",
+        "sha256": "571b2bf1c1135db0a2cd2bc8cb0f5d6aa6370847fb7db34def5da4ade25e30a1"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole/external_density_setup.py",
+        "sha256": "24bb1ce5f81ec70ad9be2c892739b6d5580f5d13347443b4e0031a187f847103"
+      },
+      "initialization_source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front.py",
+        "sha256": "6bd8f321b004122a4775063903282488925a267b8fd544fb428d6afccb7c40be"
+      },
+      "initialization_variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole/physical_smooth_initialization.py",
+        "sha256": "a45df86686dfe801635438ffc18c8027a7cf220865791fc31a9d53a0a33a4740"
+      },
+      "initialization_AST_unchanged": true,
+      "metadata_addition_only": true,
+      "restored_factory_AST_identical": true,
+      "external_field": "passage_pressure_density_fixed"
+    },
+    "pressure_transform": {
+      "coupled": {
+        "original": {
+          "path": "/tmp/veros-anisotropic-paired-cpu-8x1lx3lo/veros/core/external/solve_pressure.py",
+          "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+        },
+        "override": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole/experimental_prepare_forcing.py",
+          "sha256": "50cd240171ccfc4b5feaaa45dde3350e8bc6d3cf8ea493b1536fe5b7813ec61f"
+        },
+        "installer": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+          "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+        },
+        "helper": {
+          "path": "/tmp/veros-anisotropic-paired-cpu-8x1lx3lo/benchmarks/ad_demos/passage_pressure.py",
+          "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+        },
+        "scope": "Experimental linear-EOS, partial-cell, energy-disabled shared-face quadrature. Existing production sources and pressure/enthalpy path unchanged.",
+        "changed_expressions": "Hydrostatic construction and the two pressure jumps only; complete remaining AST restored identically."
+      },
+      "prescribed": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole/prescribed_density_prepare_forcing.py",
+        "sha256": "b19bd9ed0012c670e07766da22de7f27968247984a55e9b6d2661004b9ef5f11"
+      },
+      "restored_pressure_AST_identical": true,
+      "changed_argument": "vs.rho[...,vs.tau] -> vs.passage_pressure_density_fixed",
+      "same_helper_and_all_other_expressions": true,
+      "external_field": "passage_pressure_density_fixed",
+      "no_pressure_observer_or_callback": true
+    },
+    "settings": {
+      "AB_eps": 0.1,
+      "grav": 9.81,
+      "rho_0": 1024.0,
+      "dt_mom": 75.0
+    },
+    "initial": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole/initial.npz",
+      "sha256": "b92cbd933a5361d0dce8ddaffdc6aaf53dec055ef427de3a4551103f8544725a"
+    },
+    "steps": 2,
+    "outputs": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole/step-1.npz",
+        "sha256": "261ed7dcd3b8b7c031e9294b3727b14554c4a0a19840155615cc59f0054a1f66"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole/step-2.npz",
+        "sha256": "bc521e9c76826f5f2fbbdbf800244b11d3dcb18778030546cafd9b4135158271"
+      }
+    ],
+    "transport_error_sv": [
+      0.0,
+      0.0
+    ]
+  },
+  "partial": {
+    "setup_transform": {
+      "prior_factory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/along_passage_setup.py",
+        "sha256": "f253766429e7624fc1e4adf92765b62b2a615b6f07ba2faed1c0eb7cfdb51458"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/external_density_setup.py",
+        "sha256": "5f876a24640ca7fdbd109d268d25fbeb6bcdb88398b55780549d01ce575e5329"
+      },
+      "initialization_source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front.py",
+        "sha256": "6bd8f321b004122a4775063903282488925a267b8fd544fb428d6afccb7c40be"
+      },
+      "initialization_variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/physical_smooth_initialization.py",
+        "sha256": "a45df86686dfe801635438ffc18c8027a7cf220865791fc31a9d53a0a33a4740"
+      },
+      "initialization_AST_unchanged": true,
+      "metadata_addition_only": true,
+      "restored_factory_AST_identical": true,
+      "external_field": "passage_pressure_density_fixed"
+    },
+    "pressure_transform": {
+      "coupled": {
+        "original": {
+          "path": "/tmp/veros-anisotropic-paired-cpu-8x1lx3lo/veros/core/external/solve_pressure.py",
+          "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+        },
+        "override": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/experimental_prepare_forcing.py",
+          "sha256": "50cd240171ccfc4b5feaaa45dde3350e8bc6d3cf8ea493b1536fe5b7813ec61f"
+        },
+        "installer": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+          "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+        },
+        "helper": {
+          "path": "/tmp/veros-anisotropic-paired-cpu-8x1lx3lo/benchmarks/ad_demos/passage_pressure.py",
+          "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+        },
+        "scope": "Experimental linear-EOS, partial-cell, energy-disabled shared-face quadrature. Existing production sources and pressure/enthalpy path unchanged.",
+        "changed_expressions": "Hydrostatic construction and the two pressure jumps only; complete remaining AST restored identically."
+      },
+      "prescribed": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/prescribed_density_prepare_forcing.py",
+        "sha256": "b19bd9ed0012c670e07766da22de7f27968247984a55e9b6d2661004b9ef5f11"
+      },
+      "restored_pressure_AST_identical": true,
+      "changed_argument": "vs.rho[...,vs.tau] -> vs.passage_pressure_density_fixed",
+      "same_helper_and_all_other_expressions": true,
+      "external_field": "passage_pressure_density_fixed",
+      "no_pressure_observer_or_callback": true
+    },
+    "settings": {
+      "AB_eps": 0.1,
+      "grav": 9.81,
+      "rho_0": 1024.0,
+      "dt_mom": 75.0
+    },
+    "initial": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/initial.npz",
+      "sha256": "a5f4408d17cdc40ff7c395ae5a01edfd21031b5ca47649cb0c4627efaecf08ec"
+    },
+    "steps": 2,
+    "outputs": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/step-1.npz",
+        "sha256": "51a83dd98dc09fff40cbd0420238a2c439a561edcbe0982bba4cef217ccd98c0"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/partial/step-2.npz",
+        "sha256": "a1b0eaee208761d21b2fa00a96c1600f28871294f9ee37884a0959dcfbfb2390"
+      }
+    ],
+    "transport_error_sv": [
+      0.0,
+      0.0
+    ]
+  },
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "original_coupled_gate_passes": false,
+  "seconds": 21.900711207999848,
+  "whole_cell_factory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1/whole_cell_setup.py",
+    "sha256": "571b2bf1c1135db0a2cd2bc8cb0f5d6aa6370847fb7db34def5da4ade25e30a1"
+  }
+}

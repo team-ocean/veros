@@ -1,0 +1,80 @@
+{
+  "question": "Does algebraically equivalent salinity-centered advection remove weak-group annual wind FD failures?",
+  "hypothesis": "Salinity near35 loses precision in absolute tracer advection. The saved-input longdouble preflight improves salinity tendency L2 precision about4x with bitwise unchanged sampled gradients and limiter/epsilon branches. Retain35*A(ones), including native continuity residual. Keep temperature and direct enthalpy advection unchanged.",
+  "competing_explanation": "Accumulated state roundoff or another mechanism still dominates weak wind differences despite improved advection arithmetic.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-verification.json",
+    "sha256": "dd57a6dfdf35dec52dfc04e4a9788a09dc08463258d70a4b2f77157bc94e1402"
+  },
+  "CPU_curvature": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-verification.json",
+    "sha256": "95ca850bcef7030dcd5471a106e5325a970a4f2d587ccbc7ddca984c6e38252d"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_salt_advection_probe.py",
+    "sha256": "ec26cd5537d96039fc155413317e310b2e6f56e6888c5bb5b8c60714e6f5d360"
+  },
+  "override": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_increment_override_v2.py",
+    "sha256": "b062fe865a2f7f5142a54ca51cf85a9c4584c0a3dd4c647387544ac0931c3517"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_salt_advection_guard.py",
+    "sha256": "70db7f7d0532e8eb64e5d78e5cbad2a447c881575a4b3690aa9cd6d605a87628"
+  },
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "change": "Fresh process-local combination: admitted increment kernels plus only dtr assignment in advect_salinity = A(S-35)+35*A(ones). Both terms use original complete operator and global shift including dry/halo values. Restore originalAST otherwise. No production source, masks, free-surface physics or observer/noise changes.",
+  "reuse": "Same original172inputs, preparation, covariance, priors and observations. Fresh candidate baseline and canonical wind JVP required. Original full annual product used as numerical reference. No centering of observation projection in this trial.",
+  "criteria": "Unchanged baseline comparison1e-10relative/1e-9absolute and product1e-5relative/1e-9absolute, candidate tangent primal replay, all12groups FD<=1e-8+2e-3 norm at both scales, Taylor order>=1.7 or both remainders<=1e-10. Retain every original/candidate failure. A pass does not validate native reverse or vertical/isopycnal controls.",
+  "budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "ordinary_annual_responses": 5,
+    "streamed_tangent_responses": 1,
+    "maximum_ordinary_steps_including_tangent_primal_replay": 2160,
+    "tangent_products": 360,
+    "new_preparations": 0
+  },
+  "cost_basis": "Prior increment annual5ordinary+one streamedJVP completed145s at<=1700MiB. One extra native unit-tracer operator perstep may raise cost; same240s/4000MiB cap/reserve1500MiB, no concurrent numerical jobs.",
+  "stopping_rule": "Stop source/input/runtime/nonfinite/status/resource failure. Collect both declared scales after baseline/product gates. A failed weak group or Taylor closes salinity-centering as stand-alone remedy, with no automatic scales/prior/noise changes. A pass still needs other controls, native transpose and useful changes; no fit/adoption follows directly.",
+  "salt_override": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_advection_centering_salt_override_v1.py",
+    "sha256": "863f195435f563ba9d9e611797924dc0108640c03bde6b146e01d37673ff0546"
+  },
+  "salt_generator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_advection_centering_override_v1.py",
+    "sha256": "eed802206bf1f116f16b43b3f2f33c876d35c565a234466ae0dd93b998cb2ea3"
+  },
+  "advection_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu/result.json",
+    "sha256": "9198583ffca3be18b2247be9db944903939c75a9c49f8827c818076dbc6b6f12"
+  },
+  "preflight_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu-guard.json",
+    "sha256": "b960c093207877e75b0489a64aadc804c4ca5e0048c78701c718244c3e0b5b90"
+  },
+  "failed_wind": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-verification.json",
+    "sha256": "75806b8d01c17bda85536c7afcf2204cdf0a295f7a3cd7bdcb58b3308b7879b7"
+  },
+  "corrected_projection_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/result.json",
+    "sha256": "cdbfe196cddde4030f697a90a1b21755de968f914ae77b3ecf108e7ffb110d59"
+  }
+}

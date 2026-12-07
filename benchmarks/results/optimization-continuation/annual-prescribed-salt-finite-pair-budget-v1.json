@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "checks": 10,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "days": [
+    {
+      "day": 1,
+      "incoming_actual_minus_prediction_K": "-2.0808762284537102446e-23",
+      "outgoing_actual_minus_prediction_K": "-5.397371431389678945e-09",
+      "stage_actual_finite_changes_K": {
+        "advection": "-7.1135656526933907875e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-9.090391905984348842e-10",
+        "vertical_surface": "-5.663195510848225847e-09"
+      },
+      "stage_tangent_predictions_K": {
+        "advection": "-7.113568297037398169e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-9.0903967913843617775e-10",
+        "vertical_surface": "-2.6582094653636308962e-10"
+      },
+      "stage_residuals_K": {
+        "advection": "2.644344007381569456e-15",
+        "horizontal": "0.0",
+        "neutral_skew": "4.8854000129354635094e-16",
+        "vertical_surface": "-5.3973745643118627574e-09"
+      },
+      "isolated_surface_source_residual_K": "-5.400482172351547816e-09",
+      "vertical_residual_minus_isolated_source_K": "3.1076080396850585777e-12",
+      "incoming_plus_isolated_source_K": "-5.4004821723515686248e-09",
+      "closure_K": "3.8195946087417591318e-20",
+      "closure_bound_K": "4.9879233503150646685e-16"
+    },
+    {
+      "day": 2,
+      "incoming_actual_minus_prediction_K": "-5.397371431389678945e-09",
+      "outgoing_actual_minus_prediction_K": "3.1636625986257871557e-11",
+      "stage_actual_finite_changes_K": {
+        "advection": "-7.1432551556505610366e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-8.1933611203143980636e-10",
+        "vertical_surface": "-2.5352682132058924208e-07"
+      },
+      "stage_tangent_predictions_K": {
+        "advection": "-7.1432366753201562927e-09",
+        "horizontal": "0.0",
+        "neutral_skew": "-8.5099227505743593106e-10",
+        "vertical_surface": "-2.5892419169535176043e-07"
+      },
+      "stage_residuals_K": {
+        "advection": "-1.8480330404743923327e-14",
+        "horizontal": "0.0",
+        "neutral_skew": "3.1656163025996124695e-11",
+        "vertical_surface": "5.397370374762518344e-09"
+      },
+      "isolated_surface_source_residual_K": "5.3973714313900052947e-09",
+      "vertical_residual_minus_isolated_source_K": "-1.0566274869504882032e-15",
+      "incoming_plus_isolated_source_K": "3.2634981273666211933e-22",
+      "closure_K": "-8.217290843805519146e-20",
+      "closure_bound_K": "4.9849281434028845674e-16"
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_finite_pair_budget_v1.py",
+    "sha256": "5a0d092cf7801fe95387091f4f17af53b3ac955be16581ae4bef8d27094e7c3a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-budget-v1-specification.json",
+    "sha256": "779d61f447d5ff9e25382dc42ba2130114168de7cc16402bbd8b66ad248d7902"
+  },
+  "prediction_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-finite-pair-saved-v1.json",
+    "sha256": "6bf856f7cb38702a9b6fc0e9f012c962a0b15ceaf73c309c3654784b19993084"
+  },
+  "scope": "Distinct local error-accounting claim only; all ordinary/model/JVP data reused. Original500eps LPphysical budgets plus500eps binary64tangent arithmetic bound. Decomposition separatesadvection, neutral/skew andvertical/surface terms. Surfaceimpulse is isolatedinputforcing, not a standalonefullcoupledforecast. No uniqueupstreamwindcause, annualgradient or newacceptance criterion.",
+  "seconds": 1.6219428640033584
+}

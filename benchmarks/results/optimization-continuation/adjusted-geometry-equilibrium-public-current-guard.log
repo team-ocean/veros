@@ -1,0 +1,31 @@
+F
+=================================== FAILURES ===================================
+_ test_adjusted_geometry_error_matches_jvp_vjp_and_finite_differences[equilibrium] _
+test/adjusted_geometry_reference_test.py:97: in test_adjusted_geometry_error_matches_jvp_vjp_and_finite_differences
+    value, tangent = jax.jvp(objective, (z,), (jnp.ones_like(z),))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test/adjusted_geometry_reference_test.py:89: in objective
+    return ocean.prepared.grid_reference_error(carry, refinement=2, response=kind, steps=4)["error"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+veros/integration.py:526: in grid_reference_error
+    return builder(
+test/adjusted_geometry_reference_test.py:78: in <lambda>
+    ocean.sim.build_grid_reference = lambda carry, **kwargs: evaluate(ocean, carry, **kwargs)
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+benchmarks/ad_demos/geometry_reference.py:264: in evaluate
+    raise ValueError("Prepare the geometry reference with a concrete carry before differentiating")
+E   ValueError: Prepare the geometry reference with a concrete carry before differentiating
+E   --------------------
+E   For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+=========================== short test summary info ============================
+FAILED test/adjusted_geometry_reference_test.py::test_adjusted_geometry_error_matches_jvp_vjp_and_finite_differences[equilibrium]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 23.82s

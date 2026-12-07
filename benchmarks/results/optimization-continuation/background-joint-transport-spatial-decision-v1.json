@@ -1,0 +1,173 @@
+{
+  "status": "coarse_circulation_spatial_interpretation_parked_after_two_failed_reference_screens",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-horizon-decision-v1.json",
+    "sha256": "8166bf873de46f90987ab6f9e9cc868603ea3e23a62962e0667fe6ab98f4de41"
+  },
+  "question": "Can the temporally and differentially verified two-cell moving-water fixture support a spatially reliable useful circulation response?",
+  "spatial_reference": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-reference-v1.json",
+      "sha256": "db0224da8f68093802d641e0bde50c1e1f9a70d3f1c58219136b1aa7c5918f97"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-saved-v1.json",
+      "sha256": "268bcdb2f9457c95446513618b72b8d1f2faf9a13806191daa08c938d85ee9fa"
+    },
+    "coarse_native_reproduction": "Original two saved inputs/operator/root/tracer/energy/work reproduced before finer calculation; maximum coarse work discrepancy below.01J.",
+    "declared_continuum": "Positive squared-sine horizontal energy factor with exact mean3and coarse half-domain averages1and5, multiplied by actual saved vertical energy including one exactly zero level. Same smooth Ufaceharmonic, physical domain/vertical geometry, original+.001circulation control, joint transport/source/CN/rates/finite bank.",
+    "first_interval_responses_J": {
+      "2": 8696.9287109375,
+      "4": 3984.2666015625
+    },
+    "response_shift_J": -4712.662109375,
+    "shift_fraction_of_frozen_original_prediction": 0.5421720639367916,
+    "declared_numerical_fraction": 0.01,
+    "physical_criteria": "All four roots pass original physical gates, independent quadrature/directfaceflux/ODEroot/work checks. Spatial failure is verified negative science.",
+    "precision": "Independent per-point work discrepancies below.001J; declared.01Jlimit. Difference4712.66Jis well resolved."
+  },
+  "intervention": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-intervention-v1.json",
+      "sha256": "e9f8972781eb481533bad2703018c6dc85a0efa8c0d7b90193662769eba857d2"
+    },
+    "coarse_without_TKE_advection_response_J": 8943.136962890625,
+    "four_cell_without_TKE_advection_response_J": 4231.2041015625,
+    "spatial_shift_without_TKE_advection_J": -4711.932861328125,
+    "remaining_TKE_advection_interaction_J": -0.729248046875,
+    "fraction_persisting_without_TKE_advection": 0.9998452577269599,
+    "interpretation": "Omitting only TKEadvection leaves99.9845percentof spatial response discrepancy. The added energy-advection generator is not its main origin. This does not uniquely separate remaining circulation/source/nonlinear constitutive quadrature."
+  },
+  "resolved_pair": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-resolved-v1.json",
+      "sha256": "e4615ba8cb9d6ce5e19e3e56e5173ce24007c03c704ac1f00bd16d1aa6bca0f8"
+    },
+    "four_cell_effect_J": 3984.2666015625,
+    "eight_cell_effect_J": 3672.605224609375,
+    "response_shift_J": -311.661376953125,
+    "shift_fraction_of_four_cell_effect": 0.07822302273419693,
+    "declared_numerical_fraction": 0.01,
+    "scope": "New effect-relative reference screen uses frozen4cellfiniteeffect, since no4cellderivative is claimed. It is separate from the prior original2cellADpredictiondenominator and cannot promote an earlier historical gate.",
+    "initial_circulation_mode_energy_J": {
+      "two": 24576000000000.117,
+      "four": 12288000000000.059,
+      "eight": 12288000000000.057
+    },
+    "maximum_initial_or_mean_cap_fraction": 0.9683283884744368,
+    "independent_oracle": "Both new8cellroots pass quadrature/directfaceflux/ODEroot and original physical criteria; no control-energy renormalization."
+  },
+  "scientific_decision": "Park spatial/physical interpretation of the two-cell circulation fixture. Its exact discrete derivatives and paired time results remain valid, but54.22percent2to4and7.82percent4to8response changes exceed their declared1percentspatial budgets. Do not build a longer or larger native trajectory until physical-regime consistency and the remaining spatial error are discriminated.",
+  "limits": [
+    "One explicitly declared nonnegative smooth continuum continuation of the coarse input. Two-cell averages do not identify a unique continuum field.",
+    "Exactly empty original energy level, total initial TKE, domain/vertical metrics and circulation velocity control preserved. Initial mode kinetic-energy quadrature exposes two-cell aliasing rather than being renormalized away.",
+    "Four and eight cells agree on initial circulation-mode energy but still disagree on response. No finer-resolution convergence, native larger-grid, derivative or physical-adoption claim.",
+    "All work uses first-interval local roots. Original physical criteria remain unchanged and pass; separate spatial screens fail.",
+    "Prior V14three-interval derivative/time results and all original35case classifications remain unchanged. Original funding Taylor, source/heat/nonlinear/global,inference/annual and geometry limitations persist."
+  ],
+  "input_description_correction": {
+    "previous": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-horizon-decision-v1.json",
+      "sha256": "8166bf873de46f90987ab6f9e9cc868603ea3e23a62962e0667fe6ab98f4de41"
+    },
+    "authoritative_snapshot": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/baseline-initial.npz",
+      "sha256": "670e9ee2d4b0fb143bd33d00117e3a45a42bcfd25ccaec4c1ee6a9f95981c7f4"
+    },
+    "correction": "Prior resume/next-action text said3:5and positive energy. Actual saved coarse column factors are1and5with an exactly empty second vertical energy level. All computations in these spatial studies use the actual saved state. No prior numerical result is altered."
+  },
+  "cost": {
+    "guarded_seconds": 2.065550183004234,
+    "peak_process_tree_mib": 87.87890625,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "new_local_roots": 8,
+    "residual_evaluations": 334,
+    "agent_elapsed_since_first_clock_minutes": 16.776226033333334,
+    "agent_start_utc": "2026-11-14T19:44:50+00:00",
+    "recorded_utc": "2026-11-14T20:01:36.573562+00:00",
+    "components": [
+      {
+        "stem": "background-joint-transport-spatial-reference-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-reference-v1-guard.json",
+          "sha256": "060d0e9afa6ecac813559f119c8cf645cacc9bcab6a6d889853402dff0de578c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 87.23828125,
+          "seconds": 0.620020458001818
+        }
+      },
+      {
+        "stem": "background-joint-transport-spatial-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-saved-v1-guard.json",
+          "sha256": "37bae130e1543d28e34511a485ad943e7db4d5cf21fccbfc15309ab6e807529d"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 73.109375,
+          "seconds": 0.4126796769996872
+        }
+      },
+      {
+        "stem": "background-joint-transport-spatial-intervention-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-intervention-v1-guard.json",
+          "sha256": "011e72ba60e32c4ebee2ac4bafce245ff21f515754e98e5692757dd48470240b"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 73.625,
+          "seconds": 0.4126764809989254
+        }
+      },
+      {
+        "stem": "background-joint-transport-spatial-resolved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-resolved-v1-guard.json",
+          "sha256": "4eaea3d80d6a8f105a10b95b727e419da2671d7f9c505d0c5c83debda21d7197"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 87.87890625,
+          "seconds": 0.6201735670038033
+        }
+      }
+    ],
+    "interpretation": "Three scientific decision cycles plus independent saved-coefficient verification. Agent elapsed work is distinct from the2.07seconds of numerical computation."
+  },
+  "engineering": {
+    "status": "Research-only reference/physics code, no new separable production-ready increment.",
+    "existing_contribution": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-storage-ci-v1.json",
+      "sha256": "84d1ef292d0131adc34df61df396a0f1baf0763979354da8cf0548955dd10776"
+    },
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "draft": true,
+    "latest_verified_head": "0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "checks": "All16passed at retained authoritative snapshot; no PRchange/merge in this cycle.",
+    "missing": "A scientifically admissible resolved physical formulation is needed before larger native transport support is proposed."
+  },
+  "ledger_reassessment": "D4discrete correctness/time evidence is retained, but spatial interpretation is now explicitly parked for the coarse fixture. A cheap analytic physical-regime test is actionable before any grid expansion. Original D5/I2/I5/A1and G2/G3/G4failures are unchanged. No campaign-wide completion follows.",
+  "next_action": "Before more resolutions or native implementation, evaluate the analytic maximum of the initial mixing-length/cap ratio for the already declared squared-sine continuum field. Use its exact horizontal maximum(c+d)**2and the saved original vertical energy profile, Nsqr,zw,dzw,htand original cap formula. Preserve the exactly empty level; do not change amplitude/control or field to avoid the cap. No new roots/native/AD; max30s500MiB. Reproduce saved2cellinitial cap and8cellactualcap, then compare the continuum bound with original strict maximum_internal_cap_fraction=1.0. If it reaches/exceeds1,park this fixed continuum continuation under the uncapped joint-moment model and specify the true capped TKEclosure/energy law before further spatial/native advancement. If it remains below1,choose one separately frozen source/transport grid-error discriminator for the remaining4to8discrepancy, not blind refinement. Record a capability/ledger reassessment at that boundary. Original annual,inference,G2/G3/G4and funding Taylor failures stay unchanged.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_prior_evidence": "unchanged and retained"
+  }
+}

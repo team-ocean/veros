@@ -1,0 +1,556 @@
+{
+  "status": "historical_global_stable_unfunded_vertical_mixing_demand_identified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-coupled-decision-v1.json",
+    "sha256": "c841007efbb2b69ca4092cd9a88fe79d5c78cf39de72ad862408fd455bca3fc6"
+  },
+  "experiment": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-v1-cpu/result.json",
+    "sha256": "5c5adcb60722aa6498dab673eea153c52ae0e8c751879e78b56dad80230df584"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-v1-specification.json",
+    "sha256": "31bffc9bdc8623f872c4199b42e5f1e51d5a9edec9b85816f3f124d2c33b749f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-v1-guard.json",
+    "sha256": "b35aeffd73f430d52429a81a429b1734e7aec6968104d1e9bb280c0bc54babe3"
+  },
+  "verified": {
+    "group": {
+      "group": "negative_stable_energy_unavailable",
+      "wet_nodes": 13118,
+      "endpoint_negative_deficit_J": 3.215375458226539e+17,
+      "fraction_of_total_endpoint_deficit": 0.9993847876439579,
+      "positive_credit_W": 330799813465.13086,
+      "positive_debit_W": 397512114979.041,
+      "net_power_W": -66712301513.91016,
+      "dominant_debit": "vertical_mixing",
+      "dominant_debit_fraction": 0.9998924689326947,
+      "terms": {
+        "vertical_friction": {
+          "signed_power_W": 4242099135.882202,
+          "positive_credit_W": 4242099135.882202,
+          "positive_debit_W": 0.0
+        },
+        "vertical_mixing": {
+          "signed_power_W": -397150460549.32416,
+          "positive_credit_W": 318909527.7263482,
+          "positive_debit_W": 397469370077.05054
+        },
+        "advection_nonconservation": {
+          "signed_power_W": -42744901.9904984,
+          "positive_credit_W": 0.0,
+          "positive_debit_W": 42744901.9904984
+        },
+        "EKE_to_TKE": {
+          "signed_power_W": 0.0,
+          "positive_credit_W": 0.0,
+          "positive_debit_W": 0.0
+        },
+        "EKE_without_IDEMIX": {
+          "signed_power_W": 110659629053.40376,
+          "positive_credit_W": 110659629053.40376,
+          "positive_debit_W": 0.0
+        },
+        "bottom_friction": {
+          "signed_power_W": 0.0,
+          "positive_credit_W": 0.0,
+          "positive_debit_W": 0.0
+        },
+        "implicit_dissipation": {
+          "signed_power_W": 0.0,
+          "positive_credit_W": 0.0,
+          "positive_debit_W": 0.0
+        },
+        "nonlinear_conversion": {
+          "signed_power_W": 66997051376.7548,
+          "positive_credit_W": 66997051376.7548,
+          "positive_debit_W": 0.0
+        },
+        "prescribed_surface_TKE": {
+          "signed_power_W": 26478660622.94413,
+          "positive_credit_W": 26478660622.94413,
+          "positive_debit_W": 0.0
+        },
+        "surface_correction": {
+          "signed_power_W": 122103463748.41962,
+          "positive_credit_W": 122103463748.41962,
+          "positive_debit_W": 0.0
+        }
+      }
+    },
+    "all_groups": [
+      {
+        "group": "all_wet",
+        "wet_nodes": 28497,
+        "endpoint_negative_deficit_J": 3.2173548146622906e+17,
+        "fraction_of_total_endpoint_deficit": 1.0,
+        "positive_credit_W": 2186984643549.8289,
+        "positive_debit_W": 2207439796767.081,
+        "net_power_W": -20455153217.252197,
+        "dominant_debit": "implicit_dissipation",
+        "dominant_debit_fraction": 0.644751895222733,
+        "terms": {
+          "vertical_friction": {
+            "signed_power_W": 77389599859.14029,
+            "positive_credit_W": 77389599859.14029,
+            "positive_debit_W": 0.0
+          },
+          "vertical_mixing": {
+            "signed_power_W": -337165211672.68933,
+            "positive_credit_W": 437892050170.84247,
+            "positive_debit_W": 775057261843.5319
+          },
+          "advection_nonconservation": {
+            "signed_power_W": -6763894765.558723,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 6763894765.558723
+          },
+          "EKE_to_TKE": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "EKE_without_IDEMIX": {
+            "signed_power_W": 1023321796970.261,
+            "positive_credit_W": 1023321796970.261,
+            "positive_debit_W": 0.0
+          },
+          "bottom_friction": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "implicit_dissipation": {
+            "signed_power_W": -1345495800043.1003,
+            "positive_credit_W": 77755192512.56,
+            "positive_debit_W": 1423250992555.6602
+          },
+          "nonlinear_conversion": {
+            "signed_power_W": 129972800191.22328,
+            "positive_credit_W": 132340447793.55368,
+            "positive_debit_W": 2367647602.330391
+          },
+          "prescribed_surface_TKE": {
+            "signed_power_W": 294680430399.39703,
+            "positive_credit_W": 294680430399.39703,
+            "positive_debit_W": 0.0
+          },
+          "surface_correction": {
+            "signed_power_W": 143605125844.07443,
+            "positive_credit_W": 143605125844.07443,
+            "positive_debit_W": 0.0
+          }
+        }
+      },
+      {
+        "group": "negative_endpoint",
+        "wet_nodes": 13402,
+        "endpoint_negative_deficit_J": 3.2173548146622906e+17,
+        "fraction_of_total_endpoint_deficit": 1.0,
+        "positive_credit_W": 362901491054.91815,
+        "positive_debit_W": 430165425309.73114,
+        "net_power_W": -67263934254.81299,
+        "dominant_debit": "vertical_mixing",
+        "dominant_debit_fraction": 0.9793766362075177,
+        "terms": {
+          "vertical_friction": {
+            "signed_power_W": 4344976306.000887,
+            "positive_credit_W": 4344976306.000887,
+            "positive_debit_W": 0.0
+          },
+          "vertical_mixing": {
+            "signed_power_W": -418347945724.00214,
+            "positive_credit_W": 2946021528.618555,
+            "positive_debit_W": 421293967252.62067
+          },
+          "advection_nonconservation": {
+            "signed_power_W": -181814714.24561927,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 181814714.24561927
+          },
+          "EKE_to_TKE": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "EKE_without_IDEMIX": {
+            "signed_power_W": 119627033996.62335,
+            "positive_credit_W": 119627033996.62335,
+            "positive_debit_W": 0.0
+          },
+          "bottom_friction": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "implicit_dissipation": {
+            "signed_power_W": 3313161152.853707,
+            "positive_credit_W": 12002775188.457691,
+            "positive_debit_W": 8689614035.603985
+          },
+          "nonlinear_conversion": {
+            "signed_power_W": 68929624613.47665,
+            "positive_credit_W": 68929653920.73752,
+            "positive_debit_W": 29307.26085781763
+          },
+          "prescribed_surface_TKE": {
+            "signed_power_W": 31178438553.503754,
+            "positive_credit_W": 31178438553.503754,
+            "positive_debit_W": 0.0
+          },
+          "surface_correction": {
+            "signed_power_W": 123872591560.97641,
+            "positive_credit_W": 123872591560.97641,
+            "positive_debit_W": 0.0
+          }
+        }
+      },
+      {
+        "group": "negative_stable_incoming",
+        "wet_nodes": 13392,
+        "endpoint_negative_deficit_J": 3.215386391243192e+17,
+        "fraction_of_total_endpoint_deficit": 0.9993881857822681,
+        "positive_credit_W": 362752514709.88605,
+        "positive_debit_W": 430165396002.4703,
+        "net_power_W": -67412881292.58423,
+        "dominant_debit": "vertical_mixing",
+        "dominant_debit_fraction": 0.9793767029326583,
+        "terms": {
+          "vertical_friction": {
+            "signed_power_W": 4330332136.496136,
+            "positive_credit_W": 4330332136.496136,
+            "positive_debit_W": 0.0
+          },
+          "vertical_mixing": {
+            "signed_power_W": -418371928083.85767,
+            "positive_credit_W": 2922039168.7630525,
+            "positive_debit_W": 421293967252.62067
+          },
+          "advection_nonconservation": {
+            "signed_power_W": -181814714.24561927,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 181814714.24561927
+          },
+          "EKE_to_TKE": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "EKE_without_IDEMIX": {
+            "signed_power_W": 119518364109.15202,
+            "positive_credit_W": 119518364109.15202,
+            "positive_debit_W": 0.0
+          },
+          "bottom_friction": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "implicit_dissipation": {
+            "signed_power_W": 3313161152.853707,
+            "positive_credit_W": 12002775188.457691,
+            "positive_debit_W": 8689614035.603985
+          },
+          "nonlinear_conversion": {
+            "signed_power_W": 68927973992.53699,
+            "positive_credit_W": 68927973992.53699,
+            "positive_debit_W": 0.0
+          },
+          "prescribed_surface_TKE": {
+            "signed_power_W": 31178438553.503754,
+            "positive_credit_W": 31178438553.503754,
+            "positive_debit_W": 0.0
+          },
+          "surface_correction": {
+            "signed_power_W": 123872591560.97641,
+            "positive_credit_W": 123872591560.97641,
+            "positive_debit_W": 0.0
+          }
+        }
+      },
+      {
+        "group": "negative_unstable_or_neutral_incoming",
+        "wet_nodes": 10,
+        "endpoint_negative_deficit_J": 196842341909870.44,
+        "fraction_of_total_endpoint_deficit": 0.0006118142177319413,
+        "positive_credit_W": 148976345.03209937,
+        "positive_debit_W": 29307.26085781763,
+        "net_power_W": 148947037.77124155,
+        "dominant_debit": "nonlinear_conversion",
+        "dominant_debit_fraction": 1.0,
+        "terms": {
+          "vertical_friction": {
+            "signed_power_W": 14644169.504751233,
+            "positive_credit_W": 14644169.504751233,
+            "positive_debit_W": 0.0
+          },
+          "vertical_mixing": {
+            "signed_power_W": 23982359.855502628,
+            "positive_credit_W": 23982359.855502628,
+            "positive_debit_W": 0.0
+          },
+          "advection_nonconservation": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "EKE_to_TKE": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "EKE_without_IDEMIX": {
+            "signed_power_W": 108669887.47132346,
+            "positive_credit_W": 108669887.47132346,
+            "positive_debit_W": 0.0
+          },
+          "bottom_friction": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "implicit_dissipation": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "nonlinear_conversion": {
+            "signed_power_W": 1650620.939664227,
+            "positive_credit_W": 1679928.2005220447,
+            "positive_debit_W": 29307.26085781763
+          },
+          "prescribed_surface_TKE": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "surface_correction": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          }
+        }
+      },
+      {
+        "group": "negative_stable_energy_unavailable",
+        "wet_nodes": 13118,
+        "endpoint_negative_deficit_J": 3.215375458226539e+17,
+        "fraction_of_total_endpoint_deficit": 0.9993847876439579,
+        "positive_credit_W": 330799813465.13086,
+        "positive_debit_W": 397512114979.041,
+        "net_power_W": -66712301513.91016,
+        "dominant_debit": "vertical_mixing",
+        "dominant_debit_fraction": 0.9998924689326947,
+        "terms": {
+          "vertical_friction": {
+            "signed_power_W": 4242099135.882202,
+            "positive_credit_W": 4242099135.882202,
+            "positive_debit_W": 0.0
+          },
+          "vertical_mixing": {
+            "signed_power_W": -397150460549.32416,
+            "positive_credit_W": 318909527.7263482,
+            "positive_debit_W": 397469370077.05054
+          },
+          "advection_nonconservation": {
+            "signed_power_W": -42744901.9904984,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 42744901.9904984
+          },
+          "EKE_to_TKE": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "EKE_without_IDEMIX": {
+            "signed_power_W": 110659629053.40376,
+            "positive_credit_W": 110659629053.40376,
+            "positive_debit_W": 0.0
+          },
+          "bottom_friction": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "implicit_dissipation": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "nonlinear_conversion": {
+            "signed_power_W": 66997051376.7548,
+            "positive_credit_W": 66997051376.7548,
+            "positive_debit_W": 0.0
+          },
+          "prescribed_surface_TKE": {
+            "signed_power_W": 26478660622.94413,
+            "positive_credit_W": 26478660622.94413,
+            "positive_debit_W": 0.0
+          },
+          "surface_correction": {
+            "signed_power_W": 122103463748.41962,
+            "positive_credit_W": 122103463748.41962,
+            "positive_debit_W": 0.0
+          }
+        }
+      },
+      {
+        "group": "negative_stable_energy_positive",
+        "wet_nodes": 274,
+        "endpoint_negative_deficit_J": 1093301665315.9253,
+        "fraction_of_total_endpoint_deficit": 3.398138310184118e-06,
+        "positive_credit_W": 31952701244.755207,
+        "positive_debit_W": 32653281023.429276,
+        "net_power_W": -700579778.6740685,
+        "dominant_debit": "vertical_mixing",
+        "dominant_debit_fraction": 0.7296233771569731,
+        "terms": {
+          "vertical_friction": {
+            "signed_power_W": 88233000.61393352,
+            "positive_credit_W": 88233000.61393352,
+            "positive_debit_W": 0.0
+          },
+          "vertical_mixing": {
+            "signed_power_W": -21221467534.533466,
+            "positive_credit_W": 2603129641.036704,
+            "positive_debit_W": 23824597175.57017
+          },
+          "advection_nonconservation": {
+            "signed_power_W": -139069812.25512087,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 139069812.25512087
+          },
+          "EKE_to_TKE": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "EKE_without_IDEMIX": {
+            "signed_power_W": 8858735055.748264,
+            "positive_credit_W": 8858735055.748264,
+            "positive_debit_W": 0.0
+          },
+          "bottom_friction": {
+            "signed_power_W": 0.0,
+            "positive_credit_W": 0.0,
+            "positive_debit_W": 0.0
+          },
+          "implicit_dissipation": {
+            "signed_power_W": 3313161152.853707,
+            "positive_credit_W": 12002775188.457691,
+            "positive_debit_W": 8689614035.603985
+          },
+          "nonlinear_conversion": {
+            "signed_power_W": 1930922615.7821891,
+            "positive_credit_W": 1930922615.7821891,
+            "positive_debit_W": 0.0
+          },
+          "prescribed_surface_TKE": {
+            "signed_power_W": 4699777930.559625,
+            "positive_credit_W": 4699777930.559625,
+            "positive_debit_W": 0.0
+          },
+          "surface_correction": {
+            "signed_power_W": 1769127812.5568018,
+            "positive_credit_W": 1769127812.5568018,
+            "positive_debit_W": 0.0
+          }
+        }
+      }
+    ],
+    "selected_column": {
+      "interior_index": [
+        24,
+        19
+      ],
+      "native_index": [
+        26,
+        21
+      ],
+      "longitude": 98.0,
+      "latitude": -2.0,
+      "kbot": 2,
+      "selected_negative_deficit_J": 860809190941068.9,
+      "profiles": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-v1-cpu/selected-column.npz",
+        "sha256": "dc002f53d5b50e8f1555e6eaffddf053e0583729cf346bd79af58c469de8902f"
+      },
+      "selection": "Maximum column-integrated endpoint deficit restricted to incoming stable/nonpositiveTKE cells;no repair or positive-part initial condition."
+    },
+    "original_budget_reconstruction": {
+      "tke": {
+        "rate": -19975735.5637222,
+        "sources_minus_sinks": -19975735.56372285,
+        "residual": 6.48200511932373e-07,
+        "relative_residual": 3.24493939091557e-14,
+        "passed": true
+      },
+      "eke": {
+        "rate": 2401337.1915847324,
+        "sources_minus_sinks": 2401337.1915847063,
+        "residual": 2.60770320892334e-08,
+        "relative_residual": 1.0859379590928747e-14,
+        "passed": true
+      }
+    },
+    "archived_sources": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/sources/8c957e0c8d9b99b96a2e2f1e56986eea3e2c5e6502cff8acfc27ffce82ec4908.zip",
+      "sha256": "eef6bd86859c2aa974f130f1399dd2bba2014c0e3ef92bdbb98668ea474c87b2"
+    },
+    "original_state": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+      "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+    },
+    "physics_settings": {
+      "eq_of_state_type": 5,
+      "dt_mom": 1800.0,
+      "dt_tracer": 86400.0,
+      "enable_store_cabbeling_heat": false,
+      "enable_eke": true,
+      "enable_idemix": false,
+      "enable_tke_positive_diffusion": false,
+      "enable_partial_cells": false
+    }
+  },
+  "interpretation": "At this retained globalendpoint99.9385percentofnegativeenergydeficit lies in incoming-stable/nonpositiveTKEcells. Vertical mixing accounts for99.9892percentofpositive debits there. Dominant stable consuming work is a relevant target for the finite-background formulation. The snapshot does not establish accumulated cause,whether the coefficient is the prescribed floor,or a valid replacement initial condition.",
+  "credits_caution": "The330.80GWofcapturedpositivecredits in that group includes122.10GWsurfacecorrection and67.00GWnonlinearconversion. Neither is silently adopted as a physical source by the replacement law. NativeKE/EKEtransfer and surfaceforcing ownership retain their archived meanings.",
+  "scope": "One historicaldefaultglobal_4degstep3600endpoint,EOS5,EKE,noIDEMIX,unequal1800s/86400sclocks. Source/rate grouping and originalbudget recovery only. No newphysicalrun,causal attribution,totaloceanenergyclosure,globalinitialization/adoption or inference claim.",
+  "cost": {
+    "guarded_seconds": 0.41376583601231687,
+    "peak_process_tree_MiB": 73.1953125,
+    "new_native_intervals": 0,
+    "roots": 0,
+    "AD_calls": 0,
+    "diagnostic_cycles": 1,
+    "followup_window_start_utc": "2026-11-16T15:49:11+00:00",
+    "recorded_utc": "2026-11-16T16:22:48.405154+00:00",
+    "followup_window_minutes": 33.62341923333334,
+    "window_includes_heatedpublication_PRclosure_and_two_windcycles": true,
+    "pre_gap_combined_active_effort": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "Is the captured stable unfunded mixing controlled by the prescribed diffusivity floor rather than a finite turbulence contribution?",
+    "hypothesis": "At incoming nonpositiveTKE the archived constitutive kernel suppresses its turbulence contribution,leaving the prescribed floor/profile to set storedkappaH and its dominant work demand.",
+    "alternative": "A different branch,clock/history or coefficient ownership explains captured diffusivity,so the finite-background analogy is incomplete.",
+    "evidence": "Same immutable defaultglobalstep3600snapshot and archivedveros/core/tke.py. Read exact archivedsettings and floor/profile formula;independent scalar/NumPy reconstruction,not a native timestep or changed initial state.",
+    "checks": "Recover storedkappaH/kappaM on qualifying wet nodes under original native equationrtol1e-12/atol1e-11;retain exact incomingE/Nhistory and flags. Quantify demand-weighted floor-supported share,keep actual native workdiagnostic distinct from a newly inferred finitePE budget.",
+    "budget": "30s512MiB,zero newocean timesteps,roots orAD;one savedstate.",
+    "if_passes": "Use the selected actual98E/2Scolumn to specify a separate source-limited positive-initialization study. Explicitly resolve EOS5,1800smomentum versus86400stracer clocks,EKEtransfer and nonlinearconversion before any forward comparison. No unsupported transfer from the equal-clock quadratic4leveltile.",
+    "if_fails": "Stop and resolve exact coefficient-stage/branch ownership from existing capture;do not infer a floor or invent energy supply.",
+    "stop_rule": "No globalpreparation,signed-energyclipping,source/tolerance/forcing change or additional syntheticfixturecontrols. An independent diagnostic threshold does not replace any original scientific criterion."
+  },
+  "engineering": {
+    "new_production_increment": "None;archived diagnostic only.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "state": "All16CIchecks successful,open/non-draft/unmerged. No new merge/publish action."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

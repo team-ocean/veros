@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_hour_saved_v1.py",
+    "sha256": "ef7c5d4572b14f6e3c4da51d0d1417b8ad9e2265c682547098a2ff97263d5311"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-cpu/result.json",
+    "sha256": "7d619bfce1579da7b48f1c5f61897f206a2607659c605ded855cf0334f7c90fe"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hour-v1-guard.json",
+    "sha256": "ec542a8e8aaf0fa8c3716594ba794b347337c1f12a442ea2f39f6f4b49aad825"
+  },
+  "independent_method": "Saved-only reconstruction of every145field pair with frozen native midpoint LD dense/source/matrix-exponential audit, every original-level column trajectory, native clocks/history/status/diagnostics, full-hour endpoint PE and energy, and unchanged original temporal/source gates. Raw states and source journals hashed. No new native/AD calls.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_saved_native_pairs": 1793,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Fail on any raw/provenance/physical/original-gate reconstruction mismatch. A verified failed numerical gate remains a failure; admit no AD from such a result."
+}

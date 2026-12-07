@@ -1,0 +1,18 @@
+{
+  "status": "stopped_at_bitwise_history_check",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_advection_saved_v1.py",
+    "sha256": "e239f6ee1c522e1be25d1be552e7937400884ca75265b79e86e5c3dcd6ad97a7"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-advection-saved-v1-specification.json",
+    "sha256": "1a6ddd7df6d167a5c48855c2bb97aefed44b2b03131892ce8be1c619044d4c3a"
+  },
+  "mismatched_history_entries": 5971,
+  "owned_history_entries": 108000,
+  "maximum_absolute_scaled_error": 1.1102230246251565e-16,
+  "maximum_relative_error": 2.2203772109706203e-16,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "disposition": "Different roundtrips through a dimensional scale can change the stored binary64 representation. Investigate the scale roundtrip independently and retain the original source and physical gates."
+}

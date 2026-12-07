@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_pressure_lu_verification.py",
+    "sha256": "932f0c8fa645ac23babaa4c828d5614fca5fa70b4493e9f6914e84cf6e83afb7"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-gpu/result.json",
+    "sha256": "6b41fe57fa26058b0805aeb03afa0a56daa8d1d4dde06738931e3221f4411622"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-gpu-guard.json",
+    "sha256": "925f7ce4c1faeeedebcf7e5e7b788922dcc8209e0b78b97174efa03985f6b17c"
+  },
+  "representative_pressure_reconstructions": [
+    {
+      "phase": "setup",
+      "independent_relative_residual": 2.007686341359767e-16
+    },
+    {
+      "phase": "LU-baseline",
+      "independent_relative_residual": 1.4893463053330122e-15
+    },
+    {
+      "phase": "LU-vertical-tangent",
+      "independent_relative_residual": 1.4893463053330122e-15
+    },
+    {
+      "phase": "LU-plus-3e-06",
+      "independent_relative_residual": 1.4893463053330122e-15
+    },
+    {
+      "phase": "LU-minus-3e-06",
+      "independent_relative_residual": 1.4893463053330122e-15
+    },
+    {
+      "phase": "LU-plus-1e-06",
+      "independent_relative_residual": 1.4893463053330122e-15
+    },
+    {
+      "phase": "LU-minus-1e-06",
+      "independent_relative_residual": 1.4893463053330122e-15
+    }
+  ],
+  "executed_pressure_solves": 2887,
+  "baseline_whitened_change_from_original": 7.855265275575442e-12,
+  "FD": [
+    {
+      "epsilon": 3e-06,
+      "groups_passed": 12,
+      "remainder_norm": 1.2794750701599517e-09,
+      "previous_scale_order": null
+    },
+    {
+      "epsilon": 1e-06,
+      "groups_passed": 12,
+      "remainder_norm": 1.2554575643849694e-09,
+      "previous_scale_order": 0.017248845023493286
+    }
+  ],
+  "decision": "Independent sparse LU retains the ~1.3e-9 Taylor floor at unchanged criteria. Iterative pressure arithmetic alone does not explain it. Preserve failed annual admission; inspect other active physics or arithmetic before inference.",
+  "annual_admission_promoted": false,
+  "new_ocean_steps": 0
+}

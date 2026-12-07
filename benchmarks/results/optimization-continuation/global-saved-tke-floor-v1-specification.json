@@ -1,0 +1,40 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_saved_tke_floor_v1.py",
+    "sha256": "ce91f6dab2cc047bcbfffca8debfbb482e86d0797bf7dfaebb7e41c5ef9e00e2"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-decision-v1.json",
+    "sha256": "783d7c2e6f478cfc5d82deadbffd46dac1441f8b4ea179f2e6f4489d067141a9"
+  },
+  "demand_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-v1-cpu/result.json",
+    "sha256": "5c5adcb60722aa6498dab673eea153c52ae0e8c751879e78b56dad80230df584"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "question": "Does the prescribed diffusivity floor/profile set captured stable unfunded vertical mixing?",
+  "hypothesis": "Incoming nonpositiveTKEmakes sqrttke exactly zero,leaving prescribed heatfloor/profile and viscosityfloor on actual support.",
+  "alternative": "Coefficient stage/phase or another branch invalidates that interpretation.",
+  "response": "Original-tolerance heat/momentum diffusivity reconstruction and captured-demand-weighted matching fraction.",
+  "physics": "Same immutable defaultglobalstep3600state,archived kernel/settings,phase-correct incomingE/N. EOS5,EKE,1800smomentum/86400stracerclocks remain historical. No physicalrunor initialization.",
+  "controls": "No control perturbation or model call.",
+  "observations": "No inference.",
+  "criteria": {
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "unchanged_original_scientific_acceptance": true
+  },
+  "independent_checks": "Scalar math.atan and NumPyfloor/profile calculations,archived source/order andflags,source/statehashes,storedzerosqrtTKE,all qualifyingwetnode kappaH/kappaM,independent demand quadrature versus acceptedgroup. No extrapolated finitePEwork.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "roots": 0,
+    "AD_calls": 0,
+    "states": 1
+  },
+  "stop_rule": "Stop any source/phase/branch/originalequation or demandweight mismatch. No newoceanrun,clipping,supply,forcing/tolerancechange or unchangedrerun. Pass justifies specifying actualcolumn source-limited study with explicitEOS5/clocks/EKE/nonlinearconversion;it does not validate that study."
+}

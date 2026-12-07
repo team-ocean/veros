@@ -1,0 +1,55 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_three_step_saved_v1.py",
+    "sha256": "8fe657a553d7dd4d3578696480cd49211b14faeb2a049956070cfcb5c1d7354a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/result.json",
+    "sha256": "5c4cc703adc3cc9dea7280ac8ae1edf58b4f9d0d2e1ba4a60e7477cfdd4ceb3c"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-guard.json",
+    "sha256": "ac5ca828fb936e5e1fd81f0c3c5dca848f923d17679572e6343914f7dc7f2f1d"
+  },
+  "independent_observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_candidate_forward_saved_v2.py",
+    "sha256": "111f8415cd8f42aa027c6d0574a6986f97e69ae5ffc4c53bd25a62154a60bd0c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Do independent15physical pairs and three-step circulation derivatives predict cumulative mixing work through the first limiting background debit?",
+  "criteria": "Original physical/source/free-surface/CN/moment/root/bank/PE/inventory/caps; groupedFD1e-8+0.002relative, transpose1e-5/1e-9, Taylor1.8and10percent useful prediction. All208observations and eight step/cumulative allocations.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop any physical/control/observer/derivative mismatch. A verified Taylor/prediction miss is negative scientific evidence, not an admitted response. No longer integration or scope promotion.",
+  "retained_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-v1-guard.json",
+    "sha256": "db5a9fd9932274af52ed8c7ac322bafa4a46d6880e0d77ca088c05a8abb9ffda"
+  },
+  "stage_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v3.py",
+    "sha256": "aaa323082344eca16d981ddd94fdddb095d346d55ab1b346cd17d43e0daee5ca"
+  },
+  "stage_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-saved-v3-specification.json",
+    "sha256": "e3f88fa31cf0021184a2a61b39209dec6598f52499e975c14aa6abfb4b5ee75d"
+  },
+  "independent_reuse": "ASTreuse of stage audit with explicit pair selection, actual circulation amplitude and completed6evaluation parent count. Independent analytic observer formulas changed only to reconstruct actual pre-mixing stratification. All model/criteria unchanged.",
+  "independent_analytic_helpers": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_products_saved_v1.py",
+    "sha256": "c5b4bbb7bd3a59e984403fbac08d6368de980e4f7342460bff016c627907db59"
+  },
+  "oracle_adaptations": "Frozen stage oracle selected per actual pair; completed parent count19replaces1; outer verifier owns exact chain/control continuity instead of original single-resumed-endpoint assertion. V13source reversal labels updated; equations and thresholds unchanged. Original analytic observers reused with step PEderivative subtracting carried incoming PE."
+}

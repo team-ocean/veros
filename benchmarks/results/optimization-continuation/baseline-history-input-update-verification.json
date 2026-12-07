@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-10-26T20:38:35.079426+00:00",
+  "paper_evidence_index": {
+    "path": "doc/paper/veros-experiment-evidence.json",
+    "sha256": "0508968cd410a6f100e56a01997d73f2e18c4d27cfda34857e050a3e18055134"
+  },
+  "paper_report_hashes_verified": 109,
+  "matrix_cells": 35,
+  "draft_classifications": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "capability_audit": {
+    "path": "benchmarks/results/optimization-triage/assessment-history-inputs-oct26.json",
+    "sha256": "83a500884e6738d7b68f6d5af18037904b8a9d5e3a119801c4e3ea6b69e5b279"
+  },
+  "independent_history_proof": {
+    "path": "benchmarks/results/optimization-continuation/geometry-history-probe-verification.json",
+    "sha256": "3ea94ea2e869111851824963b4065004ca75559ef9f176f376f0752aa7d9f45c"
+  },
+  "native_composition_specification": {
+    "path": "benchmarks/results/optimization-continuation/geometry-backend-composition-experiment.json",
+    "sha256": "4246054d2bc481239a010837e9ce70f4916fbe0d342dd215ecdc23998e44481e"
+  },
+  "targeted_tests": {
+    "path": "benchmarks/results/optimization-continuation/history-support-regressions-host.log",
+    "sha256": "afa3b2e1d9aee3932c49c293d6812c7df62d45fb59c8900637eb1941ed1dfab8"
+  },
+  "targeted_test_count": 62,
+  "resource_block_audit": {
+    "path": "benchmarks/results/optimization-continuation/native-resource-block-audit-oct26.json",
+    "sha256": "f1efbbf5181d0c1717201e93aacbd45c22b07c107e81a3cf1b4722227b83f0ec"
+  },
+  "new_ordinary_suffix_calls": 9,
+  "native_gpu_composition_launched": false,
+  "noisy_prediction_pilot_complete": false,
+  "production_numerical_remedy_adopted": false,
+  "goal_complete": false,
+  "scope": "Verified history-input scope extension and metadata-only fix, preserving all original scientific/numerical failures. Remaining required native and annual studies await resource admission."
+}

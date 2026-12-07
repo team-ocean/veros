@@ -1,0 +1,70 @@
+................ssssssss....sssssssssssssssssF
+=================================== FAILURES ===================================
+_ test_momentum_advection[/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so] _
+pyom_lib = '/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so'
+
+    def load_pyom(pyom_lib):
+        try:
+>           pyom_obj = _load_fortran_module("pyOM_code_MPI", pyom_lib)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+veros/pyom_compat.py:58: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+module = 'pyOM_code_MPI'
+path = '/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so'
+
+    def _load_fortran_module(module, path):
+        spec = importlib.util.spec_from_file_location(module, path)
+>       mod = importlib.util.module_from_spec(spec)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ImportError: liblapack.so.3: cannot open shared object file: No such file or directory
+
+veros/pyom_compat.py:51: ImportError
+
+During handling of the above exception, another exception occurred:
+
+pyom2_lib = '/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so'
+
+    def test_momentum_advection(pyom2_lib):
+>       vs_state, pyom_obj = get_random_state(pyom2_lib, extra_settings=TEST_SETTINGS)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/pyom_consistency/momentum_test.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+veros/pyom_compat.py:527: in get_random_state
+    pyom_obj = load_pyom(pyom2_lib)
+               ^^^^^^^^^^^^^^^^^^^^
+veros/pyom_compat.py:61: in load_pyom
+    pyom_obj = _load_fortran_module("pyOM_code", pyom_lib)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+veros/pyom_compat.py:51: in _load_fortran_module
+    mod = importlib.util.module_from_spec(spec)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:816: in module_from_spec
+    ???
+<frozen importlib._bootstrap_external>:1053: in create_module
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+f = <built-in function create_dynamic>
+args = (ModuleSpec(name='pyOM_code', loader=<_frozen_importlib_external.ExtensionFileLoader object at 0x7239eb15e3f0>, origin='/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so'),)
+kwds = {}
+
+>   ???
+E   ImportError: liblapack.so.3: cannot open shared object file: No such file or directory
+
+<frozen importlib._bootstrap>:491: ImportError
+=============================== warnings summary ===============================
+test/continuity_test.py: 24 warnings
+test/pressure_transport_test.py: 5 warnings
+test/bathymetry_test.py: 16 warnings
+test/pyom_consistency/momentum_test.py: 1 warning
+  /usr/lib/python3.14/multiprocessing/popen_fork.py:70: DeprecationWarning: This process (pid=129313) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED test/pyom_consistency/momentum_test.py::test_momentum_advection[/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 20 passed, 25 skipped, 46 warnings in 1.68s

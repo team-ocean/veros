@@ -1,0 +1,132 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_reference_progress.py",
+    "sha256": "337a111080a2182d0eacad958a68eb15de235d17620c1e5956d81d6c455454b7"
+  },
+  "tests": [
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-reference-measure-verification.json",
+        "sha256": "766263974daaf6c7db1e381052bde858ea7527d6b6f1635168354247857002a5"
+      },
+      "passed_nodes": 11
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-reference-initial-verification.json",
+        "sha256": "0439804036ee1340abf2f85c64809db51e8ed9223d53a938d7889e767af4e282"
+      },
+      "passed_nodes": 3
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-reference-spacing-corrected-verification.json",
+        "sha256": "760ba4e190df1482e6adbdd9ec8d8d0f0df713314e2f4ad309ce05f1925b7128"
+      },
+      "passed_nodes": 9
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-control-transpose-verification.json",
+        "sha256": "e0343e394a0fe95d5a08b4dd94daaf384accf2bf81b0a15354facc73b2499147"
+      },
+      "passed_nodes": 10
+    }
+  ],
+  "unique_passed_test_nodes": 31,
+  "global_initialization": {
+    "evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-geometry-reference-staggered-initial.json",
+      "sha256": "a7369e0513d27ca8475d9a0525bad0ef89e440d0c4b7ae48e4e603d5b5c668fa"
+    },
+    "result": {
+      "error": 0.5944386366011163,
+      "remap_budget_residual": 3.1098129298101015e-16,
+      "projection_geometry_residual": 1.6987990448140382e-15,
+      "projection_horizontal_residual": 0.0,
+      "field_errors": [
+        0.08046837461971008,
+        2.257154189532246,
+        0.006626832724319982,
+        0.03350514952818909
+      ],
+      "coarse_failure_code": 0,
+      "fine_failure_code": 0
+    }
+  },
+  "global_startup_control_products": {
+    "evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-geometry-control-transpose.json",
+      "sha256": "6b78dc88445a13d3807c784d7601311a53fcd0baa819ca5cff845ec0f0fa2cb4"
+    },
+    "taylor_evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-geometry-reference-taylor.json",
+      "sha256": "d2c65fc2787b188439473c9c545eb5ac822e65f0abc2155f5366d75831fbe29b"
+    },
+    "gradient": [
+      3.631023622458468
+    ],
+    "gradient_method": "streamed control Jacobian transpose",
+    "full_state_vjp_verified": false
+  },
+  "global_prepared_local_products": {
+    "evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-geometry-prepared-accuracy.json",
+      "sha256": "510f6e1ed731eff9c832e8586b835c40489c096e45320d422d0a01d309320126"
+    },
+    "prepared_days": 12,
+    "gradient": [
+      3.943267760459753
+    ],
+    "original_checks_passed": 8
+  },
+  "global_full_state_vjp_resource_stops": [
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-geometry-reference-products-guard.json",
+        "sha256": "5a5290b58ceabc8784e9bac3e68e3088e90e54c80cf7a8dee1ec4bd2aefc59d3"
+      },
+      "status": "resource_stop",
+      "stop_reason": "available_memory_reserve",
+      "returncode": -15,
+      "resource_budget": {
+        "timeout_seconds": 300.0,
+        "process_memory_mib": 11500.0,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 11324.65234375,
+        "seconds": 165.84998901600193
+      }
+    },
+    {
+      "evidence": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-geometry-reference-transpose-guard.json",
+        "sha256": "ce2ed925689b5b8897feb4098838968947c050aa77895ea73449784aa2c8c85e"
+      },
+      "status": "resource_stop",
+      "stop_reason": "available_memory_reserve",
+      "returncode": -15,
+      "resource_budget": {
+        "timeout_seconds": 300.0,
+        "process_memory_mib": 11500.0,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 11465.6484375,
+        "seconds": 176.42247558300733
+      }
+    }
+  ],
+  "reference_responses_implemented": [
+    "local",
+    "trajectory"
+  ],
+  "reference_responses_unimplemented": [
+    "equilibrium",
+    "seasonal",
+    "statistics"
+  ],
+  "matrix_cases_cleared": 0,
+  "declared_trajectory_reference_verified": false,
+  "next_gate": "Complete the original local geometry fit, grid-error optimization, depth optimization and discrete realization checks. Verify the declared 30-day trajectory before its full fit. Adjusted/statistical reference responses need implementation and independent numerical validation.",
+  "scope": "Verified component and scalar-control reference evidence, with original numerical gates. Global fine-state reverse differentiation remains memory limited. No complete geometry matrix case is accepted.",
+  "new_ocean_operator_calls": 0
+}

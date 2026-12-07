@@ -1,0 +1,44 @@
+{
+  "status": "verified",
+  "checks": 18,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day120-pair-v1.json",
+    "sha256": "6ad7c8a2c261808fd96c144676bf03fc6db4cc18bcfa33e6ae08390b919177a9"
+  },
+  "groups": [
+    {
+      "group": 0,
+      "norm": 3.091525423775685e-05,
+      "error": 3.051445747320078e-10,
+      "tolerance": 7.18305084755137e-08,
+      "passed": true
+    },
+    {
+      "group": 1,
+      "norm": 1.2127650434582834e-05,
+      "error": 2.9543910796659435e-10,
+      "tolerance": 3.425530086916567e-08,
+      "passed": true
+    },
+    {
+      "group": 2,
+      "norm": 5.127997255008744,
+      "error": 5.04049310936379e-11,
+      "tolerance": 0.010256004510017487,
+      "passed": true
+    },
+    {
+      "group": 3,
+      "norm": 0.5232021790278909,
+      "error": 9.284397416784397e-10,
+      "tolerance": 0.0010464143580557817,
+      "passed": true
+    }
+  ],
+  "all_four_pass": true,
+  "decision": "Independent check covers only four day-120 profile groups at the one original \u00b13e-6 scale. Full annual derivative, second scale, Taylor and fit gates remain open.",
+  "seconds": 0.018514736089855433
+}

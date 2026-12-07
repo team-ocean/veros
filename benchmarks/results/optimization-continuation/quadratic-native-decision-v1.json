@@ -1,0 +1,166 @@
+{
+  "status": "quadratic_native_physical_useful_prediction_and_complete_reverse_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-decision-v1.json",
+    "sha256": "d7f9c1d4184cb4fa259631b4159f57af3459b055aea5c2796f3857b5a7d78b18"
+  },
+  "question": "Can the explicit centered nonlinear conversion coexist with the native capped finite-energy mechanism and useful meridional sensitivity?",
+  "case": "Separate64x2x4temperature-quadraticEOS2case,oneH=.87890625s,original nonzero-Vinitial fields and zero surface heat/salt forcing. No default/core patch.",
+  "coupled_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-coupled-reference-v1-cpu/result.json",
+    "sha256": "5e228a49cb4778e9dde0ef9125895499251d47afa23b4ba02b584bd89f0fbf02"
+  },
+  "native_physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/result.json",
+    "sha256": "09de089f551abeefd62a40fddd5fd663c98c6e28263f25a0eed33c0c5342f9da"
+  },
+  "directional_and_signed_physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/result.json",
+    "sha256": "d155882a0dcd380f8cba48ec495487b62ccf03561833b866cf33654f2aeead15"
+  },
+  "finite_prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-saved-v1-cpu/result.json",
+    "sha256": "0018feda316f8459c5d9b1f1dfc53270d50d41de6e529864850c2c9148a0895f"
+  },
+  "new_complete_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-work-vjp-v1-cpu/result.json",
+    "sha256": "1e6ac7aeed483acf65783cf03d92065de164a1179541a5a70c765297995ebed8"
+  },
+  "saved_complete_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-reverse-saved-v1-cpu/result.json",
+    "sha256": "16e2e673351ca567fa7224ec548ff4c1aadebabeace6cf58f7c3db0a92cfa20d"
+  },
+  "verified": {
+    "reference_root_iterations": 6,
+    "reference_root_residual": 2.202866961858866e-15,
+    "reference_active_initial_caps": 52,
+    "reference_empty_initial_energy_nodes": 128,
+    "native_fields": 176,
+    "independent_physical_audits": 5,
+    "native_mixing_work_J": 1960214616152.6143,
+    "native_retained_root_work_error_J": -6.496906280517578e-05,
+    "nonlinear_conversion_J": -1633159556195.6753,
+    "finite_mixing_dynamic_enthalpy_J": 327087011345.1971,
+    "finite_enthalpy_recovery_error_J": 0.06468355655670166,
+    "unchanged_PE_bound_J": 464.8836089478129,
+    "global_energy_residual_J": 0.516838382734078,
+    "global_original500eps_component_bound_J": 7612.126013316603,
+    "physical_FD_fields": 163,
+    "signed_scales": [
+      0.001,
+      0.0003
+    ],
+    "control": "Meridional amplitude with original zonal flow and all non-V/Winputs fixed; Wfollows actual rounded continuity.",
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 1.9989200341446869,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9989681578978542,
+        "passed": true
+      }
+    ],
+    "useful_point": {
+      "control": 1.001,
+      "epsilon": 0.001,
+      "sign": 1,
+      "actual_work_change_J": 2038.4177514314651,
+      "predicted_change_J": 2037.3741152299485,
+      "remainder_J": 1.0436362015167253,
+      "prediction_error_fraction": 0.0005122457351918084,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/case-1-report.json",
+        "sha256": "60ce73a7123e772e914fdd687d8880162224cd0ce5c1480d738780603af40151"
+      }
+    },
+    "gradient_J_per_amplitude": 2037374.1152299484,
+    "complete_input_cotangents": 164,
+    "bitwise_checkpoint_replay_fields": 176,
+    "forward_reverse_absolute_error_J": 3.285549610154703e-11,
+    "all_original_numeric_criteria_retained": true
+  },
+  "source_review": {
+    "unchanged_policy_functions": [
+      "reference",
+      "cn",
+      "cn_salt",
+      "staggered",
+      "source",
+      "production_operator",
+      "physical_shear",
+      "rates",
+      "stratification",
+      "half_transport",
+      "predicted_tracers",
+      "symmetric_premix",
+      "background",
+      "midpoint_friction",
+      "midpoint_vertmix",
+      "midpoint_banks",
+      "column",
+      "stage",
+      "trial",
+      "bisect",
+      "constraint",
+      "select",
+      "residual",
+      "fixed_point",
+      "tangent_solve",
+      "expand",
+      "refine"
+    ],
+    "only_changed_policy_functions": [
+      "scope:EOS2assertion",
+      "midpoint_work:separate centered nonlinear conversion"
+    ],
+    "source_and_bank": "Turbulent/source/background/moment/root/RK/transport equations unchanged. Nonlinear conversion is recorded separately and never credited to physical TKE.",
+    "prototype": "SetupEOS2,policy scope and diagnostic,pressure/probe imports,and independent nonlinear thermodynamic audit expressions only. All parent sources remain frozen."
+  },
+  "cost": {
+    "guarded_seconds": 153.29873904198757,
+    "peak_process_tree_MiB": 3207.203125,
+    "reference_roots": 1,
+    "reference_conditional_integrations": 7,
+    "new_ordinary_intervals": 5,
+    "new_JVP_intervals": 1,
+    "new_control_seed_constructions": 1,
+    "independent_native_RK45_audits": 5,
+    "new_complete_reverse_requests": 1,
+    "reverse_forward_steps": 1,
+    "reverse_recomputed_steps": 1,
+    "reverse_steps": 1,
+    "observed_activation_start_utc": "2026-11-16T08:39:15+00:00",
+    "recorded_utc": "2026-11-16T08:59:10.249547+00:00",
+    "active_work_window_minutes": 19.92082578333333,
+    "decision_cycles": 4
+  },
+  "interpretation": "The previous isolated nonlinear identity now extends to one complete recoupled reference/native physical interval and a useful checked meridional response,including a fresh same-EOScomplete-input reverse and exact replay. This is newly usable short-case support. It does not establish a general nonlinear ocean formulation.",
+  "scope": "Only temperature-quadratic pressure-independentEOS2,zero surface forcing,one short interval and one meridional control. No cross-EOSgradient reuse,arbitrary-input/error-diagnostic precision,time/spatial convergence,longer-horizon,inference,physical heat/source-reservoir interpretation,pressure-dependent/general EOS,global preparation or adoption claim. All original failures remain.",
+  "next_bounded_decision": {
+    "question": "Does the nonlinear useful meridional response survive the already prescribed two-to-four-row fixed-domain sine continuation?",
+    "first": "Reuse the accepted nonlinear coarse baseline/positive control and solve only the two missing finer nonlinear reference roots. Preserve initial U/Vmode energy,TKE/bank/tracer inventories,shared Vface,closedwalls and actual nested continuity. Same nonlinear EOS2,zero forcing,original H,geometry and scalar control.",
+    "frozen_effect_budget_J": 20.373741152299484,
+    "budget_basis": "Unchanged1percentrule applied to the newly frozen nonlinear useful prediction2037.3741152299485J,with the older35.8576027387391Jceiling retained. New nonlinear control budget20.373741152299485J; previous linear controls keep their own budgets.",
+    "point_allowance_J": 0.04,
+    "reference_cap": "90s1500MiB,two missing roots,at most66conditional integrations,no native/AD.",
+    "criteria": "Original strict energy/bank,root,inventory,cap,source,nonlinear conversion/finite recovery,independent moment and0.01Jpointwork checks. No tolerance or model change.",
+    "if_reference_passes": "Only then run two missing full native nonlinear finer points,each with original full physical audit. Cap120s2500MiB; baseline must pass before positive point. No derivative or longer rollout.",
+    "if_reference_fails": "Stop native expansion and diagnose saved nonlinear reference discrepancy. No extra resolution,control,radius,tolerance or external energy source.",
+    "scope": "One prescribed paired spatial screen. Time refinement,pressure-dependent/general EOS,physical source interpretation,global and adoption gates remain open."
+  },
+  "engineering": {
+    "new_production_increment": "None. Current changes are experimental physical formulations and study/audit drivers; numerical and physical adoption gates remain open.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "existing_commit": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "CI": "Latest observed14successful2runningJAXchecks. Poll existing exact-headjobs133154695448/133154695377; actual failure takes priority,no unchanged rerun or merge."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "original_plan_and_scientific_criteria": "unchanged"
+  }
+}

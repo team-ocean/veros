@@ -1,0 +1,27 @@
+{
+  "commitment": "G3 / M3",
+  "question": "Do the same-field advection shear and depth-mean substitutions reconstruct fixed-density passage transport over the saved interval or only near the endpoint?",
+  "endpoint": {
+    "path": "passage-transport-attribution-v1-decision.json",
+    "sha256": "40f0aaf72923bf8cf788a750ad77b9375fcf674421ba95461924b4545d0710e5"
+  },
+  "endpoint_verification": {
+    "path": "passage-transport-attribution-v1-verification.json",
+    "sha256": "400102115d577567c445a4d488109a30545da82759248b06d8199f5eed429b30"
+  },
+  "producer_sha256": "7f7efbef2768cb3eb903266422c2e446cdc25117b70b8332791ab07e19f5a3ee",
+  "steps": 192,
+  "dt_seconds": 75,
+  "block_steps": 48,
+  "comparison_fraction": 0.1,
+  "method": "Reproduce all saved coarse and fine section flows and the archived velocity increment budget. Conservatively restrict the fine flux density. Integrate the archived Adams-Bashforth operator acceleration differences to each saved time and separate the area-weighted vertical shear. Compare the same-field shear, its normal-footprint part, the observed depth-mean difference and both full components together. Reproduce the existing endpoint checks. Report all three transport series, their four one-hour and full-window integrated errors, relative RMS errors and simultaneous sample counts on positive fine magnitudes. Mark samples without three defined denominators separately.",
+  "decision": "If same-field shear alone persists across the one-hour comparisons, prioritize validation of its normal-footprint part without access to the fine trajectory. If the combined replacement is required, retain the role of depth-mean flow or storage. If the combined replacement fails in part of the window, isolate where the unaccounted transport matters before proposing a correction or more integration. The 10 percent scale is descriptive away from the original endpoint.",
+  "scope": "Fixed externally prescribed density on the archived 5 and 2.5 km grids. Diagnostic substitutions depend on both saved trajectories. Integrated transports use identical end-of-step sampling and are neither a new gate nor a causal forward prediction. Original coupled spatial failures and model parameters are preserved.",
+  "budget": {
+    "timeout_seconds": 45,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0
+  }
+}

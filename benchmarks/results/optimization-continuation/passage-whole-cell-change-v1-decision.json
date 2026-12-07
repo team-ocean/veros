@@ -1,0 +1,127 @@
+{
+  "status": "verified_saved_whole_cell_change_comparison",
+  "comparison": "Apply the previously used 10 percent finite-change scale to the two aperture realizations at the established 175-to-155 m depth change.",
+  "all_changes_within_scale": false,
+  "section_rows": {
+    "60000": {
+      "relative_errors": {
+        "eastward": 0.281728479209582,
+        "westward": 0.14925504873775639,
+        "paired": 0.14925504873775639
+      },
+      "partial_change_sv": {
+        "eastward": -0.030137264955339138,
+        "westward": -0.056082035961222035,
+        "paired": -0.056082035961222035
+      },
+      "whole_change_sv": {
+        "eastward": -0.038627790778743065,
+        "westward": -0.06445256297192684,
+        "paired": -0.06445256297192684
+      },
+      "bottom_velocity_direction_switches": 8,
+      "nonbottom_velocity_direction_switches": 0,
+      "directional_difference_budgets": {
+        "eastward": {
+          "bottom_cell_sv": -0.0015491223702623728,
+          "overlying_cells_sv": -0.0069414034531415664,
+          "unchanged_velocity_sign_sv": -0.0069414034531415664,
+          "changed_velocity_sign_sv": -0.0015491223702623728
+        },
+        "westward": {
+          "bottom_cell_sv": 0.0028404083941207994,
+          "overlying_cells_sv": -0.011210935404825595,
+          "unchanged_velocity_sign_sv": -0.011210935404825595,
+          "changed_velocity_sign_sv": 0.0028404083941207994
+        }
+      }
+    },
+    "65000": {
+      "relative_errors": {
+        "eastward": 0.01722466507408045,
+        "westward": 0.010230165882085626,
+        "paired": 0.010230165882085626
+      },
+      "partial_change_sv": {
+        "eastward": -0.020797363995693374,
+        "westward": -0.04688801813770416,
+        "paired": -0.04688801813770416
+      },
+      "whole_change_sv": {
+        "eastward": -0.020439136366443816,
+        "westward": -0.046408345934273204,
+        "paired": -0.046408345934273204
+      },
+      "bottom_velocity_direction_switches": 0,
+      "nonbottom_velocity_direction_switches": 0,
+      "directional_difference_budgets": {
+        "eastward": {
+          "bottom_cell_sv": 0.0014741327424425733,
+          "overlying_cells_sv": -0.0011159051131930235,
+          "unchanged_velocity_sign_sv": 0.0003582276292495499,
+          "changed_velocity_sign_sv": 0.0
+        },
+        "westward": {
+          "bottom_cell_sv": 0.0,
+          "overlying_cells_sv": 0.0004796722034309522,
+          "unchanged_velocity_sign_sv": 0.0004796722034309522,
+          "changed_velocity_sign_sv": 0.0
+        }
+      }
+    },
+    "70000": {
+      "relative_errors": {
+        "eastward": 0.19293789500523081,
+        "westward": 0.12090667680028308,
+        "paired": 0.12090667680028308
+      },
+      "partial_change_sv": {
+        "eastward": -0.044955824171736186,
+        "westward": -0.07073805245971033,
+        "paired": -0.07073805245971033
+      },
+      "whole_change_sv": {
+        "eastward": -0.05362950625565624,
+        "westward": -0.079290755305938,
+        "paired": -0.079290755305938
+      },
+      "bottom_velocity_direction_switches": 0,
+      "nonbottom_velocity_direction_switches": 0,
+      "directional_difference_budgets": {
+        "eastward": {
+          "bottom_cell_sv": 0.006791350400406497,
+          "overlying_cells_sv": -0.015465032484326551,
+          "unchanged_velocity_sign_sv": -0.008673682083920055,
+          "changed_velocity_sign_sv": 0.0
+        },
+        "westward": {
+          "bottom_cell_sv": 0.0,
+          "overlying_cells_sv": -0.008552702846227668,
+          "unchanged_velocity_sign_sv": -0.008552702846227667,
+          "changed_velocity_sign_sv": 0.0
+        }
+      }
+    }
+  },
+  "first_step_west_difference_sv": [
+    -1.214306433183765e-17,
+    0.0,
+    -1.214306433183765e-17,
+    0.0,
+    3.8163916471489756e-16
+  ],
+  "first_resolved_west_difference_step": 2,
+  "west_paired_endpoint_relative_error": 0.0824818974029045,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-cpu-v1-decision.json",
+    "sha256": "a27f647f849c8a8061757dae03bb5b24fbb9320c4b38f09241cc63f6dbd57f1b"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_whole_cell_change_v1.py",
+    "sha256": "cbb64d9e9428bdba8a44301bff3c83b407603e53a7b0857077e6063a967cfc89"
+  },
+  "host_seconds": 0.06639603900111979
+}

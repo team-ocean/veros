@@ -1,0 +1,351 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified preceding work and shear",
+      "passed": true
+    },
+    {
+      "name": "archived implicit vertical diffusion stage",
+      "passed": true
+    },
+    {
+      "name": "verified previous half-step",
+      "passed": true
+    },
+    {
+      "name": "dry face values unchanged",
+      "passed": true
+    },
+    {
+      "name": "dry face values unchanged",
+      "passed": true
+    },
+    {
+      "name": "dry face values unchanged",
+      "passed": true
+    },
+    {
+      "name": "dry face values unchanged",
+      "passed": true
+    },
+    {
+      "name": "dry face values unchanged",
+      "passed": true
+    },
+    {
+      "name": "dry face values unchanged",
+      "passed": true
+    },
+    {
+      "name": "dry face values unchanged",
+      "passed": true
+    },
+    {
+      "name": "exact previous half-step clocks",
+      "passed": true
+    },
+    {
+      "name": "exact previous half-step clocks",
+      "passed": true
+    },
+    {
+      "name": "finite native incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary u",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work u",
+      "passed": true
+    },
+    {
+      "name": "periodic face work is single valued",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency u",
+      "passed": true
+    },
+    {
+      "name": "native exterior boundary v",
+      "passed": true
+    },
+    {
+      "name": "dry interfaces carry zero work v",
+      "passed": true
+    },
+    {
+      "name": "original face kinetic work consistency v",
+      "passed": true
+    },
+    {
+      "name": "native stage work lineage from fixed incoming viscosity",
+      "passed": true
+    },
+    {
+      "name": "no registered work in dry tracer cells",
+      "passed": true
+    },
+    {
+      "name": "global mapped friction credit equals resolved kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "frozen east-west neighbor pair",
+      "passed": true
+    },
+    {
+      "name": "wet volumes and nonnegative credit at (29, 5)",
+      "passed": true
+    },
+    {
+      "name": "finite nonnegative preceding and next shear",
+      "passed": true
+    },
+    {
+      "name": "column allocation equals assigned resolved face loss",
+      "passed": true
+    },
+    {
+      "name": "unchanged stable positive domain and finite eddy donor",
+      "passed": true
+    },
+    {
+      "name": "unchanged free-length uncapped domain",
+      "passed": true
+    },
+    {
+      "name": "wet volumes and nonnegative credit at (30, 5)",
+      "passed": true
+    },
+    {
+      "name": "finite nonnegative preceding and next shear",
+      "passed": true
+    },
+    {
+      "name": "column allocation equals assigned resolved face loss",
+      "passed": true
+    },
+    {
+      "name": "unchanged stable positive domain and finite eddy donor",
+      "passed": true
+    },
+    {
+      "name": "unchanged free-length uncapped domain",
+      "passed": true
+    },
+    {
+      "name": "unique shared face with two owners and six boundary faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared wet interfaces",
+      "passed": true
+    },
+    {
+      "name": "shared work counted once and exterior shares explicitly booked",
+      "passed": true
+    }
+  ],
+  "native_friction_stage_calls": 1,
+  "new_full_steps": 0,
+  "new_AD": 0,
+  "seconds": 0.13235973300470505,
+  "mapped_minus_resolved_J": -1.0703315734863281,
+  "work_error_bound_J": 32324.622113041863,
+  "native_minus_resolved_J": 1436434407632.4006,
+  "mapped_work_J": 39083890608287.08,
+  "resolved_work_J": 39083890608288.15,
+  "columns": [
+    {
+      "index": [
+        29,
+        5
+      ],
+      "handoff": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-2-momentum/column-29-5.npz",
+        "sha256": "1b60f4cb0b15b63a17f7fd6e83937b637b4fd08412941900c4ca28f3f440ed81"
+      },
+      "resolved_face_loss_J": 20595848466.29757,
+      "credit_J": 20595848466.29774
+    },
+    {
+      "index": [
+        30,
+        5
+      ],
+      "handoff": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-2-momentum/column-30-5.npz",
+        "sha256": "ce3500674b7a40afa7038d6a9b19f6263d1c23fb29c1b7a19612d47e5727c19a"
+      },
+      "resolved_face_loss_J": 715237800.6268175,
+      "credit_J": 715237800.626031
+    }
+  ],
+  "face_endpoints": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-2-momentum/face-endpoints.npz",
+    "sha256": "167e4f21360f87eda984a33e47626ab1d70f5d414fd77b7fb8d0387a18dcd532"
+  },
+  "stage": "complete",
+  "shared_face_work_verified": true,
+  "face_ledger": [
+    {
+      "axis": "u",
+      "index": [
+        28,
+        5
+      ],
+      "shared": false,
+      "loss_J": 40191527499.8771,
+      "outside_patch_J": 20095763749.93855,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 20095763749.93855
+        }
+      ]
+    },
+    {
+      "axis": "u",
+      "index": [
+        29,
+        5
+      ],
+      "shared": true,
+      "loss_J": 575773708.3165405,
+      "outside_patch_J": 0.0,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 287886854.15827024
+        },
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 287886854.15827024
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        4
+      ],
+      "shared": false,
+      "loss_J": -0.0,
+      "outside_patch_J": -0.0,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": -0.0
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        29,
+        5
+      ],
+      "shared": false,
+      "loss_J": 424395724.401504,
+      "outside_patch_J": 212197862.200752,
+      "owners": [
+        {
+          "column": [
+            29,
+            5
+          ],
+          "allocated_loss_J": 212197862.200752
+        }
+      ]
+    },
+    {
+      "axis": "u",
+      "index": [
+        30,
+        5
+      ],
+      "shared": false,
+      "loss_J": 474753677.802686,
+      "outside_patch_J": 237376838.901343,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 237376838.901343
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        4
+      ],
+      "shared": false,
+      "loss_J": -0.0,
+      "outside_patch_J": -0.0,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": -0.0
+        }
+      ]
+    },
+    {
+      "axis": "v",
+      "index": [
+        30,
+        5
+      ],
+      "shared": false,
+      "loss_J": 379948215.1344085,
+      "outside_patch_J": 189974107.56720424,
+      "owners": [
+        {
+          "column": [
+            30,
+            5
+          ],
+          "allocated_loss_J": 189974107.56720424
+        }
+      ]
+    }
+  ],
+  "patch_work_credit_J": 21311086266.923775,
+  "inside_resolved_loss_J": 21311086266.92439,
+  "outside_patch_work_J": 20735312558.607845,
+  "union_resolved_loss_J": 42046398825.532234,
+  "ownership_bound_J": 8.819742770339188,
+  "previous_water_index": 1,
+  "scope": "One native staggered momentum stage. Two evolving tracer columns share one face; archived exterior tracer states supply prescribed boundary data.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_time_momentum_worker_v1.py",
+    "sha256": "4623a6d88ae87fa4ae21d549245cd1f71ae0a696587104ebeb1a90335edd9003"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-2-momentum-specification.json",
+    "sha256": "236b6dd8aefb4d5c59005486cf74ab6c8b75b29846155a6a304d510fe906ce73"
+  }
+}

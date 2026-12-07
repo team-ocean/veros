@@ -1,0 +1,8 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+{'status': 'passed', 'config': {'setup': 'adjusted_basin', 'physics': 'fixed', 'mode': 'study', 'steps': None, 'spinup_steps': 0, 'neutral_policy': 'nonstable', 'device': 'cpu'}, 'probe_source_snapshot': '/home/dion/codes/veros/.cache/optimization-debug/resume/transpose_production_audit.py', 'probe_source_sha256': '7b788716338f5929ddd538edd2d8c14a6eab20d7d6afc8bfdd3b4cb9868ee729', 'seconds': 27.50692381599947, 'root_snapshot': {'path': 'benchmarks/results/optimization-m2/native-tests/root-cache/root-0-0.npz', 'sha256': '20d7209de423666aa52a92cc26de7c52b262def6d35541e1667e0e9d3b262f9c'}, 'state_dimension': 9408, 'compile_seconds': 3.445478354999068, 'failure_code': 0, 'state_max_error': 1.4210854715202004e-14, 'input_max_error': 2.842170943040401e-14, 'relative_errors': [2.642861876631278e-18, 1.943701827764523e-17], 'tangent_contraction': 90.96933463289372, 'transpose_contraction': 90.9693346328937, 'timings_10_calls': {'ordinary': [0.8070091590016091, 0.8050483849983721, 0.8018207509994681], 'fused': [0.05676883100022678, 0.059299778997228714, 0.057767341000726447]}, 'speedup': 13.936047099489109}

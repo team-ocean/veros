@@ -1,0 +1,68 @@
+{
+  "status": "prepared_not_admitted",
+  "question": "Recover missing originalGPUmask/rhs_scale from native fixedgeometry constructor without a timestep/AD/linear solve.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v2.py",
+    "sha256": "881da08898c33c22a37e093354cf3370d4f4819ef2288a000a83d04d641ecd5f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_original_gpu_operator_recovery_v2_guard.py",
+    "sha256": "60f55ef70553c10bac354d943a0ff3a3881bbb5c29d5bf64de684699bb25c343"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+    "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "GPU_diagonal_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-gpu/pressure-0.npz",
+    "sha256": "f63a16cf7a0fbc6952b3e4a07d48714490d4eca3f950c21a5595b9b5419f7209"
+  },
+  "CPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-cpu/CPU-pressure-operator.npz",
+    "sha256": "e38fdae10a498a3a45ee45ffdbe7eadc545c32e40b33f6e4d001101f8b178688"
+  },
+  "scope": "Reuse source-audited statefactory only under original JAXGPUfloat64. Restore allbaseline input/diagnostic/parameter/flagfields from day250 losslessly, then call only JAXSciPySolver.__init__: assemble_poisson_matrix,jacobi_preconditioner,_set_coefficients. No solver.solve,ResearchOceanconstructor,setup,assetload,prepare_integrator or timestep. Generated ordinary callbacks are constructed but not called.",
+  "acceptance": "Allproductionverosbytes originalannual; restoredinputs lossless. All GPUdiags/offsets bitwise archivedGPU-LUoracle; boundary_mask bitwise restoredisle_boundary_mask, allcoefffinite. Archive fulltuple (diags,offsets,mask,rhs_scale), sourcehashes/context. Failedbitwiseconstructorcontext is preserved, CPUroutequalification remains.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_steps": 0,
+    "AD_calls": 0,
+    "pressure_solves": 0,
+    "asset_reads": 0
+  },
+  "stopping": "No execution admitted byspec. Rootserialhandoff required. Stopanysource/input/constructor/bitwise/nonfinite/resourcefailure; retainoutputs/report/log. No fullmodel/ADfollowup.",
+  "next": "Ifverified, laterreferenceversion can bind recovered fulloriginalGPUoperator hash. Do not overwrite prepared CPUcomposition or priorfailures.",
+  "preserved_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v1-gpu/result.json",
+    "sha256": "c6d76d26e8368b233987b270b314e2021b3f53c598394d90bac36c63ec55a244"
+  },
+  "preserved_failure_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v1-gpu-guard.json",
+    "sha256": "40b6b50d30e8d21949748b52a900463d8aff49ff8984996f146060bd744d42f2"
+  },
+  "preserved_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v1.py",
+    "sha256": "96a2df9a44bd6f874303468f6175435af70b1cb51b3ba6224dda1f0e463c82f9"
+  },
+  "repair": {
+    "scope": "Onlyfactorymetadataworkflow; no solver/callback/physics/numericalcriterion changes.",
+    "settings": "Native VerosSetup.setup lines198-203 unlock settings around set_parameter then overrides; V2does exactlythat for metadata declaration plus frozen settings restoration.",
+    "isle": "StaticDictProxy.__setitem__ disallows replacing existingisle dimension(default0). Before variableallocation, set state._dimensions[isle] directly after asserting state._variables isNone; this is the underlying metadata assignment in native resize_dimension(state.py575), without triggering any allocation/setup.",
+    "AST_top_level_changed_definitions": [
+      "restore_model"
+    ],
+    "other_helper_definitions_AST_identical": true
+  },
+  "execution": "Preparedonly; G2radiusworkerownsserialslot. Rootinspection and renewedhandoff required; no operator/model/AD execution during authoring."
+}

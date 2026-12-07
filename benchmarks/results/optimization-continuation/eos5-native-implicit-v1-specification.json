@@ -1,0 +1,74 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_implicit_v1.py",
+    "sha256": "6604d29cb1b96cd1d436eca410d0c63f121b54879603fb6b54ff453a4a4cdc3c"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_implicit_map_v1.py",
+      "sha256": "c9433e82e84f551e9bc869197ca2f8265b7b302e829f41695504725377ef03c3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_conditional_v2.py",
+      "sha256": "c8c357522bbbe59a3c139f1ca9faf3baf187320ea89d95e2345aafdb297712d6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_cn_carry_v1.py",
+      "sha256": "2ef9e7814763982e59b7aaa657f074893bc6b3f7f9b5a8b2c826d241d5458bc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_stability_v2.py",
+      "sha256": "8da152280deb3bcc035f7bc125d84d5fe5f8552a02793d2c4baa90771a594c14"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py",
+      "sha256": "ebf6a4589c72fba139659e668a057eebfa7e1432e025cf084a7a2fd429871cd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_initial_energy_variation_v1.py",
+      "sha256": "f771fbd05073e2908c5dcef3a571da7b2a83c6d266f7305f0d1e39a8e88590d7"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "native_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-v1-cpu/result.json",
+    "sha256": "706e87ebbd7fd7a9bfc643ea6548eea50c002403df402c76fe1ff18abae3cd80"
+  },
+  "native_AD": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/result.json",
+    "sha256": "ba0e946528ddfc156711d0ea392f7f4937dda410b29ea48fd2afd783ead137c9"
+  },
+  "independent_mean_variation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coupled-variation-v1-cpu/result.json",
+    "sha256": "23befe21e4e3e53a9a0d1db96d80ed3b372e4f9c6ed2e6082e5bb325609b2e43"
+  },
+  "question": "IsthelocalmeanJacobianinvertibleanddoesitgivestableimplicitincomingturbulentenergyresponse?",
+  "hypothesis": "Conditionalfeedbackislocalandweak;solvedmeanresponseiswellconditionedanddirect/adjointsensitivitiesagree.",
+  "alternative": "Illconditioning,branchbehaviororincorrectmean/preparationderivativesblockphysicalprediction;stopbeforefinitechanges.",
+  "physics": "Unchangedacceptedactualcolumn/secondhalf,27meanlogcoefficients,incomingTKElogamplitudebetaat0.Allothercarry/sourcehistory/clocksfixed.No newrootorfinitephysicalstate.",
+  "method": "OnecompiledJVPprogram,27basismeanproductsandoneincomingenergyproduct;nocustomTDMAseedbatching.Reusefullsavedreversecontractiontoextractworkgradient.SolveJ*qbeta=-FbetaandJ.T*lambda=work_qandchecklocalresponse.",
+  "criteria": "Originalroot/linearizedbackerror1e-13,moment1e-11/1e-16,forward/reverse1e-5/1e-9,independentanddirect/adjoint.01Jwork,500epsenergy/sourceaccuracy. Conditioningroundoffestimatecond_inf*gamma27mustnotconsumeoriginal.002relative derivativeallowance. No regularization,newscientifictolerance/globaluniquenessclaim.",
+  "independent_checks": "Existing80digitmean-directionaction;one80digitcontinuous-eventincomingenergyvariationatcurrentpreparedinputs. Reusednativefullreversecontractionchecksallworkgradientcomponents;direct/adjointsolvesandlinearizedenergy/sourcechecks.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_product_compilations": 1,
+    "native_product_evaluations": 28,
+    "mean_basis_products": 27,
+    "incoming_energy_products": 1,
+    "MP_incoming_energy_references": 1,
+    "MP_incoming_energy_exponentials": 4,
+    "new_native_reverse": 0,
+    "root": 0,
+    "ordinary_physical_points": 0,
+    "full_native_steps": 0
+  },
+  "stop_rule": "Firstprimal/action/conditioning/linear/moment/work/energy/resourcefailure;retaincompletedbasisproducts.No regularization,radius/physics/tolerancechangeoradditionalproducts.Ifpasses,nextoriginalsignedfinitephysicalrootchangesandrequirednumericalaccuracybeforeusefulphysicalresponseclaim."
+}

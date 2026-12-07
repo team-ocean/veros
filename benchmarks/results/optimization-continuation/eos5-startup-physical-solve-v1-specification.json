@@ -1,0 +1,61 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_startup_physical_solve_v1.py",
+    "sha256": "ae855260c9513310f79b34d9324773d46afbe0d4ed1a96f3b907d0df0ec8e6df"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "python": "/home/dion/codes/veros/env/veros-verification/bin/python",
+  "old_python": "/tmp/veros-jax062-repro/bin/python",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_startup.py",
+      "sha256": "9ab3ad80e1cfaa601d33476357a9eb5982ed383d40cf2cc179f948ac19e54c9c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/prepared_column_startup_test.py",
+      "sha256": "0fe320b65cd18e518039db065dd16d7bdb2244919996c0f4dd6ebce92d218e96"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "5c0118cc79fb22aa134010fb4f5062caf3b856d9afb80a150bd670e5ed5aeac2"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_energy.py",
+      "sha256": "c65841cf12c3cbfed1bf3d56a784a88a271043e849b5fc844a5a7a9f1a0ff290"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/test/reference_data/prepared_column_events.json",
+      "sha256": "bf223db168c5ecba912384bf201dacb143456a559efe8e729057baca448849a3"
+    }
+  ],
+  "scientific_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/result.json",
+    "sha256": "c050c2ecdea7047bcc5009b1c1a0dcbcc3d4cecd709d661625f5ced2f79421ca"
+  },
+  "question": "Does the reusable empty-column physical solve reject the saved energy-invalid near-root and reproduce independently audited signed circulation trials on supported JAX backends?",
+  "physics": "Sameactualzeroenergy/historycolumn,strictphysicalviscosityfloor,originalsigned.001/.0003initialU/Vchanges,unchangedfiniteEKEand1800s86400sclocks.Existingnativepreparation/startupmomentsunchanged.",
+  "criteria": "Original16conditionalperroot,root1e-13,independentmoments1e-11/1e-16,CN1e-12/1e-11,work.01J,combinednativephysicalbankplusstartupdefect500eps,twoeligibleworkevaluationswithin.01J. Existingbaselinephysicalsource/PE/conversionchecksretained. Savedenergyinvalidnear-rootmustnotbeacceptedattheoldtwo-evaluationcutoff.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "numerical_runtime_variants": 3,
+    "new_MP_references": 0,
+    "physical_solved_fixtures_per_runtime": 5,
+    "maximum_conditionals_per_solve": 16
+  },
+  "stop_rule": "Firstphysical/reference/regression/backend/resourcefailurestopspublication.Nochangeofstate,criterion,sourceoriteration/resourcecap.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-physical-solve-v1-sources.zip",
+    "sha256": "31f1fbeebbb543be164a6ae0d9749033f09046819cc54d50c5ed7a722b17b70c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-circulation-prediction-decision-v1.json",
+    "sha256": "2eda8662c1893c5ad7e370617033387228004c2063c276beb778e1d60197bffe"
+  },
+  "hypothesis": "Thepublichostguardpreservesacceptedphysicalresultsandreliablyexcludestheobservednear-rootfailure.",
+  "alternative": "Packaging/backendchangesalterthephysicalsolutionorenergyadmission;stoppublicationandlocatethefirstspecificfailure."
+}

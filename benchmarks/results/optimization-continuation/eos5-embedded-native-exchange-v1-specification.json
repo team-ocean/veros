@@ -1,0 +1,60 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_native_exchange_v1.py",
+    "sha256": "b90686a17bcef6b01b70ba02f0d620921781282979b669cdfe7b6bf3c19047db"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_native_exchange_body.py",
+      "sha256": "fe8c3484ff58e4b771c30d4981df8137947172b092181ec389f7c7d0b700f082"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_native_exchange.py",
+      "sha256": "627e3cb946ca7e3604258d70bf3c6222c71e5c9c43fa0184e012eaa753e9169b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/eke.py",
+      "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    }
+  ],
+  "historical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "boundary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-v1-cpu/result.json",
+    "sha256": "b1ce410d44dc840af695d693d62d0f500d07eab5c28fb551704ad212ab730d31"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "question": "Can the native eddy loss be passed to the turbulence receiver without losing track of stock at the two actual clocks?",
+  "method": "Use the actual native rate at the observed interface and independently integrate its donor and receiver work using each discrete update clock. Check the opening finite donor, and report stability of the actual prevertical tracers and signs of other retained forcing before choosing an interface.",
+  "criteria": "Unchanged ordinary clocks, positive finite physical support, documented actual direct transfer, original independent .01 J work agreement. No modified equation or physical solve.",
+  "budget": {
+    "timeout_seconds": 10,
+    "process_memory_mib": 768,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "candidate_steps": 0
+  },
+  "stop_rule": "If direct paired exchange does not close, do not combine the unchanged eddy step with a separately debited receiver. Preserve the measured native behavior and test an explicit paired exchange as a separate intervention.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-sources.zip",
+    "sha256": "1bca6d08434cd4c17308a1c8a71fef626f35777319b004d39f13b94db3a65736"
+  }
+}

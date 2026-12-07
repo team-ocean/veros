@@ -1,0 +1,38 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_oracle_calibration_v1.py",
+    "sha256": "dc48b3390b1837c434120d49ece4e03375dfa9c7679d9bd066ee5655a1d8bf68"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v1.py",
+      "sha256": "f665eb1240e9de205d04d78f7765e661c86b2cc5219a8a22ec6e6c6edc7b4e81"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    }
+  ],
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-startup-time-v1-cpu/result.json",
+    "sha256": "b62cb774066b81f65cd53a1cd9482957110912dc34bd679d05d356fa7223ad23"
+  },
+  "frozen": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-symmetric-tracer-time-v1-cpu/result.json",
+    "sha256": "933f9a6575a1952429d972616a6afd722a159c2b378cab79ce7b4416b221903f"
+  },
+  "question": "Does the generalized saved-state symmetric tracer oracle reproduce the previously verified component before a new native step?",
+  "criteria": "Original1e-12/1e-11tracer equation accuracy for all six frozen maps.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "stop_rule": "Stop any mismatch before the native experiment."
+}

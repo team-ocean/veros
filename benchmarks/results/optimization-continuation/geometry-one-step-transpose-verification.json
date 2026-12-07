@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_one_step_transpose_verification.py",
+    "sha256": "71a117c86afd195f04f4a69bd8c19b11821998988b59c6e1f95277dcb282ad28"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu/result.json",
+      "sha256": "9c560c8ff731aa02e0bc20f4d5e1d5f64656967baa173d0ff7600bf333583248"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-checkpoint-reverse-reserve-gpu-guard.json",
+      "sha256": "274f76fbe38155f00be6b11c5ea3ca3573a88dacefde0893ea4834ce92659cae"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-finite-difference-gpu/result.json",
+      "sha256": "20699d61135e3559317f741428263c198e3a0619a1eae3aa8a68a0900ca6f135"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-finite-difference-gpu-guard.json",
+      "sha256": "0fd39de116db5e13f23795c78b1d661e0ca2a1c7685770b01341a94fc0730673"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+      "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-host-pullback-gpu/result.json",
+      "sha256": "8ca06cff2a726749a826f228ace5e9d4273c910b99f717188dec2d6214be03f0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-host-pullback-gpu-guard.json",
+      "sha256": "9e6daa59c8b588cbd3cbbc381dde0902eb9314d5f67d46d8680d051ae1dae7ac"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-host-pullback-released-gpu/result.json",
+      "sha256": "6f0b8d818f426d8e7ba60bf5d7a7fb7def5bcb381f8b1c41853c93a72c08e1e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-host-pullback-released-gpu-guard.json",
+      "sha256": "2282cf5d0bf37655a4c3533e690f401ce8248b2a5c4619084b6066c43f63abb9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-visible-reverse-gpu/result.json",
+      "sha256": "ff703cfd9d0e421c92b227a93dd91b7813ce038992d195b660369c6256eca200"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-visible-reverse-gpu-guard.json",
+      "sha256": "7cda3e2a1fdc78f948880447b49d3e6c5b441fdda0e794a6e76e2a3163a240ed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-neutral-transpose-gpu/result.json",
+      "sha256": "9c2bac8d1dc885de020c9dc641e4bcfad50decc5ffa628ee4076c803fc3fc99e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-neutral-transpose-gpu-guard.json",
+      "sha256": "c3281be60a16806064fdcb93dd0ab0a679fcf76de33e1fa901aa9b2cba3609b2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-stage-callback-gpu/result.json",
+      "sha256": "bb90283fc4e0f3b1dcca5587f1f9ef2ec6ea362e8740cae5d99983280108114c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-stage-callback-gpu-guard.json",
+      "sha256": "e186e5d2b9318585279ef797faf976b6053236201dd382b6bd302b992eefa6ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-stage-callback-difference.json",
+      "sha256": "4290c4eeff28bfba784f160f3060f12e05bec2161dd8e0038dd25a54d0a99185"
+    }
+  ],
+  "horizon_steps": 1,
+  "native_jvp_contraction": -2.5353567590306003,
+  "native_adjoint_contraction": -2.5354200107695535,
+  "original_rtol": 1e-05,
+  "original_atol": 1e-09,
+  "native_transpose_matches": false,
+  "transpose_gap": -6.325173895316283e-05,
+  "adjoint_input_cancellation_ratio": 15.857050395507564,
+  "ordinary_fd_supports": "jvp",
+  "ordinary_fd_resolved_scales": [
+    0.0003,
+    0.0001
+  ],
+  "original_physical_control_direction": [
+    0.18257418583505536,
+    0.3651483716701107,
+    0.5477225575051661,
+    0.7302967433402214
+  ],
+  "original_coarse_topology_preserved": true,
+  "fd_new_ocean_steps": 11,
+  "original_full_trajectory_gate_cleared": false,
+  "completed_case": false,
+  "host_vjp_primal_bitwise_fields": 124,
+  "neutral_component_seed_test_passed": true,
+  "stage_callback_replay_accepted": false,
+  "new_ocean_steps": 0,
+  "scope": "Independently reconstruct saved native one-step JVP/VJP contractions and the ordinary physical-control FD discrimination. The unchanged transpose gate fails; the declared two-scale strict plateau supports JVP and excludes VJP. Preserve host/visible reverse resource stops and reject the stage instrumentation's failed bitwise parity. Neutral coefficient agreement is for its tested seed only. No unique primitive cause, complete trajectory derivative or geometry matrix cell is accepted."
+}

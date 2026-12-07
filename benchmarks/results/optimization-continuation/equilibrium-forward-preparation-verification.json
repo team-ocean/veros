@@ -1,0 +1,899 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/equilibrium_forward_preparation_verification.py",
+    "sha256": "9f759d180390962f14ed24751a23f123777a28d623b9f03ee6d29cc8effadc14"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "rows": [
+    {
+      "iteration": 0,
+      "residual": 13.835043990978765,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.3816508849917124
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.7691940623514277
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.03524357180515451
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 1.9635488997486163
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.5934115862004098
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.1389708468811519
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.21216778832257527
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 0.0034259227963496855
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.03270842023371591
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.028179261265283
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.32748337935837024
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 13.835043990978765
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.339498207954557
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.03092214354595546
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 5.237337279753163
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.446478463763607
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.000773743987208566,
+          "negative_coordinates": 43579
+        },
+        "eke": {
+          "minimum": -0.006650354931642294,
+          "negative_coordinates": 54
+        }
+      }
+    },
+    {
+      "iteration": 1,
+      "residual": 39.23327752935504,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.3878110131144161
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.7691940623514277
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.03524357180515451
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 1.9635488997486163
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.5934115862004098
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.14891753438467958
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.20155828442490664
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 0.0034259227963496855
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.0307457525670048
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.029775486908372062
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.3941146233685351
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 39.23327752935504
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.36681418090735246
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.03092214354595546
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 4.860362474767868
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.428682702026399
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.0008036224987110861,
+          "negative_coordinates": 42334
+        },
+        "eke": {
+          "minimum": -0.005642116728532948,
+          "negative_coordinates": 47
+        }
+      }
+    },
+    {
+      "iteration": 4,
+      "residual": 34.03711547048338,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.3830374233604571
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 1.261737805325951
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.028577927347174334
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 2.5822980521427326
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.31821692140070434
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.1675716268568921
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.16719365364178285
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 0.0035244943147014676
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.024868976245172796
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.030039116089410955
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.40072979552177196
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 34.03711547048338
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.4379062915457612
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.028312764370828344
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 5.2314140243467335
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.4628029858515399
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.0008926466215390721,
+          "negative_coordinates": 39159
+        },
+        "eke": {
+          "minimum": -0.003024441950271915,
+          "negative_coordinates": 32
+        }
+      }
+    },
+    {
+      "iteration": 16,
+      "residual": 3.603580059486422,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.2709690337191955
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.413671117940682
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.015742803741014763
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 0.39720583733873127
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.19796818157575166
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.13150875159057862
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.170687139556568
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 0.0024225427532989638
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.027264130992647424
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.02606261672571686
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.12145485474888096
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 3.1546076907271487
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.1617676364442831
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.005531281876881196
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 3.603580059486422
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.27337915461891926
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.001154209544605609,
+          "negative_coordinates": 48621
+        },
+        "eke": {
+          "minimum": -0.00018653779829998373,
+          "negative_coordinates": 11
+        }
+      }
+    },
+    {
+      "iteration": 64,
+      "residual": 21.817224490191947,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.15875860062754965
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.3509732965951367
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.011680088032985972
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 0.3634147173451652
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.04895081898261124
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.13575441695011192
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.08466742084240352
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 0.0013962886257565098
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.018308188354532566
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.015806559119735497
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.05226858911952359
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 21.817224490191947
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.33120650435830884
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.008965567802625323
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 1.4736021957997139
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.07609946591012373
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.0020336369959966555,
+          "negative_coordinates": 14898
+        },
+        "eke": {
+          "minimum": -0.0005723355799787854,
+          "negative_coordinates": 9
+        }
+      }
+    },
+    {
+      "iteration": 128,
+      "residual": 1.1072696479489537,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.10648252872889302
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.3398850965418383
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.007025908456575126
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 1.1072696479489537
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.007778333094223405
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.0626897574170659
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.06731830812554794
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 0.0013999927423611605
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.014873135790866555
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.013632819502248102
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.015493086668986855
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 0.6710237828327509
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.08546225287436171
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.002068040833263432
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 0.6270015880143802
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.03490903250031163
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.0027752123700708026,
+          "negative_coordinates": 21856
+        },
+        "eke": {
+          "minimum": -1.0447645201959219e-06,
+          "negative_coordinates": 3
+        }
+      }
+    },
+    {
+      "iteration": 360,
+      "residual": 1.6674756220944857,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.010355030500065737
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.26073038179807817
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.00113358007113811
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 0.7556744856919408
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.012634558520328423
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.011538163863141326
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.006331419033494962
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 0.00010476044596312225
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.0016947268589892449
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.0020587645366995574
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.0039820301449589035
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 0.05529102584256962
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.08375245517583085
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.0007068570680355754
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 1.6674756220944857
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.029053661171590195
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.0035435495043305535,
+          "negative_coordinates": 38535
+        },
+        "eke": {
+          "minimum": 0.0,
+          "negative_coordinates": 0
+        }
+      }
+    },
+    {
+      "iteration": 720,
+      "residual": 0.5246554643212493,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.0017466603688064408
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.061931668506058246
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.0010467013193734276
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 0.11712513206373387
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.015648680699093434
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.01110397897594545
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.005918635168772612
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 3.419868387925692e-05
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.0008449821207685004
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.0008179819441325523
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.00437544376453225
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 0.5246554643212493
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.03947298177661
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.0021932545344036398
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 0.12531957175794028
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.0020369625992901624
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.006134191585736148,
+          "negative_coordinates": 30162
+        },
+        "eke": {
+          "minimum": 0.0,
+          "negative_coordinates": 0
+        }
+      }
+    },
+    {
+      "iteration": 1440,
+      "residual": 2.0268491892877147,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.003019597341348379
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.047456278193665824
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.0006206781530179563
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 0.12468835179299731
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.009876728684686996
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.00634981932998796
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.009878872612819112
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 8.992180968719725e-05
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.0010001909157210179
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.0006730780677488531
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.0015661512707452196
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 0.47943547102666084
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.04427705407542417
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.001182617198070153
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 2.0268491892877147
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.02821651971411629
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.01031791735895658,
+          "negative_coordinates": 29271
+        },
+        "eke": {
+          "minimum": 0.0,
+          "negative_coordinates": 0
+        }
+      }
+    },
+    {
+      "iteration": 2880,
+      "residual": 0.6279814245560877,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.002588457708054853
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.08382436354316325
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.0009454730936420911
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 0.20738063166447773
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.009403585468170751
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.0037857736355726423
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.01350747941483113
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 3.525489088360557e-05
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.0014169552949194059
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.0005307633419282531
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.0012909571840498124
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 0.6279814245560877
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.15837041302213384
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.021227275745806018
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 0.3547097358088074
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.02051445703028154
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.014385286316334742,
+          "negative_coordinates": 28319
+        },
+        "eke": {
+          "minimum": 0.0,
+          "negative_coordinates": 0
+        }
+      }
+    },
+    {
+      "iteration": 3600,
+      "residual": 0.41863090159755245,
+      "fields": [
+        {
+          "field": "dHd",
+          "maximum_scaled_residual": 0.0032044034319317904
+        },
+        {
+          "field": "temp",
+          "maximum_scaled_residual": 0.08445167606290127
+        },
+        {
+          "field": "dtemp",
+          "maximum_scaled_residual": 0.0010818400627928926
+        },
+        {
+          "field": "salt",
+          "maximum_scaled_residual": 0.2581236804574587
+        },
+        {
+          "field": "dsalt",
+          "maximum_scaled_residual": 0.011161327442455349
+        },
+        {
+          "field": "u",
+          "maximum_scaled_residual": 0.011876465582768704
+        },
+        {
+          "field": "v",
+          "maximum_scaled_residual": 0.0053824720503038576
+        },
+        {
+          "field": "w",
+          "maximum_scaled_residual": 2.349096999739223e-05
+        },
+        {
+          "field": "du",
+          "maximum_scaled_residual": 0.0019532856937415286
+        },
+        {
+          "field": "dv",
+          "maximum_scaled_residual": 0.0004357074913039702
+        },
+        {
+          "field": "psi",
+          "maximum_scaled_residual": 0.003556735992571891
+        },
+        {
+          "field": "K_diss_v",
+          "maximum_scaled_residual": 0.39215278391035036
+        },
+        {
+          "field": "tke",
+          "maximum_scaled_residual": 0.2023206227834118
+        },
+        {
+          "field": "dtke",
+          "maximum_scaled_residual": 0.029920054326393986
+        },
+        {
+          "field": "eke",
+          "maximum_scaled_residual": 0.41863090159755245
+        },
+        {
+          "field": "deke",
+          "maximum_scaled_residual": 0.036922463527609084
+        }
+      ],
+      "packed_history_energy_signs": {
+        "tke": {
+          "minimum": -0.015415545203095923,
+          "negative_coordinates": 28156
+        },
+        "eke": {
+          "minimum": 0.0,
+          "negative_coordinates": 0
+        }
+      }
+    }
+  ],
+  "ordinary_maps": 3602,
+  "state_gate_passed": false,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 2.6793440080364235,
+  "scope": "Independent saved-array reconstruction of all sixteen field residuals and input preservation at each recorded checkpoint. Energy signs include all packed prognostic history coordinates; no budget or positivity acceptance is inferred. Does not independently replay the ocean maps, establish stability, validate an implicit derivative, or promote the case."
+}

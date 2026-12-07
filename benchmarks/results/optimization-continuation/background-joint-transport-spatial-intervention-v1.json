@@ -1,0 +1,146 @@
+{
+  "status": "verified",
+  "checks": 46,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "local_roots": 2,
+  "residual_evaluations": 74,
+  "solutions": [
+    {
+      "nx": 4,
+      "control": 1.0,
+      "solver_success": true,
+      "root_residual": 2.0101684906977437e-16,
+      "ODE_root_residual": 2.1443381964326487e-15,
+      "physical_bank_relative_error": 5.171545541101172e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": -4.722529172897339,
+      "original_global_recovery_bound_J": 6951.721092634775,
+      "mixing_work_J": 1686468330967.0017,
+      "ODE_work_discrepancy_J": 0.00014818030444341436,
+      "source_J": 5726871414390.304,
+      "upwind_exchange_J": 0.0,
+      "centered_exchange_J": 0.0,
+      "upwind_diffusive_exchange_J": 0.0,
+      "initial_energy_J": 983040000000000.4,
+      "initial_circulation_mode_kinetic_energy_J": 12288000000000.059,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 4.481281354209607e-06,
+      "viscosity": [
+        [
+          0.22198290917885616,
+          2.486550972876949e-05,
+          0.7233114145088081,
+          0.0899230598248466
+        ],
+        [
+          1.1046069319689618,
+          0.0006019634492690911,
+          3.6021020863707993,
+          0.449923329401062
+        ],
+        [
+          1.1044554908278248,
+          0.0006017775336088808,
+          3.6016993265374864,
+          0.44992326511949515
+        ],
+        [
+          0.22183150848320876,
+          2.477086252363135e-05,
+          0.7229086790667146,
+          0.08992304693625675
+        ]
+      ],
+      "independent_oracle": {
+        "nx": 4,
+        "control": 1.0,
+        "checks": 12,
+        "maximum_root_residual": 1.9472295659134354e-15,
+        "bank_relative_error": 1.4053881432884503e-16,
+        "global_energy_residual_J": -4.957551956176758,
+        "work_J": 1686468330967.002,
+        "work_difference_J": 0.000244140625,
+        "minimum_initial_energy": 0.0,
+        "initial_energy_J": 983040000000000.2
+      }
+    },
+    {
+      "nx": 4,
+      "control": 1.001,
+      "solver_success": true,
+      "root_residual": 2.7355834411909254e-16,
+      "ODE_root_residual": 2.284893660420339e-15,
+      "physical_bank_relative_error": 1.1668765139877913e-16,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": -3.97895884513855,
+      "original_global_recovery_bound_J": 6951.72655289045,
+      "mixing_work_J": 1686468335198.2058,
+      "ODE_work_discrepancy_J": 0.00032601513062698647,
+      "source_J": 5726876453465.949,
+      "upwind_exchange_J": 0.0,
+      "centered_exchange_J": 0.0,
+      "upwind_diffusive_exchange_J": 0.0,
+      "initial_energy_J": 983040000000000.4,
+      "initial_circulation_mode_kinetic_energy_J": 12312588288000.055,
+      "minimum_initial_energy": 0.0,
+      "minimum_endpoint_energy": 4.4812726496958824e-06,
+      "viscosity": [
+        [
+          0.22198298750128148,
+          2.4865558477247812e-05,
+          0.7233116213604799,
+          0.08992305976803071
+        ],
+        [
+          1.104607008123496,
+          0.0006019635449512962,
+          3.6021022962944453,
+          0.4499233297518639
+        ],
+        [
+          1.104455415540608,
+          0.0006017774433736985,
+          3.6016991336985997,
+          0.44992326540601446
+        ],
+        [
+          0.2218314354038299,
+          2.4770816623617166e-05,
+          0.7229084831808139,
+          0.08992304686655209
+        ]
+      ],
+      "independent_oracle": {
+        "nx": 4,
+        "control": 1.001,
+        "checks": 12,
+        "maximum_root_residual": 1.2519835739395773e-15,
+        "bank_relative_error": 1.217474484098377e-16,
+        "global_energy_residual_J": -3.8034136295318604,
+        "work_J": 1686468335198.2056,
+        "work_difference_J": -0.000244140625,
+        "minimum_initial_energy": 0.0,
+        "initial_energy_J": 983040000000000.2
+      }
+    }
+  ],
+  "coarse_omitted_response_J": 8943.136962890625,
+  "finer_omitted_response_J": 4231.2041015625,
+  "spatial_shift_without_TKE_advection_J": -4711.932861328125,
+  "original_spatial_shift_with_TKE_advection_J": -4712.662109375,
+  "remaining_TKE_advection_interaction_J": -0.729248046875,
+  "fraction_of_original_spatial_shift_persisting_without_TKE_advection": 0.9998452577269599,
+  "initial_circulation_energy_quadrature_finer_to_coarse": 0.5,
+  "decision": "Most of the spatial response discrepancy persists when only TKEadvection is removed; coarse circulation/source quadrature is a broader fixture obstacle.",
+  "scope": "Two independently verified finer counterfactual local roots, original positive/energy/CN/source/moment criteria. Coarse omitted-transport roots reused exactly. This intervention excludes TKEadvection as the sole origin; it does not uniquely apportion remaining source, nonlinear constitutive or grid quadrature contributions. No control-energy renormalization or physical/default adoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_intervention_v1.py",
+    "sha256": "cf720cbad10e6de4947749515089216b679c11ddbcd14fee1df089a993b739a7"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-intervention-v1-specification.json",
+    "sha256": "bb8528930b4e3191fa877eb69b5504a60e15bb22180b74b23c812160b1f6ade5"
+  },
+  "seconds": 0.06874675799917895
+}

@@ -1,0 +1,151 @@
+{
+  "status": "diagnosed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_corner_timescales_v1.py",
+    "sha256": "e4ab6354fbf6725fc50b5fa4cb2f869c58cc3841678fae007ab3d9cfc1e03bce"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-corner-timescales-v1-specification.json",
+    "sha256": "30edfb5930f1b6a2978a687842994812fff3527dd0c649477642baaf94546256"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    }
+  ],
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/result.json",
+    "sha256": "60688edac1014ddee7a5303282e8fbcb692ffc5876b53218104dc69de8fc5114"
+  },
+  "rows": [
+    {
+      "label": "limited-1",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/limited-1-input.npz",
+        "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/limited-1-endpoint.npz",
+        "sha256": "8f853de0574263e138ac08ae5d7ebe2bbe7a0f2d999d9e548cef5b7b23b27d8c"
+      },
+      "dt_seconds": 3600.0,
+      "damping_rate_range_s_inverse": [
+        0.00633542540008167,
+        0.007759279766834031
+      ],
+      "damping_timescale_range_seconds": [
+        128.87794100096272,
+        157.84259727643686
+      ],
+      "maximum_nominal_mixing_loss_rate_s_inverse": 0.0022169370762382965,
+      "maximum_resolved_shear_growth_rate_s_inverse": 0.0,
+      "maximum_dt_gamma": 27.933407160602513,
+      "maximum_dt_nominal_mixing_fraction": 7.980973474457867,
+      "maximum_total_rate_s_inverse": 0.009976216843072327
+    },
+    {
+      "label": "shear_powered-1",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/shear_powered-1-input.npz",
+        "sha256": "3c3d731dd8519b229a960e544e79d2012cbb3dcfdb3237cfa3993fecc8bf2cfa"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/shear_powered-1-endpoint.npz",
+        "sha256": "b5b8dfe6f1b20736b5b75751da1ac43cfc22f520ee9836424b421da88c92af61"
+      },
+      "dt_seconds": 3600.0,
+      "damping_rate_range_s_inverse": [
+        0.00633542540008167,
+        0.007759279766834031
+      ],
+      "damping_timescale_range_seconds": [
+        128.87794100096272,
+        157.84259727643686
+      ],
+      "maximum_nominal_mixing_loss_rate_s_inverse": 0.0022169370762382965,
+      "maximum_resolved_shear_growth_rate_s_inverse": 0.004419578933474092,
+      "maximum_dt_gamma": 27.933407160602513,
+      "maximum_dt_nominal_mixing_fraction": 7.980973474457867,
+      "maximum_total_rate_s_inverse": 0.01358462856529173
+    },
+    {
+      "label": "funded-1",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/funded-1-input.npz",
+        "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/funded-1-endpoint.npz",
+        "sha256": "4d1d28dc8a0f89cf73eda207108ef66f784c84f831f99f617b69bcaee8ad1a3b"
+      },
+      "dt_seconds": 3600.0,
+      "damping_rate_range_s_inverse": [
+        0.00633542540008167,
+        0.007759279766834031
+      ],
+      "damping_timescale_range_seconds": [
+        128.87794100096272,
+        157.84259727643686
+      ],
+      "maximum_nominal_mixing_loss_rate_s_inverse": 0.00022169370762382964,
+      "maximum_resolved_shear_growth_rate_s_inverse": 0.0,
+      "maximum_dt_gamma": 27.933407160602513,
+      "maximum_dt_nominal_mixing_fraction": 0.7980973474457868,
+      "maximum_total_rate_s_inverse": 0.00798097347445786
+    },
+    {
+      "label": "two_column_transport",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/two_column_transport-input.npz",
+        "sha256": "2c4f33e7627ca387cd3df76b0e50dbf46034373ab5f48b53ce8962dca38ccfa4"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/two_column_transport-endpoint.npz",
+        "sha256": "f4f571350ad4fac42ae5dba536b0e0383f17e4887bb46b3dc63789894747ba29"
+      },
+      "dt_seconds": 3600.0,
+      "damping_rate_range_s_inverse": [
+        0.00633542540008167,
+        0.007759279766834032
+      ],
+      "damping_timescale_range_seconds": [
+        128.8779410009627,
+        157.8425972764369
+      ],
+      "maximum_nominal_mixing_loss_rate_s_inverse": 0.0022169370762382956,
+      "maximum_resolved_shear_growth_rate_s_inverse": 0.006081036745180893,
+      "maximum_dt_gamma": 27.933407160602517,
+      "maximum_dt_nominal_mixing_fraction": 7.980973474457864,
+      "maximum_total_rate_s_inverse": 0.014940704858300648
+    }
+  ],
+  "selected_case": "limited-1",
+  "horizon_seconds": 3600.0,
+  "selection_rule": "Use saved pre-step nominal mixing/E plus nativegamma and saved physicalshear/E. Require initialdt*sumrates<=0.25 and round the coarse count UP to a power of two. Freeze that count and its2x/4x refinements before any native temporal response. No outcome tuning.",
+  "selected_step_counts": [
+    256,
+    512,
+    1024
+  ],
+  "selected_dt_seconds": [
+    14.0625,
+    7.03125,
+    3.515625
+  ],
+  "total_new_native_evaluations": 1792,
+  "maximum_column_TS_pairs": 358400,
+  "budget_admission_passes": true,
+  "interpretation": "Hour-long positivity and closed budgets do not establish temporal adequacy. Spending a bank on mixing before implicit dissipation can change the PE-versus-heat partition when dtgamma and nominalmixingfractions exceed1. The rates use a frozen old state and are not a whole-trajectory bound.",
+  "model_steps": 0,
+  "AD_calls": 0,
+  "seconds": 0.07580323796719313
+}

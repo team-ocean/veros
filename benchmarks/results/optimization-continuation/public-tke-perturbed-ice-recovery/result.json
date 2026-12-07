@@ -1,0 +1,2171 @@
+{
+  "status": "measured",
+  "config": {
+    "setup": "global_4deg",
+    "physics": "default",
+    "mode": "study",
+    "steps": 360,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "tke_policy": "positive_diffusion",
+    "ram_checkpoints": 64,
+    "disk_checkpoints": 0,
+    "device": "gpu"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_perturbed_ice_recovery.py",
+    "sha256": "f8568179a38273b6b3e56c4f33c95d00c801eed7a3ebc286a73aeb0e9b4fceff"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-control-resume/result.json",
+    "sha256": "cf38e67c1cc5dcb66af841aaea5b98f8fc56c81b6cffbccba88e65e6dd9a5140"
+  },
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M .gitignore\n M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n M benchmarks/ad_demos/research_ocean.py\n M benchmarks/ad_demos/responses.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/tutorial/differentiation.rst\n M test/ad_matrix_test.py\n M test/bathymetry_test.py\n M test/checkpointing_test.py\n M test/distributed/integration_kernel.py\n M test/pyom_consistency/advection_test.py\n M test/tdma_ad_test.py\n M veros/backend.py\n M veros/checkpointing.py\n M veros/core/advection.py\n M veros/core/density/gsw.py\n M veros/core/diffusion.py\n M veros/core/eke.py\n M veros/core/external/solvers/scipy_jax.py\n M veros/core/friction.py\n M veros/core/geometry.py\n M veros/core/isoneutral/diffusion.py\n M veros/core/isoneutral/isoneutral.py\n M veros/core/operators.py\n M veros/core/thermodynamics.py\n M veros/core/tke.py\n M veros/diagnostics/cfl_monitor.py\n M veros/diagnostics/energy.py\n M veros/integration.py\n M veros/pyom_compat.py\n M veros/routines.py\n M veros/settings.py\n M veros/setups/global_4deg/global_4deg.py\n?? benchmarks/ad_demos/adjusted_basin.py\n?? benchmarks/ad_demos/adjusted_geometry_reference.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/feasibility.py\n?? benchmarks/ad_demos/finite_response.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/geometry_reference.py\n?? benchmarks/ad_demos/geometry_response.py\n?? benchmarks/ad_demos/geometry_setup.py\n?? benchmarks/ad_demos/grid_reference.py\n?? benchmarks/ad_demos/inverse.py\n?? benchmarks/ad_demos/m1.py\n?? benchmarks/ad_demos/m2.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/statistical_reference.py\n?? benchmarks/ad_demos/tracer_reference.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? test/ad_baseline_test.py\n?? test/ad_feasibility_test.py\n?? test/ad_finite_test.py\n?? test/ad_provenance_test.py\n?? test/ad_triage_test.py\n?? test/adjusted_geometry_reference_test.py\n?? test/adjustment_stability_test.py\n?? test/adjustment_test.py\n?? test/closure_fit_refinement_test.py\n?? test/control_objective_test.py\n?? test/cycle_reverse_test.py\n?? test/density_anomaly_test.py\n?? test/distributed/tke_energy_kernel.py\n?? test/distributed/tke_energy_mpi_test.py\n?? test/energy_projection_test.py\n?? test/friction_energy_test.py\n?? test/geometry_reference_initial_test.py\n?? test/geometry_reference_response_test.py\n?? test/geometry_reference_scope_test.py\n?? test/grid_reference_measure_test.py\n?? test/grid_reference_test.py\n?? test/neutral_policy_test.py\n?? test/ocean_adjustment_test.py\n?? test/optimization_progress_test.py\n?? test/partial_energy_test.py\n?? test/partial_friction_test.py\n?? test/partial_neutral_test.py\n?? test/pyom_compat_policy_test.py\n?? test/reference_alignment_verifier_test.py\n?? test/remapping_test.py\n?? test/research_geometry_setup_test.py\n?? test/scipy_jax_residual_test.py\n?? test/statistical_reference_test.py\n?? test/statistical_response_test.py\n?? test/tke_energy_policy_test.py\n?? test/tke_energy_test.py\n?? test/tracer_closure_test.py\n?? test/tracing_thread_context_test.py\n?? test/wet_geometry_test.py\n?? test/wgrid_advection_test.py\n?? test/wgrid_coupled_remapping_test.py\n?? test/wgrid_eke_diffusivity_test.py\n?? test/wgrid_energy_test.py\n?? test/wgrid_geometry_test.py\n?? test/wgrid_partial_coupled_test.py\n?? test/wgrid_public_turbulence_test.py\n?? test/wgrid_remapping_test.py\n?? test/wgrid_transport_test.py\n?? test/wgrid_turbulence_helpers.py\n?? test/wgrid_turbulence_settings_test.py\n?? test/wgrid_wet_geometry_test.py\n?? veros/adjustment.py\n?? veros/core/tke_energy.py\n?? veros/ocean_response.py\n?? veros/remapping.py\n?? veros/statistics.py\n?? veros/wet_geometry.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "74025c2c015e4ca1b5d0ad11558c2f8d84cf09b335eb63f2737f8fcee4858684",
+      "veros/ocean_response.py": "02124e3e7e1efe8898e50683d8602c6adb2f2896c202c18fe521f542f196e1c9",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+      "veros/pyom_compat.py": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "a102a620b2f0bc53416ad9911fdae265bd6b5acde69e158e7c1d52ecd9f0712d",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "31eca9fbf5b13d497f2ba0a16bf1fcf6c72df655a5ed83cf25261b3c43600512",
+      "veros/remapping.py": "0e512bb95135632024a2129a0928de3e034b805ee5382b9ca3ca5fd6d5914e37",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ac07213987396a3adf8583d95443e0bba821683270871726d57d4296ca10ca5e",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/tke_energy.py": "4763828ff5a9374ca04f225bc51a6bdde29b2c4b1b098aafa5ac3c6c0febae9d",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+      "benchmarks/ad_demos/finite_response.py": "82a631598bf5e1687e2ef68dd5765a3d1d67d61c2d89f75b8df355e6b85674ca",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/geometry_reference.py": "df48d4bb8295a6b37633350144f157dc07efffef612be1aee451137a8cbba142",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "3372f9c0f4175e6a445fc7844ea2c15815cb756222ce4564ff67aab36e76c68c",
+      "benchmarks/ad_demos/grid_reference.py": "f8ccdb0a13b0e158dad0436ad680103469c7f93d4f349440a8a0cc46baee49e5",
+      "benchmarks/ad_demos/inverse.py": "4489c9a42354c0093c24f17cd2a8253e37adce183986af8af1abbf34d8f01a67",
+      "benchmarks/ad_demos/m1.py": "bea29b8aaece42f459fc2b9de6cb8711b2d72b051fe089f4aa949173285fa742",
+      "benchmarks/ad_demos/m2.py": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859",
+      "benchmarks/ad_demos/provenance.py": "daa266f05c2e1b369a8b38180ffaff372f8ab1c2fe8c4f3c28adc8831c3f4edd",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "43ecfebaa83b22b40900ed3fbf8e300023d5a39bd446688af4284818a15da4e9",
+      "benchmarks/ad_demos/triage.py": "772698329329a91ca430a8e29ab3bd2ce80edcfa2a6d3f2f7b48d1163a8e912c",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "212ecd328a39f347e84d71b55f9503e33122dfc054baac8d09826ecc44a8bf44",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "33abc2c73de777c9c8107fc5b7527ab747b101a13d9491344c002848fc71c667",
+      "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "benchmarks/ad_demos/responses.py": "b4b5ea6e6247c8f49449bb9963b0dcdc5af8cac7d4a558f8160c9f4b92fde2a0"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/sources/5d7cdceabdc87d7e7fe2c6e9a1128030201d6304c4d9b7f307380c370d60f6eb.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "gpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cuda:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cuda,cpu",
+      "JAX_COMPILATION_CACHE_DIR": ".cache/optimization-debug/resume/jax-gpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": "false"
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "adopted": false,
+  "restart_snapshots": [
+    {
+      "step": 240,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-control-resume/prior-pass-240-base.npz",
+      "sha256": "fec10ad842982dce317ca7990c90ee2a12b6e94c3df71742881f430350630dd1"
+    },
+    {
+      "step": 240,
+      "case": "plus-1",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-control-resume/prior-pass-240-plus-1.npz",
+      "sha256": "6c0b910ecbd222b05205ed24b6ebd4cc42b01f3f9698b7876aef7b850080b8d7"
+    },
+    {
+      "step": 240,
+      "case": "minus-1",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-control-resume/prior-pass-240-minus-1.npz",
+      "sha256": "8ee5c0f7ee583130fb51c17192ca39d28f42a09a7aabf5531028d2fa88a45bf7"
+    }
+  ],
+  "snapshots": [
+    {
+      "step": 350,
+      "case": "base-before",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-350-base-before.npz",
+      "sha256": "f9768073248ae5a82da41d9e757e05e9868b4dc4f1b881025d9be8a44137c379"
+    },
+    {
+      "step": 351,
+      "case": "base-after",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-351-base-after.npz",
+      "sha256": "31b1637f50d523fd7e631b318b1254c3dca1ad48fc6bdc52a2d45ddfc439f02b"
+    },
+    {
+      "step": 350,
+      "case": "plus-before",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-350-plus-before.npz",
+      "sha256": "76c12da469a6c53ab30449194895266d072db3dc0f47b2c5d5fd8fc728368ebb"
+    },
+    {
+      "step": 351,
+      "case": "plus-after",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-351-plus-after.npz",
+      "sha256": "ef7769e9c79c08d78474a2f1af8a90a55981688e1a82a48fa79ab5bb9a74b24c"
+    },
+    {
+      "step": 350,
+      "case": "minus-before",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-350-minus-before.npz",
+      "sha256": "39dd37ce5062b24799e347ee9bbf6f192b9dc7bc70fb260a36d55cabda5d1061"
+    },
+    {
+      "step": 351,
+      "case": "minus-after",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-351-minus-after.npz",
+      "sha256": "b4589afb0de714fb9536e457a1afba80564a8b5faadb719c5e33adc52254e20b"
+    },
+    {
+      "step": 351,
+      "case": "base-fixed-masks",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-351-base-fixed-masks.npz",
+      "sha256": "43310fa7348da8cd6d05453a66fc712154ff9d0da042d9fcf4d557c0b58c4476"
+    },
+    {
+      "step": 351,
+      "case": "plus-fixed-masks",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-351-plus-fixed-masks.npz",
+      "sha256": "f87d3f2cbca778910c68944d6a832b083ae2a7d0f509fafb553f50a9f6a4668b"
+    },
+    {
+      "step": 351,
+      "case": "minus-fixed-masks",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-perturbed-ice-recovery/state-351-minus-fixed-masks.npz",
+      "sha256": "03dfe220e504930027ca2f37342d18a744aa8bc9c72973761f729be0d744f7e0"
+    }
+  ],
+  "eligibility_events": [
+    {
+      "step": 351,
+      "count": 1
+    }
+  ],
+  "measurements": [
+    {
+      "step": 241,
+      "incoming_secant_norms": {
+        "temp": 25.833162954534064,
+        "salt": 7.196879291338127,
+        "tke": 0.02527714772201744,
+        "eke": 0.151119616432765
+      },
+      "output_secant_norms": {
+        "temp": 25.310184678879192,
+        "salt": 7.157114777423391,
+        "tke": 0.0100855017657545,
+        "eke": 0.13440312218754227
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 242,
+      "incoming_secant_norms": {
+        "temp": 25.310184678879192,
+        "salt": 7.157114777423391,
+        "tke": 0.0100855017657545,
+        "eke": 0.13440312218754227
+      },
+      "output_secant_norms": {
+        "temp": 24.836584868795196,
+        "salt": 7.118506885629243,
+        "tke": 0.01008578584243632,
+        "eke": 0.12066479028953274
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 243,
+      "incoming_secant_norms": {
+        "temp": 24.836584868795196,
+        "salt": 7.118506885629243,
+        "tke": 0.01008578584243632,
+        "eke": 0.12066479028953274
+      },
+      "output_secant_norms": {
+        "temp": 78.69632164655724,
+        "salt": 8.351151196385537,
+        "tke": 0.008877949211924972,
+        "eke": 0.38065684262675437
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 244,
+      "incoming_secant_norms": {
+        "temp": 78.69632164655724,
+        "salt": 8.351151196385537,
+        "tke": 0.008877949211924972,
+        "eke": 0.38065684262675437
+      },
+      "output_secant_norms": {
+        "temp": 64.82301129132203,
+        "salt": 7.7745007681389975,
+        "tke": 0.008806357142835331,
+        "eke": 0.1865433273749041
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 245,
+      "incoming_secant_norms": {
+        "temp": 64.82301129132203,
+        "salt": 7.7745007681389975,
+        "tke": 0.008806357142835331,
+        "eke": 0.1865433273749041
+      },
+      "output_secant_norms": {
+        "temp": 50.02798690760378,
+        "salt": 7.34026121690603,
+        "tke": 0.008621417655040224,
+        "eke": 0.09800479555892186
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 246,
+      "incoming_secant_norms": {
+        "temp": 50.02798690760378,
+        "salt": 7.34026121690603,
+        "tke": 0.008621417655040224,
+        "eke": 0.09800479555892186
+      },
+      "output_secant_norms": {
+        "temp": 39.783951182536455,
+        "salt": 7.118280174296869,
+        "tke": 0.008467369403689275,
+        "eke": 0.09632593288663316
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 247,
+      "incoming_secant_norms": {
+        "temp": 39.783951182536455,
+        "salt": 7.118280174296869,
+        "tke": 0.008467369403689275,
+        "eke": 0.09632593288663316
+      },
+      "output_secant_norms": {
+        "temp": 33.477502157526224,
+        "salt": 7.00208460351291,
+        "tke": 0.00846637053703526,
+        "eke": 0.10063541996031758
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 248,
+      "incoming_secant_norms": {
+        "temp": 33.477502157526224,
+        "salt": 7.00208460351291,
+        "tke": 0.00846637053703526,
+        "eke": 0.10063541996031758
+      },
+      "output_secant_norms": {
+        "temp": 29.43452732803023,
+        "salt": 6.929362071370587,
+        "tke": 0.008428956688858187,
+        "eke": 0.09821710086050962
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 249,
+      "incoming_secant_norms": {
+        "temp": 29.43452732803023,
+        "salt": 6.929362071370587,
+        "tke": 0.008428956688858187,
+        "eke": 0.09821710086050962
+      },
+      "output_secant_norms": {
+        "temp": 26.67369860307238,
+        "salt": 6.871007278430737,
+        "tke": 0.008411223130057988,
+        "eke": 0.0931992034988683
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 250,
+      "incoming_secant_norms": {
+        "temp": 26.67369860307238,
+        "salt": 6.871007278430737,
+        "tke": 0.008411223130057988,
+        "eke": 0.0931992034988683
+      },
+      "output_secant_norms": {
+        "temp": 24.717988289464486,
+        "salt": 6.8225202941801495,
+        "tke": 0.00840293813639635,
+        "eke": 0.08642051643681871
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 251,
+      "incoming_secant_norms": {
+        "temp": 24.717988289464486,
+        "salt": 6.8225202941801495,
+        "tke": 0.00840293813639635,
+        "eke": 0.08642051643681871
+      },
+      "output_secant_norms": {
+        "temp": 23.2977761330471,
+        "salt": 6.779284122769226,
+        "tke": 0.008394656994555152,
+        "eke": 0.07902513394410975
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 252,
+      "incoming_secant_norms": {
+        "temp": 23.2977761330471,
+        "salt": 6.779284122769226,
+        "tke": 0.008394656994555152,
+        "eke": 0.07902513394410975
+      },
+      "output_secant_norms": {
+        "temp": 22.21824299698883,
+        "salt": 6.738749191527071,
+        "tke": 0.008394964369157657,
+        "eke": 0.07288231194156454
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 253,
+      "incoming_secant_norms": {
+        "temp": 22.21824299698883,
+        "salt": 6.738749191527071,
+        "tke": 0.008394964369157657,
+        "eke": 0.07288231194156454
+      },
+      "output_secant_norms": {
+        "temp": 21.37400652058443,
+        "salt": 6.699784056105042,
+        "tke": 0.008416132376117307,
+        "eke": 0.06808792103017973
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 254,
+      "incoming_secant_norms": {
+        "temp": 21.37400652058443,
+        "salt": 6.699784056105042,
+        "tke": 0.008416132376117307,
+        "eke": 0.06808792103017973
+      },
+      "output_secant_norms": {
+        "temp": 20.700019549634845,
+        "salt": 6.662165193315589,
+        "tke": 0.008543320821585633,
+        "eke": 0.06726572548558185
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 255,
+      "incoming_secant_norms": {
+        "temp": 20.700019549634845,
+        "salt": 6.662165193315589,
+        "tke": 0.008543320821585633,
+        "eke": 0.06726572548558185
+      },
+      "output_secant_norms": {
+        "temp": 20.14106767505637,
+        "salt": 6.624332925887604,
+        "tke": 0.008687400084403323,
+        "eke": 0.06178583988154055
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 256,
+      "incoming_secant_norms": {
+        "temp": 20.14106767505637,
+        "salt": 6.624332925887604,
+        "tke": 0.008687400084403323,
+        "eke": 0.06178583988154055
+      },
+      "output_secant_norms": {
+        "temp": 19.67334741903672,
+        "salt": 6.587963045733284,
+        "tke": 0.008804234670366826,
+        "eke": 0.05811286370865907
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 257,
+      "incoming_secant_norms": {
+        "temp": 19.67334741903672,
+        "salt": 6.587963045733284,
+        "tke": 0.008804234670366826,
+        "eke": 0.05811286370865907
+      },
+      "output_secant_norms": {
+        "temp": 19.31654327652663,
+        "salt": 6.551601641161733,
+        "tke": 0.008665433166809476,
+        "eke": 0.05594989746417537
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 258,
+      "incoming_secant_norms": {
+        "temp": 19.31654327652663,
+        "salt": 6.551601641161733,
+        "tke": 0.008665433166809476,
+        "eke": 0.05594989746417537
+      },
+      "output_secant_norms": {
+        "temp": 19.068722404367325,
+        "salt": 6.516926927070601,
+        "tke": 0.008695871313561141,
+        "eke": 0.05443035018524882
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 259,
+      "incoming_secant_norms": {
+        "temp": 19.068722404367325,
+        "salt": 6.516926927070601,
+        "tke": 0.008695871313561141,
+        "eke": 0.05443035018524882
+      },
+      "output_secant_norms": {
+        "temp": 18.964384997863714,
+        "salt": 6.4840504314627125,
+        "tke": 0.008765664873424762,
+        "eke": 0.05440524942258577
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 260,
+      "incoming_secant_norms": {
+        "temp": 18.964384997863714,
+        "salt": 6.4840504314627125,
+        "tke": 0.008765664873424762,
+        "eke": 0.05440524942258577
+      },
+      "output_secant_norms": {
+        "temp": 19.03713994828483,
+        "salt": 6.4531946913610865,
+        "tke": 0.008875751755397066,
+        "eke": 0.05414289898862647
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 261,
+      "incoming_secant_norms": {
+        "temp": 19.03713994828483,
+        "salt": 6.4531946913610865,
+        "tke": 0.008875751755397066,
+        "eke": 0.05414289898862647
+      },
+      "output_secant_norms": {
+        "temp": 19.331187309920438,
+        "salt": 6.424953968493369,
+        "tke": 0.009012028843313797,
+        "eke": 0.055660886338264305
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 262,
+      "incoming_secant_norms": {
+        "temp": 19.331187309920438,
+        "salt": 6.424953968493369,
+        "tke": 0.009012028843313797,
+        "eke": 0.055660886338264305
+      },
+      "output_secant_norms": {
+        "temp": 19.66163346555008,
+        "salt": 6.3976158417226054,
+        "tke": 0.009145245647981552,
+        "eke": 0.056293395234711795
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 263,
+      "incoming_secant_norms": {
+        "temp": 19.66163346555008,
+        "salt": 6.3976158417226054,
+        "tke": 0.009145245647981552,
+        "eke": 0.056293395234711795
+      },
+      "output_secant_norms": {
+        "temp": 20.34649162428964,
+        "salt": 6.370980932710138,
+        "tke": 0.009634989190604707,
+        "eke": 0.061406936507480026
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 264,
+      "incoming_secant_norms": {
+        "temp": 20.34649162428964,
+        "salt": 6.370980932710138,
+        "tke": 0.009634989190604707,
+        "eke": 0.061406936507480026
+      },
+      "output_secant_norms": {
+        "temp": 19.422845573409756,
+        "salt": 6.334217639402685,
+        "tke": 0.009260093161578194,
+        "eke": 0.07000953416918294
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 265,
+      "incoming_secant_norms": {
+        "temp": 19.422845573409756,
+        "salt": 6.334217639402685,
+        "tke": 0.009260093161578194,
+        "eke": 0.07000953416918294
+      },
+      "output_secant_norms": {
+        "temp": 19.248947658330152,
+        "salt": 6.302957489494915,
+        "tke": 0.009421783522306089,
+        "eke": 0.08115012381709705
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 266,
+      "incoming_secant_norms": {
+        "temp": 19.248947658330152,
+        "salt": 6.302957489494915,
+        "tke": 0.009421783522306089,
+        "eke": 0.08115012381709705
+      },
+      "output_secant_norms": {
+        "temp": 18.32229224261226,
+        "salt": 6.262989693174735,
+        "tke": 0.00932056179139594,
+        "eke": 0.08409592048422383
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 267,
+      "incoming_secant_norms": {
+        "temp": 18.32229224261226,
+        "salt": 6.262989693174735,
+        "tke": 0.00932056179139594,
+        "eke": 0.08409592048422383
+      },
+      "output_secant_norms": {
+        "temp": 17.778781529963204,
+        "salt": 6.229711571925434,
+        "tke": 0.009373560962225748,
+        "eke": 0.08090467153830269
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 268,
+      "incoming_secant_norms": {
+        "temp": 17.778781529963204,
+        "salt": 6.229711571925434,
+        "tke": 0.009373560962225748,
+        "eke": 0.08090467153830269
+      },
+      "output_secant_norms": {
+        "temp": 17.41702984057532,
+        "salt": 6.200525168659851,
+        "tke": 0.009574608740427322,
+        "eke": 0.07656039601478129
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 269,
+      "incoming_secant_norms": {
+        "temp": 17.41702984057532,
+        "salt": 6.200525168659851,
+        "tke": 0.009574608740427322,
+        "eke": 0.07656039601478129
+      },
+      "output_secant_norms": {
+        "temp": 17.187585004167754,
+        "salt": 6.173940583258424,
+        "tke": 0.01013343616271207,
+        "eke": 0.08201556543864243
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 270,
+      "incoming_secant_norms": {
+        "temp": 17.187585004167754,
+        "salt": 6.173940583258424,
+        "tke": 0.01013343616271207,
+        "eke": 0.08201556543864243
+      },
+      "output_secant_norms": {
+        "temp": 16.927644189294654,
+        "salt": 6.149207044192273,
+        "tke": 0.01053402522691517,
+        "eke": 0.07433405348328513
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 271,
+      "incoming_secant_norms": {
+        "temp": 16.927644189294654,
+        "salt": 6.149207044192273,
+        "tke": 0.01053402522691517,
+        "eke": 0.07433405348328513
+      },
+      "output_secant_norms": {
+        "temp": 17.936761090016276,
+        "salt": 6.146982203275219,
+        "tke": 0.011927651131979211,
+        "eke": 0.07599673148097331
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 272,
+      "incoming_secant_norms": {
+        "temp": 17.936761090016276,
+        "salt": 6.146982203275219,
+        "tke": 0.011927651131979211,
+        "eke": 0.07599673148097331
+      },
+      "output_secant_norms": {
+        "temp": 16.956555138582107,
+        "salt": 6.103209321091488,
+        "tke": 0.013105225394152832,
+        "eke": 0.07895712794938961
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 273,
+      "incoming_secant_norms": {
+        "temp": 16.956555138582107,
+        "salt": 6.103209321091488,
+        "tke": 0.013105225394152832,
+        "eke": 0.07895712794938961
+      },
+      "output_secant_norms": {
+        "temp": 16.679058190764913,
+        "salt": 6.07946610972629,
+        "tke": 0.014742742350197936,
+        "eke": 0.08270695810086842
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 274,
+      "incoming_secant_norms": {
+        "temp": 16.679058190764913,
+        "salt": 6.07946610972629,
+        "tke": 0.014742742350197936,
+        "eke": 0.08270695810086842
+      },
+      "output_secant_norms": {
+        "temp": 16.59264720125035,
+        "salt": 6.061584546764616,
+        "tke": 0.017563132664224667,
+        "eke": 0.0879877209908459
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 275,
+      "incoming_secant_norms": {
+        "temp": 16.59264720125035,
+        "salt": 6.061584546764616,
+        "tke": 0.017563132664224667,
+        "eke": 0.0879877209908459
+      },
+      "output_secant_norms": {
+        "temp": 16.457656134598896,
+        "salt": 6.048517783411088,
+        "tke": 0.021674911030746678,
+        "eke": 0.09197229395479027
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 276,
+      "incoming_secant_norms": {
+        "temp": 16.457656134598896,
+        "salt": 6.048517783411088,
+        "tke": 0.021674911030746678,
+        "eke": 0.09197229395479027
+      },
+      "output_secant_norms": {
+        "temp": 17.561677631143866,
+        "salt": 6.068610282703812,
+        "tke": 0.02079156278657197,
+        "eke": 0.10039993064249719
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 277,
+      "incoming_secant_norms": {
+        "temp": 17.561677631143866,
+        "salt": 6.068610282703812,
+        "tke": 0.02079156278657197,
+        "eke": 0.10039993064249719
+      },
+      "output_secant_norms": {
+        "temp": 16.427973397135293,
+        "salt": 6.106764526022813,
+        "tke": 0.015510947753091996,
+        "eke": 0.1091315201046375
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 278,
+      "incoming_secant_norms": {
+        "temp": 16.427973397135293,
+        "salt": 6.106764526022813,
+        "tke": 0.015510947753091996,
+        "eke": 0.1091315201046375
+      },
+      "output_secant_norms": {
+        "temp": 16.425716683626092,
+        "salt": 6.150418324215873,
+        "tke": 0.00939479508009651,
+        "eke": 0.11654805265120835
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 279,
+      "incoming_secant_norms": {
+        "temp": 16.425716683626092,
+        "salt": 6.150418324215873,
+        "tke": 0.00939479508009651,
+        "eke": 0.11654805265120835
+      },
+      "output_secant_norms": {
+        "temp": 18.16785716895987,
+        "salt": 6.227028129121194,
+        "tke": 0.010509337124840604,
+        "eke": 0.1219793410713095
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 280,
+      "incoming_secant_norms": {
+        "temp": 18.16785716895987,
+        "salt": 6.227028129121194,
+        "tke": 0.010509337124840604,
+        "eke": 0.1219793410713095
+      },
+      "output_secant_norms": {
+        "temp": 16.755428440636027,
+        "salt": 6.1337227745416865,
+        "tke": 0.011791226021926324,
+        "eke": 0.12691412568882834
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 281,
+      "incoming_secant_norms": {
+        "temp": 16.755428440636027,
+        "salt": 6.1337227745416865,
+        "tke": 0.011791226021926324,
+        "eke": 0.12691412568882834
+      },
+      "output_secant_norms": {
+        "temp": 16.365364176592507,
+        "salt": 6.065011324419161,
+        "tke": 0.011795598761394705,
+        "eke": 0.12882434914211846
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 282,
+      "incoming_secant_norms": {
+        "temp": 16.365364176592507,
+        "salt": 6.065011324419161,
+        "tke": 0.011795598761394705,
+        "eke": 0.12882434914211846
+      },
+      "output_secant_norms": {
+        "temp": 16.281213730155933,
+        "salt": 6.0120196757376965,
+        "tke": 0.012861604701094395,
+        "eke": 0.13336392449010062
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 283,
+      "incoming_secant_norms": {
+        "temp": 16.281213730155933,
+        "salt": 6.0120196757376965,
+        "tke": 0.012861604701094395,
+        "eke": 0.13336392449010062
+      },
+      "output_secant_norms": {
+        "temp": 16.22945309135402,
+        "salt": 5.978079529751002,
+        "tke": 0.01061615458811619,
+        "eke": 0.13322618672302797
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 284,
+      "incoming_secant_norms": {
+        "temp": 16.22945309135402,
+        "salt": 5.978079529751002,
+        "tke": 0.01061615458811619,
+        "eke": 0.13322618672302797
+      },
+      "output_secant_norms": {
+        "temp": 16.256420143800046,
+        "salt": 5.970526870126722,
+        "tke": 0.009769293952820083,
+        "eke": 0.134863772334015
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 285,
+      "incoming_secant_norms": {
+        "temp": 16.256420143800046,
+        "salt": 5.970526870126722,
+        "tke": 0.009769293952820083,
+        "eke": 0.134863772334015
+      },
+      "output_secant_norms": {
+        "temp": 16.22675415852028,
+        "salt": 5.953310163383502,
+        "tke": 0.009401698038485673,
+        "eke": 0.13328070921723617
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 286,
+      "incoming_secant_norms": {
+        "temp": 16.22675415852028,
+        "salt": 5.953310163383502,
+        "tke": 0.009401698038485673,
+        "eke": 0.13328070921723617
+      },
+      "output_secant_norms": {
+        "temp": 16.149518535390634,
+        "salt": 5.941310506418028,
+        "tke": 0.009276267475617292,
+        "eke": 0.13307544821660186
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 287,
+      "incoming_secant_norms": {
+        "temp": 16.149518535390634,
+        "salt": 5.941310506418028,
+        "tke": 0.009276267475617292,
+        "eke": 0.13307544821660186
+      },
+      "output_secant_norms": {
+        "temp": 16.067946032773154,
+        "salt": 5.933740643948557,
+        "tke": 0.009205606345295757,
+        "eke": 0.13285508278300132
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 288,
+      "incoming_secant_norms": {
+        "temp": 16.067946032773154,
+        "salt": 5.933740643948557,
+        "tke": 0.009205606345295757,
+        "eke": 0.13285508278300132
+      },
+      "output_secant_norms": {
+        "temp": 16.087358718577708,
+        "salt": 5.935649661577659,
+        "tke": 0.009307341095802975,
+        "eke": 0.1317934206659136
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 289,
+      "incoming_secant_norms": {
+        "temp": 16.087358718577708,
+        "salt": 5.935649661577659,
+        "tke": 0.009307341095802975,
+        "eke": 0.1317934206659136
+      },
+      "output_secant_norms": {
+        "temp": 16.08187494047554,
+        "salt": 5.941397836025659,
+        "tke": 0.009523893309702396,
+        "eke": 0.13088972766918266
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 290,
+      "incoming_secant_norms": {
+        "temp": 16.08187494047554,
+        "salt": 5.941397836025659,
+        "tke": 0.009523893309702396,
+        "eke": 0.13088972766918266
+      },
+      "output_secant_norms": {
+        "temp": 16.049654999521753,
+        "salt": 5.945716537341162,
+        "tke": 0.009304857829290416,
+        "eke": 0.13057285732671284
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 291,
+      "incoming_secant_norms": {
+        "temp": 16.049654999521753,
+        "salt": 5.945716537341162,
+        "tke": 0.009304857829290416,
+        "eke": 0.13057285732671284
+      },
+      "output_secant_norms": {
+        "temp": 16.0951389104372,
+        "salt": 5.956987181752111,
+        "tke": 0.009280486426678778,
+        "eke": 0.13188956571434782
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 292,
+      "incoming_secant_norms": {
+        "temp": 16.0951389104372,
+        "salt": 5.956987181752111,
+        "tke": 0.009280486426678778,
+        "eke": 0.13188956571434782
+      },
+      "output_secant_norms": {
+        "temp": 76.81544434037434,
+        "salt": 12.796685569247467,
+        "tke": 0.00959822983455513,
+        "eke": 0.1243319316121908
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 293,
+      "incoming_secant_norms": {
+        "temp": 76.81544434037434,
+        "salt": 12.796685569247467,
+        "tke": 0.00959822983455513,
+        "eke": 0.1243319316121908
+      },
+      "output_secant_norms": {
+        "temp": 48.615677362081364,
+        "salt": 8.817329787749674,
+        "tke": 0.011364134303318308,
+        "eke": 0.12643503415525897
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 294,
+      "incoming_secant_norms": {
+        "temp": 48.615677362081364,
+        "salt": 8.817329787749674,
+        "tke": 0.011364134303318308,
+        "eke": 0.12643503415525897
+      },
+      "output_secant_norms": {
+        "temp": 25.26619080137274,
+        "salt": 6.682034726767516,
+        "tke": 0.009658565781703848,
+        "eke": 0.11649245853773796
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 295,
+      "incoming_secant_norms": {
+        "temp": 25.26619080137274,
+        "salt": 6.682034726767516,
+        "tke": 0.009658565781703848,
+        "eke": 0.11649245853773796
+      },
+      "output_secant_norms": {
+        "temp": 18.97162129351165,
+        "salt": 6.2420540226929875,
+        "tke": 0.009687594761104942,
+        "eke": 0.1139790169513313
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 296,
+      "incoming_secant_norms": {
+        "temp": 18.97162129351165,
+        "salt": 6.2420540226929875,
+        "tke": 0.009687594761104942,
+        "eke": 0.1139790169513313
+      },
+      "output_secant_norms": {
+        "temp": 17.325961526130087,
+        "salt": 6.199790588746072,
+        "tke": 0.009236289318696632,
+        "eke": 0.10843068152698562
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 297,
+      "incoming_secant_norms": {
+        "temp": 17.325961526130087,
+        "salt": 6.199790588746072,
+        "tke": 0.009236289318696632,
+        "eke": 0.10843068152698562
+      },
+      "output_secant_norms": {
+        "temp": 16.201529749277018,
+        "salt": 6.064702640758415,
+        "tke": 0.00903552267788741,
+        "eke": 0.10418170156728082
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 298,
+      "incoming_secant_norms": {
+        "temp": 16.201529749277018,
+        "salt": 6.064702640758415,
+        "tke": 0.00903552267788741,
+        "eke": 0.10418170156728082
+      },
+      "output_secant_norms": {
+        "temp": 15.94829028057973,
+        "salt": 6.049585844020081,
+        "tke": 0.009236262806822874,
+        "eke": 0.10256214292353596
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 299,
+      "incoming_secant_norms": {
+        "temp": 15.94829028057973,
+        "salt": 6.049585844020081,
+        "tke": 0.009236262806822874,
+        "eke": 0.10256214292353596
+      },
+      "output_secant_norms": {
+        "temp": 15.845723630514355,
+        "salt": 6.062206647257747,
+        "tke": 0.00917502248753282,
+        "eke": 0.10255890526726097
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 300,
+      "incoming_secant_norms": {
+        "temp": 15.845723630514355,
+        "salt": 6.062206647257747,
+        "tke": 0.00917502248753282,
+        "eke": 0.10255890526726097
+      },
+      "output_secant_norms": {
+        "temp": 15.820130539620974,
+        "salt": 6.083904220202161,
+        "tke": 0.009087766754459768,
+        "eke": 0.10544896141997594
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 301,
+      "incoming_secant_norms": {
+        "temp": 15.820130539620974,
+        "salt": 6.083904220202161,
+        "tke": 0.009087766754459768,
+        "eke": 0.10544896141997594
+      },
+      "output_secant_norms": {
+        "temp": 15.825366598017341,
+        "salt": 6.109830222184013,
+        "tke": 0.00898110494292079,
+        "eke": 0.09923088344960776
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 302,
+      "incoming_secant_norms": {
+        "temp": 15.825366598017341,
+        "salt": 6.109830222184013,
+        "tke": 0.00898110494292079,
+        "eke": 0.09923088344960776
+      },
+      "output_secant_norms": {
+        "temp": 15.850337654591023,
+        "salt": 6.14118060968317,
+        "tke": 0.008872275302561457,
+        "eke": 0.0958373888458875
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 303,
+      "incoming_secant_norms": {
+        "temp": 15.850337654591023,
+        "salt": 6.14118060968317,
+        "tke": 0.008872275302561457,
+        "eke": 0.0958373888458875
+      },
+      "output_secant_norms": {
+        "temp": 15.760287723837582,
+        "salt": 6.172510905686303,
+        "tke": 0.008756122199570162,
+        "eke": 0.09561076370211272
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 304,
+      "incoming_secant_norms": {
+        "temp": 15.760287723837582,
+        "salt": 6.172510905686303,
+        "tke": 0.008756122199570162,
+        "eke": 0.09561076370211272
+      },
+      "output_secant_norms": {
+        "temp": 16.25688427615127,
+        "salt": 6.224385901405615,
+        "tke": 0.008648715286873708,
+        "eke": 0.10687776016132486
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 305,
+      "incoming_secant_norms": {
+        "temp": 16.25688427615127,
+        "salt": 6.224385901405615,
+        "tke": 0.008648715286873708,
+        "eke": 0.10687776016132486
+      },
+      "output_secant_norms": {
+        "temp": 16.103784562539758,
+        "salt": 6.259058225278152,
+        "tke": 0.00857063073549283,
+        "eke": 0.09655407156621862
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 306,
+      "incoming_secant_norms": {
+        "temp": 16.103784562539758,
+        "salt": 6.259058225278152,
+        "tke": 0.00857063073549283,
+        "eke": 0.09655407156621862
+      },
+      "output_secant_norms": {
+        "temp": 24.371679692693455,
+        "salt": 7.008637204004991,
+        "tke": 0.009832437059331107,
+        "eke": 0.0978980217209594
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 307,
+      "incoming_secant_norms": {
+        "temp": 24.371679692693455,
+        "salt": 7.008637204004991,
+        "tke": 0.009832437059331107,
+        "eke": 0.0978980217209594
+      },
+      "output_secant_norms": {
+        "temp": 16.057821152083125,
+        "salt": 6.3211462059763655,
+        "tke": 0.0090134531976582,
+        "eke": 0.09259325592835249
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 308,
+      "incoming_secant_norms": {
+        "temp": 16.057821152083125,
+        "salt": 6.3211462059763655,
+        "tke": 0.0090134531976582,
+        "eke": 0.09259325592835249
+      },
+      "output_secant_norms": {
+        "temp": 15.61660283314375,
+        "salt": 6.332551806726619,
+        "tke": 0.008920601609778311,
+        "eke": 0.09044705377993215
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 309,
+      "incoming_secant_norms": {
+        "temp": 15.61660283314375,
+        "salt": 6.332551806726619,
+        "tke": 0.008920601609778311,
+        "eke": 0.09044705377993215
+      },
+      "output_secant_norms": {
+        "temp": 15.57375740335559,
+        "salt": 6.372661624676083,
+        "tke": 0.008744497144384829,
+        "eke": 0.08803592943064861
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 310,
+      "incoming_secant_norms": {
+        "temp": 15.57375740335559,
+        "salt": 6.372661624676083,
+        "tke": 0.008744497144384829,
+        "eke": 0.08803592943064861
+      },
+      "output_secant_norms": {
+        "temp": 15.554733887552665,
+        "salt": 6.415441491141176,
+        "tke": 0.008588956500991313,
+        "eke": 0.08772018935450142
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 311,
+      "incoming_secant_norms": {
+        "temp": 15.554733887552665,
+        "salt": 6.415441491141176,
+        "tke": 0.008588956500991313,
+        "eke": 0.08772018935450142
+      },
+      "output_secant_norms": {
+        "temp": 15.563900539652892,
+        "salt": 6.460344180690777,
+        "tke": 0.00865610093992874,
+        "eke": 0.08909528199624127
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 312,
+      "incoming_secant_norms": {
+        "temp": 15.563900539652892,
+        "salt": 6.460344180690777,
+        "tke": 0.00865610093992874,
+        "eke": 0.08909528199624127
+      },
+      "output_secant_norms": {
+        "temp": 15.599074723487416,
+        "salt": 6.509888603618044,
+        "tke": 0.00904319540420006,
+        "eke": 0.09269487153167769
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 313,
+      "incoming_secant_norms": {
+        "temp": 15.599074723487416,
+        "salt": 6.509888603618044,
+        "tke": 0.00904319540420006,
+        "eke": 0.09269487153167769
+      },
+      "output_secant_norms": {
+        "temp": 15.6669150157189,
+        "salt": 6.562292288079425,
+        "tke": 0.009948301451580535,
+        "eke": 0.09659961217186332
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 314,
+      "incoming_secant_norms": {
+        "temp": 15.6669150157189,
+        "salt": 6.562292288079425,
+        "tke": 0.009948301451580535,
+        "eke": 0.09659961217186332
+      },
+      "output_secant_norms": {
+        "temp": 15.906602549550392,
+        "salt": 6.627215521917714,
+        "tke": 0.012029652637293723,
+        "eke": 0.1054073404256032
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 315,
+      "incoming_secant_norms": {
+        "temp": 15.906602549550392,
+        "salt": 6.627215521917714,
+        "tke": 0.012029652637293723,
+        "eke": 0.1054073404256032
+      },
+      "output_secant_norms": {
+        "temp": 16.022408443954035,
+        "salt": 6.685228164478237,
+        "tke": 0.016498083498123657,
+        "eke": 0.1116080676458519
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 316,
+      "incoming_secant_norms": {
+        "temp": 16.022408443954035,
+        "salt": 6.685228164478237,
+        "tke": 0.016498083498123657,
+        "eke": 0.1116080676458519
+      },
+      "output_secant_norms": {
+        "temp": 20.19704308843448,
+        "salt": 7.357620482168385,
+        "tke": 0.02349221191332642,
+        "eke": 0.11827429956228493
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 317,
+      "incoming_secant_norms": {
+        "temp": 20.19704308843448,
+        "salt": 7.357620482168385,
+        "tke": 0.02349221191332642,
+        "eke": 0.11827429956228493
+      },
+      "output_secant_norms": {
+        "temp": 47.92911743667042,
+        "salt": 8.869000902539453,
+        "tke": 0.033159289980614834,
+        "eke": 0.17314717975814678
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 318,
+      "incoming_secant_norms": {
+        "temp": 47.92911743667042,
+        "salt": 8.869000902539453,
+        "tke": 0.033159289980614834,
+        "eke": 0.17314717975814678
+      },
+      "output_secant_norms": {
+        "temp": 19.208027810380603,
+        "salt": 6.955470148940841,
+        "tke": 0.016729348919000648,
+        "eke": 0.13977851875562758
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 319,
+      "incoming_secant_norms": {
+        "temp": 19.208027810380603,
+        "salt": 6.955470148940841,
+        "tke": 0.016729348919000648,
+        "eke": 0.13977851875562758
+      },
+      "output_secant_norms": {
+        "temp": 17.78672293556494,
+        "salt": 6.956817935259366,
+        "tke": 0.012746182621789708,
+        "eke": 0.13432710941806303
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 320,
+      "incoming_secant_norms": {
+        "temp": 17.78672293556494,
+        "salt": 6.956817935259366,
+        "tke": 0.012746182621789708,
+        "eke": 0.13432710941806303
+      },
+      "output_secant_norms": {
+        "temp": 20.768466920304675,
+        "salt": 7.007794230572045,
+        "tke": 0.01570925567099607,
+        "eke": 0.14907449449425764
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 321,
+      "incoming_secant_norms": {
+        "temp": 20.768466920304675,
+        "salt": 7.007794230572045,
+        "tke": 0.01570925567099607,
+        "eke": 0.14907449449425764
+      },
+      "output_secant_norms": {
+        "temp": 536.9906205685677,
+        "salt": 27.63137213899489,
+        "tke": 0.03358358231049174,
+        "eke": 0.1713882717606403
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 322,
+      "incoming_secant_norms": {
+        "temp": 536.9906205685677,
+        "salt": 27.63137213899489,
+        "tke": 0.03358358231049174,
+        "eke": 0.1713882717606403
+      },
+      "output_secant_norms": {
+        "temp": 265.9339214304773,
+        "salt": 14.842519771185318,
+        "tke": 0.01434887269138235,
+        "eke": 0.19510760871115962
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 323,
+      "incoming_secant_norms": {
+        "temp": 265.9339214304773,
+        "salt": 14.842519771185318,
+        "tke": 0.01434887269138235,
+        "eke": 0.19510760871115962
+      },
+      "output_secant_norms": {
+        "temp": 122.63264009856589,
+        "salt": 9.26989440563587,
+        "tke": 0.013151578484350338,
+        "eke": 0.20848052114591253
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 324,
+      "incoming_secant_norms": {
+        "temp": 122.63264009856589,
+        "salt": 9.26989440563587,
+        "tke": 0.013151578484350338,
+        "eke": 0.20848052114591253
+      },
+      "output_secant_norms": {
+        "temp": 62.469922097451125,
+        "salt": 10.041880558637049,
+        "tke": 0.013268975915020683,
+        "eke": 0.2187990874626724
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 325,
+      "incoming_secant_norms": {
+        "temp": 62.469922097451125,
+        "salt": 10.041880558637049,
+        "tke": 0.013268975915020683,
+        "eke": 0.2187990874626724
+      },
+      "output_secant_norms": {
+        "temp": 128.8353208128481,
+        "salt": 17.60126108188243,
+        "tke": 0.013207820967796446,
+        "eke": 0.22958319828228033
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 326,
+      "incoming_secant_norms": {
+        "temp": 128.8353208128481,
+        "salt": 17.60126108188243,
+        "tke": 0.013207820967796446,
+        "eke": 0.22958319828228033
+      },
+      "output_secant_norms": {
+        "temp": 27.177881957048214,
+        "salt": 7.456390108111601,
+        "tke": 0.011406652626450119,
+        "eke": 0.22666790515771468
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 327,
+      "incoming_secant_norms": {
+        "temp": 27.177881957048214,
+        "salt": 7.456390108111601,
+        "tke": 0.011406652626450119,
+        "eke": 0.22666790515771468
+      },
+      "output_secant_norms": {
+        "temp": 22.445607441910525,
+        "salt": 7.359534694459886,
+        "tke": 0.009528156310370668,
+        "eke": 0.22518499845408377
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 328,
+      "incoming_secant_norms": {
+        "temp": 22.445607441910525,
+        "salt": 7.359534694459886,
+        "tke": 0.009528156310370668,
+        "eke": 0.22518499845408377
+      },
+      "output_secant_norms": {
+        "temp": 21.63905549843141,
+        "salt": 7.41634195573473,
+        "tke": 0.008744507364922183,
+        "eke": 0.22350235829428214
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 329,
+      "incoming_secant_norms": {
+        "temp": 21.63905549843141,
+        "salt": 7.41634195573473,
+        "tke": 0.008744507364922183,
+        "eke": 0.22350235829428214
+      },
+      "output_secant_norms": {
+        "temp": 19.644882919971995,
+        "salt": 7.450894806184694,
+        "tke": 0.00897916932735347,
+        "eke": 0.22045319468808214
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 330,
+      "incoming_secant_norms": {
+        "temp": 19.644882919971995,
+        "salt": 7.450894806184694,
+        "tke": 0.00897916932735347,
+        "eke": 0.22045319468808214
+      },
+      "output_secant_norms": {
+        "temp": 16.66755384497572,
+        "salt": 7.465991377768146,
+        "tke": 0.008726049235156578,
+        "eke": 0.2153312215408206
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 331,
+      "incoming_secant_norms": {
+        "temp": 16.66755384497572,
+        "salt": 7.465991377768146,
+        "tke": 0.008726049235156578,
+        "eke": 0.2153312215408206
+      },
+      "output_secant_norms": {
+        "temp": 15.814247130092536,
+        "salt": 7.510489093371895,
+        "tke": 0.00818121666207018,
+        "eke": 0.21012249079222758
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 332,
+      "incoming_secant_norms": {
+        "temp": 15.814247130092536,
+        "salt": 7.510489093371895,
+        "tke": 0.00818121666207018,
+        "eke": 0.21012249079222758
+      },
+      "output_secant_norms": {
+        "temp": 16.123566287185977,
+        "salt": 7.638754588848493,
+        "tke": 0.008210413400279476,
+        "eke": 0.2045772595927104
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 333,
+      "incoming_secant_norms": {
+        "temp": 16.123566287185977,
+        "salt": 7.638754588848493,
+        "tke": 0.008210413400279476,
+        "eke": 0.2045772595927104
+      },
+      "output_secant_norms": {
+        "temp": 15.58612092423707,
+        "salt": 7.626515438765702,
+        "tke": 0.008360882627651132,
+        "eke": 0.205653751987571
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 334,
+      "incoming_secant_norms": {
+        "temp": 15.58612092423707,
+        "salt": 7.626515438765702,
+        "tke": 0.008360882627651132,
+        "eke": 0.205653751987571
+      },
+      "output_secant_norms": {
+        "temp": 15.422481813503921,
+        "salt": 7.669726426294047,
+        "tke": 0.008031837375171864,
+        "eke": 0.19438221554309268
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 335,
+      "incoming_secant_norms": {
+        "temp": 15.422481813503921,
+        "salt": 7.669726426294047,
+        "tke": 0.008031837375171864,
+        "eke": 0.19438221554309268
+      },
+      "output_secant_norms": {
+        "temp": 15.449579079799582,
+        "salt": 7.731249104204062,
+        "tke": 0.009018494959081644,
+        "eke": 0.1839148706898913
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 336,
+      "incoming_secant_norms": {
+        "temp": 15.449579079799582,
+        "salt": 7.731249104204062,
+        "tke": 0.009018494959081644,
+        "eke": 0.1839148706898913
+      },
+      "output_secant_norms": {
+        "temp": 15.459612259454358,
+        "salt": 7.777614138283978,
+        "tke": 0.0089918658728203,
+        "eke": 0.18337517182289767
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 337,
+      "incoming_secant_norms": {
+        "temp": 15.459612259454358,
+        "salt": 7.777614138283978,
+        "tke": 0.0089918658728203,
+        "eke": 0.18337517182289767
+      },
+      "output_secant_norms": {
+        "temp": 16.714329193899008,
+        "salt": 8.01460478069094,
+        "tke": 0.008731745860206412,
+        "eke": 0.17296495479937632
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 338,
+      "incoming_secant_norms": {
+        "temp": 16.714329193899008,
+        "salt": 8.01460478069094,
+        "tke": 0.008731745860206412,
+        "eke": 0.17296495479937632
+      },
+      "output_secant_norms": {
+        "temp": 16.572716527250897,
+        "salt": 8.038640322875054,
+        "tke": 0.008844803141062386,
+        "eke": 0.16314987305598608
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 339,
+      "incoming_secant_norms": {
+        "temp": 16.572716527250897,
+        "salt": 8.038640322875054,
+        "tke": 0.008844803141062386,
+        "eke": 0.16314987305598608
+      },
+      "output_secant_norms": {
+        "temp": 17.113264145384377,
+        "salt": 8.138668315875814,
+        "tke": 0.008840842510526851,
+        "eke": 0.15008971614263736
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 340,
+      "incoming_secant_norms": {
+        "temp": 17.113264145384377,
+        "salt": 8.138668315875814,
+        "tke": 0.008840842510526851,
+        "eke": 0.15008971614263736
+      },
+      "output_secant_norms": {
+        "temp": 16.570417809339656,
+        "salt": 8.134533316880507,
+        "tke": 0.008286719283514914,
+        "eke": 0.13794182482537018
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 341,
+      "incoming_secant_norms": {
+        "temp": 16.570417809339656,
+        "salt": 8.134533316880507,
+        "tke": 0.008286719283514914,
+        "eke": 0.13794182482537018
+      },
+      "output_secant_norms": {
+        "temp": 15.772671428432568,
+        "salt": 8.0771985675074,
+        "tke": 0.008088465044590596,
+        "eke": 0.12711832884384883
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 342,
+      "incoming_secant_norms": {
+        "temp": 15.772671428432568,
+        "salt": 8.0771985675074,
+        "tke": 0.008088465044590596,
+        "eke": 0.12711832884384883
+      },
+      "output_secant_norms": {
+        "temp": 19.141590715241254,
+        "salt": 8.920348476901227,
+        "tke": 0.008730295052746116,
+        "eke": 0.11786379207042046
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 343,
+      "incoming_secant_norms": {
+        "temp": 19.141590715241254,
+        "salt": 8.920348476901227,
+        "tke": 0.008730295052746116,
+        "eke": 0.11786379207042046
+      },
+      "output_secant_norms": {
+        "temp": 16.58560397760361,
+        "salt": 8.3109160034436,
+        "tke": 0.008643647177391101,
+        "eke": 0.11032012966795356
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 344,
+      "incoming_secant_norms": {
+        "temp": 16.58560397760361,
+        "salt": 8.3109160034436,
+        "tke": 0.008643647177391101,
+        "eke": 0.11032012966795356
+      },
+      "output_secant_norms": {
+        "temp": 15.691155031879749,
+        "salt": 8.241804636847677,
+        "tke": 0.008513415805241368,
+        "eke": 0.10308349710435043
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 345,
+      "incoming_secant_norms": {
+        "temp": 15.691155031879749,
+        "salt": 8.241804636847677,
+        "tke": 0.008513415805241368,
+        "eke": 0.10308349710435043
+      },
+      "output_secant_norms": {
+        "temp": 16.00702310612542,
+        "salt": 8.389557762223019,
+        "tke": 0.009030005851607504,
+        "eke": 0.10040142189082608
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 346,
+      "incoming_secant_norms": {
+        "temp": 16.00702310612542,
+        "salt": 8.389557762223019,
+        "tke": 0.009030005851607504,
+        "eke": 0.10040142189082608
+      },
+      "output_secant_norms": {
+        "temp": 15.938173777061891,
+        "salt": 8.448430418821818,
+        "tke": 0.008506309208497525,
+        "eke": 0.09768155499589723
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 347,
+      "incoming_secant_norms": {
+        "temp": 15.938173777061891,
+        "salt": 8.448430418821818,
+        "tke": 0.008506309208497525,
+        "eke": 0.09768155499589723
+      },
+      "output_secant_norms": {
+        "temp": 15.486295542133599,
+        "salt": 8.463344225959565,
+        "tke": 0.008823735060870407,
+        "eke": 0.096969001343325
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 348,
+      "incoming_secant_norms": {
+        "temp": 15.486295542133599,
+        "salt": 8.463344225959565,
+        "tke": 0.008823735060870407,
+        "eke": 0.096969001343325
+      },
+      "output_secant_norms": {
+        "temp": 15.838143611569027,
+        "salt": 8.538769914286847,
+        "tke": 0.008939483385160835,
+        "eke": 0.11132017308691367
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 349,
+      "incoming_secant_norms": {
+        "temp": 15.838143611569027,
+        "salt": 8.538769914286847,
+        "tke": 0.008939483385160835,
+        "eke": 0.11132017308691367
+      },
+      "output_secant_norms": {
+        "temp": 16.395939711919542,
+        "salt": 8.630501813296668,
+        "tke": 0.008801882857578784,
+        "eke": 0.10248015215867322
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 350,
+      "incoming_secant_norms": {
+        "temp": 16.395939711919542,
+        "salt": 8.630501813296668,
+        "tke": 0.008801882857578784,
+        "eke": 0.10248015215867322
+      },
+      "output_secant_norms": {
+        "temp": 16.405273427197557,
+        "salt": 8.686176521846122,
+        "tke": 0.008540335888133167,
+        "eke": 0.09766872462453585
+      },
+      "ice_mask_differences": 0
+    },
+    {
+      "step": 351,
+      "incoming_secant_norms": {
+        "temp": 16.405273427197557,
+        "salt": 8.686176521846122,
+        "tke": 0.008540335888133167,
+        "eke": 0.09766872462453585
+      },
+      "output_secant_norms": {
+        "temp": 115404.85001724462,
+        "salt": 14304.599089068617,
+        "tke": 18.95099872758046,
+        "eke": 0.13824282899014698
+      },
+      "ice_mask_differences": 1
+    }
+  ],
+  "new_ad_trajectories": 0,
+  "scope": "Forward-only lockstep replay of base and coarser complete forcing pair from response day 240. Stop at the first differing stock ice mask, save both sides, and compare one-step finite differences with a transported incoming secant. A forcing-input counterfactual freezes both ice and research eligibility masks to the base decision. This is local attribution, not a model remedy or full-case proof.",
+  "seconds": 61.21299016800185,
+  "epsilon": 3e-07,
+  "trigger_step": 351,
+  "locations": [
+    {
+      "full_index": [
+        90,
+        40
+      ],
+      "cases": [
+        {
+          "case": "base",
+          "surface_temperature": -1.8000000217848875,
+          "raw_heat_flux": -3.9603690302622206e-05,
+          "ice_mask": true,
+          "eligible": false
+        },
+        {
+          "case": "plus",
+          "surface_temperature": -1.7999999891200478,
+          "raw_heat_flux": -3.960369054063231e-05,
+          "ice_mask": false,
+          "eligible": true
+        },
+        {
+          "case": "minus",
+          "surface_temperature": -1.800000054448845,
+          "raw_heat_flux": -3.960369006461853e-05,
+          "ice_mask": true,
+          "eligible": false
+        }
+      ],
+      "incoming_temperature_secant": 0.1088813287678884,
+      "linearized_threshold_radius": 2.0007918433809845e-07
+    }
+  ],
+  "incoming_secant_transport": [
+    {
+      "field": "temp",
+      "transported_norm": 16.777718023991415,
+      "native_defect_norm": 115404.95424705681,
+      "fixed_mask_defect_norm": 1.0031959953347745e-06
+    },
+    {
+      "field": "salt",
+      "transported_norm": 8.776208925702026,
+      "native_defect_norm": 14304.649072866123,
+      "fixed_mask_defect_norm": 2.685999549136653e-06
+    },
+    {
+      "field": "tke",
+      "transported_norm": 0.00828461335206137,
+      "native_defect_norm": 18.950996277606205,
+      "fixed_mask_defect_norm": 1.0223919397014218e-07
+    },
+    {
+      "field": "eke",
+      "transported_norm": 0.13824284190086075,
+      "native_defect_norm": 2.0506043927032945e-08,
+      "fixed_mask_defect_norm": 2.0506043927032945e-08
+    }
+  ],
+  "new_tangent_steps": 1
+}

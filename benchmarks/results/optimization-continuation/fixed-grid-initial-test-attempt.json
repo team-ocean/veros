@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "command": "JAX_PLATFORMS=cpu OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 env/veros-verification/bin/python -m pytest -q --backend jax test/fixed_grid_test.py",
+  "exit_code": 1,
+  "passed": 1,
+  "failed": 2,
+  "seconds": 7.29,
+  "configuration": "Initial fixture uses default JAX float32 despite double-precision numerical criteria.",
+  "failures": [
+    {
+      "test": "region intersections",
+      "maximum_absolute_area_difference": 1024.0,
+      "maximum_relative_area_difference": 1.5044435e-07
+    },
+    {
+      "test": "objective transpose",
+      "absolute_difference": 2.9802322e-08,
+      "relative_difference": 5.311565e-07
+    }
+  ],
+  "source_snapshot": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-initial-test-sources.zip",
+    "sha256": "1d5eb624f7d77ffb58e9623cc53c79e838fbbecaac2cd56dbaae8aa0159027ac"
+  },
+  "handling": "Select float64 explicitly in the new test fixture, matching native study precision. Preserve all criteria unchanged."
+}

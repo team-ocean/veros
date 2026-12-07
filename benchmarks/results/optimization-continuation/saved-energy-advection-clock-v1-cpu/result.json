@@ -1,0 +1,204 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "original verified whole-window time failure",
+      "passed": true
+    },
+    {
+      "name": "identical176field first coarse/fine input",
+      "passed": true
+    },
+    {
+      "name": "first incoming advection generator identical",
+      "passed": true
+    },
+    {
+      "name": "stable original capped diagnostic inputs",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "original independent method moment and point-work precision",
+      "passed": true
+    },
+    {
+      "name": "identical176field first coarse/fine input",
+      "passed": true
+    },
+    {
+      "name": "first incoming advection generator identical",
+      "passed": true
+    },
+    {
+      "name": "stable original capped diagnostic inputs",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "eight piece integration cap",
+      "passed": true
+    },
+    {
+      "name": "positive accurately integrated capped diagnostic",
+      "passed": true
+    },
+    {
+      "name": "original independent method moment and point-work precision",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "control": 1.0,
+      "method": "RK45",
+      "physical_diagnostic_work_J": 1686344339315.3003,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-energy-advection-clock-v1-cpu/1.0-RK45.npz",
+        "sha256": "71769b57f35943cc22b196ac5a86a239dfbcb629531329b46b0bb69ed7a0ceae"
+      },
+      "pieces": [
+        {
+          "samples": 131,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 130,
+          "minimum_energy": 2.783982465207873e-07
+        }
+      ]
+    },
+    {
+      "control": 1.0,
+      "method": "DOP853",
+      "physical_diagnostic_work_J": 1686344339315.3003,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-energy-advection-clock-v1-cpu/1.0-DOP853.npz",
+        "sha256": "0b35f88a02915db0b191465b1bae8d223b25455779bcb0818540971fadd724a4"
+      },
+      "pieces": [
+        {
+          "samples": 134,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 129,
+          "minimum_energy": 2.7839824652078746e-07
+        }
+      ]
+    },
+    {
+      "control": 1.001,
+      "method": "RK45",
+      "physical_diagnostic_work_J": 1686344343324.8174,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-energy-advection-clock-v1-cpu/1.001-RK45.npz",
+        "sha256": "c3db0da43f68dfeeffcf076a57aed86d2fe6045ae306d73a4bccdbe8626322ae"
+      },
+      "pieces": [
+        {
+          "samples": 131,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 130,
+          "minimum_energy": 2.78405536598103e-07
+        }
+      ]
+    },
+    {
+      "control": 1.001,
+      "method": "DOP853",
+      "physical_diagnostic_work_J": 1686344343324.8174,
+      "moments": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-energy-advection-clock-v1-cpu/1.001-DOP853.npz",
+        "sha256": "2e09f335d751d504c6ca8e00e77ea8d608fce964ed51cbd346670bfd117a1301"
+      },
+      "pieces": [
+        {
+          "samples": 134,
+          "minimum_energy": 0.0
+        },
+        {
+          "samples": 129,
+          "minimum_energy": 2.7840553659810306e-07
+        }
+      ]
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 8,
+  "seconds": 4.815565084994887,
+  "saved_energy_advection_clock_isolation_verified": true,
+  "first_coarse_effect_J": 4009.512939453125,
+  "first_fine_effect_J": 3993.7874755859375,
+  "first_time_defect_J": -15.7254638671875,
+  "hybrid_effect_J": 4009.5172362327576,
+  "isolated_advection_correction_J": 0.004296779632568359,
+  "fraction_first_defect_accounted": -0.00027323706752676154,
+  "remaining_first_defect_J": -15.729760646820068,
+  "scope": "First original coarse interval only at both original circulation controls. Two fine incoming advection generators replace only the coarse energy-advection clock, holding coarse source,Nmid,vertical diffusion and all constitutive inputs fixed. Independent capped RK45/DOP853 moments agree at original bounds. This hybrid is a numerical diagnostic, not a coupled physical state, a repaired native map or a complete causal decomposition. Coupled coefficient feedback and all other clocks remain separate; original time failure and discrete sensitivities retained.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved_energy_advection_clock_v1.py",
+    "sha256": "5285be090a9406efdb51281a31a74310a3219ca72429c170d634a9e377e3ca1a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved-energy-advection-clock-v1-specification.json",
+    "sha256": "081c66294745a8d7b085b5fec4f8f616be6b487bc1f7a6dc164b0a085e120107"
+  }
+}

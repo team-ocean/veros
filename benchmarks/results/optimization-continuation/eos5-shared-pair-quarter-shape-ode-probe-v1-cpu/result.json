@@ -1,0 +1,127 @@
+{
+  "status": "verified",
+  "native_roots": 0,
+  "observations": {
+    "('DOP853', None)": {
+      "original_tolerance_factor": {
+        "end": 4.519894172167473e-05,
+        "mean": 2.2214676229940308e-05,
+        "mean_mu": 1.8781924594177026,
+        "mean_kh": 7.779370531420897e-05,
+        "heat": 3.2898924257339433e-07
+      },
+      "passed": false,
+      "method": "DOP853",
+      "nfev": 350,
+      "minimum_stage_energy": 1.4891254936021543e-07
+    },
+    "('DOP853', 0.0078125)": {
+      "original_tolerance_factor": {
+        "end": 9.03978834433495e-06,
+        "mean": 2.9619568306587064e-05,
+        "mean_mu": 0.0333938412421985,
+        "mean_kh": 3.5114182425176266e-05,
+        "heat": 1.973935455440366e-07
+      },
+      "passed": true,
+      "method": "DOP853",
+      "nfev": 1754,
+      "minimum_stage_energy": 1.489125493789439e-07
+    },
+    "('DOP853', 0.00390625)": {
+      "original_tolerance_factor": {
+        "end": 9.943767178768435e-05,
+        "mean": 4.880126770151466e-05,
+        "mean_mu": 0.05808737135617572,
+        "mean_kh": 7.665581458305882e-05,
+        "heat": 4.6058493960275207e-07
+      },
+      "passed": true,
+      "method": "DOP853",
+      "nfev": 3242,
+      "minimum_stage_energy": 1.4891254937894384e-07
+    },
+    "('RK45', 0.00390625)": {
+      "original_tolerance_factor": {
+        "end": 3.615915337733979e-05,
+        "mean": 3.702446038323385e-05,
+        "mean_mu": 0.3245727833827812,
+        "mean_kh": 4.915985539524677e-05,
+        "heat": 1.980621910430479e-07
+      },
+      "passed": true,
+      "method": "RK45",
+      "nfev": 1646,
+      "minimum_stage_energy": 1.4891254935184596e-07
+    }
+  },
+  "independent_events": {
+    "count": 2,
+    "moments": [
+      {
+        "moment": "end",
+        "passed": true,
+        "maximum_absolute_error": 1.1492743688786083e-20,
+        "maximum_original_tolerance_fraction": 3.1190442900382965e-05
+      },
+      {
+        "moment": "mean",
+        "passed": true,
+        "maximum_absolute_error": 1.8536028998727183e-21,
+        "maximum_original_tolerance_fraction": 8.102240574590164e-06
+      },
+      {
+        "moment": "mean_mu",
+        "passed": true,
+        "maximum_absolute_error": 1.6730744720984523e-19,
+        "maximum_original_tolerance_fraction": 3.28976668783487e-05
+      },
+      {
+        "moment": "mean_kh",
+        "passed": true,
+        "maximum_absolute_error": 7.243975711736359e-21,
+        "maximum_original_tolerance_fraction": 1.6656542582030677e-05
+      },
+      {
+        "moment": "heat",
+        "passed": true,
+        "maximum_absolute_error": 1.0840323391389001e-23,
+        "maximum_original_tolerance_fraction": 1.0778630832438334e-07
+      }
+    ],
+    "mapping": [
+      1.3552527156068805e-16,
+      1.3552527156068805e-16,
+      1.3552527156068805e-16,
+      1.3552527156068805e-16,
+      1.3033767406270684e-16,
+      1.3552527156068805e-16,
+      1.3552527156068805e-16,
+      1.3552527156068805e-16,
+      2.240924709027158e-17,
+      3.355750823361866e-16,
+      9.140121332333752e-17,
+      4.0812119981464146e-17,
+      1.317391222425592e-16,
+      5.976723332119858e-17,
+      1.0865137768589438e-16,
+      2.4786863762190107e-16,
+      1.0784878555663658e-16,
+      3.821702460460954e-17,
+      1.3188084111930637e-17,
+      1.0758428755162808e-16,
+      1.4529525053707342e-16
+    ],
+    "gap": 1.320233449403942e-16
+  },
+  "bounded_DOP853_verified": true,
+  "scope": "First saved four-phase root and phase only.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_ode_probe_v1.py",
+    "sha256": "1063b4fa9242fa6c91a2dea4bc46afd5c104c005fe2580805defa7f220dc4e0c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-ode-probe-v1-specification.json",
+    "sha256": "73ad7a83a20b41953d6488633eb57b95a2f51a402773c5d7e8f6345698b2a11e"
+  }
+}

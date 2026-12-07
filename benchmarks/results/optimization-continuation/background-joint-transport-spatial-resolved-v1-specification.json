@@ -1,0 +1,38 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_resolved_v1.py",
+    "sha256": "c3a28c9edc907778d8e6df4f812cf3be022845e1cde9535a66be23a74dbbe336"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-reference-v1.json",
+    "sha256": "db0224da8f68093802d641e0bde50c1e1f9a70d3f1c58219136b1aa7c5918f97"
+  },
+  "intervention": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-intervention-v1.json",
+    "sha256": "e9f8972781eb481533bad2703018c6dc85a0efa8c0d7b90193662769eba857d2"
+  },
+  "spatial_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py",
+    "sha256": "460c9759e7c7ba072fd2cb12608e7a7bce1b4a0fc16aad79f76851da2756fea5"
+  },
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_oracle_v1.py",
+    "sha256": "5c1b016954940d43ef4bbb26ce07f43bbeae1ddb5f64c423f276fbf72e750729"
+  },
+  "maximum_ODE_work_discrepancy_J": 0.01,
+  "frozen_four_cell_effect_J": 3984.2666015625,
+  "maximum_effect_relative_spatial_fraction": 0.01,
+  "budget": {
+    "maximum_local_roots": 2,
+    "maximum_residual_evaluations": 160,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 500
+  },
+  "hypothesis": "Removing the known two-cell Nyquist circulation-energy quadrature error by using4cells leaves a sufficiently resolved first-interval useful response.",
+  "alternative": "Remaining representation/source/transport errors still move the response materially between4and8cells.",
+  "physics": "Same declared nonnegative squared-sine TKEcell averages and Ufacecosine, domain/verticalmetrics/circulationcontrol/rates/source/jointmoments/forcing/amplefinitebackground, only nx4to8. Same exactly empty initial level; no physical/control renormalization.",
+  "criteria": "All original physical criteria retained. New paired reference spatial budget1percentof frozen four-cell finite useful effect, rather than the earlier two-cell ADprediction. No derivative available at4cells, so this is a separately scoped reference numerical screen and clears no historical criterion. Independent mode kinetic energy agreement, quadrature/directflux/ODEroot and .01Jwork agreement.",
+  "stop_rule": "Stop first input/positive/cap/root/bank/PE/inventory/global or independent-oracle failure before another resolution or native build. Preserve failed numerical screen as verified negative science."
+}

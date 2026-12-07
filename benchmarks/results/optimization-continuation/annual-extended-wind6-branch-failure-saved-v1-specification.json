@@ -1,0 +1,37 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct the stopped revised wind branch failure from saved carry and original native masks.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_branch_failure_saved_v1.py",
+    "sha256": "c8c15163fac105458a8166432d2a43863b58e95cd0632413a5800ffbce555120"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_branch_failure_saved_v1_guard.py",
+    "sha256": "b471fb53fb3ffa4609f3c4980009750c83b9a1e2df6a00ff15f83221cd93b47a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/result.json",
+    "sha256": "8908f463b5ec0a926b722fb139567585261fb1545cf94034d950fa361b57d53b"
+  },
+  "journal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/steps.jsonl",
+    "sha256": "28048ed0e2f83648013809af5476e42cb5d186646fa58bee3a065c8f74f80f77"
+  },
+  "native_minus10": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-gpu/control-2-minus-1e-05.npz",
+    "sha256": "6009ba5b6845672c376f6d7ca5812521d22347051e598dd9054b024c925cd5d8"
+  },
+  "native_minus3": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-gpu/control-2-minus-3e-06.npz",
+    "sha256": "86e7d3b2d26714f9a1ab3d65e345fb611c7288615af4347ba37aa43d4946dd85"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Saved-only verification of the stopped branch gate; no model calls or changed original acceptance."
+}

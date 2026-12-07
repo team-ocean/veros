@@ -1,0 +1,45 @@
+{
+  "question": "Is the verified native eddy donor direction sufficient to recover the original first-step mixing-work sensitivity?",
+  "method": "Replay one accepted zero-control forced pair on the original clocks. Differentiate the full paired momentum and tracer root sequence with the independently calculated donor stock and rate. Compare against the same tangent with fixed donor, and against retained work at both signed scales.",
+  "controls": [
+    0,
+    -0.001,
+    0.001,
+    -0.0003,
+    0.0003
+  ],
+  "criteria": "Use the original centered, resolved and useful remainder, and Taylor convergence checks under conservative accepted work intervals. Compare all first-step checks in both columns before moving to the second opening.",
+  "stop_rule": "Stop on a physical recheck failure, outside the certified branch, or on an original first-step work condition failure. Keep the fixed-donor experiment for attribution.",
+  "budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 1536,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "physical_roots": 10,
+    "full_coupled_products": 2
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_forced_tangent_v1.py",
+    "sha256": "a470670d30fb34fb80586c28d9ac8666d12e07f0e66035f6cb8519f96b766074"
+  },
+  "zero_pair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-first-pair-v1-cpu/result.json",
+    "sha256": "59210bd40d5df2ffe554fe52999ffdd8438cf3a4be5d2f445e7235e7265b4745"
+  },
+  "signed_observations": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-signed-observations-v1.json",
+    "sha256": "a8590b8e2c5981b525950db25daf810c16723535a3abff18bb99158aab516171"
+  },
+  "eddy_direction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-eddy-direction-v1.json",
+    "sha256": "e1a259e024f71ae6ddf781376abfd04bf9c3bd96c583bd5b3038c0f2cbe6372d"
+  },
+  "interval_arithmetic": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_taylor_precision_v1.py",
+    "sha256": "f1cfb9ecabda5ef59d3e76a768d0080acb86b0ca3fc0179bc8e3ae71b670a31a"
+  },
+  "candidate": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-first-tangent-v1/prepared_pair.py",
+    "sha256": "1345e240be872ddbbb96247eccfae6d56712bbd0c1d6c53cca1085beff10a86b"
+  }
+}

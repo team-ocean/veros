@@ -1,0 +1,1175 @@
+{
+  "status": "verified_saved_prediction",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_saved_v1.py",
+    "sha256": "5ea303e3610ce5c267de30bf6f95ed99a5571ab6312e7a0822ea10865b98c4f0"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-v1-specification.json",
+    "sha256": "de178138de73ed5e7b726905dd9e5e4b85a102bcbd1646ddfe8cc79d6d72a14a"
+  },
+  "checks": [
+    {
+      "name": "original temporal inadequacy retained",
+      "passed": true,
+      "detail": {
+        "actual_mixing_work_J": 27086024099.22205,
+        "TKE_heat_J": 5467696891.924346,
+        "physical_shear_J": 0.0,
+        "initial_bank_J": 32768000000.0,
+        "remaining_TKE_J": 214279008.8536044,
+        "PE_gain_J": 27086024104.396564,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 464.8836089478129,
+        "maximum_dimensionless_rate": 35.914380635060375,
+        "limited_column_steps": 4
+      }
+    },
+    {
+      "name": "same physical settings",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixed coefficient assumptions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "only original u initialization differs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "zero unsheared velocity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archived amplitude two velocity profile",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same old nominal coefficient fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no bank transport in original cases",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "three pure independent definitions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dense physical friction replay",
+      "passed": true,
+      "detail": 4.616532850443278e-16
+    },
+    {
+      "name": "independent physical source parity",
+      "passed": true,
+      "detail": 1.4719614376895772e-23
+    },
+    {
+      "name": "positive resolved production at consuming interfaces",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite positive predicted crossing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique vertical active interface resolved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "double/extended full work within screening allowance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive resolved production at consuming interfaces",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite positive predicted crossing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique vertical active interface resolved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "double/extended full work within screening allowance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive resolved production at consuming interfaces",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite positive predicted crossing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique vertical active interface resolved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "double/extended full work within screening allowance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive resolved production at consuming interfaces",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finite positive predicted crossing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique vertical active interface resolved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "double/extended full work within screening allowance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch -0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict predicted limited active gap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "predicted branch 0.001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outer log perturbation stays on own branch",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "homogeneous column thresholds identical",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "columns": [
+    {
+      "column": [
+        0,
+        0
+      ],
+      "old_bank_J_kg": [
+        2e-06,
+        3e-06,
+        5e-06
+      ],
+      "full_nominal_work_J_kg": [
+        1.3032443151743708e-05,
+        1.9549530153203746e-05,
+        3.990367594986355e-05
+      ],
+      "unit_amplitude_source_W_kg": [
+        2.209649880094778e-09,
+        3.314684200105569e-09,
+        4.5105146527742536e-09
+      ],
+      "squared_amplitude_thresholds": [
+        1.3869018661090247,
+        1.3868867836872214,
+        2.1495253397892045
+      ],
+      "critical_amplitude": 1.4661259631386399,
+      "active_interface": 2,
+      "runner_up_interface": 0,
+      "squared_threshold_gap": 0.7626234736801798,
+      "threshold_screening_uncertainty": 1.8609009236269083e-13,
+      "squared_threshold_uncertainties": [
+        3.6378107240037546e-13,
+        3.6377419698415687e-13,
+        5.456630317916172e-13
+      ],
+      "strict_predictions": [
+        {
+          "amplitude": 1.4514647035072534,
+          "factor": 0.9825929938547953,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.151828331955112,
+          "active_logfactor_slope": 0.9999706636123274,
+          "relative_offset": -0.01
+        },
+        {
+          "amplitude": 1.4807872227700263,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14058765408426105,
+          "active_logfactor_slope": 0.9826929909550925,
+          "relative_offset": 0.01
+        },
+        {
+          "amplitude": 1.4646598371755013,
+          "factor": 0.9982514259627396,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15200814623830547,
+          "active_logfactor_slope": 0.999970196142581,
+          "relative_offset": -0.001
+        },
+        {
+          "amplitude": 1.4675920891017786,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1508709781991284,
+          "active_logfactor_slope": 0.9982229829824203,
+          "relative_offset": 0.001
+        }
+      ],
+      "outer_log_FD_predictions": [
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4500139642942478,
+          "factor": 0.9808800744922573,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518083132421682,
+          "active_logfactor_slope": 0.9999707147501978
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4529168941850839,
+          "factor": 0.9843093426599068,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518483208705158,
+          "active_logfactor_slope": 0.9999706123720851
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4510293294055818,
+          "factor": 0.982078758266628,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15182232947118096,
+          "active_logfactor_slope": 0.9999706789644284
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4519002082407495,
+          "factor": 0.9831075380927005,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15183433175726416,
+          "active_logfactor_slope": 0.9999706482510131
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4793071756941314,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14172966248578794,
+          "active_logfactor_slope": 0.9844176649197313
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4822687506332672,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.13944736590926404,
+          "active_logfactor_slope": 0.9809709148959554
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4803430532319573,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14093007590780174,
+          "active_logfactor_slope": 0.983210120253962
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4812315255789463,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14024538708112194,
+          "active_logfactor_slope": 0.9821760954677391
+        }
+      ],
+      "refined_frozen_initial_demand": [
+        {
+          "steps": 256,
+          "dt_seconds": 14.0625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.03117567399849841,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 512,
+          "dt_seconds": 7.03125,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.015587837908274779,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 1024,
+          "dt_seconds": 3.515625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.007793919181393814,
+          "funded_at_zero_shear": true
+        }
+      ]
+    },
+    {
+      "column": [
+        0,
+        1
+      ],
+      "old_bank_J_kg": [
+        2e-06,
+        3e-06,
+        5e-06
+      ],
+      "full_nominal_work_J_kg": [
+        1.3032443151743708e-05,
+        1.9549530153203746e-05,
+        3.990367594986355e-05
+      ],
+      "unit_amplitude_source_W_kg": [
+        2.209649880094778e-09,
+        3.314684200105569e-09,
+        4.5105146527742536e-09
+      ],
+      "squared_amplitude_thresholds": [
+        1.3869018661090247,
+        1.3868867836872214,
+        2.1495253397892045
+      ],
+      "critical_amplitude": 1.4661259631386399,
+      "active_interface": 2,
+      "runner_up_interface": 0,
+      "squared_threshold_gap": 0.7626234736801798,
+      "threshold_screening_uncertainty": 1.8609009236269083e-13,
+      "squared_threshold_uncertainties": [
+        3.6378107240037546e-13,
+        3.6377419698415687e-13,
+        5.456630317916172e-13
+      ],
+      "strict_predictions": [
+        {
+          "amplitude": 1.4514647035072534,
+          "factor": 0.9825929938547953,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.151828331955112,
+          "active_logfactor_slope": 0.9999706636123274,
+          "relative_offset": -0.01
+        },
+        {
+          "amplitude": 1.4807872227700263,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14058765408426105,
+          "active_logfactor_slope": 0.9826929909550925,
+          "relative_offset": 0.01
+        },
+        {
+          "amplitude": 1.4646598371755013,
+          "factor": 0.9982514259627396,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15200814623830547,
+          "active_logfactor_slope": 0.999970196142581,
+          "relative_offset": -0.001
+        },
+        {
+          "amplitude": 1.4675920891017786,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1508709781991284,
+          "active_logfactor_slope": 0.9982229829824203,
+          "relative_offset": 0.001
+        }
+      ],
+      "outer_log_FD_predictions": [
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4500139642942478,
+          "factor": 0.9808800744922573,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518083132421682,
+          "active_logfactor_slope": 0.9999707147501978
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4529168941850839,
+          "factor": 0.9843093426599068,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518483208705158,
+          "active_logfactor_slope": 0.9999706123720851
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4510293294055818,
+          "factor": 0.982078758266628,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15182232947118096,
+          "active_logfactor_slope": 0.9999706789644284
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4519002082407495,
+          "factor": 0.9831075380927005,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15183433175726416,
+          "active_logfactor_slope": 0.9999706482510131
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4793071756941314,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14172966248578794,
+          "active_logfactor_slope": 0.9844176649197313
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4822687506332672,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.13944736590926404,
+          "active_logfactor_slope": 0.9809709148959554
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4803430532319573,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14093007590780174,
+          "active_logfactor_slope": 0.983210120253962
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4812315255789463,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14024538708112194,
+          "active_logfactor_slope": 0.9821760954677391
+        }
+      ],
+      "refined_frozen_initial_demand": [
+        {
+          "steps": 256,
+          "dt_seconds": 14.0625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.03117567399849841,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 512,
+          "dt_seconds": 7.03125,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.015587837908274779,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 1024,
+          "dt_seconds": 3.515625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.007793919181393814,
+          "funded_at_zero_shear": true
+        }
+      ]
+    },
+    {
+      "column": [
+        1,
+        0
+      ],
+      "old_bank_J_kg": [
+        2e-06,
+        3e-06,
+        5e-06
+      ],
+      "full_nominal_work_J_kg": [
+        1.3032443151743708e-05,
+        1.9549530153203746e-05,
+        3.990367594986355e-05
+      ],
+      "unit_amplitude_source_W_kg": [
+        2.209649880094778e-09,
+        3.314684200105569e-09,
+        4.5105146527742536e-09
+      ],
+      "squared_amplitude_thresholds": [
+        1.3869018661090247,
+        1.3868867836872214,
+        2.1495253397892045
+      ],
+      "critical_amplitude": 1.4661259631386399,
+      "active_interface": 2,
+      "runner_up_interface": 0,
+      "squared_threshold_gap": 0.7626234736801798,
+      "threshold_screening_uncertainty": 1.8609009236269083e-13,
+      "squared_threshold_uncertainties": [
+        3.6378107240037546e-13,
+        3.6377419698415687e-13,
+        5.456630317916172e-13
+      ],
+      "strict_predictions": [
+        {
+          "amplitude": 1.4514647035072534,
+          "factor": 0.9825929938547953,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.151828331955112,
+          "active_logfactor_slope": 0.9999706636123274,
+          "relative_offset": -0.01
+        },
+        {
+          "amplitude": 1.4807872227700263,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14058765408426105,
+          "active_logfactor_slope": 0.9826929909550925,
+          "relative_offset": 0.01
+        },
+        {
+          "amplitude": 1.4646598371755013,
+          "factor": 0.9982514259627396,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15200814623830547,
+          "active_logfactor_slope": 0.999970196142581,
+          "relative_offset": -0.001
+        },
+        {
+          "amplitude": 1.4675920891017786,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1508709781991284,
+          "active_logfactor_slope": 0.9982229829824203,
+          "relative_offset": 0.001
+        }
+      ],
+      "outer_log_FD_predictions": [
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4500139642942478,
+          "factor": 0.9808800744922573,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518083132421682,
+          "active_logfactor_slope": 0.9999707147501978
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4529168941850839,
+          "factor": 0.9843093426599068,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518483208705158,
+          "active_logfactor_slope": 0.9999706123720851
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4510293294055818,
+          "factor": 0.982078758266628,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15182232947118096,
+          "active_logfactor_slope": 0.9999706789644284
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4519002082407495,
+          "factor": 0.9831075380927005,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15183433175726416,
+          "active_logfactor_slope": 0.9999706482510131
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4793071756941314,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14172966248578794,
+          "active_logfactor_slope": 0.9844176649197313
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4822687506332672,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.13944736590926404,
+          "active_logfactor_slope": 0.9809709148959554
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4803430532319573,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14093007590780174,
+          "active_logfactor_slope": 0.983210120253962
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4812315255789463,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14024538708112194,
+          "active_logfactor_slope": 0.9821760954677391
+        }
+      ],
+      "refined_frozen_initial_demand": [
+        {
+          "steps": 256,
+          "dt_seconds": 14.0625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.03117567399849841,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 512,
+          "dt_seconds": 7.03125,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.015587837908274779,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 1024,
+          "dt_seconds": 3.515625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.007793919181393814,
+          "funded_at_zero_shear": true
+        }
+      ]
+    },
+    {
+      "column": [
+        1,
+        1
+      ],
+      "old_bank_J_kg": [
+        2e-06,
+        3e-06,
+        5e-06
+      ],
+      "full_nominal_work_J_kg": [
+        1.3032443151743708e-05,
+        1.9549530153203746e-05,
+        3.990367594986355e-05
+      ],
+      "unit_amplitude_source_W_kg": [
+        2.209649880094778e-09,
+        3.314684200105569e-09,
+        4.5105146527742536e-09
+      ],
+      "squared_amplitude_thresholds": [
+        1.3869018661090247,
+        1.3868867836872214,
+        2.1495253397892045
+      ],
+      "critical_amplitude": 1.4661259631386399,
+      "active_interface": 2,
+      "runner_up_interface": 0,
+      "squared_threshold_gap": 0.7626234736801798,
+      "threshold_screening_uncertainty": 1.8609009236269083e-13,
+      "squared_threshold_uncertainties": [
+        3.6378107240037546e-13,
+        3.6377419698415687e-13,
+        5.456630317916172e-13
+      ],
+      "strict_predictions": [
+        {
+          "amplitude": 1.4514647035072534,
+          "factor": 0.9825929938547953,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.151828331955112,
+          "active_logfactor_slope": 0.9999706636123274,
+          "relative_offset": -0.01
+        },
+        {
+          "amplitude": 1.4807872227700263,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14058765408426105,
+          "active_logfactor_slope": 0.9826929909550925,
+          "relative_offset": 0.01
+        },
+        {
+          "amplitude": 1.4646598371755013,
+          "factor": 0.9982514259627396,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15200814623830547,
+          "active_logfactor_slope": 0.999970196142581,
+          "relative_offset": -0.001
+        },
+        {
+          "amplitude": 1.4675920891017786,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1508709781991284,
+          "active_logfactor_slope": 0.9982229829824203,
+          "relative_offset": 0.001
+        }
+      ],
+      "outer_log_FD_predictions": [
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4500139642942478,
+          "factor": 0.9808800744922573,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518083132421682,
+          "active_logfactor_slope": 0.9999707147501978
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4529168941850839,
+          "factor": 0.9843093426599068,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.1518483208705158,
+          "active_logfactor_slope": 0.9999706123720851
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4510293294055818,
+          "factor": 0.982078758266628,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15182232947118096,
+          "active_logfactor_slope": 0.9999706789644284
+        },
+        {
+          "outer_offset": -0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4519002082407495,
+          "factor": 0.9831075380927005,
+          "funded": false,
+          "active_interface": 2,
+          "active_gap_normalized": 0.15183433175726416,
+          "active_logfactor_slope": 0.9999706482510131
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.001,
+          "amplitude": 1.4793071756941314,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14172966248578794,
+          "active_logfactor_slope": 0.9844176649197313
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.001,
+          "amplitude": 1.4822687506332672,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.13944736590926404,
+          "active_logfactor_slope": 0.9809709148959554
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": -0.0003,
+          "amplitude": 1.4803430532319573,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14093007590780174,
+          "active_logfactor_slope": 0.983210120253962
+        },
+        {
+          "outer_offset": 0.01,
+          "log_delta": 0.0003,
+          "amplitude": 1.4812315255789463,
+          "factor": 1.0,
+          "funded": true,
+          "active_interface": 2,
+          "active_gap_normalized": 0.14024538708112194,
+          "active_logfactor_slope": 0.9821760954677391
+        }
+      ],
+      "refined_frozen_initial_demand": [
+        {
+          "steps": 256,
+          "dt_seconds": 14.0625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.03117567399849841,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 512,
+          "dt_seconds": 7.03125,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.015587837908274779,
+          "funded_at_zero_shear": true
+        },
+        {
+          "steps": 1024,
+          "dt_seconds": 3.515625,
+          "maximum_unsheared_nominal_work_to_bank_ratio": 0.007793919181393814,
+          "funded_at_zero_shear": true
+        }
+      ]
+    }
+  ],
+  "model_steps": 0,
+  "native_kernel_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "physical_transition_claim": false,
+  "seconds": 0.3334637189982459,
+  "critical_amplitude": 1.4661259631386399,
+  "source_assumptions": [
+    "Fixed positive oldTKE and stable linearEOS T/S; fixed Prandtl1 and original old-state nominal coefficients.",
+    "Zero horizontal bank transport, no imposed wind/Coriolis, homogeneous column shear and native implicit friction.",
+    "Momentum friction is linear in initial shear amplitude and physical new-gradient production is quadratic; numerical BE damping is not available bank production.",
+    "Four identical horizontal columns have tied global thresholds; uniqueness is only among consuming vertical interfaces inside each independent column."
+  ],
+  "discrete_boundary_campaign_admitted": true,
+  "admission": "Admit the frozen four ordinary amplitude checks for the preserved3600sdiscrete map only. Before any AD, independently verify actual native branch labels, active-interface gaps, stable finite states and unchanged physical energy/positivity gates. Outer strict-branch products follow only after those gates. Root must separately admit native execution and freeze its producer/spec/guard.",
+  "budget_for_separate_native_campaign": {
+    "maximum_native_evaluations": 16,
+    "maximum_AD_calls": 4,
+    "maximum_column_TS_pairs": 4096,
+    "timeout_seconds": 120,
+    "process_memory_mib": 2000,
+    "reserve_mib": 1500
+  },
+  "claim_limits": "The hourly PE/heat partition is temporally inadequate; this boundary is a discrete constrained-policy transition, not a physical turbulence threshold. No derivative is claimed at the crossing, no refined-map kink is forced, and no production/global/closure adoption or whole-goal completion follows.",
+  "uncertainty_scope": "The500eps allowances and double/extended comparison resolve this separated fixture numerically but are not rigorous interval bounds. New native checks remain decisive; do not move the predicted threshold after observing their outcomes."
+}

@@ -1,0 +1,42 @@
+"""Four original native circulation perturbations with complete state captures."""
+import os
+os.sched_setaffinity(0,sorted(os.sched_getaffinity(0))[:4]);os.environ['JAX_PLATFORMS']='cpu'
+from pathlib import Path
+import ast,copy,hashlib,json,time,traceback,zipfile,subprocess,sys
+from benchmarks.ad_demos.baseline import configure
+configure('cpu')
+import jax
+import jax.numpy as jnp
+import numpy as np
+from benchmarks.ad_demos.provenance import collect
+from native_midpoint_background_contribution_probe_v4 import install
+from native_capped_full_simulation_v4 import simulation
+from veros.core import utilities
+B=Path(__file__).resolve().parent;SP=B/'native-symmetric-horizon-finite-v1-specification.json';SPEC=json.loads(SP.read_text());OUT=B/'native-symmetric-horizon-finite-v1-cpu';OUT.mkdir(exist_ok=False);START=time.perf_counter();report=dict(status='running',stage='admission',checks=[],native_evaluations=0,operator_evaluations=0,AD_calls=0,snapshot_bytes=0,timing=dict(snapshot_seconds=0.),cases=[])
+def ref(p):p=Path(p).resolve();return dict(path=str(p),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+def checked(v):assert ref(v['path'])==v;return Path(v['path'])
+def read(v):
+ with np.load(checked(v),allow_pickle=False) as z:return {n:z[n] for n in z.files}
+def save():report['seconds']=time.perf_counter()-START;(OUT/'result.json').write_text(json.dumps(report,indent=2)+'\n')
+def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name
+
+report.update(producer=ref(__file__),specification=ref(SP));save()
+try:
+ checked(SPEC['producer']);baseline=json.loads(checked(SPEC['native_primal']).read_text());audit=json.loads(checked(SPEC['reverse_verification']).read_text());check(audit['complete_cotangents_finite'] and audit['replay_bitwise_exact'],'physical native adjoint/forward and complete replay verified');source=json.loads(checked(SPEC['source_specification']).read_text());original=json.loads(checked(source['native_configuration']).read_text());a=read(original['cases'][0]['initial']);base=read(source['unperturbed_initial']);s=dict(baseline['settings'],AB_eps=.1)
+ for item in SPEC['sources']:checked(item)
+ for item,names in [(source['fixture_helper'],{'fixture','stratification'}),(SPEC['carry_helper'],{'snapshot','restore'})]:
+  p=checked(item);nodes=[n for n in ast.parse(p.read_text()).body if isinstance(n,ast.FunctionDef) and n.name in names];assert len(nodes)==len(names);exec(compile(ast.Module(body=nodes,type_ignores=[]),str(p),'exec'),globals())
+ data=fixture(a,base,64,1.,s);initial=dict(temp=data['temp'],salt=data['salt'],u=data['u'],w=data['w'],tke=data['energy'],bank=data['bank'],forcing=data['forcing']);policy=install();model=simulation(initial=initial,dt_seconds=s['dt_mom']);prepared=model.prepare_integrator(record_diagnostics=(),checkpoint=True);report.update(settings=dict(model.state.settings.items()),carry_schema=baseline['carry_schema'],policy={n:v for n,v in policy.items() if not callable(v)},provenance=collect(dict(setup='native_symmetric_horizon_finite_v1',device='cpu'),source_directory=OUT/'sources'),cases=[]);check(all(value==baseline['settings'][n] for n,value in report['settings'].items() if n!='AB_eps') and report['settings']['AB_eps']==.1,'original post-startup physical settings')
+ for name in ('runtime','versions','native_extensions','cpu_affinity'):check(report['provenance'][name]==baseline['provenance'][name],'same runtime '+name)
+ product=json.loads(checked(SPEC['continued_JVP']).read_text());check(product['coherent_cumulative_circulation_JVP_staged_checks_verified'],'cumulative tangent and active constraint prerequisite');audit_template=json.loads(checked(SPEC['audit_template']).read_text())
+ for index,prefix in enumerate(SPEC['prefix_points']):
+  raw=json.loads(checked(prefix['native']).read_text());prefix_audit=json.loads(checked(prefix['physical_audit']).read_text());check(prefix_audit['complete_native_capped_primal_verified'] and raw['control']==prefix['control'],'accepted actual finite-control prefix');current=restore(raw['endpoint'],prepared.pack(model.state),report['carry_schema']);case=dict(control=prefix['control'],epsilon=prefix['epsilon'],sign=prefix['sign'],prefix_native=prefix['native'],prefix_audit=prefix['physical_audit'],steps=[],cumulative_mixwork_J=prefix_audit['mixing_work_J']);report['cases'].append(case);save()
+  for interval in (2,3):
+   label='case-'+str(index)+'-interval-'+str(interval);initial_ref,schema=snapshot(OUT/(label+'-initial.npz'),current);incoming=read(initial_ref);previous=read(raw['endpoint'] if interval==2 else case['steps'][-1]['endpoint']);check(schema==report['carry_schema'] and incoming.keys()==previous.keys() and all(np.array_equal(incoming[n],previous[n]) for n in previous),'complete176-field nonlinear finite prefix/state/history preserved');prepared.install(current,model.state);q=np.asarray(policy['transport_generator'](model.state));report['operator_evaluations']+=1;p=OUT/(label+'-incoming-generator.npz');np.savez_compressed(p,generator=q);report.update(stage='native-'+label,native_evaluations=report['native_evaluations']+1);save();check(report['native_evaluations']<=8,'eight finite continuation intervals maximum');final,_=prepared.step(current);jax.block_until_ready(final);endpoint_ref,schema=snapshot(OUT/(label+'-endpoint.npz'),final);prepared.check_status(final);point=read(endpoint_ref);stats={n:float(point['research_capped_'+n]) for n in ('root_residual','RK_status','RK_accepted','RK_rejected','minimum_stage_energy')};child=dict(status='measured',producer=ref(__file__),specification=ref(SP),control=prefix['control'],epsilon=prefix['epsilon'],sign=prefix['sign'],interval=interval,settings=report['settings'],carry_schema=report['carry_schema'],initial=initial_ref,endpoint=endpoint_ref,transport_generator=ref(p),component_statistics=stats,native_evaluations=1,AD_calls=0);cp=OUT/(label+'-report.json');cp.write_text(json.dumps(child,indent=2)+'\n');entry=dict(interval=interval,native=ref(cp),initial=initial_ref,endpoint=endpoint_ref);case['steps'].append(entry);save();check(schema==report['carry_schema'] and all(np.isfinite(point[n]).all() for n in point),'complete finite continued finite-control endpoint');check(stats['root_residual']<=1e-13 and stats['RK_status']==0 and stats['minimum_stage_energy']>=0 and np.all(point['tke'][2:-2,2:-2,:,int(point['tau'])]>=0) and np.all(point['research_background_energy']>=0),'original native root/RK/strict nonnegative stores');check(float(point['time'])==interval*s['dt_mom'],'same coherent finite-control horizon')
+   audit_spec=dict(audit_template,native=ref(cp),question='Does the actual signed finite-control trajectory retain original physical criteria through the first active funding constraint?');asp=OUT/(label+'-audit-specification.json');asp.write_text(json.dumps(audit_spec,indent=2)+'\n');ao=OUT/(label+'-audit');report.update(stage='independent-'+label);save();completed=subprocess.run([sys.executable,checked(audit_spec['producer']),str(asp),str(ao)],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True);(OUT/(label+'-audit.log')).write_text(completed.stdout);audit=json.loads((ao/'result.json').read_text());entry.update(audit=ref(ao/'result.json'),audit_specification=ref(asp));save();check(completed.returncode==0 and audit['status']=='verified','independent original finite-control physical criteria');entry.update(mixing_work_J=audit['mixing_work_J'],background_limited_columns=audit['background_limited_columns']);case['cumulative_mixwork_J']=float(np.longdouble(case['cumulative_mixwork_J'])+np.longdouble(audit['mixing_work_J']));current=final;save()
+  check(float(current.variables.time)==SPEC['horizon_seconds'],'original full finite-control horizon')
+ check(report['native_evaluations']==8 and report['AD_calls']==0,'eight actual finite intervals and no AD');report.update(status='measured',stage='complete',scope='Four original signed circulation inputs, each accepted first interval reused exactly and two new native intervals carried without reset to2.63671875s. All176fields/nativeincomingoperators and independent physical audits captured. Full cumulative FD/Taylor/useful prediction await saved verification; no reverse/replay/numerical-accuracy or longer/control-class claim.');save()
+except Exception:report.update(status='failed',error=traceback.format_exc())
+finally:save()
+print(json.dumps({k:report.get(k) for k in ('status','stage','native_evaluations','seconds','error')}))
+if report['status']!='measured':raise SystemExit(1)

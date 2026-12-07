@@ -1,0 +1,57 @@
+{
+  "status": "specified",
+  "question": "Do sampled horizontal-sign abs-taper or K11/K22 maximum-arm predicates change in three complete input frames of the failed annual tiny pair?",
+  "hypothesis": "The prior360step neutral study excluded vertical-stability and horizontal-nonzero changes but omitted signs and maximum arms. An actual tiny-pair change at archived defect-onset inputs could justify targeted localization.",
+  "competing_explanation": "The omitted active sets also agree at the sampled inputs, leaving only an explicitly limited exclusion.",
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "prior_activity": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-verification.json",
+    "sha256": "05c37e5141617f6bd01089f2bafaccf48d0aaa08e7754e7ababbf71a172b8915"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_sampled_branches.py",
+    "sha256": "5e599d8319db1b3d71b0682d3d6e149485d0577e519cbe5499c65ddd57def9b2"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_sampled_branches_guard.py",
+    "sha256": "76330bcd4d292693a8f2957dbdf3fd78b67dab2e8a95f1b21ed9b12e842442da"
+  },
+  "frames": [
+    1,
+    14,
+    250
+  ],
+  "labels": [
+    "baseline",
+    "plus",
+    "minus"
+  ],
+  "epsilon": 1e-06,
+  "method": "Exact primary GSW and neutral source with decorators/imports stripped; source-neutral AST captures16 slope operands and8 maximum operands/masks per evaluation; restoring captures is AST-identical to original. NumPy64 only, archived actual input states/parameters, no model/AD/client calls.",
+  "input_dependencies": "Source hashes match both local and original annual parent; all3 complete input archive hashes checked. Use only variables accessed by original neutral kernel to bound RAM.",
+  "archive": "Pack horizontal positive/negative/zero, stable, effective slope positive/negative, wet masks, maximum tapered/floor/tie arms and their wet masks, with call-shape metadata. Retain every changed or unchanged predicate and coefficient difference.",
+  "native_identity": "No identity with compiled native intermediates is asserted. This covers three sampled source reconstructions, not all annual steps.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "source_neutral_evaluations": 9,
+    "model_steps": 0,
+    "AD_calls": 0
+  },
+  "stopping_rule": "Run serially only after passage guard is terminal and no overlapping artifact Python workers remain. Stop source/input/nonfinite/shape mismatch or resource cap. Preserve all failures; no noisy fit, tolerance change, physical adoption or annual promotion.",
+  "prior_driver_failure": {
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-initial-attempt-guard.json",
+      "sha256": "ac1bb52a815b60e4f0ad96aaa7a09421b41d2ec2d7fb3ccbe1617d989dd26f37"
+    },
+    "producer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-initial-attempt/producer.py",
+      "sha256": "2101a34ce41bbcba173e67a72a4ad3131903de6c49f3db58b978b60ef32586b3"
+    },
+    "scope": "Zero neutral evaluations: source AST mentions hfacU/V only in inactive partial-cell branches, absent from nonpartial native allocation. Correct input inventory omits those absent attributes under asserted enable_partial_cells=False; equations and criteria unchanged."
+  }
+}

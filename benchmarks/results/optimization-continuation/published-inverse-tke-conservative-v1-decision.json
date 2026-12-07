@@ -1,0 +1,21 @@
+{
+  "status": "verified_conservative_frozen_recipient_switch",
+  "local_tke_without_recipient_j_per_kg": 6.317425218936366e-08,
+  "fixed_state_jump_at_zero_j_per_kg": 9.126108630230325e-06,
+  "fractional_change_in_remaining_rate": 0.00020673861763926993,
+  "recipient_volume_fraction": 0.00020669588561760563,
+  "fixed_stage_existing_bounded_local_transfer_cap_j_per_kg": 6.684482578951497e-12,
+  "local_jump_to_bounded_transfer_cap": 1365267.7709067815,
+  "activation_threshold_j_per_kg": 4.249513416806986e-06,
+  "scope": "The conservative switch freezes all other recipient decisions, the global work, the native column coefficients and the other source terms. The alternative-law bound applies only to a single local allocation, without its changed global distribution or other update terms.",
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "producer_sha256": "9fc13694dbdf3bce906527271535023e8f37a37768b8539c868e7263744c93a5",
+  "sources": {
+    "published-inverse-tke-source-v1-specification.json": "327acc018356dcea49bc84ed57d440754c435a09e3a0c08092fdf0fd8cfdb587",
+    "published-inverse-tke-source-v1/result.json": "6d0f64f2aa5b680474494d76c9a758bcbc4920140966d86df06dd151df02e6cb",
+    "published-inverse-tke-source-v1-guard.json": "f6d03d04df44a637511ce4d95d558c3ac6a5f53ecc9e7d12de3b3edaa24f8cc6",
+    "published-inverse-tke-source-v1-decision.json": "8154663df325c34766e032379dedc1e91cec17784ca7027b8498442a33294655"
+  },
+  "allocation_source_sha256": "78858955a270abfd636ca48c073621fb63fb99b45f143b5ac37530a528c109ac"
+}

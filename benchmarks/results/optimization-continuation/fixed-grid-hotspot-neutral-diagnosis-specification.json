@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "question": "Does the Southern day15 neutral coefficient discrepancy arise from smooth local orientation curvature along the native incoming tangent or from upstream finite input departures?",
+  "repository": "/home/dion/codes/veros",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu/result.json",
+    "sha256": "60f156f53353d210c9b7e2be5754b052d2ee858968a8d23bd07b9eaedf5f64db"
+  },
+  "original_grid": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "observer_split": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-observer-secant-split.json",
+    "sha256": "ab8285339fcac9a65f0b54ef15126afe767c50908941857c9e9f9cb9670e906e"
+  },
+  "eos_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "eos_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "numerical_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/diffusion.py",
+      "sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "manifest_extensions": {
+    "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+    "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+    "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_hotspot_neutral_diagnosis.py",
+    "sha256": "d4434b368b158da2b96203d5628d04d25a6ada0c92b602ecdf43671644eb1e8f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_hotspot_neutral_diagnosis_guard.py",
+    "sha256": "2db737f1164dd8c77717c56282aef7eb478cf79bdefcf5cf8a984ba96d882cb7"
+  },
+  "column_index": [
+    80,
+    12
+  ],
+  "day": 15,
+  "epsilon": 0.001,
+  "iso_slopec": 0.001,
+  "iso_dslope": 0.004,
+  "complex_amplitude": 1e-30,
+  "primal_rtol": 1e-10,
+  "primal_atol": 1e-09,
+  "product_rtol": 1e-05,
+  "product_atol": 1e-09,
+  "split_atol": 1e-12,
+  "analysis": {
+    "phase": "Require global bitwise oldslot T/S versus dailyincoming for baseline/plus/minus, then select the same oldslot from captured native tangent. Masks are fixed and tangent masks must vanish. Nondifferentiable boolean masks are absent from floating tangent archive and supplied as exact zero tangents.",
+    "coefficient": "All14 internal faces of Southern column,8native bottom tensor quadratures perface; local EOS derivatives retain full T/S/pressure derivative. Scalar complex derivative freezes baseline stable and slope sign, compares with saved K33/Ai native products at original tolerances.",
+    "finite": "Evaluate actual inputs \u00b1 and algebraic baseline\u00b1eps*native tangent with LIVE finite branches. C_actual\u2212DFtangent=(C_actual\u2212C_linear_inputs)+(C_linear_inputs\u2212DFtangent). First term is upstream finite input departure propagated nonlinearly; second is local finite map curvature along native tangent. Exactly one original ocean perturbation scale reused; no timestep or new ocean control run.",
+    "flux": "Rebuild true incoming explicit K31/K32 vertical T/S flux from8Ai lanes. Independent carried native tensors and native tangent reconstruct flux primal/product for parity. Saved dtemp_iso/dsalt_iso and endpoint outputs are reported separately. Implicit K33 flux is not mislabeled from endpoint gradients.",
+    "conditioning": "Report thermal/haline gradient terms, cancellation ratio, actual/linear gradients, stable masks, slopes,tanh taper,linear predicted v-zero delta and epsilon relative tangent excursion. These conditional linear estimates are not certified global differentiability radii."
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "new_AD_calls": 0,
+    "GPU_calls": 0,
+    "local_algebra_evaluations": 6,
+    "complex_coefficient_products": 1,
+    "device": "CPU NumPy only; no JAX import"
+  },
+  "scope": "Saved conditional fixed-convection hotspot diagnostic. Local product agreement can support a curvature explanation; finite mismatch alone cannot establish a wrong native derivative. No causal global attribution, model ablation, physical adoption, fit or original admission promotion. Earlier incorrect input-tangent-unavailability claims are explicitly superseded; prior failed evidence remains preserved.",
+  "stopping_rule": "Source/spec inspection then explicit root serial CPU admission. Stop and preserve partial output on original139hash/manifest/oldslot/nativevalue/nativeproduct/finite/split/resource failure. No extra ocean or AD calls are admitted."
+}

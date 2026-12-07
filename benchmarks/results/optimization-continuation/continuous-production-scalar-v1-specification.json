@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "question": "Does an implementable continuous-production endpoint/mean match an independent exact linear system, including zero-source and small-rate limits?",
+  "saved_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-primal-v1-cpu/result.json",
+    "sha256": "bca12b6b84027986c3ee114ba4e17f496fc3ea2c7cd73d99a603a0d134bd4728"
+  },
+  "failed_clock": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-clock-v1.json",
+    "sha256": "d35178629f4614469002d7ee1a4cb1203610ad233a2dcd64ccee9255f7d07e52"
+  },
+  "normalization": "The primitive returns energy units. For uncapped incoming coefficient proportional to E, active mean viscosity and tracer diffusivity share meanE/Eold; the factor may exceed1with production. Inactive surface coefficients retain their incoming convention. The original source-ordered bounded multiplier and its failed temporal gates are unchanged.",
+  "explicit_cases": [
+    {
+      "label": "zero-loss",
+      "x": [
+        0.02,
+        0.003,
+        0.0,
+        14.0625
+      ]
+    },
+    {
+      "label": "zero-energy",
+      "x": [
+        0.0,
+        0.003,
+        0.01,
+        14.0625
+      ]
+    },
+    {
+      "label": "zero-source",
+      "x": [
+        0.02,
+        0.0,
+        0.007,
+        14.0625
+      ]
+    },
+    {
+      "label": "tiny-q",
+      "x": [
+        0.02,
+        0.001,
+        1e-14,
+        1.0
+      ]
+    },
+    {
+      "label": "below-series",
+      "x": [
+        0.02,
+        0.001,
+        0.0009999,
+        1.0
+      ]
+    },
+    {
+      "label": "above-series",
+      "x": [
+        0.02,
+        0.001,
+        0.0010001,
+        1.0
+      ]
+    },
+    {
+      "label": "stiff",
+      "x": [
+        0.02,
+        0.1,
+        100.0,
+        1.0
+      ]
+    },
+    {
+      "label": "very-stiff",
+      "x": [
+        0.02,
+        0.1,
+        10000.0,
+        1.0
+      ]
+    },
+    {
+      "label": "zero-time",
+      "x": [
+        0.02,
+        0.1,
+        0.01,
+        0.0
+      ]
+    },
+    {
+      "label": "constant",
+      "x": [
+        0.02,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "criteria": "Independent3x3matrix exponential for endpoint and mean, primalrtol1e-12/atol1e-14; independent Frechet derivativesrtol1e-9/atol1e-11; complete scalar transpose originalrtol1e-5/atol1e-9; energy identity<=500binary64eps, nonnegative energy. These scalar tests do not change any original native/temporal criterion.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "new_native_steps": 0,
+    "native_AD_calls": 0,
+    "maximum_scalar_cases": 14,
+    "maximum_scalar_AD_transforms": 28
+  },
+  "stopping": "Preserve first source/reference/limit/derivative/energy failure. Only passing primitive checks can admit a separately specified joint mean-coefficient column. No native binding, finer ladder, optimizer or physical adoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_scalar_v1.py",
+    "sha256": "bdecb20e80c58fec07622e1f80580bcf87c7d763010f773f7abb7abe235617a4"
+  },
+  "rule": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_rule_v1.py",
+    "sha256": "954185825fb70d4f766654d78bdacdaced990f4dde4e84e9b1c72bd03e7b9cc0"
+  }
+}

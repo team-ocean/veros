@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_geometry_native_product_diagnostic.py", line 25, in <module>
+    report = dict(status="running", producer=dict(path=str(Path(__file__).resolve()), sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()), provenance=collect(dict(device="cpu"), source_directory=root / "annual-geometry-native-product-diagnostic-sources"), probes=[])
+                                                                                                                                                                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/provenance.py", line 70, in collect
+    if config["setup"] == "global_4deg":
+       ~~~~~~^^^^^^^^^
+KeyError: 'setup'

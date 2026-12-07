@@ -1,0 +1,57 @@
+{
+  "status": "prepared_not_run",
+  "question": "Do the first four original wind profile groups at day 120 pass the unchanged finite-difference criterion at \u00b11e-6 using the independently verified extended pair?",
+  "hypothesis": "Extended-precision ordinary differences may resolve the weak wind signal relative to the native tangent where binary64 ordinary differences failed.",
+  "competing_explanation": "The original group discrepancy persists even with a wider ordinary reference, or arithmetic/branch/source comparability is insufficient for a claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day120_pair_1e6_v1.py",
+    "sha256": "fddd10d3dc542cc780814b0995eea9b923914a5992a38428d010393a7036e974"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day120_pair_1e6_v1_guard.py",
+    "sha256": "46c8fb6205d9d9dfc24559fd145991b9242b7bf19c66d72483fad0f520463f0a"
+  },
+  "verifications": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-prefix-saved-v1.json",
+      "sha256": "30c0f6e8435d45e9ab9f646f37433e76a446fcbb8d7917de1493ba2a4928fbc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-saved-v1.json",
+      "sha256": "5ebcdfcd0a1e70843f8f623ce28f11104d75a42bb5823fd395e7a858cb437d52"
+    }
+  ],
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-plus1-prefix-v1-cpu/result.json",
+      "sha256": "fb8300e5cb9a139f072b746ae05db844a28788f879e2f7edaf0b6c70c76b9a5d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/result.json",
+      "sha256": "a1ba33f2632269cd123236ca6dd86344aea7b18b537ff46b0f3aef2e141651f0"
+    }
+  ],
+  "native_product": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-controls-gpu/JVP-2.npz",
+    "sha256": "be9632d3821778016c2ee79120c6b5cc76f0995df28754ebb1b4d5d074ae296e"
+  },
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criterion": "Original profile-group whitened norm error <= 1e-8 + 0.002 times the native tangent group norm. Use original Cholesky and a longdouble forward solve; compare all four first-time groups. This is one scale and four of twelve annual groups, insufficient to pass the annual derivative/Taylor gate.",
+  "stopping": "Preserve every original and new failure. No automatic additional scale, full-year derivative acceptance or fitting follows.",
+  "adjacent_scale": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day120-pair-saved-v1.json",
+    "sha256": "e9d55a4758df9cbd7b4858a78dad9d04f342df1fbbdfc99f9ffd8fd035b58aa0"
+  }
+}

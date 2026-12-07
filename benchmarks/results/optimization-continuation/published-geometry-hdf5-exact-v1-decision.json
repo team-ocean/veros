@@ -1,0 +1,29 @@
+{
+  "status": "independently_verified_partial_cell_hdf5_restart_candidate",
+  "sources": {
+    "published-geometry-hdf5-exact-v1-specification.json": "63a152bb263438726a5c054cd806fe0f865f165051f72883cd29c5755509beb8",
+    "published-geometry-hdf5-exact-v1/native.json": "2516e5ef6b97591e19c67caef24e5ceaa9b65b3242c7fb64712b4c335daeb968",
+    "published-geometry-hdf5-exact-v1-guard.json": "da4af0c8d555712779ea02ee0ccf429856f06b207f490124f01e41181f95cdb9"
+  },
+  "verifier_sha256": "d19b1460b90dc76dd8a64c0079a1dd79c6e0fea6a9757a0980cd843c9179426f",
+  "exact_restored_geometry": [
+    "hfacT",
+    "hfacU",
+    "hfacV",
+    "ht",
+    "hu",
+    "hur",
+    "hv",
+    "hvr"
+  ],
+  "initial_omitted_mismatch_count": 50,
+  "day20_original_matching_fields": 63,
+  "day20_candidate_matching_fields": 137,
+  "hdf5_schema_changed": false,
+  "hdf5_sha256": "04f2e9ee54c74defbc08e26fc0f32ac276065142a609658b4987017ad2f6cfdd",
+  "new_ocean_steps": 10,
+  "new_ocean_products": 0,
+  "guarded_seconds": 72.31673142797081,
+  "verification_seconds": 0.10219263099133968,
+  "scope": "Standard restart reader with the patched geometry reconstruction on the original HDF5 file and published CUDA replay."
+}

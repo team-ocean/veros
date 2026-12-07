@@ -1,0 +1,34 @@
+{
+  "status": "frozen_before_run",
+  "question": "Reconstruct amplified first-step products, original finite differences and nine physical endpoints independently.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_preflight_saved_v1.py",
+    "sha256": "10ee1f0ecc55b05e62b5026a5e1ab2f83a5651d4149b30110d9957bc4aae49b4"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-preflight-v1-cpu/result.json",
+    "sha256": "7926240e71c87b0f75bfeaa04e3127895f4647a42384d112a5695d52eb870241"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-preflight-v1-cpu-guard.json",
+    "sha256": "60c27ba6e3032645bc39f7075821b4cca1b7e201062b212dc018b06b693e21ab"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-preflight-v1-specification.json",
+    "sha256": "fd8bf0337eff1d25d2f9b1d22c31cbe9f461bf96d5f782b6a33fb2b704a7117b"
+  },
+  "independent_solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Independent longdouble dense reconstruction of all nine saved physical endpoints, native tangent/adjoint algebra and original four-group finite-difference tolerances. Unsheared stable linear-EOS fixture only; no native rerun, global uniqueness, full temporal convergence or production support."
+}

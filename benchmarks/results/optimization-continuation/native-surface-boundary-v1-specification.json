@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_surface_boundary_v1.py",
+    "sha256": "c153f3b5baa0be3eb57f3a7a9939a7fc0bc5816cade8682406765eeaebbb5986"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/get_rho.py",
+      "sha256": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-work-funding-decision-v1.json",
+    "sha256": "1da14e53c91117fd111c264dcdc61dbc067d88d05ebd54de9cb5d43c97b4aaa2"
+  },
+  "question": "Does the native surface buoyancy-work diagnostic equal prescribed tracer boundary PE input rather than internal turbulent mixing work?",
+  "hypothesis": "At zero interior diffusivity, signed surface diagnostic integrates to exact linear-EOS boundary PE input and drives legacy TKE despite absent internal mixing.",
+  "alternative": "The surface term includes independent internal conversion not explained by prescribed tracer boundary input.",
+  "dt_seconds": 1800.0,
+  "alpha_tke": 1.0,
+  "momentum_diffusivity": 0.0002,
+  "trials": [
+    {
+      "label": "no-mixing-zero",
+      "tracer_diffusivity": 0.0,
+      "surface_temperature_flux": 0.0
+    },
+    {
+      "label": "no-mixing-heating",
+      "tracer_diffusivity": 0.0,
+      "surface_temperature_flux": 0.0001
+    },
+    {
+      "label": "no-mixing-cooling",
+      "tracer_diffusivity": 0.0,
+      "surface_temperature_flux": -0.0001
+    },
+    {
+      "label": "background-zero",
+      "tracer_diffusivity": 2e-05,
+      "surface_temperature_flux": 0.0
+    },
+    {
+      "label": "background-heating",
+      "tracer_diffusivity": 2e-05,
+      "surface_temperature_flux": 0.0001
+    },
+    {
+      "label": "background-cooling",
+      "tracer_diffusivity": 2e-05,
+      "surface_temperature_flux": -0.0001
+    }
+  ],
+  "physics": "Flat homogeneous 2x2x4 stable native linear-EOS column, zero incoming velocity/TKE, prescribed constant diffusivities. Native BE tracer mixing, endpoint EOS/work diagnostics and implicit TKE diffusion. No ocean integration, advection, shear, wind, salt forcing or dissipation from incoming TKE.",
+  "candidate": "Same tracer endpoint and interior diagnostic work, with surface P_diss_v removed only from the TKE source. Record the removed signed term as external PE input. This is a separate accounting candidate, not a fully funded background model.",
+  "observations": [
+    "Dense native tracer equation and surface inventory change",
+    "Linear-EOS exact PE change, internal mixing work and prescribed boundary PE input",
+    "Native versus dense legacy and interior-only TKE profiles and clipping",
+    "Exact zero-TKE candidate control without internal mixing; retained background deficit"
+  ],
+  "criteria": {
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "energy_roundoff_eps_multiplier": 500,
+    "negative_threshold": -1e-12
+  },
+  "independent_validation": "NumPy-only saved-state verifier using independent dense solves, analytic linear EOS and finite PE/inventory differences. Verify archived sources and every snapshot hash; no native functions or JAX.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "native_operator_calls": 37,
+    "full_model_steps": 0,
+    "AD_calls": 0,
+    "snapshot_bytes": 16777216
+  },
+  "stop_rule": "Stop on provenance, nonfinite field or call/storage/resource cap failure. Retain failed versions. No larger integration from this accounting test.",
+  "decision_rule": "If surface work matches boundary input and candidate excludes spurious pure-forcing TKE response, use explicit boundary PE bookkeeping in a separately specified finite background-bank pilot. Otherwise resolve the discrete identity before choosing a replacement.",
+  "scope": "Six isolated native column operator compositions. No full-carry trajectory, timestep-accuracy, derivative, nonlinear-EOS or global physical adoption claim."
+}

@@ -1,0 +1,10 @@
+..........F.                                                             [100%]
+=================================== FAILURES ===================================
+______ test_lateral_fluxes_conserve_are_self_adjoint_and_dissipate[True] _______
+test/wgrid_geometry_test.py:112: in test_lateral_fluxes_conserve_are_self_adjoint_and_dissipate
+    field[:2] = field[-4:-2]
+    ^^^^^^^^^
+E   ValueError: assignment destination is read-only
+=========================== short test summary info ============================
+FAILED test/wgrid_geometry_test.py::test_lateral_fluxes_conserve_are_self_adjoint_and_dissipate[True]
+1 failed, 11 passed in 9.76s

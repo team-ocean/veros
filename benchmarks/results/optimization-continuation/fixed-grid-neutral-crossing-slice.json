@@ -1,0 +1,2743 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_neutral_crossing_slice.py",
+    "sha256": "d7e2a1853189a7eccf5e7348907715196620b82bc6718ee84c7fbc1a56de20b9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-neutral-crossing-slice-specification.json",
+    "sha256": "4bb01e8adfbf6d44e5a201cdc9b224ce21ed7e8a267f41964b8434c3fdf81306"
+  },
+  "localized_study": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu/result.json",
+    "sha256": "60f156f53353d210c9b7e2be5754b052d2ee858968a8d23bd07b9eaedf5f64db"
+  },
+  "forcing_neutral_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-forcing-neutral-diagnosis.json",
+    "sha256": "67dc1f9a67f9b1d5038930daafb8a20c381628ce3ff35353e8b600154e2e97a8"
+  },
+  "point": {
+    "halo_inclusive_index": [
+      56,
+      31,
+      13
+    ],
+    "longitude_degrees": 218.0,
+    "latitude_degrees": 38.0,
+    "nominal_face_depth_m": 50.51480642641491,
+    "physical_region_areas_m2": [
+      0.0,
+      0.0
+    ]
+  },
+  "lanes": [
+    {
+      "direction": "x",
+      "neighbor": 0,
+      "vertical_quadrature": 0,
+      "samples": {
+        "baseline": {
+          "horizontal": -4.896358411936808e-07,
+          "vertical": 6.439707815976371e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030664318725480027,
+            "vertical_salinity_term": 0.003130828950707767,
+            "vertical_cancellation_ratio": 96.23512433096495,
+            "horizontal_temperature_term": -1.653486837096381e-07,
+            "horizontal_salinity_term": -3.2428715748404265e-07
+          }
+        },
+        "plus": {
+          "horizontal": -4.896516011959228e-07,
+          "vertical": 6.0444483379859786e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003073902651530802,
+            "vertical_salinity_term": 0.0031343471349106608,
+            "vertical_cancellation_ratio": 102.70994868838854,
+            "horizontal_temperature_term": -1.6510729951302596e-07,
+            "horizontal_salinity_term": -3.245443016828968e-07
+          }
+        },
+        "minus": {
+          "horizontal": -4.896193806781629e-07,
+          "vertical": 6.833141998091813e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030588486954357345,
+            "vertical_salinity_term": 0.0031271801154166517,
+            "vertical_cancellation_ratio": 90.52978574980503,
+            "horizontal_temperature_term": -1.6559388398866813e-07,
+            "horizontal_salinity_term": -3.2402549668949476e-07
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": 0.0,
+      "secant_critical_control_delta": 0.016330061066072796,
+      "secant_critical_coordinate": 0.0663300610660728,
+      "horizontal_at_secant_critical": -4.898989227049805e-07,
+      "vertical_even_curvature": -9.12647937474989e-09,
+      "horizontal_even_curvature": 3.5025663795895987e-13,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -6.833141998091813e-05,
+          "fixed_horizontal_at_secant_critical": -4.898989227049805e-07,
+          "values": {
+            "stable": true,
+            "slope": -0.007169453274083679,
+            "native_tanh_taper": 0.04374168106346382,
+            "stable_logistic_taper": 0.04374168106346385,
+            "Ai": -0.00031360393851437475,
+            "squared_slope_taper": 2.248368783747421e-06
+          }
+        },
+        {
+          "vertical": -6.833141998091813e-08,
+          "fixed_horizontal_at_secant_critical": -4.898989227049805e-07,
+          "values": {
+            "stable": true,
+            "slope": -7.169453274082631,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -6.833141998091812e-11,
+          "fixed_horizontal_at_secant_critical": -4.898989227049805e-07,
+          "values": {
+            "stable": true,
+            "slope": -7169.453273034463,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "direction": "x",
+      "neighbor": 1,
+      "vertical_quadrature": 0,
+      "samples": {
+        "baseline": {
+          "horizontal": -6.614966192219838e-07,
+          "vertical": 6.439707815976371e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030664318725480027,
+            "vertical_salinity_term": 0.003130828950707767,
+            "vertical_cancellation_ratio": 96.23512433096495,
+            "horizontal_temperature_term": -1.6334300568150164e-08,
+            "horizontal_salinity_term": -6.451623186538336e-07
+          }
+        },
+        "plus": {
+          "horizontal": -6.614301356512644e-07,
+          "vertical": 6.0444483379859786e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003073902651530802,
+            "vertical_salinity_term": 0.0031343471349106608,
+            "vertical_cancellation_ratio": 102.70994868838854,
+            "horizontal_temperature_term": -1.6317156745008686e-08,
+            "horizontal_salinity_term": -6.451129789062557e-07
+          }
+        },
+        "minus": {
+          "horizontal": -6.615637118123446e-07,
+          "vertical": 6.833141998091813e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030588486954357345,
+            "vertical_salinity_term": 0.0031271801154166517,
+            "vertical_cancellation_ratio": 90.52978574980503,
+            "horizontal_temperature_term": -1.6349739711248276e-08,
+            "horizontal_salinity_term": -6.452139721010964e-07
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": 0.0,
+      "secant_critical_control_delta": 0.016330061066072796,
+      "secant_critical_coordinate": 0.0663300610660728,
+      "horizontal_at_secant_critical": -6.604059657882782e-07,
+      "vertical_even_curvature": -9.12647937474989e-09,
+      "horizontal_even_curvature": -3.045098208104689e-13,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -6.833141998091813e-05,
+          "fixed_horizontal_at_secant_critical": -6.604059657882782e-07,
+          "values": {
+            "stable": true,
+            "slope": -0.009664748163768578,
+            "native_tanh_taper": 0.01296599818301758,
+            "stable_logistic_taper": 0.012965998183017607,
+            "Ai": -0.00012531310713074587,
+            "squared_slope_taper": 1.2111196220380112e-06
+          }
+        },
+        {
+          "vertical": -6.833141998091813e-08,
+          "fixed_horizontal_at_secant_critical": -6.604059657882782e-07,
+          "values": {
+            "stable": true,
+            "slope": -9.664748163767166,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -6.833141998091812e-11,
+          "fixed_horizontal_at_secant_critical": -6.604059657882782e-07,
+          "values": {
+            "stable": true,
+            "slope": -9664.748162354188,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "direction": "y",
+      "neighbor": 0,
+      "vertical_quadrature": 0,
+      "samples": {
+        "baseline": {
+          "horizontal": 1.9494453215780901e-07,
+          "vertical": 6.439707815976371e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 256.6643255412696,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030664318725480027,
+            "vertical_salinity_term": 0.003130828950707767,
+            "vertical_cancellation_ratio": 96.23512433096495,
+            "horizontal_temperature_term": 1.402224816124408e-06,
+            "horizontal_salinity_term": -1.2072802839665993e-06
+          }
+        },
+        "plus": {
+          "horizontal": 1.9505333243153423e-07,
+          "vertical": 6.0444483379859786e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 256.6643255412696,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003073902651530802,
+            "vertical_salinity_term": 0.0031343471349106608,
+            "vertical_cancellation_ratio": 102.70994868838854,
+            "horizontal_temperature_term": 1.4024287919905428e-06,
+            "horizontal_salinity_term": -1.2073754595590086e-06
+          }
+        },
+        "minus": {
+          "horizontal": 1.9483690113345951e-07,
+          "vertical": 6.833141998091813e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 256.6643255412696,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030588486954357345,
+            "vertical_salinity_term": 0.0031271801154166517,
+            "vertical_cancellation_ratio": 90.52978574980503,
+            "horizontal_temperature_term": 1.4020179818990577e-06,
+            "horizontal_salinity_term": -1.207181080765598e-06
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": 0.0,
+      "secant_critical_control_delta": 0.016330061066072796,
+      "secant_critical_coordinate": 0.0663300610660728,
+      "horizontal_at_secant_critical": 1.9671170031489375e-07,
+      "vertical_even_curvature": -9.12647937474989e-09,
+      "horizontal_even_curvature": 5.846246878582652e-13,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -6.833141998091813e-05,
+          "fixed_horizontal_at_secant_critical": 1.9671170031489375e-07,
+          "values": {
+            "stable": true,
+            "slope": 0.0028787884163658005,
+            "native_tanh_taper": 0.281022725947805,
+            "stable_logistic_taper": 0.281022725947805,
+            "Ai": 0.0008090049681940819,
+            "squared_slope_taper": 2.3289541312195054e-06
+          }
+        },
+        {
+          "vertical": -6.833141998091813e-08,
+          "fixed_horizontal_at_secant_critical": 1.9671170031489375e-07,
+          "values": {
+            "stable": true,
+            "slope": 2.8787884163653796,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -6.833141998091812e-11,
+          "fixed_horizontal_at_secant_critical": 1.9671170031489375e-07,
+          "values": {
+            "stable": true,
+            "slope": 2878.788415944503,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "direction": "y",
+      "neighbor": 1,
+      "vertical_quadrature": 0,
+      "samples": {
+        "baseline": {
+          "horizontal": 8.776241002572608e-07,
+          "vertical": 6.439707815976371e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 243.03108796827829,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030664318725480027,
+            "vertical_salinity_term": 0.003130828950707767,
+            "vertical_cancellation_ratio": 96.23512433096495,
+            "horizontal_temperature_term": 1.567360208184977e-06,
+            "horizontal_salinity_term": -6.897361079277162e-07
+          }
+        },
+        "plus": {
+          "horizontal": 8.775918676040475e-07,
+          "vertical": 6.0444483379859786e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 243.03108796827829,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003073902651530802,
+            "vertical_salinity_term": 0.0031343471349106608,
+            "vertical_cancellation_ratio": 102.70994868838854,
+            "horizontal_temperature_term": 1.567049009430312e-06,
+            "horizontal_salinity_term": -6.894571418262645e-07
+          }
+        },
+        "minus": {
+          "horizontal": 8.776562050043434e-07,
+          "vertical": 6.833141998091813e-05,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 243.03108796827829,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0030588486954357345,
+            "vertical_salinity_term": 0.0031271801154166517,
+            "vertical_cancellation_ratio": 90.52978574980503,
+            "horizontal_temperature_term": 1.5676748764118295e-06,
+            "horizontal_salinity_term": -6.900186714074863e-07
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": 0.0,
+      "secant_critical_control_delta": 0.016330061066072796,
+      "secant_critical_coordinate": 0.0663300610660728,
+      "horizontal_at_secant_critical": 8.770987834194282e-07,
+      "vertical_even_curvature": -9.12647937474989e-09,
+      "horizontal_even_curvature": -6.395306539539841e-14,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -6.833141998091813e-05,
+          "fixed_horizontal_at_secant_critical": 8.770987834194282e-07,
+          "values": {
+            "stable": true,
+            "slope": 0.01283595136270199,
+            "native_tanh_taper": 0.002683421258969809,
+            "stable_logistic_taper": 0.0026834212589698266,
+            "Ai": 3.444426476577701e-05,
+            "squared_slope_taper": 4.421249072575436e-07
+          }
+        },
+        {
+          "vertical": -6.833141998091813e-08,
+          "fixed_horizontal_at_secant_critical": 8.770987834194282e-07,
+          "values": {
+            "stable": true,
+            "slope": 12.835951362700113,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -6.833141998091812e-11,
+          "fixed_horizontal_at_secant_critical": 8.770987834194282e-07,
+          "values": {
+            "stable": true,
+            "slope": 12835.951360823508,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "direction": "x",
+      "neighbor": 0,
+      "vertical_quadrature": 1,
+      "samples": {
+        "baseline": {
+          "horizontal": -3.664876711805316e-07,
+          "vertical": 8.116830409734752e-07,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031265191746188514,
+            "vertical_salinity_term": 0.0031273308576598253,
+            "vertical_cancellation_ratio": 7704.793270997642,
+            "horizontal_temperature_term": -6.269742734419506e-08,
+            "horizontal_salinity_term": -3.0379024383633654e-07
+          }
+        },
+        "plus": {
+          "horizontal": -3.664519409390958e-07,
+          "vertical": -3.5128160345630592e-06,
+          "orientation": {
+            "stable": true,
+            "slope": -0.10431856873047887,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 3.669930680069362e-23,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": -0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031343444759079687,
+            "vertical_salinity_term": 0.0031308316598734048,
+            "vertical_cancellation_ratio": 1783.5195678156595,
+            "horizontal_temperature_term": -6.300036880021644e-08,
+            "horizontal_salinity_term": -3.0345157213887943e-07
+          }
+        },
+        "minus": {
+          "horizontal": -3.665243821598866e-07,
+          "vertical": 5.121698110233108e-06,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003118577968740252,
+            "vertical_salinity_term": 0.0031236996668504847,
+            "vertical_cancellation_ratio": 1218.7906239766942,
+            "horizontal_temperature_term": -6.238922366140712e-08,
+            "horizontal_salinity_term": -3.041351584984795e-07
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": -0.0,
+      "secant_critical_control_delta": 0.00018800896665683472,
+      "secant_critical_coordinate": 0.05018800896665684,
+      "horizontal_at_secant_critical": -3.664808613809995e-07,
+      "vertical_even_curvature": -7.242003138450623e-09,
+      "horizontal_even_curvature": -4.90368959588417e-13,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -5.121698110233108e-06,
+          "fixed_horizontal_at_secant_critical": -3.664808613809995e-07,
+          "values": {
+            "stable": true,
+            "slope": -0.07155456129848285,
+            "native_tanh_taper": 4.996003610813204e-16,
+            "stable_logistic_taper": 4.778280905728892e-16,
+            "Ai": -3.574868466173751e-17,
+            "squared_slope_taper": 2.5579814479684302e-18
+          }
+        },
+        {
+          "vertical": -5.1216981102331085e-09,
+          "fixed_horizontal_at_secant_critical": -3.664808613809995e-07,
+          "values": {
+            "stable": true,
+            "slope": -71.55456129834329,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -5.121698110233108e-12,
+          "fixed_horizontal_at_secant_critical": -3.664808613809995e-07,
+          "values": {
+            "stable": true,
+            "slope": -71554.56115877433,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "direction": "x",
+      "neighbor": 1,
+      "vertical_quadrature": 1,
+      "samples": {
+        "baseline": {
+          "horizontal": -6.994059602747298e-07,
+          "vertical": 8.116830409734752e-07,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031265191746188514,
+            "vertical_salinity_term": 0.0031273308576598253,
+            "vertical_cancellation_ratio": 7704.793270997642,
+            "horizontal_temperature_term": -1.791584506680972e-07,
+            "horizontal_salinity_term": -5.202475096066325e-07
+          }
+        },
+        "plus": {
+          "horizontal": -6.994509814177203e-07,
+          "vertical": -3.5128160345630592e-06,
+          "orientation": {
+            "stable": true,
+            "slope": -0.1991140368683495,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 9.551762166882029e-44,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": -0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031343444759079687,
+            "vertical_salinity_term": 0.0031308316598734048,
+            "vertical_cancellation_ratio": 1783.5195678156595,
+            "horizontal_temperature_term": -1.790890162664577e-07,
+            "horizontal_salinity_term": -5.203619651512626e-07
+          }
+        },
+        "minus": {
+          "horizontal": -6.99360027891493e-07,
+          "vertical": 5.121698110233108e-06,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 250.0,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003118577968740252,
+            "vertical_salinity_term": 0.0031236996668504847,
+            "vertical_cancellation_ratio": 1218.7906239766942,
+            "horizontal_temperature_term": -1.7923027901762668e-07,
+            "horizontal_salinity_term": -5.201297488738663e-07
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": -0.0,
+      "secant_critical_control_delta": 0.00018800896665683472,
+      "secant_critical_coordinate": 0.05018800896665684,
+      "horizontal_at_secant_critical": -6.994145103139696e-07,
+      "vertical_even_curvature": -7.242003138450623e-09,
+      "horizontal_even_curvature": 4.556201231532822e-13,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -5.121698110233108e-06,
+          "fixed_horizontal_at_secant_critical": -6.994145103139696e-07,
+          "values": {
+            "stable": true,
+            "slope": -0.1365591050586414,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 3.66196636193192e-30,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -5.1216981102331085e-09,
+          "fixed_horizontal_at_secant_critical": -6.994145103139696e-07,
+          "values": {
+            "stable": true,
+            "slope": -136.55910505837505,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -5.121698110233108e-12,
+          "fixed_horizontal_at_secant_critical": -6.994145103139696e-07,
+          "values": {
+            "stable": true,
+            "slope": -136559.10479201312,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": -0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "direction": "y",
+      "neighbor": 0,
+      "vertical_quadrature": 1,
+      "samples": {
+        "baseline": {
+          "horizontal": 2.2351213461843552e-07,
+          "vertical": 8.116830409734752e-07,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 256.6643255412696,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031265191746188514,
+            "vertical_salinity_term": 0.0031273308576598253,
+            "vertical_cancellation_ratio": 7704.793270997642,
+            "horizontal_temperature_term": 1.2113823303466286e-06,
+            "horizontal_salinity_term": -9.878701957281926e-07
+          }
+        },
+        "plus": {
+          "horizontal": 2.2342301244013472e-07,
+          "vertical": -3.5128160345630592e-06,
+          "orientation": {
+            "stable": true,
+            "slope": 0.0636022525067768,
+            "native_tanh_taper": 2.5479618415147343e-14,
+            "stable_logistic_taper": 2.5473791556146234e-14,
+            "Ai": 1.6205611242165213e-15,
+            "squared_slope_taper": 1.0307133782508527e-16
+          },
+          "geometry_prefactor": 256.6643255412696,
+          "K33_contribution": 2.6454735405511862e-14,
+          "native_Ai": 1.6205611242165213e-15,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031343444759079687,
+            "vertical_salinity_term": 0.0031308316598734048,
+            "vertical_cancellation_ratio": 1783.5195678156595,
+            "horizontal_temperature_term": 1.2109929059229946e-06,
+            "horizontal_salinity_term": -9.875698934828598e-07
+          }
+        },
+        "minus": {
+          "horizontal": 2.2359985900586156e-07,
+          "vertical": 5.121698110233108e-06,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 256.6643255412696,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003118577968740252,
+            "vertical_salinity_term": 0.0031236996668504847,
+            "vertical_cancellation_ratio": 1218.7906239766942,
+            "horizontal_temperature_term": 1.2117751536581683e-06,
+            "horizontal_salinity_term": -9.881752946523067e-07
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": 8.102805621082607e-13,
+      "secant_critical_control_delta": 0.00018800896665683472,
+      "secant_critical_coordinate": 0.05018800896665684,
+      "horizontal_at_secant_critical": 2.2349551024839596e-07,
+      "vertical_even_curvature": -7.242003138450623e-09,
+      "horizontal_even_curvature": -6.988954373770708e-13,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -5.121698110233108e-06,
+          "fixed_horizontal_at_secant_critical": 2.2349551024839596e-07,
+          "values": {
+            "stable": true,
+            "slope": 0.04363699410589106,
+            "native_tanh_taper": 5.514350642776833e-10,
+            "stable_logistic_taper": 5.514350502163689e-10,
+            "Ai": 2.4062968649666923e-11,
+            "squared_slope_taper": 1.0500356211357568e-12
+          }
+        },
+        {
+          "vertical": -5.1216981102331085e-09,
+          "fixed_horizontal_at_secant_critical": 2.2349551024839596e-07,
+          "values": {
+            "stable": true,
+            "slope": 43.63699410580595,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -5.121698110233108e-12,
+          "fixed_horizontal_at_secant_critical": 2.2349551024839596e-07,
+          "values": {
+            "stable": true,
+            "slope": 43636.9940206909,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "direction": "y",
+      "neighbor": 1,
+      "vertical_quadrature": 1,
+      "samples": {
+        "baseline": {
+          "horizontal": 5.454229684289534e-07,
+          "vertical": 8.116830409734752e-07,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 243.03108796827829,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031265191746188514,
+            "vertical_salinity_term": 0.0031273308576598253,
+            "vertical_cancellation_ratio": 7704.793270997642,
+            "horizontal_temperature_term": 1.3456983223274932e-06,
+            "horizontal_salinity_term": -8.002753538985396e-07
+          }
+        },
+        "plus": {
+          "horizontal": 5.45448796462431e-07,
+          "vertical": -3.5128160345630592e-06,
+          "orientation": {
+            "stable": true,
+            "slope": 0.15527394292661129,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 3.161105153230865e-34,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 243.03108796827829,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.0031343444759079687,
+            "vertical_salinity_term": 0.0031308316598734048,
+            "vertical_cancellation_ratio": 1783.5195678156595,
+            "horizontal_temperature_term": 1.345986936435973e-06,
+            "horizontal_salinity_term": -8.005381399735419e-07
+          }
+        },
+        "minus": {
+          "horizontal": 5.453973304178866e-07,
+          "vertical": 5.121698110233108e-06,
+          "orientation": {
+            "stable": false,
+            "slope": 0.0,
+            "native_tanh_taper": 0.6224593312018546,
+            "stable_logistic_taper": 0.6224593312018546,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          },
+          "geometry_prefactor": 243.03108796827829,
+          "K33_contribution": 0.0,
+          "native_Ai": 0.0,
+          "gradient_terms": {
+            "vertical_temperature_term": -0.003118577968740252,
+            "vertical_salinity_term": 0.0031236996668504847,
+            "vertical_cancellation_ratio": 1218.7906239766942,
+            "horizontal_temperature_term": 1.3454048499703501e-06,
+            "horizontal_salinity_term": -8.000075195524635e-07
+          }
+        }
+      },
+      "captured_native_Ai_tangent": 0.0,
+      "finite_Ai_central_difference": 0.0,
+      "secant_critical_control_delta": 0.00018800896665683472,
+      "secant_critical_coordinate": 0.05018800896665684,
+      "horizontal_at_secant_critical": 5.454278064678797e-07,
+      "vertical_even_curvature": -7.242003138450623e-09,
+      "horizontal_even_curvature": 9.501120542583378e-14,
+      "formal_stable_side_limit": [
+        {
+          "vertical": -5.121698110233108e-06,
+          "fixed_horizontal_at_secant_critical": 5.454278064678797e-07,
+          "values": {
+            "stable": true,
+            "slope": 0.10649354857095512,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 1.2369922811133266e-23,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -5.1216981102331085e-09,
+          "fixed_horizontal_at_secant_critical": 5.454278064678797e-07,
+          "values": {
+            "stable": true,
+            "slope": 106.49354857074741,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        },
+        {
+          "vertical": -5.121698110233108e-12,
+          "fixed_horizontal_at_secant_critical": 5.454278064678797e-07,
+          "values": {
+            "stable": true,
+            "slope": 106493.5483630291,
+            "native_tanh_taper": 0.0,
+            "stable_logistic_taper": 0.0,
+            "Ai": 0.0,
+            "squared_slope_taper": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "actual_K33": {
+    "baseline": 0.0,
+    "plus": 2.645473540551186e-14,
+    "minus": 0.0
+  },
+  "reconstructed_K33": {
+    "baseline": 0.0,
+    "plus": 2.6454735405511862e-14,
+    "minus": 0.0
+  },
+  "captured_native_K33_tangent": 0.0,
+  "coefficient_finite_responses": [
+    {
+      "label": "plus",
+      "actual": 2.645473540551186e-14,
+      "linear_prediction": 0.0,
+      "remainder": 2.645473540551186e-14,
+      "geometry_prefactor_change": 0.0,
+      "orientation_change": 2.6454735405511862e-14
+    },
+    {
+      "label": "minus",
+      "actual": 0.0,
+      "linear_prediction": 0.0,
+      "remainder": 0.0,
+      "geometry_prefactor_change": 0.0,
+      "orientation_change": 0.0
+    }
+  ],
+  "profile_propagation": [
+    {
+      "day": 1,
+      "Southern_T_S_plus_remainder": [
+        [
+          3.9101394271726423e-07,
+          -3.072183065310578e-07,
+          9.33213980145439e-08,
+          -8.845181584496057e-09
+        ],
+        [
+          6.841606766389087e-08,
+          -2.9421311395144257e-08,
+          7.4654723607933e-09,
+          -4.356451409677766e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          3.880760231571268e-07,
+          -3.0684587075343234e-07,
+          9.348242772677791e-08,
+          -8.744057369733756e-09
+        ],
+        [
+          6.749086249041501e-08,
+          -2.9040368546357386e-08,
+          7.409384540976518e-09,
+          -4.346276017911941e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          1.4689597800687012e-09,
+          -1.8621788881273372e-10,
+          -8.051485611700152e-11,
+          -5.0562107381150285e-11
+        ],
+        [
+          4.626025867379303e-10,
+          -1.904714243934356e-10,
+          2.804390990839066e-11,
+          -5.087695882912526e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          1.630344946025767e-06,
+          1.4837651789726443e-06
+        ],
+        [
+          1.2096555342756367e-06,
+          5.010916705548353e-07
+        ]
+      ]
+    },
+    {
+      "day": 2,
+      "Southern_T_S_plus_remainder": [
+        [
+          4.1282908377017935e-07,
+          -3.1493068387234967e-07,
+          9.422062648739838e-08,
+          -8.412317097164309e-09
+        ],
+        [
+          8.562351895110984e-08,
+          -3.107024877750263e-08,
+          6.935200785168294e-09,
+          -4.240601393500061e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          3.7588610716563875e-07,
+          -3.059006313732461e-07,
+          9.435054108236374e-08,
+          -8.258105722777824e-09
+        ],
+        [
+          8.578212628177065e-08,
+          -3.0956579340675313e-08,
+          6.877039455272293e-09,
+          -4.231199644967613e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          1.8471488302270302e-08,
+          -4.5150262495517875e-09,
+          -6.495729748267983e-11,
+          -7.710568719324258e-11
+        ],
+        [
+          -7.93036653304016e-11,
+          -5.6834718413659527e-11,
+          2.9080664948000565e-11,
+          -4.700874266223861e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          9.400483729312e-07,
+          1.9015559599247773e-05
+        ],
+        [
+          1.6421956804564814e-06,
+          1.0191682807407726e-07
+        ]
+      ]
+    },
+    {
+      "day": 3,
+      "Southern_T_S_plus_remainder": [
+        [
+          4.2420428274819624e-07,
+          -3.1748660185434107e-07,
+          9.40420794907075e-08,
+          -8.042518021566345e-09
+        ],
+        [
+          9.32998977364337e-08,
+          -3.1360253340292895e-08,
+          6.641310991410348e-09,
+          -4.1539217363335e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          4.469246640073654e-07,
+          -3.2362157802305104e-07,
+          9.420020893291594e-08,
+          -7.941527176969678e-09
+        ],
+        [
+          9.653935769027106e-08,
+          -3.205888326860697e-08,
+          6.582955135188757e-09,
+          -4.14415160324083e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          -1.1360190629584573e-08,
+          3.067488084354986e-09,
+          -7.906472110421898e-11,
+          -5.049542229833379e-11
+        ],
+        [
+          -1.6197299769186803e-09,
+          3.4931496415703636e-10,
+          2.917792811079535e-11,
+          -4.885066546334962e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00017572169630881098,
+          1.1767421778195822e-05
+        ],
+        [
+          0.00021038391730980358,
+          1.6572330426578579e-06
+        ]
+      ]
+    },
+    {
+      "day": 4,
+      "Southern_T_S_plus_remainder": [
+        [
+          4.376171419627462e-07,
+          -3.202282736962885e-07,
+          9.418193775044144e-08,
+          -7.847795425127533e-09
+        ],
+        [
+          1.037420099750914e-07,
+          -3.317381552852351e-08,
+          6.43053042853774e-09,
+          -4.068453401106003e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          4.755471222418783e-07,
+          -3.269851025295751e-07,
+          9.434398156972905e-08,
+          -7.746659191391227e-09
+        ],
+        [
+          1.1091259522666699e-07,
+          -3.395186726146891e-08,
+          6.373094398491385e-09,
+          -4.059444953253783e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          -1.8964990139566044e-08,
+          3.378414416643316e-09,
+          -8.102190964380551e-11,
+          -5.056811686815282e-11
+        ],
+        [
+          -3.5852926257877983e-09,
+          3.890258664726999e-10,
+          2.8718015023177423e-11,
+          -4.504223926109707e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00013852635049021574,
+          1.926379133630518e-05
+        ],
+        [
+          0.0002598704492310491,
+          3.6064538468879995e-06
+        ]
+      ]
+    },
+    {
+      "day": 5,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.7407543380430837e-06,
+          -9.118929986913999e-07,
+          9.714116730684132e-08,
+          -7.289211597080993e-09
+        ],
+        [
+          1.5680585549978278e-06,
+          -4.0706436250052954e-07,
+          8.050046053752953e-09,
+          -3.97776180139565e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.15569914462923e-06,
+          -7.549872884408442e-07,
+          8.353590599576287e-08,
+          1.7818449078985368e-08
+        ],
+        [
+          1.1781436439798708e-06,
+          -3.0451612092514827e-07,
+          7.487747220481038e-09,
+          -3.96859288397743e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.925275967069268e-07,
+          -7.845285512527781e-08,
+          6.802630655539225e-09,
+          -1.255383033803318e-08
+        ],
+        [
+          1.9495745550897847e-07,
+          -5.127412078769064e-08,
+          2.811494166359577e-10,
+          -4.5844587091098084e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00017710393759117385,
+          0.0003032014507756024
+        ],
+        [
+          0.0002748157390315732,
+          0.00020158750950169938
+        ]
+      ]
+    },
+    {
+      "day": 6,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.8112799273560454e-06,
+          -9.279518654329571e-07,
+          9.709196751712512e-08,
+          -7.069136525929704e-09
+        ],
+        [
+          1.6011527005646245e-06,
+          -4.1212785636944875e-07,
+          7.758716287450278e-09,
+          -3.882347130531585e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.2052784058257743e-06,
+          -7.624978703143221e-07,
+          9.632162873289984e-08,
+          -6.968112614911664e-09
+        ],
+        [
+          1.2142790982436522e-06,
+          -3.0837846490284744e-07,
+          7.140654338703263e-09,
+          -3.873226830289909e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          3.0300076076513556e-07,
+          -8.272699755931752e-08,
+          3.851693921126385e-10,
+          -5.051195550902026e-11
+        ],
+        [
+          1.9343680116048617e-07,
+          -5.1874695733300654e-08,
+          3.090309743735075e-10,
+          -4.560150120838141e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.0001853124280760296,
+          0.00031409133712401004
+        ],
+        [
+          0.0002700487666534388,
+          0.000200272004088345
+        ]
+      ]
+    },
+    {
+      "day": 7,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.8089155617065046e-06,
+          -9.254127520947154e-07,
+          9.672847378617333e-08,
+          -6.654601640011568e-09
+        ],
+        [
+          1.6223032862829115e-06,
+          -4.1438769109621377e-07,
+          7.46458695976287e-09,
+          -3.785726677652156e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.3611688166854435e-06,
+          -7.969172065585749e-07,
+          9.584864935085436e-08,
+          -6.553668393248738e-09
+        ],
+        [
+          1.2393915947793374e-06,
+          -3.095295905790988e-07,
+          6.799558460621142e-09,
+          -3.77693493041047e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.2387337251053054e-07,
+          -6.424777276807023e-08,
+          4.399122176594833e-10,
+          -5.046662338141505e-11
+        ],
+        [
+          1.9145584575178707e-07,
+          -5.242905025855749e-08,
+          3.325142495708639e-10,
+          -4.39587362084304e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00018202882948280375,
+          0.00023291041044688337
+        ],
+        [
+          0.00026849913521696296,
+          0.00019850505476837687
+        ]
+      ]
+    },
+    {
+      "day": 8,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.793152099213919e-06,
+          -9.210250044834015e-07,
+          9.69090698373764e-08,
+          -6.213573329092673e-09
+        ],
+        [
+          1.6316226974134845e-06,
+          -4.153986206004396e-07,
+          7.360843778811718e-09,
+          -3.6874885944908105e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.2310890483525806e-06,
+          -7.601907665598969e-07,
+          9.58925093089858e-08,
+          -6.112138233418159e-09
+        ],
+        [
+          1.2515696541191863e-06,
+          -3.0964842402473153e-07,
+          6.6404008293410565e-09,
+          -3.6790632185020282e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.810315254306691e-07,
+          -8.041711896175229e-08,
+          5.082802641952973e-10,
+          -5.071754783725693e-11
+        ],
+        [
+          1.900265216471491e-07,
+          -5.287509828785402e-08,
+          3.602214747353306e-10,
+          -4.212687994391126e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00017753028044095335,
+          0.00029231129336564136
+        ],
+        [
+          0.00026589297136324304,
+          0.00019724600053111914
+        ]
+      ]
+    },
+    {
+      "day": 9,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.8217537911385496e-06,
+          -9.282209233643076e-07,
+          9.724660423554776e-08,
+          -5.970444917470052e-09
+        ],
+        [
+          1.6502087560333704e-06,
+          -4.194881588808876e-07,
+          7.263710188520932e-09,
+          -3.587634272000055e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.266118945314842e-06,
+          -7.657766055533269e-07,
+          9.608415161327178e-08,
+          -5.868873497060401e-09
+        ],
+        [
+          1.2699563314832092e-06,
+          -3.125882850291582e-07,
+          6.486357562540647e-09,
+          -3.5792550322441955e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.7781742291185384e-07,
+          -8.122215890549037e-08,
+          5.812263111379883e-10,
+          -5.0785710204825744e-11
+        ],
+        [
+          1.901262122750806e-07,
+          -5.344993692586469e-08,
+          3.8867631299014237e-10,
+          -4.1896198779297784e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00017372186340518193,
+          0.000289447577246495
+        ],
+        [
+          0.00026231562787613346,
+          0.0001974968947560369
+        ]
+      ]
+    },
+    {
+      "day": 10,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.802358653201042e-06,
+          -9.229573707125754e-07,
+          9.749214047782504e-08,
+          -5.89813390443057e-09
+        ],
+        [
+          1.640039010691197e-06,
+          -4.163258166893673e-07,
+          7.129843795824986e-09,
+          -3.4884961564390813e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.2415820785515856e-06,
+          -7.559757462649569e-07,
+          9.617697582176346e-08,
+          -5.796995404999715e-09
+        ],
+        [
+          1.251777553296762e-06,
+          -3.065242297968336e-07,
+          6.296216467729987e-09,
+          -3.4805069958959813e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.8038828732472815e-07,
+          -8.349081222380924e-08,
+          6.57582328030791e-10,
+          -5.0569249715427464e-11
+        ],
+        [
+          1.9413072869721743e-07,
+          -5.490079344626684e-08,
+          4.168136640474995e-10,
+          -3.99458027154999e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.0001706891464518986,
+          0.00029255553723430506
+        ],
+        [
+          0.000259540145580566,
+          0.00020174491491764917
+        ]
+      ]
+    },
+    {
+      "day": 11,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.8473256986229467e-06,
+          -9.341281054759358e-07,
+          9.766622963257451e-08,
+          -5.65935672278439e-09
+        ],
+        [
+          1.6687453801014175e-06,
+          -4.231584254732355e-07,
+          7.064565425972023e-09,
+          -3.392345845004213e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.2926421838052625e-06,
+          -7.654613592449939e-07,
+          9.619326771127671e-08,
+          -5.5587586027775496e-09
+        ],
+        [
+          1.2790694121631629e-06,
+          -3.12212449831162e-07,
+          6.179240625860484e-09,
+          -3.3844554973077425e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.773417574088421e-07,
+          -8.433337311547094e-08,
+          7.364809606488993e-10,
+          -5.029906000342005e-11
+        ],
+        [
+          1.948379839691273e-07,
+          -5.5472987821036754e-08,
+          4.426624000557695e-10,
+          -3.94517384823525e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016944193212828482,
+          0.00028988120525114954
+        ],
+        [
+          0.0002579280714369813,
+          0.00020258155972474793
+        ]
+      ]
+    },
+    {
+      "day": 12,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.9239552556771845e-06,
+          -9.533630242649076e-07,
+          9.329710725768374e-08,
+          3.278394022302177e-09
+        ],
+        [
+          1.710223237521279e-06,
+          -4.33427917708457e-07,
+          7.0496345026403055e-09,
+          -3.300528162149045e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.364295292896885e-06,
+          -7.800712607357047e-07,
+          9.610700735674945e-08,
+          -5.3062541243628625e-09
+        ],
+        [
+          1.3173869250546321e-06,
+          -3.2099154252756515e-07,
+          6.082971611045746e-09,
+          -3.2933084257046847e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.798299813901498e-07,
+          -8.664588176460143e-08,
+          -1.4049500495328545e-09,
+          4.29232407333252e-09
+        ],
+        [
+          1.9641815623332342e-07,
+          -5.621818759044591e-08,
+          4.833314457972796e-10,
+          -3.609868222180198e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016848749128426594,
+          0.00029297222605934693
+        ],
+        [
+          0.0002572696710985841,
+          0.00020430567866892602
+        ]
+      ]
+    },
+    {
+      "day": 13,
+      "Southern_T_S_plus_remainder": [
+        [
+          2.9706402236146222e-06,
+          -9.64169002892257e-07,
+          9.755677990502903e-08,
+          -5.219482581974861e-09
+        ],
+        [
+          1.7460258611435903e-06,
+          -4.4190177675295516e-07,
+          6.821787979619889e-09,
+          -3.2160578719201935e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.4231846475769326e-06,
+          -7.908374483838741e-07,
+          9.573099699006122e-08,
+          -5.120968135930153e-09
+        ],
+        [
+          1.348485807989181e-06,
+          -3.2793823720590055e-07,
+          5.8297807019565745e-09,
+          -3.2093800875583925e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.737277880188448e-07,
+          -8.666577725419141e-08,
+          9.128914574839023e-10,
+          -4.925722302235409e-11
+        ],
+        [
+          1.9877002657720469e-07,
+          -5.6981769773527305e-08,
+          4.960036388316575e-10,
+          -3.3388921809004887e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016797075021498031,
+          0.00028712139362619765
+        ],
+        [
+          0.0002573111132228229,
+          0.000206776912596121
+        ]
+      ]
+    },
+    {
+      "day": 14,
+      "Southern_T_S_plus_remainder": [
+        [
+          3.0163894273317713e-06,
+          -9.748393395454046e-07,
+          9.735165882724021e-08,
+          -5.1231385600421274e-09
+        ],
+        [
+          1.775975564618098e-06,
+          -4.490006889566579e-07,
+          6.63821132889938e-09,
+          -3.1402951265497648e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          2.471283502073336e-06,
+          -7.988305292088639e-07,
+          9.533934210586933e-08,
+          -5.026331593166867e-09
+        ],
+        [
+          1.3733459500657358e-06,
+          -3.3331396854257003e-07,
+          5.591650239003464e-09,
+          -3.1341525015798e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          2.7255296262921756e-07,
+          -8.800440516827033e-08,
+          1.0061583606854423e-09,
+          -4.840348343763002e-11
+        ],
+        [
+          2.0131480727618114e-07,
+          -5.784336020704392e-08,
+          5.232805449479581e-10,
+          -3.071312484982407e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.0001676715603100667,
+          0.00028641038295517274
+        ],
+        [
+          0.0002576913857322881,
+          0.00020946068791219386
+        ]
+      ]
+    },
+    {
+      "day": 15,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.4672541110616653e-05,
+          -3.937398083488333e-06,
+          9.740255123322179e-08,
+          -4.94216840452792e-09
+        ],
+        [
+          1.0030656112893969e-05,
+          -2.5469127716176877e-06,
+          6.567937668902044e-09,
+          -3.0730550022494066e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -5.821496768721222e-06,
+          1.3123625878480285e-06,
+          9.524222445403445e-08,
+          -4.847409632572535e-09
+        ],
+        [
+          -4.521850256969022e-06,
+          1.1658415142618174e-06,
+          5.4828671295892556e-09,
+          -3.067455320189379e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          1.0247018939668937e-05,
+          -2.6248803356681807e-06,
+          1.080163389593667e-09,
+          -4.737938597769269e-11
+        ],
+        [
+          7.276253184931495e-06,
+          -1.8563771429397526e-06,
+          5.42535269656394e-10,
+          -2.7998410300137167e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016677070115213543,
+          0.010577872900328739
+        ],
+        [
+          0.00025766799226921265,
+          0.0075093273202336336
+        ]
+      ]
+    },
+    {
+      "day": 16,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.4805080667705051e-05,
+          -3.969872619069436e-06,
+          9.686754681881117e-08,
+          -4.780585467606787e-09
+        ],
+        [
+          1.012458731960994e-05,
+          -2.570351528658869e-06,
+          6.327414427499614e-09,
+          -3.0168144138757763e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -5.847649781790887e-06,
+          1.3232069413392384e-06,
+          9.459312272197716e-08,
+          -4.687971581923304e-09
+        ],
+        [
+          -4.551889816156812e-06,
+          1.1743840981191562e-06,
+          5.214641772187454e-09,
+          -3.0114301563129137e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          1.0326365224747969e-05,
+          -2.6465397802043373e-06,
+          1.1372120484170057e-09,
+          -4.6306942841741394e-11
+        ],
+        [
+          7.338238567883376e-06,
+          -1.8723678133890127e-06,
+          5.563863276560799e-10,
+          -2.692128781431327e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.0001665112990889039,
+          0.010660112234797707
+        ],
+        [
+          0.00025769733468674195,
+          0.007573341852667104
+        ]
+      ]
+    },
+    {
+      "day": 17,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.474016418706028e-05,
+          -3.953884267508826e-06,
+          9.668599444020395e-08,
+          -4.627530557586168e-09
+        ],
+        [
+          1.0073364293828339e-05,
+          -2.557917698536388e-06,
+          6.210170658372752e-09,
+          -2.970697964569588e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -5.711088069176775e-06,
+          1.2913634681186042e-06,
+          9.418652335105896e-08,
+          -4.545998045826083e-09
+        ],
+        [
+          -4.460456111144443e-06,
+          1.1520723028841381e-06,
+          5.054418602999997e-09,
+          -2.967662949545449e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          1.0225626128118528e-05,
+          -2.6226238678137153e-06,
+          1.2497355445724963e-09,
+          -4.076625588004244e-11
+        ],
+        [
+          7.266910202486391e-06,
+          -1.854995000710263e-06,
+          5.778760276863775e-10,
+          -1.517507512069519e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016605110697712026,
+          0.010556589753684061
+        ],
+        [
+          0.00025700163588869497,
+          0.00749993271153841
+        ]
+      ]
+    },
+    {
+      "day": 18,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.4639562508652308e-05,
+          -3.927137334630147e-06,
+          9.65195288663245e-08,
+          -4.593892269220317e-09
+        ],
+        [
+          9.997362273524972e-06,
+          -2.5383491259520245e-06,
+          6.103764344182022e-09,
+          -2.935496130798211e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -5.52383712522833e-06,
+          1.2481639181933996e-06,
+          9.383284055611733e-08,
+          -4.517359483848611e-09
+        ],
+        [
+          -4.335326100276519e-06,
+          1.1208128153969458e-06,
+          4.905029532317091e-09,
+          -2.9342974093159766e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          1.0081699816940319e-05,
+          -2.5876506264117733e-06,
+          1.3433441551035825e-09,
+          -3.8266392685852926e-11
+        ],
+        [
+          7.166344186900745e-06,
+          -1.8295809706744852e-06,
+          5.993674059324655e-10,
+          -5.993607411172475e-13
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016499972859698476,
+          0.010408487342995694
+        ],
+        [
+          0.0002552341528889421,
+          0.007396205506381088
+        ]
+      ]
+    },
+    {
+      "day": 19,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.2410894810146902e-05,
+          -3.360994938407393e-06,
+          9.689850839011877e-08,
+          -4.540983629243656e-09
+        ],
+        [
+          8.527061212894676e-06,
+          -2.165919143461094e-06,
+          6.058716550894126e-09,
+          -2.911159339582536e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -6.79905240603951e-06,
+          1.7097170684112002e-06,
+          3.7113515310217385e-08,
+          -4.4706233869191145e-09
+        ],
+        [
+          -5.152788262953816e-06,
+          1.327749787317868e-06,
+          4.823600718639689e-09,
+          -2.911383108603605e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          9.604973608093206e-06,
+          -2.5353560034092966e-06,
+          2.9892496539950694e-08,
+          -3.5180121162270645e-11
+        ],
+        [
+          6.839924737924246e-06,
+          -1.746834465389481e-06,
+          6.175579161272185e-10,
+          1.1188451053441561e-13
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016389943508255005,
+          0.009934004310386501
+        ],
+        [
+          0.0002529856190709065,
+          0.007059461838647363
+        ]
+      ]
+    },
+    {
+      "day": 20,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.1973251955206809e-05,
+          -3.250154661902735e-06,
+          9.677393380934153e-08,
+          -4.455054878708942e-09
+        ],
+        [
+          8.234224161629382e-06,
+          -2.092461437512359e-06,
+          5.992838725458825e-09,
+          -2.897664263378439e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -6.668104700376364e-06,
+          1.5446438004755066e-06,
+          9.38266459542697e-08,
+          -4.3905293863513825e-09
+        ],
+        [
+          -5.061602174283136e-06,
+          1.3042659730606125e-06,
+          4.744883097347809e-09,
+          -2.8989433749524584e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          9.320678327791586e-06,
+          -2.397399231189121e-06,
+          1.4736439275359173e-09,
+          -3.2262746178779705e-11
+        ],
+        [
+          6.647913167956259e-06,
+          -1.6983637052864857e-06,
+          6.239778140555083e-10,
+          6.395557870097159e-13
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016205993883942527,
+          0.009624062018531327
+        ],
+        [
+          0.00025029178951543494,
+          0.006861427632313073
+        ]
+      ]
+    },
+    {
+      "day": 21,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.1624525664828786e-05,
+          -3.1591582687770595e-06,
+          9.568380288817852e-08,
+          -4.25782873526189e-09
+        ],
+        [
+          7.983087791989657e-06,
+          -2.028677413366532e-06,
+          5.738217024631124e-09,
+          -2.8936668000581994e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -6.424281767110449e-06,
+          1.488446912849281e-06,
+          9.24048351097289e-08,
+          -4.19665948535978e-09
+        ],
+        [
+          -4.894274320326314e-06,
+          1.2623794549454406e-06,
+          4.4197019257952685e-09,
+          -2.896190682282977e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          9.024403715969618e-06,
+          -2.3238025908131702e-06,
+          1.6394838892248072e-09,
+          -3.058462495105483e-11
+        ],
+        [
+          6.438681056157986e-06,
+          -1.6455284341559864e-06,
+          6.592575494179276e-10,
+          1.2619411123887777e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016064538145691345,
+          0.009318794106466731
+        ],
+        [
+          0.0002477210314749703,
+          0.0066456284883497415
+        ]
+      ]
+    },
+    {
+      "day": 22,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.1221349144031022e-05,
+          -3.0553373874618273e-06,
+          9.501697960518197e-08,
+          -4.201716463314928e-09
+        ],
+        [
+          7.692482773646044e-06,
+          -1.9552306666322267e-06,
+          5.584032856642208e-09,
+          -2.8984911858524073e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -6.126912378257542e-06,
+          1.4175614459298003e-06,
+          6.674064546712987e-08,
+          4.3704495289121145e-08
+        ],
+        [
+          -4.689945887858267e-06,
+          1.2106721184830832e-06,
+          4.222522710950815e-09,
+          -2.9006033520536503e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          8.674130761144282e-06,
+          -2.236449416695814e-06,
+          1.4138167069026052e-08,
+          -2.3953105876218036e-08
+        ],
+        [
+          6.191214330752155e-06,
+          -1.582951392557655e-06,
+          6.807550728456963e-10,
+          1.0560831006214952e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.000159925652203753,
+          0.00895784706801348
+        ],
+        [
+          0.00024632195898340644,
+          0.0063903732648367
+        ]
+      ]
+    },
+    {
+      "day": 23,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.0748694605886873e-05,
+          -2.9330311707066244e-06,
+          9.417861363673765e-08,
+          -4.333477940128962e-09
+        ],
+        [
+          7.35225638198953e-06,
+          -1.8687734741647334e-06,
+          5.157217738922841e-09,
+          -2.911319155861141e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -5.786067354527665e-06,
+          1.3361444411908793e-06,
+          9.06240750707262e-08,
+          -4.272313694734674e-09
+        ],
+        [
+          -4.4550336535965404e-06,
+          1.1516035063081988e-06,
+          3.775014992317379e-09,
+          -2.9129996491644004e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          8.267380980207269e-06,
+          -2.134587805948752e-06,
+          1.7772692830057246e-09,
+          -3.058212269714403e-11
+        ],
+        [
+          5.903645017793035e-06,
+          -1.5101884902364661e-06,
+          6.911013733027311e-10,
+          8.402466516297969e-13
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016039448122017952,
+          0.008538504349874127
+        ],
+        [
+          0.00024494831301197467,
+          0.006093742220489561
+        ]
+      ]
+    },
+    {
+      "day": 24,
+      "Southern_T_S_plus_remainder": [
+        [
+          1.0229607243262428e-05,
+          -2.803642347524282e-06,
+          7.532388082336363e-08,
+          3.377974085747452e-08
+        ],
+        [
+          6.979431743209965e-06,
+          -1.7760631403358235e-06,
+          5.444139817379707e-09,
+          -2.9306490138901878e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -5.41459602685439e-06,
+          1.24159800476209e-06,
+          9.175133062018224e-08,
+          -4.3507616039648955e-09
+        ],
+        [
+          -4.1981173644019455e-06,
+          1.0848226532640143e-06,
+          4.1080414508112e-09,
+          -2.9306180133948787e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          7.822101635058409e-06,
+          -2.022620176143186e-06,
+          -8.213724898409308e-09,
+          1.9065251230719708e-08
+        ],
+        [
+          5.588774553805955e-06,
+          -1.430442896799919e-06,
+          6.680491832842537e-10,
+          -1.5500247654544547e-14
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00016068005349744715,
+          0.008079399564027399
+        ],
+        [
+          0.00024250478897721138,
+          0.005768931299691826
+        ]
+      ]
+    },
+    {
+      "day": 25,
+      "Southern_T_S_plus_remainder": [
+        [
+          9.693090966622164e-06,
+          -2.6681988704001846e-06,
+          9.513249034687869e-08,
+          -4.349018354187509e-09
+        ],
+        [
+          6.595429206294734e-06,
+          -1.6798329528240628e-06,
+          5.44740918667919e-09,
+          -2.967676545694802e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -5.031326623183374e-06,
+          1.1457604461827863e-06,
+          9.18962221703112e-08,
+          -4.275396161691189e-09
+        ],
+        [
+          -3.932008788746766e-06,
+          1.0164258457974482e-06,
+          4.1363912332530415e-09,
+          -2.9642894837983944e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          7.362208794902769e-06,
+          -1.9069796582914854e-06,
+          1.6181340882837474e-09,
+          -3.681109624816014e-11
+        ],
+        [
+          5.26371899752075e-06,
+          -1.3481293993107555e-06,
+          6.555089767130741e-10,
+          -1.6935309482037843e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.000167238492561424,
+          0.007605175367905343
+        ],
+        [
+          0.00024153292689694375,
+          0.005433616750548543
+        ]
+      ]
+    },
+    {
+      "day": 26,
+      "Southern_T_S_plus_remainder": [
+        [
+          9.16376143540688e-06,
+          -2.5342009959481294e-06,
+          9.521205172094886e-08,
+          -4.371588815312591e-09
+        ],
+        [
+          6.2161854872723375e-06,
+          -1.584863321466805e-06,
+          5.504481298358295e-09,
+          -2.99467433901516e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -4.652063398016392e-06,
+          1.0512302897134197e-06,
+          9.2143164065107e-08,
+          -4.290735375964957e-09
+        ],
+        [
+          -3.6694670955451834e-06,
+          9.488828087691625e-07,
+          4.228177824715677e-09,
+          -2.9880954960848837e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          6.907912416711636e-06,
+          -1.7927156428307746e-06,
+          1.5344438279209306e-09,
+          -4.042671967381694e-11
+        ],
+        [
+          4.94282629140876e-06,
+          -1.2668730651179838e-06,
+          6.381517368213089e-10,
+          -3.2894214651380736e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00017859584314587818,
+          0.007136741951980689
+        ],
+        [
+          0.0002442230458546246,
+          0.00510259733051821
+        ]
+      ]
+    },
+    {
+      "day": 27,
+      "Southern_T_S_plus_remainder": [
+        [
+          8.616756682121258e-06,
+          -2.39546427528856e-06,
+          9.536706583961911e-08,
+          -4.427158877210992e-09
+        ],
+        [
+          5.8533302175199285e-06,
+          -1.4938644134494066e-06,
+          5.5874970069383234e-09,
+          -3.023625513674294e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -4.289334563699294e-06,
+          9.610615631247862e-07,
+          9.250060224925112e-08,
+          -4.338362764651514e-09
+        ],
+        [
+          -3.4181400346831512e-06,
+          8.844219613896681e-07,
+          4.3547722231848784e-09,
+          -3.012790297975637e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          6.453045622910276e-06,
+          -1.678262919206673e-06,
+          1.433231795183997e-09,
+          -4.439805627973908e-11
+        ],
+        [
+          4.63573512610154e-06,
+          -1.1891431874195374e-06,
+          6.163623918767225e-10,
+          -5.417607849328413e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.0001981792720987016,
+          0.0066677107235894794
+        ],
+        [
+          0.0002472166797097477,
+          0.004785823028434076
+        ]
+      ]
+    },
+    {
+      "day": 28,
+      "Southern_T_S_plus_remainder": [
+        [
+          8.183124334331607e-06,
+          -2.2852415668820535e-06,
+          9.544678444220653e-08,
+          -4.472448223435141e-09
+        ],
+        [
+          5.515551053262161e-06,
+          -1.4089570743251153e-06,
+          5.6506826311761695e-09,
+          -3.053179699903015e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -3.946729597097912e-06,
+          8.762028500667506e-07,
+          6.167936764719753e-08,
+          5.5717449798930194e-08
+        ],
+        [
+          -3.180138834094496e-06,
+          8.236766279948989e-07,
+          4.464959026472497e-09,
+          -3.038303173768324e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          6.06492696571476e-06,
+          -1.580722208474402e-06,
+          1.6883708397504496e-08,
+          -3.009494901118267e-08
+        ],
+        [
+          4.347844943678329e-06,
+          -1.1163168511600071e-06,
+          5.928618023518363e-10,
+          -7.438263067345596e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00014355502785197815,
+          0.006267632133859124
+        ],
+        [
+          0.00021377192893160893,
+          0.004488866150598996
+        ]
+      ]
+    },
+    {
+      "day": 29,
+      "Southern_T_S_plus_remainder": [
+        [
+          7.744318297472837e-06,
+          -2.1733076981913056e-06,
+          9.544595456099883e-08,
+          -4.538478958510686e-09
+        ],
+        [
+          5.202369040006621e-06,
+          -1.3299378141616087e-06,
+          5.682672956778387e-09,
+          -3.081768258007777e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -3.631705149661975e-06,
+          7.983906291055374e-07,
+          9.309040973738733e-08,
+          -4.432529422087591e-09
+        ],
+        [
+          -2.961075311617739e-06,
+          7.680537637631331e-07,
+          4.555892594156776e-09,
+          -3.061939506741929e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          5.688011723567406e-06,
+          -1.4858491636484215e-06,
+          1.177772411805746e-09,
+          -5.2974768211547446e-11
+        ],
+        [
+          4.08172217581218e-06,
+          -1.0489957889623709e-06,
+          5.633901813108054e-10,
+          -9.914375632924038e-12
+        ]
+      ],
+      "group_errors": [
+        [
+          0.0001526644317353827,
+          0.005878879697230515
+        ],
+        [
+          0.00020708008724213992,
+          0.004214362158534136
+        ]
+      ]
+    },
+    {
+      "day": 30,
+      "Southern_T_S_plus_remainder": [
+        [
+          7.341964965119023e-06,
+          -2.0704951249034136e-06,
+          9.535602726782061e-08,
+          -4.607378229480076e-09
+        ],
+        [
+          4.913914920250198e-06,
+          -1.2573280641951606e-06,
+          5.676215317772473e-09,
+          -3.109193106443365e-09
+        ]
+      ],
+      "Southern_T_S_minus_remainder": [
+        [
+          -3.3429290893399234e-06,
+          7.276226983127114e-07,
+          9.32814916707852e-08,
+          -4.4931421078328246e-09
+        ],
+        [
+          -2.7618912942826394e-06,
+          7.174310482120455e-07,
+          4.6124434960337775e-09,
+          -3.0842526498095483e-09
+        ]
+      ],
+      "Southern_T_S_odd_remainder": [
+        [
+          5.342447027229473e-06,
+          -1.3990589116080625e-06,
+          1.0372677985177062e-09,
+          -5.711806082362575e-11
+        ],
+        [
+          3.837903107266419e-06,
+          -9.87379556203603e-07,
+          5.318859108693479e-10,
+          -1.2470228316908363e-11
+        ]
+      ],
+      "group_errors": [
+        [
+          0.00013730579586661456,
+          0.005522599673712547
+        ],
+        [
+          0.0001932342212656848,
+          0.0039628801308937145
+        ]
+      ]
+    }
+  ],
+  "predicate_slot_ablation_proposal": {
+    "admitted": false,
+    "model_calls": 0,
+    "time_step_iteration": 14,
+    "bottom_tensor_entries": {
+      "Ai_bx": [
+        [
+          56,
+          31,
+          13,
+          0,
+          1
+        ],
+        [
+          56,
+          31,
+          13,
+          1,
+          1
+        ]
+      ],
+      "Ai_by": [
+        [
+          56,
+          31,
+          13,
+          0,
+          1
+        ],
+        [
+          56,
+          31,
+          13,
+          1,
+          1
+        ]
+      ]
+    },
+    "Ai_ez_entries": [
+      [
+        55,
+        31,
+        14,
+        1,
+        0
+      ],
+      [
+        56,
+        31,
+        14,
+        0,
+        0
+      ]
+    ],
+    "Ai_nz_entries": [
+      [
+        56,
+        30,
+        14,
+        1,
+        0
+      ],
+      [
+        56,
+        31,
+        14,
+        0,
+        0
+      ]
+    ],
+    "baseline_inactive": true,
+    "hypothesis": "If baseline is nonstable, prescribe that baseline decision only for the identified density-gradient quadrature on step15, in all matching paired tensor entries. This can isolate the newly admitted orientation while retaining the baseline and its local tangent. It remains an attribution model, not adopted physics.",
+    "caution": "A stable-to-nonstable cut with nonzero horizontal gradient can have a smooth zero-taper limit. Merely freezing a true predicate can leave coefficients unchanged and would not discriminate that case. Full baseline/tangent and coefficient-effect checks are required before any model comparison."
+  },
+  "input_gradient_tangent_available": false,
+  "tangent_scope": "Saved carried Ai/K33 tangents belong to step15 coefficients and are available. Saved tracer tangents are day15 outputs, so they cannot supply incoming day14 h/v derivatives.",
+  "extracted_EOS_AST_sha256": "ce5186726e663b53f0af2f65cc1be5c3268189199535a82b9ee288bed968b648",
+  "new_model_steps": 0,
+  "new_AD_calls": 0,
+  "mechanism_causally_isolated": false,
+  "original_admission_promoted": false,
+  "scope": "Saved-only neutral tensor and physical-profile diagnosis. Exact native tensors and their recorded tangents may expose finite curvature or policy transitions, but finite perturbation disagreement alone does not establish an incorrect local derivative. Incoming gradient tangents are unavailable and are not replaced by output tracer tangents. Formal fixed-gradient limits and secant critical scales are conditional mathematical diagnostics. No new model/AD/ablation, adoption, fit, continuum certificate, causal isolation or original-cell promotion. All original and conditional scientific/numerical failures remain unchanged.",
+  "seconds": 0.22646504000294954
+}

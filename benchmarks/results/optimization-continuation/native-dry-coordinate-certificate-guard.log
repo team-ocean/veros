@@ -1,0 +1,26 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_dry_coordinate_certificate.py", line 31, in <module>
+    ocean = owner()
+  File "test/adjusted_geometry_reference_test.py", line 17, in owner
+    class Damped(AdjustedBasinSetup):
+    ...<21 lines>...
+                setattr(vs, name, jnp.zeros_like(getattr(vs, name)))
+  File "test/adjusted_geometry_reference_test.py", line 18, in Damped
+    @veros_routine
+     ^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/routines.py", line 173, in veros_routine
+    return inner_decorator(function)
+  File "/home/dion/codes/veros/veros/routines.py", line 167, in inner_decorator
+    routine = VerosRoutine(function, state_argnum=narg, dist_safe=dist_safe, local_variables=local_variables)
+  File "/home/dion/codes/veros/veros/routines.py", line 189, in __init__
+    self.name = _get_func_name(self.function)
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/routines.py", line 117, in _get_func_name
+    return f"{inspect.getmodule(function).__name__}:{function.__qualname__}"
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute '__name__'. Did you mean: '__ne__'?

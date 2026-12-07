@@ -1,0 +1,104 @@
+{
+  "status": "meridional_amplitude_native_prediction_and_retained_reverse_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-decision-v1.json",
+    "sha256": "d2231e01ad4ec9a3f87461b1ece15b965d954f40b14bf3f47eb8907c254ae033"
+  },
+  "native_zonal_refinement": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-row-pair-decision-v1.json",
+    "sha256": "ec4ebe73d1ed8b09f13294ddad5f2f5150f4b350772c3c2d34b0d4ac924685f2"
+  },
+  "question": "Does changing the meridional circulation itself have a physically consistent and useful native derivative?",
+  "control": "New dimensionless lambdaVamplitude multiplies accepted nonzeroVmode in all three initial histories at64x2x4. Zonal flow and all other inputs fixed,except Wreconstructed from actual rounded continuity. OneH=.87890625s.",
+  "directional_and_signed_physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/result.json",
+    "sha256": "9529c5764b74c00b5d143e5dd21b9edfeb9c384ac4a1333f816aca2a7654acc4"
+  },
+  "saved_finite_prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-saved-v1-cpu/result.json",
+    "sha256": "da153ff6f334547beb559ee4a55a6ef8817c3f6f84ba475dce36291c744774f4"
+  },
+  "saved_retained_reverse_contraction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-reverse-saved-v1-cpu/result.json",
+    "sha256": "171dd8016325998feddc8443d111d86abd8bb58970562244ac4fa73e09ab1935"
+  },
+  "verified": {
+    "physical_audits": 5,
+    "new_audits": 4,
+    "baseline_audit_reused": true,
+    "input_seed_fields": 164,
+    "physical_FD_fields": 163,
+    "signed_scales": [
+      0.001,
+      0.0003
+    ],
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 1.999835124823899,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.999343634473503,
+        "passed": true
+      }
+    ],
+    "useful_point": {
+      "control": 1.001,
+      "epsilon": 0.001,
+      "sign": 1,
+      "actual_work_change_J": 2141.8637104034424,
+      "predicted_change_J": 2140.777043717874,
+      "remainder_J": 1.0866666855681688,
+      "prediction_error_fraction": 0.0005076038575605059,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/case-1-report.json",
+        "sha256": "e9e5e2ac70cce4a73e98987b8cc39914c3932c1158f5db5bfb0c53b2539b90d1"
+      }
+    },
+    "gradient_J_per_amplitude": 2140777.043717874,
+    "retained_complete_input_cotangents": 164,
+    "retained_bitwise_replay_fields": 176,
+    "forward_reverse_absolute_error_J": 2.1145751816220582e-10,
+    "retained_reverse_compatibility": "Exact input/endpoint/source hashes/settings/runtime/objective and raw gradient parity verified before contraction. The existing complete-input work gradient is reused; no new reverse model call.",
+    "all_original_criteria": true
+  },
+  "cost": {
+    "guarded_seconds": 42.15820862300461,
+    "peak_process_tree_MiB": 1940.4609375,
+    "new_ordinary_intervals": 4,
+    "new_JVP_intervals": 1,
+    "new_control_seed_AD_calls": 1,
+    "independent_RK45_audits": 4,
+    "new_reverse_calls": 0
+  },
+  "interpretation": "A second circulation direction now predicts actual native mixing changes and passes complete physical-field differences and the retained full-gradient contraction at this accepted short-horizon state. Useful error0.05076percent is below original10percent; both Taylororders exceed1.9993against1.8. This extends the supported control family,not the horizon or inverse problem.",
+  "scope": "Separately scoped meridional-amplitude control at64x2x4oneH. The four-row zonal-control result does not transfer its numerical gate to this new control. No arbitrary-input,normalized-error-diagnostic precision,spatial/time convergence of lambdaV,longer-horizon,inference or physical-adoption claim.",
+  "priority_assessment": "Testing the missing meridional control is preferable to another zeroVhorizon extension because it probes the staggered meridional source,friction,transport and pressure derivative chains. The first new control passes. Before any further rollout,resolve its numerical useful-effect floor using saved coarse rays and finer baseline. Annual fixed-response and stationarity failures retain their separate reopening conditions.",
+  "next_bounded_decision": {
+    "question": "Does the actual meridional useful response also survive the prescribed two-to-four-row continuation?",
+    "first": "Reuse both accepted baselines and the coarse positive lambdaVpoint. Solve only one missing positive-control finer reference root with independent DOP853/RK45and original physical/moment/.01Jpointwork checks.",
+    "numerical_budget_J": 21.407770437178744,
+    "budget_basis": "Minimum of the original35.8576027387391Jceiling and the unchanged1percent rule applied to the newly frozen lambdaVprediction2140.777043717874J. The lower21.40777043717874Jbudget belongs only to this new control family.",
+    "point_allowance_J": 0.04,
+    "reference_cap": "60s1024MiB,one finer root,at most32DOP853plusoneRK45,no native/AD.",
+    "if_reference_passes": "One missing complete native positive lambdaVpoint atNy4and one original independent physical audit,maximum90s2500MiB,no AD. Compare with retained reference and the unchanged tighter effect budget.",
+    "if_reference_fails": "Stop native expansion. Diagnose the retained reference discrepancy; no extra resolution,radius or tolerance change. Reassess this approach before another experiment.",
+    "exit": "After this control-specific numerical decision,review the physical bottleneck and alternatives before another horizon or control expansion."
+  },
+  "observed_work": {
+    "start_utc": "2026-11-16T08:07:07+00:00",
+    "recorded_utc": "2026-11-16T08:19:50.278711+00:00",
+    "window_minutes": 12.721311850000001,
+    "cycles": 2,
+    "guarded_seconds": 72.11987869199947
+  },
+  "engineering": "No separable production fix emerged. Dimension-only callers and control-study drivers remain research evidence. Numerical continuity commitcc35f539is already published in PR887,pending remote JAXchecks.",
+  "preserved": {
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged",
+    "goal": "active"
+  }
+}

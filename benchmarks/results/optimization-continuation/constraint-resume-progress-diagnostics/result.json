@@ -1,0 +1,322 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/constraint_resume_progress_diagnostics.py",
+    "sha256": "707ccbcf84a0a39d964d04e00ecb17a4028f059daa6145563cbeeb22d470219e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/constraint-resume-progress-diagnostics/optimizer-prefix.json",
+    "sha256": "4d71d2a0dd053985461ff2605e6648b50b509a0f607574e4bad65ae21ef5793f",
+    "original_path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/result.json",
+    "reported_seconds": 10894.769300809
+  },
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "minimum_certified": false,
+  "gradient_diagnostics": [
+    {
+      "gradient": 1,
+      "controls": [
+        0.09432406383416209,
+        0.03618197128901833,
+        0.22387714139852394,
+        -0.12420803876706857
+      ],
+      "slack_sv": -0.0002487474723551486,
+      "control_norm": 0.27523585413184587,
+      "stationarity_residual": 0.01857005696083241,
+      "multipliers": [
+        0.06200156853248479,
+        0.0
+      ],
+      "complementarity": [
+        -1.542273345451011e-05,
+        0.0
+      ],
+      "feasible": false,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 2,
+      "controls": [
+        0.09388672263355612,
+        0.03637467793299691,
+        0.2245235377904874,
+        -0.12340825099663286
+      ],
+      "slack_sv": 2.4279041515029576e-06,
+      "control_norm": 0.2752784941066118,
+      "stationarity_residual": 0.008186758998359986,
+      "multipliers": [
+        0.057310816030251774,
+        0.0
+      ],
+      "complementarity": [
+        1.3914516816587054e-07,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 3,
+      "controls": [
+        0.0939055537077716,
+        0.0364051522606808,
+        0.22448000758445347,
+        -0.12346303477554016
+      ],
+      "slack_sv": 4.99432175615766e-07,
+      "control_norm": 0.27527801018132386,
+      "stationarity_residual": 0.019417549813326825,
+      "multipliers": [
+        0.06392767288052839,
+        0.0
+      ],
+      "complementarity": [
+        3.1927536748775296e-08,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 4,
+      "controls": [
+        0.09394181917412056,
+        0.036699893242042654,
+        0.22432217235710405,
+        -0.12363059386701998
+      ],
+      "slack_sv": -7.256596775917501e-06,
+      "control_norm": 0.2752760583571387,
+      "stationarity_residual": 0.011151895143627646,
+      "multipliers": [
+        0.05807072669278821,
+        0.0
+      ],
+      "complementarity": [
+        -4.213958480940733e-07,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 5,
+      "controls": [
+        0.09399025599031766,
+        0.03656515562964639,
+        0.22420487852902338,
+        -0.12384755889087895
+      ],
+      "slack_sv": -6.651138839686155e-08,
+      "control_norm": 0.27527663218440745,
+      "stationarity_residual": 0.008614707676115163,
+      "multipliers": [
+        0.05803600469865749,
+        0.0
+      ],
+      "complementarity": [
+        -3.86005524951449e-09,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 6,
+      "controls": [
+        0.09396771025024102,
+        0.03672151700531237,
+        0.224222951493876,
+        -0.12378488288433272
+      ],
+      "slack_sv": -9.706251429264512e-07,
+      "control_norm": 0.27527627865139004,
+      "stationarity_residual": 0.01270380736179263,
+      "multipliers": [
+        0.059872640842192244,
+        0.0
+      ],
+      "complementarity": [
+        -5.811389057483693e-08,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 7,
+      "controls": [
+        0.09396408933400588,
+        0.03676886007242326,
+        0.2242188573653455,
+        -0.12378079805662087
+      ],
+      "slack_sv": -1.0371783201179596e-06,
+      "control_norm": 0.2752761906179857,
+      "stationarity_residual": 0.009991950220537723,
+      "multipliers": [
+        0.05745442407200382,
+        0.0
+      ],
+      "complementarity": [
+        -5.959048304234578e-08,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 8,
+      "controls": [
+        0.09393960190941156,
+        0.03679740353694032,
+        0.22424263778887704,
+        -0.12374709978987194
+      ],
+      "slack_sv": 2.7914164668629837e-07,
+      "control_norm": 0.27527586712764557,
+      "stationarity_residual": 0.01225834603885163,
+      "multipliers": [
+        0.05917462241918725,
+        0.0
+      ],
+      "complementarity": [
+        1.651810154413188e-08,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 9,
+      "controls": [
+        0.09380184230098439,
+        0.0368918380995884,
+        0.22435951203958704,
+        -0.12360341881910289
+      ],
+      "slack_sv": 3.9820287760505835e-06,
+      "control_norm": 0.2752722091382222,
+      "stationarity_residual": 0.011458364664372365,
+      "multipliers": [
+        0.05971037659208426,
+        0.0
+      ],
+      "complementarity": [
+        2.3776843781849668e-07,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 10,
+      "controls": [
+        0.09318529913229562,
+        0.03691096821751964,
+        0.22489119033864807,
+        -0.12306259100597236
+      ],
+      "slack_sv": 4.413789046253669e-05,
+      "control_norm": 0.27525691334854324,
+      "stationarity_residual": 0.00936274485252976,
+      "multipliers": [
+        0.03564705667736026,
+        0.0
+      ],
+      "complementarity": [
+        1.5733858829371643e-06,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 11,
+      "controls": [
+        0.09321428779948147,
+        0.03688358666094757,
+        0.22487025696576943,
+        -0.12308362826703344
+      ],
+      "slack_sv": 3.367785949315305e-05,
+      "control_norm": 0.2752553622187379,
+      "stationarity_residual": 0.275255362218738,
+      "multipliers": [
+        0.0,
+        0.0
+      ],
+      "complementarity": [
+        0.0,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 12,
+      "controls": [
+        0.09325162342175759,
+        0.036730459702747846,
+        0.2248499783512247,
+        -0.12312360323439511
+      ],
+      "slack_sv": 8.214613057333509e-06,
+      "control_norm": 0.2752488444639422,
+      "stationarity_residual": 0.009173730124787595,
+      "multipliers": [
+        0.05495415028929307,
+        0.0
+      ],
+      "complementarity": [
+        4.5142708052109484e-07,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    },
+    {
+      "gradient": 13,
+      "controls": [
+        0.09325444436905078,
+        0.03669776644797417,
+        0.22484674775545624,
+        -0.12313628311964028
+      ],
+      "slack_sv": 6.8899769516406195e-06,
+      "control_norm": 0.2752484725726492,
+      "stationarity_residual": 0.009088879017793976,
+      "multipliers": [
+        0.0547079883295485,
+        0.0
+      ],
+      "complementarity": [
+        3.7693677866121313e-07,
+        0.0
+      ],
+      "feasible": true,
+      "stationarity_gate_passed": false,
+      "complementarity_gate_passed": true
+    }
+  ],
+  "feasible_completed_gradients": 12,
+  "feasible_ordinary_trials": 15,
+  "smallest_feasible_stationarity": 0.008186758998359986,
+  "smallest_ordinary_feasible_norm": 0.27524842479583794,
+  "scope": "Frozen, unfinished successor prefix only. Reconstruct the original radius-one NNLS stationarity and complementarity calculations on completed adjoints, keeping the original target and tolerances. A feasible ordinary point or small residual does not certify solver completion. The supplementary cost-start finite-difference limitation remains unresolved."
+}

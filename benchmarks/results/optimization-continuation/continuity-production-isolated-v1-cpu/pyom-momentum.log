@@ -1,0 +1,10 @@
+...                                                                      [100%]
+=============================== warnings summary ===============================
+test/pyom_consistency/momentum_test.py::test_momentum_advection[/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so]
+test/pyom_consistency/momentum_test.py::test_vertical_velocity[/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so]
+test/pyom_consistency/momentum_test.py::test_momentum[/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so]
+  /usr/lib/python3.14/multiprocessing/popen_fork.py:70: DeprecationWarning: This process (pid=132318) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3 passed, 3 warnings in 28.28s

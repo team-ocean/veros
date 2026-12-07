@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_history_v1.py",
+    "sha256": "4103239c4426a64daa5f4ca345074e76ffec1241f3f426798afafa81a7afd99e"
+  },
+  "local_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-saved-v1.json",
+    "sha256": "93d64a6d12b345c51e7f8c98e52c7e6f41b6c714deae038a5359e2b21b861349"
+  },
+  "native_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+    "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+      "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+      "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_local_v1.py",
+      "sha256": "fd45dc30aeb82e34252fee9313e438840ffd4a07156f3f65bebbbb33db439bae"
+    }
+  ],
+  "question": "Does the full selected physical-column trajectory retain the native AD derivative and quadratic mathematical curvature when evaluated at70digits?",
+  "hypothesis": "Native full-window Taylor failure is arithmetic resolution rather than a full-trajectory derivative defect.",
+  "alternative": "The local agreement does not compose through the timestep/funding transitions; stop and localize.",
+  "background_reference": 1e-08,
+  "decimal_precision": 70,
+  "physics": "Same homogeneous physical-column equations,37steps16fine+21coarse. First2ample, thirdunique-limited interface2, subsequentidealempty. Equality realization sets limiting bank exactly0after verifying residual<1e-55; correction recorded. This is underlying ideal-constraint reference, not a claim to reproduce native finite reserves/rounding.",
+  "criteria": {
+    "native_rtol": 1e-12,
+    "native_atol": 1e-11,
+    "energy_rtol": 1e-11,
+    "energy_atol": 1e-16,
+    "derivative_relative": 0.002,
+    "minimum_Taylor_order": 1.8
+  },
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1000,
+    "maximum_root_solves": 407,
+    "maximum_residual_evaluations": 50000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Local independent reference prerequisite, physical positivity/energy/transport/bank branches and per-step native baseline parity before ray trajectories. No further native horizon or replacement of failed native gate."
+}

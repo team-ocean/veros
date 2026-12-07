@@ -1,0 +1,18 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_funding_v1.py",
+    "sha256": "82dbabdb1b2288e4555024cc3488e4d9c6bd1f5278fb8c7678175cbf668e7ae1"
+  },
+  "isoneutral_balance": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-balance-v1-decision.json",
+    "sha256": "fdf7a8f81e1d2c825edc1ea129a583cf80e54555bfdf16a6d3b4eff5cf1085c1"
+  },
+  "eke_balance": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-eke-balance-v2-decision.json",
+    "sha256": "ea04b2538e2d1d54e0761ec95261cbfbfebf9973b60056a395618373daa8b40f"
+  },
+  "host_timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "Split the vertical charge into explicit cross terms and the implicit tensor diagonal. Recover the local coefficient available through the existing optional EKE-linked diffusivity, using the same archived state and without changing its tracer solution."
+}

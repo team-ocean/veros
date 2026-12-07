@@ -1,0 +1,125 @@
+{
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "dt_seconds": 14.0625,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_ad_preflight_v1.py",
+    "sha256": "0f2c107912347caaa324def17632a7eed17908368a058a62bd0ed3e291831231"
+  },
+  "hour_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v2.json",
+    "sha256": "7e56ecb3099b0adf94ea141fd1ddd5ebaf199170867f6d171acb389a6764626f"
+  },
+  "native_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/result.json",
+    "sha256": "99d925beceb9fa890ca856717fbf32ff588c5b26f5e1857338f28bb7a74194cb"
+  },
+  "normalization_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-v1-cpu/initial.npz",
+    "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+  },
+  "control_family_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_preflight_saved_v1.py",
+    "sha256": "1f9462dc2749223e79db9d083659e966c88100a93c9d856b33bf84e0073adf85"
+  },
+  "oracle_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+    "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+  },
+  "question": "Do native coupled-bank physical sensitivities correctly include imported-energy funding and its mean-viscosity feedback for the selected initial energy/stratification/shear controls?",
+  "hypothesis": "Three native physical JVPs and a complete VJP agree with ordinary changes at original scales including imported energy. Alternative: differentiation through the16variable coupled-matrix root or native preprocessing misses a transport/source contribution despite verified primal accuracy.",
+  "physics": "Same native homogeneous stable uncapped linear-EOS tile. Native default alpha_tke1 transport at14.0625s, actual neighboring-viscosity/dzt stencil and half surface Wvolume, exact frozen matrix source/loss moments; all4Wviscosities selected as A(Nmid)*mean energy. Native TDMA and pressure remain active; existing no-transport/allzero controls included. No core source file edited.",
+  "controls": "Initial logTKE amplitude, logcentered temperature stratification and logzonal shear. Mixed-empty pattern stays fixed under both perturbation signs. Recompute initial EOS/rho/Hd/Nsqr from controlled fields. No alpha perturbation or global/signed boundary claim.",
+  "features": "156features: T16,Sminus3516,TKE/1e-616,active kappaH12 divided by fixed positive-reference A(Nref)*Eref,U16,V16,dt*shear source16/Eref,dt*PEwork16/Eref,dt*TKEheat16/Eref,dt*native Wtransport divergence16/Eref. Reference is frozen original nonempty profile, independent of controls. This absolute physical observer is distinct from old incoming-nominal factors, which are undefined at the empty interface.",
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "unchanged_criteria": {
+    "group_difference_atol": 1e-08,
+    "group_difference_rtol": 0.002,
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "PE_work_absolute_recovery_J": 464.8836089478129,
+    "root_residual": 1e-10,
+    "bank_relative_roundoff_eps": 500,
+    "native_dense_equation_rtol": 1e-12,
+    "native_dense_equation_atol": 1e-11
+  },
+  "independent_checks": "13full145field ordinary native physical pairs reconstructed by calibrated spectral/native CN/source/root/transport/PE/bank oracle. Independent analytic control/EOS checks, fixed reference156feature reconstruction and face-flux import. Recompute all60original numeric FDgroups, complete transpose and derived allocation/import sensitivities; no new native/AD work in verifier.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_native_evaluations": 17,
+    "AD_calls": 4,
+    "maximum_snapshot_bytes": 16777216,
+    "maximum_saved_bytes": 16777216
+  },
+  "cost_basis": "Prior uncoupled3control local products23.07guarded seconds/1388MiB; coupled native3mechanism cases15.14s/1158MiB. Changed16variable matrix root/product compilation has180s/3000MiB cap.",
+  "stop_rule": "Stop at first nonfinite/replay/product/numeric-group/resource failure and preserve artifacts. Independent physical checks must pass before any full-hour AD admission. A failed group identifies a control/observer to isolate; do not rerun unchanged or extend the horizon. Preserve earlier V2/V3products and all original failures; no numerical budget relaxation or native core edit."
+}

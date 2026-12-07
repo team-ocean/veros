@@ -1,0 +1,26 @@
+{
+  "commitment": "M1 / D3",
+  "question": "Does the dominant day-20 temperature gap originate in the observation weights, the initial remap, or a resolved part of the tracer evolution?",
+  "weight_result": "published-inverse-weights-v1/result.json",
+  "weight_result_sha256": "db25f7cf8aa64bb3e3da499cb0e7248593ee49d82062a5faf090710714a4e4b6",
+  "weight_guard_sha256": "8867a992dbe16819f38495ccf78cc3c2e29b6ada521bd9cec1d3282f3c2eb48e",
+  "weight_specification": "published-inverse-weights-v1-specification.json",
+  "weight_specification_sha256": "112f68fc87204688615d7a64a16daa2c702452a7bf961e8dcdffffc5ba6e9ba9",
+  "producer_sha256": "cfee4881b07d5849c91077cbe5fbc159d728a751219620648a234a00ee4547a1",
+  "ordinary_replay": "Bitwise ordinary replay on the same published CUDA source and asset manifests. No changed checkpoint, physics, or compiler policy.",
+  "method": "Replay the five existing paths through day 20 only. At the 2,495 m baseline layer save temperature each day and the native AB advection, combined neutral/skew mixing, and vertical mixing increments. Require the exact 137-field day-10 and day-20 digests. Independently close local temperature updates, telescope each diagnostic through the existing signed pairs, and separate direct weight changes with the published baseline weights. Use the same signed radii and observed layer scale.",
+  "decision": "If one diagnosed operator supplies at least 60 percent of the signed evolved-tracer gap, report its day and spatial contributions and assess whether an independently testable mechanism is plausible. Unclosed budgets or a distributed gap preclude a focused operator attribution. This test does not determine why an operator changes and does not reopen derivative or optimizer admission.",
+  "closure_atol_k": 2e-12,
+  "dominant_signed_fraction": 0.6,
+  "horizon": 20,
+  "replay_days": [10, 20],
+  "budget": {
+    "timeout_seconds": 200,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 100,
+    "native_products": 0
+  }
+}

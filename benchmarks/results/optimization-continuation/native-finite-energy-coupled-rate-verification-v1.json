@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "checks": 13,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-saved-v2.json",
+    "sha256": "23677889d512056796b644201da819978fd6c18f9771a7100f7e83115828895a"
+  },
+  "work_difference_fraction": 0.005010864415384774,
+  "heat_difference_fraction": 0.005010864415436988,
+  "root_maximum_residual": 1.3606184490991702e-13,
+  "decision": "Independent longdouble dense solve confirms this saved, unsheared linear-EOS frozen-rate root and energy screen. Four reported starting points are not a proof of global uniqueness. Finest saved trajectory is not an exact reference; no native/derivative/global adoption follows.",
+  "seconds": 0.024199309991672635
+}

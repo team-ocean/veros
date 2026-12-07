@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_thirty_day_verification.py",
+    "sha256": "69615a0dd77e1d33dc70990f6786c53c05f0619563a08c15833281098e26236a"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+      "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu-guard.json",
+      "sha256": "ec4d8c8fc3d9adfb7f59aa6a857e0464723416438202d79c97bcba61ea714abb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+      "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+    }
+  ],
+  "native_transpose_passes": true,
+  "all_native_endpoint_fields_bitwise": 121,
+  "all_floating_carry_gradients_finite": 108,
+  "ordinary_reconstructed_scores": [
+    {
+      "coordinate": 0.0,
+      "independently_reconstructed_score": 0.21650592926652232
+    },
+    {
+      "coordinate": 0.05,
+      "independently_reconstructed_score": 0.22164086121374554
+    }
+  ],
+  "full_profile_and_objective_FD_admission_passes": false,
+  "samples": [
+    {
+      "epsilon": 0.01,
+      "scalar_FD": 0.08904944556989564,
+      "passing_groups": 0,
+      "group_relative_errors": [
+        [
+          0.23507378131889026,
+          0.22184881432115555
+        ],
+        [
+          0.12729064690801836,
+          0.026937150663648986
+        ]
+      ]
+    },
+    {
+      "epsilon": 0.003,
+      "scalar_FD": 0.09798112099212535,
+      "passing_groups": 0,
+      "group_relative_errors": [
+        [
+          0.5625304042060953,
+          0.6074302881051102
+        ],
+        [
+          0.287653614709733,
+          0.6775905545189882
+        ]
+      ]
+    },
+    {
+      "epsilon": 0.001,
+      "scalar_FD": 0.1301659291376711,
+      "passing_groups": 0,
+      "group_relative_errors": [
+        [
+          1.3883748182947246,
+          1.965238147521328
+        ],
+        [
+          0.7000359044921828,
+          2.22756170057695
+        ]
+      ]
+    }
+  ],
+  "optimization_performed": false,
+  "new_ocean_steps": 0,
+  "resource_budget": {
+    "timeout_seconds": 1500,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3203.0078125,
+    "seconds": 298.8769047460519
+  },
+  "seconds": 0.9040170339867473,
+  "scope": "Independent saved-array native replay, full floating-gradient finiteness, physical-coordinate quadrature and finite-difference reconstruction. The thirty-day checkpoint pullback agrees with JVP but every configured ordinary profile/objective scale fails. No grid fit or scientific target result follows. A discontinuity or short locally linear range remains distinct from an incorrect infinitesimal derivative."
+}

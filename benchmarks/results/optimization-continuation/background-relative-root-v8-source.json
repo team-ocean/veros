@@ -1,0 +1,22 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v8.py",
+    "sha256": "008a938c104c323a112b0b9516e088cb73106e74cfa813dd8fc668f07e3a2b92"
+  },
+  "previous_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v7.py",
+    "sha256": "d22bc62afb6984bef258203778b112ffdc3de30afc4f3a2e908ac29991a383d4"
+  },
+  "changed_selection": {
+    "original": "lower, _ = jax.lax.fori_loop(0, 48, bisect, (zero, one))\nreturn npx.where(funded, 1.0, lower)",
+    "variant": "lower, upper = jax.lax.fori_loop(0, 48, bisect, (zero, one))\nwork = trial(lower)[0]\nrelative_slack = npx.where(available > 0, (available - work) / npx.where(available > 0, available, 1.0), 0.0)\nunresolved = ~funded & (npx.min(relative_slack[..., :-1], axis=-1) > 500 * npx.finfo(available.dtype).eps)\nrefined, _ = jax.lax.cond(npx.any(unresolved), lambda bounds: jax.lax.fori_loop(0, 16, bisect, bounds), lambda bounds: bounds, (lower, upper))\nlower = npx.where(unresolved, refined * (1.0 - 8 * npx.finfo(available.dtype).eps), lower)\nreturn npx.where(funded, 1.0, lower)"
+  },
+  "roundoff_reserve_eps": 8,
+  "original_active_bank_tolerance_eps": 500,
+  "reason": "V7refinement removed V6underspend but one actualnative stage overdrew an interface bank by1.186e-27specificenergy,0.5343epsrelative. Reduce only newly refined factors by8eps to cover stage-order roundoff while retaining strict banknonnegativity and original500eps exhaustion criterion. No clipping orbankrecharge.",
+  "scope": "Separate researchV8numerical candidate; all physical equations and implicit derivative rules unchanged. Resolved/ample/empty columns remain untouched. PreserveV6/V7failures andallzero exclusion."
+}

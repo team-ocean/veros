@@ -1,0 +1,31 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_recycled_ritz.py", line 50, in capture
+    raise RuntimeError('Captured fine engine')
+RuntimeError: Captured fine engine
+{'label': 'random', 'info': 0, 'original_residual': 1.1516623653624356e-07, 'operator_calls': 292, 'recycled_vectors': 6, 'seconds': 22.121199881999928}
+ritz random [{'value_real': 0.9999987229171755, 'value_imag': 0.0, 'modulus': 0.9999987229171755, 'original_residual': 0.0002509689104718736}, {'value_real': 0.9979546719909725, 'value_imag': 0.0, 'modulus': 0.9979546719909725, 'original_residual': 0.0016882369727801495}, {'value_real': 0.9977965633825143, 'value_imag': -0.0006111321582975359, 'modulus': 0.9977967505361354, 'original_residual': 0.0025908471688839813}, {'value_real': 0.9977965633825143, 'value_imag': 0.0006111321582975359, 'modulus': 0.9977967505361354, 'original_residual': 0.0025908471688839813}]
+{'label': 'indexed_sine', 'info': 0, 'original_residual': 8.151367164711934e-07, 'operator_calls': 235, 'recycled_vectors': 11, 'seconds': 14.779526786999668}
+ritz indexed_sine [{'value_real': 0.99999875223432, 'value_imag': 0.0, 'modulus': 0.99999875223432, 'original_residual': 0.0002508679309690419}, {'value_real': 0.9999645822114057, 'value_imag': 0.0, 'modulus': 0.9999645822114057, 'original_residual': 0.00019867342118419}, {'value_real': 0.9979642668755825, 'value_imag': 0.0, 'modulus': 0.9979642668755825, 'original_residual': 0.001730581331564509}, {'value_real': 0.9978086739873435, 'value_imag': -0.0007150421591433251, 'modulus': 0.997808930191382, 'original_residual': 0.0024073486064190145}]
+{'label': 'independent_random', 'info': 0, 'original_residual': 9.531589238550432e-08, 'operator_calls': 286, 'recycled_vectors': 17, 'seconds': 18.039572335999765}
+ritz independent_random [{'value_real': 0.9999997916524752, 'value_imag': 0.0, 'modulus': 0.9999997916524752, 'original_residual': 0.0002542171710384335}, {'value_real': 0.9999990524621302, 'value_imag': 0.0, 'modulus': 0.9999990524621302, 'original_residual': 0.0002513727760918562}, {'value_real': 0.9999646033560983, 'value_imag': 0.0, 'modulus': 0.9999646033560983, 'original_residual': 0.00019864305128227061}, {'value_real': 0.997974642592869, 'value_imag': 0.0, 'modulus': 0.997974642592869, 'original_residual': 0.00186414094932089}]

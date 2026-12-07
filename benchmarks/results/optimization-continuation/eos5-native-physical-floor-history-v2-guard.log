@@ -1,0 +1,13 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_physical_floor_history_v2.py", line 38, in <module>
+    finally:report.update(producer=ref(__file__),specification=ref(SP));save()
+                                                                        ~~~~^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_physical_floor_history_v2.py", line 20, in save
+    def save():report['seconds']=time.perf_counter()-START;(OUT/'result.json').write_text(json.dumps(report,indent=2)+'\n')
+                                 ^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'perf_counter'

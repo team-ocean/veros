@@ -1,0 +1,56 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "verified causal matched-time miss",
+      "passed": true
+    },
+    {
+      "name": "verified physical work at both resolutions",
+      "passed": true
+    },
+    {
+      "name": "same shared wind-free velocity face",
+      "passed": true
+    },
+    {
+      "name": "average keeps all coefficients inside the physical bounds",
+      "passed": true
+    },
+    {
+      "name": "physical work recovered by both kinetic and stress budgets",
+      "passed": true
+    },
+    {
+      "name": "average keeps all coefficients inside the physical bounds",
+      "passed": true
+    },
+    {
+      "name": "physical work recovered by both kinetic and stress budgets",
+      "passed": true
+    },
+    {
+      "name": "bounded diagnostic",
+      "passed": true
+    }
+  ],
+  "face_solves": 2,
+  "new_native_stages": 0,
+  "column_roots": 0,
+  "seconds": 0.05485999600205105,
+  "averaged_viscosity_diagnostic_executed": true,
+  "averaged_viscosity_passed": true,
+  "candidate_response_J": 379355.7022241021,
+  "fine_response_J": 379403.83631359844,
+  "relative_error": 0.00012686769317888272,
+  "response_budget_J": 3794.038363135984,
+  "scope": "Diagnostic using the two saved half-step viscosities, not a self-consistent model or a rerun of the failed time gate.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_averaged_viscosity_v1.py",
+    "sha256": "e48a211ed165d414075b6a1d1e8d85669c56da80de3eed23f1aa617825b06656"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-averaged-viscosity-v1-specification.json",
+    "sha256": "e1732b27e846fee90b2b53b2069bfe52d67013319c7f3b873fc3a594627afff0"
+  }
+}

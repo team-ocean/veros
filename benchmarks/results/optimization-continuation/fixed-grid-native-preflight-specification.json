@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-10-27T09:02:51.484684+00:00",
+  "hypothesis": "A dedicated vertical-coordinate family can hold the native physical bathymetry, topology, surface feedback conductance and fixed physical observations invariant. The existing combined geometry controls do not define this experiment because they reset bathymetry with changing levels.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/fixed_grid_native_preflight.py",
+    "sha256": "dbb87dd69f09fb954c9f5521304260690d69b45e57d720ff2b04c979688a2b66"
+  },
+  "configuration": {
+    "setup": "global_4deg",
+    "physics": "fixed",
+    "mode": "study",
+    "steps": 30,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "device": "gpu",
+    "ram_checkpoints": 16,
+    "disk_checkpoints": 0
+  },
+  "physical_scope": "Separate externally prescribed-positive-mixing global model, with no TKE/EKE/IDEMIX energy interpretation. Fifteen vertical levels and 5200 m reference depth. Freeze the initially selected mid-bottom-cell physical bathymetry. No depth or opening controls. Monthly forcing fields stay fixed; salinity restoring conductance uses the 50 m reference top width independently of candidate widths.",
+  "coordinates": [
+    -0.25,
+    -0.1,
+    0.0,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "product_coordinate": 0.05,
+  "width_formula": "reference_width * exp(0.15 * coordinate * linspace(-1,1,15)), normalized to the original total depth",
+  "regions_degrees": [
+    [
+      -80.0,
+      20.0,
+      15.0,
+      65.0
+    ],
+    [
+      -180.0,
+      180.0,
+      -65.0,
+      -30.0
+    ]
+  ],
+  "depth_edges_m": [
+    0.0,
+    200.0,
+    1000.0,
+    3000.0,
+    5200.0
+  ],
+  "observation": "Analytic spherical intersection areas for fixed regions, with conservative quadratic column integration on fixed depth intervals. T/S profiles use identical physical coordinates and normalization for every grid.",
+  "criteria": {
+    "same_topology": true,
+    "maximum_depth_error_m": 1e-09,
+    "inventory_relative_error": 1e-12,
+    "constant_profile_absolute_error": 1e-10,
+    "uniform_state_restoring_flux_relative_error": 1e-12,
+    "positive_dzt_dzw": true,
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "FD_rtol": 0.002,
+    "FD_atol": 1e-08
+  },
+  "FD_scales": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 9000,
+    "native_ocean_steps": 0,
+    "reference_allocations": 0,
+    "coordinate_evaluations": 6,
+    "JVP_calls": 1,
+    "VJP_calls": 1,
+    "ordinary_functional_calls": 7,
+    "comparison": "Prior native 30-day compilation/adjoint workflow takes 181 seconds at 3703 MiB; static remap/observation graph is smaller but guarded independently."
+  },
+  "stopping_rule": "Stop on any failed geometry, forcing, fixed-observation, derivative or resource prerequisite. Preserve every outcome. Admit no fine integration or optimization until a separate scientific reference and whole-workflow budget are specified.",
+  "parents": [
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-public-device-checkpoint-verification.json",
+      "sha256": "8d6ea2bca03c3d0ded9640b893bbf98edf5e56a54beec59651685dc1e104534a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-physics-screen.json",
+      "sha256": "32092085bee1d4b03303428c70f61db27b2ace47336890c27704f2a3a4300f98"
+    }
+  ],
+  "original_matrix_classifications_changed": false
+}

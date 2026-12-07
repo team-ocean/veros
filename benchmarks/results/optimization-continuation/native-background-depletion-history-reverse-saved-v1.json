@@ -1,0 +1,81 @@
+{
+  "status": "verified",
+  "checks": 17,
+  "physical_pairs": 0,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "full_history_funding_products_admitted": true,
+  "forward_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-saved-v1.json",
+    "sha256": "b072740223a47a7b6585ac32efaaf1b5c20c2c917648195875cd43bdc2fb428f"
+  },
+  "maximum_transpose_error": 1.8031637381149546e-17,
+  "maximum_control_pullback_error": 1.6432439176733427e-17,
+  "gradient": [
+    0.06928603941060262,
+    0.10554389112302641,
+    -0.11669020499585889
+  ],
+  "checkpoint_statistics": {
+    "ram_storage_device": "cpu:0",
+    "ram_storage_platform": "cpu",
+    "ram_saves": 15,
+    "disk_saves": 0,
+    "ram_restores": 27,
+    "disk_restores": 0,
+    "disk_bytes_written": 0,
+    "disk_bytes_read": 0,
+    "peak_ram_checkpoints": 4,
+    "peak_disk_checkpoints": 0,
+    "peak_ram_bytes": 456064,
+    "peak_disk_bytes": 0,
+    "forward_steps": 22,
+    "recomputed_steps": 50,
+    "reverse_steps": 22,
+    "state_bytes": 114016,
+    "adjoint_bytes": 113128,
+    "parameter_bytes": 0,
+    "forward_signatures": 2,
+    "reverse_signatures": 0,
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "ranks": 1,
+    "input_peak_ram_bytes": 0,
+    "input_peak_disk_bytes": 0,
+    "forward_memory": {
+      "argument_bytes": 114016,
+      "output_bytes": 115232,
+      "alias_bytes": 0,
+      "temporary_bytes": 362096,
+      "generated_code_bytes": 0
+    },
+    "reverse_memory": {
+      "argument_bytes": 183408,
+      "output_bytes": 115114,
+      "alias_bytes": 0,
+      "temporary_bytes": 3671448,
+      "generated_code_bytes": 0
+    },
+    "memory_profile_signatures": 2
+  },
+  "physical_pairs_reused": 286,
+  "final_feature_group_checks_reused": 90,
+  "cumulative_allocation_checks_reused": 48,
+  "decision": "Admit tested22step309.375s initial-funding forward products, complete final208feature checkpoint contraction and forward cumulative energy allocations. Time accuracy, useful finite effect, cumulative-objective reverse, hour/nonlinear/global gates remain separate.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_history_reverse_saved_v1.py",
+    "sha256": "28d1c968c0970bfeb2b798cc08df4259f6e7219425f2615d25bde1f0a6b91334"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-saved-v1-specification.json",
+    "sha256": "b4ad949a657fd5b942a985e4e1018065893a030552326b2fb5e97d3eaf3198e7"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-v1-cpu/result.json",
+    "sha256": "feda90fa7406949458e0a6d68760f45b357baefeb8413fdf037f559b8b335ae8"
+  },
+  "seconds": 0.05899225300527178,
+  "scope": "Complete22step final208feature checkpoint contraction and all initial floating carry cotangents. Cumulative allocations independently forward-verified only; no cumulative-objective reverse claim."
+}

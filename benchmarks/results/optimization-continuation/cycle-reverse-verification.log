@@ -1,0 +1,28 @@
+..FF.F....                                                               [100%]
+=================================== FAILURES ===================================
+_ test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget[8-10-True] _
+test/cycle_reverse_test.py:115: in test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget
+    assert adapter.reverse_block is first and first._cache_size() == 1
+E   assert (<PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc681590>> is <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc681590>> and 0 == 1)
+E    +  where <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc681590>> = <veros.ocean_response.OceanMap object at 0x7285f2979d10>.reverse_block
+E    +  and   0 = <nanobind.nb_bound_method object at 0x7285bc0ce600>()
+E    +    where <nanobind.nb_bound_method object at 0x7285bc0ce600> = <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc681590>>._cache_size
+_ test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget[40-14-True] _
+test/cycle_reverse_test.py:115: in test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget
+    assert adapter.reverse_block is first and first._cache_size() == 1
+E   assert (<PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc5c6ae0>> is <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc5c6ae0>> and 0 == 1)
+E    +  where <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc5c6ae0>> = <veros.ocean_response.OceanMap object at 0x7285e1fcfe10>.reverse_block
+E    +  and   0 = <nanobind.nb_bound_method object at 0x7285f299ad40>()
+E    +    where <nanobind.nb_bound_method object at 0x7285f299ad40> = <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc5c6ae0>>._cache_size
+_ test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget[64-14-True] _
+test/cycle_reverse_test.py:115: in test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget
+    assert adapter.reverse_block is first and first._cache_size() == 1
+E   assert (<PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc683e20>> is <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc683e20>> and 0 == 1)
+E    +  where <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc683e20>> = <veros.ocean_response.OceanMap object at 0x7286477aac30>.reverse_block
+E    +  and   0 = <nanobind.nb_bound_method object at 0x7285bc603680>()
+E    +    where <nanobind.nb_bound_method object at 0x7285bc603680> = <PjitFunction of <function OceanMap._hierarchical_reverse.<locals>.<lambda> at 0x7285bc683e20>>._cache_size
+=========================== short test summary info ============================
+FAILED test/cycle_reverse_test.py::test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget[8-10-True]
+FAILED test/cycle_reverse_test.py::test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget[40-14-True]
+FAILED test/cycle_reverse_test.py::test_cycle_pullback_matches_direct_ad_and_preserves_checkpoint_budget[64-14-True]
+3 failed, 7 passed in 2.10s

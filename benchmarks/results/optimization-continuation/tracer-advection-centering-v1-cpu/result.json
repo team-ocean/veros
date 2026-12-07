@@ -1,0 +1,663 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_advection_centering_preflight_v1.py",
+    "sha256": "4084a757976f04538eac3e14b9b11e65ec4a004cf63a4d870932ca949ed73405"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-specification.json",
+    "sha256": "9f36deddbf3f7d63a1fcd802b35fe05c40e80dea386eee44c4236fb5f8b86977"
+  },
+  "input": {
+    "input_step": 250,
+    "profile_remainder_threshold": 1e-09,
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-250-threshold-1e-09.npz",
+      "sha256": "9822328e8d31c9fac43a0e6750be86dea28518d243ec67bbdb5a4f4765a5b8da"
+    },
+    "variable_field_counts": {
+      "baseline": 125,
+      "plus": 125,
+      "minus": 125,
+      "tangent": 125
+    },
+    "diagnostic_fields": {
+      "baseline": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "plus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "minus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "tangent": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/advection.py",
+      "sha256": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    }
+  ],
+  "override": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_advection_centering_override_v1.py",
+    "sha256": "eed802206bf1f116f16b43b3f2f33c876d35c565a234466ae0dd93b998cb2ea3"
+  },
+  "candidates": [
+    {
+      "original": {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "function": "advect_temperature",
+      "fixed_global_origin": 10.0,
+      "restored_AST_identical": true,
+      "changed_statement": 2,
+      "retained": "c times the complete native unit-tracer tendency, including its continuity residual; all wet/dry/halo values shift by the same scalar.",
+      "unchanged": "Original advect_tracer, Superbee gradients/limiter/CFL, face masks, geometry, boundary conventions, tendency assignment and direct enthalpy advection.",
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu/centered_temp_source.py",
+        "sha256": "e5ce6648a6b18e2ce973a0155ed1aa685727480b911b3364d3bdf2a0e3eb9fe6"
+      }
+    },
+    {
+      "original": {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "function": "advect_salinity",
+      "fixed_global_origin": 35.0,
+      "restored_AST_identical": true,
+      "changed_statement": 2,
+      "retained": "c times the complete native unit-tracer tendency, including its continuity residual; all wet/dry/halo values shift by the same scalar.",
+      "unchanged": "Original advect_tracer, Superbee gradients/limiter/CFL, face masks, geometry, boundary conventions, tendency assignment and direct enthalpy advection.",
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu/centered_salt_source.py",
+        "sha256": "656f0d1971cc8b9a358b3d4a19cae85c38dd718f1a82a7bfa4856e0ffb5d6626"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "key": "superbee_baseline_temp",
+      "original_error": {
+        "maximum_absolute": 3.505591435999731e-21,
+        "l2": 2.398204314828601e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 3.2994683671091737e-21,
+        "l2": 2.449103398836675e-20
+      },
+      "l2_precision_improvement": 0.9792172580250181,
+      "translation_identity_error_extended": 2.0938009255248513e-24,
+      "translation_identity_bound_extended": 1.3669382776652437e-17,
+      "maximum_retained_constant_continuity_contribution": 5.466009487750407e-20,
+      "omitted_continuity_term_error_l2": 3.0951057394200374e-19,
+      "original_inventory_tendency_minus_reference": -2.472370397299528e-08,
+      "centered_inventory_tendency_minus_reference": 1.0144140105694532e-07,
+      "reference_inventory_tendency": 1.8510036170482635e-08,
+      "limiter_comparisons": [
+        {
+          "axis": 0,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 1,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 2,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        }
+      ],
+      "constant_allocated_tracer_retains_full_continuity_response": true,
+      "velocity_scale_reference_identity_error": 2.3005960786631082e-24,
+      "velocity_scale_FD": [
+        {
+          "epsilon": 3e-06,
+          "source_centered_velocity_scale_FD_error": {
+            "maximum_absolute": 7.004804624984722e-16,
+            "l2": 5.5413819682787495e-15
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "source_centered_velocity_scale_FD_error": {
+            "maximum_absolute": 2.0189116825357342e-15,
+            "l2": 1.4592568049099854e-14
+          }
+        }
+      ]
+    },
+    {
+      "key": "superbee_baseline_salt",
+      "original_error": {
+        "maximum_absolute": 9.479903410163974e-21,
+        "l2": 8.611677205228932e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 2.47120208000217e-21,
+        "l2": 2.1432954438988753e-20
+      },
+      "l2_precision_improvement": 4.017960860105877,
+      "translation_identity_error_extended": 3.828941507325538e-24,
+      "translation_identity_bound_extended": 1.7850372992888796e-17,
+      "maximum_retained_constant_continuity_contribution": 1.9131033207126424e-19,
+      "omitted_continuity_term_error_l2": 1.083287008797013e-18,
+      "original_inventory_tendency_minus_reference": 1.3216003935667686e-07,
+      "centered_inventory_tendency_minus_reference": 1.0636313163558953e-07,
+      "reference_inventory_tendency": -1.7635102267377079e-09,
+      "limiter_comparisons": [
+        {
+          "axis": 0,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 1,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 2,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        }
+      ],
+      "constant_allocated_tracer_retains_full_continuity_response": true,
+      "velocity_scale_reference_identity_error": 3.360421238496675e-24,
+      "velocity_scale_FD": [
+        {
+          "epsilon": 3e-06,
+          "source_centered_velocity_scale_FD_error": {
+            "maximum_absolute": 1.4563763728788959e-15,
+            "l2": 1.3968113330444862e-14
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "source_centered_velocity_scale_FD_error": {
+            "maximum_absolute": 3.0241004281928564e-15,
+            "l2": 2.829954418060353e-14
+          }
+        }
+      ]
+    },
+    {
+      "key": "superbee_plus_temp",
+      "original_error": {
+        "maximum_absolute": 3.1861963219776935e-21,
+        "l2": 2.249741123229911e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 3.1851106474237176e-21,
+        "l2": 2.4035641664212914e-20
+      },
+      "l2_precision_improvement": 0.9360021066463101,
+      "translation_identity_error_extended": 1.4217166778255163e-24,
+      "translation_identity_bound_extended": 1.36693826373692e-17,
+      "maximum_retained_constant_continuity_contribution": 5.0623453488245294e-20,
+      "omitted_continuity_term_error_l2": 3.0615565899028837e-19,
+      "original_inventory_tendency_minus_reference": 3.661989467218518e-08,
+      "centered_inventory_tendency_minus_reference": -1.046137185767293e-07,
+      "reference_inventory_tendency": 1.8531864043325186e-08,
+      "limiter_comparisons": [
+        {
+          "axis": 0,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 1,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 2,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        }
+      ],
+      "constant_allocated_tracer_retains_full_continuity_response": true
+    },
+    {
+      "key": "superbee_plus_salt",
+      "original_error": {
+        "maximum_absolute": 1.5042279439276808e-20,
+        "l2": 8.771317742715527e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 4.13093997908982e-21,
+        "l2": 2.1216201757967746e-20
+      },
+      "l2_precision_improvement": 4.13425449228746,
+      "translation_identity_error_extended": 2.740035779081904e-24,
+      "translation_identity_bound_extended": 1.7850373072003268e-17,
+      "maximum_retained_constant_continuity_contribution": 1.7718208720885853e-19,
+      "omitted_continuity_term_error_l2": 1.0715448064660093e-18,
+      "original_inventory_tendency_minus_reference": 5.605938895314466e-07,
+      "centered_inventory_tendency_minus_reference": 2.190913619415369e-07,
+      "reference_inventory_tendency": -1.564785634400323e-09,
+      "limiter_comparisons": [
+        {
+          "axis": 0,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 1,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 2,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        }
+      ],
+      "constant_allocated_tracer_retains_full_continuity_response": true
+    },
+    {
+      "key": "superbee_minus_temp",
+      "original_error": {
+        "maximum_absolute": 3.163965843015331e-21,
+        "l2": 2.372816562615108e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 4.54714753652324e-21,
+        "l2": 2.5335295529674107e-20
+      },
+      "l2_precision_improvement": 0.9365655750239554,
+      "translation_identity_error_extended": 1.6285118309637732e-24,
+      "translation_identity_bound_extended": 1.3669382915937911e-17,
+      "maximum_retained_constant_continuity_contribution": 5.54872754900571e-20,
+      "omitted_continuity_term_error_l2": 3.08483316622843e-19,
+      "original_inventory_tendency_minus_reference": -1.2676173355430365e-07,
+      "centered_inventory_tendency_minus_reference": -6.05796230956912e-08,
+      "reference_inventory_tendency": 1.8524588085711002e-08,
+      "limiter_comparisons": [
+        {
+          "axis": 0,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 1,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 2,
+          "masked_gradient_bitwise": false,
+          "maximum_masked_gradient_difference": 1.7763568394002505e-15,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        }
+      ],
+      "constant_allocated_tracer_retains_full_continuity_response": true
+    },
+    {
+      "key": "superbee_minus_salt",
+      "original_error": {
+        "maximum_absolute": 1.2408536368907968e-20,
+        "l2": 8.746248750407524e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 3.133566955504007e-21,
+        "l2": 2.2062227983231475e-20
+      },
+      "l2_precision_improvement": 3.964354260619173,
+      "translation_identity_error_extended": 3.0890026000027127e-24,
+      "translation_identity_bound_extended": 1.7850372913771535e-17,
+      "maximum_retained_constant_continuity_contribution": 1.9420546421519984e-19,
+      "omitted_continuity_term_error_l2": 1.0796916081799505e-18,
+      "original_inventory_tendency_minus_reference": -2.0596417016349733e-08,
+      "centered_inventory_tendency_minus_reference": -3.8660436985082924e-07,
+      "reference_inventory_tendency": -1.6857484297361225e-09,
+      "limiter_comparisons": [
+        {
+          "axis": 0,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 1,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        },
+        {
+          "axis": 2,
+          "masked_gradient_bitwise": true,
+          "maximum_masked_gradient_difference": 0.0,
+          "epsilon_predicate_changes": 0,
+          "limiter_code_changes": 0
+        }
+      ],
+      "constant_allocated_tracer_retains_full_continuity_response": true
+    },
+    {
+      "key": "second_baseline_temp",
+      "original_error": {
+        "maximum_absolute": 2.9996670938469857e-21,
+        "l2": 1.9792043631699676e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 2.848409364023422e-21,
+        "l2": 1.927934226263835e-20
+      },
+      "l2_precision_improvement": 1.026593301891574,
+      "translation_identity_error_extended": 9.693522803355793e-25,
+      "translation_identity_bound_extended": 1.3343817595665786e-17,
+      "maximum_retained_constant_continuity_contribution": 5.466009487750407e-20,
+      "omitted_continuity_term_error_l2": 3.0951057394200374e-19,
+      "original_inventory_tendency_minus_reference": -2.2824679035693407e-08,
+      "centered_inventory_tendency_minus_reference": 7.619382813572884e-08,
+      "reference_inventory_tendency": 1.280568540096283e-08,
+      "limiter_comparisons": [],
+      "constant_allocated_tracer_retains_full_continuity_response": true
+    },
+    {
+      "key": "second_baseline_salt",
+      "original_error": {
+        "maximum_absolute": 9.416624093303667e-21,
+        "l2": 7.678830413988302e-20
+      },
+      "centered_error": {
+        "maximum_absolute": 2.5559880927888555e-21,
+        "l2": 2.144878353273779e-20
+      },
+      "l2_precision_improvement": 3.5800773513649014,
+      "translation_identity_error_extended": 2.946830932220161e-24,
+      "translation_identity_bound_extended": 1.7827963126863636e-17,
+      "maximum_retained_constant_continuity_contribution": 1.9131033207126424e-19,
+      "omitted_continuity_term_error_l2": 1.083287008797013e-18,
+      "original_inventory_tendency_minus_reference": 1.9855315258610062e-07,
+      "centered_inventory_tendency_minus_reference": 1.0842450137715787e-07,
+      "reference_inventory_tendency": -1.8044374883174896e-09,
+      "limiter_comparisons": [],
+      "constant_allocated_tracer_retains_full_continuity_response": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "all three saved salinity tendencies gain at least twofold L2 precision",
+      "passed": true
+    },
+    {
+      "name": "all extended conservative translation identities and constant controls",
+      "passed": true
+    }
+  ],
+  "arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu/arithmetic-and-branches.npz",
+    "sha256": "fa946725e097279b281c87434475a88bff8fc46cfe587dbc40b61667e340b6b8"
+  },
+  "source_tracer_operator_calls": 72,
+  "model_steps": 0,
+  "AD_calls": 0,
+  "extended_mantissa_bits": 63,
+  "seconds": 2.1608309419825673,
+  "decision": "Compare source-only arithmetic with independent extended conservative fluxes and retain every weak or failed precision check. This is one archived pre-day250 input family, not a native compiled intermediate, wind derivative, full annual validation or production adoption. Direct enthalpy advection and constant-field continuity contributions remain intact."
+}

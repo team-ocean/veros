@@ -1,0 +1,323 @@
+{
+  "status": "observer_resolved_two_interval_time_gate_open",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-advance-decision-v1.json",
+    "sha256": "def0c061cfb8d5b62f9621050b24b86b4b1566f1637eb647b25eeb9e2b5b48d4"
+  },
+  "results": {
+    "eos5-shared-pair-observation-bound-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-observation-bound-v1-cpu/result.json",
+      "sha256": "f31405e3e0fd28d0cf87705662d2673bc89685cb2b572a926d43571f3d65c205"
+    },
+    "eos5-shared-pair-observation-bound-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-observation-bound-v2-cpu/result.json",
+      "sha256": "63f8439848d311fbbc1d5b404e58f0adcf593ee42baecd0a08ab2ab0dfbad07f"
+    },
+    "eos5-shared-pair-observation-bound-v3": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-observation-bound-v3-cpu/result.json",
+      "sha256": "805281534845f3f10a4575b1f0f7baa742ff8651ab31a7169406784e688bcc30"
+    },
+    "eos5-shared-pair-refinement-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-v1-cpu/result.json",
+      "sha256": "8b19d87a50a34457df7c137ab6bcc2953cfe5b04f82d528575035338b09457dc"
+    },
+    "eos5-shared-pair-refinement-ode-probe-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-ode-probe-v1-cpu/result.json",
+      "sha256": "2ccdbc110d848a73e95a5cfc14eb5236b2136a6600cb5b2aaba756b3d818ac35"
+    },
+    "eos5-shared-pair-refinement-ode-probe-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-ode-probe-v2-cpu/result.json",
+      "sha256": "449e3d029750108e22adba2e64d3c9a29993735d6702a32fe41528b5d1c00234"
+    },
+    "eos5-shared-pair-refinement-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-v2-cpu/result.json",
+      "sha256": "6a6a5666025511a675028c985255e9dcb6830921b7205e9348bec9c733925be9"
+    },
+    "eos5-shared-pair-time-diagnostic-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-time-diagnostic-v1-cpu/result.json",
+      "sha256": "1d1065a7216fc03330aceb94e415f5b82479d29aef1cd3389f5fe48b215b5371"
+    },
+    "eos5-shared-pair-time-diagnostic-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-time-diagnostic-v2-cpu/result.json",
+      "sha256": "1b1b2fde1009788473111be9594ff204ea8590611b29d3c6f48610ff43668c71"
+    }
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": false,
+      "step": "Compare signed mixing at matched time with half-size steps.",
+      "here": true
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation."
+    }
+  ],
+  "scope": "The half-step trajectories pass the physical and observer checks, but the cumulative eastern response is about 30% smaller. Almost the entire work discrepancy arises at the shared momentum face. A causal work estimate needs to recover the fine response before differentiating this trajectory.",
+  "observation": {
+    "conditional_allowance_J": "0.12",
+    "expected_comparison_budget_J": "2188.468052368164",
+    "unchanged_original_energy_gates": true
+  },
+  "horizons": {
+    "1": {
+      "allocations_J": {
+        "0.0": {
+          "mixing_work_J": -28844978.14867401,
+          "dissipation_J": -28551738.37826538,
+          "friction_credit_J": -65423402.704993725,
+          "finite_enthalpy_change_J": -24918286.82562256,
+          "nonlinear_pressure_conversion_J": 3926691.322462082,
+          "physical_TKE_final_J": -8026686.178070068
+        },
+        "0.001": {
+          "mixing_work_J": -28901701.17756653,
+          "dissipation_J": -28595828.082489014,
+          "friction_credit_J": -65537231.67725325,
+          "finite_enthalpy_change_J": -24967024.908172607,
+          "nonlinear_pressure_conversion_J": 3934676.270242691,
+          "physical_TKE_final_J": -8039702.416976929
+        }
+      },
+      "coarse_effect_J": 196450.9807434082,
+      "fine_effect_interval_J": [
+        "139727.95184269755087481600205907506820066257718832066868584304981092876566653385",
+        "139727.9518426975508748160020590750682006625771883210639770526136062960472673152"
+      ],
+      "interval_difference_J": [
+        "-56723.028900710652250183997940924931799337422811679331314156950189071234333466146",
+        "-56723.0289007106522501839979409249317993374228116789360229473863937039527326848"
+      ],
+      "density_observer_mismatch_upper_J": "56723.028900710652250183997940924931799337422811679331314156950189071234333466146",
+      "original_budget_J": "2953.7127321848784",
+      "original_allowance_J": "2789.301653686877",
+      "original_passed": false,
+      "scope": "Same corrected method at half clocks. The original independent one-interval result is retained separately."
+    },
+    "2": {
+      "allocations_J": {
+        "0.0": {
+          "mixing_work_J": -36054917.63496399,
+          "dissipation_J": -32108403.29988861,
+          "friction_credit_J": -68908589.41365075,
+          "finite_enthalpy_change_J": -31249422.501953125,
+          "nonlinear_pressure_conversion_J": 4805495.133662224,
+          "physical_TKE_final_J": -745268.4786834717
+        },
+        "0.001": {
+          "mixing_work_J": -36120538.43296051,
+          "dissipation_J": -32159437.72327423,
+          "friction_credit_J": -69026129.87415147,
+          "finite_enthalpy_change_J": -31305896.3150177,
+          "nonlinear_pressure_conversion_J": 4814642.117521286,
+          "physical_TKE_final_J": -746153.717590332
+        }
+      },
+      "coarse_effect_J": 218846.80522155762,
+      "fine_effect_interval_J": [
+        "153226.00722022131501945202260380516830778197788870932915248219618305494011337296",
+        "153226.00722022131501945202260380516830778197788871002548252658708260223781505767"
+      ],
+      "interval_difference_J": [
+        "-65620.798044905194062981754059291778107392704109891914367231877146332186412262976",
+        "-65620.798044905194062981754059291778107392704109890527009908269974365521704023326"
+      ],
+      "density_observer_mismatch_upper_J": "65620.798044905194062981754059291778107392704109891914367231877146332186412262976",
+      "fine_native_effect_J": 153226.00722503662,
+      "budget_J": "2188.468052368164",
+      "normalization_allowance_J": "0.12",
+      "original_ceiling_extrapolation_J": "5578.6033073737548",
+      "passed": false
+    }
+  },
+  "response_by_interval": {
+    "mixing_work_J": [
+      {
+        "coarse_J": 196450.98073,
+        "fine_J": 139727.95185,
+        "fine_less_coarse_J": -56723.02888
+      },
+      {
+        "coarse_J": 22395.82448,
+        "fine_J": 13498.055375,
+        "fine_less_coarse_J": -8897.769105
+      }
+    ],
+    "friction_credit_J": [
+      {
+        "coarse_J": 379357.149045,
+        "fine_J": 265528.1767854,
+        "fine_less_coarse_J": -113828.9722596
+      },
+      {
+        "coarse_J": 12707.8928351,
+        "fine_J": 8996.404594,
+        "fine_less_coarse_J": -3711.4882411
+      }
+    ],
+    "dissipation_J": [
+      {
+        "coarse_J": 152656.49328,
+        "fine_J": 108566.78906,
+        "fine_less_coarse_J": -44089.70422
+      },
+      {
+        "coarse_J": 17496.13918,
+        "fine_J": 10551.420015,
+        "fine_less_coarse_J": -6944.719165
+      }
+    ],
+    "finite_enthalpy_change_J": [
+      {
+        "coarse_J": 169132.31928,
+        "fine_J": 120394.236724,
+        "fine_less_coarse_J": -48738.082556
+      },
+      {
+        "coarse_J": 19711.50556,
+        "fine_J": 11975.775034,
+        "fine_less_coarse_J": -7735.730526
+      }
+    ],
+    "nonlinear_pressure_conversion_J": [
+      {
+        "coarse_J": -27318.662962,
+        "fine_J": -19333.7151815,
+        "fine_less_coarse_J": 7984.9477805
+      },
+      {
+        "coarse_J": -2684.317089,
+        "fine_J": -1522.281011,
+        "fine_less_coarse_J": 1162.036078
+      }
+    ]
+  },
+  "localized": {
+    "shared_face_fraction": 0.9999957404316522,
+    "rescaled_mixing_residual_J": -10.882497580751078,
+    "candidates": {
+      "midpoint_only": {
+        "signed_east_credit_J": 108393.21250915527,
+        "miss_J": -157134.96427631378,
+        "improvement_fraction": -0.3804478873626118,
+        "both_controls_nonnegative": true
+      },
+      "diagnostic_fine_sampled": {
+        "signed_east_credit_J": 265496.72257852554,
+        "miss_J": -31.454206943511963,
+        "improvement_fraction": 0.9997236713437788,
+        "both_controls_nonnegative": true
+      }
+    },
+    "interpretation": "The midpoint-only estimate worsens the signed work error. Averaging the actual finer viscosity samples recovers work as a diagnostic. Those later measured samples cannot be supplied to a causal full step without a predictor."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-24T09:00:15.685153+00:00",
+    "activation_start_UTC": "2026-11-24T08:46:27+00:00",
+    "active_minutes": 13.8,
+    "guards": {
+      "eos5-shared-pair-observation-bound-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.2421875,
+        "seconds": 0.20704137899156194
+      },
+      "eos5-shared-pair-observation-bound-v2": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 9.2734375,
+        "seconds": 0.20810500500374474
+      },
+      "eos5-shared-pair-observation-bound-v3": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 50.32421875,
+        "seconds": 0.4152166990097612
+      },
+      "eos5-shared-pair-refinement-v1": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 884.15234375,
+        "seconds": 14.460421241994482
+      },
+      "eos5-shared-pair-refinement-ode-probe-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 85.53125,
+        "seconds": 0.6226491559937131
+      },
+      "eos5-shared-pair-refinement-ode-probe-v2": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 85.7421875,
+        "seconds": 0.6224530019972008
+      },
+      "eos5-shared-pair-refinement-v2": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 908.16015625,
+        "seconds": 153.3487056599988
+      },
+      "eos5-shared-pair-time-diagnostic-v1": {
+        "timeout_seconds": 40,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 655.5546875,
+        "seconds": 1.2470964460080722
+      },
+      "eos5-shared-pair-time-diagnostic-v2": {
+        "timeout_seconds": 40,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 656.59375,
+        "seconds": 1.2479833649995271
+      }
+    },
+    "guarded_seconds": 172.37967195399688,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired",
+    "branch": "codex/prepared-column-paired",
+    "commit": "b71050deac39cbf12c7f08bb2cc286e3afe730c3",
+    "parent": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "candidate": "Propose as a focused experimental forward pair after review of its prerequisite stack. Local commit and portable test are ready. Scope is fixed-exterior complete wet faces, with no claim of full Veros or public outer reverse support."
+  },
+  "next_bounded_decision": {
+    "question": "Can a causal early-work predictor recover the fine shared-face work response before the full tracer correction?",
+    "method": "From unchanged initial states at zero and +0.001, sample viscosity at the start and three successive quarter-step predictors. Apply their mean in one full momentum solve. Compare response with the checked half-clock work and require nonnegative remaining work in each layer. Stop before a tracer correction.",
+    "criteria": "Keep original face allocation, kinetic work, causal source clocks, original signed work and physical gates. Use the declared one-percent finer momentum contrast for this admission only. Preserve the failed same-method time test.",
+    "cap": {
+      "timeout_seconds": 150,
+      "process_memory_mib": 1536,
+      "quarter_pair_predictors": 6,
+      "new_half_or_full_tracer_corrector_roots": 0,
+      "new_momentum_stages": 8,
+      "physical_predictor_roots": 12
+    },
+    "stop_rule": "If either signed work or nonnegative source fails, do not run a full corrected trajectory. A pass is local momentum evidence and requires its own complete time test."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

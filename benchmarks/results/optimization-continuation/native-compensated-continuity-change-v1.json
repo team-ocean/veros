@@ -1,0 +1,24 @@
+{
+  "status": "frozen_research_change",
+  "original_kernel": {
+    "path": "/home/dion/codes/veros/veros/core/momentum.py",
+    "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+  },
+  "first_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/compensated_face_prefix_v1.py",
+    "sha256": "25b7a221be9c2d9e233bf739b5014bb2574b6f29a8e6eaaef7c7e6a4543bfe00"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/compensated_face_prefix_v2.py",
+    "sha256": "110dca8d8d9574f45a217666807c31675f7b209385bc120118fe236bc1982217"
+  },
+  "probe": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v7.py",
+    "sha256": "a24e4127dd4cfbb389147bcf3bde44ec28e1bc84b586ae814482ce3cae5d5829"
+  },
+  "patch": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/compensated-continuity-research.patch",
+    "sha256": "bbd74c351c05562b8f73a859e704f537969ce283377c37ebb3851e18baa4e0f5"
+  },
+  "scope": "Research fully wet64x2x4continuity. Exact face-prefix sums,products and quotient residuals with compiler barriers; mathematically original continuity. Production masked/partial-cell and derivative regression remains separate."
+}

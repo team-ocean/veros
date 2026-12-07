@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v1.py",
+    "sha256": "f6a4a536f6c9ed2d22cea07db000e4bf6cf834213622691afa14a6c479e51c43"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_v1.py",
+    "sha256": "d333d6b9ed7bae533f448ddb5d909b2c66e2050e7ef2fe9c0136272268a51454"
+  },
+  "cap_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v3.json",
+    "sha256": "a1ed8d44e2ae5d551f2922b8f2dd9bf6997a06aa229b95c9b72be8db0279ae18"
+  },
+  "scalar_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v2.json",
+    "sha256": "929103eb8c331ae837f3e4c4a23286ddb663166d59e10b66d5ee242f1487d25c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "eight_cell_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-resolved-v1.json",
+    "sha256": "e4615ba8cb9d6ce5e19e3e56e5173ce24007c03c704ac1f00bd16d1aa6bca0f8"
+  },
+  "spatial_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-reference-v1.json",
+    "sha256": "db0224da8f68093802d641e0bde50c1e1f9a70d3f1c58219136b1aa7c5918f97"
+  },
+  "spatial_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py",
+    "sha256": "460c9759e7c7ba072fd2cb12608e7a7bce1b4a0fc16aad79f76851da2756fea5"
+  },
+  "native_TKE_source": {
+    "path": "/home/dion/codes/veros/veros/core/tke.py",
+    "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+  },
+  "nx": 32,
+  "controls": [
+    1.0,
+    1.001
+  ],
+  "root_iteration_relative_tolerance": 1e-13,
+  "question": "Can a first-interval coupled reference enforce the actual capped constitutive law and still balance mixing/source/heat energy at both original circulation points?",
+  "hypothesis": "Explicitly integrating viscosity and heat moments restores work consistency in the cap-active regime while preserving the verified uncapped8cellpoint.",
+  "alternative": "Nonlinear cap/floor/source coupling fails convergence, positivity or an unchanged physical gate; stop before derivatives/native implementation.",
+  "physics": "Same declared smooth physical continuation and original horizon/control/energy/N/geometry/forcing.32cells chosen before run to expose the analytically proven cap-active regime; not an unannounced spatial-accuracy sweep. Eprime=Q(meanK)E+S(meanK)-Nmid*Kinstant(E)-epsinstant(E). IntegrateE,integralE,integralK,integralheat; meanK=integralK/dt; native capped/floored L(E)and actual saved dissipation flag, no negative-energy clipping. Trial Nmidfrom pre/postnative-formCN, friction-source held constant consistently. New research time formulation; original inactive-cap gate remains failed.",
+  "criteria": "Original strict nonnegative trajectory,root1e-10,500epsbank/source/global budgets,CNPE464.8836J,inventory1e-12and1e-11relative+1e-16absolute independent nonlinear moment parity. Actual L<=geometric cap enforced, but the earlier strictly inactive-cap criterion is explicitly not cleared. Reproduce one uncapped8cellroot/work before2new roots; independent RK45moments and rootcheck. No derivative/time/spatial/adoption promotion.",
+  "budget": {
+    "maximum_new_local_roots": 2,
+    "maximum_fixed_point_iterations": 32,
+    "maximum_moment_solves": 67,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 120,
+    "process_memory_mib": 500
+  },
+  "stop_rule": "Stop first uncapped calibration,convergence,strict positivity,energy/root/PE/inventory or independent-method miss before any further control/resolution/native work."
+}

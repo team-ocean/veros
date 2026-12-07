@@ -1,0 +1,76 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "archived implicit vertical friction and complete cells",
+      "passed": true
+    },
+    {
+      "name": "matched saved water and friction history",
+      "passed": true
+    },
+    {
+      "name": "archived forward state lineage",
+      "passed": true
+    },
+    {
+      "name": "wet face geometry u/25/5",
+      "passed": true
+    },
+    {
+      "name": "independent resolved kinetic work u/25/5",
+      "passed": true
+    },
+    {
+      "name": "wet face geometry u/26/5",
+      "passed": true
+    },
+    {
+      "name": "independent resolved kinetic work u/26/5",
+      "passed": true
+    },
+    {
+      "name": "wet face geometry v/26/4",
+      "passed": false
+    }
+  ],
+  "face_solves": 2,
+  "new_root_solves": 0,
+  "new_AD": 0,
+  "seconds": 0.06342464799672598,
+  "faces": [
+    {
+      "component": "u",
+      "index": [
+        25,
+        5
+      ],
+      "bottom": 11,
+      "weight": 0.5,
+      "kinetic_work_per_area": 0.0004291028847181995,
+      "stored_form_work_per_area": 0.000431788030112183,
+      "kinetic_work_minus_stored_form_per_area": -2.685145393983466e-06
+    },
+    {
+      "component": "u",
+      "index": [
+        26,
+        5
+      ],
+      "bottom": 11,
+      "weight": 0.5,
+      "kinetic_work_per_area": 0.0022410424220867405,
+      "stored_form_work_per_area": 0.002424890501854858,
+      "kinetic_work_minus_stored_form_per_area": -0.00018384807976811764
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staggered_friction_history_v1.py\", line 88, in <module>\n    check(face_bottom>=0 and np.array_equal(mask,np.arange(dim)>=face_bottom),\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n          f\"wet face geometry {component}/{x}/{y}\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staggered_friction_history_v1.py\", line 42, in check\n    assert value,name\n           ^^^^^\nAssertionError: wet face geometry v/26/4\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staggered_friction_history_v1.py",
+    "sha256": "3dce85920350a95640f28d0a909be19236846ff1df8f86a8367d4462845873ee"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-v1-specification.json",
+    "sha256": "2877bf04643403c8c78c777de3c5cc7d7fa27e603f689ab8f511dff25d0964ee"
+  }
+}

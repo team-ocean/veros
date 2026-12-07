@@ -1,0 +1,122 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_reverse_v1.py",
+    "sha256": "0acff1007c092e43546ac7ea62b254978a2b337a4066dca4ba9cc3d0e6e58fa8"
+  },
+  "observer_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-observers-saved-v1.json",
+    "sha256": "120d0bded0392961c30547f5c5fa3cd3dea0b84329e28e391331ff9380c6942f"
+  },
+  "forward_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+    "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "checkpoint_source": {
+    "path": "/home/dion/codes/veros/veros/checkpointing.py",
+    "sha256": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+    "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "question": "Does complete native checkpoint reverse differentiate cumulative physical mixing work through both timesteps and bank depletion, after compensated finite-response admission?",
+  "hypothesis": "Native complete-carry adjoints compose through fine/coarse window boundary and match independently admitted full-funding forward products.",
+  "alternative": "Recording changes native primal or checkpoint reverse/cotangent composition loses a physical/history contribution; stop and isolate earliest mismatch.",
+  "physics": "Same V10native homogeneous linearEOS tile, untouched150field carry,16fine+21coarse309.375s. Cumulative direct physical kappaM*Nmid work; all3original funding inputs. Native kernel/defaults unchanged. Compensated observation/finite response is an independent admission oracle, not ordinary native FD promotion.",
+  "controls": "Original normalized3funds at(1,1,1), prior original-radius forward/feature/Taylor/prediction validation reused.",
+  "dt_seconds": 14.0625,
+  "prefix_dt_seconds": 0.87890625,
+  "background_reference": 1e-08,
+  "physical_work_scale_J": 1000000.0,
+  "initial_physical_energy_J": 327680000000000.06,
+  "preflight_steps": [
+    0,
+    2,
+    16,
+    23
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "reverse": {
+    "segments": [
+      16,
+      21
+    ],
+    "ram_checkpoints_per_segment": 4,
+    "disk_checkpoints": 0,
+    "compiler_options": {
+      "xla_backend_optimization_level": 0
+    }
+  },
+  "independent_check": "Verify all150fields at all37saved checkpoint original-forward states and segment boundaries; direct product-rule cumulative kappaM*Nmid derivative from full saved native tangents; analytic initial-control pullback of complete carry cotangent; independent scalar work value and frozen per-segment schedule counts.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000,
+    "native_evaluations": 6,
+    "AD_calls": 2,
+    "control_VJP_calls": 1,
+    "checkpoint_calls": 2,
+    "original_forward_steps": 37,
+    "maximum_saved_bytes": 33554432,
+    "maximum_snapshot_bytes": 33554432
+  },
+  "stop_rule": "All four recording preflights must match all150native fields bitwise before checkpoint reverse. Stop on source/runtime/replay/cotangent/product/schedule/budget mismatch; independent verification required. No original ordinary-native failure, time/range/source/nonlinear/global gate is cleared."
+}

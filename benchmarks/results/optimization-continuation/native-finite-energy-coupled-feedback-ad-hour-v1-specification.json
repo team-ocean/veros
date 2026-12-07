@@ -1,0 +1,133 @@
+{
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/checkpointing.py",
+      "sha256": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394"
+    }
+  ],
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_saved_v1.py",
+    "sha256": "14af9c504cb7b28e7db0744668e9310764fe113a29e23b804e1dc3f412341c10"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "version": 1,
+  "status": "frozen_before_run",
+  "question": "Do complete256step one-hour sensitivities remain correct on the verified appreciably changing energy/stratification background?",
+  "hypothesis": "The verified implicit-root local products compose into canonical full-hour tangent/adjoint and original-scale finite responses.",
+  "competing": "Checkpoint full-state cotangents, accumulated propagation, finite-change curvature, branch changes or numerical errors fail the complete response despite local product success.",
+  "preflight_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-preflight-saved-v1.json",
+    "sha256": "ae84b3b5403ec8aa1d124984f2f23051d7d546182e17c9edacc9626da2522fdd"
+  },
+  "physics_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-saved-v1.json",
+    "sha256": "a50934dbbc442e75e0ddb4f8f7f01b42451873a582032bc439266db75a209e58"
+  },
+  "response_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_preflight_v1.py",
+    "sha256": "ecbe68a714ea8989a6620d49d5091f1d2b3c8ab7167fe47bebd54508f4bd0fc2"
+  },
+  "controls": "Original two log controls scale initial positive TKE and centered temperature stratification. Baseline positive energy multiplier1e4, dt14.0625s,256steps. Original initial-condition density/buoyancy recalculation and all60feature scales retained, including TKE/1e-6.",
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "checkpoint_counts": {
+    "1": {
+      "forward_steps": 1,
+      "recomputed_steps": 0,
+      "reverse_steps": 1
+    },
+    "256": {
+      "forward_steps": 256,
+      "recomputed_steps": 380,
+      "reverse_steps": 256
+    }
+  },
+  "method": "First admit the actual checkpoint reverse on1step with all145native fields bitwise, allfloating initial-carry cotangents finite and seeded transpose to verified local products. Then256canonical ordinary advances,512timestepJVPproducts with returnedJVPprimals ignored, complete145field replay every step against independently verified ordinary path. Save both full tangents every step. One256step binomial16RAM checkpoint pullback with reverse-only backend optimization0; save complete gradient. Finally8ordinary256step FDresponses at both original scales, preserving every intermediate fullcarry and independent physical monitor.",
+  "criteria": "All145baseline/canonical/checkpoint native fields bitwise to frozen ordinary physical trajectory, one-step and full256step. Original primal rtol1e-10/atol1e-9, transpose rtol1e-5/atol1e-9. All floating carry cotangents finite. Original4feature-group FDnorm error<=1e-8+.002*nativegroupnorm at both1e-3/3e-4 for bothcontrols. Independent original root/positivebank/PE/work/heat/inventory checks each ordinary FDstep. No source, physics, horizon or tolerance substitution.",
+  "independent": "Separate NumPy saved-array calculation reconstructs canonical replay, all512saved directional state products/initial-carry contractions, full seed@J versus adjoint, all2048ordinary physical FDpairs, independent terminal feature groups and original finite scales. Firststep checkpoint path must match the independently verified preflight before full-hour work.",
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_canonical_steps": 256,
+    "maximum_timestep_JVP_products": 512,
+    "maximum_ordinary_FD_steps": 2048,
+    "maximum_ordinary_FD_responses": 8,
+    "maximum_checkpoint_sweeps": 2,
+    "maximum_control_JVP_products": 2,
+    "maximum_terminal_JVP_products": 2,
+    "maximum_control_VJP_products": 2,
+    "maximum_snapshot_bytes": 268435456,
+    "maximum_timestep_or_product_evaluations": 3710,
+    "conservative_column_TS_pair_bound": 15196160
+  },
+  "cost_basis": "Measured nonlinear12evaluation localAD preflight21.99s/1299.13MiB; ordinary full-hour3level comparison89.97s/1069.88MiB including1792newsteps. New batch2048FDsteps plus canonical/tangent/checkpoint work and compilation is capped360s/3000MiB. One-step checkpoint mechanism gate prevents blindly scaling a new reverse path. Solver-pair bound is a conservative source-derived allowance, not measured solver telemetry.",
+  "saved_verification_budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "stopping": "Stop/preserve first source/runtime/primal/reverse/admissibility/nonfinite/finite-scale/resource failure. A firststep pass alone cannot establish a full-hour derivative. Retain all intermediate state/tangent captures needed for failure localization. No newscales, fit, shear/transport/nonlinearEOS or physical adoption follows automatically.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_hour_v1.py",
+    "sha256": "8720496236db67a3ecf0f9eccd9492900b9e72be8c300a406fcb152cc507ed38"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_hour_v1_guard.py",
+    "sha256": "431dba10ab84dc647e6269f9403fe1b87f25b872cab8c36484cf80966701537a"
+  }
+}

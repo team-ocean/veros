@@ -1,0 +1,985 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-quadrature-diagnosis-specification.json",
+    "sha256": "5e95f3a10ac719f0501f85f9739ba959af86ad40d894369edb2612472290b498"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-activity-diagnosis-v2.json",
+    "sha256": "40871db6bcd56949a0ddcb82e77e474401d737450419842026e2fc9f652f64e9"
+  },
+  "numerical_sources": {
+    "eos": {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    "neutral": {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    "observer": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/fixed_grid.py",
+      "sha256": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec"
+    },
+    "remapping": {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b"
+    },
+    "w_geometry": {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    }
+  },
+  "extracted_eos_AST_sha256": "ce5186726e663b53f0af2f65cc1be5c3268189199535a82b9ee288bed968b648",
+  "boundaries": [
+    {
+      "label": "initial_coordinate_0.05",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-native-preflight-gpu/coordinate-0.05.npz",
+        "sha256": "0027086a6d404a3aa8d9b13fb96462d1195ecebd6af66b1a172fa8672e0f094d"
+      },
+      "input_Nsqr_bitwise": true,
+      "neutral": {
+        "input_slot": 1,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23840,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.366205580419287e-08,
+            "minimum_joint_gradient": 3.366205580419287e-08,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23847,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.366205580419287e-08,
+            "minimum_joint_gradient": 3.366205580419287e-08,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23343,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.4436605560391167e-07,
+            "minimum_joint_gradient": 1.4436605560391167e-07,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23264,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.366205580419287e-08,
+            "minimum_joint_gradient": 3.366205580419287e-08,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24368,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.087715490914344e-08,
+            "minimum_joint_gradient": 1.087715490914344e-08,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24385,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.087715490914344e-08,
+            "minimum_joint_gradient": 6.963170045730244e-08,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23896,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.6458227365307473e-08,
+            "minimum_joint_gradient": 1.6458227365307473e-08,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23844,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.087715490914344e-08,
+            "minimum_joint_gradient": 1.6458227365307473e-08,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 0,
+                "both": 0
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      },
+      "observer": [
+        {
+          "tracer": "temp",
+          "region": 0,
+          "eligible_cut_adjacent_pairs": 1015,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 0.0021299821690015097,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        },
+        {
+          "tracer": "temp",
+          "region": 1,
+          "eligible_cut_adjacent_pairs": 4729,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 0.00012944300644207596,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        },
+        {
+          "tracer": "salt",
+          "region": 0,
+          "eligible_cut_adjacent_pairs": 1015,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 16.27654852574223,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        },
+        {
+          "tracer": "salt",
+          "region": 1,
+          "eligible_cut_adjacent_pairs": 4729,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 16.69888995020318,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        }
+      ],
+      "native_w_geometry": {
+        "maximum_absolute_interval_error_m": 7.958078640513122e-13,
+        "passed": true,
+        "scope": "Independent bed-clipped intervals between nominal tracer centers, with a surface half cell. This checks the native W convention, not an alternative partial-cell physical centroid."
+      }
+    },
+    {
+      "label": "final_carry_step30_input_and_day30_observer",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-ordinary.npz",
+        "sha256": "ac736ffd61746040ccfdea302a7c67aa3e9dfd7ff6d4ac9849b6b02542d0aa7b"
+      },
+      "input_Nsqr_bitwise": true,
+      "neutral": {
+        "input_slot": 0,
+        "K33_quadrature_lanes": [
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 24290,
+            "stable_points": 23759,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.950673405039701e-10,
+            "minimum_joint_gradient": 4.3522476790981016e-10,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 20,
+                "both": 3
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 24290,
+            "stable_points": 23771,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.950673405039701e-10,
+            "minimum_joint_gradient": 2.5224729366202266e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 20,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 0,
+            "eligible_points": 23701,
+            "stable_points": 23220,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 4.1586956062529626e-10,
+            "minimum_joint_gradient": 3.838127301933393e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 7
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 0,
+            "neighbor": 1,
+            "eligible_points": 23701,
+            "stable_points": 23195,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 1.950673405039701e-10,
+            "minimum_joint_gradient": 2.733999781986638e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 20,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24798,
+            "stable_points": 24265,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.127052872225721e-10,
+            "minimum_joint_gradient": 9.717898751396694e-10,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 4
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "x",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24811,
+            "stable_points": 24289,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.127052872225721e-10,
+            "minimum_joint_gradient": 3.6225411329905996e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 16,
+                "both": 6
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 0,
+            "eligible_points": 24242,
+            "stable_points": 23759,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.127052872225721e-10,
+            "minimum_joint_gradient": 3.766498625597487e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 14,
+                "both": 5
+              }
+            ],
+            "zero_vertical_examples": []
+          },
+          {
+            "direction": "y",
+            "vertical_quadrature": 1,
+            "neighbor": 1,
+            "eligible_points": 24253,
+            "stable_points": 23746,
+            "exactly_zero_vertical": 0,
+            "exactly_zero_both": 0,
+            "minimum_absolute_vertical": 3.127052872225721e-10,
+            "minimum_joint_gradient": 4.150520850276426e-09,
+            "near_zero": [
+              {
+                "threshold": 0,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-14,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-12,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-10,
+                "vertical": 0,
+                "both": 0
+              },
+              {
+                "threshold": 1e-08,
+                "vertical": 15,
+                "both": 2
+              }
+            ],
+            "zero_vertical_examples": []
+          }
+        ],
+        "saved_coefficient_checks": [
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 3.5961134761753445e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 4.282875837734888e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 4.2847539930613634e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 0,
+            "maximum_absolute_error": 4.164235542164759e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 2.9254952583592955e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_bx",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.4469184065008228e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 0,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 2.8608896932475407e-18,
+            "passed": true
+          },
+          {
+            "field": "Ai_by",
+            "neighbor": 1,
+            "vertical_quadrature": 1,
+            "maximum_absolute_error": 3.554403028287156e-18,
+            "passed": true
+          },
+          {
+            "field": "K_33",
+            "maximum_absolute_error": 8.955509944730267e-17,
+            "passed": true
+          }
+        ],
+        "other_neutral_quadrature_families_evaluated": false,
+        "scope": "Interior K33 quadrature only, using incoming tracer slot and local EOS derivatives. Excluded dry faces and the prescribed surface-zero stencil. No full trajectory schedule."
+      },
+      "observer": [
+        {
+          "tracer": "temp",
+          "region": 0,
+          "eligible_cut_adjacent_pairs": 1015,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 0.007194630302058247,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        },
+        {
+          "tracer": "temp",
+          "region": 1,
+          "eligible_cut_adjacent_pairs": 4729,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 0.0003868653937308397,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        },
+        {
+          "tracer": "salt",
+          "region": 0,
+          "eligible_cut_adjacent_pairs": 1015,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 16.451206123350985,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        },
+        {
+          "tracer": "salt",
+          "region": 1,
+          "eligible_cut_adjacent_pairs": 4729,
+          "exactly_zero_sign_product": 0,
+          "exactly_on_active_outer_min": 0,
+          "minimum_absolute_active_outer_margin": 16.61715906254706,
+          "near_outer_min": [
+            {
+              "threshold": 0,
+              "count": 0
+            },
+            {
+              "threshold": 1e-12,
+              "count": 0
+            },
+            {
+              "threshold": 1e-10,
+              "count": 0
+            },
+            {
+              "threshold": 1e-08,
+              "count": 0
+            }
+          ]
+        }
+      ],
+      "native_w_geometry": {
+        "maximum_absolute_interval_error_m": 7.958078640513122e-13,
+        "passed": true,
+        "scope": "Independent bed-clipped intervals between nominal tracer centers, with a surface half cell. This checks the native W convention, not an alternative partial-cell physical centroid."
+      }
+    }
+  ],
+  "new_model_steps": 0,
+  "new_AD_calls": 0,
+  "original_admission_promoted": false,
+  "scope": "Saved-boundary diagnosis only. Initial and day29 incoming fields do not provide the full neutral schedule over30steps. K33 quadratures do not cover every Ai_ez/Ai_nz stencil. A branch margin or zero alone establishes no causal attribution or failed derivative. Potential reference defects cannot by themselves explain target-free profile FD failures. Original and frozen-convection gates remain failed. No physical adoption, fit, extra FD scale, continuum certificate or matrix promotion.",
+  "seconds": 0.19712674000766128
+}

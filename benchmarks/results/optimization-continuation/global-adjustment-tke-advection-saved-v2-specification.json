@@ -1,0 +1,38 @@
+{
+  "commitment": "A2",
+  "checkpoint_count": 11,
+  "question": "Does the original one-step map produce the large TKE deficit in advection, or does the deficit already survive the implicit update and surface correction?",
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "support_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-support-v1-decision.json",
+    "sha256": "270e37d26b33f1902fc8e4f10d109063f9efbb0076d00e7cfcba9a0ebfe8990a"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_advection_saved_v2.py",
+    "sha256": "da5f01c07d7395ad1d4d703e6c17135c84066b5b1ce89b8b590a94edece61937"
+  },
+  "adams_bashforth_epsilon": 0.1,
+  "tracer_step_s": 86400,
+  "roundoff_tolerance_m2_per_s2": 1e-14,
+  "method": "Check the original advective Adams\u2013Bashforth update and history rotation. Reconstruct the owned pre-transport energy by subtracting the independently evaluated advection increment from the mapped TKE using the archived tendency slots. Verify the surface clamp and classify deficits by surface and interior. Sum per-interface deficits without introducing volume weights.",
+  "decision": "If most of the mapped deficit is already negative before transport, prioritize evidence on inheritance versus the implicit source/dissipation path over a transport-only remedy. Isolated transport generation may still matter at the surface. The inversion does not solve or modify the implicit operator.",
+  "maximum_ordinary_steps": 0,
+  "maximum_AD_calls": 0,
+  "maximum_host_seconds": 45,
+  "initial_bitwise_history_check": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-advection-saved-v1-history-check-stop.json",
+    "sha256": "6e94e5ea700fdeddd89dcce90e479245fba7fe3536e40a6145e98b440028d392"
+  },
+  "maximum_history_pack_ulps": 2
+}

@@ -1,0 +1,82 @@
+{
+  "status": "independently_verified_anchor_pressure_comparison",
+  "all_comparisons_pass": true,
+  "rows": {
+    "du": {
+      "oracle": 0.6692182510506177,
+      "adjoint": 0.6692182510506173,
+      "wet_levels": 12,
+      "independent_wet_pressure_residual": 2.9499665514267656e-16,
+      "max_profile_error_over_tolerance": 1.0583093627942503e-10,
+      "adjoint_error_over_tolerance": 6.634948459166969e-11,
+      "adjacent_difference_over_tolerance": 2.4328033767804564e-06,
+      "centered": [
+        {
+          "epsilon": 0.0003,
+          "contraction": 0.6692182510562954,
+          "error_over_tolerance": 8.482781605044968e-07,
+          "full_wet_pressure_relative_l2": 7.827746584828695e-09
+        },
+        {
+          "epsilon": 0.0001,
+          "contraction": 0.6692182510725786,
+          "error_over_tolerance": 3.2810815372849534e-06,
+          "full_wet_pressure_relative_l2": 2.9373110025347524e-08
+        }
+      ],
+      "passes": true
+    },
+    "dv": {
+      "oracle": 0.9659418322160399,
+      "adjoint": 0.9659418322160394,
+      "wet_levels": 14,
+      "independent_wet_pressure_residual": 3.337944084747316e-16,
+      "max_profile_error_over_tolerance": 6.853924478354704e-11,
+      "adjoint_error_over_tolerance": 5.7462471479023523e-11,
+      "adjacent_difference_over_tolerance": 4.98007703068394e-06,
+      "centered": [
+        {
+          "epsilon": 0.0003,
+          "contraction": 0.9659418322146193,
+          "error_over_tolerance": 1.47057957009117e-07,
+          "full_wet_pressure_relative_l2": 5.075059428014479e-09
+        },
+        {
+          "epsilon": 0.0001,
+          "contraction": 0.9659418322627289,
+          "error_over_tolerance": 4.833019073674823e-06,
+          "full_wet_pressure_relative_l2": 9.20796661861084e-09
+        }
+      ],
+      "passes": true
+    }
+  },
+  "anchor_matches": 137,
+  "replay_fields": 137,
+  "cache_hits": [
+    {
+      "key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6",
+      "load_seconds": 8.653966815996682,
+      "cached_compile_seconds": 172
+    }
+  ],
+  "native_forward_steps": 11,
+  "reverse_calls": 1,
+  "guarded_seconds": 62.07839508895995,
+  "native_guarded_seconds": 61.47576968197245,
+  "sampled_peak_process_tree_mib": 2345.90625,
+  "linked_cache_and_pressure_seconds": 585.2868406079542,
+  "sources": {
+    "published-anchor-pressure-v1-specification.json": "dc79ad64e682719762a0255030e7b1d9ba21fc2f369a3ab120cbe1ffb3e85eb2",
+    "published-anchor-pressure-v1/native.json": "01b4a5a5bd4368b88ccc45cf3b255d97f06a493e4a0da8f8ea78f63355dcaf0d",
+    "published-anchor-pressure-v1/oracle.json": "ce1aa50057eff4e828ef7551f1f1cc2a7fd3a08c44f1c6c4656859305c74c7b0",
+    "published-anchor-pressure-v1-native-guard.json": "b997a13f2165731ca897898bad8cfc6d5aadb6443b679f6ab7b2af09f1bfa717",
+    "published-anchor-pressure-v1-oracle-guard.json": "2f7a4c6c70f943e323b0b046cd29f2562d8a660dc9cf6f61243d92d0f18e41df",
+    "published-anchor-pressure-v1/native-specification.json": "9fcb516759c29fb64bfee24139705de34c826ee97c2493e35cce238c2e08da56",
+    "published-anchor-pressure-v1/oracle.npz": "3428dc567f2571839aaba6699e1e6f32b2c1aeabae6c6af23b2e00363b8bfdbe",
+    "published-anchor-pressure-v1/native-pressures.npz": "6c6687a55abaff055e591e4b4e7dae7dc594bfbe97f6b8d0d350fa8d758b5fbc"
+  },
+  "seconds": 0.05311723399790935,
+  "verifier_sha256": "55d60485735818e9af80e8b97dd424d2254e69507050df9bd73c7e5044d66e02",
+  "scope": "Require the exact archived executable cache key with no cold compilation, unchanged topology, 137 native replay fields, passing wet-profile comparison, and both centered differences within the unchanged tolerance of the independent result. Their difference must be less than one quarter of that tolerance. Preserve any mismatch. This is a separate one-step pressure slice at the archived nonzero state and cannot certify the original thirty-day finite objective."
+}

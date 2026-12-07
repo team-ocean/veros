@@ -1,0 +1,108 @@
+{
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired",
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "EOS_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "controls": [
+    0.0,
+    0.001
+  ],
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/benchmarks/ad_demos/prepared_pair.py",
+      "sha256": "9ab1438df447ce9794de2f7ad888d3a7c66b12ee89e52c54d865c26f45c82a3c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "63ae00f3fe4fbaa539a23c393c46223e3d15c453ace7f71e7edb4ce9ed647e89"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_column_audit_v2.py",
+      "sha256": "cfc2aecae4c56e9d63aed1d8d9e6a80993f6c35bf3929ea823269880645dbd3e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_scheduled_audit_v1.py",
+      "sha256": "9ee072da8b86134205c3d5481ae36daadedd4ab460be9f6f26b96a4be606f23d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v2.py",
+      "sha256": "6e99ee29c888a3fde881003035279c09827d3879fcfbd9f74b9df00cc396971a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_entry_v1.py",
+      "sha256": "83e213dc16916b8a4f7b5763509331100484471bb889a7a118046c2d5caf59e7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_shared_pair_carry_v1.py",
+      "sha256": "af53ac0d91ac683abad7d1dc3c72828374c82fbc173fb7d94a7da3db1b747f01"
+    }
+  ],
+  "first_interval": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-entry-v1-cpu/result.json",
+    "sha256": "e107e413c3b4b60166db06a784c897f0d696030f94044bcca4b359708290047c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-entry-v1-specification.json",
+    "sha256": "aa9014fa07ffb4adc3c6100e7aac89d5b137a468ea411b211708b5f8d1095e91"
+  },
+  "question": "Do both corrected columns continue to share real momentum work and conserve energy when nothing is reset at the second interval?",
+  "alternate": "The next interval loses nonnegative work or physical root admission, or does not close the accumulated original energy budget.",
+  "method": "Reuse already verified first interval states and the corrected full face velocities. Build second inputs using their actual thermodynamics, turbulence, outgoing squared shear and finite eddy energy; hold exterior and geometry fixed. Check both original clocks, positive physical roots, and recover total kinetic work directly from the original and final face states.",
+  "criteria": "All original physical/moment/source/inventory/work/PE checks unchanged. New actual-column scope retains original1percent temporal fraction; budgets frozen now from saved per-model coarse mixing work. No promotion or replacement of original active-column absolute budgets. Both time screens must pass and contrast remain resolved before judging robustness. Finite control prediction gates still open. Originalroot1e-13,moments1e-11/1e-16,mapping/events1e-13,strictpositiveTKE/nonnegativeEKE,bank/source500eps,inventory1e-12,independentwork.01J,PE/global464.8836089478129J. No controlresponseclaimfrompreconditionerAD. Existing tolerances retained with local source compared to physical staggered kinetic loss. Independent T/S CN, moments, pressure/conversion, finite donor and work. Additionally compare both clocks and every original cold phase work and state, including the explicit exterior work credit. Use the original PE allowance for each column per interval, summed for the cumulative budget, and the .01 J independent work resolution for agreement of aggregate and per-step balances. Report whether the signed second eastern response exceeds the existing six-PE allowance, separately from forward acceptance.",
+  "budget": {
+    "timeout_seconds": 150,
+    "process_memory_MiB": 1536,
+    "momentum_stages": 4,
+    "physical_roots": 8,
+    "root_iterates_each": 16,
+    "independent_ODEs": 24
+  },
+  "stop_rule": "First physical miss stops before a broader rollout. A pass permits a matched-time comparison through both corrected intervals.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_carry_v1.py",
+    "sha256": "1a89554771af12a806b88975a34dd746dc79c73dcd845eafc88f6f34679561d8"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-carry-v1-sources.zip",
+    "sha256": "8a22ff5737137dfb9a720409a447c4e38a0b7a91749fc2c13c2d285b45ef575b"
+  }
+}

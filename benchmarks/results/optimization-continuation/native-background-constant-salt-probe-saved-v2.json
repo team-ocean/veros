@@ -1,0 +1,47 @@
+{
+  "status": "verified",
+  "checks": 2017,
+  "physical_pairs": 15,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "constant_salt_arithmetic_mechanism_admitted": true,
+  "constant_salt_exact": true,
+  "constant_salt_funding_tangent_exact_zero": true,
+  "nonconstant_dense_CN_and_shift_derivative_pass": true,
+  "buoyancy_slope_comparison": [
+    {
+      "epsilon": 0.001,
+      "new_Nsqr_absolute_slope_error": 9.751275777829234e-17,
+      "old_Nsqr_absolute_slope_error": 8.89577653301862e-16,
+      "new_relative_error": 1.0891208790127648e-05,
+      "old_relative_error": 9.935700905075727e-05,
+      "absolute_error_reduction": 9.122679673611835
+    },
+    {
+      "epsilon": 0.0003,
+      "new_Nsqr_absolute_slope_error": 3.3956738912974126e-16,
+      "old_Nsqr_absolute_slope_error": 2.9971559465650917e-15,
+      "new_relative_error": 3.792631259326177e-05,
+      "old_relative_error": 0.00033475262041946744,
+      "absolute_error_reduction": 8.826395120704433
+    }
+  ],
+  "full37step_candidate_admitted": false,
+  "original_Taylor_failure_preserved": true,
+  "decision": "Admit only the constant-salt arithmetic mechanism on tested three-step rays and independent nonconstant-profile operator check. Full candidate, original Taylor and segmented reverse remain unverified under V10; preserve V9failure.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_constant_salt_probe_saved_v2.py",
+    "sha256": "de865fdc13cf88b342e6144e3842193bbf6ea8daaf18d8b16661aa6cc408cf4c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-saved-v2-specification.json",
+    "sha256": "9112ecc33b79bd0eae9d873a38d2abe7057e4feade9e2e9ec9e4889194478533"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-cpu/result.json",
+    "sha256": "7f3d15164113eb44f17b2498686c32e19ccf3c16a38b9ba35d2527e52828aa09"
+  },
+  "seconds": 0.48531328298849985,
+  "scope": "V10salt-only arithmetic variant, same CN equation on original fullywet/dry research tile;15native physical pairs,3complete tangent steps and nonconstant-profile dense/reference-shift checks. No core/default/physical model or full37step admission."
+}

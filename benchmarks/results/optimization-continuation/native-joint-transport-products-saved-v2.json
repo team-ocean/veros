@@ -1,0 +1,259 @@
+{
+  "status": "verified",
+  "checks": 348,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "cases": [],
+  "physical_pairs": 5,
+  "free_surface_equation_error_m_s": 3.6593539429250656e-20,
+  "free_surface_equation_bound_m_s": 1.776889695181217e-17,
+  "surface_volume_rate_m3_s": 0.0,
+  "free_surface_PE_change_J": 3.839368196142162e-23,
+  "global_energy_including_surface_after_resolved_work_J": -0.45842957496643066,
+  "unused_outer_W_halo_error_m_s": 0.0,
+  "independent_tracer_advection_maximum_errors": {
+    "temp": 6.822585692337372e-20,
+    "salt": 6.410701840320441e-20
+  },
+  "endpoint_continuity_residual": 3.8889896499180596e-21,
+  "initial_continuity_residual": 3.8889896499180596e-21,
+  "maximum_predictor_change": 2.8133437500000268e-05,
+  "tracer_inventory_checks": [
+    {
+      "tracer": "temp",
+      "advection_residual": 0.0,
+      "global_residual": -0.008575439621608894
+    },
+    {
+      "tracer": "salt",
+      "advection_residual": 0.0,
+      "global_residual": 0.0
+    }
+  ],
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-v14-change.json",
+    "sha256": "4455e52e68a03d2cb242de25376d5b67147fa89c092cb0c97e237ce2c02d40ee"
+  },
+  "transport_products_admitted": true,
+  "physical": [
+    {
+      "label": "point-1.0",
+      "maximum_root_residual": 4.824953204403056e-16,
+      "maximum_physical_bank_relative_error": 9.710376539859325e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 5.96344780921936,
+      "original_global_recovery_bound_J": 6954.449924205879,
+      "mixing_work_J": 1686471467481.7048,
+      "maximum_native_reference_endpoint_error": 5.551115123125783e-17,
+      "maximum_operator_error": 8.11960489282052e-21
+    },
+    {
+      "label": "point-0.999",
+      "maximum_root_residual": 3.863037572841822e-16,
+      "maximum_physical_bank_relative_error": 2.880145409007284e-16,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": -3.3125362396240234,
+      "original_global_recovery_bound_J": 6954.43901461691,
+      "mixing_work_J": 1686471458794.2554,
+      "maximum_native_reference_endpoint_error": 1.1102230246251565e-16,
+      "maximum_operator_error": 9.079134403382032e-21
+    },
+    {
+      "label": "point-1.001",
+      "maximum_root_residual": 3.827677713494166e-16,
+      "maximum_physical_bank_relative_error": 6.24171433000309e-17,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 8.321099996566772,
+      "original_global_recovery_bound_J": 6954.460844709895,
+      "mixing_work_J": 1686471476178.6335,
+      "maximum_native_reference_endpoint_error": 2.7755575615628914e-17,
+      "maximum_operator_error": 9.350449644299425e-21
+    },
+    {
+      "label": "point-0.9997",
+      "maximum_root_residual": 2.6013134491675496e-16,
+      "maximum_physical_bank_relative_error": 1.1980134030974944e-16,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": 2.9890401363372803,
+      "original_global_recovery_bound_J": 6954.446650183108,
+      "mixing_work_J": 1686471464874.4746,
+      "maximum_native_reference_endpoint_error": 5.551115123125783e-17,
+      "maximum_operator_error": 3.709077866687776e-21
+    },
+    {
+      "label": "point-1.0003",
+      "maximum_root_residual": 3.8972391997795477e-16,
+      "maximum_physical_bank_relative_error": 4.72591803895074e-16,
+      "maximum_internal_cap_fraction": 0.8734987085829035,
+      "global_energy_residual_J": -0.45842957496643066,
+      "original_global_recovery_bound_J": 6954.453199211004,
+      "mixing_work_J": 1686471470089.7886,
+      "maximum_native_reference_endpoint_error": 1.6653345369377348e-16,
+      "maximum_operator_error": 9.542355546411727e-21
+    }
+  ],
+  "feature_group_checks": 30,
+  "allocation_checks": 16,
+  "FD": [
+    {
+      "epsilon": 0.001,
+      "feature_group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feature_group_error_to_tolerance": [
+        3.5530935781223466e-05,
+        1.3871817113346669e-11,
+        9.18889912667235e-06,
+        9.46336324585285e-06,
+        2.3451702718816997e-09,
+        0.0,
+        9.244649949883477e-08,
+        1.5868114871505224e-07,
+        1.090682068111847e-06,
+        2.86504419092567e-09,
+        1.3088386787229502e-05,
+        0.0,
+        1.552823383026289e-05,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "epsilon": 0.0003,
+      "feature_group_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "feature_group_error_to_tolerance": [
+        8.261880630255385e-05,
+        1.3871817113346669e-11,
+        5.7393615796114246e-05,
+        8.778782032097203e-05,
+        4.971104327226757e-09,
+        0.0,
+        8.67553475542724e-08,
+        2.2364130851283448e-06,
+        4.999355024976422e-06,
+        1.4798612968769004e-07,
+        4.303947151729838e-05,
+        0.0,
+        4.286411206134626e-05,
+        0.0,
+        0.0
+      ],
+      "allocation_pass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "Taylor_trials": [
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "physical_work_change_J": -8687.450117111206,
+      "predicted_change_J": -8692.189109036091,
+      "remainder_J": 4.738991924885957,
+      "prediction_error_fraction": 0.0005452011990810771
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "physical_work_change_J": 8696.928025722504,
+      "predicted_change_J": 8692.189109036091,
+      "remainder_J": 4.738916686411651,
+      "prediction_error_fraction": 0.0005451925432093097
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "physical_work_change_J": -2607.2309041023254,
+      "predicted_change_J": -2607.656732710828,
+      "remainder_J": 0.4258286085021641,
+      "prediction_error_fraction": 0.00016329933428756467
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "physical_work_change_J": 2608.0833513736725,
+      "predicted_change_J": 2607.656732710828,
+      "remainder_J": 0.4266186628448818,
+      "prediction_error_fraction": 0.00016360230911274283
+    }
+  ],
+  "Taylor_orders": [
+    {
+      "sign": -1,
+      "order": 2.0013265843582397,
+      "passed": true
+    },
+    {
+      "sign": 1,
+      "order": 1.999773815312247,
+      "passed": true
+    }
+  ],
+  "maximum_transpose_error": 1.2075843797143548e-15,
+  "maximum_analytic_observer_absolute_error": 7.806255641895632e-17,
+  "physical_work_derivative_J": 8692189.109036092,
+  "directional_physical_energy_residual_J": -6.494283297797665e-07,
+  "decision": "One-step circulation response passes original physical/derivative/finite criteria.",
+  "scope": "V14joint conservative TKEtransport stable linear-EOS2x2x4tile; one0.87890625s step and normalized circulation strength at1. 208observer import includes vertical diffusion and resolved upwind transport and complete carry reverse. No longer-time, nonlinear, source-model or global adoption.",
+  "original_ordinary_native_Taylor_gate_cleared": false,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v2.py",
+    "sha256": "994d37a01c64df7bd2fcdb4f94662b5bd62a1182ae00aac30706c3d670ea5dd2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-products-saved-v2-specification.json",
+    "sha256": "a49f09ac59b0b831f97c491c59c29a65ec8d8352bcf57ed99bfa6fef6bcc0ef5"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-products-v1-cpu/result.json",
+    "sha256": "af146ad1671a9416585d71ef91b05bbce9048bb053af14408bb0b2a1e6a884b9"
+  },
+  "seconds": 0.2579183859998011
+}

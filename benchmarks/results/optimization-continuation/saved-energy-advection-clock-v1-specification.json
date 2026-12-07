@@ -1,0 +1,32 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/saved_energy_advection_clock_v1.py",
+    "sha256": "5285be090a9406efdb51281a31a74310a3219ca72429c170d634a9e377e3ca1a"
+  },
+  "time_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-v1-cpu/result.json",
+    "sha256": "783a51d26b43eae3229efafdaa163469b46e3ae39affdb3432283ffff979cb43"
+  },
+  "time_saved": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-time-saved-v1-cpu/result.json",
+    "sha256": "9573d77e7a9758b3af35baa7be6d365a4696336f33d7dde0ac7c4167c1bf005f"
+  },
+  "question": "Does the incoming-velocity energy-advection clock directly explain the first-block timestep discrepancy?",
+  "hypothesis": "Replacing only frozen coarse advection with its two saved half-step values moves the useful effect substantially toward the fine effect.",
+  "alternative": "Its direct contribution is negligible or opposite,so source/stratification/coefficient clocks need a distinct test.",
+  "criteria": {
+    "moment_rtol": 1e-11,
+    "moment_atol": 1e-16,
+    "point_work_J": 0.01
+  },
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "reference_piece_integrations": 8,
+    "native_calls": 0,
+    "AD_calls": 0,
+    "CN_roots": 0
+  },
+  "stop_rule": "Stop first integration,nonnegative-energy,independent precision or input identity miss. No native/AD rerun or altered campaign state/control/criterion.",
+  "scope": "Diagnostic hybrid with fixed coarse source,stratification and vertical diffusion; no coupled physical-model or adoption claim."
+}

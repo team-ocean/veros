@@ -1,0 +1,192 @@
+{
+  "status": "verified_published_cuda_support_reconciliation",
+  "previous": {
+    "path": "benchmarks/results/optimization-continuation/checkpoint-tke-grid-support-reconciliation-v1.json",
+    "sha256": "20b2025d2814e1c65949332d240ab3bd4f15d74fd14a7e4a5f7870a57ab2af11"
+  },
+  "scope": "The published CUDA build verifies sampled one-step tracer and momentum reverse products. Three ten-day centered pressure comparisons and the original thirty-day two-radius geometry loss retain their failures. A one-day diagnostic excluding a single legacy TKE recipient conserves total allocated work and accounts for 97.5% of the two-radius loss discrepancy. Case 32 and all other original classifications retain their scope.",
+  "original_ordinary_failure": {
+    "path": "benchmarks/results/optimization-continuation/published-inverse-ordinary-v1-decision.json",
+    "sha256": "40125c5a92f16facbcb8cd5b57fd6de3ff299d19442ff98334f9ea871bd7af56"
+  },
+  "documents": [
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/published-cuda-support-reconciliation-v1-archives/veros-experiments.md",
+        "sha256": "c263b4fba748517dee68c327e7e66f6911dbb13b1fd6db6e0542e43d5bdc90be"
+      },
+      "current": {
+        "path": "doc/paper/veros-experiments.md",
+        "sha256": "3bfbe29ecdaa751e1df0a4325a43f258e688aee9545ad0c2f481362a4298b987"
+      }
+    },
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/published-cuda-support-reconciliation-v1-archives/veros-experiment-evidence.json",
+        "sha256": "0cc53bb2ab1342f9b3797f990b60bf01f12a5d511f3ed03d3133d5931046b141"
+      },
+      "current": {
+        "path": "doc/paper/veros-experiment-evidence.json",
+        "sha256": "ca6bcf8bdb85e1f94a98003ba7e084ccdc3465075e3e1b55c885a2cb272ece56"
+      }
+    }
+  ],
+  "reports": [
+    {
+      "path": "benchmarks/results/optimization-continuation/published-reverse-cache-v2-decision.json",
+      "sha256": "f3d9d88fabdc95b52a1a5ea0115a9df88a3b5260f2a4b8a27b122ba13d903e0a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-reverse-tracer-seeds-v2-decision.json",
+      "sha256": "ab66b191526c675705953bbcdc822025c4899f6408b0d49d873af488eeda4259"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-anchor-pressure-v1-decision.json",
+      "sha256": "3d30e5e11d9c6182c8c9a5769bb8d752c2679b42600c0bb21846f453db7157a0"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-anchor-pressure-window-v1-decision.json",
+      "sha256": "1b4f25adebd09746f2454ac436e2f35701f6cc6313b86df07ceaeb788106adfe"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-anchor-pressure-crossing-v1-decision.json",
+      "sha256": "6f838f5bca9f9347066a841d5dbcf5a90301bcdebd127fbf7db8ee9f4f2c497c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-switch-transfer-v1-decision.json",
+      "sha256": "cac3c5aaaf8b3a212ec0229144c6144db8ecde4ecc67a67079557dfd2995f647"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-switch-counterfactual-v1-decision.json",
+      "sha256": "e64815e4b7c54ba18d6b6c2b69a790a63106bd90d36093035899cbf5051d550c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-recipient-intervention-v1-decision.json",
+      "sha256": "a8561eafaa772591acc50a8d158144fe5a7634cfb94a1872f2c79a73b61cea8e"
+    }
+  ],
+  "supporting_evidence_added": 19,
+  "selected_reports_verified": 35,
+  "commitments_preserved": 44,
+  "draft_classification_counts": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "original_inventory_counts": {
+    "all_checks_passed": 18,
+    "checks_failed": 12,
+    "incomplete": 1,
+    "unverified_configuration": 4
+  },
+  "guards": [
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-reverse-cache-v1-seed-guard.json",
+        "sha256": "c66e3fbe275879b03caf1f19d7fd9fea40f7df43779d545937be572bca17b561"
+      },
+      "seconds": 3.953592612997454,
+      "returncode": 1,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-reverse-cache-v2-seed-guard.json",
+        "sha256": "841e0f0b676db377e84084bfd1753d51c923167ef36be9ec42e014b0a034d726"
+      },
+      "seconds": 229.40506079999977,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-reverse-cache-v2-warm-guard.json",
+        "sha256": "8ff5e3ee571e158f35b7d14da5d9f54528185ec6256e77fcfc5e6deecaadc765"
+      },
+      "seconds": 120.56044343100075,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-reverse-tracer-seeds-v1-guard.json",
+        "sha256": "e2e3ab98423c9efcb8110bfcf7d022eae98aa640a40578f7c502ed2e6d3cefdc"
+      },
+      "seconds": 85.59146280499408,
+      "returncode": 1,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-reverse-tracer-seeds-v2-guard.json",
+        "sha256": "749e66969b501ae0215db9019a29e02d90c22e19c443f0a9f8d1e5c8be339993"
+      },
+      "seconds": 83.69788587000221,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-anchor-pressure-v1-native-guard.json",
+        "sha256": "b997a13f2165731ca897898bad8cfc6d5aadb6443b679f6ab7b2af09f1bfa717"
+      },
+      "seconds": 61.47576968197245,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-anchor-pressure-v1-oracle-guard.json",
+        "sha256": "2f7a4c6c70f943e323b0b046cd29f2562d8a660dc9cf6f61243d92d0f18e41df"
+      },
+      "seconds": 0.6026254069874994,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-anchor-pressure-window-v1-guard.json",
+        "sha256": "850e85d37e22cd92db212c0c8ad571ebc748da2baa8bee87533d718e65ff5fb9"
+      },
+      "seconds": 68.97636402500211,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-anchor-pressure-crossing-v1-guard.json",
+        "sha256": "beae995bb69abfa2865da2eed0412a4f16b91a1a37a2edd6fa7a5b2cdf3f4191"
+      },
+      "seconds": 40.933929844002705,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-switch-transfer-v1-guard.json",
+        "sha256": "5dc6612aed8dc3f74c479e244383568117f7dba7f2554065613d50b5b04a1b6a"
+      },
+      "seconds": 47.7762118059909,
+      "returncode": 0,
+      "stop_reason": null
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-recipient-intervention-v1-guard.json",
+        "sha256": "050471a7fbc1805cc64b54418b17ee2519b24c3967e8afbf1037269b68ba6d1e"
+      },
+      "seconds": 68.76293664399418,
+      "returncode": 0,
+      "stop_reason": null
+    }
+  ],
+  "guarded_seconds": 811.7362829269441,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "seconds": 0.041431513003772125,
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/published_cuda_support_reconciliation_v1.py",
+    "sha256": "385ebc0c03e4e4db24bbe58f5aa8c3a2f9e7d4a032d71581521c929398739fd3"
+  }
+}

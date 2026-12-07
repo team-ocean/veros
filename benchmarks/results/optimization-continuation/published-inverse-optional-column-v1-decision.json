@@ -1,0 +1,89 @@
+{
+  "status": "verified_optional_frozen_column",
+  "paths": {
+    "base": {
+      "legacy": {
+        "legacy_implicit_focal": 1.2402869809173443e-07,
+        "optional_implicit_focal": 6.291356564576181e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      },
+      "bounded": {
+        "legacy_implicit_focal": 1.2402869809173425e-07,
+        "optional_implicit_focal": 6.291356564576181e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      }
+    },
+    "-1e-05": {
+      "legacy": {
+        "legacy_implicit_focal": 1.2347067011813397e-07,
+        "optional_implicit_focal": 6.264616933956871e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      },
+      "bounded": {
+        "legacy_implicit_focal": 1.2347067011813378e-07,
+        "optional_implicit_focal": 6.264616933956871e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      }
+    },
+    "1e-05": {
+      "legacy": {
+        "legacy_implicit_focal": 9.189282882419688e-06,
+        "optional_implicit_focal": 9.189289925439284e-06,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      },
+      "bounded": {
+        "legacy_implicit_focal": 6.317753976268246e-08,
+        "optional_implicit_focal": 6.318460005707197e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      }
+    },
+    "-3e-06": {
+      "legacy": {
+        "legacy_implicit_focal": 1.2386116792735358e-07,
+        "optional_implicit_focal": 6.283323834306459e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      },
+      "bounded": {
+        "legacy_implicit_focal": 1.238611679273534e-07,
+        "optional_implicit_focal": 6.283323834306459e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      }
+    },
+    "3e-06": {
+      "legacy": {
+        "legacy_implicit_focal": 1.2419607034737957e-07,
+        "optional_implicit_focal": 6.299372032068215e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      },
+      "bounded": {
+        "legacy_implicit_focal": 1.2419607034737938e-07,
+        "optional_implicit_focal": 6.299372032068215e-08,
+        "optional_implicit_active_levels": 7,
+        "optional_final_negative_levels": 7
+      }
+    }
+  },
+  "max_complementarity_error_j_per_kg": 8.419630598962722e-21,
+  "all_optional_bounded_focal_below_activation": true,
+  "focal_activation_threshold_j_per_kg": 4.249513416806986e-06,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "verifier_sha256": "19f5660f8b1143c3d5e179a2492f5b3266077142b090f75b5d9b9f1de3543f68",
+  "sources": {
+    "published-inverse-optional-column-v1-specification.json": "eee9778c53e5dd98a97aeab39134cdfb9297aed5b2b2651be71489b244f5dafc",
+    "published-inverse-bounded-allocation-v1-decision.json": "0cd3ef83aa1353c68a7f7274314439fcda18672639211ccccad5bc9823d09777",
+    "published-inverse-tke-source-v1-decision.json": "8154663df325c34766e032379dedc1e91cec17784ca7027b8498442a33294655",
+    "published-inverse-tke-source-v1/result.json": "6d0f64f2aa5b680474494d76c9a758bcbc4920140966d86df06dd151df02e6cb",
+    "published-inverse-bounded-allocation-v1/result.json": "405499496c591e8f9abb4578aaa4d040853ffbcaece6cfcc9efab3516d9e8347",
+    "published-inverse-bounded-allocation-v1-guard.json": "d0c5bf12ef3e09f4dc98f5d99f77c14b05ded5a4276650b87f04698a864f62e1"
+  }
+}

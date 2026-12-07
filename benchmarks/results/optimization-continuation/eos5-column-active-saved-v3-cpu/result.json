@@ -1,0 +1,235 @@
+{
+  "status": "failed",
+  "stage": "recover-missing-finiteenergy",
+  "checks": [
+    {
+      "name": "independent eventmappingrepair",
+      "passed": true
+    },
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "authoritativepreviousworkerterminal",
+      "passed": true
+    },
+    {
+      "name": "reuse completedindependentmoments/CN/stage/source checks",
+      "passed": true
+    },
+    {
+      "name": "same convergedcachedpoint",
+      "passed": true
+    },
+    {
+      "name": "cachedactualrootoriginaliterationaccuracy",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "root_trials": 0,
+  "DOP853_integrations": 0,
+  "RK45_integrations": 0,
+  "piecewise_evaluations": 0,
+  "MP_reference_evaluations": 0,
+  "high_precision_column_solves": 3,
+  "pressure_integrals": 0,
+  "trial_summaries": [],
+  "seconds": 0.06012175200157799,
+  "initialization": "Unchanged captured nonnegativeTKE/T/S/U/V with finite EKE donor;freshzero prior-sourcehistory. CapturedPr10matches nativefreshzero-historyrule. No signedstate clipping.",
+  "root_residual": 1.9374692822315962e-16,
+  "reused_completed_root_evaluations": 64,
+  "new_root_evaluations": 0,
+  "reused_independent_checks": [
+    {
+      "name": "independent eventmappingrepair",
+      "passed": true
+    },
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "preserved64completedrootmaps andobserver-onlyfailure",
+      "passed": true
+    },
+    {
+      "name": "exact finalcachedpointlineage",
+      "passed": true
+    },
+    {
+      "name": "cachedactualrootmeetsoriginaliterationaccuracy",
+      "passed": true
+    },
+    {
+      "name": "original independentmoments and rootmapping/eventaccuracy",
+      "passed": true
+    },
+    {
+      "name": "continuouspiecewisephysicalpositivity certified bymonotone branches",
+      "passed": true
+    },
+    {
+      "name": "strict all-stage physicalenergy",
+      "passed": true
+    },
+    {
+      "name": "original500epslocal energybank",
+      "passed": true
+    },
+    {
+      "name": "conservative concurrentverticalenergytransport",
+      "passed": true
+    },
+    {
+      "name": "selfconsistentbackground support atzeroenergy",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN th",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN sh",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN uh",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN vh",
+      "passed": true
+    },
+    {
+      "name": "actualevolvingviscositysource equalsresolvedKEloss",
+      "passed": true
+    },
+    {
+      "name": "changingviscosityproduction resolved aboveoriginalsourceuncertainty",
+      "passed": true
+    }
+  ],
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 1.3136430818644407e-22,
+      "maximum_original_tolerance_fraction": 1.2924064307996308e-06
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 1.2128513712712806e-22,
+      "maximum_original_tolerance_fraction": 1.169883704123317e-06
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 2.966946587496873e-21,
+      "maximum_original_tolerance_fraction": 8.788798642796489e-07
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 9.777626726243496e-22,
+      "maximum_original_tolerance_fraction": 2.841915071407658e-06
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 4.750461633189313e-25,
+      "maximum_original_tolerance_fraction": 4.749778034367061e-09
+    }
+  ],
+  "piecewise_vs80digit_mapping_error": 4.00639273066311e-17,
+  "maximum_event_reference_gap": 5.601387160916661e-18,
+  "local_bank_relative_error": 2.5271326893482327e-17,
+  "accepted_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-cpu/accepted-root.npz",
+    "sha256": "4864e2f5ba87d7ae483a5d221759dbe7bb952bd4f88f7d278c5f530ed0b86e0b"
+  },
+  "independent_MP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-cpu/independent80digit.npz",
+    "sha256": "a6b40782cd9bf6e1acf8b8cbae9704fef53b8f0848695cf7ef61fdaac3b64cb0"
+  },
+  "cached_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v2-cpu/trial-64.npz",
+    "sha256": "4104ece5795bfef4a98322eab0b95e62ab69b4483145829a918a6d91e26c83f8"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_active_saved_v3.py\", line 42, in <module>\n    refT,refS=mp_solve(T,kh,tracer_dt),mp_solve(S,kh,tracer_dt),mp_solve(V,mu,dt)\n    ^^^^^^^^^\nValueError: too many values to unpack (expected 2, got 3)\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_active_saved_v3.py",
+    "sha256": "82d8151f957522211800a880b14c47a38f33dd01f16f6b35a5680bd9edafd9a4"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v3-specification.json",
+    "sha256": "807e1f59c2f6cd08d701c8c37912490ad2371eaf76fbf449df8ae63da6a818b1"
+  }
+}

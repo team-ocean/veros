@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_convection_activity_verification.py",
+    "sha256": "ec192754ead8b2a371de97c405a13e8826521883a4c3c65e2d6e5851ba12f29f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-activity-gpu/result.json",
+    "sha256": "c3a768e7dd356c330e98f185e598ec6d292a8d65f47ed544bb8af641eded859e"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-activity-gpu-guard.json",
+    "sha256": "b87e6740422026b17032866f2605b9a028e99285f0645401f255e6679fef3509"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "trajectories": [
+    {
+      "label": "baseline",
+      "changed_wet_internal_interface_steps": 0,
+      "all360_coefficients_reconstructed": true,
+      "original_response_bitwise": true,
+      "minimum_absolute_wet_internal_Nsqr": 1.0464841351430877e-14
+    },
+    {
+      "label": "plus",
+      "changed_wet_internal_interface_steps": 0,
+      "all360_coefficients_reconstructed": true,
+      "original_response_bitwise": true,
+      "minimum_absolute_wet_internal_Nsqr": 1.048472104591237e-14
+    },
+    {
+      "label": "minus",
+      "changed_wet_internal_interface_steps": 0,
+      "all360_coefficients_reconstructed": true,
+      "original_response_bitwise": true,
+      "minimum_absolute_wet_internal_Nsqr": 1.0443762687048749e-14
+    }
+  ],
+  "decision": "Convective activity switching is excluded for the original annual vertical +/-1e-6 pair. Its saved failed Taylor remainder is unchanged. Investigate independent numerical error or conditioning before inference; this result does not settle larger scales or isopycnal-control failures.",
+  "original_Taylor_gate_unchanged": true,
+  "annual_admission_promoted": false,
+  "new_ocean_steps": 0
+}

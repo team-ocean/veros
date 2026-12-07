@@ -1,0 +1,90 @@
+{
+  "status": "verified_unforced_energy_counterexample",
+  "question": "Does the retained closed-water event also conserve mechanical energy without external work or dissipation transfers?",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-event-energy-v1-specification.json",
+    "sha256": "e3bafab8c023269b987ba95877bbb794530808c12047066e766f64f66db8f18c"
+  },
+  "independent_saved_calculation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-event-energy-v1.json",
+    "sha256": "697b0a087bde6797d86b6fa288c4c4fb4c0013783f34737341fe031fce1cfb5d"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_event_energy_v1.py",
+    "sha256": "62ac19d2fcdc7ff0310fb69a06784d2ea0c15ceadad8e3e25de8e951ce7fc69d"
+  },
+  "parent_closed_water_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-decision-v1.json",
+    "sha256": "1911d47b0e9dbeebc8be27f54399116f02e57a01f6d09fc1e468426b9122362f"
+  },
+  "zero_height_75m_opening": {
+    "kinetic": [
+      -827864.0520907886,
+      -3311456.2083631544,
+      -7450776.468817094
+    ],
+    "native_dynamic_enthalpy": [
+      1517453351148078.0,
+      1517929833082216.0,
+      1518406315016356.2
+    ],
+    "linear_surface_potential": [
+      275637073170731.6,
+      275637073170731.6,
+      275637073170731.6
+    ],
+    "native_diagnostic_plus_surface": [
+      1793090423490945.5,
+      1793566902941491.2,
+      1794043380736311.5
+    ],
+    "reference_density_gravitational": [
+      -1.1025482926829268e+16,
+      -1.1025482926829268e+16,
+      -1.1025482926829268e+16
+    ],
+    "reference_below_zero": [
+      -1.130112e+16,
+      -1.130112e+16,
+      -1.130112e+16
+    ],
+    "water_volume": [
+      5.7220458984375e-06,
+      5.7220458984375e-06,
+      5.7220458984375e-06
+    ]
+  },
+  "findings": {
+    "native_KE_enthalpy_surface_diagnostic_not_closed": true,
+    "reference_density_gravitational_contribution_not_closed": true,
+    "unchanged_remote_and_zero_event_controls_exact": true,
+    "pressure_histories_checked": 3,
+    "independent_checks": 85,
+    "energy_quantities_have_distinct_conventions": true
+  },
+  "decision": "Reject an unforced zero-work energy-conserving physical excavation interpretation. Retain the verified component/native-water maps with their explicit reference-volume convention. Physical event adoption requires a separately specified water/tracer-density storage, external work and dissipation model and independent validation. Work defined only as the calculated residual is not validation.",
+  "limits": "Native KE+Hd+linear-surface diagnostic and reference-density gravitational contribution are distinct. No total variable-density physical potential, sediment/excavator energy, heat or full dissipation budget is established. No new physics is adopted and no original case or passage gate changes.",
+  "cost": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 7.78515625,
+    "seconds": 0.20653386498452164,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "next_action": "G4 physical event adoption is parked pending an independently specified work/storage model. Return to G3 original spatial transport gate: inspect retained prescribed-density momentum captures and quantify whether barotropic storage/free-surface adjustment or resolved momentum terms explain the 32% paired-flux discrepancy. Use saved arrays first; no unchanged or automatically finer integration.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "current_core_and_plan_hashes_unchanged": 102,
+    "all_prior_evidence": "preserved"
+  }
+}

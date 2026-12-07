@@ -1,0 +1,29 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct the four day-120 \u00b13e-6 wind group comparisons using the original Cholesky and saved extended observations.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day120_pair_saved_v1.py",
+    "sha256": "26ef628f438ef96e907d84c9ce1fb8f584a884f5e303dcd932d1182e447ec90d"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_day120_pair_saved_v1_guard.py",
+    "sha256": "c744dfc3089d4bcf6c16eccab4be310efbb4fa86705fd5db94ce9aa74964ec5f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day120-pair-v1.json",
+    "sha256": "6ad7c8a2c261808fd96c144676bf03fc6db4cc18bcfa33e6ae08390b919177a9"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day120-pair-v1-specification.json",
+    "sha256": "169c0c6fce4f1c864e85cb1c04580f90414ae693b25dd6946e84c78f852fd2cb"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Independent float64 triangular solve after extended subtraction; no claim beyond four groups at one observation time and one original scale."
+}

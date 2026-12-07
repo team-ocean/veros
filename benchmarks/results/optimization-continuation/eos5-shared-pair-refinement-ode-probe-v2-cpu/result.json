@@ -1,0 +1,73 @@
+{
+  "status": "verified",
+  "roots": 0,
+  "momentum_stages": 0,
+  "ODEs": {
+    "DOP853": {
+      "guard_max_step": null,
+      "ratios_to_original_bound": {
+        "end": 0.00014146740450498468,
+        "mean": 1.7791373587716172e-05,
+        "mean_mu": 0.030463627408204085,
+        "mean_kh": 5.098147028958079e-05,
+        "heat": 1.3169491422391538e-07
+      },
+      "passed": true,
+      "method": "DOP853",
+      "nfev": 494,
+      "minimum_stage_energy": 1.851014415172726e-07
+    },
+    "RK45": {
+      "guard_max_step": null,
+      "ratios_to_original_bound": {
+        "end": 0.000372959520967686,
+        "mean": 0.00016605282015201786,
+        "mean_mu": 1.4618357943564424,
+        "mean_kh": 0.00028706051612805854,
+        "heat": 6.609896678678437e-07
+      },
+      "passed": false,
+      "method": "RK45",
+      "nfev": 938,
+      "minimum_stage_energy": 1.851014097712379e-07
+    },
+    "RK45_bounded": {
+      "guard_max_step": 0.0078125,
+      "ratios_to_original_bound": {
+        "end": 0.0003247319967046233,
+        "mean": 0.00014233098870172956,
+        "mean_mu": 0.39116724805554887,
+        "mean_kh": 0.00023418094736762658,
+        "heat": 5.453164759909711e-07
+      },
+      "passed": true,
+      "method": "RK45",
+      "nfev": 932,
+      "minimum_stage_energy": 1.8510144000391363e-07
+    },
+    "RK45_confirmation": {
+      "guard_max_step": 0.00390625,
+      "ratios_to_original_bound": {
+        "end": 7.394887053669658e-05,
+        "mean": 5.598662871012741e-05,
+        "mean_mu": 0.32562615629367914,
+        "mean_kh": 8.921757300676644e-05,
+        "heat": 4.609321997837038e-07
+      },
+      "passed": true,
+      "method": "RK45",
+      "nfev": 1640,
+      "minimum_stage_energy": 1.851014387048663e-07
+    }
+  },
+  "bounded_independent_RK45_verified": true,
+  "scope": "Only the saved first failing fine predictor root. Original tolerances and RHS cap remain fixed. The independent RK45 check converges with a predeclared maximum normalized step.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_ode_probe_v2.py",
+    "sha256": "e20accb05943000d931d31a7eff45d0261153e82e5bc8c5462ff9e94eaac4b49"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-ode-probe-v2-specification.json",
+    "sha256": "2fea874a0eab2fa72e927c96a45e9be6151a14b263a0d136a127f17cd675a3da"
+  }
+}

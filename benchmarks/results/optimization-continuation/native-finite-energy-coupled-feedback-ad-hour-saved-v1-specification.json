@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "question": "Independently verify complete-hour nonlinear tangent/adjoint and original finite changes from the frozen saved arrays.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/result.json",
+    "sha256": "fe22bf528199695703aeb215b03a8b20e9158b9a900ad3d4336c385ed53e1a66"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu-guard.json",
+    "sha256": "36201aee757791c52cf6a41aeffe0369e9d967b541823f40e604c8a7a57268aa"
+  },
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria": "All145initial/canonical/checkpoint endpoint fields exact; allfloating carry adjoints finite; independent analytic terminal observer applied to all256saved fullstate directions; independent complete carry inner products for both controls and both checkpoint sweeps; all2048ordinary FDphysical step equations; original4group finite differences at1e-3/3e-4. Intermediate FDdiagnostics retained without replacing the original full-hour gate. Per-step canonical replay is explicitly source-audited because fresh primal fields were not duplicated.",
+  "stopping": "Preserve first raw/provenance/physical/product/gate failure; no model rerun, newscale or changed tolerance. No wider physical/adoption/useful-update claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_hour_saved_v1.py",
+    "sha256": "75593bca694ba886e51e6e80ac130ffcf0ef7e7bec9efb2f93c8cc8051bb8510"
+  }
+}

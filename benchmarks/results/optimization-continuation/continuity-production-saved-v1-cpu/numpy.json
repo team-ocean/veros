@@ -1,0 +1,53 @@
+{
+  "status": "verified",
+  "backend": "numpy",
+  "cases": [
+    {
+      "label": "failed-source-half",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-saved-v1-cpu/numpy-failed-source-half.npz",
+        "sha256": "9b185c344324131029898e00d15af8ceb1cf2b34759233c78f812882fae69d89"
+      },
+      "bitwise_preserved": true,
+      "maximum_difference": 0.0,
+      "surface_rate_m3_s": 8.208711488322251e-15,
+      "original_volume_bound_m3_s": 9.955749961952298e-11
+    },
+    {
+      "label": "accepted-source-full",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-saved-v1-cpu/numpy-accepted-source-full.npz",
+        "sha256": "912fae0d1fce1f9f858b3fa451af5159720f0eb16147421a5442cdf70982acd1"
+      },
+      "bitwise_preserved": true,
+      "maximum_difference": 0.0,
+      "surface_rate_m3_s": 1.9567680809018384e-15,
+      "original_volume_bound_m3_s": 1.991146644403327e-10
+    },
+    {
+      "label": "accepted-active-third",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-saved-v1-cpu/numpy-accepted-active-third.npz",
+        "sha256": "0831205094db518486df505d6ba4e180a062f475b1ac30270b3edfcf8c245ad0"
+      },
+      "bitwise_preserved": true,
+      "maximum_difference": 0.0,
+      "surface_rate_m3_s": 6.204758928873844e-14,
+      "original_volume_bound_m3_s": 5.971436699853893e-10
+    },
+    {
+      "label": "accepted-original-first",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-saved-v1-cpu/numpy-accepted-original-first.npz",
+        "sha256": "17f5398dec78d46f77fc71d65ced99a6051ca6b81d2d7f5a9438fd6896a4e7a9"
+      },
+      "bitwise_preserved": true,
+      "maximum_difference": 0.0,
+      "surface_rate_m3_s": -7.875644580934704e-15,
+      "original_volume_bound_m3_s": 1.9911466443544693e-10
+    }
+  ],
+  "production_saved_outputs_bitwise_preserved": true,
+  "module_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/transport.py",
+  "seconds": 0.06378037700778805
+}

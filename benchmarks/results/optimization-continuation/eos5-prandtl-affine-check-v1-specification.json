@@ -1,0 +1,45 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prandtl_affine_check_v1.py",
+    "sha256": "5ecb3c76fcaa85546cfe873dad205dc9f3e3e4c658e77c75deaf9999c7cf2c98"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-history-v1-cpu/result.json",
+    "sha256": "7e95f3fb85d369699420ac3a6a2dd2c6940b072fe627897b6cba1d62f63ab431"
+  },
+  "accepted_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v4-cpu/result.json",
+    "sha256": "0e1ada588d2028c36e354b79e8aabfc7bdb63dfbefc104ea792c2ce22fb7b278"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "archived_sources": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/sources/8c957e0c8d9b99b96a2e2f1e56986eea3e2c5e6502cff8acfc27ffce82ec4908.zip",
+    "sha256": "eef6bd86859c2aa974f130f1399dd2bba2014c0e3ef92bdbb98668ea474c87b2"
+  },
+  "question": "Do exactaffinePrandtl/floorbranches matchthe archivednative law before addinghistoryawareevents?",
+  "hypothesis": "The missingnativePrbranches have exactlinear/constantthermalcoefficients that canreplace the fixedPr10restriction without changingphysics.",
+  "alternative": "A coefficient/epsilon/floor discrepancy blocks theeventextension.",
+  "physics": "Sameaccepted170E/54Sroot,Nnew andTKEendpoint;generatedprevioussource=M*meanphysicalviscosity. Exact archivednativeconstitutivebody;oneDcolumn,nohorizontal boundarydependence. No reset/clipping/forcingchange.",
+  "controls": "No perturbation.",
+  "observations": "No inference.",
+  "criteria": "Original coefficientrtol1e-12/atol1e-11;physicalacceptanceunchanged.",
+  "independent_checks": "Separate affineformula versus archivedfullnativeconstitutivefunction,original1e-12/1e-11coefficientcriteria;lambda1recoversnativeheatfloor/profile. No modeltrajectory.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_model_steps": 0,
+    "ODE_integrations": 0,
+    "roots": 0,
+    "AD_calls": 0,
+    "maximum_constitutive_cases": 200
+  },
+  "stop_rule": "Stopfirstcoefficient/source/phase mismatch. No law/tolerancechange,historyreset orfullroot. Pass supports adding exactevents andindependentmappingvalidation,nottemporalaccuracy.",
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prandtl_affine_v1.py",
+    "sha256": "eadaba6b69ba4e4649abe6b65e6c325d4db25e548f62ebf8aa9cd05fc46ba515"
+  },
+  "response": "Nativebodycoefficientagreement atactualrange andnamedbranchboundaries;limitedheatdifference aftersourcehistoryupdate."
+}

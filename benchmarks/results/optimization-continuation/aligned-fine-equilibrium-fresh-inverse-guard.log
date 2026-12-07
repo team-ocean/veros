@@ -1,0 +1,10 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+{'status': 'measured', 'new_ocean_operator_calls': 14, 'iterations': [{'iteration': 0, 'initial_residual': 1.1008589873018337e-12, 'linear_residual': 9.939114809886083e-13, 'trials': [{'scale': 1.0, 'residual': 1.7699314236452324e-12}, {'scale': 0.5, 'residual': 1.3046248109604974e-12}, {'scale': 0.25, 'residual': 1.2729192699900693e-12}, {'scale': 0.125, 'residual': 1.3522022043743753e-12}, {'scale': 0.0625, 'residual': 1.2271243049477576e-12}, {'scale': 0.03125, 'residual': 1.3192780201620735e-12}, {'scale': 0.015625, 'residual': 1.3738697679510636e-12}, {'scale': 0.0078125, 'residual': 1.685436512577354e-12}]}], 'seconds': 16.843087322005886, 'initial_residual': 1.1008589873018337e-12, 'root_converged': False, 'residual': 1.1008589873018337e-12}

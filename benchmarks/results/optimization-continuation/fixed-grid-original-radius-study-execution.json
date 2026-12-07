@@ -1,0 +1,54 @@
+{
+  "status": "measured_pending_independent_verification",
+  "exit_status": 0,
+  "session_id": 39682,
+  "command": "PYTHONPATH=/home/dion/codes/veros OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 env/veros-verification/bin/python benchmarks/results/optimization-continuation/fixed_grid_original_radius_study_guard.py",
+  "artifacts": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_study.py",
+      "sha256": "46f28286fc0e3e502a6420022b739a13299043bdc0a6653702c2c044ee5b59ff"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_study_guard.py",
+      "sha256": "1f201eead827c06692f0bd866982357e40ae57a3ac1053a6501a0e56d1951476"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-specification.json",
+      "sha256": "b990c44f31ada82ca9241e5d9118bd65d59c5bf934696e995ed7729f0bfc13c4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+      "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu-guard.json",
+      "sha256": "4319052ca9addf0f8f414bec534705fefe84df7c97c059eaa5536534b634fb70"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu-guard.log",
+      "sha256": "7ddd8f56a836162f473192522f3f402de413723874207a5b9e076541c4fcac1d"
+    }
+  ],
+  "resource_budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1297.84765625,
+    "seconds": 25.170428241952322
+  },
+  "ordinary_steps": 150,
+  "ordinary_responses": 5,
+  "new_AD_calls": 0,
+  "new_fine_steps": 0,
+  "optimizer_calls": 0,
+  "original_failed_scales_preserved": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "new_scales_passed": [
+    1e-06,
+    3e-07
+  ],
+  "scope": "Narrow-radius original-model numerical admission only; independent saved verification precedes canonical promotion or subsequent campaign. No useful finite changes or fitting performed."
+}

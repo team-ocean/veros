@@ -1,0 +1,212 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(28, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(29, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(30, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on v(29, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on v(30, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "ordinary pressure and other momentum terms are active after friction",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory T0",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory S0",
+      "passed": true
+    },
+    {
+      "name": "live native eddy transfer and friction credit reach turbulence once",
+      "passed": true
+    },
+    {
+      "name": "independent native local turbulence energy at original work precision",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory T1",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory S1",
+      "passed": true
+    },
+    {
+      "name": "live native eddy transfer and friction credit reach turbulence once",
+      "passed": true
+    },
+    {
+      "name": "independent native local turbulence energy at original work precision",
+      "passed": true
+    },
+    {
+      "name": "turbulence surface work and transport require an explicit retained contribution",
+      "passed": true
+    },
+    {
+      "name": "the legacy credit cannot be added to the measured kinetic loss",
+      "passed": true
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 19.161655035975855,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "9c0e2f4588cd3a75defb812369f5f44a24ac116c466fc7960b842f2ce33bbb85"
+  },
+  "faces": {
+    "u-28-5": {
+      "resolved_loss_J": 152767305241.50565,
+      "maximum_pressure_and_other_velocity_change": 0.002015551292083667
+    },
+    "u-29-5": {
+      "resolved_loss_J": 3505986243.4587436,
+      "maximum_pressure_and_other_velocity_change": 0.0001947725780235346
+    },
+    "u-30-5": {
+      "resolved_loss_J": 1924687588.269677,
+      "maximum_pressure_and_other_velocity_change": 0.0002095725933144582
+    },
+    "v-29-5": {
+      "resolved_loss_J": 2531225621.1412096,
+      "maximum_pressure_and_other_velocity_change": 9.247499114316358e-05
+    },
+    "v-30-5": {
+      "resolved_loss_J": 1518851676.6367483,
+      "maximum_pressure_and_other_velocity_change": 0.00025660887520956646
+    }
+  },
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "tracers": {
+        "T": {
+          "maximum_prevertical_change": 0.02094799959927829,
+          "surface_inventory": 0.9159968946857395,
+          "mixing_inventory_residual": 7.169720546429392e-14
+        },
+        "S": {
+          "maximum_prevertical_change": 0.001074549054685292,
+          "surface_inventory": -0.08118079267495895,
+          "mixing_inventory_residual": 6.276427402980567e-13
+        }
+      },
+      "resolved_vertical_kinetic_loss_J": 79402258553.0528,
+      "named_turbulence_sources_J": {
+        "K_diss_v": 82943243541.17245,
+        "P_diss_v": 107230196671.20572,
+        "P_diss_adv": 5642970850.7218275,
+        "P_diss_nonlin": -3620665965.6722426,
+        "K_diss_bot": 0.0,
+        "eke_diss_iw": 382840036889.35095,
+        "eke_diss_tke": 0.0
+      },
+      "TKE_surface_work_J": 315682733920.524,
+      "TKE_advective_energy_J": -2870388463.2309523,
+      "TKE_heat_loss_J": 677492019605.5459,
+      "TKE_stock_discrepancy_J": 0.00013298774138092995
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "tracers": {
+        "T": {
+          "maximum_prevertical_change": 0.014342753690312682,
+          "surface_inventory": 1.1099717849228372,
+          "mixing_inventory_residual": 1.1415564674099876e-14
+        },
+        "S": {
+          "maximum_prevertical_change": 0.0010477454740254188,
+          "surface_inventory": -0.09452825003402646,
+          "mixing_inventory_residual": 2.013195518494118e-12
+        }
+      },
+      "resolved_vertical_kinetic_loss_J": 3474762754.1825843,
+      "named_turbulence_sources_J": {
+        "K_diss_v": 3476008400.713809,
+        "P_diss_v": 111308490403.47237,
+        "P_diss_adv": 4534732086.451809,
+        "P_diss_nonlin": -2646946123.2437773,
+        "K_diss_bot": 0.0,
+        "eke_diss_iw": 405955805796.19,
+        "eke_diss_tke": 0.0
+      },
+      "TKE_surface_work_J": 265649514764.15143,
+      "TKE_advective_energy_J": -486641999.3986408,
+      "TKE_heat_loss_J": 564094280358.9882,
+      "TKE_stock_discrepancy_J": -2.694595605134964e-05
+    }
+  ],
+  "native_insertion_boundaries_verified": true,
+  "candidate_requires_additional_native_terms": true,
+  "scope": "One ordinary native step on the archived coarse global configuration. Scoped capture and independent native budget tests only. The prepared candidate did not advance.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_native_boundary_v1.py",
+    "sha256": "a2fe97d3e432e59fd3a3fbc36f831c6399ded01c62913468ab8e18b4edbec1da"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-v1-specification.json",
+    "sha256": "dab71991ed84285f506da4a9bb8444585bfdf0934935441cbe1e1641e9adc1f2"
+  }
+}

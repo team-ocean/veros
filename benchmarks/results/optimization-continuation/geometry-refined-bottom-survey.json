@@ -1,0 +1,115 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_refined_bottom_survey.py",
+    "sha256": "fff1d8ddb20b7b89738e2f3938cf3c5cf442f1e45e0cf8c3c6e42359ce9b5085"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-grid-initial-product/result.json",
+    "sha256": "2230e5ed5b5786b1cb2d4a1d7c2868510f90039506665a64a73a5393c5a477df"
+  },
+  "source_sha256": {
+    "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+    "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+    "benchmarks/ad_demos/grid_reference.py": "9d465310e59f972412f389e5b2ed204fbbb72481c7ce90530f9ea22a861c25f7",
+    "benchmarks/ad_demos/geometry_reference.py": "b7e0586ecc85c2678f9fa7ccd2ac1580c9a0f023da4727be2823c034fc7ce249"
+  },
+  "fine_widths": [
+    345.0,
+    345.0,
+    332.5,
+    307.5,
+    295.0,
+    295.0,
+    282.5,
+    257.5,
+    245.0,
+    245.0,
+    232.5,
+    207.5,
+    195.0,
+    195.0,
+    182.5,
+    157.5,
+    145.0,
+    145.0,
+    132.5,
+    107.5,
+    95.0,
+    95.0,
+    82.5,
+    57.5,
+    47.5,
+    52.5,
+    45.0,
+    25.0,
+    20.0,
+    30.0
+  ],
+  "fine_faces": [
+    -4855.0,
+    -4510.0,
+    -4177.5,
+    -3870.0,
+    -3575.0,
+    -3280.0,
+    -2997.5,
+    -2740.0,
+    -2495.0,
+    -2250.0,
+    -2017.5,
+    -1810.0,
+    -1615.0,
+    -1420.0,
+    -1237.5,
+    -1080.0,
+    -935.0,
+    -790.0,
+    -657.5,
+    -550.0,
+    -455.0,
+    -360.0,
+    -277.5,
+    -220.0,
+    -172.5,
+    -120.0,
+    -75.0,
+    -50.0,
+    -30.0,
+    0.0
+  ],
+  "baseline_minimum_distance_to_fixed_fine_face": 2.140275333579538,
+  "samples": [
+    {
+      "epsilon": 0.01,
+      "side": "plus",
+      "changed_parent_columns": 0,
+      "changed_fine_interior_columns": 0,
+      "minimum_distance_to_fixed_fine_face": 2.1402753335795524
+    },
+    {
+      "epsilon": 0.01,
+      "side": "minus",
+      "changed_parent_columns": 0,
+      "changed_fine_interior_columns": 0,
+      "minimum_distance_to_fixed_fine_face": 2.140275333579524
+    },
+    {
+      "epsilon": 0.003,
+      "side": "plus",
+      "changed_parent_columns": 0,
+      "changed_fine_interior_columns": 0,
+      "minimum_distance_to_fixed_fine_face": 2.140275333579538
+    },
+    {
+      "epsilon": 0.003,
+      "side": "minus",
+      "changed_parent_columns": 0,
+      "changed_fine_interior_columns": 0,
+      "minimum_distance_to_fixed_fine_face": 2.140275333579524
+    }
+  ],
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Reconstruct the fixed refined vertical grid and its initial bottom-index rule with NumPy from archived setup widths, native grid formulas and saved coarse hfacT/dzt arrays. Horizontal child columns repeat their parent four times. This is an offline bottom-index survey, not native fine setup execution or validation of the refined remapping or thirty-day derivative."
+}

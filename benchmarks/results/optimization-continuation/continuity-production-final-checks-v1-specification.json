@@ -1,0 +1,96 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_production_final_checks_v1.py",
+    "sha256": "a9492981304f5ab3b85d88fe8a29a680d8b89f494b9679dea76ad13313d64f5a"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/transport.py",
+      "sha256": "ee454efe26fb5c9060ad0788964c0ffd32954cd057ff8a35c9a9f118a1378955"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/external/solve_pressure.py",
+      "sha256": "3c1a37cc3c17808e9bab35e3ff15e7d5821a50b0984561b6920d725d684a2ca9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/test/continuity_test.py",
+      "sha256": "173a96d9ac3e8db5c63d26a1fd54d48c0121ad80a74669a506f871d979265dd7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/test/pressure_transport_test.py",
+      "sha256": "002a5d0d064d6833759649df729d6608ff453fd286865d2d4c8713b9bc516529"
+    }
+  ],
+  "tests": [
+    "test/continuity_test.py",
+    "test/pressure_transport_test.py",
+    "test/bathymetry_test.py",
+    "test/pyom_consistency/momentum_test.py"
+  ],
+  "question": "Does the final test fixture support actual32/64bitarithmetic in a default JAXenvironment without externally enabling64bit?",
+  "hypothesis": "The nested PyOMconftest applies its fork marker to every collected item; selecting disk checkpoint alone avoids that execution context.",
+  "alternative": "The disk checkpoint itself remains too slow or fails,requiring a baseline comparison before a production claim.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_MiB": 3000,
+    "pytest_groups": 1
+  },
+  "stop_rule": "One fresh JAXfocused group under180s3000MiB,no external JAX_ENABLE_X64. Production math unchanged; only test precision setup,naming and prose adjusted. Stop first test failure.",
+  "scope": "Focused production and pressure tests only; broader momentum/partial-cell/CIcoverage remains separate.",
+  "retained_fixture_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v1-cpu/result.json",
+    "sha256": "2f40241c2f31f94a8504b9cb73056d69fd548524aa9985f0b05e6822963a1b9e"
+  },
+  "change": "Expose existing cached LAPACK/BLAS/Fortran shared-library directories to the compiled PyOMmodule. V1stopped at dynamic loading before any native-reference comparison. Production code and test criteria unchanged.",
+  "retained_quantized_input_tests": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v2-cpu/result.json",
+    "sha256": "540650495fea137ad89869e3491307dbc02dfe6119c135a200f6c0ce1806119c"
+  },
+  "pyom2_lib": "/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so",
+  "cost_basis": "Focused actual precision/derivative/pressure suite took20.57s at886MiB. Additional existing bathymetry/geometry/restart/adjoint and70x60x50PyOMmomentum tests add full integration and native reference coverage; budget240s4000MiB for two serialized backends.",
+  "frozen_sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-final-sources/veros/core/transport.py",
+      "sha256": "ee454efe26fb5c9060ad0788964c0ffd32954cd057ff8a35c9a9f118a1378955"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-final-sources/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-final-sources/veros/core/external/solve_pressure.py",
+      "sha256": "3c1a37cc3c17808e9bab35e3ff15e7d5821a50b0984561b6920d725d684a2ca9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-final-sources/test/continuity_test.py",
+      "sha256": "173a96d9ac3e8db5c63d26a1fd54d48c0121ad80a74669a506f871d979265dd7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-final-sources/test/pressure_transport_test.py",
+      "sha256": "002a5d0d064d6833759649df729d6608ff453fd286865d2d4c8713b9bc516529"
+    }
+  ],
+  "retained_loader_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v1-cpu/result.json",
+    "sha256": "4b495d6ee26e9e5b33686080881fe78d8b67519441db28720e30ca53a1a2276d"
+  },
+  "runtime_library_path": "/home/dion/codes/veros/env/verification-work/openblas/usr/lib/x86_64-linux-gnu/openblas-pthread:/home/dion/codes/veros/env/verification-work/fortran/usr/lib/x86_64-linux-gnu",
+  "retained_combined_resource_stop": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v2-guard.json",
+    "sha256": "319856113324120a6ad2eee19b545e828c4723f7fdc17ba6f2f4663cbe3d0c7a"
+  },
+  "isolated_groups": [
+    [
+      "final-focused",
+      [
+        "test/continuity_test.py",
+        "test/pressure_transport_test.py"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"stage": "construct_jvp", "seconds": 23.804400376000558}
+{"stage": "native_annual_product", "seconds": 27.90026341900375}
+{"step": 1, "step_seconds": 46.24473441200098, "finite": true, "tangent_maximum": 0.06383334462050712}
+{"step": 2, "step_seconds": 0.09153521900589112, "finite": true, "tangent_maximum": 0.06383334462050712}
+{"step": 3, "step_seconds": 0.085805752001761, "finite": true, "tangent_maximum": 0.07247847313881003}
+{"step": 4, "step_seconds": 0.08086666999588488, "finite": true, "tangent_maximum": 0.07247847313881003}
+{"step": 5, "step_seconds": 0.07843574199796421, "finite": true, "tangent_maximum": 0.07247847313881003}
+{"step": 30, "step_seconds": 0.0745535420064698, "finite": true, "tangent_maximum": 0.044165530787646554}
+{"step": 60, "step_seconds": 0.07349644000350963, "finite": true, "tangent_maximum": 0.024513420960158287}
+{"step": 90, "step_seconds": 0.07665139500022633, "finite": true, "tangent_maximum": 0.01057912693166251}
+{"step": 120, "step_seconds": 0.07310965399665292, "finite": true, "tangent_maximum": 0.01835856077671542}
+{"step": 150, "step_seconds": 0.07262523099780083, "finite": true, "tangent_maximum": 0.051180959318461575}
+{"step": 180, "step_seconds": 0.07224981600302272, "finite": true, "tangent_maximum": 0.02451281778526347}
+{"step": 210, "step_seconds": 0.07448007200582651, "finite": true, "tangent_maximum": 3.4006946544298473}
+{"step": 240, "step_seconds": 0.07072497400076827, "finite": true, "tangent_maximum": 0.7212210158859915}
+{"step": 270, "step_seconds": 0.07167491200380027, "finite": true, "tangent_maximum": 4.763900604135576}
+{"step": 300, "step_seconds": 0.07268668799952138, "finite": true, "tangent_maximum": 475486.70609728515}
+{"step": 330, "step_seconds": 0.07315132200164953, "finite": true, "tangent_maximum": 27583.902682834792}
+{"step": 360, "step_seconds": 0.0726829010018264, "finite": true, "tangent_maximum": 13732.898620938655}
+{"stage": "pack_product", "seconds": 106.8322718940035}

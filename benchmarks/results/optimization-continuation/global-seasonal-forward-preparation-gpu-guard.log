@@ -1,0 +1,24 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"year": 6, "residual": 8.570205018170983, "seconds": 26.811354712997854}
+{"year": 7, "residual": 14.974788138735775, "seconds": 7.213566457001434}
+{"year": 8, "residual": 20.966010918465205, "seconds": 7.317735608005023}
+{"year": 9, "residual": 4.049873976003072, "seconds": 7.164267173000553}
+{"year": 10, "residual": 5.486155963249304, "seconds": 7.620704633001878}
+{"year": 11, "residual": 7.017583549997369, "seconds": 7.455012529004307}
+{"year": 12, "residual": 4.608309182261417, "seconds": 7.265844850997382}
+{"year": 13, "residual": 8.46854458092387, "seconds": 7.173026948999905}
+{"year": 14, "residual": 2.5651295400407115, "seconds": 7.160305230005179}
+{"year": 15, "residual": 3.1119986288007446, "seconds": 7.233580198000709}
+{"year": 16, "residual": 2.358624178740235, "seconds": 7.1735094580071745}
+{"year": 17, "residual": 6.719201109522714, "seconds": 7.165679160993022}
+{"year": 18, "residual": 2.6862052125117657, "seconds": 7.165505911994842}
+{"year": 19, "residual": 2.808771428610612, "seconds": 7.1987585660026525}
+{"year": 20, "residual": 3.7665416839034105, "seconds": 7.164631856998312}

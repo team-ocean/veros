@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "seconds": 0.14991871500387788,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_kinematic_preconditioner.py",
+    "sha256": "eec15a1bb9bd4cade41d3292f7e99ef355572aaea520ce820272c02fe3bf26da"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "model_equation_relative_residual": 9.420978050979671e-14,
+  "native_saved_image_kinematic_residual": 3.3133316379504e-17,
+  "metrics": {
+    "interior_block_condition": 11534.120716527768,
+    "unmatched_block_condition": 2438.3078572761615,
+    "coupled_velocity_cells": 2280,
+    "unmatched_u_cells": 120,
+    "unmatched_v_cells": 152,
+    "sparse_unknowns": 5152,
+    "sparse_nonzeros": 42720,
+    "factor_nonzeros": 1351314,
+    "model": "staggered Coriolis, Rayleigh, free surface, diagnosed vertical velocity, tracer restoring and histories"
+  },
+  "new_ocean_operator_calls": 0,
+  "scope": "Algebra check of a sparse pressure-coupled preconditioner. The original native shifted equation and eigenpair remain unassessed by this check."
+}

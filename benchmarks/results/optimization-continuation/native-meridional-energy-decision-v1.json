@@ -1,0 +1,123 @@
+{
+  "status": "nonzero_meridional_structural_physical_original_control_prediction_and_reverse_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-refinement-decision-v1.json",
+    "sha256": "d46e2b64322bb54efa49ea61f1baaa4350fcca1e2ee0cb8a1c032145058fcd8b"
+  },
+  "question": "Does the unchanged finite-energy source mechanism remain energy-consistent and predictively differentiable when meridional shear and cross-row transport are active?",
+  "case": "Distinct meridional_structural_v1,64x2x4,oneH=.87890625s. Original U,T,S,TKE,background banks,forcing,metrics and settings retained. Add closed-wall V at the existing mode amplitude and recompute actual continuity W in all initial history slots. Added V kinetic energy is explicit initial energy.",
+  "physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/result.json",
+    "sha256": "a54da60ffa48809fc37a13b2ec6ad7659dfe8429213030ce6ceb776d1cdab86b"
+  },
+  "directional_and_signed_physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v2-cpu/result.json",
+    "sha256": "1faeb55c63a7646cb96ce09b03dde1cd4bcdb1125e28f55716927218291a03c1"
+  },
+  "saved_finite_prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-saved-v1-cpu/result.json",
+    "sha256": "b95e8c4c0eb5f79d89ae741a0513efba2a1448d353182343938907ce1c820d18"
+  },
+  "complete_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-work-vjp-v1-cpu/result.json",
+    "sha256": "9ccb1b850dae46c94d83dfe085a4492a5b791c1632a4979392e659af942e370a"
+  },
+  "saved_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-reverse-saved-v1-cpu/result.json",
+    "sha256": "497a1f80cd8272d542045b5474ff93819b8a7afe3010caf23a39cde7cb237b01"
+  },
+  "verified": {
+    "initial174_other_fields_exact": true,
+    "maximum_V_m_s": 0.09987954562051733,
+    "cross_row_energy_transport": true,
+    "meridional_energy_credit": {
+      "initial_KE_J": 6144000000000.029,
+      "friction_stage_KE_J": 6142855602944.255,
+      "friction_KE_change_J": -1144397055.7742777,
+      "native_credit_J": 1144397055.774408,
+      "independent_credit_J": 1144397055.7744079,
+      "friction_credit_residual_J": 0.00013048260007053614,
+      "original500eps_bound_J": 1.3642420526593988,
+      "native_reference_credit_error_J": 1.685693860054016e-07,
+      "maximum_source_difference": 4.2206890755518237e-22
+    },
+    "original_physical_audits": 5,
+    "physical_FD_fields": 163,
+    "signed_scales": [
+      0.001,
+      0.0003
+    ],
+    "control": "Original zonal circulation parameter. Added V fixed.",
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 1.9997409231800802,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9997762720133467,
+        "passed": true
+      }
+    ],
+    "useful_point": {
+      "control": 1.001,
+      "epsilon": 0.001,
+      "sign": 1,
+      "actual_work_change_J": 4003.5335414409637,
+      "predicted_change_J": 4001.3406217233382,
+      "remainder_J": 2.192919717625715,
+      "prediction_error_fraction": 0.0005480462487298185,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v2-cpu/case-3-report.json",
+        "sha256": "7b1ce3f82268db47664b6d2a7743cd7b888415f9f15ac8b7b79c47e372a903ae"
+      }
+    },
+    "gradient_J_per_control": 4001340.621723338,
+    "complete_input_cotangents": 164,
+    "bitwise_replay_fields": 176,
+    "forward_reverse_absolute_error_J_per_control": 1.3915268937125802e-10,
+    "all_original_criteria_retained": true
+  },
+  "retained_input_seed_failure": {
+    "result": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v1-cpu/result.json",
+      "sha256": "d41aa3c660d96ddebf7a0488bb1174842c00d4e3226bd6412883dc781d4b2095"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-prediction-v1-guard.json",
+      "sha256": "6f4c24a308835da76310ab337ca20319897c7222ab8d9505b066e8e68b52304f"
+    },
+    "cause": "Old Wseed varies the first outer row,while the actual structural input constructor keeps that row fixed. The failed error-to-tolerance ratio21.4275is entirely the fixed row; interior discrepancy norm1.34e-13. Zero native/ADcalls before failure.",
+    "correction": "Wseed independently reconstructed in longdouble from the actual finite-volume Ucontrol divergence,with fixed outer row/column. Ucontrol,physical input states,radii,source and criteria unchanged. All164input seed fields then verify against both actual signed radii."
+  },
+  "cost": {
+    "guarded_seconds": 155.52594486199087,
+    "ordinary_intervals": 5,
+    "model_JVP_steps": 1,
+    "seed_transfer_constructions": 1,
+    "isolated_source_kernel_calls": 1,
+    "independent_RK45_audits": 5,
+    "reverse_driver_requests": 1,
+    "reverse_forward_steps": 1,
+    "reverse_recomputed_steps": 1,
+    "reverse_steps": 1,
+    "peak_process_tree_MiB": 3150.46484375,
+    "observed_pre_gap_agent_work_minutes_approx": 30,
+    "total_active_agent_minutes": null,
+    "unclassified_wall_gap_utc": [
+      "2026-11-16T02:23:32+00:00",
+      "2026-11-16T06:59:25+00:00"
+    ],
+    "timing_scope": "Guarded process time is measured. Combined active agent effort across the continuation gap is not reliably measured; the gap is not counted as active investigation."
+  },
+  "scope": "One original-control response in one nonzero-meridional structural state. No independent meridional-control derivative,arbitrary-input or normalized-error diagnostic precision,time/spatial convergence,longer horizon,inference or physical-adoption claim. Original zeroV4Hresults retain separate scope and every historical failure remains.",
+  "next_scientific_question": "Is this two-row meridional structure spatially resolved? First specify a cheap independent Ny2-to4reference comparison on the same200kmmeridionaldomain,using V(y)=sin(pi*y/Ly)times the existing vertical/xmode. This matches the existing internal Vface and closed walls and can preserve meridional mode KE,original U/T/S/TKE/bank inventories and cell-average continuity. Calibrate the accepted Ny2baseline/positive point,then solve only two missing Ny4reference roots with original independent physical/moment/point-work/effect budgets. No native Ny4caller or longer rollout until the reference screen passes. This is one explicit smooth continuation,not a unique continuum inference.",
+  "engineering_priority": "The old-head PR887CI failure was reproduced and corrected as a separate one-file numerical contribution. New-head CI takes priority on any actual failure; otherwise the bounded meridional reference screen is the next scientific action.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_and_scientific_criteria": "unchanged"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "status": "verified",
+  "checks": 70277,
+  "levels": [
+    {
+      "steps": 256,
+      "allocation": {
+        "initial_bank_J": 327680000000000.0,
+        "actual_mixing_work_J": 65518940561610.2,
+        "PE_gain_J": 65518940562091.74,
+        "TKE_heat_J": 262161059438338.16,
+        "remaining_TKE_J": 51.66977872084976,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 119010.2038906401
+      },
+      "maximum_root_residual": 3.995285005609084e-16,
+      "maximum_bank_relative_error": 1.5954255931325855e-16,
+      "maximum_PE_work_error_J": 113.17737536500135,
+      "maximum_relative_buoyancy_change": 0.011287668995738328,
+      "maximum_internal_length_cap_fraction": 0.3906404981299302,
+      "maximum_trajectory_relative_buoyancy_change": 0.011287668995738328,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-256/steps.jsonl",
+        "sha256": "07f0ed9e7040533096b89502b181092a6f443c3a54ee6777eab42115b39b224d"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-256/initial.npz",
+        "sha256": "5e9f419c21e15d9513fc6b6fd006c38b61760372ed91c2456cb5167bdee9b87c"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-256/step-0256.npz",
+        "sha256": "20ee40aa8ba191af6ffae7a3b50bb968400a6ca68c2bcedd61452d8335e9bc3d"
+      }
+    },
+    {
+      "steps": 512,
+      "allocation": {
+        "initial_bank_J": 327680000000000.0,
+        "actual_mixing_work_J": 65527456912826.164,
+        "PE_gain_J": 65527456913020.86,
+        "TKE_heat_J": 262152543087122.2,
+        "remaining_TKE_J": 51.673438482382515,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 238020.4077812802
+      },
+      "maximum_root_residual": 4.55581752878409e-16,
+      "maximum_bank_relative_error": 1.4950093854267201e-16,
+      "maximum_PE_work_error_J": 112.95928769838065,
+      "maximum_relative_buoyancy_change": 0.011295669127989223,
+      "maximum_internal_length_cap_fraction": 0.3906404981299302,
+      "maximum_trajectory_relative_buoyancy_change": 0.011295669127991207,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-512/steps.jsonl",
+        "sha256": "65c83a98e00d59dc5d31e8f3a6f227e2cebc77003a91ebe09ca57cd8865118bd"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-512/initial.npz",
+        "sha256": "5e9f419c21e15d9513fc6b6fd006c38b61760372ed91c2456cb5167bdee9b87c"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-512/step-0512.npz",
+        "sha256": "a2d8b896b8653f70580b483486a07b137a5cab926c369ed1d156e1b83bc9f8a5"
+      }
+    },
+    {
+      "steps": 1024,
+      "allocation": {
+        "initial_bank_J": 327680000000000.0,
+        "actual_mixing_work_J": 65531726352500.89,
+        "PE_gain_J": 65531726354486.58,
+        "TKE_heat_J": 262148273647447.44,
+        "remaining_TKE_J": 51.67524241848423,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 476040.8155625604
+      },
+      "maximum_root_residual": 4.442518401759354e-16,
+      "maximum_bank_relative_error": 1.4969525935904266e-16,
+      "maximum_PE_work_error_J": 86.42322194506414,
+      "maximum_relative_buoyancy_change": 0.01129968297655573,
+      "maximum_internal_length_cap_fraction": 0.3906404981299302,
+      "maximum_trajectory_relative_buoyancy_change": 0.011299682976678162,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-1024/steps.jsonl",
+        "sha256": "20f2df7cd464aa299204b71c211763dc2d4ffa8616f8553f8a2ad6bfc31c6374"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-1024/initial.npz",
+        "sha256": "5e9f419c21e15d9513fc6b6fd006c38b61760372ed91c2456cb5167bdee9b87c"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/steps-1024/step-1024.npz",
+        "sha256": "96ec3491bb745d3a4195dfaa6220b44ca669b7994eb5e1a363f2b547e56ddc65"
+      }
+    }
+  ],
+  "physical_pairs_checked": 1792,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "hourly_physical": {
+    "root_maximum_error": 1.1263844132587686e-17,
+    "bank_relative_error": 1.5402447112872197e-16,
+    "PE_work_error_J": 17.729164123535156,
+    "work_J": 65283484403480.516,
+    "heat_J": 262396515596470.84,
+    "remaining_bank_J": 48.67405937313434,
+    "initial_bank_J": 327680000000000.0,
+    "PE_gain_J": 65283484403498.25
+  },
+  "hourly_pairs_checked": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_hour_saved_v1.py",
+    "sha256": "9f39aebca52059d13cac313b8e40f28816af63912d7eae8ccce34b0e063173ee"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-saved-v1-specification.json",
+    "sha256": "c13c4996d6f0cfc9af61b4ad5641be3accbda8f892bb28a92af4691c99da5bb6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu/result.json",
+    "sha256": "8c6b61ba5c2e8be6d3be6ce411aec10c0ecb3207adf346a2d5d2fbb102b9909d"
+  },
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 8516350929.1171875,
+        "fine_difference_J": 4269441465.71875,
+        "fine_difference_initial_bank_fraction": 1.3029301348018647e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": true,
+        "observed_order": 0.9961880526310452,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 8516351215.96875,
+        "fine_difference_J": 4269439674.75,
+        "fine_difference_initial_bank_fraction": 1.3029295882415772e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": true,
+        "observed_order": 0.9961887064143122,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 0.0036597615327522703,
+        "fine_difference_J": 0.0018039361017159194,
+        "fine_difference_initial_bank_fraction": 5.5051760916623515e-18,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -0.0007575743133188725,
+      "TKE_heat_J": 0.0007575743073224068,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": -9.15888380538907e-15
+    },
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "original_hourly_failure_preserved": {
+    "PE_gain_J": 0.6215890667376556,
+    "TKE_heat_J": -0.6281283458557498,
+    "BE_heat_J": 0.0,
+    "remaining_TKE_J": 0.006539276393037243
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-hour-v1-cpu-guard.json",
+    "sha256": "51f5f8b24ac5e349105bf03faddc17677cb5b6975321fe835d8a4658aae42f76"
+  },
+  "appreciable_feedback_target_passes": true,
+  "scope": "Independent one-hour amplified-energy linear-EOS policy with measured buoyancy feedback. Original time-allocation gates retained; no shear, bank transport, nonlinear EOS, active-boundary, full-trajectory AD, global uniqueness or production adoption.",
+  "decision": "Read independently reconstructed unchanged common-hour gates. A passing scoped numerical temporal test cannot erase the original hourly failure or establish broader physical adequacy.",
+  "seconds": 19.03649158999906
+}

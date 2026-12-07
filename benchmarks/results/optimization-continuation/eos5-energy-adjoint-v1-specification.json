@@ -1,0 +1,67 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_energy_adjoint_v1.py",
+    "sha256": "f8e5406bae25bb17a86142e4e519800b0417b49764dc93c828916df1bf468071"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_enthalpy_path_v1.py",
+      "sha256": "c92df6c8eb009b25830b2378a71b3e1695a7807e14797e274b6e3fa4be3af328"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_conditional_v2.py",
+      "sha256": "c8c357522bbbe59a3c139f1ca9faf3baf187320ea89d95e2345aafdb297712d6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_cn_carry_v1.py",
+      "sha256": "2ef9e7814763982e59b7aaa657f074893bc6b3f7f9b5a8b2c826d241d5458bc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_stability_v2.py",
+      "sha256": "8da152280deb3bcc035f7bc125d84d5fe5f8552a02793d2c4baa90771a594c14"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    }
+  ],
+  "native_energy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-enthalpy-v1-cpu/result.json",
+    "sha256": "720070538d0232ba852c1785d5a3e77cb41cfcdc235108711ae30518ab315f94"
+  },
+  "implicit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-implicit-v1-cpu/result.json",
+    "sha256": "1d0c5bc69c7ea0d97c3e2309206bdeb097b92032b6dc568e4a87a1c4176efcbf"
+  },
+  "time_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-time-response-v2-cpu/result.json",
+    "sha256": "b2bb3eb5cad6d1e7631a7b82f127ed13e6b70dedac04d1e4a514251517e11823"
+  },
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-finite-v1-cpu/result.json",
+    "sha256": "5ccb8942e3811fc9444816534fe072eeb53dd4ceb52a66bf6fe8279d6de0a945"
+  },
+  "question": "Does the complete implicit energy adjoint retain the independently checked forward response,and do saved physical half-steps retain the energy response?",
+  "hypothesis": "Correctnativeenergyobserverandverifiedimplicitmeanlinearizationcomposetoanaccuratereversephysicalresponse.",
+  "alternative": "Apreparation/gradient/inverse-chainerrororenergytime-sensitivitypreventsfullscopedresponseclaim.",
+  "physics": "Sameacceptedcolumn/control/physicaltrialsandpreviouslycomputedfinehistories;no state/source/history/timepolicychanges.",
+  "criteria": "Original1e-13adjointlinearbackwarderrorandnativevariationprecision:independentwork.01J;separatelyspecifiedenergyvariation464.8836089478129Jceilingunchangedfromparent. Fulladjointsagreewithindependentpressurevariationandforwardphysicaltangent.",
+  "response_budgets_J": {
+    "finite_enthalpy": 4024636.8010025583,
+    "conversion": 598184.3450142341,
+    "mixing_work": 4622821.146016792
+  },
+  "time_screen": "New energy-observer response screens freeze1%ofcurrentcoarse+.001predictionsbeforecomparison,consistentwithplannew-specificationrelative-effectallocation. Reuse saved coarse/fine physical responses;6PEallowance. Historicalcases and allocationbudgets unchanged;shortpairedscreenonly.",
+  "energy_variation_precision_J": 464.8836089478129,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_VJP_programs": 1,
+    "native_energy_VJP": 4,
+    "root_evaluations": 0,
+    "new_physical_maps": 0,
+    "new_MP_integrals": 0
+  },
+  "stop_rule": "Firstnativegradient/adjoint/independentprecision/timeaccuracy/resourcefailurestops. No new roots,refinement,radius,physics,toleranceorcapchange. Anytimefailureisretainedasnegative,notrescuedbychanginghistory."
+}

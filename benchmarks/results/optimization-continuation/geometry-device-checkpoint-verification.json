@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_device_checkpoint_verification.py",
+    "sha256": "82ec47266e812b7e1fb569c942b5057343afeef14434dcc0710847e67365b3c1"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-device-checkpoint-composition-gpu/result.json",
+      "sha256": "7fdb611bbb7f2508b6ff1eddbb63da14b8e61e9425867199735b39f3198f672f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-device-checkpoint-composition-gpu-guard.json",
+      "sha256": "4e6475154373694a73ad344f482761b6f5f18c3b87591c20ec9073bbc2e16ede"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-device-checkpoint-composition-experiment.json",
+      "sha256": "03537b99a75978e2b649dab10af0a426968ead42c8a1f9977719f03274a00334"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-selective-backend-opt0-composition-gpu/result.json",
+      "sha256": "454b2d3ae41678419b3e95cefe413260ba68536547a75b31feaf7ee5b9b36bca"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-selective-composition-verification.json",
+      "sha256": "ad6abfc100c95f30b3011b4186b749a7969555220dca21b2d91bf34eb0b33c89"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-reverse-api-source-compatibility.json",
+      "sha256": "20cd3f8f6a50c4acdf081cb53f043db917e551b04eefcfebba9c16b68527e0cb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-memory-verification.json",
+      "sha256": "2b6aeefd4189ea710e40603b28d7f6fac7b54b67d8bacac3af17016c38fdb499"
+    }
+  ],
+  "boundaries": [
+    {
+      "boundary": 0,
+      "primal_fields_bitwise": 124,
+      "tangent_fields_bitwise": 124
+    },
+    {
+      "boundary": 10,
+      "primal_fields_bitwise": 124,
+      "tangent_fields_bitwise": 124
+    },
+    {
+      "boundary": 20,
+      "primal_fields_bitwise": 124,
+      "tangent_fields_bitwise": 124
+    },
+    {
+      "boundary": 30,
+      "primal_fields_bitwise": 124,
+      "tangent_fields_bitwise": 124
+    }
+  ],
+  "windows": [
+    {
+      "start": 20,
+      "end": 30,
+      "jvp": -0.9196902862139612,
+      "adjoint": -0.9196902862139112,
+      "carry_gradient_and_terminal_fields_bitwise": 248,
+      "parameter_gradients_bitwise": true,
+      "peak_device_checkpoint_slots": 10,
+      "logical_device_checkpoint_bytes": 642781280
+    },
+    {
+      "start": 10,
+      "end": 20,
+      "jvp": -1.275029900655549,
+      "adjoint": -1.275029900657725,
+      "carry_gradient_and_terminal_fields_bitwise": 248,
+      "parameter_gradients_bitwise": true,
+      "peak_device_checkpoint_slots": 10,
+      "logical_device_checkpoint_bytes": 642781280
+    },
+    {
+      "start": 0,
+      "end": 10,
+      "jvp": -2.5194621897922582,
+      "adjoint": -2.5194621897923035,
+      "carry_gradient_and_terminal_fields_bitwise": 248,
+      "parameter_gradients_bitwise": true,
+      "peak_device_checkpoint_slots": 10,
+      "logical_device_checkpoint_bytes": 642781280
+    }
+  ],
+  "control_gradient_bitwise_host": true,
+  "original_rtol": 1e-05,
+  "original_atol": 1e-09,
+  "native_jvp": -2.5194621897901315,
+  "native_adjoint": -2.5194621897923026,
+  "public_API_reverse_compiler_options_verified": true,
+  "exact_single_expression_store_override_verified": true,
+  "resource_budget": {
+    "timeout_seconds": 600.0,
+    "process_memory_mib": 4000.0,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3622.26171875,
+    "seconds": 405.369551069045
+  },
+  "peak_device_bytes_in_use": 4821936128,
+  "storage_capacity": 16,
+  "maximum_simultaneously_used_slots": 10,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "device_storage_production_change_adopted": false,
+  "seconds": 4.056680750916712,
+  "scope": "The current public reverse-only compiler option and prototype GPU checkpoint copies pass the native thirty-day zero-control inverse transpose and all three windows. Every saved boundary, cotangent, carry gradient, parameter gradient and control gradient matches the validated host reference bitwise. Ten slots are used within the sixteen-slot capacity. This is not a matched end-to-end memory or speed comparison with host storage, an annual inference result, or a completed geometry program."
+}

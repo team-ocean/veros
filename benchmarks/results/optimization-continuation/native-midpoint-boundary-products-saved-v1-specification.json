@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_boundary_products_saved_v1.py",
+    "sha256": "6e931587f59d137541056674e3403091864dc78edb3998c38fa7f9d6f5a9e4e9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-v1-cpu/result.json",
+    "sha256": "7f1837ebd8f2b797445850fd3170608b373a88edeb7d8f2c4317ee90b5ba9036"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-products-v1-guard.json",
+    "sha256": "b1c86ce9b0d63620d9663ad6bec41824b0320a05c324974220cd61626a36400b"
+  },
+  "question": "Do native physical right derivatives at zero TKE agree with independent scalar-moment/dense-CN analytic limits and ordinary admissible differences?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "Reconstruct140physical derivatives from saved geometry/fields, matrix-exponential energy moments and zero-viscosity flux derivative. Verify exact baseline/control/runtime/frozen source lineage, independent physical FDpairs and seed contractions. Original numerical group/transpose budgets retained; no claim about Frechet derivatives of square-root diagnostic carry."
+}

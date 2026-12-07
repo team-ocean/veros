@@ -1,0 +1,120 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/veros/adjustment.py", line 164, in solve
+    initial = np.asarray(self.initial(inputs))
+                         ~~~~~~~~~~~~^^^^^^^^
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 288, in initial
+    return self.state.pack(self.state.constrain(carry, carry))
+                           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 134, in constrain
+    volume = volume.at[:2].set(0).at[-2:].set(0).at[:, :2].set(0).at[:, -2:].set(0)
+             ^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'at'
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_periodic_native.py", line 36, in <module>
+    value,gradient=jax.value_and_grad(loss)(point)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_periodic_native.py", line 34, in loss
+    def loss(z):return jnp.mean(values(z))
+                                ~~~~~~^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_periodic_native.py", line 33, in values
+    def values(z):return prepared.periodic_response(controls(z),observe=observe,period_steps=period,phases=(0,.25,.5,.75),tolerance=1e-9,max_cycles=32,ram_checkpoints=32,diagnostics=False)['observations']
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/integration.py", line 377, in periodic_response
+    return response(
+        self,
+    ...<10 lines>...
+        diagnostics=diagnostics,
+    )
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 605, in response
+    observations = engine.transformed(inputs, shape)(inputs)
+  File "/home/dion/codes/veros/veros/adjustment.py", line 297, in differentiate
+    return observations(inputs), linear_call(forward, reverse, inputs, direction)
+           ~~~~~~~~~~~~^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 282, in observations
+    return jax.pure_callback(
+           ~~~~~~~~~~~~~~~~~^
+        lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+    out_flat = pure_callback_p.bind(
+        *flat_args,
+    ...<3 lines>...
+        vmap_method=vmap_method,
+    )
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_periodic_native.py", line 36, in <module>
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 551, in value_and_grad_f
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 1713, in vjp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/ad.py", line 249, in linearize
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api_util.py", line 214, in f_wrapped
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_periodic_native.py", line 34, in loss
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_periodic_native.py", line 33, in values
+  File "/home/dion/codes/veros/veros/integration.py", line 377, in periodic_response
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 605, in response
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/ad.py", line 759, in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/ad.py", line 851, in linearize_from_jvp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/ad.py", line 751, in _f_jvp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 309, in _flatten_jvp
+  File "/home/dion/codes/veros/veros/adjustment.py", line 297, in differentiate
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/partial_eval.py", line 218, in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1325, in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 77, in _flatten_fun_nokwargs
+  File "/home/dion/codes/veros/veros/adjustment.py", line 282, in observations
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+  File "/home/dion/codes/veros/veros/adjustment.py", line 164, in solve
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 288, in initial
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 134, in constrain
+AttributeError: 'numpy.ndarray' object has no attribute 'at'
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

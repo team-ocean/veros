@@ -1,0 +1,24 @@
+{"status": "passed", "geometry_samples_verified": 10, "native_depth_responses": [{"depth_m": 100, "paired_exchange_sv": 0.05576421964381462, "net_transport_sv": -0.005575833251117016, "storage_balance_residual_m3_s": 1.6552803572267294e-10}, {"depth_m": 200, "paired_exchange_sv": 0.23223883552927874, "net_transport_sv": 0.007165796934371407, "storage_balance_residual_m3_s": 2.874003257602453e-10}, {"depth_m": 300, "paired_exchange_sv": 0.5286206454604969, "net_transport_sv": 0.00014949726007715798, "storage_balance_residual_m3_s": 6.524771833937848e-10}], "independent_first_step_diffusion_change_k": 1.199985600663922e-06, "retained_failed_checks": ["depth=300 contrast=0 step=16 resting velocities"], "exact_rest_controls_verified": 2, "ordinary_worker_steps": 272, "derivative_products": 0, "original_program_passed": false, "completed_matrix_case": false, "seconds": 0.21904005395481363}
+	Command being timed: "env/veros-verification/bin/python benchmarks/results/optimization-continuation/passage_native_verification.py"
+	User time (seconds): 0.35
+	System time (seconds): 0.05
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 68396
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4
+	Minor (reclaiming a frame) page faults: 10649
+	Voluntary context switches: 5
+	Involuntary context switches: 20
+	Swaps: 0
+	File system inputs: 592
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

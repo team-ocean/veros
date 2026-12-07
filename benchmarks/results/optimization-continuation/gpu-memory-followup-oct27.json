@@ -1,0 +1,29 @@
+{
+  "status": "measured",
+  "local_date": "2026-10-27",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3060",
+    "total_mib": 12288,
+    "used_mib": 954,
+    "free_mib": 10952
+  },
+  "host": {
+    "total_mib": 15396,
+    "available_mib": 10867,
+    "swap_total_mib": 4095,
+    "swap_used_mib": 4095
+  },
+  "chatgpt": {
+    "process_count": 18,
+    "proportional_set_mib": 1401.7,
+    "summed_rss_mib": 1703.3,
+    "swap_proportional_set_mib": 174.1
+  },
+  "measurements": "Host nvidia-smi and free snapshots followed by /proc/*/smaps_rollup Pss/Rss/SwapPss aggregation for comm=ChatGPT. Samples are sequential and point-in-time, not synchronized peaks.",
+  "checkpoint_acceptance": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json",
+    "sha256": "ff4bcbc9e00e65734435697ebc9577a8a2acc23784a75984eff7976d315d92d8"
+  },
+  "policy": "Numerical arrays and state checkpoints on GPU, one ocean worker, guarded host compilation/RSS. Passage worker uses a 0.65 allocator fraction, 4000 MiB process cap, 1500 MiB system reserve and 8 GiB maximum recorded active GPU allocation.",
+  "app_processes_modified": false
+}

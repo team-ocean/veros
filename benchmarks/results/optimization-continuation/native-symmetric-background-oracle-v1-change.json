@@ -1,0 +1,27 @@
+{
+  "original_conditional": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+    "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+  },
+  "variant_conditional": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v1.py",
+    "sha256": "9933f6d61d5d88a80ca2d460899d5f85087ba9a77bdfac6e633e6dcf8cbc712e"
+  },
+  "original_physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_physical_reference_v1.py",
+    "sha256": "8902c1b4f49881e8cbecc2a99bdab702029eb746259d75ed0ce293eca856db9f"
+  },
+  "variant_physical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v1.py",
+    "sha256": "1663e111753be3a1103fb781eb9607f251474fd4098e892deb9af688e408a45c"
+  },
+  "original_auditor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_current_state_audit_v1.py",
+    "sha256": "0f0fd888f9066e6f52d8d5525e5958324ca93a83619fb2ad57fe06e2901c7bfc"
+  },
+  "variant_auditor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v1.py",
+    "sha256": "6839bde167e377827df44769ecd679e530632591f4db17dbf1c93dc4f48f4c6e"
+  },
+  "scope": "Current-state independent NumPy64-bisection maximal feasible background selection replaces ample-only2e-5assumption. Actual native selector and physics unchanged. Original physical lower bound remains nonnegative; strict-positive assumption applied only to earlier ample cases. All root/moment/bank/inventory/PE/global/source/continuity/pressure and independent point-work thresholds retained."
+}

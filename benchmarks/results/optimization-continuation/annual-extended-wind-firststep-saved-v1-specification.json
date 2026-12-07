@@ -1,0 +1,35 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct the five saved original mean-wind first-step control, forcing, physical projection and tracer-budget checks.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_firststep_saved_v1.py",
+    "sha256": "909ec22f417aebe30113bfb92e0f6c97b0362968bf95bae62e4db9e2ab5e47ef"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_firststep_saved_v1_guard.py",
+    "sha256": "9149a7f8f045ff42042c32b97dd3c2a777634ff489a6f09209dd82565f2634ca"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-firststep-v2-cpu/result.json",
+    "sha256": "57dd9dec75001ae5b00caab74e6ec05b77eac3715fc6b1d05780e2a006b619d2"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-firststep-v2-cpu-guard.json",
+    "sha256": "56244628afa545e23af2802658da12bfc5b673d4248d5385a13f076caf9ec1d1"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-firststep-v2-specification.json",
+    "sha256": "bd3e95803fd66097eb35d631b7897faf87a73a5f58be230f45f3530952a6d1a4"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Reconstruct exact original input carry and wind pattern/halos, actual stress, independent physical projections and surface-plus-AB tracer budgets from all five saved raw input and endpoint pairs. Check saved solver runtime monitors separately; no raw selected solver matrices were retained. No annual derivative, branch identity or fit claim.",
+  "stopping": "Preserve every failed check and prior result. Do not rerun native steps merely to fill evidence gaps."
+}

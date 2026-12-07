@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_redi_observer_verification.py",
+    "sha256": "81ca6cf534e0e549076427224101ff4a136fe12cc9ea5243697e1b9d42071971"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-redi-observer-gpu/result.json",
+      "sha256": "d365ebbcbe8b88b93810ed94fa172fd69da37d7f019db4f06a1f692c3ccab66d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-redi-observer-gpu-guard.json",
+      "sha256": "1090aee6df42b147b381e4752f916a7934d2eeeaf4f606a01ef232ec1cbf59b2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-reverse-released-gpu/result.json",
+      "sha256": "6661758ba6991d9a90a9c91fd4dda65f9065af52874573607d0e832cd1c260a6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-jvp-gpu/result.json",
+      "sha256": "ca5dfc4b5611cbdfbfac3c89e499c90cb692b73430d7848e6b1c72697217ee8c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-mixing-reduction-gpu/result.json",
+      "sha256": "4a44c4012f43380d9645413cb351d9ec83ca5613ad5a95f17a198f4da7d28287"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-coefficient-replay-reconstruction.json",
+      "sha256": "042b6912cf96bb745b0ee5037ca5cfbe54207a2f1d3a374fc009764f5b9abac8"
+    }
+  ],
+  "exact_observer_ast_verified": true,
+  "original_execution_observation_rejected": true,
+  "all_124_gradient_fields_bitwise_backend_opt0": true,
+  "redi_coefficient_bitwise_ordinary": true,
+  "redi_transpose_matrix_maximum_errors": [
+    2.220446049250313e-16,
+    2.220446049250313e-16
+  ],
+  "native_jvp": -2.5353567590306003,
+  "observed_adjoint": -2.53535675903063,
+  "resource_budget": {
+    "timeout_seconds": 360.0,
+    "process_memory_mib": 4000.0,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2191.6484375,
+    "seconds": 155.13632557098754
+  },
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.23099258897127584,
+  "scope": "Observing K33 and its directional sums changes the native reverse to the agreeing backend-opt0 gradient bitwise, returns the ordinary K33 field bitwise, and restores the ordinary Redi transpose matrices. Because the gradient changes, these observations cannot identify the K33 value in the original failing execution. They motivate a separate callback-free sum-boundary experiment, without establishing that remedy or a unique compiler pass."
+}

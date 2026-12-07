@@ -1,0 +1,65 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "acceptednativecarry",
+      "passed": true
+    },
+    {
+      "name": "nativeCPUfloat64runtime",
+      "passed": true
+    },
+    {
+      "name": "finitepositivecommonpressurestability",
+      "passed": true
+    },
+    {
+      "name": "boundedindependentdensitycalls",
+      "passed": true
+    },
+    {
+      "name": "originalindependentpointworkprecision",
+      "passed": true
+    }
+  ],
+  "native_EOS_compilations": 1,
+  "native_EOS_evaluations": 1,
+  "native_path_JVPs": 2,
+  "MP_density_evaluations": 0,
+  "CN_solves": 0,
+  "event_integrations": 0,
+  "root_evaluations": 0,
+  "full_native_steps": 0,
+  "seconds": 0.32123032899107784,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v2-cpu/inputs.npz",
+    "sha256": "b9834775778917500089f17c5ff6468bfaac7c9429366604eab6b7c0636963db"
+  },
+  "compilation_seconds": 0.15071055298903957,
+  "execution_seconds": 0.00033306400291621685,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v2-cpu/native-stratification.npz",
+    "sha256": "12fc85fd6583e08eeffb5ed194206a9a3a4f507bc50d5219e80be8689da6cde6"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v2-cpu/80digit-stratification.npz",
+    "sha256": "63d62fef47792d094a0881961b6de4880e43bcf2f7250056f2d626018782c77a"
+  },
+  "independent_reference_reused": true,
+  "independent_work_J": 1308494162705.5554,
+  "native_work_J": 1308494162705.5557,
+  "native_work_error_J": 5.6801856468736604e-05,
+  "rounded_work_error_J": 0.5253049458656649,
+  "maximum_relative_Nmid_error": 3.236937391907114e-16,
+  "native_common_pressure_stability_verified": true,
+  "scope": "OneacceptednativeCNendpoint/oldcarry,common-pressureEOS5densitydifferenceviafixed8pointGaussintegrationofnativeEOSdifferentialalongverticalT/Scarryintervals. Independent80digitdensity/workprecisionpassesoriginal.01J;zeroevent/root/CN/fullnativeVerosteps. No coupledrootorparameterderivativeclaim;PathJVPsevaluatedensitydifferentials,notcoupledparameterderivatives;independent52densityreferenceevaluationsreusedfromunchangedfailedpoint.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_stability_v2.py",
+    "sha256": "b9bb5f3e2ef60c2b7b5b777f3eb5b0dced767a62a7ee3fcaa96aa1303be8aeec"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v2-specification.json",
+    "sha256": "cac2ac92f5464f9db6593e3bec56b33b928c9fc40fe30864ba06ec91003b6191"
+  }
+}

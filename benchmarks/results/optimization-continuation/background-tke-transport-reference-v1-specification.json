@@ -1,0 +1,32 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/result.json",
+    "sha256": "5c4cc703adc3cc9dea7280ac8ae1edf58b4f9d0d2e1ba4a60e7477cfdd4ceb3c"
+  },
+  "screen": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-screen-v1.json",
+    "sha256": "bf718eb3abd9dbff002086abba7e808b8c90e98e8852b152f115cdc01a783858"
+  },
+  "transport_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_screen_v1.py",
+    "sha256": "2f56185dd6b9b194a52c125e976474e4108b100af109c07841bc5dff1bede02c"
+  },
+  "question": "Can the original first-interval mixing/source/tracer closure be consistently recoupled with the active conservative native upwind TKEoperator at the saved baseline/useful inputs?",
+  "hypothesis": "A nearby positive viscosity/energy root exists and retains original physical budgets when conservative transport participates in the exact energy moments.",
+  "alternative": "Transport destroys the assumed branch, positive budget or local root; reformulate before any native implementation.",
+  "physics": "Separate reference formulation. Same actual predictor, native CNfriction/tracer equations, source mapping, finite background budget and exact moments, with optional conservative native upwind spatial generator. First interval only; background must remain ample. Exact generator time integration is distinct from native explicit ABadvection.",
+  "criteria": "Original root1e-10, positive energy/banks,500epsilon physical bank/global recovery, nativeCN, PE/inventory and cap criteria. Independent ODEendpoint/mean1e-11/1e-16and no-advection native recovery. No derivative/adoption criterion changes.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 512,
+    "native_steps": 0,
+    "native_AD_calls": 0,
+    "maximum_residual_evaluations": 400,
+    "solutions": 4
+  },
+  "stop_rule": "Four local roots only; stop any original physical, reference or evaluation cap miss. No native implementation, long run, uniqueness or adoption inferred."
+}

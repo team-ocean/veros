@@ -1,0 +1,128 @@
+{
+  "status": "failed",
+  "head": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "expected_checks": 16,
+  "summary": {
+    "success": 15,
+    "failure": 1
+  },
+  "raw": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-ci-checks-v3.json",
+    "sha256": "620632aa854cbe049b188f91d5d2adc1fb79aab78804ded422603ad673d67d17"
+  },
+  "checks": [
+    {
+      "id": 133011366467,
+      "name": "Run tests (ubuntu-24.04, 3.14, jax)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895589/job/133011366467"
+    },
+    {
+      "id": 133011366373,
+      "name": "Run tests (ubuntu-24.04, 3.14, numpy)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895589/job/133011366373"
+    },
+    {
+      "id": 133011366360,
+      "name": "Run tests (ubuntu-24.04, 3.10, jax)",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895589/job/133011366360"
+    },
+    {
+      "id": 133011366086,
+      "name": "Run tests (ubuntu-24.04, 3.10, numpy)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895589/job/133011366086"
+    },
+    {
+      "id": 133011365846,
+      "name": "Test conda env (windows-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895529/job/133011365846"
+    },
+    {
+      "id": 133011365807,
+      "name": "Test conda env (macos-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895529/job/133011365807"
+    },
+    {
+      "id": 133011365632,
+      "name": "Test conda env (ubuntu-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895529/job/133011365632"
+    },
+    {
+      "id": 133011365572,
+      "name": "pre-commit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895482/job/133011365572"
+    },
+    {
+      "id": 133011365569,
+      "name": "Test pip install (ubuntu-latest, 3.10, false)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895430/job/133011365569"
+    },
+    {
+      "id": 133011365556,
+      "name": "Test pip install (ubuntu-latest, 3.14, false)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895430/job/133011365556"
+    },
+    {
+      "id": 133011365532,
+      "name": "Test pip install (macos-latest, 3.14, false)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895430/job/133011365532"
+    },
+    {
+      "id": 133011365515,
+      "name": "Test pip install (windows-latest, 3.10, false)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895430/job/133011365515"
+    },
+    {
+      "id": 133011365506,
+      "name": "Test pip install (ubuntu-latest, 3.10, true)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895430/job/133011365506"
+    },
+    {
+      "id": 133011365505,
+      "name": "Test pip install (windows-latest, 3.14, false)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895430/job/133011365505"
+    },
+    {
+      "id": 133011365339,
+      "name": "Test pip install (macos-latest, 3.10, false)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895430/job/133011365339"
+    },
+    {
+      "id": 133011365299,
+      "name": "Build documentation",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/team-ocean/veros/actions/runs/43778895440/job/133011365299"
+    }
+  ],
+  "scope": "Exact recorded head only. No unchanged job rerun or merge. Snapshot file modification time records capture order."
+}

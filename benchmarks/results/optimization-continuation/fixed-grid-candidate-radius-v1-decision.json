@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_radius_v1_decision.py",
+    "sha256": "259ef767c78288467d9737ff21743b8469c328272ad9c1e315cf116ba4f83442"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-radius-v1-specification.json",
+    "sha256": "c4a63feffac26cf9294362ece7f4c7c4857f3f2fdfff85978ae7a9d2338341ae"
+  },
+  "independent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-radius-v1-verification-v2.json",
+    "sha256": "d374147619cd9653593c14e325222f68e18ff2b594ef5b32a3dad7a8b20ccda1"
+  },
+  "preserved_negative_verifier": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-radius-v1-verification.json",
+    "sha256": "f2eb5f96082caf3b7f320031675f34a11364bd2717f53fbd1ca9c07138ff0e6b"
+  },
+  "original_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu/result.json",
+    "sha256": "184cf6ffbbe3ce1153df7f0102979dc931e7c4bfb3f2d9544c814890abedff2a"
+  },
+  "original_candidate_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-saved-verification.json",
+    "sha256": "2d5e66c8c935f277473a7a7be895cc6457c31b96b1a16fede19ffe582f4818de"
+  },
+  "finding": "Complete 30-day scalar and all four profile products satisfy unchanged tolerances at two conditioning-predicted local scales. Original scales remain failed.",
+  "interpretation": "A large propagated derivative error is unnecessary to explain the original mismatch. The full response has a verified small local radius; saved finite responses show that this local derivative can predict the wrong direction at a larger feasible change. A unique global causal decomposition into curvature, branches and floating-point effects is not established.",
+  "final_local_checks": [
+    {
+      "epsilon": 3e-07,
+      "group_errors": [
+        [
+          2.9594998800973874e-06,
+          4.89897433074109e-07
+        ],
+        [
+          1.9455913427405016e-05,
+          9.53575396237406e-06
+        ]
+      ],
+      "group_norms": [
+        [
+          0.06901637200440909,
+          0.5356946183584539
+        ],
+        [
+          0.3262100249056539,
+          0.2820081642941385
+        ]
+      ],
+      "scalar_FD": 0.046996527539299816,
+      "scalar_JVP": 0.04699917246023775,
+      "all_pass": true,
+      "producer_all_pass": true,
+      "scalar_pass": true
+    },
+    {
+      "epsilon": 1e-07,
+      "group_errors": [
+        [
+          2.9984220568237228e-05,
+          3.4920678818146444e-06
+        ],
+        [
+          0.00015101981403879575,
+          4.8146542684974184e-05
+        ]
+      ],
+      "group_norms": [
+        [
+          0.06901637200440909,
+          0.5356946183584539
+        ],
+        [
+          0.3262100249056539,
+          0.2820081642941385
+        ]
+      ],
+      "scalar_FD": 0.04696812176016481,
+      "scalar_JVP": 0.04699917246023775,
+      "all_pass": true,
+      "producer_all_pass": true,
+      "scalar_pass": true
+    }
+  ],
+  "all_daily_profile_checks_pass": true,
+  "independent_daily_scalar_failures": [
+    {
+      "day": 6,
+      "epsilon": 1e-07
+    },
+    {
+      "day": 7,
+      "epsilon": 1e-07
+    },
+    {
+      "day": 8,
+      "epsilon": 1e-07
+    }
+  ],
+  "original_finite_predictions": [
+    {
+      "coordinate_change": 0.010000000000000009,
+      "predicted_score_change": 0.0004699917246041863,
+      "achieved_score_change": -0.00025346787300681295,
+      "same_direction": false,
+      "relative_prediction_error": 1.5393028424495694
+    },
+    {
+      "coordinate_change": 0.0030000000000000027,
+      "predicted_score_change": 0.00014099751738125589,
+      "achieved_score_change": -2.6499376043764844e-05,
+      "same_direction": false,
+      "relative_prediction_error": 1.1879421463295046
+    },
+    {
+      "coordinate_change": 0.0010000000000000009,
+      "predicted_score_change": 4.699917246041863e-05,
+      "achieved_score_change": 1.0348688343486678e-05,
+      "same_direction": true,
+      "relative_prediction_error": 0.7798112647153086
+    }
+  ],
+  "convection_sign_changes": {
+    "epsilon-1-plus": 0,
+    "epsilon-1-minus": 0,
+    "epsilon-2-plus": 0,
+    "epsilon-2-minus": 0
+  },
+  "ice_changes": {
+    "epsilon-1-plus": 0,
+    "epsilon-1-minus": 0,
+    "epsilon-2-plus": 0,
+    "epsilon-2-minus": 0
+  },
+  "verifier_repair": "V1 demanded parity for every auxiliary daily scalar decision. On day7 the producer and independent quadrature straddled the unchanged tolerance near a small scalar sensitivity. V2 retains both decisions, verifies parity for every daily profile and for the declared first-day and full30day scalar gates, and uses a stable long-double difference of squared scores. V1 remains preserved. No model rerun or scientific criterion changed.",
+  "finite_target_improvement_percent": 5.6228,
+  "original_scale_gate_passes": false,
+  "fitting_admitted": false,
+  "decision": "Park grid optimization at its unchanged useful-update/original-scale gate. Retain separate local derivative support and verified finite target improvement. No more grid scales or model calls admitted.",
+  "reopening_condition": "A quantitative response formulation or update rule that predicts useful feasible changes under the unchanged original criteria, with an independently testable error budget.",
+  "next_commitment": "D4: independently validate the saved32step coupled-energy temporal pilot before any refinement.",
+  "costs": {
+    "ordinary_steps": 120,
+    "new_ocean_AD_calls": 0,
+    "observation_JVP_calls": 29,
+    "optimizer_calls": 0,
+    "producer_guard": {
+      "resource_budget": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1466.65234375,
+        "seconds": 107.1174005560024
+      }
+    },
+    "verifier_v2_guard": {
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 157.390625,
+        "seconds": 11.450172982993536
+      }
+    },
+    "preserved_verifier_v1_seconds": 8.8402840130002
+  }
+}

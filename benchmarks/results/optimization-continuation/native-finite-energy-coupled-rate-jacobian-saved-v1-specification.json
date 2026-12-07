@@ -1,0 +1,33 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently verify the saved local coupled-rate Jacobian using wider finite differences and an independent pivoted column solve.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_jacobian_saved_v1.py",
+    "sha256": "fe1074b5a30abc4d0a9e41e27d7743486cdc783a40ca41bc53eda30c6a3bffea"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_rate_jacobian_saved_v1_guard.py",
+    "sha256": "162f7ad9106a75d2f4896661b2edc94eccd034c9e38d9eb4e65c32e6c79d0e81"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-jacobian-v1.json",
+    "sha256": "c86b0b33d885ab75a8eecffe9fdde48741a56641ba2644bd70d3b83f74650d26"
+  },
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+    "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+  },
+  "independent_solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Local saved-root finite differences with a different scale and longdouble pivoted solve; no global uniqueness, native JAX derivative, production support or physical adoption claim."
+}

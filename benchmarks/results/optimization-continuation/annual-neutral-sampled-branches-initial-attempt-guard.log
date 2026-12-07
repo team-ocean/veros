@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_sampled_branches.py", line 177, in <module>
+    pairs, maxima, coefficients, settings = evaluate(archive, label)
+                                            ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_neutral_sampled_branches.py", line 121, in evaluate
+    variables = {name: archive[label + "_" + name] for name in required_variables}
+                       ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 243, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive") from None
+KeyError: 'baseline_hfacU is not a file in the archive'

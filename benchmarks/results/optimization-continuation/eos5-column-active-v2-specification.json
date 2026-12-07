@@ -1,0 +1,78 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_active_v2.py",
+    "sha256": "3a26e41f617853d79890fde14d8e239deffee18ea5da8f2f15f1c90fd6441280"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_piecewise_column_v2.py",
+    "sha256": "bd182a91ab9f2c4d81d68fa10afdc6ae4f74b84254791fd8315436d8aa395782"
+  },
+  "increment_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+    "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+  },
+  "funding_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-cpu/result.json",
+    "sha256": "b2f0e54f2996da68f7f068c42a72bfa692d1e6ac8dd3e32f80d1915dd9fe9030"
+  },
+  "reference_dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "energy_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_energy_v2.py",
+    "sha256": "b1f72b5a95da04def6aa66d1625919d18a7f51d8ff060c887865eb050ccdaa58"
+  },
+  "stable_density_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "question": "Does the unchanged activefeedbackphysicalroot pass originalcriteria after independentlyvalidated floor-event mappingrepair?",
+  "hypothesis": "Resolving actualconstitutivefloorevents removes measuredmappingnoise and permits convergence fromthe savednear-rootpointwithin unchanged64evaluationcap.",
+  "alternative": "Remaining rootfeedback or physical/precisionfailure preventsanactive-feedbackpass;stop anddiagnose savedresult.",
+  "physics": {
+    "case": "Unchangedactual170E/54S14wetlevelT/S/U/V/nonnegativeTKE andEKE,sourcepowersunscaled;freshzero prior-sourcehistory matchingactualcapturedPr10. Independentcandidateinputviscosityreconstructionpassed.",
+    "constitutive": "Nativechoice2length:buoyancylength,bottomdry-neighborbound,back/forwarddztlimits,mxl_min1e-8;rawnu=min(100,ck.1*length*sqrtE),physicalviscosity=max(.0002,rawnu). NativeenabledPrandtlRi=N/max(previoussource/max(1e-12,rawnu),1e-12),Pr=clip(6.6Ri,1,10);freshprior-sourcezeroexplicit. Nativec_eps.7dissipation,no positive-diffusionpolicy.",
+    "heat": "Same thermalraw+lambda*max(prescribednativefloor/profile-thermalraw,0),with trueindependentlyreconstructeddepthprofile ratherthan capturedtotalheatdiffusivity. Selfconsistentzero-energy source support remainsconservative;initialphysicalTKEcanfundprognosticturbulentmixing.",
+    "coupling": "MeanphysicalviscosityCNmomentum/source on1800s;meanthermalCNtemperature/salinityon86400s;EOS5Nmid=meanactualpre/postcommon-pressurestratification. EODEsource=M(midpointU/V)*instantaneousphysicalviscosity+finiteEKErate. Consumingwork multiplied86400/1800. EOS5conversionseparatefromTKE.",
+    "transport": "ConservativeconcurrentWdiffusion,Q(meanphysicalviscosity),alpha30,h/dwmetrics,surfacehalfwidth;closedenergy/tracer/momentum boundaries,nolateraltransport/boundaryheat/salt/TKE/surfacecorrection."
+  },
+  "controls": "No controlperturbation or inference.",
+  "observations": "No inference.",
+  "response": "One selfconsistentphysicalreferencecolumnroot with complete trial/stagecaptures and originalacceptance.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "criteria": "Originalroot1e-10/iteration1e-13,strictall-stage/stores,localbank500eps,moment1e-11/1e-16,equation1e-12/1e-11,inventory1e-12,finitePE464.8836J,pointwork.01J;unchanged.",
+  "independent_checks": "Originalmomentcriteria plus80digitpiecewiseexponential/eventmappingaccuracy1e-13 atacceptedroot. FourMP CNsolves,pressureintegralfiniteenergy andbuoyancywork,local500eps/source/totalenergy andstrictcontinuouspositivity. No inaccurateRK45/DOPconditional treatedasgroundtruth.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1024,
+    "root_trials": 64,
+    "piecewise_evaluations": 128,
+    "MP_reference_evaluations": 1,
+    "high_precision_column_solves": 4,
+    "pressure_integrals": 28,
+    "DOP853_integrations": 0,
+    "RK45_integrations": 0,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop first originalroot,branch/positivity,independentmoment/event/source/energy/work/referenceorresourcemiss. No evaluation/tolerance/forcing escalation ornative/globalrun. Preserve priorroot/mappingfailures.",
+  "candidate_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/result.json",
+    "sha256": "b23cbfb4e34ef4c53a5b20a859ad93dc45c4242044f172c623b053a575cb3f8e"
+  },
+  "scope_change": "New actual170E/54Ssame14level/kbot2profile,unmodifiedincomingnonnegativeTKEretainedratherthan freshzeroTKE. Sourcepowersunscaled,EKEdonorfinite. This is a distinctphysicalreferencecase,notcontinuationof98E/2S or nativeglobaltrajectory.",
+  "reference_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_piecewise_reference_v1.py",
+    "sha256": "41254604186e803844d5b210285d44c0fa46fb558a1d1fb1463476cba6209b76"
+  },
+  "mapping_repair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-piecewise-v1-cpu/result.json",
+    "sha256": "66778e1c1a1902aee810470130fd25a721661de4e5b1f37c33e929b4e46a571f"
+  },
+  "resume_point": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-42.npz",
+    "sha256": "4cc746f68250bba0775253312ded3c97c71f00fd98a939545ec7833488cf55ee"
+  },
+  "repair_scope": "Sameactualprofile,source/donor/physical law,rootcriterion andevaluation/resourcecaps. Only validatedeventresolvedmapping and independent80digitvalidationreplace inaccurateadaptivefloorcrossingmapping. OriginalDOP/RK/rootfailures remain."
+}

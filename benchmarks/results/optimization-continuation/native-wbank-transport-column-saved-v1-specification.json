@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_transport_column_saved_v1.py",
+    "sha256": "05cf3b1693b705987cf5ec51fbd2ec91e572b758690eb3fa248f9068ff9a5b25"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-v1.json",
+    "sha256": "c9f8bda27564ef2ad6d8072545808b140861f30658bfe835ac5e3808f682ae1e"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-v1-guard.json",
+    "sha256": "d53b4f4b45c09fd715a23d9832a6ffb55f151745585bfa278eda94a6b9245efb"
+  },
+  "question": "Do native vertical-bank transport and coupled mean coefficients satisfy independent CN/source/energy/positivity checks and the declared local-order discriminator?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_linear_rhs_calls": 20000,
+    "maximum_continuous_rhs_calls": 10000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "Longdouble face-flux native Wgenerator, original dense-CN oracle and KE/PE/work/heat/inventory criteria. Forced-linear Radau energy moments at every pilot, independent nonlinear Radau versus producerDOP853 for continuous local errors; frozen native no-transport physical control and exact zero control. Original bank/root/PE criteria retained, adding declared internal transport to per-interface funding."
+}

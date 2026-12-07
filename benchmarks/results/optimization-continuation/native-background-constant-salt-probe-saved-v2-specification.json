@@ -1,0 +1,35 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_constant_salt_probe_saved_v2.py",
+    "sha256": "de865fdc13cf88b342e6144e3842193bbf6ea8daaf18d8b16661aa6cc408cf4c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-cpu/result.json",
+    "sha256": "7f3d15164113eb44f17b2498686c32e19ccf3c16a38b9ba35d2527e52828aa09"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-guard.json",
+    "sha256": "1e2402c91d3196025c62b86391af311426acd70bdf363fedbdcdcfe48bb24e0f"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "operator_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-operator-v1-cpu/result.json",
+    "sha256": "a128f2d4da9f3e25ce67f1ca764a7f90c43190a4fa6eeee9588574dc1cbcdf17"
+  },
+  "operator_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-operator-v1-guard.json",
+    "sha256": "2b63651901122c3858cc2b5263d833de4453decce1814cf2c3e1d3dc15b0e4c9"
+  },
+  "question": "Does V10preserve constant salinity and its zero funding tangent while retaining independent physical equations and a general nonconstant CN solve?",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 15
+  },
+  "decision_rule": "Exact source restoration to V9except declaredsaltwrapper/calls/header; all original15physical pair gates; exactS35andzero funding tangent; denseCN and inventory for nonconstantprofile plus exactunitshiftJVP. Report Nsqr conditioning change without requiring a claimed Taylor cure. No full37step or scheme admission."
+}

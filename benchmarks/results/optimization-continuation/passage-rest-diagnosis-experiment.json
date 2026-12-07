@@ -1,0 +1,28 @@
+{
+  "producer": {
+    "path": "benchmarks/ad_demos/passage_rest_diagnosis.py",
+    "sha256": "bd23d148a56e830df24479e31b7ab02a39cdc0a99593cb3828cdba5947311163"
+  },
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/passage-whole-forward-v1/result.json",
+    "sha256": "96b1e4719543355d5ac6952ab59c517b085959f90b364c98af863eecdaa6ecf8"
+  },
+  "hypothesis": "The failed stratified resting control is a mixing-driven physical adjustment: insulated vertical boundaries make the initial linear temperature profile incompatible with stationary diffusion, and differing column depths create later horizontal buoyancy gradients.",
+  "discriminating_outcomes": "At step one, the stratified mixed control changes temperature while momentum remains zero; motion appears on step two. Both the original stratified profile with zero diffusivity and uniform temperature with original diffusivity remain at rest through 48 steps.",
+  "criteria": {
+    "unchanged_resting_velocity_tolerance_m_s": 1e-12,
+    "temperature_rest_tolerance_k": 1e-12,
+    "resolved_mixing_temperature_change_k": 1e-08
+  },
+  "budget": {
+    "native_timestep_calls": 112,
+    "derivative_products": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 384,
+    "available_reserve_mib": 1500,
+    "measured_previous_forward_peak_mib": 236.1953125,
+    "measured_previous_guard_seconds": 2.0868287699995562
+  },
+  "stopping_rule": "No further depth search or AD. Stop at budget and preserve the original failed gate regardless of diagnosis.",
+  "scope": "A controlled formulation/initialization distinction, not relaxation of an existing check or a general momentum remedy."
+}

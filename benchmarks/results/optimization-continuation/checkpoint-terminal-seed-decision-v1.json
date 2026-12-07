@@ -1,0 +1,39 @@
+{
+  "status": "verified_local_followup",
+  "commitments": ["D3", "L4", "M5"],
+  "decision": "Prepare the preflight fix for the existing response PR. The host mismatch was reproduced before ocean work and was removed without changing the accepted seeded gradient.",
+  "base": "c1494e56cd4f8888f29141f6c78c55242d836f4e",
+  "commit": "944317878ce98060b6af76a2bd982c123fce249a",
+  "branch": "codex/checkpoint-terminal-seed-pr890",
+  "prepared_for_pr": "https://github.com/team-ocean/veros/pull/890",
+  "publication": "local",
+  "patch": {
+    "path": "checkpoint-terminal-seed-pr890.patch",
+    "sha256": "c137c4f2e248e16342efbf022ea7e4798ce2789f1c3e0c3e71e4684a6c70c9dc"
+  },
+  "baseline": {
+    "specification": "checkpoint-terminal-seed-v2-specification.json",
+    "guard": "checkpoint-terminal-seed-v2-baseline-guard.json",
+    "trace": "checkpoint-terminal-seed-v2-baseline-guard.log",
+    "observation": "In the mixed-seed case at checkpointing_kernel.py:195, one rank is blocked in the input-save host collective at checkpointing.py:667 and the other is executing the MPI-dependent forward step at line 670."
+  },
+  "confirmation": {
+    "guard": "checkpoint-terminal-seed-v2-fixed-guard.json",
+    "log": "checkpoint-terminal-seed-v2-fixed-guard.log",
+    "pytest_cases_passed": 4,
+    "mpi_ranks": [1, 2, 4],
+    "gradient_oracle_rtol": 1e-11,
+    "gradient_oracle_atol": 1e-11
+  },
+  "other_attempts": {
+    "host_baseline_without_stack_trace": "checkpoint-terminal-seed-v1-baseline-guard.json",
+    "fix_on_local_stack_base": "checkpoint-terminal-seed-v1-fixed-guard.json",
+    "sandbox_preflight": "Local IPC denied at MPICH/UCX initialization. Host execution used bounded process-tree guards."
+  },
+  "cost": {
+    "guarded_seconds_total": 96.65,
+    "peak_process_tree_mib": 3004.71,
+    "new_ocean_simulations": 0,
+    "toy_call_counts": "Not separately instrumented"
+  }
+}

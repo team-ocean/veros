@@ -1,0 +1,771 @@
+{
+  "status": "verified",
+  "native_steps": 0,
+  "AD_calls": 0,
+  "repository_mutations": 0,
+  "radii": [
+    {
+      "epsilon": 0.001,
+      "first_nonzero_thermocline_even_residual_step": 3,
+      "timeline": [
+        {
+          "step": 1,
+          "time": 0.87890625,
+          "minimum_thermocline_signal_ULPs": null,
+          "maximum_thermocline_signal_ULPs": null,
+          "relative_temperature_central_slope_error": null,
+          "relative_internal_Nsqr_central_slope_error": null,
+          "maximum_even_temperature_residual_ULPs": 0.0,
+          "even_temperature_norm": 0.0
+        },
+        {
+          "step": 2,
+          "time": 1.7578125,
+          "minimum_thermocline_signal_ULPs": null,
+          "maximum_thermocline_signal_ULPs": null,
+          "relative_temperature_central_slope_error": null,
+          "relative_internal_Nsqr_central_slope_error": null,
+          "maximum_even_temperature_residual_ULPs": 0.0,
+          "even_temperature_norm": 0.0
+        },
+        {
+          "step": 3,
+          "time": 2.63671875,
+          "minimum_thermocline_signal_ULPs": 153.97012449594902,
+          "maximum_thermocline_signal_ULPs": 14317.34396469107,
+          "relative_temperature_central_slope_error": 2.292885309882494e-05,
+          "relative_internal_Nsqr_central_slope_error": 9.935700905075727e-05,
+          "maximum_even_temperature_residual_ULPs": 1.0,
+          "even_temperature_norm": 5.043883840194739e-15
+        },
+        {
+          "step": 4,
+          "time": 3.515625,
+          "minimum_thermocline_signal_ULPs": 163.11598430205845,
+          "maximum_thermocline_signal_ULPs": 14316.651501984508,
+          "relative_temperature_central_slope_error": 4.423851258214859e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0003391560988843635,
+          "maximum_even_temperature_residual_ULPs": 1.5,
+          "even_temperature_norm": 5.347542221830668e-15
+        },
+        {
+          "step": 5,
+          "time": 4.39453125,
+          "minimum_thermocline_signal_ULPs": 172.1298389890702,
+          "maximum_thermocline_signal_ULPs": 14315.971301804977,
+          "relative_temperature_central_slope_error": 4.097128627159975e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0003945555773736436,
+          "maximum_even_temperature_residual_ULPs": 2.5,
+          "even_temperature_norm": 1.3000517256771047e-14
+        },
+        {
+          "step": 6,
+          "time": 5.2734375,
+          "minimum_thermocline_signal_ULPs": 181.0116330413243,
+          "maximum_thermocline_signal_ULPs": 14315.30330155532,
+          "relative_temperature_central_slope_error": 7.060768956915362e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.00030943718979500515,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 1.790180836524724e-14
+        },
+        {
+          "step": 7,
+          "time": 6.15234375,
+          "minimum_thermocline_signal_ULPs": 189.76131181266547,
+          "maximum_thermocline_signal_ULPs": 14314.647438881197,
+          "relative_temperature_central_slope_error": 8.820939549898203e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0002442490078891963,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 1.7852165294699933e-14
+        },
+        {
+          "step": 8,
+          "time": 7.03125,
+          "minimum_thermocline_signal_ULPs": 198.3788215280125,
+          "maximum_thermocline_signal_ULPs": 14314.003651670353,
+          "relative_temperature_central_slope_error": 9.629191635727803e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0002446734026142129,
+          "maximum_even_temperature_residual_ULPs": 4.5,
+          "even_temperature_norm": 3.2781485142337945e-14
+        },
+        {
+          "step": 9,
+          "time": 7.91015625,
+          "minimum_thermocline_signal_ULPs": 206.8641092849097,
+          "maximum_thermocline_signal_ULPs": 14313.3718780519,
+          "relative_temperature_central_slope_error": 0.00013728686761771953,
+          "relative_internal_Nsqr_central_slope_error": 0.00029398672987688917,
+          "maximum_even_temperature_residual_ULPs": 3.5,
+          "even_temperature_norm": 2.5468429070478158e-14
+        },
+        {
+          "step": 10,
+          "time": 8.7890625,
+          "minimum_thermocline_signal_ULPs": 215.21712305505935,
+          "maximum_thermocline_signal_ULPs": 14312.752056395575,
+          "relative_temperature_central_slope_error": 0.0001135469678090597,
+          "relative_internal_Nsqr_central_slope_error": 0.00021210363935654592,
+          "maximum_even_temperature_residual_ULPs": 2.5,
+          "even_temperature_norm": 1.859350133011823e-14
+        },
+        {
+          "step": 11,
+          "time": 9.66796875,
+          "minimum_thermocline_signal_ULPs": 223.43781168583718,
+          "maximum_thermocline_signal_ULPs": 14312.144125311028,
+          "relative_temperature_central_slope_error": 0.0001293979855358494,
+          "relative_internal_Nsqr_central_slope_error": 0.0003004989811562997,
+          "maximum_even_temperature_residual_ULPs": 3.5,
+          "even_temperature_norm": 1.7044002709094996e-14
+        },
+        {
+          "step": 12,
+          "time": 10.546875,
+          "minimum_thermocline_signal_ULPs": 231.52612490178862,
+          "maximum_thermocline_signal_ULPs": 14311.548023647098,
+          "relative_temperature_central_slope_error": 0.00013151561279986594,
+          "relative_internal_Nsqr_central_slope_error": 0.0002947741472273001,
+          "maximum_even_temperature_residual_ULPs": 3.5,
+          "even_temperature_norm": 2.010208941128915e-14
+        },
+        {
+          "step": 13,
+          "time": 11.42578125,
+          "minimum_thermocline_signal_ULPs": 239.48201330610766,
+          "maximum_thermocline_signal_ULPs": 14310.963690491093,
+          "relative_temperature_central_slope_error": 0.0001342145630035541,
+          "relative_internal_Nsqr_central_slope_error": 0.00023533481843490263,
+          "maximum_even_temperature_residual_ULPs": 2.5,
+          "even_temperature_norm": 1.6852000649168165e-14
+        },
+        {
+          "step": 14,
+          "time": 12.3046875,
+          "minimum_thermocline_signal_ULPs": 247.30542838209735,
+          "maximum_thermocline_signal_ULPs": 14310.391065168054,
+          "relative_temperature_central_slope_error": 0.00010695764313839021,
+          "relative_internal_Nsqr_central_slope_error": 0.0002531447637235088,
+          "maximum_even_temperature_residual_ULPs": 2.5,
+          "even_temperature_norm": 1.158894167359027e-14
+        },
+        {
+          "step": 15,
+          "time": 13.18359375,
+          "minimum_thermocline_signal_ULPs": 254.99632249461212,
+          "maximum_thermocline_signal_ULPs": 14309.830087240049,
+          "relative_temperature_central_slope_error": 0.00013799958694276005,
+          "relative_internal_Nsqr_central_slope_error": 0.0002417866362574853,
+          "maximum_even_temperature_residual_ULPs": 3.5,
+          "even_temperature_norm": 1.449255726278473e-14
+        },
+        {
+          "step": 16,
+          "time": 14.0625,
+          "minimum_thermocline_signal_ULPs": 262.5546488914816,
+          "maximum_thermocline_signal_ULPs": 14309.28069650544,
+          "relative_temperature_central_slope_error": 0.00018008182706626,
+          "relative_internal_Nsqr_central_slope_error": 0.0003290253361426776,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 1.7852165294699933e-14
+        },
+        {
+          "step": 17,
+          "time": 28.125,
+          "minimum_thermocline_signal_ULPs": 365.0780507415542,
+          "maximum_thermocline_signal_ULPs": 14302.036488404327,
+          "relative_temperature_central_slope_error": 0.0001334529987467571,
+          "relative_internal_Nsqr_central_slope_error": 0.00042943083513063453,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 2.3935543286434086e-14
+        },
+        {
+          "step": 18,
+          "time": 42.1875,
+          "minimum_thermocline_signal_ULPs": 433.4999037068299,
+          "maximum_thermocline_signal_ULPs": 14297.5035577117,
+          "relative_temperature_central_slope_error": 0.00014567625893778773,
+          "relative_internal_Nsqr_central_slope_error": 0.0006240560807919445,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 1.517719948885615e-14
+        },
+        {
+          "step": 19,
+          "time": 56.25,
+          "minimum_thermocline_signal_ULPs": 467.7238762322418,
+          "maximum_thermocline_signal_ULPs": 14295.459267230144,
+          "relative_temperature_central_slope_error": 0.00013368018066271678,
+          "relative_internal_Nsqr_central_slope_error": 0.0002982397474939526,
+          "maximum_even_temperature_residual_ULPs": 2.5,
+          "even_temperature_norm": 1.3880896084195435e-14
+        },
+        {
+          "step": 20,
+          "time": 70.3125,
+          "minimum_thermocline_signal_ULPs": 467.7139168087232,
+          "maximum_thermocline_signal_ULPs": 14295.694874419238,
+          "relative_temperature_central_slope_error": 0.00015009160396628864,
+          "relative_internal_Nsqr_central_slope_error": 0.00024705111833003347,
+          "maximum_even_temperature_residual_ULPs": 2.0,
+          "even_temperature_norm": 1.4654943925052066e-14
+        },
+        {
+          "step": 21,
+          "time": 84.375,
+          "minimum_thermocline_signal_ULPs": 433.49492506302596,
+          "maximum_thermocline_signal_ULPs": 14298.014825841172,
+          "relative_temperature_central_slope_error": 0.00014978929907130694,
+          "relative_internal_Nsqr_central_slope_error": 0.0005718179906744555,
+          "maximum_even_temperature_residual_ULPs": 2.0,
+          "even_temperature_norm": 1.432144669219779e-14
+        },
+        {
+          "step": 22,
+          "time": 98.4375,
+          "minimum_thermocline_signal_ULPs": 365.1531189542993,
+          "maximum_thermocline_signal_ULPs": 14302.23607327347,
+          "relative_temperature_central_slope_error": 0.0001780690502563623,
+          "relative_internal_Nsqr_central_slope_error": 0.0005573289859858118,
+          "maximum_even_temperature_residual_ULPs": 2.5,
+          "even_temperature_norm": 1.7769118642034836e-14
+        },
+        {
+          "step": 23,
+          "time": 112.5,
+          "minimum_thermocline_signal_ULPs": 262.83610220284504,
+          "maximum_thermocline_signal_ULPs": 14308.187412853948,
+          "relative_temperature_central_slope_error": 0.00018375229257533483,
+          "relative_internal_Nsqr_central_slope_error": 0.0007208894470771836,
+          "maximum_even_temperature_residual_ULPs": 3.5,
+          "even_temperature_norm": 2.5437436142574095e-14
+        },
+        {
+          "step": 24,
+          "time": 126.5625,
+          "minimum_thermocline_signal_ULPs": 126.7526378586164,
+          "maximum_thermocline_signal_ULPs": 14315.708848210406,
+          "relative_temperature_central_slope_error": 0.0002091732218058795,
+          "relative_internal_Nsqr_central_slope_error": 0.000639718276760253,
+          "maximum_even_temperature_residual_ULPs": 4.5,
+          "even_temperature_norm": 3.321181658273573e-14
+        },
+        {
+          "step": 25,
+          "time": 140.625,
+          "minimum_thermocline_signal_ULPs": 42.82786437667655,
+          "maximum_thermocline_signal_ULPs": 14324.65097817953,
+          "relative_temperature_central_slope_error": 0.0001948280900421974,
+          "relative_internal_Nsqr_central_slope_error": 0.0005644947950424141,
+          "maximum_even_temperature_residual_ULPs": 5.0,
+          "even_temperature_norm": 3.632856031326803e-14
+        },
+        {
+          "step": 26,
+          "time": 154.6875,
+          "minimum_thermocline_signal_ULPs": 245.57613783874237,
+          "maximum_thermocline_signal_ULPs": 14339.712768239748,
+          "relative_temperature_central_slope_error": 0.00015577128223655284,
+          "relative_internal_Nsqr_central_slope_error": 0.0006002062347721094,
+          "maximum_even_temperature_residual_ULPs": 4.5,
+          "even_temperature_norm": 3.4410466703268336e-14
+        },
+        {
+          "step": 27,
+          "time": 168.75,
+          "minimum_thermocline_signal_ULPs": 481.1041148398622,
+          "maximum_thermocline_signal_ULPs": 14372.867586127004,
+          "relative_temperature_central_slope_error": 0.000181691338810792,
+          "relative_internal_Nsqr_central_slope_error": 0.0006981327021582738,
+          "maximum_even_temperature_residual_ULPs": 5.0,
+          "even_temperature_norm": 3.9210839117210334e-14
+        },
+        {
+          "step": 28,
+          "time": 182.8125,
+          "minimum_thermocline_signal_ULPs": 748.9662366755822,
+          "maximum_thermocline_signal_ULPs": 14408.99042944756,
+          "relative_temperature_central_slope_error": 0.00012148682362770119,
+          "relative_internal_Nsqr_central_slope_error": 0.0005739564944145681,
+          "maximum_even_temperature_residual_ULPs": 5.0,
+          "even_temperature_norm": 3.602327288141049e-14
+        },
+        {
+          "step": 29,
+          "time": 196.875,
+          "minimum_thermocline_signal_ULPs": 1048.66100421045,
+          "maximum_thermocline_signal_ULPs": 14447.737931354892,
+          "relative_temperature_central_slope_error": 0.00014704079343283685,
+          "relative_internal_Nsqr_central_slope_error": 0.0008162510639374947,
+          "maximum_even_temperature_residual_ULPs": 5.0,
+          "even_temperature_norm": 2.96311016924951e-14
+        },
+        {
+          "step": 30,
+          "time": 210.9375,
+          "minimum_thermocline_signal_ULPs": 1379.6327543725758,
+          "maximum_thermocline_signal_ULPs": 14488.790459276695,
+          "relative_temperature_central_slope_error": 0.00011394358298082001,
+          "relative_internal_Nsqr_central_slope_error": 0.0011054928334940494,
+          "maximum_even_temperature_residual_ULPs": 4.0,
+          "even_temperature_norm": 2.5680492922932105e-14
+        },
+        {
+          "step": 31,
+          "time": 225.0,
+          "minimum_thermocline_signal_ULPs": 1741.2736468379087,
+          "maximum_thermocline_signal_ULPs": 14531.850697837463,
+          "relative_temperature_central_slope_error": 0.0001042651626282274,
+          "relative_internal_Nsqr_central_slope_error": 0.0010548044398418287,
+          "maximum_even_temperature_residual_ULPs": 4.5,
+          "even_temperature_norm": 2.1555488237921588e-14
+        },
+        {
+          "step": 32,
+          "time": 239.0625,
+          "minimum_thermocline_signal_ULPs": 2132.9258442763676,
+          "maximum_thermocline_signal_ULPs": 14576.642304700266,
+          "relative_temperature_central_slope_error": 9.502971458157835e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0012077688861386825,
+          "maximum_even_temperature_residual_ULPs": 6.5,
+          "even_temperature_norm": 2.4841224670074872e-14
+        },
+        {
+          "step": 33,
+          "time": 253.125,
+          "minimum_thermocline_signal_ULPs": 2553.8838687691436,
+          "maximum_thermocline_signal_ULPs": 14622.908636809805,
+          "relative_temperature_central_slope_error": 7.2817044473841e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0012596894469056252,
+          "maximum_even_temperature_residual_ULPs": 6.0,
+          "even_temperature_norm": 3.053900465302596e-14
+        },
+        {
+          "step": 34,
+          "time": 267.1875,
+          "minimum_thermocline_signal_ULPs": 3003.397116394083,
+          "maximum_thermocline_signal_ULPs": 14670.411544407048,
+          "relative_temperature_central_slope_error": 8.436658672218708e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0010816965137602935,
+          "maximum_even_temperature_residual_ULPs": 9.5,
+          "even_temperature_norm": 3.753801795448226e-14
+        },
+        {
+          "step": 35,
+          "time": 281.25,
+          "minimum_thermocline_signal_ULPs": 3480.672511516546,
+          "maximum_thermocline_signal_ULPs": 14718.930230115731,
+          "relative_temperature_central_slope_error": 7.998489328263944e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0012493431358077416,
+          "maximum_even_temperature_residual_ULPs": 11.0,
+          "even_temperature_norm": 3.404169017204737e-14
+        },
+        {
+          "step": 36,
+          "time": 295.3125,
+          "minimum_thermocline_signal_ULPs": 3984.8772820175873,
+          "maximum_thermocline_signal_ULPs": 14768.260170365791,
+          "relative_temperature_central_slope_error": 9.043120344264788e-05,
+          "relative_internal_Nsqr_central_slope_error": 0.0012175465242533826,
+          "maximum_even_temperature_residual_ULPs": 12.0,
+          "even_temperature_norm": 3.809860975949991e-14
+        },
+        {
+          "step": 37,
+          "time": 309.375,
+          "minimum_thermocline_signal_ULPs": 4515.141836538657,
+          "maximum_thermocline_signal_ULPs": 14818.212096412215,
+          "relative_temperature_central_slope_error": 0.00010469193025218055,
+          "relative_internal_Nsqr_central_slope_error": 0.0011523902980398926,
+          "maximum_even_temperature_residual_ULPs": 11.5,
+          "even_temperature_norm": 3.4310023110106684e-14
+        }
+      ]
+    },
+    {
+      "epsilon": 0.0003,
+      "first_nonzero_thermocline_even_residual_step": 3,
+      "timeline": [
+        {
+          "step": 1,
+          "time": 0.87890625,
+          "minimum_thermocline_signal_ULPs": null,
+          "maximum_thermocline_signal_ULPs": null,
+          "relative_temperature_central_slope_error": null,
+          "relative_internal_Nsqr_central_slope_error": null,
+          "maximum_even_temperature_residual_ULPs": 0.0,
+          "even_temperature_norm": 0.0
+        },
+        {
+          "step": 2,
+          "time": 1.7578125,
+          "minimum_thermocline_signal_ULPs": null,
+          "maximum_thermocline_signal_ULPs": null,
+          "relative_temperature_central_slope_error": null,
+          "relative_internal_Nsqr_central_slope_error": null,
+          "maximum_even_temperature_residual_ULPs": 0.0,
+          "even_temperature_norm": 0.0
+        },
+        {
+          "step": 3,
+          "time": 2.63671875,
+          "minimum_thermocline_signal_ULPs": 46.1910373487847,
+          "maximum_thermocline_signal_ULPs": 4295.203189407321,
+          "relative_temperature_central_slope_error": 0.00012299910867196373,
+          "relative_internal_Nsqr_central_slope_error": 0.00033475262041946744,
+          "maximum_even_temperature_residual_ULPs": 1.0,
+          "even_temperature_norm": 7.337557957613285e-15
+        },
+        {
+          "step": 4,
+          "time": 3.515625,
+          "minimum_thermocline_signal_ULPs": 48.93479529061753,
+          "maximum_thermocline_signal_ULPs": 4294.995450595352,
+          "relative_temperature_central_slope_error": 0.0003146015868915918,
+          "relative_internal_Nsqr_central_slope_error": 0.001705898575106123,
+          "maximum_even_temperature_residual_ULPs": 1.5,
+          "even_temperature_norm": 1.1243440757244517e-14
+        },
+        {
+          "step": 5,
+          "time": 4.39453125,
+          "minimum_thermocline_signal_ULPs": 51.63895169672106,
+          "maximum_thermocline_signal_ULPs": 4294.791390541493,
+          "relative_temperature_central_slope_error": 0.000400420239887319,
+          "relative_internal_Nsqr_central_slope_error": 0.0018750700191367791,
+          "maximum_even_temperature_residual_ULPs": 1.0,
+          "even_temperature_norm": 7.32410687763558e-15
+        },
+        {
+          "step": 6,
+          "time": 5.2734375,
+          "minimum_thermocline_signal_ULPs": 54.30348991239728,
+          "maximum_thermocline_signal_ULPs": 4294.590990466595,
+          "relative_temperature_central_slope_error": 0.0003460588456161346,
+          "relative_internal_Nsqr_central_slope_error": 0.0012474392316353421,
+          "maximum_even_temperature_residual_ULPs": 0.5,
+          "even_temperature_norm": 1.831026719408895e-15
+        },
+        {
+          "step": 7,
+          "time": 6.15234375,
+          "minimum_thermocline_signal_ULPs": 56.928393543799636,
+          "maximum_thermocline_signal_ULPs": 4294.394231664359,
+          "relative_temperature_central_slope_error": 0.00031166788574336094,
+          "relative_internal_Nsqr_central_slope_error": 0.0013567005308407465,
+          "maximum_even_temperature_residual_ULPs": 0.5,
+          "even_temperature_norm": 4.440892098500626e-16
+        },
+        {
+          "step": 8,
+          "time": 7.03125,
+          "minimum_thermocline_signal_ULPs": 59.51364645840375,
+          "maximum_thermocline_signal_ULPs": 4294.201095501106,
+          "relative_temperature_central_slope_error": 0.0004773449254184576,
+          "relative_internal_Nsqr_central_slope_error": 0.0013734040684336975,
+          "maximum_even_temperature_residual_ULPs": 1.0,
+          "even_temperature_norm": 7.32410687763558e-15
+        },
+        {
+          "step": 9,
+          "time": 7.91015625,
+          "minimum_thermocline_signal_ULPs": 62.059232785472894,
+          "maximum_thermocline_signal_ULPs": 4294.011563415569,
+          "relative_temperature_central_slope_error": 0.0005573375719582784,
+          "relative_internal_Nsqr_central_slope_error": 0.0013791370959369753,
+          "maximum_even_temperature_residual_ULPs": 1.5,
+          "even_temperature_norm": 1.0805156823142815e-14
+        },
+        {
+          "step": 10,
+          "time": 8.7890625,
+          "minimum_thermocline_signal_ULPs": 64.5651369165178,
+          "maximum_thermocline_signal_ULPs": 4293.8256169186725,
+          "relative_temperature_central_slope_error": 0.0005454511357488999,
+          "relative_internal_Nsqr_central_slope_error": 0.0020125366294276754,
+          "maximum_even_temperature_residual_ULPs": 1.5,
+          "even_temperature_norm": 1.0841599276764049e-14
+        },
+        {
+          "step": 11,
+          "time": 9.66796875,
+          "minimum_thermocline_signal_ULPs": 67.03134350575114,
+          "maximum_thermocline_signal_ULPs": 4293.643237593308,
+          "relative_temperature_central_slope_error": 0.0005741725188255603,
+          "relative_internal_Nsqr_central_slope_error": 0.002076088305940037,
+          "maximum_even_temperature_residual_ULPs": 2.0,
+          "even_temperature_norm": 1.5943977756741603e-14
+        },
+        {
+          "step": 12,
+          "time": 10.546875,
+          "minimum_thermocline_signal_ULPs": 69.45783747053659,
+          "maximum_thermocline_signal_ULPs": 4293.464407094129,
+          "relative_temperature_central_slope_error": 0.000370174942328252,
+          "relative_internal_Nsqr_central_slope_error": 0.0026764987683579925,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 2.1628557899130955e-14
+        },
+        {
+          "step": 13,
+          "time": 11.42578125,
+          "minimum_thermocline_signal_ULPs": 71.84460399183229,
+          "maximum_thermocline_signal_ULPs": 4293.289107147328,
+          "relative_temperature_central_slope_error": 0.0005477222348778245,
+          "relative_internal_Nsqr_central_slope_error": 0.0034134328353247778,
+          "maximum_even_temperature_residual_ULPs": 4.0,
+          "even_temperature_norm": 2.9299793175153404e-14
+        },
+        {
+          "step": 14,
+          "time": 12.3046875,
+          "minimum_thermocline_signal_ULPs": 74.1916285146292,
+          "maximum_thermocline_signal_ULPs": 4293.117319550416,
+          "relative_temperature_central_slope_error": 0.00032191038298371897,
+          "relative_internal_Nsqr_central_slope_error": 0.0020020486624409877,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 2.1334777765716796e-14
+        },
+        {
+          "step": 15,
+          "time": 13.18359375,
+          "minimum_thermocline_signal_ULPs": 76.49889674838363,
+          "maximum_thermocline_signal_ULPs": 4292.949026172014,
+          "relative_temperature_central_slope_error": 0.0003009365695572517,
+          "relative_internal_Nsqr_central_slope_error": 0.002463477822853413,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 2.1408600746742135e-14
+        },
+        {
+          "step": 16,
+          "time": 14.0625,
+          "minimum_thermocline_signal_ULPs": 78.76639466744446,
+          "maximum_thermocline_signal_ULPs": 4292.784208951632,
+          "relative_temperature_central_slope_error": 0.0004209720492484215,
+          "relative_internal_Nsqr_central_slope_error": 0.0027157376451373556,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 2.1394778340859062e-14
+        },
+        {
+          "step": 17,
+          "time": 28.125,
+          "minimum_thermocline_signal_ULPs": 109.52341522246624,
+          "maximum_thermocline_signal_ULPs": 4290.610946521298,
+          "relative_temperature_central_slope_error": 0.0003156780035117896,
+          "relative_internal_Nsqr_central_slope_error": 0.0024305892244944234,
+          "maximum_even_temperature_residual_ULPs": 3.5,
+          "even_temperature_norm": 2.487296051779077e-14
+        },
+        {
+          "step": 18,
+          "time": 42.1875,
+          "minimum_thermocline_signal_ULPs": 130.04997111204895,
+          "maximum_thermocline_signal_ULPs": 4289.251067313509,
+          "relative_temperature_central_slope_error": 0.0003033928865175961,
+          "relative_internal_Nsqr_central_slope_error": 0.0032442564445366705,
+          "maximum_even_temperature_residual_ULPs": 2.0,
+          "even_temperature_norm": 1.4217791915866692e-14
+        },
+        {
+          "step": 19,
+          "time": 56.25,
+          "minimum_thermocline_signal_ULPs": 140.31716286967253,
+          "maximum_thermocline_signal_ULPs": 4288.637780169042,
+          "relative_temperature_central_slope_error": 0.0003715078241498336,
+          "relative_internal_Nsqr_central_slope_error": 0.002696314099533685,
+          "maximum_even_temperature_residual_ULPs": 1.0,
+          "even_temperature_norm": 7.993605777301127e-15
+        },
+        {
+          "step": 20,
+          "time": 70.3125,
+          "minimum_thermocline_signal_ULPs": 140.31417504261694,
+          "maximum_thermocline_signal_ULPs": 4288.708462325771,
+          "relative_temperature_central_slope_error": 0.0004997074392289542,
+          "relative_internal_Nsqr_central_slope_error": 0.003441535058804076,
+          "maximum_even_temperature_residual_ULPs": 2.0,
+          "even_temperature_norm": 7.993605777301127e-15
+        },
+        {
+          "step": 21,
+          "time": 84.375,
+          "minimum_thermocline_signal_ULPs": 130.0484775189078,
+          "maximum_thermocline_signal_ULPs": 4289.404447752351,
+          "relative_temperature_central_slope_error": 0.0005304712893408992,
+          "relative_internal_Nsqr_central_slope_error": 0.0034696173546324652,
+          "maximum_even_temperature_residual_ULPs": 2.0,
+          "even_temperature_norm": 1.0048591735576161e-14
+        },
+        {
+          "step": 22,
+          "time": 98.4375,
+          "minimum_thermocline_signal_ULPs": 109.54593568628978,
+          "maximum_thermocline_signal_ULPs": 4290.670821982041,
+          "relative_temperature_central_slope_error": 0.0004926125765302806,
+          "relative_internal_Nsqr_central_slope_error": 0.002602120477905174,
+          "maximum_even_temperature_residual_ULPs": 3.0,
+          "even_temperature_norm": 1.507288760336424e-14
+        },
+        {
+          "step": 23,
+          "time": 112.5,
+          "minimum_thermocline_signal_ULPs": 78.8508306608535,
+          "maximum_thermocline_signal_ULPs": 4292.456223856184,
+          "relative_temperature_central_slope_error": 0.000542944996938806,
+          "relative_internal_Nsqr_central_slope_error": 0.0029030149439564458,
+          "maximum_even_temperature_residual_ULPs": 4.0,
+          "even_temperature_norm": 2.563437407172453e-14
+        },
+        {
+          "step": 24,
+          "time": 126.5625,
+          "minimum_thermocline_signal_ULPs": 38.025791357584914,
+          "maximum_thermocline_signal_ULPs": 4294.712654463121,
+          "relative_temperature_central_slope_error": 0.000571876686410919,
+          "relative_internal_Nsqr_central_slope_error": 0.002871603235599412,
+          "maximum_even_temperature_residual_ULPs": 4.5,
+          "even_temperature_norm": 2.670449884045373e-14
+        },
+        {
+          "step": 25,
+          "time": 140.625,
+          "minimum_thermocline_signal_ULPs": 12.848359313002964,
+          "maximum_thermocline_signal_ULPs": 4297.395293453858,
+          "relative_temperature_central_slope_error": 0.0005048164185204596,
+          "relative_internal_Nsqr_central_slope_error": 0.002102702386996711,
+          "maximum_even_temperature_residual_ULPs": 5.5,
+          "even_temperature_norm": 2.9134418374455476e-14
+        },
+        {
+          "step": 26,
+          "time": 154.6875,
+          "minimum_thermocline_signal_ULPs": 73.67284135162271,
+          "maximum_thermocline_signal_ULPs": 4301.913830471924,
+          "relative_temperature_central_slope_error": 0.0006341931863723413,
+          "relative_internal_Nsqr_central_slope_error": 0.0033329390598573513,
+          "maximum_even_temperature_residual_ULPs": 6.5,
+          "even_temperature_norm": 2.5776308840142282e-14
+        },
+        {
+          "step": 27,
+          "time": 168.75,
+          "minimum_thermocline_signal_ULPs": 144.33123445195864,
+          "maximum_thermocline_signal_ULPs": 4311.8602758381,
+          "relative_temperature_central_slope_error": 0.0006162328194495285,
+          "relative_internal_Nsqr_central_slope_error": 0.0029161326400003393,
+          "maximum_even_temperature_residual_ULPs": 9.0,
+          "even_temperature_norm": 2.8876045034225334e-14
+        },
+        {
+          "step": 28,
+          "time": 182.8125,
+          "minimum_thermocline_signal_ULPs": 224.6898710026746,
+          "maximum_thermocline_signal_ULPs": 4322.6971288342675,
+          "relative_temperature_central_slope_error": 0.0004660741903872276,
+          "relative_internal_Nsqr_central_slope_error": 0.0030772476827825067,
+          "maximum_even_temperature_residual_ULPs": 10.5,
+          "even_temperature_norm": 2.6796653503328097e-14
+        },
+        {
+          "step": 29,
+          "time": 196.875,
+          "minimum_thermocline_signal_ULPs": 314.59830126313494,
+          "maximum_thermocline_signal_ULPs": 4334.321379406467,
+          "relative_temperature_central_slope_error": 0.00035744530534113873,
+          "relative_internal_Nsqr_central_slope_error": 0.003357138183169383,
+          "maximum_even_temperature_residual_ULPs": 11.0,
+          "even_temperature_norm": 2.1260698452582404e-14
+        },
+        {
+          "step": 30,
+          "time": 210.9375,
+          "minimum_thermocline_signal_ULPs": 413.8898263117727,
+          "maximum_thermocline_signal_ULPs": 4346.637137783008,
+          "relative_temperature_central_slope_error": 0.0003010437943769337,
+          "relative_internal_Nsqr_central_slope_error": 0.0028157795554849476,
+          "maximum_even_temperature_residual_ULPs": 11.0,
+          "even_temperature_norm": 2.2133292166829775e-14
+        },
+        {
+          "step": 31,
+          "time": 225.0,
+          "minimum_thermocline_signal_ULPs": 522.3820940513726,
+          "maximum_thermocline_signal_ULPs": 4359.555209351239,
+          "relative_temperature_central_slope_error": 0.0002758108577334859,
+          "relative_internal_Nsqr_central_slope_error": 0.0023406341566945123,
+          "maximum_even_temperature_residual_ULPs": 11.5,
+          "even_temperature_norm": 2.780792876758168e-14
+        },
+        {
+          "step": 32,
+          "time": 239.0625,
+          "minimum_thermocline_signal_ULPs": 639.8777532829102,
+          "maximum_thermocline_signal_ULPs": 4372.99269141008,
+          "relative_temperature_central_slope_error": 0.0002969083562961938,
+          "relative_internal_Nsqr_central_slope_error": 0.0019931455727306992,
+          "maximum_even_temperature_residual_ULPs": 15.0,
+          "even_temperature_norm": 2.7303361614164952e-14
+        },
+        {
+          "step": 33,
+          "time": 253.125,
+          "minimum_thermocline_signal_ULPs": 766.165160630743,
+          "maximum_thermocline_signal_ULPs": 4386.872591042941,
+          "relative_temperature_central_slope_error": 0.00015634935975788976,
+          "relative_internal_Nsqr_central_slope_error": 0.002455344973917154,
+          "maximum_even_temperature_residual_ULPs": 15.5,
+          "even_temperature_norm": 2.9299793175153404e-14
+        },
+        {
+          "step": 34,
+          "time": 267.1875,
+          "minimum_thermocline_signal_ULPs": 901.0191349182247,
+          "maximum_thermocline_signal_ULPs": 4401.123463322114,
+          "relative_temperature_central_slope_error": 0.0002527324326531606,
+          "relative_internal_Nsqr_central_slope_error": 0.0019189973341964851,
+          "maximum_even_temperature_residual_ULPs": 21.0,
+          "even_temperature_norm": 2.989614365792696e-14
+        },
+        {
+          "step": 35,
+          "time": 281.25,
+          "minimum_thermocline_signal_ULPs": 1044.2017534549636,
+          "maximum_thermocline_signal_ULPs": 4415.679069034719,
+          "relative_temperature_central_slope_error": 0.00019783871488262782,
+          "relative_internal_Nsqr_central_slope_error": 0.0014244575277323505,
+          "maximum_even_temperature_residual_ULPs": 24.5,
+          "even_temperature_norm": 3.789358867577135e-14
+        },
+        {
+          "step": 36,
+          "time": 295.3125,
+          "minimum_thermocline_signal_ULPs": 1195.463184605276,
+          "maximum_thermocline_signal_ULPs": 4430.478051109737,
+          "relative_temperature_central_slope_error": 0.0003841689156149227,
+          "relative_internal_Nsqr_central_slope_error": 0.001330932752394852,
+          "maximum_even_temperature_residual_ULPs": 25.0,
+          "even_temperature_norm": 4.2045657190728834e-14
+        },
+        {
+          "step": 37,
+          "time": 309.375,
+          "minimum_thermocline_signal_ULPs": 1354.5425509615968,
+          "maximum_thermocline_signal_ULPs": 4445.463628923664,
+          "relative_temperature_central_slope_error": 0.0004888003385123531,
+          "relative_internal_Nsqr_central_slope_error": 0.0014576680248724488,
+          "maximum_even_temperature_residual_ULPs": 25.0,
+          "even_temperature_norm": 4.3229752306352356e-14
+        }
+      ]
+    }
+  ],
+  "interpretation": "Thermocline signal measured in binary64ULPs and observed central-slope errors are conditioning diagnostics only. A nonzero even response at floating-point resolution does not by itself distinguish rounding from true curvature or certify an error bound. Original Taylor>=1.8gate remains failed.",
+  "producer": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prefix_candidate_quantization_v1.py",
+    "sha256": "74371c85f105fd2ca000c7234745d096f0ca1b8d5d6d4590daa02620809c6205"
+  },
+  "specification": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prefix-candidate-quantization-v1-specification.json",
+    "sha256": "51be99c625de560962acc83cf2cb6969a3f90ffaca9100a4cd9543819ab02c78"
+  },
+  "seconds": 2.3596459830005188,
+  "peak_rss_mib": 39.3203125
+}

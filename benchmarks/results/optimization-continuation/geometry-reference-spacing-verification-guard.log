@@ -1,0 +1,12 @@
+...F
+=================================== FAILURES ===================================
+_ test_nonuniform_native_vertical_refinement_preserves_faces_and_positive_spacings[3] _
+test/grid_reference_measure_test.py:97: in test_nonuniform_native_vertical_refinement_preserves_faces_and_positive_spacings
+    assert np.min(naive) <= 0
+E   assert Array(10., dtype=float64) <= 0
+E    +  where Array(10., dtype=float64) = <function min at 0x708037cdefb0>(Array([230.        , 230.        , 230.        , 196.66666667,\n       230.        , 196.66666667, 196.66666667, 196.66...6667,  10.        ,\n        36.66666667,  10.        ,  23.33333333,  10.        ,\n        23.33333333], dtype=float64))
+E    +    where <function min at 0x708037cdefb0> = np.min
+=========================== short test summary info ============================
+FAILED test/grid_reference_measure_test.py::test_nonuniform_native_vertical_refinement_preserves_faces_and_positive_spacings[3]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 3 passed in 8.17s

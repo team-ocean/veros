@@ -1,0 +1,2270 @@
+{
+  "status": "verified_saved_localization",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "checks": 2108,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_even_growth_v1.py",
+    "sha256": "aaf0ad26505e4af3b60ff19938960b8b106b56b03589bd85142aa837a0a72f41"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-even-growth-v1-specification.json",
+    "sha256": "f37a353cb159bad94cee62e44589d20c03aa67f938de1858b10711db3d36bab6"
+  },
+  "chronology": {
+    "terminal_southern_profile_norm_K": "2.548888940022487142e-12",
+    "maximum_southern_profile_norm_K": "4.2976887638817141484e-11",
+    "maximum_norm_day": 124,
+    "largest_projected_daily_increments": [
+      {
+        "day": 124,
+        "increment_K": "-3.7936445120626358256e-11",
+        "fraction_of_terminal": -14.883522198613985
+      },
+      {
+        "day": 125,
+        "increment_K": "3.7925497011287406946e-11",
+        "fraction_of_terminal": 14.87922695092114
+      },
+      {
+        "day": 255,
+        "increment_K": "2.15007731865147836e-11",
+        "fraction_of_terminal": 8.435351124527653
+      },
+      {
+        "day": 256,
+        "increment_K": "9.630827837112280773e-12",
+        "fraction_of_terminal": 3.778441534226797
+      },
+      {
+        "day": 178,
+        "increment_K": "-7.966609987245555833e-12",
+        "fraction_of_terminal": -3.1255226001236727
+      },
+      {
+        "day": 257,
+        "increment_K": "-7.1347251233188963325e-12",
+        "fraction_of_terminal": -2.79915103843479
+      },
+      {
+        "day": 180,
+        "increment_K": "6.8914686097345007116e-12",
+        "fraction_of_terminal": 2.7037147446972334
+      },
+      {
+        "day": 258,
+        "increment_K": "-4.5940039683792708463e-12",
+        "fraction_of_terminal": -1.8023554876183585
+      },
+      {
+        "day": 167,
+        "increment_K": "3.4475542910602215518e-12",
+        "fraction_of_terminal": 1.3525714035346734
+      },
+      {
+        "day": 168,
+        "increment_K": "-3.0537352581920866936e-12",
+        "fraction_of_terminal": -1.1980652472701088
+      }
+    ],
+    "first_day_reaching_fraction": {
+      "0.1": 126,
+      "0.5": 167,
+      "0.9": 167
+    },
+    "final_direction_fraction_after_day": {
+      "120": 1.0133720183793085,
+      "180": 1.1070440423954464,
+      "240": 0.9866549305475846,
+      "270": -1.5948122614830613,
+      "300": -0.40349555850036317,
+      "330": -0.16193137996017445
+    },
+    "interpretation": "Euclidean norm of the 15 physical depth-mean temperatures in K. Daily increments are projections onto the terminal Southern temperature direction. These are localization diagnostics, not the annual correlated-whitening Taylor gate."
+  },
+  "retained_step_budgets": [
+    {
+      "day": 1,
+      "maximum_cell_budget_fraction": 0.04134996338176394,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "0.0",
+      "outgoing_southern_K": "0.0",
+      "southern_stage_norms_K": {
+        "advection": "0.0",
+        "neutral_skew": "0.0",
+        "vertical_surface": "0.0"
+      },
+      "southern_stage_projections_K": {
+        "advection": "0.0",
+        "neutral_skew": "0.0",
+        "vertical_surface": "0.0"
+      },
+      "southern_projected_increment_K": "0.0",
+      "field_to_observation_error_K": 0.0
+    },
+    {
+      "day": 30,
+      "maximum_cell_budget_fraction": 0.06071621881519509,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "1.2252967147753288979e-15",
+      "outgoing_southern_K": "1.295552343147373669e-15",
+      "southern_stage_norms_K": {
+        "advection": "1.150841628559446807e-16",
+        "neutral_skew": "2.2256068419868506434e-16",
+        "vertical_surface": "1.7212629408742106121e-16"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-9.057922992956275415e-17",
+        "neutral_skew": "1.5950097854350063614e-16",
+        "vertical_surface": "-9.38058661079795432e-17"
+      },
+      "southern_projected_increment_K": "-2.4884504906441113998e-17",
+      "field_to_observation_error_K": 9.22083506786702e-18
+    },
+    {
+      "day": 60,
+      "maximum_cell_budget_fraction": 0.03748114665324645,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "3.506108266012373358e-15",
+      "outgoing_southern_K": "3.5463239445265961617e-15",
+      "southern_stage_norms_K": {
+        "advection": "2.0656345636258091233e-16",
+        "neutral_skew": "5.483819634625942919e-16",
+        "vertical_surface": "1.0578169789536290664e-16"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-1.6130209668729293916e-16",
+        "neutral_skew": "3.8422377467846551218e-16",
+        "vertical_surface": "8.74858846692171679e-17"
+      },
+      "southern_projected_increment_K": "3.104243084712533292e-16",
+      "field_to_observation_error_K": 3.3887784997796387e-18
+    },
+    {
+      "day": 90,
+      "maximum_cell_budget_fraction": 0.03102944508685328,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "8.554990937235566009e-15",
+      "outgoing_southern_K": "9.110690633028582647e-15",
+      "southern_stage_norms_K": {
+        "advection": "1.8500542897378715436e-16",
+        "neutral_skew": "1.1478717955409598907e-15",
+        "vertical_surface": "6.9673850552741009586e-16"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-1.2055291139179625241e-16",
+        "neutral_skew": "3.4089347143989472358e-16",
+        "vertical_surface": "5.0482787946597857583e-16"
+      },
+      "southern_projected_increment_K": "7.2515828189572818224e-16",
+      "field_to_observation_error_K": 9.591438658183617e-18
+    },
+    {
+      "day": 119,
+      "maximum_cell_budget_fraction": 0.03355273999390487,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "2.1189783748762170986e-14",
+      "outgoing_southern_K": "2.488020300570392851e-14",
+      "southern_stage_norms_K": {
+        "advection": "2.8222908700890646653e-16",
+        "neutral_skew": "3.1178681677361654293e-14",
+        "vertical_surface": "7.11190336434793871e-15"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-2.7078670320721805108e-16",
+        "neutral_skew": "2.59900183763358003e-14",
+        "vertical_surface": "-5.12203064650353748e-15"
+      },
+      "southern_projected_increment_K": "2.0597230039326226812e-14",
+      "field_to_observation_error_K": 4.892889071314273e-18
+    },
+    {
+      "day": 120,
+      "maximum_cell_budget_fraction": 0.03511313586744249,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "2.488020300570392851e-14",
+      "outgoing_southern_K": "3.471499334755304078e-14",
+      "southern_stage_norms_K": {
+        "advection": "2.8705174850816901727e-16",
+        "neutral_skew": "4.4677958203577461774e-15",
+        "vertical_surface": "3.6928919822541364612e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-2.7558819044847712948e-16",
+        "neutral_skew": "-4.1331856482056818057e-15",
+        "vertical_surface": "-3.2747669066836077235e-14"
+      },
+      "southern_projected_increment_K": "-3.7156449637931354233e-14",
+      "field_to_observation_error_K": 5.16514068302747e-18
+    },
+    {
+      "day": 121,
+      "maximum_cell_budget_fraction": 0.03671715209309214,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "3.471499334755304078e-14",
+      "outgoing_southern_K": "3.8143639039204753562e-14",
+      "southern_stage_norms_K": {
+        "advection": "2.9908373083975086481e-16",
+        "neutral_skew": "3.9551563281217182696e-15",
+        "vertical_surface": "1.2961294416099261092e-15"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-2.9208871539234141375e-16",
+        "neutral_skew": "-3.4357647461574913205e-15",
+        "vertical_surface": "3.7137766700686963389e-16"
+      },
+      "southern_projected_increment_K": "-3.356516462758361895e-15",
+      "field_to_observation_error_K": 9.616806170048146e-18
+    },
+    {
+      "day": 150,
+      "maximum_cell_budget_fraction": 0.03466669172345474,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "4.4881909245652893017e-13",
+      "outgoing_southern_K": "9.095762942978983247e-13",
+      "southern_stage_norms_K": {
+        "advection": "1.6152039128456374109e-15",
+        "neutral_skew": "4.396091141385688631e-13",
+        "vertical_surface": "5.0306155484556161633e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "1.3306425487431269418e-15",
+        "neutral_skew": "-3.8585537135780854127e-13",
+        "vertical_surface": "-4.6123294339291240824e-14"
+      },
+      "southern_projected_increment_K": "-4.3064801487296382063e-13",
+      "field_to_observation_error_K": 3.911813000658676e-18
+    },
+    {
+      "day": 180,
+      "maximum_cell_budget_fraction": 0.07528541969646672,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "8.001918994434484793e-12",
+      "outgoing_southern_K": "3.333038244454267783e-13",
+      "southern_stage_norms_K": {
+        "advection": "3.925614204178457151e-14",
+        "neutral_skew": "1.4890048488171183699e-12",
+        "vertical_surface": "9.36887552186835634e-12"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-3.6243769949853045316e-14",
+        "neutral_skew": "-1.3233536012250120586e-12",
+        "vertical_surface": "8.251065317641315429e-12"
+      },
+      "southern_projected_increment_K": "6.8914679673064805873e-12",
+      "field_to_observation_error_K": 5.587359094737158e-18
+    },
+    {
+      "day": 210,
+      "maximum_cell_budget_fraction": 0.055320883514629014,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "3.1962612634916739593e-13",
+      "outgoing_southern_K": "3.1161238129600719593e-13",
+      "southern_stage_norms_K": {
+        "advection": "1.3883389122263062022e-15",
+        "neutral_skew": "5.8469957493209750096e-14",
+        "vertical_surface": "6.427081615687905541e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-9.882545032074123932e-16",
+        "neutral_skew": "-3.9770994439130684166e-14",
+        "vertical_surface": "4.7140493830801434462e-14"
+      },
+      "southern_projected_increment_K": "6.381240535926344609e-15",
+      "field_to_observation_error_K": 7.22058840479548e-18
+    },
+    {
+      "day": 239,
+      "maximum_cell_budget_fraction": 0.11018414727551135,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "3.7768855008315157373e-13",
+      "outgoing_southern_K": "4.3325085390063568483e-13",
+      "southern_stage_norms_K": {
+        "advection": "1.2940608709183930841e-13",
+        "neutral_skew": "5.240724751201475619e-14",
+        "vertical_surface": "1.1641607995989740652e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "1.1538509445252530921e-13",
+        "neutral_skew": "-5.2028851512891982062e-14",
+        "vertical_surface": "-7.3476585079792407526e-15"
+      },
+      "southern_projected_increment_K": "5.6008617146875761776e-14",
+      "field_to_observation_error_K": 6.98630932031378e-18
+    },
+    {
+      "day": 240,
+      "maximum_cell_budget_fraction": 0.11299339372577759,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "4.3325085390063568483e-13",
+      "outgoing_southern_K": "3.8271273446760899561e-13",
+      "southern_stage_norms_K": {
+        "advection": "4.5359448224771160134e-15",
+        "neutral_skew": "8.714270860689749951e-14",
+        "vertical_surface": "4.431008077564849976e-15"
+      },
+      "southern_stage_projections_K": {
+        "advection": "1.3951525280343338784e-15",
+        "neutral_skew": "-6.921412129347324778e-14",
+        "vertical_surface": "2.944978923948385701e-15"
+      },
+      "southern_projected_increment_K": "-6.487400717261218589e-14",
+      "field_to_observation_error_K": 3.7632685982451845e-18
+    },
+    {
+      "day": 270,
+      "maximum_cell_budget_fraction": 0.06067448355856552,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "7.372031251027542701e-12",
+      "outgoing_southern_K": "7.260173991557669275e-12",
+      "southern_stage_norms_K": {
+        "advection": "4.299067348095220551e-15",
+        "neutral_skew": "2.7236428373746319114e-14",
+        "vertical_surface": "8.552817110657588053e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-4.1869396165925270396e-15",
+        "neutral_skew": "-2.495987118496584873e-14",
+        "vertical_surface": "-6.1324712635966450695e-14"
+      },
+      "southern_projected_increment_K": "-9.047153523493064861e-14",
+      "field_to_observation_error_K": 5.068989802683225e-18
+    },
+    {
+      "day": 300,
+      "maximum_cell_budget_fraction": 0.04593786452588774,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "3.7248142135382723468e-12",
+      "outgoing_southern_K": "3.6920059339583172026e-12",
+      "southern_stage_norms_K": {
+        "advection": "3.3988074197564678186e-15",
+        "neutral_skew": "9.305375301580972131e-15",
+        "vertical_surface": "2.7440890338416747778e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-3.2777253349011715854e-15",
+        "neutral_skew": "-7.307197108908983792e-15",
+        "vertical_surface": "-1.6129910385931982879e-14"
+      },
+      "southern_projected_increment_K": "-2.6714841465125895728e-14",
+      "field_to_observation_error_K": 3.86736868686706e-18
+    },
+    {
+      "day": 330,
+      "maximum_cell_budget_fraction": 0.06125407712692503,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "3.0016967337986422607e-12",
+      "outgoing_southern_K": "2.9836390128662439207e-12",
+      "southern_stage_norms_K": {
+        "advection": "1.1497825643297548616e-15",
+        "neutral_skew": "1.7086326300475096488e-15",
+        "vertical_surface": "1.9802853465765249302e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-9.254672841569477296e-16",
+        "neutral_skew": "-1.1576629755943955247e-15",
+        "vertical_surface": "-1.4294553573155843598e-14"
+      },
+      "southern_projected_increment_K": "-1.6377705188187634652e-14",
+      "field_to_observation_error_K": 4.987045443595584e-18
+    },
+    {
+      "day": 359,
+      "maximum_cell_budget_fraction": 0.06915864377296684,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "2.5768487310175625581e-12",
+      "outgoing_southern_K": "2.5628223425584729675e-12",
+      "southern_stage_norms_K": {
+        "advection": "1.2086154927840054729e-15",
+        "neutral_skew": "3.3535892644180465432e-15",
+        "vertical_surface": "1.3807272836453015505e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-7.6744404889047877534e-16",
+        "neutral_skew": "-3.3207008832403900027e-15",
+        "vertical_surface": "-9.879588915332195833e-15"
+      },
+      "southern_projected_increment_K": "-1.3967730910456500975e-14",
+      "field_to_observation_error_K": 6.6757627709026404e-18
+    },
+    {
+      "day": 360,
+      "maximum_cell_budget_fraction": 0.06877152381264956,
+      "vertical_coefficient_different_owned_cells": [
+        0,
+        0
+      ],
+      "incoming_southern_K": "2.5628223425584729675e-12",
+      "outgoing_southern_K": "2.5488907366644467907e-12",
+      "southern_stage_norms_K": {
+        "advection": "1.2746423077247435365e-15",
+        "neutral_skew": "1.7906228121496507497e-14",
+        "vertical_surface": "2.836099137420334687e-14"
+      },
+      "southern_stage_projections_K": {
+        "advection": "-7.579283152581139232e-16",
+        "neutral_skew": "1.05201771699251941116e-14",
+        "vertical_surface": "-2.3674124108983242057e-14"
+      },
+      "southern_projected_increment_K": "-1.3911912014513382603e-14",
+      "field_to_observation_error_K": 7.835172934251701e-18
+    }
+  ],
+  "source_affinity": [
+    {
+      "day": 1,
+      "maximum_backward_bound_fraction": 0.0,
+      "maximum_even_heat_flux": 0.0
+    },
+    {
+      "day": 2,
+      "maximum_backward_bound_fraction": 0.0,
+      "maximum_even_heat_flux": 0.0
+    },
+    {
+      "day": 3,
+      "maximum_backward_bound_fraction": 0.0029512901599516553,
+      "maximum_even_heat_flux": 4.508134338414001e-23
+    },
+    {
+      "day": 4,
+      "maximum_backward_bound_fraction": 0.002862151223100864,
+      "maximum_even_heat_flux": 4.739744909928849e-22
+    },
+    {
+      "day": 5,
+      "maximum_backward_bound_fraction": 0.0032118718371323125,
+      "maximum_even_heat_flux": 3.675990642185655e-21
+    },
+    {
+      "day": 6,
+      "maximum_backward_bound_fraction": 0.004329809824286548,
+      "maximum_even_heat_flux": 2.844674126569862e-21
+    },
+    {
+      "day": 7,
+      "maximum_backward_bound_fraction": 0.0029641665861632385,
+      "maximum_even_heat_flux": 2.804142276554764e-21
+    },
+    {
+      "day": 8,
+      "maximum_backward_bound_fraction": 0.007061088841810883,
+      "maximum_even_heat_flux": 2.7677463296024306e-21
+    },
+    {
+      "day": 9,
+      "maximum_backward_bound_fraction": 0.008224356201561157,
+      "maximum_even_heat_flux": 2.7412765500007337e-21
+    },
+    {
+      "day": 10,
+      "maximum_backward_bound_fraction": 0.005559038764497589,
+      "maximum_even_heat_flux": 1.693445509049186e-20
+    },
+    {
+      "day": 11,
+      "maximum_backward_bound_fraction": 0.005437966435302521,
+      "maximum_even_heat_flux": 4.342698215903395e-21
+    },
+    {
+      "day": 12,
+      "maximum_backward_bound_fraction": 0.0070241197843885494,
+      "maximum_even_heat_flux": 6.6505321249263425e-21
+    },
+    {
+      "day": 13,
+      "maximum_backward_bound_fraction": 0.005075949930661006,
+      "maximum_even_heat_flux": 8.702767224670404e-21
+    },
+    {
+      "day": 14,
+      "maximum_backward_bound_fraction": 0.003173695039077702,
+      "maximum_even_heat_flux": 1.169881540333747e-20
+    },
+    {
+      "day": 15,
+      "maximum_backward_bound_fraction": 0.010479900038013834,
+      "maximum_even_heat_flux": 1.53135946801942e-20
+    },
+    {
+      "day": 16,
+      "maximum_backward_bound_fraction": 0.011509937472446954,
+      "maximum_even_heat_flux": 1.9442053117446362e-20
+    },
+    {
+      "day": 17,
+      "maximum_backward_bound_fraction": 0.003725848236149136,
+      "maximum_even_heat_flux": 3.3608348288029514e-20
+    },
+    {
+      "day": 18,
+      "maximum_backward_bound_fraction": 0.01135020621271091,
+      "maximum_even_heat_flux": 3.503254650769269e-20
+    },
+    {
+      "day": 19,
+      "maximum_backward_bound_fraction": 0.01041017580009975,
+      "maximum_even_heat_flux": 4.5265597865586195e-20
+    },
+    {
+      "day": 20,
+      "maximum_backward_bound_fraction": 0.0034449982405349786,
+      "maximum_even_heat_flux": 5.729156320118839e-20
+    },
+    {
+      "day": 21,
+      "maximum_backward_bound_fraction": 0.003893814944324298,
+      "maximum_even_heat_flux": 7.099525761420126e-20
+    },
+    {
+      "day": 22,
+      "maximum_backward_bound_fraction": 0.006920678013821975,
+      "maximum_even_heat_flux": 8.639798100539805e-20
+    },
+    {
+      "day": 23,
+      "maximum_backward_bound_fraction": 0.0037445776484737125,
+      "maximum_even_heat_flux": 1.033572515142665e-19
+    },
+    {
+      "day": 24,
+      "maximum_backward_bound_fraction": 0.008427569808280194,
+      "maximum_even_heat_flux": 1.2169605248972026e-19
+    },
+    {
+      "day": 25,
+      "maximum_backward_bound_fraction": 0.006211119055321778,
+      "maximum_even_heat_flux": 1.4121999648780937e-19
+    },
+    {
+      "day": 26,
+      "maximum_backward_bound_fraction": 0.00386099020725491,
+      "maximum_even_heat_flux": 1.6168113611992107e-19
+    },
+    {
+      "day": 27,
+      "maximum_backward_bound_fraction": 0.005423075806946206,
+      "maximum_even_heat_flux": 1.8278892419589609e-19
+    },
+    {
+      "day": 28,
+      "maximum_backward_bound_fraction": 0.0053438498977131845,
+      "maximum_even_heat_flux": 2.0422468938474839e-19
+    },
+    {
+      "day": 29,
+      "maximum_backward_bound_fraction": 0.01196103242619277,
+      "maximum_even_heat_flux": 2.2576467933078236e-19
+    },
+    {
+      "day": 30,
+      "maximum_backward_bound_fraction": 0.014993382414110003,
+      "maximum_even_heat_flux": 2.470455549499341e-19
+    },
+    {
+      "day": 31,
+      "maximum_backward_bound_fraction": 0.020115546400028706,
+      "maximum_even_heat_flux": 2.678412891398235e-19
+    },
+    {
+      "day": 32,
+      "maximum_backward_bound_fraction": 0.007145893463393677,
+      "maximum_even_heat_flux": 2.879273023641424e-19
+    },
+    {
+      "day": 33,
+      "maximum_backward_bound_fraction": 0.03135492849708976,
+      "maximum_even_heat_flux": 3.0704923658453073e-19
+    },
+    {
+      "day": 34,
+      "maximum_backward_bound_fraction": 0.011252552935140643,
+      "maximum_even_heat_flux": 3.2501373833280425e-19
+    },
+    {
+      "day": 35,
+      "maximum_backward_bound_fraction": 0.007938383918957282,
+      "maximum_even_heat_flux": 3.417552535454181e-19
+    },
+    {
+      "day": 36,
+      "maximum_backward_bound_fraction": 0.003782192681106462,
+      "maximum_even_heat_flux": 3.5713005959094124e-19
+    },
+    {
+      "day": 37,
+      "maximum_backward_bound_fraction": 0.0037627307234383085,
+      "maximum_even_heat_flux": 3.71108791557628e-19
+    },
+    {
+      "day": 38,
+      "maximum_backward_bound_fraction": 0.00347339553060508,
+      "maximum_even_heat_flux": 3.8376424133938304e-19
+    },
+    {
+      "day": 39,
+      "maximum_backward_bound_fraction": 0.0050963621163865715,
+      "maximum_even_heat_flux": 3.9509216963556705e-19
+    },
+    {
+      "day": 40,
+      "maximum_backward_bound_fraction": 0.007692396361643286,
+      "maximum_even_heat_flux": 4.05228647656945e-19
+    },
+    {
+      "day": 41,
+      "maximum_backward_bound_fraction": 0.0118986971845652,
+      "maximum_even_heat_flux": 4.143175014325245e-19
+    },
+    {
+      "day": 42,
+      "maximum_backward_bound_fraction": 0.011938178601336183,
+      "maximum_even_heat_flux": 4.2244382716782203e-19
+    },
+    {
+      "day": 43,
+      "maximum_backward_bound_fraction": 0.012640362104590738,
+      "maximum_even_heat_flux": 4.2985864832935323e-19
+    },
+    {
+      "day": 44,
+      "maximum_backward_bound_fraction": 0.004408729345752787,
+      "maximum_even_heat_flux": 4.367085180572078e-19
+    },
+    {
+      "day": 45,
+      "maximum_backward_bound_fraction": 0.0046733398098612695,
+      "maximum_even_heat_flux": 4.431505942054222e-19
+    },
+    {
+      "day": 46,
+      "maximum_backward_bound_fraction": 0.004951393062333226,
+      "maximum_even_heat_flux": 4.493764401716365e-19
+    },
+    {
+      "day": 47,
+      "maximum_backward_bound_fraction": 0.013419936251916393,
+      "maximum_even_heat_flux": 4.555791832418361e-19
+    },
+    {
+      "day": 48,
+      "maximum_backward_bound_fraction": 0.054700242814582904,
+      "maximum_even_heat_flux": 7.00209381142873e-18
+    },
+    {
+      "day": 49,
+      "maximum_backward_bound_fraction": 0.013143586447836976,
+      "maximum_even_heat_flux": 8.608147688761688e-18
+    },
+    {
+      "day": 50,
+      "maximum_backward_bound_fraction": 0.013432209347450912,
+      "maximum_even_heat_flux": 4.756412599271792e-19
+    },
+    {
+      "day": 51,
+      "maximum_backward_bound_fraction": 0.003305696419982596,
+      "maximum_even_heat_flux": 4.83337244948796e-19
+    },
+    {
+      "day": 52,
+      "maximum_backward_bound_fraction": 0.010872526601992344,
+      "maximum_even_heat_flux": 6.151614002561921e-19
+    },
+    {
+      "day": 53,
+      "maximum_backward_bound_fraction": 0.006169296189461077,
+      "maximum_even_heat_flux": 1.3249481266853878e-17
+    },
+    {
+      "day": 54,
+      "maximum_backward_bound_fraction": 0.019364695428812116,
+      "maximum_even_heat_flux": 9.483848234505239e-18
+    },
+    {
+      "day": 55,
+      "maximum_backward_bound_fraction": 0.016832525277917,
+      "maximum_even_heat_flux": 9.407900232973377e-18
+    },
+    {
+      "day": 56,
+      "maximum_backward_bound_fraction": 0.004205646463888843,
+      "maximum_even_heat_flux": 9.536650895317255e-18
+    },
+    {
+      "day": 57,
+      "maximum_backward_bound_fraction": 0.01710672035999638,
+      "maximum_even_heat_flux": 9.66393579361569e-18
+    },
+    {
+      "day": 58,
+      "maximum_backward_bound_fraction": 0.012480034981831945,
+      "maximum_even_heat_flux": 9.77826869788277e-18
+    },
+    {
+      "day": 59,
+      "maximum_backward_bound_fraction": 0.012735526063647968,
+      "maximum_even_heat_flux": 9.879475073009245e-18
+    },
+    {
+      "day": 60,
+      "maximum_backward_bound_fraction": 0.009245679678294127,
+      "maximum_even_heat_flux": 9.976768883838345e-18
+    },
+    {
+      "day": 61,
+      "maximum_backward_bound_fraction": 0.030030588349684105,
+      "maximum_even_heat_flux": 1.0120750009210856e-17
+    },
+    {
+      "day": 62,
+      "maximum_backward_bound_fraction": 0.016975795504984726,
+      "maximum_even_heat_flux": 1.0138877672334956e-17
+    },
+    {
+      "day": 63,
+      "maximum_backward_bound_fraction": 0.005194615089979309,
+      "maximum_even_heat_flux": 9.96232506957225e-18
+    },
+    {
+      "day": 64,
+      "maximum_backward_bound_fraction": 0.0039036529274567404,
+      "maximum_even_heat_flux": 9.822651487239609e-18
+    },
+    {
+      "day": 65,
+      "maximum_backward_bound_fraction": 0.005127538831017245,
+      "maximum_even_heat_flux": 9.686552152333809e-18
+    },
+    {
+      "day": 66,
+      "maximum_backward_bound_fraction": 0.008787185029748673,
+      "maximum_even_heat_flux": 9.548068055722018e-18
+    },
+    {
+      "day": 67,
+      "maximum_backward_bound_fraction": 0.10065852124309492,
+      "maximum_even_heat_flux": 9.409106675896785e-18
+    },
+    {
+      "day": 68,
+      "maximum_backward_bound_fraction": 0.008311004627654899,
+      "maximum_even_heat_flux": 5.571236213460965e-16
+    },
+    {
+      "day": 69,
+      "maximum_backward_bound_fraction": 0.0056331611583420715,
+      "maximum_even_heat_flux": 9.12870237440866e-18
+    },
+    {
+      "day": 70,
+      "maximum_backward_bound_fraction": 0.004651749606279444,
+      "maximum_even_heat_flux": 8.983102870167688e-18
+    },
+    {
+      "day": 71,
+      "maximum_backward_bound_fraction": 0.007569063500055655,
+      "maximum_even_heat_flux": 8.794327846673899e-18
+    },
+    {
+      "day": 72,
+      "maximum_backward_bound_fraction": 0.007740753451253413,
+      "maximum_even_heat_flux": 8.603296274469065e-18
+    },
+    {
+      "day": 73,
+      "maximum_backward_bound_fraction": 0.004374346388442326,
+      "maximum_even_heat_flux": 8.413065413097182e-18
+    },
+    {
+      "day": 74,
+      "maximum_backward_bound_fraction": 0.004846185259300741,
+      "maximum_even_heat_flux": 8.223139781371332e-18
+    },
+    {
+      "day": 75,
+      "maximum_backward_bound_fraction": 0.009187753804398627,
+      "maximum_even_heat_flux": 8.033649246647684e-18
+    },
+    {
+      "day": 76,
+      "maximum_backward_bound_fraction": 0.0049503865983653045,
+      "maximum_even_heat_flux": 7.844961904298826e-18
+    },
+    {
+      "day": 77,
+      "maximum_backward_bound_fraction": 0.014324912960425077,
+      "maximum_even_heat_flux": 7.657515332868797e-18
+    },
+    {
+      "day": 78,
+      "maximum_backward_bound_fraction": 0.0060325744645174555,
+      "maximum_even_heat_flux": 7.471735530373062e-18
+    },
+    {
+      "day": 79,
+      "maximum_backward_bound_fraction": 0.023742588183838877,
+      "maximum_even_heat_flux": 7.287926899277041e-18
+    },
+    {
+      "day": 80,
+      "maximum_backward_bound_fraction": 0.010146955069836676,
+      "maximum_even_heat_flux": 7.106331803500212e-18
+    },
+    {
+      "day": 81,
+      "maximum_backward_bound_fraction": 0.006024854333476478,
+      "maximum_even_heat_flux": 6.9271330499579494e-18
+    },
+    {
+      "day": 82,
+      "maximum_backward_bound_fraction": 0.009746864601329489,
+      "maximum_even_heat_flux": 6.750432381865597e-18
+    },
+    {
+      "day": 83,
+      "maximum_backward_bound_fraction": 0.013925264014682947,
+      "maximum_even_heat_flux": 6.57628356596297e-18
+    },
+    {
+      "day": 84,
+      "maximum_backward_bound_fraction": 0.050400281381929445,
+      "maximum_even_heat_flux": 6.4046758489021065e-18
+    },
+    {
+      "day": 85,
+      "maximum_backward_bound_fraction": 0.005701067400796818,
+      "maximum_even_heat_flux": 6.235543883414614e-18
+    },
+    {
+      "day": 86,
+      "maximum_backward_bound_fraction": 0.011988995405583817,
+      "maximum_even_heat_flux": 6.0688090873423e-18
+    },
+    {
+      "day": 87,
+      "maximum_backward_bound_fraction": 0.005671704723576605,
+      "maximum_even_heat_flux": 5.904358964121858e-18
+    },
+    {
+      "day": 88,
+      "maximum_backward_bound_fraction": 0.0064287348642957315,
+      "maximum_even_heat_flux": 5.742100869524681e-18
+    },
+    {
+      "day": 89,
+      "maximum_backward_bound_fraction": 0.008056687551205423,
+      "maximum_even_heat_flux": 5.581971937824216e-18
+    },
+    {
+      "day": 90,
+      "maximum_backward_bound_fraction": 0.0045964522608981095,
+      "maximum_even_heat_flux": 5.424033380385791e-18
+    },
+    {
+      "day": 91,
+      "maximum_backward_bound_fraction": 0.014748845388062105,
+      "maximum_even_heat_flux": 5.268478757472744e-18
+    },
+    {
+      "day": 92,
+      "maximum_backward_bound_fraction": 0.011300544894552034,
+      "maximum_even_heat_flux": 5.137142328534024e-18
+    },
+    {
+      "day": 93,
+      "maximum_backward_bound_fraction": 0.012194271887103193,
+      "maximum_even_heat_flux": 5.00713600602029e-18
+    },
+    {
+      "day": 94,
+      "maximum_backward_bound_fraction": 0.005587632203595673,
+      "maximum_even_heat_flux": 4.880160680066103e-18
+    },
+    {
+      "day": 95,
+      "maximum_backward_bound_fraction": 0.0038342367703803324,
+      "maximum_even_heat_flux": 4.863304393543498e-18
+    },
+    {
+      "day": 96,
+      "maximum_backward_bound_fraction": 0.004095902823465589,
+      "maximum_even_heat_flux": 4.8456291982144646e-18
+    },
+    {
+      "day": 97,
+      "maximum_backward_bound_fraction": 0.0043468436218523565,
+      "maximum_even_heat_flux": 4.8271179300812935e-18
+    },
+    {
+      "day": 98,
+      "maximum_backward_bound_fraction": 0.008068323743595656,
+      "maximum_even_heat_flux": 5.669849951740624e-18
+    },
+    {
+      "day": 99,
+      "maximum_backward_bound_fraction": 0.012893627436142328,
+      "maximum_even_heat_flux": 7.627947761873089e-18
+    },
+    {
+      "day": 100,
+      "maximum_backward_bound_fraction": 0.011751886516167695,
+      "maximum_even_heat_flux": 1.2126528164212102e-17
+    },
+    {
+      "day": 101,
+      "maximum_backward_bound_fraction": 0.00678215104384937,
+      "maximum_even_heat_flux": 1.642170898982739e-17
+    },
+    {
+      "day": 102,
+      "maximum_backward_bound_fraction": 0.0043974459846949174,
+      "maximum_even_heat_flux": 5.106512574913737e-17
+    },
+    {
+      "day": 103,
+      "maximum_backward_bound_fraction": 0.004900280688479784,
+      "maximum_even_heat_flux": 7.295633761723713e-17
+    },
+    {
+      "day": 104,
+      "maximum_backward_bound_fraction": 0.008913293834862467,
+      "maximum_even_heat_flux": 2.6193471498602122e-17
+    },
+    {
+      "day": 105,
+      "maximum_backward_bound_fraction": 0.00758170468668106,
+      "maximum_even_heat_flux": 2.942987933812301e-17
+    },
+    {
+      "day": 106,
+      "maximum_backward_bound_fraction": 0.006230064927179507,
+      "maximum_even_heat_flux": 3.251396021348103e-17
+    },
+    {
+      "day": 107,
+      "maximum_backward_bound_fraction": 0.0036727876589930392,
+      "maximum_even_heat_flux": 5.819220489676164e-17
+    },
+    {
+      "day": 108,
+      "maximum_backward_bound_fraction": 0.006576349441521069,
+      "maximum_even_heat_flux": 3.825197150205725e-17
+    },
+    {
+      "day": 109,
+      "maximum_backward_bound_fraction": 0.00583396889274272,
+      "maximum_even_heat_flux": 4.090503337563227e-17
+    },
+    {
+      "day": 110,
+      "maximum_backward_bound_fraction": 0.004520253613934572,
+      "maximum_even_heat_flux": 3.0519653564650794e-16
+    },
+    {
+      "day": 111,
+      "maximum_backward_bound_fraction": 0.01076240919023551,
+      "maximum_even_heat_flux": 8.519626872791265e-17
+    },
+    {
+      "day": 112,
+      "maximum_backward_bound_fraction": 0.004650540070842397,
+      "maximum_even_heat_flux": 4.809829772560874e-17
+    },
+    {
+      "day": 113,
+      "maximum_backward_bound_fraction": 0.002941220656714484,
+      "maximum_even_heat_flux": 1.393338493288986e-16
+    },
+    {
+      "day": 114,
+      "maximum_backward_bound_fraction": 0.0030310298143206285,
+      "maximum_even_heat_flux": 5.235570783009363e-17
+    },
+    {
+      "day": 115,
+      "maximum_backward_bound_fraction": 0.0029212187337124456,
+      "maximum_even_heat_flux": 9.409898676517886e-16
+    },
+    {
+      "day": 116,
+      "maximum_backward_bound_fraction": 0.0031280767962721385,
+      "maximum_even_heat_flux": 5.626660370417393e-17
+    },
+    {
+      "day": 117,
+      "maximum_backward_bound_fraction": 0.0034398475849855884,
+      "maximum_even_heat_flux": 5.811134137443968e-17
+    },
+    {
+      "day": 118,
+      "maximum_backward_bound_fraction": 0.0041152620251191435,
+      "maximum_even_heat_flux": 5.989070778807597e-17
+    },
+    {
+      "day": 119,
+      "maximum_backward_bound_fraction": 0.003140717583426463,
+      "maximum_even_heat_flux": 6.160977769814083e-17
+    },
+    {
+      "day": 120,
+      "maximum_backward_bound_fraction": 0.004194160999722385,
+      "maximum_even_heat_flux": 1.480447609738802e-16
+    },
+    {
+      "day": 121,
+      "maximum_backward_bound_fraction": 0.00406557718439834,
+      "maximum_even_heat_flux": 6.488213811580572e-17
+    },
+    {
+      "day": 122,
+      "maximum_backward_bound_fraction": 0.0030065787396813598,
+      "maximum_even_heat_flux": 6.726536374739859e-17
+    },
+    {
+      "day": 123,
+      "maximum_backward_bound_fraction": 0.003180586313123666,
+      "maximum_even_heat_flux": 6.963940436546967e-17
+    },
+    {
+      "day": 124,
+      "maximum_backward_bound_fraction": 0.0052133382386322785,
+      "maximum_even_heat_flux": 7.201498767538316e-17
+    },
+    {
+      "day": 125,
+      "maximum_backward_bound_fraction": 0.003384533437015915,
+      "maximum_even_heat_flux": 2.0659211280938195e-13
+    },
+    {
+      "day": 126,
+      "maximum_backward_bound_fraction": 0.0037090353491591507,
+      "maximum_even_heat_flux": 5.940736086097811e-15
+    },
+    {
+      "day": 127,
+      "maximum_backward_bound_fraction": 0.004975114819525597,
+      "maximum_even_heat_flux": 4.900550520865316e-15
+    },
+    {
+      "day": 128,
+      "maximum_backward_bound_fraction": 0.005112770885773341,
+      "maximum_even_heat_flux": 4.795506995497911e-15
+    },
+    {
+      "day": 129,
+      "maximum_backward_bound_fraction": 0.006011728653273705,
+      "maximum_even_heat_flux": 4.703241909261639e-15
+    },
+    {
+      "day": 130,
+      "maximum_backward_bound_fraction": 0.009293676349753172,
+      "maximum_even_heat_flux": 4.611575624861058e-15
+    },
+    {
+      "day": 131,
+      "maximum_backward_bound_fraction": 0.006741248596673029,
+      "maximum_even_heat_flux": 4.520305710520761e-15
+    },
+    {
+      "day": 132,
+      "maximum_backward_bound_fraction": 0.00492622424267384,
+      "maximum_even_heat_flux": 4.4292809295006336e-15
+    },
+    {
+      "day": 133,
+      "maximum_backward_bound_fraction": 0.0034717193118465085,
+      "maximum_even_heat_flux": 4.33826383795148e-15
+    },
+    {
+      "day": 134,
+      "maximum_backward_bound_fraction": 0.005547160842064086,
+      "maximum_even_heat_flux": 4.2469148195020246e-15
+    },
+    {
+      "day": 135,
+      "maximum_backward_bound_fraction": 0.003955064020373931,
+      "maximum_even_heat_flux": 4.1547136511660454e-15
+    },
+    {
+      "day": 136,
+      "maximum_backward_bound_fraction": 0.02367004352156381,
+      "maximum_even_heat_flux": 4.060820563469247e-15
+    },
+    {
+      "day": 137,
+      "maximum_backward_bound_fraction": 0.048593251840261906,
+      "maximum_even_heat_flux": 3.963795840283675e-15
+    },
+    {
+      "day": 138,
+      "maximum_backward_bound_fraction": 0.003229730276969027,
+      "maximum_even_heat_flux": 3.860979982616228e-15
+    },
+    {
+      "day": 139,
+      "maximum_backward_bound_fraction": 0.0028617797407696197,
+      "maximum_even_heat_flux": 3.92448213366175e-15
+    },
+    {
+      "day": 140,
+      "maximum_backward_bound_fraction": 0.009796022272266896,
+      "maximum_even_heat_flux": 4.005696561302395e-15
+    },
+    {
+      "day": 141,
+      "maximum_backward_bound_fraction": 0.005609492040306824,
+      "maximum_even_heat_flux": 3.8241815527388835e-15
+    },
+    {
+      "day": 142,
+      "maximum_backward_bound_fraction": 0.010989342901944758,
+      "maximum_even_heat_flux": 5.09108480118487e-15
+    },
+    {
+      "day": 143,
+      "maximum_backward_bound_fraction": 0.01207982467170573,
+      "maximum_even_heat_flux": 3.787523454879639e-15
+    },
+    {
+      "day": 144,
+      "maximum_backward_bound_fraction": 0.010898884456644164,
+      "maximum_even_heat_flux": 3.8217791042570355e-15
+    },
+    {
+      "day": 145,
+      "maximum_backward_bound_fraction": 0.004664673941669537,
+      "maximum_even_heat_flux": 3.930746269870218e-15
+    },
+    {
+      "day": 146,
+      "maximum_backward_bound_fraction": 0.002618407250414255,
+      "maximum_even_heat_flux": 4.191066755952913e-15
+    },
+    {
+      "day": 147,
+      "maximum_backward_bound_fraction": 0.0035079770226216496,
+      "maximum_even_heat_flux": 1.2462081093447506e-15
+    },
+    {
+      "day": 148,
+      "maximum_backward_bound_fraction": 0.0027479136540876315,
+      "maximum_even_heat_flux": 2.392723109282326e-15
+    },
+    {
+      "day": 149,
+      "maximum_backward_bound_fraction": 0.006108182151044483,
+      "maximum_even_heat_flux": 2.4172497225111277e-15
+    },
+    {
+      "day": 150,
+      "maximum_backward_bound_fraction": 0.004938756361898198,
+      "maximum_even_heat_flux": 2.455115056559988e-15
+    },
+    {
+      "day": 151,
+      "maximum_backward_bound_fraction": 0.0036444492872992535,
+      "maximum_even_heat_flux": 2.5114805844479782e-15
+    },
+    {
+      "day": 152,
+      "maximum_backward_bound_fraction": 0.002921461280882238,
+      "maximum_even_heat_flux": 2.595544726640256e-15
+    },
+    {
+      "day": 153,
+      "maximum_backward_bound_fraction": 0.0035640613249843006,
+      "maximum_even_heat_flux": 1.9841582773992177e-15
+    },
+    {
+      "day": 154,
+      "maximum_backward_bound_fraction": 0.0037329404898244598,
+      "maximum_even_heat_flux": 1.151050535460961e-15
+    },
+    {
+      "day": 155,
+      "maximum_backward_bound_fraction": 0.003382081553113116,
+      "maximum_even_heat_flux": 1.1389935781493482e-15
+    },
+    {
+      "day": 156,
+      "maximum_backward_bound_fraction": 0.002972161256159176,
+      "maximum_even_heat_flux": 1.1268095543151188e-15
+    },
+    {
+      "day": 157,
+      "maximum_backward_bound_fraction": 0.004067007417020756,
+      "maximum_even_heat_flux": 2.0062776281618014e-15
+    },
+    {
+      "day": 158,
+      "maximum_backward_bound_fraction": 0.0023283695897206086,
+      "maximum_even_heat_flux": 1.5171794060819023e-14
+    },
+    {
+      "day": 159,
+      "maximum_backward_bound_fraction": 0.005148386291350456,
+      "maximum_even_heat_flux": 2.159945061216105e-12
+    },
+    {
+      "day": 160,
+      "maximum_backward_bound_fraction": 0.0027941698068705955,
+      "maximum_even_heat_flux": 1.2968003679599208e-14
+    },
+    {
+      "day": 161,
+      "maximum_backward_bound_fraction": 0.002988948112103592,
+      "maximum_even_heat_flux": 4.842806715958202e-14
+    },
+    {
+      "day": 162,
+      "maximum_backward_bound_fraction": 0.0062481320997113425,
+      "maximum_even_heat_flux": 4.459099466928754e-14
+    },
+    {
+      "day": 163,
+      "maximum_backward_bound_fraction": 0.004684635755468307,
+      "maximum_even_heat_flux": 5.563190609862143e-14
+    },
+    {
+      "day": 164,
+      "maximum_backward_bound_fraction": 0.005838975319961989,
+      "maximum_even_heat_flux": 6.494577763673557e-15
+    },
+    {
+      "day": 165,
+      "maximum_backward_bound_fraction": 0.004047655839675138,
+      "maximum_even_heat_flux": 6.478204770658725e-15
+    },
+    {
+      "day": 166,
+      "maximum_backward_bound_fraction": 0.004252083908882957,
+      "maximum_even_heat_flux": 6.3950048088678e-15
+    },
+    {
+      "day": 167,
+      "maximum_backward_bound_fraction": 0.004692614500174064,
+      "maximum_even_heat_flux": 6.3139917554521486e-15
+    },
+    {
+      "day": 168,
+      "maximum_backward_bound_fraction": 0.004699426687930475,
+      "maximum_even_heat_flux": 1.658051959415479e-14
+    },
+    {
+      "day": 169,
+      "maximum_backward_bound_fraction": 0.004098971082468021,
+      "maximum_even_heat_flux": 6.153067648411391e-15
+    },
+    {
+      "day": 170,
+      "maximum_backward_bound_fraction": 0.00383176827563257,
+      "maximum_even_heat_flux": 3.53162149930422e-13
+    },
+    {
+      "day": 171,
+      "maximum_backward_bound_fraction": 0.005467398074624409,
+      "maximum_even_heat_flux": 1.0103173143529574e-14
+    },
+    {
+      "day": 172,
+      "maximum_backward_bound_fraction": 0.0030254658986635843,
+      "maximum_even_heat_flux": 1.6547742979694997e-14
+    },
+    {
+      "day": 173,
+      "maximum_backward_bound_fraction": 0.011004745608576363,
+      "maximum_even_heat_flux": 5.827547305768121e-15
+    },
+    {
+      "day": 174,
+      "maximum_backward_bound_fraction": 0.006217913235765895,
+      "maximum_even_heat_flux": 5.705771331940646e-15
+    },
+    {
+      "day": 175,
+      "maximum_backward_bound_fraction": 0.00816301804646637,
+      "maximum_even_heat_flux": 5.607729197281149e-15
+    },
+    {
+      "day": 176,
+      "maximum_backward_bound_fraction": 0.004665480954432757,
+      "maximum_even_heat_flux": 5.508915208811551e-15
+    },
+    {
+      "day": 177,
+      "maximum_backward_bound_fraction": 0.010626619471505035,
+      "maximum_even_heat_flux": 5.410770566621824e-15
+    },
+    {
+      "day": 178,
+      "maximum_backward_bound_fraction": 0.004089898498374641,
+      "maximum_even_heat_flux": 1.2185555969592872e-14
+    },
+    {
+      "day": 179,
+      "maximum_backward_bound_fraction": 0.0034167325964358274,
+      "maximum_even_heat_flux": 2.6696296381764742e-14
+    },
+    {
+      "day": 180,
+      "maximum_backward_bound_fraction": 0.006523778021987255,
+      "maximum_even_heat_flux": 7.621594786524735e-13
+    },
+    {
+      "day": 181,
+      "maximum_backward_bound_fraction": 0.010915117461298819,
+      "maximum_even_heat_flux": 6.783779489636528e-15
+    },
+    {
+      "day": 182,
+      "maximum_backward_bound_fraction": 0.0066837251617387445,
+      "maximum_even_heat_flux": 5.600409410693399e-15
+    },
+    {
+      "day": 183,
+      "maximum_backward_bound_fraction": 0.004120846722794538,
+      "maximum_even_heat_flux": 4.921260556662203e-15
+    },
+    {
+      "day": 184,
+      "maximum_backward_bound_fraction": 0.0061432593553949685,
+      "maximum_even_heat_flux": 4.537137387592963e-15
+    },
+    {
+      "day": 185,
+      "maximum_backward_bound_fraction": 0.005258987973739344,
+      "maximum_even_heat_flux": 9.981456781067479e-16
+    },
+    {
+      "day": 186,
+      "maximum_backward_bound_fraction": 0.009416847593719264,
+      "maximum_even_heat_flux": 9.902217725663288e-16
+    },
+    {
+      "day": 187,
+      "maximum_backward_bound_fraction": 0.0070964119253498536,
+      "maximum_even_heat_flux": 1.4609392990324281e-13
+    },
+    {
+      "day": 188,
+      "maximum_backward_bound_fraction": 0.010987338814664245,
+      "maximum_even_heat_flux": 6.205294004218836e-16
+    },
+    {
+      "day": 189,
+      "maximum_backward_bound_fraction": 0.010389847854178293,
+      "maximum_even_heat_flux": 1.7378399610322764e-15
+    },
+    {
+      "day": 190,
+      "maximum_backward_bound_fraction": 0.009954408893469638,
+      "maximum_even_heat_flux": 1.5025868812852828e-15
+    },
+    {
+      "day": 191,
+      "maximum_backward_bound_fraction": 0.0108014151240114,
+      "maximum_even_heat_flux": 1.3390630297965973e-15
+    },
+    {
+      "day": 192,
+      "maximum_backward_bound_fraction": 0.0101311958316874,
+      "maximum_even_heat_flux": 1.2320516166263177e-15
+    },
+    {
+      "day": 193,
+      "maximum_backward_bound_fraction": 0.006008800235103797,
+      "maximum_even_heat_flux": 1.1585530619624557e-15
+    },
+    {
+      "day": 194,
+      "maximum_backward_bound_fraction": 0.007905496758981452,
+      "maximum_even_heat_flux": 1.1085213668152871e-15
+    },
+    {
+      "day": 195,
+      "maximum_backward_bound_fraction": 0.007849929865382585,
+      "maximum_even_heat_flux": 1.075369218819742e-15
+    },
+    {
+      "day": 196,
+      "maximum_backward_bound_fraction": 0.003670824706761461,
+      "maximum_even_heat_flux": 1.054879993717497e-15
+    },
+    {
+      "day": 197,
+      "maximum_backward_bound_fraction": 0.009658245093312104,
+      "maximum_even_heat_flux": 1.0445399174797261e-15
+    },
+    {
+      "day": 198,
+      "maximum_backward_bound_fraction": 0.003257038017756966,
+      "maximum_even_heat_flux": 1.791242543144866e-14
+    },
+    {
+      "day": 199,
+      "maximum_backward_bound_fraction": 0.008380387523147828,
+      "maximum_even_heat_flux": 1.391667665379426e-15
+    },
+    {
+      "day": 200,
+      "maximum_backward_bound_fraction": 0.005696136594180218,
+      "maximum_even_heat_flux": 6.559484255640957e-16
+    },
+    {
+      "day": 201,
+      "maximum_backward_bound_fraction": 0.005746269099032935,
+      "maximum_even_heat_flux": 2.5630453713114936e-15
+    },
+    {
+      "day": 202,
+      "maximum_backward_bound_fraction": 0.004415902212452833,
+      "maximum_even_heat_flux": 1.5316049127730896e-15
+    },
+    {
+      "day": 203,
+      "maximum_backward_bound_fraction": 0.003505471011530667,
+      "maximum_even_heat_flux": 1.2474251704754898e-15
+    },
+    {
+      "day": 204,
+      "maximum_backward_bound_fraction": 0.004219783795168838,
+      "maximum_even_heat_flux": 1.2558514228277617e-15
+    },
+    {
+      "day": 205,
+      "maximum_backward_bound_fraction": 0.003781356029091183,
+      "maximum_even_heat_flux": 1.2627009390651513e-15
+    },
+    {
+      "day": 206,
+      "maximum_backward_bound_fraction": 0.004412371836086561,
+      "maximum_even_heat_flux": 1.2681383573135228e-15
+    },
+    {
+      "day": 207,
+      "maximum_backward_bound_fraction": 0.0028719143042270686,
+      "maximum_even_heat_flux": 1.271079004734622e-15
+    },
+    {
+      "day": 208,
+      "maximum_backward_bound_fraction": 0.005664822768212532,
+      "maximum_even_heat_flux": 1.2733713581652762e-15
+    },
+    {
+      "day": 209,
+      "maximum_backward_bound_fraction": 0.003644265166846152,
+      "maximum_even_heat_flux": 1.2742228145125549e-15
+    },
+    {
+      "day": 210,
+      "maximum_backward_bound_fraction": 0.002478664993479883,
+      "maximum_even_heat_flux": 1.3121752237448482e-15
+    },
+    {
+      "day": 211,
+      "maximum_backward_bound_fraction": 0.0030451056507513315,
+      "maximum_even_heat_flux": 1.2784912959254756e-15
+    },
+    {
+      "day": 212,
+      "maximum_backward_bound_fraction": 0.005203960643658963,
+      "maximum_even_heat_flux": 1.3024981546495506e-15
+    },
+    {
+      "day": 213,
+      "maximum_backward_bound_fraction": 0.008007312169995279,
+      "maximum_even_heat_flux": 1.3238624274969394e-15
+    },
+    {
+      "day": 214,
+      "maximum_backward_bound_fraction": 0.006867670182960571,
+      "maximum_even_heat_flux": 1.3208705502731135e-15
+    },
+    {
+      "day": 215,
+      "maximum_backward_bound_fraction": 0.004601229726438383,
+      "maximum_even_heat_flux": 1.3285661896107824e-15
+    },
+    {
+      "day": 216,
+      "maximum_backward_bound_fraction": 0.002820078662566957,
+      "maximum_even_heat_flux": 1.3395843002002693e-15
+    },
+    {
+      "day": 217,
+      "maximum_backward_bound_fraction": 0.005498132815246193,
+      "maximum_even_heat_flux": 1.3250849470632938e-15
+    },
+    {
+      "day": 218,
+      "maximum_backward_bound_fraction": 0.004132994257419392,
+      "maximum_even_heat_flux": 1.3190363788787455e-15
+    },
+    {
+      "day": 219,
+      "maximum_backward_bound_fraction": 0.005552309854761425,
+      "maximum_even_heat_flux": 1.3154092582739447e-15
+    },
+    {
+      "day": 220,
+      "maximum_backward_bound_fraction": 0.005140831533435487,
+      "maximum_even_heat_flux": 1.3063908671550624e-15
+    },
+    {
+      "day": 221,
+      "maximum_backward_bound_fraction": 0.005079914289942973,
+      "maximum_even_heat_flux": 1.2932320848465077e-15
+    },
+    {
+      "day": 222,
+      "maximum_backward_bound_fraction": 0.008665540696083251,
+      "maximum_even_heat_flux": 1.2774867461407236e-15
+    },
+    {
+      "day": 223,
+      "maximum_backward_bound_fraction": 0.0053038554566642235,
+      "maximum_even_heat_flux": 1.1310806839131664e-14
+    },
+    {
+      "day": 224,
+      "maximum_backward_bound_fraction": 0.006814753613533374,
+      "maximum_even_heat_flux": 1.2410200641824764e-15
+    },
+    {
+      "day": 225,
+      "maximum_backward_bound_fraction": 0.004006434962072047,
+      "maximum_even_heat_flux": 1.2198671730496262e-15
+    },
+    {
+      "day": 226,
+      "maximum_backward_bound_fraction": 0.0042953327178206074,
+      "maximum_even_heat_flux": 1.197279690689704e-15
+    },
+    {
+      "day": 227,
+      "maximum_backward_bound_fraction": 0.005997876157465908,
+      "maximum_even_heat_flux": 1.173312422781375e-15
+    },
+    {
+      "day": 228,
+      "maximum_backward_bound_fraction": 0.005076655302851321,
+      "maximum_even_heat_flux": 1.1485421676390489e-15
+    },
+    {
+      "day": 229,
+      "maximum_backward_bound_fraction": 0.005049718009258439,
+      "maximum_even_heat_flux": 1.1233891792326194e-15
+    },
+    {
+      "day": 230,
+      "maximum_backward_bound_fraction": 0.007667963824817856,
+      "maximum_even_heat_flux": 1.0982348732308717e-15
+    },
+    {
+      "day": 231,
+      "maximum_backward_bound_fraction": 0.005793193596178783,
+      "maximum_even_heat_flux": 2.651623120181897e-15
+    },
+    {
+      "day": 232,
+      "maximum_backward_bound_fraction": 0.005541916267335215,
+      "maximum_even_heat_flux": 1.0494442067209923e-15
+    },
+    {
+      "day": 233,
+      "maximum_backward_bound_fraction": 0.008114597364271928,
+      "maximum_even_heat_flux": 1.026475339918353e-15
+    },
+    {
+      "day": 234,
+      "maximum_backward_bound_fraction": 0.014582372158732529,
+      "maximum_even_heat_flux": 8.065624989387899e-15
+    },
+    {
+      "day": 235,
+      "maximum_backward_bound_fraction": 0.00828292279999535,
+      "maximum_even_heat_flux": 8.807423209654935e-14
+    },
+    {
+      "day": 236,
+      "maximum_backward_bound_fraction": 0.011724603077217838,
+      "maximum_even_heat_flux": 6.245135637173911e-14
+    },
+    {
+      "day": 237,
+      "maximum_backward_bound_fraction": 0.0074448473668332765,
+      "maximum_even_heat_flux": 3.0663650349214045e-13
+    },
+    {
+      "day": 238,
+      "maximum_backward_bound_fraction": 0.009188328615480492,
+      "maximum_even_heat_flux": 7.945084285855359e-13
+    },
+    {
+      "day": 239,
+      "maximum_backward_bound_fraction": 0.007492714404926181,
+      "maximum_even_heat_flux": 3.309888820964246e-13
+    },
+    {
+      "day": 240,
+      "maximum_backward_bound_fraction": 0.005768920007150512,
+      "maximum_even_heat_flux": 1.1639400739770357e-13
+    },
+    {
+      "day": 241,
+      "maximum_backward_bound_fraction": 0.0060867607932763084,
+      "maximum_even_heat_flux": 7.572444312768669e-14
+    },
+    {
+      "day": 242,
+      "maximum_backward_bound_fraction": 0.015035676430151712,
+      "maximum_even_heat_flux": 5.4390652088529775e-14
+    },
+    {
+      "day": 243,
+      "maximum_backward_bound_fraction": 0.006833179441765211,
+      "maximum_even_heat_flux": 3.8972295236252614e-14
+    },
+    {
+      "day": 244,
+      "maximum_backward_bound_fraction": 0.008148704923377973,
+      "maximum_even_heat_flux": 2.748776394679285e-14
+    },
+    {
+      "day": 245,
+      "maximum_backward_bound_fraction": 0.005348596690427136,
+      "maximum_even_heat_flux": 1.8013185284967903e-14
+    },
+    {
+      "day": 246,
+      "maximum_backward_bound_fraction": 0.007669643834703033,
+      "maximum_even_heat_flux": 2.4802093236215273e-14
+    },
+    {
+      "day": 247,
+      "maximum_backward_bound_fraction": 0.0036075919224430658,
+      "maximum_even_heat_flux": 2.453219505008917e-14
+    },
+    {
+      "day": 248,
+      "maximum_backward_bound_fraction": 0.005041365276395694,
+      "maximum_even_heat_flux": 1.3175048451547903e-14
+    },
+    {
+      "day": 249,
+      "maximum_backward_bound_fraction": 0.005090274081112103,
+      "maximum_even_heat_flux": 1.3544514745925156e-14
+    },
+    {
+      "day": 250,
+      "maximum_backward_bound_fraction": 0.005592492245411868,
+      "maximum_even_heat_flux": 1.3458525557578482e-14
+    },
+    {
+      "day": 251,
+      "maximum_backward_bound_fraction": 0.004558872721265227,
+      "maximum_even_heat_flux": 1.3369016837217547e-14
+    },
+    {
+      "day": 252,
+      "maximum_backward_bound_fraction": 0.004867171680316174,
+      "maximum_even_heat_flux": 1.3280087901913418e-14
+    },
+    {
+      "day": 253,
+      "maximum_backward_bound_fraction": 0.005671930601575352,
+      "maximum_even_heat_flux": 1.319177307397465e-14
+    },
+    {
+      "day": 254,
+      "maximum_backward_bound_fraction": 0.004120896098987809,
+      "maximum_even_heat_flux": 1.3104020464051225e-14
+    },
+    {
+      "day": 255,
+      "maximum_backward_bound_fraction": 0.012755742087375276,
+      "maximum_even_heat_flux": 1.3016746553681246e-14
+    },
+    {
+      "day": 256,
+      "maximum_backward_bound_fraction": 0.005332312064392492,
+      "maximum_even_heat_flux": 7.776002248671175e-14
+    },
+    {
+      "day": 257,
+      "maximum_backward_bound_fraction": 0.01314811629315648,
+      "maximum_even_heat_flux": 1.130367352434503e-13
+    },
+    {
+      "day": 258,
+      "maximum_backward_bound_fraction": 0.0037699822969220554,
+      "maximum_even_heat_flux": 8.507774251476528e-14
+    },
+    {
+      "day": 259,
+      "maximum_backward_bound_fraction": 0.0039369300436712966,
+      "maximum_even_heat_flux": 6.725234451640473e-14
+    },
+    {
+      "day": 260,
+      "maximum_backward_bound_fraction": 0.0033754027679742636,
+      "maximum_even_heat_flux": 5.771502290282516e-14
+    },
+    {
+      "day": 261,
+      "maximum_backward_bound_fraction": 0.0027387684290618762,
+      "maximum_even_heat_flux": 5.091874093078978e-14
+    },
+    {
+      "day": 262,
+      "maximum_backward_bound_fraction": 0.006698398745101632,
+      "maximum_even_heat_flux": 4.557772601987633e-14
+    },
+    {
+      "day": 263,
+      "maximum_backward_bound_fraction": 0.0035428625237746833,
+      "maximum_even_heat_flux": 4.1247116043807746e-14
+    },
+    {
+      "day": 264,
+      "maximum_backward_bound_fraction": 0.0037183213553015847,
+      "maximum_even_heat_flux": 3.766890641397377e-14
+    },
+    {
+      "day": 265,
+      "maximum_backward_bound_fraction": 0.0034334900650591295,
+      "maximum_even_heat_flux": 3.466664577534585e-14
+    },
+    {
+      "day": 266,
+      "maximum_backward_bound_fraction": 0.0039373403085475,
+      "maximum_even_heat_flux": 3.211412053315715e-14
+    },
+    {
+      "day": 267,
+      "maximum_backward_bound_fraction": 0.003573882942616175,
+      "maximum_even_heat_flux": 2.991972967003897e-14
+    },
+    {
+      "day": 268,
+      "maximum_backward_bound_fraction": 0.0028627201177708343,
+      "maximum_even_heat_flux": 2.8012117659373884e-14
+    },
+    {
+      "day": 269,
+      "maximum_backward_bound_fraction": 0.002770631099667909,
+      "maximum_even_heat_flux": 2.6340068946207712e-14
+    },
+    {
+      "day": 270,
+      "maximum_backward_bound_fraction": 0.0033049191561083614,
+      "maximum_even_heat_flux": 2.4860507220435175e-14
+    },
+    {
+      "day": 271,
+      "maximum_backward_bound_fraction": 0.0034323073419849142,
+      "maximum_even_heat_flux": 2.354195596597679e-14
+    },
+    {
+      "day": 272,
+      "maximum_backward_bound_fraction": 0.0027951664209194273,
+      "maximum_even_heat_flux": 2.2318721397728923e-14
+    },
+    {
+      "day": 273,
+      "maximum_backward_bound_fraction": 0.002809150821947391,
+      "maximum_even_heat_flux": 2.1215119689209457e-14
+    },
+    {
+      "day": 274,
+      "maximum_backward_bound_fraction": 0.0030045263731094075,
+      "maximum_even_heat_flux": 2.0223589639514508e-14
+    },
+    {
+      "day": 275,
+      "maximum_backward_bound_fraction": 0.0032683290375671963,
+      "maximum_even_heat_flux": 1.9335577238685635e-14
+    },
+    {
+      "day": 276,
+      "maximum_backward_bound_fraction": 0.003444184482948368,
+      "maximum_even_heat_flux": 1.8541519861529106e-14
+    },
+    {
+      "day": 277,
+      "maximum_backward_bound_fraction": 0.003254942990608453,
+      "maximum_even_heat_flux": 1.783159407404482e-14
+    },
+    {
+      "day": 278,
+      "maximum_backward_bound_fraction": 0.00393534828207419,
+      "maximum_even_heat_flux": 1.7196197179928635e-14
+    },
+    {
+      "day": 279,
+      "maximum_backward_bound_fraction": 0.0033625541960106034,
+      "maximum_even_heat_flux": 1.6626268878438943e-14
+    },
+    {
+      "day": 280,
+      "maximum_backward_bound_fraction": 0.010746585703238347,
+      "maximum_even_heat_flux": 1.6113487520028043e-14
+    },
+    {
+      "day": 281,
+      "maximum_backward_bound_fraction": 0.00327871839336429,
+      "maximum_even_heat_flux": 1.5650052119021723e-14
+    },
+    {
+      "day": 282,
+      "maximum_backward_bound_fraction": 0.007473949482872814,
+      "maximum_even_heat_flux": 1.523095214797345e-14
+    },
+    {
+      "day": 283,
+      "maximum_backward_bound_fraction": 0.004349701788690782,
+      "maximum_even_heat_flux": 1.4849272798824395e-14
+    },
+    {
+      "day": 284,
+      "maximum_backward_bound_fraction": 0.005636921189899771,
+      "maximum_even_heat_flux": 1.4499774112350243e-14
+    },
+    {
+      "day": 285,
+      "maximum_backward_bound_fraction": 0.003187786338434825,
+      "maximum_even_heat_flux": 1.4178087982655397e-14
+    },
+    {
+      "day": 286,
+      "maximum_backward_bound_fraction": 0.0037773929321957933,
+      "maximum_even_heat_flux": 1.3880520254211418e-14
+    },
+    {
+      "day": 287,
+      "maximum_backward_bound_fraction": 0.004232464619087148,
+      "maximum_even_heat_flux": 1.360393215626957e-14
+    },
+    {
+      "day": 288,
+      "maximum_backward_bound_fraction": 0.003683433927693816,
+      "maximum_even_heat_flux": 1.3345643815551083e-14
+    },
+    {
+      "day": 289,
+      "maximum_backward_bound_fraction": 0.0037717134548667453,
+      "maximum_even_heat_flux": 1.3103356559999398e-14
+    },
+    {
+      "day": 290,
+      "maximum_backward_bound_fraction": 0.004756661628368321,
+      "maximum_even_heat_flux": 1.2875089856184628e-14
+    },
+    {
+      "day": 291,
+      "maximum_backward_bound_fraction": 0.017523170518191848,
+      "maximum_even_heat_flux": 1.2659128959524133e-14
+    },
+    {
+      "day": 292,
+      "maximum_backward_bound_fraction": 0.0065970659185187,
+      "maximum_even_heat_flux": 1.2453981242454894e-14
+    },
+    {
+      "day": 293,
+      "maximum_backward_bound_fraction": 0.009731223091923147,
+      "maximum_even_heat_flux": 1.2258340241028194e-14
+    },
+    {
+      "day": 294,
+      "maximum_backward_bound_fraction": 0.007658464243255529,
+      "maximum_even_heat_flux": 1.2071056405803156e-14
+    },
+    {
+      "day": 295,
+      "maximum_backward_bound_fraction": 0.0047263148570389265,
+      "maximum_even_heat_flux": 1.1891113742266245e-14
+    },
+    {
+      "day": 296,
+      "maximum_backward_bound_fraction": 0.007022705029237745,
+      "maximum_even_heat_flux": 1.1717611468928363e-14
+    },
+    {
+      "day": 297,
+      "maximum_backward_bound_fraction": 0.009423653366083692,
+      "maximum_even_heat_flux": 1.1549749803053207e-14
+    },
+    {
+      "day": 298,
+      "maximum_backward_bound_fraction": 0.006247587752963461,
+      "maximum_even_heat_flux": 1.1386819026983928e-14
+    },
+    {
+      "day": 299,
+      "maximum_backward_bound_fraction": 0.008612490611215787,
+      "maximum_even_heat_flux": 1.1228191112939434e-14
+    },
+    {
+      "day": 300,
+      "maximum_backward_bound_fraction": 0.012339144576786854,
+      "maximum_even_heat_flux": 1.1073313179188556e-14
+    },
+    {
+      "day": 301,
+      "maximum_backward_bound_fraction": 0.0330142402172566,
+      "maximum_even_heat_flux": 1.0921702245724974e-14
+    },
+    {
+      "day": 302,
+      "maximum_backward_bound_fraction": 0.008895606261387733,
+      "maximum_even_heat_flux": 1.0733944731312422e-14
+    },
+    {
+      "day": 303,
+      "maximum_backward_bound_fraction": 0.022570296811528414,
+      "maximum_even_heat_flux": 1.0550200889137879e-14
+    },
+    {
+      "day": 304,
+      "maximum_backward_bound_fraction": 0.00663876498485296,
+      "maximum_even_heat_flux": 1.0370158652907551e-14
+    },
+    {
+      "day": 305,
+      "maximum_backward_bound_fraction": 0.009327980695407655,
+      "maximum_even_heat_flux": 1.0193513491115843e-14
+    },
+    {
+      "day": 306,
+      "maximum_backward_bound_fraction": 0.026283309467192546,
+      "maximum_even_heat_flux": 1.0020030543198612e-14
+    },
+    {
+      "day": 307,
+      "maximum_backward_bound_fraction": 0.009028274842756874,
+      "maximum_even_heat_flux": 9.849526637453835e-15
+    },
+    {
+      "day": 308,
+      "maximum_backward_bound_fraction": 0.008109679767446311,
+      "maximum_even_heat_flux": 9.681865035963173e-15
+    },
+    {
+      "day": 309,
+      "maximum_backward_bound_fraction": 0.003729671385000245,
+      "maximum_even_heat_flux": 9.516950700637327e-15
+    },
+    {
+      "day": 310,
+      "maximum_backward_bound_fraction": 0.003728807443758778,
+      "maximum_even_heat_flux": 9.354725421122231e-15
+    },
+    {
+      "day": 311,
+      "maximum_backward_bound_fraction": 0.006456323515881475,
+      "maximum_even_heat_flux": 9.195162974138105e-15
+    },
+    {
+      "day": 312,
+      "maximum_backward_bound_fraction": 0.0024903815870949797,
+      "maximum_even_heat_flux": 9.038264180248118e-15
+    },
+    {
+      "day": 313,
+      "maximum_backward_bound_fraction": 0.0036141058691025415,
+      "maximum_even_heat_flux": 8.884051939947527e-15
+    },
+    {
+      "day": 314,
+      "maximum_backward_bound_fraction": 0.003212730926416764,
+      "maximum_even_heat_flux": 8.732566189516307e-15
+    },
+    {
+      "day": 315,
+      "maximum_backward_bound_fraction": 0.004573892660164595,
+      "maximum_even_heat_flux": 8.583858939589833e-15
+    },
+    {
+      "day": 316,
+      "maximum_backward_bound_fraction": 0.003453542416215491,
+      "maximum_even_heat_flux": 8.437989377422475e-15
+    },
+    {
+      "day": 317,
+      "maximum_backward_bound_fraction": 0.00466764034791336,
+      "maximum_even_heat_flux": 8.295019152785287e-15
+    },
+    {
+      "day": 318,
+      "maximum_backward_bound_fraction": 0.0030000632119299986,
+      "maximum_even_heat_flux": 8.155007978192328e-15
+    },
+    {
+      "day": 319,
+      "maximum_backward_bound_fraction": 0.00401836152662914,
+      "maximum_even_heat_flux": 8.018009600531079e-15
+    },
+    {
+      "day": 320,
+      "maximum_backward_bound_fraction": 0.004011729776785434,
+      "maximum_even_heat_flux": 7.88406823095092e-15
+    },
+    {
+      "day": 321,
+      "maximum_backward_bound_fraction": 0.002727543519247569,
+      "maximum_even_heat_flux": 7.753215623261205e-15
+    },
+    {
+      "day": 322,
+      "maximum_backward_bound_fraction": 0.004114507600765193,
+      "maximum_even_heat_flux": 7.625468714812157e-15
+    },
+    {
+      "day": 323,
+      "maximum_backward_bound_fraction": 0.004529891463193957,
+      "maximum_even_heat_flux": 7.500828028381924e-15
+    },
+    {
+      "day": 324,
+      "maximum_backward_bound_fraction": 0.0029734155525283044,
+      "maximum_even_heat_flux": 7.379276871465743e-15
+    },
+    {
+      "day": 325,
+      "maximum_backward_bound_fraction": 0.004508110847659246,
+      "maximum_even_heat_flux": 7.260780988860088e-15
+    },
+    {
+      "day": 326,
+      "maximum_backward_bound_fraction": 0.006416849315415588,
+      "maximum_even_heat_flux": 7.145289097021342e-15
+    },
+    {
+      "day": 327,
+      "maximum_backward_bound_fraction": 0.00370934111569845,
+      "maximum_even_heat_flux": 7.032734152960858e-15
+    },
+    {
+      "day": 328,
+      "maximum_backward_bound_fraction": 0.0054246320887360935,
+      "maximum_even_heat_flux": 6.923035000334376e-15
+    },
+    {
+      "day": 329,
+      "maximum_backward_bound_fraction": 0.0034309905717868593,
+      "maximum_even_heat_flux": 6.816098478752588e-15
+    },
+    {
+      "day": 330,
+      "maximum_backward_bound_fraction": 0.016370611640691052,
+      "maximum_even_heat_flux": 6.711821905322975e-15
+    },
+    {
+      "day": 331,
+      "maximum_backward_bound_fraction": 0.004537098380672325,
+      "maximum_even_heat_flux": 6.610095777876047e-15
+    },
+    {
+      "day": 332,
+      "maximum_backward_bound_fraction": 0.016249645874523422,
+      "maximum_even_heat_flux": 6.5277904416961e-15
+    },
+    {
+      "day": 333,
+      "maximum_backward_bound_fraction": 0.0036545670868520725,
+      "maximum_even_heat_flux": 6.447235724094781e-15
+    },
+    {
+      "day": 334,
+      "maximum_backward_bound_fraction": 0.0041972494708877525,
+      "maximum_even_heat_flux": 6.368329994353308e-15
+    },
+    {
+      "day": 335,
+      "maximum_backward_bound_fraction": 0.004059551520491623,
+      "maximum_even_heat_flux": 6.290962911541052e-15
+    },
+    {
+      "day": 336,
+      "maximum_backward_bound_fraction": 0.0076687153250547275,
+      "maximum_even_heat_flux": 6.2150301830720195e-15
+    },
+    {
+      "day": 337,
+      "maximum_backward_bound_fraction": 0.003232485839959183,
+      "maximum_even_heat_flux": 6.140430762216943e-15
+    },
+    {
+      "day": 338,
+      "maximum_backward_bound_fraction": 0.0038855674773024787,
+      "maximum_even_heat_flux": 6.0670686827898764e-15
+    },
+    {
+      "day": 339,
+      "maximum_backward_bound_fraction": 0.003654002440816862,
+      "maximum_even_heat_flux": 5.9948541344829924e-15
+    },
+    {
+      "day": 340,
+      "maximum_backward_bound_fraction": 0.0032397117041443515,
+      "maximum_even_heat_flux": 5.923704342986754e-15
+    },
+    {
+      "day": 341,
+      "maximum_backward_bound_fraction": 0.003516126092930374,
+      "maximum_even_heat_flux": 5.853544092768062e-15
+    },
+    {
+      "day": 342,
+      "maximum_backward_bound_fraction": 0.0028987284026382805,
+      "maximum_even_heat_flux": 5.784305981841882e-15
+    },
+    {
+      "day": 343,
+      "maximum_backward_bound_fraction": 0.004624715556027808,
+      "maximum_even_heat_flux": 5.715930421771249e-15
+    },
+    {
+      "day": 344,
+      "maximum_backward_bound_fraction": 0.002662917523522226,
+      "maximum_even_heat_flux": 5.648365465613693e-15
+    },
+    {
+      "day": 345,
+      "maximum_backward_bound_fraction": 0.006654977456877237,
+      "maximum_even_heat_flux": 5.581566253710234e-15
+    },
+    {
+      "day": 346,
+      "maximum_backward_bound_fraction": 0.004153139770130101,
+      "maximum_even_heat_flux": 5.515494745678863e-15
+    },
+    {
+      "day": 347,
+      "maximum_backward_bound_fraction": 0.005814215058788033,
+      "maximum_even_heat_flux": 5.4501188948882875e-15
+    },
+    {
+      "day": 348,
+      "maximum_backward_bound_fraction": 0.004028407129728087,
+      "maximum_even_heat_flux": 5.3854119304651634e-15
+    },
+    {
+      "day": 349,
+      "maximum_backward_bound_fraction": 0.005309432272026044,
+      "maximum_even_heat_flux": 5.321351578089956e-15
+    },
+    {
+      "day": 350,
+      "maximum_backward_bound_fraction": 0.0028704236101099734,
+      "maximum_even_heat_flux": 5.2579192675579124e-15
+    },
+    {
+      "day": 351,
+      "maximum_backward_bound_fraction": 0.010042423047036389,
+      "maximum_even_heat_flux": 5.1950993717729014e-15
+    },
+    {
+      "day": 352,
+      "maximum_backward_bound_fraction": 0.034073982374778246,
+      "maximum_even_heat_flux": 5.132878458976136e-15
+    },
+    {
+      "day": 353,
+      "maximum_backward_bound_fraction": 0.03220686218402591,
+      "maximum_even_heat_flux": 5.071244659125826e-15
+    },
+    {
+      "day": 354,
+      "maximum_backward_bound_fraction": 0.0101873469262853,
+      "maximum_even_heat_flux": 5.010187026968106e-15
+    },
+    {
+      "day": 355,
+      "maximum_backward_bound_fraction": 0.011051773082918898,
+      "maximum_even_heat_flux": 4.949695070544087e-15
+    },
+    {
+      "day": 356,
+      "maximum_backward_bound_fraction": 0.016318144561082316,
+      "maximum_even_heat_flux": 4.889758310302588e-15
+    },
+    {
+      "day": 357,
+      "maximum_backward_bound_fraction": 0.13330243212981197,
+      "maximum_even_heat_flux": 4.83036591844939e-15
+    },
+    {
+      "day": 358,
+      "maximum_backward_bound_fraction": 0.00985899140467914,
+      "maximum_even_heat_flux": 4.771506535313142e-15
+    },
+    {
+      "day": 359,
+      "maximum_backward_bound_fraction": 0.004825950641364581,
+      "maximum_even_heat_flux": 4.713168098946152e-15
+    },
+    {
+      "day": 360,
+      "maximum_backward_bound_fraction": 0.003544916246214307,
+      "maximum_even_heat_flux": 4.655337763233505e-15
+    }
+  ],
+  "evidence_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-even-growth-v1.npz",
+    "sha256": "815c8dac7c800931dcf9b0d62cb0c156a476d88b954c24abe2d66255f76b5eec"
+  },
+  "scope": "Daily chronology from three previously verified independent ordinary paths. Complete owned T budgets reconstructed at all 17 saved checkpoint steps using retained histories, explicitly matched against full previous states at five adjacent transitions per path. Daily heat affinity independently checked on owned wet support. These stage budgets diagnose contribution and propagation, not intrinsic operator curvature or all unsaved neutral branches. No new model evaluations, acceptance changes, Taylor/fit or physical-source adoption.",
+  "seconds": 4.414662406998104
+}

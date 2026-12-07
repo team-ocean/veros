@@ -1,0 +1,1305 @@
+{
+  "status": "verified_unforced_energy_counterexample",
+  "checks": 85,
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "events": [
+    {
+      "seed": "zero",
+      "depth_m": 0,
+      "budgets": [
+        {
+          "region": "joined",
+          "before": {
+            "kinetic": [
+              114688000.00000001,
+              458752000.00000006,
+              1032192000.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              6786217082879950.0,
+              6650049134591918.0,
+              6513881186303960.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              6786217197567950.0,
+              6650049593343918.0,
+              6513882218495960.0
+            ],
+            "reference_density_gravitational": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "reference_below_zero": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "water_volume": [
+              6400000000000.0,
+              6400000000000.0,
+              6400000000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              114688000.00000001,
+              458752000.00000006,
+              1032192000.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              6786217082879950.0,
+              6650049134591918.0,
+              6513881186303960.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              6786217197567950.0,
+              6650049593343918.0,
+              6513882218495960.0
+            ],
+            "reference_density_gravitational": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "reference_below_zero": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "water_volume": [
+              6400000000000.0,
+              6400000000000.0,
+              6400000000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_dynamic_enthalpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_density_gravitational": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_below_zero": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "water_volume": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              2.5465851760664297e-05,
+              0.00010186340670959028,
+              0.00022919266495780027
+            ],
+            "native_dynamic_enthalpy": [
+              1506.8428911035771,
+              1476.607532822509,
+              1446.372174541457
+            ],
+            "linear_surface_potential": [
+              1.1102230246251565e-13,
+              1.1102230246251565e-13,
+              1.1102230246251565e-13
+            ],
+            "native_diagnostic_plus_surface": [
+              1506.8429165694288,
+              1476.6076346859156,
+              1446.372403734122
+            ],
+            "reference_density_gravitational": [
+              2855085.7678055763,
+              2855085.7678055763,
+              2855085.7678055763
+            ],
+            "reference_below_zero": [
+              2855085.7678055763,
+              2855085.7678055763,
+              2855085.7678055763
+            ],
+            "water_volume": [
+              1.4210854715203114,
+              1.4210854715203114,
+              1.4210854715203114
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": true,
+            "native_diagnostic_plus_surface": true,
+            "reference_density_gravitational": true
+          }
+        },
+        {
+          "region": "remote",
+          "before": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              702538098278375.4,
+              634454743449558.9,
+              566371801497580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3200000000000.0,
+              3200000000000.0,
+              3200000000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              702538098278375.4,
+              634454743449558.9,
+              566371801497580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3200000000000.0,
+              3200000000000.0,
+              3200000000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_dynamic_enthalpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_density_gravitational": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_below_zero": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "water_volume": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              4.583853308037789e-05,
+              0.00018335413198844466,
+              0.0004125467968352226
+            ],
+            "native_dynamic_enthalpy": [
+              155.9947486384718,
+              140.8770694979376,
+              125.75939035741182
+            ],
+            "linear_surface_potential": [
+              1.1102230246251565e-13,
+              1.1102230246251565e-13,
+              1.1102230246251565e-13
+            ],
+            "native_diagnostic_plus_surface": [
+              155.99479447700477,
+              140.8772528520695,
+              125.75980290420854
+            ],
+            "reference_density_gravitational": [
+              1427542.8839027882,
+              1427542.8839027882,
+              1427542.8839027882
+            ],
+            "reference_below_zero": [
+              1427542.8839027882,
+              1427542.8839027882,
+              1427542.8839027882
+            ],
+            "water_volume": [
+              0.7105427357602112,
+              0.7105427357602112,
+              0.7105427357602112
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": true,
+            "native_diagnostic_plus_surface": true,
+            "reference_density_gravitational": true
+          }
+        }
+      ]
+    },
+    {
+      "seed": "zero",
+      "depth_m": 75,
+      "budgets": [
+        {
+          "region": "joined",
+          "before": {
+            "kinetic": [
+              114688000.00000001,
+              458752000.00000006,
+              1032192000.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              6786217082879950.0,
+              6650049134591918.0,
+              6513881186303960.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              6786217197567950.0,
+              6650049593343918.0,
+              6513882218495960.0
+            ],
+            "reference_density_gravitational": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "reference_below_zero": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "water_volume": [
+              6400000000000.0,
+              6400000000000.0,
+              6400000000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              113860135.94790922,
+              455440543.7916369,
+              1024741223.5311831
+            ],
+            "native_dynamic_enthalpy": [
+              8303670434028028.0,
+              8167978967674134.0,
+              8032287501320316.0
+            ],
+            "linear_surface_potential": [
+              275637073170731.6,
+              275637073170731.6,
+              275637073170731.6
+            ],
+            "native_diagnostic_plus_surface": [
+              8579307621058896.0,
+              8443616496285409.0,
+              8307925599232271.0
+            ],
+            "reference_density_gravitational": [
+              -1.286918868292683e+19,
+              -1.286918868292683e+19,
+              -1.286918868292683e+19
+            ],
+            "reference_below_zero": [
+              -1.286946432e+19,
+              -1.286946432e+19,
+              -1.286946432e+19
+            ],
+            "water_volume": [
+              6400000000000.0,
+              6400000000000.0,
+              6400000000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              -827864.0520907886,
+              -3311456.2083631544,
+              -7450776.468817094
+            ],
+            "native_dynamic_enthalpy": [
+              1517453351148078.0,
+              1517929833082216.0,
+              1518406315016356.2
+            ],
+            "linear_surface_potential": [
+              275637073170731.6,
+              275637073170731.6,
+              275637073170731.6
+            ],
+            "native_diagnostic_plus_surface": [
+              1793090423490945.5,
+              1793566902941491.2,
+              1794043380736311.5
+            ],
+            "reference_density_gravitational": [
+              -1.1025482926829268e+16,
+              -1.1025482926829268e+16,
+              -1.1025482926829268e+16
+            ],
+            "reference_below_zero": [
+              -1.130112e+16,
+              -1.130112e+16,
+              -1.130112e+16
+            ],
+            "water_volume": [
+              5.7220458984375e-06,
+              5.7220458984375e-06,
+              5.7220458984375e-06
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              2.537394038747523e-05,
+              0.00010149576121683401,
+              0.00022836546259909866
+            ],
+            "native_dynamic_enthalpy": [
+              1675.314056027497,
+              1645.1315978678385,
+              1614.949139708197
+            ],
+            "linear_surface_potential": [
+              30.601862507443634,
+              30.601862507443634,
+              30.601862507443634
+            ],
+            "native_diagnostic_plus_surface": [
+              1705.9159439088808,
+              1675.7335618710433,
+              1645.5512305811028
+            ],
+            "reference_density_gravitational": [
+              2856309.842305874,
+              2856309.842305874,
+              2856309.842305874
+            ],
+            "reference_below_zero": [
+              2856340.4441683814,
+              2856340.4441683814,
+              2856340.4441683814
+            ],
+            "water_volume": [
+              1.4210854715203114,
+              1.4210854715203114,
+              1.4210854715203114
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": false,
+            "native_diagnostic_plus_surface": false,
+            "reference_density_gravitational": false
+          }
+        },
+        {
+          "region": "remote",
+          "before": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              702538098278375.4,
+              634454743449558.9,
+              566371801497580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3200000000000.0,
+              3200000000000.0,
+              3200000000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              702538098278375.4,
+              634454743449558.9,
+              566371801497580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3200000000000.0,
+              3200000000000.0,
+              3200000000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_dynamic_enthalpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_density_gravitational": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_below_zero": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "water_volume": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              4.583853308037789e-05,
+              0.00018335413198844466,
+              0.0004125467968352226
+            ],
+            "native_dynamic_enthalpy": [
+              155.9947486384718,
+              140.8770694979376,
+              125.75939035741182
+            ],
+            "linear_surface_potential": [
+              1.1102230246251565e-13,
+              1.1102230246251565e-13,
+              1.1102230246251565e-13
+            ],
+            "native_diagnostic_plus_surface": [
+              155.99479447700477,
+              140.8772528520695,
+              125.75980290420854
+            ],
+            "reference_density_gravitational": [
+              1427542.8839027882,
+              1427542.8839027882,
+              1427542.8839027882
+            ],
+            "reference_below_zero": [
+              1427542.8839027882,
+              1427542.8839027882,
+              1427542.8839027882
+            ],
+            "water_volume": [
+              0.7105427357602112,
+              0.7105427357602112,
+              0.7105427357602112
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": true,
+            "native_diagnostic_plus_surface": true,
+            "reference_density_gravitational": true
+          }
+        }
+      ]
+    },
+    {
+      "seed": "history",
+      "depth_m": 0,
+      "budgets": [
+        {
+          "region": "joined",
+          "before": {
+            "kinetic": [
+              114688000.00000001,
+              458752000.00000006,
+              1032192000.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              6786217082879950.0,
+              6650049134591918.0,
+              6513881186303960.0
+            ],
+            "linear_surface_potential": [
+              3214540800000.0005,
+              803635200000.0001,
+              12858163200000.002
+            ],
+            "native_diagnostic_plus_surface": [
+              6789431738367950.0,
+              6650853228543918.0,
+              6526740381695960.0
+            ],
+            "reference_density_gravitational": [
+              -1.28581599854592e+19,
+              -1.28581623963648e+19,
+              -1.28581503418368e+19
+            ],
+            "reference_below_zero": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "water_volume": [
+              6403200000000.0,
+              6398400000000.0,
+              6406400000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              114688000.00000001,
+              458752000.00000006,
+              1032192000.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              6786217082879950.0,
+              6650049134591918.0,
+              6513881186303960.0
+            ],
+            "linear_surface_potential": [
+              3214540800000.0005,
+              803635200000.0001,
+              12858163200000.002
+            ],
+            "native_diagnostic_plus_surface": [
+              6789431738367950.0,
+              6650853228543918.0,
+              6526740381695960.0
+            ],
+            "reference_density_gravitational": [
+              -1.28581599854592e+19,
+              -1.28581623963648e+19,
+              -1.28581503418368e+19
+            ],
+            "reference_below_zero": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "water_volume": [
+              6403200000000.0,
+              6398400000000.0,
+              6406400000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_dynamic_enthalpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_density_gravitational": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_below_zero": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "water_volume": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              2.5465851760664297e-05,
+              0.00010186340670959028,
+              0.00022919266495780027
+            ],
+            "native_dynamic_enthalpy": [
+              1506.8428911035771,
+              1476.607532822509,
+              1446.372174541457
+            ],
+            "linear_surface_potential": [
+              0.7137714419515052,
+              0.17844286048795957,
+              2.855085767805688
+            ],
+            "native_diagnostic_plus_surface": [
+              1507.5566880113802,
+              1476.7860775464035,
+              1449.2274895019275
+            ],
+            "reference_density_gravitational": [
+              2855085.0540341344,
+              2855085.589362716,
+              2855082.9127198085
+            ],
+            "reference_below_zero": [
+              2855085.7678055763,
+              2855085.7678055763,
+              2855085.7678055763
+            ],
+            "water_volume": [
+              1.4217960142560715,
+              1.4207302001524313,
+              1.4225065569918316
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": true,
+            "native_diagnostic_plus_surface": true,
+            "reference_density_gravitational": true
+          }
+        },
+        {
+          "region": "remote",
+          "before": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              1607270400000.0002,
+              401817600000.00006,
+              6429081600000.001
+            ],
+            "native_diagnostic_plus_surface": [
+              704145368678375.4,
+              634856561049558.9,
+              572800883097580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290799927296e+18,
+              -6.4290811981824e+18,
+              -6.4290751709184e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3201600000000.0,
+              3199200000000.0,
+              3203200000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              1607270400000.0002,
+              401817600000.00006,
+              6429081600000.001
+            ],
+            "native_diagnostic_plus_surface": [
+              704145368678375.4,
+              634856561049558.9,
+              572800883097580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290799927296e+18,
+              -6.4290811981824e+18,
+              -6.4290751709184e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3201600000000.0,
+              3199200000000.0,
+              3203200000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_dynamic_enthalpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_density_gravitational": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_below_zero": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "water_volume": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              4.583853308037789e-05,
+              0.00018335413198844466,
+              0.0004125467968352226
+            ],
+            "native_dynamic_enthalpy": [
+              155.9947486384718,
+              140.8770694979376,
+              125.75939035741182
+            ],
+            "linear_surface_potential": [
+              0.3568857209758081,
+              0.0892214302440353,
+              1.4275428839028994
+            ],
+            "native_diagnostic_plus_surface": [
+              156.35168019798047,
+              140.9664742823134,
+              127.18734578811133
+            ],
+            "reference_density_gravitational": [
+              1427542.5270170672,
+              1427542.794681358,
+              1427541.4563599043
+            ],
+            "reference_below_zero": [
+              1427542.8839027882,
+              1427542.8839027882,
+              1427542.8839027882
+            ],
+            "water_volume": [
+              0.7108980071280913,
+              0.7103651000762712,
+              0.7112532784959713
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": true,
+            "native_diagnostic_plus_surface": true,
+            "reference_density_gravitational": true
+          }
+        }
+      ]
+    },
+    {
+      "seed": "history",
+      "depth_m": 75,
+      "budgets": [
+        {
+          "region": "joined",
+          "before": {
+            "kinetic": [
+              114688000.00000001,
+              458752000.00000006,
+              1032192000.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              6786217082879950.0,
+              6650049134591918.0,
+              6513881186303960.0
+            ],
+            "linear_surface_potential": [
+              3214540800000.0005,
+              803635200000.0001,
+              12858163200000.002
+            ],
+            "native_diagnostic_plus_surface": [
+              6789431738367950.0,
+              6650853228543918.0,
+              6526740381695960.0
+            ],
+            "reference_density_gravitational": [
+              -1.28581599854592e+19,
+              -1.28581623963648e+19,
+              -1.28581503418368e+19
+            ],
+            "reference_below_zero": [
+              -1.28581632e+19,
+              -1.28581632e+19,
+              -1.28581632e+19
+            ],
+            "water_volume": [
+              6403200000000.0,
+              6398400000000.0,
+              6406400000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              113860135.94790922,
+              455440543.7916369,
+              1024741223.5311831
+            ],
+            "native_dynamic_enthalpy": [
+              8303670434028028.0,
+              8167978967674134.0,
+              8032287501320316.0
+            ],
+            "linear_surface_potential": [
+              219970634926829.28,
+              305822395317073.2,
+              170576471414634.16
+            ],
+            "native_diagnostic_plus_surface": [
+              8523641182814994.0,
+              8473801818431751.0,
+              8202864997476174.0
+            ],
+            "reference_density_gravitational": [
+              -1.2869244349365074e+19,
+              -1.2869158497604684e+19,
+              -1.2869293743528585e+19
+            ],
+            "reference_below_zero": [
+              -1.286946432e+19,
+              -1.286946432e+19,
+              -1.286946432e+19
+            ],
+            "water_volume": [
+              6403200000000.0,
+              6398400000000.0,
+              6406400000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              -827864.0520907886,
+              -3311456.2083631544,
+              -7450776.468817094
+            ],
+            "native_dynamic_enthalpy": [
+              1517453351148078.0,
+              1517929833082216.0,
+              1518406315016356.2
+            ],
+            "linear_surface_potential": [
+              216756094126829.28,
+              305018760117073.2,
+              157718308214634.16
+            ],
+            "native_diagnostic_plus_surface": [
+              1734209444447043.2,
+              1822948589887832.8,
+              1676124615780214.0
+            ],
+            "reference_density_gravitational": [
+              -1.1084363905873172e+16,
+              -1.0996101239882928e+16,
+              -1.1143401691785366e+16
+            ],
+            "reference_below_zero": [
+              -1.130112e+16,
+              -1.130112e+16,
+              -1.130112e+16
+            ],
+            "water_volume": [
+              -9.5367431640625e-07,
+              0.0,
+              -9.5367431640625e-07
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              2.537394038747523e-05,
+              0.00010149576121683401,
+              0.00022836546259909866
+            ],
+            "native_dynamic_enthalpy": [
+              1675.314056027497,
+              1645.1315978678385,
+              1614.949139708197
+            ],
+            "linear_surface_potential": [
+              24.778532084693857,
+              34.042327902947164,
+              20.36533548628707
+            ],
+            "native_diagnostic_plus_surface": [
+              1700.092613486131,
+              1679.1740272665468,
+              1635.3147035599463
+            ],
+            "reference_density_gravitational": [
+              2856315.665636297,
+              2856306.4018404786,
+              2856320.078832895
+            ],
+            "reference_below_zero": [
+              2856340.4441683814,
+              2856340.4441683814,
+              2856340.4441683814
+            ],
+            "water_volume": [
+              1.4217960142560715,
+              1.4207302001524313,
+              1.4225065569918316
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": false,
+            "native_diagnostic_plus_surface": false,
+            "reference_density_gravitational": false
+          }
+        },
+        {
+          "region": "remote",
+          "before": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              1607270400000.0002,
+              401817600000.00006,
+              6429081600000.001
+            ],
+            "native_diagnostic_plus_surface": [
+              704145368678375.4,
+              634856561049558.9,
+              572800883097580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290799927296e+18,
+              -6.4290811981824e+18,
+              -6.4290751709184e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3201600000000.0,
+              3199200000000.0,
+              3203200000000.0
+            ]
+          },
+          "after": {
+            "kinetic": [
+              206438400.00000003,
+              825753600.0000001,
+              1857945600.0000002
+            ],
+            "native_dynamic_enthalpy": [
+              702537891839975.4,
+              634453917695958.9,
+              566369943551980.1
+            ],
+            "linear_surface_potential": [
+              1607270400000.0002,
+              401817600000.00006,
+              6429081600000.001
+            ],
+            "native_diagnostic_plus_surface": [
+              704145368678375.4,
+              634856561049558.9,
+              572800883097580.1
+            ],
+            "reference_density_gravitational": [
+              -6.4290799927296e+18,
+              -6.4290811981824e+18,
+              -6.4290751709184e+18
+            ],
+            "reference_below_zero": [
+              -6.4290816e+18,
+              -6.4290816e+18,
+              -6.4290816e+18
+            ],
+            "water_volume": [
+              3201600000000.0,
+              3199200000000.0,
+              3203200000000.0
+            ]
+          },
+          "change": {
+            "kinetic": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_dynamic_enthalpy": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "linear_surface_potential": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "native_diagnostic_plus_surface": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_density_gravitational": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "reference_below_zero": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "water_volume": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "roundoff_bounds": {
+            "kinetic": [
+              4.583853308037789e-05,
+              0.00018335413198844466,
+              0.0004125467968352226
+            ],
+            "native_dynamic_enthalpy": [
+              155.9947486384718,
+              140.8770694979376,
+              125.75939035741182
+            ],
+            "linear_surface_potential": [
+              0.3568857209758081,
+              0.0892214302440353,
+              1.4275428839028994
+            ],
+            "native_diagnostic_plus_surface": [
+              156.35168019798047,
+              140.9664742823134,
+              127.18734578811133
+            ],
+            "reference_density_gravitational": [
+              1427542.5270170672,
+              1427542.794681358,
+              1427541.4563599043
+            ],
+            "reference_below_zero": [
+              1427542.8839027882,
+              1427542.8839027882,
+              1427542.8839027882
+            ],
+            "water_volume": [
+              0.7108980071280913,
+              0.7103651000762712,
+              0.7112532784959713
+            ]
+          },
+          "unforced_energy_closed": {
+            "kinetic": true,
+            "native_diagnostic_plus_surface": true,
+            "reference_density_gravitational": true
+          }
+        }
+      ]
+    }
+  ],
+  "units": {
+    "water_volume": "m3",
+    "all_other_terms": "J"
+  },
+  "constants": {
+    "gravity": 9.81,
+    "reference_density": 1024.0,
+    "betaT": 0.000167,
+    "betaS": 0.00078,
+    "T0": 9.850000000000023,
+    "S0": 35.0
+  },
+  "unforced_energy_admissible": false,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-event-v1-cpu/result.json",
+    "sha256": "8c2fa24ba25df5d0e517e8f161b6e8d036982ae2951ad786dc79eaa47ca2347d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-event-energy-v1-specification.json",
+    "sha256": "e3bafab8c023269b987ba95877bbb794530808c12047066e766f64f66db8f18c"
+  },
+  "scope": "Separate native KE+dynamic-enthalpy+linear-surface diagnostic and exact reference-density gravitational contribution. Their values are not interchangeable. No total variable-density physical potential, sediment energy, heat, dissipation closure or measured excavation work is claimed. A zero-source, zero-work event fails these nonzero-change tests; assigning work equal to a residual would be accounting, not independent physical validation.",
+  "seconds": 0.06737068298389204
+}

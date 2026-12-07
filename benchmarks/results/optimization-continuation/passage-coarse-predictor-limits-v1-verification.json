@@ -1,0 +1,39 @@
+{
+  "status": "independently_verified_coarse_predictor_limits",
+  "clocks_verified": 192,
+  "defined_steps": 164,
+  "simultaneous_passing_steps": 92,
+  "original_coupled_gate_changed": false,
+  "archived_pair_bound": {
+    "full_history": {
+      "unresolved_error_projection": 1.027669916666317,
+      "coarse_state_error_projection": -0.02766991666631712,
+      "unresolved_relative_to_fine": 1.005923604462012,
+      "coarse_state_relative_to_fine": 0.02787378770187508,
+      "quadratic_mode_relative_to_fine": 0.06718786084513655,
+      "same_coarse_state_worst_case_lower_bound_relative_to_fine": 0.9404682089144001
+    },
+    "endpoint": {
+      "unresolved_error_projection": 1.0357889988098148,
+      "coarse_state_error_projection": -0.03578899880981473,
+      "unresolved_relative_to_fine": 1.0156192942541233,
+      "coarse_state_relative_to_fine": 0.03510597664652633,
+      "quadratic_mode_relative_to_fine": 0.08239616832683831,
+      "same_coarse_state_worst_case_lower_bound_relative_to_fine": 0.9334821456564196
+    }
+  },
+  "guarded_seconds": 20.672725256998092,
+  "seconds": 0.2361133820086252,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "sources": {
+    "passage-coarse-prolongation-v1-specification.json": "f43592dc88caacf5b67efaf0e02eb56719aea998f633bbdeda635ed1e506b281",
+    "passage-coarse-lift-attribution-v1-specification.json": "e0754f39ecb944d02596a8e8cabf36323fad5d27b5c0080e73c543118a7e95c7",
+    "passage-coarse-prolongation-v1-decision.json": "d61b7a59c28710c8fb81b667a579a6d4b96783395931e6fa888a864c7bd0a102",
+    "passage-coarse-lift-attribution-v1-decision.json": "fce180bf439103c5d7d7f06e6b39f11569f4d30a3ae2a00e11c84f570f56746e",
+    "passage-coarse-prolongation-v1-predictor-guard.json": "5e81ca27c2c517f964f7469519a63679ccffc4217ee690c4342025a873175929",
+    "passage-coarse-prolongation-v1-scorer-guard.json": "06204805ef019c7f72a147f5d444c7384014bdc660bdd1acc73b74abb5d7d046",
+    "passage-coarse-lift-attribution-v1-guard.json": "fbcc449c8c3039e22be73d2907cc1c479191e9167a85529c02dd13df1d016f4e"
+  },
+  "verifier_sha256": "bf56867257f4a484c73ba4adda6088d1c35fd539c23e0c84a760235c02134a23"
+}

@@ -1,0 +1,37 @@
+{
+  "commitment": "D4 / M1",
+  "question": "Does the existing optional TKE policy suppress the diagnosed interior diffusivity activation during coupled execution, and how much diffusivity changes outside the focal column?",
+  "anchor": "published-geometry-anchor-v1-decision.json",
+  "anchor_sha256": "9e163675529cf4582a511aa4e8eeec39d75442e3220d6c556a36c9c7c1ca569f",
+  "prior": "published-inverse-optional-column-v1-decision.json",
+  "prior_sha256": "631254500e8a1fc85576ca5a4019aadb94a48cfc38ab2ad10b04ffcdd990074a",
+  "closure": "published-inverse-vertical-closure-v1-decision.json",
+  "closure_sha256": "dcbd9994a26788cf77171348e2a68b36656fb7021d0dac4fb209e33c196a9c1d",
+  "producer_sha256": "4f00cc8720fcb81e64fd1467de668eef12b817c72716dfa6e7ec5cbceb32f33f",
+  "path": "1e-05",
+  "anchor_day": 10,
+  "common_day": 16,
+  "end_day": 18,
+  "material_activation_excess_fraction": 0.01,
+  "method": "Reproduce all 137 original model hashes at day 10. Run six standard steps, then fork the identical carry for days 17 and 18. Prepare the second integrator on the same simulation with enable_tke_positive_diffusion enabled. Run each prepared integrator with its matching live settings so both pass the public configuration guard with the same carry tree. Require both trajectories to complete and the standard focal TKE, diffusivity, mixing tendency, temperature and day-17 allocated work to reproduce the archived arrays exactly. Save fields for independent comparison of occupied negative TKE, redistributed work, vertical temperature tendencies and diffusivity relative to the background profile. Count interfaces with diffusivity more than one percent above background on both branches, keeping the top boundary and dry tracer pairs out of that comparison.",
+  "decision": "Treat focal suppression as coupled evidence only if the optional day-18 value returns to the reconstructed background. Compare its size with the largest outside-column change, count activation gains and losses and report day-17 work totals. If changes spread substantially beyond the column, do not commission a longer run as a localized remedy. An isolated suppression result would admit consideration of a separately specified longer paired experiment, within the original gates. This diagnostic adds no product, convergence or adoption gate.",
+  "budget": {
+    "timeout_seconds": 175,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 10,
+    "native_products": 0
+  },
+  "prior_attempt": {
+    "published-inverse-coupled-tke-v1-guard.json": "c09cccda1231c9ac1cc5c0b6fe4d24b04cf7e305693e0c2be97db6b3182d4b8e",
+    "published-inverse-coupled-tke-v1-guard.log": "931967890b824e256911d586ab118ea09024e8fed72fc8bdd34cb7584eac3b43",
+    "published-inverse-coupled-tke-v1/result.json": "b6e37a44000a5be20273caea6408ccc30f8cd3fa5b6ba0c850593a14b7bdc9d6",
+    "published-inverse-coupled-tke-v1-specification.json": "a5bbd25b9fff77e3c350e859aa7f2e6c1a7b862f584447f55ef466abe50d1f78",
+    "published-inverse-coupled-tke-v2-guard.json": "a33258193fe467d77612a14df6ea9b72e0ad823b7a1db93d1284a3fe2a299bb3",
+    "published-inverse-coupled-tke-v2-guard.log": "92b7fe46884823f238d39946f3a9b3e031cadd74478a7675d3039e2967343fe1",
+    "published-inverse-coupled-tke-v2/result.json": "0ce777cb5e8370b5f9084078cce26e36f95e71b50dbdd70812909e67fc9bd5db",
+    "published-inverse-coupled-tke-v2-specification.json": "d6b26323f8b8de87c729acc81a43fc48bd4c2afc1bc27227189b738937352a05"
+  }
+}

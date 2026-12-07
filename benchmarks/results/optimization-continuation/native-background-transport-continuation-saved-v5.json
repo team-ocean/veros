@@ -1,0 +1,186 @@
+{
+  "status": "verified",
+  "checks": 92,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "columns": [
+    {
+      "i": 2,
+      "j": 2,
+      "actual_root_residual": 2.0992618158128972e-16,
+      "root_trial_residual": 1.0309740730345162e-06,
+      "original_physical_bank_relative_error": 1.413136934910674e-16,
+      "friction_source_endpoint_error": 1.5050081406814408e-17,
+      "native_stage_endpoint_error": 1.5124620306172787e-17,
+      "periodic_source_endpoint_error": 4.7740233803921645e-14,
+      "tracer_target_shift": 3.2678382192959966e-07,
+      "native_source_target_shift": 6.365685664858807e-19,
+      "original_physical_bank_specific_error": 1.1743476538970433e-17,
+      "native_source_bank_specific_error": 1.1824791701906846e-17,
+      "cap": 0.39842962962369494
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "actual_root_residual": 2.0992618158128972e-16,
+      "root_trial_residual": 1.0309740730345162e-06,
+      "original_physical_bank_relative_error": 1.413136934910674e-16,
+      "friction_source_endpoint_error": 1.5050081406814408e-17,
+      "native_stage_endpoint_error": 1.5124620306172787e-17,
+      "periodic_source_endpoint_error": 4.7740233803921645e-14,
+      "tracer_target_shift": 3.2678382192959966e-07,
+      "native_source_target_shift": 6.365685664858807e-19,
+      "original_physical_bank_specific_error": 1.1743476538970433e-17,
+      "native_source_bank_specific_error": 1.1824791701906846e-17,
+      "cap": 0.39842962962369494
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "actual_root_residual": 5.779716705324926e-17,
+      "root_trial_residual": 1.0336381529937982e-06,
+      "original_physical_bank_relative_error": 2.2310575988570717e-17,
+      "friction_source_endpoint_error": 1.2298788692212393e-16,
+      "native_stage_endpoint_error": 1.2298523994416376e-16,
+      "periodic_source_endpoint_error": 4.779057466604286e-14,
+      "tracer_target_shift": 1.576179175117546e-06,
+      "native_source_target_shift": 7.343349934501248e-19,
+      "original_physical_bank_specific_error": 8.862505727121744e-18,
+      "native_source_bank_specific_error": 8.781190564185332e-18,
+      "cap": 0.8720232331301916
+    },
+    {
+      "i": 3,
+      "j": 3,
+      "actual_root_residual": 5.779716705324926e-17,
+      "root_trial_residual": 1.0336381529937982e-06,
+      "original_physical_bank_relative_error": 2.2310575988570717e-17,
+      "friction_source_endpoint_error": 1.2298788692212393e-16,
+      "native_stage_endpoint_error": 1.2298523994416376e-16,
+      "periodic_source_endpoint_error": 4.779057466604286e-14,
+      "tracer_target_shift": 1.576179175117546e-06,
+      "native_source_target_shift": 7.343349934501248e-19,
+      "original_physical_bank_specific_error": 8.862505727121744e-18,
+      "native_source_bank_specific_error": 8.781190564185332e-18,
+      "cap": 0.8720232331301916
+    }
+  ],
+  "negative_background_indices": [
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      3,
+      2
+    ],
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      4,
+      3,
+      2
+    ]
+  ],
+  "minimum_full_background_energy": -5.990089807056113e-16,
+  "minimum_physical_background_energy": 0.0,
+  "minimum_physical_TKE": 1.5336907868764324e-05,
+  "global_energy_recovery_bound_J": 6950.037585039577,
+  "global_energy_after_resolved_work_J": 15.536270307215545,
+  "direct_face_stress_work_J": 5698353913289.096,
+  "face_to_W_source_error_J": -4.76837158203125e-07,
+  "free_surface_equation_error_m_s": 3.897141423662449e-19,
+  "free_surface_equation_bound_m_s": 1.7763564354067277e-17,
+  "surface_volume_rate_m3_s": 0.0,
+  "free_surface_PE_change_J": 9.449560203406778e-07,
+  "global_energy_including_surface_after_resolved_work_J": 15.536271252171566,
+  "unused_outer_W_halo_error_m_s": 6.323777791450739e-08,
+  "independent_tracer_advection_maximum_errors": {
+    "temp": 1.7294692247258703e-20,
+    "salt": 4.4510197259361363e-20
+  },
+  "endpoint_continuity_residual": 2.4649982254080225e-22,
+  "initial_continuity_residual": 2.558056044320238e-22,
+  "maximum_predictor_change": 1.7571649118176824e-05,
+  "tracer_inventory_checks": [
+    {
+      "tracer": "temp",
+      "advection_residual": -1.52587890625e-05,
+      "global_residual": -0.020141601730983894
+    },
+    {
+      "tracer": "salt",
+      "advection_residual": 0.0,
+      "global_residual": -0.011383056640625
+    }
+  ],
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tracer-predictor-v12-change.json",
+    "sha256": "7eb8c0d915fffbf87bff26bdd11c327d49c6a31dcfbb514346480f2f861527d7"
+  },
+  "stage_composition_admitted": false,
+  "gates": {
+    "original_root": true,
+    "original_physical_bank": true,
+    "original_spectral_friction_source": true,
+    "actual_source_spectral_replay": true,
+    "background_bank": true,
+    "tracer_mixing_PE": true,
+    "inactive_caps": true,
+    "mechanical_source_credit": true,
+    "positive_reservoirs": false,
+    "global_stage_energy": true,
+    "global_CN_kinetic_source": true,
+    "direct_face_to_W_source": true
+  },
+  "predictor_maximum_errors": {
+    "temp": 1.3166551182663966e-15,
+    "salt": 5.030698080332741e-16
+  },
+  "momentum_update_maximum_errors": {
+    "u": 3.426078865054194e-16,
+    "v": 0.0
+  },
+  "energy_J": {
+    "source_pre": 5698353913289.096,
+    "source_native": 5698353913289.096,
+    "source_periodic": 5698353913121.526,
+    "mix_PE": 1677929592366.443,
+    "adv_PE": 2597050.52975115,
+    "boundary": 471821760.0,
+    "work_reported": 1677457770598.5269,
+    "work_true": 1677457770598.527,
+    "heat": 6531409270612.5,
+    "delta_E": -2510504175053.1675,
+    "delta_B": -8952868.773354458,
+    "bank_defect": 0.009497485310107823
+  },
+  "extra_resolved_kinetic_work_J": -2596921.7491054963,
+  "friction_kinetic_change_J": -5698353913281.466,
+  "friction_stress_residual_J": 7.629545211791992,
+  "native_extra_TKE_source_J": 0.00045013427734375,
+  "mechanical_source_credit_bound_J": 0.6326443716996417,
+  "periodic_extra_TKE_source_J": -167.56950855255127,
+  "global_energy_residual_J": 144.3169159607496,
+  "decomposition_residual_J": 2.2702804103852392e-05,
+  "decision": "Stop continuation. Saved stage decomposition identifies mismatched source/stratification before any more products or trajectory.",
+  "scope": "Second successive V12resolved circulation stage; independent continuity/ABhistory/denseCN/stage moments and original physical/work/inventory gates. All actual work/rates use independently recovered pre/post-mixing stratification. Old incoming-tracer root trial retained as a counterfactual. No default/global claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v5.py",
+    "sha256": "175f5680af77797a983c1d0a40d34aabf6a7aa8d5d5377da27a1caa4b201e397"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-saved-v5-specification.json",
+    "sha256": "cdcf097516fa723d18dba5da3acf3182e7ea5392eb5e5a7958128e47496e1a45"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-v2-cpu/result.json",
+    "sha256": "2a9fc01d540a388289373d7b18a914de9c710697c5c49fd155612db957aa9f98"
+  },
+  "seconds": 0.07506211299914867
+}

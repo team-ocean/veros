@@ -1,0 +1,110 @@
+{
+  "status": "complete_three_interval_native_work_reverse_and_replay_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-prediction-decision-v1.json",
+    "sha256": "b9313eee9cfc989c1202480726d96eb2012f71d8bf73075e301a13a3993e21f9"
+  },
+  "question": "Can reverse differentiation recover the checked cumulative circulation response through the first energy limit with complete checkpoint replay?",
+  "saved_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-verification-v1-cpu/result.json",
+    "sha256": "c7a8557ea6f95a9789bafc67cb23a7c3d5dbe6252d59fcdc008981a2ed1440fb"
+  },
+  "reverse_phases": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-phase1-v1-cpu/result.json",
+      "sha256": "38aafa8e5226223ef709ba46840849fd097d43befffb247b74c7ba010f5bae13"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-phase2-v1-cpu/result.json",
+      "sha256": "12adcd47b335ea3c957b91bc7d76bc00f50b17e2eeb470affcafac8af2dbd1e8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-work-vjp-v2-cpu/result.json",
+      "sha256": "9348572aace34b4f631405367951ba1f9cceabab67c870fbaf956eba388ab151"
+    }
+  ],
+  "retained_precompute_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-work-vjp-v1-cpu/result.json",
+    "sha256": "7dab9e1f8a5e242976a358ea189a0c871ff80f9f1f7baf66d2f627dabe77dcd4"
+  },
+  "failure_correction": "Required snapshot-size bound was absent from v1specification. No native/AD call occurred. V2adds existing256MiBbound; same computation/default compiler and180s6000MiBguard. Original failure retained.",
+  "complete_floating_input_gradients": 164,
+  "complete_replayed_fields": 176,
+  "cumulative_reverse_derivative_J": 36489035.13839979,
+  "cumulative_forward_derivative_J": 36489035.138399914,
+  "transpose_absolute_error_J": 1.2908276403322816e-07,
+  "physical_cumulative_baseline_work_J": 5045165763111.168,
+  "exact_full_cotangent_transfer": true,
+  "scientific_decision": "The discrete three-interval physical mixing-work sensitivity can now be computed backward through the repaired active funding phase and the accepted ample prefix. Every input cotangent is finite, every checkpoint field replays exactly, and the cumulative circulation response agrees with forward differentiation and both original signed actual-work differences. The forward useful prediction remains scoped by the parent evidence.",
+  "limits": [
+    "Physical cumulative work is independently summed from accepted ordinary intervals. Linear auxiliary adjoint-objective values in the two ample-phase workers are not physical work.",
+    "Whole-window paired time and spatial accuracy remain open; earlier one-interval screens are retained in their own scope.",
+    "Only the original circulation direction has physical derivative accuracy checks. Full-gradient finiteness is not arbitrary-input derivative accuracy or branch-boundary continuity.",
+    "Normalized adaptive-error diagnostic accuracy is unsupported. No arbitrary empty-energy controls,cap-release,interval4,inference,long-term credibility or production adoption claim.",
+    "Original35cases,102protected hashes,plan/criteria,negative-store V17batch and all older failures are retained."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T19:27:03.708956+00:00",
+    "active_window_minutes": 8.212895416666667,
+    "decision_stages": 4,
+    "guarded_seconds": 267.2231109719869,
+    "new_native_reverse_requests": 3,
+    "forward_steps": 3,
+    "recomputed_steps": 3,
+    "reverse_steps": 3,
+    "new_reference_integrations": 0,
+    "maximum_sampled_process_tree_MiB": 3051.8984375,
+    "components": [
+      {
+        "stem": "native-active-background-work-vjp-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-work-vjp-v1-guard.json",
+          "sha256": "5adb92288bd30ecfccf2fad767686e9506714cf8e5b217ed81ff51622c9852ad"
+        }
+      },
+      {
+        "stem": "native-active-background-work-vjp-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-work-vjp-v2-guard.json",
+          "sha256": "067d8660b7c1d958d18ce0522193dd1b061cf0c52c49431181d805db9e701b56"
+        }
+      },
+      {
+        "stem": "native-cumulative-work-vjp-phase2-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-phase2-v1-guard.json",
+          "sha256": "8ac1168e55fcf1e0e292cd954c878db9249890195e754e11195bbd647fc61571"
+        }
+      },
+      {
+        "stem": "native-cumulative-work-vjp-phase1-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-phase1-v1-guard.json",
+          "sha256": "3ee1ca83dbe5877b3cbbbb4bca29119a3639554c879822b8109c75637c8a8ecc"
+        }
+      },
+      {
+        "stem": "native-cumulative-work-vjp-verification-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-verification-v1-guard.json",
+          "sha256": "ccaea8349ec280aee87f831bf415b94c3472545986109b291e8116b26b96c0da"
+        }
+      }
+    ]
+  },
+  "engineering": {
+    "new_commit_or_PR": false,
+    "assessment": "Discrete adjoint composition uses the existing checkpoint API and frozen phase policies. No production code change is needed for these results. The saved background roundoff patch still lacks a supported production selector owner/interface and regression contract.",
+    "pressure_PR": "https://github.com/team-ocean/veros/pull/887",
+    "recorded_CI": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-transport-ci-v1.json",
+      "sha256": "410cc6bf77b615f9007e0a40df641ce7618e6d4ced83fc9ffeef6b424bfeccff"
+    }
+  },
+  "next_action": "Before a whole-window time screen, establish independent funded-fraction precision for near-empty stores at the planned half-step resolution. The saved third endpoint has rounding-scale remaining background energy, so the current reference64fixed bisections over[0,1]cannot certify original500epsilonrelative bank accuracy for fractions around1e-15. Use saved physical CN inputs and half-step duration only; no new ocean interval, ODE integration or AD. Form an adaptive tight infeasible upper bracket from available bank divided by zero-background CN work capacity, retaining an explicit verified infeasible bracket and feasible zero lower bound; keep64relative bisections and original longdouble feasibility. Compare against independent high-precision scalar funding roots for saved ample, active and scaled near-empty banks at original criteria, and require previously accepted roots/work unchanged within original bounds. Budget30s1500MiB, at most12scalar cases, no tolerance/control/source change. Stop if bracketing or original accuracy fails; otherwise specify one coherent six-half-step baseline and original+.001point to the same2.63671875s horizon, with complete176field histories and independent audit each interval. Compare paired cumulative effect to the accepted coarse effect under the original frozen35.8576027387391Jnumerical budget; no retargeting to the larger new gradient, and no interval beyond the common horizon. Whole-window spatial accuracy remains separate.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102
+  }
+}

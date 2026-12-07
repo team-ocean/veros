@@ -1,0 +1,39 @@
+{
+  "question": "Does the prespecified distinct 2400 state enter the original validated free-length physical region at the actual native prevertical opening?",
+  "method": "Run one original zero-control native partial opening through forcing, momentum, pressure and prevertical thermodynamics. No vertical solve or time advance. Reconstruct the wet stratification at high precision from the measured temperature and salinity.",
+  "criteria": "Original pressure residual, unchanged wet state and clocks, positive turbulence and stable 6.6N above 1e-11, free length above the original floor and below the smallest wet layer, uncapped viscosity.",
+  "stop_rule": "Keep a negative result if the actual opening fails any unchanged mixing admission in either column. Use it to decide transfer before any signed run.",
+  "budget": {
+    "timeout_seconds": 130,
+    "process_memory_mib": 1700,
+    "reserve_mib": 1500,
+    "openings": 1,
+    "native_steps": 0,
+    "products": 0
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_withheld_native_opening_v1.py",
+    "sha256": "9a3bb3828c8841431d3e12ad38aab719869318473f98f0e2b1acb2bce9813b6d"
+  },
+  "rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-two-step-response-decision-v1.json",
+    "sha256": "5bf9278a2a09ce1a3cf65c3be03073182f3460bd2933dee26928dcb0456af70f"
+  },
+  "archived_screen": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-withheld-opening-screen-v1.json",
+    "sha256": "44f9052b432b6af7abcdde2103ccff4f8a8ea05e20e51820a17393201ace7bd8"
+  },
+  "branch_implementation": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-second-tangent-v1/prepared_pair.py",
+    "sha256": "a9d3fcb3013f194469a7b16049c4a68ece09ae069e6cc8872e303d2f03e013be"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-2400.npz",
+    "sha256": "5e7b223242979a539baec907a25668a06051315b7f087594f9fecb95a60deadb"
+  },
+  "withheld_step": 2400,
+  "reference_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/result.json",
+    "sha256": "93ba6302bdbfe3457f2e59bd496e4d516b09e65ae6e898fc7ec1fd98f0506c61"
+  }
+}

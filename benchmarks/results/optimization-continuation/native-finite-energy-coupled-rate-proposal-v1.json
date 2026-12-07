@@ -1,0 +1,60 @@
+{
+  "status": "frozen_proposal_not_executed",
+  "created_utc": "2026-10-31T00:55:35.284383+00:00",
+  "proposal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-rate-proposal-v1.md",
+    "sha256": "5205c883d317ebb1c649d4ce3c018b41163bdbbda936b5dbc8d4ef086b93440c"
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+      "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-verification-v1.json",
+      "sha256": "60116e2a41243fc1480db5c326fcead2aab1d27f9e5dac9fe5ebf6f36c6bcdeb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+      "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/result.json",
+      "sha256": "60688edac1014ddee7a5303282e8fbcb692ffc5876b53218104dc69de8fc5114"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+      "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+      "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-timescales-v1.json",
+      "sha256": "7f17b3450fd576a58f1f247e7fbbac89abb38d85f08141a51237ca91cf29181f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/limited-1-input.npz",
+      "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-cpu/limited-1-endpoint.npz",
+      "sha256": "8f853de0574263e138ac08ae5d7ebe2bbe7a0f2d999d9e548cef5b7b23b27d8c"
+    }
+  ],
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "saved_numerical_execution": false,
+  "first_stage": "Separately freeze a saved-only feasibility producer/specification/guard. Check actual local work and coupling, whole-domain contraction for a unique physical root, dimensional and zero-rate limits, and comparison with all four saved common-hour endpoints. No numerical stage is launched by this proposal.",
+  "budget": {
+    "saved_timeout_seconds": 60,
+    "saved_process_memory_mib": 768,
+    "reserve_mib": 1500
+  },
+  "native_phase_separately_gated": true,
+  "established_support_changed": false,
+  "original_hourly_failure_preserved": true,
+  "original_safety_discontinuity_preserved": true
+}

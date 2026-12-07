@@ -1,0 +1,33 @@
+{
+  "commitment": "D3 / M1",
+  "question": "Does the estimated day-17 recipient zero predict a held-out day-20 pressure jump in both old-momentum directions?",
+  "window": "published-anchor-pressure-window-v1-decision.json",
+  "window_sha256": "1b4f25adebd09746f2454ac436e2f35701f6cc6313b86df07ceaeb788106adfe",
+  "producer_sha256": "ab28dfbf7b497b05cdd341e220019019bb73da38d7e731bcfc284cdba150a86c",
+  "stage_day": 17,
+  "estimated_radius": {
+    "du": 0.0001227023106867124,
+    "dv": 3.877887270197058e-05
+  },
+  "pressure_jump_prediction": 1.5653234102700418e-06,
+  "jump_relative_tolerance": 0.01,
+  "holdouts": {
+    "du": {
+      "recipient_on": -0.00011043207961804115,
+      "recipient_off": -0.00013497254175538363
+    },
+    "dv": {
+      "recipient_on": -3.490098543177352e-05,
+      "recipient_off": -4.265675997216764e-05
+    }
+  },
+  "method": "Estimate the root for each momentum history from the baseline recipient margin and the existing positive 1e-4 sample, before evaluating any holdout. Use the existing negative du=3e-4 sample to predict a single pressure jump after subtraction of the cached local adjoint prediction. Run the fixed ordinary system at each holdout. Check the sign of the focal input TKE that enters day 17, the focal background/active diffusivity on day 18, and global tracked recipient/diffusivity changes. Use the saved baseline and local adjoint to predict the held-out pressure differences.",
+  "decision": "Verify the predicted sign and activation separately. On the active recipient side, require pressure remainder less than 1 percent of the predicted jump in magnitude. On the inactive side, require the signed pressure remainder to match the predicted jump within the same tolerance. A positive diagnostic establishes a quantified branch-conditioned pressure prediction on the held-out coordinates. No new centered derivative scale is admitted and the original failures are preserved.",
+  "budget": {
+    "timeout_seconds": 185,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "native_steps": 40,
+    "native_products": 0
+  }
+}

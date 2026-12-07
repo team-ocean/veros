@@ -1,0 +1,26 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_pair_audit_v1.py",
+    "sha256": "6669ed6a297231cefbb28732ab0d20b923a193c7eebbf983260d9123cd8e5425"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_mixed_pair_audit_v1.py",
+    "sha256": "9d2946e1db550cec051ba7d0031dd29c72fc879e1e130dc71cce4048fce0dc52"
+  },
+  "changes": [
+    {
+      "original": "check(np.all(initial_bg[:-1]==LD(trial['background_specific_energy'])) and initial_bg[-1]==0,'declared background bank')",
+      "variant": "check(np.array_equal(initial_bg,np.asarray(trial['background_pattern'],dtype=LD)) and initial_bg[-1]==0,'declared mixed background bank')"
+    },
+    {
+      "original": "            if trial['label'].startswith('limited'):\n                index=int(np.argmin(remaining_bg[:-1]));active.append(index);check(0<factor<1 and remaining_bg[index]<=crit['bank_relative_eps']*eps*initial_bg[index],'active limiting background interface')\n            else:check(factor==1 and np.all(remaining_bg[:-1]>0),'ample background branch')",
+      "variant": "            empty=np.flatnonzero(initial_bg[:-1]==0)\n            if len(empty):\n                check(len(empty)==1,'unique depleted background interface');index=int(empty[0]);active.append(index)\n                check(factor==0 and remaining_bg[index]==0 and np.all(background_work==0),'zero-work branch at unique depleted interface')\n            elif trial['label'].startswith('limited'):\n                index=int(np.argmin(remaining_bg[:-1]));active.append(index);check(0<factor<1 and remaining_bg[index]<=crit['bank_relative_eps']*eps*initial_bg[index],'active limiting background interface')\n            else:check(factor==1 and np.all(remaining_bg[:-1]>0),'ample background branch')"
+    },
+    {
+      "original": "check(imported_empty>0 and totals['physical_work_J']>0 and totals['background_work_J']>0,'concurrent funded mixing and empty-interface import')",
+      "variant": "check(imported_empty>0 and totals['physical_work_J']>0,'physical mixing and empty-interface import')\n    if np.any(np.asarray(trial['background_pattern'])[:-1]==0):check(totals['background_work_J']==0,'depleted-bank background work is zero')\n    else:check(totals['background_work_J']>0,'positive-funded background work')"
+    }
+  ],
+  "restored_source_identical": true,
+  "scope": "Only declared per-interface backgroundpattern and physically required zero-background-work branch are added. All physical/TKE/root/CN/source/inventory/energy checks and original numericcriteria remain byte-identical. Strictpositive control retains previous positivework requirement."
+}

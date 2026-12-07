@@ -1,0 +1,67 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_front_verification.py",
+    "sha256": "9cacd884c7bedf95e6c840d2e66d241a0a8e6ba7cad7ea00769d33ba923b5c86"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/result.json",
+    "sha256": "aaf0a69dc818aec1d7760adb19aea349caa3be5a0ea1321fe913553e7e57ff63"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu-guard.json",
+    "sha256": "c014de76c10ead7cdce724d8ca01431e6875e70bdd042ccccf7fdc33edace3e9"
+  },
+  "runs": [
+    {
+      "horizontal_refinement": 2,
+      "paired_exchange_sv": 0.12069787983745027,
+      "eastward_sv": 0.17247480452820257,
+      "westward_sv": 0.12069787983745027,
+      "maximum_cell_average_error_k": 7.24247051220317e-16,
+      "initial_inventory": [
+        97359750000000.0,
+        372050000000000.0
+      ],
+      "maximum_pressure_force_error_m_s2": 7.233859892898738e-20,
+      "initial_force_relative_l2_continuum_error": 0.039476620109128245,
+      "endpoint_inventory_relative_drift": [
+        5.9838202101647475e-15,
+        3.3135386795501987e-15
+      ],
+      "storage_balance_residual_sv": 1.2817743014984645e-15
+    },
+    {
+      "horizontal_refinement": 4,
+      "paired_exchange_sv": 0.15822581425214466,
+      "eastward_sv": 0.18446129091693908,
+      "westward_sv": 0.15822581425214466,
+      "maximum_cell_average_error_k": 7.24247051220317e-16,
+      "initial_inventory": [
+        97359750000000.0,
+        372050000000000.0
+      ],
+      "maximum_pressure_force_error_m_s2": 1.3445655420926954e-19,
+      "initial_force_relative_l2_continuum_error": 0.009460785790327716,
+      "endpoint_inventory_relative_drift": [
+        5.989241221027175e-15,
+        3.3448721223350297e-15
+      ],
+      "storage_balance_residual_sv": -1.477669305275861e-15
+    }
+  ],
+  "analytic_physical_inventory": [
+    97359750000000.0,
+    372050000000000.0
+  ],
+  "smooth_front_relative_errors": [
+    0.06498103926928436,
+    0.23717959418992668,
+    0.23717959418992668
+  ],
+  "smooth_front_ten_percent_screen": false,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "original_failures_retained": true,
+  "decision": "The independent reconstruction verifies only this explicitly revised physical initial field. Assess its measured horizontal sensitivity without promoting the original sharp-front criteria or claiming continuum transport. No optimization is admitted."
+}

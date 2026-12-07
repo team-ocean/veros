@@ -1,0 +1,158 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy_annual_scale_verification.py",
+    "sha256": "af3d650f2e1a25d912ac8df418eca8e9ed91371d37dc766c8182d369cde1aecf"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+      "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu-guard.json",
+      "sha256": "d10222281883c5460e6b0b0fb788a6282f05bceab8a5ea3bb0c7d202a5f6f9a8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+      "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+    }
+  ],
+  "numerical_inference_admission": false,
+  "original_finite_scale_gate_retained_failed": true,
+  "finite_prior_checks": [
+    {
+      "controls": [
+        -0.3,
+        -0.0,
+        -0.0
+      ],
+      "prediction_error_noise_RMS": 0.07260059567886633,
+      "achieved_noise_RMS": 0.22617723142695192
+    },
+    {
+      "controls": [
+        0.3,
+        0.0,
+        0.0
+      ],
+      "prediction_error_noise_RMS": 0.057232572676892676,
+      "achieved_noise_RMS": 0.30616705370006836
+    },
+    {
+      "controls": [
+        -0.0,
+        -0.3,
+        -0.0
+      ],
+      "prediction_error_noise_RMS": 0.09146552643200596,
+      "achieved_noise_RMS": 0.3667662981922395
+    },
+    {
+      "controls": [
+        0.0,
+        0.3,
+        0.0
+      ],
+      "prediction_error_noise_RMS": 0.22728655604723005,
+      "achieved_noise_RMS": 0.4869786024771843
+    },
+    {
+      "controls": [
+        -0.0,
+        -0.0,
+        -0.35
+      ],
+      "prediction_error_noise_RMS": 0.009113115968468685,
+      "achieved_noise_RMS": 0.16395192432278574
+    },
+    {
+      "controls": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "prediction_error_noise_RMS": 0.005078981779931866,
+      "achieved_noise_RMS": 0.16772206629620895
+    }
+  ],
+  "derivative_controls": [
+    {
+      "control": 0,
+      "numerical_admission": true,
+      "samples": [
+        {
+          "epsilon": 3e-05,
+          "groups_passed": 8,
+          "remainder": 6.66402333844591e-05,
+          "order": null
+        },
+        {
+          "epsilon": 1e-05,
+          "groups_passed": 8,
+          "remainder": 6.864892880374665e-05,
+          "order": -0.027031400108662795
+        },
+        {
+          "epsilon": 3e-06,
+          "groups_passed": 12,
+          "remainder": 3.442743363451036e-09,
+          "order": 8.223185879974805
+        },
+        {
+          "epsilon": 1e-06,
+          "groups_passed": 12,
+          "remainder": 3.870383287435708e-10,
+          "order": 1.989328005569631
+        }
+      ]
+    },
+    {
+      "control": 1,
+      "numerical_admission": false,
+      "samples": [
+        {
+          "epsilon": 3e-05,
+          "groups_passed": 8,
+          "remainder": 6.858112318010557e-05,
+          "order": null
+        },
+        {
+          "epsilon": 1e-05,
+          "groups_passed": 8,
+          "remainder": 2.6882922704557025e-05,
+          "order": 0.8524627777341466
+        },
+        {
+          "epsilon": 3e-06,
+          "groups_passed": 12,
+          "remainder": 1.2862996153199355e-09,
+          "order": 8.262210660830265
+        },
+        {
+          "epsilon": 1e-06,
+          "groups_passed": 12,
+          "remainder": 1.256855286003428e-09,
+          "order": 0.02107821366131506
+        }
+      ]
+    },
+    {
+      "control": 2,
+      "numerical_admission": false,
+      "samples": []
+    }
+  ],
+  "priors_noise_and_physics_unchanged": true,
+  "noisy_fit_performed": false,
+  "new_ocean_steps": 0,
+  "resource_budget": {
+    "timeout_seconds": 480,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1268.09375,
+    "seconds": 169.1096754820319
+  },
+  "seconds": 0.036210694001056254,
+  "scope": "Independent saved-array norm, Taylor-order and prior-scale reconstruction. Any numerical admission is limited to the tested complete three-column annual Jacobian with its recorded tiny derivative scales. Original finite-scale failures remain failed. Priors and observation errors retain their declared sizes, and noisy inference still requires fitted-point and independent nonlinear prediction checks."
+}

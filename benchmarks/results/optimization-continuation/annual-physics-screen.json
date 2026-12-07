@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_physics_screen.py",
+    "sha256": "2219b8f53c8e43a811a87795563ce7a7b1812f4eefdeceafe544e9420228ae83"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-annual-parity/result.json",
+    "sha256": "bd5fd6731b77591cf3750190e31cc9e3395f935dfd6ae32a4df51b3be911e57a"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-annual-parity/sources/449320a1dea7f0aec82139a32addcce259c8f86dbe81587e6abfd91ec776978b.zip",
+    "sha256": "0afb2a491d2cd4b68f3f6ab10f0a802f155588f9d46e6fdb156e5f557bf3b0e5"
+  },
+  "current_source_differences": [
+    "veros/adjustment.py",
+    "veros/ocean_response.py",
+    "veros/routines.py",
+    "veros/checkpointing.py",
+    "veros/integration.py",
+    "veros/remapping.py",
+    "veros/core/advection.py",
+    "veros/core/operators.py",
+    "veros/core/tke_energy.py",
+    "veros/core/external/solvers/petsc_jax.py",
+    "benchmarks/ad_demos/feasibility.py",
+    "benchmarks/ad_demos/finite_response.py",
+    "benchmarks/ad_demos/geometry_reference.py",
+    "benchmarks/ad_demos/geometry_setup.py",
+    "benchmarks/ad_demos/grid_reference.py",
+    "benchmarks/ad_demos/inverse.py",
+    "benchmarks/ad_demos/m1.py",
+    "benchmarks/ad_demos/m2.py",
+    "benchmarks/ad_demos/provenance.py",
+    "benchmarks/ad_demos/tracer_reference.py",
+    "benchmarks/ad_demos/triage.py",
+    "benchmarks/ad_demos/__main__.py",
+    "benchmarks/ad_demos/research.py",
+    "benchmarks/ad_demos/responses.py"
+  ],
+  "samples": [
+    {
+      "policy": "default",
+      "stage": "prepared",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-stock-forward-validation/prepared-initial.npz",
+        "sha256": "35bbed4e26836507139d432e1e73041d805d60f7f39e44449842e15ae564a81a"
+      },
+      "minimum_specific_energy": -0.0034665173273748457,
+      "maximum_specific_energy": 0.0007025492884542195,
+      "negative_volume_fraction": 0.439840911333141,
+      "positive_volume_integral": 2625061899240.082,
+      "negative_volume_integral": 19286416229385.277,
+      "deficit_to_positive_ratio": 7.3470329347161,
+      "signed_volume_mean": -1.3593641032393244e-05,
+      "nonnegative_energy_gate_passes": false
+    },
+    {
+      "policy": "default",
+      "stage": "annual_endpoint",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-annual-parity/default-year-one.npz",
+        "sha256": "9e90bf4f48ac989d76a9bdb8c3fc4cd8741bf6a7eb314667081dde3e4094459a"
+      },
+      "minimum_specific_energy": -0.005547385630248524,
+      "maximum_specific_energy": 0.0012442620859247043,
+      "negative_volume_fraction": 0.5402766335979993,
+      "positive_volume_integral": 2631778844034.653,
+      "negative_volume_integral": 51687895528764.25,
+      "deficit_to_positive_ratio": 19.639908439086028,
+      "signed_volume_mean": -4.002383164307866e-05,
+      "nonnegative_energy_gate_passes": false
+    },
+    {
+      "policy": "positive_diffusion",
+      "stage": "prepared",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-diffusion-annual-gpu/prepared-initial.npz",
+        "sha256": "82acea943d9f3c6cb100c1c2d86f2f63ad0aa9a3f8b1386355e191660334143f"
+      },
+      "minimum_specific_energy": -0.007943386684374804,
+      "maximum_specific_energy": 0.0007027477001776134,
+      "negative_volume_fraction": 0.4278522474215913,
+      "positive_volume_integral": 2599761388024.652,
+      "negative_volume_integral": 23043085340343.04,
+      "deficit_to_positive_ratio": 8.8635385718424,
+      "signed_volume_mean": -1.6679268792329985e-05,
+      "nonnegative_energy_gate_passes": false
+    },
+    {
+      "policy": "positive_diffusion",
+      "stage": "annual_endpoint",
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-annual-parity/positive_diffusion-year-one.npz",
+        "sha256": "27e3fff3fe34409edbf3c503cc10c4b91bf89204c6a8910cb336d399c3ae2f24"
+      },
+      "minimum_specific_energy": -0.011316689566226758,
+      "maximum_specific_energy": 0.0007402824294630558,
+      "negative_volume_fraction": 0.5334688703860289,
+      "positive_volume_integral": 2596297548315.784,
+      "negative_volume_integral": 60602473876119.54,
+      "deficit_to_positive_ratio": 23.341883104050346,
+      "signed_volume_mean": -4.7325993015779e-05,
+      "nonnegative_energy_gate_passes": false
+    }
+  ],
+  "new_ocean_steps": 0,
+  "decision": "Do not reuse these default or positive-diffusion annual states as a physically admissible turbulent-energy model for the noisy pilot. Use a separately specified prescribed-positive-mixing model, with fresh preparation and full annual numerical validation, or defer at its stopping gate.",
+  "scope": "Historical saved-state sign and W-volume accounting, verified against the archived annual parity sources. No claim of total energy closure, no clipping or replacement of a saved state, and no current-source trajectory reuse.",
+  "seconds": 0.2172706569544971
+}

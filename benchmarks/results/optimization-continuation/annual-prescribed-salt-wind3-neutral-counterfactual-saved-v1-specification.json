@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_neutral_counterfactual_saved_v1.py",
+    "sha256": "5b68e73b9ee328951ff5c4a7ff46e0a8a247b9a7117ce6be3fe2343994d87088"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/result.json",
+    "sha256": "99d4232d7af4bd21bf4a0e50e97a992c54e3958499897182e00db08c68303508"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-guard.json",
+    "sha256": "9b4e2c2289511836d8d3188992b011ff99998ed33cce709dbea441dd037f13ae"
+  },
+  "question": "Does an independent complete-column calculation verify that changing only K33 removes the localized even mixing increment?",
+  "criteria": "Reconstruct finite-volume explicit divergence and full wet-column matrix action for all10saved substeps, using128epsLDbackward error and positive diffusion row excess. Verify exact equality of actual versus fixed-K33 fluxes/RHS, exact original substep output, allselectedTDMAresiduals, and independent fixed-operator even-input identity with500epsLDinput bound. No admission-criterion changes.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "neutral_tracer_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Saved arrays from10substeps and30selectedcolumns only. Producer measured3.11s/911MiB including restores.60s/1500MiB permits independent full-column equations without core/model calls.",
+  "stop_rule": "Stop on any provenance, equation, support, source/variant mismatch, same-RHS, positivity, sampled linear or identity failure. Report causal scope only for the saved isopycnal substep, retaining annual Taylor and full-neutral/inference limits."
+}

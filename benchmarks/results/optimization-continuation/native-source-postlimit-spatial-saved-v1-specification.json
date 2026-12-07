@@ -1,0 +1,19 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_spatial_saved_v1.py",
+    "sha256": "86901bb541296c4d662cc41a2420fdc590b047c7a6c6562d08d569363c1dead2"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v2-cpu/result.json",
+    "sha256": "bf63abbe96b2a4383dfec88dc2cf85155c3049250d81c362d494aaa31c88377b"
+  },
+  "question": "Do saved arrays independently reconstruct the four-interval64to128physical response and original spatial-budget decision?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Saved verification only. Original .01Jpoint-work and35.857603Jeffect budget,16point uncertainty. Stop first source/physical/input/history/work/decision mismatch. No model rerun,criterion change or fifth interval. Three-grid order is not estimated from mismatched horizons."
+}

@@ -1,0 +1,21 @@
+{
+  "status": "terminal_precompute_failure",
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v1-guard.json",
+    "sha256": "b312fdc775a904bdb40371444e33061970a61f13157abdf85e20d31403b4a145"
+  },
+  "log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v1-guard.log",
+    "sha256": "7263220593127310d81094524636e2fcdd9432425902bada5da176aef131b9a6"
+  },
+  "last_saved_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-spatial-v1-cpu/result.json",
+    "sha256": "9c4720f799da1f99b6489501f0dd8962953566964e1d231ab0557ba9c671fe14"
+  },
+  "last_saved_running_report_is_not_live": true,
+  "cause": "Local status dictionary assigned to time shadows imported clock module. First check after this assignment fails while saving; final save also fails. Guard returncode1andstderrtrace are authoritative terminal state.",
+  "native_evaluations": 0,
+  "operator_evaluations": 0,
+  "independent_audits": 0,
+  "scope": "Two model preparations completed but no new native step or audit was requested. Original report/log/source/spec preserved; no numerical endpoint to rerun."
+}

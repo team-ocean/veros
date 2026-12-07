@@ -1,0 +1,4984 @@
+{
+  "status": "failed",
+  "demo": "perturbation_statistics",
+  "config": {
+    "setup": "adjusted_basin",
+    "physics": "fixed",
+    "mode": "study",
+    "steps": null,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 64,
+    "disk_checkpoints": 0,
+    "device": "cpu",
+    "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume"
+  },
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M .gitignore\n M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n M benchmarks/ad_demos/research_ocean.py\n M benchmarks/ad_demos/responses.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/tutorial/differentiation.rst\n M test/ad_matrix_test.py\n M test/checkpointing_test.py\n M veros/checkpointing.py\n M veros/core/diffusion.py\n M veros/core/friction.py\n M veros/core/geometry.py\n M veros/core/isoneutral/diffusion.py\n M veros/core/isoneutral/isoneutral.py\n M veros/core/thermodynamics.py\n M veros/integration.py\n M veros/settings.py\n M veros/setups/global_4deg/global_4deg.py\n?? benchmarks/ad_demos/adjusted_basin.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/feasibility.py\n?? benchmarks/ad_demos/finite_response.py\n?? benchmarks/ad_demos/grid_reference.py\n?? benchmarks/ad_demos/inverse.py\n?? benchmarks/ad_demos/m1.py\n?? benchmarks/ad_demos/m2.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/ad_demos/statistical_reference.py\n?? benchmarks/ad_demos/tracer_reference.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? test/ad_baseline_test.py\n?? test/ad_feasibility_test.py\n?? test/ad_finite_test.py\n?? test/ad_triage_test.py\n?? test/adjustment_test.py\n?? test/energy_projection_test.py\n?? test/friction_energy_test.py\n?? test/grid_reference_test.py\n?? test/neutral_policy_test.py\n?? test/ocean_adjustment_test.py\n?? test/optimization_progress_test.py\n?? test/partial_friction_test.py\n?? test/partial_neutral_test.py\n?? test/remapping_test.py\n?? test/statistical_reference_test.py\n?? test/statistical_response_test.py\n?? test/tracer_closure_test.py\n?? test/wet_geometry_test.py\n?? veros/adjustment.py\n?? veros/ocean_response.py\n?? veros/remapping.py\n?? veros/statistics.py\n?? veros/wet_geometry.py",
+    "source_sha256": {
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+      "benchmarks/ad_demos/finite_response.py": "f161435b51c82d27cad3b8f1275ed3b976220379978b94f619b16b8d49e5fa58",
+      "benchmarks/ad_demos/grid_reference.py": "28e1e0d71dfad89b2575a74b094e1bb5535d8cc67e7f250a30319734637e7734",
+      "benchmarks/ad_demos/inverse.py": "940d67c34134f510c4bd3a609985235b37d499247d1b2ad533761690408cec37",
+      "benchmarks/ad_demos/m1.py": "c0ca253c548561aec14a5a33a8802b62a5ffa8b99083df07c2096cf739b8d5e9",
+      "benchmarks/ad_demos/m2.py": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859",
+      "benchmarks/ad_demos/provenance.py": "903afc0a1e670dd41fad3f9773b79a947f1f6e4b4822dfa5ffcd4fb679d2a80b",
+      "benchmarks/ad_demos/statistical_reference.py": "b409af4ed87acf26f8d5621a1bb2e64083eba89c44b206dcedec6e1bde8dc83e",
+      "benchmarks/ad_demos/tracer_reference.py": "c548083a2b3d58148b32e9395c153f84fec4ef26f36152988ec3a954242203c7",
+      "benchmarks/ad_demos/triage.py": "83955f99258a8633a50bb666667336a5f31c24525283d5286fa7db31255e8475",
+      "veros/adjustment.py": "8fefc315b53c4f3c2a0a5a36400778cf47a023a4bfbaab73301dd02ad63fa1dd",
+      "veros/ocean_response.py": "398a9688e1f704ce74fba9091cbafe0811cefd7d853bff966e6df3ea28f7b35e",
+      "veros/remapping.py": "7815565973fffddbc54c9a22cc1e5e2310b7cd79ab541aecd77aedd55d8fbfe1",
+      "veros/statistics.py": "5af642a30254b2fd1b7a955fd39bca33f847367c1b76bf898dc5a21454f74b31",
+      "veros/wet_geometry.py": "6559e184021323e95d3189b269f1c33d38adefbf3e6a6e3fa3d9567cf92f1b15",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "5b8dfe91771dbaa7b9754845bf6d4a9fff7e742704bfa14570690433f1026b48",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "aca25d950961e5bea7bd0a27dc0c664ad800939400ebd064d75c52239f70033e",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "c4fd8594301856525387d3dadd60767917f0cdaaf2e2c93c2038757e61aa7990",
+      "benchmarks/ad_demos/research_ocean.py": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3",
+      "benchmarks/ad_demos/responses.py": "9eee32345e9df6e7e69cc8d32884b67be8aa44ee02aacded7805417793f8af03",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/backend.py": "9ac0a9be4ff53e005e34d4a030643dcca0faacb81aa19c6c6422e24c6b446d68",
+      "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/advection.py": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/diffusion.py": "db559408c67530b64227ed23e7247986408397480cd34af4d1d8453452ce16eb",
+      "veros/core/eke.py": "03c0661740b2854283e9f3c3a32c2b10ada50bb2ee2de2de572cabd5baecdbc7",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/friction.py": "65afa7cbc55c7ea4abb68882d81b0251ee686b950762abb9df06958013ac2c98",
+      "veros/core/geometry.py": "93604bfbd34417e6d4eaf37c10689495eeca35bf17adbf726585c9de612da2c8",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/operators.py": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/thermodynamics.py": "0a0b807270c50e976b220cf9d2e3123da85a7320d0923fc4c5ab1e756de7b561",
+      "veros/core/tke.py": "4bd74df44aacbc49f67b66f187550d22496121df747ad25ec5fdde58b47ef319",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/diagnostics/cfl_monitor.py": "34602d9e089074e1a6c4a2b86f1ef48b39cfde42141436f48df6f591dd7fd50c",
+      "veros/diagnostics/energy.py": "02ab85d92134af9b6f74b9e7e8d24a6e12683266c8038b4fa65e1fad3b595881",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/integration.py": "8935ca4617241111547be28d2d0f2799d266b3d63664b922f43e55b4de3f4b9b",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/pyom_compat.py": "43a7efb31a9ac2bdda94315e17014f38ef3a3458ab2b743a08203266d979057a",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/routines.py": "0902a625bf11d2921c155f82007fcf91b43ff38f83cc408ed66834a80dd13454",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/settings.py": "014f11942753335af35d401b819e55182c3f6b73c1c666f9798866b78aff9de0",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/sources/2d382c664b53b80bb8c23054b2e29bb4fe6f1840314dd913ddf95531eee22641.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cpu",
+      "JAX_COMPILATION_CACHE_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/jax-cpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {},
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "probe_source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics_perturbation_forward_resume.py",
+  "probe_source_sha256": "230fe43d5e61e89638ad238648686160dbc8701bb31deb08ed01863c770b7d62",
+  "parent_report": {
+    "path": "benchmarks/results/optimization-continuation/statistics-perturbation/result.json",
+    "sha256": "5bda0aa1faceba91db2c452865b27024c0a75faafbf5a1c13875d1cba6617886"
+  },
+  "physics_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "numerical_sources_match_parent": true,
+  "root_reuses": [
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/root-9b5d715542b38626-d4f614af25353eb5.npz",
+        "sha256": "891e649d4dffc76c0b48e5884a865c64bcc4101c790909aa918287043ec2ffba",
+        "metadata": {
+          "warm_start": true,
+          "residual": 8.844187882051102e-11,
+          "converged": true,
+          "stopping": "verified_saved_state",
+          "iterations": 0,
+          "residual_history": [
+            8.844187882051102e-11
+          ],
+          "newton_solves": [],
+          "spectral_radius": 0.006531354095190926,
+          "stability_residual": 8.177766938139584e-16,
+          "sensitivity_residual": 6.288666882129017e-11,
+          "sensitivity_info": 0,
+          "stability_solver": {
+            "requested_eigenpairs": 4,
+            "arnoldi_vectors": 120,
+            "max_iterations": 1000,
+            "stopping": "converged",
+            "operator_calls": 122,
+            "eigenvalues": [
+              [
+                0.006531354095190926,
+                0.0
+              ],
+              [
+                0.006308081856480609,
+                0.00029404035991561524
+              ],
+              [
+                0.006308081856480609,
+                -0.00029404035991561524
+              ],
+              [
+                0.006285004531800079,
+                0.0
+              ]
+            ]
+          }
+        }
+      },
+      "current_residual": 8.844187882051102e-11,
+      "same_inputs": true,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": true
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/root-d51f71fe06ac18d4-db76ac31be86d183.npz",
+        "sha256": "a7bee32fa6fad537e45ecf62fc816b9d869440aa68694cb14f8fb25c71137faf",
+        "metadata": {
+          "warm_start": true,
+          "residual": 3.294925443597663e-11,
+          "converged": true,
+          "stopping": "verified_saved_state",
+          "iterations": 0,
+          "residual_history": [
+            3.294925443597663e-11
+          ],
+          "newton_solves": []
+        }
+      },
+      "current_residual": 3.294925443597663e-11,
+      "same_inputs": true,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": false
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/root-817ee8c5fae1359f-32df2ee9101a2186.npz",
+        "sha256": "29253f6fb0133ed8d1fe632e12cfb33963ce565f60b1d2ee5e6393f7564b44e7",
+        "metadata": {
+          "warm_start": true,
+          "residual": 4.750200927050585e-11,
+          "converged": true,
+          "stopping": "verified_saved_state",
+          "iterations": 0,
+          "residual_history": [
+            4.750200927050585e-11
+          ],
+          "newton_solves": []
+        }
+      },
+      "current_residual": 4.750200927050585e-11,
+      "same_inputs": true,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": false
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-14efcdd6b7610863299da2929f1bf9e74b1476d86aff406746c6506c6e44c517.npz",
+        "sha256": "c8fed34d354e42903c4bb33a44c03ffdcaef09fe001d01b97d0a2466024eada2",
+        "metadata": {
+          "warm_start": true,
+          "residual": 3.709857421263507e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 1,
+          "residual_history": [
+            1.530312846398374e-05,
+            3.709857421263507e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 1.5397958996417125e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 3.709857421263507e-11,
+      "same_inputs": false,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": false
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b2c196f74a08003e1ce51d5980fa532fcf1c74aeaf256c16fb3b2f57d12e2493.npz",
+        "sha256": "baae99c8a5e463deae466c45b3d6a4bd395e869d1a4fcf091da68c976a1be90d",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.845693125586024e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 1,
+          "residual_history": [
+            7.645143625722994e-06,
+            2.845693125586024e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 1.542208645199729e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 4.082001403560298e-11,
+      "same_inputs": false,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": false
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-8f09119c0d6ce1dc181af9c1191f151634543c2495737f7d9b473dab6234de08.npz",
+        "sha256": "16de99afd4637b44da52fbf776881aba1b7ae8d875418d3cb744b9c0d52b9e8d",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.766986639812785e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 1,
+          "residual_history": [
+            3.82126233944291e-06,
+            2.766986639812785e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 1.5443762680631746e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 2.766986639812785e-11,
+      "same_inputs": false,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": false
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/root-9b5d715542b38626-d4f614af25353eb5.npz",
+        "sha256": "891e649d4dffc76c0b48e5884a865c64bcc4101c790909aa918287043ec2ffba",
+        "metadata": {
+          "warm_start": true,
+          "residual": 8.844187882051102e-11,
+          "converged": true,
+          "stopping": "verified_saved_state",
+          "iterations": 0,
+          "residual_history": [
+            8.844187882051102e-11
+          ],
+          "newton_solves": [],
+          "spectral_radius": 0.006531354095190926,
+          "stability_residual": 8.177766938139584e-16,
+          "sensitivity_residual": 6.288666882129017e-11,
+          "sensitivity_info": 0,
+          "stability_solver": {
+            "requested_eigenpairs": 4,
+            "arnoldi_vectors": 120,
+            "max_iterations": 1000,
+            "stopping": "converged",
+            "operator_calls": 122,
+            "eigenvalues": [
+              [
+                0.006531354095190926,
+                0.0
+              ],
+              [
+                0.006308081856480609,
+                0.00029404035991561524
+              ],
+              [
+                0.006308081856480609,
+                -0.00029404035991561524
+              ],
+              [
+                0.006285004531800079,
+                0.0
+              ]
+            ]
+          }
+        }
+      },
+      "current_residual": 8.844187882051102e-11,
+      "same_inputs": true,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": true
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/root-d51f71fe06ac18d4-db76ac31be86d183.npz",
+        "sha256": "a7bee32fa6fad537e45ecf62fc816b9d869440aa68694cb14f8fb25c71137faf",
+        "metadata": {
+          "warm_start": true,
+          "residual": 3.294925443597663e-11,
+          "converged": true,
+          "stopping": "verified_saved_state",
+          "iterations": 0,
+          "residual_history": [
+            3.294925443597663e-11
+          ],
+          "newton_solves": []
+        }
+      },
+      "current_residual": 3.294925443597663e-11,
+      "same_inputs": true,
+      "same_initial_coordinates": true,
+      "diagnostics_reused": false
+    }
+  ],
+  "warm_starts": [
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-8f09119c0d6ce1dc181af9c1191f151634543c2495737f7d9b473dab6234de08.npz",
+        "sha256": "16de99afd4637b44da52fbf776881aba1b7ae8d875418d3cb744b9c0d52b9e8d",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.766986639812785e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 1,
+          "residual_history": [
+            3.82126233944291e-06,
+            2.766986639812785e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 1.5443762680631746e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 1.910625826440082e-06,
+      "requested_controls": [
+        -0.13082172396170055,
+        0.0008120090787034568,
+        0.9909879904901343,
+        0.028771859259879858
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.06571977351308078,
+      "requested_controls": [
+        -0.5572482907168337,
+        0.013845719537282456,
+        -1.7049539126548325,
+        -0.04498173756122816
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.011692326372326534,
+      "requested_controls": [
+        -0.365134743330652,
+        0.009077176129307642,
+        -1.1172626900802543,
+        -0.0294896271866528
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.005042068575943789,
+      "requested_controls": [
+        -0.3137263876004002,
+        0.007940086322472532,
+        -0.9629701610502918,
+        -0.025790633223834406
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004577608956489204,
+      "requested_controls": [
+        -0.30957917765401,
+        0.007850958791936575,
+        -0.9505889757055415,
+        -0.02550058138302187
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004574576848317025,
+      "requested_controls": [
+        -0.3095576111838802,
+        0.00784957655179557,
+        -0.9505064043321572,
+        -0.02549611999109177
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004574576717830486,
+      "requested_controls": [
+        -0.30955761005322735,
+        0.007849576523125153,
+        -0.9505064008604519,
+        -0.025496119897967705
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/root-9b5d715542b38626-d4f614af25353eb5.npz",
+        "sha256": "891e649d4dffc76c0b48e5884a865c64bcc4101c790909aa918287043ec2ffba",
+        "metadata": {
+          "warm_start": true,
+          "residual": 8.844187882051102e-11,
+          "converged": true,
+          "stopping": "verified_saved_state",
+          "iterations": 0,
+          "residual_history": [
+            8.844187882051102e-11
+          ],
+          "newton_solves": [],
+          "spectral_radius": 0.006531354095190926,
+          "stability_residual": 8.177766938139584e-16,
+          "sensitivity_residual": 6.288666882129017e-11,
+          "sensitivity_info": 0,
+          "stability_solver": {
+            "requested_eigenpairs": 4,
+            "arnoldi_vectors": 120,
+            "max_iterations": 1000,
+            "stopping": "converged",
+            "operator_calls": 122,
+            "eigenvalues": [
+              [
+                0.006531354095190926,
+                0.0
+              ],
+              [
+                0.006308081856480609,
+                0.00029404035991561524
+              ],
+              [
+                0.006308081856480609,
+                -0.00029404035991561524
+              ],
+              [
+                0.006285004531800079,
+                0.0
+              ]
+            ]
+          }
+        }
+      },
+      "current_residual": 0.07908673198568295,
+      "requested_controls": [
+        0.18797424724662812,
+        0.521968295121427,
+        -0.45065989855338706,
+        -0.6993714585940329
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.05982137900275575,
+      "requested_controls": [
+        -0.34822496648520734,
+        0.2464021932279799,
+        -1.5232725225776091,
+        -0.35798623129900053
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.015093741727469023,
+      "requested_controls": [
+        -0.281955050385968,
+        0.11397925885859016,
+        -1.0681456621679428,
+        -0.17290757000249218
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.005338660266516207,
+      "requested_controls": [
+        -0.31645411949354313,
+        0.00827306052582559,
+        -0.9704937715042738,
+        -0.02812801037567053
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004581432008771397,
+      "requested_controls": [
+        -0.3099368583663097,
+        0.007430442912917904,
+        -0.9506285354330025,
+        -0.025211830033573582
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.00457484090810939,
+      "requested_controls": [
+        -0.30957149273843354,
+        0.007848397694404487,
+        -0.9505007023456535,
+        -0.025548904407452295
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.0045746133888012325,
+      "requested_controls": [
+        -0.3095637348808371,
+        0.007845795236054354,
+        -0.9505042670887037,
+        -0.025502510111785524
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004574613348754836,
+      "requested_controls": [
+        -0.30956373453534924,
+        0.007845795227298074,
+        -0.950504266027896,
+        -0.025502510083323517
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/root-9b5d715542b38626-d4f614af25353eb5.npz",
+        "sha256": "891e649d4dffc76c0b48e5884a865c64bcc4101c790909aa918287043ec2ffba",
+        "metadata": {
+          "warm_start": true,
+          "residual": 8.844187882051102e-11,
+          "converged": true,
+          "stopping": "verified_saved_state",
+          "iterations": 0,
+          "residual_history": [
+            8.844187882051102e-11
+          ],
+          "newton_solves": [],
+          "spectral_radius": 0.006531354095190926,
+          "stability_residual": 8.177766938139584e-16,
+          "sensitivity_residual": 6.288666882129017e-11,
+          "sensitivity_info": 0,
+          "stability_solver": {
+            "requested_eigenpairs": 4,
+            "arnoldi_vectors": 120,
+            "max_iterations": 1000,
+            "stopping": "converged",
+            "operator_calls": 122,
+            "eigenvalues": [
+              [
+                0.006531354095190926,
+                0.0
+              ],
+              [
+                0.006308081856480609,
+                0.00029404035991561524
+              ],
+              [
+                0.006308081856480609,
+                -0.00029404035991561524
+              ],
+              [
+                0.006285004531800079,
+                0.0
+              ]
+            ]
+          }
+        }
+      },
+      "current_residual": 0.011643356860393153,
+      "requested_controls": [
+        -0.8948965533438483,
+        0.43653247180131743,
+        0.007483821120755043,
+        0.0924313382882948
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.045134554531841786,
+      "requested_controls": [
+        -0.9967162358587116,
+        0.2687556928165279,
+        -1.4359408563328881,
+        0.015880041426116754
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.009793197760565753,
+      "requested_controls": [
+        -0.6073228106213712,
+        0.14677428309648158,
+        -0.9882760902989995,
+        0.002811871223412924
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.006108270720022249,
+      "requested_controls": [
+        -0.34512739352562205,
+        0.02039685332361468,
+        -0.9825293292026269,
+        -0.023864667886401306
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004610834118447135,
+      "requested_controls": [
+        -0.30593420952972467,
+        0.005741008165145352,
+        -0.9530566368253398,
+        -0.026051246807646714
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004576084517810428,
+      "requested_controls": [
+        -0.3099445321199411,
+        0.008061269659046355,
+        -0.950394826182821,
+        -0.025455524489093807
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004574588239042471,
+      "requested_controls": [
+        -0.3095580504715417,
+        0.007850932114466769,
+        -0.9505063235928725,
+        -0.02549731065932362
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.0045745786851016795,
+      "requested_controls": [
+        -0.30955893307948296,
+        0.007849730377779932,
+        -0.9505059770216338,
+        -0.025495810134867146
+      ]
+    },
+    {
+      "parent_snapshot": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation/root-b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a.npz",
+        "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+        "metadata": {
+          "warm_start": true,
+          "residual": 2.7297372695578304e-11,
+          "converged": true,
+          "stopping": "full_state_tolerance",
+          "iterations": 3,
+          "residual_history": [
+            0.08949526238933458,
+            8.461382227205327e-05,
+            1.1324204421403472e-10,
+            2.7297372695578304e-11
+          ],
+          "newton_solves": [
+            {
+              "iteration": 0,
+              "residual": 0.000942791009961651,
+              "info": 0
+            },
+            {
+              "iteration": 1,
+              "residual": 1.3404409988541181e-06,
+              "info": 0
+            },
+            {
+              "iteration": 2,
+              "residual": 4.884309533870131e-06,
+              "info": 0
+            }
+          ]
+        }
+      },
+      "current_residual": 0.004574578685272765,
+      "requested_controls": [
+        -0.30955893307877175,
+        0.007849730377761897,
+        -0.9505059770194498,
+        -0.025495810134808568
+      ]
+    }
+  ],
+  "forward_reuses": [
+    {
+      "source": "parent",
+      "row": 4,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.018257418583505537,
+          0.03651483716701107,
+          0.0,
+          0.0,
+          0.05477225575051661,
+          0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 4,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 5,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.018257418583505537,
+          -0.03651483716701107,
+          0.0,
+          0.0,
+          -0.05477225575051661,
+          -0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 4,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 6,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.018257418583505537,
+          0.03651483716701107,
+          0.0,
+          0.0,
+          0.05477225575051661,
+          0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 5,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 7,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.018257418583505537,
+          -0.03651483716701107,
+          0.0,
+          0.0,
+          -0.05477225575051661,
+          -0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 5,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 8,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.018257418583505537,
+          0.03651483716701107,
+          0.0,
+          0.0,
+          0.05477225575051661,
+          0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 6,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 9,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.018257418583505537,
+          -0.03651483716701107,
+          0.0,
+          0.0,
+          -0.05477225575051661,
+          -0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 6,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 10,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.018257418583505537,
+          0.03651483716701107,
+          0.0,
+          0.0,
+          0.05477225575051661,
+          0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 7,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 11,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.018257418583505537,
+          -0.03651483716701107,
+          0.0,
+          0.0,
+          -0.05477225575051661,
+          -0.07302967433402215,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 7,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 12,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.00547722557505166,
+          0.01095445115010332,
+          0.0,
+          0.0,
+          0.01643167672515498,
+          0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 4,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 13,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.00547722557505166,
+          -0.01095445115010332,
+          0.0,
+          0.0,
+          -0.01643167672515498,
+          -0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 4,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 14,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.00547722557505166,
+          0.01095445115010332,
+          0.0,
+          0.0,
+          0.01643167672515498,
+          0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 5,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 15,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.00547722557505166,
+          -0.01095445115010332,
+          0.0,
+          0.0,
+          -0.01643167672515498,
+          -0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 5,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 16,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.00547722557505166,
+          0.01095445115010332,
+          0.0,
+          0.0,
+          0.01643167672515498,
+          0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 6,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 17,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.00547722557505166,
+          -0.01095445115010332,
+          0.0,
+          0.0,
+          -0.01643167672515498,
+          -0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 6,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 18,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          0.00547722557505166,
+          0.01095445115010332,
+          0.0,
+          0.0,
+          0.01643167672515498,
+          0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 7,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    },
+    {
+      "source": "parent",
+      "row": 19,
+      "request": {
+        "full_controls": [
+          0.0,
+          0.0,
+          -0.00547722557505166,
+          -0.01095445115010332,
+          0.0,
+          0.0,
+          -0.01643167672515498,
+          -0.02190890230020664,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": 7,
+        "doubled": false,
+        "realized": false,
+        "thresholds": [
+          132.1043637484447,
+          153.08915549150709,
+          172.96657524816,
+          192.10380540367868,
+          1752.1273145961718,
+          1752.0912416771862,
+          1752.1111670711182,
+          1752.0655976567837,
+          133.07629195143386,
+          152.2047352182655,
+          172.1077521127566,
+          193.08822486061075,
+          1751.8234329300012,
+          1751.7952552927313,
+          1751.805025380936,
+          1751.7858900588392,
+          2.5903750278304,
+          2.1344618507250237,
+          2.0000000000000213,
+          2.8426988773372406
+        ],
+        "window_steps": 14400,
+        "burnin_steps": 28800,
+        "n_windows": 16
+      }
+    }
+  ],
+  "forward_evaluations": [],
+  "root_snapshots": {
+    "9b5d715542b38626bae27317286a698f9299a84fa910f26425e58f3732d42639": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-9b5d715542b38626-d4f614af25353eb5.npz",
+      "sha256": "891e649d4dffc76c0b48e5884a865c64bcc4101c790909aa918287043ec2ffba",
+      "metadata": {
+        "warm_start": true,
+        "residual": 8.844187882051102e-11,
+        "converged": true,
+        "stopping": "verified_saved_state",
+        "iterations": 0,
+        "residual_history": [
+          8.844187882051102e-11
+        ],
+        "newton_solves": [],
+        "spectral_radius": 0.006531354095190926,
+        "stability_residual": 8.177766938139584e-16,
+        "sensitivity_residual": 6.288666882129017e-11,
+        "sensitivity_info": 0,
+        "stability_solver": {
+          "requested_eigenpairs": 4,
+          "arnoldi_vectors": 120,
+          "max_iterations": 1000,
+          "stopping": "converged",
+          "operator_calls": 122,
+          "eigenvalues": [
+            [
+              0.006531354095190926,
+              0.0
+            ],
+            [
+              0.006308081856480609,
+              0.00029404035991561524
+            ],
+            [
+              0.006308081856480609,
+              -0.00029404035991561524
+            ],
+            [
+              0.006285004531800079,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "d51f71fe06ac18d4ef9d7c459e52ce7f7fd988e76034866654c5040e7fcc660c": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-d51f71fe06ac18d4-db76ac31be86d183.npz",
+      "sha256": "a7bee32fa6fad537e45ecf62fc816b9d869440aa68694cb14f8fb25c71137faf",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.294925443597663e-11,
+        "converged": true,
+        "stopping": "verified_saved_state",
+        "iterations": 0,
+        "residual_history": [
+          3.294925443597663e-11
+        ],
+        "newton_solves": [],
+        "spectral_radius": 0.006532790036656965,
+        "stability_residual": 5.671846290656784e-16,
+        "sensitivity_residual": 7.229903551273032e-11,
+        "sensitivity_info": 0,
+        "stability_solver": {
+          "requested_eigenpairs": 4,
+          "arnoldi_vectors": 120,
+          "max_iterations": 1000,
+          "stopping": "converged",
+          "operator_calls": 122,
+          "eigenvalues": [
+            [
+              0.006532790036656965,
+              0.0
+            ],
+            [
+              0.0063029166525333516,
+              0.00030080406935496996
+            ],
+            [
+              0.0063029166525333516,
+              -0.00030080406935496996
+            ],
+            [
+              0.006295586967202825,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "817ee8c5fae1359feffc3c4cd72973ed2e4e1224313d4a44948907e2f4f1677e": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-817ee8c5fae1359f-32df2ee9101a2186.npz",
+      "sha256": "29253f6fb0133ed8d1fe632e12cfb33963ce565f60b1d2ee5e6393f7564b44e7",
+      "metadata": {
+        "warm_start": true,
+        "residual": 4.750200927050585e-11,
+        "converged": true,
+        "stopping": "verified_saved_state",
+        "iterations": 0,
+        "residual_history": [
+          4.750200927050585e-11
+        ],
+        "newton_solves": []
+      }
+    },
+    "6f7436062b544e4c7df4984508543d8aefa433482fb68d260aea6eff87023711": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-6f7436062b544e4c-964f8255ff75587e.npz",
+      "sha256": "9e563bd932765e6f251ea24b78fa9c47a24c176e25f2c40c5d552e05911cd556",
+      "metadata": {
+        "residual": 3.709857421263507e-11,
+        "converged": true,
+        "warm_start": true,
+        "stopping": "verified_saved_state",
+        "iterations": 0,
+        "residual_history": [
+          3.709857421263507e-11
+        ],
+        "newton_solves": []
+      }
+    },
+    "09eb2263231bb5d3edf85ce83cd72164e62694c3cfe058f7220e447be52fd126": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-09eb2263231bb5d3-16a27e749e7c8ebb.npz",
+      "sha256": "dd7da60d3a226ec2e828eba1b7795e0fbc49ca45cfe10f068bb219448dc9affd",
+      "metadata": {
+        "residual": 4.082001403560298e-11,
+        "converged": true,
+        "warm_start": true,
+        "stopping": "verified_saved_state",
+        "iterations": 0,
+        "residual_history": [
+          4.082001403560298e-11
+        ],
+        "newton_solves": []
+      }
+    },
+    "fb9b11b42097e50e25c6fe0eb1b015244e7c713c10149a1387cb92ec6af30d3d": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-fb9b11b42097e50e-38f330deb95389a6.npz",
+      "sha256": "b207c6e1bfb3e8387f6ecd22b9bd88a7125c991798cdba804f6febf2a1a8c721",
+      "metadata": {
+        "residual": 2.766986639812785e-11,
+        "converged": true,
+        "warm_start": true,
+        "stopping": "verified_saved_state",
+        "iterations": 0,
+        "residual_history": [
+          2.766986639812785e-11
+        ],
+        "newton_solves": []
+      }
+    },
+    "2d6e6acd637461b1722b88d852fad357d1aeafa69066b71897480e49866e40ce": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-2d6e6acd637461b1-b5ba8fbabfedc272.npz",
+      "sha256": "302475425b7a4ffc0508f8fdb2329ba8db9b04040ef5dbb3e64f8ede2d14e07d",
+      "metadata": {
+        "warm_start": true,
+        "residual": 2.8111582506262778e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 1,
+        "residual_history": [
+          1.910625826440082e-06,
+          2.8111582506262778e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 1.546563024398909e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "84459ab8cec34fb177bbfc8786cabf3288a43134fd5c4afe371c1bda541598d1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-84459ab8cec34fb1-f5e66db2f4f4b99e.npz",
+      "sha256": "4b53a9493e1155a8bf5ff2c615746c0ea12bb12aaa0f1e031608d8bb11ea9c90",
+      "metadata": {
+        "warm_start": true,
+        "residual": 4.609548853728995e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 3,
+        "residual_history": [
+          0.24305004282439313,
+          0.0002550626708855974,
+          3.981494890725745e-10,
+          4.609548853728995e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0010406508987170354,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.538488504986582e-06,
+            "info": 0
+          },
+          {
+            "iteration": 2,
+            "residual": 4.995841092684179e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "97d209df2acc29cc81e978d31a2fcd50e8ee3299d00fbf4da7fb29a75c3bd084": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-97d209df2acc29cc-629ef18ccae2ff22.npz",
+      "sha256": "b3352260f16388b1135767498ddf92e1f83b1bcc84358ff28479497ae1eac183",
+      "metadata": {
+        "warm_start": true,
+        "residual": 8.485035937755292e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.05402899309467557,
+          5.7908673567426405e-05,
+          8.485035937755292e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0010740103998935406,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.4561448559200145e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "baab5ead6329450db7a93077cda270e374b8bc7ccfef10520650d8e2478cdb31": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-baab5ead6329450d-af3a2a77e0314ed1.npz",
+      "sha256": "66fa89591e80ed821bffb513c8a8bfce8d5e34145572703f07bb7547856fe26f",
+      "metadata": {
+        "warm_start": true,
+        "residual": 2.794349474033453e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.01412580864263191,
+          1.5109878390838494e-05,
+          2.794349474033453e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0010702372220322926,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.4052899205108439e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "1f73e59a22e93e00ab61b21ecdcd6d3565ffe15b9a4cf20046f963d12697021b": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-1f73e59a22e93e00-0efeef21a0326697.npz",
+      "sha256": "eef87aa4b64654505aba88f0b34917c1f9a1329726e1da1b32767b0fd82c1c62",
+      "metadata": {
+        "warm_start": true,
+        "residual": 2.5804774983484435e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.0011324008569886246,
+          1.2115583398406016e-06,
+          2.5804774983484435e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0010699478216226275,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.3985162234803483e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "e9f379fccd94837b4af2df009e739ca4b9f35c378d5c6f8f7bf62f3a083f6072": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-e9f379fccd94837b-cc918e65250ec018.npz",
+      "sha256": "bc9522052f4d344386a05502f4991ff47477a56491af956a38a525f0d07d2759",
+      "metadata": {
+        "warm_start": true,
+        "residual": 4.092390315513228e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          7.355788454788126e-06,
+          7.932444909264369e-09,
+          4.092390315513228e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.001078423310029886,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.3829964865963837e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "680f10bd3895e10af5f2fe10fbb4bd4eaf79b678a812cad38ebd0386fabcc9ad": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-680f10bd3895e10a-e0667e8c0fef1874.npz",
+      "sha256": "bebf0679d86bf33fa8769de80dffc599596504c3e5ff4e5d7664196118dd2b41",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.82313070090845e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 1,
+        "residual_history": [
+          3.171294338244479e-10,
+          3.82313070090845e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0010692365267262688,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "62a91e4e67262cd7d769c1bb8756bae94bd3b12bfa5472ff318b41975ad20a4d": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-62a91e4e67262cd7-38a1ec2dc6031390.npz",
+      "sha256": "3e479adf4532de6781d27c883db6da361e9afdd9b34e3641d7faf3934de3585e",
+      "metadata": {
+        "warm_start": true,
+        "residual": 7.405427659978869e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.07908673198568295,
+          4.586773083916414e-05,
+          7.405427659978869e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0005791836609530586,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.6105474416521981e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "4ee8e3352e443bed234b56dd0300441b0f097d9d1e54e26beadc6b15062235ec": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-4ee8e3352e443bed-8fef8c9e1b1ad023.npz",
+      "sha256": "a55b017fa64788c67567bf5889d0f99feb57ae38dc09767a387afe18fd337b7c",
+      "metadata": {
+        "warm_start": true,
+        "residual": 7.506437138538047e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.06190237385413866,
+          5.5587269482981674e-05,
+          7.506437138538047e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0008965045741124312,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.3521229150302945e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "15c81d0ffb2234c99d344a3c26e9bc22aa7c74ff56ae13468080fd82728e7054": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-15c81d0ffb2234c9-bb4339dfdd19a05e.npz",
+      "sha256": "8c75d0499e5d9ee920122af56841e7ced8e256e44d784840ce464483412d0ad0",
+      "metadata": {
+        "warm_start": true,
+        "residual": 4.420687427231229e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.018107237498384166,
+          1.2044700252001142e-05,
+          4.420687427231229e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.000664956463620989,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.5214439776194129e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "e85f2c2d57141c3a6d08813b60e1764b4309acdf245c8b688f1dd4099275eaec": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-e85f2c2d57141c3a-0d6be8243ce980b2.npz",
+      "sha256": "1311d50dcb23ae8cc17fc1fc9ea6d816ba0d04cec6ccce1e4406c05d71b9ae0e",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.1428450120163376e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.0016612997833931331,
+          1.964805620355281e-06,
+          3.1428450120163376e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.00118261321394566,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.357614068888584e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "13f8012f5e413270d9b63a450057bef787ecb739b928c2601569022856b6e744": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-13f8012f5e413270-77dd247a34e37f3b.npz",
+      "sha256": "3252ee31a14a3bae735e55ab3db31ae2049f73b7b7f6c9831d5bab327b711a31",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.275330007213029e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          3.340937774964914e-05,
+          3.295727429852846e-08,
+          3.275330007213029e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0009864674563224791,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.4231622289432883e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "84d238670f242d008fec3e81805565de2e120803d3a75f7fcf33b505c416dfe4": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-84d238670f242d00-0110b6512540e704.npz",
+      "sha256": "8ac4bd5a95176dc4c88a142a79b4036d4632c019f8c4d04f4751dc691d947b54",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.2208874456429726e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          3.801591611818367e-05,
+          3.490874658784726e-08,
+          3.2208874456429726e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0009182758418760941,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.5003906624594405e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "86d78be94fc64765c5aa7f344b53975d66e33a431c672707a3d4c02e8f8bd468": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-86d78be94fc64765-f9ac88df5b60021b.npz",
+      "sha256": "fc2850ac3c1e75b456a33cf1fe4890e56a07dfba505f943d03657b6f28c26113",
+      "metadata": {
+        "warm_start": true,
+        "residual": 2.4650448349206044e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          3.914921762770973e-06,
+          2.3064949117301836e-09,
+          2.4650448349206044e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0005892609553414882,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.7703813338981926e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "92645aa3a4275b45eb7504abfe9d3d0519ce1485ed201412b8f921baa6209616": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-92645aa3a4275b45-71ab0186783cee65.npz",
+      "sha256": "d5f5004f8be3f8ead342d216f2329f8f5f13a6b8799eb4f908b939ddfff3928e",
+      "metadata": {
+        "warm_start": true,
+        "residual": 9.703171599539928e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 0,
+        "residual_history": [
+          9.703171599539928e-11
+        ],
+        "newton_solves": []
+      }
+    },
+    "8eaec38932ce8fc948c53f29d5473d889f05139e388aa5e64b9cc3dacb297107": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-8eaec38932ce8fc9-86ad15bdaa6726ac.npz",
+      "sha256": "c49aef63c1fbdeda62c49541e17c1a78d567601e682d9c9691d99b1c9614923c",
+      "metadata": {
+        "warm_start": true,
+        "residual": 9.445804555197057e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.09686680008354642,
+          8.103410870760218e-05,
+          9.445804555197057e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0008386975978690791,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.169438925873126e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "044f26a67fd30d5c351d27f8f29cc7234d2f9b8b63a06aa2e91f0792cafa66e4": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-044f26a67fd30d5c-7bc63cbca5e86ed0.npz",
+      "sha256": "e3460a78669db96f4159f51df4c8c39036be18e77b58a2c14f3da96bf986ed9a",
+      "metadata": {
+        "warm_start": true,
+        "residual": 2.8728991408044635e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 3,
+        "residual_history": [
+          0.12826242579944847,
+          0.00013360678439669482,
+          2.054577549759351e-10,
+          2.8728991408044635e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.001036999311137961,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.5279578931617884e-06,
+            "info": 0
+          },
+          {
+            "iteration": 2,
+            "residual": 4.963363450965265e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "86fbed9ede230e2c4edb8a9bcdc5e86ccd35b95b6c98afdeef9b2af615bceeca": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-86fbed9ede230e2c-07c28a2096616111.npz",
+      "sha256": "e6ec734a71295688fbcda15277bc9dadf69822b775a6e59138ee3da119fcbcb1",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.18922770137231e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.005729488229292201,
+          1.6027472030111234e-08,
+          3.18922770137231e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 2.4966122363675825e-06,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 2.5448732557824336e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "e18a09ecb1e82b2db8709c19332dce455e402664cf94eaef6415d4a73c4d7419": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-e18a09ecb1e82b2d-ab01772f06a89e4a.npz",
+      "sha256": "cb9442c41afe8eebc0286efcc5ab55570c8e31ad5993df969da60586c4fd1aab",
+      "metadata": {
+        "warm_start": true,
+        "residual": 2.5031379746742743e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.0031152411846164796,
+          4.789812733940746e-09,
+          2.5031379746742743e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 1.4848369732089816e-06,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.8670845201931526e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "be1fdadd8b6b86301055f97bd55495e00954505a4a8ce871fe436e05056350e3": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-be1fdadd8b6b8630-77ced7e3b3912f51.npz",
+      "sha256": "bfe78dbe84d83bae8413a654f82b87670732bb5474a47e00d8d2a797e5a78f7b",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.114392077563366e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.0002239064247078204,
+          1.386868957821744e-07,
+          3.114392077563366e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0006193942769265476,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.3646695192451664e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "f4b5331952c1cef13fc57b2a0e7fd2435c6c56049e15f8ec970a373aa31cd1c5": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-f4b5331952c1cef1-ffef895c9fc4e258.npz",
+      "sha256": "bb614f7fe4c747ac10bc5978f4fe7b0d2d3981615a06da52c32ab812fe610540",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.4928893111185744e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          0.00023510060896114737,
+          1.392760822762555e-07,
+          3.4928893111185744e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0005924143833971445,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.361055145954542e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "abeffcae015bcefb2f325161cc7f05633a2e23481662dd0f6bf552bc7021ea92": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-abeffcae015bcefb-8d83dd88033f318f.npz",
+      "sha256": "a55ccf871c4ebbe4a61facd49aeda466ff961570b8e97e5dbca1ecc62c60f199",
+      "metadata": {
+        "warm_start": true,
+        "residual": 3.716437227407887e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 2,
+        "residual_history": [
+          1.100657954111739e-05,
+          3.740744214386638e-09,
+          3.716437227407887e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.00033983882559388874,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.9863119343707398e-06,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "e145b2f23cb7573c25ca1c33ed3dd426feca1b134a833aa757c1da7b64876a71": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-e145b2f23cb7573c-7ed6337cb7d84193.npz",
+      "sha256": "a5c7eb9befe59db9ee81304a1d7405c5ffd1849d2c9c24f21819bddcc56b6e6b",
+      "metadata": {
+        "warm_start": true,
+        "residual": 8.451581101631689e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 1,
+        "residual_history": [
+          1.2258459491931717e-07,
+          8.451581101631689e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.0006873974315294441,
+            "info": 0
+          }
+        ]
+      }
+    },
+    "6369d09555eb1a1980bc910e27b4db73d9765ddf4d10156be8ee2ff47c6b42f7": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-6369d09555eb1a19-acb76d4d4940a2f2.npz",
+      "sha256": "25bb8b1c36a5193f80fa021f3924694c76394ab3abd3f03e9c3816ab731b76c7",
+      "metadata": {
+        "warm_start": true,
+        "residual": 8.476841450999473e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 0,
+        "residual_history": [
+          8.476841450999473e-11
+        ],
+        "newton_solves": [],
+        "spectral_radius": 0.006532966242228481,
+        "stability_residual": 1.4019557598256874e-15,
+        "sensitivity_residual": 7.306126418533107e-11,
+        "sensitivity_info": 0,
+        "stability_solver": {
+          "requested_eigenpairs": 4,
+          "arnoldi_vectors": 120,
+          "max_iterations": 1000,
+          "stopping": "converged",
+          "operator_calls": 122,
+          "eigenvalues": [
+            [
+              0.006532966242228481,
+              0.0
+            ],
+            [
+              0.00630236151392842,
+              0.00030137764979821835
+            ],
+            [
+              0.00630236151392842,
+              -0.00030137764979821835
+            ],
+            [
+              0.0062967874228279696,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "b723f675400420746d50eff270c4cc9c3df89e3e9b5e0ef920482f94e2c1e43a": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/root-b723f67540042074-c568b8b20190d50a.npz",
+      "sha256": "4f4850ad63822d3bcedd8ab3388701cf1b9bf06fed27c506be789df985058e37",
+      "metadata": {
+        "warm_start": true,
+        "residual": 2.7297372695578304e-11,
+        "converged": true,
+        "stopping": "full_state_tolerance",
+        "iterations": 3,
+        "residual_history": [
+          0.08949526238933458,
+          8.461382227205327e-05,
+          1.1324204421403472e-10,
+          2.7297372695578304e-11
+        ],
+        "newton_solves": [
+          {
+            "iteration": 0,
+            "residual": 0.000942791009961651,
+            "info": 0
+          },
+          {
+            "iteration": 1,
+            "residual": 1.3404409988541181e-06,
+            "info": 0
+          },
+          {
+            "iteration": 2,
+            "residual": 4.884309533870131e-06,
+            "info": 0
+          }
+        ]
+      }
+    }
+  },
+  "jvp_reuses": [],
+  "handoff_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-gradient-handoff.json",
+    "sha256": "a8028af28d8196847169becebe23aebbece7e922dd75f535bf46e586e7cecdbd"
+  },
+  "checkpoint_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/result.json",
+    "sha256": "a73bf138a80e5d7ba3a90a80469e33b2f498a765819c69913c5c15471a8fe3c0"
+  },
+  "derivative_pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistical-forward-gradient/result.json",
+    "sha256": "2e1d54855c07fcee83b0e26d2c77c2f462ecdb2def8d115168e3dc7eeab7f05f"
+  },
+  "derivative_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/forward-gradient-targeted-verification.json",
+    "sha256": "3df6b884cdf2caab1bde068a71dcf9d8df1480670a6c3688680664080fe7adaf"
+  },
+  "reused_check_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "derivative_backend": "sequential coordinate JVPs for optimization; original VJP audits retained",
+  "seconds": 3464.0049976360024,
+  "checks": [
+    {
+      "name": "finite adjusted observations",
+      "passed": true,
+      "detail": "statistics"
+    },
+    {
+      "name": "invariant response method",
+      "passed": true,
+      "detail": "invariant_periodic"
+    },
+    {
+      "name": "full-state residual",
+      "passed": true,
+      "detail": {
+        "kind": "full_state",
+        "residual": 8.844187882051102e-11
+      }
+    },
+    {
+      "name": "stable adjusted branch",
+      "passed": true,
+      "detail": 0.006531354095190926
+    },
+    {
+      "name": "resolved stability estimate",
+      "passed": true,
+      "detail": 8.177766938139584e-16
+    },
+    {
+      "name": "adjustment sensitivity residual",
+      "passed": true,
+      "detail": 6.288666882129017e-11
+    },
+    {
+      "name": "effective sample size",
+      "passed": true,
+      "detail": {
+        "exact_periodic_population": true,
+        "phase_samples": 6,
+        "monte_carlo_error": 0
+      }
+    },
+    {
+      "name": "finite positive uncertainty",
+      "passed": true,
+      "detail": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "split-window convergence",
+      "passed": true,
+      "detail": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "independent climate statistics",
+      "passed": true,
+      "detail": {
+        "provider": [
+          [
+            130.1043637484447,
+            151.08915549150709,
+            170.96657524816,
+            190.10380540367868,
+            1750.1273145961718,
+            1750.0912416771862,
+            1750.1111670711182,
+            1750.0655976567837,
+            131.07629195143386,
+            150.2047352182655,
+            170.1077521127566,
+            191.08822486061075,
+            1749.8234329300012,
+            1749.7952552927313,
+            1749.805025380936,
+            1749.7858900588392,
+            0.5903750278303999,
+            0.1344618507250237,
+            2.147802053474519e-14,
+            0.8426988773372406
+          ],
+          [
+            0.004612325425044126,
+            0.04527569285309377,
+            0.022678400732157964,
+            0.002295181516989848,
+            1.4106418647363246e-05,
+            5.847933931511449e-06,
+            3.5610743227824805e-06,
+            5.4596822802759415e-05,
+            0.08968105026893489,
+            0.01379823947932403,
+            0.005130473692933665,
+            0.10226217073034743,
+            3.057090613257997e-05,
+            8.279599214875207e-07,
+            2.297572998277294e-06,
+            3.925572622753346e-06,
+            5.7316275985838235e-08,
+            0.0007588319778773476,
+            9.57192021343273e-14,
+            0.041165689485337026
+          ],
+          [
+            0.11938732252191116,
+            0.12101168566148114,
+            0.12010809894162289,
+            0.11929463141662279,
+            0.11920348598745004,
+            0.11920315582973352,
+            0.11920306439744806,
+            0.11920510484076863,
+            0.12277544036993289,
+            0.11975474034979279,
+            0.1194079066490033,
+            0.12327788131336562,
+            0.11920414432099649,
+            0.1192029551248976,
+            0.11920301388243651,
+            0.11920307897599872,
+            0.1192029243136932,
+            0.11923326050735412,
+            0.1192029220221214,
+            0.12084660751393683
+          ]
+        ],
+        "forward": [
+          [
+            130.1043637477373,
+            151.089155492441,
+            170.96657524846364,
+            190.10380540394675,
+            1750.1273145967543,
+            1750.0912416772503,
+            1750.1111670710693,
+            1750.065597657598,
+            131.07629195183125,
+            150.2047352176379,
+            170.10775211201604,
+            191.08822486078333,
+            1749.823432929378,
+            1749.795255292794,
+            1749.8050253809151,
+            1749.78589005801,
+            0.5903750278313349,
+            0.13446185069650712,
+            -5.730413477968124e-15,
+            0.8426988774089741
+          ],
+          [
+            0.0046123137779073495,
+            0.0452756870164658,
+            0.022678403341829214,
+            0.0022951840120390707,
+            1.4106309257612237e-05,
+            5.847926665940115e-06,
+            3.561086593009152e-06,
+            5.4596940052594554e-05,
+            0.08968104596034625,
+            0.013798245122694768,
+            0.005130471322327222,
+            0.10226216055194265,
+            3.057113245487184e-05,
+            8.279613343781864e-07,
+            2.297571362974534e-06,
+            3.925584084590352e-06,
+            5.7316262924951084e-08,
+            0.0007588320639467647,
+            9.57191521988387e-14,
+            0.04116569243670144
+          ],
+          [
+            0.11938732187693889,
+            0.1210116940881408,
+            0.12010809823948451,
+            0.11929463152953557,
+            0.11920348604413855,
+            0.11920315583619709,
+            0.11920306439278215,
+            0.11920510493088202,
+            0.1227754439726779,
+            0.11975474164748093,
+            0.11940790658314747,
+            0.12327793668948275,
+            0.11920414426453826,
+            0.11920295513151323,
+            0.11920301388015381,
+            0.11920307888943156,
+            0.11920292431379083,
+            0.1192332605083847,
+            0.11920292202211853,
+            0.12084660989661881
+          ]
+        ],
+        "standard_error": [
+          [
+            7.162549254927114e-11,
+            9.500413125890654e-11,
+            1.8494657363654497e-10,
+            5.502916369111132e-10,
+            2.141219986009288e-10,
+            9.24808243648906e-12,
+            3.435725833025719e-11,
+            8.738722507813825e-11,
+            9.591873051885562e-11,
+            6.973996558045454e-11,
+            7.543173978307724e-11,
+            4.238921140777994e-10,
+            2.295625441120178e-10,
+            1.3876781387012285e-11,
+            1.190875277807352e-11,
+            1.0308491974047816e-10,
+            6.078924882451741e-13,
+            3.0799943653531497e-12,
+            1.1217151942231214e-15,
+            2.2657998692184778e-10
+          ],
+          [
+            1.846745848818853e-09,
+            2.1131418828220905e-09,
+            2.1720562549014836e-09,
+            1.2705757021636026e-09,
+            2.9966311604055354e-11,
+            1.4701594899674436e-12,
+            1.912220651582212e-12,
+            3.2554726177662286e-11,
+            3.3422346241153177e-09,
+            7.018402865798268e-10,
+            5.445727232723069e-10,
+            7.054367547602802e-09,
+            3.479758677222548e-11,
+            8.81058570852215e-13,
+            2.546780678347034e-13,
+            1.2180703775948867e-12,
+            6.959763948299402e-15,
+            1.1128356679666659e-11,
+            3.7722862185078344e-20,
+            8.664636634276674e-10
+          ],
+          [
+            8.184963874978341e-11,
+            2.5271832599115984e-09,
+            2.787599004277346e-10,
+            8.246097597573687e-11,
+            2.3460511934719265e-11,
+            9.990912858775837e-13,
+            3.679039213550624e-12,
+            1.0053042762562473e-11,
+            1.547775590017382e-09,
+            1.3383871719986579e-10,
+            3.460253358505345e-11,
+            8.783192530910484e-09,
+            2.484601844172414e-11,
+            1.4389082789325677e-12,
+            1.2509700141106312e-12,
+            1.0796159824800824e-11,
+            6.355896445248874e-14,
+            3.4967584136020206e-13,
+            1.2636917789639543e-16,
+            1.1213006567509471e-09
+          ]
+        ]
+      }
+    },
+    {
+      "name": "invariant starting-state independence",
+      "passed": true,
+      "detail": {
+        "first": [
+          [
+            130.1043637484447,
+            151.08915549150709,
+            170.96657524816,
+            190.10380540367868,
+            1750.1273145961718,
+            1750.0912416771862,
+            1750.1111670711182,
+            1750.0655976567837,
+            131.07629195143386,
+            150.2047352182655,
+            170.1077521127566,
+            191.08822486061075,
+            1749.8234329300012,
+            1749.7952552927313,
+            1749.805025380936,
+            1749.7858900588392,
+            0.5903750278303999,
+            0.1344618507250237,
+            2.147802053474519e-14,
+            0.8426988773372406
+          ],
+          [
+            0.004612325425044126,
+            0.04527569285309377,
+            0.022678400732157964,
+            0.002295181516989848,
+            1.4106418647363246e-05,
+            5.847933931511449e-06,
+            3.5610743227824805e-06,
+            5.4596822802759415e-05,
+            0.08968105026893489,
+            0.01379823947932403,
+            0.005130473692933665,
+            0.10226217073034743,
+            3.057090613257997e-05,
+            8.279599214875207e-07,
+            2.297572998277294e-06,
+            3.925572622753346e-06,
+            5.7316275985838235e-08,
+            0.0007588319778773476,
+            9.57192021343273e-14,
+            0.041165689485337026
+          ],
+          [
+            0.11938732252191116,
+            0.12101168566148114,
+            0.12010809894162289,
+            0.11929463141662279,
+            0.11920348598745004,
+            0.11920315582973352,
+            0.11920306439744806,
+            0.11920510484076863,
+            0.12277544036993289,
+            0.11975474034979279,
+            0.1194079066490033,
+            0.12327788131336562,
+            0.11920414432099649,
+            0.1192029551248976,
+            0.11920301388243651,
+            0.11920307897599872,
+            0.1192029243136932,
+            0.11923326050735412,
+            0.1192029220221214,
+            0.12084660751393683
+          ]
+        ],
+        "second": [
+          [
+            130.10436374844463,
+            151.08915549150692,
+            170.96657524815987,
+            190.10380540367865,
+            1750.1273145961718,
+            1750.0912416771857,
+            1750.1111670711184,
+            1750.0655976567837,
+            131.07629195143392,
+            150.2047352182657,
+            170.10775211275677,
+            191.0882248606108,
+            1749.8234329300012,
+            1749.7952552927313,
+            1749.805025380936,
+            1749.7858900588392,
+            0.5903750278303997,
+            0.13446185072499206,
+            1.196288701260166e-15,
+            0.8426988773369013
+          ],
+          [
+            0.00461232542506583,
+            0.04527569285306421,
+            0.022678400732138143,
+            0.002295181517036742,
+            1.4106418647363246e-05,
+            5.847933930696261e-06,
+            3.5610743229378297e-06,
+            5.45968228072447e-05,
+            0.08968105026895126,
+            0.013798239479359355,
+            0.005130473692970795,
+            0.10226217073048116,
+            3.057090613189737e-05,
+            8.279599214741138e-07,
+            2.297572998277294e-06,
+            3.925572623104696e-06,
+            5.7316275986033125e-08,
+            0.0007588319778729013,
+            9.571919783472014e-14,
+            0.04116568948511743
+          ],
+          [
+            0.11938732252190455,
+            0.12101168566146454,
+            0.12010809894160608,
+            0.11929463141661868,
+            0.11920348598745004,
+            0.11920315582972951,
+            0.11920306439745204,
+            0.11920510484076881,
+            0.1227754403699394,
+            0.11975474034981311,
+            0.11940790664902223,
+            0.12327788131337576,
+            0.11920414432099646,
+            0.11920295512490156,
+            0.11920301388243651,
+            0.11920307897601463,
+            0.1192029243136932,
+            0.11923326050735061,
+            0.11920292202211925,
+            0.12084660751389245
+          ]
+        ]
+      }
+    },
+    {
+      "name": "statistical forward/reverse derivative",
+      "passed": true,
+      "detail": {
+        "actual": 0.0002839586928379754,
+        "expected": 0.00028395869283797374,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "finite statistical gradient",
+      "passed": true,
+      "detail": [
+        -7.352544352348337e-05,
+        5.411707736379454e-07,
+        0.0005239998262537615,
+        1.3937359471327915e-05
+      ]
+    },
+    {
+      "name": "resolved climate finite difference 0.1",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.1,
+        "derivative": 0.0002839577929431014,
+        "standard_error": 1.9737141867107026e-11
+      }
+    },
+    {
+      "name": "climate derivative confidence 0.1",
+      "passed": true,
+      "detail": {
+        "ad": 0.0002839586928379754,
+        "epsilon": 0.1,
+        "derivative": 0.0002839577929431014,
+        "standard_error": 1.9737141867107026e-11
+      }
+    },
+    {
+      "name": "resolved climate finite difference 0.03",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.03,
+        "derivative": 0.00028395859339678625,
+        "standard_error": 1.9687421162671536e-11
+      }
+    },
+    {
+      "name": "climate derivative confidence 0.03",
+      "passed": true,
+      "detail": {
+        "ad": 0.0002839586928379754,
+        "epsilon": 0.03,
+        "derivative": 0.00028395859339678625,
+        "standard_error": 1.9687421162671536e-11
+      }
+    },
+    {
+      "name": "bounded heat redistribution improves",
+      "passed": true,
+      "detail": [
+        -0.0,
+        -0.000521695726714233,
+        -0.0005217151609082649,
+        -0.0005217199938493122,
+        -0.0005217211955995671,
+        -0.0005217214944088777,
+        -0.0005217215687054466,
+        -0.0005217215871792247,
+        -0.0005217215917714402
+      ]
+    },
+    {
+      "name": "admissible forcing norm",
+      "passed": true,
+      "detail": [
+        0.1484683903588204,
+        -0.0012306809768707111,
+        -0.9886260663357026,
+        -0.02396087331858594
+      ]
+    },
+    {
+      "name": "prescribed heat mean budget",
+      "passed": true,
+      "detail": {
+        "actual": 2.9802322387695314e-18,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed heat seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": -9.313225746154785e-20,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt mean budget",
+      "passed": true,
+      "detail": {
+        "actual": -1.624097681737372e-17,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": -1.2688263138573218e-18,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "positive salinity",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "initial temp inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "initial salt inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "statistical forward/reverse derivative",
+      "passed": true,
+      "detail": {
+        "actual": -2.9814904527946372e-05,
+        "expected": -2.9814904527946216e-05,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "finite statistical gradient",
+      "passed": true,
+      "detail": [
+        7.719706631763313e-06,
+        -5.6873327930628446e-08,
+        -5.5016373633533675e-05,
+        -1.464949168372909e-06
+      ]
+    },
+    {
+      "name": "resolved climate finite difference 0.1",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.1,
+        "derivative": -2.9814809524488645e-05,
+        "standard_error": 2.0686417398827876e-12
+      }
+    },
+    {
+      "name": "climate derivative confidence 0.1",
+      "passed": true,
+      "detail": {
+        "ad": -2.9814904527946372e-05,
+        "epsilon": 0.1,
+        "derivative": -2.9814809524488645e-05,
+        "standard_error": 2.0686417398827876e-12
+      }
+    },
+    {
+      "name": "resolved climate finite difference 0.03",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.03,
+        "derivative": -2.9814894048132517e-05,
+        "standard_error": 2.063425677464939e-12
+      }
+    },
+    {
+      "name": "climate derivative confidence 0.03",
+      "passed": true,
+      "detail": {
+        "ad": -2.9814904527946372e-05,
+        "epsilon": 0.03,
+        "derivative": -2.9814894048132517e-05,
+        "standard_error": 2.063425677464939e-12
+      }
+    },
+    {
+      "name": "warm-event probability improves",
+      "passed": true,
+      "detail": [
+        0.1192029243136932,
+        0.11914661060906086,
+        0.11914660904226668,
+        0.11914660864932909,
+        0.1191466085507903,
+        0.11914660852608006,
+        0.1191466085198834,
+        0.11914660851832964,
+        0.11914660851793991
+      ]
+    },
+    {
+      "name": "prescribed heat mean budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed heat seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 4.656612873077393e-20,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt mean budget",
+      "passed": true,
+      "detail": {
+        "actual": 7.308439567818173e-17,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "positive salinity",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "initial temp inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "initial salt inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "resolved positive overturning",
+      "passed": true,
+      "detail": {
+        "baseline_sv": 0.8426988773372406
+      }
+    },
+    {
+      "name": "statistical forward/reverse derivative",
+      "passed": true,
+      "detail": {
+        "actual": -0.027832732565650303,
+        "expected": -0.027832732565649294,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "finite statistical gradient",
+      "passed": true,
+      "detail": [
+        -0.014585391356649994,
+        0.00036239723195167166,
+        -0.044625385982132344,
+        -0.0011773499482509667
+      ]
+    },
+    {
+      "name": "resolved climate finite difference 0.1",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.1,
+        "derivative": -0.027832681560188838,
+        "standard_error": 3.059874056919886e-10
+      }
+    },
+    {
+      "name": "climate derivative confidence 0.1",
+      "passed": true,
+      "detail": {
+        "ad": -0.027832732565650303,
+        "epsilon": 0.1,
+        "derivative": -0.027832681560188838,
+        "standard_error": 3.059874056919886e-10
+      }
+    },
+    {
+      "name": "resolved climate finite difference 0.03",
+      "passed": true,
+      "detail": {
+        "epsilon": 0.03,
+        "derivative": -0.0278327281827732,
+        "standard_error": 2.9983751248825797e-10
+      }
+    },
+    {
+      "name": "climate derivative confidence 0.03",
+      "passed": true,
+      "detail": {
+        "ad": -0.027832732565650303,
+        "epsilon": 0.03,
+        "derivative": -0.0278327281827732,
+        "standard_error": 2.9983751248825797e-10
+      }
+    },
+    {
+      "name": "ten-percent overturning target",
+      "passed": false,
+      "detail": {
+        "method": "SLSQP with feasibility restoration",
+        "success": false,
+        "message": "feasibility restoration did not reach the target",
+        "iterations": 0,
+        "feasibility_objective_scale": 0.0469646271116399,
+        "feasibility_ftol": 1e-08,
+        "restoration_tolerance": 6.64180126130763e-06,
+        "max_iterations": 100,
+        "ftol": 1e-08,
+        "feasibility_searches": [
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 6,
+            "controls": [
+              -0.30955761005322735,
+              0.007849576523125155,
+              -0.950506400860452,
+              -0.02549611989796771
+            ],
+            "slack": -0.03767155519603804
+          },
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 7,
+            "controls": [
+              -0.3095637345353493,
+              0.007845795227298074,
+              -0.9505042660278958,
+              -0.025502510083323517
+            ],
+            "slack": -0.03767155519661036
+          },
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 8,
+            "controls": [
+              -0.30955893307877175,
+              0.007849730377761897,
+              -0.9505059770194497,
+              -0.025495810134808568
+            ],
+            "slack": -0.03767155519545029
+          }
+        ],
+        "slack_sv": -0.03767155519545029,
+        "control_norm": 0.9999999999999999,
+        "constraint_gradient": [
+          -0.014306648951935641,
+          0.0003627673845082483,
+          -0.04392878626531816,
+          -0.0011783009643826572
+        ],
+        "stationarity_residual": 5.769520719280756e-07,
+        "multipliers": [
+          21.63742781750466,
+          0.0
+        ],
+        "complementarity": [
+          -0.8151155563146982,
+          0.0
+        ],
+        "feasible": false,
+        "diagnosis": "target not reached by bounded multistart searches"
+      }
+    },
+    {
+      "name": "minimum-cost stationarity",
+      "passed": true,
+      "detail": {
+        "method": "SLSQP with feasibility restoration",
+        "success": false,
+        "message": "feasibility restoration did not reach the target",
+        "iterations": 0,
+        "feasibility_objective_scale": 0.0469646271116399,
+        "feasibility_ftol": 1e-08,
+        "restoration_tolerance": 6.64180126130763e-06,
+        "max_iterations": 100,
+        "ftol": 1e-08,
+        "feasibility_searches": [
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 6,
+            "controls": [
+              -0.30955761005322735,
+              0.007849576523125155,
+              -0.950506400860452,
+              -0.02549611989796771
+            ],
+            "slack": -0.03767155519603804
+          },
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 7,
+            "controls": [
+              -0.3095637345353493,
+              0.007845795227298074,
+              -0.9505042660278958,
+              -0.025502510083323517
+            ],
+            "slack": -0.03767155519661036
+          },
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 8,
+            "controls": [
+              -0.30955893307877175,
+              0.007849730377761897,
+              -0.9505059770194497,
+              -0.025495810134808568
+            ],
+            "slack": -0.03767155519545029
+          }
+        ],
+        "slack_sv": -0.03767155519545029,
+        "control_norm": 0.9999999999999999,
+        "constraint_gradient": [
+          -0.014306648951935641,
+          0.0003627673845082483,
+          -0.04392878626531816,
+          -0.0011783009643826572
+        ],
+        "stationarity_residual": 5.769520719280756e-07,
+        "multipliers": [
+          21.63742781750466,
+          0.0
+        ],
+        "complementarity": [
+          -0.8151155563146982,
+          0.0
+        ],
+        "feasible": false,
+        "diagnosis": "target not reached by bounded multistart searches"
+      }
+    },
+    {
+      "name": "constraint complementarity",
+      "passed": false,
+      "detail": {
+        "method": "SLSQP with feasibility restoration",
+        "success": false,
+        "message": "feasibility restoration did not reach the target",
+        "iterations": 0,
+        "feasibility_objective_scale": 0.0469646271116399,
+        "feasibility_ftol": 1e-08,
+        "restoration_tolerance": 6.64180126130763e-06,
+        "max_iterations": 100,
+        "ftol": 1e-08,
+        "feasibility_searches": [
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 6,
+            "controls": [
+              -0.30955761005322735,
+              0.007849576523125155,
+              -0.950506400860452,
+              -0.02549611989796771
+            ],
+            "slack": -0.03767155519603804
+          },
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 7,
+            "controls": [
+              -0.3095637345353493,
+              0.007845795227298074,
+              -0.9505042660278958,
+              -0.025502510083323517
+            ],
+            "slack": -0.03767155519661036
+          },
+          {
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "iterations": 8,
+            "controls": [
+              -0.30955893307877175,
+              0.007849730377761897,
+              -0.9505059770194497,
+              -0.025495810134808568
+            ],
+            "slack": -0.03767155519545029
+          }
+        ],
+        "slack_sv": -0.03767155519545029,
+        "control_norm": 0.9999999999999999,
+        "constraint_gradient": [
+          -0.014306648951935641,
+          0.0003627673845082483,
+          -0.04392878626531816,
+          -0.0011783009643826572
+        ],
+        "stationarity_residual": 5.769520719280756e-07,
+        "multipliers": [
+          21.63742781750466,
+          0.0
+        ],
+        "complementarity": [
+          -0.8151155563146982,
+          0.0
+        ],
+        "feasible": false,
+        "diagnosis": "target not reached by bounded multistart searches"
+      }
+    },
+    {
+      "name": "prescribed heat mean budget",
+      "passed": true,
+      "detail": {
+        "actual": -5.960464477539063e-18,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed heat seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 4.656612873077393e-19,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt mean budget",
+      "passed": true,
+      "detail": {
+        "actual": -8.12048840868686e-18,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "positive salinity",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "initial temp inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "initial salt inventory",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "applied heat redistribution budget",
+      "passed": true,
+      "detail": {
+        "actual": -1.9178673464163392e-21,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-08
+      }
+    },
+    {
+      "name": "applied salinity redistribution budget",
+      "passed": true,
+      "detail": {
+        "actual": -5.011552291630166e-17,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-08
+      }
+    },
+    {
+      "name": "heat_controls full-state residual",
+      "passed": true,
+      "detail": {
+        "kind": "full_state",
+        "residual": 3.294925443597663e-11
+      }
+    },
+    {
+      "name": "heat_controls stable adjusted branch",
+      "passed": true,
+      "detail": 0.006532790036656965
+    },
+    {
+      "name": "heat_controls resolved stability estimate",
+      "passed": true,
+      "detail": 5.671846290656784e-16
+    },
+    {
+      "name": "heat_controls adjustment sensitivity residual",
+      "passed": true,
+      "detail": 7.229903551273032e-11
+    },
+    {
+      "name": "minimum_cost_controls full-state residual",
+      "passed": true,
+      "detail": {
+        "kind": "full_state",
+        "residual": 8.476841450999473e-11
+      }
+    },
+    {
+      "name": "minimum_cost_controls stable adjusted branch",
+      "passed": true,
+      "detail": 0.006532966242228481
+    },
+    {
+      "name": "minimum_cost_controls resolved stability estimate",
+      "passed": true,
+      "detail": 1.4019557598256874e-15
+    },
+    {
+      "name": "minimum_cost_controls adjustment sensitivity residual",
+      "passed": true,
+      "detail": 7.306126418533107e-11
+    }
+  ],
+  "metrics": {
+    "task": "perturbation",
+    "response": "statistics",
+    "research_questions": {
+      "balanced_heat": "Which budget-balanced forcing redistribution maximizes regional heat content?",
+      "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+    },
+    "controls": [
+      "heat_mean",
+      "heat_seasonal",
+      "salt_mean",
+      "salt_seasonal"
+    ],
+    "experiment_scope": "forced dissipative three-dimensional basin study",
+    "extension_contracts": [
+      "statistical_response"
+    ],
+    "prepared_time_seconds": 0.0,
+    "model_settings": {
+      "identifier": "UNNAMED",
+      "description": "",
+      "nx": 8,
+      "ny": 10,
+      "nz": 4,
+      "dt_mom": 300.0,
+      "dt_tracer": 21600.0,
+      "runlen": 0.0,
+      "AB_eps": 0.1,
+      "x_origin": 0.0,
+      "y_origin": 0.0,
+      "pi": 3.141592653589793,
+      "radius": 6370000.0,
+      "degtom": 111177.4733520388,
+      "omega": 7.292123516990375e-05,
+      "rho_0": 1024.0,
+      "grav": 9.81,
+      "coord_degree": false,
+      "enable_cyclic_x": false,
+      "enable_partial_cells": false,
+      "eq_of_state_type": 5,
+      "enable_implicit_vert_friction": true,
+      "enable_explicit_vert_friction": false,
+      "enable_hor_friction": true,
+      "enable_hor_diffusion": true,
+      "enable_biharmonic_friction": false,
+      "enable_biharmonic_mixing": false,
+      "enable_hor_friction_cos_scaling": false,
+      "enable_ray_friction": true,
+      "enable_bottom_friction": false,
+      "enable_bottom_friction_var": false,
+      "enable_quadratic_bottom_friction": false,
+      "enable_tempsalt_sources": true,
+      "enable_momentum_sources": false,
+      "enable_superbee_advection": false,
+      "enable_conserve_energy": true,
+      "enable_store_bottom_friction_tke": false,
+      "enable_store_cabbeling_heat": false,
+      "enable_noslip_lateral": false,
+      "enable_streamfunction": false,
+      "A_h": 100.0,
+      "K_h": 10.0,
+      "r_ray": 1.1574074074074073e-05,
+      "r_bot": 0.0,
+      "r_quad_bot": 0.0,
+      "hor_friction_cosPower": 3.0,
+      "A_hbi": 0.0,
+      "K_hbi": 0.0,
+      "biharmonic_friction_cosPower": 0.0,
+      "kappaH_0": 1e-05,
+      "kappaM_0": 0.01,
+      "enable_neutral_diffusion": true,
+      "enable_neutral_nonstable_zero_slope": true,
+      "enable_skew_diffusion": true,
+      "enable_TEM_friction": false,
+      "K_iso_0": 10.0,
+      "K_iso_steep": 0.0,
+      "K_gm_0": 10.0,
+      "iso_dslope": 0.0008,
+      "iso_slopec": 0.001,
+      "enable_idemix": false,
+      "tau_v": 172800.0,
+      "tau_h": 1296000.0,
+      "gamma": 1.57,
+      "jstar": 5.0,
+      "mu0": 0.3333333333333333,
+      "enable_idemix_hor_diffusion": false,
+      "enable_eke_diss_bottom": false,
+      "enable_eke_diss_surfbot": false,
+      "eke_diss_surfbot_frac": 1.0,
+      "enable_idemix_superbee_advection": false,
+      "enable_idemix_upwind_advection": false,
+      "enable_tke": false,
+      "c_k": 0.1,
+      "c_eps": 0.7,
+      "alpha_tke": 1.0,
+      "mxl_min": 1e-12,
+      "kappaM_min": 0.0,
+      "kappaM_max": 100.0,
+      "tke_mxl_choice": 1,
+      "enable_tke_superbee_advection": false,
+      "enable_tke_upwind_advection": false,
+      "enable_tke_hor_diffusion": false,
+      "K_h_tke": 2000.0,
+      "enable_eke": false,
+      "eke_lmin": 100.0,
+      "eke_c_k": 1.0,
+      "eke_cross": 1.0,
+      "eke_crhin": 1.0,
+      "eke_c_eps": 1.0,
+      "eke_k_max": 10000.0,
+      "alpha_eke": 1.0,
+      "enable_eke_superbee_advection": false,
+      "enable_eke_upwind_advection": false,
+      "enable_eke_isopycnal_diffusion": false,
+      "restart_input_filename": null,
+      "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+      "restart_frequency": 0.0,
+      "kappaH_min": 0.0,
+      "enable_kappaH_profile": false,
+      "enable_Prandtl_tke": true,
+      "Prandtl_tke0": 10.0
+    },
+    "grid_shape": [
+      8,
+      10,
+      4
+    ],
+    "steps": 14400,
+    "period_days": 360,
+    "statistical_windows": 16,
+    "burnin_years": 20,
+    "climate_event_thresholds": [
+      132.1043637484447,
+      153.08915549150709,
+      172.96657524816,
+      192.10380540367868,
+      1752.1273145961718,
+      1752.0912416771862,
+      1752.1111670711182,
+      1752.0655976567837,
+      133.07629195143386,
+      152.2047352182655,
+      172.1077521127566,
+      193.08822486061075,
+      1751.8234329300012,
+      1751.7952552927313,
+      1751.805025380936,
+      1751.7858900588392,
+      2.5903750278304,
+      2.1344618507250237,
+      2.0000000000000213,
+      2.8426988773372406
+    ],
+    "adjusted_state_audits": [
+      {
+        "label": "baseline",
+        "controls": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "residual": 8.844187882051102e-11,
+        "spectral_radius": 0.006531354095190926,
+        "sensitivity_residual": 6.288666882129017e-11,
+        "stability_residual": 8.177766938139584e-16
+      },
+      {
+        "label": "heat_controls",
+        "controls": [
+          0.1484683903588204,
+          -0.0012306809768707111,
+          -0.9886260663357026,
+          -0.02396087331858594
+        ],
+        "residual": 3.294925443597663e-11,
+        "spectral_radius": 0.006532790036656965,
+        "sensitivity_residual": 7.229903551273032e-11,
+        "stability_residual": 5.671846290656784e-16
+      },
+      {
+        "label": "minimum_cost_controls",
+        "controls": [
+          -0.30955893307877175,
+          0.007849730377761897,
+          -0.9505059770194497,
+          -0.025495810134808568
+        ],
+        "residual": 8.476841450999473e-11,
+        "spectral_radius": 0.006532966242228481,
+        "sensitivity_residual": 7.306126418533107e-11,
+        "stability_residual": 1.4019557598256874e-15
+      }
+    ],
+    "invariant_estimator_scope": "Stable periodic orbit for the declared period and sampled discrete map; no chaotic invariant-response estimator.",
+    "invariant_uncertainty_scope": "Finite periodic-orbit population evaluated in full; no Monte Carlo sampling error. State/sensitivity tolerances and phase-sampling convention remain separate numerical limits.",
+    "perturbation_progress": {
+      "optimization_stage": "constraint",
+      "stage": "feasibility",
+      "start": 2,
+      "iteration": 8,
+      "controls": [
+        -0.30955893307948296,
+        0.007849730377779932,
+        -0.9505059770216335,
+        -0.025495810134867146
+      ],
+      "control_norm": 1.0000000000022975,
+      "slack_sv": -0.03767155519558052
+    },
+    "perturbation_checkpoints": {
+      "heat": {
+        "stage": "complete",
+        "iteration": 8,
+        "controls": [
+          0.1484683903588204,
+          -0.0012306809768707111,
+          -0.9886260663357026,
+          -0.02396087331858594
+        ],
+        "history": [
+          -0.0,
+          -0.000521695726714233,
+          -0.0005217151609082649,
+          -0.0005217199938493122,
+          -0.0005217211955995671,
+          -0.0005217214944088777,
+          -0.0005217215687054466,
+          -0.0005217215871792247,
+          -0.0005217215917714402
+        ],
+        "loss": -0.0005217215917714402,
+        "parent_stage_reused": true
+      },
+      "event": {
+        "stage": "complete",
+        "iteration": 8,
+        "controls": [
+          -0.13082172396170055,
+          0.0008120090787034568,
+          0.9909879904901344,
+          0.028771859259879864
+        ],
+        "loss": 0.11914660851793991,
+        "history": [
+          0.1192029243136932,
+          0.11914661060906086,
+          0.11914660904226668,
+          0.11914660864932909,
+          0.1191466085507903,
+          0.11914660852608006,
+          0.1191466085198834,
+          0.11914660851832964,
+          0.11914660851793991
+        ],
+        "accepted_steps": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "stopping": "iteration_limit"
+      }
+    },
+    "heat_controls": [
+      0.1484683903588204,
+      -0.0012306809768707111,
+      -0.9886260663357026,
+      -0.02396087331858594
+    ],
+    "heat_loss_history": [
+      -0.0,
+      -0.000521695726714233,
+      -0.0005217151609082649,
+      -0.0005217199938493122,
+      -0.0005217211955995671,
+      -0.0005217214944088777,
+      -0.0005217215687054466,
+      -0.0005217215871792247,
+      -0.0005217215917714402
+    ],
+    "heat_optimizer": {
+      "method": "recorded parent optimization",
+      "stopping": "completed_parent_stage",
+      "accepted_iterations": 8,
+      "parent_stage_reused": true
+    },
+    "climate_event_controls": [
+      -0.13082172396170055,
+      0.0008120090787034568,
+      0.9909879904901344,
+      0.028771859259879864
+    ],
+    "climate_event_history": [
+      0.1192029243136932,
+      0.11914661060906086,
+      0.11914660904226668,
+      0.11914660864932909,
+      0.1191466085507903,
+      0.11914660852608006,
+      0.1191466085198834,
+      0.11914660851832964,
+      0.11914660851793991
+    ],
+    "target_overturning_sv": 0.7584289896035166,
+    "minimum_cost_controls": [
+      -0.30955893307877175,
+      0.007849730377761897,
+      -0.9505059770194497,
+      -0.025495810134808568
+    ],
+    "minimum_scaled_cost": 0.49999999999999994,
+    "constrained_optimizer": {
+      "method": "SLSQP with feasibility restoration",
+      "success": false,
+      "message": "feasibility restoration did not reach the target",
+      "iterations": 0,
+      "feasibility_objective_scale": 0.0469646271116399,
+      "feasibility_ftol": 1e-08,
+      "restoration_tolerance": 6.64180126130763e-06,
+      "max_iterations": 100,
+      "ftol": 1e-08,
+      "feasibility_searches": [
+        {
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "iterations": 6,
+          "controls": [
+            -0.30955761005322735,
+            0.007849576523125155,
+            -0.950506400860452,
+            -0.02549611989796771
+          ],
+          "slack": -0.03767155519603804
+        },
+        {
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "iterations": 7,
+          "controls": [
+            -0.3095637345353493,
+            0.007845795227298074,
+            -0.9505042660278958,
+            -0.025502510083323517
+          ],
+          "slack": -0.03767155519661036
+        },
+        {
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "iterations": 8,
+          "controls": [
+            -0.30955893307877175,
+            0.007849730377761897,
+            -0.9505059770194497,
+            -0.025495810134808568
+          ],
+          "slack": -0.03767155519545029
+        }
+      ],
+      "slack_sv": -0.03767155519545029,
+      "control_norm": 0.9999999999999999,
+      "constraint_gradient": [
+        -0.014306648951935641,
+        0.0003627673845082483,
+        -0.04392878626531816,
+        -0.0011783009643826572
+      ],
+      "stationarity_residual": 5.769520719280756e-07,
+      "multipliers": [
+        21.63742781750466,
+        0.0
+      ],
+      "complementarity": [
+        -0.8151155563146982,
+        0.0
+      ],
+      "feasible": false,
+      "diagnosis": "target not reached by bounded multistart searches"
+    },
+    "adjusted_execution": [
+      {
+        "period_steps": 1440,
+        "state_dimension": 9408,
+        "checkpoint": {
+          "evaluations": 14,
+          "forward_steps": 12720,
+          "recomputed_steps": 24681,
+          "reverse_steps": 12720,
+          "peak_ram_bytes": 37875712,
+          "peak_disk_bytes": 0
+        },
+        "compiled_equilibrium_transposes": 0,
+        "checkpoint_scope": "shared physical response map across solver budgets",
+        "solver_max_iterations": 32,
+        "solver_warmup": 4,
+        "linear_solve_count": 151,
+        "last_linear_solve": {
+          "transpose": false,
+          "residual": 7.306126418533107e-11,
+          "info": 0,
+          "attempts": [
+            {
+              "method": "GMRES",
+              "residual": 7.306126418533107e-11,
+              "info": 0
+            }
+          ]
+        },
+        "stability_solver": {
+          "requested_eigenpairs": 4,
+          "arnoldi_vectors": 120,
+          "max_iterations": 1000,
+          "stopping": "converged",
+          "operator_calls": 122,
+          "eigenvalues": [
+            [
+              0.006532966242228481,
+              0.0
+            ],
+            [
+              0.00630236151392842,
+              0.00030137764979821835
+            ],
+            [
+              0.00630236151392842,
+              -0.00030137764979821835
+            ],
+            [
+              0.0062967874228279696,
+              0.0
+            ]
+          ]
+        },
+        "cached_states": 8
+      }
+    ]
+  },
+  "completed_heat_stage_reuse": {
+    "controls": [
+      0.1484683903588204,
+      -0.0012306809768707111,
+      -0.9886260663357026,
+      -0.02396087331858594
+    ],
+    "history": [
+      -0.0,
+      -0.000521695726714233,
+      -0.0005217151609082649,
+      -0.0005217199938493122,
+      -0.0005217211955995671,
+      -0.0005217214944088777,
+      -0.0005217215687054466,
+      -0.0005217215871792247,
+      -0.0005217215917714402
+    ],
+    "current_loss": -0.0005217215917714402,
+    "parent_check_names": [
+      "bounded heat redistribution improves",
+      "admissible forcing norm"
+    ]
+  },
+  "event_checkpoint_reuse": {
+    "checkpoint": {
+      "stage": "accepted",
+      "iteration": 4,
+      "controls": [
+        -0.1317817762246735,
+        0.0008363583633490335,
+        0.9908689747706644,
+        0.02848752001650198
+      ],
+      "loss": 0.1191466085507903,
+      "history": [
+        0.1192029243136932,
+        0.11914661060906086,
+        0.11914660904226668,
+        0.11914660864932909
+      ],
+      "accepted_steps": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "remaining_iterations": 4
+  },
+  "completed_case": true,
+  "scope": "Continuation of the same forced dissipative basin statistical perturbation case on frozen parent Veros sources and native extensions. The original budgets, thresholds, derivative checks, targets, and selected-branch gates remain. Current host drivers add stage progress and sequential coordinate JVP optimization gradients; original VJP audits are retained from the source-matched parent or freshly evaluated. Parent baseline checks, saved roots, the completed heat search, an accepted event checkpoint, and matching forward records are verified and reused. Changed-start results retain their independently solved parent origins. No new independent samples are claimed for reused records.",
+  "resource_budget": {
+    "timeout_seconds": 3600.0,
+    "process_memory_mib": 6500.0,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 5697.25,
+    "seconds": 3466.8633370820025
+  }
+}

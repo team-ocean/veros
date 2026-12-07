@@ -1,0 +1,693 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "native_steps": 32,
+  "AD_calls": 0,
+  "steps": [
+    {
+      "step": 1,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-000.npz",
+        "sha256": "44f15d77b154e26889ab9ed0a7eda3c2db0af98e7785a89dbff82bbb850acfdc"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-001.npz",
+        "sha256": "4afb802d8ad44caf94d5bda2dbb8d2a49f23f300a953ade4f6c435d2549bf5c6"
+      },
+      "seconds": 2.5602402669610456,
+      "physical": {
+        "root_maximum_error": 6.423897871976614e-17,
+        "bank_relative_error": 1.0173287558636548e-16,
+        "PE_work_error_J": 27.677511920628604,
+        "work_J": 791813635.5923198,
+        "heat_J": 3110079194.6812444,
+        "remaining_bank_J": 28866107169.726437
+      }
+    },
+    {
+      "step": 2,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-001.npz",
+        "sha256": "4afb802d8ad44caf94d5bda2dbb8d2a49f23f300a953ade4f6c435d2549bf5c6"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-002.npz",
+        "sha256": "9b6f638cbd10ce837ef87af8efb7c448014049f14e8496ded534235b156ad91f"
+      },
+      "seconds": 0.0026844709645956755,
+      "physical": {
+        "root_maximum_error": 3.925353965483769e-16,
+        "bank_relative_error": 9.569953593290215e-17,
+        "PE_work_error_J": 35.02049816714134,
+        "work_J": 695314537.1458021,
+        "heat_J": 2737316761.8679605,
+        "remaining_bank_J": 25433475870.712673
+      }
+    },
+    {
+      "step": 3,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-002.npz",
+        "sha256": "9b6f638cbd10ce837ef87af8efb7c448014049f14e8496ded534235b156ad91f"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-003.npz",
+        "sha256": "f49c9737a42b24286d609a040210f2c869e2d8d1a6b41610654c374ac525e012"
+      },
+      "seconds": 0.00259208504576236,
+      "physical": {
+        "root_maximum_error": 9.584347204771859e-17,
+        "bank_relative_error": 9.448689815592814e-17,
+        "PE_work_error_J": 49.72599443956278,
+        "work_J": 610673346.185262,
+        "heat_J": 2409676668.3852215,
+        "remaining_bank_J": 22413125856.14219
+      }
+    },
+    {
+      "step": 4,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-003.npz",
+        "sha256": "f49c9737a42b24286d609a040210f2c869e2d8d1a6b41610654c374ac525e012"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-004.npz",
+        "sha256": "63f416ab8e209b502e2ea13658dc6c86af1046110d7d68fe8984923267aece9d"
+      },
+      "seconds": 0.002481645089574158,
+      "physical": {
+        "root_maximum_error": 3.008661028647275e-16,
+        "bank_relative_error": 5.3078969401178237e-17,
+        "PE_work_error_J": 1.8677604148979299,
+        "work_J": 536421620.32007444,
+        "heat_J": 2121645189.0898545,
+        "remaining_bank_J": 19755059046.732258
+      }
+    },
+    {
+      "step": 5,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-004.npz",
+        "sha256": "63f416ab8e209b502e2ea13658dc6c86af1046110d7d68fe8984923267aece9d"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-005.npz",
+        "sha256": "7e7e116f3b63ea9552ec3af9cda91eec6adae82275523670ed0d91b861f57b3a"
+      },
+      "seconds": 0.0017914710333570838,
+      "physical": {
+        "root_maximum_error": 1.8978959029358755e-16,
+        "bank_relative_error": 8.135225363625852e-17,
+        "PE_work_error_J": 57.43256195404683,
+        "work_J": 471274070.43769187,
+        "heat_J": 1868388315.6254482,
+        "remaining_bank_J": 17415396660.669117
+      }
+    },
+    {
+      "step": 6,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-005.npz",
+        "sha256": "7e7e116f3b63ea9552ec3af9cda91eec6adae82275523670ed0d91b861f57b3a"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-006.npz",
+        "sha256": "fba1ae02c6b2a4475d25b43665d001c330d25131f7db1a273396ea513ba8ba88"
+      },
+      "seconds": 0.0021240540081635118,
+      "physical": {
+        "root_maximum_error": 1.905485318143274e-16,
+        "bank_relative_error": 1.4211669692811362e-16,
+        "PE_work_error_J": 8.671320337598445,
+        "work_J": 414105567.19552994,
+        "heat_J": 1645667280.493174,
+        "remaining_bank_J": 15355623812.980413
+      }
+    },
+    {
+      "step": 7,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-006.npz",
+        "sha256": "fba1ae02c6b2a4475d25b43665d001c330d25131f7db1a273396ea513ba8ba88"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-007.npz",
+        "sha256": "3a3439f11654e35eed22b76a01fe010a954499a9bad4d74793150fb464ae8e4d"
+      },
+      "seconds": 0.002112112008035183,
+      "physical": {
+        "root_maximum_error": 2.3505503099485736e-16,
+        "bank_relative_error": 3.739824718245155e-17,
+        "PE_work_error_J": 24.577167978626676,
+        "work_J": 363931051.1625395,
+        "heat_J": 1449764657.2873833,
+        "remaining_bank_J": 13541928104.53049
+      }
+    },
+    {
+      "step": 8,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-007.npz",
+        "sha256": "3a3439f11654e35eed22b76a01fe010a954499a9bad4d74793150fb464ae8e4d"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-008.npz",
+        "sha256": "5258ac94d0734edc652a9eccb580165816fde1cca26be51bb63b604b529127f4"
+      },
+      "seconds": 0.0024246859829872847,
+      "physical": {
+        "root_maximum_error": 2.0941364961557518e-16,
+        "bank_relative_error": 7.220327595039803e-17,
+        "PE_work_error_J": 58.39760257900343,
+        "work_J": 319887978.0145125,
+        "heat_J": 1277419704.267181,
+        "remaining_bank_J": 11944620422.248796
+      }
+    },
+    {
+      "step": 9,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-008.npz",
+        "sha256": "5258ac94d0734edc652a9eccb580165816fde1cca26be51bb63b604b529127f4"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-009.npz",
+        "sha256": "7c9a3242cf9f84e4c2417478b2525c0691da13bd347ab5937eea19fd113082d2"
+      },
+      "seconds": 0.0020068110898137093,
+      "physical": {
+        "root_maximum_error": 1.8344700758454735e-16,
+        "bank_relative_error": 2.179776324506812e-17,
+        "PE_work_error_J": 54.07753753423458,
+        "work_J": 281220977.193432,
+        "heat_J": 1125771787.3780863,
+        "remaining_bank_J": 10537627657.677279
+      }
+    },
+    {
+      "step": 10,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-009.npz",
+        "sha256": "7c9a3242cf9f84e4c2417478b2525c0691da13bd347ab5937eea19fd113082d2"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-010.npz",
+        "sha256": "013a439118c311baf06b8f91a559244ffce5a80b361782f56e075046d7252c05"
+      },
+      "seconds": 0.0021531189559027553,
+      "physical": {
+        "root_maximum_error": 1.5113778284447932e-16,
+        "bank_relative_error": 1.1528890121465543e-16,
+        "PE_work_error_J": 6.402854465981363,
+        "work_J": 247268443.42867652,
+        "heat_J": 992310866.257092,
+        "remaining_bank_J": 9298048347.99151
+      }
+    },
+    {
+      "step": 11,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-010.npz",
+        "sha256": "013a439118c311baf06b8f91a559244ffce5a80b361782f56e075046d7252c05"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-011.npz",
+        "sha256": "1c8b567ae63967a8e2d58193a03fd62eb22ad4bf88ef1fa0c4df0eaab0cd8e71"
+      },
+      "seconds": 0.0024012720678001642,
+      "physical": {
+        "root_maximum_error": 1.1362438767648086e-16,
+        "bank_relative_error": 7.124622470805144e-17,
+        "PE_work_error_J": 1.9163883980509127,
+        "work_J": 217450816.25986943,
+        "heat_J": 874834155.4046203,
+        "remaining_bank_J": 8205763376.32702
+      }
+    },
+    {
+      "step": 12,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-011.npz",
+        "sha256": "1c8b567ae63967a8e2d58193a03fd62eb22ad4bf88ef1fa0c4df0eaab0cd8e71"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-012.npz",
+        "sha256": "80fa121f9884480189029564fce008484841f3a79944d06d8ea30121a57f3653"
+      },
+      "seconds": 0.0038762299809604883,
+      "physical": {
+        "root_maximum_error": 1.0885389811754465e-16,
+        "bank_relative_error": 5.4787067661828106e-17,
+        "PE_work_error_J": 1.2793143087328644,
+        "work_J": 191260333.8714313,
+        "heat_J": 771408184.9882319,
+        "remaining_bank_J": 7243094857.467357
+      }
+    },
+    {
+      "step": 13,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-012.npz",
+        "sha256": "80fa121f9884480189029564fce008484841f3a79944d06d8ea30121a57f3653"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-013.npz",
+        "sha256": "be789cacf1100c3682a41152bcf401f64a1155294d06751489484dd8a70e121a"
+      },
+      "seconds": 0.0019429189851507545,
+      "physical": {
+        "root_maximum_error": 7.8984128265569e-17,
+        "bank_relative_error": 1.9554894624762525e-17,
+        "PE_work_error_J": 6.034093181355274,
+        "work_J": 168252074.73432615,
+        "heat_J": 680335583.7479174,
+        "remaining_bank_J": 6394507198.985113
+      }
+    },
+    {
+      "step": 14,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-013.npz",
+        "sha256": "be789cacf1100c3682a41152bcf401f64a1155294d06751489484dd8a70e121a"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-014.npz",
+        "sha256": "924a33d7c9b297f29c60a30dd1cdab50c98da403c8de41ecbc2009527c57bd0d"
+      },
+      "seconds": 0.0026095579378306866,
+      "physical": {
+        "root_maximum_error": 2.1196152472091612e-16,
+        "bank_relative_error": 1.2829814715295615e-16,
+        "PE_work_error_J": 1.4571209340210771,
+        "work_J": 148036124.26241407,
+        "heat_J": 600125992.02507,
+        "remaining_bank_J": 5646345082.69763
+      }
+    },
+    {
+      "step": 15,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-014.npz",
+        "sha256": "924a33d7c9b297f29c60a30dd1cdab50c98da403c8de41ecbc2009527c57bd0d"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-015.npz",
+        "sha256": "d15c15941297c3fc380b07168bc2ef1b055d60b8f772f6ee26e81466a3807b05"
+      },
+      "seconds": 0.002424907055683434,
+      "physical": {
+        "root_maximum_error": 2.2475511035624507e-16,
+        "bank_relative_error": 4.4305609970405896e-17,
+        "PE_work_error_J": 37.00943941371224,
+        "work_J": 130270724.37472773,
+        "heat_J": 529470587.62661934,
+        "remaining_bank_J": 4986603770.696282
+      }
+    },
+    {
+      "step": 16,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-015.npz",
+        "sha256": "d15c15941297c3fc380b07168bc2ef1b055d60b8f772f6ee26e81466a3807b05"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-016.npz",
+        "sha256": "1d9d8bcdc301c8465cf9827d4818077528026269da15d4faa5864bb82082223e"
+      },
+      "seconds": 0.025255633983761072,
+      "physical": {
+        "root_maximum_error": 1.9916793908558716e-16,
+        "bank_relative_error": 7.752234602789856e-17,
+        "PE_work_error_J": 24.05163064294902,
+        "work_J": 114656281.89905658,
+        "heat_J": 467219772.4483266,
+        "remaining_bank_J": 4404727716.348899
+      }
+    },
+    {
+      "step": 17,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-016.npz",
+        "sha256": "1d9d8bcdc301c8465cf9827d4818077528026269da15d4faa5864bb82082223e"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-017.npz",
+        "sha256": "76d81ac0d4237934ba83a06582d9fc4e1bf0bf405108e07c49f0964e83b4241d"
+      },
+      "seconds": 0.0020424179965630174,
+      "physical": {
+        "root_maximum_error": 1.4403625861469926e-16,
+        "bank_relative_error": 2.6272682837078555e-17,
+        "PE_work_error_J": 40.74867083708523,
+        "work_J": 100930127.49467924,
+        "heat_J": 412363624.72527707,
+        "remaining_bank_J": 3891433964.128943
+      }
+    },
+    {
+      "step": 18,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-017.npz",
+        "sha256": "76d81ac0d4237934ba83a06582d9fc4e1bf0bf405108e07c49f0964e83b4241d"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-018.npz",
+        "sha256": "a8a562a948733c7731d9613ae82950c86df744a6d3ee2ae08838861526c873de"
+      },
+      "seconds": 0.0018423680448904634,
+      "physical": {
+        "root_maximum_error": 1.3731420514528914e-16,
+        "bank_relative_error": 4.7800314917472485e-17,
+        "PE_work_error_J": 51.723039436627005,
+        "work_J": 88861930.50769202,
+        "heat_J": 364014771.50686985,
+        "remaining_bank_J": 3438557262.1143813
+      }
+    },
+    {
+      "step": 19,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-018.npz",
+        "sha256": "a8a562a948733c7731d9613ae82950c86df744a6d3ee2ae08838861526c873de"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-019.npz",
+        "sha256": "df92fc3dbf6fb89141909fc98a0768fa29715483ae887dff177b14ed87adc051"
+      },
+      "seconds": 0.0017752189887687564,
+      "physical": {
+        "root_maximum_error": 2.1234099548128604e-16,
+        "bank_relative_error": 4.779750365890762e-17,
+        "PE_work_error_J": 14.37347871811653,
+        "work_J": 78249687.15802939,
+        "heat_J": 321393379.386838,
+        "remaining_bank_J": 3038914195.569514
+      }
+    },
+    {
+      "step": 20,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-019.npz",
+        "sha256": "df92fc3dbf6fb89141909fc98a0768fa29715483ae887dff177b14ed87adc051"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-020.npz",
+        "sha256": "dd1590a7128297661a8a3809b450aa4f1bc07ad08b28ffd4b79d84d8a419be86"
+      },
+      "seconds": 0.0018530780216678977,
+      "physical": {
+        "root_maximum_error": 2.918130147244735e-16,
+        "bank_relative_error": 7.357598409844042e-17,
+        "PE_work_error_J": 9.262880098576716,
+        "work_J": 68916209.9167983,
+        "heat_J": 283813999.4573824,
+        "remaining_bank_J": 2686183986.1953335
+      }
+    },
+    {
+      "step": 21,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-020.npz",
+        "sha256": "dd1590a7128297661a8a3809b450aa4f1bc07ad08b28ffd4b79d84d8a419be86"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-021.npz",
+        "sha256": "cc1634f47e4e736acca58aec988528972c80193b1ec977ac88b61b72c31e4042"
+      },
+      "seconds": 0.0018146049696952105,
+      "physical": {
+        "root_maximum_error": 2.340792490396204e-16,
+        "bank_relative_error": 1.1807293734429656e-16,
+        "PE_work_error_J": 0.7904390196781605,
+        "work_J": 60706055.06114225,
+        "heat_J": 250674035.59911588,
+        "remaining_bank_J": 2374803895.535075
+      }
+    },
+    {
+      "step": 22,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-021.npz",
+        "sha256": "cc1634f47e4e736acca58aec988528972c80193b1ec977ac88b61b72c31e4042"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-022.npz",
+        "sha256": "0f9892e70270cb3335075c36a83b9e16743ae5acf3440045c602f4ff158f3e65"
+      },
+      "seconds": 0.0018572260159999132,
+      "physical": {
+        "root_maximum_error": 1.0055975149803054e-16,
+        "bank_relative_error": 9.08173134646206e-17,
+        "PE_work_error_J": 26.89287493451775,
+        "work_J": 53482833.361551076,
+        "heat_J": 221443634.17481923,
+        "remaining_bank_J": 2099877427.9987051
+      }
+    },
+    {
+      "step": 23,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-022.npz",
+        "sha256": "0f9892e70270cb3335075c36a83b9e16743ae5acf3440045c602f4ff158f3e65"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-023.npz",
+        "sha256": "05033164ff794d0a52bc58ebce0443a86b3e6d53206589fe20c2f94c772da7e5"
+      },
+      "seconds": 0.0018526269122958183,
+      "physical": {
+        "root_maximum_error": 1.3758525568841051e-16,
+        "bank_relative_error": 6.609685955958298e-17,
+        "PE_work_error_J": 2.3897744095411326,
+        "work_J": 47126855.81165162,
+        "heat_J": 195656818.496644,
+        "remaining_bank_J": 1857093753.6904094
+      }
+    },
+    {
+      "step": 24,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-023.npz",
+        "sha256": "05033164ff794d0a52bc58ebce0443a86b3e6d53206589fe20c2f94c772da7e5"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-024.npz",
+        "sha256": "945f23aab219eacdaaad033a0407f0740eda6cdc446cb0e2553b64fa2a34f1ee"
+      },
+      "seconds": 0.0017630570800974965,
+      "physical": {
+        "root_maximum_error": 2.4497548087309973e-16,
+        "bank_relative_error": 6.928504436667537e-17,
+        "PE_work_error_J": 25.76683861887068,
+        "work_J": 41533072.38228683,
+        "heat_J": 172903713.54725474,
+        "remaining_bank_J": 1642656967.7608678
+      }
+    },
+    {
+      "step": 25,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-024.npz",
+        "sha256": "945f23aab219eacdaaad033a0407f0740eda6cdc446cb0e2553b64fa2a34f1ee"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-025.npz",
+        "sha256": "56dc4dff52d5ed7f9facf90ffa5c590e7247e210e00f7dcee8daf3681bd6003e"
+      },
+      "seconds": 0.001987464027479291,
+      "physical": {
+        "root_maximum_error": 1.5124620306172787e-16,
+        "bank_relative_error": 3.699104966115995e-17,
+        "PE_work_error_J": 56.518054621341435,
+        "work_J": 36609267.082833625,
+        "heat_J": 152823725.76014525,
+        "remaining_bank_J": 1453223974.917889
+      }
+    },
+    {
+      "step": 26,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-025.npz",
+        "sha256": "56dc4dff52d5ed7f9facf90ffa5c590e7247e210e00f7dcee8daf3681bd6003e"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-026.npz",
+        "sha256": "cc164d1c663f55399d1abe70be64d667ba3f22defe056aab67c5518b971baf78"
+      },
+      "seconds": 0.001759651000611484,
+      "physical": {
+        "root_maximum_error": 8.02851708725516e-17,
+        "bank_relative_error": 7.485361044987829e-17,
+        "PE_work_error_J": 25.579209459689082,
+        "work_J": 32274477.241473585,
+        "heat_J": 135099559.55611762,
+        "remaining_bank_J": 1285849938.120298
+      }
+    },
+    {
+      "step": 27,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-026.npz",
+        "sha256": "cc164d1c663f55399d1abe70be64d667ba3f22defe056aab67c5518b971baf78"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-027.npz",
+        "sha256": "f81cfdcd08c2ca588774b8ae522733fe858ff8d59f022f02c00fc0a53adc4ea5"
+      },
+      "seconds": 0.0017576559912413359,
+      "physical": {
+        "root_maximum_error": 9.725293487194975e-17,
+        "bank_relative_error": 1.0082429681817817e-16,
+        "PE_work_error_J": 25.511714680760633,
+        "work_J": 28457608.958197914,
+        "heat_J": 119451967.09979397,
+        "remaining_bank_J": 1137940362.062306
+      }
+    },
+    {
+      "step": 28,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-027.npz",
+        "sha256": "f81cfdcd08c2ca588774b8ae522733fe858ff8d59f022f02c00fc0a53adc4ea5"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-028.npz",
+        "sha256": "cbfe929fe5f5cd56afc12d97d994b85e6dcc41ea3d329691105f214dadac65d3"
+      },
+      "seconds": 0.0018202349310740829,
+      "physical": {
+        "root_maximum_error": 2.7029160160063626e-16,
+        "bank_relative_error": 8.096967599630886e-17,
+        "PE_work_error_J": 28.39208320209036,
+        "work_J": 25096224.214431208,
+        "heat_J": 105635140.65093973,
+        "remaining_bank_J": 1007208997.1969349
+      }
+    },
+    {
+      "step": 29,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-028.npz",
+        "sha256": "cbfe929fe5f5cd56afc12d97d994b85e6dcc41ea3d329691105f214dadac65d3"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-029.npz",
+        "sha256": "193f1f2b2af1dd50a0887056351e37c0668f8736eae700856f5d3081ccddba3b"
+      },
+      "seconds": 0.0017690480453893542,
+      "physical": {
+        "root_maximum_error": 9.340401715962621e-17,
+        "bank_relative_error": 1.0083775574476783e-16,
+        "PE_work_error_J": 31.956419501746495,
+        "work_J": 22135478.206437092,
+        "heat_J": 93432668.1750266,
+        "remaining_bank_J": 891640850.8154713
+      }
+    },
+    {
+      "step": 30,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-029.npz",
+        "sha256": "193f1f2b2af1dd50a0887056351e37c0668f8736eae700856f5d3081ccddba3b"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-030.npz",
+        "sha256": "4e773b533d8004eaf362ffcf9664c3d6c0c009c32b3b0e9923cdb785d99d241e"
+      },
+      "seconds": 0.0017888949951156974,
+      "physical": {
+        "root_maximum_error": 1.463672932855431e-16,
+        "bank_relative_error": 3.6547838430066605e-17,
+        "PE_work_error_J": 36.13660379230896,
+        "work_J": 19527188.162981812,
+        "heat_J": 82653982.75067881,
+        "remaining_bank_J": 789459679.9018108
+      }
+    },
+    {
+      "step": 31,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-030.npz",
+        "sha256": "4e773b533d8004eaf362ffcf9664c3d6c0c009c32b3b0e9923cdb785d99d241e"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-031.npz",
+        "sha256": "457e3fb2d24753b46ad7fc8efc120e2b93e76e40fc7c7a853c1838cbcfdd226b"
+      },
+      "seconds": 0.0018618640024214983,
+      "physical": {
+        "root_maximum_error": 1.9564428202500928e-16,
+        "bank_relative_error": 7.20515838141848e-17,
+        "PE_work_error_J": 61.572961349338584,
+        "work_J": 17229017.260635123,
+        "heat_J": 73131244.94729055,
+        "remaining_bank_J": 699099417.6938851
+      }
+    },
+    {
+      "step": 32,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-031.npz",
+        "sha256": "457e3fb2d24753b46ad7fc8efc120e2b93e76e40fc7c7a853c1838cbcfdd226b"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-032.npz",
+        "sha256": "8acac04f082de579f3558652642682e342e3634587213a690fb5c2d55c511f55"
+      },
+      "seconds": 0.001751515083014965,
+      "physical": {
+        "root_maximum_error": 2.9848085808525937e-16,
+        "bank_relative_error": 3.56362444964023e-17,
+        "PE_work_error_J": 28.434507402886993,
+        "work_J": 15203759.305830607,
+        "heat_J": 64716604.900277644,
+        "remaining_bank_J": 619179053.4877768
+      }
+    }
+  ],
+  "production_sources_changed": false,
+  "seconds": 5.91879327094648,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+      "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+    },
+    "original_sources": [
+      {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      }
+    ],
+    "fixed_point_iterations": 32,
+    "production_sources_changed": false,
+    "scope": "Unsheared stable flat linear-EOS native research tile only; root residual and physical budgets must be verified independently."
+  },
+  "settings": {
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "dt_mom": 14.0625,
+    "dt_tracer": 14.0625,
+    "eq_of_state_type": 1,
+    "enable_partial_cells": false,
+    "enable_tke": true,
+    "enable_conserve_energy": true,
+    "c_eps": 0.7,
+    "kappaH_min": 0.0,
+    "enable_kappaH_profile": false,
+    "enable_Prandtl_tke": false,
+    "Prandtl_tke0": 1.0
+  },
+  "initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-000.npz",
+    "sha256": "44f15d77b154e26889ab9ed0a7eda3c2db0af98e7785a89dbff82bbb850acfdc"
+  },
+  "final_checkpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-pilot-v1-cpu/state-032.npz",
+    "sha256": "8acac04f082de579f3558652642682e342e3634587213a690fb5c2d55c511f55"
+  },
+  "decision": "Only 32 of 256 coarse fine-step responses are complete. Verify saved full carries and physical budgets, then assess measured cost before a separately specified common-hour refinement; no automatic continuation or temporal-adequacy claim."
+}

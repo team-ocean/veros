@@ -1,0 +1,193 @@
+{
+  "status": "capped_reference_spatial_and_original_radius_scalar_sensitivity_verified_native_component_pending",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-transport-decision-v1.json",
+    "sha256": "f58e66eb975adb6dd26a6c425e7a5c77f6c54d402017b6bfb6d6fba6897634cf"
+  },
+  "question": "Does the capped reference survive spatial refinement and provide a trustworthy circulation sensitivity target before native integration?",
+  "spatial": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-spatial-reference-v1.json",
+      "sha256": "88c8fbd932c3b893ee69d9a73f0e702d62a532cf78f3ac72a8b28fbd370995af"
+    },
+    "coarse32_effect_J": 3596.062255859375,
+    "finer64_effect_J": 3587.964111328125,
+    "response_shift_J": -8.09814453125,
+    "shift_fraction_of_frozen32effect": 0.0022519478126539643,
+    "declared_maximum_fraction": 0.01,
+    "maximum_independent_point_work_error_J": 0.00011205673217773438,
+    "declared_point_work_error_J": 0.01,
+    "independent_finer_effect_J": 3587.964111328125,
+    "physical_criteria": "Original nonnegative/root/bank/source/PE/inventory/global recovery criteria retained. Actual caps active; original strictly inactive-cap gate stays failed.",
+    "scope": "Paired32to64first-intervalreference,notcontinuumconvergence; no native/ADor heat feedback."
+  },
+  "reference_sensitivity": {
+    "failed_first_report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1.json",
+      "sha256": "67bd9cc6e2af5fbd542fe6237d5522ecab72cc4043ea34101b211be0f410fc6b"
+    },
+    "corrected_report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+      "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+    },
+    "saved_baseline": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2-arrays/baseline.npz",
+      "sha256": "e6539f9226bff44cb68157e9baf50decb4316411d137048a29b2f0259f89316d"
+    },
+    "saved_derivative": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2-arrays/derivative.npz",
+      "sha256": "c55fe9d80e741937bdba5759722fb659089cd8a4ba6a2f296f65b8ba2e60aaf5"
+    },
+    "reused_coefficient_Jacobian": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-arrays/derivative.npz",
+      "sha256": "8dc6f3a530d22d4df50e1ae81bcb779dbd440c23594c1d4029c120f78702d787"
+    },
+    "root_variables": 256,
+    "symmetry": "Exact homogeneous-yreduction of64x2x4; only original circulation direction. Not a full native-state derivative.",
+    "physical_work_derivative_J": 3585760.2738739136,
+    "original_useful_trial": {
+      "epsilon": 0.001,
+      "sign": 1,
+      "control": 1.001,
+      "coefficient": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2-arrays/coefficient-0.001-1.npz",
+        "sha256": "0d9b61e12835983889805ed86ca24969424b47efdb252564a5b29ac02e66f644"
+      },
+      "reused_root": true,
+      "mixing_work_J": 1686343921350.4526,
+      "physical_work_change_J": 3587.96435546875,
+      "predicted_change_J": 3585.760273873914,
+      "remainder_J": 2.204081594836433,
+      "prediction_error_fraction": 0.0006146762266556181,
+      "root_residual": 6.796413092473545e-14
+    },
+    "original_radii": [
+      0.001,
+      0.0003
+    ],
+    "FD_errors": [
+      {
+        "epsilon": 0.001,
+        "coefficient_error_to_tolerance": 8.35115585029895e-07,
+        "work_error_to_tolerance": 1.4237238567856645e-05
+      },
+      {
+        "epsilon": 0.0003,
+        "coefficient_error_to_tolerance": 3.5022784914910787e-06,
+        "work_error_to_tolerance": 8.221814578574211e-05
+      }
+    ],
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 1.9991956322842606,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 2.000753912789232,
+        "passed": true
+      }
+    ],
+    "original_minimum_Taylor_order": 1.8,
+    "original_maximum_prediction_error_fraction": 0.1,
+    "reference_forward_gradient_J": 3585760.2738739224,
+    "reference_adjoint_gradient_J": 3585760.2738739196,
+    "directional_energy_residual_J": 1.3420358300209045e-06,
+    "correction": "Complex circulation extension initially omitted the incoming stratification response to advected tracers. Original work-gradient FDmiss7.88percentagainst0.2percent. Corrected both pretracers and their stratification; unaffected256coefficient-Jacobian columns and all4ordinary roots reused, with original physical/moment/work revalidation. Native equations were not changed.",
+    "original_native_derivative_gate_cleared": false
+  },
+  "scientific_decision": "The capped research reference now has a resolved paired spatial screen and an original-radius circulation sensitivity that predicts actual nonlinear work changes. Its source/control dependencies are independently checked before native coding. Implementing a bounded device-native conditional moment primitive is actionable; native/full-state scientific acceptance is not yet established.",
+  "limits": [
+    "One original first interval and circulation control under the separately declared capped mean-moment time formulation. No native larger-grid model,automatic-differentiation/fullstateobserver/adjoint/replay,time,longer-horizon or adoption claim.",
+    "Implicit complex-step reference and scalar root-adjoint contraction are independent numerical targets,not a passing replacement for complete native JVP/VJPcontracts.",
+    "The spatial1percentbudget uses frozen32cellfiniteeffect,not an unavailable32cellderivative. Paired screen,not continuum error bound.",
+    "Original uncapped cap/spatial failures and all35case classifications remain unchanged. Broader source/heat feedback,nonlinear/globalphysics,inference/annual and original funding Taylor requirements remain open.",
+    "The recovered reference effect and derivative are checked only in the prescribed homogeneous-ysymmetric circulation direction. Other controls,including initially empty energy changes,need separate evidence."
+  ],
+  "cost": {
+    "guarded_seconds": 10.344664397991437,
+    "peak_process_tree_mib": 411.015625,
+    "new_local_roots": 5,
+    "reference_conditional_moment_solves": 304,
+    "additional_original_primitive_parity_calls": 2,
+    "native_steps": 0,
+    "AD_calls": 0,
+    "reused_coefficient_columns": 256,
+    "reused_ordinary_roots": 4,
+    "agent_elapsed_since_first_clock_minutes": 18.049713,
+    "agent_start_utc": "2026-11-14T20:22:04+00:00",
+    "recorded_utc": "2026-11-14T20:40:06.982780+00:00",
+    "components": [
+      {
+        "stem": "background-capped-spatial-reference-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-spatial-reference-v1-guard.json",
+          "sha256": "90b9d941b128ba111f2e70687f890e5d3f37e41952ff2b3c2000c0564a6ecd0a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 92.2578125,
+          "seconds": 0.8267269689968089
+        }
+      },
+      {
+        "stem": "background-capped-reference-sensitivity-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-guard.json",
+          "sha256": "0346fd8c73042401c03c13742f1b96516a1c8a98810e9ca31554dc840270b509"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 411.015625,
+          "seconds": 8.69054588599829
+        }
+      },
+      {
+        "stem": "background-capped-reference-sensitivity-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2-guard.json",
+          "sha256": "415922411c9d75870a1e0ba30a6486c1cc0e7fb12ce47afaa3294b83c0d66bfd"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 105.26171875,
+          "seconds": 0.8273915429963381
+        }
+      }
+    ],
+    "interpretation": "Three decisions:pairedspatialpass,failed referencechain discriminated,concrete control-chain repair verified. Failed work and all original trial evidence retained; corrected turn uses no newroots."
+  },
+  "engineering": {
+    "status": "Reference-only control-chain correction and complex moment extension; no supported production caller yet.",
+    "existing_contribution": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-storage-ci-v1.json",
+      "sha256": "84d1ef292d0131adc34df61df396a0f1baf0763979354da8cf0548955dd10776"
+    },
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "draft": true,
+    "latest_verified_checks": "All16pass at retained authoritative snapshot; unchangedthiscycle.",
+    "readiness": "Native moment integration and its full derivatives/caller tests required before proposing capped physics or reference helpers as a supported Veros contribution."
+  },
+  "ledger_reassessment": "D4capped reference spatial and scalar sensitivity subsets advance; native integration is now a concrete next dependency. Original D5/I2/I5/A1andG2/G3/G4results unchanged. Broader adoption remains unproven.",
+  "next_action": "Implement one separately versioned bounded device-native capped conditional-moment primitive before full native ocean integration. Use exact saved64cellbaseline conditional inputs from sensitivity-v2baseline: Eold,constantfrictionproduction,frozen conservative Qtransport,trialNmid,geometric caps,floor,ck/ce/kappaMmax/actualdissipationflag and original .87890625sinterval. No new physical/control/root/resolution or heat-feedback change. Prefer the same installed SciPyDOP853Butcher coefficients and error estimator in an explicit bounded JAXscan,max512RKtrials,maxstepdt/32,original1e-13/1e-17ODEtolerances,strict nonnegative state/status with no energy clipping; inspect local source for coefficient correctness rather than guessing. Freeze source/runtime/specification, maxone conditional forward evaluation,noAD/no native oceansteps,180s3000MiB. Capture endpoint,meanE,meanK,meanheat,actualstep/accept/reject counts,minenergyand completion/status. Match savedreference1e-11relative+1e-16absolute moments,root1e-10,500epsbank,and<=.01Jrecoveredphysicalwork. Stop first compile/time/memory/positive/accuracy miss; isolate integration error,not increase stepcap blindly. Passing only admits separately specified JVP/VJPtests against the saved implicit/conditional reference; fullnative64cellcoupling,observers,replay,time and physical-adoption gates remain separate.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_prior_evidence": "unchanged and retained"
+  }
+}

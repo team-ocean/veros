@@ -1,0 +1,18 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_second_seasonal_audit_v1.py",
+    "sha256": "a477b50e8a00e21ac6aab6c09132c894852b6e9aac2068a7ac83c36763d45ac0"
+  },
+  "second_run": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-second-seasonal-cycle-v2-result.json",
+    "sha256": "a7290a8ab5a2287d3a10b59e323020c1ec18d597fc6097d87415a5ef1fa06269"
+  },
+  "prior_finite_balance": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-balance-v1-decision.json",
+    "sha256": "fdf7a8f81e1d2c825edc1ea129a583cf80e54555bfdf16a6d3b4eff5cf1085c1"
+  },
+  "host_timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "Recover the two same-phase residuals, locate the evolving tracer and EKE contributions, and reconcile the daily tracer budgets against the saved annual endpoints."
+}

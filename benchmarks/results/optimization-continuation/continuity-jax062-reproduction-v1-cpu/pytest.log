@@ -1,0 +1,68 @@
+F
+=================================== FAILURES ===================================
+_ test_native_continuity_matches_exact_equation_and_closed_volume[float64-False-full-False] _
+
+cyclic = False, kind = 'full', spherical = False, dtype = 'float64'
+
+    @pytest.mark.parametrize("cyclic,kind,spherical", CASES)
+    @pytest.mark.parametrize("dtype", ("float32", "float64"), indirect=True)
+    def test_native_continuity_matches_exact_equation_and_closed_volume(cyclic, kind, spherical, dtype):
+        from veros.core.momentum import vertical_velocity_kernel
+        from veros.core.operators import numpy as npx
+        from veros.routines import tracing_context
+        from veros.state import get_default_state
+    
+        state = get_default_state()
+        with state.settings.unlock():
+            state.settings.nx, state.settings.ny, state.settings.nz = 4, 3, 4
+            state.settings.enable_partial_cells = kind == "partial"
+            state.settings.enable_cyclic_x = cyclic
+            state.settings.coord_degree = spherical
+        state.initialize_variables()
+        arrays, _ = continuity_fields(cyclic, kind, spherical)
+        arrays = tuple(value.astype(dtype) for value in arrays)
+        u, v = arrays[:2]
+        dx, dy, cost = arrays[3:6]
+        vs = state.variables
+        with vs.unlock():
+            vs.u = npx.asarray(np.repeat(u[..., None], 3, axis=-1))
+            vs.v = npx.asarray(np.repeat(v[..., None], 3, axis=-1))
+            vs.w = npx.full_like(vs.u, 123)
+            for name, value in zip(("dzt", "dxt", "dyt", "cost", "cosu", "maskW", "hfacU", "hfacV"), arrays[2:]):
+                if name in ("hfacU", "hfacV") and kind != "partial":
+                    continue
+                setattr(vs, name, npx.asarray(value))
+        with tracing_context():
+            result = vertical_velocity_kernel(state)
+        actual = np.asarray(result.w)
+        tau = int(vs.taup1)
+        physical = (slice(2, -2), slice(2, -2))
+        expected = exact_vertical_velocity(arrays, kind == "partial")[physical]
+        value = actual[physical][..., tau]
+        assert value.dtype == np.dtype(dtype)
+        eps = np.finfo(value.dtype).eps
+        assert np.max(abs(value.astype(np.longdouble) - expected)) <= 500 * eps * np.max(abs(expected))
+        surface = expected[..., -1]
+>       assert np.max(abs(value[..., -1].astype(np.longdouble) - surface)) <= 500 * eps * np.max(abs(surface))
+E       AssertionError: assert np.longdouble('5.540563379757387829e-18') <= ((500 * np.float64(2.220446049250313e-16)) * np.float64(7.866147245931755e-10))
+E        +  where np.longdouble('5.540563379757387829e-18') = <function max at 0x74fbae81f130>(array([[0.00000000e+00, 0.00000000e+00, 0.00000000e+00],\n       [2.77095812e-18, 5.54056338e-18, 9.23953300e-19],\n    ...8805699e-18, 2.45044646e-18, 0.00000000e+00],\n       [0.00000000e+00, 0.00000000e+00, 0.00000000e+00]], dtype=float128))
+E        +    where <function max at 0x74fbae81f130> = np.max
+E        +    and   array([[0.00000000e+00, 0.00000000e+00, 0.00000000e+00],\n       [2.77095812e-18, 5.54056338e-18, 9.23953300e-19],\n    ...8805699e-18, 2.45044646e-18, 0.00000000e+00],\n       [0.00000000e+00, 0.00000000e+00, 0.00000000e+00]], dtype=float128) = abs((array([[ 1.35685071e-10,  4.81382412e-10, -4.05278210e-12],\n       [ 4.12027298e-10,  2.50132874e-10,  2.11102002e-10]..., -7.86614727e-10, -3.70651095e-10],\n       [-1.74721643e-10, -2.29100358e-11,  4.30240040e-11]],\n      dtype=float128) - array([[ 1.35685071e-10,  4.81382412e-10, -4.05278210e-12],\n       [ 4.12027295e-10,  2.50132879e-10,  2.11102003e-10],\n       [-3.83020056e-10, -7.86614725e-10, -3.70651095e-10],\n       [-1.74721643e-10, -2.29100358e-11,  4.30240040e-11]])))
+E        +      where array([[ 1.35685071e-10,  4.81382412e-10, -4.05278210e-12],\n       [ 4.12027298e-10,  2.50132874e-10,  2.11102002e-10]..., -7.86614727e-10, -3.70651095e-10],\n       [-1.74721643e-10, -2.29100358e-11,  4.30240040e-11]],\n      dtype=float128) = <built-in method astype of numpy.ndarray object at 0x74fb8f6de970>(<class 'numpy.longdouble'>)
+E        +        where <built-in method astype of numpy.ndarray object at 0x74fb8f6de970> = array([[ 1.35685071e-10,  4.81382412e-10, -4.05278210e-12],\n       [ 4.12027298e-10,  2.50132874e-10,  2.11102002e-10],\n       [-3.83020052e-10, -7.86614727e-10, -3.70651095e-10],\n       [-1.74721643e-10, -2.29100358e-11,  4.30240040e-11]]).astype
+E        +        and   <class 'numpy.longdouble'> = np.longdouble
+E        +  and   np.float64(7.866147245931755e-10) = <function max at 0x74fbae81f130>(array([[1.35685071e-10, 4.81382412e-10, 4.05278210e-12],\n       [4.12027295e-10, 2.50132879e-10, 2.11102003e-10],\n       [3.83020056e-10, 7.86614725e-10, 3.70651095e-10],\n       [1.74721643e-10, 2.29100358e-11, 4.30240040e-11]]))
+E        +    where <function max at 0x74fbae81f130> = np.max
+E        +    and   array([[1.35685071e-10, 4.81382412e-10, 4.05278210e-12],\n       [4.12027295e-10, 2.50132879e-10, 2.11102003e-10],\n       [3.83020056e-10, 7.86614725e-10, 3.70651095e-10],\n       [1.74721643e-10, 2.29100358e-11, 4.30240040e-11]]) = abs(array([[ 1.35685071e-10,  4.81382412e-10, -4.05278210e-12],\n       [ 4.12027295e-10,  2.50132879e-10,  2.11102003e-10],\n       [-3.83020056e-10, -7.86614725e-10, -3.70651095e-10],\n       [-1.74721643e-10, -2.29100358e-11,  4.30240040e-11]]))
+
+test/continuity_test.py:150: AssertionError
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+=========================== short test summary info ============================
+FAILED test/continuity_test.py::test_native_continuity_matches_exact_equation_and_closed_volume[float64-False-full-False]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 1.24s

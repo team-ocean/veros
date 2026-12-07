@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/terminal_heat_completed_replay.py", line 62, in <module>
+    fit,history = descend(scalar,jnp.asarray(second['heat_controls']),iterations=6,radius=1,diagnostics=diagnostic,on_iteration=progress.append,value_and_grad_fn=derivative)
+                  ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/common.py", line 155, in descend
+    trial = float(evaluate(candidate))
+                  ~~~~~~~~^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/terminal_heat_completed_replay.py", line 50, in scalar
+    assert key in values,key
+           ^^^^^^^^^^^^^
+AssertionError: (np.float64(0.9815547940390402), np.float64(0.13090015589333787), np.float64(0.013672391726359319), np.float64(-0.1386665107030467))

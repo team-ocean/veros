@@ -1,0 +1,4066 @@
+{
+  "status": "completed_matched_horizon",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "producer_sha256": "6406016e9ea1195f8465ababf01e3a28d9dc5d768b6e68de1d97095ceaaf3f7a",
+  "record_source_sha256": "4fc150516b01f020e4428b0c72917d5029afa821a0506d7e8334b18576831935",
+  "original_kernel_sha256": {
+    "tke": "3cdaf2b85c77edae9f9a5c333fd504541dd53b5141c17a79de3758e3b84d2334",
+    "eke": "e7a0915fd64eed5a43fc14eff69e7c61a872ad7d20057a5f37df5bdf811e03ff"
+  },
+  "native_cpu_tdma_sha256": "7cda78920df72ba04c9471b5f4495a0fb1e49e8011d47273727d7df4911b8f95",
+  "time_averaging_disabled": true,
+  "shared_immutable_initial_fills": {
+    "requested": 135,
+    "unique": 21
+  },
+  "jax": "0.11.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "enable_take_P_diss_adv_from_tke": true,
+  "steps": [
+    {
+      "step": 1,
+      "seconds": 25.901969702004862,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2932576,
+          0,
+          0
+        ],
+        "final_maximum": 0.0011576220605739823,
+        "final_minimum": -0.00016130856957491293,
+        "interior_negative_rhs": 2964342,
+        "interior_negative_rhs_without_both_vertical_terms": 313,
+        "interior_negative_rhs_without_vertical_conversion": 45767,
+        "interior_nonzero_advection_work": 0,
+        "negatives": [
+          0,
+          2972029,
+          2940331,
+          2932576,
+          2932576
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.1084788431521115e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.961364802244745e-07,
+          "P_diss_v": 0.00017020391913351516,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.0,
+          -0.00017068897082530814,
+          -0.00016130856957491293,
+          -0.00016130856957491293,
+          -0.00016130856957491293
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.00019609932647286028,
+        "final_minimum": 1.2924643347567588e-118,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.0,
+          0.0,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 2,
+      "seconds": 8.498205522002536,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          3063473,
+          0,
+          62
+        ],
+        "final_maximum": 0.09315663158282114,
+        "final_minimum": -0.0003066587674522604,
+        "interior_negative_rhs": 3133076,
+        "interior_negative_rhs_without_both_vertical_terms": 3221131,
+        "interior_negative_rhs_without_vertical_conversion": 2792324,
+        "interior_nonzero_advection_work": 314387,
+        "negatives": [
+          2932576,
+          3141531,
+          3066432,
+          3057972,
+          3063535
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 9.8426275419662e-09,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.966443118679437e-07,
+          "P_diss_v": 0.0001699449926479963,
+          "eke_diss_iw": 1.6069568460197884e-11,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.00016130856957491293,
+          -0.0003317403478376668,
+          -0.00030665882537807905,
+          -0.00030665882537807905,
+          -0.0003066587674522604
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.0009352925415224931,
+        "final_minimum": 4.6499682552003626e-117,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1.2924643347567588e-118,
+          1.2924643347567588e-118,
+          4.6499682552003626e-117,
+          4.6499682552003626e-117,
+          4.6499682552003626e-117
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 3,
+      "seconds": 8.448540055003832,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          3023014,
+          0,
+          61
+        ],
+        "final_maximum": 0.12146134573559399,
+        "final_minimum": -0.00043785215882074266,
+        "interior_negative_rhs": 3093963,
+        "interior_negative_rhs_without_both_vertical_terms": 3134599,
+        "interior_negative_rhs_without_vertical_conversion": 2884261,
+        "interior_nonzero_advection_work": 188955,
+        "negatives": [
+          3063535,
+          3103948,
+          3025822,
+          3015923,
+          3023075
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.1310135733302452e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.964376273253367e-07,
+          "P_diss_v": 0.00016970840188940638,
+          "eke_diss_iw": 4.9680424728107274e-11,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0003066587674522604,
+          -0.00047685224715283405,
+          -0.0004378524046276162,
+          -0.0004378524046276162,
+          -0.00043785215882074266
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.0016344909509419007,
+        "final_minimum": 8.597673551830769e-116,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          4.6499682552003626e-117,
+          4.6499682552003626e-117,
+          8.597673551830769e-116,
+          8.597673551830769e-116,
+          8.597673551830769e-116
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 4,
+      "seconds": 8.33725962400058,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2987364,
+          0,
+          95
+        ],
+        "final_maximum": 0.2662840987163253,
+        "final_minimum": -0.0005547840071016208,
+        "interior_negative_rhs": 3048813,
+        "interior_negative_rhs_without_both_vertical_terms": 3069511,
+        "interior_negative_rhs_without_vertical_conversion": 2895685,
+        "interior_nonzero_advection_work": 231090,
+        "negatives": [
+          3023075,
+          3058889,
+          2989887,
+          2979815,
+          2987459
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.4378778999660988e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.962307214614669e-07,
+          "P_diss_v": 0.00016947212153429691,
+          "eke_diss_iw": 1.078288930846418e-10,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.00043785215882074266,
+          -0.0006078060244686083,
+          -0.0005547844670923191,
+          -0.0005547844670923191,
+          -0.0005547840071016208
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.0026521306257285843,
+        "final_minimum": 1.0885084490917296e-114,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          8.597673551830769e-116,
+          8.597673551830769e-116,
+          1.0885084490917296e-114,
+          1.0885084490917296e-114,
+          1.0885084490917296e-114
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 5,
+      "seconds": 8.328233170999738,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2966222,
+          0,
+          191
+        ],
+        "final_maximum": 0.414922414351482,
+        "final_minimum": -0.0006589750339561668,
+        "interior_negative_rhs": 3014239,
+        "interior_negative_rhs_without_both_vertical_terms": 3031019,
+        "interior_negative_rhs_without_vertical_conversion": 2884974,
+        "interior_nonzero_advection_work": 267501,
+        "negatives": [
+          2987459,
+          3024169,
+          2969278,
+          2959280,
+          2966413
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.897445257045433e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.960235592339397e-07,
+          "P_diss_v": 0.00016923615605271463,
+          "eke_diss_iw": 1.992647657464681e-10,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0005547840071016208,
+          -0.0007244970129962333,
+          -0.00065897573483129,
+          -0.00065897573483129,
+          -0.0006589750339561668
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.003963863188401771,
+        "final_minimum": 1.0608483953114652e-113,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1.0885084490917296e-114,
+          1.0885084490917296e-114,
+          1.0608483953114652e-113,
+          1.0608483953114652e-113,
+          1.0608483953114652e-113
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 6,
+      "seconds": 8.37744437299989,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2944989,
+          0,
+          210
+        ],
+        "final_maximum": 0.40181730687982237,
+        "final_minimum": -0.0007518456559841079,
+        "interior_negative_rhs": 2984342,
+        "interior_negative_rhs_without_both_vertical_terms": 3002637,
+        "interior_negative_rhs_without_vertical_conversion": 2877120,
+        "interior_nonzero_advection_work": 288246,
+        "negatives": [
+          2966413,
+          2994199,
+          2948675,
+          2938761,
+          2945199
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 2.5015505884722874e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.958160992460528e-07,
+          "P_diss_v": 0.00016900050884529998,
+          "eke_diss_iw": 3.332888682919468e-10,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0006589750339561668,
+          -0.0008284460101059598,
+          -0.0007518465836631179,
+          -0.0007518465836631179,
+          -0.0007518456559841079
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.00600377401364474,
+        "final_minimum": 8.483749832017212e-113,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1.0608483953114652e-113,
+          1.0608483953114652e-113,
+          8.483749832017212e-113,
+          8.483749832017212e-113,
+          8.483749832017212e-113
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 7,
+      "seconds": 8.490649798004597,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2936169,
+          0,
+          267
+        ],
+        "final_maximum": 0.3321236923075901,
+        "final_minimum": -0.0008345682319811149,
+        "interior_negative_rhs": 2967297,
+        "interior_negative_rhs_without_both_vertical_terms": 2984626,
+        "interior_negative_rhs_without_vertical_conversion": 2874039,
+        "interior_nonzero_advection_work": 308896,
+        "negatives": [
+          2945199,
+          2977066,
+          2939832,
+          2930037,
+          2936436
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 3.2424203470463e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.956083027761353e-07,
+          "P_diss_v": 0.00016876518330658392,
+          "eke_diss_iw": 5.198803738721534e-10,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0007518456559841079,
+          -0.0009210735035096235,
+          -0.0008345693586099824,
+          -0.0008345693586099824,
+          -0.0008345682319811149
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.008432161146254108,
+        "final_minimum": 5.795514544583566e-112,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          8.483749832017212e-113,
+          8.483749832017212e-113,
+          5.795514544583566e-112,
+          5.795514544583566e-112,
+          5.795514544583566e-112
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 8,
+      "seconds": 8.483677334996173,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2932545,
+          0,
+          231
+        ],
+        "final_maximum": 0.26863705828262613,
+        "final_minimum": -0.0009082310375969216,
+        "interior_negative_rhs": 2958192,
+        "interior_negative_rhs_without_both_vertical_terms": 2974206,
+        "interior_negative_rhs_without_vertical_conversion": 2872139,
+        "interior_nonzero_advection_work": 317544,
+        "negatives": [
+          2936436,
+          2967901,
+          2936282,
+          2926584,
+          2932776
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 4.112638861018727e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.954001323918869e-07,
+          "P_diss_v": 0.00016853018280656677,
+          "eke_diss_iw": 7.69591723784601e-10,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0008345682319811149,
+          -0.0010035519189397395,
+          -0.0009082326666749932,
+          -0.0009082326666749932,
+          -0.0009082310375969216
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.011182889082650777,
+        "final_minimum": 3.476492053707168e-111,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          5.795514544583566e-112,
+          5.795514544583566e-112,
+          3.476492053707168e-111,
+          3.476492053707168e-111,
+          3.476492053707168e-111
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 9,
+      "seconds": 8.437739354994847,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2931129,
+          0,
+          297
+        ],
+        "final_maximum": 0.2227945299227268,
+        "final_minimum": -0.0009456746722300498,
+        "interior_negative_rhs": 2952573,
+        "interior_negative_rhs_without_both_vertical_terms": 2970234,
+        "interior_negative_rhs_without_vertical_conversion": 2872335,
+        "interior_nonzero_advection_work": 321047,
+        "negatives": [
+          2932776,
+          2962234,
+          2935087,
+          2925506,
+          2931426
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 5.1051247280684134e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.951915518390216e-07,
+          "P_diss_v": 0.00016829551067684646,
+          "eke_diss_iw": 1.0934530746194189e-09,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0009082310375969216,
+          -0.0010769695951252517,
+          -0.0009456786715777649,
+          -0.0009456786715777649,
+          -0.0009456746722300498
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.014220637090568592,
+        "final_minimum": 1.8682874000217652e-110,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          3.476492053707168e-111,
+          3.476492053707168e-111,
+          1.8682874000217652e-110,
+          1.8682874000217652e-110,
+          1.8682874000217652e-110
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 10,
+      "seconds": 8.4165711070018,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2932637,
+          0,
+          292
+        ],
+        "final_maximum": 0.18581046771227006,
+        "final_minimum": -0.0010069318185902392,
+        "interior_negative_rhs": 2950949,
+        "interior_negative_rhs_without_both_vertical_terms": 2968728,
+        "interior_negative_rhs_without_vertical_conversion": 2879617,
+        "interior_nonzero_advection_work": 322059,
+        "negatives": [
+          2931426,
+          2960530,
+          2936728,
+          2927293,
+          2932929
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 6.213112273542612e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.949825261929047e-07,
+          "P_diss_v": 0.00016806117021031714,
+          "eke_diss_iw": 1.5028830450079057e-09,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0009456746722300498,
+          -0.0011141671909607794,
+          -0.0010069362606808878,
+          -0.0010069362606808878,
+          -0.0010069318185902392
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.01770792822561411,
+        "final_minimum": 9.132788820860552e-110,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1.8682874000217652e-110,
+          1.8682874000217652e-110,
+          9.132788820860552e-110,
+          9.132788820860552e-110,
+          9.132788820860552e-110
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 11,
+      "seconds": 8.612951310002245,
+      "tke": {
+        "argmin": [
+          279,
+          83,
+          113
+        ],
+        "final_crossings_by_stage": [
+          2934854,
+          0,
+          343
+        ],
+        "final_maximum": 0.1556557586945718,
+        "final_minimum": -0.0010613504984798865,
+        "interior_negative_rhs": 2950385,
+        "interior_negative_rhs_without_both_vertical_terms": 2968587,
+        "interior_negative_rhs_without_vertical_conversion": 2880718,
+        "interior_nonzero_advection_work": 320251,
+        "negatives": [
+          2932929,
+          2959847,
+          2939091,
+          2929828,
+          2935197
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 7.430134179961712e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.94773021535808e-07,
+          "P_diss_v": 0.00016782716466398091,
+          "eke_diss_iw": 2.0096068775011848e-09,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          -0.0010069318185902392,
+          -0.0011751774453270787,
+          -0.0010613572359430496,
+          -0.0010613572359430496,
+          -0.0010613504984798865
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.021504583649814356,
+        "final_minimum": 4.1095166503593997e-109,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          9.132788820860552e-110,
+          9.132788820860552e-110,
+          4.1095166503593997e-109,
+          4.1095166503593997e-109,
+          4.1095166503593997e-109
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 12,
+      "seconds": 8.764553159999195,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          63
+        ],
+        "final_crossings_by_stage": [
+          2937826,
+          0,
+          281
+        ],
+        "final_maximum": 0.13196044121927003,
+        "final_minimum": -0.019971983296738327,
+        "interior_negative_rhs": 2951716,
+        "interior_negative_rhs_without_both_vertical_terms": 2969766,
+        "interior_negative_rhs_without_vertical_conversion": 2886686,
+        "interior_nonzero_advection_work": 317703,
+        "negatives": [
+          2935197,
+          2961031,
+          2942077,
+          2933004,
+          2938107
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.0010336404953341458,
+          "P_diss_adv": 1.1617614831676767e-05,
+          "P_diss_nonlin": -0.00012063990533124465,
+          "P_diss_v": 0.0022940600375111917,
+          "eke_diss_iw": 7.970161283992148e-06,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.06915571519705713,
+          0.06801228810666364,
+          0.03326258053814946,
+          0.03326258053814946,
+          -0.019971983296738327
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.025526115326102494,
+        "final_minimum": 1.7185242781416915e-108,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          4.1095166503593997e-109,
+          4.1095166503593997e-109,
+          1.7185242781416915e-108,
+          1.7185242781416915e-108,
+          1.7185242781416915e-108
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 13,
+      "seconds": 8.476978582999436,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          64
+        ],
+        "final_crossings_by_stage": [
+          2940186,
+          0,
+          389
+        ],
+        "final_maximum": 0.12036833969061703,
+        "final_minimum": -0.028019237409404554,
+        "interior_negative_rhs": 2952186,
+        "interior_negative_rhs_without_both_vertical_terms": 2970291,
+        "interior_negative_rhs_without_vertical_conversion": 2886839,
+        "interior_nonzero_advection_work": 314556,
+        "negatives": [
+          2938107,
+          2961340,
+          2944561,
+          2935600,
+          2940575
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.00030965600139128135,
+          "P_diss_adv": 1.0199935269531624e-05,
+          "P_diss_nonlin": -0.00034952584897851173,
+          "P_diss_v": 0.0023659006340928787,
+          "eke_diss_iw": 1.050844001637507e-05,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.05408649287981136,
+          0.05238008260083512,
+          0.02812967364025291,
+          0.02812967364025291,
+          -0.028019237409404554
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.029780796383700087,
+        "final_minimum": 6.731266557536072e-108,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1.7185242781416915e-108,
+          1.7185242781416915e-108,
+          6.731266557536072e-108,
+          6.731266557536072e-108,
+          6.731266557536072e-108
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 14,
+      "seconds": 8.611105054995278,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          63
+        ],
+        "final_crossings_by_stage": [
+          2940042,
+          0,
+          360
+        ],
+        "final_maximum": 0.1454945783897944,
+        "final_minimum": -0.10409284248731142,
+        "interior_negative_rhs": 2950430,
+        "interior_negative_rhs_without_both_vertical_terms": 2970329,
+        "interior_negative_rhs_without_vertical_conversion": 2887231,
+        "interior_nonzero_advection_work": 311786,
+        "negatives": [
+          2940575,
+          2959417,
+          2944414,
+          2935651,
+          2940402
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.0029401646104333544,
+          "P_diss_adv": 8.674950620549597e-06,
+          "P_diss_nonlin": -3.006348000093111e-05,
+          "P_diss_v": 0.0012756966396380493,
+          "eke_diss_iw": 1.1201616490973403e-05,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.12036833969061703,
+          0.12206539780728369,
+          0.030532803474500887,
+          0.030532803474500887,
+          -0.10409284248731142
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.034171068985262926,
+        "final_minimum": 2.485671306683335e-107,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          6.731266557536072e-108,
+          6.731266557536072e-108,
+          2.485671306683335e-107,
+          2.485671306683335e-107,
+          2.485671306683335e-107
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 15,
+      "seconds": 8.498887879999529,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          64
+        ],
+        "final_crossings_by_stage": [
+          2938182,
+          0,
+          545
+        ],
+        "final_maximum": 0.2373364727595357,
+        "final_minimum": -0.18019232748433273,
+        "interior_negative_rhs": 2947526,
+        "interior_negative_rhs_without_both_vertical_terms": 2969702,
+        "interior_negative_rhs_without_vertical_conversion": 2887858,
+        "interior_nonzero_advection_work": 311741,
+        "negatives": [
+          2940402,
+          2956336,
+          2942584,
+          2934020,
+          2938727
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.0015727268803858465,
+          "P_diss_adv": 7.0754834798266255e-06,
+          "P_diss_nonlin": -5.3517300828624804e-05,
+          "P_diss_v": 0.002166124240156385,
+          "eke_diss_iw": 1.3396578192862197e-05,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.1454945783897944,
+          0.14496101942556552,
+          0.03008242143680736,
+          0.03008242143680736,
+          -0.18019232748433273
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.0389466090298164,
+        "final_minimum": 8.701319522626948e-107,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          2.485671306683335e-107,
+          2.485671306683335e-107,
+          8.701319522626948e-107,
+          8.701319522626948e-107,
+          8.701319522626948e-107
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 16,
+      "seconds": 8.56651471999794,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          65
+        ],
+        "final_crossings_by_stage": [
+          2938830,
+          0,
+          515
+        ],
+        "final_maximum": 0.39725698061661036,
+        "final_minimum": -0.3433334774689081,
+        "interior_negative_rhs": 2947147,
+        "interior_negative_rhs_without_both_vertical_terms": 2968153,
+        "interior_negative_rhs_without_vertical_conversion": 2885704,
+        "interior_nonzero_advection_work": 313136,
+        "negatives": [
+          2938727,
+          2955802,
+          2943358,
+          2934975,
+          2939345
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.001269466712047936,
+          "P_diss_adv": 5.532111697677857e-06,
+          "P_diss_nonlin": -7.614734815209845e-05,
+          "P_diss_v": 0.0024240949455809906,
+          "eke_diss_iw": 1.4645727624374914e-05,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.19551563036634437,
+          0.19444626309689012,
+          0.031128274894717603,
+          0.031128274894717603,
+          -0.3433334774689081
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.04409327716595077,
+        "final_minimum": 2.901091586858582e-106,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          8.701319522626948e-107,
+          8.701319522626948e-107,
+          2.901091586858582e-106,
+          2.901091586858582e-106,
+          2.901091586858582e-106
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 17,
+      "seconds": 8.541814880001766,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          64
+        ],
+        "final_crossings_by_stage": [
+          2934226,
+          0,
+          560
+        ],
+        "final_maximum": 0.7980368369923998,
+        "final_minimum": -0.5939820991127007,
+        "interior_negative_rhs": 2941388,
+        "interior_negative_rhs_without_both_vertical_terms": 2965200,
+        "interior_negative_rhs_without_vertical_conversion": 2880648,
+        "interior_nonzero_advection_work": 312296,
+        "negatives": [
+          2939345,
+          2949862,
+          2938621,
+          2930462,
+          2934786
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.0034312350547338454,
+          "P_diss_adv": 4.125213015611833e-06,
+          "P_diss_nonlin": -1.9209368615433277e-05,
+          "P_diss_v": 0.0010663990746043275,
+          "eke_diss_iw": 1.7251182283166244e-05,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.39725698061661036,
+          0.39965415193462284,
+          0.026850055607184554,
+          0.026850055607184554,
+          -0.5939820991127007
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.04948649591169966,
+        "final_minimum": 9.249820279106711e-106,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          2.901091586858582e-106,
+          2.901091586858582e-106,
+          9.249820279106711e-106,
+          9.249820279106711e-106,
+          9.249820279106711e-106
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 18,
+      "seconds": 8.571827124003903,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          65
+        ],
+        "final_crossings_by_stage": [
+          2927617,
+          0,
+          640
+        ],
+        "final_maximum": 1.074184206721922,
+        "final_minimum": -1.4839527297743909,
+        "interior_negative_rhs": 2932736,
+        "interior_negative_rhs_without_both_vertical_terms": 2960426,
+        "interior_negative_rhs_without_vertical_conversion": 2872930,
+        "interior_nonzero_advection_work": 316684,
+        "negatives": [
+          2934786,
+          2941033,
+          2932003,
+          2924045,
+          2928257
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.003512054120959609,
+          "P_diss_adv": 2.8447513297931767e-06,
+          "P_diss_nonlin": -3.488215794443016e-05,
+          "P_diss_v": 0.0019723710089545906,
+          "eke_diss_iw": 1.433612648625745e-05,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.7980368369923998,
+          0.7996228936375057,
+          0.0216686098264685,
+          0.0216686098264685,
+          -1.4839527297743909
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          66
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          1
+        ],
+        "final_maximum": 0.05504590898067216,
+        "final_minimum": -0.00535979674263883,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0028246020992804227,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -0.0002197947316615242,
+          "P_diss_skew": -0.00031507328865831727
+        },
+        "stage_values_at_final_minimum": [
+          0.0257405654358933,
+          0.029100035555493564,
+          0.01581858274249002,
+          0.015831466134602817,
+          -0.00535979674263883
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 19,
+      "seconds": 8.493546613004582,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          66
+        ],
+        "final_crossings_by_stage": [
+          2919466,
+          0,
+          744
+        ],
+        "final_maximum": 2.855983633168515,
+        "final_minimum": -2.2808703494669564,
+        "interior_negative_rhs": 2923207,
+        "interior_negative_rhs_without_both_vertical_terms": 2954973,
+        "interior_negative_rhs_without_vertical_conversion": 2861379,
+        "interior_nonzero_advection_work": 323045,
+        "negatives": [
+          2928257,
+          2931348,
+          2923844,
+          2916046,
+          2920210
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.004126685561243802,
+          "P_diss_adv": 1.7714097496972782e-06,
+          "P_diss_nonlin": -8.05502922339101e-05,
+          "P_diss_v": 0.003607396309430123,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1.074184206721922,
+          1.07478227485622,
+          0.017572390257813736,
+          0.017572390257813736,
+          -2.2808703494669564
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          67
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          2
+        ],
+        "final_maximum": 0.0606805604356246,
+        "final_minimum": -0.030811129926503738,
+        "negatives": [
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003045767583035427,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 6.4102338915778995e-06,
+          "P_diss_skew": -0.0004511732755183817
+        },
+        "stage_values_at_final_minimum": [
+          0.04054003981161075,
+          0.04403057043627298,
+          0.018280593774859813,
+          0.01827431014271431,
+          -0.030811129926503738
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 20,
+      "seconds": 8.669523504999233,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          65
+        ],
+        "final_crossings_by_stage": [
+          2905611,
+          0,
+          843
+        ],
+        "final_maximum": 4.764949605393997,
+        "final_minimum": -5.2096590672110645,
+        "interior_negative_rhs": 2907640,
+        "interior_negative_rhs_without_both_vertical_terms": 2946492,
+        "interior_negative_rhs_without_vertical_conversion": 2848561,
+        "interior_nonzero_advection_work": 330949,
+        "negatives": [
+          2920210,
+          2915626,
+          2910078,
+          2902404,
+          2906454
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.003611630422712197,
+          "P_diss_adv": 9.57763582959112e-07,
+          "P_diss_nonlin": -2.0755136903705464e-05,
+          "P_diss_v": 0.0012392399900176348,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          2.855983633168515,
+          2.8583758209745302,
+          0.01560829639893035,
+          0.01560829639893035,
+          -5.2096590672110645
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          2
+        ],
+        "final_maximum": 0.1142669037522722,
+        "final_minimum": -0.04960657561748085,
+        "negatives": [
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0031577403756485873,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.00019299633956552622,
+          "P_diss_skew": -0.0005896218674254398
+        },
+        "stage_values_at_final_minimum": [
+          0.04982832383517673,
+          0.05338268973868523,
+          0.02046109646793652,
+          0.02044280602103144,
+          -0.04960657561748085
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 21,
+      "seconds": 8.701857268002641,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          66
+        ],
+        "final_crossings_by_stage": [
+          2890340,
+          0,
+          920
+        ],
+        "final_maximum": 9.888004428142922,
+        "final_minimum": -9.436574097410917,
+        "interior_negative_rhs": 2890982,
+        "interior_negative_rhs_without_both_vertical_terms": 2930323,
+        "interior_negative_rhs_without_vertical_conversion": 2838295,
+        "interior_nonzero_advection_work": 344460,
+        "negatives": [
+          2906454,
+          2898861,
+          2894591,
+          2887036,
+          2891260
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.0035867480089893616,
+          "P_diss_adv": 4.063171358408576e-07,
+          "P_diss_nonlin": -3.413839544290336e-05,
+          "P_diss_v": 0.0019724612765304574,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          4.764949605393997,
+          4.7665976242047625,
+          0.011698473333362883,
+          0.011698473333362883,
+          -9.436574097410917
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          67
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          3
+        ],
+        "final_maximum": 0.16956020285720577,
+        "final_minimum": -0.15363934330218465,
+        "negatives": [
+          2,
+          2,
+          0,
+          0,
+          3
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0029283622307202275,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -4.573053585436961e-05,
+          "P_diss_skew": -7.274028960905714e-05
+        },
+        "stage_values_at_final_minimum": [
+          0.1142669037522722,
+          0.11731373680845586,
+          0.022814319051042274,
+          0.02263488073083484,
+          -0.15363934330218465
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 22,
+      "seconds": 8.541709949997312,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          67
+        ],
+        "final_crossings_by_stage": [
+          2878139,
+          0,
+          849
+        ],
+        "final_maximum": 18.27370985308661,
+        "final_minimum": -21.633875578508388,
+        "interior_negative_rhs": 2878123,
+        "interior_negative_rhs_without_both_vertical_terms": 2900879,
+        "interior_negative_rhs_without_vertical_conversion": 2830682,
+        "interior_nonzero_advection_work": 359600,
+        "negatives": [
+          2891260,
+          2885925,
+          2882359,
+          2874890,
+          2878988
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.0019313191868433812,
+          "P_diss_adv": 1.2370083792905538e-07,
+          "P_diss_nonlin": -4.498378239992453e-05,
+          "P_diss_v": 0.002513188750202211,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          9.888004428142922,
+          9.887467418661126,
+          0.005930070547254364,
+          0.005930070547254364,
+          -21.633875578508388
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          3
+        ],
+        "final_maximum": 0.34766116979414957,
+        "final_minimum": -0.2690809851481525,
+        "negatives": [
+          3,
+          3,
+          0,
+          0,
+          3
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.002930650781802407,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -4.518983422691081e-05,
+          "P_diss_skew": -8.775980332249339e-05
+        },
+        "stage_values_at_final_minimum": [
+          0.16956020285720577,
+          0.17262380327655757,
+          0.026858408917641536,
+          0.026546223696958037,
+          -0.2690809851481525
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 23,
+      "seconds": 8.437723584997002,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          66
+        ],
+        "final_crossings_by_stage": [
+          2869860,
+          0,
+          1017
+        ],
+        "final_maximum": 45.56090551886898,
+        "final_minimum": -34.65710420126815,
+        "interior_negative_rhs": 2869634,
+        "interior_negative_rhs_without_both_vertical_terms": 2884501,
+        "interior_negative_rhs_without_vertical_conversion": 2825645,
+        "interior_nonzero_advection_work": 371711,
+        "negatives": [
+          2878988,
+          2877390,
+          2874132,
+          2866721,
+          2870877
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.0006987293523917216,
+          "P_diss_adv": 8.046955088989516e-08,
+          "P_diss_nonlin": -2.1408181061828083e-05,
+          "P_diss_v": 0.0012736714002036583,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          18.27370985308661,
+          18.27315623875031,
+          0.005802227732935118,
+          0.005802227732935118,
+          -34.65710420126815
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          69
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          4
+        ],
+        "final_maximum": 0.6026511907648399,
+        "final_minimum": -0.59594600571184,
+        "negatives": [
+          3,
+          3,
+          0,
+          0,
+          4
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003003776260360005,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -5.068791100357803e-05,
+          "P_diss_skew": -0.00010948438818447467
+        },
+        "stage_values_at_final_minimum": [
+          0.3075809879977434,
+          0.31074493655729146,
+          0.02896766133223009,
+          0.028306253400385,
+          -0.59594600571184
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 24,
+      "seconds": 8.632972584004165,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          67
+        ],
+        "final_crossings_by_stage": [
+          2873565,
+          0,
+          1475
+        ],
+        "final_maximum": 71.18933757777327,
+        "final_minimum": -92.96749309876984,
+        "interior_negative_rhs": 2871603,
+        "interior_negative_rhs_without_both_vertical_terms": 2918221,
+        "interior_negative_rhs_without_vertical_conversion": 2823517,
+        "interior_nonzero_advection_work": 379713,
+        "negatives": [
+          2870877,
+          2879349,
+          2878062,
+          2870692,
+          2875040
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.00024204528060568743,
+          "P_diss_adv": 2.3996146607455855e-07,
+          "P_diss_nonlin": -3.0478474521680777e-05,
+          "P_diss_v": 0.0017567497347647926,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          45.56090551886898,
+          45.559421052927874,
+          0.009268962345921058,
+          0.009268962345921058,
+          -92.96749309876984
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          5
+        ],
+        "final_maximum": 1.3495846329331382,
+        "final_minimum": -1.0549720104574491,
+        "negatives": [
+          4,
+          4,
+          0,
+          0,
+          5
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003069897551081222,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -4.366831689119383e-05,
+          "P_diss_skew": -7.304177570337635e-05
+        },
+        "stage_values_at_final_minimum": [
+          0.6026511907648399,
+          0.6058377984085157,
+          0.032302508501089344,
+          0.03087775381153087,
+          -1.0549720104574491
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 25,
+      "seconds": 8.498946501997125,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          2891379,
+          0,
+          1068
+        ],
+        "final_maximum": 185.5695251779067,
+        "final_minimum": -153.44570463279783,
+        "interior_negative_rhs": 2890321,
+        "interior_negative_rhs_without_both_vertical_terms": 2928495,
+        "interior_negative_rhs_without_vertical_conversion": 2826180,
+        "interior_nonzero_advection_work": 375418,
+        "negatives": [
+          2875040,
+          2898063,
+          2895991,
+          2888621,
+          2892447
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 9.091756051917006e-05,
+          "P_diss_adv": 5.903641037068636e-07,
+          "P_diss_nonlin": -4.393280416411589e-05,
+          "P_diss_v": 0.0023934579528872226,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          71.18933757777327,
+          71.18707837982096,
+          -0.001894922709461632,
+          -0.001894922709461632,
+          -153.44570463279783
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          69
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          7
+        ],
+        "final_maximum": 2.0405377591705296,
+        "final_minimum": -2.649593217306204,
+        "negatives": [
+          5,
+          4,
+          0,
+          0,
+          7
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003129583919373751,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -4.553409930385787e-05,
+          "P_diss_skew": -8.766027757926191e-05
+        },
+        "stage_values_at_final_minimum": [
+          1.3495846329331382,
+          1.3528474112293951,
+          0.03682414573015066,
+          0.033632098187366774,
+          -2.649593217306204
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 26,
+      "seconds": 8.602381609001895,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          67
+        ],
+        "final_crossings_by_stage": [
+          2894744,
+          0,
+          875
+        ],
+        "final_maximum": 321.16165101507727,
+        "final_minimum": -364.46659234072473,
+        "interior_negative_rhs": 2895556,
+        "interior_negative_rhs_without_both_vertical_terms": 2934548,
+        "interior_negative_rhs_without_vertical_conversion": 2838471,
+        "interior_nonzero_advection_work": 358020,
+        "negatives": [
+          2892447,
+          2903315,
+          2899416,
+          2892021,
+          2895619
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": -1.263390186078275e-06,
+          "P_diss_adv": 1.151462620125915e-06,
+          "P_diss_nonlin": -1.4039037424565531e-05,
+          "P_diss_v": 0.000868650937716214,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          185.5695251779067,
+          185.56866815115362,
+          0.02038872588558984,
+          0.02038872588558984,
+          -364.46659234072473
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          11
+        ],
+        "final_maximum": 5.333851206463407,
+        "final_minimum": -4.031248096192912,
+        "negatives": [
+          7,
+          7,
+          0,
+          0,
+          11
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0031673846061078307,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -4.20536544836458e-05,
+          "P_diss_skew": -9.941193597863311e-05
+        },
+        "stage_values_at_final_minimum": [
+          1.9268345315730098,
+          1.93014338176958,
+          0.040224274118917366,
+          0.03558662410505192,
+          -4.031248096192912
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 27,
+      "seconds": 8.653610752000532,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          2910994,
+          0,
+          832
+        ],
+        "final_maximum": 722.0079340667418,
+        "final_minimum": -657.1596286185068,
+        "interior_negative_rhs": 2912009,
+        "interior_negative_rhs_without_both_vertical_terms": 2942205,
+        "interior_negative_rhs_without_vertical_conversion": 2856541,
+        "interior_nonzero_advection_work": 354843,
+        "negatives": [
+          2895619,
+          2919809,
+          2915758,
+          2908343,
+          2911826
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": -1.7766708870522207e-06,
+          "P_diss_adv": 1.8349404518012261e-06,
+          "P_diss_nonlin": -2.2115774904472896e-05,
+          "P_diss_v": 0.0013357529662557256,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          321.16165101507727,
+          321.16033376627456,
+          0.00356618344880838,
+          0.00356618344880838,
+          -657.1596286185068
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          69
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          17
+        ],
+        "final_maximum": 8.46051912354551,
+        "final_minimum": -10.170863809581208,
+        "negatives": [
+          11,
+          11,
+          0,
+          0,
+          17
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0033760723260459835,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.6381644922310556e-05,
+          "P_diss_skew": -4.462995474411189e-05
+        },
+        "stage_values_at_final_minimum": [
+          5.333851206463407,
+          5.3372982903891195,
+          0.05276346313903825,
+          0.044893720411732195,
+          -10.170863809581208
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 28,
+      "seconds": 8.76759519099869,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          69
+        ],
+        "final_crossings_by_stage": [
+          2914976,
+          0,
+          752
+        ],
+        "final_maximum": 1322.6986866684917,
+        "final_minimum": -1560.1668820816885,
+        "interior_negative_rhs": 2916789,
+        "interior_negative_rhs_without_both_vertical_terms": 2950557,
+        "interior_negative_rhs_without_vertical_conversion": 2859418,
+        "interior_nonzero_advection_work": 338667,
+        "negatives": [
+          2911826,
+          2924642,
+          2919787,
+          2912322,
+          2915728
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 7.577597244370889e-06,
+          "P_diss_adv": 2.735775280420996e-06,
+          "P_diss_nonlin": -3.161662061886977e-05,
+          "P_diss_v": 0.0018490973329872177,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          722.0079340667418,
+          722.0061214278513,
+          0.04912415778993842,
+          0.04912415778993842,
+          -1560.1668820816885
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          17
+        ],
+        "final_maximum": 19.35028662712535,
+        "final_minimum": -16.89440497814861,
+        "negatives": [
+          17,
+          17,
+          0,
+          0,
+          17
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003372647974249004,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -3.066613301054593e-05,
+          "P_diss_skew": -5.90506666557114e-05
+        },
+        "stage_values_at_final_minimum": [
+          8.46051912354551,
+          8.463981488319424,
+          0.05715935050629735,
+          0.04467861694772525,
+          -16.89440497814861
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 29,
+      "seconds": 8.693165441996825,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          2918857,
+          0,
+          744
+        ],
+        "final_maximum": 3299.728955416298,
+        "final_minimum": -2632.84539523257,
+        "interior_negative_rhs": 2921747,
+        "interior_negative_rhs_without_both_vertical_terms": 2957775,
+        "interior_negative_rhs_without_vertical_conversion": 2875095,
+        "interior_nonzero_advection_work": 334808,
+        "negatives": [
+          2915728,
+          2929674,
+          2923472,
+          2915952,
+          2919601
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": -3.193238634889464e-05,
+          "P_diss_adv": 3.6468919465261624e-06,
+          "P_diss_nonlin": -1.0775691881000284e-05,
+          "P_diss_v": 0.0006944602422572311,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1322.6986866684917,
+          1322.6979674046631,
+          -0.007867482518649355,
+          -0.007867482518649355,
+          -2632.84539523257
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          19
+        ],
+        "final_maximum": 33.356216327311984,
+        "final_minimum": -36.68945146313161,
+        "negatives": [
+          17,
+          17,
+          0,
+          0,
+          19
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003379525953151462,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -3.291966594144258e-05,
+          "P_diss_skew": -6.45890874531999e-05
+        },
+        "stage_values_at_final_minimum": [
+          17.30459519055476,
+          17.308072225261306,
+          0.06875740300861041,
+          0.04311596492757881,
+          -36.68945146313161
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 30,
+      "seconds": 8.613098959001945,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          69
+        ],
+        "final_crossings_by_stage": [
+          2943280,
+          0,
+          884
+        ],
+        "final_maximum": 5186.776837469498,
+        "final_minimum": -6849.396374769266,
+        "interior_negative_rhs": 2946050,
+        "interior_negative_rhs_without_both_vertical_terms": 2966721,
+        "interior_negative_rhs_without_vertical_conversion": 2890932,
+        "interior_nonzero_advection_work": 331093,
+        "negatives": [
+          2919601,
+          2954055,
+          2947840,
+          2940235,
+          2944164
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 9.51347527347001e-06,
+          "P_diss_adv": 4.575572457546776e-06,
+          "P_diss_nonlin": -1.7564884973838538e-05,
+          "P_diss_v": 0.0010896124714347994,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          3299.728955416298,
+          3299.727888306614,
+          0.20453044377673127,
+          0.20453044377673127,
+          -6849.396374769266
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          1,
+          0,
+          22
+        ],
+        "final_maximum": 75.9587540928117,
+        "final_minimum": -64.16111666675015,
+        "negatives": [
+          19,
+          18,
+          6,
+          3,
+          23
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0035192295959538523,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.7696690020321565e-05,
+          "P_diss_skew": -5.229120945906413e-05
+        },
+        "stage_values_at_final_minimum": [
+          33.356216327311984,
+          33.35981554480742,
+          0.1093003087669312,
+          0.05976454710990654,
+          -64.16111666675015
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 31,
+      "seconds": 8.503898082002706,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          2942660,
+          0,
+          933
+        ],
+        "final_maximum": 14029.45206966547,
+        "final_minimum": -10999.320471999003,
+        "interior_negative_rhs": 2946471,
+        "interior_negative_rhs_without_both_vertical_terms": 2977097,
+        "interior_negative_rhs_without_vertical_conversion": 2892503,
+        "interior_nonzero_advection_work": 306658,
+        "negatives": [
+          2944164,
+          2954621,
+          2947294,
+          2939595,
+          2943593
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 4.2699999336513496e-05,
+          "P_diss_adv": 5.903888528314084e-06,
+          "P_diss_nonlin": -2.5404174408499896e-05,
+          "P_diss_v": 0.0015277824606995474,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          5129.80674649825,
+          5129.8052809160745,
+          0.06333999778175886,
+          0.06333999778175886,
+          -10999.320471999003
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          1,
+          2,
+          25
+        ],
+        "final_maximum": 121.86409491382693,
+        "final_minimum": -153.19376152222273,
+        "negatives": [
+          23,
+          22,
+          3,
+          5,
+          28
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003509412093624795,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -3.1257324644924044e-05,
+          "P_diss_skew": -5.603217879621442e-05
+        },
+        "stage_values_at_final_minimum": [
+          75.9587540928117,
+          75.96235079440876,
+          0.2476354371993283,
+          0.13459065896858394,
+          -153.19376152222273
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 32,
+      "seconds": 8.667604798996763,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          69
+        ],
+        "final_crossings_by_stage": [
+          2957386,
+          0,
+          762
+        ],
+        "final_maximum": 23208.140728348175,
+        "final_minimum": -28468.12789379743,
+        "interior_negative_rhs": 2962341,
+        "interior_negative_rhs_without_both_vertical_terms": 2985705,
+        "interior_negative_rhs_without_vertical_conversion": 2914059,
+        "interior_nonzero_advection_work": 307294,
+        "negatives": [
+          2943593,
+          2970576,
+          2961839,
+          2954065,
+          2958148
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 2.2860532463626895e-05,
+          "P_diss_adv": 6.748087407682248e-06,
+          "P_diss_nonlin": -5.294916302879608e-06,
+          "P_diss_v": 0.0003506606970688158,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          14029.45206966547,
+          14029.451740412134,
+          0.5468066052464599,
+          0.5468066052464599,
+          -28468.12789379743
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          5,
+          3,
+          23
+        ],
+        "final_maximum": 303.9057128747577,
+        "final_minimum": -227.43269910007652,
+        "negatives": [
+          28,
+          27,
+          15,
+          16,
+          31
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0036343625427507657,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.09106100897393e-05,
+          "P_diss_skew": -4.994887159471308e-05
+        },
+        "stage_values_at_final_minimum": [
+          121.86409491382693,
+          121.86780013585137,
+          0.23212252095175112,
+          0.05077464618392216,
+          -227.43269910007652
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 33,
+      "seconds": 8.64244942899677,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          2975508,
+          0,
+          752
+        ],
+        "final_maximum": 57312.02332369012,
+        "final_minimum": -48330.44022557588,
+        "interior_negative_rhs": 2979192,
+        "interior_negative_rhs_without_both_vertical_terms": 2995073,
+        "interior_negative_rhs_without_vertical_conversion": 2919657,
+        "interior_nonzero_advection_work": 292931,
+        "negatives": [
+          2958148,
+          2987557,
+          2979896,
+          2972035,
+          2976260
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 4.906750919240731e-05,
+          "P_diss_adv": 7.862083091512046e-06,
+          "P_diss_nonlin": -1.0613715024819496e-05,
+          "P_diss_v": 0.0007045774150668204,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          23208.140728348175,
+          23208.1400755899,
+          0.578163248152906,
+          0.578163248152906,
+          -48330.44022557588
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          13,
+          9,
+          28
+        ],
+        "final_maximum": 458.7093804484206,
+        "final_minimum": -591.668441409016,
+        "negatives": [
+          31,
+          30,
+          21,
+          27,
+          50
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.003531469292201644,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.2253445949994853e-05,
+          "P_diss_skew": -5.0643784212119934e-05
+        },
+        "stage_values_at_final_minimum": [
+          303.9057128747577,
+          303.90931724128006,
+          0.9972907318308993,
+          0.5442654025078109,
+          -591.668441409016
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 34,
+      "seconds": 8.503686308002216,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          69
+        ],
+        "final_crossings_by_stage": [
+          2973136,
+          0,
+          768
+        ],
+        "final_maximum": 99599.15906966694,
+        "final_minimum": -114714.49786002266,
+        "interior_negative_rhs": 2977024,
+        "interior_negative_rhs_without_both_vertical_terms": 3001872,
+        "interior_negative_rhs_without_vertical_conversion": 2922284,
+        "interior_nonzero_advection_work": 274952,
+        "negatives": [
+          2976260,
+          2985527,
+          2977406,
+          2969454,
+          2973904
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 6.859127928613775e-05,
+          "P_diss_adv": 9.11128876264949e-06,
+          "P_diss_nonlin": 4.8019216791269585e-06,
+          "P_diss_v": -0.00017453878776965467,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          57312.02332369012,
+          57312.023552906976,
+          1.765617042734112,
+          1.765617042734112,
+          -114714.49786002266
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          72
+        ],
+        "final_crossings_by_stage": [
+          7,
+          5,
+          37
+        ],
+        "final_maximum": 1136.2492101079933,
+        "final_minimum": -918.2619171627489,
+        "negatives": [
+          50,
+          49,
+          14,
+          17,
+          49
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0034884042362782765,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.9330659992841434e-05,
+          "P_diss_skew": -6.551629999625027e-05
+        },
+        "stage_values_at_final_minimum": [
+          458.7093804484206,
+          458.71296369961686,
+          1.4066797954891057,
+          0.7247916358682183,
+          -918.2619171627489
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 35,
+      "seconds": 8.682598614999733,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          2982737,
+          0,
+          746
+        ],
+        "final_maximum": 232666.59616910192,
+        "final_minimum": -203782.10349584173,
+        "interior_negative_rhs": 2986050,
+        "interior_negative_rhs_without_both_vertical_terms": 3007410,
+        "interior_negative_rhs_without_vertical_conversion": 2935105,
+        "interior_nonzero_advection_work": 277459,
+        "negatives": [
+          2973904,
+          2994595,
+          2986904,
+          2978926,
+          2983483
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": -0.0005040833797390242,
+          "P_diss_adv": 9.515836446190617e-06,
+          "P_diss_nonlin": 7.018497348744725e-07,
+          "P_diss_v": 8.632417067701032e-05,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          99599.15906966694,
+          99599.15846904171,
+          1.9717160393298059,
+          1.9717160393298059,
+          -203782.10349584173
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          28,
+          2,
+          30
+        ],
+        "final_maximum": 1813.5104087149816,
+        "final_minimum": -2146.0906112914463,
+        "negatives": [
+          49,
+          48,
+          56,
+          47,
+          60
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0035577329962752655,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -1.7183714360539816e-05,
+          "P_diss_skew": -4.2492734779432834e-05
+        },
+        "stage_values_at_final_minimum": [
+          1136.2492101079933,
+          1136.2528275174388,
+          2.521488512302085,
+          0.8255377160148856,
+          -2146.0906112914463
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 36,
+      "seconds": 8.574190676998114,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          2983948,
+          0,
+          797
+        ],
+        "final_maximum": 407630.37241987424,
+        "final_minimum": -482137.12714147114,
+        "interior_negative_rhs": 2988192,
+        "interior_negative_rhs_without_both_vertical_terms": 3011989,
+        "interior_negative_rhs_without_vertical_conversion": 2940464,
+        "interior_nonzero_advection_work": 268037,
+        "negatives": [
+          2983483,
+          2996801,
+          2988103,
+          2980086,
+          2984745
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.00024680471469648726,
+          "P_diss_adv": 1.0223845357929749e-05,
+          "P_diss_nonlin": -5.778023430451796e-06,
+          "P_diss_v": 0.00039333304002767757,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          232666.59616910192,
+          232666.59601812778,
+          3.4383099003329995,
+          3.4383099003329995,
+          -482137.12714147114
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          72
+        ],
+        "final_crossings_by_stage": [
+          8,
+          9,
+          37
+        ],
+        "final_maximum": 3932.563911763554,
+        "final_minimum": -3469.1936293869117,
+        "negatives": [
+          60,
+          59,
+          17,
+          25,
+          54
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0030646285570543447,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.327670009611786e-05,
+          "P_diss_skew": -5.997196652646792e-05
+        },
+        "stage_values_at_final_minimum": [
+          1813.5104087149816,
+          1813.5135565922053,
+          6.266337993332346,
+          3.5656296540988524,
+          -3469.1936293869117
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 37,
+      "seconds": 8.586182216000452,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          2995973,
+          0,
+          804
+        ],
+        "final_maximum": 982510.6112407633,
+        "final_minimum": -804728.0872309338,
+        "interior_negative_rhs": 3000193,
+        "interior_negative_rhs_without_both_vertical_terms": 3016672,
+        "interior_negative_rhs_without_vertical_conversion": 2953343,
+        "interior_nonzero_advection_work": 266826,
+        "negatives": [
+          2984745,
+          3008827,
+          2999983,
+          2991954,
+          2996777
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 2.5989450317114467e-05,
+          "P_diss_adv": 1.048417740241711e-05,
+          "P_diss_nonlin": 1.0731870982385542e-05,
+          "P_diss_v": -0.0004805899187594316,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          407630.37241987424,
+          407630.37290523754,
+          5.091261208947241,
+          5.091261208947241,
+          -804728.0872309338
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          73
+        ],
+        "final_crossings_by_stage": [
+          29,
+          3,
+          30
+        ],
+        "final_maximum": 6507.653919389428,
+        "final_minimum": -7486.084476972453,
+        "negatives": [
+          54,
+          54,
+          54,
+          47,
+          62
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.002963539559454856,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.491702539138484e-05,
+          "P_diss_skew": -5.9285328134916576e-05
+        },
+        "stage_values_at_final_minimum": [
+          3817.466297986305,
+          3817.4693457282183,
+          18.128124628775755,
+          12.426511099942049,
+          -7486.084476972453
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 38,
+      "seconds": 8.420480830995075,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          2998361,
+          0,
+          807
+        ],
+        "final_maximum": 1577064.8988806654,
+        "final_minimum": -1982391.5065136012,
+        "interior_negative_rhs": 3002535,
+        "interior_negative_rhs_without_both_vertical_terms": 3019913,
+        "interior_negative_rhs_without_vertical_conversion": 2955356,
+        "interior_nonzero_advection_work": 254874,
+        "negatives": [
+          2996777,
+          3011204,
+          3002330,
+          2994283,
+          2999168
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 9.325574724745165e-05,
+          "P_diss_adv": 1.0984604610061937e-05,
+          "P_diss_nonlin": 5.782628406579335e-06,
+          "P_diss_v": -0.00022924889689236554,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          982510.6112407633,
+          982510.6115465007,
+          12.36163419175034,
+          12.36163419175034,
+          -1982391.5065136012
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          72
+        ],
+        "final_crossings_by_stage": [
+          23,
+          13,
+          31
+        ],
+        "final_maximum": 14442.558293181713,
+        "final_minimum": -11925.685079611683,
+        "negatives": [
+          62,
+          61,
+          49,
+          54,
+          67
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0029167479573402578,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -1.695718225095331e-05,
+          "P_diss_skew": -5.2742336013157e-05
+        },
+        "stage_values_at_final_minimum": [
+          6507.653919389428,
+          6507.656905836903,
+          -11.700118020594719,
+          -21.40837113607492,
+          -11925.685079611683
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 39,
+      "seconds": 8.43493239399686,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          70
+        ],
+        "final_crossings_by_stage": [
+          3001841,
+          0,
+          761
+        ],
+        "final_maximum": 3976191.9287536377,
+        "final_minimum": -3078067.9489973946,
+        "interior_negative_rhs": 3006685,
+        "interior_negative_rhs_without_both_vertical_terms": 3022435,
+        "interior_negative_rhs_without_vertical_conversion": 2956504,
+        "interior_nonzero_advection_work": 252531,
+        "negatives": [
+          2999168,
+          3015345,
+          3005762,
+          2997708,
+          3002602
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 6.629475877050846e-05,
+          "P_diss_adv": 1.0887412725255052e-05,
+          "P_diss_nonlin": 1.7772254135589446e-05,
+          "P_diss_v": -0.0008853463909600714,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          1577064.8988806654,
+          1577064.8998036468,
+          15.797607389092121,
+          15.797607389092121,
+          -3078067.9489973946
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          73
+        ],
+        "final_crossings_by_stage": [
+          42,
+          9,
+          39
+        ],
+        "final_maximum": 21430.489081831514,
+        "final_minimum": -27420.514533576526,
+        "negatives": [
+          67,
+          66,
+          64,
+          67,
+          90
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.002845963096451874,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.0034320315871753e-05,
+          "P_diss_skew": -5.0698096461752304e-05
+        },
+        "stage_values_at_final_minimum": [
+          14442.558293181713,
+          14442.561209877227,
+          56.96032557346513,
+          35.34318034629655,
+          -27420.514533576526
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 40,
+      "seconds": 8.745897603999765,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          3003449,
+          0,
+          884
+        ],
+        "final_maximum": 6105286.013058809,
+        "final_minimum": -7925723.847162764,
+        "interior_negative_rhs": 3006934,
+        "interior_negative_rhs_without_both_vertical_terms": 3024405,
+        "interior_negative_rhs_without_vertical_conversion": 2956531,
+        "interior_nonzero_advection_work": 249171,
+        "negatives": [
+          3002602,
+          3015563,
+          3007335,
+          2999311,
+          3004333
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 5.172269784544319e-05,
+          "P_diss_adv": 1.0649131731338946e-05,
+          "P_diss_nonlin": 1.3934955846820059e-05,
+          "P_diss_v": -0.0007095641900260251,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          3976191.9287536377,
+          3976191.9294903404,
+          39.04301023794747,
+          39.04301023794747,
+          -7925723.847162764
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          74
+        ],
+        "final_crossings_by_stage": [
+          39,
+          16,
+          52
+        ],
+        "final_maximum": 51162.26097949339,
+        "final_minimum": -37885.45806883403,
+        "negatives": [
+          90,
+          87,
+          75,
+          78,
+          107
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.002585484771930057,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.530475413659425e-05,
+          "P_diss_skew": -7.051154532641336e-05
+        },
+        "stage_values_at_final_minimum": [
+          19531.979724466837,
+          19531.982405767907,
+          -13.389214971300348,
+          -42.572316477009416,
+          -37885.45806883403
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 41,
+      "seconds": 8.640141625000979,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          72
+        ],
+        "final_crossings_by_stage": [
+          3001764,
+          0,
+          819
+        ],
+        "final_maximum": 15678844.547175493,
+        "final_minimum": -12336709.96443398,
+        "interior_negative_rhs": 3005967,
+        "interior_negative_rhs_without_both_vertical_terms": 3024972,
+        "interior_negative_rhs_without_vertical_conversion": 2957612,
+        "interior_nonzero_advection_work": 247428,
+        "negatives": [
+          3004333,
+          3014545,
+          3005633,
+          2997662,
+          3002583
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.00010221236100664815,
+          "P_diss_adv": 1.021174601656761e-05,
+          "P_diss_nonlin": 1.0610694345450202e-05,
+          "P_diss_v": -0.00047933973695747975,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          6105286.013058809,
+          6105286.013619538,
+          52.864302142123535,
+          52.864302142123535,
+          -12336709.96443398
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          73
+        ],
+        "final_crossings_by_stage": [
+          38,
+          15,
+          39
+        ],
+        "final_maximum": 71824.58305982094,
+        "final_minimum": -93878.64381071951,
+        "negatives": [
+          107,
+          104,
+          74,
+          82,
+          92
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0025663156627436417,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -8.907127108588057e-06,
+          "P_diss_skew": -4.7525186290199585e-05
+        },
+        "stage_values_at_final_minimum": [
+          51162.26097949339,
+          51162.263602241364,
+          -223.5193337443465,
+          -300.2575599508618,
+          -93878.64381071951
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 42,
+      "seconds": 8.65166545399552,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          3002135,
+          0,
+          821
+        ],
+        "final_maximum": 24762625.66111312,
+        "final_minimum": -30831545.464992307,
+        "interior_negative_rhs": 3006047,
+        "interior_negative_rhs_without_both_vertical_terms": 3025034,
+        "interior_negative_rhs_without_vertical_conversion": 2959047,
+        "interior_nonzero_advection_work": 249159,
+        "negatives": [
+          3002583,
+          3014531,
+          3006001,
+          2998101,
+          3002956
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 4.486583194748233e-05,
+          "P_diss_adv": 9.479074549244855e-06,
+          "P_diss_nonlin": 2.134302719474385e-05,
+          "P_diss_v": -0.0011481828898766634,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          15678844.547175493,
+          15678844.54833772,
+          103.63475312221891,
+          103.63475312221891,
+          -30831545.464992307
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          74
+        ],
+        "final_crossings_by_stage": [
+          49,
+          16,
+          50
+        ],
+        "final_maximum": 167392.93748510696,
+        "final_minimum": -134677.10050427186,
+        "negatives": [
+          92,
+          92,
+          80,
+          81,
+          115
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0024925868304629876,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -2.0962590288493117e-05,
+          "P_diss_skew": -6.0568512041435836e-05
+        },
+        "stage_values_at_final_minimum": [
+          71824.58305982094,
+          71824.58563393887,
+          467.2553266326054,
+          359.75264920186,
+          -134677.10050427186
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 43,
+      "seconds": 8.641716203004762,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          72
+        ],
+        "final_crossings_by_stage": [
+          3001791,
+          0,
+          786
+        ],
+        "final_maximum": 60150540.31172522,
+        "final_minimum": -49340986.69614608,
+        "interior_negative_rhs": 3005734,
+        "interior_negative_rhs_without_both_vertical_terms": 3024270,
+        "interior_negative_rhs_without_vertical_conversion": 2959005,
+        "interior_nonzero_advection_work": 248732,
+        "negatives": [
+          3002956,
+          3014136,
+          3005645,
+          2997825,
+          3002577
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 5.958305028798534e-05,
+          "P_diss_adv": 8.750629572441694e-06,
+          "P_diss_nonlin": 1.9184278654101517e-05,
+          "P_diss_v": -0.000978625275986655,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          24762625.66111312,
+          24762625.662123393,
+          128.56694526341755,
+          128.56694526341755,
+          -49340986.69614608
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          73
+        ],
+        "final_crossings_by_stage": [
+          55,
+          25,
+          55
+        ],
+        "final_maximum": 247615.78557595477,
+        "final_minimum": -289765.0289195051,
+        "negatives": [
+          115,
+          115,
+          95,
+          104,
+          135
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.002384190112625937,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -7.446606430428756e-06,
+          "P_diss_skew": -4.599238627329652e-05
+        },
+        "stage_values_at_final_minimum": [
+          167392.93748510696,
+          167392.93992273606,
+          413.7844812072955,
+          162.14969612067932,
+          -289765.0289195051
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 44,
+      "seconds": 8.725451409001835,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          71
+        ],
+        "final_crossings_by_stage": [
+          3002199,
+          0,
+          747
+        ],
+        "final_maximum": 97564493.09082288,
+        "final_minimum": -116340041.68699227,
+        "interior_negative_rhs": 3005881,
+        "interior_negative_rhs_without_both_vertical_terms": 3022540,
+        "interior_negative_rhs_without_vertical_conversion": 2955428,
+        "interior_nonzero_advection_work": 249057,
+        "negatives": [
+          3002577,
+          3014184,
+          3006063,
+          2998317,
+          3002946
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": -2.4646141793687297e-05,
+          "P_diss_adv": 7.870738348545214e-06,
+          "P_diss_nonlin": 2.6759602354835572e-05,
+          "P_diss_v": -0.0014734742635117838,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          60150540.31172522,
+          60150540.31313942,
+          253.30695122875227,
+          253.30695122875227,
+          -116340041.68699227
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          74
+        ],
+        "final_crossings_by_stage": [
+          42,
+          22,
+          59
+        ],
+        "final_maximum": 495078.4086374326,
+        "final_minimum": -440211.8285096351,
+        "negatives": [
+          135,
+          135,
+          73,
+          78,
+          123
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.002228867535719459,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -9.262406393533623e-06,
+          "P_diss_skew": -5.936679779683674e-05
+        },
+        "stage_values_at_final_minimum": [
+          247615.78557595477,
+          247615.7878734515,
+          3275.419634882315,
+          2904.205543321896,
+          -440211.8285096351
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 45,
+      "seconds": 8.547982910997234,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          72
+        ],
+        "final_crossings_by_stage": [
+          2998015,
+          0,
+          874
+        ],
+        "final_maximum": 222091751.61089936,
+        "final_minimum": -190848473.44004393,
+        "interior_negative_rhs": 3001043,
+        "interior_negative_rhs_without_both_vertical_terms": 3020124,
+        "interior_negative_rhs_without_vertical_conversion": 2951629,
+        "interior_nonzero_advection_work": 248573,
+        "negatives": [
+          3002946,
+          3009224,
+          3001958,
+          2994280,
+          2998889
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 5.345367741518806e-05,
+          "P_diss_adv": 7.045601119547115e-06,
+          "P_diss_nonlin": 2.5798500620110693e-05,
+          "P_diss_v": -0.001370785369736012,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          97564493.09082288,
+          97564493.09221427,
+          284.5257517193627,
+          284.5257517193627,
+          -190848473.44004393
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          75
+        ],
+        "final_crossings_by_stage": [
+          43,
+          32,
+          48
+        ],
+        "final_maximum": 778897.2632440983,
+        "final_minimum": -901207.5820513848,
+        "negatives": [
+          123,
+          123,
+          94,
+          97,
+          123
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0021694464896167497,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -1.2550302542035702e-05,
+          "P_diss_skew": -5.195092744090196e-05
+        },
+        "stage_values_at_final_minimum": [
+          495078.4086374326,
+          495078.41087138036,
+          7828.537966981423,
+          7083.787607088447,
+          -901207.5820513848
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 46,
+      "seconds": 8.57582318400091,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          73
+        ],
+        "final_crossings_by_stage": [
+          2993048,
+          0,
+          834
+        ],
+        "final_maximum": 369662819.31036586,
+        "final_minimum": -424846489.24248403,
+        "interior_negative_rhs": 2995765,
+        "interior_negative_rhs_without_both_vertical_terms": 3016560,
+        "interior_negative_rhs_without_vertical_conversion": 2948515,
+        "interior_nonzero_advection_work": 252499,
+        "negatives": [
+          2998889,
+          3003845,
+          2996909,
+          2989317,
+          2993882
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.00012634740004680066,
+          "P_diss_adv": 6.0927286373356806e-06,
+          "P_diss_nonlin": 2.1856324272835043e-05,
+          "P_diss_v": -0.001201963407654086,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          213859663.46183118,
+          213859663.46313155,
+          226.1652105924427,
+          226.1652105924427,
+          -424846489.24248403
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          53,
+          33,
+          46
+        ],
+        "final_maximum": 1637028.0353266743,
+        "final_minimum": -1494185.6734781435,
+        "negatives": [
+          123,
+          122,
+          92,
+          107,
+          132
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0023325314732748925,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -4.659519581337248e-06,
+          "P_diss_skew": -2.1904959273148975e-05
+        },
+        "stage_values_at_final_minimum": [
+          568841.862795644,
+          568841.8651547399,
+          -6230.0418692517715,
+          -7073.4607613868875,
+          -1494185.6734781435
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 47,
+      "seconds": 8.618050156001118,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          72
+        ],
+        "final_crossings_by_stage": [
+          2989798,
+          0,
+          908
+        ],
+        "final_maximum": 837762626.3733442,
+        "final_minimum": -709546742.3992676,
+        "interior_negative_rhs": 2992172,
+        "interior_negative_rhs_without_both_vertical_terms": 3012928,
+        "interior_negative_rhs_without_vertical_conversion": 2943983,
+        "interior_nonzero_advection_work": 257463,
+        "negatives": [
+          2993882,
+          3000160,
+          2993820,
+          2986313,
+          2990706
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 8.730444102538688e-05,
+          "P_diss_adv": 5.17393697827202e-06,
+          "P_diss_nonlin": 3.088793867768934e-05,
+          "P_diss_v": -0.0016761637725825162,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          369662819.31036586,
+          369662819.31209326,
+          605.0962688800182,
+          605.0962688800182,
+          -709546742.3992676
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          67
+        ],
+        "final_crossings_by_stage": [
+          113,
+          25,
+          46
+        ],
+        "final_maximum": 3271159.944573794,
+        "final_minimum": -3598418.2453305195,
+        "negatives": [
+          132,
+          132,
+          193,
+          181,
+          184
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0021438913431125035,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -5.233512329770718e-06,
+          "P_diss_skew": -2.396830483200675e-05
+        },
+        "stage_values_at_final_minimum": [
+          1637028.0353266743,
+          1637028.0374997675,
+          1202.352191140917,
+          -1248.2752299602892,
+          -3598418.2453305195
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    },
+    {
+      "step": 48,
+      "seconds": 8.666205995999917,
+      "tke": {
+        "argmin": [
+          33,
+          86,
+          73
+        ],
+        "final_crossings_by_stage": [
+          2984880,
+          0,
+          827
+        ],
+        "final_maximum": 1345889108.1729803,
+        "final_minimum": -1636581266.6010268,
+        "interior_negative_rhs": 2986604,
+        "interior_negative_rhs_without_both_vertical_terms": 3008369,
+        "interior_negative_rhs_without_vertical_conversion": 2937587,
+        "interior_nonzero_advection_work": 260455,
+        "negatives": [
+          2990706,
+          2994497,
+          2988993,
+          2981562,
+          2985707
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 0.00011790820833670892,
+          "P_diss_adv": 4.3833663777810285e-06,
+          "P_diss_nonlin": 2.792000360358668e-05,
+          "P_diss_v": -0.0015740669837188135,
+          "eke_diss_iw": -0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          837762626.3733442,
+          837762626.3750038,
+          626.3496672192541,
+          626.3496672192541,
+          -1636581266.6010268
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          33,
+          86,
+          68
+        ],
+        "final_crossings_by_stage": [
+          74,
+          47,
+          78
+        ],
+        "final_maximum": 8419609.79839332,
+        "final_minimum": -7175558.813734886,
+        "negatives": [
+          184,
+          184,
+          127,
+          153,
+          199
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0020665573852905053,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": -5.040768174465496e-06,
+          "P_diss_skew": -2.1402181053444233e-05
+        },
+        "stage_values_at_final_minimum": [
+          3271159.944573794,
+          3271159.9466667944,
+          3848.424245856454,
+          -1025.1811066002533,
+          -7175558.813734886
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      }
+    }
+  ],
+  "AD_calls": 0,
+  "matched_settings_sha256": "b3597b8918222ef82719be38bfb6bbc99ad385a2e1978af408b17f9f66313a0c",
+  "wet_mask_sha256": "c6f7d3bc25e4c263400d97bdc79159fde7410560d82b826a94d9a9723db4fa83",
+  "resource_budget": {
+    "timeout_seconds": 1100,
+    "process_memory_mib": 10500,
+    "available_reserve_mib": 1800,
+    "sampled_peak_process_tree_mib": 9269.74609375,
+    "seconds": 444.0987087199974
+  }
+}

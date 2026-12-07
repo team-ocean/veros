@@ -1,0 +1,27 @@
+Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda13.initialize()
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py", line 496, in discover_pjrt_plugins
+    plugin_module.initialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax_plugins/xla_cuda13/__init__.py", line 369, in initialize
+    _check_cuda_versions(raise_on_first_error = True)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax_plugins/xla_cuda13/__init__.py", line 273, in _check_cuda_versions
+    for d in range(cuda_versions.cuda_device_count())
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:135: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_native_geometry_preflight.py", line 32, in <module>
+    assert jax.default_backend() == "gpu"
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py", line 1030, in default_backend
+    return get_backend(None).platform
+           ~~~~~~~~~~~^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py", line 959, in get_backend
+    return _get_backend_uncached(platform)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py", line 938, in _get_backend_uncached
+    bs = backends()
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/xla_bridge.py", line 845, in backends
+    assert _default_backend is not None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

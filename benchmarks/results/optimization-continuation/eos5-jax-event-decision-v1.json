@@ -1,0 +1,117 @@
+{
+  "status": "float64_and_compiled_JAX_primal_verified_initial_energy_derivative_finite_scope_unresolved",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-decision-v1.json",
+    "sha256": "3b4f0005e358fba5e3264063b6e7b76759a488a27ef773d54450ca925fb22b98"
+  },
+  "float64_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-float64-event-v1-cpu/result.json",
+    "sha256": "85335f6f2934fedcfe37afcb639c2b63459936b0346e5371b09a33c3a1f38476"
+  },
+  "JAX_primal_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/result.json",
+    "sha256": "0540a6269e0d8bf77278bfee057567f4a0e6c08089bff33560360244e24b880c"
+  },
+  "derivative_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/result.json",
+    "sha256": "58266d6bcdfb0076f0659bdbef4c9041757226ae299714dc8497d3dd014930b7"
+  },
+  "retained_runtime_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v1-cpu/result.json",
+    "sha256": "e538dd1fc914bab14e8c12c3f39e782f8f57a9a964b228ce3a827f5404ec6685"
+  },
+  "verified": {
+    "float64_mapping_error": 3.773607317532979e-15,
+    "float64_event_gap": 1.9295849684279193e-15,
+    "JAX_mapping_error": 4.77974468568128e-15,
+    "JAX_event_gap": 2.4284543530200414e-15,
+    "runtime": {
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "backend": "cpu",
+      "x64": true
+    },
+    "compilation_seconds": 0.5835743960051332,
+    "execution_seconds": 0.0094580169825349,
+    "independent_JVP_moments": [
+      {
+        "moment": "end",
+        "passed": true,
+        "maximum_absolute_error": 7.013677987373538e-20,
+        "maximum_original_tolerance_fraction": 0.0003758622916959023
+      },
+      {
+        "moment": "mean",
+        "passed": true,
+        "maximum_absolute_error": 2.306815346847231e-20,
+        "maximum_original_tolerance_fraction": 0.00011872691841083087
+      },
+      {
+        "moment": "mean_mu",
+        "passed": true,
+        "maximum_absolute_error": 1.9865066954227957e-17,
+        "maximum_original_tolerance_fraction": 0.00023597103426309675
+      },
+      {
+        "moment": "mean_kh",
+        "passed": true,
+        "maximum_absolute_error": 2.1382949995707662e-18,
+        "maximum_original_tolerance_fraction": 0.00025131473951128244
+      },
+      {
+        "moment": "heat",
+        "passed": true,
+        "maximum_absolute_error": 5.67736264516669e-24,
+        "maximum_original_tolerance_fraction": 5.675488981025983e-08
+      }
+    ],
+    "JVP_work_reference_error_J": 0.0001834129134365121,
+    "event_continuity_gap": 5.805606219197091e-17,
+    "event_transversality": 0.002225108325994896,
+    "positive_ordinary_ray": [
+      {
+        "alpha": 0.001,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/ordinary-0.001.npz",
+          "sha256": "f6559db065ed726d4bbb72689ded311d2a267f9e3810f148f3a34342cf3697a2"
+        }
+      }
+    ],
+    "original_negative_ray": "Rejected by monotone-decreasing method domain;originalFD/Taylorgates remainunverified."
+  },
+  "interpretation": "The preparedactual-column event integration retains originalaccuracy in float64 andcompiledCPUJAX. An initiallogenergyforwardderivative matches an independentcontinuous-event80digitvariationalcalculation. However theoriginalnegative.001ordinaryray isoutside the method monotonicityrestriction. This is a real integration-domain gap;localtangentagreement doesnot clear originalfinite-scale/Taylorgates.",
+  "scope": "Preparedintegrationcomponentonly,no newEOS/CN/root/fullVerostimestep or coupledcontrol derivative. NativePrhistory and actualcase unchanged. Runtimefailure correctlystoppedbeforecompilewhen globalJAXdefaultselectedGPU;CPUplatformnowexplicit. No numerical/physicalcriterion orradiuschange.",
+  "cost": {
+    "activation_start_utc": "2026-11-16T18:06:17+00:00",
+    "recorded_utc": "2026-11-16T18:39:10.934701+00:00",
+    "activation_minutes": 32.89891168333333,
+    "scientific_decisions": 3,
+    "total_guarded_seconds": 5.194626785931177,
+    "JAX_primal_evaluations": 1,
+    "JAX_JVP_evaluations": 1,
+    "ordinary_attempts": 2,
+    "earlier_aggregate_active_effort": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "Can a positive-semigroup interval guard admit the original negative-energy perturbation without changing the physical event law?",
+    "failure": "Same acceptedsecond-half case at incominglogenergyalpha=-.001. Energy remainspositive but some components initiallyincrease;the current all-decreasing sufficientcondition rejects it.",
+    "repair": "Within a fixed affine cell Eprime=A E+b with MetzlerA,let d=A E+b and C(t)=integral exp(A s)ds. For0<=s<=t, E+C(t)min(d,0) and E+C(t)max(d,0) enclose state;analogous bounds using A*d enclose derivative. Check no upwardcellcrossing and certify each possible lowercrossing is decreasing. This permits nonmonotone components that stay inside their current cells,retaining the existingearliestlower-event algorithm.",
+    "numerical_guard": "Use roundoff-expanded nonnegative-semigroup bounds only for eligibility;never clip or project physicalenergy. Check the accepted repaired path against independent80digitmatrixpropagation and event/branch criteria. If the bounds cannot certify this unchangedpoint,stop ratherthan drop the guard.",
+    "budget": "30s512MiB,one repairedNumPyfloat64 preparedintegration at originalalpha=-.001,one independentMPbranchreference,zero CN/EOS/root/ODE/JAX/native/AD. Originalmoment1e-11/1e-16 andmapping/event1e-13 unchanged.",
+    "if_passes": "Port the same checked interval guard to JAX and resume originalsigned-scale derivative verification;reuse completedindependentreferenceevidence ascompatible. Do not claim coupled/nativefullstate derivatives.",
+    "if_fails": "Diagnose the specific ambiguous/upward branch and choose an event-isolation method. No smaller radius,easierpoint,tolerance/physics or sourcechange."
+  },
+  "engineering": {
+    "new_increment": "CompiledJAXprimal component saved withindependentreference;finite-neighborhood domain andcaller composition stillmissingbeforeproductionpublication.",
+    "save_condition": "A focusednativecomponentincrement becomesreviewable afterits declaredinputdomain supports originalfinitechecks andthe interface/tests are self-contained. Fullcampaigncompletion isnot required.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "last_verified": "16successfulchecks;no mergeperformed."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_pressure_lu_verification.py",
+    "sha256": "33ab033ab5583d6ea9f1361ccb17833d0b7cf6a70825aa5682f2c89bf65ed0db"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-sparse-lu-smoke/result.json",
+      "sha256": "92fd35fd3ebea6d82597b2246dba35656f614af5dda3bd3a2dd2a85de5b6f538"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-lu-jvp-gpu/result.json",
+      "sha256": "06984c6c7c867a6e1d9a64d73ff9c42a842c0dbd3f25e51b7bca08c15ca3c5e6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-lu-jvp-gpu-guard.json",
+      "sha256": "4115de272f776dfa73a6a15e9086b7c52c70ee6558a3824e96ea8d98ff4ad9c7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-lu-reverse-gpu/result.json",
+      "sha256": "069e6ced009f4a7e055caf751a671d74d18db4569e38bd0e597e31ab3dcb733d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-lu-reverse-gpu-guard.json",
+      "sha256": "e12d91706eafad7c6dad8a8ca68b2c6dc814294dd9465aad9df8c98968292f9f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+      "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-capture-gpu/result.json",
+      "sha256": "b4d4fc75a16ff54aa6bc063d3a6f0b7588380016903229e178d7aa40ecd0dfb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    }
+  ],
+  "ordinary_jvp_primal_bitwise_fields": 124,
+  "original_primal_changed_fields": [
+    "u",
+    "v",
+    "w",
+    "ssh",
+    "psi"
+  ],
+  "original_pressure_rhs_bitwise_replayed": true,
+  "original_pressure_diagonals_bitwise_replayed": true,
+  "independently_reconstructed_pressure_relative_residuals": [
+    1.3043819655152859e-15,
+    1.3043819655152859e-15,
+    3.0573858911820603e-16
+  ],
+  "jvp_contraction": -2.535356759030636,
+  "original_jvp_contraction": -2.5353567590306003,
+  "jvp_contraction_difference": -3.552713678800501e-14,
+  "native_transpose_rhs_captured": false,
+  "reverse_completed": false,
+  "production_change_adopted": false,
+  "original_trajectory_gate_cleared": false,
+  "completed_case": false,
+  "scope": "Independent sparse reconstruction verifies actual native ordinary and physical-tangent pressure solves under the process-local oracle. Its one-step JVP primal matches its ordinary step. Five fields differ from the original iterative pressure policy. The reverse stops before executing any pressure solve. These results do not establish the native transpose RHS, a failure cause, or a production remedy."
+}

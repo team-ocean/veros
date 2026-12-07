@@ -1,0 +1,66 @@
+{
+  "archive_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_carried_current_work_v1.py",
+    "sha256": "38d5ddd383940317f97db17293f090cc1216a85557dfd14fb0e7b4ba41e3834f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-decision-v1.json",
+    "sha256": "7e5e225387f5c387760a19d7ef96b04a0e4c28968b8237c4a110e220b24ad3ae"
+  },
+  "prior_handoff": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "question": "Can native staggered momentum produce a fresh conservative work credit from the verified first-stage endpoints?",
+  "physics": "Same grid, masks and prescribed clocks. Carried center TKE and stratification set current local viscosity. Replace the three wet face incoming velocities with the exact accepted first-stage outputs. Keep neighboring tracer cells at their archived conditions as prescribed boundary data.",
+  "criteria": "Original 500 eps face and global energy balance, correct masks, power lineage and nonnegative local work. No energy added on dry faces or applied twice.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_friction_stage_calls": 1,
+    "new_full_steps": 0
+  },
+  "stop_rule": "First geometry, chronology, source or work failure stops. A new verified work credit supplies the second staged tracer/TKE interval and is counted once.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-current-work-v1-sources.zip",
+    "sha256": "c7594a59436a9a2151538997b0f9ddc7a2b01ff0832908f428943e0780a2b1d6"
+  },
+  "first_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-decision-v1.json",
+    "sha256": "ab824a68c9ed4e2a4d0db2f769a4610d628e227258fafa66da37ab2ee9d5a99c"
+  }
+}

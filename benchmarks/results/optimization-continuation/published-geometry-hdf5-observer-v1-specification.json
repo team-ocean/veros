@@ -1,0 +1,14 @@
+{
+  "commitment": "L4",
+  "question": "Do original day-10 inverse observations survive the standard HDF5 read before any resumed step?",
+  "restart": {"path": "published-geometry-hdf5-exact-v1-decision.json", "sha256": "93d440d0586d353ffa9a793afee109bc7823662c584c2b16ca50262cb8d7004d"},
+  "observer_inputs": {"path": "published-inverse-switch-transfer-v1/observations.npz", "sha256": "3aba9d9ac0682db350086ad6723203c6b79406105eedd3249874cfc8ac5cdd73"},
+  "producer_sha256": "1f2c99e98bbf5c2aedf7d85d7b55fcac528eb1d056a0fa8cb01e4fae5d039114",
+  "affected_path": "1e-05",
+  "observation_rtol": 2e-12,
+  "observation_atol": 2e-12,
+  "method": "Verify the identities of every observer dependency through the restored and full-carry digests plus the underlying HDF5 arrays. Reconstruct the 32 original day-10 observations with extended-precision independent arithmetic before and after the read. Check the original full-carry observations and attribute the two transport differences directly to the omitted GM streamfunction. Insert only the two measured reloaded values into the archived positive path to compute the effect under its original 96-observation loss and fixed uncertainty scales.",
+  "decision": "If any unchanged required input or the missing streamfunction's restored values cannot be identified, stop before interpreting the observations. If the immediate transports differ with matching reconstructed geometry, retain the separate read-time limitation. Preserve the native endpoint replay, file schema, and original inverse decision.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0
+}

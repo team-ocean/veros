@@ -1,0 +1,121 @@
+{
+  "status": "observed_euler_rollout_failure",
+  "ordinary_steps": 2,
+  "AD_calls": 0,
+  "steps": [
+    {
+      "step": 1,
+      "time_seconds": 86400.0,
+      "raw_minimum_m2_s2": 4.594059866322202e-11,
+      "final_minimum_m2_s2": 4.594059866322202e-11,
+      "eke_minimum_m2_s2": 4.221823569041832e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.240474609166439,
+      "flux_inventory": {
+        "net_j": -4.845857620239258e-05,
+        "gross_j": 37042843501602.555,
+        "roundoff_limit_j": 0.5264104672392386,
+        "passes": true
+      },
+      "endpoint_inventory": {
+        "net_j": 0.029308557510375977,
+        "gross_j": 37042843501602.516,
+        "roundoff_limit_j": 197.3007309868065,
+        "passes": true
+      },
+      "maximum_difference_from_saved_euler_m2_s2": 2.168404344971009e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1/step-1.npz",
+        "sha256": "0988a2884a984483a2a04cb27a00f51d535ac7411d85728da9b4c1313fe9b2b2"
+      }
+    },
+    {
+      "step": 2,
+      "time_seconds": 172800.0,
+      "raw_minimum_m2_s2": 7.078936964974192e-08,
+      "final_minimum_m2_s2": -5.687231281523926e-08,
+      "eke_minimum_m2_s2": 4.221228547170322e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 1,
+      "eke_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.226205584692268,
+      "flux_inventory": {
+        "net_j": -0.0004614591598510742,
+        "gross_j": 37327801323477.84,
+        "roundoff_limit_j": 0.5304599614458687,
+        "passes": true
+      },
+      "endpoint_inventory": {
+        "net_j": 0.007221639156341553,
+        "gross_j": 37327801323477.84,
+        "roundoff_limit_j": 193.38281515495538,
+        "passes": true
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1/step-2.npz",
+        "sha256": "65ba5d0a0aa9d0435d8b141d2505aff3698503702463938eb388571e45483cf9"
+      }
+    }
+  ],
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1-specification.json",
+    "sha256": "6a00e2101ef5c4f11a821f67c2e2ec4bd4bb54aea29315759b6d073f5fab11b0"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_rollout_v1.py",
+    "sha256": "9ae63a9cad99c373cf1007c9d9302bd03f1f7a58fd3885c0074576a3abbfb0f4"
+  },
+  "clocks_seconds": {
+    "tracer": 86400.0,
+    "momentum": 1800.0
+  },
+  "variants": {
+    "set_tke_diffusivities_kernel": {
+      "original": {
+        "path": "/tmp/veros-tke-euler-yvnsse_u/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1/set_tke_diffusivities_kernel.py",
+        "sha256": "64961e2801759328928b21e5fd57517a7e23be670d91e1ff2723d7ccc5c1567c"
+      }
+    },
+    "vertmix_tempsalt": {
+      "original": {
+        "path": "/tmp/veros-tke-euler-yvnsse_u/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1/vertmix_tempsalt.py",
+        "sha256": "b392cc1d1ae0af5d0cac5c1dc6fbda029ebfc99811a80cb49fadddbb2e85f518"
+      }
+    },
+    "integrate_tke_kernel": {
+      "original": {
+        "path": "/tmp/veros-tke-euler-yvnsse_u/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1/integrate_tke_kernel.py",
+        "sha256": "228ad4bb179db6463877a4a0e88bd2ae8e9c26e980cd2386e5f78156c2971998"
+      }
+    }
+  },
+  "input_projection": {
+    "negative_coordinates_replaced": 28156,
+    "correction_linf": 15.415545203095922,
+    "extent": [
+      1684800,
+      1846800
+    ]
+  },
+  "resource_budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2137.2109375,
+    "seconds": 29.29600617599499
+  }
+}

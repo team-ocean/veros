@@ -1,0 +1,90 @@
+{
+  "status": "running",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_geometry_adjustment_current.py",
+    "sha256": "64eb225e2002f201bcc666d365ece6b4b1bc1adcf4e39fa125f7495d55556e40"
+  },
+  "response": "equilibrium",
+  "device": "cpu",
+  "engines": [
+    {
+      "map_calls": 17,
+      "products": 1675,
+      "maps": [
+        {
+          "call": 1,
+          "residual": 374.7503897286287
+        },
+        {
+          "call": 2,
+          "residual": 29.17512509240027
+        },
+        {
+          "call": 3,
+          "residual": 29.17512509240027
+        },
+        {
+          "call": 4,
+          "residual": 29.17512509240027
+        },
+        {
+          "call": 5,
+          "residual": 8.918847787853721
+        },
+        {
+          "call": 6,
+          "residual": 13.41890363861398
+        },
+        {
+          "call": 7,
+          "residual": 25.730986310536885
+        },
+        {
+          "call": 8,
+          "residual": 21.424659441218253
+        },
+        {
+          "call": 9,
+          "residual": 10.421504149658135
+        },
+        {
+          "call": 10,
+          "residual": 10.979364949458773
+        },
+        {
+          "call": 11,
+          "residual": 7.018709021748748
+        },
+        {
+          "call": 12,
+          "residual": 6.110325490091469
+        },
+        {
+          "call": 13,
+          "residual": 5.767273359209639
+        },
+        {
+          "call": 14,
+          "residual": 14.021928667571412
+        },
+        {
+          "call": 15,
+          "residual": 28.33597481263213
+        },
+        {
+          "call": 16,
+          "residual": 21.30900382247202
+        },
+        {
+          "call": 17,
+          "residual": 19.88303004541734
+        }
+      ],
+      "last_linear_solve": null,
+      "state_size": 2332800,
+      "linear_solves": 0
+    }
+  ],
+  "scope": "The original global/default adjusted geometry program, unchanged root, stability, sensitivity and scientific gates. Wrappers record native map and product work; no convergence override, precomputed spectrum or alternate physical policy is installed.",
+  "seconds": 1194.0109185410001
+}

@@ -1,0 +1,256 @@
+{
+  "status": "verified",
+  "checks": 95,
+  "ordinary_checked": 7,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "directions": [
+    {
+      "direction": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "JVP_factor": [
+        0.12409132237426841,
+        0.12409132237426841,
+        0.12409132237426841,
+        0.12409132237426841
+      ],
+      "independent_right_factor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "JVP_errors": [
+        0.24818264474853682,
+        1.9935836591093913e-07,
+        2.8192092848121776e-22,
+        4.633990845275137e-08,
+        2.355770774482021,
+        2.355770774482021
+      ],
+      "JVP_groups_pass": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "ordinary_right_FD": [
+        {
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "minimum_JVP_remaining_derivative": -0.5726183954597863
+    },
+    {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "JVP_factor": [
+        0.062045661187134206,
+        0.062045661187134206,
+        0.062045661187134206,
+        0.062045661187134206
+      ],
+      "independent_right_factor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "JVP_errors": [
+        0.12409132237426841,
+        9.967918295546956e-08,
+        1.4096046424060888e-22,
+        2.3169954226375686e-08,
+        1.1778853872410104,
+        1.1778853872410104
+      ],
+      "JVP_groups_pass": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "ordinary_right_FD": [
+        {
+          "epsilon": 0.001,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "epsilon": 0.0003,
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "minimum_JVP_remaining_derivative": -0.4282710934374974
+    },
+    {
+      "direction": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "JVP_factor": [
+        0.18613698356140265,
+        0.18613698356140265,
+        0.18613698356140265,
+        0.18613698356140265
+      ],
+      "independent_right_factor": [
+        0.1448747350401997,
+        0.1448747350401997,
+        0.1448747350401997,
+        0.1448747350401997
+      ],
+      "JVP_errors": [
+        0.0825244970424059,
+        6.628968312716141e-08,
+        2.212722326516634e-18,
+        1.54087230443779e-08,
+        0.7833295454978546,
+        0.7833295454978547
+      ],
+      "JVP_groups_pass": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "ordinary_right_FD": [
+        {
+          "epsilon": 0.001,
+          "errors": [
+            2.8611466223581877e-12,
+            6.8302582375101126e-12,
+            1.4210856155041529e-11,
+            1.1419060446981325e-11,
+            4.1343598889525796e-11,
+            4.134372999126633e-11
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "epsilon": 0.0003,
+          "errors": [
+            9.966542565201242e-12,
+            6.933519304939066e-12,
+            6.699061281930369e-11,
+            6.58332133680608e-11,
+            9.823040313596089e-11,
+            9.823048883107878e-11
+          ],
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "minimum_JVP_remaining_derivative": -0.2848132803124924
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_boundary_saved_v1.py",
+    "sha256": "33586d280790eb1a0fc24dc578a2dcdf0b64fef10c349963f04d7dbdc37029da"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-saved-v1-specification.json",
+    "sha256": "670d829ea62ba0e1eec022428c3132431cfc75789abf1a95141df11e77352b0b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-v1-cpu/result.json",
+    "sha256": "015a72e4091ce84b7dc7e39d5d628e4162720e3cdabaeb219f261e7451df0700"
+  },
+  "right_derivative_additivity_defect": 0.2897494700803994,
+  "native_JVP_additivity_defect": 1.6653345369377348e-16,
+  "boundary_Frechet_derivative_exists": false,
+  "actual_JVPs_match_physical_right_directions": false,
+  "decision": "At the exactzero-background corner the admissible cone derivative is a minimum of funding/capacity ratios and is nonadditive. No single Frechet Jacobian/adjoint can represent it. Native implicit max-root JVPs remain linear and disagree with physical right directions. Strict active/ample and finite-hour results unchanged. Scope boundary products as unsupported; any future physical right-product API must keep the chosen admissible direction explicit.",
+  "scope": "Actualnative background suboperator with frozen physicaldiffusivity on one saved heating case, three admissible funding directions and original two one-sided scales. Independent denseCN, analytic cone derivatives and allseven ordinary responses checked. No complete timestep/global claim.",
+  "seconds": 0.054185730001336196
+}

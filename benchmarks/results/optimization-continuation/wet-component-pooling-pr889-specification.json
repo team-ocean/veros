@@ -1,0 +1,15 @@
+{
+  "commitments": ["G4", "M5"],
+  "question": "Does the existing component-local remap stand on its own on the published geometry branch?",
+  "competing_outcome": "A numerical or interface dependency outside the geometry branch changes the original default, no-donor rejection, disconnected-basin invariance, or derivative/trajectory results.",
+  "target_pr": "https://github.com/team-ocean/veros/pull/889",
+  "base_commit": "ef5d321de86ff15c9f0066d74704c1c8ef4fee34",
+  "source_evidence": "wet-component-policy-decision-v1.json",
+  "scope": "Pool reference-volume tracer, momentum, and active W-field inventories within target connected basins. Preserve domain pooling as the default. The separate water-storage and excavation-work formulations are outside this patch.",
+  "verification": "Reuse the established component and domain wet-geometry regressions on the published base. Retain their tolerances, analytic and finite-difference checks, bitwise remote outputs, no-donor rejection, W-field budgets, rest, and two-step checkpoint composition.",
+  "tdma_cpu_sha256": "2ec9f7bde5b0ccfb60a84c10ea1294004481af433f9ad8afaef2289cc5d9c312",
+  "tdma_cpu_source_sha256": "5a06a56b1348c286db75d0e17d985ec134fb6379102707684c5585181928cc17",
+  "runtime": {"python": "3.14.4", "jax": "0.11.2", "numpy": "2.5.3", "platform": "cpu"},
+  "budget": {"timeout_seconds": 150, "process_memory_mib": 3584, "reserve_mib": 1500},
+  "stop": "Save on a clean pass and stop. Diagnose incompatible source or validation before changing the bounded remap or its criteria. No new scientific trajectories beyond the existing unit fixtures."
+}

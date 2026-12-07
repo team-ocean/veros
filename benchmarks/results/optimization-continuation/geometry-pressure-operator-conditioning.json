@@ -1,0 +1,32 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_pressure_operator_conditioning.py",
+    "sha256": "12a3a162e95752be6d7f362df9fe80c14af21f291f59676174d661d93ed0527e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+    "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+  },
+  "frame": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/tangent-0.npz",
+    "sha256": "f4d79faf2009b052c7527bb645e35cb5bd7216cd0d80c23ec30b16a610e228b3"
+  },
+  "shape": [
+    94,
+    44
+  ],
+  "coordinates": 4136,
+  "nonzeros": 12874,
+  "matrix_one_norm": 3.1265232758024606,
+  "estimated_inverse_one_norm": 623.707187178811,
+  "estimated_one_norm_condition_lower_bound": 1950.0350379998345,
+  "direct_primal_relative_residual": 1.0578163468599892e-15,
+  "direct_transpose_relative_residual": 9.574050396646314e-16,
+  "direct_transpose_contraction_difference": 1.1368683772161603e-13,
+  "new_ocean_steps": 0,
+  "new_ad_products": 0,
+  "completed_case": false,
+  "scope": "NumPy execution of the source-bound pressure assembly, with wet masks reconstructed from saved positive partial-cell fractions and explicit native Jacobi/cyclic transformations. Estimate the full pressure operator's inverse one-norm with sparse LU. Random-RHS LU transpose checks do not verify the native iterative solver, geometry-coefficient derivatives or any timestep transpose. The estimated condition number is a lower bound, not a rigorous upper error bound or a causal attribution.",
+  "seconds": 0.046361612039618194
+}

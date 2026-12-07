@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_products_saved_v1.py",
+    "sha256": "105956ac0e3d4d2791c93a5d3ce40df8744be3e15c944ef0beadb0d2f810b787"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-forward-v1.json",
+    "sha256": "a5556ad6ffcc32f1c01f60bef7d77d514caee91e14f5db46e9416e89a8dee564"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-reference-v2-cpu/result.json",
+    "sha256": "fa7e215f53d971dc7dbb571801689d9c5fc2d7fd2e02d7f4349eecd2401b44b2"
+  },
+  "native_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v4-guard.json",
+    "sha256": "63da7b33561dcf3c66a7641e899fe6ce5555ff011c92a5a502b9e2f261ef3629"
+  },
+  "reference_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-reference-v2-guard.json",
+    "sha256": "ffa570ffe3bb9d044d115b6b6475d1463837d87f38cd40812f74623c2479a740"
+  },
+  "inventory_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "forcing_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "uncertainty": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/increment-linearization.npz",
+    "sha256": "9b6ff6cbde7971b33da174c68f39098eee6bdfc2624f01ead136d6dd0569649b"
+  },
+  "question": "Independently decide the new source local threecontrol FD/Taylor/transpose/replay gates and audit saved physics/linear systems without another model evaluation.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Originalrtol1e-10/atol1e-9primal; 1e-8+.002*norm derivative group;1e-10Taylorfloor/order1.7. Fourprofile15groups through original first60x60Cholesky, separate4scalar group. Extended subtraction and manualLDtriangularsolve; preserve all nativeFD decisions separately. Only one-step reverse check completed; two-step reverse unresolved after preserved timeout. Audit cannot promote it.",
+  "scope": "NativeGPU products and NumPy63mantissaordinaryreference with exactGPUA64. Independent source minimumwithdrawal algebra, globalT/S500epsinventories, localTbudgets, full64feature projection, all520selectedpressure/island/TDMA residuals and analytic3controltranspose. Fullunsaved TDMA governedbyretainedruntime monitors. No originalannual adoption or acceptance changes."
+}

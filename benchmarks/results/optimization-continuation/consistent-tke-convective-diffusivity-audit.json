@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_convective_diffusivity_audit.py",
+    "sha256": "61ae89c52dc06d29f6cd9c43837003478b0c53ed1a9f47db855b56b5d2f494ac"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/result.json",
+    "sha256": "c28e67e750e93150966fccb213350f6ba2a08fb77166526a795a61f374ad9daa"
+  },
+  "settings": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-annual-gpu/result.json",
+    "sha256": "d7356e178f4bfcc7ae3b14f82ad308e9e597609bf9e98b023159f80f1101f5cb"
+  },
+  "snapshots": [
+    {
+      "day": 846,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-846-base.npz",
+      "sha256": "ad2304e714238afee83e0617565f744f42099990f82ce5ea2cf9aa0962de833a"
+    },
+    {
+      "day": 846,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-846-plus.npz",
+      "sha256": "013b6ae549f3fa4bf5b1c67e41e0e791c29ac863d42e03462731f6647ae5ebdb"
+    },
+    {
+      "day": 846,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-846-minus.npz",
+      "sha256": "8b727d1d52b127c9fe6c5467dfc6096b7c967dd4eb541c473627d9268391cf2f"
+    },
+    {
+      "day": 847,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-base.npz",
+      "sha256": "bc4ec0ab8f92e4828f226c32a8225ac80bbff9b6e3602b4e9f310dec21489f5a"
+    },
+    {
+      "day": 847,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-plus.npz",
+      "sha256": "fffd6f58e9af8d9ff71db91de4bfcc860da00a88931c97bccf850260e597ba77"
+    },
+    {
+      "day": 847,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-minus.npz",
+      "sha256": "72286073467b1e4e17fd803e08c581e465f30116aadccf50cdc3ca8d03614607"
+    }
+  ],
+  "interior_column": [
+    72,
+    12
+  ],
+  "level": 11,
+  "samples": [
+    {
+      "case": "base",
+      "old_energy": 2.6989404323830435e-07,
+      "mixing_length": 100.0,
+      "kappaH": 0.005195132753244178
+    },
+    {
+      "case": "plus",
+      "old_energy": 5.518806978814266e-07,
+      "mixing_length": 100.0,
+      "kappaH": 0.007428867328748217
+    },
+    {
+      "case": "minus",
+      "old_energy": 2.3502321446962753e-08,
+      "mixing_length": 100.0,
+      "kappaH": 0.0015330466870569451
+    }
+  ],
+  "analytic_derivative": 2522.404400381673,
+  "native_derivative": 2522.4044003816734,
+  "actual_paired_secant": 2947.910320845636,
+  "affine_finite_differences": [
+    {
+      "epsilon": 1e-06,
+      "finite_difference": 3204.9853154003636,
+      "relative_error": 0.2706072487486175
+    },
+    {
+      "epsilon": 3e-07,
+      "finite_difference": 2550.2092593212283,
+      "relative_error": 0.01102315668944609
+    },
+    {
+      "epsilon": 1e-07,
+      "finite_difference": 2525.3899123460446,
+      "relative_error": 0.0011835976673366666
+    },
+    {
+      "epsilon": 3e-08,
+      "finite_difference": 2522.672085767478,
+      "relative_error": 0.00010612310451274531
+    },
+    {
+      "epsilon": 1e-08,
+      "finite_difference": 2522.434133384261,
+      "relative_error": 1.178756371622569e-05
+    }
+  ],
+  "local_zero_crossing_radius": 1.0297977502057335e-06,
+  "incoming_temperature_error_norm": 2.86244284376357,
+  "total_temperature_error_norm": 82.7346644164756,
+  "ocean_steps": 0,
+  "seconds": 1.5333582860039314,
+  "scope": "Independent native mixing-length and target diffusivity reconstruction at the saved 846-to-847 transition. The convective cell has fixed 100 m length and Prandtl one, so its diffusivity is 10 sqrt(E). Native AD matches the analytic derivative, while the existing 1e-6 pair spans substantial curvature. This does not attribute the complete timestep error or certify a usable finite-difference scale for the full forcing trajectory."
+}

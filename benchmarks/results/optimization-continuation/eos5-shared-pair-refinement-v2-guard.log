@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "matched-time comparisons", "beta": 0.001, "physical_roots": 32, "momentum_stages": 16, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_v2.py\", line 505, in <module>\n    check(report[\"horizons\"][\"2\"][\"passed\"], \"time-refined signed response meets the predeclared one-percent target\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_v2.py\", line 70, in check\n    assert value, name\n           ^^^^^\nAssertionError: time-refined signed response meets the predeclared one-percent target\n"}

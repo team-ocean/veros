@@ -1,0 +1,483 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "independently verified corrected slope and original larger trials",
+      "passed": true
+    },
+    {
+      "name": "0.0003-early momentum passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "0.0003-early mixing passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "0.0003-midpoint momentum passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "0.0003-full corrected passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "0.0003-full scheduled passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "physical predictor, all retained root checks and combined energy at 0.0003",
+      "passed": true
+    },
+    {
+      "name": "-0.0003-early momentum passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "-0.0003-early mixing passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "-0.0003-midpoint momentum passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "-0.0003-full corrected passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "-0.0003-full scheduled passed original physical checks",
+      "passed": true
+    },
+    {
+      "name": "physical predictor, all retained root checks and combined energy at -0.0003",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/end",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/mean",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/heat",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/work",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/N",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered west/cn_delta",
+      "passed": true
+    },
+    {
+      "name": "resolved retained Taylor remainders west",
+      "passed": true
+    },
+    {
+      "name": "original Taylor and useful finite prediction west",
+      "passed": true
+    },
+    {
+      "name": "resolved retained Taylor remainders west",
+      "passed": true
+    },
+    {
+      "name": "original Taylor and useful finite prediction west",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/end",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/mean",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/heat",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/work",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/N",
+      "passed": true
+    },
+    {
+      "name": "original smaller centered east/cn_delta",
+      "passed": true
+    },
+    {
+      "name": "resolved retained Taylor remainders east",
+      "passed": true
+    },
+    {
+      "name": "original Taylor and useful finite prediction east",
+      "passed": true
+    },
+    {
+      "name": "resolved retained Taylor remainders east",
+      "passed": true
+    },
+    {
+      "name": "original Taylor and useful finite prediction east",
+      "passed": true
+    },
+    {
+      "name": "original bounded smaller controls",
+      "passed": true
+    }
+  ],
+  "cases": {
+    "0.0003": {
+      "runs": [
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-early-momentum-specification.json",
+            "sha256": "a8133bd38c374296646f3c2647c74d4d57ed5a41ad291a49550140192b3db8fd"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-early-momentum.log",
+            "sha256": "f3059a9b95c2c85d25954606e268fd821e2dfef36413548ebe9d5626b23f5681"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-early-momentum/result.json",
+            "sha256": "7b2621a11ae313ecff607da63449b3381e9c72782eb5fcfd387f9ff8258c44af"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-early-mixing-specification.json",
+            "sha256": "b817cd1d26f8d7e66522009f728397a389d32e4798749a9c955100c37523fadd"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-early-mixing.log",
+            "sha256": "fdbf833574e4c4171e478698863e76f340790ddf91c2a0c89e4b50c83fd7c842"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-early-mixing/result.json",
+            "sha256": "6db3c5cd506f411e14f9dd0fb92994d4cd7245234d461184b17f9670af762c5c"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-midpoint-momentum-specification.json",
+            "sha256": "3d10b96f97226e57da46265b6459850ca4096a6125cf5dff4f8fe34303ac7d7b"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-midpoint-momentum.log",
+            "sha256": "947b9abd9ac10356d1b8bb199ae5d4cc7b0ae5b07b1c4e5e2a95feda812f58f7"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-midpoint-momentum/result.json",
+            "sha256": "5982722f972e020afc3a745c0bc3dcc7e56f8ad8c8b955fc4b43f4b6bf183614"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-corrected-specification.json",
+            "sha256": "0ab35b2d58695a0d3c62992923076276377e3f48e6eec4cd715ee390f4c89947"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-corrected.log",
+            "sha256": "189e8d7a2f8efd6546a31de755adbaed9ad936cee40c94ef9d2cf4d859d3c93b"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-corrected/result.json",
+            "sha256": "6a2db1622bddb97cb03312133d8a363c7751ff989bc0759525b93492d5c6c21c"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-scheduled-specification.json",
+            "sha256": "f74cd6d81990f11ebdfc4759caa5bd16614bc89977d75239c83f11336f4a5b9f"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-scheduled.log",
+            "sha256": "e19138ffe73d3d9f9086ee6aa11baf5443254e371b1f9b532f16dd9d6ddaf74d"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-scheduled/result.json",
+            "sha256": "4146b1e60dc796835fefba8bccddfe56a1eceeb45b44b416691601b40ed4e939"
+          }
+        }
+      ],
+      "corrected": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-scheduled/result.json",
+        "sha256": "4146b1e60dc796835fefba8bccddfe56a1eceeb45b44b416691601b40ed4e939"
+      },
+      "combined_energy": {
+        "residual_J": 0.004209041595458984,
+        "bound_J": 929.7672178956258,
+        "allocated_momentum_J": 43632919961.94327,
+        "exterior_share_J": 42179929326.10966,
+        "west_donor_change_J": -192210601540.11786,
+        "east_donor_change_J": -203466768375.85675,
+        "east_endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-scheduled/east-0.0003-beta-east-0.0003-carry.npz",
+          "sha256": "51bdfd6a6d723bfe68c98a0ebb7591da044a9e6c932faf10b7e1628487c84e8a"
+        }
+      }
+    },
+    "-0.0003": {
+      "runs": [
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-early-momentum-specification.json",
+            "sha256": "16dc879bbb7bf7b2e4294ee15cf8c7112ee22f025980240c7597fe8c49a4dbd8"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-early-momentum.log",
+            "sha256": "06bad94fe264551c7dd44eb4c53cad9d300722658b6f11216ba7b4839e6f0170"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-early-momentum/result.json",
+            "sha256": "69cee7da2756b026266869c4d12938f6c4a6f0530f1223511ad77d352a655113"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-early-mixing-specification.json",
+            "sha256": "3f681ff0a195d7b8fdad32010b4da7980af67957e67164baa33436034e7f911c"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-early-mixing.log",
+            "sha256": "817eef8e6047bb8a77f00145ce3db040da8fe6000606f932b76d080d5cb3eecc"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-early-mixing/result.json",
+            "sha256": "3a89194e6338c8d642c889d77febd884b0135028976a6ae710368d030885c55a"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-midpoint-momentum-specification.json",
+            "sha256": "8b98778a9d085d0ab895756cbefc679371da503202d5d04602cc753b0488d9b1"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-midpoint-momentum.log",
+            "sha256": "04f4db9a3ee4d634ce6f6d593959686aa976624acb1b10bafb3c42064d18e121"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-midpoint-momentum/result.json",
+            "sha256": "90fd14a02521038084744643b2357a209f2733f06011a1e12eddbf28652031c5"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-corrected-specification.json",
+            "sha256": "0446a7d58c0157335298ee7c1cdb97c7759e227cdbcf94076c77c4ab5b56afd7"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-corrected.log",
+            "sha256": "0cc4fabd9350cfafe54749f717bde727b14f3f65661642ab63652b746ed52fa4"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-corrected/result.json",
+            "sha256": "ba6c8035550d53aaee3c5363e3869138653db5bc0e32599e5b2cc2a6e96268df"
+          }
+        },
+        {
+          "returncode": 0,
+          "specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-scheduled-specification.json",
+            "sha256": "974aedb875f33e954525ee01a25f7f281bc6e7757639306916114527bd1ffff2"
+          },
+          "log": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-scheduled.log",
+            "sha256": "92f7aa5eb0274894a568b52173689207572c5faa6aaeeac508fb0fd73a0e2607"
+          },
+          "result": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-scheduled/result.json",
+            "sha256": "da86d9ffd59828b5610706f021e0a92e4f02834506081029885a98dab863ea1f"
+          }
+        }
+      ],
+      "corrected": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-scheduled/result.json",
+        "sha256": "da86d9ffd59828b5610706f021e0a92e4f02834506081029885a98dab863ea1f"
+      },
+      "combined_energy": {
+        "residual_J": 0.003952085971832275,
+        "bound_J": 929.7672178956258,
+        "allocated_momentum_J": 43632221718.36914,
+        "exterior_share_J": 42179686080.95569,
+        "west_donor_change_J": -192210601540.11786,
+        "east_donor_change_J": -203466768375.85675,
+        "east_endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-scheduled/east--0.0003-beta-east--0.0003-carry.npz",
+          "sha256": "6d118f9c5e1c8ec85fd9db0ab01b2c91619188e5b32ce3c1194f3cc83d9ca042"
+        }
+      }
+    }
+  },
+  "native_stages": 6,
+  "physical_roots": 8,
+  "seconds": 48.89719278800476,
+  "beta": "-0.0003",
+  "stage": "complete",
+  "case_label": "-0.0003-full",
+  "prediction": {
+    "west": {
+      "centered": {
+        "end": {
+          "error": 1.0279693723152918e-13,
+          "limit": 2.413556698426894e-08
+        },
+        "mean": {
+          "error": 2.660774030639353e-13,
+          "limit": 4.583564153952486e-08
+        },
+        "mean_mu": {
+          "error": 1.0314423710482814e-11,
+          "limit": 1.397702744835872e-06
+        },
+        "mean_kh": {
+          "error": 4.09226410147898e-13,
+          "limit": 6.408607804780073e-08
+        },
+        "heat": {
+          "error": 4.804841074656277e-16,
+          "limit": 1.0064778657055355e-08
+        },
+        "work": {
+          "error": 1468.2739444300532,
+          "limit": 193586567.34594318
+        },
+        "N": {
+          "error": 7.065584539699682e-17,
+          "limit": 1.0008943262458038e-08
+        },
+        "cn_delta": {
+          "error": 2.649462632230839e-12,
+          "limit": 3.5181008213612556e-07
+        }
+      },
+      "signed": {
+        "0.0003": {
+          "effect_J": 29042384.498443604,
+          "prediction_J": 29037985.101891473,
+          "relative_error": 0.00015150488357551544,
+          "Taylor_order": 2.000194082438216,
+          "remainders_J": [
+            48893.607545989995,
+            4399.3965521296195
+          ]
+        },
+        "-0.0003": {
+          "effect_J": -29033586.58630371,
+          "prediction_J": -29037985.101891473,
+          "relative_error": 0.00015147454523201228,
+          "Taylor_order": 1.9998059756865383,
+          "remainders_J": [
+            48860.98016152954,
+            4398.515587762959
+          ]
+        }
+      }
+    },
+    "east": {
+      "centered": {
+        "end": {
+          "error": 1.4763850970076498e-16,
+          "limit": 1.0019143630423474e-08
+        },
+        "mean": {
+          "error": 3.730619006237147e-16,
+          "limit": 1.0049947270631962e-08
+        },
+        "mean_mu": {
+          "error": 8.5457519133697e-16,
+          "limit": 1.0105922755292979e-08
+        },
+        "mean_kh": {
+          "error": 9.217528744176518e-16,
+          "limit": 1.0123103289390273e-08
+        },
+        "heat": {
+          "error": 1.0005263453097016e-18,
+          "limit": 1.0000133159839792e-08
+        },
+        "work": {
+          "error": 2.985610204254044,
+          "limit": 392705.0404155084
+        },
+        "N": {
+          "error": 1.0518047903776855e-17,
+          "limit": 1.0000088409660889e-08
+        },
+        "cn_delta": {
+          "error": 1.9716594257700775e-14,
+          "limit": 1.263712548810085e-08
+        }
+      },
+      "signed": {
+        "0.0003": {
+          "effect_J": 58914.61544799805,
+          "prediction_J": 58905.75606232475,
+          "relative_error": 0.00015039932029600048,
+          "Taylor_order": 2.000193344003434,
+          "remainders_J": [
+            98.46053565901519,
+            8.859385673295652
+          ]
+        },
+        "-0.0003": {
+          "effect_J": -58896.89846801758,
+          "prediction_J": -58905.75606232475,
+          "relative_error": 0.0001503689095816272,
+          "Taylor_order": 1.9998053983100692,
+          "remainders_J": [
+            98.39465843278168,
+            8.857594307173098
+          ]
+        }
+      }
+    }
+  },
+  "original_bilateral_finite_controls_verified": true,
+  "scope": "Full physical causal prediction in the prescribed fixed-exterior pair. Both signs at both original radii retain the Taylor and useful prediction criteria.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_causal_small_controls_v1.py",
+    "sha256": "f192253f93c6c2be8e5b2b3da6babd2782cf8b8ee04a69bf63894cf6e9fdadc4"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-specification.json",
+    "sha256": "b8b20574192cdfd976cbd2818005e8ebf262e8822f31d36ca7e4573a561c143f"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "commitment": "M1 / D3",
+  "question": "Does the legacy positive-TKE recipient gate for redistributed advective energy supply the day-17 TKE increase in the localized column?",
+  "closure": "published-inverse-vertical-closure-v1-decision.json",
+  "closure_sha256": "dcbd9994a26788cf77171348e2a68b36656fb7021d0dac4fb209e33c196a9c1d",
+  "column": "published-inverse-vertical-column-v1-decision.json",
+  "column_sha256": "06dacde6eb3565575aba56d723778162b1c32d8fa6cdcdd9d1eb42c7d8030b3e",
+  "column_specification_sha256": "1177c5622baa9e2f53fced383e9169809616c12f3d7ea688b5700a430d2a40a8",
+  "producer_sha256": "2ec8bd90faabac9d4e8573162c33ba45c91c47b6517738c70493b254dc3c4df8",
+  "horizon": 17,
+  "capture_days": [16, 17],
+  "method": "Replay the same five paths through day 17. Require the exact day-10 whole carry, the saved focal daily temperature and vertical mixing, and exact old and new day-17 TKE profiles from the column archive. Record native energy terms, global redistributed recipient mask and rate, available thickness, solver inputs, surface correction and AB history. Reconstruct the wet TKE column update independently in high precision, and compare the effect of deleting only the focal day-17 redistributed source for the larger positive path in that fixed-stage column. The global redistribution and native trajectory are not changed.",
+  "decision": "If independent solves match and the local source accounts for at least 95 percent of the signed larger-positive day-17 excess over baseline, and its deletion puts focal TKE below the independently verified day-18 activation threshold, identify that source as the local cause. Preserve the two-radius loss failure, wider physical policy gates and the still-open global or modified-trajectory response.",
+  "match_atol_j_per_kg": 2e-15,
+  "minimum_excess_fraction": 0.95,
+  "budget": {
+    "timeout_seconds": 200,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 85,
+    "native_products": 0
+  }
+}

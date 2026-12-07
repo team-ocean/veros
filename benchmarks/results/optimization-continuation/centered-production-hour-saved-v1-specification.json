@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_hour_saved_v1.py",
+    "sha256": "a1a67642c9eb68c926afa72634409390d786cec76a71c0aeca3b9f6551bd188f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1.json",
+    "sha256": "b3292bdcdc43b20bb0190ea16cd82a83ea54a084966593363805e55f24b3ff12"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-guard.json",
+    "sha256": "6bb4e2f7032572ad0eef999fb99736483ad883850090e3e5137def1bb4224b7c"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "solver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_saved_pairs": 1793,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_method": "Reuse independent seven-pilot midpoint audit on all1793saved pairs, including longdouble dense CN momentum/tracer solves and exact production3x3matrix exponentials. Original absolutePE and roundoff budgets unchanged. Full-hour endpoint telescoping, inventory, positivity and cap checks. Frozen original temporal gates and added source/KE1%/.8criteria."
+}

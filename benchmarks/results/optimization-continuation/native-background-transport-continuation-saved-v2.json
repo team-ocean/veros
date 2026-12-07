@@ -1,0 +1,86 @@
+{
+  "status": "failed",
+  "checks": 76,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "columns": [
+    {
+      "i": 2,
+      "j": 2,
+      "actual_root_residual": 2.819857437759096e-16,
+      "root_trial_residual": 1.0301795357939164e-06,
+      "original_physical_bank_relative_error": 1.6194389298219644e-16,
+      "friction_source_endpoint_error": 9.420768268172558e-18,
+      "native_stage_endpoint_error": 9.420786466146034e-18,
+      "periodic_source_endpoint_error": 2.999280646976202e-14,
+      "tracer_target_shift": 3.2351282787011163e-07,
+      "native_source_target_shift": 1.6507618557930268e-18,
+      "original_physical_bank_specific_error": 1.3330445705210569e-17,
+      "native_source_bank_specific_error": 1.2964527471996711e-17,
+      "cap": 0.39534848934106026
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "actual_root_residual": 2.819857437759096e-16,
+      "root_trial_residual": 1.0301795357939164e-06,
+      "original_physical_bank_relative_error": 1.6194389298219644e-16,
+      "friction_source_endpoint_error": 9.420768268172558e-18,
+      "native_stage_endpoint_error": 9.420786466146034e-18,
+      "periodic_source_endpoint_error": 2.999280646976202e-14,
+      "tracer_target_shift": 3.2351282787011163e-07,
+      "native_source_target_shift": 1.6507618557930268e-18,
+      "original_physical_bank_specific_error": 1.3330445705210569e-17,
+      "native_source_bank_specific_error": 1.2964527471996711e-17,
+      "cap": 0.39534848934106026
+    },
+    {
+      "i": 3,
+      "j": 2,
+      "actual_root_residual": 1.6088789450337099e-16,
+      "root_trial_residual": 1.0316389341819852e-06,
+      "original_physical_bank_relative_error": 1.7510657360065594e-16,
+      "friction_source_endpoint_error": 7.177418381854039e-17,
+      "native_stage_endpoint_error": 7.155734338404329e-17,
+      "periodic_source_endpoint_error": 3.005484316281892e-14,
+      "tracer_target_shift": 1.5825255063575856e-06,
+      "native_source_target_shift": 9.787127542969906e-19,
+      "original_physical_bank_specific_error": 6.993167540002548e-17,
+      "native_source_bank_specific_error": 7.012141078021044e-17,
+      "cap": 0.8727577181085244
+    },
+    {
+      "i": 3,
+      "j": 3,
+      "actual_root_residual": 1.6088789450337099e-16,
+      "root_trial_residual": 1.0316389341819852e-06,
+      "original_physical_bank_relative_error": 1.7510657360065594e-16,
+      "friction_source_endpoint_error": 7.177418381854039e-17,
+      "native_stage_endpoint_error": 7.155734338404329e-17,
+      "periodic_source_endpoint_error": 3.005484316281892e-14,
+      "tracer_target_shift": 1.5825255063575856e-06,
+      "native_source_target_shift": 9.787127542969906e-19,
+      "original_physical_bank_specific_error": 6.993167540002548e-17,
+      "native_source_bank_specific_error": 7.012141078021044e-17,
+      "cap": 0.8727577181085244
+    }
+  ],
+  "global_energy_recovery_bound_J": 6952.240543854676,
+  "global_energy_after_resolved_work_J": -0.6246315700338982,
+  "direct_face_stress_work_J": 5714154589518.976,
+  "face_to_W_source_error_J": 0.0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v2.py\", line 219, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v2.py\", line 193, in run\n    check(np.max(abs(w_end[:,:,-1]))<=500*eps*np.max(abs(w_end)),'closed endpoint surface flux')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v2.py\", line 28, in check\n    result['checks']+=1;assert bool(okay),name\n                               ~~~~^^^^^^\nAssertionError: closed endpoint surface flux\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v2.py",
+    "sha256": "00a6001f3b3d97cfe3475c64192dc6e0d78424e85bc6b01c01cb3f646080bd9e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-saved-v2-specification.json",
+    "sha256": "fd4dd523c573953c50044f58a4c91585c8d96aaa3fa75211d75772168c6449ca"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-v1-cpu/result.json",
+    "sha256": "0a2e8d42f5f525b2ecf13c1771fecde05ceb89c6f55a7bc1153d62c7e0ffc8a6"
+  },
+  "seconds": 0.0769182770018233
+}

@@ -1,0 +1,136 @@
+{
+  "status": "verified_first_window",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "groups": [
+    {
+      "group": 0,
+      "kind": "whitened_profile",
+      "native_norm": 3.091461111750731e-05,
+      "reference_error": 7.142260156778417e-10,
+      "limit": 7.182922223501462e-08,
+      "budget_fraction": 0.009943390634817114,
+      "passed": true
+    },
+    {
+      "group": 1,
+      "kind": "whitened_profile",
+      "native_norm": 1.2127759641118637e-05,
+      "reference_error": 7.625621445122066e-10,
+      "limit": 3.4255519282237276e-08,
+      "budget_fraction": 0.022261000869066454,
+      "passed": true
+    },
+    {
+      "group": 2,
+      "kind": "whitened_profile",
+      "native_norm": 5.127997083846769,
+      "reference_error": 4.845862132061348e-11,
+      "limit": 0.010256004167693539,
+      "budget_fraction": 4.724902654901249e-09,
+      "passed": true
+    },
+    {
+      "group": 3,
+      "kind": "whitened_profile",
+      "native_norm": 0.5232021071702975,
+      "reference_error": 8.756886338067439e-10,
+      "limit": 0.0010464142143405948,
+      "budget_fraction": 8.36847036102778e-07,
+      "passed": true
+    },
+    {
+      "group": 4,
+      "kind": "separate_scalar",
+      "native_norm": 2.731327529145126,
+      "reference_error": 9.511357147731649e-10,
+      "limit": 0.005462665058290252,
+      "budget_fraction": 1.741156934616926e-07,
+      "passed": true
+    }
+  ],
+  "specification": {
+    "version": 1,
+    "producer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_day120_saved_v1.py",
+      "sha256": "75ed7492586a99db6944e8958afa710febfe79e92b933b945456f8dfdc42644a"
+    },
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+      "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+    },
+    "native_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-saved-v1.json",
+      "sha256": "5d8bab538e133d500a58217e8863d889def6b397b2701ddb447760537f3c0231"
+    },
+    "baseline": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-decision-v1.json",
+      "sha256": "7f9db9210f568b0033ada8fae5708012ccc5d1802249ca9a3a303fbcc09aeb54"
+    },
+    "parents": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/result.json",
+        "sha256": "e9ed072da8bf4ef520bb3e96ff87f8848e270b1636dfca0675423a0cb6ed5f3c"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-v1-cpu/result.json",
+        "sha256": "d1d2e2a868dfd106586abd02093806d5f35547813c1816f9d0138298579f13ba"
+      }
+    ],
+    "verifications": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1.json",
+        "sha256": "cfd565a21f8dbb54759bdb602e2358b0cbfefddb84f5d9d77d3d857528cb3bc4"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-saved-v1.json",
+        "sha256": "b8d596fe3fc040a80ff01fdc8e0ca4340577c90ff8743977555626ce8a3437b2"
+      }
+    ],
+    "question": "Does the changed-source wind sensitivity predict the first-window ordinary response at the original \u00b13e-6 radius?",
+    "criteria": "Unchanged original group budget: error <= 1e-8 + .002 times native tangent norm in each of four 15-feature profiles whitened with the first 60x60 original Cholesky block, plus a separate four-feature unwhitened scalar block. Preserve extended subtraction and triangular arithmetic. Independently cross-check triangular solve with SciPy and backward residual. One-radius Taylor remainders are diagnostics only.",
+    "scope": "One original radius and first observation window only. No changed covariance/noise/priors, original-case repair, complete neutral branch, full annual derivative, two-radius Taylor, reverse or useful-change acceptance.",
+    "budget": {
+      "timeout_seconds": 60,
+      "process_memory_mib": 1500,
+      "reserve_mib": 1500,
+      "model_calls": 0,
+      "AD_calls": 0,
+      "GPU_calls": 0
+    },
+    "cost_basis": "Saved-data calculation only, reusing independently verified original controlled inputs, extended ordinary paths and native column. Compatible reference audits took about four seconds with 507 MiB; no numerical integration.",
+    "stop_rule": "Stop on provenance, input/radius mismatch, verification, shape, precision or whitening failure. Failed derivative groups are scientific results, preserved without extending; all-group pass admits the exact saved wind paths toward later annual windows only."
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/result.json",
+      "sha256": "e9ed072da8bf4ef520bb3e96ff87f8848e270b1636dfca0675423a0cb6ed5f3c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-v1-cpu/result.json",
+      "sha256": "d1d2e2a868dfd106586abd02093806d5f35547813c1816f9d0138298579f13ba"
+    }
+  ],
+  "verifications": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1.json",
+      "sha256": "cfd565a21f8dbb54759bdb602e2358b0cbfefddb84f5d9d77d3d857528cb3bc4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-saved-v1.json",
+      "sha256": "b8d596fe3fc040a80ff01fdc8e0ca4340577c90ff8743977555626ce8a3437b2"
+    }
+  ],
+  "epsilon": 3e-06,
+  "day": 120,
+  "control": "wind_mean",
+  "all_five_groups_pass": true,
+  "one_radius_Taylor_profile_remainders": [
+    "2.4193925665578873183e-12",
+    "2.4189855728115476615e-12"
+  ],
+  "scope": "Independent ordinary central difference at one original radius and first observation window only. Subtraction and whitening preserve 63-mantissa-bit arithmetic; original covariance and group budgets unchanged. Four scalar features remain separate and unwhitened. One-radius remainders are diagnostics and cannot decide the original two-radius Taylor gate. No all-year derivative, original branch, full neutral identity, physical-source or fitting acceptance.",
+  "next_action": "Continue these exact day-120 checkpoints toward the remaining annual windows only if every first-window group passes; otherwise localize the failed group before extending.",
+  "seconds": 0.019541934998414945
+}

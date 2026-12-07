@@ -1,0 +1,221 @@
+From b7cc496e8782a301186d7b3ed407815d3a194fc2 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Dion=20H=C3=A4fner?= <mail@dionhaefner.de>
+Date: Mon, 30 Nov 2026 01:43:31 +0100
+Subject: [PATCH 1/2] fix: skip timestep differentiation for empty checkpoint
+ windows
+
+---
+ test/checkpointing_test.py               | 18 +++++++++++++++++-
+ test/distributed/checkpointing_kernel.py | 14 ++++++++++++++
+ veros/checkpointing.py                   |  8 +++++---
+ 3 files changed, 36 insertions(+), 4 deletions(-)
+
+diff --git a/test/checkpointing_test.py b/test/checkpointing_test.py
+index e14e61ba6..491286edd 100644
+--- a/test/checkpointing_test.py
++++ b/test/checkpointing_test.py
+@@ -612,9 +612,10 @@ def test_unsupported_derivative_fails_before_forward(tmp_path):
+ 
+     observed = []
+     driver = CheckpointedIntegrator(OpaqueIntegrator(), terminal_objective=lambda carry: jnp.sum(carry.variables["x"]))
++    initial = toy_initial()
+     with pytest.raises(ValueError, match="Pure callbacks do not support JVP"):
+         driver.value_and_grad(
+-            toy_initial(),
++            initial,
+             n_steps=10,
+             directory=tmp_path,
+             schedule=PeriodicDiskSchedule(10, disk_interval=2),
+@@ -622,6 +623,21 @@ def test_unsupported_derivative_fails_before_forward(tmp_path):
+         )
+     assert not observed and not list(tmp_path.iterdir())
+ 
++    seed = jax.grad(lambda carry: jnp.sum(carry.variables["x"] ** 2), allow_int=True)(initial)
++    result = driver.value_and_grad(
++        initial,
++        n_steps=0,
++        terminal_cotangent=seed,
++        schedule=PeriodicDiskSchedule(0, disk_interval=2),
++        directory=tmp_path,
++        observer=lambda index, carry: observed.append(index),
++    )
++    np.testing.assert_array_equal(result.value, initial.variables["x"].sum())
++    np.testing.assert_array_equal(result.gradient.variables["x"], 1 + 2 * initial.variables["x"])
++    assert result.final is initial
++    assert result.statistics["forward_steps"] == result.statistics["reverse_steps"] == 0
++    assert not observed and not list(tmp_path.iterdir())
++
+ 
+ def test_device_checkpoint_copies_are_independent_and_lossless():
+     require_jax()
+diff --git a/test/distributed/checkpointing_kernel.py b/test/distributed/checkpointing_kernel.py
+index e9d053cc9..ff197473a 100644
+--- a/test/distributed/checkpointing_kernel.py
++++ b/test/distributed/checkpointing_kernel.py
+@@ -92,8 +92,22 @@ def serial_compile(function, *args):
+     return compiled
+ 
+ 
++class TerminalOnlyPrepared(Prepared):
++    def step(self, carry, *, parameters, step_inputs=None):
++        raise AssertionError("a zero-length window must not trace a step")
++
++
+ observer_calls = []
+ with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
++    zero_driver = CheckpointedIntegrator(TerminalOnlyPrepared(), terminal_objective=terminal)
++    zero = zero_driver.value_and_grad(initial, n_steps=0, parameters=parameters, directory=directory)
++    expected = np.zeros_like(x)
++    expected[2:-2, 2:-2] = 2 * x[2:-2, 2:-2]
++    np.testing.assert_allclose(zero.gradient.variables["x"], expected, rtol=1e-12)
++    np.testing.assert_allclose(zero.parameter_gradient["scale"], 2 * parameters["scale"], rtol=1e-12)
++    assert zero.statistics["forward_steps"] == zero.statistics["reverse_steps"] == 0
++    assert not list(Path(directory).iterdir())
++
+     driver = CheckpointedIntegrator(prepared, terminal_objective=terminal, record_objective=record_loss)
+     results = []
+     for schedule in (
+diff --git a/veros/checkpointing.py b/veros/checkpointing.py
+index 66f2078cb..e0d1af121 100644
+--- a/veros/checkpointing.py
++++ b/veros/checkpointing.py
+@@ -612,7 +612,8 @@ class CheckpointedIntegrator:
+                         raise ValueError("Terminal cotangent shapes or dtypes differ from the carry cotangent")
+ 
+             self._collective(validate_cotangent)
+-        self._collective(lambda: jax.eval_shape(self._reverse, initial, parameters, first_inputs, adjoint_shape))
++        if n_steps:
++            self._collective(lambda: jax.eval_shape(self._reverse, initial, parameters, first_inputs, adjoint_shape))
+         current, final, adjoint = initial, None, None
+         parameter_gradient = jax.tree.map(jnp.zeros_like, parameters)
+         value = jnp.asarray(0.0)
+@@ -646,8 +647,9 @@ class CheckpointedIntegrator:
+ 
+                     def compile_rank():
+                         if self._comm.rank == rank:
+-                            self._forward.lower(initial, parameters, first_inputs).compile()
+-                            self._reverse.lower(initial, parameters, first_inputs, adjoint_shape).compile()
++                            if n_steps:
++                                self._forward.lower(initial, parameters, first_inputs).compile()
++                                self._reverse.lower(initial, parameters, first_inputs, adjoint_shape).compile()
+                             self._terminal.lower(initial, parameters).compile()
+ 
+                     self._collective(compile_rank)
+-- 
+2.53.0
+
+
+From f69ab3ac2891ea2a7bd8992ea0c07f91a13ee811 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Dion=20H=C3=A4fner?= <mail@dionhaefner.de>
+Date: Mon, 30 Nov 2026 01:30:49 +0100
+Subject: [PATCH 2/2] fix: validate terminal cotangent presence across MPI
+ ranks
+
+---
+ test/distributed/checkpointing_kernel.py | 37 +++++++++++++++++++++++-
+ veros/checkpointing.py                   |  9 ++++--
+ 2 files changed, 43 insertions(+), 3 deletions(-)
+
+diff --git a/test/distributed/checkpointing_kernel.py b/test/distributed/checkpointing_kernel.py
+index ff197473a..67f4efb0d 100644
+--- a/test/distributed/checkpointing_kernel.py
++++ b/test/distributed/checkpointing_kernel.py
+@@ -75,11 +75,18 @@ def record_loss(records):
+ input_values = [{"forcing": jnp.array(0.02 * index, dtype="float64")} for index in range(steps)]
+ 
+ 
+-def reference(carry, parameters):
++def local_seed_objective(carry):
++    return 0.2 * (1 + rst.proc_rank) * jnp.sum(carry.variables["x"][2:-2, 2:-2])
++
++
++def reference(carry, parameters, *, with_seed=False):
+     value = jnp.array(0.0)
+     for inputs in input_values:
+         carry, records = prepared.step(carry, parameters=parameters, step_inputs=inputs)
+         value = value + record_loss(records)
++    if with_seed:
++        with tracing_context():
++            value = value + global_sum(local_seed_objective(carry))
+     return value + terminal(carry, parameters=parameters)
+ 
+ 
+@@ -148,6 +155,19 @@ with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
+     gradient = derivative(initial)
+     np.testing.assert_allclose(result.gradient.variables["x"], gradient.variables["x"], rtol=1e-11, atol=1e-11)
+ 
++    # Each rank supplies its own seed for the downstream global objective.
++    seed = jax.grad(lambda carry: rst.proc_num * local_seed_objective(carry), allow_int=True)(result.final)
++    seeded_result = driver.value_and_grad(
++        initial, n_steps=steps, parameters=parameters, step_inputs=input_values, terminal_cotangent=seed
++    )
++    seeded_derivative = serial_compile(
++        jax.grad(lambda c: reference(c, parameters, with_seed=True) / rst.proc_num, allow_int=True), initial
++    )
++    np.testing.assert_allclose(seeded_result.value, result.value)
++    np.testing.assert_allclose(
++        seeded_result.gradient.variables["x"], seeded_derivative(initial).variables["x"], rtol=1e-11, atol=1e-11
++    )
++
+     # Check rank-local parameters by perturbing one rank at a time.
+     local_parameters = {"scale": parameters["scale"] + 0.01 * rst.proc_rank}
+     local_result = driver.value_and_grad(
+@@ -184,6 +204,21 @@ with tempfile.TemporaryDirectory(prefix="veros-checkpoint-test-") as directory:
+     assert not list(Path(directory).iterdir())
+     # Schedule divergence is rejected before numerical collectives.
+     if rst.proc_num > 1:
++        observer_calls.clear()
++        try:
++            driver.value_and_grad(
++                initial,
++                n_steps=steps,
++                parameters=parameters,
++                step_inputs=input_values,
++                terminal_cotangent=seed if rst.proc_rank == 0 else None,
++                observer=lambda index, carry: observer_calls.append(index),
++            )
++        except ValueError as error:
++            assert "terminal cotangent" in str(error)
++        else:
++            raise AssertionError("inconsistent terminal cotangent presence was accepted")
++        assert not observer_calls
+         try:
+             driver.value_and_grad(
+                 initial,
+diff --git a/veros/checkpointing.py b/veros/checkpointing.py
+index e0d1af121..41f2b5001 100644
+--- a/veros/checkpointing.py
++++ b/veros/checkpointing.py
+@@ -510,7 +510,8 @@ class CheckpointedIntegrator:
+ 
+         ``terminal_cotangent`` adds a prescribed final-carry cotangent to the
+         terminal objective gradient. This supports response VJPs and composition
+-        of observation windows without retaining a trajectory's AD tape.
++        of observation windows without retaining a trajectory's AD tape. With MPI,
++        all ranks must supply a cotangent or all must omit it.
+         """
+         import jax
+         import jax.numpy as jnp
+@@ -561,6 +562,7 @@ class CheckpointedIntegrator:
+                 input_storage,
+                 None if checkpoint_device is None else checkpoint_device.platform,
+                 step_inputs is not None,
++                terminal_cotangent is not None,
+                 repr([(name, np.asarray(parameters[name]).tolist()) for name in shared_parameters]),
+                 repr(getattr(self.prepared, "_configuration", None)),
+                 repr(getattr(self.prepared, "_runtime_configuration", None)),
+@@ -577,7 +579,10 @@ class CheckpointedIntegrator:
+             )
+             signatures = self._comm.allgather(signature)
+             if any(item != signatures[0] for item in signatures):
+-                raise ValueError("MPI ranks must agree on configuration, schedules, input storage, and shared controls")
++                raise ValueError(
++                    "MPI ranks must agree on configuration, schedules, input storage, shared controls, "
++                    "and terminal cotangent presence"
++                )
+         inputs = None if step_inputs is None else iter(step_inputs)
+ 
+         def read_inputs():
+-- 
+2.53.0
+

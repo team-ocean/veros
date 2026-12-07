@@ -1,0 +1,39 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prandtl_history_v1.py",
+    "sha256": "549afdd27381dabcb0ee2a536374cf284a8173a7e15c349796e61b8ad5aa4f4d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-feedback-decision-v1.json",
+    "sha256": "7f782a4bf37c0159f2b6fef9181335870c2c71baf7319126d217470ea2eee706"
+  },
+  "accepted_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v4-cpu/result.json",
+    "sha256": "0e1ada588d2028c36e354b79e8aabfc7bdb63dfbefc104ea792c2ce22fb7b278"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "archived_sources": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/sources/8c957e0c8d9b99b96a2e2f1e56986eea3e2c5e6502cff8acfc27ffce82ec4908.zip",
+    "sha256": "eef6bd86859c2aa974f130f1399dd2bba2014c0e3ef92bdbb98668ea474c87b2"
+  },
+  "question": "Does generated friction-sourcehistory preserve the validatedPr10branch at the actualpositiveenergycolumn endpoint?",
+  "hypothesis": "NativeRi/Pr mayenter intermediate/Pr1branches withnonzerogeneratedsource,requiring truthfulbranchsupport beforetimehalving.",
+  "alternative": "Pr10 remainseligible throughoutthecapturedenergy range,permittinga separatelyspecified temporal screen.",
+  "physics": "Sameaccepted170E/54Sroot,Nnew andTKEendpoint;generatedprevioussource=M*meanphysicalviscosity. Exact archivednativeconstitutivebody;oneDcolumn,nohorizontal boundarydependence. No reset/clipping/forcingchange.",
+  "controls": "No perturbation.",
+  "observations": "No inference.",
+  "criteria": "Original coefficientrtol1e-12/atol1e-11;physicalacceptanceunchanged.",
+  "independent_checks": "Nativearchivedfunction versus80digitscalarRi/Pr andindependentfloor/profileformula. Explicitfree-length/capbounds beforeanalyticPrenergythresholds. Captureendpointandrangebranches.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_model_steps": 0,
+    "ODE_integrations": 0,
+    "roots": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop phase/source/branch/coefficient mismatch. IfnonPr10branchesenter,extend exactsameRi/Prlaw beforetemporalroots;do notfreeze/reset history. IfPr10eligible,specifytimehalvingwithupdatedcarry andfrozenoriginalbudget."
+}

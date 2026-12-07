@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_decision_v1.py",
+    "sha256": "0a14f0b9a1b2c7b29f7c74d3beab312d655b1bed4fd2df6817849c61050f9ac1"
+  },
+  "local_attribution": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-local-defect-v1.json",
+    "sha256": "495ba95333e6038f61c74218a1d0379128f5fe56391cf3e8f84ae19ac1996f52"
+  },
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-saved-v1.json",
+    "sha256": "6c53e657e5485b1a37386d8d1834742cc4621f0a3fd7c5f4957deab47a16ed3c"
+  },
+  "hour_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-saved-v1.json",
+    "sha256": "30ed8b49005e237f44995b9ae9cf6e481a27357bd597307a465b57723cbfe2a5"
+  },
+  "previous_failed_column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-decision-v1.json",
+    "sha256": "f6ae7105ab121e4981e12e2fa32f08cb91200c59f3af5033ed8cd2b25eb833bb"
+  },
+  "finding": "A separately versioned midpoint column passes the original full-hour temporal and added shear/KE transfer criteria at unchanged256/512/1024resolutions. Both frozen-rate and backward-Euler gradient timing defects were resolved locally before the time-centering fix.",
+  "mechanism": {
+    "saved_anchor_seconds": [
+      0,
+      1800,
+      3600
+    ],
+    "backward_Euler_to_rate_defect_norm_ratio_range": [
+      1.4621451048195746,
+      2.1852204259271977
+    ],
+    "maximum_leading_prediction_relative_error_at_smaller_step": 0.09388772234009703,
+    "midpoint_fraction_of_previous_local_defect_range": [
+      0.0027185296556246816,
+      0.1145626555571864
+    ]
+  },
+  "formulation": "Crank-Nicolson tracer/momentum diffusion uses one common mean-energy coefficient atPr=1. Midpoint buoyancy sets constitutive rates and mixing work. Squared midpoint velocity gradients fund production. Exact constant-production energy moments determine mean/endpoint banks in the coupled root. CN kinetic work has zero backward-Euler numerical heat; this is a different separately specified integrator.",
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 3765771755.125,
+        "fine_difference_J": 941502248.375,
+        "fine_difference_initial_bank_fraction": 2.873236841964722e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": true,
+        "observed_order": 1.9999091150848232,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 13180214876.0,
+        "fine_difference_J": 3295248205.5,
+        "fine_difference_initial_bank_fraction": 1.005629945526123e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": true,
+        "observed_order": 1.9999148492095307,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 4394057541.113281,
+        "fine_difference_J": 1098683662.21875,
+        "fine_difference_initial_bank_fraction": 3.3529164496421814e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": true,
+        "observed_order": 1.999777703240492,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -0.36230612221314773,
+      "TKE_heat_J": -1.2680714277465865,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": 0.25066829311243577
+    },
+    "passed": true,
+    "scope": "Separate midpoint homogeneous column only. CN kinetic energy identity has zero backward-Euler heat; original BE policy and failures unchanged. Native carry and derivatives unverified."
+  },
+  "source_transfer_gates": {
+    "passed": true,
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_initial_bank_fraction": 9.576611421203614e-06,
+        "observed_order": 1.9999628630658595,
+        "passed": true
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_initial_bank_fraction": 9.576611360168458e-06,
+        "observed_order": 1.999962857318719,
+        "passed": true
+      }
+    ]
+  },
+  "physical_summary": {
+    "maximum_internal_cap_fraction": 0.46056965139744,
+    "maximum_bank_relative_error": 1.4240910229206722e-15,
+    "maximum_PE_work_error_J": 198.42334389686584,
+    "maximum_relative_buoyancy_change": 0.20592884293719016
+  },
+  "scope": "Homogeneous stable four-layer linear-EOS positive-bank shear column only. No native model sources/defaults changed. No native full145field carry, native momentum/source composition, transported bank, nonlinear EOS or derivative support follows.",
+  "interpretation": "Local attribution supports centering both rate and gradient clocks. The concrete midpoint formulation then removes the full-hour column failures without finer resolutions or looser scientific criteria. This demonstrates sufficient numerical accuracy in the column screen, not native integration or global physical adoption.",
+  "next_action": "Bind a separately versioned process-local midpoint policy to the native2x2tile at14.0625s, first zero velocity/source and declared sheared input. Preserve full145field carries and native clocks. Independently reconstruct CN tracer/momentum equations, midpoint source, exact energy moments and complete budgets, and compare physical endpoints with verified column pilots. Use the native tridiagonal solver and explicitly resolve provisional momentum/friction ordering. Admit a native full-hour experiment only after this mechanism check passes.",
+  "preserved": "Original BE source-funded and joint-clock failures remain, as do all original signed/hourly/grid/annual gates and35matrix outcomes. The separate midpoint3600sstep still differs by36.23%bank in PE and126.81%bank in heat versus finest; passing refined-hour criteria does not establish that coarse step. Unsheared native full-hour AD retains its original scope.",
+  "costs": {
+    "local_attribution": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-local-defect-v1-guard.json",
+        "sha256": "ccbe695f6dd60239f2d564e64d065bf9734c7561b5f72d1307c42f40534ff79d"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 84.640625,
+        "seconds": 0.8326210220111534
+      }
+    },
+    "midpoint_pilots": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-v1-guard.json",
+        "sha256": "d00019ecd6d9c49b0e0aca0f673a55ea6953fa753e2fe2d65a2f9d488fb2cdce"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 72.1015625,
+        "seconds": 0.4151519049919443
+      }
+    },
+    "pilot_verification": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-saved-v1-guard.json",
+        "sha256": "344c94a5a9fe7717cb565174540168c92f4b7c03181f9b20db159c91db87273d"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 73.4921875,
+        "seconds": 0.41735835700819734
+      }
+    },
+    "column_hour": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-guard.json",
+        "sha256": "6bb4e2f7032572ad0eef999fb99736483ad883850090e3e5137def1bb4224b7c"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 81.734375,
+        "seconds": 2.0794689370086417
+      }
+    },
+    "hour_verification": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-saved-v1-guard.json",
+        "sha256": "fd99098475312562918e8f509dc7d053cce24e6cc62636fcb0ea978310c6f268"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 63.82421875,
+        "seconds": 1.6635289320111042
+      }
+    }
+  },
+  "total_guarded_seconds": 5.408129153031041,
+  "maximum_sampled_process_tree_mib": 84.640625,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "new_local_column_steps": 13,
+  "new_hour_column_steps": 1792,
+  "reused_hour_prefix_steps": 1,
+  "continuous_reference_solves": 18,
+  "decision": "Retain midpoint column temporal/source gate success. Proceed to smallest native midpoint binding with independent full-carry physics checks. Goal remains active and incomplete; no global/default adoption or new native AD is admitted."
+}

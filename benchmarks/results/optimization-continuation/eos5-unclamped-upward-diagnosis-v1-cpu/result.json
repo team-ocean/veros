@@ -1,0 +1,118 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "retainedfailureisprecedingshearbranchadmission",
+      "passed": true
+    },
+    {
+      "name": "frozenintervalcertificatefailure",
+      "passed": true
+    },
+    {
+      "name": "frozenaffinepathcrossesbackgroundthresholdupward",
+      "passed": true
+    },
+    {
+      "name": "independentactualupwardcrossing DOP853",
+      "passed": true
+    },
+    {
+      "name": "independentactualupwardcrossing RK45",
+      "passed": true
+    },
+    {
+      "name": "independentcrossingtimeagreement",
+      "passed": true
+    }
+  ],
+  "new_roots": 0,
+  "new_AD": 0,
+  "new_native_calls": 0,
+  "full_law_ODEs": 2,
+  "seconds": 0.0915572490048362,
+  "node": 2,
+  "Pr": [
+    10.0,
+    10.0,
+    7.524322279461845,
+    10.0
+  ],
+  "initial_energy": [
+    2.2789804204807025e-05,
+    1.3743997681782224e-05,
+    1.839294954621502e-06,
+    6.210789642185827e-05
+  ],
+  "background_threshold": [
+    6.694911755522068e-07,
+    1.6260896401325853e-06,
+    1.839872341354812e-06,
+    0.0
+  ],
+  "uncertified_affine_endpoint": [
+    1.766306420961705e-05,
+    8.020446555852613e-06,
+    6.307888179323297e-06,
+    4.0433848278691326e-05
+  ],
+  "trajectories": [
+    {
+      "method": "DOP853",
+      "nfev": 401,
+      "crossing_seconds": 0.08191324284662835,
+      "minimum_stage_energy": 1.839294954621502e-06,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-upward-diagnosis-v1-cpu/DOP853.npz",
+        "sha256": "d1bcf5e21664fd8a15567cec739933e639045b2272a604ffca2fc40599a05663"
+      },
+      "mixing_work_J": 75886709192.32806,
+      "actual_mean_kh": [
+        0.0009226065078138488,
+        0.00019775746226538408,
+        6.23827810871515e-05,
+        0.0
+      ],
+      "uncertified_mean_kh": [
+        0.0009226066022201963,
+        0.00019776855124340172,
+        3.052294937336187e-05,
+        0.0
+      ]
+    },
+    {
+      "method": "RK45",
+      "nfev": 1214,
+      "crossing_seconds": 0.08191324284892425,
+      "minimum_stage_energy": 1.839294954621502e-06,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-upward-diagnosis-v1-cpu/RK45.npz",
+        "sha256": "c06d3a9dd1731517d723bec9785e1286e30435acfcc4d91fa13b540adb8392c9"
+      },
+      "mixing_work_J": 75886709192.32806,
+      "actual_mean_kh": [
+        0.0009226065078138489,
+        0.00019775746226538397,
+        6.238278108715477e-05,
+        0.0
+      ],
+      "uncertified_mean_kh": [
+        0.0009226066022201963,
+        0.00019776855124340172,
+        3.052294937336187e-05,
+        0.0
+      ]
+    }
+  ],
+  "actual_upward_background_crossing_verified": true,
+  "decision": "Theprecedingsheartrialneedsanupwardthermal-branchcrossing;donotrelaxexistingcertificate. Addbidirectionaleventhandlingwithindependentreferencesbeforeattemptingtheunfinishedphysicalcomparison.",
+  "scope": "Diagnosisofonefrozenrejectedmean-roottrial.Nophysicalrootacceptedforprecedingshear,noenergybalancedcomparisonclaim,noeventintegratorprecisionpromotion.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_upward_diagnosis_v1.py",
+    "sha256": "dfead9a440bb77f278624d5c364f8a69e63eb7ed543021b548c744b9722327e6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-upward-diagnosis-v1-specification.json",
+    "sha256": "898707c607b7182a750d0650ac9c61174c736c2a40d71efc3c414d057f0dc4bc"
+  }
+}

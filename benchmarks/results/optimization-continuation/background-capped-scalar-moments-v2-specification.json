@@ -1,0 +1,49 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_scalar_moments_v2.py",
+    "sha256": "77a94373f5dd4ee00f3e4fce1260aba71aa7c4d2a3d640497e42c936fcbe6876"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_scalar_moments_v1.py",
+    "sha256": "0bfe313c9633b22abfd323b988751c8c73472ccffb84d9a21e47687be516dc86"
+  },
+  "cap_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v3.json",
+    "sha256": "a1ed8d44e2ae5d551f2922b8f2dd9bf6997a06aa229b95c9b72be8db0279ae18"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "native_TKE_source": {
+    "path": "/home/dion/codes/veros/veros/core/tke.py",
+    "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+  },
+  "horizons_seconds": [
+    0.87890625,
+    2.63671875
+  ],
+  "question": "Can the actual capped viscosity/heat law yield positive work-consistent moments across upper-cap release, and does it invalidate the existing uncapped mean-energy coefficient identity?",
+  "physics": "Isolated source-free continuum-peak bank at fixedN2. Actual L=max(mxl_min,min(sqrt(2E/N2),Lgeom)),kappa=min(kappaMmax,ck*L*sqrt(E)),heat=ce*sqrt(E)/L*E for the saved false positive-diffusion flag. The upper/free-length formulas coincide with the prior redundant maximum while floor is inactive. Same original horizons; no source/transport/native model claim.",
+  "criteria": "Original strict nonnegative energies/moments,500epsphysicalbank,1e-11relative+1e-16absolute independent moment parity. Native floor and viscosity bound remain inactive at this peak; original geometric inactive-cap criterion remains failed and is not replaced. No ocean PE/inventory/derivative/spatial gate claimed.",
+  "budget": {
+    "native_steps": 0,
+    "AD_calls": 0,
+    "roots_solved": 0,
+    "ODE_intervals": 2,
+    "timeout_seconds": 30,
+    "process_memory_mib": 500
+  },
+  "stop_rule": "Stop first analytical/ODE/transition/positive/bank mismatch before extending capped physics to coupled sources or transport.",
+  "policy_alignment": {
+    "previous": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_scalar_moments_v1.py",
+      "sha256": "a2f0a270af0e0a5feb07a1d910082bcdead47d26136f0b7283b470cbbb90d7b8"
+    },
+    "previous_result": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v1.json",
+      "sha256": "ffabec50b32b29cd4f1dd7c398187c02d2c89435259ae4cc9e9aa0eb3edc5bfc"
+    },
+    "reason": "Use the actual saved enable_tke_positive_diffusion flag(false) in the independent coefficient oracle. The earlier positive-rate maximum is algebraically redundant throughout these upper/free-length cases because the floor stays inactive; exact moments are unchanged. No claim about an initially empty floor branch."
+  }
+}

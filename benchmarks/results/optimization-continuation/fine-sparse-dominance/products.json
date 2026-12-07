@@ -1,0 +1,41 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_sparse_dominance.py",
+    "sha256": "c729495a80e2a7abdf4c5ff3a877acba19a6c840e7b0b8ed86ff87e004d1feae"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/products.json",
+    "sha256": "1f1bd0c3be531eed9025cf446e735f464919298df1066b515bb52ba15305a749"
+  },
+  "inverse_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-inverse/products.json",
+    "sha256": "3f254e43d9de0fe2a18a058239f30b17daad0c05868c9e46a8885a5012ddefce"
+  },
+  "native_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-native-verification/products.json",
+    "sha256": "76f567e322e25c3dfdb940e1cfce8462aa7e4dd014d3b40a4a7413a70ad33a98"
+  },
+  "runs": [
+    {
+      "name": "hinted",
+      "status": "iteration_limit",
+      "operator_calls": 7152,
+      "seconds": 31.21428969000408,
+      "eigenpairs": []
+    }
+  ],
+  "new_ocean_operator_calls": 0,
+  "requested_eigenpairs": 4,
+  "arnoldi_vectors": 240,
+  "max_iterations": 30,
+  "tolerance": 1e-12,
+  "operator_budget_per_start": 8000,
+  "seconds": 31.215944360010326,
+  "independent_start_agrees": false,
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-dominance/eigenvectors.npz",
+    "sha256": "89b0f5a892359c496a509cb58a59cd0d890da63d43cbe30afb7b5e5e449b6706"
+  },
+  "scope": "Ordinary largest-modulus Arnoldi, rather than nearest-shift selection, on the verified native representation. A mixed known-mode/random start is followed by an independent random start if it converges. Four requested eigenpairs, larger retained subspace and original full-state lifting gates remain; represented eigenpair convergence alone is not a native stability certificate."
+}

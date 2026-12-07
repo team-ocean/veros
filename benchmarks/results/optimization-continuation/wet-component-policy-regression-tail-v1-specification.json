@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_policy_regression_tail_v1.py",
+    "sha256": "8968dfde06f36e3ba40d2983e5ccd3a1a5664737f8df70f22ce2396da4174937"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "44ee264b1f93d035cbedf3f1e1ba1ec292d62dc3ce0883d047877d52fb8afe59"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/wet_geometry_test.py",
+      "sha256": "9f4401cc87a4ef69d7cfc84b4208697f6fb0c49571bbaea7783524210e38e0b5"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/remapping_test.py",
+      "sha256": "6e74b7c57e374075d2b138b605512f00be2ff0657d3d798a5e5e3dc4a20924cc"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/wgrid_remapping_test.py",
+      "sha256": "e05ade0da02e76da8581967db92bd069d883da1850338efaa2fb75cafc2881c7"
+    }
+  ],
+  "previous_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regressions-v1-guard.json",
+    "sha256": "fbab3190cc9651a6a7e00c84c83432c24afaf0f794bbfc878e97dea660169326"
+  },
+  "previous_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regressions-v1-guard.log",
+    "sha256": "f4e8f0dcbe65877f5b96a002f94389d042a967540a9f9606f2e17f49cf4e3e90"
+  },
+  "collection": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-collection-v1.json",
+    "sha256": "afd33f097caeb5f02fda2c2e0de812a533d2f69a8001acacc3a72b2baedb7b24"
+  },
+  "reported_pass_prefix": 31,
+  "nodeids": [
+    "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-opening]",
+    "test/wgrid_remapping_test.py::test_energy_and_all_history_inventories_survive_geometry_changes[True-removal]",
+    "test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[True]",
+    "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-levels]",
+    "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-bed]",
+    "test/wgrid_remapping_test.py::test_energy_remap_geometry_jvp_vjp_and_finite_differences[True-opening]",
+    "test/wgrid_remapping_test.py::test_energy_remap_identity_and_rebuilt_diffusivities[True]",
+    "test/wgrid_remapping_test.py::test_idemix_energy_remap_remains_guarded[True]"
+  ],
+  "question": "Complete the eight regression cases without terminal results after the180-second bounded batch.",
+  "criteria": "Exactly unchanged original tests and tolerances. Retain31reported successful tests from frozen collection/progress; record each remaining outcome incrementally and JUnit final status.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 2500,
+    "reserve_mib": 1500,
+    "maximum_tests": 8,
+    "model_steps": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Original39case batch reached180safter31passes, peak2648.89MiB. OnlyeightremainingW-gridremap tests execute in a freshprocess; no completedtestisrepeated and no capisincreased on unchangedfullbatch.",
+  "stop_rule": "Stop attest/resourcefailure; keep incremental percase outcomes. No automatic whole-suitepass or scientificclaim fromunfinishedtests."
+}

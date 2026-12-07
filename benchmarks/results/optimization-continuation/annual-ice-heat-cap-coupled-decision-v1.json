@@ -1,0 +1,267 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_coupled_decision_v1.py",
+    "sha256": "076556d892aa632ca9eaef49cab7681144039c7904112146cf63827830f38f53"
+  },
+  "scientific_decision": "The separate sensibleheat-cap candidate preserves the tested coupled physicalbudgets and avoids amplifying the saved localpair:2.671e-7Kin becomes2.534e-7Kout. It does not remove the full heat/salt source discontinuity: at coldT, nonzero salinityrestoring jumps fromzero to fullvalue at rawheat zero. The localpilot passes; jointcontinuity fails. Neither outcome clears original annualTaylor/branch gates.",
+  "coupled_pilot": {
+    "passes": true,
+    "incoming_temperature_separation": "2.670990376084933851e-07",
+    "outgoing_temperature_separation": "2.5341323725439155595e-07",
+    "amplification": 0.9487613265976566,
+    "maximum_declared_amplification": 10,
+    "cases": [
+      {
+        "label": "baseline",
+        "initial": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+          "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+        },
+        "endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-after-full-carry.npz",
+          "sha256": "e9a56640f8e8a7a292a266f00caf6fa8334317672faead3351db10f25770f212"
+        },
+        "inventory": {
+          "temp": {
+            "residual": -0.19070879183709621,
+            "bound": 524.430989019888,
+            "retained_AB_advection": -1.0812655091285706e-05
+          },
+          "salt": {
+            "residual": -1.3062696096021682,
+            "bound": 4998.74140256442,
+            "retained_AB_advection": -0.00016335281543433666
+          }
+        },
+        "local_budget": {
+          "temperature_before": "-1.8000002616985554806",
+          "temperature_after": "-1.7885351491819881991",
+          "surface_change": "0.0114651125165672814225",
+          "terms": {
+            "advection": "0.00781602145067572043",
+            "horizontal": "0.0",
+            "neutral_skew": "0.0022717032885456345027",
+            "vertical_surface": "0.0013773877773459256836"
+          },
+          "surface_residual": "8.0552833283883962245e-19",
+          "surface_bound": "2.4936652804508025862e-16",
+          "column_maximum_absolute_residual": 9.850993176567513e-19
+        },
+        "temperature_before": "-1.8000002616985554806",
+        "temperature_after": "-1.7885351491819881991",
+        "source_heat": "-0.0",
+        "source_salt": "-0.0",
+        "source_fraction": "0.0"
+      },
+      {
+        "label": "negative",
+        "initial": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/failed-current-carry.npz",
+          "sha256": "99421b80934801e12902478f36ecc45f6f4a6ae0e50e0c0326d37c26f63442de"
+        },
+        "endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-after-full-carry.npz",
+          "sha256": "63f664a9324927bd2a68c7f85054db358a3b16d9af561d2d883f617dfc7840ce"
+        },
+        "inventory": {
+          "temp": {
+            "residual": -0.1926029734313488,
+            "bound": 524.4309884519384,
+            "retained_AB_advection": 6.537884473800659e-06
+          },
+          "salt": {
+            "residual": -1.3329550315393135,
+            "bound": 4998.741402513512,
+            "retained_AB_advection": -0.00011238560546189547
+          }
+        },
+        "local_budget": {
+          "temperature_before": "-1.7999999945995178721",
+          "temperature_after": "-1.7885348957687509447",
+          "surface_change": "0.011465098830766927321",
+          "terms": {
+            "advection": "0.007816014337110067737",
+            "horizontal": "0.0",
+            "neutral_skew": "0.0022717023795064439043",
+            "vertical_surface": "0.0013773821141504148354"
+          },
+          "surface_residual": "8.436448154652831377e-19",
+          "surface_bound": "2.4936649908614457422e-16",
+          "column_maximum_absolute_residual": 9.783230540787169e-19
+        },
+        "temperature_before": "-1.7999999945995178721",
+        "temperature_after": "-1.7885348957687509447",
+        "source_heat": "-3.1252790349256642454e-12",
+        "source_salt": "-3.9199025153306814334e-13",
+        "source_fraction": "1.0600274632746613974e-07"
+      }
+    ],
+    "coverage": "Full172field restoration/output, independent surfaceenergywithdrawal, isolatedstock limits, globalheat/salt inventories, localstagedT, fullphysicalweighted observations, both pressure/island and36selected TDMA profiles. All40stored systems independently reconstructed; fullunsaved TDMA bounds were frozen-source runtime assertions."
+  },
+  "joint_source": {
+    "continuity_passes": false,
+    "temperature": "-1.8000002616985554806",
+    "raw_salt_flux": "-3.6979266131361457608e-06",
+    "probe_rows": [
+      {
+        "relative_heat_probe": 0.001,
+        "epsilon": "2.9482999557522245002e-08",
+        "points": [
+          {
+            "sign": -1,
+            "raw_heat": "-2.9482999557522245002e-08",
+            "heat": "-0.0",
+            "salt": "-0.0",
+            "fraction": "0.0"
+          },
+          {
+            "sign": 0,
+            "raw_heat": "0.0",
+            "heat": "0.0",
+            "salt": "-3.6979266131361457608e-06",
+            "fraction": "1.0"
+          },
+          {
+            "sign": 1,
+            "raw_heat": "2.9482999557522245002e-08",
+            "heat": "2.9482999557522245002e-08",
+            "salt": "-3.6979266131361457608e-06",
+            "fraction": "1.0"
+          }
+        ],
+        "salt_jump": "-3.6979266131361457608e-06",
+        "salt_jump_over_raw_salt": 1.0
+      },
+      {
+        "relative_heat_probe": 0.0003,
+        "epsilon": "8.844899867256672542e-09",
+        "points": [
+          {
+            "sign": -1,
+            "raw_heat": "-8.844899867256672542e-09",
+            "heat": "-0.0",
+            "salt": "-0.0",
+            "fraction": "0.0"
+          },
+          {
+            "sign": 0,
+            "raw_heat": "0.0",
+            "heat": "0.0",
+            "salt": "-3.6979266131361457608e-06",
+            "fraction": "1.0"
+          },
+          {
+            "sign": 1,
+            "raw_heat": "8.844899867256672542e-09",
+            "heat": "8.844899867256672542e-09",
+            "salt": "-3.6979266131361457608e-06",
+            "fraction": "1.0"
+          }
+        ],
+        "salt_jump": "-3.6979266131361457608e-06",
+        "salt_jump_over_raw_salt": 1.0
+      }
+    ],
+    "interpretation": "Counterexample in jointsource variables, not a claim that the selected annualwind path reaches this corner. Temperature continuity under strictlynegative heat remains valid. Coldzeroheat salt behavior is a finite discontinuity, not merely a derivative kink."
+  },
+  "runtime_monitor_limit": "Producer asserts full TDMA residual/pivot limits before reporting, but clears the shared monitor lists afterward; numerical per-system monitor values are not retained. All40selected linear samples remain and are independently reconstructed. No rerun was performed to add this observer.",
+  "candidate_annual_admitted": false,
+  "original_annual_Taylor_gate_passes": false,
+  "revised_wind6_branch_gate_passes": false,
+  "preserved": "All original numerical/physicalcriteria, selectedcontrol families, priors/noise and35matrix outcomes remain. No originalnegative day172step, oldcase continuation, global/seaice adoption or inference run. Core/default source and allprior evidence unchanged.",
+  "next_action": {
+    "question": "Can an explicitly prescribed salinity-restoring boundary, independent of the thermalcooling gate, eliminate the remaining jointsource jump while preserving physicalbudgets and actual coupled products?",
+    "policy_hypothesis": "Create a separate versioned sourcecandidate retaining the tested sensibleheatcap but returning unmasked rawsalinityrestoring. Interpret salinity as an imposed climatological oceanboundary source, not a seaice/freshwaterexchange model. Do not silently reinterpret or overwrite originalicephysics. Temperature/heat capacity kinks and source-sensitive regimes remain explicit.",
+    "work": "Freeze newphysics/input/runtime/control/criteria specification. Verify jointcontinuity and quantify changed global saltinput from savedstates without newwindradii. Then verify actual one/two-step native JVP/VJP and independent ordinaryreference for the existing annualcontrol family before any horizon extension. Begin with one smallest valid case and measuredcost admission. Retain original annualTaylor/branch failures; no changedpolicy success promotes originalcase.",
+    "implementation": "Use a process-local backend-native forcing variant so both NumPyextendedreference and JAXproducts evaluate the same sourceequations. Keep full172carry and exact frozen pressureoperator. Copy solver monitor lists before clearing in futuredrivers; do not rerun this unchanged pilot solely for monitor capture.",
+    "source_candidate_v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_v1.py",
+      "sha256": "5f8063a095f4bdf7bf0a8fffc01a6ff7f7edc3e829308c5ec1adccecdb5f6ea1"
+    },
+    "coupled_report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/result.json",
+      "sha256": "da0c890acc84eed835e2e4b28a81043c14ef341e4ee293644dfde930abae3123"
+    },
+    "coupled_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-saved-v1.json",
+      "sha256": "5a974eea02887865f3362bb921f38ab64e13e43a1658220a211b3abcfcdc18cf"
+    },
+    "joint_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-joint-v1.json",
+      "sha256": "35f98e1d5080e68c600e0edffa2c2a84ea7cac8f68d9382de372fe0853d3e318"
+    }
+  },
+  "cost": {
+    "guarded_seconds": 6.432160993997968,
+    "maximum_sampled_process_tree_mib": 598.3046875,
+    "changed_policy_native_calls": 2,
+    "original_negative_native_calls": 0,
+    "source_only_calls": 6,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "independently_reconstructed_linear_systems": 40,
+    "stages": {
+      "annual-ice-heat-cap-coupled-v1-guard.json": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 598.3046875,
+        "seconds": 4.97720867499811
+      },
+      "annual-ice-heat-cap-coupled-saved-v1-guard.json": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 418.109375,
+        "seconds": 1.0401179879991105
+      },
+      "annual-ice-heat-cap-joint-v1-guard.json": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 103.56640625,
+        "seconds": 0.4148343310007476
+      }
+    }
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-decision-v1.json",
+      "sha256": "ec87cd497ef396c752e4f31c138a6312b6d4c34899b2cc258f92660707eba3bd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-specification.json",
+      "sha256": "60567a16b01022a1faece8a9261a36db9f9f2a664723e3a98c4e739d688664b7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/result.json",
+      "sha256": "da0c890acc84eed835e2e4b28a81043c14ef341e4ee293644dfde930abae3123"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-saved-v1.json",
+      "sha256": "5a974eea02887865f3362bb921f38ab64e13e43a1658220a211b3abcfcdc18cf"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-joint-v1-specification.json",
+      "sha256": "b23eaa52275fa2fb429eb73372b7f75255a3a4f589a5beed5339c697d56a3937"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-joint-v1.json",
+      "sha256": "35f98e1d5080e68c600e0edffa2c2a84ea7cac8f68d9382de372fe0853d3e318"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-guard.json",
+      "sha256": "269b757d1a37f86dbd94e2153e9de60fe056dbd8b3f7612d949a6b685ba32a22"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-saved-v1-guard.json",
+      "sha256": "e7f4faa7eda2e8192e89f9302172d4c4104889d604fe080a1548be744be58199"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-joint-v1-guard.json",
+      "sha256": "e79d984170b4ca23e63113146e7e443cabbb7a7c2b89256346926f0a90e1b4ac"
+    }
+  ],
+  "goal_state": "active and incomplete"
+}

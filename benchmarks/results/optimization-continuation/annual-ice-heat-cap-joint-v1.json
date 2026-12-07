@@ -1,0 +1,90 @@
+{
+  "status": "verified",
+  "rows": [
+    {
+      "relative_heat_probe": 0.001,
+      "epsilon": "2.9482999557522245002e-08",
+      "points": [
+        {
+          "sign": -1,
+          "raw_heat": "-2.9482999557522245002e-08",
+          "heat": "-0.0",
+          "salt": "-0.0",
+          "fraction": "0.0"
+        },
+        {
+          "sign": 0,
+          "raw_heat": "0.0",
+          "heat": "0.0",
+          "salt": "-3.6979266131361457608e-06",
+          "fraction": "1.0"
+        },
+        {
+          "sign": 1,
+          "raw_heat": "2.9482999557522245002e-08",
+          "heat": "2.9482999557522245002e-08",
+          "salt": "-3.6979266131361457608e-06",
+          "fraction": "1.0"
+        }
+      ],
+      "salt_jump": "-3.6979266131361457608e-06",
+      "salt_jump_over_raw_salt": 1.0
+    },
+    {
+      "relative_heat_probe": 0.0003,
+      "epsilon": "8.844899867256672542e-09",
+      "points": [
+        {
+          "sign": -1,
+          "raw_heat": "-8.844899867256672542e-09",
+          "heat": "-0.0",
+          "salt": "-0.0",
+          "fraction": "0.0"
+        },
+        {
+          "sign": 0,
+          "raw_heat": "0.0",
+          "heat": "0.0",
+          "salt": "-3.6979266131361457608e-06",
+          "fraction": "1.0"
+        },
+        {
+          "sign": 1,
+          "raw_heat": "8.844899867256672542e-09",
+          "heat": "8.844899867256672542e-09",
+          "salt": "-3.6979266131361457608e-06",
+          "fraction": "1.0"
+        }
+      ],
+      "salt_jump": "-3.6979266131361457608e-06",
+      "salt_jump_over_raw_salt": 1.0
+    }
+  ],
+  "native_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "source_calls": 6,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_joint_v1.py",
+    "sha256": "37de85974996258a348a5338b2fd92e5944c6520159ff4e5bc9a8f3ed8d637c6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-joint-v1-specification.json",
+    "sha256": "b23eaa52275fa2fb429eb73372b7f75255a3a4f589a5beed5339c697d56a3937"
+  },
+  "coupled_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-saved-v1.json",
+    "sha256": "5a974eea02887865f3362bb921f38ab64e13e43a1658220a211b3abcfcdc18cf"
+  },
+  "source_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_v1.py",
+    "sha256": "5f8063a095f4bdf7bf0a8fffc01a6ff7f7edc3e829308c5ec1adccecdb5f6ea1"
+  },
+  "temperature": "-1.8000002616985554806",
+  "raw_salt_flux": "-3.6979266131361457608e-06",
+  "joint_source_continuity_passes": false,
+  "salt_source_discontinuous_at_cold_zero_heat": true,
+  "scope": "Frozen scalar source counterexample at actual cold incoming temperature and nonzero restoring saltflux. Heat probes are not new wind radii or ocean simulations. Verifies a mathematical source limit, not occurrence of this corner along the selected annual path.",
+  "decision": "At cold T, anynegative rawheat suppresses salt while zero/positive rawheat restores the full nonzero saltflux. The finite saltjump persists as heatprobe shrinks. The heatcap is continuous in T for fixednegative heat but not jointly continuous in heat/salt at this corner; no general smoothsource derivative/adoption claim. Coupledlocal pilot remains valid. Do not scale this unchanged candidate to annual inference before deciding a physically explicit common heat/salt/ice exposure rule or proving exclusion of the corner in the claimed regime.",
+  "seconds": 0.20727998399888747
+}

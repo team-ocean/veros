@@ -1,0 +1,20 @@
+{
+  "resource_budget": {
+    "timeout_seconds": 150,
+    "process_memory_mib": 3584,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2858.6484375,
+    "seconds": 111.64481035200015
+  },
+  "commit": "75f39caf12f9602305eba84814b3db62f05e8613",
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-x",
+    "--backend",
+    "jax",
+    "test/component_pooling_test.py"
+  ]
+}

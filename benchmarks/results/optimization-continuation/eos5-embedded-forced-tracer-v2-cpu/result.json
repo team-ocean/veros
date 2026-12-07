@@ -1,0 +1,203 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "same admitted surface and conservative eddy inputs",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "original independent staggered resolved work",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "the column receives its precise share of resolved friction",
+      "passed": true
+    },
+    {
+      "name": "retain the original accepted western root and failed full-duration RK45",
+      "passed": true
+    },
+    {
+      "name": "reused western root uses the same audited physical inputs",
+      "passed": true
+    },
+    {
+      "name": "reused western physical branch at the accepted root",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent pressure-density mixing work",
+      "passed": true
+    },
+    {
+      "name": "original independent full-duration forced turbulence with DOP853",
+      "passed": true
+    },
+    {
+      "name": "original RK45 tolerance on four carried verification subwindows",
+      "passed": true
+    },
+    {
+      "name": "original finite pressure-energy check with explicit surface work",
+      "passed": true
+    },
+    {
+      "name": "original independent combined kinetic, tracer and turbulence energy bound",
+      "passed": true
+    },
+    {
+      "name": "the same physical eddy debit is consumed exactly once",
+      "passed": true
+    },
+    {
+      "name": "retaining the actual explicit advection leaves positive turbulence",
+      "passed": true
+    },
+    {
+      "name": "original branch and implicit root criteria",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent pressure-density mixing work",
+      "passed": true
+    },
+    {
+      "name": "original independent full-duration forced turbulence with DOP853",
+      "passed": true
+    },
+    {
+      "name": "original RK45 tolerance on four carried verification subwindows",
+      "passed": true
+    },
+    {
+      "name": "original finite pressure-energy check with explicit surface work",
+      "passed": true
+    },
+    {
+      "name": "original independent combined kinetic, tracer and turbulence energy bound",
+      "passed": true
+    },
+    {
+      "name": "the same physical eddy debit is consumed exactly once",
+      "passed": true
+    },
+    {
+      "name": "retaining the actual explicit advection leaves positive turbulence",
+      "passed": true
+    },
+    {
+      "name": "the western root was reused and only the eastern root was solved",
+      "passed": true
+    }
+  ],
+  "physical_roots": 1,
+  "momentum_stages": 0,
+  "seconds": 8.608151310996618,
+  "columns": [
+    {
+      "side": "west",
+      "root": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v2-cpu/west-root.npz",
+        "sha256": "24d73cae307c7092f90ccb644e0a493a39caa8c3a20e01038dc7579afd6ed33f"
+      },
+      "inputs": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v2-cpu/west-inputs.npz",
+        "sha256": "e02d5aad70e8a430ff7fc6d16cb17515320405473003db756b1ce5d7046815c4"
+      },
+      "audit": {
+        "work_J": 330279251437.9298,
+        "combined_energy_error_J": -0.0456309594229566,
+        "pressure_energy_error_J": 0.04305316225455797,
+        "minimum_turbulence_after_native_advection": 6.110853120198128e-10
+      }
+    },
+    {
+      "side": "east",
+      "root": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v2-cpu/east-root.npz",
+        "sha256": "04374223a914d172ce022f608beea7580589477d60733fc8bb5f303fc2e190e2"
+      },
+      "inputs": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v2-cpu/east-inputs.npz",
+        "sha256": "16ebac65ea808a8d3561d6c0f56768f17749fefdd553e55bfb9edd9acc44d873"
+      },
+      "audit": {
+        "work_J": 274431860995.33344,
+        "combined_energy_error_J": -0.05377108991695113,
+        "pressure_energy_error_J": 0.052134007075140265,
+        "minimum_turbulence_after_native_advection": 5.545628893692432e-09
+      }
+    }
+  ],
+  "forced_tracer_columns_verified": true,
+  "native_steps": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_forced_tracer_v2.py",
+    "sha256": "487072d5ffe52b33f4df0551dd4c9fa1199677fbd6a11f0705bf08a5c0dfb97e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v2-specification.json",
+    "sha256": "e880c5786aa4e8fd6b0520982f6b2fadb3b994a0442623599867c2457c9bca13"
+  }
+}

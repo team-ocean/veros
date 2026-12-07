@@ -1,0 +1,68 @@
+{
+  "status": "measured",
+  "checks": [
+    {
+      "name": "same complete native physical RHS",
+      "passed": true
+    },
+    {
+      "name": "two frozen RHSreverse calls",
+      "passed": true
+    }
+  ],
+  "native_RHS_reverse_calls": 2,
+  "AD_calls": 2,
+  "native_ocean_steps": 0,
+  "cases": [
+    {
+      "label": "incoming",
+      "empty_energy_count": 64,
+      "minimum_energy": 0.0,
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-cpu/incoming-reverse.npz",
+        "sha256": "d52d491636eddffc449fb366ddcb137a6983558f33a02e6d7c6d59e818469b2e"
+      },
+      "primal_finite": true,
+      "nonfinite_counts": {
+        "energy": 0,
+        "production": 0,
+        "transport": 0,
+        "nmid": 0,
+        "limits": 0,
+        "parameters": 0,
+        "dt_seconds": 0
+      }
+    },
+    {
+      "label": "positive_endpoint",
+      "empty_energy_count": 0,
+      "minimum_energy": 5.555101337275128e-07,
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-cpu/positive_endpoint-reverse.npz",
+        "sha256": "ad02ce5a496fe80ce2b83886e586a3a210e29311c775e15230b0af5b8b98da28"
+      },
+      "primal_finite": true,
+      "nonfinite_counts": {
+        "energy": 0,
+        "production": 0,
+        "transport": 0,
+        "nmid": 0,
+        "limits": 0,
+        "parameters": 0,
+        "dt_seconds": 0
+      }
+    }
+  ],
+  "seconds": 0.3161637770026573,
+  "stage": "complete",
+  "decision": "Complete physical RHSreverse captured at incoming and positiveendpoint states. This isolates zero-energy constitutive derivatives from the integrated RK/controller reverse; no support promotion.",
+  "scope": "Two completeinputRHSreverse maps,samefrozen source/operator/Nmid/caps/parametersand native reverse compiler option. Only energy changes to already saved positiveendpoint. No nativeinterval/ADcontraction or scientific acceptance claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_rhs_reverse_v1.py",
+    "sha256": "30b4ffce6c140f17a84ad582c5d6b82c32e1cc742545d6ffc4b2a778007537c5"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-specification.json",
+    "sha256": "64545706144939ced63cadd8b47e1a0b0693ef0210311a5afcaa94451eed6782"
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "unchanged bilateral carry and half-step source evidence",
+      "passed": true
+    },
+    {
+      "name": "archived complete wet-cell viscosity law",
+      "passed": true
+    },
+    {
+      "name": "exact verified native applied viscosity",
+      "passed": true
+    },
+    {
+      "name": "exact verified native applied viscosity",
+      "passed": true
+    },
+    {
+      "name": "original midpoint and full momentum evidence",
+      "passed": true
+    },
+    {
+      "name": "exact accepted midpoint average",
+      "passed": true
+    },
+    {
+      "name": "exact accepted midpoint average",
+      "passed": true
+    },
+    {
+      "name": "exact wet face geometry",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared ownership",
+      "passed": true
+    },
+    {
+      "name": "exact wet face geometry",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared ownership",
+      "passed": true
+    },
+    {
+      "name": "dry face never contributes to the derivative",
+      "passed": true
+    },
+    {
+      "name": "exact wet face geometry",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared ownership",
+      "passed": true
+    },
+    {
+      "name": "exact wet face geometry",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared ownership",
+      "passed": true
+    },
+    {
+      "name": "dry face never contributes to the derivative",
+      "passed": true
+    },
+    {
+      "name": "exact wet face geometry",
+      "passed": true
+    },
+    {
+      "name": "unchanged shared ownership",
+      "passed": true
+    },
+    {
+      "name": "five wet faces and two exact zero dry faces",
+      "passed": true
+    },
+    {
+      "name": "full momentum replay preserves each layer and integrated work",
+      "passed": true
+    },
+    {
+      "name": "full momentum replay preserves each layer and integrated work",
+      "passed": true
+    },
+    {
+      "name": "independent resolved face kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "independent face velocity derivative",
+      "passed": true
+    },
+    {
+      "name": "independent resolved face kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "independent face velocity derivative",
+      "passed": true
+    },
+    {
+      "name": "independent once-counted shared face work derivative",
+      "passed": true
+    },
+    {
+      "name": "independent resolved face kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "independent face velocity derivative",
+      "passed": true
+    },
+    {
+      "name": "independent resolved face kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "independent face velocity derivative",
+      "passed": true
+    },
+    {
+      "name": "independent resolved face kinetic loss",
+      "passed": true
+    },
+    {
+      "name": "independent face velocity derivative",
+      "passed": true
+    },
+    {
+      "name": "independent layer work derivative",
+      "passed": true
+    },
+    {
+      "name": "independent integrated work derivative",
+      "passed": true
+    },
+    {
+      "name": "independent layer work derivative",
+      "passed": true
+    },
+    {
+      "name": "independent integrated work derivative",
+      "passed": true
+    },
+    {
+      "name": "nonnegative retained baseline schedule",
+      "passed": true
+    },
+    {
+      "name": "original signed full and early stages",
+      "passed": true
+    },
+    {
+      "name": "nonnegative retained signed schedule",
+      "passed": true
+    },
+    {
+      "name": "original signed full and early stages",
+      "passed": true
+    },
+    {
+      "name": "nonnegative retained signed schedule",
+      "passed": true
+    },
+    {
+      "name": "original signed full shared-face work derivative",
+      "passed": true
+    },
+    {
+      "name": "original signed layerwise rate derivative for full",
+      "passed": true
+    },
+    {
+      "name": "original signed integrated work derivative for full",
+      "passed": true
+    },
+    {
+      "name": "original signed layerwise rate derivative for full",
+      "passed": true
+    },
+    {
+      "name": "original signed integrated work derivative for full",
+      "passed": true
+    },
+    {
+      "name": "original signed layerwise rate derivative for late",
+      "passed": true
+    },
+    {
+      "name": "original signed integrated work derivative for late",
+      "passed": true
+    },
+    {
+      "name": "original signed layerwise rate derivative for late",
+      "passed": true
+    },
+    {
+      "name": "original signed integrated work derivative for late",
+      "passed": true
+    },
+    {
+      "name": "bounded full corrected work derivative test",
+      "passed": true
+    }
+  ],
+  "directional_products": 1,
+  "native_face_groups": 1,
+  "independent_systems": 5,
+  "physical_roots": 0,
+  "seconds": 1.2195914890035056,
+  "full_work_tangent_verified": true,
+  "output": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-full-work-tangent-v1-cpu/scheduled-work-tangent.npz",
+    "sha256": "5369b1795c94fbfc72e866607ee344bcf8056d3074a3b6d9a9dd9f6eed3bc562"
+  },
+  "slopes_J": {
+    "full": [
+      784572484.1976455,
+      379166789.0237573
+    ],
+    "late": [
+      107015344.87173118,
+      54041877.50996275
+    ]
+  },
+  "shared_work_slope_J": 758330685.8530369,
+  "scope": "Full causal momentum and both scheduled rates. The final corrected tracer mixing derivatives and original small finite controls remain open.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_full_work_tangent_v1.py",
+    "sha256": "002caefb7d913532fdcae80290bfd960619653e6e120eacc4c2d218f71c269f5"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-full-work-tangent-v1-specification.json",
+    "sha256": "07f5048ce237d78c51f37b1eae9702647e3d9f41b397a60c7939929c9dedfe4e"
+  }
+}

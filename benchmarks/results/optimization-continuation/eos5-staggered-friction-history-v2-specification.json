@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staggered_friction_history_v2.py",
+    "sha256": "6ef47a3d8c9fddc04aa25f4111c1c3dd07e05bc7dbed2993fb5df2834584a8ee"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-upward-crossings-public-decision-v1.json",
+    "sha256": "5225ec84731f347e78b9945e26d4d7586f5417befba808844817cb59bef6699e"
+  },
+  "archive_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "archived_source_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/sources/8c957e0c8d9b99b96a2e2f1e56986eea3e2c5e6502cff8acfc27ffce82ec4908.zip",
+    "sha256": "eef6bd86859c2aa974f130f1399dd2bba2014c0e3ef92bdbb98668ea474c87b2"
+  },
+  "selected_column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-cpu/result.json",
+    "sha256": "79519fd040fc3f6e6823809003912c902e97b6cfb054324a85d6ca34cc8a3b39"
+  },
+  "aligned_column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-alignment-v1-cpu/result.json",
+    "sha256": "4211e4823e0f5317ada73f3571fe11f4b8c58f593f9ff84e7a67ac191afade55"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "physics": "Native full-cell staggered implicit vertical momentum diffusion. Sample 3600 is the rollout step number. The archived momentum step is 1800 seconds, with 86400-second tracer clock. Use preceding water phase and applied viscosity.",
+  "question": "Recover the four surrounding face solutions and verify stored vertical-friction power before diagnosing preceding shear.",
+  "hypothesis": "Archived preceding velocities, viscosities, masks and weights uniquely reconstruct the archived friction power.",
+  "alternative": "Mismatch makes the archived native history inadmissible for diagnosis and requires a dedicated friction-stage capture.",
+  "criteria": "Original 500 eps consistency for recovered power and discrete resolved kinetic work. No new full Veros solve.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "face_solves": 4,
+    "new_roots": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "Stop at first geometry, phase, budget or power mismatch. Keep archived fields and prior accepted physics unchanged.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-v2-sources.zip",
+    "sha256": "81bd4cf3d4810ec887339d91a67201c5d8956cfa6f187769ff45a1e82b92d473"
+  },
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-v1-cpu/result.json",
+    "sha256": "bd14362dc586a996a3cabb0f46ebc723603eea9cfb994fb439e4fde63fbfa157"
+  },
+  "changed_dependency": "Treat a face adjoining land as dry, verify its archived transport mask is empty, and use the native zero contribution. The first test assumed all four surrounding faces were wet. Wet-face solves, state, chronology and power tolerances are unchanged."
+}

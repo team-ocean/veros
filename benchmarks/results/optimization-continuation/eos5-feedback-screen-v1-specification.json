@@ -1,0 +1,32 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_feedback_screen_v1.py",
+    "sha256": "71b9ed567a63dbe9991313593f29dbee2ee05219cd24caae0ed7374430bae907"
+  },
+  "constitutive_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prognostic_column_v1.py",
+    "sha256": "d61aedfcaec34037abcb599b57c8080ea2a4299b1f1bebe96081d12080ae99fe"
+  },
+  "prognostic_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-prognostic-v1-cpu/result.json",
+    "sha256": "829f53d618f5b13a645f2ed31e1834337759149d22bd9806dddee37bf5f5fab4"
+  },
+  "question": "Does the accepted actualcolumn exercise changingfrictionproduction,and can an unchangednonnegative oceanprofile test that missingfeedback?",
+  "hypothesis": "A subfloor invariant bound explains inactiveviscosity;an existing nonnegativeTKEglobalcolumn with activeviscosity can test feedback without syntheticforcing.",
+  "alternative": "The bound is inconclusive or no compatible positiveenergyprofile exists;then choose a specifically forecast activation or source-initialization decision before anotherroot.",
+  "physics": "SamefrozenN/M/Q/EKEsource fromacceptedrootforcomparisonbound;globaldefaultstep3600state for selection. NonnegativeincomingTKE/EKE,stableN,nonnegativeEKErate,Pr10,atleast4wetlevels,kbot>=2;preferidentical14wetlevelgeometry. No clipping/resettingpositiveprofile.",
+  "response": "Actualsampledviscositycoverage,independentpositiveequilibriumcomparisonand one frozenactualprofile selection. Notnewsource/forcingorroot.",
+  "controls": "No perturbation.",
+  "observations": "No inference.",
+  "criteria": "Acceptedoriginalphysicalgatesremainunchanged;scalar/NumPyconstitutiveviscosity checks1e-12/1e-11 and independentMPequilibrium. Comparison sufficientconditions all checked before claiming frozenactivationexcluded.",
+  "independent_checks": "Actualrootpath,rigorousMetzler/reactioncomparisonconditions,80digitlinear solve;archivedstatehashand nativeinputviscosityreconstruction atselectedprofile. No native/ODE/root/ADcalls.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "new_roots": 0,
+    "new_ODE_integrations": 0
+  },
+  "stop_rule": "Stop source/phase/constitutive mismatch. Do not callinvariantbound a futureclimate forecast or selectedprofile a passingrun. No blindhorizon/forcingscaling;nextroot only if actualfeedbacksupportexists."
+}

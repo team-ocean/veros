@@ -1,0 +1,115 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_corner_timescales_v1.py",
+    "sha256": "e4ab6354fbf6725fc50b5fa4cb2f869c58cc3841678fae007ab3d9cfc1e03bce"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-corner-timescales-v1-specification.json",
+    "sha256": "30edfb5930f1b6a2978a687842994812fff3527dd0c649477642baaf94546256"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-corner-v1-cpu/result.json",
+    "sha256": "f6c15b2d881d508bd4735300a3d53627249326f0ccc7d9e8d43ff7cbce52bfff"
+  },
+  "reused_independent_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "completed_slice": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "physical": {
+    "label": "near-exhausted-1e-12",
+    "minimum_specific_TKE": 6.563393910385833e-29,
+    "energy_residual_J": 0.012465122736416284,
+    "recovery_bound_J": 590.6078877160489,
+    "PE_gain_minus_actual_flux_work_J": -0.038101124805094186,
+    "PE_gain_minus_independently_reconstructed_flux_work_J": -0.03810112480509417,
+    "KE_loss_minus_physical_shear_and_BE_heat_J": -0.05056624754151047,
+    "physical_shear_J": 0.050566247541510456,
+    "BE_heat_J": 6.3792302465007095e-18,
+    "TKE_heat_J": 0.024394527120394836,
+    "relative_W_bank_equation_error": 1.9499631800029431e-16,
+    "maximum_native_tracer_equation_residual": 1.3704315460216776e-16,
+    "conservative_transport_error_J": -2.5243699410546286e-18,
+    "advection_increment": 0.0,
+    "roots": [
+      {
+        "column": [
+          0,
+          0
+        ],
+        "factor": 0.2148845237726513,
+        "factor_irrelevant": false,
+        "independently_rooted_factor": 0.2148845237730029,
+        "relative_root_error": 1.6362631692834894e-12,
+        "active_interface": 2,
+        "next_interface_gap_normalized": 0.1108803108653582,
+        "active_constraint_logfactor_derivative": 1.0000000000000637,
+        "funded": false
+      },
+      {
+        "column": [
+          0,
+          1
+        ],
+        "factor": 0.2148845237726513,
+        "factor_irrelevant": false,
+        "independently_rooted_factor": 0.2148845237730029,
+        "relative_root_error": 1.6362631692834894e-12,
+        "active_interface": 2,
+        "next_interface_gap_normalized": 0.1108803108653582,
+        "active_constraint_logfactor_derivative": 1.0000000000000637,
+        "funded": false
+      },
+      {
+        "column": [
+          1,
+          0
+        ],
+        "factor": 0.1764353711589768,
+        "factor_irrelevant": false,
+        "independently_rooted_factor": 0.1764353711591958,
+        "relative_root_error": 1.2411994838025896e-12,
+        "active_interface": 2,
+        "next_interface_gap_normalized": 0.09945705530052149,
+        "active_constraint_logfactor_derivative": 1.0,
+        "funded": false
+      },
+      {
+        "column": [
+          1,
+          1
+        ],
+        "factor": 0.1764353711589768,
+        "factor_irrelevant": false,
+        "independently_rooted_factor": 0.1764353711591958,
+        "relative_root_error": 1.2411994838025896e-12,
+        "active_interface": 2,
+        "next_interface_gap_normalized": 0.09945705530052149,
+        "active_constraint_logfactor_derivative": 1.0,
+        "funded": false
+      }
+    ],
+    "initial_TKE_energy_J": 0.098304,
+    "recovery_bound_to_initial_TKE_ratio": 6007.97411820525
+  },
+  "exact_zero_endpoint_reused": {
+    "physical_endpoint_verified": true,
+    "original_feature_NaNs": 4,
+    "cause": "Four0/0kappaH-to-nominal ratios in the reporting projection; all native fields and physical energy/bank equations pass.",
+    "reconstructed_irrelevant_factors": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "original_failed_report_preserved": true
+  },
+  "model_steps": 0,
+  "AD_calls": 0,
+  "original_projection_failure_preserved": true,
+  "decision": "The missing1e-12 ordinary corner passes the same independent native/root/bank/energy bounds. The weighted absolute energy recovery bound exceeds this tiny initial bank, so relative PE accuracy at that amplitude is unresolved. Positivity and the finite-bank equation pass; no derivative at exhaustion or global/default adoption is established."
+}

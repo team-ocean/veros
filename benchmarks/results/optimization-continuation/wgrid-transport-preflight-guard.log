@@ -1,0 +1,16 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_transport_preflight.py", line 56, in <module>
+    tendency = -vs.maskW[2:-2,2:-2]*(divergence+vertical[2:-2,2:-2]/nominal[2:-2,2:-2])
+               ^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/numpy/ufuncs.py", line 233, in negative
+    return lax.neg(*promote_args('negative', x))
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: neg does not accept dtype bool. Accepted dtypes are subtypes of integer, complexfloating, floating.
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.

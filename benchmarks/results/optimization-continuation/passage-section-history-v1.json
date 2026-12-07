@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_section_history_v1.py\", line 123, in main\n    result = analyze(json.loads(spec_path.read_text()))\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_section_history_v1.py\", line 113, in analyze\n    assert force_hashes[0] == force_hashes[1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "model_calls": 0,
+  "ad_calls": 0,
+  "gpu_calls": 0,
+  "seconds": 0.9586997489998339,
+  "specification_sha256": "68c53b715cfdd125fff5bc15c284d1da4178f3f2c019a29c8672251b8d1aae1c",
+  "producer_sha256": "2b95794c6481350077ffbd030e1a6537728dc17ba07290a812a6c3a794d5a35f"
+}

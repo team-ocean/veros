@@ -1,0 +1,54 @@
+{
+  "created_utc": "2026-10-27T08:42:33.111257+00:00",
+  "hypothesis": "The annual finite-scale discrepancy may reflect a short locally linear radius or nearby branch changes rather than an incorrect infinitesimal Jacobian. The last two saved raw remainders decrease sharply, while the large-scale remainders plateau. Check all columns independently and retain the original failed admission.",
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "verification": {
+    "path": "benchmarks/results/optimization-continuation/noisy-annual-preflight-verification.json",
+    "sha256": "853841a9b9ac70231d2d67b354cb0ff0f954da4634e2fc12ebb797a89c6486af"
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/noisy_annual_scale_probe.py",
+    "sha256": "a92e979dd0f6658d445f2243d072cf7d1bd5ad5345b53150bd8baa006a23b534"
+  },
+  "prior_standard_deviations": [
+    0.3,
+    0.3,
+    0.35
+  ],
+  "truth": [
+    0.15,
+    0.275,
+    0.4
+  ],
+  "FD_scales": [
+    3e-05,
+    1e-05,
+    3e-06,
+    1e-06
+  ],
+  "criteria": {
+    "group_rtol": 0.002,
+    "group_atol": 1e-08,
+    "all_12_groups_each_3_columns": "Two adjacent matches plus a resolved first-order Taylor remainder order >= 1.7, or both remainders below 1e-10.",
+    "prior_linear_error_RMS_noise_units": 0.25,
+    "source_and_prepared_ordinary_response_replay": "bitwise",
+    "priors_errors_physics_changed": false
+  },
+  "order": "Evaluate all six unchanged prior-axis amplitudes before finer derivative scales. These finite changes remain at 0.30/0.30/0.35, irrespective of derivative results.",
+  "budget": {
+    "maximum_forward_calls": 32,
+    "new_adjoint_calls": 0,
+    "new_tangent_calls": 0,
+    "timeout_seconds": 480,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 10000,
+    "prior_annual_forward_pair_seconds": 10,
+    "reuse": "Verified saved prepared state, complete tangent columns and annual VJP; no new spinup or AD compilation."
+  },
+  "stopping_rule": "Stop at any failed source/native/replay/derivative or resource gate. No fitting during this probe. Keep the original failed experiment and every new finite-scale outcome. Infinitesimal agreement cannot certify prior-scale Gaussian predictions."
+}

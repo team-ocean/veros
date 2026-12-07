@@ -1,0 +1,8 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+{'status': 'passed', 'config': {'setup': 'adjusted_basin', 'physics': 'fixed', 'mode': 'study', 'steps': None, 'spinup_steps': 0, 'neutral_policy': 'nonstable', 'device': 'cpu'}, 'probe_source_snapshot': '/home/dion/codes/veros/benchmarks/results/optimization-m2/operator-profile/public-product-profile-probe.py', 'probe_source_sha256': 'a6aa7d989a710a17fe791c6b70aec9cc16692c9ad9aff8286654e94f203ef6a0', 'seconds': 26.82170780100023, 'saved_input_equality': True, 'root_snapshot': {'path': 'benchmarks/results/optimization-m2/native-tests/root-cache/root-0-0.npz', 'sha256': '20d7209de423666aa52a92cc26de7c52b262def6d35541e1667e0e9d3b262f9c'}, 'state_dimension': 9408, 'full_state_residual': 9.106949135778697e-13, 'compile_seconds': 1.227779842000018, 'status_code': 0, 'product_max_error': 2.1038726316646716e-14, 'product_relative_error': 4.765635965378645e-15, 'per_step_product_seconds': 12.572046696999678, 'compiled_product_seconds': 1.3427423809989705, 'repeated_products': 1000, 'speedup': 9.362962601691589, 'finite_difference_contraction': 90.9724586077983, 'compiled_contraction': 90.97245860687974, 'finite_difference_agreement': True}

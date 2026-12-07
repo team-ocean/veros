@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_finite_refinement_saved_v1.py",
+    "sha256": "acc07f034201f1c5f43d46729012d922111703167685d89a16236f6d3ee3a779"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-refinement-v1-cpu/result.json",
+    "sha256": "7229dc08e7002e33ad06ce293d75802e6b0dad0e4fba231faed81a8063cf39c9"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-refinement-v1-guard.json",
+    "sha256": "dbe9e80ce10c48b5acc111ad18ae80f84f9d94c466c5c0589a9c0ab9a12e24ec"
+  },
+  "coarse_trial_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-shear-saved-v1.json",
+    "sha256": "38b90991220e7ef17aea66c8ef576ab1392c560a34fd85fc6d9fdf579087b30d"
+  },
+  "question": "Does the originally declared+0.005trial have the missing numerical refinement evidence without relabeling the failed+0.01or joint trial?",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "1536newnative physical/initial-control/source/transport/PE/bank audits plus256already verified coarse pairs. Same10%prediction/1%numerical-effect and original1%bank/order0.8gates at all three resolutions; larger-radius prediction failure copied explicitly.",
+  "stop_rule": "Preserve original larger and joint failures. Admit only the existing smaller point if its own numerical and physical checks pass. This supports no continuous interval, new radius, optimizer fit or global physical adoption."
+}

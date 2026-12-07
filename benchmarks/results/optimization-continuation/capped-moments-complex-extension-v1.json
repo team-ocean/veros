@@ -1,0 +1,49 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_v1.py",
+    "sha256": "d333d6b9ed7bae533f448ddb5d909b2c66e2050e7ef2fe9c0136272268a51454"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_cs_v1.py",
+    "sha256": "1aadad92f71c41d6da75a6ec50a78620dc84c78bed4fe965f0984f0773525c3f"
+  },
+  "changes": [
+    {
+      "original": "transport=data['up'].copy()",
+      "variant": "transport=data['up'].astype(np.result_type(data['up'],k)).copy()"
+    },
+    {
+      "original": "np.any(e<0)",
+      "variant": "np.any(e.real<0)"
+    },
+    {
+      "original": "root=np.sqrt(e);length=np.maximum(s['mxl_min'],np.minimum(np.sqrt(2*e/mid),limits));viscosity=np.minimum(s['kappaM_max'],s['c_k']*length*root);damping=s['c_eps']*root/length",
+      "variant": "root=np.sqrt(e);free_length=np.sqrt(2*e/mid);length=np.where(free_length.real<limits,free_length,limits);length=np.where(length.real>s['mxl_min'],length,s['mxl_min']);raw=s['c_k']*length*root;viscosity=np.where(raw.real<s['kappaM_max'],raw,s['kappaM_max']);damping=s['c_eps']*root/length"
+    },
+    {
+      "original": "damping=np.maximum(damping,gamma)",
+      "variant": "damping=np.where(damping.real>gamma.real,damping,gamma)"
+    },
+    {
+      "original": "initial=np.r_[data['energy'].ravel(),np.zeros(3*count)]",
+      "variant": "dtype=np.result_type(transport,mid);initial=np.r_[data['energy'].ravel().astype(dtype),np.zeros(3*count,dtype=dtype)]"
+    },
+    {
+      "original": "cap=(free>limits);actual=np.maximum(s['mxl_min'],np.minimum(free,limits));rate_bound=np.max(actual/limits)",
+      "variant": "cap=(free.real>limits);actual=np.maximum(s['mxl_min'],np.minimum(free.real,limits));rate_bound=np.max(actual/limits)"
+    },
+    {
+      "original": "float(path.min())",
+      "variant": "float(path.real.min())"
+    },
+    {
+      "original": "float(np.max(free/limits))",
+      "variant": "float(np.max(free.real/limits))"
+    },
+    {
+      "original": "free[0]<s['mxl_min']",
+      "variant": "free[0].real<s['mxl_min']"
+    }
+  ],
+  "scope": "Complex-step continuation keeps primal branch masks on real fields and preserves imaginary transport/moment perturbations. At real inputs it is the same physical capped moment calculation. A native/ADimplementation is not claimed."
+}

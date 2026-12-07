@@ -1,0 +1,24 @@
+[{"step": 1200, "policy": "default", "mean": -0.00010198918058214452, "deficit_ratio": 72.10082727156188, "clipping_joules": 1.298058173638106e+17}, {"step": 1200, "policy": "positive_diffusion", "mean": -0.00011901543863314472, "deficit_ratio": 84.37442474308605, "clipping_joules": 1.5116656192058678e+17}, {"step": 2400, "policy": "default", "mean": -0.00017703322516073904, "deficit_ratio": 56.20224782704439, "clipping_joules": 2.26217482144656e+17}, {"step": 2400, "policy": "positive_diffusion", "mean": -0.00020492832431122084, "deficit_ratio": 64.88494564061304, "clipping_joules": 2.6122928646652502e+17}, {"step": 3600, "policy": "default", "mean": -0.00025422200335716255, "deficit_ratio": 120.75851458515473, "clipping_joules": 3.2173548146622906e+17}, {"step": 3600, "policy": "positive_diffusion", "mean": -0.00029026358330572975, "deficit_ratio": 139.57965356433684, "clipping_joules": 3.669354377175239e+17}]
+	Command being timed: "env/veros-verification/bin/python benchmarks/results/optimization-continuation/tke_admissibility_reconstruction.py"
+	User time (seconds): 0.20
+	System time (seconds): 0.06
+	Percent of CPU this job got: 74%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 40932
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 8535
+	Voluntary context switches: 759
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 414904
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

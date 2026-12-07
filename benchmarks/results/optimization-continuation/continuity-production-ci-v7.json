@@ -1,0 +1,185 @@
+{
+  "status": "all16exact_head_checks_succeeded",
+  "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+  "raw": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-ci-checks-v7.json",
+    "sha256": "d573675e8937da1ea222ff1331e78dfd8f2974207d5cbf6e136f18c2c9bb6265"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v6.json",
+    "sha256": "9cb0cb44a4cdc4214a35f10d94202cdc661ae79aa124cfc11fe8b2b78627fabc"
+  },
+  "recorded_utc": "2026-11-16T15:51:43.933416+00:00",
+  "successful_checks": 16,
+  "checks": [
+    {
+      "completed_at": "2026-11-16T07:31:37Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415761/job/133154696397",
+      "id": 133154696397,
+      "name": "pre-commit",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:34:28Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415798/job/133154695906",
+      "id": 133154695906,
+      "name": "Run tests (ubuntu-24.04, 3.14, numpy)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:35:05Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415809/job/133154695809",
+      "id": 133154695809,
+      "name": "Test pip install (ubuntu-latest, 3.10, true)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:36:43Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415798/job/133154695574",
+      "id": 133154695574,
+      "name": "Run tests (ubuntu-24.04, 3.10, numpy)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:33:42Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415809/job/133154695512",
+      "id": 133154695512,
+      "name": "Test pip install (ubuntu-latest, 3.10, false)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T09:49:23Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415798/job/133154695448",
+      "id": 133154695448,
+      "name": "Run tests (ubuntu-24.04, 3.14, jax)",
+      "started_at": "2026-11-16T07:31:02Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:34:25Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415809/job/133154695403",
+      "id": 133154695403,
+      "name": "Test pip install (ubuntu-latest, 3.14, false)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T09:31:43Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415798/job/133154695377",
+      "id": 133154695377,
+      "name": "Run tests (ubuntu-24.04, 3.10, jax)",
+      "started_at": "2026-11-16T07:31:02Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:32:45Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415809/job/133154695337",
+      "id": 133154695337,
+      "name": "Test pip install (windows-latest, 3.10, false)",
+      "started_at": "2026-11-16T07:31:02Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:36:58Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415794/job/133154695291",
+      "id": 133154695291,
+      "name": "Test conda env (windows-latest)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:31:54Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415809/job/133154695288",
+      "id": 133154695288,
+      "name": "Test pip install (macos-latest, 3.10, false)",
+      "started_at": "2026-11-16T07:31:02Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:33:51Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415794/job/133154695282",
+      "id": 133154695282,
+      "name": "Test conda env (ubuntu-latest)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:31:27Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415809/job/133154695271",
+      "id": 133154695271,
+      "name": "Test pip install (macos-latest, 3.14, false)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:31:52Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415791/job/133154695226",
+      "id": 133154695226,
+      "name": "Build documentation",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:32:18Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415809/job/133154694996",
+      "id": 133154694996,
+      "name": "Test pip install (windows-latest, 3.14, false)",
+      "started_at": "2026-11-16T07:31:01Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-16T07:36:34Z",
+      "conclusion": "success",
+      "head_sha": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+      "html_url": "https://github.com/team-ocean/veros/actions/runs/43824415794/job/133154694943",
+      "id": 133154694943,
+      "name": "Test conda env (macos-latest)",
+      "started_at": "2026-11-16T07:31:02Z",
+      "status": "completed"
+    }
+  ],
+  "PR": {
+    "url": "https://github.com/team-ocean/veros/pull/887",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "base": "55bced6b453d27fc5400399a99450fa0fa1a0075"
+  },
+  "scope": "Terminal CI acceptance of the focused numerical continuity contribution. No merge or scientific physical-adoption claim."
+}

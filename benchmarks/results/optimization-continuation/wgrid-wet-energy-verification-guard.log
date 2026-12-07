@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_wet_energy_verification.py", line 46, in <module>
+    code = pytest.main(["-x", "-q", *report["nodes"], "--tb=short"], plugins=[Progress()])
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 201, in main
+    return _main(args=args, plugins=plugins, prog="pytest.main()")
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 223, in _main
+    config = _prepareconfig(new_args, plugins, prog=prog)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 409, in _prepareconfig
+    pluginmanager.register(plugin)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 571, in register
+    plugin_name = super().register(plugin, name)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 168, in register
+    self._verify_hook(hook, hookimpl)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 343, in _verify_hook
+    raise PluginValidationError(
+    ...<5 lines>...
+    )
+pluggy._manager.PluginValidationError: Plugin '125661026213504' for hook 'pytest_runtest_logreport'
+hookimpl definition: pytest_runtest_logreport(result)
+Argument(s) {'result'} are declared in the hookimpl but can not be found in the hookspec

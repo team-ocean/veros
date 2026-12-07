@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_concurrent_saved_v1.py",
+    "sha256": "2eb8316d4543e4f946503d3214740231b8a735d5aa03394039f1008afffcfca4"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-v1-cpu/result.json",
+    "sha256": "b897d804298b12c2eef864cb877c9100a657d3c5dfce2ceda4fac592aa2030e5"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-v1-guard.json",
+    "sha256": "5e6935515b775346a9f7fc9312dcddf75d2d37bd5cb512ba3dbb3d13a7d0ff3c"
+  },
+  "question": "Independently reconstruct simultaneous physical/background work, native shear/transport moments and complete energy for all four cases.",
+  "criteria": "Unchanged frozen parent physical root,500eps bank/energy,464.8836089478129JPE, dense native equations, inventory and reservoir-sign criteria. Maximal factor spacing48bisections plus500eps.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on any provenance, native equation, work split, bank, PE, heat or source mismatch. Retain failure and version any repair."
+}

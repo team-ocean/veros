@@ -1,0 +1,106 @@
+{
+  "status": "verified_daily_layer_replay",
+  "new_ocean_steps": 100,
+  "new_ocean_products": 0,
+  "paths": {
+    "base": {
+      "day": 20,
+      "exact_replay_days": [
+        10,
+        20
+      ],
+      "controls": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_local_budget_residual_k": 6.276039800703903e-16,
+      "array": {
+        "path": "published-inverse-layer-budget-v1/base.npz",
+        "sha256": "6c7e3ed3697ba59883c02f3d466858553934fa253634ebac9b4c626bd5973ffc"
+      }
+    },
+    "-1e-05": {
+      "day": 20,
+      "exact_replay_days": [
+        10,
+        20
+      ],
+      "controls": [
+        -1.8257418583505536e-06,
+        -3.6514837167011073e-06,
+        -5.477225575051661e-06,
+        -7.3029674334022146e-06
+      ],
+      "max_local_budget_residual_k": 6.230503309459512e-16,
+      "array": {
+        "path": "published-inverse-layer-budget-v1/-1e-05.npz",
+        "sha256": "c4cf6face791ff875c2a987498f2a8013045058474798c004217d149ec95eba2"
+      }
+    },
+    "1e-05": {
+      "day": 20,
+      "exact_replay_days": [
+        10,
+        20
+      ],
+      "controls": [
+        1.8257418583505536e-06,
+        3.6514837167011073e-06,
+        5.477225575051661e-06,
+        7.3029674334022146e-06
+      ],
+      "max_local_budget_residual_k": 6.226657779878977e-16,
+      "array": {
+        "path": "published-inverse-layer-budget-v1/1e-05.npz",
+        "sha256": "298e9de7ac3b34c05402b3a809e626ec80c157b170cd9d040fbc5a59607b24e9"
+      }
+    },
+    "-3e-06": {
+      "day": 20,
+      "exact_replay_days": [
+        10,
+        20
+      ],
+      "controls": [
+        -5.47722557505166e-07,
+        -1.095445115010332e-06,
+        -1.6431676725154984e-06,
+        -2.190890230020664e-06
+      ],
+      "max_local_budget_residual_k": 6.535231882563719e-16,
+      "array": {
+        "path": "published-inverse-layer-budget-v1/-3e-06.npz",
+        "sha256": "5839c9b48af792205ce2bf7aa174037bbd76ef69e795fd9cca129127139ab2a1"
+      }
+    },
+    "3e-06": {
+      "day": 20,
+      "exact_replay_days": [
+        10,
+        20
+      ],
+      "controls": [
+        5.47722557505166e-07,
+        1.095445115010332e-06,
+        1.6431676725154984e-06,
+        2.190890230020664e-06
+      ],
+      "max_local_budget_residual_k": 6.165722229653503e-16,
+      "array": {
+        "path": "published-inverse-layer-budget-v1/3e-06.npz",
+        "sha256": "29e7b285f0732622cf3ef3a363fd011230639b72474ffa3d186b4e8b5655b079"
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "platform": "cuda"
+  },
+  "seconds": 125.08075801800442,
+  "specification_sha256": "31b3da6039aa9ed4d8739dbf96cbeb35efbfd1d40284feaac11d82281b3dac42",
+  "producer_sha256": "cfee4881b07d5849c91077cbe5fbc159d728a751219620648a234a00ee4547a1"
+}

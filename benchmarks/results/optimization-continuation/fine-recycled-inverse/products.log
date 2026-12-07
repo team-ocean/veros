@@ -1,0 +1,28 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_recycled_inverse.py", line 50, in capture
+    raise RuntimeError('Captured fine engine')
+RuntimeError: Captured fine engine
+{'label': 'random', 'info': 0, 'original_residual': 1.1516623653624356e-07, 'operator_calls': 292, 'recycled_vectors': 6, 'seconds': 45.630833535999955}
+{'label': 'indexed_sine', 'info': 0, 'original_residual': 8.151367164711934e-07, 'operator_calls': 235, 'recycled_vectors': 11, 'seconds': 15.034260166999957}
+{'label': 'independent_random', 'info': 0, 'original_residual': 9.531589238550432e-08, 'operator_calls': 286, 'recycled_vectors': 17, 'seconds': 18.20359047400052}

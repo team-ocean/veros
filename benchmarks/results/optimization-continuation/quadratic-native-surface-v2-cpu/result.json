@@ -1,0 +1,68 @@
+{
+  "status": "failed",
+  "stage": "independent-signed-heat-0.0001",
+  "checks": [
+    {
+      "name": "accepted nonlinear zero-forcing primal",
+      "passed": true
+    },
+    {
+      "name": "unchanged nonlinear native settings",
+      "passed": true
+    },
+    {
+      "name": "only prescribed heat-forcing array changes in complete176fieldinput",
+      "passed": true
+    },
+    {
+      "name": "saved positive native source/forcing/settings compatibility",
+      "passed": true
+    },
+    {
+      "name": "saved positive native input exact176fieldmatch",
+      "passed": true
+    },
+    {
+      "name": "all original independent signed-boundary nonlinear physical gates",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "operator_evaluations": 0,
+  "reference_RK45_integrations": 1,
+  "component_kernel_evaluations": 2,
+  "reused_native_intervals": 1,
+  "AD_calls": 0,
+  "snapshot_bytes": 72459,
+  "timing": {
+    "snapshot_seconds": 0.011095260008005425
+  },
+  "cases": [
+    {
+      "heat_forcing_K_m_s": 0.0001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v1-cpu/case-0-report.json",
+        "sha256": "95204dd14644c2da498470fe2f07fd897a40b40c8340430a86504fdf292ddc7d"
+      },
+      "reused_native": true,
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v2-cpu/case-0-audit/result.json",
+        "sha256": "687390815cf9feb23a75a9743c55f6288907978d80689d801e3953c819078c84"
+      },
+      "audit_specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v2-cpu/case-0-audit-specification.json",
+        "sha256": "6ab5b0b70da76b4d07c0778bee41f37f1bca1e377b0b772ec7099c8191157a27"
+      }
+    }
+  ],
+  "seconds": 4.983631367009366,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_surface_v2.py\", line 39, in <module>\n    for name,value in result.items():values[label+'_'+name]=np.asarray(value)\n                      ^^^^^^^^^^^^\nAttributeError: 'KernelOutput' object has no attribute 'items'\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_surface_v2.py",
+    "sha256": "c51c602816e85d95f114e93e66dc318394889456ff168fc6ac6b600139f3e506"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v2-specification.json",
+    "sha256": "90783620258ccf41885e2cb170fd0cb19f038b3d3e894ebb848bb08c2a3b4ccd"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "status": "prepared_not_run",
+  "question": "Do native JAX JVP and VJP through the coupled-rate implicit root match ordinary finite changes on the verified unsheared stable tile?",
+  "hypothesis": "The locally nonsingular coupled root and its custom implicit tangent solve produce correct first derivatives for initial energy and stratification controls.",
+  "competing_explanation": "Native tracing, JVP/VJP, root solve, primal replay, physical endpoint or finite-difference checks fail; preserve the first failure and investigate rather than adopt.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_derivatives_v3.py",
+    "sha256": "00a820c50af3c8b23e630b9030d9d347e7a5fc6b55d2f29967e9b58edc9fcab6"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_derivatives_v3_guard.py",
+    "sha256": "448b52bff85fb674c956abe95e5ba94624fd3dd450d8d857d0cd9ad6a9647f4b"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-saved-v1.json",
+    "sha256": "9883f9f9ea01787989d539153491ae3845e95cfc14a2db499e7af633d03b092a"
+  },
+  "recorded_settings": [
+    "rho_0",
+    "grav",
+    "dt_mom",
+    "dt_tracer",
+    "eq_of_state_type",
+    "enable_partial_cells",
+    "enable_tke",
+    "enable_conserve_energy",
+    "c_eps",
+    "kappaH_min",
+    "enable_kappaH_profile",
+    "enable_Prandtl_tke",
+    "Prandtl_tke0"
+  ],
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 2500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4000,
+    "CPU_cores": 4,
+    "maximum_native_evaluations": 12,
+    "maximum_AD_calls": 3,
+    "maximum_column_TS_solve_pairs": 12288,
+    "maximum_saved_bytes": 536870912
+  },
+  "method": "Original verified unsheared 2\u00d72\u00d74 linear-EOS tile; two log controls scale initial positive TKE and temperature stratification. One baseline, two JVPs, one complete VJP, and eight ordinary \u00b11e-3/\u00b13e-4 endpoints. The 1024 column-pair allowance per evaluation is a conservative static bound, not a measured solver counter.",
+  "criterion": "All original 98 initial and baseline endpoint fields replay bitwise against the verified native coupled primal. JVP primals use rtol1e-10/atol1e-9, complete transpose rtol1e-5/atol1e-9, and four physically scaled feature groups at both original finite scales require error <=1e-8+0.002 times group tangent norm. Every physical endpoint must have finite features, nonnegative banks and strictly interior factors.",
+  "scope": "This tests only local unsheared stable linear-EOS native products. No active-boundary, exact-zero, shear, transport, nonlinear EOS, full temporal convergence, global uniqueness or production adoption claim.",
+  "stopping": "Stop and preserve first tracing, primal, product, physical, finite-difference or resource failure. Independent saved reconstruction is required before further candidate stages.",
+  "primal_primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-specification.json",
+    "sha256": "75267e474cca7786567c68b11620e467c2258a288203f2732f480dbdef6ec776"
+  },
+  "prior_attempt": {
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v2-specification.json",
+      "sha256": "e58618e924c7f1c411d6b729b460c09a935932a617f07f532b06ac775f8bf850"
+    },
+    "result": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v2-cpu/result.json",
+      "sha256": "774ce0425c028ed6222b0759e42be6acb0bd66f551a7b050ab04e0fd5aa097c6"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v2-cpu-guard.json",
+      "sha256": "1a18a968acebd93c407bad5ce2c501bbd4b65e6aab3c1f2cc2e7f01988bc7d35"
+    }
+  },
+  "revision": "V2 reached JVP-0 but jacfwd batched the native tdma primitive, which has no batching rule. V3 constructs the same linear Jacobian by sequential lax.map over basis vectors; primal algorithm, criteria and scientific scope are unchanged. The baseline replay checks exact native primal identity."
+}

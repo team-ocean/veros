@@ -1,0 +1,17 @@
+[1796460016.856746] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856771] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856776] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856780] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856783] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856787] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856790] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856793] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856796] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1796460016.856800] [Ahab:17   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)

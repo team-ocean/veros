@@ -1,0 +1,52 @@
+{
+  "status": "verified_continuous_bounded_recipient_kink",
+  "branches": {
+    "positive": {
+      "tke_j_per_kg": 6.684482578951497e-12,
+      "native_focal_rate_product": -0.0005555554362978276,
+      "conservation_defect": 1.3958662748336792e-05,
+      "max_product_error": 3.6422416731934915e-20
+    },
+    "zero": {
+      "tke_j_per_kg": 0.0,
+      "native_focal_rate_product": 0.0,
+      "conservation_defect": 0.0,
+      "max_product_error": 0.0
+    },
+    "negative": {
+      "tke_j_per_kg": -6.684482578951497e-12,
+      "native_focal_rate_product": 0.0,
+      "conservation_defect": 0.0,
+      "max_product_error": 0.0
+    }
+  },
+  "independent_left_focal": -0.0,
+  "independent_right_focal": -0.0005555555555555556,
+  "samples": [
+    {
+      "offset": 1e-09,
+      "native_left_focal": 0.0,
+      "native_right_focal": -0.0005555466352065377
+    },
+    {
+      "offset": 1e-10,
+      "native_left_focal": 0.0,
+      "native_right_focal": -0.0005555546635077833
+    },
+    {
+      "offset": 1e-11,
+      "native_left_focal": 0.0,
+      "native_right_focal": -0.0005555554663506496
+    }
+  ],
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "isolated_jvp_calls": 3,
+  "sources": {
+    "published-inverse-allocation-zero-v1-specification.json": "6bb2d3d8dc4dbb2c4f90f2cc2bb11190126466583156c17cb68345bcad5155f8",
+    "published-inverse-bounded-allocation-v1-decision.json": "0cd3ef83aa1353c68a7f7274314439fcda18672639211ccccad5bc9823d09777",
+    "published-inverse-bounded-allocation-v1/result.json": "405499496c591e8f9abb4578aaa4d040853ffbcaece6cfcc9efab3516d9e8347",
+    "published-inverse-bounded-allocation-v1-guard.json": "d0c5bf12ef3e09f4dc98f5d99f77c14b05ded5a4276650b87f04698a864f62e1"
+  },
+  "verifier_sha256": "b0fda44390f64e09df6879342ecffd30e739713827d067b25b0b98ed9986e915"
+}

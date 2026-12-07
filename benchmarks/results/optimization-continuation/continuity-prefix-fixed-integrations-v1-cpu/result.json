@@ -1,0 +1,111 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "label": "pyom-numpy",
+      "backend": "numpy",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "numpy",
+        "test/pyom_consistency/momentum_test.py",
+        "--pyom2-lib",
+        "/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/pyom-numpy.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/pyom-numpy.log",
+        "sha256": "87c85d1b38e64f69f1092bff819054e2729e94939978c0afcd5c1fa5fa6e9a41"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/pyom-numpy.xml",
+        "sha256": "ba97d726338f2c5d2d71b5575f62fc4dc7cdbe7f65ae3e4252b6b3af42bb02df"
+      }
+    },
+    {
+      "label": "pyom-jax",
+      "backend": "jax",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "jax",
+        "test/pyom_consistency/momentum_test.py",
+        "--pyom2-lib",
+        "/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/pyom-jax.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/pyom-jax.log",
+        "sha256": "5df27c8a33f7d3329afec62c6e5b39bd8b566230e4903b297f3f28d410e5ee45"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/pyom-jax.xml",
+        "sha256": "3603d3d1b99050b28173e33cefa7e436dcee889c1c5378d7c1e20013753ad220"
+      }
+    },
+    {
+      "label": "disk-checkpoint",
+      "backend": "jax",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "jax",
+        "test/bathymetry_test.py::test_checkpointed_depth_control_gradient[disk]",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/disk-checkpoint.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/disk-checkpoint.log",
+        "sha256": "e404f2b12b71839524564b98a8fbd60db29cc0555701a01ae89a3a26eb8c4907"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-cpu/disk-checkpoint.xml",
+        "sha256": "17810864d56ac9e5c439570992c5384df0daccb7a9e89fd0b5cab26d57a1a40b"
+      }
+    }
+  ],
+  "model_call_count_instrumented": false,
+  "seconds": 79.13271068400354,
+  "isolated_checkpoint_and_pyom_regressions_verified": true,
+  "scope": "Changed continuity ordering checked against native PyOM momentum on NumPy and current JAX, plus a disk-checkpoint depth gradient in a separate fresh process. Original tests unchanged. Model-step counts not instrumented. No old-runtime PyOM, full-suite or remote CI claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_prefix_fixed_integrations_v1.py",
+    "sha256": "aa0bb52bf903454ba5d59fae6977cf08bbb92862599339343e848536fdc12ce1"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-prefix-fixed-integrations-v1-specification.json",
+    "sha256": "998df0f58ff30837db377c8f800b018ad54a449987dcb9979700b4e75fb16b84"
+  }
+}

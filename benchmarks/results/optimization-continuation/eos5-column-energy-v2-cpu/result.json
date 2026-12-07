@@ -1,0 +1,89 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "accepted global floor ownership",
+      "passed": true
+    },
+    {
+      "name": "exact archived48termEOS5",
+      "passed": true
+    },
+    {
+      "name": "actual14wetlevelEOS5column,unclippedthermodynamics and exact unequal clocks",
+      "passed": true
+    },
+    {
+      "name": "original isolated column inventory",
+      "passed": true
+    },
+    {
+      "name": "original isolated column inventory",
+      "passed": true
+    },
+    {
+      "name": "original native-equation column endpoint comparison",
+      "passed": true
+    },
+    {
+      "name": "independent finite-energy oracle resolves original.01Jpoint budget",
+      "passed": true
+    },
+    {
+      "name": "independent pressure integral versus high-precision analytic enthalpy",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "numpy_column_solves": 2,
+  "high_precision_column_solves": 2,
+  "pressure_integrals": 56,
+  "seconds": 2.997394270001678,
+  "eos5_column_finite_energy_errors_resolved": true,
+  "reference_finite_enthalpy_change_J": 28651095310630.883,
+  "fixed_float_endpoint_reference_J": 28651095299180.645,
+  "ordinary_analytic_enthalpy_change_J": 28651078432335.234,
+  "ordinary_enthalpy_arithmetic_error_J": -16866845.41068338,
+  "float_column_endpoint_energy_error_J": -11450.238345153171,
+  "centered_derivative_enthalpy_error_J": -6242.259636732273,
+  "reference_pressure_vs_analytic_error_J": -1.2522711998216342e-58,
+  "reference_precision_difference_J": 3.029679144331732e-31,
+  "original_PE_recovery_bound_J": 464.8836089478129,
+  "ordinary_enthalpy_arithmetic_passed": false,
+  "float_column_endpoint_energy_passed": false,
+  "centered_conversion_passed": false,
+  "column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-energy-v2-cpu/column-demand.npz",
+    "sha256": "9369407d0046458f255630a24b284bb7db9d194e964773ad88687644803cbfd5"
+  },
+  "source_column": {
+    "interior_index": [
+      24,
+      19
+    ],
+    "native_index": [
+      26,
+      21
+    ],
+    "longitude": 98.0,
+    "latitude": -2.0,
+    "kbot": 2,
+    "selected_negative_deficit_J": 860809190941068.9,
+    "profiles": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-v1-cpu/selected-column.npz",
+      "sha256": "dc002f53d5b50e8f1555e6eaffddf053e0583729cf346bd79af58c469de8902f"
+    },
+    "selection": "Maximum column-integrated endpoint deficit restricted to incoming stable/nonpositiveTKE cells;no repair or positive-part initial condition."
+  },
+  "scope": "Isolated actual-profile closed-surface CrankNicolsonfloor-mixing demand probe,not a physical funded rollout. Actual14wetlevels,EOS5,86400stracerclock;1800smomentumclock declared but no momentum/source/energy update. Identical frozen float64EOScoefficients;80digit rationaldensity pressureintegral independentlychecks analyticenthalpy and exactCN. Empty/negative physical reservoirs are not advanced or clipped. Original464.8836Jrecovery and.01Joraclecriteria retained. Scientific misses remainmisses despite verified error attribution.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_energy_v2.py",
+    "sha256": "b1f72b5a95da04def6aa66d1625919d18a7f51d8ff060c887865eb050ccdaa58"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-energy-v2-specification.json",
+    "sha256": "cd48bb652db4746655aae8adb04aef6c114b41323a9a814bcbf064e64bde982d"
+  }
+}

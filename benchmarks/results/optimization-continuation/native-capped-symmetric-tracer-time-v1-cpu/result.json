@@ -1,0 +1,145 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "frozen tracer model predicts existing stratification discrepancy",
+      "passed": true
+    },
+    {
+      "name": "stable frozen symmetric midpoint stratification",
+      "passed": true
+    },
+    {
+      "name": "original CN mixing PEwork identity",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map temp",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map salt",
+      "passed": true
+    },
+    {
+      "name": "stable frozen symmetric midpoint stratification",
+      "passed": true
+    },
+    {
+      "name": "original CN mixing PEwork identity",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map temp",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map salt",
+      "passed": true
+    },
+    {
+      "name": "stable frozen symmetric midpoint stratification",
+      "passed": true
+    },
+    {
+      "name": "original CN mixing PEwork identity",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map temp",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map salt",
+      "passed": true
+    },
+    {
+      "name": "stable frozen symmetric midpoint stratification",
+      "passed": true
+    },
+    {
+      "name": "original CN mixing PEwork identity",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map temp",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map salt",
+      "passed": true
+    },
+    {
+      "name": "stable frozen symmetric midpoint stratification",
+      "passed": true
+    },
+    {
+      "name": "original CN mixing PEwork identity",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map temp",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map salt",
+      "passed": true
+    },
+    {
+      "name": "stable frozen symmetric midpoint stratification",
+      "passed": true
+    },
+    {
+      "name": "original CN mixing PEwork identity",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map temp",
+      "passed": true
+    },
+    {
+      "name": "original forced inventory through symmetric tracer map salt",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "cases": [
+    {
+      "control": 1.0,
+      "frozen_coarse_work_J": 1686344568428.3186,
+      "frozen_fine_work_J": 1686344492299.3445,
+      "time_difference_J": -76128.97424936295,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-symmetric-tracer-time-v1-cpu/control-1.0.npz",
+        "sha256": "b6fd4e254afde8dc0edd9bac60b118efbede6482f4c957be5c3cfcf4d904bc0a"
+      }
+    },
+    {
+      "control": 1.001,
+      "frozen_coarse_work_J": 1686344572666.949,
+      "frozen_fine_work_J": 1686344496537.934,
+      "time_difference_J": -76129.01475572586,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-symmetric-tracer-time-v1-cpu/control-1.001.npz",
+        "sha256": "60fd715b823ce321cd3d741ea916791e9547d283887d12911e4569103d725e5e"
+      }
+    }
+  ],
+  "seconds": 0.0773875599988969,
+  "stage": "complete",
+  "symmetric_frozen_time_effect_shift_J": -0.04050636291503906,
+  "original_frozen_ordering_shift_J": 210.33180475234985,
+  "original_effect_allowance_J": 35.8576027387391,
+  "symmetric_frozen_component_screen_passed": true,
+  "scope": "Component diagnostic only: same frozen initial velocity and coarse coefficient per control, with RK2 half advection / full CN / RK2 half advection. Original initial tracers, forcing, fixed geometry and numerical allowance retained. Conservative inventory and CN PEwork checked. No evolving energy/source/root/pressure model, full coupled time gate, derivative, production fix or continuum claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_symmetric_tracer_time_v1.py",
+    "sha256": "c6125be2dcd967cbffab13a196df2d4c15b25aa6adaf68bae358ae311465db79"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-symmetric-tracer-time-v1-specification.json",
+    "sha256": "d7306ae8dded4f60bbf42c634667e62f06913a7907ba74db9144f4665a1f340c"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "first_native_turbulence_transport_direction_verified": true,
+  "two_step_mixing_tangent_accepted": false,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-turbulence-transport-v1-specification.json",
+    "sha256": "302156da7c363abd18d0063575cb0af8d0b7000ced9a8a7fd46dbb9727ceba79"
+  },
+  "directions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-turbulence-transport-v1-direction.npz",
+    "sha256": "025a0907140f4e9ac181d777c32334de01a551286555d1fa72f3d777fc7bd842"
+  },
+  "baseline_work_error_J": 0.0007924018195355199,
+  "largest_original_scale_one_sided_work_difference_J": 0.0,
+  "comparisons": {
+    "0.001": {
+      "relative_column_work_error": 1.6666679885700359e-07,
+      "affected_wet_cells": 28
+    },
+    "0.0003": {
+      "relative_column_work_error": 1.500066794448704e-08,
+      "affected_wet_cells": 28
+    }
+  },
+  "scope": "The independent first-step explicit turbulent-energy transport derivative uses the original fixed W-grid velocities and signed initial perturbations only for validation.",
+  "seconds": 0.2799885100030224,
+  "peak_memory_mib": 90.55078125
+}

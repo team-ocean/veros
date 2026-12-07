@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "changes": [
+    {
+      "path": "benchmarks/ad_demos/native_reverse_regression.py",
+      "before_sha256": "9ae4904cc53ac0109c71ee3433d3e8d89728db25ea8b6ce55d87eb1d655c9ea4",
+      "after_sha256": "861e3444ed0a930c270ec8699b3fcf03f98828eb8185a01adcb1520c101b3769",
+      "ast_identical": true
+    },
+    {
+      "path": "test/native_reverse_regression_test.py",
+      "before_sha256": "b8d7d9fd6df0490089b40c2ebc65f20f96be9cc4e9731d86c0c22e8861acf24b",
+      "after_sha256": "cdb98ca09bdbd557b523a86dd63d13a2872c9eb212f8220cc1ffb60c42ca48cb",
+      "ast_identical": true
+    }
+  ],
+  "original_module_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-reverse-regression-original/sources/2256c57931abe3e9c748427695f331101a96c1d7f5273e7883dd7ec100a937cd.zip",
+    "sha256": "e1af848ba1c587a929cff48cb55e75354f8392db5d1c44c4c6fce8ccadfd62d3"
+  },
+  "scope": "Formatting only; both module and opt-in test retain identical Python ASTs. The original negative-control module is verified in its recorded source archive."
+}

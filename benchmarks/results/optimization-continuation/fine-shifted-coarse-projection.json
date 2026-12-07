@@ -1,0 +1,33 @@
+{
+  "status": "measured",
+  "seconds": 0.3310394380023354,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_shifted_coarse_projection.py",
+    "sha256": "ef9892a8af438c17f44b49437ae84cde38ddc26d32195273319310975debc9bc"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-inverse-image-extraction.json",
+      "sha256": "dea78a747714b01a799ed95e32692bcf543fb1f39e0d4228130913481f22f0d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-shifted-refinement/products.json",
+      "sha256": "b393dc472ccd8436fce858bcce073d6cf9f603aba4c0cd60d4ab45876d7c49fd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-inverse-arnoldi/products.json",
+      "sha256": "7080d4af3b5a57d9309fda0488f315369d66f15ce4d4044da4c636a30af728bd"
+    }
+  ],
+  "parent_snapshot": {
+    "path": "benchmarks/results/optimization-continuation/fine-inverse-arnoldi/arnoldi-16.npz",
+    "sha256": "bdcafe941e6b2d323ef21ace0a7d27b0c7644fb265e47432d28660fe5c464c0b"
+  },
+  "correction_space_rank": 16,
+  "relative_l2_residual": 0.9923502806119792,
+  "relative_inf_residual": 0.951146209691875,
+  "inferred_equation_error_bound_inf": 2.827933260795095e-09,
+  "new_ocean_operator_calls": 0,
+  "new_inverse_solves": 0,
+  "scope": "Best shifted-equation correction within the recorded inverse-image span, using A Y = Y-Q and measured original-equation errors. A projected result is a preconditioner diagnostic, not a new accepted original-map solve."
+}

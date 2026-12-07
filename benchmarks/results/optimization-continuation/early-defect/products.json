@@ -1,0 +1,1532 @@
+{
+  "status": "measured",
+  "config": {
+    "setup": "global_4deg",
+    "physics": "default",
+    "mode": "study",
+    "steps": 7,
+    "spinup_steps": 360,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 16,
+    "disk_checkpoints": 0,
+    "device": "cpu"
+  },
+  "changes": {},
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M .gitignore\n M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n M benchmarks/ad_demos/research_ocean.py\n M benchmarks/ad_demos/responses.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M test/ad_matrix_test.py\n M test/checkpointing_test.py\n M veros/checkpointing.py\n M veros/core/isoneutral/isoneutral.py\n M veros/core/thermodynamics.py\n M veros/integration.py\n M veros/settings.py\n M veros/setups/global_4deg/global_4deg.py\n?? benchmarks/ad_demos/adjusted_basin.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/feasibility.py\n?? benchmarks/ad_demos/finite_response.py\n?? benchmarks/ad_demos/inverse.py\n?? benchmarks/ad_demos/m1.py\n?? benchmarks/ad_demos/m2.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/ad_demos/tracer_reference.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? test/ad_baseline_test.py\n?? test/ad_feasibility_test.py\n?? test/ad_finite_test.py\n?? test/ad_triage_test.py\n?? test/adjustment_test.py\n?? test/neutral_policy_test.py\n?? test/ocean_adjustment_test.py\n?? test/remapping_test.py\n?? test/statistical_response_test.py\n?? test/tracer_closure_test.py\n?? veros/adjustment.py\n?? veros/ocean_response.py\n?? veros/remapping.py\n?? veros/statistics.py",
+    "source_sha256": {
+      "benchmarks/ad_demos/adjusted_basin.py": "77c6c91a7a08e6eed99ed78928b5d4df0c4f48c50836f59f308e8efef336f174",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+      "benchmarks/ad_demos/finite_response.py": "6177967ee3f17a8cccccdcdeb70cb2acb6baa5e38b8bb52ce52138c361cdea71",
+      "benchmarks/ad_demos/inverse.py": "6918dffc494c448988987653debbe9275d9ea6bf6171861f8d6de0bcf2641dcd",
+      "benchmarks/ad_demos/m1.py": "c0ca253c548561aec14a5a33a8802b62a5ffa8b99083df07c2096cf739b8d5e9",
+      "benchmarks/ad_demos/m2.py": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859",
+      "benchmarks/ad_demos/provenance.py": "903afc0a1e670dd41fad3f9773b79a947f1f6e4b4822dfa5ffcd4fb679d2a80b",
+      "benchmarks/ad_demos/tracer_reference.py": "bace63447b694c9b3e80595409987baf97b1b7a9feab66aa036ec4a310a4244e",
+      "benchmarks/ad_demos/triage.py": "0180d98a0688a2034685f79e561555703dd4152c64beff7a9ada946d34e6e695",
+      "veros/adjustment.py": "8fefc315b53c4f3c2a0a5a36400778cf47a023a4bfbaab73301dd02ad63fa1dd",
+      "veros/ocean_response.py": "97541c8ed160e49a80a8af34fa82feaed533364e831e57e2ca7a51fd03e70825",
+      "veros/remapping.py": "db272a785abd1ae1b234e94ed495277491d12cd86005a96e22e3889ce3b5a35a",
+      "veros/statistics.py": "3c374c3209396061f8acae99abf989f59fc614370587ce39ee1e0cfae0dfebbb",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "5b8dfe91771dbaa7b9754845bf6d4a9fff7e742704bfa14570690433f1026b48",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "05a00fcd9c3118530a1b61839ae722185ac34ecfb058674ecc8e26d241963339",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "61a5a385554cb4e8b2e526d1ba7c2effbb448610ddc1153c7fd62343441bac6a",
+      "benchmarks/ad_demos/research_ocean.py": "3e9932b11dab07a4a55279e262adadfa8999a39faf02a8d783efd74b090b1192",
+      "benchmarks/ad_demos/responses.py": "36fb4a1ef42b1b8352555847a3883d952b6473898bd68524f11421e753bad4f6",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/backend.py": "9ac0a9be4ff53e005e34d4a030643dcca0faacb81aa19c6c6422e24c6b446d68",
+      "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/advection.py": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/diffusion.py": "db559408c67530b64227ed23e7247986408397480cd34af4d1d8453452ce16eb",
+      "veros/core/eke.py": "03c0661740b2854283e9f3c3a32c2b10ada50bb2ee2de2de572cabd5baecdbc7",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/friction.py": "b4c66a6f8713b7f17b9e7729a707c55d670d673ee4f8d3ac3ef454edbb8989b9",
+      "veros/core/geometry.py": "40b4b23c5b744863a947b3888114a0ad6294c2e666a629516c1c9412308dd77e",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "bd3030ffaf10982a06923c54d61a6d58c15aac8df1f2138c40a2a62b3c54dc81",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/isoneutral/isoneutral.py": "dae1e51771c0b2a98e32b967deb4d7b5724ff70c330139070fb6a3f8ad7372b7",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/operators.py": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/thermodynamics.py": "0a0b807270c50e976b220cf9d2e3123da85a7320d0923fc4c5ab1e756de7b561",
+      "veros/core/tke.py": "4bd74df44aacbc49f67b66f187550d22496121df747ad25ec5fdde58b47ef319",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/diagnostics/cfl_monitor.py": "34602d9e089074e1a6c4a2b86f1ef48b39cfde42141436f48df6f591dd7fd50c",
+      "veros/diagnostics/energy.py": "02ab85d92134af9b6f74b9e7e8d24a6e12683266c8038b4fa65e1fad3b595881",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/integration.py": "907a16bd37626bcb9a41d87ab5809d02809445dcc68fd81d5e38f8c97585e704",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/pyom_compat.py": "43a7efb31a9ac2bdda94315e17014f38ef3a3458ab2b743a08203266d979057a",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/routines.py": "0902a625bf11d2921c155f82007fcf91b43ff38f83cc408ed66834a80dd13454",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/settings.py": "261322da68429621c7a05e84abb18fd2b465440c8c2ae7b11a54391d128d2eab",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    "source_snapshot": "benchmarks/results/optimization-continuation/early-defect/sources/3269f31176b55d913a7a8503c737f1ef5c907f5978a06ea09d5464e8710f8071.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cpu",
+      "JAX_COMPILATION_CACHE_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/jax-cpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "probe_source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early_defect.py",
+  "probe_source_sha256": "4c8982163da8fef93dfec8abcbb62bb2e97657a9f0e1619cd6f3df4e9a0c4d6c",
+  "measurements": [
+    {
+      "step": 1,
+      "heat_value": 1196.8222370615626,
+      "heat_jvp": 0.03612307466907617,
+      "amoc_value": 13.918549219729968,
+      "amoc_jvp": -0.0,
+      "finite_differences": [
+        {
+          "epsilon": 0.0001,
+          "heat": 0.0361230740963947,
+          "amoc": 0.0,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.16796818754167483,
+              "fd_error_norm": 5.123255264791637e-10,
+              "relative_error": 3.050134278266531e-09
+            },
+            "salt": {
+              "jvp_norm": 0.3295566212117651,
+              "fd_error_norm": 1.4848250776638043e-09,
+              "relative_error": 4.505523427823019e-09
+            },
+            "tke": {
+              "jvp_norm": 0.0004566447329837784,
+              "fd_error_norm": 3.0587399468806767e-10,
+              "relative_error": 6.698292405333258e-07
+            }
+          }
+        },
+        {
+          "epsilon": 1e-05,
+          "heat": 0.03612307182265794,
+          "amoc": 0.0,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.16796818754167483,
+              "fd_error_norm": 5.3927369867957444e-09,
+              "relative_error": 3.210570445345637e-08
+            },
+            "salt": {
+              "jvp_norm": 0.3295566212117651,
+              "fd_error_norm": 1.5210906402374478e-08,
+              "relative_error": 4.615566923354369e-08
+            },
+            "tke": {
+              "jvp_norm": 0.0004566447329837784,
+              "fd_error_norm": 7.503961091454468e-09,
+              "relative_error": 1.643282085489648e-05
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "heat": 0.03612308319134172,
+          "amoc": 0.0,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.16796818754167483,
+              "fd_error_norm": 5.5678238279744635e-08,
+              "relative_error": 3.3148085417025905e-07
+            },
+            "salt": {
+              "jvp_norm": 0.3295566212117651,
+              "fd_error_norm": 1.4484033961447047e-07,
+              "relative_error": 4.3950062080955604e-07
+            },
+            "tke": {
+              "jvp_norm": 0.0004566447329837784,
+              "fd_error_norm": 5.272322737536081e-08,
+              "relative_error": 0.00011545786815684944
+            }
+          }
+        },
+        {
+          "epsilon": 1e-07,
+          "heat": 0.03612285581766628,
+          "amoc": 0.0,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.16796818754167483,
+              "fd_error_norm": 4.909434309880302e-07,
+              "relative_error": 2.922835795118772e-06
+            },
+            "salt": {
+              "jvp_norm": 0.3295566212117651,
+              "fd_error_norm": 1.424523299198844e-06,
+              "relative_error": 4.322544920993955e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0004566447329837784,
+              "fd_error_norm": 4.6431168299992474e-07,
+              "relative_error": 0.0010167897480521661
+            }
+          }
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "heat_value": 1196.5566121984346,
+      "heat_jvp": 0.07188437654186873,
+      "amoc_value": 13.940092963620353,
+      "amoc_jvp": -0.001994514662344641,
+      "finite_differences": [
+        {
+          "epsilon": 0.0001,
+          "heat": 0.07188437393779168,
+          "amoc": -0.001994513594283376,
+          "fields": {
+            "temp": {
+              "jvp_norm": 2.3331469702399907,
+              "fd_error_norm": 8.076612395856873e-05,
+              "relative_error": 3.461681796679144e-05
+            },
+            "salt": {
+              "jvp_norm": 0.6870248104814534,
+              "fd_error_norm": 8.139920735807238e-06,
+              "relative_error": 1.1848073914685764e-05
+            },
+            "tke": {
+              "jvp_norm": 0.0014897225444111001,
+              "fd_error_norm": 3.455171271957142e-08,
+              "relative_error": 2.3193387821911497e-05
+            }
+          }
+        },
+        {
+          "epsilon": 1e-05,
+          "heat": 0.07188436939031816,
+          "amoc": -0.0019945528784148787,
+          "fields": {
+            "temp": {
+              "jvp_norm": 2.3331469702399907,
+              "fd_error_norm": 3.4906252818243462e-06,
+              "relative_error": 1.4961017571324688e-06
+            },
+            "salt": {
+              "jvp_norm": 0.6870248104814534,
+              "fd_error_norm": 3.938018419140313e-07,
+              "relative_error": 5.731988654646442e-07
+            },
+            "tke": {
+              "jvp_norm": 0.0014897225444111001,
+              "fd_error_norm": 9.260422576808073e-09,
+              "relative_error": 6.216206240249117e-06
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "heat": 0.07188441486505326,
+          "amoc": -0.0019944419449302586,
+          "fields": {
+            "temp": {
+              "jvp_norm": 2.3331469702399907,
+              "fd_error_norm": 4.0976501044949456e-05,
+              "relative_error": 1.756276032655352e-05
+            },
+            "salt": {
+              "jvp_norm": 0.6870248104814534,
+              "fd_error_norm": 4.157430364866992e-06,
+              "relative_error": 6.051354043463943e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0014897225444111001,
+              "fd_error_norm": 5.374551110174258e-08,
+              "relative_error": 3.607753088209364e-05
+            }
+          }
+        },
+        {
+          "epsilon": 1e-07,
+          "heat": 0.07188191375462338,
+          "amoc": -0.0019965806785648965,
+          "fields": {
+            "temp": {
+              "jvp_norm": 2.3331469702399907,
+              "fd_error_norm": 0.0002242582317228654,
+              "relative_error": 9.611834770091567e-05
+            },
+            "salt": {
+              "jvp_norm": 0.6870248104814534,
+              "fd_error_norm": 2.9570050600766144e-05,
+              "relative_error": 4.3040731789648235e-05
+            },
+            "tke": {
+              "jvp_norm": 0.0014897225444111001,
+              "fd_error_norm": 8.614452356255683e-07,
+              "relative_error": 0.0005782588434721614
+            }
+          }
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "heat_value": 1196.2957791578076,
+      "heat_jvp": 0.10705977161752492,
+      "amoc_value": 13.958184291833364,
+      "amoc_jvp": -0.007100547700462962,
+      "finite_differences": [
+        {
+          "epsilon": 0.0001,
+          "heat": 0.10705977047109627,
+          "amoc": -0.007100547110283628,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.8177251594456212,
+              "fd_error_norm": 1.0794195974949448e-05,
+              "relative_error": 1.3200273772018216e-05
+            },
+            "salt": {
+              "jvp_norm": 0.9607539362680956,
+              "fd_error_norm": 1.1556820095549498e-06,
+              "relative_error": 1.2028907360442602e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0012096245158209765,
+              "fd_error_norm": 0.0021710201819764028,
+              "relative_error": 1.7947885096417078
+            }
+          }
+        },
+        {
+          "epsilon": 1e-05,
+          "heat": 0.10705978183978003,
+          "amoc": -0.007100644072721706,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.8177251594456212,
+              "fd_error_norm": 1.3045654212843487e-06,
+              "relative_error": 1.5953592796004737e-06
+            },
+            "salt": {
+              "jvp_norm": 0.9607539362680956,
+              "fd_error_norm": 2.369977488195335e-07,
+              "relative_error": 2.4667892565719344e-07
+            },
+            "tke": {
+              "jvp_norm": 0.0012096245158209765,
+              "fd_error_norm": 5.554054179392197e-07,
+              "relative_error": 0.00045915522600190034
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "heat": 0.10705980457714759,
+          "amoc": -0.0071009589319714905,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.8177251594456212,
+              "fd_error_norm": 1.7430461716870687e-05,
+              "relative_error": 2.1315794818747797e-05
+            },
+            "salt": {
+              "jvp_norm": 0.9607539362680956,
+              "fd_error_norm": 2.6643544276972943e-06,
+              "relative_error": 2.7731912689804623e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0012096245158209765,
+              "fd_error_norm": 0.00014230010604119068,
+              "relative_error": 0.1176398991422649
+            }
+          }
+        },
+        {
+          "epsilon": 1e-07,
+          "heat": 0.10706003195082303,
+          "amoc": -0.007107852084686783,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.8177251594456212,
+              "fd_error_norm": 0.00017773585971597408,
+              "relative_error": 0.00021735403107380302
+            },
+            "salt": {
+              "jvp_norm": 0.9607539362680956,
+              "fd_error_norm": 2.3864493127097e-05,
+              "relative_error": 2.483933942523831e-05
+            },
+            "tke": {
+              "jvp_norm": 0.0012096245158209765,
+              "fd_error_norm": 0.004847856679479523,
+              "relative_error": 4.007736794412823
+            }
+          }
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "heat_value": 1196.0399413929506,
+      "heat_jvp": 0.14202172313068065,
+      "amoc_value": 13.974219753179902,
+      "amoc_jvp": -0.01235643218485598,
+      "finite_differences": [
+        {
+          "epsilon": 0.0001,
+          "heat": 0.14202172337718366,
+          "amoc": -0.012356512533173714,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.9129460738959331,
+              "fd_error_norm": 6.616829235125289e-06,
+              "relative_error": 7.247776647845624e-06
+            },
+            "salt": {
+              "jvp_norm": 1.258322582243525,
+              "fd_error_norm": 3.856390935075003e-06,
+              "relative_error": 3.064707722402355e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0013713713472454873,
+              "fd_error_norm": 0.002133506279728106,
+              "relative_error": 1.555746577331829
+            }
+          }
+        },
+        {
+          "epsilon": 1e-05,
+          "heat": 0.142021724514052,
+          "amoc": -0.01235545310507291,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.9129460738959331,
+              "fd_error_norm": 1.0159870764322057e-05,
+              "relative_error": 1.1128664720540968e-05
+            },
+            "salt": {
+              "jvp_norm": 1.258322582243525,
+              "fd_error_norm": 2.698690020734873e-06,
+              "relative_error": 2.1446726450090774e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0013713713472454873,
+              "fd_error_norm": 0.0010889349961698937,
+              "relative_error": 0.7940482338041477
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "heat": 0.14202180409483844,
+          "amoc": -0.012375279467846667,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.9129460738959331,
+              "fd_error_norm": 4.8733122710790804e-05,
+              "relative_error": 5.338006713017083e-05
+            },
+            "salt": {
+              "jvp_norm": 1.258322582243525,
+              "fd_error_norm": 1.2334687604244346e-05,
+              "relative_error": 9.802484496663987e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0013713713472454873,
+              "fd_error_norm": 0.0001366303855897669,
+              "relative_error": 0.09963048000397583
+            }
+          }
+        },
+        {
+          "epsilon": 1e-07,
+          "heat": 0.1420210082869744,
+          "amoc": -0.012403411631112249,
+          "fields": {
+            "temp": {
+              "jvp_norm": 0.9129460738959331,
+              "fd_error_norm": 0.0005382739098926096,
+              "relative_error": 0.000589600990993437
+            },
+            "salt": {
+              "jvp_norm": 1.258322582243525,
+              "fd_error_norm": 9.669006796003373e-05,
+              "relative_error": 7.684044562535013e-05
+            },
+            "tke": {
+              "jvp_norm": 0.0013713713472454873,
+              "fd_error_norm": 0.005129295480595453,
+              "relative_error": 3.74026735420575
+            }
+          }
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "heat_value": 1195.7870190955828,
+      "heat_jvp": 0.17672496871893814,
+      "amoc_value": 13.987806751385799,
+      "amoc_jvp": -0.016188808883598384,
+      "finite_differences": [
+        {
+          "epsilon": 0.0001,
+          "heat": 0.176724968241615,
+          "amoc": -0.01618883061382803,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.0720776551688083,
+              "fd_error_norm": 2.0198355649954674e-06,
+              "relative_error": 1.88403848849683e-06
+            },
+            "salt": {
+              "jvp_norm": 1.5365172396478117,
+              "fd_error_norm": 5.288760390555826e-07,
+              "relative_error": 3.442044289570141e-07
+            },
+            "tke": {
+              "jvp_norm": 0.0010482682247810605,
+              "fd_error_norm": 0.0021020864550687092,
+              "relative_error": 2.0052944517208346
+            }
+          }
+        },
+        {
+          "epsilon": 1e-05,
+          "heat": 0.17672495005172092,
+          "amoc": -0.016190479001920718,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.0720776551688083,
+              "fd_error_norm": 9.055005298470408e-06,
+              "relative_error": 8.446221460556994e-06
+            },
+            "salt": {
+              "jvp_norm": 1.5365172396478117,
+              "fd_error_norm": 2.4214603417354237e-06,
+              "relative_error": 1.5759408871262983e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0010482682247810605,
+              "fd_error_norm": 0.0010480923669264237,
+              "relative_error": 0.9998322396401231
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "heat": 0.17672482499619946,
+          "amoc": -0.01619022604870679,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.0720776551688083,
+              "fd_error_norm": 4.28078317869065e-05,
+              "relative_error": 3.9929786411009585e-05
+            },
+            "salt": {
+              "jvp_norm": 1.5365172396478117,
+              "fd_error_norm": 1.07991222690752e-05,
+              "relative_error": 7.028311814809503e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0010482682247810605,
+              "fd_error_norm": 0.00013286487575405142,
+              "relative_error": 0.12674702200555718
+            }
+          }
+        },
+        {
+          "epsilon": 1e-07,
+          "heat": 0.17672618923825212,
+          "amoc": -0.016280550241276615,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.0720776551688083,
+              "fd_error_norm": 0.0003340228550744065,
+              "relative_error": 0.0003115659145249246
+            },
+            "salt": {
+              "jvp_norm": 1.5365172396478117,
+              "fd_error_norm": 8.06242117051112e-05,
+              "relative_error": 5.2472051484167686e-05
+            },
+            "tke": {
+              "jvp_norm": 0.0010482682247810605,
+              "fd_error_norm": 0.005021160018556023,
+              "relative_error": 4.789957283694957
+            }
+          }
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "heat_value": 1195.5381039671104,
+      "heat_jvp": 0.21119352703199412,
+      "amoc_value": 14.000179549564042,
+      "amoc_jvp": -0.021578851976420097,
+      "finite_differences": [
+        {
+          "epsilon": 0.0001,
+          "heat": 0.21119352595633245,
+          "amoc": -0.021578873301564272,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.3816651327895055,
+              "fd_error_norm": 2.211394670959014e-06,
+              "relative_error": 1.6005286798359965e-06
+            },
+            "salt": {
+              "jvp_norm": 1.8116266349480157,
+              "fd_error_norm": 4.3710909352374135e-07,
+              "relative_error": 2.4127990011379147e-07
+            },
+            "tke": {
+              "jvp_norm": 0.0012653069123496877,
+              "fd_error_norm": 0.002072588974522647,
+              "relative_error": 1.6380128443887407
+            }
+          }
+        },
+        {
+          "epsilon": 1e-05,
+          "heat": 0.21119351458764865,
+          "amoc": -0.021578984377157436,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.3816651327895055,
+              "fd_error_norm": 9.012590649792122e-06,
+              "relative_error": 6.522992030345442e-06
+            },
+            "salt": {
+              "jvp_norm": 1.8116266349480157,
+              "fd_error_norm": 2.37718737859768e-06,
+              "relative_error": 1.3121839416243143e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0012653069123496877,
+              "fd_error_norm": 0.0010481603279654476,
+              "relative_error": 0.8283842581868167
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "heat": 0.2111934236381785,
+          "amoc": -0.02156865086533344,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.3816651327895055,
+              "fd_error_norm": 4.582700289135071e-05,
+              "relative_error": 3.316795206290581e-05
+            },
+            "salt": {
+              "jvp_norm": 1.8116266349480157,
+              "fd_error_norm": 1.0843347670789078e-05,
+              "relative_error": 5.985420760332454e-06
+            },
+            "tke": {
+              "jvp_norm": 0.0012653069123496877,
+              "fd_error_norm": 0.00012929375563278158,
+              "relative_error": 0.10218371082212913
+            }
+          }
+        },
+        {
+          "epsilon": 1e-07,
+          "heat": 0.21119490156706888,
+          "amoc": -0.02165004175935792,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.3816651327895055,
+              "fd_error_norm": 0.0003206930458254825,
+              "relative_error": 0.0002321062015786857
+            },
+            "salt": {
+              "jvp_norm": 1.8116266349480157,
+              "fd_error_norm": 7.896204031964622e-05,
+              "relative_error": 4.358626595369747e-05
+            },
+            "tke": {
+              "jvp_norm": 0.0012653069123496877,
+              "fd_error_norm": 0.004919283041527124,
+              "relative_error": 3.887818041230776
+            }
+          }
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "heat_value": 1195.2938485649408,
+      "heat_jvp": 0.24540619101461067,
+      "amoc_value": 14.012054090709919,
+      "amoc_jvp": -0.028022941833853083,
+      "finite_differences": [
+        {
+          "epsilon": 0.0001,
+          "heat": 0.24540619165236421,
+          "amoc": -0.02802309194471775,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.5739803872320015,
+              "fd_error_norm": 3.452757340003257e-05,
+              "relative_error": 2.1936469907832008e-05
+            },
+            "salt": {
+              "jvp_norm": 2.080155560298415,
+              "fd_error_norm": 3.5354922712384837e-06,
+              "relative_error": 1.6996287867678938e-06
+            },
+            "tke": {
+              "jvp_norm": 0.00133889873804439,
+              "fd_error_norm": 0.003477286566122904,
+              "relative_error": 2.5971243883625337
+            }
+          }
+        },
+        {
+          "epsilon": 1e-05,
+          "heat": 0.2454061814205488,
+          "amoc": -0.028023643583452437,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.5739803872320015,
+              "fd_error_norm": 9.45534318807994e-06,
+              "relative_error": 6.0072814533020244e-06
+            },
+            "salt": {
+              "jvp_norm": 2.080155560298415,
+              "fd_error_norm": 2.498721102747883e-06,
+              "relative_error": 1.2012183850276185e-06
+            },
+            "tke": {
+              "jvp_norm": 0.00133889873804439,
+              "fd_error_norm": 0.001029221384047452,
+              "relative_error": 0.7687074121458535
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "heat": 0.24540611320844619,
+          "amoc": -0.028028559917459006,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.5739803872320015,
+              "fd_error_norm": 4.226673412018417e-05,
+              "relative_error": 2.6853405838502444e-05
+            },
+            "salt": {
+              "jvp_norm": 2.080155560298415,
+              "fd_error_norm": 1.100930640629839e-05,
+              "relative_error": 5.292539950578993e-06
+            },
+            "tke": {
+              "jvp_norm": 0.00133889873804439,
+              "fd_error_norm": 0.00017169808958698778,
+              "relative_error": 0.12823829368737166
+            }
+          }
+        },
+        {
+          "epsilon": 1e-07,
+          "heat": 0.2454066816426348,
+          "amoc": -0.02816029187613367,
+          "fields": {
+            "temp": {
+              "jvp_norm": 1.5739803872320015,
+              "fd_error_norm": 0.0003229247911339297,
+              "relative_error": 0.00020516443136996422
+            },
+            "salt": {
+              "jvp_norm": 2.080155560298415,
+              "fd_error_norm": 8.211891391107231e-05,
+              "relative_error": 3.947729462083676e-05
+            },
+            "tke": {
+              "jvp_norm": 0.00133889873804439,
+              "fd_error_norm": 0.004822971279433701,
+              "relative_error": 3.6021927143483494
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "seconds": 91.66806597100003,
+  "response_settings": {
+    "identifier": "global_4deg",
+    "description": "My global 4 degree setup",
+    "nx": 90,
+    "ny": 40,
+    "nz": 15,
+    "dt_mom": 1800.0,
+    "dt_tracer": 86400.0,
+    "runlen": 0.0,
+    "AB_eps": 0.1,
+    "x_origin": 4.0,
+    "y_origin": -76.0,
+    "pi": 3.141592653589793,
+    "radius": 6370000.0,
+    "degtom": 111177.4733520388,
+    "omega": 7.292123516990375e-05,
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "coord_degree": true,
+    "enable_cyclic_x": true,
+    "enable_partial_cells": false,
+    "eq_of_state_type": 5,
+    "enable_implicit_vert_friction": true,
+    "enable_explicit_vert_friction": false,
+    "enable_hor_friction": true,
+    "enable_hor_diffusion": false,
+    "enable_biharmonic_friction": false,
+    "enable_biharmonic_mixing": false,
+    "enable_hor_friction_cos_scaling": true,
+    "enable_ray_friction": false,
+    "enable_bottom_friction": false,
+    "enable_bottom_friction_var": false,
+    "enable_quadratic_bottom_friction": false,
+    "enable_tempsalt_sources": false,
+    "enable_momentum_sources": false,
+    "enable_superbee_advection": false,
+    "enable_conserve_energy": true,
+    "enable_store_bottom_friction_tke": false,
+    "enable_store_cabbeling_heat": false,
+    "enable_noslip_lateral": false,
+    "enable_streamfunction": true,
+    "A_h": 1758977.8451616622,
+    "K_h": 0.0,
+    "r_ray": 0.0,
+    "r_bot": 0.0,
+    "r_quad_bot": 0.0,
+    "hor_friction_cosPower": 1.0,
+    "A_hbi": 0.0,
+    "K_hbi": 0.0,
+    "biharmonic_friction_cosPower": 0.0,
+    "kappaH_0": 0.0,
+    "kappaM_0": 0.0,
+    "enable_neutral_diffusion": true,
+    "enable_neutral_nonstable_zero_slope": true,
+    "enable_skew_diffusion": true,
+    "enable_TEM_friction": false,
+    "K_iso_0": 1000.0,
+    "K_iso_steep": 1000.0,
+    "K_gm_0": 0.0,
+    "iso_dslope": 0.004,
+    "iso_slopec": 0.001,
+    "enable_idemix": false,
+    "tau_v": 172800.0,
+    "tau_h": 1296000.0,
+    "gamma": 1.57,
+    "jstar": 5.0,
+    "mu0": 0.3333333333333333,
+    "enable_idemix_hor_diffusion": true,
+    "enable_eke_diss_bottom": false,
+    "enable_eke_diss_surfbot": true,
+    "eke_diss_surfbot_frac": 0.2,
+    "enable_idemix_superbee_advection": true,
+    "enable_idemix_upwind_advection": false,
+    "enable_tke": true,
+    "c_k": 0.1,
+    "c_eps": 0.7,
+    "alpha_tke": 30.0,
+    "mxl_min": 1e-08,
+    "kappaM_min": 0.0002,
+    "kappaM_max": 100.0,
+    "tke_mxl_choice": 2,
+    "enable_tke_superbee_advection": true,
+    "enable_tke_upwind_advection": false,
+    "enable_tke_hor_diffusion": false,
+    "K_h_tke": 2000.0,
+    "enable_eke": true,
+    "eke_lmin": 100.0,
+    "eke_c_k": 0.4,
+    "eke_cross": 2.0,
+    "eke_crhin": 1.0,
+    "eke_c_eps": 0.5,
+    "eke_k_max": 10000.0,
+    "alpha_eke": 1.0,
+    "enable_eke_superbee_advection": true,
+    "enable_eke_upwind_advection": false,
+    "enable_eke_isopycnal_diffusion": false,
+    "restart_input_filename": null,
+    "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+    "restart_frequency": 0.0,
+    "kappaH_min": 2e-05,
+    "enable_kappaH_profile": true,
+    "enable_Prandtl_tke": true,
+    "Prandtl_tke0": 10.0
+  },
+  "preparation": "Native 360-day prepared carry restored from the complete saved state for the native GPU response.",
+  "native_prepared_initial_snapshot": {
+    "path": "benchmarks/results/optimization-m1/derivative-path/native-prepared-initial.npz",
+    "sha256": "491df810f510f2aa1b5fc89823c0d0cdec94cba00a244576a8fb0c9d0c377942"
+  },
+  "state_snapshots": [
+    {
+      "step": 1,
+      "case": "base",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-base.npz",
+      "sha256": "27a0ddef15e1c6437b8d2587c3a409727efe225fab0d486e2bbf9f613ad76b4c",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "plus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-0.npz",
+      "sha256": "aa1caf8b239b5a9ba1e2b0241c1767c4d3dcb3fd1c8f62f98e462562d020a9a4",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "plus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-1.npz",
+      "sha256": "424bf054e4e6d6f955f582880b2e46355855b91b394ec8050e3d4982a12fc431",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "plus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-2.npz",
+      "sha256": "e311eca85a40ae23d5075d2e8e2ed31eadce708c796f2340452c6178521ca20f",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "plus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-plus-3.npz",
+      "sha256": "1af0ea4a9ba5b718377504c06a3b2823b971321db434fb61b939cf5eabc82e6c",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "minus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-0.npz",
+      "sha256": "772157bbfc71d4454f22d3e4b2a0e12892cd484f7d231f3b4f96115212c5a159",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "minus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-1.npz",
+      "sha256": "a8fddfa9e39acfd34501874dfe88fc1281541df223bd496389e405fefc1d1b20",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "minus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-2.npz",
+      "sha256": "155077edc8e35f246495eb17a545641322290fe7484b1615047e01940dbdc392",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 1,
+      "case": "minus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-1-minus-3.npz",
+      "sha256": "5dd903c5c8b3d348adcf85a53a7b39c37f79c90af6fc5f5ac1add20f30d32b2f",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "base",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-base.npz",
+      "sha256": "e369529275ef8035bfb0dbecb6434ef03f502c2770cba83dc15ee84b93a5f9d9",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "plus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-0.npz",
+      "sha256": "a715ec983d7f1b1dd1f0e7b37d97ef61ff4831406053d0a3b607925f4d9adbf3",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "plus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-1.npz",
+      "sha256": "d3a3c20809acd5f5a72fda9441d2cc38a63716178d73f01b3633c2a0583b6f91",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "plus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-2.npz",
+      "sha256": "2aeca66175f154812fcf010400c450b27e47e407da1420c6bc78dfcf3a9646d3",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "plus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-plus-3.npz",
+      "sha256": "42f8cc8039fe30fcb184f2e346bcc718a4aada8d9676539c90bec8f9d3df4ccf",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "minus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-0.npz",
+      "sha256": "2f2098df83da3b99c11163bcf0b3994553c1cacd22b01eab7b6b5d66e794c7c5",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "minus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-1.npz",
+      "sha256": "53cb6ffbfb712017732393d32a498d5cdbf62bb675766cf0623ba01f4d727e69",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "minus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-2.npz",
+      "sha256": "f7df204ed26056079c4932782db2a361f8011fb4e0440de9fa5f7b6fbf9be4ce",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 2,
+      "case": "minus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-2-minus-3.npz",
+      "sha256": "6c933eb899381870e53acf3af43ae24109a54821d00c0b3748cf25eace9d880a",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "base",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-base.npz",
+      "sha256": "4a6159958a5519fe979c477ee17de88c5dca375c6eecd077df1e8f8e5905c226",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "plus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-0.npz",
+      "sha256": "4ce28ce1fd122c8549b2e2abc075838ab147bff71267cf6a07726956a20cd504",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "plus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-1.npz",
+      "sha256": "dfef8329b751d11580432d135d4826b1441655562fc8cf1220b09aa01496488e",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "plus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-2.npz",
+      "sha256": "19a8d185a77f4642cd47121a62b2823062c2dda18380aed78aacf9caf2828b54",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "plus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-plus-3.npz",
+      "sha256": "1d565a1b1e760916aa99a27c5d817706ac82bab3431b0096cd11ae9b1b112c97",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "minus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-0.npz",
+      "sha256": "06f01bc3e989724da2d1aa760f60d49443ab6fd4e2ea5b4ae8487d0d47b6601d",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "minus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-1.npz",
+      "sha256": "2442ca1e1e1b0aaf92324070ae249b19851716814e3416686f017fc53415967c",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "minus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-2.npz",
+      "sha256": "3c142e86dda04fc6b71118990456fd0ad578dc27165bdf2eea2cd222da4c2247",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 3,
+      "case": "minus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-3-minus-3.npz",
+      "sha256": "b069a8d882bf6a211dc559aed363abd109a741bed5f62e96a21c5550cbe9b012",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "base",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-base.npz",
+      "sha256": "cb340479c2b3c273207a55e0385d58261619ad6715580e3c94a3de4c6d70c6a3",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "plus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-plus-0.npz",
+      "sha256": "613cbd829e0b9564ed3a2d6afb3fc3f3c57a56a22eac2071db48f8e42b5601b2",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "plus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-plus-1.npz",
+      "sha256": "c70260e599ef1ab852735e8b92878e0f7e30a4fa82495bbc167b928f90844708",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "plus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-plus-2.npz",
+      "sha256": "e98ed765e03b65865c61b120f46fe167fe9649ca70b8e26eb5779c86c858a28b",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "plus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-plus-3.npz",
+      "sha256": "35a92f67381893641220484804392cf2a02eec60c14bf6283d5479d2bbb4cd78",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "minus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-minus-0.npz",
+      "sha256": "d33ea6d1209a68f66e03a09a80c9d37164f2856afd868a9a5b89d0208243b966",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "minus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-minus-1.npz",
+      "sha256": "06ab87862e917de4eccdcff6fe0bfc41e58f807d9b0957fe6a69a9cb5a67192d",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "minus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-minus-2.npz",
+      "sha256": "aae0e12f2a0389968278c51713e2b9aca6e5aa205cd5c2c1b8bd072a0fb6f291",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 4,
+      "case": "minus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-4-minus-3.npz",
+      "sha256": "d6eec2eee45ce8323a13c720824c1bdaf64b388dc0810cddc35d953f4431e9e1",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "base",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-base.npz",
+      "sha256": "4a21c30cd5c3831f03d395ff390a11867f8c68d39732c653b100f372f6ca13d6",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "plus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-plus-0.npz",
+      "sha256": "001693d7b6d579ffd2fe0003f9b1408fa1bfd6c983f0d6936ac0f9656ead0242",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "plus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-plus-1.npz",
+      "sha256": "3b6e46afa7b8f250b5027dc5619186888cab146237907b1d1988ff313c67d99f",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "plus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-plus-2.npz",
+      "sha256": "9f572955ac9d2952cf6b0b4feed3751e78d16fe2beb7359c3b7ef4687374444c",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "plus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-plus-3.npz",
+      "sha256": "c616124d7d3343318014ddb1f8b4168563aab29b3c7dc0190b1ae395fcb5e5d6",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "minus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-minus-0.npz",
+      "sha256": "cd60dd3a015f003e8c2067e4ab214a11fd68a81f518ca1ced41c1e073e75bfc0",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "minus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-minus-1.npz",
+      "sha256": "9268aae8209caa4e661cab5c2b2b8c9a93965bd10c3654dfcaaa06ee00b8350c",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "minus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-minus-2.npz",
+      "sha256": "b53256feb435459b76563c647c4393ed9a93da3e952530c624347161e737f544",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 5,
+      "case": "minus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-5-minus-3.npz",
+      "sha256": "6be10627466e6483849e54098840a078e986f397252b38ac73ea2d314d347e8d",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "base",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-base.npz",
+      "sha256": "67c4b64cfdc1330cb07bf00e09d2521cd720b3087a35aa37c3c9da4841b32754",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "plus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-plus-0.npz",
+      "sha256": "e0c7c46f299bb036a4d1984c2b77ff4d5c004926edb92629172b13bc4f539bba",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "plus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-plus-1.npz",
+      "sha256": "0abdedf4ff03b1b99ed7c9ac5af1006e38fb621e55e271d383bf30de249df78a",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "plus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-plus-2.npz",
+      "sha256": "2fe1145ac4bbbecb2d00bea7b3dca0e1afce57227cd9551c972b212672950640",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "plus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-plus-3.npz",
+      "sha256": "85ef15994937fd1720624db5adf2f9d3c60bb0f27a8d56934ec3acd4c8deac2a",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "minus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-minus-0.npz",
+      "sha256": "b73cfd51197cda30d70270950ac9b4e5f6101a2f90da8cf57d88540b44577013",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "minus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-minus-1.npz",
+      "sha256": "464093c3100707437b55c7fe0a58738c26ef2cf1f84ea1626270948527b826f7",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "minus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-minus-2.npz",
+      "sha256": "f06710add96d2feb9b7b6b8f5a25662589c69b20adc011cae966dfc751fe371e",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 6,
+      "case": "minus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-6-minus-3.npz",
+      "sha256": "39e4297a313921f8a55c567a11882705f55521c83408e50f96c083d93d09e9d4",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "base",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-base.npz",
+      "sha256": "9ba575f697b221491f402d614d3ebac603afa0910f81c4d90a2a0d09a2897f93",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "plus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-plus-0.npz",
+      "sha256": "c0ac3f3b46d24c68a5ad7c126787e65cfc9c9a956ea37aa268b7cde908e6678e",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "plus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-plus-1.npz",
+      "sha256": "7f2b081c31b2b9d2d8059c2b787a474d3d8d3fd99a9c69f5830993b10f2e83c7",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "plus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-plus-2.npz",
+      "sha256": "cb7166dab10dc5d76f7e360d8bb81e5baa2fc80d92fae672c9e52544e1d29a5f",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "plus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-plus-3.npz",
+      "sha256": "83d4d3aefa2d24a9fb77ca7663409b724fedc217bec25d32d0b8dcc5479f1adc",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "minus-0",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-minus-0.npz",
+      "sha256": "2679c686dbcacb25ecbe934b1d95e125f191a9f49153c62532bec21e45bb6dc3",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "minus-1",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-minus-1.npz",
+      "sha256": "0ee37a8a203453d161912215ea106e3c2d2f46ec5e3c2e05ecc57254d8bb7990",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "minus-2",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-minus-2.npz",
+      "sha256": "24766a9511beec7dba98178690c6258254df21505f01020d2b3ace30d701a122",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    },
+    {
+      "step": 7,
+      "case": "minus-3",
+      "path": "benchmarks/results/optimization-continuation/early-defect/early-cpu-state-7-minus-3.npz",
+      "sha256": "f3815b818a7659badeffa9157afd39dae5cd08e3848e1b679dd9e4f6fd074303",
+      "complete_primal_variables": true,
+      "complete_parameters": true
+    }
+  ],
+  "resource_budget": {
+    "timeout_seconds": 240.0,
+    "process_memory_mib": 4000.0,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3266.71484375,
+    "seconds": 93.10873267800025
+  }
+}

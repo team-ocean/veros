@@ -1,0 +1,174 @@
+{
+  "status": "resolved_work_timing_sufficient_in_replay",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-integrated-viscosity-decision-v1.json",
+    "sha256": "154e4ffc9485fc20a73526d78146894b0fc639e2358e214509ea3aed3b4f0497"
+  },
+  "results": {
+    "eos5-shared-pair-identical-work-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-identical-work-v1-cpu/result.json",
+      "sha256": "415db6b563cf9ce08192a2528d25ad3ea0569d3ec2f7d0eb1dd7f74498fc7930"
+    },
+    "eos5-shared-pair-dense-phase-preview-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-dense-phase-preview-v1-cpu/result.json",
+      "sha256": "beb2da6e3049817584fb597b5825d4eda1b7190da0191be9bc5ecacc5cc9d03c"
+    },
+    "eos5-shared-pair-dense-phase-preview-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-dense-phase-preview-v2-cpu/result.json",
+      "sha256": "3cffdf0c16a01cb2a2695bddf813deffc0858549a405163ba8a754bf1e31c1db"
+    },
+    "eos5-shared-pair-dense-phase-tracer-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-dense-phase-tracer-v1-cpu/result.json",
+      "sha256": "e3f8971ade1ad0c3511f140bb812f98c4435e29d7e61ee10dceeb5d03e39e246"
+    }
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": false,
+      "step": "Compare signed mixing at matched time with half-size steps.",
+      "here": true
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation."
+    }
+  ],
+  "matched_schedule": {
+    "coarse_effect_J": 91546.1098986561,
+    "fine_effect_J": 91542.02942083083,
+    "mismatch_J": 4.0804778252662555,
+    "relative_miss": 4.4574911120964534e-05,
+    "original_frozen_passed": true,
+    "one_percent_passed": true,
+    "recorded_measured_work_miss_J": 335.0330499704265
+  },
+  "preview": {
+    "dense": {
+      "coarse_effect_J": 174086.51686517068,
+      "fine_effect_J": 174000.953878409,
+      "total_miss_J": 85.56298676169536,
+      "total_relative_miss": 0.0004917386074876713,
+      "maximum_cumulative_arrival_miss_J": 85.56298676169536,
+      "phase_arrival_differences_J": [
+        -14.346888632397167,
+        -1.0987558632768923,
+        1.7267124428908573,
+        -15.805406233121175,
+        -2.095803018193692,
+        28.694919506117003,
+        42.97837615429307,
+        45.50983240538335
+      ]
+    },
+    "four_phase": {
+      "coarse_effect_J": 174080.62797937373,
+      "fine_effect_J": 173997.93887636633,
+      "total_miss_J": 82.6891030074039,
+      "total_relative_miss": 0.0004752303592869475,
+      "maximum_cumulative_arrival_miss_J": 12031.491925318114,
+      "phase_arrival_differences_J": [
+        -12031.491925318114,
+        12014.087156768219,
+        -4717.036608456299,
+        4702.338203787716,
+        -1873.8673686396214,
+        1900.2504091822339,
+        -713.2819103900256,
+        801.6911460732954
+      ]
+    }
+  },
+  "tracer_response": {
+    "signed_mechanical_J": {
+      "coarse": 174086.51686620712,
+      "fine": 174000.95387589931
+    },
+    "signed_mixing_J": {
+      "coarse": 91566.1271853004,
+      "fine": 91629.726976415
+    },
+    "error_J": 63.59979111459451,
+    "relative_miss": 0.0006940956086332633,
+    "frozen_passed": true,
+    "relative_passed": true
+  },
+  "conditional_original_gates_pass": true,
+  "scope": "Original baseline and positive western log-TKE control on the first physical interval of the prescribed pair. Identical eight-phase work reduces the mixing miss from 335 J to 4 J and passes both thresholds. Integrating the same turbulence forecast into smaller momentum windows removes the majority of the arrival mismatch. The more finely integrated work predicted separately at each clock lets the paired tracer replay pass both original limits. The fine replay uses its recomputed carry; the provisional turbulence forecast comes from saved cold-start outputs.",
+  "cost": {
+    "recorded_UTC": "2026-11-25T00:04:00.984270+00:00",
+    "activation_start_UTC": "2026-11-24T23:56:02+00:00",
+    "active_minutes": 8.0,
+    "guards": {
+      "eos5-shared-pair-identical-work-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1045.82421875,
+        "seconds": 43.22711129000527
+      },
+      "eos5-shared-pair-dense-phase-preview-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 654.734375,
+        "seconds": 2.2830418279918376
+      },
+      "eos5-shared-pair-dense-phase-preview-v2": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 657.82421875,
+        "seconds": 6.6396983320009895
+      },
+      "eos5-shared-pair-dense-phase-tracer-v1": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1049.359375,
+        "seconds": 126.32484996999847
+      }
+    },
+    "total_guarded_seconds": 178.47470141999656,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-paired",
+    "branch": "codex/prepared-column-paired",
+    "commit": "b71050deac39cbf12c7f08bb2cc286e3afe730c3",
+    "parent": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "candidate": "Propose as a focused experimental forward pair after review of its prerequisite stack. Local commit and portable test are ready. Scope is fixed-exterior complete wet faces, with no claim of full Veros or public outer reverse support.",
+    "quarter_result": "The timed phase calculation and independent event verification are saved as research evidence. A separate experimental PR depends on portable verification and same-scheme time accuracy.",
+    "integrated_phase": "Original reusable forward pairing remains saved; new timing and moment projection are experimental and lack a prospectively verified entry point.",
+    "dense_work": "Validated reference calculations are saved as research evidence. Cold-start coverage and a portable native implementation remain open."
+  },
+  "next_bounded_decision": {
+    "question": "Can the resolved-work schedule be generated prospectively from the actual state carried into every interval?",
+    "method": "Build a single prescribed-pair advance. Generate the verified four-phase provisional forecast from actual columns and velocity. Integrate each event phase over two smaller mechanical windows, apply the measured face work chronologically, and correct both tracer columns. Carry all corrected state, then repeat at half clocks. Start from the original baseline and positive control.",
+    "criteria": "Original kinetic work, positivity, clock, phase, pressure, inventory, 16 iterations and both signed-response budgets. No prereplayed states or work histories as prospective forcing.",
+    "cap": {
+      "timeout_seconds": 420,
+      "process_memory_miB": 1536,
+      "macro_intervals": 6,
+      "physical_roots": 60,
+      "momentum_stages": 72,
+      "root_iterates_each": 16
+    },
+    "stop_rule": "First physical or first-horizon time miss stops before expanding to a second interval."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

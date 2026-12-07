@@ -1,0 +1,50 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_refinement_ode_probe_v1.py",
+    "sha256": "98e835bc33f427439197546726f71101398788eb60381ae54b5a23f62aac0c07"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-ode-probe-v1-sources.zip",
+    "sha256": "04bef641a926d483586be8b428e6d8d6a316b2c136cec4557bfa5115637e2037"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    }
+  ],
+  "failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-v1-cpu/result.json",
+    "sha256": "8b19d87a50a34457df7c137ab6bcc2953cfe5b04f82d528575035338b09457dc"
+  },
+  "root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-v1-cpu/0.0-half1-predictor-east-physical-root.npz",
+    "sha256": "5d8e77c9fa426ed83aab36bd20c9327ce244232f2d3b1db4b5044f05d2b2f7da"
+  },
+  "trace": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-refinement-v1-cpu/0.0-half1-predictor-east-events.npz",
+    "sha256": "e0208b7aa20512d91e2ffc413d576f3ab69275b8b34fb7db5987895c158bb112"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "question": "Does this smaller-time state fail its physical equations, or the independent RK45 quadrature?",
+  "method": "Replay the retained root without new native calculation. Recheck the two unmodified ODE methods. Hold the error limits and 6000 RHS cap fixed. Enforce normalized maximum steps 1/64 and 1/128 for the independent RK45 runs. Both have to agree at the original acceptance scale.",
+  "stop_rule": "If bounded RK45 fails to converge on the fixed state, stop before re-running fine steps. Passing authorizes the same independent cap for each fine state.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "ODE_runs": 4,
+    "maximum_RHS_each": 6000,
+    "new_physical_roots": 0
+  }
+}

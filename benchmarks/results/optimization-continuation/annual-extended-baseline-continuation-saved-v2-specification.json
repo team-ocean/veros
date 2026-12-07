@@ -1,0 +1,40 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently verify the saved day-240 through day-360 extended baseline continuation and exact predecessor restart, original observations, selected solver systems and recorded budgets without model, AD or GPU calls.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_baseline_continuation_saved_v2.py",
+    "sha256": "7f251a3c9986c5b1f338716cc03990bd3c278ff0b51d30d9c428e2a6d5472b2f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_baseline_continuation_saved_v2_guard.py",
+    "sha256": "ebd8f1c1fa09fd50d90be8dadb7ece0ccca67a3ba4743ea8986e15675acd0bfc"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v2-cpu/result.json",
+    "sha256": "9a32fd81b618ec0e72df161b737b9768d530a7d9d0349d8c285c7a8af1ceaa47"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-v2-cpu-guard.json",
+    "sha256": "3834a89b88ce24ca4791a85e1f1bbe1b7e2a0c7b4ee5f182fda47fb68da5a5be"
+  },
+  "scope": {
+    "raw_checkpoints": "Initial verified day-240 checkpoint and complete day-270/300/330/360 172-array carries; unchanged full settings, parameters, source/runtime, clocks, precision, masks and fixed geometry.",
+    "observations": "All 120 day-241 to day-360 saved 64-feature observations against original daily series and annual day-360 boundary at original tolerances; reconstruct raw checkpoint projections; no full-state day-360 identity claim.",
+    "branches": "Raw checkpoints reconstruct steps 241/271/301/331 predicates; original day-250 saved wet input predicates compared independently. No blanket original schedule identity claim.",
+    "solvers": "Independent exactGPUA64stencil/128epsLDbackward+originalpressurephysicalgate for5rawpressure systems,90selectedTDMAprofile matrices+5fullsmallisland matrices; rawcheckpointinteriordpsi links4pressure outputs. Runtime720TDMA/120pressure/120island monitors checkedseparately,notunsavedfullsystemreconstruction.",
+    "physical": "IndependentlyweightedglobalT/S totals/deltas at5rawcheckpoints withlongdoubledecimalrecording. Daily120T/Srecordedresidual<=boundchecks audited/sourcefunctionlineage verified; dailyrawT/S/surfacefluxinputsnotstored, so NOnewindependent120stepbudgetreconstruction andnorun tofillgap.",
+    "source": "Nativebytesoriginalannual;helper/exactGPUoperator/source-runtime/prerequisitestatushashchain, renderedcallback+islandsourcebytesidenticalverified5callpreflight. Reuseonlyindependentprojection/predicateASTfunctions, no top-levelproducer/helper/verifier import."
+  },
+  "cost": "Sum120journalnativetimers vsreport,guardwall/RSSvsadmittedcaps,savedNPZtotalsvsreport/512MiB,journalvs64MiB. No longannualcostadmission inferred.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "admission": "Source/spec/guard frozen before execution; run only after numerical worker terminal, with no overlapping numerical work.",
+  "stopping": "Preserve the first failed source/hash/schema/dtype/restart/physical/primal/solver/cost/resource gate in a unique report. Do not rerun ocean work to fill unsaved evidence."
+}

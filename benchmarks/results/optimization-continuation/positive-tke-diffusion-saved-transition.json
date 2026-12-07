@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive_tke_diffusion_saved_transition.py",
+    "sha256": "4a67fb81be50a3a9d7e40305cb7eecef188db0306b0b4effec9d2258c0d2ec02"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/result.json",
+    "sha256": "c28e67e750e93150966fccb213350f6ba2a08fb77166526a795a61f374ad9daa"
+  },
+  "snapshots": [
+    {
+      "day": 847,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-base.npz",
+      "sha256": "bc4ec0ab8f92e4828f226c32a8225ac80bbff9b6e3602b4e9f310dec21489f5a"
+    },
+    {
+      "day": 847,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-plus.npz",
+      "sha256": "fffd6f58e9af8d9ff71db91de4bfcc860da00a88931c97bccf850260e597ba77"
+    },
+    {
+      "day": 847,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-minus.npz",
+      "sha256": "72286073467b1e4e17fd803e08c581e465f30116aadccf50cdc3ca8d03614607"
+    }
+  ],
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_column_reference.py",
+    "sha256": "193e4e69f9bc57dac4a717ba5809c2c623f0c1a9b4bc9f5c42c782da66e6668e"
+  },
+  "interior_column": [
+    72,
+    12
+  ],
+  "level": 11,
+  "dt_mom": 1800.0,
+  "dt_advection": 86400.0,
+  "budgets": [
+    {
+      "case": "base",
+      "old_energy": 2.6989404323830435e-07,
+      "implicit_energy": -3.5230803754866067e-06,
+      "final_energy": -3.528456910516082e-06,
+      "changes": {
+        "forcing": 1.138632425391421e-06,
+        "positive_energy_diffusion": 6.290905279926553e-10,
+        "negative_energy_diffusion": -4.9322359346443245e-06,
+        "damping": -0.0,
+        "advection": -5.376535029475249e-09
+      },
+      "sources": {
+        "K_diss_v": 7.908071926780915e-09,
+        "P_diss_v": 1.2474959707841828e-07,
+        "P_diss_adv": -4.12548319128787e-09,
+        "P_diss_nonlin": -1.1290211519038553e-08,
+        "eke_diss_tke": 0.0,
+        "eke_diss_iw": 1.021390451096548e-06,
+        "K_diss_bot": 0.0
+      },
+      "primal_error_max": 1.0842021724855044e-19,
+      "negative_neighbor_energies": {
+        "12": -0.0003107732439292715
+      }
+    },
+    {
+      "case": "plus",
+      "old_energy": 5.518806978814266e-07,
+      "implicit_energy": -5.135648329497437e-06,
+      "final_energy": -5.141723567088691e-06,
+      "changes": {
+        "forcing": 1.1917008731176794e-06,
+        "positive_energy_diffusion": 8.06693600888904e-10,
+        "negative_energy_diffusion": -6.880036594097432e-06,
+        "damping": -0.0,
+        "advection": -6.07523759125407e-09
+      },
+      "sources": {
+        "K_diss_v": 1.0916768043986518e-08,
+        "P_diss_v": 1.776119680075047e-07,
+        "P_diss_adv": -4.1579547926289964e-09,
+        "P_diss_nonlin": -1.60077379060648e-08,
+        "eke_diss_tke": 0.0,
+        "eke_diss_iw": 1.0233378297648819e-06,
+        "K_diss_bot": 0.0
+      },
+      "primal_error_max": 1.3552527156068805e-20,
+      "negative_neighbor_energies": {
+        "12": -0.0003094181269371828
+      }
+    },
+    {
+      "case": "minus",
+      "old_energy": 2.3502321446962753e-08,
+      "implicit_energy": -5.484488083519405e-07,
+      "final_energy": -5.532687953338049e-07,
+      "changes": {
+        "forcing": 1.051664069867472e-06,
+        "positive_energy_diffusion": 2.1829446102810683e-10,
+        "negative_energy_diffusion": -1.6238334941274033e-06,
+        "damping": -0.0,
+        "advection": -4.8199869818644144e-09
+      },
+      "sources": {
+        "K_diss_v": 2.9722622878573726e-09,
+        "P_diss_v": 3.8002899203922776e-08,
+        "P_diss_adv": -3.555700423329601e-09,
+        "P_diss_nonlin": -3.389262639008416e-09,
+        "eke_diss_tke": 0.0,
+        "eke_diss_iw": 1.01763387143803e-06,
+        "K_diss_bot": 0.0
+      },
+      "primal_error_max": 1.0842021724855044e-19,
+      "negative_neighbor_energies": {
+        "12": -0.0003132675203647421
+      }
+    }
+  ],
+  "native_tangent": -1.90607233467143,
+  "secant": -2.294227385877443,
+  "tangent_error_max": 2.220446049250313e-16,
+  "viscosity_coefficient_tangent_terms": {
+    "positive_implicit_energy": 0.0002858413318664181,
+    "negative_implicit_energy": -2.2147196116895445
+  },
+  "ocean_steps": 0,
+  "seconds": 0.7801484490046278,
+  "scope": "Original native transition is independently reconstructed. A separate signed-budget-conservative counterfactual diffuses only positive updated TKE, with all saved incoming states, sources, mixing coefficients and advection fixed. Its tangent differentiates the new column equations. This changes the forward model, does not recompute upstream thermodynamics, and establishes no ocean remedy.",
+  "adopted": false,
+  "positive_diffusion_counterfactual": [
+    {
+      "case": "base",
+      "implicit_energy": 1.3625476628179238e-06,
+      "final_energy": 1.3571711277884486e-06,
+      "original_final_energy": -3.528456910516082e-06,
+      "policy_iterations": 1,
+      "budget_residual": 1.0842021724855044e-18,
+      "surface_correction": 0.0
+    },
+    {
+      "case": "plus",
+      "implicit_energy": 1.6638100405576927e-06,
+      "final_energy": 1.6577348029664386e-06,
+      "original_final_energy": -5.141723567088691e-06,
+      "policy_iterations": 1,
+      "budget_residual": 2.0599841277224584e-18,
+      "surface_correction": 0.0
+    },
+    {
+      "case": "minus",
+      "implicit_energy": 1.0638624634254104e-06,
+      "final_energy": 1.059042476443546e-06,
+      "original_final_energy": -5.532687953338049e-07,
+      "policy_iterations": 1,
+      "budget_residual": -1.4094628242311558e-18,
+      "surface_correction": 0.0
+    }
+  ],
+  "positive_diffusion_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive_tke_diffusion_reference.py",
+    "sha256": "b7b09aab0bfa7603236e69dd79ae8756148a0ea1c718147766a2582df50236c4"
+  },
+  "counterfactual_tangent": 0.28932163436303493,
+  "counterfactual_secant": 0.29934616326144636
+}

@@ -1,0 +1,23 @@
+{
+  "commitment": "M1 / D3",
+  "question": "Can direct changes in layer volume weights explain the two-radius difference in the day-20 northern temperature observation?",
+  "ordinary_specification": "published-inverse-ordinary-v1-specification.json",
+  "ordinary_specification_sha256": "b5aec749f652ef209bd74b029dfcf5e66c007574929afcacdeb75cb78c629efc",
+  "ordinary_decision": "published-inverse-ordinary-v1-decision.json",
+  "ordinary_decision_sha256": "40125c5a92f16facbcb8cd5b57fd6de3ff299d19442ff98334f9ea871bd7af56",
+  "historical_layer": "published-inverse-layer-reference-v1.json",
+  "historical_layer_sha256": "87e99494d9ac8c137ed912d76670dfa63e72d1d17e633ccc475aaeed936c1cbe",
+  "producer_sha256": "11a31770078a8cab3f37180825449c9b9f2677376158e6c0b7e6107456969d2c",
+  "method": "Recompute only the exact published input control map at the five archived baseline and signed controls. Match whole relevant geometry digests at all three ordinary boundaries. Compute the layer mean weights with and without the depth thickness factor and validate their cancellation. Apply the five normalized weights to the one saved historical day-20 temperature field. Separately compute the exact algebraic total-variation bound for the contribution of changed weights even when each signed temperature field differs.",
+  "decision": "If the bound excludes a material direct weight contribution at the archived physical temperature range, make the range assumption explicit and prioritize an investigation into tracer evolution. If the bound does not discriminate, retain the frozen-tracer comparison only and do not infer a live decomposition. This protocol never certifies the missing signed tracer fields.",
+  "budget": {
+    "timeout_seconds": 115,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "input_maps": 5,
+    "native_steps": 0,
+    "native_products": 0
+  }
+}

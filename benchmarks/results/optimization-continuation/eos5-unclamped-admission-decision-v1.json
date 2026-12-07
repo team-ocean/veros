@@ -1,0 +1,212 @@
+{
+  "status": "actual_unclipped_column_physical_step_and_causal_history_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-historical-shear-decision-v1.json",
+    "sha256": "743d0b8206c25aedfe331aecfdda4a47c7a39677113cd1a96ac4d081469b868f"
+  },
+  "results": {
+    "eos5-unclamped-history-column-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-cpu/result.json",
+      "sha256": "79519fd040fc3f6e6823809003912c902e97b6cfb054324a85d6ca34cc8a3b39"
+    },
+    "eos5-unclamped-alignment-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-alignment-v1-cpu/result.json",
+      "sha256": "4211e4823e0f5317ada73f3571fe11f4b8c58f593f9ff84e7a67ac191afade55"
+    },
+    "eos5-unclamped-first-step-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-first-step-v1-cpu/result.json",
+      "sha256": "d408985e26ca3e1fa972c4587406ade36cecd41a44c996db029fe671f35fed84"
+    },
+    "eos5-unclamped-causal-history-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-causal-history-v1-cpu/result.json",
+      "sha256": "901d7f1382b86d28578ce1b087d5845348b9b0ee7b087a59b536af8b4822b2f7"
+    }
+  },
+  "milestone": "Resolve friction-history treatment in an actual column where Prandtl-number limits do not determine the mixing.",
+  "checklist": [
+    {
+      "text": "Establish why the existing column cannot distinguish the shear interpretations.",
+      "done": true
+    },
+    {
+      "text": "Find a saved physical column with an unrestricted Prandtl response.",
+      "done": true
+    },
+    {
+      "text": "Compare energy-checked physical solutions under both history treatments.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Check finite predictions and time accuracy before a broader formulation choice.",
+      "done": false
+    }
+  ],
+  "verified": {
+    "selected_column": {
+      "native_index": [
+        26,
+        5
+      ],
+      "longitude": 98.0,
+      "latitude": -66.0,
+      "kbot": 12,
+      "wet_levels": 4,
+      "minimum_incoming_TKE": 3.2439212437716926e-05,
+      "minimum_active_interior_Pr": 3.3785853753538646,
+      "maximum_active_interior_Pr": 3.3785853753538646,
+      "active_interior_nodes": [
+        2
+      ],
+      "viscosity_to_floor_max": 84.13789474673686,
+      "friction_proxy_W": 62185273.3027798,
+      "profiles": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-cpu/selected-column.npz",
+        "sha256": "5646660c5137c50ec081ec757c3b877416d35ce629b87b4f70bd058914ef0520"
+      },
+      "captured_Pr": [
+        10.0,
+        10.0,
+        3.3785853753538646,
+        10.0
+      ],
+      "selection": "Maximumcapturedpositivefrictionweightedbyviscosityexcessattheactiveunclippednodes;preferoriginal14-levelgeometry.All archivedphysicalfieldsunchanged.Nosourcehistoryornewphysicalrootclaim."
+    },
+    "time_alignment": {
+      "current_water_index": 1,
+      "preceding_water_index": 0,
+      "applied_viscosity_index": "storedfieldcomputedfromprecedingTKE/N",
+      "source_index": "storedfrictionafterprecedingmomentumstage",
+      "current_time_seconds": 342144000.0,
+      "iteration": 3960
+    },
+    "first_physical_root_iterates": 13,
+    "first_root_residual": 1.221245327087673e-15,
+    "independent_full_law_ODEs": 2,
+    "first_visited_unclipped_Pr": true,
+    "own_causal_history": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-first-step-v1-cpu/beta-unclipped-first-step-carry.npz",
+      "sha256": "4092806633b6d166269de6aed41da77dcfe5e2829de6b2f2e400c7dac30adeac"
+    },
+    "own_shear_proof": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-causal-history-v1-cpu/80digit-own-historical-shear.npz",
+      "sha256": "ca55c59ea8811b634ee869e974b4fe56f5b234064c004b089ccebc1d3791c97a"
+    },
+    "next_start_diagnostic": [
+      {
+        "node": 0,
+        "candidate_Pr": 10.0,
+        "historical_Pr": 10.0,
+        "candidate_raw_thermal_diffusivity": 0.0010461948802625428,
+        "historical_raw_thermal_diffusivity": 0.0010461948802625428,
+        "raw_thermal_rates_differ": false,
+        "previous_mean_viscosity": 0.012009605014621828,
+        "current_viscosity": 0.010461948802625428,
+        "both_above_background": true
+      },
+      {
+        "node": 1,
+        "candidate_Pr": 10.0,
+        "historical_Pr": 10.0,
+        "candidate_raw_thermal_diffusivity": 0.00025868964376987697,
+        "historical_raw_thermal_diffusivity": 0.00025868964376987697,
+        "raw_thermal_rates_differ": false,
+        "previous_mean_viscosity": 0.0036342212844321774,
+        "current_viscosity": 0.00258689643769877,
+        "both_above_background": true
+      },
+      {
+        "node": 2,
+        "candidate_Pr": 1.0,
+        "historical_Pr": 7.527277882393148,
+        "candidate_raw_thermal_diffusivity": 0.00022954735551547907,
+        "historical_raw_thermal_diffusivity": 3.0495400741403086e-05,
+        "raw_thermal_rates_differ": true,
+        "previous_mean_viscosity": 0.002428713997308842,
+        "current_viscosity": 0.00022954735551547907,
+        "both_above_background": false
+      },
+      {
+        "node": 3,
+        "candidate_Pr": 10.0,
+        "historical_Pr": 10.0,
+        "candidate_raw_thermal_diffusivity": 0.0,
+        "historical_raw_thermal_diffusivity": 0.0,
+        "raw_thermal_rates_differ": false,
+        "previous_mean_viscosity": 0.009986872200224893,
+        "current_viscosity": 0.007751178430868178,
+        "both_above_background": false
+      }
+    ]
+  },
+  "interpretation": "Thearchivehas3admissibleactive/interior-Prprofilesandno14-levelmatch;theoriginalfriction-weightedselectionchoosesactual98E66Swith4wetlevels.Correctcurrenttau/historyalignmentretainsinteriorPr.Anew900s43200sphysicalcolumnsteppassesalloriginalindependentmoment/CN/EOS/source/donor/energy/workcriteriawithin16rootiterates.ItgeneratesitsownCNfrictionshearandmeanviscosity.Atitsendpoint,normalizingthatpowerbycurrentviscositygivesPr1whiletheactualprecedingsheargivesPrabout7.53atoneinterface.Thisis aninformativecausalcomparisonpoint;neitherafinitecontrolpredictionnora physicalchoicebetweenmodelshasbeenverified.",
+  "scope": "Newactual4-levelregimescope,notoriginal35-casepromotion.Initialnativearchivalhistorywasalignedandexplicitlylabelled;thenowncausalCNhistorywasreconstructedat500epsbeforeproposingthecomparison.Noseed/reset/clipping/sourceincreaseorPr10fallback.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T00:27:28.527616+00:00",
+    "activation_start_UTC": "2026-11-23 23:54:06 UTC",
+    "guards": {
+      "eos5-unclamped-history-column-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 9.1953125,
+        "seconds": 0.20784147599624703
+      },
+      "eos5-unclamped-alignment-v1": {
+        "timeout_seconds": 15,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.21484375,
+        "seconds": 0.20671342800051207
+      },
+      "eos5-unclamped-first-step-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 844.91796875,
+        "seconds": 6.236801895996905
+      },
+      "eos5-unclamped-causal-history-v1": {
+        "timeout_seconds": 15,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 7.75,
+        "seconds": 0.2068251689997851
+      }
+    },
+    "phase_guarded_seconds": 6.858181968993449,
+    "prior_interpretation_guarded_seconds": 0.6218894640041981,
+    "effort": "Approximately30active minutesforthisactivationsofar,includingprecedingshearproofs,CIinvestigationandactual-columnadmission/physicalstep.Inactiveweekexcluded;olderaggregateeffortrecordsremainincomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "e4bc54fbbdcb623f06efa9c53d69956831eb44c7",
+    "terminal_CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-floored-history-ci-v3.json",
+      "sha256": "0359e037917d63795021fa193868b893b4903be3422ae74f561451981807acbd"
+    },
+    "status": "All16current-headcheckssucceededafteronesingle-jobforcing-downloadretry.Nocode/testcriterionchange;originaltimeoutandlogsretainedinparent.",
+    "updated_PR_description": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-events-ci-terminal.md",
+      "sha256": "83caece8bca5a2c92de2e2b81a71b63947613ecc4564900a5bd258246ca2c612"
+    },
+    "new_increment": "Nonewpublicalgorithmincrementyet.Thecurrentphysicalstepisaresearchfixture;historical-shearcomparisonandfinite/timechecksremainbeforeexposinganotherconvention.",
+    "merge": false
+  },
+  "next_bounded_decision": {
+    "question": "Do current-viscosity and independently reconstructed preceding-shear interpretations produce different energy-checked physical solutions from the same causal incoming state?",
+    "hypothesis": "ThefactorchangeinviscositybetweenpreviousmeanandcurrentendpointmateriallychangesthePrandtlthermalclosure;twoadmissiblephysicalsolutionswilldiffer.",
+    "alternative": "Coupledmeanadjustment/backgroundfundingeliminatestheraw-diagnosticdifference,oronevariantfailsphysical/numericaladmission.",
+    "inputs": "Samefirst-stepCNhigh/low,TKE,EKE,sourcehistoryandclocksfromacceptedendpoint.Allgeometry/EOS/background/capturedpowersfixed.PriorphysicalshearisfirstacceptednativeM,independentlyreconstructedfromCNincrements.",
+    "methods": "CurrentvariantPr=clip(6.6N/max(previous_power/max(mu_floor,raw),eps),1,10). Historical-shearvariantPr=clip(6.6N/max(previous_M,eps),1,10),constantinenergyduringeachconditionalbutcoupledtoNthroughCNmeans. Sameviscosity/source/transport/heat/backgroundfunding.New7x7initialJacobianpreconditionerforeachvariant;original16iteratesandphysicalcriteria;independentfull-law/MP/CN/pressureaudits.",
+    "budget": "90s1536MiB,total14preconditionerJVPs,32rootiterates/44nativeconditionals,2physicalroots,4full-lawODEs,2MPeventreferences,8MPCN,16pressureintegrals,24MPworkdensityqueries.No physical-controlAD.",
+    "criteria": "Alloriginalphysical/root/moment/mapping/source/bank/inventory/work/PEgatesunchanged.Differencebetweenmodelsisjudgedagainstretainedobserverprecision,notdeclaredaphysicaltruththreshold.Finiteprediction/timeaccuracyremainrequiredforbroaderuse.",
+    "stop_rule": "Firstdomain/root/independentphysical/precision/resourcefailurestops;nosource/state/control/criterion/capchange.No automaticadoptionfromclosedbudgets;retainbothmodelsandwhichquestiontheyanswer."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria_and_all_failures": "unchanged"
+  }
+}

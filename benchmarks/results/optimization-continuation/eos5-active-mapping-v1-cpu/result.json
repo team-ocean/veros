@@ -1,0 +1,114 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "strict independentall-stage energy",
+      "passed": true
+    },
+    {
+      "name": "exact savedpoint/rootresidual lineage",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "root_trials": 0,
+  "DOP853_integrations": 0,
+  "RK45_integrations": 1,
+  "high_precision_column_solves": 0,
+  "pressure_integrals": 0,
+  "trial_summaries": [],
+  "seconds": 0.1733982609875966,
+  "initialization": "Unchanged captured nonnegativeTKE/T/S/U/V with finite EKE donor;freshzero prior-sourcehistory. CapturedPr10matches nativefreshzero-historyrule. No signedstate clipping.",
+  "mapping_fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-mapping-v1-cpu/independent-mapping.npz",
+    "sha256": "f242dab6215383357645176ffbf488d106e289e11e3135475c1c23f066c71aa5"
+  },
+  "independent_active_mapping_comparison_verified": true,
+  "diagnostic_classification": "mapping_accuracy_primary_at_point",
+  "DOP853_root_residual": 2.4867885528609804e-12,
+  "RK45_root_residual": 3.1679103784152435e-11,
+  "mapping_disagreement": 3.258071590245093e-11,
+  "disagreement_to_DOP853_root_residual_ratio": 13.101522389174477,
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_difference": 1.3095129364551483e-18,
+      "maximum_original_tolerance_fraction": 0.007852522925362159
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_difference": 1.2459854654110758e-17,
+      "maximum_original_tolerance_fraction": 0.07927439163471837
+    },
+    {
+      "moment": "mean_mu",
+      "passed": false,
+      "maximum_absolute_difference": 8.276799384754341e-15,
+      "maximum_original_tolerance_fraction": 3.1346651722332064
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_difference": 4.4628471924934576e-17,
+      "maximum_original_tolerance_fraction": 0.11535210795297245
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_difference": 1.7771148280089247e-20,
+      "maximum_original_tolerance_fraction": 0.00017756659620387304
+    }
+  ],
+  "all_original_moment_comparisons_passed": false,
+  "original_root_iteration_threshold": 1e-13,
+  "mapping_disagreement_to_root_iteration_threshold": 325.8071590245093,
+  "scope": "Exactlyone independentRK45conditional atbest savedactiveprofiletrial;no newDOP853/root/native/AD. Measuredmappingcomparison and its originalmomentchecks only. A verifiedcomparisonofafailedroot/momentgate doesnotadmitthephysicalroot or itsderivatives. Differentmethoddisagreement is not alone a certifiedabsoluteerrorbound.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_active_mapping_v1.py",
+    "sha256": "3c201830a4d98acac31199cded95c842cbd4d84cf8c418e9fafc07c5bed4c504"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-mapping-v1-specification.json",
+    "sha256": "fe2ad93477745cca0be23b208e6a338ca72719c353b68a709933134f458ee894"
+  }
+}

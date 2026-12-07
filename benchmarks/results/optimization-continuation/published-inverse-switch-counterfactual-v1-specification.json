@@ -1,0 +1,16 @@
+{
+  "commitment": "D3 / M1",
+  "question": "How much of the archived two-radius geometry loss disagreement is accounted for by the measured TKE switch jump?",
+  "transfer": {"path": "published-inverse-switch-transfer-v1-decision.json", "sha256": "cac3c5aaaf8b3a212ec0229144c6144db8ecde4ecc67a67079557dfd2995f647"},
+  "inverse": {"path": "published-inverse-ordinary-v1-decision.json", "sha256": "40125c5a92f16facbcb8cd5b57fd6de3ff299d19442ff98334f9ea871bd7af56"},
+  "event": {"path": "published-inverse-vertical-closure-v1-decision.json", "sha256": "dcbd9994a26788cf77171348e2a68b36656fb7021d0dac4fb209e33c196a9c1d"},
+  "partition": {"path": "published-inverse-loss-partition-v1.json", "sha256": "28b1974b14864445c7766a91afb29a20aa1098ff54b5c8637d59e40b3ddc540f"},
+  "producer_sha256": "25bf23b7fb805f4b7c996ebdbc2879b9cf634404f9c1d3d83b98e2385de21950",
+  "affected_path": "1e-05",
+  "du_slope_alpha": "0.0001",
+  "du_jump_alpha": "-0.0003",
+  "method": "Reproduce the two archived ordinary centered differences using the exact stored reference observations and original truth and zero-control scales. Require the active larger positive path to equal the baseline for the branch transfer study and the archived smaller and negative paths to have the opposite selected recipient branch. Recover the full observation jump trained from the designated du crossing after subtracting the same-branch slope. Add it only to the active archived path in a diagnostic counterfactual. Evaluate the original loss, cross-check the loss change by expanding the squared residuals, and inspect intersection of the unchanged derivative intervals and contribution by day.",
+  "decision": "If the corrected intervals overlap, the measured branch jump accounts for the observed discrepancy to the level of the original tolerance under this diagnostic. If they do not, retain the remaining gap and its magnitude. No corrected interval is admissible as ordinary experimental evidence, and no archived native result is changed.",
+  "scope": "Pure saved-observation counterfactual on one positive geometry trajectory. The removal is inferred from independent momentum probes of that trajectory. It does not rerun or alter the geometry control map, identify a physical policy, clear the original centered failure, or admit fitting.",
+  "budget": {"timeout_seconds": 30, "process_memory_mib": 512, "reserve_mib": 1500, "native_steps": 0, "native_products": 0}
+}

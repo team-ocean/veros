@@ -1,0 +1,105 @@
+{
+  "question": "Does the independently assembled first state predict the actual second native momentum and surface restoring?",
+  "method": "One JAX directional product of the original full native prefix through forcing, eddy and turbulence coefficients, friction and the pressure solve. Supply first prognostic and physical density directions. Validate the unchanged high baseline and compare to signed native observations with the independently established low pressure and surface corrections.",
+  "criteria": "Original native pressure residual and original roundoff bound for the recovered unperturbed prefix. Test signed changes at the original two scales with the original 0.01 J physical work precision and 0.2 percent directional tolerance, accounting for binary64 subtraction in kinetic work.",
+  "stop_rule": "Stop before the tracer derivative on an unmatched opening, native residual failure, material surface or pressure mismatch, or nonfinite directional value.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1850,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "prefix_products": 1
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_momentum_opening_direction_v1.py",
+    "sha256": "9c5baf1093a10f90b0cbda66f69ececc3d4c8c6b910c5d33cfbb3cd0daa0ffa0"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-inputs-decision-v1.json",
+    "sha256": "5ef052fd395c46dd3b41aa9f70ac4977618c944cb9ce36a1e4bb2effd9700644"
+  },
+  "first_prognostic_seed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-prognostic-direction-v1.json",
+    "sha256": "0f9f1a8fbec361ae01a0daa7b143d6ed90a6a226cc1f1eb6501b254a2b982ec3"
+  },
+  "first_thermodynamic_seed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-density-direction-v3.json",
+    "sha256": "b371e477d2a1d30daafb6ebddfedaa2b651a99e935c227f32e2abc38d55af111"
+  },
+  "zero_second_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/result.json",
+    "sha256": "93ba6302bdbfe3457f2e59bd496e4d516b09e65ae6e898fc7ec1fd98f0506c61"
+  },
+  "signed_openings": {
+    "0": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/result.json",
+        "sha256": "93ba6302bdbfe3457f2e59bd496e4d516b09e65ae6e898fc7ec1fd98f0506c61"
+      },
+      "pressure": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-pressure-v1-cpu/result.json",
+        "sha256": "b3c44d03b3011da62c894bf86edc4b94cc81bfe5d0ceced9668135625553c7eb"
+      },
+      "surface": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-restoring-v1-cpu/result.json",
+        "sha256": "3f5437ac2e3201dc00c152b8d79da830bd33c325e0ce51475b5f9c0796d0634b"
+      }
+    },
+    "0.001": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-second-opening-v1-cpu/result.json",
+        "sha256": "8b5a7f8e81f0259b364a6dfd89add704288e6e8874b1d208a89fe773f019f87b"
+      },
+      "pressure": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-second-pressure-v1-cpu/result.json",
+        "sha256": "09bc0389a64b0f57686391c1dae0c92cc6cdbfb3a95c632c0d02256655ee128d"
+      },
+      "surface": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-second-restoring-v1-cpu/result.json",
+        "sha256": "3964167255bd9985f2f14f4e507fe63017086d2e72b8ec479e0909940c633665"
+      }
+    },
+    "-0.001": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-opening-v1-cpu/result.json",
+        "sha256": "d6d19f4d19252c4c5b4ca66f0ea61807e3a7cd44f7d089dc7d02bb00acf166df"
+      },
+      "pressure": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-pressure-v1-cpu/result.json",
+        "sha256": "33da426e3aad94bde2231949ffe33cf7a29b0269e4983bbc7f4b69049baa1d30"
+      },
+      "surface": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-restoring-v1-cpu/result.json",
+        "sha256": "5525d2b97530fbb74a5bacd765be0f508b94de1afb4cf39bcd82e2f8be0731c2"
+      }
+    },
+    "0.0003": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-second-opening-v1-cpu/result.json",
+        "sha256": "f4a4604a97e50248f7e236d69190503d0c6310fb408c77fd8cde74954b876abf"
+      },
+      "pressure": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-second-pressure-v1-cpu/result.json",
+        "sha256": "bf1e1e1e08d258e496db500834cac74978922da8e7a7be9546b57449c171659b"
+      },
+      "surface": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-second-restoring-v1-cpu/result.json",
+        "sha256": "4aa198ff9bd837f40dbde588a4149253d5213e7261a22d0e83772f1d19bd9359"
+      }
+    },
+    "-0.0003": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-opening-v1-cpu/result.json",
+        "sha256": "fb1f16c928e6da5884b77dc4108eaf1b4cce46cc9e72bc25113505d2b889c599"
+      },
+      "pressure": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-pressure-v1-cpu/result.json",
+        "sha256": "348664a4fb2f35a289074289ea5cc6cd62d663a5846ab492a05ca46ae6c251fd"
+      },
+      "surface": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-restoring-v1-cpu/result.json",
+        "sha256": "9501110d0f036ac22d41a3a5e3bdcb99cf7596eaaa02fc198da5e606f354614b"
+      }
+    }
+  }
+}

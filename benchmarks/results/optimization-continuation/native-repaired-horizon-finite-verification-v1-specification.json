@@ -1,0 +1,29 @@
+{
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_repaired_horizon_finite_verification_v1.py",
+    "sha256": "4a35c98459e4aacbd24cf2a9e0bdc0b9c4b363fdb4aa05b2a504aaa96330c306"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-v1-cpu/result.json",
+    "sha256": "c7ac07f4eb056fddb644af5811c73b5fb0cce645be1e8787fae068e1e03d2220"
+  },
+  "matched": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-matched-v1-cpu/result.json",
+    "sha256": "59640f4c1a6e008146d374f8b852dd778c76fc2776b07b5d1784924ea07c4d0d"
+  },
+  "baseline_trajectory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-verification-v1-cpu/result.json",
+    "sha256": "2131de5c1a35e997dda7a252c6c13c20f955ef32a2beeb93a65859f996c6416d"
+  },
+  "scope": "Saved arrays only; explicit ample V17 prefix and repaired active V18 third phase. Original criteria and four signed circulation points. No new native, derivative or reference integrations."
+}

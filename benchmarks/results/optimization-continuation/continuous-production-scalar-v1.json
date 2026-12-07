@@ -1,0 +1,510 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "matrix exponential primal zero-loss",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative zero-loss",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose zero-loss",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity zero-loss",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal zero-energy",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative zero-energy",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose zero-energy",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity zero-energy",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal zero-source",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative zero-source",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose zero-source",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity zero-source",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal tiny-q",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative tiny-q",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose tiny-q",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity tiny-q",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal below-series",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative below-series",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose below-series",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity below-series",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal above-series",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative above-series",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose above-series",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity above-series",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal stiff",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative stiff",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose stiff",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity stiff",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal very-stiff",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative very-stiff",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose very-stiff",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity very-stiff",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal zero-time",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative zero-time",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose zero-time",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity zero-time",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal constant",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative constant",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose constant",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity constant",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal saved-interface-0",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative saved-interface-0",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose saved-interface-0",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity saved-interface-0",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal saved-interface-1",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative saved-interface-1",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose saved-interface-1",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity saved-interface-1",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal saved-interface-2",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative saved-interface-2",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose saved-interface-2",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity saved-interface-2",
+      "passed": true
+    },
+    {
+      "name": "matrix exponential primal saved-interface-3",
+      "passed": true
+    },
+    {
+      "name": "Frechet derivative saved-interface-3",
+      "passed": true
+    },
+    {
+      "name": "complete scalar transpose saved-interface-3",
+      "passed": true
+    },
+    {
+      "name": "energy identity and positivity saved-interface-3",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "label": "zero-loss",
+      "inputs": [
+        0.02,
+        0.003,
+        0.0,
+        14.0625
+      ],
+      "value": [
+        0.06218750000000001,
+        0.04109375
+      ],
+      "matrix_reference": [
+        0.06218750000000001,
+        0.04109375
+      ],
+      "maximum_jacobian_error": 4.336808689942018e-19,
+      "energy_relative_residual": 0.0
+    },
+    {
+      "label": "zero-energy",
+      "inputs": [
+        0.0,
+        0.003,
+        0.01,
+        14.0625
+      ],
+      "value": [
+        0.039355483121147054,
+        0.020138786694065422
+      ],
+      "matrix_reference": [
+        0.039355483121147054,
+        0.020138786694065425
+      ],
+      "maximum_jacobian_error": 1.7763568394002505e-15,
+      "energy_relative_residual": 4.11193712824132e-17
+    },
+    {
+      "label": "zero-source",
+      "inputs": [
+        0.02,
+        0.0,
+        0.007,
+        14.0625
+      ],
+      "value": [
+        0.01812504663230019,
+        0.019047145322664737
+      ],
+      "matrix_reference": [
+        0.01812504663230019,
+        0.019047145322664737
+      ],
+      "maximum_jacobian_error": 1.1546319456101628e-14,
+      "energy_relative_residual": 1.0842021724855044e-17
+    },
+    {
+      "label": "tiny-q",
+      "inputs": [
+        0.02,
+        0.001,
+        1e-14,
+        1.0
+      ],
+      "value": [
+        0.020999999999999793,
+        0.0204999999999999
+      ],
+      "matrix_reference": [
+        0.020999999999999793,
+        0.020499999999999897
+      ],
+      "maximum_jacobian_error": 5.551115123125783e-17,
+      "energy_relative_residual": 1.508008151056123e-16
+    },
+    {
+      "label": "below-series",
+      "inputs": [
+        0.02,
+        0.001,
+        0.0009999,
+        1.0
+      ],
+      "value": [
+        0.02097951221126029,
+        0.020489837723483787
+      ],
+      "matrix_reference": [
+        0.02097951221126029,
+        0.020489837723483787
+      ],
+      "maximum_jacobian_error": 2.220446049250313e-16,
+      "energy_relative_residual": 2.7750412748140885e-17
+    },
+    {
+      "label": "above-series",
+      "inputs": [
+        0.02,
+        0.001,
+        0.0010001,
+        1.0
+      ],
+      "value": [
+        0.02097950811532493,
+        0.020489835691499904
+      ],
+      "matrix_reference": [
+        0.02097950811532493,
+        0.02048983569149995
+      ],
+      "maximum_jacobian_error": 9.046409454871451e-14,
+      "energy_relative_residual": 5.759824041329242e-17
+    },
+    {
+      "label": "stiff",
+      "inputs": [
+        0.02,
+        0.1,
+        100.0,
+        1.0
+      ],
+      "value": [
+        0.001,
+        0.0011900000000000003
+      ],
+      "matrix_reference": [
+        0.0010000000000000007,
+        0.0011900000000000005
+      ],
+      "maximum_jacobian_error": 3.642919299551295e-17,
+      "energy_relative_residual": 2.3129646346357425e-16
+    },
+    {
+      "label": "very-stiff",
+      "inputs": [
+        0.02,
+        0.1,
+        10000.0,
+        1.0
+      ],
+      "value": [
+        1e-05,
+        1.1999e-05
+      ],
+      "matrix_reference": [
+        9.999999999999997e-06,
+        1.1998999999999996e-05
+      ],
+      "maximum_jacobian_error": 4.550938619007905e-17,
+      "energy_relative_residual": 1.1564823173178712e-16
+    },
+    {
+      "label": "zero-time",
+      "inputs": [
+        0.02,
+        0.1,
+        0.01,
+        0.0
+      ],
+      "value": [
+        0.02,
+        0.02
+      ],
+      "matrix_reference": [
+        0.02,
+        0.02
+      ],
+      "maximum_jacobian_error": 0.0,
+      "energy_relative_residual": 0.0
+    },
+    {
+      "label": "constant",
+      "inputs": [
+        0.02,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "value": [
+        0.02,
+        0.02
+      ],
+      "matrix_reference": [
+        0.02,
+        0.02
+      ],
+      "maximum_jacobian_error": 0.0,
+      "energy_relative_residual": 0.0
+    },
+    {
+      "label": "saved-interface-0",
+      "inputs": [
+        0.02,
+        0.00017573744797621223,
+        0.008143337389861163,
+        14.0625
+      ],
+      "value": [
+        0.020171015400421457,
+        0.02008713933906153
+      ],
+      "matrix_reference": [
+        0.020171015400421457,
+        0.020087139339061533
+      ],
+      "maximum_jacobian_error": 2.042810365310288e-14,
+      "energy_relative_residual": 1.9299315894487033e-17
+    },
+    {
+      "label": "saved-interface-1",
+      "inputs": [
+        0.030000000000000002,
+        0.0002642549309237786,
+        0.008146254393276162,
+        14.0625
+      ],
+      "value": [
+        0.030263975208260997,
+        0.03013450706390557
+      ],
+      "matrix_reference": [
+        0.030263975208260997,
+        0.030134507063905573
+      ],
+      "maximum_jacobian_error": 7.105427357601002e-15,
+      "energy_relative_residual": 1.286272915227397e-17
+    },
+    {
+      "label": "saved-interface-2",
+      "inputs": [
+        0.05,
+        0.00035898745619922673,
+        0.009973817754713895,
+        14.0625
+      ],
+      "value": [
+        0.04816697179570938,
+        0.049062068361241544
+      ],
+      "matrix_reference": [
+        0.048166971795709376,
+        0.049062068361241544
+      ],
+      "maximum_jacobian_error": 2.042810365310288e-14,
+      "energy_relative_residual": 7.878193794065731e-17
+    },
+    {
+      "label": "saved-interface-3",
+      "inputs": [
+        0.01,
+        0.0,
+        0.00775927976683403,
+        14.0625
+      ],
+      "value": [
+        0.008966274144479936,
+        0.009473739364898455
+      ],
+      "matrix_reference": [
+        0.008966274144479936,
+        0.009473739364898455
+      ],
+      "maximum_jacobian_error": 3.552713678800501e-15,
+      "energy_relative_residual": 2.168404344971009e-17
+    }
+  ],
+  "new_native_steps": 0,
+  "native_AD_calls": 0,
+  "scalar_AD_transforms": 28,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_scalar_v1.py",
+    "sha256": "bdecb20e80c58fec07622e1f80580bcf87c7d763010f773f7abb7abe235617a4"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-scalar-v1-specification.json",
+    "sha256": "8a9e3d3435757b170d24c7c8dcbe701921b01e7114cfafd2017021a5e25f9eed"
+  },
+  "decision": "Exact constant-production energy endpoint/mean and scalar derivatives pass independent matrix-exponential/Frechet checks. Next test a column with the same mean factor on active viscosity and diffusivity; no native or temporal-adequacy promotion follows.",
+  "seconds": 0.4456650640058797
+}

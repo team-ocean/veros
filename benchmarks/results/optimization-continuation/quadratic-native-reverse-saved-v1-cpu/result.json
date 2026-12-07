@@ -1,0 +1,55 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "new2Dreverseandoriginalfiniteprerequisites",
+      "passed": true
+    },
+    {
+      "name": "all164finite input cotangents and raw capture",
+      "passed": true
+    },
+    {
+      "name": "actual176fieldbitwiseinitialandcheckpointreplay",
+      "passed": true
+    },
+    {
+      "name": "one forward,recomputeandreverse",
+      "passed": true
+    },
+    {
+      "name": "original nonlinear meridional forward/reverse contraction",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "one new complete-inputreverse request",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.16311122899060138,
+  "physical_work_derivative_J": 2037374.1152299484,
+  "forward_work_derivative_J": 2037374.1152299484,
+  "forward_reverse_absolute_error_J": 3.285549610154703e-11,
+  "complete_input_fields": 164,
+  "complete_replayed_fields": 176,
+  "quadratic_complete_reverse_and_replay_verified": true,
+  "scope": "Accepted quadraticEOS2zero-surface-forcingoneHcase. New164finite raw input cotangents,176fieldbitwise replay,and original meridional-amplitude contraction against the independent forward derivative and both signed radii. No cross-EOSgradient reuse,arbitrary-input/error-diagnostic precision,time/spatial,longer-horizon,inference or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_reverse_saved_v1.py",
+    "sha256": "40d62f9a3e541de571b68961e6bbf1a82b9c2d84d8561ceab1f6752d2a1ba282"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-reverse-saved-v1-specification.json",
+    "sha256": "b8e7860717f5acc0edad8e44c087f5ef43f1cf4b6a7172f00e4e82a9e14a55a3"
+  }
+}

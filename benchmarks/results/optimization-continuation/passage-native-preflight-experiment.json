@@ -1,0 +1,75 @@
+{
+  "created_utc": "2026-10-26T19:52:59.514011+00:00",
+  "question": "Can a distinct two-reservoir geometry realize a <=300-meter opening on native cells and measure balanced exchange without the vanishing signed-section objective?",
+  "hypothesis": "A four-column aperture through a transverse ridge with 50-meter layers connects the reservoirs; directional transports resolve counterflow even when their signed sum is zero.",
+  "prior_evidence": {
+    "path": "benchmarks/results/optimization-continuation/geometry-preflight-corrected/products.json",
+    "sha256": "9bcf01aad996233048a1cb1556c01929c56fb5e76151b7470874ed2ab41d9d8b"
+  },
+  "configuration": {
+    "nx": 12,
+    "ny": 12,
+    "nz": 16,
+    "domain_m": [
+      120000,
+      120000,
+      800
+    ],
+    "layer_m": 50,
+    "ridge_interior_x": 6,
+    "aperture_interior_y": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "backend": "numpy",
+    "coordinate": "Cartesian",
+    "depths_m": [
+      0,
+      100,
+      175,
+      225,
+      300
+    ],
+    "minimum_bottom_fraction": 0.1,
+    "realization": "nearest whole layers, ties shallow; preserve volume discrepancy explicitly"
+  },
+  "criteria": {
+    "geometry_relative_tolerance": 1e-12,
+    "geometry_absolute_area_tolerance_m2": 1e-08,
+    "closed_components": 2,
+    "open_components": 1,
+    "stable_initial_columns": true,
+    "manufactured_counterflow_net_m3_s": 0,
+    "manufactured_paired_exchange_m3_s": 600000
+  },
+  "budget": {
+    "maximum_native_geometry_initializations": 11,
+    "maximum_timestep_calls": 0,
+    "maximum_AD_products": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 384,
+    "available_reserve_mib": 1500,
+    "measured_regression_peak_mib": 232.80078125,
+    "measured_regression_seconds": 0.93
+  },
+  "stopping_rule": "Stop on a failed native geometry, initialization or manufactured diagnostic criterion, or the stated resource budget. Admit no inference, dynamics, derivative or optimization claim from this preflight.",
+  "decision_if_pass": "Proceed to a separately specified finite-response pilot; retain realization volume mismatch and develop a genuinely equivalent design before a relaxed/discrete equivalence claim.",
+  "decision_if_fail": "Reformulate vertical resolution, aperture topology or exchange diagnostic before any ocean integration.",
+  "scope": "Separate idealized physical-passage preflight. Does not complete an original global geometry cell or the fixed-domain grid-accuracy study.",
+  "sources": [
+    {
+      "path": "benchmarks/ad_demos/passage.py",
+      "sha256": "ce1e90257ec6dc8f60181b8e02712fcceef48c8a33be94bb9a3b747c036a6aca"
+    },
+    {
+      "path": "benchmarks/ad_demos/passage_preflight.py",
+      "sha256": "e21dbbfdbd4c5c13e901bf6165768511ee87310b4353938bdb4392f3e791ace1"
+    },
+    {
+      "path": "test/passage_preflight_test.py",
+      "sha256": "bb69af89bdf3a227bc302a8c92e242b1b31db01252f823303926369ca5a1e8b3"
+    }
+  ]
+}

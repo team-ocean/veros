@@ -1,0 +1,25 @@
+{
+  "commitment": "M1 / D3",
+  "question": "Can the day-18 to day-20 vertical mixing gap at the identified column be reproduced by an independent solve, and which input block carries it?",
+  "budget_decision": "published-inverse-layer-budget-v1-decision.json",
+  "budget_decision_sha256": "7403668ab29d0a541e023e357d6cbb7eb124a68e437986676eed4c2d0d7b7ff1",
+  "budget_specification": "published-inverse-layer-budget-v1-specification.json",
+  "budget_specification_sha256": "31b3da6039aa9ed4d8739dbf96cbeb35efbfd1d40284feaac11d82281b3dac42",
+  "producer_sha256": "d3fc556fe9b166b9d5c52b44f34aada361ff3b3e514404067b7775c437927e28",
+  "capture_days": [17, 18, 19, 20],
+  "replay_days": [10, 20],
+  "comparison": "Capture all wet levels in the leading column identified by the prior layer budget, on the matched zero-control trajectory and the four original signed paths. Capture the old-clock TKE inputs and the effective native diffusivity, plus geometry, vertical-mixing increment and surface flux. Reconstruct the pre-mixing temperature independently from advection and neutral/skew tendencies and compare with the diagnosed increment. Preserve the observed full fields at both replay checkpoints.",
+  "oracle": "Solve the volume-weighted wet-column equation by independent high-precision dense elimination and check its residual and conservation. Compare reconstructed increments with every native increment. For each saved sign, attribute the increment difference from the same-day zero control to thickness and vertical distances, diffusivity, incoming profile, and surface flux by averaging all orders of replacing those four input blocks. Compare the signed and centered contributions at both unchanged radii. These are isolated one-step operator substitutions, with no changed trajectory.",
+  "decision": "If reconstructed systems match and one block explains at least 90 percent of the signed three-day gap in this column, prioritize investigation of that input. If the solve does not reproduce the native increments, localize the solver or input discrepancy before making an attribution. Distributed effects leave the mechanism open. Preserve both original finite radii and defer fitting.",
+  "increment_atol_k": 2e-12,
+  "dominance_fraction": 0.9,
+  "budget": {
+    "timeout_seconds": 200,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 100,
+    "native_products": 0
+  }
+}

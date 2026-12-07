@@ -1,0 +1,65 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_coarse_circulation_response_v1.py",
+    "sha256": "25422027ecd36dd92a74b0d8ff4cc02885a3e8d93a0a43ce54def500c8682e5e"
+  },
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_coarse_circulation_v1.py",
+      "sha256": "16532aaab53a6045dba4cc0c7ec1891af84b5d24d7a03e78d5faaa6faa87190d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_startup.py",
+      "sha256": "937d2f76be641081fc2ad9d3f3bbe2727d4e3907a20b2470206588a96f2cc533"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "5c0118cc79fb22aa134010fb4f5062caf3b856d9afb80a150bd670e5ed5aeac2"
+    }
+  ],
+  "physical_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v3-cpu/result.json",
+    "sha256": "a57c9a21d0e330fa79ac87e63d5dafc89fc75ecd4362d69fe9036bbbf911fb55"
+  },
+  "coarse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-zero-start-v1-cpu/result.json",
+    "sha256": "c050c2ecdea7047bcc5009b1c1a0dcbcc3d4cecd709d661625f5ced2f79421ca"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-physical-floor-history-decision-v1.json",
+    "sha256": "21095c03883d86aee516cc5148d5b6f42d92cdce42f360885b8dcd432e9f59d9"
+  },
+  "question": "Does the coarse local circulation-driven implicit mixing response have independent accuracy and stable inversion?",
+  "control": "UniformloginitialU/Vamplitude;allotherinitialstates,powers,historyandclocksfixed. Thermalmeanlogcoordinates13;meanviscosityhaszeroresponseunderverifiedstrictfloorbranch. No newphysicalrootorchangedsourcebudget.",
+  "hypothesis": "NativeCN/source/boundedstartupmomentsgiveanaccuratecirculationpartialandwell-conditionedthermal-meanresponse.",
+  "alternative": "AD/partialprecisionorlocalinverseconditioningprecludesfinitepredictionatthispoint;stopbeforephysicaltrialwork.",
+  "independent_checks": "One80digit29x29augmentedsourcevariationexponential. FixedmeansgiveMpartial=2M,N/Qpartial=0;uniquelambda-limiterderivativeandaffinevariationalmomentscomputedindependently. ExactCNinput/carrylineagechecksforcoarsepressureoracles.",
+  "criteria": "Originalroot1e-13,moments1e-11/1e-16,independentwork.01J,linearbackwarderrors1e-13,original.002relativederivativeallowanceforconditionedroundoff,inverse-residualobservationestimate. Direct/adjointlinearsystemagreementdoesnotclearcompleteADreversegate.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "native_JVP_programs": 1,
+    "native_JVP_products": 14,
+    "thermal_mean_basis_products": 13,
+    "circulation_partial_products": 1,
+    "MP_augmented_exponentials": 1,
+    "new_roots": 0,
+    "new_pressure_integrals": 0,
+    "new_native_reverse": 0
+  },
+  "stop_rule": "Firstdomain/root/lineage/partial/precision/inverse/resourcefailurestops. No largercontrol,changedobservation,easierstate,source/toleranceorcapchange. Passonlyadmitsnextfull-history-carry/adjointtest;no finitephysicalpredictionclaim.",
+  "preflight_precision_review": "Set80digitprecisionbeforetheinheritedbaseworkcomparisonaswellasthevariationaloracle. No workerlaunchedbeforethisreview. Originalsource/specification retained in /home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/coarse-circulation-preflight"
+}

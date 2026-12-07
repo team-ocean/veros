@@ -1,0 +1,146 @@
+{
+  "status": "running",
+  "stage": "native-candidate-conditional",
+  "checks": [
+    {
+      "name": "candidatebranchidentityandoriginalfailure",
+      "passed": true
+    },
+    {
+      "name": "actualgeneratedhistoryretained",
+      "passed": true
+    },
+    {
+      "name": "allotherphysicalinputsfixed",
+      "passed": true
+    },
+    {
+      "name": "samecachednativecandidate",
+      "passed": true
+    },
+    {
+      "name": "candidateflooradmissionandoriginalrootcriterion",
+      "passed": true
+    },
+    {
+      "name": "bitwiseCNinputandcarrylineageforreusedpressureoracles",
+      "passed": true
+    },
+    {
+      "name": "independentcandidateintervalbarrierswithactualhistory",
+      "passed": true
+    },
+    {
+      "name": "originalindependentcandidatemoments end",
+      "passed": true
+    },
+    {
+      "name": "originalindependentcandidatemoments mean",
+      "passed": true
+    },
+    {
+      "name": "originalindependentcandidatemoments mean_mu",
+      "passed": true
+    },
+    {
+      "name": "originalindependentcandidatemoments mean_kh",
+      "passed": true
+    },
+    {
+      "name": "originalindependentcandidatemoments heat",
+      "passed": true
+    },
+    {
+      "name": "independentphysicalPrandtl_and_mapping",
+      "passed": true
+    },
+    {
+      "name": "originalphysicalcandidatebank",
+      "passed": true
+    },
+    {
+      "name": "originalconservativetransport",
+      "passed": true
+    },
+    {
+      "name": "originalsource_energy_workprecisionwithbitwisereusedpressurelineage",
+      "passed": true
+    }
+  ],
+  "native_conditionals": 1,
+  "MP_matrix_exponentials": 1,
+  "new_roots": 0,
+  "new_AD": 0,
+  "new_pressure_integrals": 0,
+  "seconds": 0.28226665494730696,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v2-cpu/native-candidate-inputs.npz",
+    "sha256": "f95de8b978e9f768cc5195881892502d8a4f5837742a797ef47e6e9b3086c5fe"
+  },
+  "weights": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v2-cpu/work-weights.npz",
+    "sha256": "71b33f2ef802ed37ddfc719a169e778e31ee92e87decf942289c493eb0798c01"
+  },
+  "new_native_evaluations": 0,
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v1-cpu/native-candidate-primal.npz",
+    "sha256": "f101c0382257093491ee7dbe55c8a605f3c7181cceed6c835fb2b443794c51a0"
+  },
+  "domain": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v1-cpu/native-candidate-domain.npz",
+    "sha256": "5ad36b26f5d09d187f4c6070095a38b52d4be5ca7e73cacc6701f5008eac782d"
+  },
+  "cached_native_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v1-cpu/result.json",
+    "sha256": "9ce87c4dd998d3c74d880076262de0df2ef3c3fd0071693ca8c306595f2bebda"
+  },
+  "root_residual": 2.2204460492503128e-16,
+  "changed_prepared_diagnostics": {
+    "N": 2.117582368135751e-22,
+    "Nold": 6.776263578034403e-21,
+    "Nnew": 3.3881317890172014e-21,
+    "M": 1.0339757656912846e-25,
+    "Q": 4.235164736271502e-22,
+    "fraction": 0.0,
+    "source0": 0.0
+  },
+  "independent_moments": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v2-cpu/80digit-physical-history-moments.npz",
+    "sha256": "4092dcd1210121243c64847e5031ee2f2b277282b1039f36ebe6fcf9bdb91f1a"
+  },
+  "moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_error": 3.9485524225766267e-22
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_error": 3.4699411927216834e-22
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_error": 0.0
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_error": 2.976391099294767e-22
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_error": 4.24551325366163e-24
+    }
+  ],
+  "maximum_mean_mapping_error": 1.9686883781287517e-15,
+  "diagnostic_delta_source_J": -1.4996827544466543e-07,
+  "diagnostic_delta_CNwork_J": -6.224132090622874e-08,
+  "source_recovery_error_J": -7.930417509571601e-08,
+  "global_energy_error_J": 7.253711868507808e-05,
+  "independent_observer_work_error_J": 1.2514958110644038e-07,
+  "inherited_finite_energy_error_J": -7.292472126003339e-06,
+  "inherited_carry_energy_error_J": 3.67749119816343e-06
+}

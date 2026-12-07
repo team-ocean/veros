@@ -1,0 +1,29 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_heated_reverse_saved_v1.py",
+    "sha256": "9de8783b42d53350024ebb64cf25658b6cd062e3b86df30455386938f9b7e34c"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-control-v1-cpu/result.json",
+    "sha256": "52d11f8aa0a41863b55baf4a9482af61f9fc7be1b4dcfccf1187a48e8069269d"
+  },
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-heated-control-saved-v1-cpu/result.json",
+    "sha256": "cf3328f5a624f2f7eade4bfc9b3afd257628ea3ba01d4bd56700ab9ae910e758"
+  },
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "physical_work_value_J": 0.01
+  },
+  "question": "Do retained raw gradients and exact checkpoints independently verify the fresh heated-case complete reverse?",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Saved arrays only. Original transpose and both signedFDcriteria. Stop first finite/raw/replay/count/contraction mismatch. No new model request or scope promotion."
+}

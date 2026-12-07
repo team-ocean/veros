@@ -1,0 +1,82 @@
+{
+  "status": "failed",
+  "stage": "scheduled tracer",
+  "checks": [
+    {
+      "name": "initial preceding shear independently resolved",
+      "passed": true
+    },
+    {
+      "name": "saved independent quadrature converges with step caps",
+      "passed": true
+    },
+    {
+      "name": "both original two-phase trajectories physically admitted",
+      "passed": true
+    },
+    {
+      "name": "admitted full work and fine reference",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "nonnegative fourth-phase credit at fixed total",
+      "passed": true
+    },
+    {
+      "name": "original independent physical ODE DOP853",
+      "passed": false
+    }
+  ],
+  "cases": {
+    "0.0": {
+      "four_quarters": {
+        "columns": []
+      }
+    }
+  },
+  "physical_roots": 1,
+  "momentum_stages": 0,
+  "full_law_ODEs": 1,
+  "MP_event_references": 0,
+  "MP_event_exponentials": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "seconds": 5.753350604005391,
+  "root_observers": 0,
+  "beta": 0.0,
+  "timing": "four_quarters",
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py\", line 375, in <module>\n    physical, end = independent_audit(solved, c, settings, phase_audit, G, F, pe, (0.0, 0.0))\n                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py\", line 191, in independent_audit\n    check(\n    ~~~~~^\n        all(same(trace[prefix + f], v) for f, v in independent.items()),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"original independent physical ODE \" + method,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py\", line 71, in check\n    assert value, name\n           ^^^^^\nAssertionError: original independent physical ODE DOP853\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_v1.py",
+    "sha256": "07d06d9c0e8e610ad5a979b18412dc7d6bf0110a0ed799e0b095ffbdb78b2967"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-specification.json",
+    "sha256": "649b6a5b2481eb12cf1df04d70f669099312a89eaab25aef4cafe2ec765780d3"
+  }
+}

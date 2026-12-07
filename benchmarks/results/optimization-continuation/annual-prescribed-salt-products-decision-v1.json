@@ -1,0 +1,334 @@
+{
+  "status": "verified",
+  "question": "Does an explicitly prescribed salinity-restoring boundary remove the cold zero-heat discontinuity while retaining trustworthy local coupled sensitivities?",
+  "source_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1.json",
+    "sha256": "1eca016b8770c29d07065deeb02e93b12e9eaee6343e5949929bd159423cc8a5"
+  },
+  "saved_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-saved-v1.json",
+    "sha256": "83bd1317a8e5aabe743d63d19599b12e28f557420e9a3a2d8708745e13231c07"
+  },
+  "source_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "source_boundary_effects": [
+    {
+      "label": "baseline",
+      "changed_salt_cells": 30,
+      "additional_salt_inventory_input": "-330929802152.36135978",
+      "equivalent_global_mean_salinity_change": "-2.4920680761094984993e-07",
+      "additional_heat_input_W": "23607835293002.765211",
+      "local_heat": "-0.0",
+      "local_salt": "-3.6979266131361457608e-06"
+    },
+    {
+      "label": "negative",
+      "changed_salt_cells": 29,
+      "additional_salt_inventory_input": "-301265326254.96972013",
+      "equivalent_global_mean_salinity_change": "-2.2686796327067081835e-07",
+      "additional_heat_input_W": "34797220289279.18932",
+      "local_heat": "-3.1252790349256642454e-12",
+      "local_salt": "-3.6979254322536397028e-06"
+    }
+  ],
+  "joint_source_continuity_passes": true,
+  "joint_probes": [
+    {
+      "relative_heat_probe": 0.001,
+      "salt_jump": "0.0",
+      "heat_difference": "2.9482999557522245002e-08"
+    },
+    {
+      "relative_heat_probe": 0.0003,
+      "salt_jump": "0.0",
+      "heat_difference": "8.844899867256672542e-09"
+    }
+  ],
+  "local_derivative_groups": {
+    "total": 60,
+    "passed": 60,
+    "failed": []
+  },
+  "native_binary64_FD_groups": {
+    "total": 60,
+    "passed": 56,
+    "failed": [
+      {
+        "horizon": 2,
+        "control": 4,
+        "epsilon": 3e-06,
+        "group": 0,
+        "native_norm": 4.3946404629105576e-08,
+        "reference_error": 1.1125930450333873e-10,
+        "native_FD_error": 6.641904008807899e-08,
+        "limit": 1.008789280925821e-08,
+        "passed": true,
+        "native_FD_passed": false
+      },
+      {
+        "horizon": 2,
+        "control": 4,
+        "epsilon": 3e-06,
+        "group": 1,
+        "native_norm": 1.7592755895018954e-08,
+        "reference_error": 4.795000127289526e-10,
+        "native_FD_error": 1.7592755895018954e-08,
+        "limit": 1.0035185511790038e-08,
+        "passed": true,
+        "native_FD_passed": false
+      },
+      {
+        "horizon": 2,
+        "control": 4,
+        "epsilon": 1e-06,
+        "group": 0,
+        "native_norm": 4.3946404629105576e-08,
+        "reference_error": 5.403688382451073e-10,
+        "native_FD_error": 6.555354456824426e-08,
+        "limit": 1.008789280925821e-08,
+        "passed": true,
+        "native_FD_passed": false
+      },
+      {
+        "horizon": 2,
+        "control": 4,
+        "epsilon": 1e-06,
+        "group": 1,
+        "native_norm": 1.7592755895018954e-08,
+        "reference_error": 1.2454003105754168e-09,
+        "native_FD_error": 2.912578275547543e-07,
+        "limit": 1.0035185511790038e-08,
+        "passed": true,
+        "native_FD_passed": false
+      }
+    ]
+  },
+  "Taylor": {
+    "total": 6,
+    "passed": 6,
+    "samples": [
+      {
+        "horizon": 1,
+        "control": 8,
+        "remainders": [
+          8.154402908123942e-13,
+          9.143482358953656e-14
+        ],
+        "order": null,
+        "passed": true
+      },
+      {
+        "horizon": 1,
+        "control": 9,
+        "remainders": [
+          6.132830238334136e-13,
+          6.85592002822888e-14
+        ],
+        "order": null,
+        "passed": true
+      },
+      {
+        "horizon": 1,
+        "control": 4,
+        "remainders": [
+          0.0,
+          0.0
+        ],
+        "order": null,
+        "passed": true
+      },
+      {
+        "horizon": 2,
+        "control": 8,
+        "remainders": [
+          1.218878337912923e-12,
+          1.370055387802571e-13
+        ],
+        "order": null,
+        "passed": true
+      },
+      {
+        "horizon": 2,
+        "control": 9,
+        "remainders": [
+          1.2271227649379778e-12,
+          1.3685630209878715e-13
+        ],
+        "order": null,
+        "passed": true
+      },
+      {
+        "horizon": 2,
+        "control": 4,
+        "remainders": [
+          5.218924633869346e-15,
+          5.709962925888286e-15
+        ],
+        "order": null,
+        "passed": true
+      }
+    ]
+  },
+  "checkpoint_reverse": [
+    {
+      "horizon": 1,
+      "independent_gradient": [
+        0.004319762665303919,
+        0.0039148501928131,
+        0.024827888464223857
+      ],
+      "JVP_contraction": [
+        0.004319762665303821,
+        0.003914850192813096,
+        0.024827888464223225
+      ],
+      "passed": true
+    }
+  ],
+  "local_gate_passes": false,
+  "local_forward_gate_passes": true,
+  "one_step_reverse_passes": true,
+  "two_step_reverse": "Unresolved: V4compiletimeout360s, not a numerical transpose failure.",
+  "independent_linear_systems": 520,
+  "reference_calls": 26,
+  "known_completed_product_evaluations_across_reused_fragments": 35,
+  "incomplete_attempts": "V1 admission error before model calls; V2 completed2ordinary+6timestepJVPs then stopped compiling firstreverse; V3 completedone-stepreverse then stopped in second. Partial work inside stopped sweeps is not counted as completed evidence. V4 reusescompletedfragments and completed24FDsteps; two-stepreverse stopped at timecap. No complete two-step reverse exists. All failedraw/guards retained.",
+  "cost": {
+    "guarded_seconds": 962.5506606140007,
+    "peak_process_tree_mib": 3394.95703125,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1-guard.json",
+          "sha256": "0432c2c803bf29d0de6afdde24a0bb176c08bc5e33c0fe36bb3b93079f06c60e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 340.97265625,
+          "seconds": 0.8279731239999819
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v1-guard.json",
+          "sha256": "70b699555a5df79f788d92e964875abe11434664f54a9d6856eec72e75d31a9f"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1280.75,
+          "seconds": 25.084423004998825
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-guard.json",
+          "sha256": "3ecf5fd3e2cf20cdc33cc5c04d3d056957aad7143aabfec98e2b2d9bb457b372"
+        },
+        "status": "resource_stop",
+        "stop_reason": "process_memory_limit",
+        "returncode": -15,
+        "resource_budget": {
+          "timeout_seconds": 300,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 3018.35546875,
+          "seconds": 249.34328764199745
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v3-guard.json",
+          "sha256": "73b887efd360dece84907c68a1eea8e89172f38d49509976090d39dcd0d06e28"
+        },
+        "status": "resource_stop",
+        "stop_reason": "process_memory_limit",
+        "returncode": -15,
+        "resource_budget": {
+          "timeout_seconds": 360,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 3006.140625,
+          "seconds": 262.79479621599603
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v4-guard.json",
+          "sha256": "63da7b33561dcf3c66a7641e899fe6ce5555ff011c92a5a502b9e2f261ef3629"
+        },
+        "status": "resource_stop",
+        "stop_reason": "timeout",
+        "returncode": -15,
+        "resource_budget": {
+          "timeout_seconds": 360,
+          "process_memory_mib": 4000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 3394.95703125,
+          "seconds": 360.432303253001
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-reference-v1-guard.json",
+          "sha256": "103a2736c3501101d140f8fa182563a862a3abb1138e851cd97628fe91c7c8f3"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 68.53515625,
+          "seconds": 0.4137144770065788
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-reference-v2-guard.json",
+          "sha256": "ffa570ffe3bb9d044d115b6b6475d1463837d87f38cd40812f74623c2479a740"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 952.484375,
+          "seconds": 50.80098461599846
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-saved-v1-guard.json",
+          "sha256": "1d98dc42c4328bd291062de51829b4a393ce7daefcf1c37be3de4f3db3940a48"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 568.7734375,
+          "seconds": 12.853178281002329
+        }
+      }
+    ]
+  },
+  "scientific_scope": "Separate imposedclimatological saltboundary with sensibleheatcap. JointC0source, notC1 and notlatentice/freshwater reservoir. Localone/two-step baseline/control sensitivity checks only, using same3annual controls and originalradii/tolerances. Two-step reverse remains unresolved. No originalannualTaylor/branch clearance, annualmodel adoption, fittedpoint/inference or nonzeroextraheat/salt control certification.",
+  "preserved": {
+    "goal": "active",
+    "original_annual_Taylor": false,
+    "original_revised_wind6_branch_gate": false,
+    "original_matrix_cases": 35,
+    "core_implementation": "unchanged",
+    "noise_priors": "unchanged",
+    "all_prior_evidence": "preserved"
+  },
+  "next_action": "Resolve the remaining two-step checkpoint reverse compilation within a source-matched bounded diagnostic. Reuse all completed forward/reference/one-step reverse evidence; capture per-stage compilation and input/cotangent signatures rather than repeating FD or increasing the model horizon. Determine whether a second numerical signature is forcing duplicate compilation, then fix only the demonstrated cause. No annual extension, pair continuation, adoption or fitting before that check."
+}

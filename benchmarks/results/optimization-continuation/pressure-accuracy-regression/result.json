@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "before": {
+    "primal": [
+      [
+        1.0,
+        0.0001
+      ]
+    ],
+    "physical_converged": true,
+    "jvp": 0.0001,
+    "vjp": 0.0,
+    "transpose_matches": false
+  },
+  "after": {
+    "primal": [
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "physical_converged": true,
+    "jvp": 0.0,
+    "vjp": 0.0,
+    "transpose_matches": true
+  },
+  "override": {
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py",
+      "sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917"
+    },
+    "original_method_ast_sha256": "95b7b9a26b1d31e30fd3948c71f65d2273a8a8809083871d5844db4848ffadb8",
+    "experimental_source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-accuracy-regression/pressure_accuracy_method.py",
+      "sha256": "04bfa89758a9b7f7cbce83b639075841735cbed7733ea0bf59c32c3f588d4166"
+    },
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_accuracy_override.py",
+      "sha256": "82f18b39e2532556281af15266ca0492599cc106ec717cf1433cd802e111c735"
+    },
+    "changed_expression": "BiCGSTAB relative residual admission: max(1e-8, 100*eps) to 100*eps",
+    "physical_gate_unchanged": true,
+    "solver_requests_unchanged": true,
+    "adopted": false
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_accuracy_regression.py",
+    "sha256": "8b31dfab4951b68240e7a7b62b07ac4e6ff124bd8abd2a61eda7594931c1aaae"
+  },
+  "scope": "Analytic diagonal system with a deliberately inexact BiCGSTAB return and exact fallback. The old physical gate accepts both solves but implicit JVP/VJP disagree; tighter admission restores the exact derivative. This demonstrates a possible failure mechanism, not the native cause."
+}

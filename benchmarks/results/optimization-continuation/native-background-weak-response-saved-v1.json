@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "checks": 6,
+  "physical_pairs_checked": 0,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "FD": [],
+  "error": "AssertionError: unchanged runtime and sources",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v1.py\", line 185, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v1.py\", line 132, in run\n    check(parent['provenance']==original['provenance'],'unchanged runtime and sources')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v1.py\", line 33, in check\n    result['checks']+=1;assert bool(value),name\n                               ~~~~^^^^^^^\nAssertionError: unchanged runtime and sources\n",
+  "seconds": 0.03220629200041003
+}

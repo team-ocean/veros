@@ -1,0 +1,392 @@
+{
+  "version": "depletion-history-forward-v1",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_history_forward_v1.py",
+    "sha256": "4c558502df7fc54a32ff68331efc5c6305f935b82dcb530e309575a2496dd7ee"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+    "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-implicit-primal-saved-v1.json",
+    "sha256": "898e799b9ab346ab1b7c0ae185c2b96b13f47da9285f6f5c1b11c827a9036f7f"
+  },
+  "limiter_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-saved-v2.json",
+    "sha256": "4298ed60d3b89d936456fd2d5901086c97048176a45a57da6ba1c2ccf7d1e7d5"
+  },
+  "physical_normalization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-v1-cpu/fixed-reference-normalization.npz",
+    "sha256": "552b56d0b03a9d5e764f05e8a363d12d763e65509bf846cf08bccbd8074a981c"
+  },
+  "control_family_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_preflight_saved_v1.py",
+    "sha256": "1f9462dc2749223e79db9d083659e966c88100a93c9d856b33bf84e0073adf85"
+  },
+  "question": "Does sensitivity to original funding predict full22step depletion-history responses and cumulative energy allocations?",
+  "hypothesis": "Verified ordinary-state tangent composition remains accurate across the full positive-to-empty history.",
+  "alternative": "Repeated near-zero rounding or coupled evolution causes an observable/cumulative-allocation derivative failure.",
+  "dt_seconds": 14.0625,
+  "background_reference": 1e-08,
+  "control_columns": "Three normalized initial internal background bank funds, point(1,1,1), basis directions, same1e-8specificenergyreference.",
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "feature_groups": [
+    [
+      "temperature",
+      0,
+      16
+    ],
+    [
+      "salinity",
+      16,
+      32
+    ],
+    [
+      "physical_TKE",
+      32,
+      48
+    ],
+    [
+      "total_diffusivity",
+      48,
+      60
+    ],
+    [
+      "u",
+      60,
+      76
+    ],
+    [
+      "v",
+      76,
+      92
+    ],
+    [
+      "shear_source",
+      92,
+      108
+    ],
+    [
+      "total_work",
+      108,
+      124
+    ],
+    [
+      "heat",
+      124,
+      140
+    ],
+    [
+      "physical_import",
+      140,
+      156
+    ],
+    [
+      "background_remaining",
+      156,
+      172
+    ],
+    [
+      "background_diffusivity",
+      172,
+      184
+    ],
+    [
+      "background_work",
+      184,
+      200
+    ],
+    [
+      "background_factor",
+      200,
+      204
+    ],
+    [
+      "boundary_PE_flux",
+      204,
+      208
+    ]
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "normalization": "Existing fixed positive physical E/coefficient references, fixed positive background amplitude1e-8and absolute prescribed boundary PE flux. No incoming empty-interface division.",
+  "independent_validation": "All26ordinary step pairs use unchanged dense-CN spectral TKE bank and whole-energy oracle. Independent final208feature finite differences and complete150field checkpoint/carry composition. Initial controls only3internalbackground funding entries.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "native_evaluations": 418,
+    "AD_calls": 66,
+    "ordinary_physical_pairs": 286,
+    "maximum_snapshot_bytes": 33554432,
+    "maximum_saved_bytes": 33554432,
+    "checkpoint_reverse_calls": 0,
+    "ordinary_steps": 352,
+    "control_AD_calls": 3,
+    "observer_AD_calls": 66,
+    "reused_physical_pairs": 22,
+    "new_physical_pairs": 264
+  },
+  "reverse": {
+    "schedule": "two-step binomial1RAM",
+    "compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "required_statistics": {
+      "forward_steps": 2,
+      "recomputed_steps": 3,
+      "reverse_steps": 2
+    }
+  },
+  "stop_rule": "Stop for source/runtime mismatch, retained primal mismatch, nonfinite/negative ADcandidate or resources. No reverse until original independent physical and FD/cumulative-allocation gates pass.",
+  "scope": "Same homogeneous stable uncapped research tile and native complete carry. Full22step derivative with original central FD scales. No time-accuracy, finite-design prediction, hour/global or physical source attribution claim.",
+  "mixed_suboperator_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v2.json",
+    "sha256": "bc718778c29fddd72665d3ddd1c9d54c989266322a4e06ab520c3405ba0491c2"
+  },
+  "positive_control_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-v1-cpu/result.json",
+    "sha256": "c2de80058f0f7eeb537e90889b86316960001b9490a8eced9d516a2265a5e13d"
+  },
+  "cases": [
+    {
+      "label": "positive-two-step",
+      "point": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "directions": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "zero_interface": null,
+      "central": true
+    }
+  ],
+  "cost_basis": "Stepwise preflight24native calls completed22.74s1461.5MiB. All418calls reuse one compiled local JVP/ordinary/observer family. Separate reverse worker only if forward and all physical gates pass.",
+  "precision_probe": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-probe-v1-cpu/result.json",
+    "sha256": "3a465cde8ca05cf400888eb5895fe5d738e6ecdfecc212ddb1ecd1c557bce04e"
+  },
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+    "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+  },
+  "retained_V6_measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/result.json",
+    "sha256": "252a2f9b9e3463897b37e5567e5e1a78b8cbcf17b4a2021adedbc8846b74ab04"
+  },
+  "retained_V6_physical_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1.json",
+    "sha256": "3e999b09e4942a75f1cd0489adb88785d3a1022fde1af00ca268f3a9fc951be4"
+  },
+  "retained_V7_measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v2-cpu/result.json",
+    "sha256": "31ccbf72d0021e9dedd9b6f063b07d2af171560347b3e6821bf599e5987dfe69"
+  },
+  "retained_V7_physical_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v3.json",
+    "sha256": "ceefc98604fc07384ce4c7b1d86646cada736d706b5b583267593c0083bfcb1c"
+  },
+  "one_step_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/result.json",
+    "sha256": "3e08cd95b5bdd2b73382c78619f51aff195c0a0c53eb7de06b85842a273b2cc1"
+  },
+  "second_step_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-primal-v1-cpu/result.json",
+    "sha256": "311b0d9b0a81d55e28fe349b6df3e0c540ea1247a9f62db1b824ff108e54ddbd"
+  },
+  "second_step_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-primal-saved-v1.json",
+    "sha256": "302ef9ab639e742b08d41cd92865baff52576a9bde3853d4c82de953f27b9d05"
+  },
+  "horizon_seconds": 309.375,
+  "n_steps": 22,
+  "mechanism_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-saved-v2.json",
+    "sha256": "20935f0b1760902eaa0bc6d5a9ca5bd7e535e240cc78e4a2abb7eb3fb9cef6ab"
+  },
+  "retained_states": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-middle.npz",
+      "sha256": "b632e936ac67f39da1d966b67d35e178c72ac786f136a6e701990d283aabe0e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/positive-two-step-endpoint.npz",
+      "sha256": "c5f6a9ed465bc44b7636fb906bb09e9519ef2203192eb7baea25ac35257f22a1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-3.npz",
+      "sha256": "ccca10c4c84755091245a1d68541440639ceacc876f35ed5a14e1abd2d470f21"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-4.npz",
+      "sha256": "27568a647e476f2a5a852069a5c15e4ba97f96053ecce492d80d8456dc94d553"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-5.npz",
+      "sha256": "a1510e5eec6c9132804b869298d4a606e3126eb21e1cac543548aa579cba8092"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-6.npz",
+      "sha256": "8674fb22d2240a8e962975c7bc270d3055d54258d60d5d278c45778120c201b1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-7.npz",
+      "sha256": "dc0bf6172b2849bf60a989d9b7aa819c7ea8da9c5f72c76e97ff4c02d6f55d15"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-8.npz",
+      "sha256": "e62141faab3d9e092e7eb1d45c3a9970be6c2727f2670cdaba3d067a5ebf55a6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-9.npz",
+      "sha256": "1a04c0c7bfff0b8e038ea42c862e82264e96809b4afd701d1ee2ff1bb57cb43a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-10.npz",
+      "sha256": "b008a7bb6007f51a6dae13068a072010b5460d2d8388a072081d134092609f35"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-11.npz",
+      "sha256": "634185a5078918866a7bc4d4361b35cd668a6d5a8e40cf120d04e5f36688f003"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-12.npz",
+      "sha256": "16cadf2bcdf470953885b81e21440ad44ded3d8084164e28787cad12b2c354b4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-13.npz",
+      "sha256": "30ad83042998aa2c1161e1434884c98948047cda4756699206adbac6fb06d84d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-14.npz",
+      "sha256": "d2f6a007b709feb334545f38d69c836dfbe497acfcec95580b450d7906ae23ac"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-15.npz",
+      "sha256": "b9d7a45014b621d41b8c2c554b2e187ce94995f2765401fd24ea09bec77fe349"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-16.npz",
+      "sha256": "8f89587577a811ae651e9873408bbe9c8e4e70a39b1e0417c7d42cab3eda992a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-17.npz",
+      "sha256": "83f8148a97c11e2f582e30ca835e68b21993316059f8bd4b1d42a33ad6ccfd2c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-18.npz",
+      "sha256": "d430d9a73445b952f9fe2bb04d591cd922a4d365c4d1cdcd0375fcb29555523f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-19.npz",
+      "sha256": "95da93e0318ea79d720907b48b9c863e5db706b1e951b6ae1295e624c445183e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-20.npz",
+      "sha256": "f5cc42998717326787f2d4702351d25d4d34ac2a88af977f47e9f80b8643064b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-21.npz",
+      "sha256": "de3744ee5157f2868fca72b03c4b38aa29e29560082f112664bd793de784fde2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-v1-cpu/tail-step-22.npz",
+      "sha256": "95519fbae0dad9835280d6cfb52f4b3222aeaa22f2193cf149ba0c21ea646e01"
+    }
+  ],
+  "retained_baseline_local_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-saved-v1.json",
+    "sha256": "1efd349a4b974ccb1f175f26a66d74b2df9eabfd3c4fdda4978afe94c8dc02ea"
+  },
+  "retained_baseline_tail_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-tail-saved-v1.json",
+    "sha256": "3feaed77bba44c1a61b5cae1299e7b32fb3b052c9bf5c0569092f00f6a749df1"
+  },
+  "observer_scope": "208final-step features and cumulative whole-window energy allocations: PE change, physical shear, heat, final physical bank, integrated interface1 transport, physical work, background work and final background bank."
+}

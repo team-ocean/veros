@@ -1,0 +1,164 @@
+{
+  "status": "verified_full_window_advection_support_partition",
+  "question": "Which directional momentum fluxes and same-field spatial supports account for the retained four-hour prescribed-density shear mismatch?",
+  "decision_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-noadv-decision-v2.json",
+    "sha256": "3e86f0867d9a1d8f85ca3882a43eacabc7a44067a38b79ac12edee3ba2fa6261"
+  },
+  "full_window_budget": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v2.json",
+    "sha256": "70ba2d9abdbed99dc2ef68e69fd1aa678015f9e56d390a5dc091308e350b7720"
+  },
+  "same_field_partition": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-operator-v1.json",
+    "sha256": "5c4026be69784a017638c16d21c403cc9ec87044831b7d000e3925dd6f28a816"
+  },
+  "normal_footprint_partition": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-footprint-v1.json",
+    "sha256": "8ea1acd53ba4ec7f69815d59bb0df2803c6ee0cf7f81c7cc60a43d6209675cf0"
+  },
+  "results": {
+    "full_window_shear_velocity_RMS_discrepancy_m_s": 0.016397072621864645,
+    "directional_signed_projection_fractions": {
+      "hydrostatic": -0.03533862614261525,
+      "zonal": 0.5670644118954135,
+      "meridional": -1.6989093451036354e-05,
+      "vertical": 0.4709604507945236,
+      "mixing": -0.0026692474538723195
+    },
+    "same_field_and_state_signed_projection_on_advection": {
+      "same_field_operator": 0.9713936710135135,
+      "mapped_state": 0.02860632898648648
+    },
+    "normal_footprint_and_remainder_signed_projection_on_same_field": {
+      "normal_footprint": 0.8021359398389671,
+      "common_footprint_remainder": 0.19786406016103292
+    },
+    "normal_overlap_weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "maximum_per_step_shear_acceleration_closure_error_m_s2": 2.311179854600724e-19,
+    "maximum_cumulative_shear_velocity_closure_error_m_s": 3.1013941957126756e-16,
+    "maximum_continuity_mapping_error_m_s": 5.082197683525802e-21,
+    "independent_checks": 2928
+  },
+  "interpretation": "The complete actual-trajectory shear budget closes. Zonal and vertical advection contribute56.7%and47.1%ofobserved cumulative discrepancy; hydrostatic and mixing terms oppose weakly and meridional flux is negligible. Applying different operators to the same conservatively mapped fine velocity supplies97.14%ofactualadvection discrepancy projection, versus2.86%mapped-state contribution. Matching normal dual-volume footprints accounts for80.21%ofsame-field projection, leaving19.79%common-footprint remainder. Projections are nonorthogonal and reference-direction dependent, not fractions of energy or unique causal attribution.",
+  "independent_method": "Long-double occupied-continuity W and directional finite-volume flux reconstruction; independent dense32level friction solves; every saved shear increment and cumulative window. Exact coincident U/Vnormalfaces, occupied Tvolumes and transverse measures; normaltransport restriction commutes with continuity. Same-field operator and exact1/4,1/2,1/4normaloverlap identities are independently evaluated from retained states. No Veros kernel, new ocean step or derivative evaluation.",
+  "limits": {
+    "operator_bug": "Not established. Same-field differences include expected spatial averaging and nonlinear-product interpolation.",
+    "continuum_accuracy": false,
+    "original_spatial_gate": "Still failed; unchanged10%criterion.",
+    "physical_or_energetic_adoption": false,
+    "original_cases_promoted": false
+  },
+  "failed_attempt": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v1.json",
+      "sha256": "8464700c603ac2fb70b98393c435325eae7dd7abc4f65684aa24fba7b686d9fb"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v1-guard.json",
+      "sha256": "e1f877005b05513d7887b207cec58df03e7e8ac9870888f0609b4590ba356916"
+    },
+    "reason": "NumPy rejected unary negation of a boolean mask. Corrected version explicitly casts it before negation; all physical inputs, criteria and resource caps unchanged.",
+    "ocean_steps": 0
+  },
+  "fields": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v2-fields.npz",
+      "sha256": "b173c8bcdef235cbfc2b10ea989ffa66d6c98581a94c02f6bbfc17bcd41e911f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-operator-v1-fields.npz",
+      "sha256": "f02fc45ab0a8129d9980c8ff72bf7b39b3e958aef730c3faf023b9d6922abb47"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-footprint-v1-fields.npz",
+      "sha256": "93826f1ec2a3178eb436c890e1f49093a86abc20f845ba3dc1ff54367e72a550"
+    }
+  ],
+  "cost": {
+    "guarded_seconds": 12.229956667026272,
+    "peak_process_tree_mib": 302.65625,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v1-guard.json",
+          "sha256": "e1f877005b05513d7887b207cec58df03e7e8ac9870888f0609b4590ba356916"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 8.45703125,
+          "seconds": 0.20693176300846972
+        },
+        "status": "error",
+        "returncode": 1
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-v2-guard.json",
+          "sha256": "546f5cd23767cb87ecba940cf37c993621b5abf35a98da70822249867b6381d2"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 302.65625,
+          "seconds": 4.145160393003607
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-operator-v1-guard.json",
+          "sha256": "965c2cdb5dd9d440142afb785b0d0a70d3d40c9b53bebed4851dc8c7fd90b9d9"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 182.53125,
+          "seconds": 3.3150727309985086
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-footprint-v1-guard.json",
+          "sha256": "a91b68b80d59156324b07bfa1458cbade863bb32c038a3b764ea1c228872cf07"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 191.0546875,
+          "seconds": 4.5627917800156865
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      }
+    ]
+  },
+  "next_action": "Independently derive and evaluate the nonlinear flux interpolation/covariance identities for the common-footprint zonal and vertical remainder on the retained fine fields. Verify each flux/AB identity against the archived remainder over all192inputs. A match supports expected discretization/filtering and a quantitative resolution-error model; a mismatch identifies a concrete implementation/reconstruction defect to fix. Do not infer a bug from a same-field difference, remove a physical flux, change the original10%criterion or launch an automatic finer grid.",
+  "preserved": {
+    "goal": "active",
+    "implementation_plan_and_criteria": "unchanged",
+    "original_cases": 35,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "G4_physical_event": "Parked; numerical component/native-water options preserved.",
+    "all_prior_work_and_failures": "preserved"
+  }
+}

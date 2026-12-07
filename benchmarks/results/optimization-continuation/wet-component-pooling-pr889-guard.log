@@ -1,0 +1,818 @@
+FFFFFFFFF........                                                        [100%]
+=================================== FAILURES ===================================
+________ test_component_pooling_preserves_histories_and_untouched_basin ________
+
+    def test_component_pooling_preserves_histories_and_untouched_basin():
+        import jax
+        import jax.numpy as jnp
+    
+        prepared, initial, channel = three_basins()
+        fields = {}
+        names = [
+            ("temp", "T"),
+            ("salt", "T"),
+            ("u", "U"),
+            ("v", "V"),
+            ("du", "U"),
+            ("dv", "V"),
+            ("dtemp", "T"),
+            ("dsalt", "T"),
+            ("dHd", "T"),
+        ]
+        for name, grid in names:
+            if name not in initial.variables:
+                continue
+            value = getattr(initial.variables, name)
+            x = jnp.arange(value.shape[0])[:, None, None, None] - 2
+            basin_number = jnp.where(x < 2, 1, jnp.where(x < 5, 2, 3))
+            history = jnp.arange(value.shape[-1])[None, None, None, :]
+            seed = (
+                8 + basin_number + 0.03 * history
+                if name in ("temp", "salt")
+                else 1e-4 * basin_number * (history + 1) * jnp.where(history % 2, -1, 1)
+            )
+            fields[name] = jnp.broadcast_to(seed, value.shape) * getattr(initial.variables, "mask" + grid)[..., None]
+        initial = prepared.replace_variables(initial, **fields)
+>       target = jax.jit(
+            lambda d: prepared.with_wet_geometry(initial, opening_m=d, channel=channel, redistribution="components")
+        )(jnp.asarray(75.0))
+
+test/component_pooling_test.py:76: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/component_pooling_test.py:77: in <lambda>
+    lambda d: prepared.with_wet_geometry(initial, opening_m=d, channel=channel, redistribution="components")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+veros/integration.py:358: in with_wet_geometry
+    return opening(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x7d09b97dcad0>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+opening_m = JitTracer(~float64[]), channel = JitTracer(bool[12,14])
+realized = False, conserve = ('temp', 'salt', 'momentum')
+minimum_fraction = 0.1, redistribution = 'components'
+
+    def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_topo_kernel
+        from .remapping import remap_carry
+        from .routines import tracing_context
+    
+        settings, vs = prepared._template.settings, carry.variables
+        if redistribution not in ("domain", "components"):
+            raise ValueError("redistribution must be 'domain' or 'components'")
+        if not settings.enable_partial_cells:
+            raise ValueError("Channel controls require enable_partial_cells=True before setup")
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Channel opening requires temp, salt, and momentum conservation")
+        if not 0 < minimum_fraction <= 1:
+            raise ValueError("minimum_fraction must lie in (0, 1]")
+    
+        def compiled_hook(name):
+            hook = getattr(prepared.simulation, name, None)
+            declaration = prepared.simulation.__dict__.get(name, getattr(type(prepared.simulation), name, None))
+            if not callable(hook) or not getattr(declaration, "supports_compilation", False):
+                raise ValueError(f"Channel opening requires {name} with supports_compilation=True")
+            return hook
+    
+        forcing = compiled_hook("rebuild_wet_forcing")
+        if isinstance(channel, str):
+            with tracing_context():
+                channel = compiled_hook("wet_geometry_channel")(prepared._make_state(vs), channel)
+        channel = jnp.asarray(channel)
+        if channel.shape != (settings.nx, settings.ny) or channel.dtype != jnp.bool_:
+            raise ValueError("channel must be a boolean interior mask or a name declared by the setup")
+        channel = jnp.pad(channel, ((2, 2), (2, 2))) & (vs.kbot == 0)
+        depth = jnp.asarray(opening_m, dtype=vs.dzt.dtype)
+        if depth.ndim:
+            raise ValueError("opening_m must be a scalar depth in meters")
+        valid = jnp.isfinite(depth) & (depth >= 0) & (depth <= jnp.sum(vs.dzt)) & jnp.any(channel)
+        depth = jnp.where(valid, depth, 0)
+        if realized:
+            interfaces = jnp.concatenate((jnp.zeros(1, dtype=depth.dtype), jnp.cumsum(vs.dzt[::-1])))
+            # Keep the selected topology: zw and reverse cumulative widths can round differently.
+            count = jnp.argmin(abs(interfaces - depth))
+        else:
+            count = jnp.sum(depth > -vs.zw)
+            bottom = jnp.clip(settings.nz - count, 0, settings.nz - 1)
+            fraction = (depth + vs.zw[bottom]) / vs.dzt[bottom]
+            valid &= (depth == 0) | (fraction >= minimum_fraction)
+            depth = jnp.where(valid, depth, 0)
+            count = jnp.sum(depth > -vs.zw)
+        kbot = jnp.where(channel, jnp.where(count > 0, settings.nz - count + 1, 0), vs.kbot).astype(vs.kbot.dtype)
+        target = prepared.replace_variables(carry, kbot=kbot)
+        with tracing_context():
+            fields = calc_topo_kernel(prepared._make_state(target.variables))
+            target = prepared.replace_variables(target, **fields._asdict())
+            if realized:
+                depth = target.variables.ht
+            fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
+        target = prepared.replace_variables(target, **fields._asdict())
+        component_labels = None
+        if redistribution == "components":
+            import jax
+>           from .core.geometry import connected_components
+E           ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+E           --------------------
+E           For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+veros/wet_geometry.py:64: ImportError
+---------------------------- Captured stdout setup -----------------------------
+[1795999596.413763] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413777] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413782] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413784] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413787] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413790] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413793] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413795] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413798] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1795999596.413801] [Ahab:18   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+____________ test_component_pooling_has_analytic_geometry_products _____________
+
+    def test_component_pooling_has_analytic_geometry_products():
+        import jax
+        import jax.numpy as jnp
+    
+        prepared, initial, channel = three_basins()
+    
+        def objective(depth):
+            result = prepared.with_wet_geometry(initial, opening_m=depth, channel=channel, redistribution="components")
+            return result.variables.temp[4, 7, -1, result.variables.tau]
+    
+        point = jnp.asarray(75.0)
+        expected = 10 * 16000 / (16000 + 75)
+        derivative = -10 * 16000 / (16000 + 75) ** 2
+>       value, tangent = jax.jvp(objective, (point,), (jnp.asarray(1.0),))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/component_pooling_test.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/component_pooling_test.py:114: in objective
+    result = prepared.with_wet_geometry(initial, opening_m=depth, channel=channel, redistribution="components")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+veros/integration.py:358: in with_wet_geometry
+    return opening(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x7d0930103390>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+opening_m = JVPTracer(primal=75.0, tangent=1.0)
+channel = Array([[False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False],
+   ...False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False]], dtype=bool)
+realized = False, conserve = ('temp', 'salt', 'momentum')
+minimum_fraction = 0.1, redistribution = 'components'
+
+    def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_topo_kernel
+        from .remapping import remap_carry
+        from .routines import tracing_context
+    
+        settings, vs = prepared._template.settings, carry.variables
+        if redistribution not in ("domain", "components"):
+            raise ValueError("redistribution must be 'domain' or 'components'")
+        if not settings.enable_partial_cells:
+            raise ValueError("Channel controls require enable_partial_cells=True before setup")
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Channel opening requires temp, salt, and momentum conservation")
+        if not 0 < minimum_fraction <= 1:
+            raise ValueError("minimum_fraction must lie in (0, 1]")
+    
+        def compiled_hook(name):
+            hook = getattr(prepared.simulation, name, None)
+            declaration = prepared.simulation.__dict__.get(name, getattr(type(prepared.simulation), name, None))
+            if not callable(hook) or not getattr(declaration, "supports_compilation", False):
+                raise ValueError(f"Channel opening requires {name} with supports_compilation=True")
+            return hook
+    
+        forcing = compiled_hook("rebuild_wet_forcing")
+        if isinstance(channel, str):
+            with tracing_context():
+                channel = compiled_hook("wet_geometry_channel")(prepared._make_state(vs), channel)
+        channel = jnp.asarray(channel)
+        if channel.shape != (settings.nx, settings.ny) or channel.dtype != jnp.bool_:
+            raise ValueError("channel must be a boolean interior mask or a name declared by the setup")
+        channel = jnp.pad(channel, ((2, 2), (2, 2))) & (vs.kbot == 0)
+        depth = jnp.asarray(opening_m, dtype=vs.dzt.dtype)
+        if depth.ndim:
+            raise ValueError("opening_m must be a scalar depth in meters")
+        valid = jnp.isfinite(depth) & (depth >= 0) & (depth <= jnp.sum(vs.dzt)) & jnp.any(channel)
+        depth = jnp.where(valid, depth, 0)
+        if realized:
+            interfaces = jnp.concatenate((jnp.zeros(1, dtype=depth.dtype), jnp.cumsum(vs.dzt[::-1])))
+            # Keep the selected topology: zw and reverse cumulative widths can round differently.
+            count = jnp.argmin(abs(interfaces - depth))
+        else:
+            count = jnp.sum(depth > -vs.zw)
+            bottom = jnp.clip(settings.nz - count, 0, settings.nz - 1)
+            fraction = (depth + vs.zw[bottom]) / vs.dzt[bottom]
+            valid &= (depth == 0) | (fraction >= minimum_fraction)
+            depth = jnp.where(valid, depth, 0)
+            count = jnp.sum(depth > -vs.zw)
+        kbot = jnp.where(channel, jnp.where(count > 0, settings.nz - count + 1, 0), vs.kbot).astype(vs.kbot.dtype)
+        target = prepared.replace_variables(carry, kbot=kbot)
+        with tracing_context():
+            fields = calc_topo_kernel(prepared._make_state(target.variables))
+            target = prepared.replace_variables(target, **fields._asdict())
+            if realized:
+                depth = target.variables.ht
+            fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
+        target = prepared.replace_variables(target, **fields._asdict())
+        component_labels = None
+        if redistribution == "components":
+            import jax
+>           from .core.geometry import connected_components
+E           ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+E           --------------------
+E           For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+veros/wet_geometry.py:64: ImportError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+__________ test_component_pooling_rest_rebuilds_disconnected_pressure __________
+
+    def test_component_pooling_rest_rebuilds_disconnected_pressure():
+        prepared, initial, channel = three_basins()
+>       target = prepared.with_wet_geometry(initial, opening_m=75.0, channel=channel, redistribution="components")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/component_pooling_test.py:132: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+veros/integration.py:358: in with_wet_geometry
+    return opening(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x7d09301a20d0>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+opening_m = 75.0
+channel = Array([[False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False],
+   ...False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False]], dtype=bool)
+realized = False, conserve = ('temp', 'salt', 'momentum')
+minimum_fraction = 0.1, redistribution = 'components'
+
+    def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_topo_kernel
+        from .remapping import remap_carry
+        from .routines import tracing_context
+    
+        settings, vs = prepared._template.settings, carry.variables
+        if redistribution not in ("domain", "components"):
+            raise ValueError("redistribution must be 'domain' or 'components'")
+        if not settings.enable_partial_cells:
+            raise ValueError("Channel controls require enable_partial_cells=True before setup")
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Channel opening requires temp, salt, and momentum conservation")
+        if not 0 < minimum_fraction <= 1:
+            raise ValueError("minimum_fraction must lie in (0, 1]")
+    
+        def compiled_hook(name):
+            hook = getattr(prepared.simulation, name, None)
+            declaration = prepared.simulation.__dict__.get(name, getattr(type(prepared.simulation), name, None))
+            if not callable(hook) or not getattr(declaration, "supports_compilation", False):
+                raise ValueError(f"Channel opening requires {name} with supports_compilation=True")
+            return hook
+    
+        forcing = compiled_hook("rebuild_wet_forcing")
+        if isinstance(channel, str):
+            with tracing_context():
+                channel = compiled_hook("wet_geometry_channel")(prepared._make_state(vs), channel)
+        channel = jnp.asarray(channel)
+        if channel.shape != (settings.nx, settings.ny) or channel.dtype != jnp.bool_:
+            raise ValueError("channel must be a boolean interior mask or a name declared by the setup")
+        channel = jnp.pad(channel, ((2, 2), (2, 2))) & (vs.kbot == 0)
+        depth = jnp.asarray(opening_m, dtype=vs.dzt.dtype)
+        if depth.ndim:
+            raise ValueError("opening_m must be a scalar depth in meters")
+        valid = jnp.isfinite(depth) & (depth >= 0) & (depth <= jnp.sum(vs.dzt)) & jnp.any(channel)
+        depth = jnp.where(valid, depth, 0)
+        if realized:
+            interfaces = jnp.concatenate((jnp.zeros(1, dtype=depth.dtype), jnp.cumsum(vs.dzt[::-1])))
+            # Keep the selected topology: zw and reverse cumulative widths can round differently.
+            count = jnp.argmin(abs(interfaces - depth))
+        else:
+            count = jnp.sum(depth > -vs.zw)
+            bottom = jnp.clip(settings.nz - count, 0, settings.nz - 1)
+            fraction = (depth + vs.zw[bottom]) / vs.dzt[bottom]
+            valid &= (depth == 0) | (fraction >= minimum_fraction)
+            depth = jnp.where(valid, depth, 0)
+            count = jnp.sum(depth > -vs.zw)
+        kbot = jnp.where(channel, jnp.where(count > 0, settings.nz - count + 1, 0), vs.kbot).astype(vs.kbot.dtype)
+        target = prepared.replace_variables(carry, kbot=kbot)
+        with tracing_context():
+            fields = calc_topo_kernel(prepared._make_state(target.variables))
+            target = prepared.replace_variables(target, **fields._asdict())
+            if realized:
+                depth = target.variables.ht
+            fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
+        target = prepared.replace_variables(target, **fields._asdict())
+        component_labels = None
+        if redistribution == "components":
+            import jax
+>           from .core.geometry import connected_components
+E           ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+
+veros/wet_geometry.py:64: ImportError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+______________ test_component_pooling_rejects_a_new_isolated_pool ______________
+
+    def test_component_pooling_rejects_a_new_isolated_pool():
+        import jax
+        import jax.numpy as jnp
+        from bathymetry_helpers import make_simulation
+        from veros import veros_routine
+    
+        simulation = make_simulation(bottom_indices=np.pad(np.ones((1, 1), dtype=int), ((0, 7), (0, 9))), wind=0)
+    
+        @veros_routine(supports_compilation=True)
+        def rebuild(state):
+            pass
+    
+        simulation.rebuild_wet_forcing = rebuild
+        prepared = simulation.prepare_integrator(record_diagnostics=())
+        initial = prepared.pack(simulation.state)
+        channel = jnp.zeros((8, 10), dtype=bool).at[6, 6].set(True)
+>       result = jax.jit(
+            lambda d: prepared.with_wet_geometry(initial, opening_m=d, channel=channel, redistribution="components")
+        )(jnp.asarray(75.0))
+
+test/component_pooling_test.py:155: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/component_pooling_test.py:156: in <lambda>
+    lambda d: prepared.with_wet_geometry(initial, opening_m=d, channel=channel, redistribution="components")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+veros/integration.py:358: in with_wet_geometry
+    return opening(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x7d08f8729cd0>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+opening_m = JitTracer(~float64[]), channel = JitTracer(bool[12,14])
+realized = False, conserve = ('temp', 'salt', 'momentum')
+minimum_fraction = 0.1, redistribution = 'components'
+
+    def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_topo_kernel
+        from .remapping import remap_carry
+        from .routines import tracing_context
+    
+        settings, vs = prepared._template.settings, carry.variables
+        if redistribution not in ("domain", "components"):
+            raise ValueError("redistribution must be 'domain' or 'components'")
+        if not settings.enable_partial_cells:
+            raise ValueError("Channel controls require enable_partial_cells=True before setup")
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Channel opening requires temp, salt, and momentum conservation")
+        if not 0 < minimum_fraction <= 1:
+            raise ValueError("minimum_fraction must lie in (0, 1]")
+    
+        def compiled_hook(name):
+            hook = getattr(prepared.simulation, name, None)
+            declaration = prepared.simulation.__dict__.get(name, getattr(type(prepared.simulation), name, None))
+            if not callable(hook) or not getattr(declaration, "supports_compilation", False):
+                raise ValueError(f"Channel opening requires {name} with supports_compilation=True")
+            return hook
+    
+        forcing = compiled_hook("rebuild_wet_forcing")
+        if isinstance(channel, str):
+            with tracing_context():
+                channel = compiled_hook("wet_geometry_channel")(prepared._make_state(vs), channel)
+        channel = jnp.asarray(channel)
+        if channel.shape != (settings.nx, settings.ny) or channel.dtype != jnp.bool_:
+            raise ValueError("channel must be a boolean interior mask or a name declared by the setup")
+        channel = jnp.pad(channel, ((2, 2), (2, 2))) & (vs.kbot == 0)
+        depth = jnp.asarray(opening_m, dtype=vs.dzt.dtype)
+        if depth.ndim:
+            raise ValueError("opening_m must be a scalar depth in meters")
+        valid = jnp.isfinite(depth) & (depth >= 0) & (depth <= jnp.sum(vs.dzt)) & jnp.any(channel)
+        depth = jnp.where(valid, depth, 0)
+        if realized:
+            interfaces = jnp.concatenate((jnp.zeros(1, dtype=depth.dtype), jnp.cumsum(vs.dzt[::-1])))
+            # Keep the selected topology: zw and reverse cumulative widths can round differently.
+            count = jnp.argmin(abs(interfaces - depth))
+        else:
+            count = jnp.sum(depth > -vs.zw)
+            bottom = jnp.clip(settings.nz - count, 0, settings.nz - 1)
+            fraction = (depth + vs.zw[bottom]) / vs.dzt[bottom]
+            valid &= (depth == 0) | (fraction >= minimum_fraction)
+            depth = jnp.where(valid, depth, 0)
+            count = jnp.sum(depth > -vs.zw)
+        kbot = jnp.where(channel, jnp.where(count > 0, settings.nz - count + 1, 0), vs.kbot).astype(vs.kbot.dtype)
+        target = prepared.replace_variables(carry, kbot=kbot)
+        with tracing_context():
+            fields = calc_topo_kernel(prepared._make_state(target.variables))
+            target = prepared.replace_variables(target, **fields._asdict())
+            if realized:
+                depth = target.variables.ht
+            fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
+        target = prepared.replace_variables(target, **fields._asdict())
+        component_labels = None
+        if redistribution == "components":
+            import jax
+>           from .core.geometry import connected_components
+E           ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+E           --------------------
+E           For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+veros/wet_geometry.py:64: ImportError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+___________ test_single_component_pooling_agrees_with_domain[False] ____________
+
+cyclic = False
+
+    @pytest.mark.parametrize("cyclic", (False, True))
+    def test_single_component_pooling_agrees_with_domain(cyclic):
+        from wet_geometry_test import channel_basin
+    
+        _, prepared, initial, channel = channel_basin(cyclic=cyclic)
+        domain = prepared.with_wet_geometry(initial, opening_m=75.0, channel=channel)
+>       component = prepared.with_wet_geometry(initial, opening_m=75.0, channel=channel, redistribution="components")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/component_pooling_test.py:171: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+veros/integration.py:358: in with_wet_geometry
+    return opening(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x7d08f8772060>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+opening_m = 75.0
+channel = Array([[False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False],
+   ...False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False]], dtype=bool)
+realized = False, conserve = ('temp', 'salt', 'momentum')
+minimum_fraction = 0.1, redistribution = 'components'
+
+    def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_topo_kernel
+        from .remapping import remap_carry
+        from .routines import tracing_context
+    
+        settings, vs = prepared._template.settings, carry.variables
+        if redistribution not in ("domain", "components"):
+            raise ValueError("redistribution must be 'domain' or 'components'")
+        if not settings.enable_partial_cells:
+            raise ValueError("Channel controls require enable_partial_cells=True before setup")
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Channel opening requires temp, salt, and momentum conservation")
+        if not 0 < minimum_fraction <= 1:
+            raise ValueError("minimum_fraction must lie in (0, 1]")
+    
+        def compiled_hook(name):
+            hook = getattr(prepared.simulation, name, None)
+            declaration = prepared.simulation.__dict__.get(name, getattr(type(prepared.simulation), name, None))
+            if not callable(hook) or not getattr(declaration, "supports_compilation", False):
+                raise ValueError(f"Channel opening requires {name} with supports_compilation=True")
+            return hook
+    
+        forcing = compiled_hook("rebuild_wet_forcing")
+        if isinstance(channel, str):
+            with tracing_context():
+                channel = compiled_hook("wet_geometry_channel")(prepared._make_state(vs), channel)
+        channel = jnp.asarray(channel)
+        if channel.shape != (settings.nx, settings.ny) or channel.dtype != jnp.bool_:
+            raise ValueError("channel must be a boolean interior mask or a name declared by the setup")
+        channel = jnp.pad(channel, ((2, 2), (2, 2))) & (vs.kbot == 0)
+        depth = jnp.asarray(opening_m, dtype=vs.dzt.dtype)
+        if depth.ndim:
+            raise ValueError("opening_m must be a scalar depth in meters")
+        valid = jnp.isfinite(depth) & (depth >= 0) & (depth <= jnp.sum(vs.dzt)) & jnp.any(channel)
+        depth = jnp.where(valid, depth, 0)
+        if realized:
+            interfaces = jnp.concatenate((jnp.zeros(1, dtype=depth.dtype), jnp.cumsum(vs.dzt[::-1])))
+            # Keep the selected topology: zw and reverse cumulative widths can round differently.
+            count = jnp.argmin(abs(interfaces - depth))
+        else:
+            count = jnp.sum(depth > -vs.zw)
+            bottom = jnp.clip(settings.nz - count, 0, settings.nz - 1)
+            fraction = (depth + vs.zw[bottom]) / vs.dzt[bottom]
+            valid &= (depth == 0) | (fraction >= minimum_fraction)
+            depth = jnp.where(valid, depth, 0)
+            count = jnp.sum(depth > -vs.zw)
+        kbot = jnp.where(channel, jnp.where(count > 0, settings.nz - count + 1, 0), vs.kbot).astype(vs.kbot.dtype)
+        target = prepared.replace_variables(carry, kbot=kbot)
+        with tracing_context():
+            fields = calc_topo_kernel(prepared._make_state(target.variables))
+            target = prepared.replace_variables(target, **fields._asdict())
+            if realized:
+                depth = target.variables.ht
+            fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
+        target = prepared.replace_variables(target, **fields._asdict())
+        component_labels = None
+        if redistribution == "components":
+            import jax
+>           from .core.geometry import connected_components
+E           ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+
+veros/wet_geometry.py:64: ImportError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+____________ test_single_component_pooling_agrees_with_domain[True] ____________
+
+cyclic = True
+
+    @pytest.mark.parametrize("cyclic", (False, True))
+    def test_single_component_pooling_agrees_with_domain(cyclic):
+        from wet_geometry_test import channel_basin
+    
+        _, prepared, initial, channel = channel_basin(cyclic=cyclic)
+        domain = prepared.with_wet_geometry(initial, opening_m=75.0, channel=channel)
+>       component = prepared.with_wet_geometry(initial, opening_m=75.0, channel=channel, redistribution="components")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/component_pooling_test.py:171: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+veros/integration.py:358: in with_wet_geometry
+    return opening(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x7d08dbefe450>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+opening_m = 75.0
+channel = Array([[False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False],
+   ...False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False]], dtype=bool)
+realized = False, conserve = ('temp', 'salt', 'momentum')
+minimum_fraction = 0.1, redistribution = 'components'
+
+    def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_topo_kernel
+        from .remapping import remap_carry
+        from .routines import tracing_context
+    
+        settings, vs = prepared._template.settings, carry.variables
+        if redistribution not in ("domain", "components"):
+            raise ValueError("redistribution must be 'domain' or 'components'")
+        if not settings.enable_partial_cells:
+            raise ValueError("Channel controls require enable_partial_cells=True before setup")
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Channel opening requires temp, salt, and momentum conservation")
+        if not 0 < minimum_fraction <= 1:
+            raise ValueError("minimum_fraction must lie in (0, 1]")
+    
+        def compiled_hook(name):
+            hook = getattr(prepared.simulation, name, None)
+            declaration = prepared.simulation.__dict__.get(name, getattr(type(prepared.simulation), name, None))
+            if not callable(hook) or not getattr(declaration, "supports_compilation", False):
+                raise ValueError(f"Channel opening requires {name} with supports_compilation=True")
+            return hook
+    
+        forcing = compiled_hook("rebuild_wet_forcing")
+        if isinstance(channel, str):
+            with tracing_context():
+                channel = compiled_hook("wet_geometry_channel")(prepared._make_state(vs), channel)
+        channel = jnp.asarray(channel)
+        if channel.shape != (settings.nx, settings.ny) or channel.dtype != jnp.bool_:
+            raise ValueError("channel must be a boolean interior mask or a name declared by the setup")
+        channel = jnp.pad(channel, ((2, 2), (2, 2))) & (vs.kbot == 0)
+        depth = jnp.asarray(opening_m, dtype=vs.dzt.dtype)
+        if depth.ndim:
+            raise ValueError("opening_m must be a scalar depth in meters")
+        valid = jnp.isfinite(depth) & (depth >= 0) & (depth <= jnp.sum(vs.dzt)) & jnp.any(channel)
+        depth = jnp.where(valid, depth, 0)
+        if realized:
+            interfaces = jnp.concatenate((jnp.zeros(1, dtype=depth.dtype), jnp.cumsum(vs.dzt[::-1])))
+            # Keep the selected topology: zw and reverse cumulative widths can round differently.
+            count = jnp.argmin(abs(interfaces - depth))
+        else:
+            count = jnp.sum(depth > -vs.zw)
+            bottom = jnp.clip(settings.nz - count, 0, settings.nz - 1)
+            fraction = (depth + vs.zw[bottom]) / vs.dzt[bottom]
+            valid &= (depth == 0) | (fraction >= minimum_fraction)
+            depth = jnp.where(valid, depth, 0)
+            count = jnp.sum(depth > -vs.zw)
+        kbot = jnp.where(channel, jnp.where(count > 0, settings.nz - count + 1, 0), vs.kbot).astype(vs.kbot.dtype)
+        target = prepared.replace_variables(carry, kbot=kbot)
+        with tracing_context():
+            fields = calc_topo_kernel(prepared._make_state(target.variables))
+            target = prepared.replace_variables(target, **fields._asdict())
+            if realized:
+                depth = target.variables.ht
+            fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
+        target = prepared.replace_variables(target, **fields._asdict())
+        component_labels = None
+        if redistribution == "components":
+            import jax
+>           from .core.geometry import connected_components
+E           ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+
+veros/wet_geometry.py:64: ImportError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_____ test_component_opening_preserves_W_energy_and_work_histories[False] ______
+
+energy_remap = (<veros.integration.PreparedIntegrator object at 0x7d08f839af10>, IntegrationState(variables=VerosVariables(
+    tau =... 14, 4), dtype float64
+), diagnostics={}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32)))
+
+    def test_component_opening_preserves_W_energy_and_work_histories(energy_remap):  # noqa: F811
+        import jax.numpy as jnp
+>       from veros.core.geometry import connected_components
+E       ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+
+test/component_pooling_test.py:181: ImportError
+---------------------------- Captured stdout setup -----------------------------
+Running model setup
+Running model setup
+______ test_component_opening_preserves_W_energy_and_work_histories[True] ______
+
+energy_remap = (<veros.integration.PreparedIntegrator object at 0x7d08f8344d50>, IntegrationState(variables=VerosVariables(
+    tau =... 14, 4), dtype float64
+), diagnostics={}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32)))
+
+    def test_component_opening_preserves_W_energy_and_work_histories(energy_remap):  # noqa: F811
+        import jax.numpy as jnp
+>       from veros.core.geometry import connected_components
+E       ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+
+test/component_pooling_test.py:181: ImportError
+---------------------------- Captured stdout setup -----------------------------
+Running model setup
+Running model setup
+__________ test_component_pooling_trajectory_and_checkpoint_products ___________
+
+    def test_component_pooling_trajectory_and_checkpoint_products():
+        import jax
+        import jax.numpy as jnp
+        from veros.checkpointing import BinomialSchedule, CheckpointedIntegrator
+    
+        prepared, initial, channel = three_basins()
+        pattern = jnp.sin(jnp.arange(8)[:, None] + jnp.arange(10)[None, :])
+        initial = prepared.replace_variables(
+            initial,
+            temp=initial.variables.temp.at[2:-2, 2:-2].add(
+                0.01 * pattern[..., None, None] * initial.variables.maskT[2:-2, 2:-2, :, None]
+            ),
+        )
+    
+        def control(depth):
+            return prepared.with_wet_geometry(
+                initial,
+                opening_m=depth,
+                channel=channel,
+                redistribution="components",
+            )
+    
+        def terminal(carry):
+            return jnp.sum(carry.variables.temp[2:-2, 2:-2, :, carry.variables.tau] * pattern[..., None])
+    
+        def advance(depth):
+            return prepared.advance(control(depth), n_steps=2, final_only=True)[0]
+    
+        def objective(depth):
+            return terminal(advance(depth))
+    
+        point = jnp.asarray(75.0)
+>       derivative = jax.grad(objective)(point)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test/component_pooling_test.py:237: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+test/component_pooling_test.py:234: in objective
+    return terminal(advance(depth))
+                    ^^^^^^^^^^^^^^
+test/component_pooling_test.py:231: in advance
+    return prepared.advance(control(depth), n_steps=2, final_only=True)[0]
+                            ^^^^^^^^^^^^^^
+test/component_pooling_test.py:220: in control
+    return prepared.with_wet_geometry(
+veros/integration.py:358: in with_wet_geometry
+    return opening(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = <veros.integration.PreparedIntegrator object at 0x7d08db38fc50>
+carry = IntegrationState(variables=VerosVariables(
+    tau = <class 'jaxlib._jax.ArrayImpl'> with shape (), dtype int32,
+    t...rayImpl'> with shape (), dtype float64
+)}, failure_code=Array(0, dtype=int32), failed_iteration=Array(-1, dtype=int32))
+opening_m = GradTracer(primal=75.0, typeof(tangent)=f64[])
+channel = Array([[False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False],
+   ...False, False, False, False, False, False, False, False, False,
+        False, False, False, False, False]], dtype=bool)
+realized = False, conserve = ('temp', 'salt', 'momentum')
+minimum_fraction = 0.1, redistribution = 'components'
+
+    def opening(prepared, carry, opening_m, channel, *, realized, conserve, minimum_fraction, redistribution="domain"):
+        import jax.numpy as jnp
+        from .core.geometry import bathymetry_geometry
+        from .core.numerics import calc_topo_kernel
+        from .remapping import remap_carry
+        from .routines import tracing_context
+    
+        settings, vs = prepared._template.settings, carry.variables
+        if redistribution not in ("domain", "components"):
+            raise ValueError("redistribution must be 'domain' or 'components'")
+        if not settings.enable_partial_cells:
+            raise ValueError("Channel controls require enable_partial_cells=True before setup")
+        if set(conserve) != {"temp", "salt", "momentum"}:
+            raise ValueError("Channel opening requires temp, salt, and momentum conservation")
+        if not 0 < minimum_fraction <= 1:
+            raise ValueError("minimum_fraction must lie in (0, 1]")
+    
+        def compiled_hook(name):
+            hook = getattr(prepared.simulation, name, None)
+            declaration = prepared.simulation.__dict__.get(name, getattr(type(prepared.simulation), name, None))
+            if not callable(hook) or not getattr(declaration, "supports_compilation", False):
+                raise ValueError(f"Channel opening requires {name} with supports_compilation=True")
+            return hook
+    
+        forcing = compiled_hook("rebuild_wet_forcing")
+        if isinstance(channel, str):
+            with tracing_context():
+                channel = compiled_hook("wet_geometry_channel")(prepared._make_state(vs), channel)
+        channel = jnp.asarray(channel)
+        if channel.shape != (settings.nx, settings.ny) or channel.dtype != jnp.bool_:
+            raise ValueError("channel must be a boolean interior mask or a name declared by the setup")
+        channel = jnp.pad(channel, ((2, 2), (2, 2))) & (vs.kbot == 0)
+        depth = jnp.asarray(opening_m, dtype=vs.dzt.dtype)
+        if depth.ndim:
+            raise ValueError("opening_m must be a scalar depth in meters")
+        valid = jnp.isfinite(depth) & (depth >= 0) & (depth <= jnp.sum(vs.dzt)) & jnp.any(channel)
+        depth = jnp.where(valid, depth, 0)
+        if realized:
+            interfaces = jnp.concatenate((jnp.zeros(1, dtype=depth.dtype), jnp.cumsum(vs.dzt[::-1])))
+            # Keep the selected topology: zw and reverse cumulative widths can round differently.
+            count = jnp.argmin(abs(interfaces - depth))
+        else:
+            count = jnp.sum(depth > -vs.zw)
+            bottom = jnp.clip(settings.nz - count, 0, settings.nz - 1)
+            fraction = (depth + vs.zw[bottom]) / vs.dzt[bottom]
+            valid &= (depth == 0) | (fraction >= minimum_fraction)
+            depth = jnp.where(valid, depth, 0)
+            count = jnp.sum(depth > -vs.zw)
+        kbot = jnp.where(channel, jnp.where(count > 0, settings.nz - count + 1, 0), vs.kbot).astype(vs.kbot.dtype)
+        target = prepared.replace_variables(carry, kbot=kbot)
+        with tracing_context():
+            fields = calc_topo_kernel(prepared._make_state(target.variables))
+            target = prepared.replace_variables(target, **fields._asdict())
+            if realized:
+                depth = target.variables.ht
+            fields = bathymetry_geometry(prepared._make_state(target.variables), jnp.where(channel, depth, vs.ht))
+        target = prepared.replace_variables(target, **fields._asdict())
+        component_labels = None
+        if redistribution == "components":
+            import jax
+>           from .core.geometry import connected_components
+E           ImportError: cannot import name 'connected_components' from 'veros.core.geometry' (/tmp/veros-component-pooling-20261130/veros/core/geometry.py)
+E           --------------------
+E           For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+veros/wet_geometry.py:64: ImportError
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/component_pooling_test.py::test_component_pooling_preserves_histories_and_untouched_basin
+FAILED test/component_pooling_test.py::test_component_pooling_has_analytic_geometry_products
+FAILED test/component_pooling_test.py::test_component_pooling_rest_rebuilds_disconnected_pressure
+FAILED test/component_pooling_test.py::test_component_pooling_rejects_a_new_isolated_pool
+FAILED test/component_pooling_test.py::test_single_component_pooling_agrees_with_domain[False]
+FAILED test/component_pooling_test.py::test_single_component_pooling_agrees_with_domain[True]
+FAILED test/component_pooling_test.py::test_component_opening_preserves_W_energy_and_work_histories[False]
+FAILED test/component_pooling_test.py::test_component_opening_preserves_W_energy_and_work_histories[True]
+FAILED test/component_pooling_test.py::test_component_pooling_trajectory_and_checkpoint_products
+9 failed, 8 passed in 138.11s (0:02:18)

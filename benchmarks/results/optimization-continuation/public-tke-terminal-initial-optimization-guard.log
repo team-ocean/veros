@@ -1,0 +1,106 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"kind": "value", "evaluation": 1, "step": 360}
+{"kind": "value", "evaluation": 1, "step": 720}
+{"kind": "value", "evaluation": 1, "step": 1080}
+{"kind": "value", "evaluation": 1, "step": 1440}
+{"kind": "value", "evaluation": 1, "step": 1800}
+{"kind": "value", "evaluation": 1, "step": 2160}
+{"kind": "value", "evaluation": 1, "step": 2520}
+{"kind": "value", "evaluation": 1, "step": 2880}
+{"kind": "value", "evaluation": 1, "step": 3240}
+{"kind": "value", "evaluation": 1, "step": 3600}
+{"kind": "Jacobian", "evaluation": 1, "step": 360}
+{"kind": "Jacobian", "evaluation": 1, "step": 720}
+{"kind": "Jacobian", "evaluation": 1, "step": 1080}
+{"kind": "Jacobian", "evaluation": 1, "step": 1440}
+{"kind": "Jacobian", "evaluation": 1, "step": 1800}
+{"kind": "Jacobian", "evaluation": 1, "step": 2160}
+{"kind": "Jacobian", "evaluation": 1, "step": 2520}
+{"kind": "Jacobian", "evaluation": 1, "step": 2880}
+{"kind": "Jacobian", "evaluation": 1, "step": 3240}
+{"kind": "Jacobian", "evaluation": 1, "step": 3600}
+{"kind": "value", "evaluation": 2, "step": 360}
+{"kind": "value", "evaluation": 2, "step": 720}
+{"kind": "value", "evaluation": 2, "step": 1080}
+{"kind": "value", "evaluation": 2, "step": 1440}
+{"kind": "value", "evaluation": 2, "step": 1800}
+{"kind": "value", "evaluation": 2, "step": 2160}
+{"kind": "value", "evaluation": 2, "step": 2520}
+{"kind": "value", "evaluation": 2, "step": 2880}
+{"kind": "value", "evaluation": 2, "step": 3240}
+{"kind": "value", "evaluation": 2, "step": 3600}
+{"kind": "value", "evaluation": 3, "step": 360}
+{"kind": "value", "evaluation": 3, "step": 720}
+{"kind": "value", "evaluation": 3, "step": 1080}
+{"kind": "value", "evaluation": 3, "step": 1440}
+{"kind": "value", "evaluation": 3, "step": 1800}
+{"kind": "value", "evaluation": 3, "step": 2160}
+{"kind": "value", "evaluation": 3, "step": 2520}
+{"kind": "value", "evaluation": 3, "step": 2880}
+{"kind": "value", "evaluation": 3, "step": 3240}
+{"kind": "value", "evaluation": 3, "step": 3600}
+{"kind": "value", "evaluation": 4, "step": 360}
+{"kind": "value", "evaluation": 4, "step": 720}
+{"kind": "value", "evaluation": 4, "step": 1080}
+{"kind": "value", "evaluation": 4, "step": 1440}
+{"kind": "value", "evaluation": 4, "step": 1800}
+{"kind": "value", "evaluation": 4, "step": 2160}
+{"kind": "value", "evaluation": 4, "step": 2520}
+{"kind": "value", "evaluation": 4, "step": 2880}
+{"kind": "value", "evaluation": 4, "step": 3240}
+{"kind": "value", "evaluation": 4, "step": 3600}
+{"kind": "value", "evaluation": 5, "step": 360}
+{"kind": "value", "evaluation": 5, "step": 720}
+{"kind": "value", "evaluation": 5, "step": 1080}
+{"kind": "value", "evaluation": 5, "step": 1440}
+{"kind": "value", "evaluation": 5, "step": 1800}
+{"kind": "value", "evaluation": 5, "step": 2160}
+{"kind": "value", "evaluation": 5, "step": 2520}
+{"kind": "value", "evaluation": 5, "step": 2880}
+{"kind": "value", "evaluation": 5, "step": 3240}
+{"kind": "value", "evaluation": 5, "step": 3600}
+{"kind": "value", "evaluation": 6, "step": 360}
+{"kind": "value", "evaluation": 6, "step": 720}
+{"kind": "value", "evaluation": 6, "step": 1080}
+{"kind": "value", "evaluation": 6, "step": 1440}
+{"kind": "value", "evaluation": 6, "step": 1800}
+{"kind": "value", "evaluation": 6, "step": 2160}
+{"kind": "value", "evaluation": 6, "step": 2520}
+{"kind": "value", "evaluation": 6, "step": 2880}
+{"kind": "value", "evaluation": 6, "step": 3240}
+{"kind": "value", "evaluation": 6, "step": 3600}
+{"kind": "value", "evaluation": 7, "step": 360}
+{"kind": "value", "evaluation": 7, "step": 720}
+{"kind": "value", "evaluation": 7, "step": 1080}
+{"kind": "value", "evaluation": 7, "step": 1440}
+{"kind": "value", "evaluation": 7, "step": 1800}
+{"kind": "value", "evaluation": 7, "step": 2160}
+{"kind": "value", "evaluation": 7, "step": 2520}
+{"kind": "value", "evaluation": 7, "step": 2880}
+{"kind": "value", "evaluation": 7, "step": 3240}
+{"kind": "value", "evaluation": 7, "step": 3600}
+{"kind": "value", "evaluation": 8, "step": 360}
+{"kind": "value", "evaluation": 8, "step": 720}
+{"kind": "value", "evaluation": 8, "step": 1080}
+{"kind": "value", "evaluation": 8, "step": 1440}
+{"kind": "value", "evaluation": 8, "step": 1800}
+{"kind": "value", "evaluation": 8, "step": 2160}
+{"kind": "value", "evaluation": 8, "step": 2520}
+{"kind": "value", "evaluation": 8, "step": 2880}
+{"kind": "value", "evaluation": 8, "step": 3240}
+{"kind": "value", "evaluation": 8, "step": 3600}

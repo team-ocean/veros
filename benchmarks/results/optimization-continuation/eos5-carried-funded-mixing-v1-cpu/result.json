@@ -1,0 +1,573 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "native momentum work admission",
+      "passed": true
+    },
+    {
+      "name": "same carried state in both numerical stages",
+      "passed": true
+    },
+    {
+      "name": "same source, water and tracer chronology",
+      "passed": true
+    },
+    {
+      "name": "continuous causal shear, energy and time carry",
+      "passed": true
+    },
+    {
+      "name": "matched W-cell work volumes",
+      "passed": true
+    },
+    {
+      "name": "combine exactly one physical friction and eddy source",
+      "passed": true
+    },
+    {
+      "name": "separate localized resolved work validation",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 0",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 1",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 1",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 2",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 2",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 3",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 3",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 4",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 4",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 5",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 5",
+      "passed": true
+    },
+    {
+      "name": "sameinitialphysicalpointacrosspreconditionerproducts 6",
+      "passed": true
+    },
+    {
+      "name": "nativeinitialeventadmission 6",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 1",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 2",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 3",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 4",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 5",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 6",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 7",
+      "passed": true
+    },
+    {
+      "name": "nativephysicaleventadmission 8",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/end",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law DOP853/heat",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/end",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independentfull-law RK45/heat",
+      "passed": true
+    },
+    {
+      "name": "strictfiniteEKEdonor carried-funded",
+      "passed": true
+    },
+    {
+      "name": "finitedonoridentity carried-funded",
+      "passed": true
+    },
+    {
+      "name": "originalindependentmoments/mapping/events carried-funded",
+      "passed": true
+    },
+    {
+      "name": "originalbank/transport/backgroundgates carried-funded",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory carried-funded T",
+      "passed": true
+    },
+    {
+      "name": "originalCN/inventory carried-funded S",
+      "passed": true
+    },
+    {
+      "name": "staggered resolved KE/source once carried-funded",
+      "passed": true
+    },
+    {
+      "name": "originalfinitePE/conversion/globalenergy carried-funded",
+      "passed": true
+    },
+    {
+      "name": "originalindependentphysical/observerworkprecision carried-funded",
+      "passed": true
+    },
+    {
+      "name": "completephysicalcarry/history/clocks carried-funded",
+      "passed": true
+    },
+    {
+      "name": "original bounded staged physical solve",
+      "passed": true
+    },
+    {
+      "name": "two intervals on the original clocks",
+      "passed": true
+    },
+    {
+      "name": "cumulative finite donor",
+      "passed": true
+    },
+    {
+      "name": "two-step temperature inventory",
+      "passed": true
+    },
+    {
+      "name": "two-step salinity inventory",
+      "passed": true
+    },
+    {
+      "name": "independent cumulative two-step energy closure",
+      "passed": true
+    }
+  ],
+  "root_trials": [
+    {
+      "request": 1,
+      "root_residual": 0.29580384123511755,
+      "work_consistency_gap_J": 37344957704.404175,
+      "bank_error": 8.308629089389657e-06,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-1.npz",
+        "sha256": "6ab4cb6c2954b483463ce60e6a6bf180ed51391ec808fa385ac42c41f6b1adb0"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-1.npz",
+        "sha256": "6b7105485e83f34799a6c709e99d79b8290ff270a72cba36f8a8ad14cf92b54f"
+      }
+    },
+    {
+      "request": 2,
+      "root_residual": 0.0012362891522503473,
+      "work_consistency_gap_J": 86167418.40991597,
+      "bank_error": 3.127576639859698e-08,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-2.npz",
+        "sha256": "e7d42feec562307b5b94e0397bdc16ca7d2e48be0094750ee97faba76a9d6ab2"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-2.npz",
+        "sha256": "a55188220af62e98f18f66755f3e006d2de3c82daea8c89742dd98ab1dabd17d"
+      }
+    },
+    {
+      "request": 3,
+      "root_residual": 6.794581026503728e-06,
+      "work_consistency_gap_J": 429598.7289417088,
+      "bank_error": 1.719978229927366e-10,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-3.npz",
+        "sha256": "c1184146583725cb96ad035e6bc6af1d059172cfc0d62cbc0de8746d1ae236d3"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-3.npz",
+        "sha256": "3efddcee1d3e99ba011ef8962a03667283a3a4cc8551a10f3f0425d521ef26be"
+      }
+    },
+    {
+      "request": 4,
+      "root_residual": 4.586533292340024e-08,
+      "work_consistency_gap_J": 2789.5872556865215,
+      "bank_error": 1.1610296123276008e-12,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-4.npz",
+        "sha256": "9d293c9fc0d6027567baeff5c0d8f3afe72b057bf38961456526ad06435543f1"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-4.npz",
+        "sha256": "d2bf312bd70ea08b2c996b3f775b71b659cd45754b6ff7da84e14441ac027db6"
+      }
+    },
+    {
+      "request": 5,
+      "root_residual": 3.025647510770706e-10,
+      "work_consistency_gap_J": 18.599946677684784,
+      "bank_error": 7.659110509321075e-15,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-5.npz",
+        "sha256": "b1e8f7cb42108393556f0e7b9812c37c0b8734ec6c5d1b795caca3f5a058d956"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-5.npz",
+        "sha256": "88f1f7eb3341e1af8316279c51121c50839e6d67f34f662a21800e8c4c0639cf"
+      }
+    },
+    {
+      "request": 6,
+      "root_residual": 1.997291221298662e-12,
+      "work_consistency_gap_J": 0.12267342209815979,
+      "bank_error": 5.0528463375422154e-17,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-6.npz",
+        "sha256": "c748ba9ad3d6ebe4d2ed4ab7b15e8171a04a742b3eb1012e94801be5fa7be1bd"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-6.npz",
+        "sha256": "df9f85ce280cbb8d24388df52b0f075b6d9d5a9b3abf9f2a11b6cc84afad93d3"
+      }
+    },
+    {
+      "request": 7,
+      "root_residual": 1.321165399303945e-14,
+      "work_consistency_gap_J": 0.0008175820112228394,
+      "bank_error": 3.6695551770199924e-19,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-7.npz",
+        "sha256": "a81ec58561cdd1751433f4133734ba8d8820d06a035aeaf505356653f1e51f18"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-7.npz",
+        "sha256": "5309bb4a3417c540c4e0c7ccd84f5888ab3f6785d91905458c10f340ac0430ed"
+      }
+    },
+    {
+      "request": 8,
+      "root_residual": 2.2204460492503128e-16,
+      "work_consistency_gap_J": 1.5795230865478516e-06,
+      "bank_error": 4.8601824071165694e-20,
+      "bank_bound": 7.728911690680824e-18,
+      "point": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-8.npz",
+        "sha256": "feb82caf5f7b69fdf961f4ff3020661992c8a401597ec4d949223618741d8e11"
+      },
+      "event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-8.npz",
+        "sha256": "b1dd6ebeaf43f96a60eac878f1b7c19f5bd475fdde4d987f5fa05f9fdeeadef3"
+      }
+    }
+  ],
+  "native_conditionals": 14,
+  "native_JVP_products": 7,
+  "root_iterates": 8,
+  "physical_roots": 1,
+  "MP_event_references": 1,
+  "MP_event_exponentials": 1,
+  "MP_CN_solves": 2,
+  "pressure_integrals": 12,
+  "MP_work_density_evaluations": 12,
+  "full_law_ODEs": 2,
+  "new_AD": 0,
+  "seconds": 3.4324676250034827,
+  "local_allocated_loss_J": 48373567519.183495,
+  "measured_credit_J": 48373567519.18355,
+  "local_credit_bound_J": 1.835547761275637,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-physical-inputs.npz",
+    "sha256": "bde881344b640d360efa69fac44e38f7cdbc4caa9e586e7b174d9e20c9b5cab8"
+  },
+  "source_stage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-current-work-v1-cpu/result.json",
+    "sha256": "00a8583319b6645226a0c1fee4b5b768057eea20f8ddd6d09f88787b52f524b3"
+  },
+  "initial_conditional": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-initial-conditional.npz",
+    "sha256": "0d8393a831002225a0404bbbe7d7a5f90188c21b240710525a0cb39a98860105"
+  },
+  "initial_event": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-initial-event.npz",
+    "sha256": "6b7105485e83f34799a6c709e99d79b8290ff270a72cba36f8a8ad14cf92b54f"
+  },
+  "initial_Jacobian": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-initial-Jacobian.npz",
+    "sha256": "77c323e041e62466a43d563d18bb2c1c82087b2bf97cf4f8808077324f86fa43"
+  },
+  "initial_condition_inf": 1.08406614335997,
+  "accepted": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-8.npz",
+    "sha256": "feb82caf5f7b69fdf961f4ff3020661992c8a401597ec4d949223618741d8e11"
+  },
+  "accepted_event": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-8.npz",
+    "sha256": "b1dd6ebeaf43f96a60eac878f1b7c19f5bd475fdde4d987f5fa05f9fdeeadef3"
+  },
+  "root_residual": 2.2204460492503128e-16,
+  "tighter_work_change_J": 0.0,
+  "independent_ODEs": [
+    {
+      "method": "DOP853",
+      "nfev": 158,
+      "minimum_stage_energy": 9.045021891881527e-06,
+      "comparisons": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_error": 4.0657581468206416e-20
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_error": 4.743384504624082e-20
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_error": 6.5052130349130266e-18
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_error": 9.215718466126788e-19
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_error": 3.970466940254533e-23
+        }
+      ],
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-full-law-DOP853.npz",
+        "sha256": "4444fdeaf4a1f5f95f0faace88584dfc714a27f59cca05281c8e98f52e38ab2f"
+      }
+    },
+    {
+      "method": "RK45",
+      "nfev": 980,
+      "minimum_stage_energy": 9.045021866720488e-06,
+      "comparisons": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_error": 2.168404344971009e-19
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_error": 1.5246593050577406e-19
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_error": 1.8214596497756474e-17
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_error": 2.4936649967166602e-18
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_error": 8.933550615572699e-23
+        }
+      ],
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-full-law-RK45.npz",
+        "sha256": "e60fca6276c6ec80cab1084259f4a8a5707ff81f1c3033720bc95b8937dfcc3c"
+      }
+    }
+  ],
+  "physical": {
+    "accepted": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-8.npz",
+      "sha256": "feb82caf5f7b69fdf961f4ff3020661992c8a401597ec4d949223618741d8e11"
+    },
+    "accepted_event": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-8.npz",
+      "sha256": "b1dd6ebeaf43f96a60eac878f1b7c19f5bd475fdde4d987f5fa05f9fdeeadef3"
+    },
+    "independent_moments": [
+      {
+        "moment": "end",
+        "passed": true,
+        "maximum_absolute_error": 3.036633963200758e-20,
+        "maximum_original_tolerance_fraction": 5.902058782633981e-05
+      },
+      {
+        "moment": "mean",
+        "passed": true,
+        "maximum_absolute_error": 3.294895140647587e-20,
+        "maximum_original_tolerance_fraction": 5.3522445226682284e-05
+      },
+      {
+        "moment": "mean_mu",
+        "passed": true,
+        "maximum_absolute_error": 5.381410879536439e-18,
+        "maximum_original_tolerance_fraction": 8.438904337019407e-05
+      },
+      {
+        "moment": "mean_kh",
+        "passed": true,
+        "maximum_absolute_error": 3.3664273210355135e-19,
+        "maximum_original_tolerance_fraction": 7.37047917816885e-05
+      },
+      {
+        "moment": "heat",
+        "passed": true,
+        "maximum_absolute_error": 1.8902783185321854e-23,
+        "maximum_original_tolerance_fraction": 1.8847693490354127e-07
+      }
+    ],
+    "relative_mapping_error": 8.452158660090149e-16,
+    "event_gap": 0.0,
+    "event_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-beta-carried-funded-80digit-moments.npz",
+      "sha256": "0103465d14fb9ff9f2360daee87719c067398978ebf65e61a02615e82d93dacc"
+    },
+    "local_bank_error": 4.8601824071165694e-20,
+    "local_bank_bound": 7.728911690680824e-18,
+    "transport_error_J": 1.3024546205997467e-06,
+    "transport_bound_J": 0.0014323812664541072,
+    "minimum_zeroenergy_support": 1.5916351686705947e-09,
+    "CN_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-beta-carried-funded-80digit-CN.npz",
+      "sha256": "e9402023e531f689c78438b59dde8c3fec783ba84b7c077616eb543f7bb64f4b"
+    },
+    "CN_checks": [
+      {
+        "field": "T",
+        "maximum_absolute_error": 4.912348083580522e-20,
+        "passed": true,
+        "inventory_relative_error": 4.9959850284983786e-20
+      },
+      {
+        "field": "S",
+        "maximum_absolute_error": 4.6892145325511144e-21,
+        "passed": true,
+        "inventory_relative_error": 8.558452277468923e-24
+      }
+    ],
+    "source_error_J": 4.960969090461731e-05,
+    "source_bound_J": 1.835547761275637,
+    "mixing_work_J": 138158459515.32593,
+    "CN_mixing_work_J": 138158459515.32593,
+    "dissipation_J": 164478803225.56152,
+    "friction_credit_J": 48373567519.18355,
+    "finite_enthalpy_change_J": 133187500284.1862,
+    "nonlinear_pressure_conversion_J": -4970959231.138258,
+    "physical_TKE_final_J": 383352742629.72577,
+    "finite_energy_error_J": 0.0014643797005784564,
+    "carry_energy_error_J": 5.327389549090474e-06,
+    "total_energy_error_J": -0.0012394615735185199,
+    "independent_work_error_J": 2.5922421738214725e-05,
+    "independent_observer_work_error_J": 2.855992726952576e-05,
+    "endpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-beta-carried-funded-carry.npz",
+      "sha256": "066c23ed081c2e5b58709962f9cf4e60c79afef7af571dbd5293061eeee43bde"
+    }
+  },
+  "cumulative_energy": {
+    "residual_J": 0.0014631272191345539,
+    "bound_J": 929.7672178956258,
+    "momentum_loss_J": 111613552538.04797,
+    "turbulent_change_J": -569972696009.913,
+    "eddy_debit_J": 126869717957.10194,
+    "dissipation_J": 439987699661.3404,
+    "enthalpy_change_J": 355393816449.55896,
+    "nonlinear_conversion_J": -13074450394.165054
+  },
+  "two_interval_staged_mixing_verified": true,
+  "scope": "Two independently checked vertical intervals with carried local tracer, turbulent and eddy energy, staggered velocity and shear. Neighboring tracer cells provide prescribed boundary data.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_carried_funded_mixing_v1.py",
+    "sha256": "e9ca3ee985377a276596e836c87da8d538b27745395ced70ca9026c235e463c0"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-specification.json",
+    "sha256": "9a22db98e074467b4edaf5955b5904f3a8a2691d439730a1bafac78821f0865f"
+  }
+}

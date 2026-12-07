@@ -1,0 +1,46 @@
+.F.FF                                                                    [100%]
+=================================== FAILURES ===================================
+____ test_momentum_source_work_is_signed_and_uses_occupied_volume[-1-True] _____
+test/friction_energy_test.py:121: in test_momentum_source_work_is_signed_and_uses_occupied_volume
+    np.testing.assert_allclose(dissipated, work, rtol=1e-10, atol=1e-10)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-10
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 321.64559166
+E   Max relative difference among violations: 0.20890553
+E    ACTUAL: array(-1861.315638)
+E    DESIRED: array(-1539.670046)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_____ test_momentum_source_work_is_signed_and_uses_occupied_volume[1-True] _____
+test/friction_energy_test.py:121: in test_momentum_source_work_is_signed_and_uses_occupied_volume
+    np.testing.assert_allclose(dissipated, work, rtol=1e-10, atol=1e-10)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-10
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 321.64559166
+E   Max relative difference among violations: 0.20890553
+E    ACTUAL: array(1861.315638)
+E    DESIRED: array(1539.670046)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+_ test_partial_friction_work_products_and_finite_differences[momentum_sources-K_diss_bot] _
+test/friction_energy_test.py:165: in test_partial_friction_work_products_and_finite_differences
+    np.testing.assert_allclose(value[0], value[1], rtol=1e-10, atol=1e-9)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-09
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 321.86170963
+E   Max relative difference among violations: 0.20892234
+E    ACTUAL: array(1862.442304)
+E    DESIRED: array(1540.580595)
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/friction_energy_test.py::test_momentum_source_work_is_signed_and_uses_occupied_volume[-1-True]
+FAILED test/friction_energy_test.py::test_momentum_source_work_is_signed_and_uses_occupied_volume[1-True]
+FAILED test/friction_energy_test.py::test_partial_friction_work_products_and_finite_differences[momentum_sources-K_diss_bot]
+3 failed, 2 passed, 20 deselected in 10.43s

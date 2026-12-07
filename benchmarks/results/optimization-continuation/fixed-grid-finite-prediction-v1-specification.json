@@ -1,0 +1,75 @@
+{
+  "commitment": "M3 / G2 / D5",
+  "question": "Does a leading one-sided curvature model estimated from smaller feasible updates predict the original larger updates? Can any rescaling of the native tangent match the archived profile changes?",
+  "competing_outcomes": "Leading smooth curvature could make a quantitative finite predictor viable. A large orthogonal response or inaccurate held-out prediction would require a separately evidenced response formulation before revisiting admission.",
+  "producer_sha256": "672f34190c3cb79acb117b014d93951d66f1f7c0a17488167de2dbe7e2a9fce7",
+  "sources": {
+    "original_spec": {
+      "name": "fixed-grid-thirty-day-study-specification.json",
+      "digest": "c24c4f9924a21274f66ceca512d9a092822092824cf3aabfc2c6dfddbf789550"
+    },
+    "audit": {
+      "name": "fixed-grid-thirty-day-study-gpu/result.json",
+      "digest": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+    },
+    "audit_verification": {
+      "name": "fixed-grid-thirty-day-verification.json",
+      "digest": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+    },
+    "candidate": {
+      "name": "fixed-grid-candidate-derivative-diagnostic-v2-gpu/result.json",
+      "digest": "184cf6ffbbe3ce1153df7f0102979dc931e7c4bfb3f2d9544c814890abedff2a"
+    },
+    "candidate_verification": {
+      "name": "fixed-grid-candidate-saved-verification.json",
+      "digest": "2d5e66c8c935f277473a7a7be895cc6457c31b96b1a16fede19ffe582f4818de"
+    },
+    "endpoints": {
+      "name": "fixed-grid-original-endpoint-trials-gpu/result.json",
+      "digest": "c52a708127aa2b86785a01c2647be2148947c231b0daecc4b55911c62d952dbb"
+    },
+    "endpoint_verification": {
+      "name": "fixed-grid-original-endpoint-verification.json",
+      "digest": "223892f39031b8385b2b9fd15854542b947cd193f1b7a753b33c8997733759f3"
+    },
+    "reference": {
+      "name": "fixed-grid-reference-thirty-day-gpu/result.json",
+      "digest": "2dcd5b76fd787fadcba69b719da16113296c636735bbf97597eca5854201b1ee"
+    },
+    "reference_verification": {
+      "name": "fixed-grid-reference-thirty-day-verification.json",
+      "digest": "155cfd66cbcbb776c02d3d86328865a3421882ecc1d84893c5487cac2bbc6be2"
+    },
+    "candidate_decision": {
+      "name": "fixed-grid-candidate-radius-v1-decision.json",
+      "digest": "95aa0a6ce27fee73f8740bcaf00bce07b2d11c5033741b62e97811ee33e7d3af"
+    }
+  },
+  "holdouts": [
+    {
+      "test_step": 0.003,
+      "training_steps": [
+        0.001
+      ]
+    },
+    {
+      "test_step": 0.01,
+      "training_steps": [
+        0.001,
+        0.003
+      ]
+    }
+  ],
+  "method": "Anchor a quadratic profile response in the native first derivative. Estimate its second-order coefficient by least squares on the smaller one-sided observed profile secants, using the original temperature and salinity scales. Exclude each test response from its fit. Rebuild score changes against the original frozen reference. For each profile group, calculate the minimum possible secant residual under arbitrary rescaling of the native tangent, and check the orthogonal projection by a norm identity.",
+  "comparison": "Compare held-out normalized predictor errors using the numerical scales of the original scalar and group finite-difference allowances. For tangent rescaling use a generous upper bound on the same form of allowance derived from the observed response norm. These comparisons describe one-sided predictions and do not replace the original centered finite-difference requirements.",
+  "decision": "Advance this predictor only if it gets the direction and original-scale accuracy of both held-out responses at both sites. Otherwise retain failures and park fitting. An excluded rescaling rules out changes of scalar coordinate alone as a full-profile finite-response correction for these responses.",
+  "scope": "Retrospective checks at the two original archived evaluation coordinates. The outcomes are public in earlier reports and test responses are held out only from the fits. No new ocean, AD, optimization or physical-model calls. Original bounds, stop condition and classifications apply.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0,
+    "new_optimization_calls": 0
+  }
+}

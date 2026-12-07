@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_saved_v1.py",
+    "sha256": "c7bf525751fb351403a039a6aebb3706ab8a940507980ac5d5b5d14f880e3d6f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-v1.json",
+    "sha256": "e0e4510212c5d73ddbffc6d1668b7b592e2445f0e7226ebfad38489056b657cf"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-column-v1-guard.json",
+    "sha256": "d00019ecd6d9c49b0e0aca0f673a55ea6953fa753e2fe2d65a2f9d488fb2cdce"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "solver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_saved_pairs": 7,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_method": "Longdouble dense CN solves, midpoint constitutive/source recovery, exact constant-production3x3exponential, full physical budget with original PE/energy bounds. DOP853 local endpoint bank error at all six sheared pilots must be at most half the verified old defect."
+}

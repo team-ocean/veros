@@ -1,0 +1,912 @@
+{
+  "status": "measured",
+  "stage": "actual_pair_complete",
+  "native_calls_requested": 4,
+  "native_calls_completed": 4,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "cases": [
+    {
+      "label": "baseline",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+        "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-v1-cpu/fixed-parameters.npz",
+        "sha256": "889a74b43d7760ff4bb8fccba6380ffa7840c1bfdb127da7deb926f7753c35f5"
+      },
+      "steps": [
+        {
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-end-1.npz",
+            "sha256": "5c31a125251bf5bab8ddede69f88ade37abf5797b24b657c1ea38dafcd54c3a9"
+          },
+          "observation": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-obs-1.npz",
+            "sha256": "4e2e21f39b445e744d2b9714a522c4acfe71db1d12680bf24087376e2227d161"
+          },
+          "inventory": {
+            "temp": {
+              "residual": -0.19070879183709621,
+              "bound": 524.430989019888,
+              "retained_AB_advection": -1.0812655091285706e-05
+            },
+            "salt": {
+              "residual": -1.3062779542524368,
+              "bound": 4998.74140256442,
+              "retained_AB_advection": -0.00016335281543433666
+            }
+          },
+          "solver_monitors": [
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "pressure",
+              "corrections": 1,
+              "componentwise_backward_error": 8.158013884520743e-20,
+              "relative_residual": 6.702171667135788e-19,
+              "wider": true
+            },
+            {
+              "kind": "island",
+              "size": 5
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.0828708023338784e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.119513017918054e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.0682817342225063e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.1088007462848947e-19,
+              "minimum_pivot": 1.0
+            }
+          ],
+          "selected_linear_samples": [
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-0.npz",
+                "sha256": "c9efd9a61f2d3c2196826fea206e930ce4c4cf825e4284ac8014b06e7c3dd5e9"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-1.npz",
+                "sha256": "7ad27edd02e75b8bcb86edbaa919db3f07d54b7cc5e7b2b91bbb06cf06a61f5d"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-2.npz",
+                "sha256": "5cc1fdc652f0b086f324e27ace008f609f832cedf331666179705b454997fadf"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-3.npz",
+                "sha256": "6620765ab84d65a71d96912d4e469a55406ce15588a828366af9a48d634017e4"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-4.npz",
+                "sha256": "820e0c98eea94b53e332972f4f3cfd2c483928d5625b501a6bc93ee5806d72fb"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-5.npz",
+                "sha256": "1d752ce41b5e2df9e3dcb7c2f84f47ce9a4b2639e78db544782921c748b914e0"
+              }
+            },
+            {
+              "kind": "pressure",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-6.npz",
+                "sha256": "5b290b93c1a5d5d993794dc96c1a7aa9ed2e40b73f45cf2ed731b5ecf6cebcca"
+              }
+            },
+            {
+              "kind": "island",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-7.npz",
+                "sha256": "0d88799aa29a5b6aee079daeb71cdbe2c48717be4d347231f7aa98335108ba48"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-8.npz",
+                "sha256": "b9a75d31a84dfbec90798785a68a8a27e4b9fd656e2371d757661ebc066bca98"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-9.npz",
+                "sha256": "43e864f97457d9952a84172b60ac0fab4c59d7bfabb64b70b5890110eae5aa09"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-10.npz",
+                "sha256": "2b865cea5015e6b1a45f8579f8caecfd463a642758dd1d2cab3799ea6cab0152"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-11.npz",
+                "sha256": "c83e78e6dadd86021032ac21e8794be76ec3a4584403bd932a782164894e84a7"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-12.npz",
+                "sha256": "9afcfe8226280d9d8379be7cde3dbfe815cfa7cb6d60ce4cdf64e6fbfd06e4b0"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-13.npz",
+                "sha256": "a89f21d70260f6e65be0dcd4bc4a3e772129f223b58dd637f281797e97702388"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-14.npz",
+                "sha256": "ba2126dec3c5494589bb94d91e5cce6c56b645021fd200f96de51893a71f5138"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-15.npz",
+                "sha256": "fa0ac142fce04e616cb18b7f60d2d72269bea64e38f82bb340534293a8b9c14c"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-16.npz",
+                "sha256": "e076ca6f182ba6675234d57aec51c392124e5ba1aa1bd2e3baac7698814f08ee"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-17.npz",
+                "sha256": "871fa9a881817c1f207fd7e95e11ae5f14c675e3ab3e055771f2c94933779ea6"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-18.npz",
+                "sha256": "91f9da36164a02c2434895faad03778f93eca46d73e0445fcaed2c57173b6a84"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-1-19.npz",
+                "sha256": "6334d903f6f1206127422eb707c804754d6fb4295a70199000605bcc9d541251"
+              }
+            }
+          ]
+        },
+        {
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-end-2.npz",
+            "sha256": "524bc466b390dd6d71fdbf20f7cd8119f391a7fe2663aaf897f49338b76b4347"
+          },
+          "observation": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-obs-2.npz",
+            "sha256": "892b835314e4e1865548e1f37449cbb976682ad1a2eb3a21c22af31b29763e73"
+          },
+          "inventory": {
+            "temp": {
+              "residual": -0.19611158035695553,
+              "bound": 524.4182331902383,
+              "retained_AB_advection": -2.489425241947174e-05
+            },
+            "salt": {
+              "residual": -1.3560092594707385,
+              "bound": 4998.74098645354,
+              "retained_AB_advection": -0.00011323427315801382
+            }
+          },
+          "solver_monitors": [
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "pressure",
+              "corrections": 1,
+              "componentwise_backward_error": 8.134892463976057e-20,
+              "relative_residual": 7.091469646409652e-19,
+              "wider": true
+            },
+            {
+              "kind": "island",
+              "size": 5
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.15483394515419e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.1115586760954616e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.122804871980204e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.0779128944647071e-19,
+              "minimum_pivot": 1.0
+            }
+          ],
+          "selected_linear_samples": [
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-0.npz",
+                "sha256": "b5f0f7e63e37802588f9f17e918825cfb827ffbb0ec8fc3da80a07a0d9c20509"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-1.npz",
+                "sha256": "9d7110f83508946f842a480541afbdd4eb27cc015f700d594679925a64255a01"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-2.npz",
+                "sha256": "1a25b535d7d7c90a357a1fd97c6542fc49f122fdf8839e09cd4bb05f6df73d2a"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-3.npz",
+                "sha256": "8ce940cce85d234b848049ac511a7421ba590c22dcc2348d96710321acda0dd0"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-4.npz",
+                "sha256": "b345ef9a96e35083c17c1922cf42eb2cab3cd7e8277a1bf12daf33bde10ca592"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-5.npz",
+                "sha256": "f85ce5c0fdfd9db1500c8a424b60c6f17fdb8bd0f7fcd55a6a1313428087cb5a"
+              }
+            },
+            {
+              "kind": "pressure",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-6.npz",
+                "sha256": "b05c95f8fed0ff2c4e41e82604e18f59179e75f3722c86309486f56e69249e34"
+              }
+            },
+            {
+              "kind": "island",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-7.npz",
+                "sha256": "447c6a64fe052b43cc05e8c8809f6b5bbefd1aae33bf60ad009be58d2e458b77"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-8.npz",
+                "sha256": "cb1bf81beaf316db665f8eaf41b32607ce42c672138b987c3dedec84dcf776f1"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-9.npz",
+                "sha256": "2851dc3cb2afb2cbf959120cc78a8d42f55ac5d58fb10d85833d0304113121e4"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-10.npz",
+                "sha256": "ec313e994537be0738fb864c6361f7b71444c7e955ccefef7eec6483bf09007e"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-11.npz",
+                "sha256": "07889640136a53ef2a3774d5e183ea4cc88cefc7f465c64cbd53ebe0881be4b8"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-12.npz",
+                "sha256": "7dd63ffca0a85e5c4880c1a579a16477477c3d29ffaac620bb9c04eb5b87727e"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-13.npz",
+                "sha256": "67bb8d4dfd43abd49844eec513b1713b333f5183dde5aaac3c9549317a53dc6c"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-14.npz",
+                "sha256": "8b9c5c0b584fb3ec888f778c60258931dd76c5b6adf3c5f0e44426ed4fc2c546"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-15.npz",
+                "sha256": "3b9314f6715d82b4d210495c9865672f9b881ac87645f4690e3c15d7b8c7ac96"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-16.npz",
+                "sha256": "de3f0900922be27fa2c450d660a8eb66f7a40899384b56ede9cab68a226092c2"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-17.npz",
+                "sha256": "c4d8fe596fe8f652ba4a041a18d5a03027ec271d5337083dcb658ba16147e2db"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-18.npz",
+                "sha256": "6984a8761af3fb684f4869e79e0fb5c3e76685249048fb19b3fe31451e83fb68"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/baseline-linear-2-19.npz",
+                "sha256": "30c42f08f23680d00e1ebe55a0021adb5f44ea3c525c6fb700e68bd90250b8e9"
+              }
+            }
+          ]
+        }
+      ],
+      "island_sha256": "92b234e3fcddccb370a50fedf40e58290067612f37c332e185d371f692803c06",
+      "callback_sha256": "a8599592474203c67ec78dc9dcd3d4b8791f3b92e448eae285f7b06a071e1115"
+    },
+    {
+      "label": "negative",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/failed-current-carry.npz",
+        "sha256": "99421b80934801e12902478f36ecc45f6f4a6ae0e50e0c0326d37c26f63442de"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/fixed-parameters.npz",
+        "sha256": "da5525476f0233d558fbaed44642433fef98507e91ab2605e05cc92656a3d209"
+      },
+      "steps": [
+        {
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-end-1.npz",
+            "sha256": "2704e1bcec40b3cdb812dccffbb02c55e67c8ed38e190c2040b94bbe2a8e92b4"
+          },
+          "observation": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-obs-1.npz",
+            "sha256": "d10e606ac47fd603689e94bb96f8fbea275a6448c63f5be1a0bd259cdc9ffe6c"
+          },
+          "inventory": {
+            "temp": {
+              "residual": -0.1926029734313488,
+              "bound": 524.4309884519384,
+              "retained_AB_advection": 6.537884473800659e-06
+            },
+            "salt": {
+              "residual": -1.3329528857721016,
+              "bound": 4998.741402513512,
+              "retained_AB_advection": -0.00011238560546189547
+            }
+          },
+          "solver_monitors": [
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "pressure",
+              "corrections": 1,
+              "componentwise_backward_error": 7.969878724006739e-20,
+              "relative_residual": 6.447215007901574e-19,
+              "wider": true
+            },
+            {
+              "kind": "island",
+              "size": 5
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.0547948449134178e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.1755600068185586e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.1089997699782425e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.166692464348884e-19,
+              "minimum_pivot": 1.0
+            }
+          ],
+          "selected_linear_samples": [
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-0.npz",
+                "sha256": "0f298c5260a922fed8cdeec41cbe6ce4cd11a850f4216b57e607893ed39695f6"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-1.npz",
+                "sha256": "d05a8334d5ec5cfff5793361b0331019b631a9fabb86d4866959cb1ee7183b17"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-2.npz",
+                "sha256": "753d1ec1ede55fa7feec2219c5dd36043d2783b40a84a61f4e6d74d61980ed62"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-3.npz",
+                "sha256": "c3c8bd460e6db29c3e5461bd1676ff577fd8caf9704f3c124a20cf542dfe3b08"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-4.npz",
+                "sha256": "8d0785614dd19db70cb14d0b300af0991173f47a7c10fcc08ef48ae58286bc73"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-5.npz",
+                "sha256": "e26428b8f92b10ef2b4c73f9131b9364e6f51a37cf2d83147ac15fbaa7a6e7f3"
+              }
+            },
+            {
+              "kind": "pressure",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-6.npz",
+                "sha256": "0a5ad5149c03f361c5e76ee72b4e6ac4b5402f0734b065d2898e7f43d72b344c"
+              }
+            },
+            {
+              "kind": "island",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-7.npz",
+                "sha256": "45234a918cb8facf1619c15d043125f142d9dab26211a3853c6d075f0e27e992"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-8.npz",
+                "sha256": "2a598668fba18493fc1bbec6f99f93b8d32b92cd5bc3ece879e15af011f4d05e"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-9.npz",
+                "sha256": "3e045c69b5fc684cf1486bd7a12d18d81c634b49222339dd2f49588fec311a3c"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-10.npz",
+                "sha256": "4d9b3ee08da41fada9bfd1843d21f35493635c2965a9313efecca5060e3e27ea"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-11.npz",
+                "sha256": "0788e2292b193cde2762aecc9ae387fa06578ac45c82cf6593d52a8409c4ab45"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-12.npz",
+                "sha256": "9f9db98c6ddf9d566edca550659dc12d50e1100bcd00055d0a4c06264c83c918"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-13.npz",
+                "sha256": "b1e288e3f932f51f214124bb30deefec7bb53019e3f7cf6443714af3cb1b9dd8"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-14.npz",
+                "sha256": "7262dfcef536b826c8c7b79bd42de3565646981eef18a35aec4d1ed4ffc1e4bb"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-15.npz",
+                "sha256": "0ff4b094baf51714e9516730181d3995602a86b5a5bd7f0690a1dc5c4763b93b"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-16.npz",
+                "sha256": "e59b382b61ebaa3ffd2644ebef1b4097a6f3979acd8a6bbfd6f065e4823c327e"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-17.npz",
+                "sha256": "9a48592b354b6803eeb9c1ad4e569cb8a8eb49d0820b4461306ea699d64f39e6"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-18.npz",
+                "sha256": "c808834017bb6294e12acffcd4dacccb33593fe3babb27c63f02239edbda6e00"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-1-19.npz",
+                "sha256": "691eee593f009b7101f3298a99d801610d9a47063ffe94f08f5e9064d3db9cba"
+              }
+            }
+          ]
+        },
+        {
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-end-2.npz",
+            "sha256": "1876b84b5f537abca0975256e99706b02d14d712afa502942e989328aa909673"
+          },
+          "observation": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-obs-2.npz",
+            "sha256": "334d032047eb8f6ca83abb13d3af919eff5b5d3cca7f314c7aacc86f9535e371"
+          },
+          "inventory": {
+            "temp": {
+              "residual": -0.1958067361265421,
+              "bound": 524.4182326224177,
+              "retained_AB_advection": -9.30391252040863e-06
+            },
+            "salt": {
+              "residual": -1.4153487660223618,
+              "bound": 4998.740986402505,
+              "retained_AB_advection": -0.0001411460107192397
+            }
+          },
+          "solver_monitors": [
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 0.0,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "pressure",
+              "corrections": 1,
+              "componentwise_backward_error": 8.186164326749278e-20,
+              "relative_residual": 6.34372276461625e-19,
+              "wider": true
+            },
+            {
+              "kind": "island",
+              "size": 5
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.077879845607806e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.0912428215479428e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.1099598004308463e-19,
+              "minimum_pivot": 1.0
+            },
+            {
+              "kind": "TDMA",
+              "componentwise_backward_error": 1.0994549438612262e-19,
+              "minimum_pivot": 1.0
+            }
+          ],
+          "selected_linear_samples": [
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-0.npz",
+                "sha256": "9fb14316ede228827056bb8a1274178b2d23352de491364f6c3c657f8010b633"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-1.npz",
+                "sha256": "e85960184bab54c6dfca70470bebb7fccade3316e3d2f828048cbb6ba0f7a3e2"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-2.npz",
+                "sha256": "8a95b406164b39f4e96fa09a6f87778a45a5865cd1f0bbe32f14f08ba8a9931f"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-3.npz",
+                "sha256": "58fe29db51569819b7581d2c46943f5f2d4aac91c3e49b06ae0b4dc8e954d137"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-4.npz",
+                "sha256": "68296d709043e4bfa8f3309de4cc5f571e9a649925b8513e8b43c670f847e33d"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-5.npz",
+                "sha256": "9539c1a5cf58a1043269c095fef8a398bf15d7b0fc428480012b9fd869015b49"
+              }
+            },
+            {
+              "kind": "pressure",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-6.npz",
+                "sha256": "f816de0d438a97caeeab06ecc70caf12a1be6c2dd436af4606eb988571cf298e"
+              }
+            },
+            {
+              "kind": "island",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-7.npz",
+                "sha256": "5fa68e410f0ec8f3d0c5e56b5a8cf8facb9bc71527e71b14d1938961e7b763fc"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-8.npz",
+                "sha256": "b3b61aeca74d4637f5fbc81aba710b22a86f51bf552ec22259ff48a9c862020e"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-9.npz",
+                "sha256": "ab16034d936bd0a60c305e4d6fca0042c7624fbffeb4bcadfe0fddbf5dd98670"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-10.npz",
+                "sha256": "a63ae2548829b97837b83952eecc2b7869cb47dcf7e96601fe3a4b858a566e06"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-11.npz",
+                "sha256": "30a80e2598e11b04f11f7e6973444981c883a6ef3541317dc7eb844abdc7f2a0"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-12.npz",
+                "sha256": "6d14d7950b8719a6b3755b8fab6447afc81fdf314a669adc5b24ff29b968d9e6"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-13.npz",
+                "sha256": "59f65e3a5ceb8f4918b6a1608d548d125006c4f5c1f309060276b14e08e0e4e7"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-14.npz",
+                "sha256": "5cf8efdf2efb231a4024cf103752c76eb4ccb991af87e640007659c58ec7f95f"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-15.npz",
+                "sha256": "7f39e954f73e517a77c7254fbbc9ea4a8f431eb4f8820468970c2c235724f47b"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-16.npz",
+                "sha256": "d8386620da0870f5aca033ffa59f818ef976bc33299db5743751fa4955a5b5fc"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-17.npz",
+                "sha256": "7b14fecc643d4446b365fabfb69a7d96579f8fb5f104bde8c133801db4a390ed"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-18.npz",
+                "sha256": "ce5fac08bd931c63abcdf212bc4b2a00c5bd5377070c2430c4fdc046c7d2897c"
+              }
+            },
+            {
+              "kind": "TDMA",
+              "arrays": {
+                "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/negative-linear-2-19.npz",
+                "sha256": "bad1fd0fdfbcd9415147f57746131ef71517e15b44776a58b1872103588d021f"
+              }
+            }
+          ]
+        }
+      ],
+      "island_sha256": "92b234e3fcddccb370a50fedf40e58290067612f37c332e185d371f692803c06",
+      "callback_sha256": "a8599592474203c67ec78dc9dcd3d4b8791f3b92e448eae285f7b06a071e1115"
+    }
+  ],
+  "saved_bytes": 96176043,
+  "checks": 1569,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_crossing_pair_v1.py",
+    "sha256": "32f1ae55de1cc5e6387c85d87dca5947f253a1accdd25a486d46ff67ad03e9c8"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-specification.json",
+    "sha256": "7d6ca1eede8930d7e29e7d1ade2325d4a0d5f8c0a7db48cbc73da1885f8aa3bf"
+  },
+  "seconds": 6.929502171005879,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+      "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+    },
+    "source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-cpu/prescribed_salt_forcing_kernel.py",
+      "sha256": "7fd469c3e9e7e99f7cbc7a8892c099883630607a69e03aa773f8b2e97d9b3570"
+    },
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    "changed": "Only ice-source assignments; prescribed salt restoring is independent of thermal cooling gate.",
+    "scope": "Process-local research policy. No latent-heat/ice/freshwater reservoir. Heat capacity kinks remain; zero research heat/salt control fields required in this pilot."
+  },
+  "runtime": {
+    "versions": {
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "mantissa_bits": 63,
+    "itemsize": 16,
+    "CPU_affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "scope": "New research source only, two actual saved baseline/negative pre172states, two coupled days each. Incoming full172extended fields/parameters unchanged, no EOS/control reset, no originalpolicynegative step. Independent savedphysical/source/linear/pairresponse decision required. No annual adoption or original gate clearance."
+}

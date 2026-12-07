@@ -1,0 +1,10 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 16.666666666666668
+Running model setup
+Diffusion grid factor delta_iso1 = 16.666666666666668
+[{"eos": 1, "work_comparisons": [{"actual": -232.66858011225145, "expected": -232.66858255695053, "absolute_error": 2.4446990778415056e-06, "original_tolerance": {"rtol": 1e-08, "atol": 1e-08}}, {"actual": 1592.6916354174261, "expected": 1592.6916460648354, "absolute_error": 1.0647409226294258e-05, "original_tolerance": {"rtol": 1e-08, "atol": 1e-08}}, {"actual": 18.71168094093648, "expected": 18.71168094093645, "absolute_error": 2.842170943040401e-14, "original_tolerance": {"rtol": 1e-09, "atol": 1e-08}}], "salt_drift": 0.0006295015728312592, "salt_iso_tendency_max": 1.5179034931854786e-10, "salt_vertical_tendency_max": 6.6451140886177505e-12, "eps_recovery_scale": 0.00021806468059332428}, {"eos": 3, "work_comparisons": [{"actual": -245.94390375166364, "expected": -245.94389326803065, "absolute_error": 1.0483632991054037e-05, "original_tolerance": {"rtol": 1e-08, "atol": 1e-08}}, {"actual": 1567.0338214179644, "expected": 1567.0338268356586, "absolute_error": 5.417694183051935e-06, "original_tolerance": {"rtol": 1e-08, "atol": 1e-08}}, {"actual": 18.971519822343982, "expected": 18.971519822343964, "absolute_error": 1.7763568394002505e-14, "original_tolerance": {"rtol": 1e-09, "atol": 1e-08}}], "salt_drift": 0.0006330636373874654, "salt_iso_tendency_max": 1.5290374769894643e-10, "salt_vertical_tendency_max": 6.697741620579716e-12, "eps_recovery_scale": 0.00021800774039570437}]

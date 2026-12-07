@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-10-26T21:54:30.894314+00:00",
+  "hypothesis": "The wrong native Redi transpose matrices arise within differentiated diagonal construction from the saved correct diffusivity, thickness and vertical spacing.",
+  "why_new": "Bitwise replaying native observer matrices accurately solve their own transpose equations and reproduce the wrong history gradients. They differ from ordinary matrices. The frozen-matrix reduction passes; this new reduction includes the previously excluded matrix construction.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_mixing_construction_reduction_gpu.py",
+    "sha256": "36a9489f862c4cccf684218411d9f34ebcf81d4a98657e9af89ce0c1d4b82794"
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "differentiate_diffusivities_width_spacing_and_both_tracers": true,
+    "dense_and_two_scale_fd_references": true
+  },
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3500,
+    "maximum_reverse_executables": 1,
+    "new_ocean_steps": 0,
+    "prior_frozen_reduction_seconds": 2.07,
+    "prior_frozen_reduction_peak_mib": 829
+  },
+  "stopping_rule": "Stop at source mismatch, resource limits or completed comparison. If construction passes, isolate the preceding coefficient replay before adopting a numerical change. Preserve both outcomes and unchanged strict criteria.",
+  "completed_capability": false
+}

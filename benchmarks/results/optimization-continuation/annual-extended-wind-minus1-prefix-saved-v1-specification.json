@@ -1,0 +1,31 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently verify the -1e-6 wind day-120 prefix from saved checkpoint, activity, observations, solver samples and cost without new native or AD evaluations.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_minus1_prefix_saved_v1.py",
+    "sha256": "fe20b28c8ac59aff35285eb0e4bf330dd4fed1fff1fe2fb56250dd9cde81c29f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_minus1_prefix_saved_v1_guard.py",
+    "sha256": "c3ffa8d377f82fc1fbb14daa7c847bb2be5463b59602ee83e49dcc7108a6dd32"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/result.json",
+    "sha256": "a1ba33f2632269cd123236ca6dd86344aea7b18b537ff46b0f3aef2e141651f0"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu-guard.json",
+    "sha256": "245aa1db37f577804aff2f756b5b9a55b863b94d8ad515d52d863ac2f4cf1877"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Lossless first-step restart; all 172-array checkpoints and 119 daily observations; raw checkpoint projections and 100 selected solver systems; original native day-120 observation criterion; independently compare archived native convection/ice masks on owned wet support for 120 days. Daily physical budgets and other solver systems are source-audited recorded monitors, not new raw reconstructions. No full-year derivative or fit claim.",
+  "stopping": "Preserve any first failed check, producer result and historical failures; do not rerun native steps merely to fill an unsaved-data gap."
+}

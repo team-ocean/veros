@@ -1,0 +1,50 @@
+{
+  "status": "verified_seasonal_eke_failure",
+  "cross_program_maximum_eke_difference_m2_s2": 6.306817047774249e-13,
+  "observed_step": 69,
+  "exact_minima_steps": 2,
+  "stage_negative_levels": {
+    "incoming": 0,
+    "rhs": 1,
+    "implicit": 1,
+    "after_horizontal": 1,
+    "final": 1
+  },
+  "maximum_implicit_column_defect_m3_s2": 4.3749726064135075e-15,
+  "minimum_wet_rhs_column_integral_m3_s2": 5.7531119913297054e-05,
+  "wet_negative_rhs_integral_columns": 0,
+  "witnesses": [
+    {
+      "owned_index": [
+        18,
+        39,
+        13
+      ],
+      "incoming_m2_s2": 4.9795910034425e-06,
+      "signed_local_source_increments": {
+        "K_diss_gm_m2_s2": 0.0,
+        "K_diss_h_m2_s2": 3.111680072202465e-06,
+        "P_diss_skew_m2_s2": 1.546332244713944e-08,
+        "P_diss_hmix_m2_s2": -0.0,
+        "P_diss_iso_m2_s2": -1.6696869100998255e-05
+      },
+      "rhs_m2_s2": -8.59013470290615e-06,
+      "rhs_column_integral_m3_s2": 5.7531119913297054e-05,
+      "raw_m2_s2": -3.44551796385317e-06,
+      "horizontal_diffusion_increment_m2_s2": 3.085863494783799e-09,
+      "advection_increment_m2_s2": -2.0969272085325587e-10,
+      "final_m2_s2": -3.4426417930792397e-06
+    }
+  ],
+  "host_seconds": 0.07532911900489125,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-eke-balance-v2-specification.json",
+    "sha256": "b90bb7c5b8734ca887d083e2b5cf70efcad83752c1883dbdbe0a72a7440ed28a"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_eke_balance_v2.py",
+    "sha256": "40899147354f9fdfcbe9e030043a1b0603d5e38d9863799ca45613a3cf1255a0"
+  }
+}

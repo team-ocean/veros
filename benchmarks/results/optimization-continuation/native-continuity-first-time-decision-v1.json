@@ -1,0 +1,77 @@
+{
+  "status": "compensated_native_continuity_and_changed_first_interval_time_screen_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-primal-volume-decision-v1.json",
+    "sha256": "0292208176b89dda85cb9531ab2d044641c4ad29eb6a6228a792310ede615450"
+  },
+  "change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-compensated-continuity-change-v1.json",
+    "sha256": "df72ca3db367c6827462e68d7f6ffd6656ad9224c3052d256b594e483521c6c6"
+  },
+  "kernel": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/result.json",
+    "sha256": "622b7b0dfbbc3647fcfa52c8bab3046e4e35f8a60bfdf8c375e9ebf66b304718"
+  },
+  "retained_candidate_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v1-cpu/result.json",
+    "sha256": "020d812584615f9b16f88f29e235052d15a03a0f5db117090d12b5881ae9d4d0"
+  },
+  "candidate_correction": "First candidate stopped on NumPy/JAXbitwise disparity. V2also compensates quotient-product residuals; precheck outputs captured. Original checks retained.",
+  "native_repaired_half": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-half-v1-cpu/result.json",
+    "sha256": "b7a90f89fcd4fb7a3a6c03799e75c5d5091933b30dd018f7b4e44f5976b2b7b4"
+  },
+  "matched_first_time": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-v1-cpu/result.json",
+    "sha256": "6eb5044027941558003fe5efde0eaa87e652c7cba1d805a2f37b881a0ad5ddd3"
+  },
+  "saved_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-saved-v1-cpu/result.json",
+    "sha256": "26c7c8cc588807519a52a862da4d44d604483adbac775ccc4d3fb83beda2a85a"
+  },
+  "changed_fields_at_exact_failed_input": {
+    "w": 6.982231550560107e-20
+  },
+  "backend_saved_cases": 4,
+  "coarse_effect_J": 3988.294089794159,
+  "fine_effect_J": 3988.4828567504883,
+  "effect_shift_J": 0.1887669563293457,
+  "original_effect_shift_limit_J": 35.8576027387391,
+  "horizon_seconds": 0.87890625,
+  "paired_time_screen_passed": true,
+  "scientific_decision": "Compensated face-prefix continuity removes the captured global-volume roundoff while preserving the other175endpointfields exactly. Its four saved cases agree bitwise in NumPy/JAXand satisfy80digit original physical bounds. One changed full half-step and five matched first-time intervals independently pass all original physical checks. First-interval time shift is0.188767Jversus prior15.7256J,within original35.857603Jbudget. Whole-window time and all changed-map sensitivities remain open.",
+  "limits": [
+    "This is a firstHinterval paired screen,not full three-interval accuracy or continuum convergence.",
+    "Prior V17/V18whole-window48.1589Jtime failure remains failed. Old finite/reverse scopes do not validate changed probe7map.",
+    "Fully wet64x2x4kernel scope only. General masked/partial-cell/backend/AD regressions precede production commit/PR.",
+    "No mean-volume,pressure,velocity,control,input or tolerance correction. No changed-map inference,long-term or adoption claim.",
+    "Original35cases,102hashes,plan/criteria and all failures retained; normalized RK diagnostic accuracy unsupported."
+  ],
+  "cost": {
+    "recorded_utc": "2026-11-15T20:08:31.138744+00:00",
+    "activation_start_utc": "2026-11-15T19:57:33+00:00",
+    "active_window_minutes": 10.968979066666666,
+    "decision_stages": 4,
+    "guarded_seconds": 62.00110467198829,
+    "new_native_model_steps": 6,
+    "new_reference_RK45_integrations": 6,
+    "accepted_half_step_reused": true,
+    "new_AD_calls": 0,
+    "maximum_sampled_process_tree_MiB": 1781.5078125
+  },
+  "engineering": {
+    "research_patch": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/compensated-continuity-research.patch",
+      "sha256": "bbd74c351c05562b8f73a859e704f537969ce283377c37ebb3851e18baa4e0f5"
+    },
+    "new_commit_or_PR": false,
+    "missing": "General masked/partial-cell and derivative/backend regression before an isolated production continuity increment. Saved counterexample,80digit oracle,bitwise NumPy/JAXchecks and full physical half-step already support its next engineering check.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887"
+  },
+  "next_action": "Complete the changed source+continuity map through the original first energy limit using matched first-interval prefixes. Reuse only the six physically audited probe7first-time endpoints: one coarse step and two half-steps at each original control1/1.001. Compute remaining coarse steps2/3 and half-steps3/4/5/6 at both controls,12new ordinary/operator/RK45audit requests,noAD,120s4000MiB,max256MiBsnapshots. Two subsequent-step preparations atH/H2 with originalAB_eps.1; transfer all176state/history fields exactly. Probe7/V19source and compensated continuity throughout; independent NumPy evolving-source/tight-bank oracle and every original root/moment/source/bank/background/tracer/global/pressure/local-volume/free-surface/.01Jwork gate required per interval. Stop first miss and retain captures. Only if all pass compare physical cumulative useful effects at common2.63671875s under original frozen35.8576027387391Jbudget; never retarget to new response. A pass permits changed-map cumulative derivatives/finite/reverse and spatial gates,not reuse of older derivatives. A failure calls for one saved diagnostic rather than unchanged rerun. Assess separable continuity production increment after the science screen: general masked/partial-cell and backend/AD regression needed before isolated commit/update to existingPR887; no speculative production support.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102
+  }
+}

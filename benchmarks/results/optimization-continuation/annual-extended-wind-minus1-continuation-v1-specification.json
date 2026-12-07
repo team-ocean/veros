@@ -1,0 +1,362 @@
+{
+  "status": "prepared_not_run",
+  "question": "Does the verified original -1e-6 wind response continue from day 120 to day 240 while preserving physical screens, archived native observations and branch comparisons?",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_minus1_continuation_v1.py",
+    "sha256": "62c07468cf05520ec3b9103330c3bb3ea0e4c7305e653e9af048e6e179675c22"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_minus1_continuation_v1_guard.py",
+    "sha256": "6fa5da327c9d71814a5c20eeef983db3bd2990c347ac298c4e4f70d200dc6860"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+    "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "preflight_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-saved-v1.json",
+    "sha256": "32aaf5fd091bf3231cfd624810ddb9ce7dff0171b1a802ce53ccc8b038cca24a"
+  },
+  "preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-native-preflight-v4-cpu/result.json",
+    "sha256": "39a8733a3c0e01f8b73a422f36ca1c7813ef99aa95f7ce00d61eb58436836f5d"
+  },
+  "GPU_operator_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-saved-v3.json",
+    "sha256": "d768a7b46b60135da286b14995d9de3aec0b967d2fab62f79b92fe1c3c927311"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "original_day_one_frame": {
+    "input_step": 1,
+    "profile_remainder_threshold": 1e-12,
+    "arrays": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/input-step-1-threshold-1e-12.npz",
+      "sha256": "3405c3eaff1565de0200bb376bda9854eb4a4f0f14abed15259ce56e6a80bb93"
+    },
+    "variable_field_counts": {
+      "baseline": 125,
+      "plus": 125,
+      "minus": 125,
+      "tangent": 125
+    },
+    "diagnostic_fields": {
+      "baseline": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "plus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "minus": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      },
+      "tangent": {
+        "averages": [
+          "average_nitts"
+        ],
+        "energy": [
+          "nitts",
+          "k_m",
+          "Hd_m",
+          "eke_m",
+          "iw_m",
+          "tke_m",
+          "dE_tot_m",
+          "dk_m",
+          "dHd_m",
+          "deke_m",
+          "diw_m",
+          "dtke_m",
+          "ke_diss_m",
+          "Hd_diss_m",
+          "eke_diss_m",
+          "iw_diss_m",
+          "tke_diss_m",
+          "adv_diss_m",
+          "wind_m",
+          "dHd_sources_m",
+          "iw_forc_m",
+          "tke_forc_m",
+          "ke_hd_m",
+          "ke_tke_m",
+          "ke_iw_m",
+          "tke_hd_m",
+          "ke_eke_m",
+          "hd_eke_m",
+          "eke_tke_m",
+          "eke_iw_m",
+          "cabb_m",
+          "cabb_iso_m"
+        ],
+        "overturning": [
+          "nitts",
+          "sigma",
+          "zarea",
+          "trans",
+          "vsf_iso",
+          "vsf_depth",
+          "bolus_iso",
+          "bolus_depth"
+        ],
+        "tracer_monitor": [
+          "tempm1",
+          "vtemp1",
+          "saltm1",
+          "vsalt1"
+        ]
+      }
+    }
+  },
+  "original_daily_series": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/per-step-series.npz",
+    "sha256": "65b18f035a80bb20a53a781052d4cee116f8c6f79bb056329726a721bd8e6fad"
+  },
+  "input": "Exact independently verified -1e-6 wind day-120 full carry, restored with unchanged fixed parameters and runtime.",
+  "reference_scope": "UnchangedfrozenhelperV2/NumPyordinarynativeVerosSetup.step/absoluteTStracerphysics, exactnativeGPUA64, originalbinary64scalarconstants promotedlosslessly, originalserialMPIbootstrap. Explicitunsupportedprivate referencefloat128slot(63mantissabits), no publicsupport/productionedit/AD.",
+  "source": "Allproductionverosbytes exact originalannualparent; helper andcallback/island ASTvariant hashes pluscurrentnumericversions match original. Reuseonly previously independently verified pureinventory/predicate functions viaAST, no import/executionofproducer orverifier top-level.",
+  "requested": {
+    "native_steps": 120,
+    "relative_days": "121 through 240",
+    "AD_calls": 0,
+    "optimizer_calls": 0,
+    "additional_controls_admitted": 0
+  },
+  "checkpoints": {
+    "steps": [
+      150,
+      180,
+      210,
+      240
+    ],
+    "payload": "Full 172-array carry, fixed parameters, schema, source/runtime and solver lineage.",
+    "failure": "Preserve failed carry, last complete checkpoint, prestep budgets and branches if possible."
+  },
+  "streaming": {
+    "journal": "Append-onlyJSONLperstep: solver residual/pivotmonitors,timings,T/Ssurface+retainedABbudgets,primaldifference andsampledoriginalbranchdifferences; flushimmediately. Compactprogress every10steps; no quadratic fullhistoryrewrite.",
+    "branches": "SmallperstepNPZ packedconvection/ice/eligibility andLD64observations retainoriginalshape. Fullstateonlyinitial+fourcheckpoints+failure.",
+    "linear_samples": "Save selected full pressure/island and TDMA systems at days 121,150,180,210,240 only; clear records and samples each step.",
+    "temporary_memory": "PrestepcopiesonlyT/S,dT/dS ABhistory,indices/clock andfixedTvolumemetrics, about24MiB; no repeatedfullcarrycopy perstep."
+  },
+  "gates": {
+    "prerequisite": "Independently verified -1e-6 day-120 prefix; exact full carry, baseline runtime/schema/callback/solver and unchanged parameters.",
+    "numerical": "Everyfloatingfullcarryfield remainsLD andfinite, originalclock/iteration/taurotation exact, flagsunchanged0/-1, fixedparametersexact, nativepressurephysicalresidual +128epsLDrefinement anddense/TDMApositivepivot/backwardmonitors unchanged. Positivewetsalinity. Firstunexpecteddtype/downcast/nonfinite/failurestops.",
+    "physical": "IndependentpureT/Sinventory vsactualsurfacefluxandretainedABold/currentadvection;500eps(inputdtype)recoverybounds. No newnonlinearEOSenergy/physicaladequacyclaim.",
+    "primal": "At day 240 compare all 64 physical observations to the archived corresponding native -1e-6 values at original rtol 1e-10 and atol 1e-9; no full-state replay claim.",
+    "branches": "Compare original native perturbed convection and ice on owned wet support at each input day 121\u2013240; archive all counts and actual predicates."
+  },
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "maximum_native_calls": 120,
+    "AD_calls": 0,
+    "maximum_saved_bytes": 536870912,
+    "maximum_journal_bytes": 67108864
+  },
+  "cost_basis": {
+    "preflight_maximum_step_seconds": 1.683384879026562,
+    "measured_previous_step_seconds": 1.6876,
+    "native_119_estimate_seconds": 200.8,
+    "margin": "360-second guard, 1500-MiB cap and 1500-MiB reserve from independently verified baseline segments; measured time is not an upper bound."
+  },
+  "stopping": "Stop on first source/runtime/schema/precision/nonfinite/physical/solver/observation/resource failure. Preserve archived activity differences. Stop at day 240; no later steps or fitting follows automatically.",
+  "firststep_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-firststep-saved-v1.json",
+    "sha256": "239e860301ea7c4c1c71cab7c7910a57e7b312705d373e218b3ea2660fcc16b5"
+  },
+  "firststep_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-firststep-v2-cpu/result.json",
+    "sha256": "57dd9dec75001ae5b00caab74e6ec05b77eac3715fc6b1d05780e2a006b619d2"
+  },
+  "resume_checkpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/checkpoint-120.npz",
+    "sha256": "5bfac25bc7f3f9b59037803908e3acfce130cca6cee4bd50f227e80582ac6163"
+  },
+  "baseline_prefix": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-v1-cpu/result.json",
+    "sha256": "c37decc1343c15eb6cc6d603ebe55fdfec79cc1d035949c05db699d6bfe82f65"
+  },
+  "native_perturbed_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-salt-advection-gpu/increment-minus-1e-06.npz",
+    "sha256": "51966c1b9d606b3012c499025c47c2fff8fd929b84881e775b4987e8e8225706"
+  },
+  "predecessor": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-v1-cpu/result.json",
+    "sha256": "a1ba33f2632269cd123236ca6dd86344aea7b18b537ff46b0f3aef2e141651f0"
+  },
+  "predecessor_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-minus1-prefix-saved-v1.json",
+    "sha256": "5ebcdfcd0a1e70843f8f623ce28f11104d75a42bb5823fd395e7a858cb437d52"
+  },
+  "native_response_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-salt-advection-gpu/result.json",
+    "sha256": "bfedfe0160727dadff283e9516fedbc0341127201b7d728bbae5cf8c9bf2e2dc"
+  }
+}

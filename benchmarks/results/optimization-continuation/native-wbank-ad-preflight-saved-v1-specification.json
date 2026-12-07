@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_ad_preflight_saved_v1.py",
+    "sha256": "8d8ce069e53418e8aab2cc815c33d6563afd544d6ff00cb39405ac4b2984f761"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-v1-cpu/result.json",
+    "sha256": "71a694131bff0007c282174ceeac7966f1e469dcdd7010f22528495800949db0"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-preflight-v1-guard.json",
+    "sha256": "aa7188c129021f413f8e044ab93b8daada0bdcea84e6c42e6f2a7d5bee09d4c3"
+  },
+  "question": "Do native local coupled-bank physical derivatives include imported-energy feedback under independent source/root/transport/PE/bank and original-scale numeric checks?",
+  "independent_checks": "13full145field ordinary pairs with calibrated spectral/native physics, analytic controlled initial/EOS family, independent156physical feature and face-flux import reconstruction,60original numeric groups, complete longdouble transpose,36derived allocation/import checks and global transport-gradient conservation.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Preserve any physical/control/observer/derivative/lineage/resource failure. Passing only admits separately specified complete-hour checkpoint products for this exact V4family; no previous derivative policy inheritance or global adoption."
+}

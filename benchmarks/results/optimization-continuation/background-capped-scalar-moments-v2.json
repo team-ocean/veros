@@ -1,0 +1,62 @@
+{
+  "status": "verified",
+  "checks": 18,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "roots_solved": 0,
+  "cases": [
+    {
+      "dt_seconds": 0.87890625,
+      "exact": {
+        "endpoint": 0.13172084212983348,
+        "mean_energy": 0.13219445399225122,
+        "mean_viscosity": 1.4543414298362662,
+        "work": 0.00020940854890938223,
+        "heat": 0.0007392667162140786,
+        "critical_energy": 0.1310616,
+        "capped_seconds": 0.87890625,
+        "bank_defect": 0.0
+      },
+      "ODE_endpoint": 0.13172084212983354,
+      "maximum_moment_absolute_difference": 2.7200464103316335e-15,
+      "independent_transition_seconds": 1.4944463381044637,
+      "old_free_length_formula_viscosity": 1.4606141174574159,
+      "relative_old_formula_viscosity_error": 0.004313077721959572,
+      "uncapped_counterfactual_endpoint": 0.1317231052909697,
+      "uncapped_counterfactual_mean": 0.13219574671618223
+    },
+    {
+      "dt_seconds": 2.63671875,
+      "exact": {
+        "endpoint": 0.12984780166126017,
+        "mean_energy": 0.13125275855457733,
+        "mean_viscosity": 1.4476934366033793,
+        "work": 0.0006253539415270888,
+        "heat": 0.002196361792169624,
+        "critical_energy": 0.1310616,
+        "capped_seconds": 1.494446338104444,
+        "bank_defect": 5.941427905220564e-17
+      },
+      "ODE_endpoint": 0.12984780166126067,
+      "maximum_moment_absolute_difference": 4.3298697960381105e-15,
+      "independent_transition_seconds": 1.4944463381044637,
+      "old_free_length_formula_viscosity": 1.4502093416966086,
+      "relative_old_formula_viscosity_error": 0.0017378714509697496,
+      "uncapped_counterfactual_endpoint": 0.12985048691567372,
+      "uncapped_counterfactual_mean": 0.13125495671300297
+    }
+  ],
+  "actual_positive_diffusion_flag": false,
+  "capped_scalar_moments_verified": true,
+  "decision": "The actual upper-cap law has positive energy/work/heat moments through the cap transition. The uncapped viscosity-from-mean-energy formula is invalid there; a coupled capped reference must integrate viscosity and heat moments explicitly.",
+  "scope": "Source-free isolated bank at the original fixed continuum peak, fixedNsqr/upper geometric length and native constitutive cap/dissipation formulas. Exact analytic moments versus independent DOP853and transition-time quadrature. No physical source, spatial import, coupled CN/root, native timestep/derivative or physical-adoption claim. Original inactive-cap condition stays failed for the uncapped continuation; no criterion is relaxed.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_scalar_moments_v2.py",
+    "sha256": "77a94373f5dd4ee00f3e4fce1260aba71aa7c4d2a3d640497e42c936fcbe6876"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v2-specification.json",
+    "sha256": "c879bfdf13191997153271d4c0d83b3e0fbb83847dd9be6c34cf7b72fa93d72d"
+  },
+  "seconds": 0.007033689005766064
+}

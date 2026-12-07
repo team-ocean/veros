@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_cpu_curvature_verification.py",
+    "sha256": "8cce2af84cdfc0b6bf25c1cae2fbbd427771ed0d1e22c35a006cbae81890257b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-cpu/result.json",
+    "sha256": "5785d6850ea4b9c721653fd19eb9e6949a20b57f5cfb390dfed4d758a32a12c5"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-cpu-guard.json",
+    "sha256": "59a42fe8085114139ff9946af4451106cf9fd54a5877ee61d9ad9744de17635d"
+  },
+  "failed_CPU_derivative_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-backend-v2-cpu/result.json",
+    "sha256": "702578b7249a275dbec65f4098e4fa7679d9373ca498c63f248b206b8180dd53"
+  },
+  "reused_baseline_profile_extended_reconstruction_maximum_error": 6.821210263296962e-13,
+  "exact_reused_CPU_operator": true,
+  "samples": [
+    {
+      "epsilon": 3e-06,
+      "symmetric_even_norm": 9.927392004913715e-10,
+      "order": null,
+      "independent_extended_symmetric_norm": 9.926697031824719e-10,
+      "GPU_target_comparison_diagnostic_only": true
+    },
+    {
+      "epsilon": 1e-06,
+      "symmetric_even_norm": 5.96640003995926e-10,
+      "order": 0.4634520054975033,
+      "independent_extended_symmetric_norm": 5.965412187220719e-10,
+      "GPU_target_comparison_diagnostic_only": true
+    }
+  ],
+  "symmetric_necessary_criterion_passed": false,
+  "maximum_extended_metric_arithmetic_difference": 9.878527385416333e-14,
+  "CPU_derivative_admission_promoted": false,
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "decision": "The ordinary CPU symmetric curvature retains a floor at unchanged scales independently of any AD target. Accelerator-only arithmetic is insufficient to explain the annual ordinary-response floor. Preserve both original GPU failures and the separately failed CPU tangent-primal replay. Neither numerical derivative admission nor inference follows."
+}

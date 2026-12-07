@@ -1,0 +1,115 @@
+{
+  "verified": true,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-rotated-direction-v1-specification.json",
+    "sha256": "4eeb6ad37760882343107aa847ac239fb6f7e5a03dd892253beec6a7135761b3"
+  },
+  "native_direction_accepted": false,
+  "scope": "The first live tracer arrays carry both prepared parts exactly. Turbulence includes the explicit native transport term and the rotated eddy stock meets the original paired work tolerance. The two original signed scales quantify mismatch of the analytical prepared directions against native outputs. Measured centered differences are attribution evidence and not an independent native derivative.",
+  "comparisons": {
+    "0.001": {
+      "columns": {
+        "west": {
+          "relative_l2_direction_error": {
+            "tracers": 1.6971973512589488e-07,
+            "eddy_stock": 1.2464713253919586e-07,
+            "prepared_turbulence": 1.6456785952138336e-07,
+            "native_turbulence": 1.3644510533737062
+          },
+          "omitted_native_turbulence_transport_J": -13310466.576003078,
+          "native_turbulence_residual_after_accounting_for_measured_transport_J": 4.7549327254772455
+        },
+        "east": {
+          "relative_l2_direction_error": {
+            "tracers": 1.7086589950263445e-07,
+            "eddy_stock": null,
+            "prepared_turbulence": 1.7342563255281176e-07,
+            "native_turbulence": 0.9678670604967005
+          },
+          "omitted_native_turbulence_transport_J": 40387.25031964549,
+          "native_turbulence_residual_after_accounting_for_measured_transport_J": 0.00029551220211242337
+        }
+      },
+      "faces": {
+        "u-28-5": {
+          "native_minus_prepared_kinetic_work_J": -1.564271264199473e-05,
+          "actual_minus_analytic_kinetic_work_J": -0.02577959379320867,
+          "prepared_direction_relative_l2_error": 1.7174067129539538e-07
+        },
+        "u-29-5": {
+          "native_minus_prepared_kinetic_work_J": -0.00018891775177758626,
+          "actual_minus_analytic_kinetic_work_J": -0.05732264227293316,
+          "prepared_direction_relative_l2_error": 1.6794260553885365e-07
+        },
+        "u-30-5": {
+          "native_minus_prepared_kinetic_work_J": 3.45169022422706e-05,
+          "actual_minus_analytic_kinetic_work_J": 0.003764842063777,
+          "prepared_direction_relative_l2_error": 0.00012405020758012752
+        },
+        "v-29-5": {
+          "native_minus_prepared_kinetic_work_J": 5.920082656646559e-05,
+          "actual_minus_analytic_kinetic_work_J": -0.03968006815334358,
+          "prepared_direction_relative_l2_error": 1.711140594148436e-07
+        },
+        "v-30-5": {
+          "native_minus_prepared_kinetic_work_J": 1.2252501860164954e-05,
+          "actual_minus_analytic_kinetic_work_J": -6.904798031441046e-05,
+          "prepared_direction_relative_l2_error": 0.00017882156466104932
+        }
+      }
+    },
+    "0.0003": {
+      "columns": {
+        "west": {
+          "relative_l2_direction_error": {
+            "tracers": 1.5277903432518483e-08,
+            "eddy_stock": 1.121809160131343e-08,
+            "prepared_turbulence": 1.4644969840991772e-08,
+            "native_turbulence": 1.3644511146226745
+          },
+          "omitted_native_turbulence_transport_J": -3993139.3671768294,
+          "native_turbulence_residual_after_accounting_for_measured_transport_J": 0.12819325980953356
+        },
+        "east": {
+          "relative_l2_direction_error": {
+            "tracers": 1.0821837513561168e-08,
+            "eddy_stock": null,
+            "prepared_turbulence": 9.921719716613104e-08,
+            "native_turbulence": 0.9678670606616364
+          },
+          "omitted_native_turbulence_transport_J": 12116.173258242761,
+          "native_turbulence_residual_after_accounting_for_measured_transport_J": -6.6748872210556555e-06
+        }
+      },
+      "faces": {
+        "u-28-5": {
+          "native_minus_prepared_kinetic_work_J": 8.264297869417614e-05,
+          "actual_minus_analytic_kinetic_work_J": -0.0016210554847490906,
+          "prepared_direction_relative_l2_error": 2.1324511903956864e-08
+        },
+        "u-29-5": {
+          "native_minus_prepared_kinetic_work_J": -3.862107042936304e-06,
+          "actual_minus_analytic_kinetic_work_J": -0.00311786266579888,
+          "prepared_direction_relative_l2_error": 1.7970358053151393e-08
+        },
+        "u-30-5": {
+          "native_minus_prepared_kinetic_work_J": 4.981370411188212e-05,
+          "actual_minus_analytic_kinetic_work_J": 0.000977981469400819,
+          "prepared_direction_relative_l2_error": 0.0001335667287501596
+        },
+        "v-29-5": {
+          "native_minus_prepared_kinetic_work_J": 0.0002226561709107797,
+          "actual_minus_analytic_kinetic_work_J": -0.0008858457273354767,
+          "prepared_direction_relative_l2_error": 1.5964229946633702e-08
+        },
+        "v-30-5": {
+          "native_minus_prepared_kinetic_work_J": 0.0,
+          "actual_minus_analytic_kinetic_work_J": -3.2803654179921175e-05,
+          "prepared_direction_relative_l2_error": 0.00018653895197257036
+        }
+      }
+    }
+  },
+  "seconds": 0.31026451799698407,
+  "peak_memory_mib": 64.2890625
+}

@@ -1,0 +1,15 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_advection_work_v1.py",
+    "sha256": "207c96b669bd53be7564f4fe62d23db261b2cce602bfedb080924aad58fadba2"
+  },
+  "admitted_rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1-result.json",
+    "sha256": "3cdbed9b52d3ea16041fb88f656614b646d71d46edadf105b531f8b038423459"
+  },
+  "host_timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "Can the previously implemented bounded allocation retain all signed tracer-advection work while removing the frozen raw TKE deficit in the EKE-admissible state? Compare with the archived allocation and a zero-charge diagnostic.",
+  "comparison": "Reconstruct signed native work before surface clamp. Use the archived nominal work quadrature and the occupied stock scaled into that quadrature. Recover the same global work to roundoff and solve the unchanged native tridiagonal matrix independently."
+}

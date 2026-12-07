@@ -1,0 +1,163 @@
+{
+  "status": "verified_nonlinear_flux_identities",
+  "checks": 982,
+  "maximum_errors": {
+    "uniform transverse widths": 0.0,
+    "coarse transverse double width": 0.0,
+    "Cartesian U dual area": 0.0,
+    "Cartesian T area": 0.0,
+    "normal uniform double width": 0.0,
+    "fine Cartesian U area": 0.0,
+    "fine Cartesian T area": 0.0,
+    "shared fully occupied slab": 0.0,
+    "zonal squared-flux identity": 6.776263578034403e-21,
+    "vertical bilinear-flux identity": 5.293955920339377e-23,
+    "all-input zonal AB remainder": 2.895132143935597e-24,
+    "all-input vertical AB remainder": 5.790264287871194e-24,
+    "cumulative zonal identity": 8.470329472543003e-21,
+    "cumulative vertical identity": 5.082197683525802e-21,
+    "identity projection closure": 0.0
+  },
+  "comparisons": [
+    {
+      "target": "observed_shear",
+      "components": [
+        {
+          "component": "zonal_transverse_variance",
+          "vertical_shear_RMS_m_s": 5.948651806975315e-10,
+          "signed_projection_fraction": -1.9097879473623278e-08
+        },
+        {
+          "component": "zonal_normal_variance",
+          "vertical_shear_RMS_m_s": 0.00030272312734100603,
+          "signed_projection_fraction": 0.005935418760275283
+        },
+        {
+          "component": "zonal_interpolation_curvature",
+          "vertical_shear_RMS_m_s": 0.006614907329777519,
+          "signed_projection_fraction": 0.3454102596063193
+        },
+        {
+          "component": "vertical_covariance",
+          "vertical_shear_RMS_m_s": 0.0027429733697799737,
+          "signed_projection_fraction": -0.03295322143723158
+        },
+        {
+          "component": "vertical_velocity_interpolation",
+          "vertical_shear_RMS_m_s": 0.005302292469537089,
+          "signed_projection_fraction": -0.31697125758193917
+        },
+        {
+          "component": "vertical_transport_interpolation",
+          "vertical_shear_RMS_m_s": 0.005809936179671376,
+          "signed_projection_fraction": 0.19947100120900096
+        }
+      ]
+    },
+    {
+      "target": "same_field_operator_shear",
+      "components": [
+        {
+          "component": "zonal_transverse_variance",
+          "vertical_shear_RMS_m_s": 5.948651806975315e-10,
+          "signed_projection_fraction": -1.994072092146764e-08
+        },
+        {
+          "component": "zonal_normal_variance",
+          "vertical_shear_RMS_m_s": 0.00030272312734100603,
+          "signed_projection_fraction": 0.007543790270444371
+        },
+        {
+          "component": "zonal_interpolation_curvature",
+          "vertical_shear_RMS_m_s": 0.006614907329777519,
+          "signed_projection_fraction": 0.32454291827571546
+        },
+        {
+          "component": "vertical_covariance",
+          "vertical_shear_RMS_m_s": 0.0027429733697799737,
+          "signed_projection_fraction": -0.05584601765161194
+        },
+        {
+          "component": "vertical_velocity_interpolation",
+          "vertical_shear_RMS_m_s": 0.005302292469537089,
+          "signed_projection_fraction": -0.29820702983560393
+        },
+        {
+          "component": "vertical_transport_interpolation",
+          "vertical_shear_RMS_m_s": 0.005809936179671376,
+          "signed_projection_fraction": 0.21988437488264118
+        }
+      ]
+    },
+    {
+      "target": "zonal_vertical_common_remainder",
+      "components": [
+        {
+          "component": "zonal_transverse_variance",
+          "vertical_shear_RMS_m_s": 5.948651806975315e-10,
+          "signed_projection_fraction": -9.924642813103735e-08
+        },
+        {
+          "component": "zonal_normal_variance",
+          "vertical_shear_RMS_m_s": 0.00030272312734100603,
+          "signed_projection_fraction": 0.0332167886732866
+        },
+        {
+          "component": "zonal_interpolation_curvature",
+          "vertical_shear_RMS_m_s": 0.006614907329777519,
+          "signed_projection_fraction": 1.6989331525279217
+        },
+        {
+          "component": "vertical_covariance",
+          "vertical_shear_RMS_m_s": 0.0027429733697799737,
+          "signed_projection_fraction": -0.24698092595933518
+        },
+        {
+          "component": "vertical_velocity_interpolation",
+          "vertical_shear_RMS_m_s": 0.005302292469537089,
+          "signed_projection_fraction": -1.5151076144479025
+        },
+        {
+          "component": "vertical_transport_interpolation",
+          "vertical_shear_RMS_m_s": 0.005809936179671376,
+          "signed_projection_fraction": 1.0299386984524577
+        }
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_flux_covariance_v1.py",
+    "sha256": "fced52b9bdfe2879cad06b22501ee96ce9f981ea9b9455c5e2d63222f683d44c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-flux-covariance-v1-specification.json",
+    "sha256": "210a6e2e23110e81db87145a4620a36b7cc466035a68de5aebd038cbebef01c6"
+  },
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-flux-covariance-v1-fields.npz",
+    "sha256": "6bdae56676e9df1fc9480bc98a9db2459248352293e760b3fc62b7d8ff60f0fb"
+  },
+  "steps": 192,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "footprint_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-advection-footprint-v1.json",
+    "sha256": "8ea1acd53ba4ec7f69815d59bb0df2803c6ee0cf7f81c7cc60a43d6209675cf0"
+  },
+  "scope": "Independent squared/bilinear product identities on the validated uniform Cartesian shared wet slab. Zonal variance/curvature and vertical covariance/interpolation terms reproduce every archived AB common-footprint zonal/vertical remainder. This confirms the declared algebra on inspected support, not general continuum accuracy, physical adoption or original gate completion; meridional remainder remains excluded from this two-direction identity.",
+  "seconds": 2.3883161430130713
+}

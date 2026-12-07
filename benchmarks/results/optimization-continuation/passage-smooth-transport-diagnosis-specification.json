@@ -1,0 +1,61 @@
+{
+  "status": "specified_not_launched",
+  "version": 1,
+  "created_utc": "2026-10-28T14:54:57.662999+00:00",
+  "question": "How much of the smooth-front h2/h4 endpoint paired-exchange difference is algebraically associated with net storage, vertical depth-mean velocity, shear and unresolved y sign variation?",
+  "hypotheses": [
+    "Transient depth-uniform pressure adjustment may shift the section velocity and net storage sufficiently to change paired exchange.",
+    "Shear or horizontal within-opening flow structure remains unresolved despite a smooth initial force.",
+    "A physical aperture/partial-cell mismatch could invalidate the comparison."
+  ],
+  "competing_explanations": "Depth projections and storage identities do not themselves establish the cause of a velocity discrepancy. Complete time-dependent momentum terms are not archived.",
+  "smooth_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/result.json",
+    "sha256": "aaf0a69dc818aec1d7760adb19aea349caa3be5a0ea1321fe913553e7e57ff63"
+  },
+  "smooth_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-verification.json",
+    "sha256": "7cf7f264f5ec26d3b6ec037ff4a4f52e0318a695423def7acffad21da4be5bac"
+  },
+  "axis_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-gpu/result.json",
+    "sha256": "117cd0bef3c6a859350869f3eb48f5069da90cb6554f66ab4dbf73313adf2f34"
+  },
+  "axis_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-resolution-axes-verification.json",
+    "sha256": "7cb246fb352dfb5aa12cb003c483d146fd7710c8035fe7ef33390748b97d22d4"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_transport_diagnosis.py",
+    "sha256": "31c4429f50b490e59cceb8d7ffabd1299e8e0e49ea5c8b4cf8473573c622ca3b"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_smooth_transport_diagnosis_guard.py",
+    "sha256": "d9dd817a32d5ec7eadffae15382d7e0e4571a3fc12918cb8fe1e7e54e8705323"
+  },
+  "methods": [
+    "Reconstruct Qpaired=(integral|u|dA-|Qnet|)/2 and split fine-minus-coarse exactly into gross-flux and absolute-net terms.",
+    "Project saved section velocity onto its occupied-depth mean in each y cell and its zero-depth-mean shear; report diagnostic transports without interpreting them as additive physical flux components.",
+    "Conservatively aggregate h4 section velocities onto h2 y cells, preserving area and signed flux. Measure unresolved within-coarse-cell sign cancellation and weighted orthogonal barotropic/shear differences.",
+    "Integrate all192 saved net transports and compare with actual initial-to-final west free-surface storage. Report descriptive 0-4h/2-4h/3-4h means and one finite-record net-transport DFT peak. These do not replace endpoint criteria.",
+    "Reconstruct initial hydrostatic section force depth-mean and shear RMS. Compare original sharp control endpoints in the same projections.",
+    "Reconstruct the complete final-step section momentum increment from saved velocity histories, Adams-Bashforth tendency histories, mixing acceleration and depth-uniform surface-pressure gradient. Report separate occupied-area means; this is one terminal step, not a complete time-history attribution."
+  ],
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 768,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "read_only_source_paths": [
+    "veros/core/external/solve_pressure.py",
+    "veros/core/momentum.py",
+    "veros/core/geometry.py",
+    "benchmarks/ad_demos/passage_pressure.py",
+    "benchmarks/ad_demos/passage_response.py"
+  ],
+  "criteria": "Original smooth-front E/W/paired10% endpoint failure remains failed. Original sharp-front and partial-cell-rest failures remain preserved. Internal decomposition/area/flux comparisons use saved-evidence primal tolerances rtol1e-12/atol1e-12 except integrated volume rtol1e-10/atol1e-5m3.",
+  "stopping": "Run only after explicit CPU-slot handoff from partial_pressure. One bounded read-only saved-array process, no ocean/AD/GPU work. Stop on hash, array identity or resource failure and preserve reports. A next experiment needs a separate frozen hypothesis and resource admission; no automatic width tuning or finer ladder."
+}

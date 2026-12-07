@@ -1,0 +1,47 @@
+{
+  "status": "verified_donor_order_comparison",
+  "negative_levels": {
+    "old_superbee": 1,
+    "old_donor": 1,
+    "post_solve_donor": 0
+  },
+  "witnesses": [
+    {
+      "owned_index": [
+        68,
+        22,
+        13
+      ],
+      "incoming_m2_s2": 3.9148277446634825e-05,
+      "solved_m2_s2": 2.1295869255383735e-06,
+      "old_donor_on_own_stock_m2_s2": 3.788725009017354e-05,
+      "old_superbee_m2_s2": -5.687231281523926e-08,
+      "old_donor_m2_s2": 8.685595690770856e-07,
+      "post_solve_donor_m2_s2": 2.0991564074893505e-06
+    },
+    {
+      "owned_index": [
+        69,
+        22,
+        13
+      ],
+      "incoming_m2_s2": 0.00022259819303416917,
+      "solved_m2_s2": 1.1091050650884062e-05,
+      "old_donor_on_own_stock_m2_s2": 0.00021089247903986023,
+      "old_superbee_m2_s2": 2.148978952474788e-06,
+      "old_donor_m2_s2": -6.146633434248726e-07,
+      "post_solve_donor_m2_s2": 1.050253216211567e-05
+    }
+  ],
+  "host_seconds": 0.10329972799809184,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-order-v1-specification.json",
+    "sha256": "d8fac7ce5bc936de37ce9ca41d0327ee979ac9afba548bb4f3717476ca60adf1"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_order_v1.py",
+    "sha256": "c5c842e30a27e6c62d9036b45b1bceb7f75f30c4f35264a285d084b9d976b1ef"
+  }
+}

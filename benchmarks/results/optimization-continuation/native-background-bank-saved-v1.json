@@ -1,0 +1,170 @@
+{
+  "status": "verified",
+  "checks": 576,
+  "cases": [
+    {
+      "label": "zero-heating",
+      "background_specific_energy": 0.0,
+      "surface_temperature_flux": 0.0001,
+      "initial_background_J": 0.0,
+      "remaining_background_J": 0.0,
+      "background_work_J": 0.0,
+      "PE_change_J": 7549148159.249328,
+      "boundary_PE_input_J": 7549148160.0,
+      "temperature_inventory_residual": -0.00559339511150116,
+      "energy_residual_J": -0.7506732158362865,
+      "maximum_bank_relative_error": 0.0,
+      "maximum_dense_tracer_error": 1.1657341758564144e-15,
+      "maximum_factor_error": 0.0,
+      "active_interfaces": [],
+      "selected_factor": 0.0
+    },
+    {
+      "label": "zero-cooling",
+      "background_specific_energy": 0.0,
+      "surface_temperature_flux": -0.0001,
+      "initial_background_J": 0.0,
+      "remaining_background_J": 0.0,
+      "background_work_J": 0.0,
+      "PE_change_J": -7549148159.249328,
+      "boundary_PE_input_J": -7549148160.0,
+      "temperature_inventory_residual": 0.00559339511150116,
+      "energy_residual_J": 0.7506732158362865,
+      "maximum_bank_relative_error": 0.0,
+      "maximum_dense_tracer_error": 1.1657341758564144e-15,
+      "maximum_factor_error": 0.0,
+      "active_interfaces": [],
+      "selected_factor": 0.0
+    },
+    {
+      "label": "ample-heating",
+      "background_specific_energy": 1e-06,
+      "surface_temperature_flux": 0.0001,
+      "initial_background_J": 8192000000.0,
+      "remaining_background_J": 7739051009.769265,
+      "background_work_J": 452948990.2307341,
+      "PE_change_J": 8002097144.802232,
+      "boundary_PE_input_J": 7549148160.0,
+      "temperature_inventory_residual": 0.0006881731038428825,
+      "energy_residual_J": -5.428503287956119,
+      "maximum_bank_relative_error": 1.1091651909026477e-16,
+      "maximum_dense_tracer_error": 7.105427357601002e-15,
+      "maximum_factor_error": 0.0,
+      "active_interfaces": [],
+      "selected_factor": 1.0
+    },
+    {
+      "label": "ample-cooling",
+      "background_specific_energy": 1e-06,
+      "surface_temperature_flux": -0.0001,
+      "initial_background_J": 8192000000.0,
+      "remaining_background_J": 7739051230.935712,
+      "background_work_J": 452948769.0642873,
+      "PE_change_J": -7096199396.457067,
+      "boundary_PE_input_J": -7549148160.0,
+      "temperature_inventory_residual": 0.0005062795546835995,
+      "energy_residual_J": -5.521353704389185,
+      "maximum_bank_relative_error": 1.1091651909026477e-16,
+      "maximum_dense_tracer_error": 7.105427357601002e-15,
+      "maximum_factor_error": 0.0,
+      "active_interfaces": [],
+      "selected_factor": 1.0
+    },
+    {
+      "label": "limited-heating",
+      "background_specific_energy": 1e-08,
+      "surface_temperature_flux": 0.0001,
+      "initial_background_J": 81920000.0,
+      "remaining_background_J": 16384015.999992784,
+      "background_work_J": 65535984.00000721,
+      "PE_change_J": 7614684171.335958,
+      "boundary_PE_input_J": 7549148160.0,
+      "temperature_inventory_residual": -0.021814299181075143,
+      "energy_residual_J": 27.335949391592294,
+      "maximum_bank_relative_error": 2.057450215012267e-16,
+      "maximum_dense_tracer_error": 7.105427357601002e-15,
+      "maximum_factor_error": 1.5265566588595902e-15,
+      "active_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "selected_factor": 0.14468733606177864
+    },
+    {
+      "label": "limited-cooling",
+      "background_specific_energy": 1e-08,
+      "surface_temperature_flux": -0.0001,
+      "initial_background_J": 81920000.0,
+      "remaining_background_J": 16383983.999992242,
+      "background_work_J": 65536016.000007756,
+      "PE_change_J": -7483612086.712074,
+      "boundary_PE_input_J": -7549148160.0,
+      "temperature_inventory_residual": -0.01083075133739294,
+      "energy_residual_J": 57.287918127607554,
+      "maximum_bank_relative_error": 1.2940852942479984e-16,
+      "maximum_dense_tracer_error": 7.108896804552955e-15,
+      "maximum_factor_error": 5.551115123125783e-17,
+      "active_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "selected_factor": 0.14468747735807597
+    },
+    {
+      "label": "V4-control",
+      "background_specific_energy": 0.0,
+      "surface_temperature_flux": 0.0,
+      "V4_shared_fields": 145,
+      "V4_parity_passes": true,
+      "physical": {
+        "initial_bank_J": 327680000000000.06,
+        "remaining_TKE_J": 314510777481808.56,
+        "PE_gain_J": 8841199050410.256,
+        "TKE_heat_J": 34336367554251.992,
+        "physical_shear_J": 30008344086472.605,
+        "actual_mixing_work_J": 8841199050412.041,
+        "KE_change_J": -30008344086462.883,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6805.374891523888,
+        "maximum_bank_relative_error": 2.890878000927658e-16,
+        "maximum_root_residual": 2.0304631346587842e-16,
+        "maximum_internal_cap_fraction": 0.3918052454899186,
+        "energy_residual_J": 7.8671875,
+        "endpoint_gradient_clock_credit_error_J": -80293140448.70815,
+        "endpoint_gradient_clock_error_recovery_ratio": 11798488.948597593,
+        "momentum_CFL": 0.0004761880501388416,
+        "net_transport_J": 1.4901161193847656e-08,
+        "per_interface_import_J": [
+          -21415821761.146862,
+          221056819115.669,
+          -330769242400.7033,
+          131128245046.18114
+        ]
+      }
+    }
+  ],
+  "native_pairs_checked": 7,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "finite_background_bank_admitted": true,
+  "physical_TKE_remains_absorbing_in_six_cases": true,
+  "V4_control_preserved": true,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_bank_saved_v1.py",
+    "sha256": "d0b8c6d21de18c2ae79c1118a44af34a1e8110ad8fb3995ee3af197c6b1fa008"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-bank-saved-v1-specification.json",
+    "sha256": "5f2478499c2f558c2b8259aaf130fdee63398ca889f6e70db7b61a5598992c4d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-bank-v1-cpu/result.json",
+    "sha256": "25753956e60882d03abc2585c05d98b5072664a96a3f2a770f454960e8320682"
+  },
+  "seconds": 0.18902611099929345,
+  "scope": "Seven native full-step primal cases at14.0625s. Independent actual centered flux, separate reservoirs, surface PE input and established V4physical control. No active-limiter AD, longer-horizon, nonlinear/global or background source interpretation."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "resource_stop",
+  "revision": "875bfd54a6b60d9ce8df339c1bd43d986bacb594",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "forced_asset_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "producer_sha256": "4fc150516b01f020e4428b0c72917d5029afa821a0506d7e8334b18576831935",
+  "stock_kernel_sha256": {
+    "tke": "1cfc4aee082dc7b6dec45aa474a7e8b6dc342e6d2dfca6b2ef65e9e475afa4ea",
+    "eke": "c567c436740c7ec5ae2a62927595d8c1c739af203afc8a48b22345148cd3b732"
+  },
+  "cpu_tdma": "native_cython",
+  "jax": "0.11.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "steps": [],
+  "AD_calls": 0,
+  "stop_reason": "process_memory_limit",
+  "returncode": -15,
+  "resource_budget": {
+    "timeout_seconds": 1120,
+    "process_memory_mib": 7500,
+    "available_reserve_mib": 1800,
+    "sampled_peak_process_tree_mib": 7742.37890625,
+    "seconds": 5.936791077001544
+  }
+}

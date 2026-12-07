@@ -1,0 +1,105 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "carry the original selected original control to its second opening",
+      "passed": true
+    },
+    {
+      "name": "start from the independently accepted first signed native state",
+      "passed": true
+    },
+    {
+      "name": "retained state exactly reproduces the verified tracer and equation-of-state carry",
+      "passed": true
+    },
+    {
+      "name": "native opening advances no timestep",
+      "passed": true
+    },
+    {
+      "name": "opening reached by carrying both parts forward from the accepted state",
+      "passed": true
+    },
+    {
+      "name": "transport perturbation leaves the ordinary high calculation unchanged",
+      "passed": true
+    },
+    {
+      "name": "transport perturbation leaves the ordinary high calculation unchanged",
+      "passed": true
+    },
+    {
+      "name": "transport of both small tracer contributions remains finite",
+      "passed": true
+    },
+    {
+      "name": "independent centered transport estimates resolve the carried pressure-energy contribution",
+      "passed": true
+    },
+    {
+      "name": "independent centered transport estimates resolve the carried pressure-energy contribution",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 29.658288957994955,
+  "accepted_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-first-live-v2-cpu/accepted-signed-state.npz",
+    "sha256": "c3109c39d7c5379834854a0a10b09030434eb3b64c461da56e0ee604dfcf2101"
+  },
+  "native_prethermodynamic_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/native-state-before-thermodynamics.npz",
+    "sha256": "5b868478cffca02eca4c57ee867462521d30cc4b1a2663fbdb241584701e42b3"
+  },
+  "next_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/next-opening.npz",
+    "sha256": "cd0568b1eb54a5250816cda1b345a00175ea4d70c3424e0564ea90d935969b17"
+  },
+  "transport": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "transported_pressure_energy_J": 1595.0792136744044,
+      "ignored_transport_error_J": 1.6728335804937835,
+      "pressure_energy_discrepancies_J": [
+        2.971533468052238e-05,
+        1.6413561386431164e-05
+      ]
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "transported_pressure_energy_J": 2532.8501381323836,
+      "ignored_transport_error_J": 13.995724547423148,
+      "pressure_energy_discrepancies_J": [
+        6.854639326794579e-05,
+        4.14307828938825e-05
+      ]
+    }
+  ],
+  "next_opening_transport_verified": true,
+  "scope": "The original selected original trajectory reaches its independently measured second prevertical opening. The native explicit tracer transport propagates the small tracer parts at fixed measured native momentum and surface forcing. The second corrected vertical solve, eddy and turbulence stages, corrections to momentum and forcing from the low parts, and rollout acceptance are separate.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_zero_second_opening_v1.py",
+    "sha256": "ccc31fbcd61e7e018a25d38f14e0c5ac7f5b6eb8b9c72be6c1362c5037b454f8"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-specification.json",
+    "sha256": "9c8157a7d5d6046d7de064737c695cc46a56877401da1b6b6925e946d18b3c9d"
+  }
+}

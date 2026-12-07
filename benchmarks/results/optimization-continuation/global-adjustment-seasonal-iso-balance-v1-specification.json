@@ -1,0 +1,19 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_balance_v1.py",
+    "sha256": "d0a6925eb62c1236a447b4d1335a96ee3ded58df40f3f37f6c3d0d2e7464542e"
+  },
+  "observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-observer-v1-result.json",
+    "sha256": "8e0e8408a6153def01f9c4a5871ec8e543a23c9457c963789a01ba84619faf2c"
+  },
+  "cross_program_absolute_tolerance_m2_s2": 1e-10,
+  "cross_observer_work_relative_tolerance": 1e-07,
+  "local_flux_absolute_tolerance": 1e-16,
+  "tracer_residual_tolerance": 2e-09,
+  "finite_energy_tolerance_j": 200000.0,
+  "host_timeout_seconds": 45,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "On the matched seasonal failure, reconstruct the local native fluxes and W-grid work, then replace lagged enthalpy derivatives with finite path derivatives while preserving the same flux attribution. Compare the direct global finite enthalpy change with face work and the tracer residual."
+}

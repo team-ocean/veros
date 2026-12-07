@@ -1,0 +1,305 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "complete native capture measured",
+      "passed": true
+    },
+    {
+      "name": "original mean-viscosity constitutive root tolerance",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative capped trajectory/coefficient and stable state",
+      "passed": true
+    },
+    {
+      "name": "actual constitutive geometric cap enforced in new active regime",
+      "passed": true
+    },
+    {
+      "name": "original local energy/work/nonlinear-heat bank identity",
+      "passed": true
+    },
+    {
+      "name": "original ample finite background remains feasible",
+      "passed": true
+    },
+    {
+      "name": "original CNmixing PEwork recovery",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original face-to-energy-source conservative mapping",
+      "passed": true
+    },
+    {
+      "name": "original global friction/mixing/energy/background/heat recovery",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative temp reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative salt reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative u reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative nmid reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative production reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative end reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative mean reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative target reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative heat reference",
+      "passed": true
+    },
+    {
+      "name": "original fullnative constitutive root",
+      "passed": true
+    },
+    {
+      "name": "original ample finite background selection",
+      "passed": true
+    },
+    {
+      "name": "no hidden surface energy correction",
+      "passed": true
+    },
+    {
+      "name": "original fullnative physical energy bank identity",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative fullnative energy stores",
+      "passed": true
+    },
+    {
+      "name": "original native work debits exactly once",
+      "passed": true
+    },
+    {
+      "name": "original finitebackground debit",
+      "passed": true
+    },
+    {
+      "name": "exact periodic background ownership",
+      "passed": true
+    },
+    {
+      "name": "independent full512node joint energy operator",
+      "passed": true
+    },
+    {
+      "name": "original conservative full512node energy transport",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained temp",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained salt",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained u",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained v",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained tke",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained Nsqr",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained w",
+      "passed": true
+    },
+    {
+      "name": "native ABhistory pre-mix temp",
+      "passed": true
+    },
+    {
+      "name": "native actual premix temp",
+      "passed": true
+    },
+    {
+      "name": "independent native tracer advection temp",
+      "passed": true
+    },
+    {
+      "name": "original complete forced tracer inventory temp",
+      "passed": true
+    },
+    {
+      "name": "native ABhistory pre-mix salt",
+      "passed": true
+    },
+    {
+      "name": "native actual premix salt",
+      "passed": true
+    },
+    {
+      "name": "independent native tracer advection salt",
+      "passed": true
+    },
+    {
+      "name": "original complete forced tracer inventory salt",
+      "passed": true
+    },
+    {
+      "name": "independent native linear EOS/stratification",
+      "passed": true
+    },
+    {
+      "name": "native hydrostatic quadrature",
+      "passed": true
+    },
+    {
+      "name": "native friction-stage ownership u",
+      "passed": true
+    },
+    {
+      "name": "native explicit/pressure momentum u",
+      "passed": true
+    },
+    {
+      "name": "native friction-stage ownership v",
+      "passed": true
+    },
+    {
+      "name": "native explicit/pressure momentum v",
+      "passed": true
+    },
+    {
+      "name": "original actual native mixing PEwork recovery",
+      "passed": true
+    },
+    {
+      "name": "original fullnative energy/source recovery",
+      "passed": true
+    },
+    {
+      "name": "independent native incoming continuity",
+      "passed": true
+    },
+    {
+      "name": "independent native endpoint continuity",
+      "passed": true
+    },
+    {
+      "name": "original endpoint native free-surface kinematics",
+      "passed": true
+    },
+    {
+      "name": "original closed total native surface volume",
+      "passed": true
+    },
+    {
+      "name": "original global native budget including surface energy",
+      "passed": true
+    },
+    {
+      "name": "original point work .01Jreference budget",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_RK45_integrations": 1,
+  "seconds": 0.12332063900248613,
+  "independent_physical": {
+    "root_residual": 2.066891962437035e-15,
+    "physical_bank_relative_error": 1.4641329266711607e-15,
+    "global_energy_residual_J": 0.3656959533691406,
+    "original_global_bound_J": 6951.719299138948,
+    "mixing_work_J": 1686343916686.9587,
+    "cap_active_initial_count": 4,
+    "cap_active_sample_count": 528,
+    "initial_empty_energy_count": 64,
+    "floor_active_initial_count": 64,
+    "maximum_free_length_cap_ratio": 1.0059535925368916,
+    "maximum_actual_length_cap_ratio": 1.0,
+    "minimum_ODE_energy": 0.0,
+    "maximum_viscosity": 4.775731775776011
+  },
+  "native_reference_maximum_absolute_errors": {
+    "temp": 7.105427357601002e-15,
+    "salt": 0.0,
+    "u": 8.881784197001252e-16,
+    "nmid": 1.0842021724855044e-19,
+    "production": 2.168404344971009e-18,
+    "end": 8.881784197001252e-16,
+    "mean": 6.661338147750939e-16,
+    "target": 5.329070518200751e-15,
+    "heat": 4.336808689942018e-18
+  },
+  "physical_bank_relative_error": 4.737866455557928e-16,
+  "free_surface_equation_error_m_s": 5.414958913413639e-20,
+  "free_surface_equation_bound_m_s": 2.785341254599093e-17,
+  "continuity": [
+    {
+      "label": "incoming",
+      "residual": 3.207392825174365e-22,
+      "bound": 6.962447343103664e-19
+    },
+    {
+      "label": "endpoint",
+      "residual": 5.955700410381799e-22,
+      "bound": 6.962996699222671e-19
+    }
+  ],
+  "complete_native_capped_primal_verified": true,
+  "native_fields": 173,
+  "mixing_work_J": 1686343916686.9587,
+  "reference_work_difference_J": 0.0,
+  "global_energy_residual_J": 0.8065819210419828,
+  "original_global_recovery_bound_J": 6951.719299138948,
+  "surface_volume_rate_m3_s": -1.926999670942564e-10,
+  "surface_volume_bound_m3_s": 3.184878880595789e-10,
+  "free_surface_PE_change_J": 0.9848396248231107,
+  "next": "Full-state/control derivative and replay tests remain separate. No more time or physical-adoption claim from one primal interval.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_finite_saved_v1_2.py",
+    "sha256": "ef9b901a5d551a739caf857a1e125b21737a034e6012e1b8aaf7d22f5a36c7f6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-saved-v1-2-specification.json",
+    "sha256": "4890848dd784dc37bc515734543c90caf3d9b95c2c2e6f976ec1e157cabccee2"
+  }
+}

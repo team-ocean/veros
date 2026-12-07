@@ -1,0 +1,436 @@
+{
+  "status": "measured",
+  "seconds": 0.6401689499980421,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_inverse_image_extraction.py",
+    "sha256": "92827799eae92ff3dfda11832648e989ce8a10194ea278987a10a87159effc23"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-inverse-arnoldi/products.json",
+    "sha256": "7080d4af3b5a57d9309fda0488f315369d66f15ce4d4044da4c636a30af728bd"
+  },
+  "parent_snapshot": {
+    "path": "benchmarks/results/optimization-continuation/fine-inverse-arnoldi/arnoldi-16.npz",
+    "sha256": "bdcafe941e6b2d323ef21ace0a7d27b0c7644fb265e47432d28660fe5c464c0b"
+  },
+  "basis_rank": 16,
+  "inverse_image_singular_values": [
+    550.2147080859289,
+    524.7383802705357,
+    503.63473421771147,
+    459.2430805431486,
+    424.93834370607783,
+    406.5844035926953,
+    395.7693200731152,
+    386.35699529901694,
+    354.2841274418199,
+    290.2569347408732,
+    208.34040224639637,
+    128.48645603500037,
+    83.09910512209885,
+    62.06461500443596,
+    45.67920115492013,
+    30.398790136214227
+  ],
+  "new_ocean_operator_calls": 0,
+  "new_inverse_solves": 0,
+  "candidates": [
+    {
+      "method": "ordinary",
+      "value_real": 0.9981585092020349,
+      "value_imag": 0.0,
+      "modulus": 0.9981585092020349,
+      "inferred_original_residual": 0.0011825509131803394,
+      "inverse_equation_error_bound": 5.981065053489757e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "ordinary",
+      "value_real": 0.9980426808651781,
+      "value_imag": -0.00019488153420146067,
+      "modulus": 0.9980426998918254,
+      "inferred_original_residual": 0.0015405504983991326,
+      "inverse_equation_error_bound": 7.865787265066029e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "ordinary",
+      "value_real": 0.9980426808651781,
+      "value_imag": 0.00019488153420146067,
+      "modulus": 0.9980426998918254,
+      "inferred_original_residual": 0.0015405504983991326,
+      "inverse_equation_error_bound": 7.865787265066029e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "ordinary",
+      "value_real": 0.9979514744093696,
+      "value_imag": -0.0014838363883830448,
+      "modulus": 0.9979525775537945,
+      "inferred_original_residual": 0.0008182473594048569,
+      "inverse_equation_error_bound": 9.450240508730198e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "ordinary",
+      "value_real": 0.9979514744093696,
+      "value_imag": 0.0014838363883830448,
+      "modulus": 0.9979525775537945,
+      "inferred_original_residual": 0.0008182473594048569,
+      "inverse_equation_error_bound": 9.450240508730198e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "ordinary",
+      "value_real": 0.9977718989284569,
+      "value_imag": 0.0,
+      "modulus": 0.9977718989284569,
+      "inferred_original_residual": 0.0031477652424876297,
+      "inverse_equation_error_bound": 1.1968243337117618e-10,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "harmonic",
+      "value_real": 0.9981424490553371,
+      "value_imag": 0.0,
+      "modulus": 0.9981424490553371,
+      "inferred_original_residual": 0.00024327405239118316,
+      "inverse_equation_error_bound": 5.656972173999608e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "harmonic",
+      "value_real": 0.9980394367541596,
+      "value_imag": 0.00018627566240536357,
+      "modulus": 0.9980394541375519,
+      "inferred_original_residual": 0.0003044158024759289,
+      "inverse_equation_error_bound": 6.332463969368189e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "harmonic",
+      "value_real": 0.9980394367541596,
+      "value_imag": -0.00018627566240536357,
+      "modulus": 0.9980394541375519,
+      "inferred_original_residual": 0.0003044158024759289,
+      "inverse_equation_error_bound": 6.332463969368189e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "harmonic",
+      "value_real": 0.9979479945152566,
+      "value_imag": 0.0014876071282105068,
+      "modulus": 0.9979491032773117,
+      "inferred_original_residual": 0.0002145639820490174,
+      "inverse_equation_error_bound": 9.018030819323039e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "harmonic",
+      "value_real": 0.9979479945152566,
+      "value_imag": -0.0014876071282105066,
+      "modulus": 0.9979491032773117,
+      "inferred_original_residual": 0.00021456398204901744,
+      "inverse_equation_error_bound": 9.018030819323039e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "harmonic",
+      "value_real": 0.997751646885943,
+      "value_imag": 0.0,
+      "modulus": 0.997751646885943,
+      "inferred_original_residual": 0.0006154389463421344,
+      "inverse_equation_error_bound": 6.226928070901031e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9954635951270897,
+      "value_imag": 0.0015893627781724535,
+      "modulus": 0.9954648639190592,
+      "inferred_original_residual": 0.0018977832414997767,
+      "inverse_equation_error_bound": 1.9085220630720615e-10,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9954635951270897,
+      "value_imag": -0.0015893627781724535,
+      "modulus": 0.9954648639190592,
+      "inferred_original_residual": 0.0018977832414997767,
+      "inverse_equation_error_bound": 1.9085220630720615e-10,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9973990152873939,
+      "value_imag": 0.0012298111624945288,
+      "modulus": 0.9973997734768935,
+      "inferred_original_residual": 0.0004602448245279103,
+      "inverse_equation_error_bound": 9.579132310376302e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9973990152873939,
+      "value_imag": -0.0012298111624945288,
+      "modulus": 0.9973997734768935,
+      "inferred_original_residual": 0.0004602448245279103,
+      "inverse_equation_error_bound": 9.579132310376302e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9980700410467171,
+      "value_imag": 0.0,
+      "modulus": 0.9980700410467171,
+      "inferred_original_residual": 0.00018461269172582862,
+      "inverse_equation_error_bound": 6.330059310882146e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981760010372174,
+      "value_imag": 0.0,
+      "modulus": 0.9981760010372174,
+      "inferred_original_residual": 0.00011693551011901844,
+      "inverse_equation_error_bound": 6.442239886618269e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.997939644110599,
+      "value_imag": 0.0014928174244950433,
+      "modulus": 0.9979407606624011,
+      "inferred_original_residual": 0.0001027399940084381,
+      "inverse_equation_error_bound": 8.943829900376717e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.997939644110599,
+      "value_imag": -0.0014928174244950433,
+      "modulus": 0.9979407606624011,
+      "inferred_original_residual": 0.0001027399940084381,
+      "inverse_equation_error_bound": 8.943829900376717e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9979396441039212,
+      "value_imag": 0.0014928174247978948,
+      "modulus": 0.9979407606557239,
+      "inferred_original_residual": 0.00010273999400844234,
+      "inverse_equation_error_bound": 8.94382986361273e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9979396441039212,
+      "value_imag": -0.0014928174247978948,
+      "modulus": 0.9979407606557239,
+      "inferred_original_residual": 0.00010273999400844234,
+      "inverse_equation_error_bound": 8.94382986361273e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981050698402203,
+      "value_imag": 0.0001920543469038534,
+      "modulus": 0.9981050883176696,
+      "inferred_original_residual": 0.0001389317280281629,
+      "inverse_equation_error_bound": 6.800233096835219e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981050698402203,
+      "value_imag": -0.0001920543469038534,
+      "modulus": 0.9981050883176696,
+      "inferred_original_residual": 0.0001389317280281629,
+      "inverse_equation_error_bound": 6.800233096835219e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981773805440963,
+      "value_imag": 0.0,
+      "modulus": 0.9981773805440963,
+      "inferred_original_residual": 0.00011683738592688753,
+      "inverse_equation_error_bound": 6.395773224873864e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981334339841179,
+      "value_imag": 0.0001488603151551249,
+      "modulus": 0.9981334450845343,
+      "inferred_original_residual": 0.00013507397380555766,
+      "inverse_equation_error_bound": 6.484520833422222e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981334339841179,
+      "value_imag": -0.0001488603151551249,
+      "modulus": 0.9981334450845343,
+      "inferred_original_residual": 0.00013507397380555766,
+      "inverse_equation_error_bound": 6.484520833422222e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981773800412779,
+      "value_imag": 0.0,
+      "modulus": 0.9981773800412779,
+      "inferred_original_residual": 0.00011683738594104722,
+      "inverse_equation_error_bound": 6.395791178231291e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9947971561513591,
+      "value_imag": -0.0018994840599969314,
+      "modulus": 0.9947989696046763,
+      "inferred_original_residual": 0.0023203389102473,
+      "inverse_equation_error_bound": 2.2352226050536585e-10,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9947971561513591,
+      "value_imag": 0.0018994840599969314,
+      "modulus": 0.9947989696046763,
+      "inferred_original_residual": 0.0023203389102473,
+      "inverse_equation_error_bound": 2.2352226050536585e-10,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9970541179141272,
+      "value_imag": -0.0012000133861141682,
+      "modulus": 0.9970548400572785,
+      "inferred_original_residual": 0.0007304791843809825,
+      "inverse_equation_error_bound": 1.1097307723617324e-10,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9970541179141412,
+      "value_imag": 0.0012000133860980144,
+      "modulus": 0.9970548400572925,
+      "inferred_original_residual": 0.0007304791843674113,
+      "inverse_equation_error_bound": 1.1097307723500014e-10,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9979842202986491,
+      "value_imag": 0.0,
+      "modulus": 0.9979842202986491,
+      "inferred_original_residual": 0.00022400236187622457,
+      "inverse_equation_error_bound": 5.3225611087392704e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981541947145519,
+      "value_imag": 0.0,
+      "modulus": 0.9981541947145519,
+      "inferred_original_residual": 0.00012901338358380852,
+      "inverse_equation_error_bound": 6.785885337077513e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9979396441106013,
+      "value_imag": -0.0014928174244930102,
+      "modulus": 0.9979407606624034,
+      "inferred_original_residual": 0.00010273999400844086,
+      "inverse_equation_error_bound": 8.943829900272405e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9979396441106013,
+      "value_imag": 0.0014928174244930102,
+      "modulus": 0.9979407606624034,
+      "inferred_original_residual": 0.00010273999400844086,
+      "inverse_equation_error_bound": 8.943829900272405e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9979396440989643,
+      "value_imag": -0.001492817425023904,
+      "modulus": 0.9979407606507673,
+      "inferred_original_residual": 0.00010273999400844598,
+      "inverse_equation_error_bound": 8.943829836378778e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9979396440989643,
+      "value_imag": 0.001492817425023904,
+      "modulus": 0.9979407606507673,
+      "inferred_original_residual": 0.00010273999400844598,
+      "inverse_equation_error_bound": 8.943829836378778e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9980834388884868,
+      "value_imag": -0.0002130865862209271,
+      "modulus": 0.9980834616350284,
+      "inferred_original_residual": 0.00014729221443733333,
+      "inverse_equation_error_bound": 7.029140338713501e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9980834388884868,
+      "value_imag": 0.0002130865862209271,
+      "modulus": 0.9980834616350284,
+      "inferred_original_residual": 0.00014729221443733333,
+      "inverse_equation_error_bound": 7.029140338713501e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981773805440334,
+      "value_imag": 0.0,
+      "modulus": 0.9981773805440334,
+      "inferred_original_residual": 0.00011683738592688853,
+      "inverse_equation_error_bound": 6.395773226780966e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981337927765757,
+      "value_imag": -0.00014820026075973436,
+      "modulus": 0.9981338037787666,
+      "inferred_original_residual": 0.0001350384050066737,
+      "inverse_equation_error_bound": 6.480753532638041e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981337927765757,
+      "value_imag": 0.00014820026075973436,
+      "modulus": 0.9981338037787666,
+      "inferred_original_residual": 0.0001350384050066737,
+      "inverse_equation_error_bound": 6.480753532638041e-11,
+      "candidate_below_gate": false
+    },
+    {
+      "method": "refined_rayleigh",
+      "value_real": 0.9981773798585198,
+      "value_imag": 0.0,
+      "modulus": 0.9981773798585198,
+      "inferred_original_residual": 0.00011683738595321968,
+      "inverse_equation_error_bound": 6.39579770348651e-11,
+      "candidate_below_gate": false
+    }
+  ],
+  "scope": "A Y = Y-Q up to recorded original inverse-equation errors. Residual proxies include a conservative column-error bound. Candidates still require independent original-map checks and dominant-spectrum coverage before stability acceptance."
+}

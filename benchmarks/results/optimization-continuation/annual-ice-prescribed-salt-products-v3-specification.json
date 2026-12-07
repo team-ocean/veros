@@ -1,0 +1,72 @@
+{
+  "version": 3,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_products_v3.py",
+    "sha256": "9ab173fe4112a7b47e814deb9cb44222752c5a9f4b8657e74caea704d1fc8c03"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "source_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1.json",
+    "sha256": "1eca016b8770c29d07065deeb02e93b12e9eaee6343e5949929bd159423cc8a5"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "incoming": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+    "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "control_indices": [
+    8,
+    9,
+    4
+  ],
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "question": "Do actual one/two-step native threecontrol JVP/checkpoint VJP products for the separately prescribedsalt source agree with independent extended ordinaryreferences at the existing two scales?",
+  "physics": "Sameglobal4deg geometry/linearEOSoption5/prescribedpositive mixing and existing annual controlfamily, newheatcap and imposedclimatological saltboundary only. Incoming savedpre172state cast tobinary64, then originalcontrol preparation/EOS initialization applied. NumPyreference will start from actualsaved controlledGPUinputs and parameters. No changedannual/reference admission.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "Taylor_floor": 1e-10,
+    "minimum_Taylor_order": 1.7
+  },
+  "observations": "Same64physicalweighted features; derivativeprofile checks use original firstwindow60x60Cholesky and four15level groups, plus separately declared four-scalar block at same numericalbudget. Fullseeded reverse and all172checkpoint replay.",
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "minimum_free_GPU_mib": 6500,
+    "GPU_fraction": 0.45,
+    "maximum_timestep_or_product_evaluations": 33,
+    "ordinary_steps": 24,
+    "timestep_JVP_products": 0,
+    "checkpoint_sweeps": 2,
+    "maximum_snapshot_bytes": 805306368
+  },
+  "cost_basis": "V2 completed baseline/JVPs in114.68s, then reverse compilation hit3000MiB at249.34s with retained primal/JVP executable caches. Fresh process omits JVP compilation/cache; 360s and3000MiB hard cap for reverse compilation plus24ordinary steps. The budget is a separate process-isolation repair, not an unchanged longer model run.",
+  "stop_rule": "Stop on source/runtime/operator/restore/schema/status/replay/finiteness/transpose/resource failure. Record scientific FD/Taylor outcomes independently; no annual extension, originalgate change, prior/noise change or originalnegative path run.",
+  "revision": "Process isolation after V2 exceeded 3000MiB compiling first reverse product. Reuse completed unchanged two-step baseline and six timestep JVPs with bitwise input/parameter/operator and source/runtime identity. Fresh process does only two checkpoint sweeps plus 24 ordinary FD steps. No repeated JVPs or altered numerical physics.",
+  "reused_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-gpu/result.json",
+    "sha256": "64302c5cb5b3cb6c19fa09c7d532b8153c0162f9182bde8cb97887014757429f"
+  },
+  "reused_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-guard.json",
+    "sha256": "3ecf5fd3e2cf20cdc33cc5c04d3d056957aad7143aabfec98e2b2d9bb457b372"
+  }
+}

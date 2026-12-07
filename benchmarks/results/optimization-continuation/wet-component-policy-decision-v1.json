@@ -1,0 +1,277 @@
+{
+  "status": "verified_explicit_component_option",
+  "question": "Can a local wet expansion conserve target-component histories without changing an untouched disconnected basin?",
+  "counterexample": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-saved-v1.json",
+    "sha256": "b86a4cee7c9e7029696a641e311d20ac87ce468252b6c97e827e9777c432e5c6"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-saved-v1.json",
+    "sha256": "0b2fd60c126a3696e09fb63c1f2ca1e3b2bb46020177298e4b9c10b540422042"
+  },
+  "measurements": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-cpu/result.json",
+    "sha256": "2e54eb15c7635230e66994a7be9071274e5372e9203fd8cf2702c09e6c86a33a"
+  },
+  "original_domain_policy": {
+    "remote_T_history_fractional_loss": 0.003115264797507788,
+    "remote_U_kinematic_momentum_history_fractional_loss": 0.012345679012345678,
+    "global_inventories_pass": true,
+    "default_preserved": true,
+    "source_archive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-source-archive.json",
+      "sha256": "370859ab4ba369d82afb66a38456a555779672cfe014c5f39bf9dd55cdd510d4"
+    }
+  },
+  "implementation": {
+    "API": "PreparedIntegrator.with_wet_geometry(..., redistribution=\"components\")",
+    "default": "domain",
+    "changed_source_files": [
+      "veros/integration.py",
+      "veros/remapping.py",
+      "veros/wet_geometry.py"
+    ],
+    "behavior": "Pool fields within each target surface-connected basin using their cell/face measures. Preserve every tracer/momentum/tendency history and disconnected basin fields. Reject newly isolated water components without prior water. Rebuild existing dependent fields through the established remap path.",
+    "source": [
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/veros/integration.py",
+          "sha256": "44ee264b1f93d035cbedf3f1e1ba1ec292d62dc3ce0883d047877d52fb8afe59"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-final-source-v1/veros/integration.py",
+          "sha256": "44ee264b1f93d035cbedf3f1e1ba1ec292d62dc3ce0883d047877d52fb8afe59"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/veros/remapping.py",
+          "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-final-source-v1/veros/remapping.py",
+          "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+          "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-final-source-v1/veros/wet_geometry.py",
+          "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+        }
+      },
+      {
+        "current": {
+          "path": "/home/dion/codes/veros/test/component_pooling_test.py",
+          "sha256": "3ffe3975e12df58b370be899918d6024c74d747c2594f2445e3794c31ed9aabe"
+        },
+        "archive": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-final-source-v1/test/component_pooling_test.py",
+          "sha256": "3ffe3975e12df58b370be899918d6024c74d747c2594f2445e3794c31ed9aabe"
+        }
+      }
+    ],
+    "current_source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-current-source-v1.json",
+      "sha256": "7cf87c9d7c8290cf9f775d3688dfa5f254b57dad062708e902ee29c189edde88"
+    },
+    "tested_trajectory_source_before_lint_cleanup": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-trajectory-v1-source/test/component_pooling_test.py",
+      "sha256": "f3d2396026a7de3d49bb36da10e1b6048fcb4d3b2a750ea2ecfb436d759046a8"
+    },
+    "test_lint_cleanup_computations_preserved": true
+  },
+  "evidence": {
+    "component_inventory_equations_verified": true,
+    "untouched_basin_fields_exact": true,
+    "legacy_default_full_arrays_exact": true,
+    "other_integration_and_remapping_paths_structurally_preserved": true,
+    "focused_regression_cases": 8,
+    "additional_two_step_composition_cases": 1,
+    "test_reports": [
+      {
+        "result": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-tests-v1/result.json",
+          "sha256": "1f86dbcbe74cf09ff4a16512a866473d5660b3ee7ff5f9d1322105b62d88075b"
+        },
+        "JUnit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-tests-v1/junit.xml",
+          "sha256": "8fca5a1e5848e4d6a6860a2415ae7223afc7b3beadb11cd5c47d5049d692fb94"
+        },
+        "passed_cases": 8
+      },
+      {
+        "result": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-tail-v1/result.json",
+          "sha256": "1a8724555db5c79dcfe72ed327ec046581eccd0bfb546e5c3d439d6f1dde1064"
+        },
+        "JUnit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-tail-v1/junit.xml",
+          "sha256": "a2a7d00ad64710a012ccce72700e93269f4dd76556b8907c1a16c9422088e059"
+        },
+        "passed_cases": 8
+      },
+      {
+        "result": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-trajectory-v1/result.json",
+          "sha256": "1f24ced845f0164452417b7289f39e91e1df87300df781e5132c0f7cabc237e1"
+        },
+        "JUnit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-trajectory-v1/junit.xml",
+          "sha256": "9a307e0d88191d1c414b456e7f1d40205f0a13f9c89e78552cf3417fe822b957"
+        },
+        "passed_cases": 1
+      }
+    ],
+    "existing_regression_coverage": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-coverage-v1.json",
+      "sha256": "7f095783d48ac7f35766a16b24ffa9b518e21ae1927609e492f1d7c3b13688c4"
+    },
+    "existing_cases_covered": 39,
+    "regression_qualification": "Original batch stopped at180seconds. First31reported passes mapped through frozen collection order; remaining8passed a clean incremental/JUnit run. This is combined coverage, not a clean final status for the original batch.",
+    "numerical_scope": "Explicit three-basin75mgeometry event and zero-event control; signed prognostic histories, W-energy/work inventories, fixed-topology analytic geometry JVP/VJP and original0.01/0.001FDscales,3steprest,2stepAD/FD/checkpointreverse anddisconnectedtrajectorylocality. These are numerical foundation checks, not the original passage target or annual inference."
+  },
+  "limits": {
+    "water_volume_and_free_surface_event_accounting": "Unverified; next decision.",
+    "physical_energy_and_external_work": "Unverified.",
+    "continuum_passage_or_optimization_adoption": false,
+    "annual_inference_admission": false,
+    "original_cases_reclassified": false
+  },
+  "quality": {
+    "formatting": "Black120checked",
+    "lint": "flake8 --jobs1 passed for the three changed source files and new tests",
+    "diff_whitespace": "git diff --check passed"
+  },
+  "cost": {
+    "guarded_seconds": 303.5317095280043,
+    "peak_process_tree_mib": 2648.88671875,
+    "geometry_measurement_calls": 6,
+    "full_model_and_product_calls_in_tests": "Not instrumented. Test scopes and per-run caps are frozen; no exact runtime call count is inferred from pytest totals.",
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-guard.json",
+          "sha256": "6eada6866cde3db2c5c7b6dd25c3a492ae5e67a03e99a3a4d37f9c1efa94c3b3"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1016.7421875,
+          "seconds": 5.394198160000087
+        },
+        "retained_timeout": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-saved-v1-guard.json",
+          "sha256": "4ee4872d455557df6dd148f99259ac675a832535fc39cfa987873d3f783b5052"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 7.609375,
+          "seconds": 0.20585392099746969
+        },
+        "retained_timeout": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-tests-v1-guard.json",
+          "sha256": "187784e5c2535ebc9fc750baf9a45e5a1147ab47d44222d243b78585cbc56e78"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1446.89453125,
+          "seconds": 32.52064368200081
+        },
+        "retained_timeout": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regressions-v1-guard.json",
+          "sha256": "fbab3190cc9651a6a7e00c84c83432c24afaf0f794bbfc878e97dea660169326"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2648.88671875,
+          "seconds": 180.67095086799964
+        },
+        "retained_timeout": true
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-regression-tail-v1-guard.json",
+          "sha256": "e363c4f0da0c8baa03f737570897a9964b1bee69dc09ea3ef0efb529c6a01ede"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1337.4609375,
+          "seconds": 29.2324119219993
+        },
+        "retained_timeout": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-guard.json",
+          "sha256": "57520d82d5d96fab214eedf19a5b53f431d18855b3212694c4f276a0a85a2f7e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1053.9453125,
+          "seconds": 6.22607520299789
+        },
+        "retained_timeout": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-saved-v1-guard.json",
+          "sha256": "0a302d51dfffedbda75b4cc6176b43c4ad93aed86079b4caeb1580e462bd5299"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 48.76953125,
+          "seconds": 0.4138682550037629
+        },
+        "retained_timeout": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-trajectory-v1-guard.json",
+          "sha256": "a68c513835f5bc56bb487cca1fb60a4cd49e1a4419427a8eb8872a83b6a7c286"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2092.90234375,
+          "seconds": 48.86770751700533
+        },
+        "retained_timeout": false
+      }
+    ]
+  },
+  "next_action": "Use the retained before/after geometry arrays to check component water-volume and free-surface storage accounting for the opening. Determine the implied added-water/reservoir convention before a common-ocean passage trajectory; then address energy/work accounting. No new integration is needed for the first discriminator. Preserve fixed-concentration bathymetry, original passage refinement failures, parked annual inference and all existing criteria.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "other_prior_core_sources": "unchanged",
+    "historical_evidence_and_failures": "preserved"
+  }
+}

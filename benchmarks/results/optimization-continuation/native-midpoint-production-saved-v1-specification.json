@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_saved_v1.py",
+    "sha256": "2cbc275c14db95922db5f434d98ef005ed84e880e45f54f8b543aab1df600540"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-primal-v1-cpu/result.json",
+    "sha256": "fe83aefc647b970494400f8956d857254664a03bbd74b13602eadcfc47d457a8"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-primal-v1-guard.json",
+    "sha256": "f0ed46a031b687454b4439ef029c6bcfcc1539f2601f5bfa4107f8b2d7d95862"
+  },
+  "solver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "column_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_saved_v1.py",
+    "sha256": "c7bf525751fb351403a039a6aebb3706ab8a940507980ac5d5b5d14f880e3d6f"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "independent_method": "Independent longdouble dense CN equations and matrix-exponential production energy moments on all4native columns; independent staggered midpoint gradients and T-grid interpolation; full native work/heat/bank/KE/PE budgets, diagnostics, exact full initial carries, finite145field schema, clocks/history, native tendencies/pressure/advection absence, caps and frozen column endpoints. Wrong endpoint-gradient source must differ by at least100recovery bounds in sheared case.",
+  "boundary_adapter": "Only the inactive surface-coefficient bitwise comparison in the frozen column audit is replaced by the established native constitutive rtol1e-12, because native sqrt(E) products have a different roundoff path. No matrix, bank, PE, temporal or source tolerance changes.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_saved_native_pairs": 2,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop before any longer native experiment on any independent physical/source/equation/clock or frozen-column mismatch."
+}

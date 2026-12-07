@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_equilibrium_polynomial_helper_verification.py",
+    "sha256": "c5af11a43daebf323497fb32df71591bb91fea0e2d6244230836a6cf2664a0aa"
+  },
+  "source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_equilibrium_polynomial_correction_gpu.py",
+    "sha256": "3feba034afa82defe5d11c0c504d4b805498237a437f0064e9590c682100b154"
+  },
+  "samples": [
+    {
+      "rhs_scale": 1.0,
+      "degree": 1,
+      "relative_solution_error": 3.5527136788005016e-16,
+      "native_products": 5,
+      "diagnostic": {
+        "degree": 1,
+        "restart": 2,
+        "info": 0,
+        "native_residual": 1.1102230246251565e-16,
+        "callback_residuals": [
+          0.11268863934315587,
+          1.1465971448359016e-16
+        ],
+        "newton_admission": true,
+        "sensitivity_gate": true
+      }
+    },
+    {
+      "rhs_scale": 1.0,
+      "degree": 4,
+      "relative_solution_error": 1.7763568394002508e-16,
+      "native_products": 17,
+      "diagnostic": {
+        "degree": 4,
+        "restart": 2,
+        "info": 0,
+        "native_residual": 1.1102230246251565e-16,
+        "callback_residuals": [
+          0.031201961883356628,
+          5.0144886427939874e-17
+        ],
+        "newton_admission": true,
+        "sensitivity_gate": true
+      }
+    },
+    {
+      "rhs_scale": 1e-100,
+      "degree": 1,
+      "relative_solution_error": 6.091060409557559e-16,
+      "native_products": 5,
+      "diagnostic": {
+        "degree": 1,
+        "restart": 2,
+        "info": 0,
+        "native_residual": 3.1724272966445616e-17,
+        "callback_residuals": [
+          0.11268863934315587,
+          1.1465971448359016e-16
+        ],
+        "newton_admission": true,
+        "sensitivity_gate": true
+      }
+    },
+    {
+      "rhs_scale": 1e-100,
+      "degree": 4,
+      "relative_solution_error": 2.0303534698525198e-16,
+      "native_products": 17,
+      "diagnostic": {
+        "degree": 4,
+        "restart": 2,
+        "info": 0,
+        "native_residual": 1.2689709186578246e-16,
+        "callback_residuals": [
+          0.031201961883356628,
+          5.0144886427939874e-17
+        ],
+        "newton_admission": true,
+        "sensitivity_gate": true
+      }
+    }
+  ],
+  "new_ocean_steps": 0,
+  "seconds": 0.13949079999292735,
+  "completed_case": false,
+  "scope": "Four nonsymmetric dense-reference corrections with exact dry support and ordinary/tiny sensitivity units. Only the queued producer function is executed by AST extraction. This verifies the linear helper, not the global native product, actual correction, Newton admission or root."
+}

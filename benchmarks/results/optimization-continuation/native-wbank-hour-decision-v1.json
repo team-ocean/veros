@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_hour_decision_v1.py",
+    "sha256": "2e30d7f422c8ec8a8e19d657360dbd51a92d57032142ef09c1807422ccc22766"
+  },
+  "native_hour": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-v1-cpu/result.json",
+    "sha256": "82e462c566f012039c5e4f7fae1864e3389c27d75832c700651ba22ee915b252"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v2.json",
+    "sha256": "7e56ecb3099b0adf94ea141fd1ddd5ebaf199170867f6d171acb389a6764626f"
+  },
+  "timing_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-saved-v1.json",
+    "sha256": "9506cef7adf37a35dabc23dbc181aad9c11fcded7a9a9d76df3db87c80486d50"
+  },
+  "spectral_oracle_calibration": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "prior_mechanism_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-decision-v1.json",
+    "sha256": "a5ea20f3692a1bf920621f1e765d2363d2fea51b44dda7aa54858c944d2c1583"
+  },
+  "candidate_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "coupled_energy_primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "finding": "The exact mixed-empty native V4transported-bank hour passes original256/512/1024step temporal and physical-source gates. All1792transitions have independent full-carry physics coverage, reusing17already verified prefix pairs. Mixing/heat/source errors converge at resolved order near2 while stratification changes14.97% and all internal caps remain inactive.",
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.06,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 21050084172.0,
+        "fine_difference_J": 5260242592.0,
+        "fine_difference_initial_bank_fraction": 1.605298642578125e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941640.533564528,
+        "fine_recovery_floor_J": 9882311.550235894,
+        "order_resolved": true,
+        "observed_order": 2.0006247617306627,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 73078253689.75,
+        "fine_difference_J": 18261469458.75,
+        "fine_difference_initial_bank_fraction": 5.572958208847045e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941640.533564528,
+        "fine_recovery_floor_J": 9882311.550235894,
+        "order_resolved": true,
+        "observed_order": 2.0006392987300496,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941640.533564528,
+        "fine_recovery_floor_J": 9882311.550235894,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 760803469.90625,
+        "fine_difference_J": 190246108.1875,
+        "fine_difference_initial_bank_fraction": 5.805850469589232e-07,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4941640.533564528,
+        "fine_recovery_floor_J": 9882311.550235894,
+        "order_resolved": true,
+        "observed_order": 1.9996568849074983,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "passed": true,
+    "scope": "Original native transported-bank256/512/1024common-hour accuracy. Single3600scomparison not rerun; historical coarse failures retained."
+  },
+  "source_transfer_gates": {
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_J": 23331464579.75,
+        "fine_difference_initial_bank_fraction": 7.120197930831907e-05,
+        "order_resolved": true,
+        "observed_order": 2.0006441273724906,
+        "passed": true
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_J": 23331464557.5,
+        "fine_difference_initial_bank_fraction": 7.120197924041747e-05,
+        "order_resolved": true,
+        "observed_order": 2.0006441258511036,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "finest_allocation": {
+    "PE_gain_J": 503729470795182.3,
+    "actual_mixing_work_J": 503729470796015.94,
+    "TKE_heat_J": 1797490752580008.0,
+    "physical_shear_J": 2065114938972835.5,
+    "KE_change_J": -2065114938972939.5,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 6588046.116236563,
+    "net_transport_J": 1.841948105152369e-08,
+    "initial_bank_J": 327680000000000.06,
+    "remaining_TKE_J": 91574715596812.55,
+    "per_interface_import_J": [
+      716052865322.0828,
+      -102732228398.14893,
+      -2282931998792.7993,
+      1669611361868.8655
+    ]
+  },
+  "finest_allocation_per_initial_bank": {
+    "PE_gain_J": 1.5372603478856879,
+    "TKE_heat_J": 5.4855064470825425,
+    "physical_shear_J": 6.30223064872081,
+    "remaining_TKE_J": 0.27946385375003824
+  },
+  "maximum_relative_stratification_change": 0.14967476221125742,
+  "maximum_internal_cap_fraction": 0.4269104974425922,
+  "previously_empty_interface_net_transport_J": -102732228398.14893,
+  "interpretation": "Transport supplies the initially empty interface early in the response; by the end of this hour its integrated net transport is outward, illustrating evolving redistribution rather than a permanently prescribed donor. The complete actual source/work/heat/bank ledger closes. This fact is scoped to the tested trajectory.",
+  "scope": "One-hour native V4homogeneous stable uncapped linear-EOS mixed-empty tile at native alpha_tke1. All4mean Wviscosities and full145field carry retained. Original physical,1%initial-bank/order0.8 temporal and source criteria unchanged. No transported-bank derivatives, horizontal bank transport/advection, signed-deficit repair, nonlinear EOS, coarse-hour or global adoption claim.",
+  "next_action": "Specify one14.0625snative transported-bank physical JVP/VJP/ordinary-FD preflight for initial logenergy, logstratification and logshear, reusing native_midpoint_ad_preflight_v1.py controls and native_midpoint_boundary_products_v1.py physical observers. Use fixed positive-reference normalization for all absolute coefficients/source/work/heat and append per-interface transported-energy observations so the initially empty interface is defined. Keep original1e-3/3e-4scales, group/replay/transpose tolerances, full145carry captures and independent coupled source/transport/PE/bank checks for all13physical pairs. Admit complete-hour checkpoint products only after this changed coupled-matrix/root preflight passes; do not inherit old policy derivatives.",
+  "preserved": "Original implementation plan, scientific criteria,35case outcomes, earlier V2/V3/V4mechanism evidence and every coarse/source-order/BE/signed/grid/annual/solver/loader/counter failure remain. JSON-serialization V1failure is preserved; V2changes reporting only and reuses all native data. No core native source files changed.",
+  "reporting_failure": {
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v1-guard.json",
+      "sha256": "621232e0375389d9eb575534701861dda7a2f0880cf70c0723ec14f346eff4f3"
+    },
+    "log": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v1-guard.log",
+      "sha256": "bedeb25a3e7b0fe8dc6564837b34c9994b64096c28517ddc50f8f9e74414d77d"
+    },
+    "correction": "NumPy scalar JSON conversion only; no physics/gate change and no native rerun."
+  },
+  "costs": {
+    "spectral_calibration": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1-guard.json",
+        "sha256": "4a07c208969c2cdee6986440330f98d68a5ef2f7ab49740ce006bfc7a45abd8c"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 8.328125,
+        "seconds": 0.20707105699693784
+      }
+    },
+    "native_timing_prefix": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-v1-guard.json",
+        "sha256": "4d3d44414bec81ff5c1368ceb213b0373b5195a9f4f1c8f679b4a7165f608536"
+      },
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1006.01953125,
+        "seconds": 7.474941612017574
+      }
+    },
+    "independent_prefix": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-pilot-saved-v1-guard.json",
+        "sha256": "887350edced0c9cafdee91dd68ae7b4b14cae22568bb46cfe6ffc360fb9cac51"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 40.1875,
+        "seconds": 0.4142988710082136
+      }
+    },
+    "native_hour_batch": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-v1-guard.json",
+        "sha256": "8d2f65c3895f5045239fc2e63506d584e70c2e28e657e7b19d699c85b3ae323e"
+      },
+      "resource_budget": {
+        "timeout_seconds": 300,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1194.08203125,
+        "seconds": 82.4147685529897
+      }
+    },
+    "report_serialization_failure": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v1-guard.json",
+        "sha256": "621232e0375389d9eb575534701861dda7a2f0880cf70c0723ec14f346eff4f3"
+      },
+      "status": "error",
+      "stop_reason": null,
+      "returncode": 1,
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 52.08984375,
+        "seconds": 23.52473764901515
+      }
+    },
+    "independent_hour": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v2-guard.json",
+        "sha256": "bfe1b6c953cce821ef8a1c79b96a7519d93c75ce563a6746ccf41c6ffbf046cf"
+      },
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 52.11328125,
+        "seconds": 23.517814177001128
+      }
+    }
+  },
+  "total_incremental_guarded_seconds": 137.5536319190287,
+  "prior_mechanism_guarded_seconds": 17.20544002999668,
+  "maximum_sampled_process_tree_mib": 1194.08203125,
+  "native_steps_this_cycle": 1791,
+  "reused_native_steps_from_prior_cycle": 1,
+  "AD_calls": 0,
+  "independent_transition_coverage": 1792,
+  "decision": "Native transported-bank common-hour accuracy verified under original criteria. Proceed to a separately specified physical-product preflight. Goal remains active and incomplete.",
+  "total_with_prior_mechanism_guarded_seconds": 154.75907194902538
+}

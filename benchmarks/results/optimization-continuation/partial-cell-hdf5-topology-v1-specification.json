@@ -1,0 +1,9 @@
+{
+  "commitment": "G4 / L4",
+  "question": "Can the saved tracer-cell fractions distinguish different wet-cell indices on the same vertical grid?",
+  "fixture": "Two existing 8 by 10 by 4 Bathymetry Basin setups on the same vertical and horizontal grids. One column has its original bottom cell removed in the saved setup.",
+  "method": "Write the same-depth restart with the standard writer and read it into a setup whose one bottom cell remains wet. Independently compare the core hfacT dataset with both setup masks. Verify whether the reader reports a mismatch before accepting a declared wet tracer cell with zero occupied thickness. Repeat on the matching setup.",
+  "decision": "If the file fractions uniquely distinguish the two documented input topologies, enforce the existing same-wet-indices prerequisite using these fractions. Preserve compatible reads, including files without vertical-width metadata.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0
+}

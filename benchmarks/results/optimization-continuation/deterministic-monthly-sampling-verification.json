@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/deterministic_monthly_sampling_verification.py",
+    "sha256": "6785721575959d09066997c9c804535eb53809df7dfe2526e6fbe231540f6c04"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-monthly-deterministic-gpu/result.json",
+    "sha256": "0ca3074398e4c98d26aa0863746388d7efae2b6d2c29d7f8372dfe5d049aca77"
+  },
+  "years": 30,
+  "monthly_samples": 360,
+  "observations": [
+    {
+      "observable": "heat",
+      "first_half_mean": 1227.5580889593043,
+      "second_half_mean": 1238.2701832665148,
+      "split_drift": 10.712094307210464,
+      "split_block_standard_error": 1.7007529578921137,
+      "drift_in_block_standard_errors": 6.298442262000746,
+      "drift_screen_passed": false
+    },
+    {
+      "observable": "acc",
+      "first_half_mean": 133.26079910597323,
+      "second_half_mean": 125.6168880699274,
+      "split_drift": -7.643911036045836,
+      "split_block_standard_error": 1.2315947963846146,
+      "drift_in_block_standard_errors": 6.206514560214754,
+      "drift_screen_passed": false
+    },
+    {
+      "observable": "amoc",
+      "first_half_mean": 13.370597478337253,
+      "second_half_mean": 13.637478535612361,
+      "split_drift": 0.2668810572751088,
+      "split_block_standard_error": 0.040165353812366,
+      "drift_in_block_standard_errors": 6.644558853430096,
+      "drift_screen_passed": false
+    }
+  ],
+  "strict_instrumentation_parity_verified": true,
+  "drift_screens_passed": false,
+  "new_ocean_steps": 0,
+  "seconds": 0.40674570901319385,
+  "completed_case": false,
+  "scope": "Independent reconstruction of all three finite-window drift screens from the saved monthly vectors, with endpoint and source evidence bound. Block-error ratios are descriptive and conditional on the sampling assumptions; failure supports no stationary-sampling claim for this window. It does not prove absence of a later invariant distribution, physical chaos or invalidity of every statistical method."
+}

@@ -1,0 +1,138 @@
+{
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_spectral_audit_v1.py",
+    "sha256": "e63ac38fde5cb5ff3d00d3dd9bb8cdb2da7a241615f4eec47c605c78459376eb"
+  },
+  "oracle_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_finite_refinement_v1.py",
+    "sha256": "85e3b0ea90d3612a72a7b8d9f118c1f3c858a3060e4153b92a98b4d682a2d44b"
+  },
+  "sensitivity_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-saved-v1.json",
+    "sha256": "f39c52f93eb45a5ddb3ac46849beffba9772cb472daa6c125ad5dda7e34390ad"
+  },
+  "baseline_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-saved-v2.json",
+    "sha256": "7e56ecb3099b0adf94ea141fd1ddd5ebaf199170867f6d171acb389a6764626f"
+  },
+  "preserved_transient_limit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-decision-v1.json",
+    "sha256": "5e983a9abc3139a8d29b5040289e63da8f1e06c047ac1ce8d0660ceebd4fa7dd"
+  },
+  "allocation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_hour_v1.py",
+    "sha256": "fdba7bb014cb6d13cb923af3ba50be53173ad70a9ce73401112c4bbddd2d623d"
+  },
+  "trials": [
+    {
+      "label": "half-512",
+      "steps": 512,
+      "log_shear_change": 0.005
+    },
+    {
+      "label": "half-1024",
+      "steps": 1024,
+      "log_shear_change": 0.005
+    }
+  ],
+  "question": "Does the already-declared+0.005logshear trial pass original refinement/source gates and the unchanged numerical-effect budget, while preserving the rejected+0.01trial?",
+  "hypothesis": "The smaller point already predicts within10%; its own512/1024refinement should keep numerical contamination below1%of its effect. Alternative: its physical/time accuracy rejects the proposed step despite a passing256step prediction.",
+  "physics": "Exact native V4homogeneous stable uncapped linear-EOS mixed-empty initial carry, alpha_tke1 and all4mean Wviscosities; same coupled source/loss/transport matrix moments. Only initial zonal velocity history is scaled; no new physics/default source or changed initial bank.",
+  "response": "Only the two missing finer ordinary+0.005trajectories. Reuse the independently verified256step smaller trial and all baseline resolutions; no new radius or derivative and no repetition of the coarse smaller run.",
+  "controls": "Multiply every initial u history slot by exp(delta), delta0.005or0.01, retaining all other145input arrays/settings except declared timestep/runlen. Fixed mixed-empty TKE profile restored exactly.",
+  "finite_trial_criteria": {
+    "maximum_prediction_error_fraction": 0.1,
+    "maximum_numerical_error_fraction": 0.01,
+    "minimum_Taylor_order": 1.8,
+    "justification": "Same already-declared10%prediction/1%numerical-effect and Taylor1.8criteria, now checking the missing numerical evidence for the existing+0.005point. No threshold or radius changes; original+0.01andjoint-trial failure retained."
+  },
+  "unchanged_criteria": {
+    "fine_difference_initial_bank_fraction": 0.01,
+    "resolved_minimum_order": 0.8,
+    "recovery_bound_maximum_bank_fraction": 0.001,
+    "root_residual": 1e-10,
+    "bank_relative_roundoff_eps": 500,
+    "native_dense_equation_rtol": 1e-12,
+    "native_dense_equation_atol": 1e-11,
+    "PE_work_absolute_recovery_J": 464.8836089478129
+  },
+  "independent_checks": "Every2048newnative transition reconstructed by Radau-calibrated spectral/native CN/source/transport/PE/bank oracle, full initial control/runtime/history/geometry/diagnostics checks, independent allocations and prediction/Taylor/original temporal/source decisions. Match frozen baseline at each resolution; no native/AD call in verifier.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_new_native_steps": 1536,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 268435456
+  },
+  "cost_basis": "The completed2048step V4finite batch took105.81producer seconds with all captures/audits. This1536step follow-up has180s/3000MiB cap and saved verification180s/1000MiB.",
+  "stop_rule": "Stop on the unchanged physical/root/source/cap/status/provenance/resource checks. Refined smaller-radius admission requires the existing10%prediction budget, its own1%numerical-effect budget and original1%bank/order0.8temporal/source gates. The original joint-trial and+0.01prediction failures must remain failed. No new smaller-radius search or global adoption follows.",
+  "coarse_trial_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-shear-saved-v1.json",
+    "sha256": "38b90991220e7ef17aea66c8ef576ab1392c560a34fd85fc6d9fdf579087b30d"
+  }
+}

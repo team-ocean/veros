@@ -1,0 +1,87 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "same original two-step case",
+      "passed": true
+    },
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "original streamfunction residual at the withheld native opening",
+      "passed": true
+    },
+    {
+      "name": "no extra step or time advance",
+      "passed": true
+    },
+    {
+      "name": "finite native withheld opening",
+      "passed": true
+    },
+    {
+      "name": "native prevertical prefix retains the original turbulence stock",
+      "passed": true
+    },
+    {
+      "name": "prespecified withheld branch question",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "openings": 1,
+  "seconds": 17.16277428698959,
+  "opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-withheld-native-opening-v1-cpu/actual-withheld-tracer-opening.npz",
+    "sha256": "20692ce1a65b185a90f04095cee18a1fe0a7648823a024ee7e2d54806f4128f2"
+  },
+  "native_withheld_opening_verified": true,
+  "original_mixing_branch_admitted": false,
+  "transfer_rollout_verified": false,
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "minimum_wet_layer_m": 50.0,
+      "max_native_limited_length_before_transport_m": 86.31525443505224,
+      "branch_conditions": {
+        "positive_turbulence": true,
+        "stable": false
+      }
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "minimum_wet_layer_m": 50.0,
+      "max_native_limited_length_before_transport_m": 90.44151578811802,
+      "branch_conditions": {
+        "positive_turbulence": true,
+        "stable": true,
+        "above_minimum_length": true,
+        "below_depth_limit": false,
+        "uncapped_viscosity": true
+      },
+      "maximum_free_mixing_length_m": 71.08918046684475,
+      "largest_free_length_level": 14
+    }
+  ],
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-withheld-native-opening-v1-specification.json",
+    "sha256": "cbd7c66134faa4e7c1837e6b41524b0da9c3c3a56a75642017de689e4ffc7e97"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_withheld_native_opening_v1.py",
+    "sha256": "9a3bb3828c8841431d3e12ad38aab719869318473f98f0e2b1acb2bce9813b6d"
+  }
+}

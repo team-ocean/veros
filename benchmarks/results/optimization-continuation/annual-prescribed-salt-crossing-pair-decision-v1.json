@@ -1,0 +1,88 @@
+{
+  "status": "verified",
+  "question": "Does the jointly continuous research source bound the actual saved near-freezing crossing pair in the coupled model?",
+  "previous_forward_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-products-decision-v1.json",
+    "sha256": "9e2098ec340883ce0c5548460861b24a01d6f78830d959ac0bcd4cb83b8b864b"
+  },
+  "reverse_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-reverse-decision-v1.json",
+    "sha256": "7bf493de3015dd21f9b2c664149ea621c7dcd60a38ad43e4f9f19bb932435871"
+  },
+  "pair_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-saved-v1.json",
+    "sha256": "a2ef7fab047ebd7ca94b49552c7ff814d86ec21b382a5e53c7d1e38ddf7a1f05"
+  },
+  "local_forward_reverse_gate_passes": true,
+  "actual_pair_local_bound_passes": true,
+  "pair_response": [
+    {
+      "day": 1,
+      "incoming_local_temperature_separation": "2.670990376084933851e-07",
+      "outgoing_local_temperature_separation": "2.5341323725439155595e-07",
+      "amplification": 0.9487613265976566,
+      "limit": 10,
+      "passed": true,
+      "baseline_local_temperature": "-1.7885351491819881991",
+      "negative_local_temperature": "-1.7885348957687509447"
+    },
+    {
+      "day": 2,
+      "incoming_local_temperature_separation": "2.670990376084933851e-07",
+      "outgoing_local_temperature_separation": "-8.076175333961849168e-09",
+      "amplification": 0.030236632098239496,
+      "limit": 10,
+      "passed": true,
+      "baseline_local_temperature": "-1.7893064170021612537",
+      "negative_local_temperature": "-1.7893064250783365876"
+    }
+  ],
+  "independent_selected_linear_systems": 80,
+  "scope": "Only separatelyspecified imposedclimatologicalsaltboundary plus sensibleheatcap. Actual full172pre172baseline/negative states andparameters keptat63mantissabits, noEOS/control reset. Originalpolicynegative stepneverexecuted. Independentoriginalphysical/source/solver checks pass. Existinglocalbound10 appliedatbothdays; this is not a globalconditionbound, finitepairgradientprediction, annualresponse or ice-modeladoption.",
+  "cost": {
+    "guarded_seconds": 8.913167748003616,
+    "peak_process_tree_mib": 785.85546875,
+    "native_calls": 4,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-v1-guard.json",
+          "sha256": "ebd0132be5ff3ae114a1df88c6a1bdae96af217fd4e2d85a70bcd7b2c7fb65b6"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 785.85546875,
+          "seconds": 7.4627142190001905
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-crossing-pair-saved-v1-guard.json",
+          "sha256": "87ec5d65fb8e75463a662cf0e8990adbae091cd9d7d7f3656b3e2f524be44037"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 591.15625,
+          "seconds": 1.4504535290034255
+        }
+      }
+    ]
+  },
+  "combined_current_cycle_guarded_seconds": 525.2770006619976,
+  "next_question": "Does a derivative at the cold baseline predict the finite actual incoming-pair change through one/two days, including its capacity-kink crossing?",
+  "next_action": "Define the direction from the complete saved actual LPnegative-minus-baseline172field difference dividedby the existing-6e-6coordinate, with matchingparametertangent andzero integer/boolean tangents. At the losslesslycastnative baseline, takeone two-step JVP without EOS/control reset. Reuse all four measuredLPactualpair endpoints. Savefullprimal/tangent fields and64observations; compare seeded/group predictions with existing1e-8+.002norm budgets andrecordlocalTerror separately. This is a separatelydefined conditionalfinite-pair diagnostic, not an annualwindgradient or clearance of any originalfailure. No newwindradius or horizonextension.",
+  "preserved": {
+    "goal": "active",
+    "original_annual_Taylor": false,
+    "original_revised_wind6_branch_gate": false,
+    "original_cases": 35,
+    "core_plan_noise_priors": "unchanged",
+    "annual_model_inference_adoption": false
+  }
+}

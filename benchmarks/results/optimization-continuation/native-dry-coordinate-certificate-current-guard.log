@@ -1,0 +1,19 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_dry_coordinate_certificate.py", line 68, in <module>
+    product = np.asarray(model.product(x, u, direction, jnp.zeros_like(u)))
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 331, in product
+    carry, dc = self.advance_product(carry, parameters, dc, dp, self.period_steps)
+                ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 383, in advance_product
+    self.prepared.check_status(carry)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/veros/integration.py", line 822, in check_status
+    raise RuntimeError(f"{reason} at iteration {int(carry.failed_iteration)}")
+RuntimeError: bathymetry is outside fixed-topology depth bounds at iteration 0

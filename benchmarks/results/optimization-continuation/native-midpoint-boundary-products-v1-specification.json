@@ -1,0 +1,111 @@
+{
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_rule_v1.py",
+    "sha256": "954185825fb70d4f766654d78bdacdaced990f4dde4e84e9b1c72bd03e7b9cc0"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_saved_v1.py",
+    "sha256": "2cbc275c14db95922db5f434d98ef005ed84e880e45f54f8b543aab1df600540"
+  },
+  "column_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_saved_v1.py",
+    "sha256": "c7bf525751fb351403a039a6aebb3706ab8a940507980ac5d5b5d14f880e3d6f"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "energy_multiplier": 10000.0,
+  "shear_amplitude": 2.823689614268343,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "dt_seconds": 14.0625,
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_boundary_products_v1.py",
+    "sha256": "cc68586be1ec97f2bca8cdd886379d60a75c8455254544011daa81c5747ed0d7"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_policy_v3.py",
+    "sha256": "bf363d1ccac2ab81396afda4f1bb1658cd466548a42833f80e32d19de47f5780"
+  },
+  "boundary_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-zero-bank-saved-v1.json",
+    "sha256": "942dd410e30d3a304a939a1b3b1979746124eef1bcc9957706d606c81822a46f"
+  },
+  "question": "Do native physical derivatives at zero TKE match the independently verified positive-side energy limit?",
+  "hypothesis": "The absolute mean-coefficient root removes the active0/0 and should yield the finite physical right derivative. Alternative: native preprocessing or the root pullback produces zero/nonfinite/wrong derivatives despite an accurate primal limit.",
+  "controls": "One nonnegative initial-state amplitude eta: TKE history=eta times the original positive-bank profile. Point eta0, tangent+1. This is a one-sided physical response, separate from original log controls and complete-carry differentiability.",
+  "features": "140features: T16,Sminus3516,TKE/1e-616,active kappaH12 divided by fixed original A(N0)*Ebase,U16,V16,dt*physical shear16/Ebase,dt*PEwork16/Ebase,dt*TKEheat16/Ebase. Original positive-bank incoming-normalized factor observer remains distinct; sqrt diagnostics excluded from this physical boundary response.",
+  "one_sided_scales": [
+    0.001,
+    0.0003
+  ],
+  "unchanged_numeric_budgets": {
+    "group_difference_atol": 1e-08,
+    "group_difference_rtol": 0.002,
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "physical": "Strictly positive FD pairs retain all original source/root/bank/dense/PE criteria; zero primal replays the independently verified145field identity exactly."
+  },
+  "independent_checks": "Closed form from independent matrix-exponential scalar limit plus differentiated dense CN flux at zero viscosity; reconstruct all140physical feature derivatives directly from saved geometry/initial fields. Ordinary positive FD pairs independently audit with unchanged dense CN/source/matrix-exponential energy oracle. Full145field baseline/control/runtime replay and saved cotangent contraction; no model/AD call in verifier.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4500,
+    "CPU_cores": 4,
+    "maximum_evaluations": 5,
+    "AD_calls": 2,
+    "maximum_snapshot_bytes": 16777216
+  },
+  "cost_basis": "Zero-bank primal candidate7steps/9.43producer seconds; existing local92feature3control products23.07guarded seconds. This1control140physical feature preflight is capped120s/3000MiB.",
+  "stop_rule": "Stop at first nonfinite, replay, product, physical, original numeric-budget or resource failure, preserving outputs. Passing only admits stated one-step one-sided physical energy products; it does not imply a Frechet derivative of sqrt diagnostics, signed-bank repair or inheritance of V2full-hour AD. Choose the next missing physical coupling before extending this fixture."
+}

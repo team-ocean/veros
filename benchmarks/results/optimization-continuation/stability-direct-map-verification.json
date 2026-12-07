@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/stability_direct_map_verification.py",
+    "sha256": "760f630910bf72d9bf2bbcf71bc6d91b61981240e82c9dd7c57147b26563962c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/adjusted-geometry-annual-preflight.json",
+    "sha256": "110faabdefc8d10846fba5d95856398da936000ff4f79d201c32a522836aac11"
+  },
+  "current_source": {
+    "path": "/home/dion/codes/veros/veros/adjustment.py",
+    "sha256": "ca6dd80606cc6a4d71300e7f76e45ebc3a1741950e617ed6fa4100b840a66030"
+  },
+  "only_stability_changed": true,
+  "measurements": [
+    {
+      "size": 2,
+      "complex_pairs": false,
+      "expected": 9e-31,
+      "preserved": {
+        "radius": 0.0,
+        "residual": 0.0
+      },
+      "current": {
+        "radius": 9e-31,
+        "residual": 0.0
+      }
+    },
+    {
+      "size": 2,
+      "complex_pairs": true,
+      "expected": 9.055385138137415e-31,
+      "preserved": {
+        "radius": 8.999999999999999e-31,
+        "residual": 2.7695592681016412e-46
+      },
+      "current": {
+        "radius": 9.055385138137417e-31,
+        "residual": 2.7695592681016412e-46
+      }
+    },
+    {
+      "size": 4,
+      "complex_pairs": false,
+      "expected": 9e-31,
+      "preserved": {
+        "error": "ArpackError: ARPACK error -9: Starting vector is zero."
+      },
+      "current": {
+        "radius": 9e-31,
+        "residual": 4.040594971990271e-46
+      }
+    },
+    {
+      "size": 4,
+      "complex_pairs": true,
+      "expected": 9.055385138137415e-31,
+      "preserved": {
+        "error": "ArpackError: ARPACK error -9: Starting vector is zero."
+      },
+      "current": {
+        "radius": 9.055385138137417e-31,
+        "residual": 2.0489518360100705e-46
+      }
+    }
+  ],
+  "new_ocean_steps": 0,
+  "seconds": 0.15572285400048713
+}

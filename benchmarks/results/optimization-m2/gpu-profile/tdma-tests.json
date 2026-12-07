@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "device": "NVIDIA GeForce RTX 3060",
+  "tests": 4,
+  "pytest_seconds": 2.99,
+  "coverage": [
+    "native solve compared to independent solver",
+    "masked columns",
+    "float32 and float64",
+    "depth 1 and 6",
+    "tangent/adjoint agreement",
+    "central finite differences",
+    "zero dry-cell gradients"
+  ],
+  "sources": {
+    "test/tdma_ad_test.py": "a560e6d49659c0cfc3812abc89c79f9cf7e7eeb599a115002c77e0b1f09837ef",
+    "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+    "veros/core/special/cuda_tdma_kernels.cu": "0a4631398afec53bd30ea97b05b2e4308b69768ad5cda729f4071aa52d27a4c9",
+    "veros/core/special/tdma_cuda_.pyx": "511bab60faf07d354d5c96d5d1fc01da2dd277ec12453cd880ef7205f46c5849"
+  }
+}

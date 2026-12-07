@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_taylor_obstruction_v1.py",
+    "sha256": "088895643256690a2effd57b1ac30f4654f7254d51cca37f1e19f98631415a00"
+  },
+  "comparison": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-saved-v2.json",
+    "sha256": "df22fcd219b316d69f319c83c03be16e85edb2b1618cf036fe2bb5804704955c"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "original_rule": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind_full_response_v1.py",
+    "sha256": "f4a754e88da8c9cf6e261976deed9dafe0f4af552ca0382fa9ad5eafaa963519"
+  },
+  "question": "Can any second-radius remainder pass the unchanged Taylor rule given the independently measured first-radius remainder, and which even/odd component dominates it?",
+  "criteria": "Preserve exact original radii3e-6/1e-6, floor1e-10 and order1.7. Prove both nonnegative second-remainder cases analytically. Independently recompute first-radius remainders and decompose even response versus odd central-derivative mismatch using saved extended arrays and original full covariance.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "stop_rule": "Stop on provenance/rule/precision/whitening or remainder mismatch. A verified obstruction prevents running another trajectory for admission; preserve all original gates and identify the dominant even group before choosing the next bounded question.",
+  "cost_basis": "Saved-data algebra only; prior annual saved comparison took0.41guardedseconds/69.3MiB. Same60s/1500MiBcap. No new model or product calls."
+}

@@ -1,0 +1,90 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_temporal_v2.py",
+    "sha256": "e64a6980b8fd9c39b8ef8b73176f4709269017592a9ec2b15f337f8cf13bc62b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-history-decision-v1.json",
+    "sha256": "ad5005e75b1e0f884d41312101bc1c3f2145762e1c82a618a49ba49de5326821"
+  },
+  "coarse_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v4-cpu/result.json",
+    "sha256": "0e1ada588d2028c36e354b79e8aabfc7bdb63dfbefc104ea792c2ce22fb7b278"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "archived_sources": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/sources/8c957e0c8d9b99b96a2e2f1e56986eea3e2c5e6502cff8acfc27ffce82ec4908.zip",
+    "sha256": "eef6bd86859c2aa974f130f1399dd2bba2014c0e3ef92bdbb98668ea474c87b2"
+  },
+  "stable_density_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "reference_dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_piecewise_v1.py",
+      "sha256": "978691524ff40dbeacb92dff18ee0133837c23dc6653548d235e8f487affb2e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prandtl_affine_v1.py",
+      "sha256": "eadaba6b69ba4e4649abe6b65e6c325d4db25e548f62ebf8aa9cd05fc46ba515"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_piecewise_column_v2.py",
+      "sha256": "bd182a91ab9f2c4d81d68fa10afdc6ae4f74b84254791fd8315436d8aa395782"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_reference_v3.py",
+      "sha256": "3bc36371a325812c999b257243c0cc15a02be4df9a8dc68664d4e11ac54f43ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "question": "Does uniformtimehalving preserveactual-columnphysicalallocations withtrue carriedsourcehistory?",
+  "hypothesis": "The coupledmidpoint/source/work reference retainsallocations within original1%initialTKEscreen with nativePrhistoryupdated.",
+  "alternative": "Laggedsource/Prbranches or timeallocationfeedback exceed thatbudget despiteper-step conservation.",
+  "physics": "Sameaccepted170E/54Sactualcolumn;two900s/43200shalves,coarse reused. CompensatedT/S/U/V high/low fields combinedintoexplicitlongdoublecarry;exactbinary-inputMPreferencestopreserveenergyprecision. TKE/EKE and actualgeneratedM*meanviscosityhistorycarried;onlyfirstinitializationzerohistory. SamefrozencapturedEKEpowerwithfinite donor,positive reserve;no boundarysource/correction/scaling.",
+  "controls": "Uniformsourceandtracerclockhalving atfixedtotals1800s/86400s.",
+  "observations": "No inference.",
+  "temporal_budget_J": 26721953517.79098,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "criteria": "Originalrootiteration1e-13,moments1e-11/1e-16,equations1e-12/1e-11,strictcontinuousstores/local500epsbank,inventory1e-12,finitePE464.8836J,pointwork.01J. Allocationdifferences use1%initialphysicalTKE,frozenbeforelaunch;conservativepairedallowance3PEbounds.",
+  "response": "Cumulative mixing,heat,friction,conversion,enthalpy andfinalTKE coarse/fineallocationdifferences. Pairedscreenonly,notorder orcontinuumbound.",
+  "independent_checks": "80digitnativebranchevent/moments,exactbinaryCNthermal/momentum andpressureintegralsat eachhalf;donor/source/bank/finiteenergy,pointwork,carry/historyanddualclocks. Cachedroot retrievaleliminatesextra observerevaluation.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_MiB": 1024,
+    "roots": 2,
+    "root_requests_per_half": 64,
+    "piecewise_evaluations_per_half": 128,
+    "MP_mapping_checks": 2,
+    "MP_CN_solves": 8,
+    "pressure_integrals": 56,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop first physical,branch,root/reference/precision,carryorresourcemiss. No criterion/tolerance/source/radius/clock changes,historyreset,extra halfstepsorhorizon. Separatedtemporalpass/miss recordedhonestly;use savedphaseallocationtochoose nextdiagnosis.",
+  "reused_first_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/result.json",
+    "sha256": "9ab9f370c8e00cfed9131698ce78324790d349106cd8c6a67f8cfcf90391cb84"
+  },
+  "reused_terminal_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-guard.json",
+    "sha256": "21817572f6fa608f4dbc8f27506a8d6d6e9cb0a8fb476785b42215f32328c7aa"
+  },
+  "adapter_correction": "Binary conversion alias separated from local referencevector. First900sroot converged andisreused;physics,criteria andtotal120sbudget unchanged. No firstroot/mapping rerun.",
+  "remaining_guard_seconds": 113
+}

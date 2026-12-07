@@ -1,0 +1,43 @@
+{
+  "question": "Do actual native finite-bank root, resolved shear, tracer/friction and two-column transport products pass independent finite differences and complete transpose in a strictly limited composition?",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1.py",
+    "sha256": "4a1d1eab0d6e8e05c6aea6844569b14168778fbe4eadac6ead905a5baa6ace6e"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "prerequisite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+    "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+  },
+  "scope": "One native2x2x4 flat periodic-x/closed-y linearEOS research tile, Pr1, velocity amplitude0.4m/s per100m, unequal bank multipliers1/5 and conservative W transport1e6m2/s. Same process-local native finite-bank policy; no production source or historical criteria changes. Baseline must have every physical column strictly limited.",
+  "controls": [
+    "global logTKE amplitude",
+    "global logvelocity amplitude, retaining zero vertical volume mean",
+    "log stable temperature lapse about fixed initial volume mean, identity implemented with expm1 at0; native initial EOS recomputed"
+  ],
+  "features": "Six groups: physical T16, S-35(16), U16, V16, physical TKE16 divided by1e-6, accepted commonlambda4. No data fit or noise alteration.",
+  "criteria": {
+    "JVP_primal": "allclose rtol1e-10 atol1e-9 and finite all products",
+    "native_transpose": "rtol1e-5 atol1e-9 for complete3control gradient, normalized fixedcosine84seed",
+    "FD": "central1e-3 and3e-4 for eachcontrol and all6featuregroups, L2error <=1e-8+2e-3*JVPgroupnorm",
+    "finite_exhaustion": "ordinary steps at0 and1e-12 initial TKE, unchanged physical shear, finite/nonnegative outputs; no derivative claim at branch boundary",
+    "independent": "Archive every ordinary input/output, reconstruct conservative T/S and momentum solves, actualfluxenergy/root and unique activeinterface gaps; independently reconstruct every FD and transpose from saved arrays before admitting products."
+  },
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 2000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3500,
+    "CPU_cores": 4,
+    "maximum_native_evaluations": 19,
+    "maximum_AD_calls": 4,
+    "maximum_column_TS_pairs": 4096,
+    "requested_upper_column_pairs": 3960,
+    "global_preparation_steps": 0
+  },
+  "cost_basis": "Primal predecessor21actual native steps took31.11guardedseconds at1034.9MiB. This stage17ordinary/ADcompositions plus2finiteboundaries allows180seconds2000MiB for forward/reverse compilation.13baseline/FDordinary+2finitecorner=15*50*4,4ADproducts*60*4=3960conservative columnsolvepairs. No concurrent numerical worker.",
+  "stopping_rule": "Stop first failed source, resource, primal, product, physical baseline or finite comparison. Preserve partial products/failed cases. No automatic amplitude adjustment, root modification or resource increase. A pass admits independent verification and temporal/branch stages, not global preparation or adoption."
+}

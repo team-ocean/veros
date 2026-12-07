@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "reverse_scope": "Only one-step reverse completed. V4 timeout preserves all forward/FD data; the independent calculation adjudicates forward gates, not two-step reverse.",
+  "question": "Does the jointly continuous prescribed-salt/heat-cap source keep the actual recorded cold/warm crossing pair locally bounded through two coupled days?",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_crossing_pair_v1.py",
+    "sha256": "32f1ae55de1cc5e6387c85d87dca5947f253a1accdd25a486d46ff67ad03e9c8"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-forward-v1.json",
+    "sha256": "a5556ad6ffcc32f1c01f60bef7d77d514caee91e14f5db46e9416e89a8dee564"
+  },
+  "native_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v4-guard.json",
+    "sha256": "63da7b33561dcf3c66a7641e899fe6ce5555ff011c92a5a502b9e2f261ef3629"
+  },
+  "template": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-specification.json",
+    "sha256": "60567a16b01022a1faece8a9261a36db9f9f2a664723e3a98c4e739d688664b7"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_reference_v2.py",
+    "sha256": "631f5b3e8957c23d5959e71917b100b48317168a45d6f569ae99f722a6f6bd34"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "inventory_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_native_preflight_saved_v1.py",
+    "sha256": "afb24c622308aa2e7555be553ce68f9e5e71d0b2140fe86b16109dfc61d7ba9b"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "CPU_cores": 4,
+    "maximum_native_calls": 4,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_saved_bytes": 268435456
+  },
+  "cost_basis": "Previous26ordinaryreferencecalls plus13setups and520samples took50.80s; fourcalls/twosetups/80samples forecast7.82s, with2x+30s=45.63s below60s. Full172fourendpoints estimated88MiB below256MiB.",
+  "physics": "Same newprescribedclimatologicalsaltboundary and sensibleheatcap; exactoriginalGPUA64pressure, extendedTDMA/islands. LPactualstates preserved exactly. Existingfullsource500epsT/Sinventory/localthermal/observer/linearcriteria, sameparametersgeometry and sourceversions. Saveall4endpoints/observations/80selectedsystems andcopyallmonitors beforeclear.",
+  "observations": "Same64physicalfeatures. Firstwindow original60x60covariance for four15level profile groups; four scalar features separately. No new noise.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "Taylor_floor": 1e-10,
+    "minimum_Taylor_order": 1.7
+  },
+  "stop_rule": "Stop on provenance/restore/parameter/precision/schema/clock/status/finiteness/originalinventory/linear/resource failure. Independent saved audit reconstructs all source/physicalchecks andactualpairseparation. Bound10islocalmechanismonly; no annualextension or fitting follows.",
+  "revision": "No control/EOS reset or binary64cast. Restore exact independently verified63mantissa actual saved baseline/negative incoming172fields and parameters. Source policy changes onlyice assignments; negativeoriginalpolicy is neveradvanced. This is a newlocal mechanism pilot, not annualresponse.",
+  "cases": [
+    {
+      "label": "baseline",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+        "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-v1-cpu/fixed-parameters.npz",
+        "sha256": "889a74b43d7760ff4bb8fccba6380ffa7840c1bfdb127da7deb926f7753c35f5"
+      }
+    },
+    {
+      "label": "negative",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/failed-current-carry.npz",
+        "sha256": "99421b80934801e12902478f36ecc45f6f4a6ae0e50e0c0326d37c26f63442de"
+      },
+      "parameters": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/fixed-parameters.npz",
+        "sha256": "da5525476f0233d558fbaed44642433fef98507e91ab2605e05cc92656a3d209"
+      }
+    }
+  ],
+  "crossing_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v2.json",
+    "sha256": "504bb2ad88ee945be9a181c29d2c585b19636df0c53675c9147b55a5f029a283"
+  },
+  "reverse_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-reverse-decision-v1.json",
+    "sha256": "7bf493de3015dd21f9b2c664149ea621c7dcd60a38ad43e4f9f19bb932435871"
+  },
+  "coupled_response_criterion": {
+    "maximum_local_separation_amplification": 10,
+    "cell": [
+      14,
+      6
+    ],
+    "horizons_days": [
+      1,
+      2
+    ],
+    "meaning": "Reuse originallocal mechanism bound10, explicitly extended here toboth1/2days. Thisdoesnotchange anyoriginalannualcriterion."
+  }
+}

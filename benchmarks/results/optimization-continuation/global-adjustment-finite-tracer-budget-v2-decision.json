@@ -1,0 +1,194 @@
+{
+  "status": "verified_native_diffusivity_scope",
+  "ordinary_steps_in_verifier": 0,
+  "AD_calls": 0,
+  "clocks_seconds": {
+    "tracer": 86400.0,
+    "tke": 1800.0
+  },
+  "scope": "One archived phase-zero native map and an independent tracer work partition. The two native clocks differ, so the finite tracer enthalpy ledger is distinct from energy charged over the TKE update.",
+  "tracer_errors": {
+    "baseline": {
+      "temp": {
+        "local": 5.113731660344456e-11,
+        "column": 1.376365688088299e-11
+      },
+      "salt": {
+        "local": 3.072274687258847e-10,
+        "column": 1.200390620237357e-10
+      }
+    },
+    "candidate": {
+      "temp": {
+        "local": 1.312105979422995e-11,
+        "column": 1.2467804566540508e-11
+      },
+      "salt": {
+        "local": 3.072274687258847e-10,
+        "column": 1.1598896842990314e-10
+      }
+    }
+  },
+  "enthalpy": {
+    "baseline": {
+      "maximum_finite_enthalpy_defect_j": 93934.31643295288,
+      "maximum_tracer_residual_work_j": 94421.18503486161,
+      "maximum_quadrature_defect_j": 2648.749620784649,
+      "columns_outside_combined_tolerance": 0
+    },
+    "candidate": {
+      "maximum_finite_enthalpy_defect_j": 84714.18772733212,
+      "maximum_tracer_residual_work_j": 84871.30627012867,
+      "maximum_quadrature_defect_j": 2521.26137449188,
+      "columns_outside_combined_tolerance": 2
+    }
+  },
+  "maximum_tke_column_equation_inventory_defect_m3_s2": 4.524158825347513e-15,
+  "tke_sign_counts": {
+    "raw_negative": {
+      "negative_levels": 0,
+      "empty_input_column_levels": 0
+    },
+    "final_negative": {
+      "negative_levels": 943,
+      "empty_input_column_levels": 45
+    },
+    "euler_negative": {
+      "negative_levels": 0,
+      "empty_input_column_levels": 0
+    },
+    "adams_bashforth_only": 943,
+    "euler_only": 0,
+    "both_updates": 0
+  },
+  "seven_witnesses": [
+    {
+      "owned_index": [
+        14,
+        26
+      ],
+      "baseline_interior_enthalpy_work_j": 5425478456466.749,
+      "candidate_interior_enthalpy_work_j": 0.0,
+      "candidate_external_boundary_enthalpy_j": 950820491418.6661,
+      "candidate_finite_enthalpy_change_j": 950820491375.7706,
+      "candidate_finite_enthalpy_defect_j": -42.89548045396805,
+      "candidate_endpoint_boundary_work_per_tracer_step_j": 950862138753.5309,
+      "candidate_endpoint_boundary_work_per_momentum_step_j": 19809627890.69856,
+      "frozen_rhs_minimum_tke_m2_s2": 7.11945317031868e-08,
+      "actual_raw_minimum_tke_m2_s2": 7.119453170318672e-08,
+      "actual_end_minimum_tke_m2_s2": -1.1239867817216057e-07,
+      "reconstructed_euler_minimum_tke_m2_s2": 7.119453170318672e-08
+    },
+    {
+      "owned_index": [
+        23,
+        22
+      ],
+      "baseline_interior_enthalpy_work_j": 23410174200721.305,
+      "candidate_interior_enthalpy_work_j": 0.0,
+      "candidate_external_boundary_enthalpy_j": 18112537865003.785,
+      "candidate_finite_enthalpy_change_j": 18112537863744.516,
+      "candidate_finite_enthalpy_defect_j": -1259.2703227996826,
+      "candidate_endpoint_boundary_work_per_tracer_step_j": 18112884460054.85,
+      "candidate_endpoint_boundary_work_per_momentum_step_j": 377351759584.4761,
+      "frozen_rhs_minimum_tke_m2_s2": 1.2875759818972145e-08,
+      "actual_raw_minimum_tke_m2_s2": 1.2875759818972246e-08,
+      "actual_end_minimum_tke_m2_s2": 3.3141752352178213e-09,
+      "reconstructed_euler_minimum_tke_m2_s2": 1.2875759818972246e-08
+    },
+    {
+      "owned_index": [
+        24,
+        20
+      ],
+      "baseline_interior_enthalpy_work_j": 20831480573271.324,
+      "candidate_interior_enthalpy_work_j": 0.0,
+      "candidate_external_boundary_enthalpy_j": 12020976770549.717,
+      "candidate_finite_enthalpy_change_j": 12020976770544.521,
+      "candidate_finite_enthalpy_defect_j": -5.1955461502075195,
+      "candidate_endpoint_boundary_work_per_tracer_step_j": 12022366451432.799,
+      "candidate_endpoint_boundary_work_per_momentum_step_j": 250465967738.1833,
+      "frozen_rhs_minimum_tke_m2_s2": 7.33113451035755e-07,
+      "actual_raw_minimum_tke_m2_s2": 7.331134510357551e-07,
+      "actual_end_minimum_tke_m2_s2": -2.9164826877987923e-07,
+      "reconstructed_euler_minimum_tke_m2_s2": 7.331134510357551e-07
+    },
+    {
+      "owned_index": [
+        33,
+        19
+      ],
+      "baseline_interior_enthalpy_work_j": 19468663506393.105,
+      "candidate_interior_enthalpy_work_j": 0.0,
+      "candidate_external_boundary_enthalpy_j": 3559598027650.2246,
+      "candidate_finite_enthalpy_change_j": 3559598027652.406,
+      "candidate_finite_enthalpy_defect_j": 2.180975914001465,
+      "candidate_endpoint_boundary_work_per_tracer_step_j": 3559950525032.462,
+      "candidate_endpoint_boundary_work_per_momentum_step_j": 74165635938.17628,
+      "frozen_rhs_minimum_tke_m2_s2": 4.9775628546782574e-08,
+      "actual_raw_minimum_tke_m2_s2": 4.977562854678261e-08,
+      "actual_end_minimum_tke_m2_s2": 5.95602791437124e-08,
+      "reconstructed_euler_minimum_tke_m2_s2": 4.977562854678261e-08
+    },
+    {
+      "owned_index": [
+        43,
+        18
+      ],
+      "baseline_interior_enthalpy_work_j": 23872653858507.215,
+      "candidate_interior_enthalpy_work_j": 0.0,
+      "candidate_external_boundary_enthalpy_j": 8031398027020.977,
+      "candidate_finite_enthalpy_change_j": 8031398004314.485,
+      "candidate_finite_enthalpy_defect_j": -22706.491187095642,
+      "candidate_endpoint_boundary_work_per_tracer_step_j": 8032065017952.528,
+      "candidate_endpoint_boundary_work_per_momentum_step_j": 167334687874.01102,
+      "frozen_rhs_minimum_tke_m2_s2": 2.4441351726640842e-08,
+      "actual_raw_minimum_tke_m2_s2": 2.4441351726640862e-08,
+      "actual_end_minimum_tke_m2_s2": -6.490273720569929e-07,
+      "reconstructed_euler_minimum_tke_m2_s2": 2.4441351726640862e-08
+    },
+    {
+      "owned_index": [
+        63,
+        24
+      ],
+      "baseline_interior_enthalpy_work_j": 17228769382836.889,
+      "candidate_interior_enthalpy_work_j": 0.0,
+      "candidate_external_boundary_enthalpy_j": 13122415560539.629,
+      "candidate_finite_enthalpy_change_j": 13122415560356.934,
+      "candidate_finite_enthalpy_defect_j": -182.6961793899536,
+      "candidate_endpoint_boundary_work_per_tracer_step_j": 13124188292219.396,
+      "candidate_endpoint_boundary_work_per_momentum_step_j": 273420589421.23743,
+      "frozen_rhs_minimum_tke_m2_s2": 4.61877171845973e-09,
+      "actual_raw_minimum_tke_m2_s2": 4.6187717184597165e-09,
+      "actual_end_minimum_tke_m2_s2": -2.4217796041541307e-06,
+      "reconstructed_euler_minimum_tke_m2_s2": 4.6187717184597165e-09
+    },
+    {
+      "owned_index": [
+        64,
+        24
+      ],
+      "baseline_interior_enthalpy_work_j": 17541475975033.078,
+      "candidate_interior_enthalpy_work_j": 0.0,
+      "candidate_external_boundary_enthalpy_j": 12257627419859.69,
+      "candidate_finite_enthalpy_change_j": 12257627415445.58,
+      "candidate_finite_enthalpy_defect_j": -4414.109281539917,
+      "candidate_endpoint_boundary_work_per_tracer_step_j": 12258919992212.12,
+      "candidate_endpoint_boundary_work_per_momentum_step_j": 255394166504.41916,
+      "frozen_rhs_minimum_tke_m2_s2": 1.9397053876949442e-09,
+      "actual_raw_minimum_tke_m2_s2": 1.9397053876949426e-09,
+      "actual_end_minimum_tke_m2_s2": -1.5826951521748307e-06,
+      "reconstructed_euler_minimum_tke_m2_s2": 1.9397053876949426e-09
+    }
+  ],
+  "host_seconds": 0.7649116719985614,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-finite-tracer-budget-v2-specification.json",
+    "sha256": "ac39ff872be97575c151438b8bdee2d73d8a61ba7aafa33129f74d9edfedd328"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_finite_tracer_budget_v2.py",
+    "sha256": "895aac91b2461e4e665e2ea4426500b92875944c1f5e6c46f488c36b9e06666a"
+  }
+}

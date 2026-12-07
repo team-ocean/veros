@@ -1,0 +1,317 @@
+{
+  "status": "completed_pressure_crossing_holdouts",
+  "new_ocean_steps": 40,
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "platform": "cuda"
+  },
+  "lanes": {
+    "du_recipient_on": {
+      "alpha": -0.00011043207961804115,
+      "daily": [
+        {
+          "day": 11,
+          "focal_tke": -3.797687477517766e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 12,
+          "focal_tke": -3.585906044131914e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 13,
+          "focal_tke": -3.207989194894637e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 14,
+          "focal_tke": -2.659560393685343e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 15,
+          "focal_tke": -1.9401017954311508e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 16,
+          "focal_tke": -1.0521134167211902e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 17,
+          "focal_tke": 6.7391411556362e-13,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 18,
+          "focal_tke": 9.18928268687923e-06,
+          "focal_kappaH": 0.0001119807409434493,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 19,
+          "focal_tke": 1.1689794965187443e-05,
+          "focal_kappaH": 0.00014235582093772415,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 20,
+          "focal_tke": 1.112237955427352e-05,
+          "focal_kappaH": 0.00013536823092922553,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        }
+      ]
+    },
+    "du_recipient_off": {
+      "alpha": -0.00013497254175538363,
+      "daily": [
+        {
+          "day": 11,
+          "focal_tke": -3.797687477517766e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 12,
+          "focal_tke": -3.585906044131914e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 13,
+          "focal_tke": -3.2079898748491375e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 14,
+          "focal_tke": -2.659562747175345e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 15,
+          "focal_tke": -1.940106827391389e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 16,
+          "focal_tke": -1.0521221209314053e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 17,
+          "focal_tke": -6.609857844420328e-13,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 1,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 18,
+          "focal_tke": 1.2457746033144038e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 2
+        },
+        {
+          "day": 19,
+          "focal_tke": 7.302675925379264e-06,
+          "focal_kappaH": 8.892838645268813e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 20,
+          "focal_tke": 8.997350844222395e-06,
+          "focal_kappaH": 0.00010950020265064966,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        }
+      ]
+    },
+    "dv_recipient_on": {
+      "alpha": -3.490098543177352e-05,
+      "daily": [
+        {
+          "day": 11,
+          "focal_tke": -3.797687477517766e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 12,
+          "focal_tke": -3.585906044131914e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 13,
+          "focal_tke": -3.2079896068790854e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 14,
+          "focal_tke": -2.6595611576010304e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 15,
+          "focal_tke": -1.9401027140233181e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 16,
+          "focal_tke": -1.052114126607897e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 17,
+          "focal_tke": 6.699959796268197e-13,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 18,
+          "focal_tke": 9.18927900968462e-06,
+          "focal_kappaH": 0.00011198068237332262,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 19,
+          "focal_tke": 1.1689789163141577e-05,
+          "focal_kappaH": 0.00014235573173616343,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 20,
+          "focal_tke": 1.1122373178035927e-05,
+          "focal_kappaH": 0.00013536813509506797,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        }
+      ]
+    },
+    "dv_recipient_off": {
+      "alpha": -4.265675997216764e-05,
+      "daily": [
+        {
+          "day": 11,
+          "focal_tke": -3.797687477517766e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 12,
+          "focal_tke": -3.585906044131914e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 13,
+          "focal_tke": -3.207990378806184e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 14,
+          "focal_tke": -2.659563682231464e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 15,
+          "focal_tke": -1.94010795290922e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 16,
+          "focal_tke": -1.0521229931225258e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 17,
+          "focal_tke": -6.664496205487643e-13,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 1,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 18,
+          "focal_tke": 1.245772680887605e-07,
+          "focal_kappaH": 5.178463141449076e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 2
+        },
+        {
+          "day": 19,
+          "focal_tke": 7.302671705148486e-06,
+          "focal_kappaH": 8.892832090352803e-05,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        },
+        {
+          "day": 20,
+          "focal_tke": 8.99734538920841e-06,
+          "focal_kappaH": 0.00010950011824282573,
+          "changed_recipients": 0,
+          "changed_diffusivity": 0
+        }
+      ]
+    }
+  },
+  "anchor_fields": 137,
+  "payload_sha256": "a25fc3ecd42586c5dc6a933b7980eb642c4f281320e739822660375acf1d2c0d",
+  "specification_sha256": "a02b63e25602a084dd7527b6be6a794970c0a664c13b1dbef0f2bf7ad9174e5c",
+  "producer_sha256": "ab28dfbf7b497b05cdd341e220019019bb73da38d7e731bcfc284cdba150a86c",
+  "seconds": 39.65583818301093
+}

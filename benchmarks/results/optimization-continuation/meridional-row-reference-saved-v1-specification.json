@@ -1,0 +1,19 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_row_reference_saved_v1.py",
+    "sha256": "a2edf393576dde765b8eb2c27c70f0ac02b905a2fb65139e0a127392ba1cdaf8"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-v1-cpu/result.json",
+    "sha256": "4b8f897bc18f3e8792bf70c45f79f1c86669c7e80d34103fc93199504fcdc7bf"
+  },
+  "question": "Does retained physical evidence independently recover the meridional refinement decision?",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Stop on the first saved-array physical or decision discrepancy; do not repeat an ODE or change criteria."
+}

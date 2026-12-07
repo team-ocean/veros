@@ -1,0 +1,19 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_order_v1.py",
+    "sha256": "c5c842e30a27e6c62d9036b45b1bceb7f75f30c4f35264a285d084b9d976b1ef"
+  },
+  "transport_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_transport_v1.py",
+    "sha256": "f52b2d1fb60c4703eb7f257ed2a988b636eedb8711956f82f52ae9bbf0e1cbe7"
+  },
+  "donor_rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1-result.json",
+    "sha256": "069562fdb5f7c0b83ef47b5a481fac3a9e5fd558ff8051b14be6584d46f6f0af"
+  },
+  "timeout_seconds": 30,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "question": "On the matched second step, does changing just the flux stencil remove all negative TKE? Use the same donor-cell substeps and face transport for both choices of stock.",
+  "experiment": "Take the conservative donor-cell increment computed from the old stock and add it to the solved stock. Compare with the recorded old-state Superbee update and independently reconstruct donor-cell transport directly on solved stock."
+}

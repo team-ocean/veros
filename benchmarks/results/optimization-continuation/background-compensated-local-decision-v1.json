@@ -1,0 +1,175 @@
+{
+  "status": "local_compensated_response_verified_full_horizon_unproven",
+  "question": "Can compensated finite-response arithmetic and its coupled increment root resolve the original local funding-work curvature?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-prefix-decimal-reference-decision-v1.json",
+    "sha256": "a66ffb275d15d53507138d7d1ed4a4ab0b2f85c7881d7a5874df3bd50c9dd1c9"
+  },
+  "primitive": {
+    "measurement": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-v1.json",
+      "sha256": "16eb601826e818072a3974039f860ac9fab14e67a920a304c927df05cc581d45"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v2.json",
+      "sha256": "cf7c743c2a05807794b2737413bbe1b35e963a8f611f5cef99983fb7c1c35550"
+    },
+    "maximum_response_error_J": 2.7211816992214515e-16,
+    "maximum_error_to_curvature_ratio": 5.380507366959387e-05,
+    "method": "CN linear-system difference identity;18x18block exponential for forced-linear TKE finite endpoint/mean changes; stable finite rates/shear/work. Supplied verified coefficient differences only for primitive isolation."
+  },
+  "coupled": {
+    "measurement": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-v1.json",
+      "sha256": "e06cc72d6c28da8369302a6087852287d216a3d64eee918c1e492fea8cd1ee78"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-saved-v1.json",
+      "sha256": "ad707925cfc3d284cb089c9fe0de6d381af8158f3918365b4a88ee4bdbe63e1a"
+    },
+    "roots": 8,
+    "primitive_calls": 173,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "maximum_response_error_J": 4.833143839071238e-16,
+    "maximum_error_to_curvature_ratio": 0.00029720640023743467,
+    "Taylor_orders": [
+      {
+        "family": "ideal",
+        "sign": -1,
+        "order": 2.000175370826925
+      },
+      {
+        "family": "ideal",
+        "sign": 1,
+        "order": 1.9999396387637427
+      },
+      {
+        "family": "actual_input",
+        "sign": -1,
+        "order": 1.983388803968364
+      },
+      {
+        "family": "actual_input",
+        "sign": 1,
+        "order": 2.038473738390454
+      }
+    ],
+    "reference_evaluations": 272,
+    "native_limiting_reserve_decimal": "7.66740604233095530197452268881149718178669370566674057279212060880826048549E-24",
+    "method": "Native baseline coefficients fixed. Solve differences of coupled residuals with scaled binary64Newton; saved native tangent seeds only. Independent90digit absolute roots preserve native residual/positive reserve, start from baseline and use distinct augmented-series moments."
+  },
+  "failure_preserved": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v1.json",
+      "sha256": "3fd6373289ca6a2626605ca91edbcb83280d22d38996dce8c1c8610970f77e2e"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v1-guard.json",
+      "sha256": "655cec06824a2b5051b2c712919c3bdb3509b7fccd3a9f16dc299130fe430e03"
+    },
+    "cause": "First verifier incorrectly demanded exact coupled-root physical work identity at fixed rounded native coefficients. Corrected verifier includes explicit coefficient closure defect in the forced-linear physical identity; all response/conservation thresholds unchanged, no primitive rerun."
+  },
+  "scientific_decision": "Arithmetic representation remedies the measured local cancellation floor. Primitive and coupled original-radius responses agree with independent roots far below true curvature and recover local quadratic Taylor behavior. Admit full selected-horizon compensated response as the next experiment; no claim that the native full-window gate or scheme passes.",
+  "limits": [
+    "Conditional first limiting substep, homogeneous linear-EOS physical column. Supplied coefficient differences used only for primitive isolation, not coupled root initialization.",
+    "Residual-preserving map holds native baseline and finite root reserve fixed; it is not a claim of bitwise native finite-bisection perturbation replay.",
+    "The original native full37step positive Taylor order0.283remains failed; all150carry/208feature/checkpoint/reverse/finite-time/range/source/global gates remain separately scoped.",
+    "Independent90digit root equations share frozen CN/EOS closure; moment evaluation and absolute-root solving differ from binary64block/increment algorithm."
+  ],
+  "cost": {
+    "guarded_seconds": 1.6612786159967072,
+    "peak_process_tree_mib": 63.93359375,
+    "workers": 5,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "failed_audits_retained": 1,
+    "components": [
+      {
+        "stem": "native-background-compensated-primitives-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-v1-guard.json",
+          "sha256": "d738bc4b6b2884b17529d60bc00fc23f2f7571c08b5d3fecba3b18e1fdbf8355"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 56.38671875,
+          "seconds": 0.4151696879998781
+        }
+      },
+      {
+        "stem": "native-background-compensated-primitives-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v1-guard.json",
+          "sha256": "655cec06824a2b5051b2c712919c3bdb3509b7fccd3a9f16dc299130fe430e03"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 8.59375,
+          "seconds": 0.20787955599371344
+        }
+      },
+      {
+        "stem": "native-background-compensated-primitives-saved-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-primitives-saved-v2-guard.json",
+          "sha256": "e5658c9f5af710752557c25abf5bc3a2d68fa144d299f4363f00b5039c44fe60"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 8.59375,
+          "seconds": 0.2077483460016083
+        }
+      },
+      {
+        "stem": "native-background-compensated-root-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-v1-guard.json",
+          "sha256": "c9c997759fba079bb7b7c2bcbecbf2c6d551a9fa3dd1aa74ca1ebde5e064ab1c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 63.93359375,
+          "seconds": 0.41539181099506095
+        }
+      },
+      {
+        "stem": "native-background-compensated-root-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-saved-v1-guard.json",
+          "sha256": "c15271ef291de9168aa4303a7733bd55d5259708d0aaf8017998f96b7956e5c2"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 39.91015625,
+          "seconds": 0.41508921500644647
+        }
+      }
+    ]
+  },
+  "next_action": "Implement a full selected37step compensated physical-column response around the preserved native baseline. Generalize CN difference identity to incoming finite state changes and include initial-energy changes in the18x18block action. Preserve each native baseline equation/propagator residual explicitly; solve four physical increment unknowns for ample/empty branches and five for the unique limited branch, representing fractional changes relative to tiny baseline factors to avoid underflow. Carry all tracer/momentum/physical-energy/Nsqr/background-bank increments and cumulative work at original0.001/0.0003bothsigns, using native tangent seeds only. First verify zero response and first limiting-step parity with this local result, then all37steps. Independently replay the same residual-preserving physical-column map with90digit augmented moments. Require original1.8Taylor, physical/funding/inventory gates and finite response error below1percent resolved curvature. Keep ordinary native failure and broader full-carry/reverse/time/range/physics requirements separate.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all102_core_plan_hashes_exact": true,
+    "prior_work_and_evidence": "retained"
+  }
+}

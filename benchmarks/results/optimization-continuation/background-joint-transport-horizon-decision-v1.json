@@ -1,0 +1,309 @@
+{
+  "status": "joint_transport_through_finite_background_limit_sensitivity_and_paired_time_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-native-joint-transport-decision-v1.json",
+    "sha256": "0085ebf1307516cd3f40521c5ebb71654fb4fdc0abe2b806d26168edb68a6501"
+  },
+  "question": "Does native conservative TKEtransport compose and predict useful circulation changes through the first limiting energy debit, with tolerable timestep dependence?",
+  "physical_continuation": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-v1-cpu/result.json",
+      "sha256": "25d7c8a9bcd81087d8e985042b47996a59fd8852534c61f7926aa7d1955e8cbd"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-saved-v1.json",
+      "sha256": "60da0cc8d209bff0798a41d931934f4c03a64afebdbb00524cd27cc1b0bd22b6"
+    },
+    "cases": [
+      {
+        "label": "interval-2",
+        "maximum_root_residual": 6.501962546984636e-16,
+        "maximum_physical_bank_relative_error": 1.2550572439234744e-16,
+        "maximum_internal_cap_fraction": 0.8727414995483599,
+        "global_energy_residual_J": 3.613346892846221,
+        "original_global_recovery_bound_J": 6952.240544418529,
+        "mixing_work_J": 1681949711284.6401,
+        "maximum_native_reference_endpoint_error": 5.551115123125783e-17,
+        "maximum_operator_error": 7.533961019132976e-21,
+        "background_selection": [
+          {
+            "i": 2,
+            "j": 2,
+            "factor": 1.0,
+            "active_interface": null
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "factor": 1.0,
+            "active_interface": null
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "factor": 1.0,
+            "active_interface": null
+          },
+          {
+            "i": 3,
+            "j": 3,
+            "factor": 1.0,
+            "active_interface": null
+          }
+        ]
+      },
+      {
+        "label": "interval-3",
+        "maximum_root_residual": 3.2501032577963485e-16,
+        "maximum_physical_bank_relative_error": 1.512090678724689e-16,
+        "maximum_internal_cap_fraction": 0.8719909571785981,
+        "global_energy_residual_J": 5.6990718753825265,
+        "original_global_recovery_bound_J": 6950.037586553839,
+        "mixing_work_J": 1677447691048.2957,
+        "maximum_native_reference_endpoint_error": 5.551115123125783e-17,
+        "maximum_operator_error": 8.756533964486351e-21,
+        "background_selection": [
+          {
+            "i": 2,
+            "j": 2,
+            "factor": 0.3154584529894855,
+            "independent_factor": 0.315458452989489,
+            "active_interface": 2,
+            "retained_limiting_energy": 1.512593454106977e-23,
+            "full_mixing_overdraw": 2.9557577177806578e-09
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "factor": 0.3154584529894855,
+            "independent_factor": 0.315458452989489,
+            "active_interface": 2,
+            "retained_limiting_energy": 1.512593454106977e-23,
+            "full_mixing_overdraw": 2.9557577177806578e-09
+          },
+          {
+            "i": 3,
+            "j": 2,
+            "factor": 0.31729772758368213,
+            "independent_factor": 0.3172977275836838,
+            "active_interface": 2,
+            "retained_limiting_energy": 6.945409088604426e-24,
+            "full_mixing_overdraw": 2.9429882797184076e-09
+          },
+          {
+            "i": 3,
+            "j": 3,
+            "factor": 0.31729772758368213,
+            "independent_factor": 0.3172977275836838,
+            "active_interface": 2,
+            "retained_limiting_energy": 6.945409088604426e-24,
+            "full_mixing_overdraw": 2.9429882797184076e-09
+          }
+        ]
+      }
+    ],
+    "decision": "Both resumed intervals pass all original physical criteria. Third-interval common funded factors0.315458\u20130.317298match independent scalar feasible-limit roots, with strictly nonnegative banks and unique internal interface2limiting."
+  },
+  "cumulative_sensitivity": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-three-step-v1-cpu/result.json",
+      "sha256": "3da4cd70a10ff43573c26bffeaffe988c94d92f9a3da5c175f62f6f47d42882e"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-three-step-saved-v1.json",
+      "sha256": "2f44094e0a83b8601f16d902028acb9896981a885df2c1ef96f56dea09182955"
+    },
+    "physical_pairs": 15,
+    "saved_baseline_pairs_reused": 3,
+    "new_native_requests": 16,
+    "native_AD_calls": 4,
+    "feature_group_checks": 90,
+    "step_allocation_checks": 48,
+    "cumulative_allocation_checks": 16,
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": 2.000565056671958,
+        "passed": true
+      },
+      {
+        "sign": 1,
+        "order": 1.9999590884897895,
+        "passed": true
+      }
+    ],
+    "original_useful_trial": {
+      "epsilon": 0.001,
+      "sign": 1,
+      "cumulative_physical_work_change_J": 80225.56817865372,
+      "predicted_change_J": 80183.09840253704,
+      "remainder_J": 42.469776116679526,
+      "prediction_error_fraction": 0.0005296599528178841
+    },
+    "maximum_transpose_error": 8.632959798415829e-15,
+    "maximum_analytic_observer_error": 4.79217360238593e-16,
+    "checkpoint_final150fields_exact": true,
+    "checkpoint_scope": "Final full carry exact; internal recomputed intermediate states not separately captured.",
+    "scope": "Coherent V14joint conservative transport, three fine intervals through2.63671875s and normalized circulation strength. Native free surface and unique limiting third-interval background bank. Exact150fieldfinal replay. No matched-time claim from this derivative audit alone; separate paired-time evidence supplies that screen. Longer-time, funding-control, source/heat/nonlinear/global adoption remain open."
+  },
+  "paired_time": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-matched-time-v1-cpu/result.json",
+      "sha256": "926492e78331797cc3b79d0a939c8f22af398e7b5d23dbf558fbbc713f346673"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-matched-time-saved-v1.json",
+      "sha256": "ad57190c84200fff7122f4dc95513910f3621455babe1b66dc93e0ccad64d76a"
+    },
+    "physical_pairs": 12,
+    "coarse_effect_J": 80225.56817865372,
+    "finer_effect_J": 80756.57421350479,
+    "coarse_prediction_J": 80183.09840253704,
+    "effect_shift_J": 531.0060348510742,
+    "numerical_fraction_of_prediction": 0.0066224185075176994,
+    "original_maximum_numerical_fraction": 0.01,
+    "finer_prediction_error_fraction": 0.007152078460335532,
+    "original_maximum_prediction_fraction": 0.1
+  },
+  "metadata_correction": {
+    "parent": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-three-step-saved-v1.json",
+      "sha256": "2f44094e0a83b8601f16d902028acb9896981a885df2c1ef96f56dea09182955"
+    },
+    "old_scope": "Coherent V13three fine steps through2.63671875s, normalized circulation strength. Actual native free-surface and unique limiting third-step Wbank. Final150field replay verified; no longer-time, matched-time, funding-control, source-model, nonlinear or global adoption.",
+    "corrected_scope": "Coherent V14joint conservative transport, three fine intervals through2.63671875s and normalized circulation strength. Native free surface and unique limiting third-interval background bank. Exact150fieldfinal replay. No matched-time claim from this derivative audit alone; separate paired-time evidence supplies that screen. Longer-time, funding-control, source/heat/nonlinear/global adoption remain open.",
+    "reason": "The frozen derivative-audit scope sentence retained a V13label. Its actual source/specification/policy/operator and all calculations are V14. Only this descriptive scope is corrected here; original numerical evidence is preserved.",
+    "actual_policy": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v14.py",
+      "sha256": "0d8adede8221c1cb1d69aba4e40cf1be2a966327f5114d3c4ec7af87379ca801"
+    }
+  },
+  "scientific_decision": "A three-interval moving-water research trajectory now transports turbulent energy conservatively, reduces finite background mixing at its first limiting debit, and predicts original-radius cumulative circulation changes under all original physical/sensitivity criteria. Uniform timestep halving passes the original1percent numerical-response screen. Spatial interpretation is the next named uncertainty; extend neither physical-adoption nor annual/inference claims.",
+  "limits": [
+    "Research V14stable linearEOS2x2x4tile, one circulation-strength control,2.63671875s. No longer-time or other-control support transfer.",
+    "Native upwind spatial TKEgenerator is integrated through exact joint energy moments, a distinct research time formulation from native explicit ABTKEadvection.",
+    "Three coarse/six fine steps form a paired time screen, not a continuum bound. No spatial convergence or physical-adoption claim.",
+    "The prior17.9diffusive-to-centered transport ratio remains a serious coarse-grid interpretation obstacle. The next independent reference comparison addresses this before more native time.",
+    "Original ordinary-native funding Taylor failure and all35case classifications remain unchanged. Source/heat feedback, nonlinear/global physics, inference and annual/long-term gates remain open.",
+    "No physical energy supply, clipping, perturbation radius or original acceptance threshold was changed."
+  ],
+  "cost": {
+    "guarded_seconds": 126.78953788601211,
+    "peak_process_tree_mib": 2869.74609375,
+    "new_native_requests": 30,
+    "native_AD_calls": 4,
+    "new_ordinary_physical_pairs": 26,
+    "saved_baseline_pairs_reused": 3,
+    "components": [
+      {
+        "stem": "native-joint-transport-continuation-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-v1-guard.json",
+          "sha256": "4fb5db118618d246e4cbdbf6a3fc0a57a82c2e326f79aa65e97fda1b6a28a128"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1187.03125,
+          "seconds": 11.413649009999062
+        }
+      },
+      {
+        "stem": "native-joint-transport-continuation-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-saved-v1-guard.json",
+          "sha256": "ccd3391f7fbaea31fe9bd6ced9617a3009e9c026a146e467a5b56cfc009c3054"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 75.015625,
+          "seconds": 0.4140297090052627
+        }
+      },
+      {
+        "stem": "native-joint-transport-three-step-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-three-step-v1-guard.json",
+          "sha256": "c37363cb6403a6c82c7858673b8293db3030db50e7c7f2bf0162a3cbf50b50f8"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2869.74609375,
+          "seconds": 100.24940168500325
+        }
+      },
+      {
+        "stem": "native-joint-transport-three-step-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-three-step-saved-v1-guard.json",
+          "sha256": "cfc4a852e5a3c24cc098a91ffd9dbaff89e30b14bb7613634e33176955e77721"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 95.8828125,
+          "seconds": 1.2401639210002031
+        }
+      },
+      {
+        "stem": "native-joint-transport-matched-time-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-matched-time-v1-guard.json",
+          "sha256": "90b7181eb57052117e6e512ecc5b36787dbc3884409f231aed3a580c67a2c0f4"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1192.04296875,
+          "seconds": 12.645269685002859
+        }
+      },
+      {
+        "stem": "native-joint-transport-matched-time-saved-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-matched-time-saved-v1-guard.json",
+          "sha256": "af2a2ac2454dbb04841194f25593579af86406e13c9448a5950e733aed08487c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 30,
+          "process_memory_mib": 500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 88.72265625,
+          "seconds": 0.8270238760014763
+        }
+      }
+    ],
+    "agent_effort": "Three scientific decision cycles this activation. Approximately12minutes of agent effort since19:30UTC;126.79seconds of guarded numerical computation is separate. Earlier investigation costs remain in parent records."
+  },
+  "engineering": {
+    "status": "No new general engineering increment from these research-only physics/drivers.",
+    "existing_contribution": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-storage-ci-v1.json",
+      "sha256": "84d1ef292d0131adc34df61df396a0f1baf0763979354da8cf0548955dd10776"
+    },
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "draft": true,
+    "head": "0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "latest_verified_checks": "All16pass at the retained authoritative snapshot; no change or merge this cycle.",
+    "readiness": "A broader native grid/general supported physical model remains required before proposing joint transport as a production change."
+  },
+  "ledger_reassessment": "D4composition and same-horizon numerical response advance within V14. Spatial dependence is newly actionable. D5/I2/I5/A1and G2/G3/G4original results remain unchanged; no unrelated failed study is reopened.",
+  "next_action": "Before longer native trajectories, test spatial dependence with one independent first-interval reference comparison on2versus4periodic xcells, fixed physical domain/depth/ygeometry and original baseline/useful+.001circulation control. Declare one smooth periodic Uface harmonic matching the two saved circulation faces exactly and reconstruct vertical velocity by finite-volume continuity. Use positive analytic TKEcell averages matching the original3:5contrast and preserving total initial energy; homogeneous tracer profiles, finite background, forcing and all source/rate/CN/joint-moment equations unchanged. First demonstrate exact coarse-point/operator/root/work reproduction against saved V14states, then solve only the two finer local coupled roots with independent ODEmoments and original physical criteria. Compare useful work response and centered/upwind-diffusive transport separately at fixed one-interval horizon. Declare an effect-relative numerical budget before running, reusing the existing1percenttarget as a new spatial screen rather than claiming a previous spatial gate passed. Max4local roots,no native steps/noAD,120s500MiB. Stop first source/coarse-reproduction/positive/root/bank/PE/inventory/ODEmiss. A large response change parks coarse spatial interpretation and guides a resolved native fixture; a small difference allows only a further independently checked spatial screen, not continuum/adoption claims. Keep original G2/G3/G4and annual/inference failures closed unless a changed prerequisite is demonstrated.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_prior_evidence": "unchanged and retained"
+  }
+}

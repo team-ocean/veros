@@ -1,0 +1,70 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "nx": 32,
+      "control": 1.0,
+      "original_top_m_s": 5.692061405548898e-18,
+      "corrected_top_m_s": 2.842172732397502e-18,
+      "original_500epsilon_bound_m_s": 2.7724002225131883e-17,
+      "maximum_decimal_error_m_s": 4.8280877993495444e-24,
+      "maximum_operator_change_s_inv": 2.3166351107405114e-19,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-cpu/case-32-1.0.npz",
+        "sha256": "c552b4136106a4822200f70e3f97a8ffcfedcaff592bc6648551808b14217400"
+      }
+    },
+    {
+      "nx": 32,
+      "control": 1.001,
+      "original_top_m_s": 1.2790197503539935e-17,
+      "corrected_top_m_s": 4.2632557898738025e-18,
+      "original_500epsilon_bound_m_s": 2.7751726227356686e-17,
+      "maximum_decimal_error_m_s": 7.242131699024317e-24,
+      "maximum_operator_change_s_inv": 3.375426294808387e-19,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-cpu/case-32-1.001.npz",
+        "sha256": "4fe7108432697331d6f63b6c18258da0596b408ac775b95eea8f592be54ef27c"
+      }
+    },
+    {
+      "nx": 64,
+      "control": 1.0,
+      "original_top_m_s": 2.8419649446276285e-17,
+      "corrected_top_m_s": 1.1368690929590007e-17,
+      "original_500epsilon_bound_m_s": 2.785814681645901e-17,
+      "maximum_decimal_error_m_s": 9.656175598699089e-24,
+      "maximum_operator_change_s_inv": 7.10660642746358e-19,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-cpu/case-64-1.0.npz",
+        "sha256": "361f84a66ac73f483d892865abbedffc497d54fb777f877bf513b7c92dce3c82"
+      }
+    },
+    {
+      "nx": 64,
+      "control": 1.001,
+      "original_top_m_s": 2.8419649446276285e-17,
+      "corrected_top_m_s": 8.526511579747605e-18,
+      "original_500epsilon_bound_m_s": 2.7886004963275524e-17,
+      "maximum_decimal_error_m_s": 8.406802001498898e-24,
+      "maximum_operator_change_s_inv": 6.395098751769968e-19,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-cpu/case-64-1.001.npz",
+        "sha256": "88487c18ff477c36b1f1c892768565377a4a3e4b4c401e01718a0845b2fb8ea1"
+      }
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "seconds": 0.05706452399317641,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_projection_v1.py",
+    "sha256": "994d3f9d0d9ee53df6e1d0a7ea4e13816c2db6ad7528da78846eb09cf52d9cd1"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-specification.json",
+    "sha256": "4a53b435441c77b41366b13ba7ce8d8e5e6f9ec1c6f4d3a017b4f4c6dd3eb969"
+  },
+  "scope": "Reference arithmetic correction only.80digit independent depth-integral identity verifies original flat-bottom Wprojection. All input fields and original500epsilon closure bound unchanged; rounded conservative face matrices retain original native-operator tolerances. No new ocean/root/ODE calculation."
+}

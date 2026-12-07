@@ -1,0 +1,47 @@
+{
+  "status": "meridional_amplitude_reference_and_native_spatial_screen_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-decision-v1.json",
+    "sha256": "452666d926fb976e378956351663e24837b4b5333cb30523ae405091cb623da4"
+  },
+  "question": "Does the new meridional-amplitude useful response survive the prescribed meridional grid continuation?",
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-control-row-reference-v1-cpu/result.json",
+    "sha256": "16d41e8b81798ac4883765b6ea46853dd902c075dd2766a7b4d2383b4c21a1df"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-row-v1-cpu/result.json",
+    "sha256": "be6baec3439d3dc636b664609a174fbf5271e49d1d8482ccc6dbf50b001dcadd"
+  },
+  "verified": {
+    "coarse_effect_J": 2141.8637104034424,
+    "fine_native_effect_J": 2137.460920214653,
+    "native_shift_J": -4.402790188789368,
+    "fine_reference_effect_J": 2137.4609040021896,
+    "native_reference_effect_error_J": 1.621246337890625e-05,
+    "independent_audit_effect_J": "2137.460693359375",
+    "independent_audit_shift_J": "-4.403076171875",
+    "frozen_effect_budget_J": 21.407770437178744,
+    "point_allowance_J": 0.04,
+    "all_original_physical_and_pointwork_checks": true,
+    "source": "Same prescribed sine continuation,200kmfixedmeridionaldomain,Ny2to4,Nx64Nz4,oneH. Both baselines and coarse positive point reused."
+  },
+  "cost": {
+    "guarded_seconds": 19.122438490012428,
+    "peak_process_tree_MiB": 1539.046875,
+    "new_reference_roots": 1,
+    "new_reference_conditional_integrations": 5,
+    "new_native_intervals": 1,
+    "new_native_physical_RK45audits": 1,
+    "AD_calls": 0
+  },
+  "interpretation": "The original1percentnumerical useful-effect screen now passes separately for the new meridional-amplitude control. Both checked circulation directions pass the prescribed meridional paired screen. Further local horizon/control/grid extension is stopped pending a physical-priority review.",
+  "scope": "Paired response screen for one smooth continuation and short horizon. No continuum bound,finer-grid derivative transfer,time convergence of the new control,longer-horizon,inference or physical-adoption claim. Original failures unchanged.",
+  "priority_review": "Prefer the missing nonlinear thermodynamic conversion over another short fixture extension. Existing global source evidence requires physical boundary/interior accounting,but its small linearEOSsurface-column test is already completed and will not be repeated. Original annual fixed-response Taylor,stationarity and passage/grid spatial failures retain their separate reopening conditions. A nonlinear component discriminator can decide the required coupling before native model changes.",
+  "next_physical_decision": "benchmarks/results/optimization-continuation/nonlinear-column-conversion-decision-v1.json",
+  "preserved": {
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "goal": "active"
+  }
+}

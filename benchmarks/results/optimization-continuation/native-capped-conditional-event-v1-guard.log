@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "native_conditional_calls": 0, "saved64cell_primal_verified": null, "cap_release_primal_verified": null, "event_statistics": null, "seconds": 0.0006166129969642498, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_event_v1.py\", line 31, in <module>\n    checked(SPEC['producer']);checked(SPEC['primitive']);parent=json.loads(checked(SPEC['parent']).read_text());checked(parent['producer']);check(parent['status']=='measured' and parent['native_conditional_calls']==1 and parent['AD_calls']==0 and all(q['passed'] for q in parent['checks']),'completed single native forward prerequisite')\n                                                                                                                        ~~~~~~^^^^^^^^^^^^\nKeyError: 'producer'\n"}

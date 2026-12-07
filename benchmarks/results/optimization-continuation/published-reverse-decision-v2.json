@@ -1,0 +1,30 @@
+{
+  "status": "incomplete_at_resource_gate",
+  "commitment": "M1 / D2",
+  "public_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "question": "Does the published typed-CUDA research stack reproduce the historical default full-state reverse discrepancy?",
+  "initial": {
+    "specification": "published-reverse-v1-specification.json",
+    "guard": "published-reverse-v1-default-guard.json",
+    "raw_snapshot": "published-reverse-v1-default/result.json",
+    "raw_snapshot_sha256": "4e85eeb02e219edb7c976fb567287da7e496b0e5acde3585284a66c0f60ecc10",
+    "last_completed_stage_seconds": 62.79,
+    "guarded_seconds": 150.52,
+    "outcome": "Stopped in the native reverse phase. The initial timeout was shorter than the 197.79-second archived default lane."
+  },
+  "staged_retry": {
+    "specification": "published-reverse-v2-specification.json",
+    "guard": "published-reverse-v2-default-guard.json",
+    "raw_snapshot": "published-reverse-v2-default/result.json",
+    "raw_snapshot_sha256": "4c69b57113e49c1c2314eaa9e2ef0cb260b23ad384c6604a2ddd63764b01a712",
+    "setup_seconds": 46.57,
+    "ordinary_seconds": 32.33,
+    "guarded_seconds": 225.61,
+    "ordinary_variable_hashes_saved": 137,
+    "dense_reference": "Both selected dense ordinary-state column transpose values reproduce the archived references exactly.",
+    "outcome": "Stopped in the native reverse phase before a native gradient or replay agreement was recorded. The partial result status belongs to the frozen worker snapshot."
+  },
+  "decision": "Park further full GPU repeats. The default compiled reverse and any need for the legacy workaround on this head remain unresolved. Reopen only with a discriminating phase-level resource hypothesis or a separate bounded reduced test that preserves the archived response. The uncompleted default comparison does not admit the optimization-level-zero control.",
+  "total_guarded_seconds": 376.13,
+  "peak_process_tree_mib": 2525.51
+}

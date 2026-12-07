@@ -1,0 +1,382 @@
+{
+  "status": "verified_forward_products_and_salt_arithmetic_repair_original_Taylor_gate_failed",
+  "question": "Does targeted time refinement retain trustworthy funding sensitivities, and can the observed numerical floor be localized and repaired without changing physics?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-funding-prefix-convergence-decision-v1.json",
+    "sha256": "314a685491aa804e2d57a016e15077014fbbb7203e01d978d139f421a1a39863"
+  },
+  "V9_candidate": {
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v1-cpu/result.json",
+      "sha256": "6f07ead09f8008690247624f29ae5407ccef2dba95a3644209ecd2517dacdacc"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v1.json",
+      "sha256": "1a6a52727e0faa98dcc422e8c36f9f105f819b0243c8f8e24a1a932b5372f8cc"
+    },
+    "physical_pair_reconstructions": 481,
+    "feature_group_checks": 90,
+    "cumulative_allocation_checks": 48,
+    "forward_products_pass": true,
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": -0.0890571952405365,
+        "minimum_order": 1.8,
+        "passed": false
+      },
+      {
+        "sign": 1,
+        "order": 0.3520836106869015,
+        "minimum_order": 1.8,
+        "passed": false
+      }
+    ],
+    "positive_Taylor_pass": false,
+    "finite_prediction_error_fraction": 0.0004059628759243032
+  },
+  "scale_diagnostic": {
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-v1-cpu/result.json",
+      "sha256": "61c6cef65549704eb57df4df46dee45793b2379b3d683608d334e0285231a64b"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-saved-v1.json",
+      "sha256": "82f5eeb0c71664d30b944c3aba0fd87c56182770e60cbe4ab8adc117f3ed3083"
+    },
+    "physical_pairs": 148,
+    "diagnostic_scales": [
+      0.05,
+      0.1
+    ],
+    "slopes": [
+      {
+        "epsilon": 0.05,
+        "central_slope_J": 777754.6271514893,
+        "relative_error_to_direct_AD": 8.629908488697555e-06,
+        "absolute_error_J_per_normalized_fund": 6.711893335953164,
+        "even_remainder_J": 1.5277328491210938
+      },
+      {
+        "epsilon": 0.1,
+        "central_slope_J": 777747.691078186,
+        "relative_error_to_direct_AD": 2.8824245346267713e-07,
+        "absolute_error_J_per_normalized_fund": 0.2241799672694924,
+        "even_remainder_J": 0.7056655883789062
+      }
+    ],
+    "original_slopes": [
+      {
+        "epsilon": 0.001,
+        "central_slope_J": 777405.4565429688,
+        "relative_error_to_direct_AD": 0.00044032096835753957
+      },
+      {
+        "epsilon": 0.0003,
+        "central_slope_J": 776235.809326172,
+        "relative_error_to_direct_AD": 0.001944210845591806
+      }
+    ],
+    "minimum_error_improvement": 51.02266946795791,
+    "scope": "Same first2ample/thirdlimited branch verified. Larger diagnostic scales support rounding/conditioning-floor explanation, not a replacement for original small-radius Taylor failure."
+  },
+  "saved_roundoff_analysis": {
+    "archive_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/prefix-roundoff-archive-v1-manifest.json",
+      "sha256": "5bc7557fa8d6dd908a5308bf4b3a4165477402b19f3579dbc192591ca546f609"
+    },
+    "direct_product_rule": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/prefix-roundoff-archive-v1/prefix-candidate-saved-diagnosis-v1.json",
+      "sha256": "e11573186f14d9457990469654f7e223057a2f57d79c076c13866ba4718f7148"
+    },
+    "conditioning": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/prefix-roundoff-archive-v1/prefix-candidate-quantization-v1.json",
+      "sha256": "5599baf76b072a87a20f17b973054bf6d6ae1fba2c60526b05eab0979d42b8dd"
+    },
+    "buoyancy_error_decomposition": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/prefix-roundoff-archive-v1/prefix-candidate-buoyancy-roundoff-v1.json",
+      "sha256": "18d9a9b05e485f0461718477238405123df19ac8dcad9a3280ccb943a3c1d6ea"
+    },
+    "direct_derivative_identity_error_J": 1.3911289897805545e-09,
+    "even_residual_radius_ratio": 1.0031644469172722,
+    "maximum_constant_salt_drift": 5.684341886080802e-14,
+    "salinity_signed_error_projection": [
+      0.9883334609228588,
+      0.8846831661943967
+    ],
+    "interpretation": "Constant-mode salinity drift is a major numerical contamination source in the saved comparison. Signed decomposition alone is not causal; the isolated salt-only arithmetic intervention supplies the tested mechanism."
+  },
+  "repair": {
+    "policy": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v10.py",
+      "sha256": "586e7c29e293f13dcebe910f4fb8e7c136384f8424de0b4ff6881cd29b65a50a"
+    },
+    "source_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-constant-salt-v10-source.json",
+      "sha256": "a3cd3f82b03a0663de4d93995186c6d63bf5d2e071e5c00ff19293753af4b389"
+    },
+    "mechanism_native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-cpu/result.json",
+      "sha256": "7f3d15164113eb44f17b2498686c32e19ccf3c16a38b9ba35d2527e52828aa09"
+    },
+    "corrected_operator_test": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-operator-v1-cpu/result.json",
+      "sha256": "a128f2d4da9f3e25ce67f1ca764a7f90c43190a4fa6eeee9588574dc1cbcdf17"
+    },
+    "independent_mechanism_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-saved-v2.json",
+      "sha256": "daaf9ec4cc0c8295ff90a9ada4bcf120d0c33fa50f1e3fff9bd99a49308e3a6a"
+    },
+    "method": "Solve salinity relative to its bottom-column reference, then add the reference back. This preserves the constant mode smoothly for all profiles; no hardcoded35or clipping. Only salt CN callsites change; temperature/momentum/root/implicit derivative equations unchanged.",
+    "constant_salt_exact": true,
+    "constant_salt_funding_tangent_exact_zero": true,
+    "nonconstant_dense_CN_inventory_and_shift_JVP_pass": true,
+    "first3step_buoyancy_error_reduction": [
+      {
+        "epsilon": 0.001,
+        "new_Nsqr_absolute_slope_error": 9.751275777829234e-17,
+        "old_Nsqr_absolute_slope_error": 8.89577653301862e-16,
+        "new_relative_error": 1.0891208790127648e-05,
+        "old_relative_error": 9.935700905075727e-05,
+        "absolute_error_reduction": 9.122679673611835
+      },
+      {
+        "epsilon": 0.0003,
+        "new_Nsqr_absolute_slope_error": 3.3956738912974126e-16,
+        "old_Nsqr_absolute_slope_error": 2.9971559465650917e-15,
+        "new_relative_error": 3.792631259326177e-05,
+        "old_relative_error": 0.00033475262041946744,
+        "absolute_error_reduction": 8.826395120704433
+      }
+    ],
+    "core_default_changed": false
+  },
+  "V10_full_candidate": {
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+      "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+    },
+    "verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+      "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+    },
+    "schedule": "16steps0.87890625s then21steps14.0625s, horizon309.375s.",
+    "physical_pair_reconstructions": 481,
+    "feature_group_checks": 90,
+    "cumulative_allocation_checks": 48,
+    "forward_products_pass": true,
+    "constant_salt_and_zero_tangents_exact_throughout": true,
+    "Taylor_orders": [
+      {
+        "sign": -1,
+        "order": -0.38949351574384855,
+        "minimum_order": 1.8,
+        "passed": false
+      },
+      {
+        "sign": 1,
+        "order": 0.28347797498801586,
+        "minimum_order": 1.8,
+        "passed": false
+      }
+    ],
+    "Taylor_trials": [
+      {
+        "epsilon": 0.001,
+        "sign": -1,
+        "physical_work_change_J": -777.6375122070312,
+        "predicted_change_J": -777.7479152581795,
+        "remainder_J": 0.11040305114834498,
+        "prediction_error_fraction": 0.00014195223025663246
+      },
+      {
+        "epsilon": 0.001,
+        "sign": 1,
+        "physical_work_change_J": 777.8782272338867,
+        "predicted_change_J": 777.7479152581795,
+        "remainder_J": 0.13031197570712377,
+        "prediction_error_fraction": 0.00016755040180836187
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": -1,
+        "physical_work_change_J": -233.5008316040039,
+        "predicted_change_J": -233.32437457745385,
+        "remainder_J": 0.17645702655005305,
+        "prediction_error_fraction": 0.0007562734363677755
+      },
+      {
+        "epsilon": 0.0003,
+        "sign": 1,
+        "physical_work_change_J": 233.23174285888672,
+        "predicted_change_J": 233.32437457745385,
+        "remainder_J": 0.09263171856713445,
+        "prediction_error_fraction": 0.0003970083225761937
+      }
+    ],
+    "positive_Taylor_pass": false,
+    "segmented_reverse_admitted": false,
+    "finite_prediction_error_fraction": 0.00016755040180836187
+  },
+  "decision": "Retain V10as a verified research arithmetic repair: it preserves constant salinity and smooth constant-shift behavior, improves local buoyancy finite differences about9fold, and passes full candidate physical/forward gates. The original positive target Taylor order remains0.2835against1.8, so no segmented reverse, candidate scheme or useful-point admission. V9failure remains preserved.",
+  "limits": [
+    "The numerical-floor explanation has strong empirical support, not a certified high-precision reference.",
+    "The V10matched finer-time reference, full finite/Taylor/range and cumulative-objective reverse gates remain open.",
+    "The oldV9initial-refinement comparison retains its source/version scope; it is not silently promoted to a V10time-accuracy gate.",
+    "All-zero/multiple-empty derivative exclusions, original native-hour failures, physical funding-source interpretation and nonlinear/global limits remain."
+  ],
+  "retained_tooling_failure": {
+    "native_probe": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-cpu/result.json",
+      "sha256": "7f3d15164113eb44f17b2498686c32e19ccf3c16a38b9ba35d2527e52828aa09"
+    },
+    "reason": "The nonconstant-profile operator harness supplied a boolean JVP tangent. All native trajectories/tangents were retained and independently audited; only operator test was rerun with a real-valued tangent.",
+    "rerun_native_steps": 0
+  },
+  "cost": {
+    "guarded_seconds": 197.97147361302632,
+    "peak_process_tree_mib": 1779.7109375,
+    "native_step_product_requests": 1538,
+    "associated_native_AD_requests": 225,
+    "control_JVP_requests": 7,
+    "observer_JVP_requests": 222,
+    "completed_operator_AD_requests": 1,
+    "independent_physical_pair_reconstructions": 1125,
+    "saved_only_analysis_seconds": 5.990860754973255,
+    "components": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v1-guard.json",
+          "sha256": "ca40f771aa4ae3cca4694a3b74b72594e1fc52cd05c42b8417afc799397818df"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1779.7109375,
+          "seconds": 63.70779878401663
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v1-guard.json",
+          "sha256": "b73aed23bcc27394434c096e26c657fd634cfba5687fe3d6a60238c16bbaf773"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 92.703125,
+          "seconds": 9.966476742003579
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-v1-guard.json",
+          "sha256": "9666e8596948c905e26c89ef131fc391ae3e398fbab5eb8fa6afcfb6acb0d9e6"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1198.5234375,
+          "seconds": 20.87775047600735
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-scale-diagnostic-saved-v1-guard.json",
+          "sha256": "57efc36595f552a7b54f9c319df5a07b79a19bce55b8fd1fdfd2b4add1a9719b"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 90.25390625,
+          "seconds": 3.325202965992503
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-guard.json",
+          "sha256": "1e2402c91d3196025c62b86391af311426acd70bdf363fedbdcdcfe48bb24e0f"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 2500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1470.94140625,
+          "seconds": 20.877754032990197
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-operator-v1-guard.json",
+          "sha256": "2b63651901122c3858cc2b5263d833de4453decce1814cf2c3e1d3dc15b0e4c9"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 678.12109375,
+          "seconds": 3.3294631080061663
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-saved-v2-guard.json",
+          "sha256": "8e1b7cafad3fd623b15b8980099df94915c719c94359358b81d3c701d2078aed"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 86.41796875,
+          "seconds": 0.8316041520156432
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-guard.json",
+          "sha256": "a8135fbe816fcd5528a9a964cdbb63ec550aea184a4dadc34b5dbd236208f5df"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1766.1171875,
+          "seconds": 64.65802291300497
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2-guard.json",
+          "sha256": "263a31227c87644bb00cc967c1d0ff95c21e6445ac0cac508b88ff8bb6390227"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 93.2421875,
+          "seconds": 10.39740043898928
+        }
+      }
+    ]
+  },
+  "next_action": "Freeze a70digit standard-library Decimal reference for the first limiting fine substep, using V10full-candidate baseline states[1]at1.7578125s as input and states[2]as native endpoint. Verify physical-column homogeneity, then independently solve4mean physical viscosities plus1background fraction with the same CN tracer/momentum equations, exact forced linear TKE endpoint/mean (matrix phi series), and interface2budget constraint. First require baseline native/physical agreement; then compare local AD and original0.001/0.0003Taylor rays. No mpmath dependency or full trajectory until this bounded reference passes. It diagnoses arithmetic and cannot replace the failed full37step native Taylor gate.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_scientific_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all102_core_plan_hashes_exact": true,
+    "all_prior_work_evidence_failures": "retained",
+    "I2_G2_G3_G4": "unchanged"
+  }
+}

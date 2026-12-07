@@ -1,0 +1,176 @@
+{
+  "status": "verified_frozen_source",
+  "cases": [
+    {
+      "label": "actual_cold",
+      "temperature": "-1.8000002616985554806",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "0.0"
+    },
+    {
+      "label": "actual_negative",
+      "temperature": "-1.7999999945995178721",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-3.1252790349256642454e-12",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0600275012140973469e-07"
+    },
+    {
+      "label": "threshold",
+      "temperature": "-1.8000000000000000444",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "0.0"
+    },
+    {
+      "label": "half_stock",
+      "temperature": "-1.7745266883823008253",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-1.4741499778761122188e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "0.49999999999999999978"
+    },
+    {
+      "label": "full_stock",
+      "temperature": "-1.6981067535292031678",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0"
+    },
+    {
+      "label": "cold-1",
+      "temperature": "-1.8100000000000000444",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "0.0"
+    },
+    {
+      "label": "cold0",
+      "temperature": "-1.8100000000000000444",
+      "raw_heat": "0.0",
+      "heat": "0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0"
+    },
+    {
+      "label": "cold1",
+      "temperature": "-1.8100000000000000444",
+      "raw_heat": "2.9482999557522244389e-05",
+      "heat": "2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0"
+    },
+    {
+      "label": "threshold-1",
+      "temperature": "-1.8000000000000000444",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "0.0"
+    },
+    {
+      "label": "threshold0",
+      "temperature": "-1.8000000000000000444",
+      "raw_heat": "0.0",
+      "heat": "0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0"
+    },
+    {
+      "label": "threshold1",
+      "temperature": "-1.8000000000000000444",
+      "raw_heat": "2.9482999557522244389e-05",
+      "heat": "2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0"
+    },
+    {
+      "label": "warm-1",
+      "temperature": "-1.7900000000000000444",
+      "raw_heat": "-2.9482999557522244389e-05",
+      "heat": "-5.787037037037037032e-06",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "0.19628386269674999359"
+    },
+    {
+      "label": "warm0",
+      "temperature": "-1.7900000000000000444",
+      "raw_heat": "0.0",
+      "heat": "0.0",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0"
+    },
+    {
+      "label": "warm1",
+      "temperature": "-1.7900000000000000444",
+      "raw_heat": "2.9482999557522244389e-05",
+      "heat": "2.9482999557522244389e-05",
+      "salt": "-3.6979266131361457608e-06",
+      "fraction": "1.0"
+    }
+  ],
+  "application": [
+    {
+      "label": "baseline",
+      "changed_salt_cells": 30,
+      "additional_salt_inventory_input": "-330929802152.36135978",
+      "equivalent_global_mean_salinity_change": "-2.4920680761094984993e-07",
+      "additional_heat_input_W": "23607835293002.765211",
+      "local_heat": "-0.0",
+      "local_salt": "-3.6979266131361457608e-06"
+    },
+    {
+      "label": "negative",
+      "changed_salt_cells": 29,
+      "additional_salt_inventory_input": "-301265326254.96972013",
+      "equivalent_global_mean_salinity_change": "-2.2686796327067081835e-07",
+      "additional_heat_input_W": "34797220289279.18932",
+      "local_heat": "-3.1252790349256642454e-12",
+      "local_salt": "-3.6979254322536397028e-06"
+    }
+  ],
+  "native_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_preflight_v1.py",
+    "sha256": "6a0098de83fce93bd2d0e96173455eaa550795a16dbd0bc0b23c05240431d61f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1-specification.json",
+    "sha256": "6876bedcab8a3c063e20a475d83e39f267cb3f92924e8e5ac430023db976c94e"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "crossing_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-saved-v2.json",
+    "sha256": "504bb2ad88ee945be9a181c29d2c585b19636df0c53675c9147b55a5f029a283"
+  },
+  "arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1-arrays.npz",
+    "sha256": "1acf75f086b7b11c240d9544709a268c76863135416de530c70ebf77cd8fb1a7"
+  },
+  "joint_probes": [
+    {
+      "relative_heat_probe": 0.001,
+      "salt_jump": "0.0",
+      "heat_difference": "2.9482999557522245002e-08"
+    },
+    {
+      "relative_heat_probe": 0.0003,
+      "salt_jump": "0.0",
+      "heat_difference": "8.844899867256672542e-09"
+    }
+  ],
+  "joint_source_continuity_passes": true,
+  "scope": "Separate prescribedsalinity boundary formulation. Heat is bounded by available sensibleheat; salt is the unmasked imposedclimatological source. JointC0continuity follows from heatbounded by rawheat and minstock/request, and salt independence from thermalgate. Capacity/zeroheat derivative kinks remain. No latentice/freshwater model, annualresponse, coupledproduct or originalgate clearance.",
+  "decision": "Frozen continuity and sourcebudgets pass. Actual backend-native coupled JVP/VJP and independently computed ordinaryreferences remain required before any horizon extension. Global salinity forcing changes are quantified, not adopted as physicaltruth.",
+  "seconds": 0.5701708480009984
+}

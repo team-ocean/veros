@@ -1,0 +1,304 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "independent eventmappingrepair",
+      "passed": true
+    },
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "authoritativepreviousworkerterminal",
+      "passed": true
+    },
+    {
+      "name": "reuse completedindependentmoments/CN/stage/source checks",
+      "passed": true
+    },
+    {
+      "name": "same convergedcachedpoint",
+      "passed": true
+    },
+    {
+      "name": "cachedactualrootoriginaliterationaccuracy",
+      "passed": true
+    },
+    {
+      "name": "actualevolvingviscositysource equalsresolvedKEloss",
+      "passed": true
+    },
+    {
+      "name": "changingviscosityproduction resolved aboveoriginalsourceuncertainty",
+      "passed": true
+    },
+    {
+      "name": "originalfiniteEOS5conversion/totalenergyrecovery",
+      "passed": true
+    },
+    {
+      "name": "originalindependent pointworkprecision",
+      "passed": true
+    },
+    {
+      "name": "originalclosedtracerinventory",
+      "passed": true
+    },
+    {
+      "name": "originalclosedtracerinventory",
+      "passed": true
+    },
+    {
+      "name": "boundedonecoupledrootandindependentchecks",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "root_trials": 0,
+  "DOP853_integrations": 0,
+  "RK45_integrations": 0,
+  "piecewise_evaluations": 0,
+  "MP_reference_evaluations": 0,
+  "high_precision_column_solves": 2,
+  "pressure_integrals": 28,
+  "trial_summaries": [],
+  "seconds": 2.161116599017987,
+  "initialization": "Unchanged captured nonnegativeTKE/T/S/U/V with finite EKE donor;freshzero prior-sourcehistory. CapturedPr10matches nativefreshzero-historyrule. No signedstate clipping.",
+  "root_residual": 1.9374692822315962e-16,
+  "reused_completed_root_evaluations": 64,
+  "new_root_evaluations": 0,
+  "reused_independent_checks": [
+    {
+      "name": "independent eventmappingrepair",
+      "passed": true
+    },
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "preserved64completedrootmaps andobserver-onlyfailure",
+      "passed": true
+    },
+    {
+      "name": "exact finalcachedpointlineage",
+      "passed": true
+    },
+    {
+      "name": "cachedactualrootmeetsoriginaliterationaccuracy",
+      "passed": true
+    },
+    {
+      "name": "original independentmoments and rootmapping/eventaccuracy",
+      "passed": true
+    },
+    {
+      "name": "continuouspiecewisephysicalpositivity certified bymonotone branches",
+      "passed": true
+    },
+    {
+      "name": "strict all-stage physicalenergy",
+      "passed": true
+    },
+    {
+      "name": "original500epslocal energybank",
+      "passed": true
+    },
+    {
+      "name": "conservative concurrentverticalenergytransport",
+      "passed": true
+    },
+    {
+      "name": "selfconsistentbackground support atzeroenergy",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN th",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN sh",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN uh",
+      "passed": true
+    },
+    {
+      "name": "independent actualCN vh",
+      "passed": true
+    },
+    {
+      "name": "actualevolvingviscositysource equalsresolvedKEloss",
+      "passed": true
+    },
+    {
+      "name": "changingviscosityproduction resolved aboveoriginalsourceuncertainty",
+      "passed": true
+    }
+  ],
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 1.3136430818644407e-22,
+      "maximum_original_tolerance_fraction": 1.2924064307996308e-06
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 1.2128513712712806e-22,
+      "maximum_original_tolerance_fraction": 1.169883704123317e-06
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 2.966946587496873e-21,
+      "maximum_original_tolerance_fraction": 8.788798642796489e-07
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 9.777626726243496e-22,
+      "maximum_original_tolerance_fraction": 2.841915071407658e-06
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 4.750461633189313e-25,
+      "maximum_original_tolerance_fraction": 4.749778034367061e-09
+    }
+  ],
+  "piecewise_vs80digit_mapping_error": 4.00639273066311e-17,
+  "maximum_event_reference_gap": 5.601387160916661e-18,
+  "local_bank_relative_error": 2.5271326893482327e-17,
+  "accepted_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-cpu/accepted-root.npz",
+    "sha256": "4864e2f5ba87d7ae483a5d221759dbe7bb952bd4f88f7d278c5f530ed0b86e0b"
+  },
+  "independent_MP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-cpu/independent80digit.npz",
+    "sha256": "a6b40782cd9bf6e1acf8b8cbae9704fef53b8f0848695cf7ef61fdaac3b64cb0"
+  },
+  "cached_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v2-cpu/trial-64.npz",
+    "sha256": "4104ece5795bfef4a98322eab0b95e62ab69b4483145829a918a6d91e26c83f8"
+  },
+  "finite_energy_error_J": 0.00029797838661688484,
+  "carry_energy_error_J": -2.052162892584096e-07,
+  "work_reference_error_J": 5.900060220951973e-05,
+  "total_energy_residual_J": -0.00038257838661688484,
+  "source_recovery_error_J": 1.1664815247058868e-07,
+  "source_recovery_bound_J": 134.13553450380087,
+  "mixing_work_J": 3098297402280.7715,
+  "nonlinear_pressure_conversion_J": -451677198667.09106,
+  "physical_TKE_initial_J": 2672195351779.098,
+  "physical_TKE_final_J": 1384051042803.437,
+  "friction_credit_from_viscosity_excess_J": 124230846.26902139,
+  "selected_column": {
+    "native_index": [
+      44,
+      8
+    ],
+    "longitude": 170.0,
+    "latitude": -54.0,
+    "kbot": 2,
+    "wet_levels": 14,
+    "active_viscosity_nodes": 11,
+    "maximum_viscosity_to_floor_ratio": 50.2297766687433,
+    "positive_source_excess_proxy_W": 3679689.9162164778,
+    "minimum_incoming_TKE": 1.2804376214710387e-06,
+    "physical_incoming_TKE_J": 2672195351779.098,
+    "profiles": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/active-column.npz",
+      "sha256": "16953e7fbd3a154780c761d80f5ee4eed66ba8093a4afb79c4b0bc6a0df763e4"
+    },
+    "selection": "Maximum captured positive-friction source weighted by viscosityexcess among whole-column nonnegativeTKE/EKE,stableN,nonnegativeEKErate andPr10profiles. Prefer identical14wetlevel/kbot2geometry. All inputs unchanged;sourceproxyis not a forward prediction."
+  },
+  "dissipation_J": 2051989621415.364,
+  "finite_EKE_debit_J": 3860306712675.692,
+  "friction_credit_J": 1836002044.782389,
+  "background_fraction": 0.1373165694989799,
+  "mean_viscosity_minimum": 0.0002,
+  "mean_viscosity_maximum": 0.009157434322557183,
+  "mean_heatdiffusivity_minimum": 4.75731092354201e-06,
+  "mean_heatdiffusivity_maximum": 0.0009157434322557182,
+  "actual_EOS5_multirate_prognostic_column_verified": true,
+  "actual_friction_feedback_column_verified": true,
+  "scope": "Unchangedactual170E/54S14levelnonnegativeTKE/T/S/U/Vprofile and finiteEKEdonor,freshzero prior-sourcehistory matchingcapturedPr10. Explicit1800s/86400sclocks,evolvingCNviscosity/source,limitedprescribedheatprofile,concurrentenergytransport/dissipation. Originalphysical/root/moment/independentenergy/workgates. Positiveviscosity-excesssource must be resolved. One actualprofile reference,notfullnativecarry,global/AD/uniqueness/sourceclimate/adoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_active_saved_v4.py",
+    "sha256": "d57326bce70189dbd5f475cabfd952e857852e5181784beda2aa4b41eed6ccd1"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v4-specification.json",
+    "sha256": "e3209f7307148754ce44b0ce5d51d45b981b82c51c91bbd9a96fb32144f6f955"
+  }
+}

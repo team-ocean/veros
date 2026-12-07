@@ -1,0 +1,54 @@
+{
+  "status": "verified",
+  "checks": 14143,
+  "physical_pairs": 106,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "coarse_effect_J": 742.518424987793,
+  "sixteen_prefix_effect_J": 778.0636520385742,
+  "thirtytwo_prefix_effect_J": 775.6893692016602,
+  "sixteen_to_thirtytwo_change_J": -2.3742828369140625,
+  "sixteen_to_thirtytwo_fraction_of_prediction": 0.0031950902577244597,
+  "threshold_J": 7.431035261598602,
+  "sixteen_prefix_resolution_pass": true,
+  "coarse_prediction_error_for_thirtytwo_prefix_fraction": 0.043851013882539376,
+  "observed_gap_ratio": 0.5404041544170636,
+  "observed_order": null,
+  "geometric_remaining_error_estimate_at_thirtytwo_J": null,
+  "eight_to_thirtytwo_fraction_of_prediction": 0.002717318504512052,
+  "physics": [
+    {
+      "label": "baseline",
+      "physical_work_J": 137112818981595.62,
+      "initial_background_factor": 1.0,
+      "maximum_physical_bank_relative_error": 4.134132210206308e-16,
+      "maximum_background_bank_relative_error": 8.99050486861739e-15,
+      "energy_residual_J": 508.4010848775506
+    },
+    {
+      "label": "funding-plus",
+      "physical_work_J": 137112818982371.31,
+      "initial_background_factor": 1.0,
+      "maximum_physical_bank_relative_error": 4.3684579424526823e-16,
+      "maximum_background_bank_relative_error": 1.8437845168349983e-15,
+      "energy_residual_J": 54.479266203939915
+    }
+  ],
+  "finite_point_admitted": false,
+  "decision": "Sixteen initial substeps pass this paired discriminator only; still require a finer reference and all original finite/Taylor/time gates.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_prefix32_saved_v1.py",
+    "sha256": "1dc24af0c8fc51a84679e79bdf49042953f03a33c21d744e4770e69d674804bd"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix32-saved-v1-specification.json",
+    "sha256": "6b9496181a5eca4034724950ef7babbd808bb21b55249afcd82548bd51f1d6f3"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix32-v1-cpu/result.json",
+    "sha256": "37bc9b9dc72030b78749fe5e2ef69c61153960062dad009392e12b3f13d19daa"
+  },
+  "seconds": 1.7201642059953883,
+  "scope": "Original physical_work_J target, original+0.001point, first-interval16to32refinement and unchanged coarse remainder. First four fully funded branches explicitly checked. Inferred order spans a branch transition and is descriptive only, not a certified error bound."
+}

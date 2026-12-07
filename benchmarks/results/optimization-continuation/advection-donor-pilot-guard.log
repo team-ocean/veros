@@ -1,0 +1,19 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection_donor_pilot.py", line 71, in <module>
+    ocean = ResearchOcean(config, CASES["perturbation_trajectory"])
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pilot/physics/benchmarks/ad_demos/research_ocean.py", line 53, in __init__
+    from veros.setups.global_4deg import GlobalFourDegreeSetup as Setup
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pilot/physics/veros/setups/global_4deg/__init__.py", line 1, in <module>
+    from veros.setups.global_4deg.global_4deg import GlobalFourDegreeSetup  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pilot/physics/veros/setups/global_4deg/global_4deg.py", line 10, in <module>
+    DATA_FILES = veros.tools.get_assets("global_4deg", os.path.join(BASE_PATH, "assets.json"))
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pilot/physics/veros/tools/assets.py", line 109, in get_assets
+    with open(asset_file, "r") as f:
+         ~~~~^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pilot/physics/veros/setups/global_4deg/assets.json'

@@ -1,0 +1,484 @@
+{
+  "status": "two_staged_intervals_verified_and_actual_shared_face_pair_admitted",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-funded-mixing-decision-v1.json",
+    "sha256": "ab824a68c9ed4e2a4d0db2f769a4610d628e227258fafa66da37ab2ee9d5a99c"
+  },
+  "results": {
+    "eos5-carried-current-work-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-current-work-v1-cpu/result.json",
+      "sha256": "00a8583319b6645226a0c1fee4b5b768057eea20f8ddd6d09f88787b52f524b3"
+    },
+    "eos5-carried-funded-mixing-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/result.json",
+      "sha256": "dc1d44542627926887109ef450c38a1ab2a44f2b763960ffb77b2585f4045d87"
+    },
+    "eos5-staged-neighbor-admission-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-neighbor-admission-v1-cpu/result.json",
+      "sha256": "6b168473f4b08c1977f3428428d0c9ed83bd4430436003b867b11c9d0b627db2"
+    }
+  },
+  "milestone": "Verify reverse differentiation through upward mixing-threshold crossings.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Reproduce the upward crossings in a saved physical column and verify the mixing calculation independently."
+    },
+    {
+      "done": true,
+      "step": "Check the forward and reverse derivatives through those crossings and retain the downward-crossing regression."
+    },
+    {
+      "done": true,
+      "step": "Save the verified repair in the existing experimental Veros interface."
+    },
+    {
+      "done": false,
+      "here": true,
+      "step": "Verify the published commit on the remote compatibility matrix."
+    }
+  ],
+  "verified": {
+    "physical": {
+      "accepted": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-request-8.npz",
+        "sha256": "feb82caf5f7b69fdf961f4ff3020661992c8a401597ec4d949223618741d8e11"
+      },
+      "accepted_event": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-event-8.npz",
+        "sha256": "b1dd6ebeaf43f96a60eac878f1b7c19f5bd475fdde4d987f5fa05f9fdeeadef3"
+      },
+      "independent_moments": [
+        {
+          "moment": "end",
+          "passed": true,
+          "maximum_absolute_error": 3.036633963200758e-20,
+          "maximum_original_tolerance_fraction": 5.902058782633981e-05
+        },
+        {
+          "moment": "mean",
+          "passed": true,
+          "maximum_absolute_error": 3.294895140647587e-20,
+          "maximum_original_tolerance_fraction": 5.3522445226682284e-05
+        },
+        {
+          "moment": "mean_mu",
+          "passed": true,
+          "maximum_absolute_error": 5.381410879536439e-18,
+          "maximum_original_tolerance_fraction": 8.438904337019407e-05
+        },
+        {
+          "moment": "mean_kh",
+          "passed": true,
+          "maximum_absolute_error": 3.3664273210355135e-19,
+          "maximum_original_tolerance_fraction": 7.37047917816885e-05
+        },
+        {
+          "moment": "heat",
+          "passed": true,
+          "maximum_absolute_error": 1.8902783185321854e-23,
+          "maximum_original_tolerance_fraction": 1.8847693490354127e-07
+        }
+      ],
+      "relative_mapping_error": 8.452158660090149e-16,
+      "event_gap": 0.0,
+      "event_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-beta-carried-funded-80digit-moments.npz",
+        "sha256": "0103465d14fb9ff9f2360daee87719c067398978ebf65e61a02615e82d93dacc"
+      },
+      "local_bank_error": 4.8601824071165694e-20,
+      "local_bank_bound": 7.728911690680824e-18,
+      "transport_error_J": 1.3024546205997467e-06,
+      "transport_bound_J": 0.0014323812664541072,
+      "minimum_zeroenergy_support": 1.5916351686705947e-09,
+      "CN_reference": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-beta-carried-funded-80digit-CN.npz",
+        "sha256": "e9402023e531f689c78438b59dde8c3fec783ba84b7c077616eb543f7bb64f4b"
+      },
+      "CN_checks": [
+        {
+          "field": "T",
+          "maximum_absolute_error": 4.912348083580522e-20,
+          "passed": true,
+          "inventory_relative_error": 4.9959850284983786e-20
+        },
+        {
+          "field": "S",
+          "maximum_absolute_error": 4.6892145325511144e-21,
+          "passed": true,
+          "inventory_relative_error": 8.558452277468923e-24
+        }
+      ],
+      "source_error_J": 4.960969090461731e-05,
+      "source_bound_J": 1.835547761275637,
+      "mixing_work_J": 138158459515.32593,
+      "CN_mixing_work_J": 138158459515.32593,
+      "dissipation_J": 164478803225.56152,
+      "friction_credit_J": 48373567519.18355,
+      "finite_enthalpy_change_J": 133187500284.1862,
+      "nonlinear_pressure_conversion_J": -4970959231.138258,
+      "physical_TKE_final_J": 383352742629.72577,
+      "finite_energy_error_J": 0.0014643797005784564,
+      "carry_energy_error_J": 5.327389549090474e-06,
+      "total_energy_error_J": -0.0012394615735185199,
+      "independent_work_error_J": 2.5922421738214725e-05,
+      "independent_observer_work_error_J": 2.855992726952576e-05,
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-v1-cpu/carried-funded-beta-carried-funded-carry.npz",
+        "sha256": "066c23ed081c2e5b58709962f9cf4e60c79afef7af571dbd5293061eeee43bde"
+      }
+    },
+    "cumulative_energy": {
+      "residual_J": 0.0014631272191345539,
+      "bound_J": 929.7672178956258,
+      "momentum_loss_J": 111613552538.04797,
+      "turbulent_change_J": -569972696009.913,
+      "eddy_debit_J": 126869717957.10194,
+      "dissipation_J": 439987699661.3404,
+      "enthalpy_change_J": 355393816449.55896,
+      "nonlinear_conversion_J": -13074450394.165054
+    },
+    "second_root_iterates": 8,
+    "source_stage": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-current-work-v1-cpu/fixed-friction-work.npz",
+      "sha256": "f1307bf21700cf30dbf9d66950c37a3f0a9667b6f96c68d372f8d7de1cf951cc"
+    },
+    "original_column_neighbors": [
+      {
+        "index": [
+          25,
+          5
+        ],
+        "longitude": 94.0,
+        "latitude": -66.0,
+        "wet_levels": 10,
+        "min_TKE": -2.488740117200465e-06,
+        "min_stratification": 4.983077524297742e-07,
+        "old_domain": false,
+        "reason": [
+          "nonpositive turbulent energy"
+        ],
+        "wet_common_interfaces": 3
+      },
+      {
+        "index": [
+          27,
+          5
+        ],
+        "longitude": 102.0,
+        "latitude": -66.0,
+        "wet_levels": 6,
+        "min_TKE": 2.01552020416577e-08,
+        "min_stratification": -7.863100114959645e-09,
+        "old_domain": false,
+        "reason": [
+          "outside stable stratification bound"
+        ],
+        "wet_common_interfaces": 3
+      },
+      {
+        "index": [
+          26,
+          4
+        ],
+        "wet_levels": 0,
+        "reason": [
+          "dry"
+        ],
+        "old_domain": false,
+        "wet_common_interfaces": 0
+      },
+      {
+        "index": [
+          26,
+          6
+        ],
+        "longitude": 98.0,
+        "latitude": -62.0,
+        "wet_levels": 14,
+        "min_TKE": 9.045720098710162e-08,
+        "min_stratification": -1.5310473509216125e-08,
+        "old_domain": false,
+        "reason": [
+          "outside stable stratification bound"
+        ],
+        "wet_common_interfaces": 3
+      }
+    ]
+  },
+  "selection": {
+    "state": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+      "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+    },
+    "preceding_shear": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/separate-friction-work-and-shear.npz",
+      "sha256": "cf4c548aa0a745368e1202029069f7faf719d0c71764b3513babd5c4d574b6e3"
+    },
+    "method": "Largest initial difference in raw thermal mixing work under the two history laws on active, shared wet interfaces. Weight the absolute difference by stratification and actual wet volumes. Assess only pairs admitted by the unchanged criteria.",
+    "ranking": [
+      {
+        "seed": [
+          29,
+          5
+        ],
+        "neighbor": [
+          30,
+          5
+        ],
+        "common_interfaces": 9,
+        "score_W": 4464720.044534791,
+        "current_Pr": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          3.1255835114710933,
+          10.0
+        ],
+        "preceding_Pr": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "seed_coordinates": [
+          110.0,
+          -66.0
+        ],
+        "neighbor_coordinates": [
+          114.0,
+          -66.0
+        ],
+        "wet_levels": [
+          11,
+          10
+        ]
+      },
+      {
+        "seed": [
+          61,
+          3
+        ],
+        "neighbor": [
+          60,
+          3
+        ],
+        "common_interfaces": 9,
+        "score_W": 451208.11479367747,
+        "current_Pr": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          9.81722545066261,
+          10.0,
+          10.0,
+          10.0,
+          9.793897468345557,
+          10.0
+        ],
+        "preceding_Pr": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          4.403143842314647,
+          10.0
+        ],
+        "seed_coordinates": [
+          238.0,
+          -74.0
+        ],
+        "neighbor_coordinates": [
+          234.0,
+          -74.0
+        ],
+        "wet_levels": [
+          10,
+          11
+        ]
+      },
+      {
+        "seed": [
+          61,
+          3
+        ],
+        "neighbor": [
+          61,
+          4
+        ],
+        "common_interfaces": 9,
+        "score_W": 451208.11479367747,
+        "current_Pr": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          9.81722545066261,
+          10.0,
+          10.0,
+          10.0,
+          9.793897468345557,
+          10.0
+        ],
+        "preceding_Pr": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          4.403143842314647,
+          10.0
+        ],
+        "seed_coordinates": [
+          238.0,
+          -74.0
+        ],
+        "neighbor_coordinates": [
+          238.0,
+          -70.0
+        ],
+        "wet_levels": [
+          10,
+          13
+        ]
+      }
+    ],
+    "selected": {
+      "seed": [
+        29,
+        5
+      ],
+      "neighbor": [
+        30,
+        5
+      ],
+      "common_interfaces": 9,
+      "score_W": 4464720.044534791,
+      "current_Pr": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        3.1255835114710933,
+        10.0
+      ],
+      "preceding_Pr": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ],
+      "seed_coordinates": [
+        110.0,
+        -66.0
+      ],
+      "neighbor_coordinates": [
+        114.0,
+        -66.0
+      ],
+      "wet_levels": [
+        11,
+        10
+      ]
+    }
+  },
+  "interpretation": "The selected coastal column advances two prescribed intervals with all local histories and finite eddy energy carried forward. The independent cumulative energy audit closes. All immediate wet neighbors of that coastal cell fail positive energy or stable stratification. Three other previously admitted pairings remain in the archive. The 110\u00b0E/114\u00b0E pair gives the largest estimated initial mixing-work contrast on shared active interfaces. The pair requires its own exact stages and remains an input candidate.",
+  "scope": "The two-interval result used frozen exterior tracer states. The next physical experiment tests both live columns sharing a momentum face before attempting broader embedding.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T01:16:42.360894+00:00",
+    "guards": {
+      "eos5-carried-current-work-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 254.0859375,
+        "seconds": 0.8303936459997203
+      },
+      "eos5-carried-funded-mixing-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 827.9453125,
+        "seconds": 4.368435825002962
+      },
+      "eos5-staged-neighbor-admission-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 7.734375,
+        "seconds": 0.20658303199888906
+      }
+    },
+    "guarded_seconds": 5.405412503001571,
+    "total_guarded_seconds": 10.598786495997047,
+    "effort": "About ten active minutes since this activation. Older aggregate effort records are incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "CI_snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-ci-v7.json",
+      "sha256": "7c545d8e47ef6c8d36117728ee836fec7057054fce37a064f5f046eb1ae5d9ef"
+    },
+    "success": 14,
+    "running": 2,
+    "candidate": "Existing crossing fix is published. New work remains experimental until shared-face and boundary ownership pass together."
+  },
+  "next_bounded_decision": {
+    "question": "Can two adjacent live tracer columns receive the work from their shared staggered velocity face once, with each using its own preceding shear and finite donors?",
+    "hypothesis": "A spatially explicit work ledger allocates each face momentum loss to the two tracer cells without double counting and admits one physical interval for each.",
+    "alternative": "A source, domain, or physical check fails on the original pair at unchanged clocks. Preserve that failure and decide whether a formulation change is warranted before a rollout.",
+    "inputs": "Use the unchanged archived 110\u00b0E and 114\u00b0E columns at 66\u00b0S with eleven and ten wet levels and nine shared interfaces. Fix exterior neighboring fields as prescribed boundary data. Start with exact archived current-phase fields and reconstructed preceding shear; validate finite donors and stability before the solve.",
+    "method": "Use one native 900-second staggered friction stage with both adjacent tracer inputs active. For each internal face credit the work once across its two owner cells; book exterior face shares as external boundary work. Advance both T/S/TKE roots through the 43200-second tracer interval. Verify individual and two-column energetics and prepare a coherent carry before any further interval.",
+    "criteria": "Original root, moment, work, donor, inventory and pressure-energy checks for both columns. Validate the combined budget with separately owned shared and boundary work. The ranking proxy is not a physical response result.",
+    "budget": {
+      "timeout_seconds": 120,
+      "process_memory_MiB": 1536,
+      "maximum_native_stages": 1,
+      "maximum_physical_roots": 2,
+      "root_iterates_per_column": 16,
+      "full_law_ODEs": 4,
+      "new_AD": 0
+    },
+    "stop_rule": "First source, domain, root or independent precision miss stops. A pass admits a second live shared-face interval and does not alter any global funding failure."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

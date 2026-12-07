@@ -1,0 +1,34 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_prediction_v1.py",
+    "sha256": "ae84f521a3070a678b7029dbc4c6a7bbc200a7b8d3ce1f014dd0d7afcbe7cff6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-prediction-v1-specification.json",
+    "sha256": "4e540acd8cafe0f5032a9c9f45efe5daf0ca7c7eabe75601e2a5617abed382db"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-preflight-v1-cpu/result.json",
+    "sha256": "577a56efd171c1cdd1b0aef96907d13bb8728aa4cc6b2ae7bb2662390c0f4834"
+  },
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "unit_shear_work_J": 4109755847158.8765,
+  "initial_bank_J": 327680000000000.0,
+  "target_initial_bank_fraction": 0.1,
+  "predicted_shear_amplitude": 2.823689614268343,
+  "predicted_maximum_initial_speed_m_s": 3.388427537122012,
+  "predicted_momentum_CFL": 0.0004764976224077829,
+  "unit_momentum_budget_error_J": 0.00017318269237875938,
+  "unit_numerical_BE_heat_J": 1333322743.6670103,
+  "unit_source_profile_J_kg": [
+    0.00030995092580152276,
+    0.0004660706151743446,
+    0.0006331518733283598,
+    0.0
+  ],
+  "scope": "Conditional fixed-viscosity homogeneous four-layer BE column prediction. Viscosity is the actual incoming-coefficient field from the saved amplified firststep. Native momentum, source interpolation and coupled shear-bank roots must be verified in a separately specified experiment.",
+  "decision": "Use this single amplitude for an admitted smallest-case resolved-shear coupling test. Credit new-gradient physical work only; keep BE momentum damping as heat. If native momentum/source parity fails, reject this prediction before interpreting coupled mixing.",
+  "seconds": 0.02661456700298004
+}

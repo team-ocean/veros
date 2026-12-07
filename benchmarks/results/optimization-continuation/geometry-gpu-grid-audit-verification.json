@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_gpu_grid_audit_verification.py",
+    "sha256": "4a6272ac3db09afe3a9d93f67f579b41f4f77602acb5a70b785ab6670f384c2a"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-grid-audit-deterministic-gpu/result.json",
+      "sha256": "a84456bc377966da6fe56faf5aa5cc02dc9b3d79debb2db628aa730be49afbb3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-grid-gpu-finer-window/result.json",
+      "sha256": "faf8ac4735ac610e29f740924ffca365c704e3e0c597c20a7c517b3ddf2ec46f"
+    }
+  ],
+  "derivative": 102.08273935000348,
+  "original_samples": [
+    {
+      "epsilon": 0.01,
+      "derivative": 43.09614934958352,
+      "remainder": 0.5777230828806184,
+      "matches": false
+    },
+    {
+      "epsilon": 0.003,
+      "derivative": 43.251928262371116,
+      "remainder": 0.17453605753897994,
+      "matches": false
+    },
+    {
+      "epsilon": 0.001,
+      "derivative": 44.34079312569716,
+      "remainder": 0.057490633830344945,
+      "matches": false
+    },
+    {
+      "epsilon": 0.0003,
+      "derivative": 39.929145252251,
+      "remainder": 0.018032646529180803,
+      "matches": false
+    },
+    {
+      "epsilon": 0.0001,
+      "derivative": 65.792209242157,
+      "remainder": 0.002318715504800898,
+      "matches": false
+    },
+    {
+      "epsilon": 3e-05,
+      "derivative": 22.245357610580403,
+      "remainder": 0.002990655633846607,
+      "matches": false
+    },
+    {
+      "epsilon": 1e-05,
+      "derivative": 246.2326244625501,
+      "remainder": 0.003568989502485664,
+      "matches": false
+    },
+    {
+      "epsilon": 3e-06,
+      "derivative": -476.3583898581558,
+      "remainder": 0.00027019327314035236,
+      "matches": false
+    },
+    {
+      "epsilon": 1e-06,
+      "derivative": 25.364246680759095,
+      "remainder": 0.0005205424554034799,
+      "matches": false
+    }
+  ],
+  "original_orders": [
+    0.9941780249924175,
+    1.0108291347040972,
+    0.9630103182241903,
+    1.8670557955077702,
+    -0.21136629279136168,
+    -0.16092106935624637,
+    2.143653281490955,
+    -0.5968747379827148
+  ],
+  "original_taylor_passed": true,
+  "original_nine_scale_gate_passed": false,
+  "finer_samples": [
+    {
+      "epsilon": 4e-10,
+      "derivative": 101.94564636911707,
+      "remainder": 2.40311157849934e-10,
+      "matches": true
+    },
+    {
+      "epsilon": 3e-10,
+      "derivative": 102.03482059267799,
+      "remainder": 2.494075902935603e-10,
+      "matches": true
+    }
+  ],
+  "supplementary_narrow_window_resolved": true,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "seconds": 0.018071652972139418,
+  "scope": "Bind the terminal GPU reserve stop, completed three-check AD prefix and exact forward-only continuation. Reconstruct the nine original finite differences and their gates separately from the predeclared finer-window supplement. No full case, design optimization or CPU audit is promoted."
+}

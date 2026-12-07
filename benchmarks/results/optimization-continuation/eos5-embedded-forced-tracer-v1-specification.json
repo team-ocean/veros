@@ -1,0 +1,99 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_forced_tracer_v1.py",
+    "sha256": "9c97fda5efeeaa6741e29fd7ee42de4f8e8856399f249a7fb98f6cf38418e316"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_coupled_tangent_v2.py",
+      "sha256": "6bdcf7db99af08d071cab32725e59e7329594b464d0fa52043c03fc6da6ddb2e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_forced_tracer_body.py",
+      "sha256": "5ae0a17cd1c977e1ff58bed242bf8915919d808f8029756ea93bfd1bdd38a5df"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_forced_tracer.py",
+      "sha256": "5c9c5aad0b9fb03ceb8e6e21d0cb152daca88b792405d9a8b7bd68d41f28b9d7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/benchmarks/ad_demos/prepared_pair.py",
+      "sha256": "edb3a9f6b7015441637c188c4d2fd9a96acccfde3a43ce1b792f2c39e57368f3"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "a4b593059264ff1884c8fd867abfb0e083a990582aeb9235d25b05ca0990d2cf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "bae4bceca711dc183dea26e2fd5ea43266cd0e8fcf532d72c7500db2982cc15c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-native-forcing/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_crossing_aware_ode_v1.py",
+      "sha256": "8f8d3f9cccbbe91be66f7b1af0cba670a967477d0184d808b833273484ccf93c"
+    }
+  ],
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "paired_boundary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-cpu/result.json",
+    "sha256": "9d891034244cc5e34860d4af9eb406cf1744856954ecc97ba11b5aa5fdf0e476"
+  },
+  "exchange": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-cpu/result.json",
+    "sha256": "206ab8f7c60534a9cf4e78f7dabd924375b8cf6f1a60e2474a1f798e92114bb6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-boundary-decision-v1.json",
+    "sha256": "07d874900a0fdfbc6d9aa788236df9a9d18e57b4b6bc5fa15ccbd50d49532054"
+  },
+  "question": "Can the corrected tracer and turbulence law use the archived ordinary step's external inputs and conservative eddy work?",
+  "method": "Keep the two native clocks and exact measured prevertical state. Supply conservative measured staggered friction, paired finite eddy credit, diagnosed nonvertical work and surface tracer fluxes. Solve one accepted vertical root per column without changing the momentum calculation. Independently solve forced Crank-Nicolson, recover pressure conversion, and integrate the forced turbulence law.",
+  "criteria": "Original .01 J independent work, original finite pressure/calorimetry bound, 1e-13 physical residual, 16-iterate cap, independent ODE moments and positive turbulence. Preserve native explicit advection and all surface fluxes.",
+  "budget": {
+    "timeout_seconds": 65,
+    "process_memory_mib": 1536,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "physical_roots": 2,
+    "independent_turbulence_solves": 4
+  },
+  "stop_rule": "First native domain, work, inventory or calorimetry miss stops before a full correction or embedded momentum replacement.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-forced-tracer-v1-sources.zip",
+    "sha256": "4db827c54a88d8039a3831dd5c5b6aebaadc07b520f15592519876af68c0aca7"
+  }
+}

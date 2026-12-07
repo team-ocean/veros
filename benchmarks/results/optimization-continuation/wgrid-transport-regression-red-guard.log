@@ -1,0 +1,64 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+_____________ test_native_energy_advection_preserves_constant[tke] _____________
+
+energy_state = VerosState(
+    settings = VerosSettings(
+        identifier = 'bathymetry_basin',
+        description = '',
+        n...acer_monitor': <veros.diagnostics.tracer_monitor.TracerMonitor object at 0x795e66a7a0d0>},
+    plugin_interfaces = ()
+)
+name = 'tke'
+
+    @pytest.mark.parametrize("name", ("tke", "eke"))
+    def test_native_energy_advection_preserves_constant(energy_state, name):
+        from veros.core import tke, eke
+        from veros.routines import tracing_context
+    
+        state, vs = energy_state, energy_state.variables
+        module = tke if name == "tke" else eke
+        with tracing_context():
+            result = getattr(module, "integrate_" + name + "_kernel")(state)
+>       np.testing.assert_allclose(result[name][2:-2, 2:-2, :, vs.taup1], vs.maskW[2:-2, 2:-2], atol=1e-14)
+                                   ^^^^^^^^^^^^
+E       TypeError: tuple indices must be integers or slices, not str
+
+test/wgrid_transport_test.py:156: TypeError
+---------------------------- Captured stdout setup -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+_____________ test_native_energy_advection_preserves_constant[eke] _____________
+
+energy_state = VerosState(
+    settings = VerosSettings(
+        identifier = 'bathymetry_basin',
+        description = '',
+        n...acer_monitor': <veros.diagnostics.tracer_monitor.TracerMonitor object at 0x795e66a7a0d0>},
+    plugin_interfaces = ()
+)
+name = 'eke'
+
+    @pytest.mark.parametrize("name", ("tke", "eke"))
+    def test_native_energy_advection_preserves_constant(energy_state, name):
+        from veros.core import tke, eke
+        from veros.routines import tracing_context
+    
+        state, vs = energy_state, energy_state.variables
+        module = tke if name == "tke" else eke
+        with tracing_context():
+            result = getattr(module, "integrate_" + name + "_kernel")(state)
+>       np.testing.assert_allclose(result[name][2:-2, 2:-2, :, vs.taup1], vs.maskW[2:-2, 2:-2], atol=1e-14)
+                                   ^^^^^^^^^^^^
+E       TypeError: tuple indices must be integers or slices, not str
+
+test/wgrid_transport_test.py:156: TypeError
+=========================== short test summary info ============================
+FAILED test/wgrid_transport_test.py::test_native_energy_advection_preserves_constant[tke]
+FAILED test/wgrid_transport_test.py::test_native_energy_advection_preserves_constant[eke]
+2 failed in 10.52s

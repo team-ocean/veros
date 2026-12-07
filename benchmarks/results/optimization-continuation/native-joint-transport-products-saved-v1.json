@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "checks": 9,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "cases": [],
+  "physical_pairs": 0,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v1.py\", line 297, in <module>\n    try:run()\n        ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v1.py\", line 259, in run\n    control(a,[1.]);baseline,baseline_alloc=audit(dict(initial=raw['initial'],endpoint=raw['baseline_endpoint'],controls=[1.],transport_generator=raw['baseline_operator']))\n                                            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v1.py\", line 253, in audit\n    item=dict(row,label='point-'+str(row['controls'][0]));q=pair(item,raw,primary,None,None);physical.append(q);result['physical_pairs']+=1\n                                                            ^^^^\nNameError: cannot access free variable 'pair' where it is not associated with a value in enclosing scope\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v1.py",
+    "sha256": "e00e5704d9a49c3933f630f16ab36f6e5c628a08ac1514aa68a9df1140f16884"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-products-saved-v1-specification.json",
+    "sha256": "718d2d4c2dfae3c326f26d73c169210911d0efbdd5c4aa8bfaf42008f92d3940"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-products-v1-cpu/result.json",
+    "sha256": "af146ad1671a9416585d71ef91b05bbce9048bb053af14408bb0b2a1e6a884b9"
+  },
+  "seconds": 0.050722361003863625
+}

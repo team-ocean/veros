@@ -1,0 +1,279 @@
+{
+  "verified": true,
+  "consecutive_native_unperturbed_steps": 2,
+  "original_small_positive_native_steps": 2,
+  "original_small_negative_native_steps": 2,
+  "signed_rollout_response_accepted": false,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-first-live-decision-v1.json",
+    "sha256": "98e0c242418c796d5a68e3c253dad2d67a4765587465fd34362e9ac7fd4fbd25"
+  },
+  "milestone": "Verify a short embedded Veros rollout.",
+  "checklist": [
+    {
+      "step": "Measure the native momentum, tracer, and turbulence boundaries in one ordinary step.",
+      "done": true
+    },
+    {
+      "step": "Close the eddy-to-turbulence energy transfer at the native clocks.",
+      "done": true
+    },
+    {
+      "step": "Verify the corrected vertical solve with the measured surface fluxes and retained turbulence sources.",
+      "done": true,
+      "here": false
+    },
+    {
+      "step": "Run one embedded step, then a short rollout with independent energy and response checks.",
+      "done": false,
+      "here": true
+    }
+  ],
+  "runs": {
+    "negative-second-opening-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-opening-v1-cpu/result.json",
+        "sha256": "b19f1e7de9a501e1a81564e85623df676f8179342fc0dfb5adeebe4fe4cc9002"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-opening-v1-specification.json",
+        "sha256": "4288023f6aa51f5ff60f8b0f4fceebbde9b63a0d75729a2a03e5fd4c88738136"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-opening-v1-guard.json",
+        "sha256": "1de29e091de785e4a180faf4ec70194b7d4827374a5082324f6e0a7586f9d3d3"
+      }
+    },
+    "negative-second-sources-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-sources-v1-cpu/result.json",
+        "sha256": "cf30b9e6be75f5c26743ece468400c7103a885a553de249890f4bc267c57e5e6"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-sources-v1-specification.json",
+        "sha256": "ce3dce6803a6fd028dead272deb2d387e3038ff4d9294c975b1cdc564c494d5c"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-sources-v1-guard.json",
+        "sha256": "abf8a92f68aa559242237bab76c5cf48f75344a1e27eac49451cafe92a2c36f9"
+      }
+    },
+    "negative-second-eddy-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-eddy-v1-cpu/result.json",
+        "sha256": "6dd8eb42e346277c031d59af861c7009de31a110af9ca2bd32b7e2be81f3bf2c"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-eddy-v1-specification.json",
+        "sha256": "1c07c0b0e53dc84ba6d456f0828579bbf53ac6cd905a03e44eb23b898f6f6a91"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-eddy-v1-guard.json",
+        "sha256": "d8d9db6a149f2458326d4ee63b49a8c1249c6b041b7e205466c41bf174d38929"
+      }
+    },
+    "negative-second-feedback-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-feedback-v1-cpu/result.json",
+        "sha256": "b11f564ea9ccd5a42f1968bc88acc4daa4039a067015a509caaf70ba78712baa"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-feedback-v1-specification.json",
+        "sha256": "ee7e83654b9a35d31a2c9cede9316c2210ab7687dff9f5495a78b86534047000"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-feedback-v1-guard.json",
+        "sha256": "ccd6f85b25f083628fcd8c67eae99ffc382efbf672031da8340381d995488b0e"
+      }
+    },
+    "negative-restoring-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-restoring-v1-cpu/result.json",
+        "sha256": "cbea129bf45a2914775d369762d0a7b41bc93241cf6017eacdc20082e43dac01"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-restoring-v1-specification.json",
+        "sha256": "a4119843c8e4f80c8d6e3a33c057f81364a58b2766c6594593a3af8ee1e3ada7"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-restoring-v1-guard.json",
+        "sha256": "df6ec7a59f0183e8ba6c0e2cf055ecc0ee1a057e2f0b02a100ff0040e9787f6a"
+      }
+    },
+    "negative-restoring-v2": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-restoring-v2-cpu/result.json",
+        "sha256": "e7e5592d72f7af7a2fab492fe5eeb970274790052095248690e121a6c3d56d6c"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-restoring-v2-specification.json",
+        "sha256": "e5397b8d39cfe4e0cd2098816926556456eba42bd767a0a7df0af03a80bebf57"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-restoring-v2-guard.json",
+        "sha256": "3a7562429ba96c4e17c619a17b6d26f7678778a1856491784ed0acb7bb56aef2"
+      }
+    },
+    "negative-pressure-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-pressure-v1-cpu/result.json",
+        "sha256": "b6aa87d8b5541c1449e83bea8f8d6aabfb2999a8164b1b2560cc04a026df9285"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-pressure-v1-specification.json",
+        "sha256": "301bea808c313b3cc9d3f1c83a0d2fe6bc6362c9378f52c9f456e15f6a351ab7"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-pressure-v1-guard.json",
+        "sha256": "2ef6edec0dcbef229a00ef4620af4459fdf5d86db0b3250a07b6560d1bf47b79"
+      }
+    },
+    "negative-second-pair-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-pair-v1-cpu/result.json",
+        "sha256": "6f44668a3995796ca59d3e39f66beca3155decbba57cb6973a1616f94c6451da"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-pair-v1-specification.json",
+        "sha256": "93abb1a331df5bd4cb7d08df276b45b91539be58d1321d2fc2ca641c037d3f1f"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-pair-v1-guard.json",
+        "sha256": "8563bebe608bd7cf1722c3b1beb1d309c1269885c86453dbba3da97f67009d40"
+      }
+    },
+    "negative-second-live-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-live-v1-cpu/result.json",
+        "sha256": "94cf936a8c169db4eb6adac7d34005d31232eea2e197de5aa085409e05098741"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-live-v1-specification.json",
+        "sha256": "848f4b617331990dfff3f8b09ca3cc1c7cfdc708a44a7a1d334d58df41c1c276"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-live-v1-guard.json",
+        "sha256": "e8ffc7e67fb3584e3b77042c5e19534b487940a5819aaf37e23cb0bd5e25f9b7"
+      }
+    }
+  },
+  "first_interval_mixing_work_change_J": {
+    "west": -35637654.645996094,
+    "east": -28673.714111328125
+  },
+  "second_interval_mixing_work_change_J": {
+    "west": -3134958.1392211914,
+    "east": -6728.402557373047
+  },
+  "retained_signed_second_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-live-v1-cpu/accepted-state.npz",
+    "sha256": "273c78bb6343268664725c954ea2662a480cf3c2146fd3f13f1c1b3768fd25fa"
+  },
+  "scope": "The original small negative control passes two live corrected native steps with independent pressure, tracer, work and energy stock checks. It decreases mixing work in both columns and both intervals, opposite the resolved small positive response. The active surface feedback differs by column. It is determined separately from the unchanged work floor. The same compensated baseline and the original larger signed controls remain necessary for formal centered and Taylor checks.",
+  "cost": {
+    "recorded_UTC": "2026-11-26T12:41:07.879445+00:00",
+    "guarded_seconds": 203.57636479806388,
+    "note": "Includes one restoring audit retry. Native runs retained the 1500 MiB host reserve. Active effort records are incomplete."
+  },
+  "engineering": {
+    "commit": "5dad1d2cb94aa6c1182b01f082df6eccecb48ae0",
+    "local_pr_draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-native-forcing.md",
+      "sha256": "ace882def0fe2c4c39210d9b7bb3ca05e6718c5735a7369434b5c7df8c5bd3b0"
+    },
+    "focused_regressions": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-native-forcing-regressions-v1.json",
+      "sha256": "213d914eb1aa727d24cd18e7654c8e1efa0b5faecbd49d56c75119d380f50a17"
+    },
+    "prior": {
+      "prior": {
+        "commit": "26922bf4d78bf56fd712244d482926222e298601",
+        "local_only": true,
+        "prior": {
+          "commit": "26922bf4d78bf56fd712244d482926222e298601",
+          "prior": {
+            "head": "70175948ede996d44e1e52102f99320a2a578b50",
+            "prior": {
+              "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+              "regression": {
+                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+                "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+              },
+              "prior": {
+                "prior": {
+                  "prior": {
+                    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+                    "branch": "codex/prepared-column-viscosity-windows",
+                    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+                    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+                    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+                    "draft": {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+                      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+                    },
+                    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+                  },
+                  "branch": "codex/prepared-column-prospective",
+                  "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                  "local_pr_draft": {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+                    "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+                  },
+                  "regression_attempts": [
+                    {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+                      "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+                    },
+                    {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+                      "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+                    },
+                    {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+                      "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+                    }
+                  ],
+                  "focused_regressions_verified": false,
+                  "focused_regression_guard": null,
+                  "forward_candidate_saved": true,
+                  "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+                },
+                "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                "focused_tests_verified": true,
+                "regression": {
+                  "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+                  "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+                },
+                "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+              },
+              "local_only": true
+            },
+            "local_pr_draft": {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-momentum.md",
+              "sha256": "60f7b1763768e7def8321c8220544a4156b745a4869c18b6b4ad9fade2532e29"
+            },
+            "local_only": true
+          },
+          "local_only": true
+        },
+        "local_pr_draft": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-coupled-typed.md",
+          "sha256": "b9e2d1fd90cfa04806eac7cb75b23197ab1ea358aeb4db26957d95f3fb3b6d60"
+        }
+      },
+      "disposition": "The local eddy intervention is research evidence. No isolated change to Veros is ready until the corrected vertical calculation uses the same debit."
+    },
+    "local_only": true
+  },
+  "next_bounded_decision": {
+    "question": "Can the two-step baseline be reproduced with the same compensated numerical treatment as the controls?",
+    "method": "Use the zero control on the physically assembled eddy carry and native forcing, momentum and turbulence treatment. Check original wet-face ownership, tracer and stock gates and compare both baseline observations. Match the signed implementations before the original larger scales.",
+    "stop_rule": "Stop before formal centered and Taylor response if the common baseline fails a physical gate or if a numerical difference remains material at the original precision."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_reverse_saved_v1.py",
+    "sha256": "46b8837c6cf48dbe119f05dc469b6da08c7a95d366fb60f045f7812c28a8339f"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v2-cpu/result.json",
+    "sha256": "405613472e30307b1a4ec24eef25b8c710ade26660d6620ee6ab69d63db37929"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-reverse-v2-guard.json",
+    "sha256": "d154b940e902d8deca41d0b561889a99d34629d977a388bd10dac2e1dd99e5e0"
+  },
+  "question": "Does independent full-state, seed-transfer and direct product-rule reconstruction verify the complete cumulative native checkpoint adjoint?",
+  "criteria": "Original transposertol1e-5/atol1e-9. All150fields of all37states/probes/segment boundaries exact; allfloating cotangents finite and coarse-to-fine seed transferred exactly. Direct saved fullcarry kappaM/Nsqr product-rule cumulative gradient and analytic initial-funding pullback. Original ordinary-native failure/time/range/physics gates unchanged.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Any seed/replay/gradient/schedule/runtime mismatch rejects admission. Reuse completed coarse segment and original failed interface report unchanged."
+}

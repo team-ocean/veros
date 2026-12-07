@@ -1,0 +1,21 @@
+{
+  "status": "valid_exact_head_non_success_observation_full_snapshot_refresh_unavailable",
+  "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+  "observed_utc": "2026-11-16T09:34:10+00:00",
+  "source": "Successful gh api exact-headcheck-runs query,filtered with conclusion != success. Structured from its observed tool output; not a fabricated fullcheck list.",
+  "non_success_checks": [
+    {
+      "conclusion": null,
+      "id": 133154695448,
+      "name": "Run tests (ubuntu-24.04, 3.14, jax)",
+      "status": "in_progress"
+    }
+  ],
+  "previous_full_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v5.json",
+    "sha256": "bf2e831511f86b0632b4de041593668ffc86f2243d9714dbf0e573c701480754"
+  },
+  "interpretation": "Among the previously known16check names,the olderPython3.10JAXcheck no longer appears among non-successes and thus reports success at this exacthead. Fifteen originalcheck names are successful and onlyPython3.14JAXis pending. This partial observation does not enumerate additional successful checks or independently refresh every jobID.",
+  "subsequent_full_capture": "Two subsequent unfiltered metadata attempts failed with network no route to host. The successful filtered observation remains valid; unavailable observation is not terminal job state.",
+  "next_action": "Poll existing exactheadPython3.14JAXjob133154695448. No rerun or merge; actual failure takes priority."
+}

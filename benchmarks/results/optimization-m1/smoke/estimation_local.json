@@ -1,0 +1,1135 @@
+{
+  "demo": "estimation_local",
+  "config": {
+    "setup": "acc",
+    "mode": "smoke",
+    "physics": "default",
+    "device": "cpu",
+    "steps": null,
+    "spinup_steps": 0,
+    "neutral_policy": "default",
+    "ram_checkpoints": 4,
+    "disk_checkpoints": 0
+  },
+  "measured_utc": "2026-10-12T17:19:15.208840+00:00",
+  "jax_version": "0.11.2",
+  "devices": [
+    "cpu:0"
+  ],
+  "dtype": "float64",
+  "use_special_tdma": true,
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/common.py\n M benchmarks/ad_demos/research.py\n M benchmarks/ad_demos/research_ocean.py\n M benchmarks/ad_demos/responses.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M veros/checkpointing.py\n M veros/core/isoneutral/isoneutral.py\n M veros/settings.py\n M veros/setups/global_4deg/global_4deg.py\n?? benchmarks/ad_demos/baseline.py\n?? benchmarks/ad_demos/feasibility.py\n?? benchmarks/ad_demos/finite_response.py\n?? benchmarks/ad_demos/inverse.py\n?? benchmarks/ad_demos/m1.py\n?? benchmarks/ad_demos/provenance.py\n?? benchmarks/results/\n?? doc/design/optimization-baseline.md\n?? test/ad_baseline_test.py\n?? test/ad_finite_test.py\n?? test/neutral_policy_test.py",
+    "source_sha256": {
+      "benchmarks/ad_demos/baseline.py": "eaa3a6c197e5c8ff83a6dfde0290df337fa5544afb1b8d4a6ba78364b1383b55",
+      "benchmarks/ad_demos/feasibility.py": "66b7db0d56622771bd1b6a3b6583d6f0eed4cad7f626355083eac186e9ab2027",
+      "benchmarks/ad_demos/finite_response.py": "982995614a2baa3139588e13ca4d3afd656352651f1ea8d0bdb2e2c31dac1581",
+      "benchmarks/ad_demos/inverse.py": "2e81184e177d2ace9831b2010291c3cbcce318f31b8ecd172d6e9b208d537072",
+      "benchmarks/ad_demos/m1.py": "2c13feb0ea68d6871cd22b3a881bb3e3eb759bfa753e2bf5fa0d83bb0efa2d57",
+      "benchmarks/ad_demos/provenance.py": "402662062c88086d2e695f710ffb3d91393b93a9be380ac93386d143e394c0d5",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "3c61d0fd3bc7f22ac7284f131318bb9ef8aab389784bf407c9f36a5527dae61c",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "5414430bef17dc42c5b22ef61288637a4e68e0a25dbd0543e28b5208832eebb0",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/research.py": "b9a296747651efb18dfabc9d89be0877d7bd292859901d40734465da645d765e",
+      "benchmarks/ad_demos/research_ocean.py": "f2732445b3a01e64774d248bec1fa4eda3910a2a084c276608cffdb140f3ec7d",
+      "benchmarks/ad_demos/responses.py": "aaafb19f3077a0e76b282fbbb5668e7a673aad1725f4c5fc0f58b89a88e302c9",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/backend.py": "9ac0a9be4ff53e005e34d4a030643dcca0faacb81aa19c6c6422e24c6b446d68",
+      "veros/checkpointing.py": "7fcf51a1929a336cee9a9b22cdec3103bf79df97bf0cc90d05091c2d61cf98f0",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/advection.py": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/diffusion.py": "db559408c67530b64227ed23e7247986408397480cd34af4d1d8453452ce16eb",
+      "veros/core/eke.py": "03c0661740b2854283e9f3c3a32c2b10ada50bb2ee2de2de572cabd5baecdbc7",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/friction.py": "b4c66a6f8713b7f17b9e7729a707c55d670d673ee4f8d3ac3ef454edbb8989b9",
+      "veros/core/geometry.py": "40b4b23c5b744863a947b3888114a0ad6294c2e666a629516c1c9412308dd77e",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "bd3030ffaf10982a06923c54d61a6d58c15aac8df1f2138c40a2a62b3c54dc81",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/isoneutral/isoneutral.py": "dae1e51771c0b2a98e32b967deb4d7b5724ff70c330139070fb6a3f8ad7372b7",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/operators.py": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/thermodynamics.py": "9130ea6a1e6aea049912445ff09ce2692cf207eddd13bb3b3f9eb34ec7347e65",
+      "veros/core/tke.py": "4bd74df44aacbc49f67b66f187550d22496121df747ad25ec5fdde58b47ef319",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/diagnostics/cfl_monitor.py": "34602d9e089074e1a6c4a2b86f1ef48b39cfde42141436f48df6f591dd7fd50c",
+      "veros/diagnostics/energy.py": "02ab85d92134af9b6f74b9e7e8d24a6e12683266c8038b4fa65e1fad3b595881",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/integration.py": "03b4bb71493e80b984426b79f5e4da15907369a963427e6a14978ca1180a7dbb",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/pyom_compat.py": "43a7efb31a9ac2bdda94315e17014f38ef3a3458ab2b743a08203266d979057a",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/routines.py": "0902a625bf11d2921c155f82007fcf91b43ff38f83cc408ed66834a80dd13454",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/settings.py": "261322da68429621c7a05e84abb18fd2b465440c8c2ae7b11a54391d128d2eab",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    "source_snapshot": "benchmarks/results/optimization-m1/smoke/sources/f12c5d16c086f127c36a3e88a3fd4ad8623c5ba19ca41f1b1e553562b1393426.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": "cpu",
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/tmp/veros-m1-assets",
+      "JAX_PLATFORMS": "cpu",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {},
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "status": "smoke_failed",
+  "checks": [
+    {
+      "name": "finite response",
+      "passed": true,
+      "detail": {
+        "shape": [
+          4,
+          64
+        ]
+      }
+    },
+    {
+      "name": "forward/reverse primal",
+      "passed": true,
+      "detail": {
+        "actual": 0.9818543939188157,
+        "expected": 0.9818543939188139,
+        "rtol": 1e-10,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "forward/reverse directional derivative",
+      "passed": true,
+      "detail": {
+        "actual": -1.2075146566672872,
+        "expected": -1.2075146566672865,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "finite gradient",
+      "passed": true,
+      "detail": [
+        -6.662709093691725,
+        -5.051729640960685,
+        -0.00010419720584077999,
+        5.6094488127450185e-09,
+        0.011671167408659224,
+        -0.09016843823877749,
+        0.00033953439204451486,
+        3.0325491278935344e-10
+      ]
+    },
+    {
+      "name": "finite-difference plateau",
+      "passed": true,
+      "detail": {
+        "epsilons": [
+          0.01,
+          0.003,
+          0.001,
+          0.0003,
+          0.0001
+        ],
+        "derivatives": [
+          -1.2075146570613537,
+          -1.2075146565068695,
+          -1.207514666243359,
+          -1.2075146478213172,
+          -1.2075145895790174
+        ],
+        "ad": -1.2075146566672865
+      }
+    },
+    {
+      "name": "Taylor remainder",
+      "passed": true,
+      "detail": {
+        "epsilons": [
+          0.01,
+          0.003,
+          0.001,
+          0.0003,
+          0.0001
+        ],
+        "remainders": [
+          3.984321078876786e-05,
+          3.5858832806686183e-06,
+          3.984293853074531e-07,
+          3.5854214677462967e-08,
+          3.991066504043764e-09
+        ],
+        "orders": [
+          2.000001318024722,
+          2.0000047754721857,
+          2.0001026171683876,
+          1.9983415965521298
+        ],
+        "unresolved_tolerance": 1e-09
+      }
+    },
+    {
+      "name": "inverse solver convergence",
+      "passed": true,
+      "detail": {
+        "method": "scaled Gauss-Newton",
+        "matrix_free": false,
+        "stopping": "projected_gradient_tolerance",
+        "converged": true,
+        "accepted_iterations": 2,
+        "max_iterations": 64,
+        "projected_gradient_norm": 3.709472808310039e-11,
+        "gradient_norm": 3.709471592900433e-11,
+        "gradient_tolerance": 1e-07,
+        "control_norm": 0.49774701256346754,
+        "radius": 1,
+        "prior_precision": 0.001,
+        "selected_start": 2,
+        "starts": [
+          {
+            "method": "scaled Gauss-Newton",
+            "matrix_free": false,
+            "stopping": "projected_gradient_tolerance",
+            "converged": true,
+            "accepted_iterations": 2,
+            "max_iterations": 64,
+            "projected_gradient_norm": 1.0360801843964743e-11,
+            "gradient_norm": 1.0360801996467164e-11,
+            "gradient_tolerance": 1e-07,
+            "control_norm": 0.49774701256418635,
+            "radius": 1,
+            "prior_precision": 0.001,
+            "initial": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "final": [
+              0.1500000767250512,
+              0.1856829815487789,
+              2.486236421143889e-05,
+              5.605455009887073e-06,
+              0.29052960501773106,
+              0.32613811129058773,
+              0.0006133388992660451,
+              3.0434768586117667e-07
+            ],
+            "loss": 0.0001247289139779284
+          },
+          {
+            "method": "scaled Gauss-Newton",
+            "matrix_free": false,
+            "stopping": "projected_gradient_tolerance",
+            "converged": true,
+            "accepted_iterations": 2,
+            "max_iterations": 64,
+            "projected_gradient_norm": 1.8293483444091144e-11,
+            "gradient_norm": 1.8293494677350263e-11,
+            "gradient_tolerance": 1e-07,
+            "control_norm": 0.4977470125643245,
+            "radius": 1,
+            "prior_precision": 0.001,
+            "initial": [
+              0.030471707975443137,
+              -0.10399841062404956,
+              0.07504511958064573,
+              0.0940564716391214,
+              -0.19510351886538366,
+              -0.13021795068623182,
+              0.012784040316728537,
+              -0.03162425923435822
+            ],
+            "final": [
+              0.1500000767249141,
+              0.18568298154925578,
+              2.4862364256515216e-05,
+              5.605455037632015e-06,
+              0.29052960501773645,
+              0.3261381112905836,
+              0.0006133389001840747,
+              3.0434768710125815e-07
+            ],
+            "loss": 0.000124728913978126
+          },
+          {
+            "method": "scaled Gauss-Newton",
+            "matrix_free": false,
+            "stopping": "projected_gradient_tolerance",
+            "converged": true,
+            "accepted_iterations": 2,
+            "max_iterations": 64,
+            "projected_gradient_norm": 3.709472808310039e-11,
+            "gradient_norm": 3.709471592900433e-11,
+            "gradient_tolerance": 1e-07,
+            "control_norm": 0.49774701256346754,
+            "radius": 1,
+            "prior_precision": 0.001,
+            "initial": [
+              -0.005040347251286639,
+              -0.255913178272074,
+              0.26381939245884856,
+              0.23333758062868448,
+              0.019809209268364814,
+              0.33817236209040985,
+              0.14025280267561369,
+              -0.25778773886497147
+            ],
+            "final": [
+              0.15000007672492288,
+              0.18568298154694887,
+              2.4862364461822362e-05,
+              5.605455042921184e-06,
+              0.2905296050177343,
+              0.32613811129059506,
+              0.0006133388959376906,
+              3.0434768585384e-07
+            ],
+            "loss": 0.0001247289139778118
+          }
+        ]
+      }
+    },
+    {
+      "name": "training misfit reduced by 90%",
+      "passed": true,
+      "detail": [
+        3.280599481970946,
+        0.00012472894265312342,
+        0.0001247289139778118
+      ]
+    },
+    {
+      "name": "withheld region and response improve by 50%",
+      "passed": true,
+      "detail": [
+        1.0,
+        2.7001010888324605e-06
+      ]
+    },
+    {
+      "name": "observable combinations recovered",
+      "passed": false,
+      "detail": {
+        "singular_values": [
+          105.9396724105174,
+          26.47507559354967,
+          0.03335324200561178,
+          0.02358430359672411,
+          0.011707106151661175,
+          0.007153450551621076,
+          0.0002761437356110433,
+          0.00015443900900517495
+        ],
+        "observable_error": 0.6382850939680744
+      }
+    },
+    {
+      "name": "no transport diagnostic deteriorates",
+      "passed": true,
+      "detail": {
+        "baseline": [
+          [
+            0.12900516856939592,
+            1.1723454483466846,
+            0.1885534602491645
+          ],
+          [
+            0.12900516856939592,
+            1.1723454483466846,
+            0.1885534602491645
+          ],
+          [
+            0.12900516856939592,
+            1.1723454483466846,
+            0.1885534602491645
+          ],
+          [
+            0.12900516856939592,
+            1.1723454483466846,
+            0.1885534602491645
+          ]
+        ],
+        "fitted": [
+          [
+            0.1307033261398669,
+            1.1810307729180851,
+            0.1885534386595049
+          ],
+          [
+            0.1307033261557216,
+            1.1733390408224929,
+            0.1885534386595049
+          ],
+          [
+            0.13070332615569855,
+            1.1733502280012356,
+            0.18855343865950497
+          ],
+          [
+            0.1307033261398438,
+            1.1810419600968276,
+            0.18855343865950497
+          ]
+        ]
+      }
+    },
+    {
+      "name": "prescribed heat mean budget",
+      "passed": true,
+      "detail": {
+        "actual": 5.698523393391933e-22,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed heat seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": -1.4246308483479831e-22,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt mean budget",
+      "passed": true,
+      "detail": {
+        "actual": -6.210897601963515e-21,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "prescribed salt seasonal budget",
+      "passed": true,
+      "detail": {
+        "actual": 0.0,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "positive salinity",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "name": "initial temp inventory",
+      "passed": true,
+      "detail": {
+        "actual": -9.842559740739078e-17,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "initial salt inventory",
+      "passed": true,
+      "detail": {
+        "actual": -1.4570475561932228e-16,
+        "expected": 0,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    }
+  ],
+  "metrics": {
+    "task": "estimation",
+    "response": "local",
+    "research_questions": {
+      "initial_vs_forcing": "Can T/S observations distinguish initial stratification errors from surface-flux errors?",
+      "seasonal_forcing": "Which seasonal heat, wind, and salinity-flux corrections reconcile basin observations?"
+    },
+    "controls": [
+      "initial_temperature",
+      "initial_salinity",
+      "heat_mean",
+      "heat_seasonal",
+      "wind_mean",
+      "wind_seasonal",
+      "salt_mean",
+      "salt_seasonal"
+    ],
+    "experiment_scope": "small ACC numerical fixture",
+    "extension_contracts": [],
+    "prepared_time_seconds": 7200.0,
+    "model_settings": {
+      "identifier": "acc_basic",
+      "description": "My ACC basic setup",
+      "nx": 8,
+      "ny": 8,
+      "nz": 15,
+      "dt_mom": 600.0,
+      "dt_tracer": 600.0,
+      "runlen": 630720000.0,
+      "AB_eps": 0.1,
+      "x_origin": 0.0,
+      "y_origin": -40.0,
+      "pi": 3.141592653589793,
+      "radius": 6370000.0,
+      "degtom": 111177.4733520388,
+      "omega": 7.292123516990375e-05,
+      "rho_0": 1024.0,
+      "grav": 9.81,
+      "coord_degree": true,
+      "enable_cyclic_x": true,
+      "enable_partial_cells": false,
+      "eq_of_state_type": 3,
+      "enable_implicit_vert_friction": true,
+      "enable_explicit_vert_friction": false,
+      "enable_hor_friction": true,
+      "enable_hor_diffusion": false,
+      "enable_biharmonic_friction": false,
+      "enable_biharmonic_mixing": false,
+      "enable_hor_friction_cos_scaling": true,
+      "enable_ray_friction": false,
+      "enable_bottom_friction": true,
+      "enable_bottom_friction_var": false,
+      "enable_quadratic_bottom_friction": false,
+      "enable_tempsalt_sources": false,
+      "enable_momentum_sources": false,
+      "enable_superbee_advection": false,
+      "enable_conserve_energy": true,
+      "enable_store_bottom_friction_tke": false,
+      "enable_store_cabbeling_heat": false,
+      "enable_noslip_lateral": false,
+      "enable_streamfunction": true,
+      "A_h": 219872.23064520778,
+      "K_h": 0.0,
+      "r_ray": 0.0,
+      "r_bot": 1e-05,
+      "r_quad_bot": 0.0,
+      "hor_friction_cosPower": 1.0,
+      "A_hbi": 0.0,
+      "K_hbi": 0.0,
+      "biharmonic_friction_cosPower": 0.0,
+      "kappaH_0": 0.0,
+      "kappaM_0": 0.0,
+      "enable_neutral_diffusion": true,
+      "enable_neutral_nonstable_zero_slope": false,
+      "enable_skew_diffusion": true,
+      "enable_TEM_friction": false,
+      "K_iso_0": 1000.0,
+      "K_iso_steep": 500.0,
+      "K_gm_0": 1000.0,
+      "iso_dslope": 0.005,
+      "iso_slopec": 0.01,
+      "enable_idemix": false,
+      "tau_v": 172800.0,
+      "tau_h": 1296000.0,
+      "gamma": 1.57,
+      "jstar": 5.0,
+      "mu0": 0.3333333333333333,
+      "enable_idemix_hor_diffusion": false,
+      "enable_eke_diss_bottom": false,
+      "enable_eke_diss_surfbot": false,
+      "eke_diss_surfbot_frac": 1.0,
+      "enable_idemix_superbee_advection": false,
+      "enable_idemix_upwind_advection": false,
+      "enable_tke": true,
+      "c_k": 0.1,
+      "c_eps": 0.7,
+      "alpha_tke": 30.0,
+      "mxl_min": 1e-08,
+      "kappaM_min": 0.0002,
+      "kappaM_max": 100.0,
+      "tke_mxl_choice": 2,
+      "enable_tke_superbee_advection": false,
+      "enable_tke_upwind_advection": false,
+      "enable_tke_hor_diffusion": false,
+      "K_h_tke": 2000.0,
+      "enable_eke": false,
+      "eke_lmin": 100.0,
+      "eke_c_k": 1.0,
+      "eke_cross": 1.0,
+      "eke_crhin": 1.0,
+      "eke_c_eps": 1.0,
+      "eke_k_max": 10000.0,
+      "alpha_eke": 1.0,
+      "enable_eke_superbee_advection": false,
+      "enable_eke_upwind_advection": false,
+      "enable_eke_isopycnal_diffusion": false,
+      "restart_input_filename": null,
+      "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+      "restart_frequency": 0.0,
+      "kappaH_min": 2e-05,
+      "enable_kappaH_profile": true,
+      "enable_Prandtl_tke": false,
+      "Prandtl_tke0": 10.0
+    },
+    "grid_shape": [
+      8,
+      8,
+      15
+    ],
+    "steps": 1,
+    "period_days": 360,
+    "statistical_windows": 4,
+    "burnin_years": 20,
+    "recovery_investigation": {
+      "likelihood_fit": [
+        0.1500000000000124,
+        0.1857142857143654,
+        0.2214285701737578,
+        0.2571428571388542,
+        0.29285714285713593,
+        0.32857142857143956,
+        0.3642857143943797,
+        0.3999999996489861
+      ],
+      "likelihood_loss_history": [
+        0.981854393918814,
+        1.6691934678838952e-09,
+        1.1929432165703998e-23
+      ],
+      "likelihood_solver": {
+        "method": "scaled Gauss-Newton",
+        "matrix_free": false,
+        "stopping": "projected_gradient_tolerance",
+        "converged": true,
+        "accepted_iterations": 2,
+        "max_iterations": 64,
+        "projected_gradient_norm": 5.208179208092621e-12,
+        "gradient_norm": 5.208181588246128e-12,
+        "gradient_tolerance": 1e-07,
+        "control_norm": 0.8115241387734949,
+        "radius": 1,
+        "prior_precision": 0
+      },
+      "likelihood_observable_error": 1.3075137451105182e-09,
+      "prior_gradient_at_truth": [
+        0.00015,
+        0.00018571428571428572,
+        0.00022142857142857142,
+        0.0002571428571428571,
+        0.0002928571428571429,
+        0.00032857142857142856,
+        0.0003642857142857143,
+        0.0004
+      ],
+      "scope": "same observations and control domain with prior removed; diagnostic comparison"
+    },
+    "truth": [
+      0.15,
+      0.18571428571428572,
+      0.22142857142857142,
+      0.2571428571428571,
+      0.29285714285714287,
+      0.32857142857142857,
+      0.36428571428571427,
+      0.4
+    ],
+    "fitted": [
+      0.15000007672492288,
+      0.18568298154694887,
+      2.4862364461822362e-05,
+      5.605455042921184e-06,
+      0.2905296050177343,
+      0.32613811129059506,
+      0.0006133388959376906,
+      3.0434768585384e-07
+    ],
+    "total_loss_history": [
+      3.280599481970946,
+      0.00012472894265312342,
+      0.0001247289139778118
+    ],
+    "observation_loss": 8.528697198834635e-07,
+    "prior_loss": 0.00012387604425792835,
+    "held_out_loss": 2.7001010888324605e-06,
+    "initial_total_loss": 0.9818543939188139,
+    "optimizer": {
+      "method": "scaled Gauss-Newton",
+      "matrix_free": false,
+      "stopping": "projected_gradient_tolerance",
+      "converged": true,
+      "accepted_iterations": 2,
+      "max_iterations": 64,
+      "projected_gradient_norm": 3.709472808310039e-11,
+      "gradient_norm": 3.709471592900433e-11,
+      "gradient_tolerance": 1e-07,
+      "control_norm": 0.49774701256346754,
+      "radius": 1,
+      "prior_precision": 0.001,
+      "selected_start": 2,
+      "starts": [
+        {
+          "method": "scaled Gauss-Newton",
+          "matrix_free": false,
+          "stopping": "projected_gradient_tolerance",
+          "converged": true,
+          "accepted_iterations": 2,
+          "max_iterations": 64,
+          "projected_gradient_norm": 1.0360801843964743e-11,
+          "gradient_norm": 1.0360801996467164e-11,
+          "gradient_tolerance": 1e-07,
+          "control_norm": 0.49774701256418635,
+          "radius": 1,
+          "prior_precision": 0.001,
+          "initial": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "final": [
+            0.1500000767250512,
+            0.1856829815487789,
+            2.486236421143889e-05,
+            5.605455009887073e-06,
+            0.29052960501773106,
+            0.32613811129058773,
+            0.0006133388992660451,
+            3.0434768586117667e-07
+          ],
+          "loss": 0.0001247289139779284
+        },
+        {
+          "method": "scaled Gauss-Newton",
+          "matrix_free": false,
+          "stopping": "projected_gradient_tolerance",
+          "converged": true,
+          "accepted_iterations": 2,
+          "max_iterations": 64,
+          "projected_gradient_norm": 1.8293483444091144e-11,
+          "gradient_norm": 1.8293494677350263e-11,
+          "gradient_tolerance": 1e-07,
+          "control_norm": 0.4977470125643245,
+          "radius": 1,
+          "prior_precision": 0.001,
+          "initial": [
+            0.030471707975443137,
+            -0.10399841062404956,
+            0.07504511958064573,
+            0.0940564716391214,
+            -0.19510351886538366,
+            -0.13021795068623182,
+            0.012784040316728537,
+            -0.03162425923435822
+          ],
+          "final": [
+            0.1500000767249141,
+            0.18568298154925578,
+            2.4862364256515216e-05,
+            5.605455037632015e-06,
+            0.29052960501773645,
+            0.3261381112905836,
+            0.0006133389001840747,
+            3.0434768710125815e-07
+          ],
+          "loss": 0.000124728913978126
+        },
+        {
+          "method": "scaled Gauss-Newton",
+          "matrix_free": false,
+          "stopping": "projected_gradient_tolerance",
+          "converged": true,
+          "accepted_iterations": 2,
+          "max_iterations": 64,
+          "projected_gradient_norm": 3.709472808310039e-11,
+          "gradient_norm": 3.709471592900433e-11,
+          "gradient_tolerance": 1e-07,
+          "control_norm": 0.49774701256346754,
+          "radius": 1,
+          "prior_precision": 0.001,
+          "initial": [
+            -0.005040347251286639,
+            -0.255913178272074,
+            0.26381939245884856,
+            0.23333758062868448,
+            0.019809209268364814,
+            0.33817236209040985,
+            0.14025280267561369,
+            -0.25778773886497147
+          ],
+          "final": [
+            0.15000007672492288,
+            0.18568298154694887,
+            2.4862364461822362e-05,
+            5.605455042921184e-06,
+            0.2905296050177343,
+            0.32613811129059506,
+            0.0006133388959376906,
+            3.0434768585384e-07
+          ],
+          "loss": 0.0001247289139778118
+        }
+      ]
+    },
+    "truth_observation_loss": 0.0,
+    "truth_total_loss": 0.0003292857142857143,
+    "truth_control_norm": 0.811524139241359,
+    "identifiability": {
+      "numerical_rank": 8,
+      "numerical_cutoff": 0.00010593967241051739,
+      "observation_singular_values": [
+        105.93967241051739,
+        26.475075593549676,
+        0.033353242005611766,
+        0.023584303596724105,
+        0.01170710615166118,
+        0.007153450551621068,
+        0.0002761437356110433,
+        0.00015443900900517492
+      ],
+      "objective_singular_values": [
+        4.711272440147934,
+        3.687098875050619,
+        1.4897112787332711,
+        0.25458402417680515,
+        0.0009275723268364149,
+        0.00022512654798546703,
+        0.00010444553315900233,
+        1.9469771973679215e-05
+      ],
+      "weak_observation_combinations": [
+        [
+          4.90669544895932e-25,
+          -5.142848279856833e-25,
+          2.1178014674193527e-22,
+          1.1612032524913602e-27,
+          1.0,
+          -8.385230700087132e-17,
+          1.0230704774822534e-22,
+          -4.9656459499821226e-17
+        ],
+        [
+          1.0471381807151777e-37,
+          -3.850492547323745e-32,
+          -2.8442789023023584e-33,
+          -1.776190333733171e-16,
+          8.389128704904601e-17,
+          0.9999999999999998,
+          -1.4648160425305766e-28,
+          2.2203716989128328e-16
+        ],
+        [
+          5.234494497846875e-11,
+          0.0002628654033902198,
+          -9.185318397340165e-07,
+          1.329690803395165e-22,
+          -1.0230173781374394e-22,
+          1.464533385901141e-28,
+          0.9999999654504674,
+          1.1833367189597848e-18
+        ],
+        [
+          4.011874889856321e-05,
+          -6.696053711507943e-10,
+          -0.9999999991948212,
+          1.0046675595619454e-18,
+          2.117802209047804e-22,
+          -2.800335597438168e-33,
+          -9.185316968131986e-07,
+          2.7772424657702667e-22
+        ],
+        [
+          -1.119808195934972e-26,
+          -2.125088520368659e-22,
+          2.7881117876492503e-22,
+          -1.5065478963087346e-18,
+          4.965645949985102e-17,
+          5.507663723706461e-21,
+          -1.1833367037268162e-18,
+          0.9999999999999999
+        ],
+        [
+          8.393812555632101e-36,
+          -2.9093685311682636e-26,
+          1.0046675604919618e-18,
+          1.0,
+          -1.1107161545574282e-27,
+          -4.442553712031972e-17,
+          -1.3204625811126968e-22,
+          -4.190754262486482e-24
+        ]
+      ],
+      "null_combinations": [],
+      "observation_error_scope": "physical observation scales in ResearchOcean.observe",
+      "posterior_covariance": [
+        [
+          8.909470596589536e-05,
+          8.395506125624522e-11,
+          -4.011312171699358e-05,
+          2.6801705588753213e-23,
+          4.985757568259833e-25,
+          -1.5023927497042383e-41,
+          1.546586026294652e-11,
+          3.7282410068622955e-29
+        ],
+        [
+          8.395506125624524e-11,
+          0.0014247132289352295,
+          4.275472615845119e-10,
+          2.560043999176353e-28,
+          -5.398316994900692e-25,
+          1.5245668700111865e-41,
+          0.00026245488220912755,
+          6.326806512288051e-22
+        ],
+        [
+          -4.0113121716993574e-05,
+          4.275472615845119e-10,
+          0.9999488291543418,
+          -4.5763627510499305e-23,
+          -2.2447400786928575e-25,
+          7.332657905936316e-42,
+          7.876101933971888e-11,
+          1.898633875195586e-28
+        ],
+        [
+          2.6801705588753213e-23,
+          2.560043999176353e-28,
+          -4.57636275104993e-23,
+          0.999999976148593,
+          1.499827931810276e-43,
+          4.995424467066413e-40,
+          4.7160090368362234e-29,
+          1.1368535587959634e-46
+        ],
+        [
+          4.985757568259832e-25,
+          -5.398316994900692e-25,
+          -2.2447400786928584e-25,
+          1.499827931810276e-43,
+          0.9988887973925572,
+          7.006727591254951e-20,
+          -9.944560226222228e-26,
+          -2.397261878747227e-43
+        ],
+        [
+          -1.5023927497042386e-41,
+          1.5245668700111863e-41,
+          7.332657905936317e-42,
+          4.995424467066413e-40,
+          7.006727591254951e-20,
+          0.9994440898318645,
+          2.8084951424769497e-42,
+          6.770232356734786e-60
+        ],
+        [
+          1.5465860262946526e-11,
+          0.0002624548822091276,
+          7.87610193397189e-11,
+          4.716009036836224e-29,
+          -9.944560226222229e-26,
+          2.8084951424769503e-42,
+          0.9998628934571077,
+          -1.607709076739391e-23
+        ],
+        [
+          3.7282410068622955e-29,
+          6.326806512288051e-22,
+          1.8986338751955858e-28,
+          1.1368535587959632e-46,
+          -2.397261878747227e-43,
+          6.770232356734786e-60,
+          -1.6077090767393935e-23,
+          0.9999999237446431
+        ]
+      ],
+      "combinations_above_observation_noise": 2,
+      "objective_scale_scope": "truth/baseline difference floored at 1e-3; mean squared residual",
+      "prior_weight": 0.0005
+    },
+    "checkpoint_response": {
+      "evaluations": 4,
+      "forward_steps": 4,
+      "recomputed_steps": 4,
+      "reverse_steps": 4,
+      "last_vjp_seconds": 10.42916059300478,
+      "product_cache_releases": 0,
+      "peak_checkpoint_ram_bytes": 1931880,
+      "peak_checkpoint_disk_bytes": 0,
+      "retained_boundary_carries": 2,
+      "last_window": {
+        "ram_saves": 1,
+        "disk_saves": 0,
+        "ram_restores": 1,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 1,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 1931880,
+        "peak_disk_bytes": 0,
+        "forward_steps": 1,
+        "recomputed_steps": 1,
+        "reverse_steps": 1,
+        "state_bytes": 1931880,
+        "adjoint_bytes": 1918600,
+        "parameter_bytes": 16,
+        "forward_signatures": 1,
+        "reverse_signatures": 0,
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 1931896,
+          "output_bytes": 1933304,
+          "alias_bytes": 0,
+          "temporary_bytes": 919128,
+          "generated_code_bytes": 0
+        },
+        "reverse_memory": {
+          "argument_bytes": 3445224,
+          "output_bytes": 1932456,
+          "alias_bytes": 0,
+          "temporary_bytes": 17775952,
+          "generated_code_bytes": 0
+        },
+        "observation_boundary": 1
+      }
+    }
+  },
+  "seconds": 61.60911660900456,
+  "peak_rss_mib": 2260.10546875,
+  "resource_budget": {
+    "timeout_seconds": 1800.0,
+    "process_memory_mib": 6500,
+    "available_reserve_mib": 1800,
+    "sampled_peak_process_tree_mib": 2260.5078125,
+    "seconds": 62.58992083599151
+  }
+}

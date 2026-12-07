@@ -1,0 +1,57 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 4 items
+
+test/ocean_adjustment_test.py::test_adjusted_ocean_rejects_distributed_state_before_constructing_a_map PASSED
+test/ocean_adjustment_test.py::test_enthalpy_advection_history_has_prognostic_coordinates[False] Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+PASSED
+test/ocean_adjustment_test.py::test_enthalpy_advection_history_has_prognostic_coordinates[True] PASSED
+test/ocean_adjustment_test.py::test_native_equilibrium_observation_products_and_initial_state_independence Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+FAILED
+
+=================================== FAILURES ===================================
+_ test_native_equilibrium_observation_products_and_initial_state_independence __
+
+tmp_path = PosixPath('/home/dion/codes/veros/benchmarks/results/optimization-m2/native-tests/tmp/test_native_equilibrium_observ0')
+
+    def test_native_equilibrium_observation_products_and_initial_state_independence(tmp_path):
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.common import Checks, gradient_checks
+        from benchmarks.ad_demos.matrix import CASES
+        from benchmarks.ad_demos.research_ocean import ResearchOcean
+        from benchmarks.ad_demos.responses import Response
+        from benchmarks.ad_demos.__main__ import write_result
+    
+        config = dict(
+            setup="adjusted_basin", physics="fixed", mode="study", steps=None, spinup_steps=0, neutral_policy="nonstable"
+        )
+        ocean = ResearchOcean(config, CASES["sensitivity_equilibrium"])
+        response = Response(ocean, (2, 4, 6), config)
+        point, checks = jnp.zeros(3), Checks()
+        checks.on_update = lambda: write_result(
+            tmp_path / "native-equilibrium-checks.json", dict(checks=checks.items, metrics=checks.metrics)
+        )
+        response.validate(point, checks)
+        function = response.function(lambda values, z: values[ocean.heat_index] + values[ocean.amoc_index])
+        gradient_checks(function, point, checks)
+        write_result(tmp_path / "native-equilibrium-checks.json", dict(checks=checks.items, metrics=checks.metrics))
+>       assert all(check["passed"] for check in checks.items), [check for check in checks.items if not check["passed"]]
+E       AssertionError: [{'name': 'stable adjusted branch', 'passed': False, 'detail': inf}, {'name': 'resolved stability estimate', 'passed': False, 'detail': inf}]
+E       assert False
+E        +  where False = all(<generator object test_native_equilibrium_observation_products_and_initial_state_independence.<locals>.<genexpr> at 0x79675e0b7e00>)
+
+test/ocean_adjustment_test.py:86: AssertionError
+=========================== short test summary info ============================
+FAILED test/ocean_adjustment_test.py::test_native_equilibrium_observation_products_and_initial_state_independence - AssertionError: [{'name': 'stable adjusted branch', 'passed': False, 'detail': inf}, {'name': 'resolved stability estimate', 'passed': False, 'detail': inf}]
+assert False
+ +  where False = all(<generator object test_native_equilibrium_observation_products_and_initial_state_independence.<locals>.<genexpr> at 0x79675e0b7e00>)
+=================== 1 failed, 3 passed in 2847.26s (0:47:27) ===================

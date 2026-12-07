@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 13.235785274999216,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_paired_eddy_v1.py\", line 114, in <module>\n    n for n in ast.parse(kernel_text).body if isinstance(n, ast.FunctionDef) and n.name == \"integrate_eke_kernel\"\n               ^^^\nNameError: name 'ast' is not defined. Did you forget to import 'ast'?\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_paired_eddy_v1.py",
+    "sha256": "297d8cb2499e559eb2633206daa9bd949f39ab0d4747522789c7575aa576d83a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v1-specification.json",
+    "sha256": "787ca800ee6d25abbb8563551c0dc278903e3e4d109934fc11a66c49587abcd9"
+  }
+}

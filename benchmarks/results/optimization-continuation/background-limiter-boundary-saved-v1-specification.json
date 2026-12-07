@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_boundary_saved_v1.py",
+    "sha256": "33586d280790eb1a0fc24dc578a2dcdf0b64fef10c349963f04d7dbdc37029da"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-v1-cpu/result.json",
+    "sha256": "015a72e4091ce84b7dc7e39d5d628e4162720e3cdabaeb219f261e7451df0700"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-boundary-v1-guard.json",
+    "sha256": "27ad833296bdbf8cc4d3bf905f20f3d6dd4699b7470769f98bd38d726191a329"
+  },
+  "question": "Verify exactzero-bank cone derivatives by independent dense CN and original-scale positive differences, compare actual JVPs, and test additivity.",
+  "criteria": "Original operator primal/numerical budgets; true one-sided derivative min(p/capacity). Nonadditivity rules out a Frechet derivative rather than relaxing a derivative budget.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  }
+}

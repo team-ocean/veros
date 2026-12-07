@@ -1,0 +1,128 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "bb5e22cf01f0779e53d324ed64ef09f9f17dabeb2007b1c42b59bf8b273795d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_candidate_history_reference_v1.py",
+      "sha256": "1781273f83266fa7cc6f189e8a938ee118dc092b1bc90b473654926dc32caab9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_candidate_history_ode_v1.py",
+      "sha256": "677662c5048212168742fa9a4c8c4938b7c83f073b53de6423afabaa7a482ce4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_physical_column_audit_v2.py",
+      "sha256": "24aa66c39e644c086129219396a2cf95bc2c133d9e3adf6e77cfb5cf41fd8bd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_preceding_shear_events_v1.py",
+      "sha256": "711f1cb4ec79524dc7f95d51498e7dfc6a72ea0979aad3aec40ac683727b102a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v1.py",
+      "sha256": "4bc9588cb95b34023ed6a96b2ccdbbc23b21e21db7d1222cd1aed8c563be0c11"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_preceding_shear_events_v2.py",
+      "sha256": "f3d075acd49a6bad807838ce891b8091d15388fe047f64a85138376b22426b0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v2.py",
+      "sha256": "6e99ee29c888a3fde881003035279c09827d3879fcfbd9f74b9df00cc396971a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_candidate_coupled_variation_reference_v1.py",
+      "sha256": "ba06d6047af2d5a068ad4cab27e590ed74447ba2f95e812b659948c5b4620d14"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_variation_v1.py",
+      "sha256": "0e71137ee821db4a38ccf2d5f9680d0614ef2e63566478de40cb35c14f8cf5bb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_floored_bidir_energy_variation_v1.py",
+      "sha256": "85f47cb2986bcdbe84f1c41877a5387e17998cb9b1f2cc41a176f78897d49e7a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_floored_bidir_events_v1.py",
+      "sha256": "541b04785ebada5b93f73165c6f25354d282c8cede7db81a5b561dd6c2e03e71"
+    }
+  ],
+  "first_step": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-first-step-v1-cpu/result.json",
+    "sha256": "d408985e26ca3e1fa972c4587406ade36cecd41a44c996db029fe671f35fed84"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_event_reverse_v1.py",
+    "sha256": "460da161c7d698a24afc6f6c6a35a1362c99187847e987bc98fbe23ae01906c0"
+  },
+  "current_upward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-cpu/result.json",
+    "sha256": "0096224771dae27d31b3e68d4d88d0d54b9093d8bcd4d2d3b8aa9f930ba6295f"
+  },
+  "current_failed_screen": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-matched-time-v1-cpu/result.json",
+    "sha256": "2a4f14c3602e2f44201dcb14821bc288558f0d12c3f25307594ca7a3914330f9"
+  },
+  "preceding_upward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v2-cpu/result.json",
+    "sha256": "762bfb6bc26c96d9153a3411a7ee15105bc9f780c95e24e7afbb546ab0351a4c"
+  },
+  "preceding_failed_screen": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-comparison-v1-cpu/result.json",
+    "sha256": "cdb5a4ffa9d9a385b5a3175260156e64b864027f746ef87392edaf7076d3ea7e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-and-prediction-decision-v1.json",
+    "sha256": "0bc7372c24d3613b43b8f06e80eb70db80fc2beb871673fdb4b20e6539179c8d"
+  },
+  "question": "Does fixed-time reverse replay agree with independent moments and differentiated mixing work through upward as well as downward crossings?",
+  "hypothesis": "Transverse continuous events cancel boundary-time variations in either direction, preserving reverse differentiation accuracy.",
+  "alternative": "The upward crossing introduces a mismatch in replay, event selection or control derivatives, preventing use of this repair in reverse.",
+  "criteria": "Original moments and variations at 1e-11 relative + 1e-16 absolute, work variation within 0.01 J, deterministic replay, positive transversality in the recorded direction and continuity within 1e-13.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_JVP_products": 3,
+    "native_VJP_products": 6,
+    "primal_replays": 6,
+    "MP_event_references": 3,
+    "MP_event_exponentials": 13,
+    "physical_roots": 0
+  },
+  "stop_rule": "First failed replay, continuity, or derivative criterion stops. A pass admits public integration and retained regressions for the separable crossing feature.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-event-reverse-v1-sources.zip",
+    "sha256": "b0a38554e86c546604299835380fa6af99dd1d57279ab983087c35cf67008f4c"
+  }
+}

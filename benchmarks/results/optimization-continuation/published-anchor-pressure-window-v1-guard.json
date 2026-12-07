@@ -1,0 +1,19 @@
+{
+  "resource_budget": {
+    "timeout_seconds": 265,
+    "process_memory_mib": 4096,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2636.8125,
+    "seconds": 68.97636402500211
+  },
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/published_anchor_pressure_window_v1.py",
+    "--worker",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/published-anchor-pressure-window-v1/native.json"
+  ],
+  "public_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "admission_free_gpu_mib": 9209,
+  "gpu_extension_sha256": "546e51b5ba9091ece05bdb81ec062786cd342725613b16b6a307dda5fe38453c",
+  "retained_entry_sha256": "6c6399bbcf9bd07cf512c0eaf36bf388f5b51bcec0d35da4fe0e341a3993f0f1"
+}

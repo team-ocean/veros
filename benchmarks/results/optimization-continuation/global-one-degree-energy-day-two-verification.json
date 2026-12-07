@@ -1,0 +1,65 @@
+{
+  "status": "verified_two_day_cold_start",
+  "scope": "Global one-degree cold start at 1800 s with one EKE transport substep, JAX CPU float64.",
+  "repair_revision": "1d1cbbc055e1d47f40ae4b44535abdf93d451224",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "wet_mask_sha256": "c6f7d3bc25e4c263400d97bdc79159fde7410560d82b826a94d9a9723db4fa83",
+  "steps": 96,
+  "step_seconds": 1800.0,
+  "wet_cells": 3283827,
+  "exact_repeated_first_day_diagnostic_records_excluding_wall_time": 48,
+  "finite_nonnegative_wet_energies_at_all_endpoints": true,
+  "first_day": {
+    "first_step": 1,
+    "last_step": 48,
+    "peak_eke_outgoing_fraction": 0.7781476398181679,
+    "peak_eke_outgoing_fraction_step": 48,
+    "terminal_eke_outgoing_fraction": 0.7781476398181679,
+    "max_velocity_component_m_per_s": 2.0505848624860845,
+    "terminal_inventory_j": {
+      "tke": 4.223386492112045e+16,
+      "eke": 1.3973579888539792e+17,
+      "wave": 1.171348225713011e+17
+    },
+    "eke_floor_cell_updates": 1,
+    "tke_floor_as_fraction_of_wave_dissipation": 0.001232062122304042,
+    "new_tke_floor_j": 56187538487015.234,
+    "existing_tke_surface_correction_j": 1026129723686510.6,
+    "eke_floor_j": 4.486994687332559e-15,
+    "wave_dissipation_j": 4.560446869508546e+16
+  },
+  "second_day": {
+    "first_step": 49,
+    "last_step": 96,
+    "peak_eke_outgoing_fraction": 0.7987170475632289,
+    "peak_eke_outgoing_fraction_step": 59,
+    "terminal_eke_outgoing_fraction": 0.42403139486651154,
+    "max_velocity_component_m_per_s": 2.3145301875432422,
+    "terminal_inventory_j": {
+      "tke": 1.9900663036833524e+16,
+      "eke": 3.77048221447204e+17,
+      "wave": 2.2459085049148803e+17
+    },
+    "eke_floor_cell_updates": 0,
+    "tke_floor_as_fraction_of_wave_dissipation": 0.00048244474810961,
+    "new_tke_floor_j": 34815369229553.51,
+    "existing_tke_surface_correction_j": 888118025052980.2,
+    "eke_floor_j": 0.0,
+    "wave_dissipation_j": 7.21644693324417e+16
+  },
+  "decision": "Retain one EKE transport substep as the default in this patch. The outgoing-fraction guard stayed below one at every verified step.",
+  "resource_budget": {
+    "timeout_seconds": 1300,
+    "process_memory_mib": 12400,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 10041.0,
+    "seconds": 846.0370042879949
+  },
+  "cumulative_guarded_issue_922_replay_seconds": 2466.0274516909994,
+  "evidence_sha256": {
+    "global-one-degree-energy-day-two-1sub.json": "edc09e96fbd1ff7b36ccde83d17d0d34c466586bf0657a5e69c6f8265170c927",
+    "global-one-degree-energy-day-two-specification.json": "4e1a812e2e36d393f230236f155ed8badaa6d1a4ebdaace3de1a51b318c5e2e0",
+    "global-one-degree-energy-repair-v4.json": "d20d23bf13443286955ee94dcc5b80f8873c86c0d3ac8e1659982b9b30fa563b",
+    "global-one-degree-energy-repair-verification.json": "3a534871340c1e65de277c8fd8f2da1962d752d866978d684d493c7b49bb1e5c"
+  }
+}

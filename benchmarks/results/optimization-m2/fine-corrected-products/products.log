@@ -1,0 +1,95 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 252, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 217, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/.cache/optimization-debug/resume/fine_corrected_products.py", line 37, in capture
+    assert report['input_equality'], 'Reconstructed corrected inputs differ'
+           ~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: Reconstructed corrected inputs differ
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/.cache/optimization-debug/resume/fine_corrected_products.py", line 44, in <module>
+    reference['response_target']('equilibrium',steps=1,heldout=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/tracer_reference.py", line 428, in response_target
+    adjusted = fine.equilibrium_response(initial, observe=observe, tolerance=1e-11, max_steps=20000)
+  File "/home/dion/codes/veros/veros/integration.py", line 333, in equilibrium_response
+    return response(
+        self,
+    ...<8 lines>...
+        diagnostics=diagnostics,
+    )
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 530, in response
+    observations = engine.transformed(inputs, shape)(inputs)
+  File "/home/dion/codes/veros/veros/adjustment.py", line 251, in observations
+    return jax.pure_callback(
+           ~~~~~~~~~~~~~~~~~^
+        lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+    out_flat = pure_callback_p.bind(
+        *flat_args,
+    ...<3 lines>...
+        vmap_method=vmap_method,
+    )
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/dion/codes/veros/.cache/optimization-debug/resume/fine_corrected_products.py", line 44, in <module>
+  File "/home/dion/codes/veros/benchmarks/ad_demos/tracer_reference.py", line 428, in response_target
+  File "/home/dion/codes/veros/veros/integration.py", line 333, in equilibrium_response
+  File "/home/dion/codes/veros/veros/ocean_response.py", line 530, in response
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1325, in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 77, in _flatten_fun_nokwargs
+  File "/home/dion/codes/veros/veros/adjustment.py", line 251, in observations
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+  File "/home/dion/codes/veros/veros/adjustment.py", line 252, in <lambda>
+  File "/home/dion/codes/veros/veros/adjustment.py", line 217, in _solution
+  File "/home/dion/codes/veros/.cache/optimization-debug/resume/fine_corrected_products.py", line 37, in capture
+AssertionError: Reconstructed corrected inputs differ
+--------------------
+For simplicity, JAX has removed its internal frames from the traceback of the following exception. Set JAX_TRACEBACK_FILTERING=off to include these.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/.cache/optimization-debug/resume/fine_corrected_products.py", line 46, in <module>
+    assert len(engines)==1
+           ^^^^^^^^^^^^^^^
+AssertionError

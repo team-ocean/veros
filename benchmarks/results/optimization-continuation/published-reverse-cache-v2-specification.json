@@ -1,0 +1,11 @@
+{
+  "extends": "published-reverse-cache-v1-specification.json",
+  "extends_sha256": "4026fcee757d5eb29f0aab413a1473e250f7026d1c2f4fd3c214645c9d7472c8",
+  "initial_seed": "published-reverse-cache-v1-seed-guard.json",
+  "initial_seed_sha256": "c66e3fbe275879b03caf1f19d7fd9fea40f7df43779d545937be572bca17b561",
+  "initial_outcome": "JAX could not enforce the configured LRU byte cap because filelock was absent. The cache stayed empty and reverse lowering or compilation did not begin.",
+  "recovery": "Add the existing local pure-Python filelock package to the isolated worker import path. Verify its version and source digest. Use a new empty private cache and keep all numerical, source and resource constraints from version 1.",
+  "filelock_module_path": "/home/dion/.cache/uv/archive-v0/n3T7DlVyDgw9eppY/filelock",
+  "filelock_version": "4.0.6",
+  "filelock_python_sources_sha256": "157e84b933dc3b0c1df5ad418caaea881284200115e87278310f3d9720c79e17"
+}

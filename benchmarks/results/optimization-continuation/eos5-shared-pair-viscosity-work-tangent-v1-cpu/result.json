@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [
+    {
+      "name": "same accepted initial shear",
+      "passed": true
+    }
+  ],
+  "physical_roots": 0,
+  "native_split_products": 0,
+  "MP_half_windows": 0,
+  "MP_exponentials": 0,
+  "native_momentum_products": 0,
+  "MP_face_systems": 0,
+  "seconds": 0.7904920889995992,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_viscosity_work_tangent_v1.py\", line 539, in <module>\n    initial, faces, order = initial_state(archive, past_shear, ((29, 5), (30, 5)), settings, 0.0)\n                            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_viscosity_work_tangent_v1.py\", line 86, in initial_state\n    length = np.sqrt(2.0) * sqrtE / np.sqrt(np.maximum(1e-12, N)) * archive[\"maskW\"]\n                                                                    ~~~~~~~^^^^^^^^^\nKeyError: 'maskW'\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_viscosity_work_tangent_v1.py",
+    "sha256": "0e8af4ca46e46c34d2f631552f071b273f66f7af1517f30257d56e2a5dbedd6d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-viscosity-work-tangent-v1-specification.json",
+    "sha256": "7e701f4734e92e58ec0639e49114e98049490ac42ea3c90e863a0b14e855ef79"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_sampling_reconstruction.py",
+    "sha256": "84ac2fb84a88b5ab7f0b708096c28dc042fb0d8ace7a35af410c574411192212"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-seasonal-monthly-deterministic-gpu/result.json",
+    "sha256": "0ca3074398e4c98d26aa0863746388d7efae2b6d2c29d7f8372dfe5d049aca77"
+  },
+  "observables": [
+    {
+      "observable": "heat",
+      "first_annual_mean": 1223.0366148274109,
+      "last_annual_mean": 1243.6611447789764,
+      "split_mean_change": 10.712094307210464,
+      "calendar_phase_split_range": [
+        10.599507558336654,
+        10.86109612057976
+      ],
+      "descriptive_annual_slope": 0.7140494823315862,
+      "descriptive_linear_r_squared": 0.9982963154692943,
+      "original_drift_screen_passed": false,
+      "stationary_effective_sample_size_validated": false
+    },
+    {
+      "observable": "acc",
+      "first_annual_mean": 137.77756693320913,
+      "last_annual_mean": 123.06568370075833,
+      "split_mean_change": -7.643911036045836,
+      "calendar_phase_split_range": [
+        -7.783555388876977,
+        -7.522834473792813
+      ],
+      "descriptive_annual_slope": -0.5093460964382568,
+      "descriptive_linear_r_squared": 0.9866448341531509,
+      "original_drift_screen_passed": false,
+      "stationary_effective_sample_size_validated": false
+    },
+    {
+      "observable": "amoc",
+      "first_annual_mean": 13.302600457481164,
+      "last_annual_mean": 13.774991280992632,
+      "split_mean_change": 0.2668810572751088,
+      "calendar_phase_split_range": [
+        0.23391355020194204,
+        0.2959854542673419
+      ],
+      "descriptive_annual_slope": 0.017386443513985782,
+      "descriptive_linear_r_squared": 0.9786532970149711,
+      "original_drift_screen_passed": false,
+      "stationary_effective_sample_size_validated": false
+    }
+  ],
+  "calendar_years": [
+    21,
+    50
+  ],
+  "monthly_samples": 360,
+  "new_ocean_steps": 0,
+  "stationary_regime_established": false,
+  "completed_case": false,
+  "scope": "Independent reconstruction of annual means and calendar-matched split drift from all saved monthly observations. Linear slopes and R-squared values describe these finite windows; they do not distinguish slow adjustment from low-frequency variability, validate stationary sampling errors, or prove absence of a stationary climate.",
+  "seconds": 0.03992328600725159
+}

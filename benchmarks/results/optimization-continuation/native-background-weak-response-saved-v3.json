@@ -1,0 +1,120 @@
+{
+  "status": "verified",
+  "checks": 81953,
+  "physical_pairs_checked": 512,
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "FD": [],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_weak_response_saved_v3.py",
+    "sha256": "f8fd99b2ea0528301d11ea5cc09086a3b0b0f04e7ee847b6efc2bf63d1f7f634"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-weak-response-saved-v3-specification.json",
+    "sha256": "3fe8d59abad5d02598c8c139b2eecbf98949366cf0533355192cf354ad8b215a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-weak-response-v1-cpu/result.json",
+    "sha256": "b1eb6b6e4fc61b08345eb4304d1fe02f74044fa7a69423c9c541b2d0a067943e"
+  },
+  "original_gate_passes": false,
+  "diagnostic_supports_precision_limitation": true,
+  "errors": [
+    9.190304971761569e-11,
+    2.7093955120801323e-11,
+    3.5600031403984745e-06,
+    1.368472446166895e-10,
+    2.7092326424032843e-11,
+    1.6440639728154683e-27,
+    1.1823480302948571e-11,
+    2.5809727305406024e-12,
+    9.03340876934805e-12,
+    3.8991689195495925e-13,
+    1.5675069132744364e-05,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "norms": [
+    3.429756114667017e-07,
+    3.7288801537487975e-21,
+    0.0036316917394900697,
+    1.3075258546870135e-07,
+    4.952469762844426e-08,
+    1.6440639728154683e-27,
+    1.1845448336017371e-08,
+    2.9482427466292537e-09,
+    1.0318849613215818e-08,
+    3.84208956683238e-10,
+    0.9404995529836365,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "groups_pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "allocation_FD_per_initial_bank": [
+    2.88892884462745e-07,
+    4.1936892793050656e-07,
+    3.1100685306175574e-07,
+    1.953189849847282e-08,
+    8.88301823320347e-08,
+    2.0017798234719176e-07,
+    4.9826184340306264e-08
+  ],
+  "allocation_errors_per_initial_bank": [
+    1.4052824187381446e-10,
+    1.470811158620475e-10,
+    1.0003946487152395e-10,
+    1.8451402844448e-11,
+    2.8584286389349803e-11,
+    3.336260996964549e-12,
+    8.304265010975161e-13
+  ],
+  "allocation_pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "original_TKE_errors": [
+    {
+      "epsilon": 0.001,
+      "error": 2.4971054378257226e-05,
+      "budget": 7.273383478980139e-06
+    },
+    {
+      "epsilon": 0.0003,
+      "error": 0.00011228734270396969,
+      "budget": 7.273383478980139e-06
+    }
+  ],
+  "diagnostic_TKE_error": 3.5600031403984745e-06,
+  "diagnostic_TKE_relative_error": 0.0009802602742099303,
+  "error_ratio_to_originals": [
+    0.14256519113979574,
+    0.03170440278192297
+  ],
+  "decision": "The separately declared1percent diagnostic reduces weak TKE disagreement below the unchanged numerical budget and below half both original errors, supporting precision-limited ordinary differences. It does not establish the exact error source or clear the original two-scale gate.",
+  "seconds": 8.497112418001052
+}

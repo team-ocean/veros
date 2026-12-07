@@ -1,0 +1,114 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "reference physical and independent-integrator checks passed",
+      "passed": true
+    },
+    {
+      "name": "two finer roots without new native or derivative work",
+      "passed": true
+    },
+    {
+      "name": "accepted independent coarse physical audit",
+      "passed": true
+    },
+    {
+      "name": "saved scalar work reconstructed independently",
+      "passed": true
+    },
+    {
+      "name": "saved constitutive root retains original tolerance",
+      "passed": true
+    },
+    {
+      "name": "saved physical turbulence energy identity and positivity",
+      "passed": true
+    },
+    {
+      "name": "saved mixing uses only available background energy",
+      "passed": true
+    },
+    {
+      "name": "saved finer input satisfies independent finite-volume continuity",
+      "passed": true
+    },
+    {
+      "name": "saved finer meridional friction credits the available mechanical energy",
+      "passed": true
+    },
+    {
+      "name": "accepted independent coarse physical audit",
+      "passed": true
+    },
+    {
+      "name": "saved scalar work reconstructed independently",
+      "passed": true
+    },
+    {
+      "name": "saved constitutive root retains original tolerance",
+      "passed": true
+    },
+    {
+      "name": "saved physical turbulence energy identity and positivity",
+      "passed": true
+    },
+    {
+      "name": "saved mixing uses only available background energy",
+      "passed": true
+    },
+    {
+      "name": "saved finer input satisfies independent finite-volume continuity",
+      "passed": true
+    },
+    {
+      "name": "saved finer meridional friction credits the available mechanical energy",
+      "passed": true
+    },
+    {
+      "name": "paired response independently reconstructed from saved arrays",
+      "passed": true
+    },
+    {
+      "name": "unchanged numerical useful-effect budget passed with point uncertainty",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "ODE_integrations": 0,
+  "points": [
+    {
+      "control": 1.0,
+      "coarse_work_J": 1686347433657.0415,
+      "fine_work_J": 1686347431017.6616,
+      "bank_relative_error": 2.0526858126774383e-15,
+      "V_friction_credit_residual_J": 1.341372262686491e-05,
+      "V_original_bound_J": 1.3642420526593988
+    },
+    {
+      "control": 1.001,
+      "coarse_work_J": 1686347437660.575,
+      "fine_work_J": 1686347435022.959,
+      "bank_relative_error": 1.3825118366240314e-15,
+      "V_friction_credit_residual_J": 0.0001785771455615759,
+      "V_original_bound_J": 1.3642420526593988
+    }
+  ],
+  "seconds": 0.11626783199608326,
+  "paired_meridional_saved_decision_verified": true,
+  "coarse_effect_J": 4003.5335414409637,
+  "fine_effect_J": 4005.2975165843964,
+  "effect_shift_J": 1.7639751434326172,
+  "effect_budget_J": 35.8576027387391,
+  "point_allowance_J": 0.04,
+  "scope": "Independent saved-array work,energy,continuity and meridional credit reconstruction. No native Ny4 or derivative claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_row_reference_saved_v2.py",
+    "sha256": "3512061238971ab378b70428fa6f35bafd377fef6edd976e41368ba4516276b5"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-saved-v2-specification.json",
+    "sha256": "a7a880e193d581a238ce0680c8095164be6b40bf0aba00f57d15b8f90278cbf1"
+  }
+}

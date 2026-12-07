@@ -1,0 +1,40 @@
+{
+  "status": "intentional_checkpoint_handoff",
+  "reason": "Replace repeated optimizer reverse gradients with verified sequential coordinate JVPs while retaining the original independent derivative audits, budgets, and scientific gates.",
+  "checkpoint_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/result.json",
+    "sha256": "a73bf138a80e5d7ba3a90a80469e33b2f498a765819c69913c5c15471a8fe3c0"
+  },
+  "gradient_pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistical-forward-gradient/result.json",
+    "sha256": "2e1d54855c07fcee83b0e26d2c77c2f462ecdb2def8d115168e3dc7eeab7f05f"
+  },
+  "gradient_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/forward-gradient-targeted-verification.json",
+    "sha256": "3df6b884cdf2caab1bde068a71dcf9d8df1480670a6c3688680664080fe7adaf"
+  },
+  "event_checkpoint": {
+    "stage": "accepted",
+    "iteration": 4,
+    "controls": [
+      -0.1317817762246735,
+      0.0008363583633490335,
+      0.9908689747706644,
+      0.02848752001650198
+    ],
+    "loss": 0.1191466085507903,
+    "history": [
+      0.1192029243136932,
+      0.11914661060906086,
+      0.11914660904226668,
+      0.11914660864932909
+    ],
+    "accepted_steps": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "worker_stopped_by_exact_script_match": true
+}

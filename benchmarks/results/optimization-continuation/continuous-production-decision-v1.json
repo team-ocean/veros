@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_decision_v1.py",
+    "sha256": "f3039c64d5274cb40ccdf6a29f83f50596c15f2e3965f91a442cf57ef4ae19df"
+  },
+  "scalar": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-scalar-v1.json",
+    "sha256": "bd074e49f84c409afa38fed93e001e4dc5cce717587100615a7170a0f66b8984"
+  },
+  "column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1.json",
+    "sha256": "5af31a90fc8de0ed5fbe77bf7137754772e637fad3d44b68c866e434a1be7a5f"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-saved-v2.json",
+    "sha256": "8196f2658ebb69ec0144f722f5e85ad086ea97caaeafd2a4f36527931e3fe1ee"
+  },
+  "previous_native_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-time-decision-v1.json",
+    "sha256": "ed353d8821b46353db57e1a6e6552b75deaf43a7e216509af548b858dda4cd42"
+  },
+  "finding": "The exact constant-production endpoint/mean and scalar products pass independent oracles. A joint mean-energy viscosity/diffusivity column closely reproduces the native source-ordered trajectory in its control and greatly reduces refinement differences, but original heat and added source accuracy gates still fail.",
+  "formulation": "On active interfaces, mean viscosity and diffusivity both equal incoming nominal coefficient times meanE/Eold at Pr=1. The root couples new-gradient shear and updated buoyancy to the exact constant-production energy equation. Last inactive coefficient retains its nominal convention. Mean factor may exceed1; the original bounded sink-only policy and criteria remain distinct.",
+  "physical_scope": "Separate homogeneous four-layer linear-EOS positive-bank column screen, same native initial fields and256/512/1024step hour. No native model sources or default policy changed. Scalar products do not establish column or native derivatives.",
+  "scalar_cases": 14,
+  "shadow_steps": 256,
+  "shadow_maximum_absolute_errors": {
+    "T": 6.874500968478969e-13,
+    "S": 1.6342482922482304e-13,
+    "U": 1.9895196601282805e-13,
+    "V": 0.0,
+    "E": 1.0901002323038256e-14,
+    "N2": 7.787282103877136e-17
+  },
+  "zero_source_maximum_absolute_error": 7.105427357601002e-15,
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 3175732249765.625,
+        "fine_difference_J": 1603180873302.75,
+        "fine_difference_initial_bank_fraction": 0.00489251975495224,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 0.9861520803371358,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 9763547485238.0,
+        "fine_difference_J": 4924771813087.5,
+        "fine_difference_initial_bank_fraction": 0.015029210855369568,
+        "fine_pair_passed": false,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 0.9873485520026942,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 847485833847.518,
+        "fine_difference_J": 430198881913.6267,
+        "fine_difference_initial_bank_fraction": 0.0013128627988086752,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 0.9781854778732401,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 32437119944.640625,
+        "fine_difference_J": 15543304176.726562,
+        "fine_difference_initial_bank_fraction": 4.743439995338917e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 1.06135250726562,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": false,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -1.2560225751835095,
+      "TKE_heat_J": -4.174822779546761,
+      "BE_heat_J": 0.14719962706795203,
+      "remaining_TKE_J": 0.10714373460437585
+    },
+    "passed": false,
+    "scope": "Separate homogeneous four-layer column screening only. Native binding and all145field integration remain unverified."
+  },
+  "source_transfer_gates": {
+    "passed": false,
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_initial_bank_fraction": 0.01987429620422821,
+        "observed_order": 0.9868728215585042,
+        "passed": false
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_initial_bank_fraction": 0.01856143340545349,
+        "observed_order": 0.9874853069270968,
+        "passed": false
+      }
+    ]
+  },
+  "mechanism_summary": {
+    "maximum_internal_cap_fraction": 0.4599227033849964,
+    "internal_cap_steps": 0,
+    "maximum_active_mean_factor": 1.0047646979267617,
+    "maximum_bank_relative_error": 1.670643219212386e-14,
+    "maximum_relative_buoyancy_change": 0.20557468029117879
+  },
+  "interpretation": "Joint timing/normalization strongly reduces the full-hour discrepancy in a faithful column screen. It is insufficient at the unchanged resolutions. Resolved near-first-order errors remain with no internal cap switches. Their leading contributions from incoming constitutive rates versus backward-Euler updated gradients are not yet separated.",
+  "next_action": "Use three saved column anchors at0/1800/3600s for an isolated local-error calculation against a tightly resolved continuous uncapped-column ODE. At the original14.0625/7.03125s local steps, compare independent O(dt^2) defects from incoming buoyancy-dependent rates and updated-gradient backward-Euler work. Prefer a quantitatively supported time-centering fix; do not run another full-hour ladder merely to halve the error.",
+  "reopening_condition": "Native binding requires a separately versioned conservative formulation that passes independent column equations and the unchanged full-hour temporal/source gates at the original levels, then a smallest native momentum/source mechanism check. A changed time integrator needs its own specification and independent energy/source oracle.",
+  "preserved": "All previous native failures, bounded-factor semantics, unsheared temporal/derivative support, signed/hourly/grid/annual failures and35matrix classifications remain unchanged. V1 report serialization failure retained; V2 changes only NumPy scalar serialization.",
+  "costs": {
+    "scalar": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-scalar-v1-guard.json",
+        "sha256": "966da98ac7152f240050736c01790cbd5bde6b79b37273079bf96fd4eb230619"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 635.7578125,
+        "seconds": 1.2490364510013023
+      }
+    },
+    "column": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-guard.json",
+        "sha256": "f2f2e69e212c0008248c1ad0acb521b09c69ce3879f8f775b483bd92227ecb12"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 88.9765625,
+        "seconds": 4.580368601004011
+      }
+    },
+    "preserved_report_writer_failure": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-saved-v1-guard.json",
+        "sha256": "3bab25fc6545fc62cc88975919d190e65072ae5ee7971c34b7b08c2f9b71bd34"
+      },
+      "status": "error",
+      "stop_reason": null,
+      "returncode": 1,
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 64.50390625,
+        "seconds": 1.873255190992495
+      }
+    },
+    "independent_reconstruction": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-saved-v2-guard.json",
+        "sha256": "e860096b323894808fd2a4286dd118e60e638986b8e8457f71750165b0531ad3"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 64.3984375,
+        "seconds": 1.8729077290045097
+      }
+    }
+  },
+  "total_guarded_seconds": 9.575567972002318,
+  "new_native_steps": 0,
+  "native_AD_calls": 0,
+  "scalar_AD_transforms": 28,
+  "shadow_column_steps": 256,
+  "candidate_column_steps": 1794,
+  "decision": "Retain the validated scalar primitive and joint column evidence. Reject temporal adequacy and defer native binding. Continue with local time-error attribution; goal remains active and incomplete."
+}

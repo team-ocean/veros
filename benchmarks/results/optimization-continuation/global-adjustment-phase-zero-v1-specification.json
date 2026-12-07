@@ -1,0 +1,18 @@
+{
+  "commitment": "D3 / A2",
+  "question": "Can the original phase-zero global adjustment map be reproduced independently of the day-10 geometry trajectory, and which state transformations does a transpose reference need to include?",
+  "parent": "global-equilibrium-prepared-linear-gpu/result.json",
+  "parent_sha256": "9818aa400a115e6a2220e22c7047b289e579c580ef1da5f84214ba5f160a3ad0",
+  "producer_sha256": "c515c008bd93d8c816a8943fbc00403dbf00e5f8619506d9df7499438ee7abeb",
+  "method": "Restore only the source snapshot, CUDA extensions, forcing assets, settings and packed iteration-3600 state of the original steady adjustment audit. Run one OceanMap mapping using the existing phase-zero input vector. Require bitwise match of its packed output and equal original residual. Save the pre-step histories, masks, pressure inputs and gauge, rebuilt density fields, and phase-zero wind stresses. Independently reconstruct scaled histories, gauge and forcing from saved data, retaining the exact original finite-difference and root decisions. Report complete TKE slot support separately from padding and quantify negative current-slot TKE before and after the map.",
+  "decision": "If native replay or independent reconstruction fails, retain the discrepancy and withhold the archive as a phase-matched reference. If they pass, admit the ordinary phase-zero mapping as a reference for this exact caller and preparation only. An expensive transpose stage requires a separate hypothesis and does not change the root, physical, or implicit-inference gates.",
+  "budget": {
+    "maximum_ocean_steps": 1,
+    "maximum_ocean_products": 0,
+    "timeout_seconds": 160,
+    "memory_mib": 5000,
+    "reserve_mib": 1500,
+    "payload_bytes": 32000000
+  },
+  "snapshot_sha256": "42b21e257579b139033e5324ae7c44cddac23407cebd139b07e8bb9f332c9398"
+}

@@ -1,0 +1,43 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_prefix_candidate_forward_saved_v2.py",
+    "sha256": "111f8415cd8f42aa027c6d0574a6986f97e69ae5ffc4c53bd25a62154a60bd0c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+    "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-guard.json",
+    "sha256": "a8135fbe816fcd5528a9a964cdbb63ec550aea184a4dadc34b5dbd236208f5df"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "allocation_metrics": [
+    "PE_change_J",
+    "physical_shear_J",
+    "heat_J",
+    "remaining_TKE_J",
+    "imported_initially_empty_interface_J",
+    "physical_work_J",
+    "background_work_J",
+    "remaining_background_J"
+  ],
+  "question": "Does the V10constant-mode salt repair clear the full candidate original scientific gates?",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 481,
+    "reused_reference_pairs": 0,
+    "total_physical_pair_reconstructions": 481
+  },
+  "criteria_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-specification.json",
+    "sha256": "9959527534ab5d9e2b8bd3a7614c7c61a999a7c1e4eff3efa980c1ef365cd1b4"
+  },
+  "decision_rule": "Independent481physical pair reconstructions, V9equation-tolerance parity, exactV10first3state replay, exactS35andzero salt funding tangents throughout. All original FD/allocation/prediction/Taylor>=1.8criteria unchanged. Reverse forbidden on failed scientific gate; larger diagnostic scales cannot clear it."
+}

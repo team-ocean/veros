@@ -1,0 +1,435 @@
+{
+  "status": "verified",
+  "checks": 586,
+  "cases": [
+    {
+      "label": "baseline",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+        "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-after-full-carry.npz",
+        "sha256": "e9a56640f8e8a7a292a266f00caf6fa8334317672faead3351db10f25770f212"
+      },
+      "inventory": {
+        "temp": {
+          "residual": -0.19070879183709621,
+          "bound": 524.430989019888,
+          "retained_AB_advection": -1.0812655091285706e-05
+        },
+        "salt": {
+          "residual": -1.3062696096021682,
+          "bound": 4998.74140256442,
+          "retained_AB_advection": -0.00016335281543433666
+        }
+      },
+      "local_budget": {
+        "temperature_before": "-1.8000002616985554806",
+        "temperature_after": "-1.7885351491819881991",
+        "surface_change": "0.0114651125165672814225",
+        "terms": {
+          "advection": "0.00781602145067572043",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0022717032885456345027",
+          "vertical_surface": "0.0013773877773459256836"
+        },
+        "surface_residual": "8.0552833283883962245e-19",
+        "surface_bound": "2.4936652804508025862e-16",
+        "column_maximum_absolute_residual": 9.850993176567513e-19
+      },
+      "temperature_before": "-1.8000002616985554806",
+      "temperature_after": "-1.7885351491819881991",
+      "source_heat": "-0.0",
+      "source_salt": "-0.0",
+      "source_fraction": "0.0"
+    },
+    {
+      "label": "negative",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-minus-continuation-v1-cpu/failed-current-carry.npz",
+        "sha256": "99421b80934801e12902478f36ecc45f6f4a6ae0e50e0c0326d37c26f63442de"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-after-full-carry.npz",
+        "sha256": "63f664a9324927bd2a68c7f85054db358a3b16d9af561d2d883f617dfc7840ce"
+      },
+      "inventory": {
+        "temp": {
+          "residual": -0.1926029734313488,
+          "bound": 524.4309884519384,
+          "retained_AB_advection": 6.537884473800659e-06
+        },
+        "salt": {
+          "residual": -1.3329550315393135,
+          "bound": 4998.741402513512,
+          "retained_AB_advection": -0.00011238560546189547
+        }
+      },
+      "local_budget": {
+        "temperature_before": "-1.7999999945995178721",
+        "temperature_after": "-1.7885348957687509447",
+        "surface_change": "0.011465098830766927321",
+        "terms": {
+          "advection": "0.007816014337110067737",
+          "horizontal": "0.0",
+          "neutral_skew": "0.0022717023795064439043",
+          "vertical_surface": "0.0013773821141504148354"
+        },
+        "surface_residual": "8.436448154652831377e-19",
+        "surface_bound": "2.4936649908614457422e-16",
+        "column_maximum_absolute_residual": 9.783230540787169e-19
+      },
+      "temperature_before": "-1.7999999945995178721",
+      "temperature_after": "-1.7885348957687509447",
+      "source_heat": "-3.1252790349256642454e-12",
+      "source_salt": "-3.9199025153306814334e-13",
+      "source_fraction": "1.0600274632746613974e-07"
+    }
+  ],
+  "linear_samples": [
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-0.npz",
+        "sha256": "434c4753fca50bf2e2c97a837a9da45438c58875bf88a20603f5c923733704df"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-1.npz",
+        "sha256": "08930275542014169c7b5a82e50244ec3a330f99c3a2561ab1a76686e9e50bfa"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-2.npz",
+        "sha256": "a0c34f52652980d06b4029dc80353916ca5b1717b08fbea66964241b7ec7761e"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-3.npz",
+        "sha256": "61b1ff0acd5786cf8fea1bcd5109e9398659f634ff7cafef1be4615dac91ea62"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-4.npz",
+        "sha256": "72db9bd5f3739b23dc209bb9b482a78c339f3cf35c974b6adb2fb86b66b31f51"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-5.npz",
+        "sha256": "b23bbf6ae40c55334df991bfcb0cee5e3bfb75d992f6e9c2bc1ef3650e2705c8"
+      }
+    },
+    {
+      "kind": "pressure",
+      "error": 1.198205474194853e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-6.npz",
+        "sha256": "7e3fcddd6c52e23853a4626f3a4a5099001ac24cc4fe329d4bb9e196c4b3cc79"
+      }
+    },
+    {
+      "kind": "island",
+      "error": 3.029669825506648e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-7.npz",
+        "sha256": "a7e440b5f0bcf8f4b7eba1416b79d5634fd91003cf9e3de72c360fc74446e4ae"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.314308930459571e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-8.npz",
+        "sha256": "bcb4af6d722f9dc18669c4b694013b084f553431ef8db52dd6160fb5a1cffeb0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.874980240312376e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-9.npz",
+        "sha256": "80e252f7853dd78b1c781a91036791f20ffdaa9b5c91928a14ef3f3e27d0f6ac"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.1663393815630943e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-10.npz",
+        "sha256": "b47dc246f2b94fcfeabb5fe8252367e60d82a4e92831afe611d5084bff347a55"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 9.98468850423884e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-11.npz",
+        "sha256": "ea40a3f757fbc67d9092e1d58b8c4da6347db80d4482de7a219d20dd4deae2d0"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0001178160157376e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-12.npz",
+        "sha256": "f7dacbdf6d0e093c591ce93bf1dd9f86ac8bdb1b746c8d7306d748191bdc5a63"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.966302762712604e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-13.npz",
+        "sha256": "5b4a8c872b2f9310f25bff0768d6359eea33a72b4a76e3bccc2006c5f8de76c2"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 6.704398876518512e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-14.npz",
+        "sha256": "ccd507bd08b06b07deaae2f451af053896705e779864c79895156c3b1ef44ed9"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.2615186322395186e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-15.npz",
+        "sha256": "dc1230bbe378ee3eab0f776bfbf7a118722d3cdac914283dcd503ffd7d5cd534"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 3.719224283297044e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-16.npz",
+        "sha256": "27789ead0db676c1b6eace4ba3faa36370e8785c2fcf19a86132a28b675b42fd"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.045813975728289e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-17.npz",
+        "sha256": "8024cc65d16fab6f776c68b03921879b7d7bbab86b0128e6d05cf2f80556e83b"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.011184456046887e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-18.npz",
+        "sha256": "9f8c9097df836f8efd30187bf7016a2f8859a6b7c480f226dae0976d5363f7ca"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.092494813377295e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/baseline-linear-19.npz",
+        "sha256": "e520e1bdece16b90eaa9fbcc4f5215419f034ce1c360527cfd72d3fae6e4b359"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-0.npz",
+        "sha256": "8ea648ac1a28c5c66e3dba6d159cf39ae6d846b4a1c78a22c3de4cc695a79de1"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-1.npz",
+        "sha256": "249c7d7c8f0aa726fb3ba49c6f697809bb8f51d3a87b275e3d033195d770e8b6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-2.npz",
+        "sha256": "94fd3b3df121f2e0c2d01c34dce3ace55b06002f9c3100cdc5fb6ff8507316f7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-3.npz",
+        "sha256": "9d64ef0c31a722f0f60c435df963a1d3791837a781ae9ba80c43c82fabb7aaac"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-4.npz",
+        "sha256": "1a1dbc1415293fabb0f0e7c5f5283a161b0113da08870fa2cbd3b968a3ac59b7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-5.npz",
+        "sha256": "7d42dca41de5ba3869d687635068aec060916020b2bbc5581fe7a05c8b63b0a3"
+      }
+    },
+    {
+      "kind": "pressure",
+      "error": 1.0232400062321245e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-6.npz",
+        "sha256": "d330870a4918e924f17f81c74602b114221f66508f54742c6c777dbbe108051e"
+      }
+    },
+    {
+      "kind": "island",
+      "error": 4.1959061102353315e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-7.npz",
+        "sha256": "8f990dd6a052be288a31443c4155016db08abfaed99a6f4c864488472b0a0f7f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 7.375872710334402e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-8.npz",
+        "sha256": "ef125bb457a1bea0ceaa52eb5a4f47c5f5985f337421adff1f1041316ac820f3"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.874980112012234e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-9.npz",
+        "sha256": "61d860898cf195f3decb8be471ddeb004a9c4b518ef550764496f1cc5d5728a7"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.3033724929731715e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-10.npz",
+        "sha256": "169f0d3ae6dce22899ef22664044deabd1e89f44ced7d944b1173dac750adbce"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 9.99347683726939e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-11.npz",
+        "sha256": "07d97e1f0a33796acf13cba314a8f5803feaa04979a7cb8ae2ed61b4d70f30e8"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.000117816114914e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-12.npz",
+        "sha256": "6dbdc71dee06ce5b279b4ab81ca608e635d0ae1846e095563a7b5deb90cdbaf2"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 4.9816800660032914e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-13.npz",
+        "sha256": "7c8e817ae14ae2de821dee43caf9ad39c7473fe7c4ae520bf4d4c3dc6b25ff4c"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 6.145698502875212e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-14.npz",
+        "sha256": "6b3ef23ae7b1dfaaffd4f086714e1bccf095625ee73ed79ee57e50e3888958ec"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 1.0185811002716929e-19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-15.npz",
+        "sha256": "146439b50caf15941f8c9066c4406c265f9d2fe73252ab88c1be1cf7fbe681b5"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 8.377573277189935e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-16.npz",
+        "sha256": "559b4e8bead806ff8a0a628066922b92799f075d57a158c75d20a2c7b82e22c6"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0458139740841685e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-17.npz",
+        "sha256": "bd3a80c1e8c15f863c06f76f4282acfbcb90606e6b7bb5d50747a6502583816f"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.0111844663723425e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-18.npz",
+        "sha256": "d79eaf0b037bb3331cca8d482a88fe7bc5df5b6545dbbc10d169bfef873357fd"
+      }
+    },
+    {
+      "kind": "TDMA",
+      "error": 5.092494813377295e-20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/negative-linear-19.npz",
+        "sha256": "b89c7985f1315057780ad79e8a8e9d0facc38e04749597913b93cad87287e110"
+      }
+    }
+  ],
+  "native_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_heat_cap_coupled_saved_v1.py",
+    "sha256": "b53ca361121ac9e7938979a912a5f199741bac7de9065be5c4cb418ebe0490b5"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-saved-v1-specification.json",
+    "sha256": "78cd15b920886ecabb0aed844d391053f03bddbfef69b8a344f6dd28c6240447"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-heat-cap-coupled-v1-cpu/result.json",
+    "sha256": "da0c890acc84eed835e2e4b28a81043c14ef341e4ee293644dfde930abae3123"
+  },
+  "coupled_pilot_passes": true,
+  "incoming_temperature_separation": "2.670990376084933851e-07",
+  "outgoing_temperature_separation": "2.5341323725439155595e-07",
+  "local_response_amplification": 0.9487613265976566,
+  "maximum_local_response_amplification": 10,
+  "runtime_monitor_limit": "Producer asserts full TDMA residual/pivot limits before reporting, but clears the shared monitor lists afterward; numerical per-system monitor values are not retained. All40selected linear samples remain and are independently reconstructed. No rerun was performed to add this observer.",
+  "scope": "Changedpolicy two-state one-day pilot only, exact172carry. Independent surfacewithdrawal, isolatedstock bound, globalheat/salt inventories, fullobservations, localstagedT and40selected pressure/island/TDMA systems. Fullunsaved TDMA systems remain frozen-source runtime monitors. No fullannual response, originalbranch/Taylor clearance, source-smoothness or physicalseaice/adoption claim.",
+  "seconds": 0.8540299129999767
+}

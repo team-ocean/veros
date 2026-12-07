@@ -1,0 +1,2118 @@
+{
+  "snapshot_date": "2026-10-27",
+  "draft": "doc/paper/veros-experiments.md",
+  "framework": "doc/paper/differentiable-ocean.md",
+  "drafting_checkout_head": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+  "drafting_checkout_has_uncommitted_work": true,
+  "preserved_inventory": {
+    "path": "benchmarks/results/optimization-triage/assessment-salt-cell-oct26.json",
+    "sha256": "b567307634ddce9f3bdf623799fb573ef82db08ccc678d4a9e6a136be143b380"
+  },
+  "original_inventory_counts": {
+    "all_checks_passed": 18,
+    "checks_failed": 12,
+    "incomplete": 1,
+    "unverified_configuration": 4
+  },
+  "draft_classification_counts": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "scope": [
+    "Historical measurements on recorded configurations and source versions, including verified staged continuations.",
+    "Draft classifications interpret those records under the framework protocol. They are not a fresh all-current-source acceptance batch.",
+    "Selected primary report byte hashes were compared with the preserved inventory. Linked supplementary report hashes identify the evidence read for this draft.",
+    "No ocean integrations, numerical tests, complete source-archive revalidation, or continuation-verifier reruns were performed while writing this draft.",
+    "A primary preflight or unfinished report is not a completed matrix case. In particular, geometry trajectory classification uses later linked transpose-failure evidence.",
+    "Statistical basin outcomes use a stable periodic invariant response and do not establish a chaotic ocean estimator.",
+    "Subsequent saved-array native reverse and TKE energy reconstructions are indexed separately. They add no ocean integration, preserve original matrix classifications, and do not establish a checkpoint-window remedy or physical TKE adoption.",
+    "The version 1 two-reservoir passage verification includes ordinary finite responses, a retained failed stratified-rest check and source-bound mixing controls. It supplies no geometry derivative. A separate version 2 uses matched physical cell averages, passes native four-hour derivatives and useful finite depth predictions, but fails both spatial-refinement gates and defers optimization. Its corrected startup storage diagnostic and strict stored-fraction representation failure are preserved separately. Neither version completes an additional original matrix cell.",
+    "Independent ordinary NumPy suffix differences extend the native reverse diagnosis to previous T/S tendencies. Their source compatibility and the sole metadata backend guard are verified separately; no GPU checkpoint remedy or additional completed matrix cell follows.",
+    "The backend-opt0 thirty-day zero-control inverse composition and all three native checkpoint transposes are independently reconstructed with bitwise unchanged boundary primals and tangents. The seed partitions and frozen native mixing reduction narrow the remaining execution diagnosis; original matrix classifications and finite-scale failures remain unchanged.",
+    "The optional public reverse-only compilation workaround and GPU state checkpoints have separate native regression and thirty-day composition acceptance. These supplementary results preserve the original case counts and useful finite-update failures.",
+    "The new prescribed-mixing annual noisy-pilot admission fails its original finite-scale gate and a separate finer-scale Taylor gate. Full annual transpose/replay and unchanged-prior finite-change screens pass in their stated scopes. No noisy fit or withheld forecast was performed, and no matrix classification is promoted.",
+    "The separate fixed-domain prescribed-mixing grid study verifies physical observations, the one-day independent-reference objective and a frozen thirty-day fine trajectory. The thirty-day coarse native transpose/replay and finite full-carry gradients pass, while objective and all profile groups fail every declared ordinary-difference scale. An ice-mask probe excludes mask switching for the smallest failed pair. Unchanged fitting is deferred before useful-design checks. Original case classifications and all failed scales remain unchanged.",
+    "A subsequent current-source sweep passes 93 targeted support, checkpoint and native/CLI tests, including the full-state GPU dense-column oracle. Its publication audit verifies archived/current native sources and all linked report hashes while retaining the first stale-fixture failure. Original case classifications, numerical criteria and scientific failures are unchanged.",
+    "A second October27\u201328 prerequisite slice independently verifies complete annual predicate reconstruction, time-localized and frozen-step derivatives, a failed full-annual smaller-range hypothesis, and sampled EOS derivative arithmetic. Subsequent candidate results retain their own numerical/scientific decisions. Every original matrix classification and failed acceptance criterion remains unchanged.",
+    "The October28 native tracer increment arithmetic candidate passes independent constant/conservative-kernel controls and the original selected full-annual vertical FD/replay/Taylor gate. It remains a process-local numerical candidate pending remaining controls, useful changes, native reverse and production regression. All historical failures and matrix classifications remain unchanged.",
+    "The October28\u201329 slice verifies native tracer increment precision and selected vertical/isopycnal annual gates, while retaining failed wind, larger active-set, affine-projection and salinity-advection hypotheses. Separate native finite-bank primal, strict-branch products and finite-corner checks pass in a flat linear-EOS research tile; tiny-bank energy precision and temporal/active-boundary adequacy remain limited. Saved grid-input and passage force decompositions narrow unresolved investigations. Every original matrix classification, failure, physical noise model and acceptance criterion is preserved.",
+    "The October29\u201331 evidence slice independently verifies narrow-radius original-grid derivatives and finite bound candidates, the separately forced passage diagnostic, finite-energy saved temporal recovery, originalGPUoperator recovery and five-call ordinary extended-reference preflight. The passage spatial gate remains failed; annualwind derivatives and candidate grid derivative/fit validation remain open. Supporting saved observer/tensor diagnoses retain their declared reconstruction and causal limits. Original matrix classifications, physical noise model, scientific criteria and historical failed attempts remain unchanged.",
+    "The subsequent evidence slice verifies the original-grid candidate derivative failure, a limited-scope energy boundary experiment and a 360-day extended ordinary baseline. Saved convection lineage matches on recorded wet interfaces. Perturbed wind responses, full annual derivative admission, original grid fitting and global physical adoption remain open. All original criteria, matrix classifications and historical failures remain unchanged."
+  ],
+  "cases": [
+    {
+      "paper_case_number": 1,
+      "case": "sensitivity_local",
+      "task": "sensitivity",
+      "response": "local",
+      "question_in_draft": "Which prescribed heat, wind, and salinity inputs can change the four regional heat and circulation diagnostics within one model step?",
+      "registered_questions": {
+        "local_forcing": "Which heat, salinity, and wind inputs influence immediate regional tracer and transport responses?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/current-verification/sensitivity_local.json",
+        "sha256": "b585e8ddc9672db3a7e15b9187b740c58842058de6da64cf852bd918ea08c251",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T12:04:22.423336+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 13,
+          "passed": 13,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/current-verification/sensitivity_local.json",
+          "sha256": "b585e8ddc9672db3a7e15b9187b740c58842058de6da64cf852bd918ea08c251"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 2,
+      "case": "sensitivity_trajectory",
+      "task": "sensitivity",
+      "response": "trajectory",
+      "question_in_draft": "How does the response to the same six forcing modes change as the global ocean is integrated from one day to one year, and with starting season?",
+      "registered_questions": {
+        "regional_heat": "Which regional heat-flux anomalies affect North Atlantic upper-ocean heat content?",
+        "southern_wind": "How does sensitivity to Southern Ocean winds change with response time and season?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/current-gpu-verification/sensitivity_trajectory.json",
+        "sha256": "dad0b63a0cc32b5fc81f280b29cc64b928feb650edde39e3bf091d1f1b3cc6e3",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-14T09:05:25.335511+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "gpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 39,
+          "passed": 39,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/current-gpu-verification/sensitivity_trajectory.json",
+          "sha256": "dad0b63a0cc32b5fc81f280b29cc64b928feb650edde39e3bf091d1f1b3cc6e3"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 3,
+      "case": "sensitivity_equilibrium",
+      "task": "sensitivity",
+      "response": "equilibrium",
+      "question_in_draft": "After transient initial-state dependence has decayed, how do three steady heat, wind, and salinity amplitudes change basin hydrography and transport?",
+      "registered_questions": {
+        "regional_heat": "Which regional heat-flux anomalies affect North Atlantic upper-ocean heat content?",
+        "southern_wind": "How does sensitivity to Southern Ocean winds change with response time and season?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/sensitivity_equilibrium.json",
+        "sha256": "70e3fce551270f58794e2e2a34f1104e21e6d34a39f98a4e3a12425a10a5722b",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T13:39:57.042881+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 18,
+          "passed": 18,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/sensitivity_equilibrium.json",
+          "sha256": "70e3fce551270f58794e2e2a34f1104e21e6d34a39f98a4e3a12425a10a5722b"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 4,
+      "case": "sensitivity_seasonal",
+      "task": "sensitivity",
+      "response": "seasonal",
+      "question_in_draft": "How do mean and annual-harmonic forcing amplitudes change the adjusted basin's seasonal response when its starting state also adjusts?",
+      "registered_questions": {
+        "regional_heat": "Which regional heat-flux anomalies affect North Atlantic upper-ocean heat content?",
+        "southern_wind": "How does sensitivity to Southern Ocean winds change with response time and season?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/sensitivity_seasonal.json",
+        "sha256": "d9904e05844805b2d15a154a86ef4eef2fefe151e635126af0dba0d59ef57e92",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T17:04:42.387460+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 19,
+          "passed": 19,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/sensitivity_seasonal.json",
+          "sha256": "d9904e05844805b2d15a154a86ef4eef2fefe151e635126af0dba0d59ef57e92"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 5,
+      "case": "sensitivity_statistics",
+      "task": "sensitivity",
+      "response": "statistics",
+      "question_in_draft": "How do the six forcing amplitudes change the means, variances, and smooth exceedance frequencies of the basin's four diagnostics?",
+      "registered_questions": {
+        "regional_heat": "Which regional heat-flux anomalies affect North Atlantic upper-ocean heat content?",
+        "southern_wind": "How does sensitivity to Southern Ocean winds change with response time and season?",
+        "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/statistics-sensitivity/result.json",
+        "sha256": "58e019d76abbf81ecbdd52bdbce039a54f2049de268c80f435bdb5841845bbd1",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0,
+          "device": "cpu"
+        },
+        "recorded_checks": {
+          "total": 18,
+          "passed": 18,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/statistics-sensitivity/result.json",
+          "sha256": "58e019d76abbf81ecbdd52bdbce039a54f2049de268c80f435bdb5841845bbd1"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 6,
+      "case": "estimation_local",
+      "task": "estimation",
+      "response": "local",
+      "question_in_draft": "Can one-step observations distinguish the two prescribed initial T/S errors from six mean/seasonal forcing errors in a noiseless twin?",
+      "registered_questions": {
+        "initial_vs_forcing": "Can T/S observations distinguish initial stratification errors from surface-flux errors?",
+        "seasonal_forcing": "Which seasonal heat, wind, and salinity-flux corrections reconcile basin observations?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/current-verification/estimation_local.json",
+        "sha256": "eb209715ddd5f3834a4aed976b6ae78fd6ed0ce6b06f9cdd7c05c3e210311bd0",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T12:23:11.984034+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 19,
+          "passed": 19,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/current-verification/estimation_local.json",
+          "sha256": "eb209715ddd5f3834a4aed976b6ae78fd6ed0ce6b06f9cdd7c05c3e210311bd0"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 7,
+      "case": "estimation_trajectory",
+      "task": "estimation",
+      "response": "trajectory",
+      "question_in_draft": "Does observing an annual trajectory separate initial stratification and forcing errors more effectively than observing an immediate response?",
+      "registered_questions": {
+        "initial_vs_forcing": "Can T/S observations distinguish initial stratification errors from surface-flux errors?",
+        "seasonal_forcing": "Which seasonal heat, wind, and salinity-flux corrections reconcile basin observations?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/estimation_trajectory.json",
+        "sha256": "f6e7dbb13531e5266b85722587ada6102752f386b2162b398ffb1ffa47c9ff2c",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-14T11:51:12.017669+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "gpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 20,
+          "passed": 20,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/estimation_trajectory.json",
+          "sha256": "f6e7dbb13531e5266b85722587ada6102752f386b2162b398ffb1ffa47c9ff2c"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 8,
+      "case": "estimation_equilibrium",
+      "task": "estimation",
+      "response": "equilibrium",
+      "question_in_draft": "Can adjusted basin observations recover three steady forcing amplitudes after initial tracer anomalies have ceased to be inferential controls?",
+      "registered_questions": {
+        "steady_forcing": "Which steady forcing corrections reconcile adjusted hydrography and transports?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/estimation_equilibrium.json",
+        "sha256": "87f8c6ad0eadfa4cb92e3b6761033934d837711257bc89b1973e34286119e5cb",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T15:07:25.749406+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 28,
+          "passed": 28,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/estimation_equilibrium.json",
+          "sha256": "87f8c6ad0eadfa4cb92e3b6761033934d837711257bc89b1973e34286119e5cb"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 9,
+      "case": "estimation_seasonal",
+      "task": "estimation",
+      "response": "seasonal",
+      "question_in_draft": "Can twelve phases of an adjusted annual cycle recover six mean and seasonal forcing amplitudes in the basin twin?",
+      "registered_questions": {
+        "seasonal_forcing": "Which seasonal heat, wind, and salinity-flux corrections reconcile basin observations?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/estimation_seasonal.json",
+        "sha256": "545a17abb3818df025edd2059a3463b82b4f1014cb9d787a678489a1f15d2d24",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T18:41:49.017635+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 29,
+          "passed": 29,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/estimation_seasonal.json",
+          "sha256": "545a17abb3818df025edd2059a3463b82b4f1014cb9d787a678489a1f15d2d24"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 10,
+      "case": "estimation_statistics",
+      "task": "estimation",
+      "response": "statistics",
+      "question_in_draft": "Can the basin's distributional observations recover six forcing amplitudes when the seasonal trajectory is summarized by moments and event proxies?",
+      "registered_questions": {
+        "seasonal_forcing": "Which seasonal heat, wind, and salinity-flux corrections reconcile basin observations?",
+        "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/statistics-estimation/result.json",
+        "sha256": "97c947e286a3ee1bfcf6942339703a45e3796f831439655744044e7d7a5f8e06",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0,
+          "device": "cpu"
+        },
+        "recorded_checks": {
+          "total": 33,
+          "passed": 33,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/statistics-estimation/result.json",
+          "sha256": "97c947e286a3ee1bfcf6942339703a45e3796f831439655744044e7d7a5f8e06"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 11,
+      "case": "calibration_local",
+      "task": "calibration",
+      "response": "local",
+      "question_in_draft": "Are immediate tracer and transport responses numerically sufficient to separate the three prescribed mixing and wind corrections?",
+      "registered_questions": {
+        "local_calibration": "Can local tracer and momentum responses distinguish mixing coefficients from wind stress?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/current-verification/calibration_local.json",
+        "sha256": "9b5828433889d0cabbfb0c34a2663a4f7a9dac3d6d36e72a7a48e1b63e2ebc63",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T12:26:38.817155+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 19,
+          "passed": 19,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/current-verification/calibration_local.json",
+          "sha256": "9b5828433889d0cabbfb0c34a2663a4f7a9dac3d6d36e72a7a48e1b63e2ebc63"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 12,
+      "case": "calibration_trajectory",
+      "task": "calibration",
+      "response": "trajectory",
+      "question_in_draft": "Can an annual global twin distinguish mixing from wind errors while improving withheld hydrography and circulation?",
+      "registered_questions": {
+        "isopycnal_transport": "Can isopycnal mixing improve thermocline structure without worsening heat transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/calibration_trajectory.json",
+        "sha256": "f26e2e49abe80f04c0f059f626d9bf47b35badc474ca98fd042e161f9217f60c",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-14T11:31:57.587994+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "gpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 20,
+          "passed": 20,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/calibration_trajectory.json",
+          "sha256": "f26e2e49abe80f04c0f059f626d9bf47b35badc474ca98fd042e161f9217f60c"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 13,
+      "case": "calibration_equilibrium",
+      "task": "calibration",
+      "response": "equilibrium",
+      "question_in_draft": "Can three joint mixing/wind controls be recovered from an adjusted basin state without spoiling withheld circulation diagnostics?",
+      "registered_questions": {
+        "isopycnal_transport": "Can isopycnal mixing improve thermocline structure without worsening heat transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?",
+        "climatological_fit": "Can hydrography, heat transport, overturning, and ACC transport be calibrated together?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/calibration_equilibrium.json",
+        "sha256": "ff6e361b8e5af5d0bb96afea94b44df5fb0c778d603ea2def3ab70f7ae491917",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T16:01:04.252603+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 28,
+          "passed": 28,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/calibration_equilibrium.json",
+          "sha256": "ff6e361b8e5af5d0bb96afea94b44df5fb0c778d603ea2def3ab70f7ae491917"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 14,
+      "case": "calibration_seasonal",
+      "task": "calibration",
+      "response": "seasonal",
+      "question_in_draft": "Does the adjusted annual cycle support joint recovery of mixing and wind corrections while preserving withheld seasonal transport skill?",
+      "registered_questions": {
+        "isopycnal_transport": "Can isopycnal mixing improve thermocline structure without worsening heat transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?",
+        "climatological_fit": "Can hydrography, heat transport, overturning, and ACC transport be calibrated together?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/calibration_seasonal.json",
+        "sha256": "5f081ee3415703d9ca948626835b290d47a027ccfde939b96ba8fb4b6fdc054b",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-14T07:36:41.253084+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 29,
+          "passed": 29,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/calibration_seasonal.json",
+          "sha256": "5f081ee3415703d9ca948626835b290d47a027ccfde939b96ba8fb4b6fdc054b"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 15,
+      "case": "calibration_statistics",
+      "task": "calibration",
+      "response": "statistics",
+      "question_in_draft": "Can the periodic basin's means, variances, and event proxies recover the three mixing/wind controls and predict withheld statistics?",
+      "registered_questions": {
+        "isopycnal_transport": "Can isopycnal mixing improve thermocline structure without worsening heat transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?",
+        "climatological_fit": "Can hydrography, heat transport, overturning, and ACC transport be calibrated together?",
+        "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/statistics-calibration/result.json",
+        "sha256": "5a5a26b55cd64dacf4e0af287b3c2373097867864e74e05387100a35a15cae16",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0,
+          "device": "cpu"
+        },
+        "recorded_checks": {
+          "total": 33,
+          "passed": 33,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/statistics-calibration/result.json",
+          "sha256": "5a5a26b55cd64dacf4e0af287b3c2373097867864e74e05387100a35a15cae16"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 16,
+      "case": "perturbation_local",
+      "task": "perturbation",
+      "response": "local",
+      "question_in_draft": "Can budget-balanced buoyancy forcing or an inventory-balanced initial anomaly improve immediate regional heat content, and can the forcing reduce the one-step overturning diagnostic by 10%?",
+      "registered_questions": {
+        "balanced_heat": "Which budget-balanced forcing redistribution maximizes regional heat content?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/current-verification/perturbation_local.json",
+        "sha256": "1dadebf3071475c6904df231d31455c954acc39cabf9cebe286d1eb4d7930114",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": "2026-10-13T12:29:20.842724+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 47,
+          "passed": 46,
+          "failed_names": [
+            "ten-percent overturning target"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/current-verification/perturbation_local.json",
+          "sha256": "1dadebf3071475c6904df231d31455c954acc39cabf9cebe286d1eb4d7930114"
+        },
+        {
+          "path": "benchmarks/results/optimization-m1/current-verification/local-overturning-delay.json",
+          "sha256": "a6a9eb61ca8bb70b7154ea00e0ad11dbfaa05a3c5ff3d11dc9a9329e470e30f5"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 17,
+      "case": "perturbation_trajectory",
+      "task": "perturbation",
+      "response": "trajectory",
+      "question_in_draft": "What admissible buoyancy-forcing change reduces global overturning by 10% at year ten, and what cost is needed?",
+      "registered_questions": {
+        "balanced_heat": "Which budget-balanced forcing redistribution maximizes regional heat content?",
+        "overturning_target": "What minimum-cost buoyancy perturbation reduces overturning by 10% within ten years?"
+      },
+      "draft_classification": "verification_unresolved",
+      "inventory_outcome": "incomplete",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/perturbation_trajectory.json",
+        "sha256": "451f9cff7c4f249915043327735d044c16e252ff7072a3eb6f33a34fde8b06ac",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "error",
+        "measured_utc": "2026-10-14T13:05:37.136397+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "gpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 8,
+          "passed": 7,
+          "failed_names": [
+            "finite-difference plateau"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/perturbation_trajectory.json",
+          "sha256": "451f9cff7c4f249915043327735d044c16e252ff7072a3eb6f33a34fde8b06ac"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/result.json",
+          "sha256": "b07382e80ee498af06d38a5d8e1d4c5ae61f64c4e1fd79fd416e3d78ead9b503"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 18,
+      "case": "perturbation_equilibrium",
+      "task": "perturbation",
+      "response": "equilibrium",
+      "question_in_draft": "Can two steady budget-balanced heat/salinity modes improve adjusted basin heat content or reduce its equilibrium overturning by 10% within the unit forcing budget?",
+      "registered_questions": {
+        "balanced_heat": "Which budget-balanced forcing redistribution maximizes regional heat content?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/perturbation_equilibrium.json",
+        "sha256": "4b3c060433e42f1b98487b162ec5e6cb3e4b5ba51f60f671842bda601c17e51b",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": "2026-10-14T13:33:22.764115+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 47,
+          "passed": 45,
+          "failed_names": [
+            "ten-percent overturning target",
+            "constraint complementarity"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/perturbation_equilibrium.json",
+          "sha256": "4b3c060433e42f1b98487b162ec5e6cb3e4b5ba51f60f671842bda601c17e51b"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 19,
+      "case": "perturbation_seasonal",
+      "task": "perturbation",
+      "response": "seasonal",
+      "question_in_draft": "Can four mean/seasonal buoyancy amplitudes improve annual-mean basin heat content or reduce annual-mean overturning by 10%?",
+      "registered_questions": {
+        "balanced_heat": "Which budget-balanced forcing redistribution maximizes regional heat content?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/perturbation_seasonal.json",
+        "sha256": "71a0dbff0c3570d735be6f9e8e8aedbc87c786983ae13dd17d192aa250537363",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": "2026-10-14T15:11:04.766266+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 48,
+          "passed": 46,
+          "failed_names": [
+            "ten-percent overturning target",
+            "constraint complementarity"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/perturbation_seasonal.json",
+          "sha256": "71a0dbff0c3570d735be6f9e8e8aedbc87c786983ae13dd17d192aa250537363"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 20,
+      "case": "perturbation_statistics",
+      "task": "perturbation",
+      "response": "statistics",
+      "question_in_draft": "Can the same forcing budget improve mean basin heat content, reduce a smooth warm-event probability, and meet a 10% mean-overturning target?",
+      "registered_questions": {
+        "balanced_heat": "Which budget-balanced forcing redistribution maximizes regional heat content?",
+        "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/result.json",
+        "sha256": "aced1b2859330fddc0a385ab15b3e93c34e2b6706bce79378b0d837d4719e9ba",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0,
+          "device": "cpu"
+        },
+        "recorded_checks": {
+          "total": 67,
+          "passed": 65,
+          "failed_names": [
+            "ten-percent overturning target",
+            "constraint complementarity"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/statistics-perturbation-forward-resume/result.json",
+          "sha256": "aced1b2859330fddc0a385ab15b3e93c34e2b6706bce79378b0d837d4719e9ba"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/reference-domain-alignment-audit.json",
+          "sha256": "f99d30fe6841c536b44b78409d6d58d2a842c44c5cfdcbe13cedb003ed8cff9c"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 21,
+      "case": "closure_local",
+      "task": "closure",
+      "response": "local",
+      "question_in_draft": "Can a shared positive T/S diffusivity represent the projected fine-model tendency at local basin states, and do those fitted tendencies improve withheld circulation?",
+      "registered_questions": {
+        "reference_tendencies": "Can a positive state-dependent diffusivity reproduce coarse-grained reference tendencies?",
+        "closure_transfer": "Does a tendency-trained closure improve withheld seasonal stratification and circulation?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/closure-local-aligned/result.json",
+        "sha256": "822ee7b16c247480aea8aaac9b3c5365bd112cf4f4741b839f995ddd2e791990",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": "2026-10-16T18:16:27.769312+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 26,
+          "passed": 23,
+          "failed_names": [
+            "reference-tendency fit reduced by 90%",
+            "withheld reference tendencies improve",
+            "tendency-trained closure transfers to circulation"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/closure-local-aligned/result.json",
+          "sha256": "822ee7b16c247480aea8aaac9b3c5365bd112cf4f4741b839f995ddd2e791990"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/aligned-finite-closure-refined-audit.json",
+          "sha256": "a58fd166e84162bf00156c415e407af9bb7d6b57f74338849b0020d4f3ddfa1d"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 22,
+      "case": "closure_trajectory",
+      "task": "closure",
+      "response": "trajectory",
+      "question_in_draft": "Does a tendency-trained positive law improve a full annual basin trajectory against the independent fine model?",
+      "registered_questions": {
+        "reference_tendencies": "Can a positive state-dependent diffusivity reproduce coarse-grained reference tendencies?",
+        "closure_transfer": "Does a tendency-trained closure improve withheld seasonal stratification and circulation?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/result.json",
+        "sha256": "7d5d796b5b88b67872e5b4297cb9b22e03f062f2e544645400594127d9c55f52",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": "2026-10-16T18:24:30.778128+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 27,
+          "passed": 26,
+          "failed_names": [
+            "tendency-trained closure transfers to circulation"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/result.json",
+          "sha256": "7d5d796b5b88b67872e5b4297cb9b22e03f062f2e544645400594127d9c55f52"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/aligned-finite-closure-refined-audit.json",
+          "sha256": "a58fd166e84162bf00156c415e407af9bb7d6b57f74338849b0020d4f3ddfa1d"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 23,
+      "case": "closure_equilibrium",
+      "task": "closure",
+      "response": "equilibrium",
+      "question_in_draft": "Does fitting projected fine-model tendencies improve the coarse basin's adjusted equilibrium circulation?",
+      "registered_questions": {
+        "reference_tendencies": "Can a positive state-dependent diffusivity reproduce coarse-grained reference tendencies?",
+        "closure_transfer": "Does a tendency-trained closure improve withheld seasonal stratification and circulation?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/closure-equilibrium-aligned-resume/result.json",
+        "sha256": "54218158146ff8babc8818ace217bc24bacdcae589d8a60f2344d034c00dc28b",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 36,
+          "passed": 35,
+          "failed_names": [
+            "tendency-trained closure transfers to circulation"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/closure-equilibrium-aligned-resume/result.json",
+          "sha256": "54218158146ff8babc8818ace217bc24bacdcae589d8a60f2344d034c00dc28b"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/closure-equilibrium-aligned-deep-verification.json",
+          "sha256": "a2bc299209a050cb52d7517300518a9341e5684f10c939357fb35b8d0959a80f"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/aligned-fine-density-spectrum-certificate.json",
+          "sha256": "7d044642a6b85c7bd7ec855e28fec6bde63f25bdc0c63ca86edf962e2773f6cc"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 24,
+      "case": "closure_seasonal",
+      "task": "closure",
+      "response": "seasonal",
+      "question_in_draft": "Does the tendency-trained law improve the independently adjusted annual circulation cycle without seasonal refitting?",
+      "registered_questions": {
+        "reference_tendencies": "Can a positive state-dependent diffusivity reproduce coarse-grained reference tendencies?",
+        "closure_transfer": "Does a tendency-trained closure improve withheld seasonal stratification and circulation?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/closure-seasonal-aligned-current/result.json",
+        "sha256": "8e606e2cac319091abbf2e4b11b3ee7bad3655b08939ffbe92b6c46339008abe",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0,
+          "device": "cpu"
+        },
+        "recorded_checks": {
+          "total": 37,
+          "passed": 36,
+          "failed_names": [
+            "tendency-trained closure transfers to circulation"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/closure-seasonal-aligned-current/result.json",
+          "sha256": "8e606e2cac319091abbf2e4b11b3ee7bad3655b08939ffbe92b6c46339008abe"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/closure-seasonal-aligned-verification.json",
+          "sha256": "acc429e101b086eb39b0acf0f56ff1825f8fca70862614731ae9623bd439ac16"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 25,
+      "case": "closure_statistics",
+      "task": "closure",
+      "response": "statistics",
+      "question_in_draft": "Do weights fitted to tendencies improve the basin's invariant circulation statistics without fitting those statistics directly?",
+      "registered_questions": {
+        "reference_tendencies": "Can a positive state-dependent diffusivity reproduce coarse-grained reference tendencies?",
+        "closure_transfer": "Does a tendency-trained closure improve withheld seasonal stratification and circulation?",
+        "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/closure-statistics-aligned-case-current/result.json",
+        "sha256": "13573d80432d0925d9e1254acbb31e87a225654b51aca325265a43c787ed7ba0",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0,
+          "device": "cpu"
+        },
+        "recorded_checks": {
+          "total": 41,
+          "passed": 40,
+          "failed_names": [
+            "tendency-trained closure transfers to circulation"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/closure-statistics-aligned-case-current/result.json",
+          "sha256": "13573d80432d0925d9e1254acbb31e87a225654b51aca325265a43c787ed7ba0"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 26,
+      "case": "observation_local",
+      "task": "observation",
+      "response": "local",
+      "question_in_draft": "Which twelve available T/S measurements most reduce the declared uncertainty in a withheld one-step global overturning response?",
+      "registered_questions": {
+        "observable_controls": "Which combinations of forcing, initial state, and mixing are observable?",
+        "transport_observations": "Which T/S sensors reduce uncertainty in future transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/current-verification/observation_local.json",
+        "sha256": "ee13e477b0ed708e698b34c290abbe52986b6b00a4c2e1809b42c175d7bf0363",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-13T12:34:58.605665+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 11,
+          "passed": 11,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/current-verification/observation_local.json",
+          "sha256": "ee13e477b0ed708e698b34c290abbe52986b6b00a4c2e1809b42c175d7bf0363"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 27,
+      "case": "observation_trajectory",
+      "task": "observation",
+      "response": "trajectory",
+      "question_in_draft": "Can twelve T/S measurements constrain a withheld annual global overturning response, with reliable predictions for the finite profile update?",
+      "registered_questions": {
+        "observable_controls": "Which combinations of forcing, initial state, and mixing are observable?",
+        "transport_observations": "Which T/S sensors reduce uncertainty in future transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?"
+      },
+      "draft_classification": "verification_unresolved",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/observation_trajectory.json",
+        "sha256": "7be352dce79b3f6764ff47984fc696d19f49f9c5a3411d530c6c0e1e412d57a6",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": "2026-10-14T12:29:30.084733+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "acceptance",
+          "physics": "default",
+          "device": "gpu",
+          "steps": null,
+          "spinup_steps": 360,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 16,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 12,
+          "passed": 11,
+          "failed_names": [
+            "finite T/S observation prediction"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/observation_trajectory.json",
+          "sha256": "7be352dce79b3f6764ff47984fc696d19f49f9c5a3411d530c6c0e1e412d57a6"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/observation-profile-scale-verification.json",
+          "sha256": "a21430e75b3d097f7de5d15d354c5dc44e038fd63cd73b2e37b3f6399438f64d"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 28,
+      "case": "observation_equilibrium",
+      "task": "observation",
+      "response": "equilibrium",
+      "question_in_draft": "Can twelve available T/S observations reduce uncertainty in the adjusted basin's withheld overturning response by 20%?",
+      "registered_questions": {
+        "observable_controls": "Which combinations of forcing, initial state, and mixing are observable?",
+        "transport_observations": "Which T/S sensors reduce uncertainty in future transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/observation_equilibrium.json",
+        "sha256": "bdd05bebafadba35a5dd220cb8f09323fe49008de7e8d449a3fc79cfbf1eca9e",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": "2026-10-14T08:05:44.419488+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 16,
+          "passed": 15,
+          "failed_names": [
+            "future-transport variance reduced by 20%"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/observation_equilibrium.json",
+          "sha256": "bdd05bebafadba35a5dd220cb8f09323fe49008de7e8d449a3fc79cfbf1eca9e"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 29,
+      "case": "observation_seasonal",
+      "task": "observation",
+      "response": "seasonal",
+      "question_in_draft": "Can phase-resolved T/S observations constrain the adjusted basin's withheld seasonal overturning response within the twelve-measurement budget?",
+      "registered_questions": {
+        "observable_controls": "Which combinations of forcing, initial state, and mixing are observable?",
+        "transport_observations": "Which T/S sensors reduce uncertainty in future transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-m2/current-verification/observation_seasonal.json",
+        "sha256": "db2d0bcf9a8234351ec9b2b643322992a0052a9e76db76d07d177bb1539c4c0d",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": "2026-10-14T11:29:12.970998+00:00",
+        "configuration": {
+          "setup": "adjusted_basin",
+          "mode": "study",
+          "physics": "fixed",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 17,
+          "passed": 17,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-m2/current-verification/observation_seasonal.json",
+          "sha256": "db2d0bcf9a8234351ec9b2b643322992a0052a9e76db76d07d177bb1539c4c0d"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 30,
+      "case": "observation_statistics",
+      "task": "observation",
+      "response": "statistics",
+      "question_in_draft": "Can twelve distributional T/S observations reduce uncertainty in the periodic basin's withheld mean-overturning response by 20%?",
+      "registered_questions": {
+        "observable_controls": "Which combinations of forcing, initial state, and mixing are observable?",
+        "transport_observations": "Which T/S sensors reduce uncertainty in future transport?",
+        "wind_vs_mixing": "Can observations distinguish wind-stress errors from vertical and isopycnal mixing errors?",
+        "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+      },
+      "draft_classification": "scientific_target_missed",
+      "inventory_outcome": "checks_failed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/statistics-observation-ensemble-completion/result.json",
+        "sha256": "349522fa97fb661be07562c9421576ac7fe6cbe12e18dcf92edb7491ac29a33f",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "failed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "adjusted_basin",
+          "physics": "fixed",
+          "mode": "study",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 64,
+          "disk_checkpoints": 0,
+          "device": "cpu"
+        },
+        "recorded_checks": {
+          "total": 21,
+          "passed": 20,
+          "failed_names": [
+            "future-transport variance reduced by 20%"
+          ]
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/statistics-observation-ensemble-completion/result.json",
+          "sha256": "349522fa97fb661be07562c9421576ac7fe6cbe12e18dcf92edb7491ac29a33f"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/statistics-observation-ensemble-verification.json",
+          "sha256": "7a1f0a417ff8493a0c076b3933a39ea16322a649209af37fa20bd7350dc032f6"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 31,
+      "case": "geometry_local",
+      "task": "geometry",
+      "response": "local",
+      "question_in_draft": "Can one-step global observations recover four geometry controls, and can grid placement and bounded depth changes improve their respective accuracy and exchange objectives?",
+      "registered_questions": {
+        "sill_exchange": "How does sill depth influence exchange?",
+        "basin_bathymetry": "Which admissible bathymetric modification changes basin transport most efficiently?",
+        "vertical_grid": "Can vertical-grid placement improve accuracy at fixed resolution?",
+        "topology": "Can a channel-opening design retain its response when realized as a discrete wet-cell geometry?"
+      },
+      "draft_classification": "complete",
+      "inventory_outcome": "all_checks_passed",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/geometry-local-design-resume/result.json",
+        "sha256": "23916081a326e118e0903f513a4bf93d25ce44ee8e387cb415bb02be227df8d2",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "study",
+          "physics": "default",
+          "device": "cpu",
+          "steps": 1,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 33,
+          "passed": 33,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-local-design-resume/result.json",
+          "sha256": "23916081a326e118e0903f513a4bf93d25ce44ee8e387cb415bb02be227df8d2"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-local-completion-verified.json",
+          "sha256": "f073e54df881912596036a8f67827d874db4a76571d161879599412a499f482d"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 32,
+      "case": "geometry_trajectory",
+      "task": "geometry",
+      "response": "trajectory",
+      "question_in_draft": "Do geometry recovery and grid/depth design remain valid over a 30-day global response when geometry-dependent dynamics are differentiated?",
+      "registered_questions": {
+        "sill_exchange": "How does sill depth influence exchange?",
+        "basin_bathymetry": "Which admissible bathymetric modification changes basin transport most efficiently?",
+        "vertical_grid": "Can vertical-grid placement improve accuracy at fixed resolution?",
+        "topology": "Can a channel-opening design retain its response when realized as a discrete wet-cell geometry?"
+      },
+      "draft_classification": "verification_unresolved",
+      "inventory_outcome": "unverified_configuration",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/geometry-trajectory-initial-derivative-preflight/result.json",
+        "sha256": "3c9e6bbabcb3551eb6026999c013b634b5cc688f8a496618f95cf6d3e525c90b",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "passed",
+        "measured_utc": null,
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "study",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 7,
+          "passed": 7,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-trajectory-deterministic-gpu-serial-compile/result.json",
+          "sha256": "be0c7d9598b97e2282d5cd56c17a55136a18d68b5374f4c3a4967621f2c5ddc8"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-one-step-transpose-verification.json",
+          "sha256": "d0bb3f7c38a18454d054281745ecb0c6361927e900c648bf5293dfd0e21219ce"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-salt-cell-verification.json",
+          "sha256": "4fd57242f8e5bdfef5a2b6f68aeac2205b16141d0fb943ce599b0cd1a4d42d49"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-suffix-reverse-verification.json",
+          "sha256": "9df621492b4e2010d52e2dce190b3e1e814f3a63000bbb7f8f0af8aa08d78237"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-no-remat-verification.json",
+          "sha256": "65f1c95fe9d997a86b83843fa99246c7fd54d52c464107cc21353f96573be589"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-backend-execution-verification.json",
+          "sha256": "9bbb92f6c76ca9468f6b674a22b6ccb8d6bcdda816142e78da4aef05f9adbc74"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-history-probe-verification.json",
+          "sha256": "3ea94ea2e869111851824963b4065004ca75559ef9f176f376f0752aa7d9f45c"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-backend-composition-verification.json",
+          "sha256": "cdea53906c7806e21cd35019e19a5639aeed15dd2d35e64e3bab64a2b7ad8a61"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-seed-partition-verification.json",
+          "sha256": "e35eedd542257d1889481585b415c7f5d51f40c621767c9c7a3c816d47fefca0"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-native-mixing-reduction-gpu/result.json",
+          "sha256": "4a44c4012f43380d9645413cb351d9ec83ca5613ad5a95f17a198f4da7d28287"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-transpose-observer-verification.json",
+          "sha256": "3d72680579ddbdbffe471abfb39215a85e4febd8425b97e4e043081d4dc44dd4"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-coefficient-replay-reconstruction.json",
+          "sha256": "042b6912cf96bb745b0ee5037ca5cfbe54207a2f1d3a374fc009764f5b9abac8"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-redi-observer-verification.json",
+          "sha256": "3bf600d9e093cb0c94f95fab6d6d23bd971581de889eef268e6f041af1fb7f4c"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-native-mixing-construction-reduction-gpu/result.json",
+          "sha256": "bfdea645ccc63a35fd0b6a847be805e821ded18940d718e9b358715e9653a21b"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-selective-composition-verification.json",
+          "sha256": "ad6abfc100c95f30b3011b4186b749a7969555220dca21b2d91bf34eb0b33c89"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/native-reverse-api-acceptance.json",
+          "sha256": "0b68ea08aabaa2b6811fd4a4b380dc14bb4403bdd130711921752261ac0af0cd"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/device-checkpoint-api-source-compatibility.json",
+          "sha256": "9dc38ce21e878e8c9132c947365d17da6bb236b6b11b746df67d051c7a15dd31"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json",
+          "sha256": "ff4bcbc9e00e65734435697ebc9577a8a2acc23784a75984eff7976d315d92d8"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/checkpoint-device-memory-verification.json",
+          "sha256": "2b6aeefd4189ea710e40603b28d7f6fac7b54b67d8bacac3af17016c38fdb499"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/geometry-public-device-checkpoint-verification.json",
+          "sha256": "8d6ea2bca03c3d0ded9640b893bbf98edf5e56a54beec59651685dc1e104534a"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 33,
+      "case": "geometry_equilibrium",
+      "task": "geometry",
+      "response": "equilibrium",
+      "question_in_draft": "Can a valid global equilibrium be differentiated with respect to geometry before geometry recovery or sustained-exchange design is attempted?",
+      "registered_questions": {
+        "sill_exchange": "How does sill depth influence exchange?",
+        "basin_bathymetry": "Which admissible bathymetric modification changes basin transport most efficiently?",
+        "vertical_grid": "Can vertical-grid placement improve accuracy at fixed resolution?",
+        "topology": "Can a channel-opening design retain its response when realized as a discrete wet-cell geometry?"
+      },
+      "draft_classification": "incomplete",
+      "inventory_outcome": "unverified_configuration",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/geometry-equilibrium-current/result.json",
+        "sha256": "ad6bccc0e7675fde9e3400a56ba34ac7d81c1d194ad90016ea0832aff1b05a03",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "running",
+        "measured_utc": "2026-10-21T14:31:51.413800+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "study",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 0,
+          "passed": 0,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+          "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/global-equilibrium-prepared-linear-gpu/result.json",
+          "sha256": "9818aa400a115e6a2220e22c7047b289e579c580ef1da5f84214ba5f160a3ad0"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/prepared-linear-verification.json",
+          "sha256": "a2becdbfd5e41ef83f21913dc324fcd84f175015e03c1300e3ce74d96c0d9540"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 34,
+      "case": "geometry_seasonal",
+      "task": "geometry",
+      "response": "seasonal",
+      "question_in_draft": "Can geometry-dependent global annual adjustment and its implicit derivatives be verified well enough to evaluate seasonal grid or exchange design?",
+      "registered_questions": {
+        "sill_exchange": "How does sill depth influence exchange?",
+        "basin_bathymetry": "Which admissible bathymetric modification changes basin transport most efficiently?",
+        "vertical_grid": "Can vertical-grid placement improve accuracy at fixed resolution?",
+        "topology": "Can a channel-opening design retain its response when realized as a discrete wet-cell geometry?"
+      },
+      "draft_classification": "incomplete",
+      "inventory_outcome": "unverified_configuration",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/geometry-seasonal-current/result.json",
+        "sha256": "447ad33b0156f01653fb67832aaff63f9894eb9c5ed8b587d75918501c392963",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "running",
+        "measured_utc": "2026-10-21T14:56:45.078856+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "study",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 0,
+          "passed": 0,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/global-seasonal-prepared-product-audit-gpu/result.json",
+          "sha256": "02d9f1bed7afc48e91121862271dfdf7bd926ea8b51bc4f72652721be1c3e574"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/adjusted-geometry-annual-progress-preflight.json",
+          "sha256": "9279b13546a9717f6bb06a8fba475d412b0fbd3b24b362ee165e7d61bf0b5635"
+        }
+      ]
+    },
+    {
+      "paper_case_number": 35,
+      "case": "geometry_statistics",
+      "task": "geometry",
+      "response": "statistics",
+      "question_in_draft": "Can geometry or grid placement be optimized against a stationary global climate response with verified statistical derivatives?",
+      "registered_questions": {
+        "sill_exchange": "How does sill depth influence exchange?",
+        "basin_bathymetry": "Which admissible bathymetric modification changes basin transport most efficiently?",
+        "vertical_grid": "Can vertical-grid placement improve accuracy at fixed resolution?",
+        "topology": "Can a channel-opening design retain its response when realized as a discrete wet-cell geometry?",
+        "climate_response": "How do forcing, mixing, closures, and geometry change climate means, variability, and extremes?"
+      },
+      "draft_classification": "incomplete",
+      "inventory_outcome": "unverified_configuration",
+      "selected_primary_report": {
+        "path": "benchmarks/results/optimization-continuation/geometry-statistics-current/result.json",
+        "sha256": "392e946bbf24b0c5b2f83af6d59150c2a13a6d6e8abb52faabc593b1b6715730",
+        "hash_matches_preserved_inventory": true,
+        "recorded_status": "error",
+        "measured_utc": "2026-10-21T13:48:45.092280+00:00",
+        "configuration": {
+          "setup": "global_4deg",
+          "mode": "study",
+          "physics": "default",
+          "device": "cpu",
+          "steps": null,
+          "spinup_steps": 0,
+          "neutral_policy": "nonstable",
+          "ram_checkpoints": 4,
+          "disk_checkpoints": 0
+        },
+        "recorded_checks": {
+          "total": 0,
+          "passed": 0,
+          "failed_names": []
+        }
+      },
+      "linked_per_cell_json_evidence": [
+        {
+          "path": "benchmarks/results/optimization-continuation/global-seasonal-monthly-deterministic-gpu/result.json",
+          "sha256": "0ca3074398e4c98d26aa0863746388d7efae2b6d2c29d7f8372dfe5d049aca77"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/adjusted-geometry-annual-progress-preflight.json",
+          "sha256": "9279b13546a9717f6bb06a8fba475d412b0fbd3b24b362ee165e7d61bf0b5635"
+        },
+        {
+          "path": "benchmarks/results/optimization-continuation/global-sampling-reconstruction.json",
+          "sha256": "b89bfd57e398c285ca5dd78f4ce393a0404dc783860781b3515dd388094811c8"
+        }
+      ]
+    }
+  ],
+  "supporting_json_evidence": [
+    {
+      "path": "benchmarks/results/optimization-m1/completion-verification/production-public-step-jacobian.json",
+      "sha256": "2803a35b8ce3ee1105ca26360b14b123279045fa2499e7ebe52c91cedb0ce80d"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/global-partial-energy-sign-verification.json",
+      "sha256": "5e1db4135d0433ed96870fffa62db2f926e56af07e21cfb02bbdcdef5e383eba"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/public-tke-long-budget-validation.json",
+      "sha256": "2647a979947001b643f41a541de47cb62fb72af1eb2e75665e525dc20ef509f1"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+      "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/reference-domain-alignment-audit.json",
+      "sha256": "f99d30fe6841c536b44b78409d6d58d2a842c44c5cfdcbe13cedb003ed8cff9c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-preflight-corrected/products.json",
+      "sha256": "9bcf01aad996233048a1cb1556c01929c56fb5e76151b7470874ed2ab41d9d8b"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/wgrid-energy-remap-completion.json",
+      "sha256": "8692f39569096230454671b523a1b409c2300f69e3ab20b044bdd0bba0e4b3b8"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-gpu-pressure-jvp-verification.json",
+      "sha256": "81443ccfe64add725424b2caed38cbe01fbd608223a09a351528e51082b6aa3f"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-pressure-accuracy-verification.json",
+      "sha256": "b3c0ded2ddcb6bd56f8597bf9e8691e2b22c9a8758ef09fa3db6a8729551b7b0"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-pressure-lu-verification.json",
+      "sha256": "34f15e8a147f713c053f50f0001b0dfef09a2249401435599d0c586ae46fbe14"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/chaotic-full-response/result.json",
+      "sha256": "5ffbe0b999acf54a200b91e1b0263700eb23c53c1faac9a98454c56f74c7eba9"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/nonintrusive-shadowing-comparison/result.json",
+      "sha256": "4b4fbf878e5366a3201217a564b273d8d367a60b9f6ea9965613e77a87424c48"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-backend-execution-verification.json",
+      "sha256": "9bbb92f6c76ca9468f6b674a22b6ccb8d6bcdda816142e78da4aef05f9adbc74"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/tke-admissibility-reconstruction.json",
+      "sha256": "b56e2505103f9d1d4cd86f82e3cb9bdff7ae07699ab5e2aa6069fdb683bb6244"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/global-sampling-reconstruction.json",
+      "sha256": "b89bfd57e398c285ca5dd78f4ce393a0404dc783860781b3515dd388094811c8"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-native-verification.json",
+      "sha256": "f51b2ffc6c761429c140b447461a08044c0c0dfea52fc5184b09a0394b7d9671"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-history-probe-verification.json",
+      "sha256": "3ea94ea2e869111851824963b4065004ca75559ef9f176f376f0752aa7d9f45c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-backend-composition-verification.json",
+      "sha256": "cdea53906c7806e21cd35019e19a5639aeed15dd2d35e64e3bab64a2b7ad8a61"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-seed-partition-verification.json",
+      "sha256": "e35eedd542257d1889481585b415c7f5d51f40c621767c9c7a3c816d47fefca0"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-native-mixing-reduction-gpu/result.json",
+      "sha256": "4a44c4012f43380d9645413cb351d9ec83ca5613ad5a95f17a198f4da7d28287"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-transpose-observer-verification.json",
+      "sha256": "3d72680579ddbdbffe471abfb39215a85e4febd8425b97e4e043081d4dc44dd4"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-coefficient-replay-reconstruction.json",
+      "sha256": "042b6912cf96bb745b0ee5037ca5cfbe54207a2f1d3a374fc009764f5b9abac8"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-redi-observer-verification.json",
+      "sha256": "3bf600d9e093cb0c94f95fab6d6d23bd971581de889eef268e6f041af1fb7f4c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-native-mixing-construction-reduction-gpu/result.json",
+      "sha256": "bfdea645ccc63a35fd0b6a847be805e821ded18940d718e9b358715e9653a21b"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-selective-composition-verification.json",
+      "sha256": "ad6abfc100c95f30b3011b4186b749a7969555220dca21b2d91bf34eb0b33c89"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-reverse-api-acceptance.json",
+      "sha256": "0b68ea08aabaa2b6811fd4a4b380dc14bb4403bdd130711921752261ac0af0cd"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/device-checkpoint-api-source-compatibility.json",
+      "sha256": "9dc38ce21e878e8c9132c947365d17da6bb236b6b11b746df67d051c7a15dd31"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json",
+      "sha256": "ff4bcbc9e00e65734435697ebc9577a8a2acc23784a75984eff7976d315d92d8"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/checkpoint-device-memory-verification.json",
+      "sha256": "2b6aeefd4189ea710e40603b28d7f6fac7b54b67d8bacac3af17016c38fdb499"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-public-device-checkpoint-verification.json",
+      "sha256": "8d6ea2bca03c3d0ded9640b893bbf98edf5e56a54beec59651685dc1e104534a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-physics-screen.json",
+      "sha256": "32092085bee1d4b03303428c70f61db27b2ace47336890c27704f2a3a4300f98"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/noisy-annual-preflight-verification.json",
+      "sha256": "853841a9b9ac70231d2d67b354cb0ff0f954da4634e2fc12ebb797a89c6486af"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/noisy-annual-scale-verification.json",
+      "sha256": "3c4b7cbb124502ae344e89b00a435427575f3c52659d79e2d8887afbbe16fc74"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-native-verification.json",
+      "sha256": "618e0b8b4d78e961a5c5d2a8c2d251e9a124e684464536d3f6b1da91b76c259c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-reference-verification.json",
+      "sha256": "40923612dad9fe4635d976880fad1df0592685695a6542fc4ebdc3b2714799c0"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-verification.json",
+      "sha256": "155cfd66cbcbb776c02d3d86328865a3421882ecc1d84893c5487cac2bbc6be2"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-thirty-day-verification.json",
+      "sha256": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-ice-gate-verification.json",
+      "sha256": "08b029648302e9a4397f75098e1eae42e8ad784172b4515d28d0b211e7277526"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-response-verification.json",
+      "sha256": "a5e6d0a7083baf09a7696e2ae1687e06551f92bb0f3e1d9b69419cb6d1ff45f4"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-response-startup-source-verification.json",
+      "sha256": "32107c2f5d1f86886e96eae62908971d1811178626b887d35df8cfda9f7faa88"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-response-verification-initial-attempt.json",
+      "sha256": "9da635b0752ddf388d0a2c6a9584e3dc28ddd0319e95fc40028b3816093cf76c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/plan-baseline-revalidation-v2/result.json",
+      "sha256": "40121fc0dc055c4e07c2265704774073af035bd0cee062cebc3911900de67f4c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/plan-baseline-revalidation-v2/native-artifacts/test_full_native_reverse_match0/native-reverse.json",
+      "sha256": "a0624473e8d54a3cf112a9a5a88eae3dc0b59a3b5ec8d67d12209a5929f29a2b"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-stratified-rest-verification.json",
+      "sha256": "da2dd5f815b9c682a259f321a1eb06cd36fadfb8cb37aaecad63076c5d86c5ca"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/response_floor_saved_diagnosis.json",
+      "sha256": "85374f820cd247c4cb4d681a1d3fdfeff10521e66301b9943d03e7e11c757a36"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-convection-activity-verification.json",
+      "sha256": "393aaf39824d17d7796b11b621f84fba0ef654c5d49590ec75aaf720f8344ad9"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-pressure-verification.json",
+      "sha256": "004d0944eff35d82a2e8f57a3ca27268f3e4a135fda4af20b563e07b5156bc20"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-resolution-diagnosis.json",
+      "sha256": "fa1a335f3efebb9bcd5507df8582a9a3d596d907c0c985e7c7ba1ab9d481a944"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-resolution-axes-verification.json",
+      "sha256": "7cb246fb352dfb5aa12cb003c483d146fd7710c8035fe7ef33390748b97d22d4"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-verification.json",
+      "sha256": "70b47666ba0f16530bccf1210bb56d4d2786c999255d0cea878de77a9b3ef13e"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-convection-activity-verification.json",
+      "sha256": "613727767dd95767084cb1ef868322d0a63a10053b813d7f87abd880a0ba84c3"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-pressure-lu-verification.json",
+      "sha256": "7e52d9f51dc9597f98ce4fe006a3b2f8e9c3c16dda26244e964c9317a9668650"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-ice-activity-verification.json",
+      "sha256": "b655b79c8c7957a7f7fee38063340b29c4c786076d2d50e0cfe41e801ebb3b76"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-forward-opt0-verification.json",
+      "sha256": "e2e4f2bf004c82392e8939e62b9c6a7d2d4c7587a417c52bc15985ac25bf68ff"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/energy-limited-column-verification.json",
+      "sha256": "a006d362bedf124fc6df7ea02e6f8936c3b7e2916b15e6b67310f01ef4b9fdf9"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-neutral-activity-verification.json",
+      "sha256": "05c37e5141617f6bd01089f2bafaccf48d0aaa08e7754e7ababbf71a172b8915"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-local-defect-verification.json",
+      "sha256": "bf58cc3c262e7bd44bfe18824432ceb241bb6a9c2a1e4b4a9d063d58ae796c1e"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-frozen-step-verification.json",
+      "sha256": "444d19c8f0c2ba6970e96214ea3f9eb597f7690e512fae7fd503c3b9e194f32a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-curvature-range-verification.json",
+      "sha256": "bdfadf7707f349b0148dbba01f324305b54d2559897376b581ce73194a8f54a4"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-eos-derivative-precision-verification.json",
+      "sha256": "cdd5a2cb45e922e51b595cc7e2f60c355ce40f8c30150ef55079c526e097f374"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-verification.json",
+      "sha256": "34f48e497584973e11675d75f784a5edf8c4317df0f628eb9d4a57c6f99bd276"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-cpu-curvature-verification.json",
+      "sha256": "95ca850bcef7030dcd5471a106e5325a970a4f2d587ccbc7ddca984c6e38252d"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-eos-anomaly-verification.json",
+      "sha256": "2c0d6c209980646913351a29e28a80776d744017101b6622b621c5aa5cc3d9e6"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-smooth-front-verification.json",
+      "sha256": "7cf7f264f5ec26d3b6ec037ff4a4f52e0318a695423def7acffad21da4be5bac"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/tracer-increment-preflight-verification.json",
+      "sha256": "dd57a6dfdf35dec52dfc04e4a9788a09dc08463258d70a4b2f77157bc94e1402"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-tracer-increment-verification.json",
+      "sha256": "719d33d1f2c280320e35e6971136e8466f37723ac93f0cc0c12deda8c676a3d0"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-tracer-increment-controls-verification.json",
+      "sha256": "75806b8d01c17bda85536c7afcf2204cdf0a295f7a3cd7bdcb58b3308b7879b7"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-tracer-increment-wind-verification.json",
+      "sha256": "4099665df22503d3c71a1391987e696b83db687115347bd7153cd7bf1262e99b"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-tracer-increment-wind-mid-verification.json",
+      "sha256": "640403462272647cbac86f87473a2b067238fd2006025b6692ee5da493270642"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-wind-conditioning-verification.json",
+      "sha256": "4a0929bf24fbde785aabb7fe9dc49741af40f0d64d1d00dc475397317534c84f"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/result.json",
+      "sha256": "cdbfe196cddde4030f697a90a1b21755de968f914ae77b3ecf108e7ffb110d59"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-salt-advection-verification.json",
+      "sha256": "05ac34206824b6cab68fc83cab3d8a51727f4ee4b66c71db4ca0b7089ed550ac"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/tracer-advection-centering-v1-cpu/result.json",
+      "sha256": "9198583ffca3be18b2247be9db944903939c75a9c49f8827c818076dbc6b6f12"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-primal-v1-verification.json",
+      "sha256": "35da69c391ba5b38b365c2e7d4bd08d8ee69b716855cd4aaaa9803537b794578"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+      "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-corner-v1-verification.json",
+      "sha256": "94b0d20b178d1221040c9125d514e5a2f6ddf8fafa5083e4b37630a251fc216a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-timescales-v1.json",
+      "sha256": "7f17b3450fd576a58f1f247e7fbbac89abb38d85f08141a51237ca91cf29181f"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis.json",
+      "sha256": "660827dd5113242271392751d045c44630e24c04616521d70614bb9f6461558c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-terminal-force-partition-v2.json",
+      "sha256": "993fe6ac2568314a5b488680760c1a9e34c1ead83cee2deff6834b2a7055f63c"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-saved-activity-diagnosis-v2.json",
+      "sha256": "40871db6bcd56949a0ddcb82e77e474401d737450419842026e2fc9f652f64e9"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2.json",
+      "sha256": "ca9ca1194466e58f0c3c9b880b1afd330c56add3eb67adb5cde6ca9132c307c2"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-verification.json",
+      "sha256": "223892f39031b8385b2b9fd15854542b947cd193f1b7a753b33c8997733759f3"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-temporal-pilot-v1-verification.json",
+      "sha256": "7ed139a66f144bebf5799edb50c33f924b1ef0f75e38dd94925cfcedda470812"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3.json",
+      "sha256": "7cd634844fa4f95ec7249ef6855a36ab04e011308bc56afac02bcaa55a9fe8aa"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-density-operator-partition-v3.json",
+      "sha256": "2e201787cd8117b2593083d2755113193a14cdcef4397cf0b633c60e4bdcc471"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-pressure-footprint-v1.json",
+      "sha256": "23a4f6c8cf7fbe0ed462894ba3d19ef5ce9893b93626415168feae473ec2ae38"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/passage-prescribed-density-verification-v1.json",
+      "sha256": "3f943a2a773aeb00af5286d702f2c4e73c050327e6de9c3d220eb82af306a60e"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-original-gpu-operator-saved-v3.json",
+      "sha256": "d768a7b46b60135da286b14995d9de3aec0b967d2fab62f79b92fe1c3c927311"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-extended-native-preflight-saved-v1.json",
+      "sha256": "32aaf5fd091bf3231cfd624810ddb9ce7dff0171b1a802ce53ccc8b038cca24a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis.json",
+      "sha256": "8c58a8415682a24bab23827a51e128cedb6c27f8720d04d418f5a2d801bfd4fb"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis-execution.json",
+      "sha256": "d8e01a9d89ee3f29af4e1c86974304301820e1c9cdd6a8f35a638befa1f4c7cf"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-saved-useful-changes.json",
+      "sha256": "e549c88cada1a9bf50f2d84be64ec6209daae5ceaed86483111a7714afb9bf98"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-localized-forcing-neutral-diagnosis.json",
+      "sha256": "67dc1f9a67f9b1d5038930daafb8a20c381628ce3ff35353e8b600154e2e97a8"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-neutral-crossing-slice.json",
+      "sha256": "7ef6884e5c8f467be68407506831c10d4425a6c649982b9798bd3e14713e4078"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-observer-secant-split.json",
+      "sha256": "ab8285339fcac9a65f0b54ef15126afe767c50908941857c9e9f9cb9670e906e"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-candidate-saved-verification.json",
+      "sha256": "2d5e66c8c935f277473a7a7be895cc6457c31b96b1a16fede19ffe582f4818de"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-candidate-conditioning-diagnosis.json",
+      "sha256": "4259307f27b207de64d8e1cc6f21bfb4b014fcac012cdc830f7c34ac4268531b"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-boundary-saved-v1.json",
+      "sha256": "8ff77caf7d8b8d9ac585bcb4acfb75eab887d4d7064c5f025cbbd75eb7204f28"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/native-finite-energy-boundary-verification-v1.json",
+      "sha256": "60116e2a41243fc1480db5c326fcead2aab1d27f9e5dac9fe5ebf6f36c6bcdeb"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-extended-baseline-prefix-saved-v1.json",
+      "sha256": "6bd7ef13a23dbd7ec2093cffa38621102ccf790ff51e8e52882fb450af8668cc"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v1.json",
+      "sha256": "5c8d0cf775b4342e472c29c01e2410b2ec6915fc269a8e433bd2b29d770a3846"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-extended-baseline-continuation-saved-v2.json",
+      "sha256": "4b6eda827d7740a1b21a6c25efd466922e6f7ae3e01c65cccae53894aaaa165a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/annual-extended-wind-lineage-v1.json",
+      "sha256": "30992aadfc18da7124fa6eddae08fb58e819884a366b72b1404e527dde67c9f3"
+    }
+  ]
+}

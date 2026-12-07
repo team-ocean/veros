@@ -1,0 +1,41 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_increment_v1.py",
+    "sha256": "5f72ac45169b802964405cb8418631c7cfbc0385d292d1f5640c6f94a81f4352"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+    "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+  },
+  "energy_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-energy-v2-cpu/result.json",
+    "sha256": "defef21f3f7161f34a5a0b17b690a568f303742ce118ce4100bbfeb5fc9917fe"
+  },
+  "reference_dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "stable_density_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "question": "Can preserved CNincrements and path-integrated thermodynamics remove all three resolved EOS5finiteenergy errors at original bounds?",
+  "hypothesis": "IncrementThomaswithhigh/lowcarry removes endpointcancellation;path-integratedderivatives remove nonquadratic midpointdefect and absoluteenthalpysubtraction.",
+  "alternative": "Longdoublearithmetic or discretephysicalworkaccuracy remains inadequate,so a more precise representation is required before funding.",
+  "physics": "Identicalactual14wetlevelclosedCNmixing demand,EOS5,originalcapturedfloor/profileand86400stracerclock. No newphysicalenergy,TKE/EKEsourceormomentumupdate. Complete pressuredependentconversionseparatefrombuoyancywork.",
+  "controls": "None.",
+  "observations": "No inference.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "criteria": "Original1e-12/1e-11equations,1e-12inventory,464.8836Jfiniteenergyand.01Jpointwork;unchanged.",
+  "independent_checks": "Reusefrozen80digitCNendpoint;independent80digitdensitypressureintegralsatcandidatecarryandexactCN. Independent same-pressure buoyancywork. Columnfluxsummationbypartsand4/8pathquadrature. Pinnedmpmathsourcehashes;currentstableanomalyrhohasidenticalfrozenEOScoefficients.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "increment_column_solves": 2,
+    "high_precision_column_solves": 0,
+    "pressure_integrals": 28
+  },
+  "stop_rule": "Stop any originalcriterion/source/reference mismatch. No physicalsource/funding,TKEclipping,newtoleranceorprecisionadoption. Ifpasses,specifyactualcolumnfundingwithEOS5/unequalclocks/EKEownership;ifmissesdiagnosecapturedresiduals,no unchangedrerun."
+}

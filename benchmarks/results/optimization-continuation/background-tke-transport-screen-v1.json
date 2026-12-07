@@ -1,0 +1,135 @@
+{
+  "status": "verified",
+  "checks": 38,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "moment_solves": 6,
+  "cases": [
+    {
+      "label": "baseline",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/spatial-product-initial.npz",
+        "sha256": "670e9ee2d4b0fb143bd33d00117e3a45a42bcfd25ccaec4c1ee6a9f95981c7f4"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/baseline-1.npz",
+        "sha256": "e60f5b1d4843399cc9a15898b14f328ce482aea4857455690b52fbe17af1d2d7"
+      },
+      "Wprojection_errors": {
+        "u_wgrid": 5.551115123125783e-16,
+        "v_wgrid": 0.0,
+        "w_wgrid": 2.0183206946293875e-19
+      },
+      "weighted_generator_conservation_error": 9.094947017729282e-13,
+      "maximum_outgoing_CFL": 4.599001147572965e-05,
+      "minimum_zero_history_native_AB_energy": 4.218750000000007e-08,
+      "upwind_redistributed_energy_J": 12603205568.293676,
+      "centered_redistributed_energy_J": 691200000.0000014,
+      "upwind_diffusion_redistributed_energy_J": 12394405568.293676,
+      "native_upwind_divergence_error": 4.1359030627651384e-25,
+      "variants": [
+        {
+          "name": "omitted",
+          "maximum_constitutive_root_residual": 4.996600468571203e-16,
+          "conditional_mixing_work_J": 1686471709250.5342,
+          "conditional_heat_J": 6571028374179.0205,
+          "maximum_energy_change": 6.938893903907228e-18,
+          "minimum_energy": 4.619027629205347e-06
+        },
+        {
+          "name": "centered_diagnostic",
+          "maximum_constitutive_root_residual": 0.012378845256904416,
+          "conditional_mixing_work_J": 1686471878662.1152,
+          "conditional_heat_J": 6571028088139.759,
+          "maximum_energy_change": 2.8372739921053713e-07,
+          "minimum_energy": 4.561865782075498e-06
+        },
+        {
+          "name": "native_upwind",
+          "maximum_constitutive_root_residual": 0.006388454857612422,
+          "conditional_mixing_work_J": 1686471464893.859,
+          "conditional_heat_J": 6571027666923.794,
+          "maximum_energy_change": 5.165820277097666e-06,
+          "minimum_energy": 4.646058269851929e-06
+        }
+      ]
+    },
+    {
+      "label": "useful",
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/FD-0-0.001-1-initial.npz",
+        "sha256": "91c5ac5e22ddcff3588d2d39ccf2277542eed8040ba7cfbff2a8814fc5e64616"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/FD-0-0.001-1-endpoint-1.npz",
+        "sha256": "fe70966e02ef3f539ff9b966e5b34bbde2d54320e926b6879306448e7ed28dfd"
+      },
+      "Wprojection_errors": {
+        "u_wgrid": 0.0,
+        "v_wgrid": 0.0,
+        "w_wgrid": 7.411538288475128e-21
+      },
+      "weighted_generator_conservation_error": 9.094947017729282e-13,
+      "maximum_outgoing_CFL": 4.599132983510465e-05,
+      "minimum_zero_history_native_AB_energy": 4.2229687500000125e-08,
+      "upwind_redistributed_energy_J": 12604098368.293678,
+      "centered_redistributed_energy_J": 691891200.0000023,
+      "upwind_diffusion_redistributed_energy_J": 12395089568.293676,
+      "native_upwind_divergence_error": 8.271806125530277e-25,
+      "variants": [
+        {
+          "name": "omitted",
+          "maximum_constitutive_root_residual": 4.2358894453253817e-16,
+          "conditional_mixing_work_J": 1686471718193.6716,
+          "conditional_heat_J": 6571028405169.804,
+          "maximum_energy_change": 5.551115123125783e-17,
+          "minimum_energy": 4.61902815874677e-06
+        },
+        {
+          "name": "centered_diagnostic",
+          "maximum_constitutive_root_residual": 0.012391222852515121,
+          "conditional_mixing_work_J": 1686471887774.664,
+          "conditional_heat_J": 6571028118844.502,
+          "maximum_energy_change": 2.840111275422463e-07,
+          "minimum_energy": 4.561809149030913e-06
+        },
+        {
+          "name": "native_upwind",
+          "maximum_constitutive_root_residual": 0.006394809379438204,
+          "conditional_mixing_work_J": 1686471473590.5168,
+          "conditional_heat_J": 6571027697200.494,
+          "maximum_energy_change": 5.166264907818796e-06,
+          "minimum_energy": 4.64608529011606e-06
+        }
+      ]
+    }
+  ],
+  "transport_is_resolved": true,
+  "conditional_transport_disturbs_original_root": true,
+  "conditional_first_interval_circulation_responses_J": {
+    "omitted": 8943.137451171875,
+    "centered_diagnostic": 9112.548828125,
+    "native_upwind": 8696.657958984375
+  },
+  "conditional_upwind_response_shift_J": -246.4794921875,
+  "decision": "Omitted native upwind transport is active and requires a recoupled constitutive solve before physical extension.",
+  "scope": "Two saved first-interval points at original+.001circulation change. Native upwind spatial operator and centered/diffusive decomposition, frozen actual coefficients/rates/source. Exact conditional moments are not a recoupled ocean trajectory or adoption test. Centered result is a diagnostic only; no integration scheme or acceptance threshold changes.",
+  "versions": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_screen_v1.py",
+    "sha256": "2f56185dd6b9b194a52c125e976474e4108b100af109c07841bc5dff1bede02c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tke-transport-screen-v1-specification.json",
+    "sha256": "6ff9c69924e4045edc48e8698434188cde1257b8866b7b1a672a8ca2805701df"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-three-step-v1-cpu/result.json",
+    "sha256": "5c4cc703adc3cc9dea7280ac8ae1edf58b4f9d0d2e1ba4a60e7477cfdd4ceb3c"
+  },
+  "seconds": 0.04881634900084464
+}

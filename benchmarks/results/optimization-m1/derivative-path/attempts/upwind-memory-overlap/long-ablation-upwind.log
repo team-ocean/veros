@@ -1,0 +1,35 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Running model setup
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+upwind 1 0.03612307466907617 [0.0361230740963947, 0.03612307182265794, 0.03612308319134172]
+upwind 7 0.24538849903180487 [0.2453884985698096, 0.24538848037991554, 0.24538849174859934]
+upwind 30 0.9701865079325184 [0.9701819681140478, 0.9701863746158778, 0.9701865337774507]
+upwind 90 2.3655062361547 [2.366957403410197, 2.3655064751437744, 2.3655074983253144]
+upwind 120 2.646988699100011 [2.64909195607288, 2.646988536980643, 2.6469998601896805]
+upwind 240 2.740139955071919 [2.743080400477993, 2.740138791068602, 2.7401633815316018]
+upwind 360 3.637544376521542 [3.6400258500179916, 3.6375474905980805, 3.637564191194542]
+upwind 480 4.4619813581971846 [5.503558874124792, 4.464688595362531, 4.462001811589289]
+upwind 600 4.226521063976366 [5.251209984180605, 4.231686614275531, 4.2263990280844155]

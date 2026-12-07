@@ -1,0 +1,55 @@
+{
+  "status": "failed",
+  "stage": "independent eddy stock and assembly precision",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "the original positive small logarithmic turbulence control",
+      "passed": true
+    },
+    {
+      "name": "only the original incoming western turbulence control changes",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "observing the implicit systems preserves the rejected native transfer",
+      "passed": false
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 18.203534016007325,
+  "control": 0.0003,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-v2-cpu/ordinary-step-boundaries.npz",
+    "sha256": "2235da7777f96aa3043ee1171cca4865850c08638d7b05761a3dc17b93831736"
+  },
+  "controlled_turbulence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-v2-cpu/signed-opening-turbulence.npy",
+    "sha256": "dae801473518ebe25d443ba67e5a5330fe977ee4af3b28b875b82c9854e592b4"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_eddy_precision_v2.py\", line 307, in <module>\n    check(\n    ~~~~~^\n        all(np.array_equal(field, f[f\"{stage}_{name}\"]) for name, field in captures[stage].items()),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"observing the implicit systems preserves the rejected native transfer\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_eddy_precision_v2.py\", line 45, in check\n    assert value, name\n           ^^^^^\nAssertionError: observing the implicit systems preserves the rejected native transfer\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_eddy_precision_v2.py",
+    "sha256": "62c4affc0e14d30b4377e70f61e3a2dfb7da16db0d4150376b1f39f3d65dc591"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-v2-specification.json",
+    "sha256": "c2e186d1f0540dea369604a2a549226e66eafc7969d8765f997f9821a611607d"
+  }
+}

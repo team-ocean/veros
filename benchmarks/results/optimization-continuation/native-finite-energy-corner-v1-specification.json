@@ -1,0 +1,30 @@
+{
+  "question": "Complete only the missing near-exhausted native finite-bank ordinary endpoint after independent reuse of all completed products and zero endpoint.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/result.json",
+    "sha256": "49aa6495a087b03f30746fcbce82d00976d4e956e0e51a92acbf2f5547174665"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_corner_v1.py",
+    "sha256": "b42d188d3d072fcc7821749f71c34e8636da74516934ed29e8dd8f0eeb0b66d0"
+  },
+  "scope": "Identical native4layer2x2 Pr1,uamplitude0.4, unequalbanks1/5, transport1e6; initialbanks multiplied1e-12. Same actualflux/root policy. Avoid0/0only in reporting by assigning irrelevantfactor1 where nominaldiffusivity0. No physics change.",
+  "criteria": "Fullendpoint finite, physicalTKE>=0, independent dense/root/energy reconstruction using savedinitial/final and originalprimalcriteria. No derivative atzero or newfit.",
+  "reuse": "All3JVP, completeVJP,36FDgroupchecks and exactzero endpoint from terminalparent; no repeat.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3000,
+    "CPU_cores": 4,
+    "maximum_native_timesteps": 1,
+    "maximum_column_TS_pairs": 200,
+    "AD_calls": 0
+  },
+  "cost_basis": "Parent18actualevaluations including4AD completed22.68s/1352MiB; primalonecase compiledwellunder60s/1500MiB. Singlemissingordinary200columnsolvepairs. Serialize allnumericalworkers.",
+  "stopping_rule": "Stop source/status/nonfinite/physical/resourcefailure. No automaticrelaxation or parameterchange. Independentlyverify physicalcontrols andretainoriginaldriverfailure."
+}

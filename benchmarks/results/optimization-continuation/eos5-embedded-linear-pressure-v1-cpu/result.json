@@ -1,0 +1,196 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "reuse the captured native state from the independently accepted replay",
+      "passed": true
+    },
+    {
+      "name": "retain the first prefix stop failure",
+      "passed": true
+    },
+    {
+      "name": "retained state exactly reproduces the verified tracer and equation-of-state carry",
+      "passed": true
+    },
+    {
+      "name": "measure the density response at the verified opening with material non-friction momentum",
+      "passed": true
+    },
+    {
+      "name": "same native streamfunction mode",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solver passes its original residual check",
+      "passed": true
+    },
+    {
+      "name": "pressure response and tendency are finite",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solver passes its original residual check",
+      "passed": true
+    },
+    {
+      "name": "pressure response and tendency are finite",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solver passes its original residual check",
+      "passed": true
+    },
+    {
+      "name": "pressure response and tendency are finite",
+      "passed": true
+    },
+    {
+      "name": "zero retained density produces zero pressure and momentum",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "compare all originally affected wet momentum faces",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 12.43295951798791,
+  "accepted_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-v1-cpu/accepted-state.npz",
+    "sha256": "e63babd8c568872a0bfbca74bc15e526f5ba1dbf9bc3fc2e3f4a69ca85515c6f"
+  },
+  "linear_solves": 3,
+  "pressure_correction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-linear-pressure-v1-cpu/linear-pressure-correction.npz",
+    "sha256": "cbd3c5a0c1caf92bb00cc167725bc4cbb3434f7c5c40006ac45326c3550f0617"
+  },
+  "faces": [
+    {
+      "face": [
+        "u",
+        28,
+        5
+      ],
+      "residual_work_J": [
+        4.666392078695491e-10,
+        3.7592564047659994e-10
+      ],
+      "rounded_velocity_work_error_J": 0.000595442334214934,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "u",
+        29,
+        5
+      ],
+      "residual_work_J": [
+        8.394081419464921e-10,
+        2.3792569609913834e-10
+      ],
+      "rounded_velocity_work_error_J": 0.0018521057827055282,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "u",
+        30,
+        5
+      ],
+      "residual_work_J": [
+        3.2305582330682315e-10,
+        1.9133712183280836e-10
+      ],
+      "rounded_velocity_work_error_J": 0.0014947058656293536,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "v",
+        29,
+        5
+      ],
+      "residual_work_J": [
+        6.605897912616773e-11,
+        5.5004569849936e-11
+      ],
+      "rounded_velocity_work_error_J": 0.0001058517045136507,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "v",
+        30,
+        5
+      ],
+      "residual_work_J": [
+        4.560595686532297e-12,
+        1.6840688473562348e-11
+      ],
+      "rounded_velocity_work_error_J": 0.00012774389128626833,
+      "binary64_adequate": true
+    }
+  ],
+  "independent_density_pressure_response_verified": true,
+  "existing_velocity_fields_adequate_at_measured_opening": true,
+  "scope": "An isolated native streamfunction calculation with only the retained density direction reproduces the independent fixed-friction momentum work. The correction is stored for the full grid. Rounding is evaluated at the measured native velocity. The corrected second step and its actual post-friction momentum remain to be verified.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_linear_pressure_v1.py",
+    "sha256": "977866e2d6a5fa5abc175175d4da7f0d589798e7ba07e91f1734bbadd3436a39"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-linear-pressure-v1-specification.json",
+    "sha256": "505284b5429cd1653dbc9fefd7708e92717b67dd0c2f5cd74b1efca106e7dcca"
+  }
+}

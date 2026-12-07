@@ -1,0 +1,30 @@
+{
+  "status": "measured",
+  "seconds": 0.07516907399985939,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-error-attribution.json",
+    "sha256": "c728a935017d85a125ba1a3c1a68ccad53b9f9f53d92be6238f8f2376403b87b"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/early-field-frontier/state-3-base.npz",
+    "sha256": "b8178eb76c2afa34c2e9c3b93e84049f5476cc407382f7880860fde39df43604"
+  },
+  "one_layer_columns": 0,
+  "interior_one_layer_columns": 0,
+  "levels": 15,
+  "surface_factor_is_identically_one": true,
+  "tke_amplification_hotspot": {
+    "interior_index": [
+      60,
+      11,
+      13
+    ],
+    "bottom_index": 3
+  },
+  "original_projection": "def dissipation_on_wgrid(state, diss, ks):\n    vs = state.variables\n    settings = state.settings\n\n    land_mask, water_mask, edge_mask = utilities.create_water_masks(ks, settings.nz)\n    water_mask = npx.logical_and(water_mask, npx.logical_not(edge_mask))\n\n    dzw_pad = utilities.pad_z_edges(vs.dzw)\n\n    diss_w = allocate(state.dimensions, (\"xt\", \"yt\", \"zt\"))\n    diss_w = update(\n        diss_w,\n        at[:, :, :-1],\n        (\n            0.5 * (diss[:, :, :-1] + diss[:, :, 1:])\n            + 0.5 * (diss[:, :, :-1] * dzw_pad[npx.newaxis, npx.newaxis, :-3] / vs.dzw[npx.newaxis, npx.newaxis, :-1])\n        )\n        * edge_mask[:, :, :-1]\n        + 0.5 * (diss[:, :, :-1] + diss[:, :, 1:]) * water_mask[:, :, :-1],\n    )\n    diss_w = update(diss_w, at[:, :, -1], diss[:, :, -1] * land_mask)\n\n    return diss_w",
+  "current_projection": "def dissipation_on_wgrid(state, diss, ks):\n    \"\"\"Transfer nominal T-volume work to the native W-grid quadrature.\"\"\"\n    vs = state.variables\n    settings = state.settings\n\n    land_mask, water_mask, edge_mask = utilities.create_water_masks(ks, settings.nz)\n    water_mask = npx.logical_and(water_mask, npx.logical_not(edge_mask))\n\n    dzw_pad = utilities.pad_z_edges(vs.dzw)\n\n    diss_w = allocate(state.dimensions, (\"xt\", \"yt\", \"zt\"))\n    diss_w = update(\n        diss_w,\n        at[:, :, :-1],\n        (\n            0.5 * (diss[:, :, :-1] + diss[:, :, 1:])\n            + 0.5 * (diss[:, :, :-1] * dzw_pad[npx.newaxis, npx.newaxis, :-3] / vs.dzw[npx.newaxis, npx.newaxis, :-1])\n        )\n        * edge_mask[:, :, :-1]\n        + 0.5 * (diss[:, :, :-1] + diss[:, :, 1:]) * water_mask[:, :, :-1],\n    )\n    surface_factor = npx.where(ks == settings.nz, 2 * vs.dzt[-1] / vs.dzw[-1], 1)\n    diss_w = update(diss_w, at[:, :, -1], diss[:, :, -1] * surface_factor * land_mask)\n\n    return diss_w",
+  "current_source_sha256": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+  "producer_sha256": "29c9c89dc0a94640780c41bfc816952ea0af7e814da32341ccfb5f83e8f5cc3a",
+  "new_ocean_operator_calls": 0,
+  "scope": "The new single-wet-layer projection factor is identically one on the saved fixed-topology M1 global grid, including halos. This correction alone does not alter that grid's projection or supply a ten-year derivative remedy. Other code changes and trajectory roundoff are outside this check."
+}

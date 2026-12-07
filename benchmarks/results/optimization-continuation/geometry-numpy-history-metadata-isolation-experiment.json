@@ -1,0 +1,26 @@
+{
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_numpy_history_metadata_isolated_probe.py",
+    "sha256": "59c05dbccabd4a95536fae61e70343b1e812a48c9ce124650d881a91f69f48c7"
+  },
+  "prior_resource_stop": {
+    "path": "benchmarks/results/optimization-continuation/geometry-numpy-history-probe-guard.json",
+    "sha256": "c73b1162787978f44ca4b464898a944b9e21955f5982eed37c28396c8dbc05bb"
+  },
+  "preparation_profile": {
+    "path": "benchmarks/results/optimization-continuation/geometry-numpy-history-preparation-profile/result.json",
+    "sha256": "56c6eb0f2aadb117f4c610771249d7fd22e5b671f206b44bdab0c0b935d0f888"
+  },
+  "hypothesis": "Avoiding incidental JAX device initialization during NumPy metadata collection removes the observed preparation memory overrun and admits an unchanged suffix primal/FD probe.",
+  "discriminating_outcome": "Compare the measured metadata/preparation stop to completion with the sole backend guard. Preserve all original source, primal and history FD criteria and fail before FD on a primal mismatch.",
+  "budget": {
+    "maximum_suffix_calls": 9,
+    "maximum_pressure_solves": 0,
+    "maximum_AD_products": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 384,
+    "available_reserve_mib": 1500
+  },
+  "stopping_rule": "Stop at unchanged wall/memory limits, failed AST provenance or primal gate. Do not increase the cap or relax the reserve after another memory stop.",
+  "production_change_adopted": false
+}

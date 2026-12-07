@@ -1,0 +1,160 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "frozen80digitdependency",
+      "passed": true
+    },
+    {
+      "name": "acceptednativepreparedADdirection",
+      "passed": true
+    },
+    {
+      "name": "archivedEOScoefficients",
+      "passed": true
+    },
+    {
+      "name": "originalindependentpreparationtangentprecision",
+      "passed": true
+    },
+    {
+      "name": "continuousflow/integrandsattransverseevents",
+      "passed": true
+    },
+    {
+      "name": "originalindependentcoupledconditionaltangentmoments",
+      "passed": true
+    },
+    {
+      "name": "originalindependentcoupledforward/reverseworkprecision",
+      "passed": true
+    },
+    {
+      "name": "boundedindependentvariationalcalls",
+      "passed": true
+    }
+  ],
+  "native_AD_calls": 0,
+  "ordinary_integrations": 0,
+  "root_evaluations": 0,
+  "full_native_steps": 0,
+  "seconds": 2.186726626008749,
+  "MP_CN_tangent_solves": 4,
+  "MP_density_evaluations": 104,
+  "MP_density_directional_queries": 26,
+  "background_limiter": 1,
+  "background_limiter_relative_gap": 0.1092346102543998,
+  "background_limited": true,
+  "preparation_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coupled-variation-v1-cpu/80digit-preparation-tangent.npz",
+    "sha256": "5668322f9cabcb56276f008e7eb9222e22d123e094526f33353a1899d9c4d6c1"
+  },
+  "independent_preparation_comparisons": [
+    {
+      "field": "N",
+      "passed": true,
+      "maximum_absolute_error": 7.551186761480472e-25,
+      "original_tolerance_fraction": 7.548482887320136e-09
+    },
+    {
+      "field": "Nnew",
+      "passed": true,
+      "maximum_absolute_error": 1.5102373522960944e-24,
+      "original_tolerance_fraction": 1.5091561897667928e-08
+    },
+    {
+      "field": "M",
+      "passed": true,
+      "maximum_absolute_error": 5.8778917370259e-26,
+      "original_tolerance_fraction": 5.877787061797819e-10
+    },
+    {
+      "field": "Q",
+      "passed": true,
+      "maximum_absolute_error": 1.3171211152107436e-22,
+      "original_tolerance_fraction": 1.0026651049879892e-06
+    },
+    {
+      "field": "fraction",
+      "passed": true,
+      "maximum_absolute_error": 2.3388760748450878e-23,
+      "original_tolerance_fraction": 2.3227848471428252e-07
+    },
+    {
+      "field": "source0",
+      "passed": true,
+      "maximum_absolute_error": 1.4411780103352778e-29,
+      "original_tolerance_fraction": 1.4411780052022018e-13
+    },
+    {
+      "field": "cn_delta",
+      "passed": true,
+      "maximum_absolute_error": 2.4902118315653546e-20,
+      "original_tolerance_fraction": 3.988503449141033e-05
+    }
+  ],
+  "MP_augmented_exponentials": 4,
+  "maximum_event_continuity_gap": 7.922059078279092e-17,
+  "minimum_event_transversality": 0.0027994504776176483,
+  "moment_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coupled-variation-v1-cpu/80digit-event-tangent.npz",
+    "sha256": "c0dff479f013dc33831038c1381bc0b2dfb12be48aa98e24fb56f27d31511d3c"
+  },
+  "primal_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coupled-variation-v1-cpu/80digit-event-primal.npz",
+    "sha256": "0d1463f9c52319e405e5d1c2c33f5d261d9c8ec1a220ab6733d0ce9cfeb290dc"
+  },
+  "independent_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 2.2305008682405684e-23,
+      "original_tolerance_fraction": 2.2298854199932282e-07
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 6.993371548443119e-24,
+      "original_tolerance_fraction": 6.992591349054193e-08
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 4.6520749699084735e-21,
+      "original_tolerance_fraction": 4.1996418897310674e-05
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 4.652074969908474e-22,
+      "original_tolerance_fraction": 4.6024917065267424e-06
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 2.7319036903005293e-26,
+      "original_tolerance_fraction": 2.7319024973918286e-10
+    }
+  ],
+  "independent_work_tangent_J": 75014077.37700199,
+  "forward_work_error_J": 2.582025023004123e-07,
+  "reverse_work_error_J": 0.00019464624852188415,
+  "independent_phi_tangent": -0.20942840981084027,
+  "reverse_phi_error": 1.4875591658690826e-16,
+  "residual_tangent_max_error": 1.5497398804876786e-16,
+  "observer_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coupled-variation-v1-cpu/80digit-observer-tangent.npz",
+    "sha256": "6c072403c36474975d30cc73e28840c391ee39b1a627b2e3698386a81dacba08"
+  },
+  "independent_coupled_preparation_variation_verified": true,
+  "scope": "Oneunchanged27mean-log-coefficientdirection,independent80digitCNtangentlinearsolves,directionalEOSderivatives,manualM/Q/backgroundlimiterchainandcontinuous-eventvariationalequations. Nativepreparationandfiveeventtangentfamiliespassoriginalmomentprecision;forwardandreverseworkwithin.01J. No repeatednativeAD,ordinarymap,newroot/implicitcontrol/fullVerosstep/globalorinferenceclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_coupled_variation_v1.py",
+    "sha256": "b194502ade871ba98ddb00707fd3188714a3b2a5fda7680ce7a6d6da214fe718"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coupled-variation-v1-specification.json",
+    "sha256": "3a226d916534528a672020ba25d38dc6d1a06fc52e4d7c916a286d8e2592b853"
+  }
+}

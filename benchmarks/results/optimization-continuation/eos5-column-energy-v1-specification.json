@@ -1,0 +1,34 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_energy_v1.py",
+    "sha256": "2e3d5e49fb6d8327589a2d050f251452f465e4e26f9e08a60a2ac191e4cc2bdc"
+  },
+  "floor_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-floor-v1-cpu/result.json",
+    "sha256": "e53850644c48f4238b49931b722c0b914aafc32d8cb9f4b67b4411992f6c5279"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "question": "Before a funded actual-column rollout,are EOS5 finiteenergy errors caused by ordinary enthalpy subtraction,endpoint rounding,or a nonquadratic centered conversion?",
+  "hypothesis": "The midpoint derivative identity from quadraticEOSdoes not extend exactly to pressure-dependent48termEOS5;ordinary enthalpy subtraction may also lose the needed smallenergy.",
+  "alternative": "All component discrepancies fit originalrecoverybound,allowingactualcolumn source/funding formulation withoutanewprecision/conversionrepair.",
+  "physics": "Actual selected98E/2S,kbot2,14wetlevelprofile from archived defaultglobalstep3600incomingT/S. Samecapturedfloor/profilekappaH,closedtracerboundaries,noadvection,86400stracerclock. This is an isolated mixing-demand probe,not a fundedphysicalrollout or continuation of signedTKE. Momentumclock1800declared,no momentum/EKE/source/TKEupdated.",
+  "controls": "No perturbation or fitting.",
+  "observations": "No inference.",
+  "response": "FiniteEOS5dynamicenthalpy change and separate arithmetic,endpoint and centered-derivative errors.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "point_oracle_bound_J": 0.01,
+  "independent_checks": "80digit exactCNversusNumPyCNwithoriginalequation/inventorygates. Densityspecificvolumeintegratedoverpressureat50and80digits versusanalyticenthalpywithidenticalfrozenfloat64coefficients. Samefloatendpointenthalpyreference separatesarithmeticfromendpoint error. ExactCNreferenceendpoint isolatescenteredconversionerror.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "numpy_column_solves": 2,
+    "high_precision_column_solves": 2,
+    "pressure_integrals": 56
+  },
+  "stop_rule": "Stop source/input/phase/column/oracleresolution mismatch. A verified failed recovery component remains failed. No tolerance/newenergybank/forcing change,clipping or globalintegration. If centeredconversion/arithmeticfails,fixincrementrepresentation/conversionbeforephysicalsource/funding;otherwise specifythatboundedactualcolumnexperiment."
+}

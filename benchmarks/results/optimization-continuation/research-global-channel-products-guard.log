@@ -1,0 +1,40 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/research_global_channel_products.py", line 57, in <module>
+    np.testing.assert_allclose(value, prior["relaxed_observations"],rtol=1e-12,atol=1e-12)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-12, atol=1e-12
+
+Mismatched elements: 8 / 64 (12.5%)
+First 5 mismatches are at indices:
+ [31]: 7.39019953235797 (ACTUAL), 7.39019953220562 (DESIRED)
+ [32]: 14.27876509522288 (ACTUAL), 14.278765207398067 (DESIRED)
+ [33]: 22.401860799009306 (ACTUAL), 22.401860828394742 (DESIRED)
+ [46]: 1735.0589290401533 (ACTUAL), 1735.058929016135 (DESIRED)
+ [47]: 1735.6817024039515 (ACTUAL), 1735.6816736313501 (DESIRED)
+Max absolute difference among violations: 2.87726014e-05
+Max relative difference among violations: 1.65771188e-08
+ ACTUAL: array([  36.350871,   39.430284,   44.061035,   51.372451,   59.707849,
+         72.097535,   85.212874,  105.65472 ,  138.850421,  183.38298 ,
+        235.703323,  272.200492,  303.551765,  324.299945,  324.042615,...
+ DESIRED: array([  36.350871,   39.430284,   44.061035,   51.372451,   59.707849,
+         72.097535,   85.212874,  105.65472 ,  138.850421,  183.38298 ,
+        235.703323,  272.200492,  303.551765,  324.299945,  324.042615,...

@@ -1,0 +1,81 @@
+{
+  "historical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "transport_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-decision-v1.json",
+    "sha256": "8b6bf5ac1bc7cb7b1e95d1201aa19c8ecccb31df222baceeacf7f7b93a21d6bb"
+  },
+  "sources_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-cpu/result.json",
+    "sha256": "28aa5c69f657846b9167c380f2f2d7af6548cd053a6b85d93e8b9a8959bf70ce"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "radii": [
+    67108864,
+    134217728
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_surface_feedback_v2.py",
+    "sha256": "eb24bf614788563e33737a13151ac9e39292e0639b8184df1919b68ab8287f7d"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_storage_discriminator_v2.py",
+      "sha256": "fe454ac27af3b5cfa7a9c0bd8066ee6ceeb08fdd8e3879eecbb72e2830f98d79"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-feedback-v1-specification.json",
+      "sha256": "664bc7dfac978e6a6800b9c9cde5977d6d7a70c77a240776a51e6d13e8befacd"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_surface_feedback_v2.py.txt",
+      "sha256": "a45a6fc39275a821755b8b8d3559ff4e833bf2cbc9ec420557365610373b0f35"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_surface_feedback_v2.py",
+      "sha256": "bed4928303f2c706fae0a279fbea634d7ee592f6d823f041eb6545b56615743f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/tools/setup.py",
+      "sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "feedback": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-feedback-v1-cpu/result.json",
+    "sha256": "b101966f3f5fb7cefad0c369745846cd604f90af96dca96734fec9c2b8f35c8a"
+  },
+  "previous_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v1-cpu/result.json",
+    "sha256": "35ea268e92dd4e07ebb5f9f86641b1d325723a2407a8d2b4f58e53dc1a9f576b"
+  },
+  "question": "Can the existing binary64 surface flux represent the compensated surface response at the original work precision?",
+  "method": "Compute the heat and salt restoring correction on the unchanged ice-free branch from the verified accepted tracer parts and time-dependent climatology. Independently compare against both amplified native forecasts. Evaluate the energy of the rounded corrected flux and compare it to the exact sum with high-precision EOS5 pressure integration.",
+  "criteria": "Original .01 J work precision. Preserve the observed native material surface effect, decide whether rounding the corrected flux meets this precision in both columns, and stop before the next live step.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_mib": 768,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "accepted_corrected_steps": 0,
+    "new_physical_column_roots": 0
+  },
+  "stop_rule": "If ordinary rounding erases work above the original floor, retain a separate surface increment when forming the vertical tracer right-hand side.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v2-sources.zip",
+    "sha256": "b48e38f43b427a47eb39961d1433b3281dd03232a6ff45679c2d99f18334ae17"
+  }
+}

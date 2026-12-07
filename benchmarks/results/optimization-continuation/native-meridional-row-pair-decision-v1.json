@@ -1,0 +1,51 @@
+{
+  "status": "native_fixed_domain_meridional_pair_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-decision-v1.json",
+    "sha256": "ea56eb61c4d1d6361d5a747fbfc0e3136f340c9bcc8426cdd74526cae3937031"
+  },
+  "question": "Does the complete native four-row model reproduce the accepted reference response with original physical criteria?",
+  "native_pair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-row-pair-v1-cpu/result.json",
+    "sha256": "343d7f0b7f89a601564fcdb6b7bce13299f4c927a7c0d939dd0653829aedf53f"
+  },
+  "independent_physical_audits": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-row-pair-v1-cpu/case-0-audit/result.json",
+      "sha256": "be9cf99b059dea8ba83bfb4df878285b7025feba1c63055f5c42d01d817102db"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-row-pair-v1-cpu/case-1-audit/result.json",
+      "sha256": "a4740ef5186815f105f3f0f0a9c3bde654d024752eb801e25ccf9e5f5bab0098"
+    }
+  ],
+  "verified": {
+    "complete_fields": 176,
+    "reference_input_arrays": "All retained finer arrays match the complete native inputs exactly.",
+    "native_generated_geometry": "All masks,grid widths,vertical geometry and metric arrays match the finer reference exactly.",
+    "native_effect_J": 4005.2974784374237,
+    "native_shift_from_coarse_J": 1.763936996459961,
+    "reference_effect_difference_J": -3.814697265625e-05,
+    "independently_reconstructed_audit_effect_J": "4005.29736328125",
+    "unchanged_effect_budget_J": 35.8576027387391,
+    "point_work_J": 0.01,
+    "maximum_native_retained_reference_point_error_J": 5.245208740234375e-05,
+    "all_original_full_physical_criteria": true
+  },
+  "cost": {
+    "guarded_seconds": 29.961670068994863,
+    "peak_process_tree_MiB": 1766.68359375,
+    "native_intervals": 2,
+    "independent_RK45_audits": 2,
+    "AD_calls": 0
+  },
+  "changes": "New research-only copies change ny2to4,dy100000to50000,energy-operator shape512to1024,corresponding scope guards and saved-reference imports. Equations,physical criteria,32rootiterations and512RKtrial cap remain unchanged. All parent sources remain frozen.",
+  "scope": "The prescribed sine continuation passes a complete native paired response screen for the original zonal control at oneH. No native finer-grid derivative,meridional-control refinement,unique continuum,longer-time,inference or adoption claim.",
+  "next": "The meridional control is separately validated by the linked decision; its own numerical response screen remains necessary.",
+  "meridional_control_decision": "benchmarks/results/optimization-continuation/native-meridional-control-decision-v1.json",
+  "preserved": {
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "goal": "active"
+  }
+}

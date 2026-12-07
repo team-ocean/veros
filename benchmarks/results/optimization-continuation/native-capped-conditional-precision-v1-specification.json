@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_precision_v1.py",
+    "sha256": "c269e8039f79a3ca4afd06ab1e62c23d5ea45de827d1d062d53a311acaee1be6"
+  },
+  "failed_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v3-cpu/result.json",
+    "sha256": "c0bfa527c51a5b6d7dfdb3ef69a672b0b90ef8dbd4c417a8cf807d2fd5092a40"
+  },
+  "coefficients": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped-dop853-coefficients-v1.json",
+    "sha256": "10f166c3edc8e1c4f79d2610ddd51789736248997eb314cc9afa6ee650b8b7bb"
+  },
+  "question": "Are the failed original conditional Taylor remainders resolved physical curvature or float64 cancellation?",
+  "hypothesis": "Near-linear conditional response curvature is below native float64 work recovery precision; extended precision resolves order two.",
+  "alternative": "Extended precision retains an inconsistent remainder, implicating the derivative or input chain.",
+  "physics": "Same saved64cell E/P/Q/Nmid/caps/parameters/interval, source-free cap law and unchanged original linear conditional direction; no ocean step or model change.",
+  "scales": [
+    0.001,
+    0.0003
+  ],
+  "step_counts": [
+    32,
+    64
+  ],
+  "volume_m3": [
+    25000000000.0,
+    50000000000.0,
+    50000000000.0,
+    50000000000.0
+  ],
+  "rho": 1024.0,
+  "budget": {
+    "reference_integrations": 10,
+    "native_conditional_calls": 0,
+    "AD_calls": 0,
+    "native_ocean_steps": 0,
+    "timeout_seconds": 90,
+    "process_memory_mib": 512
+  },
+  "criteria": {
+    "Taylor_order": 1.8,
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "bank_eps": 500,
+    "physical_energy": "strict nonnegative"
+  },
+  "stop_rule": "One saved-input precision/refinement comparison only. Preserve original native Taylor failure. If extended precision fails to resolve curvature, do not infer a precision floor or proceed to coupled native integration.",
+  "sources": {
+    "native_primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+      "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+    },
+    "independent_reference": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+      "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+    }
+  }
+}

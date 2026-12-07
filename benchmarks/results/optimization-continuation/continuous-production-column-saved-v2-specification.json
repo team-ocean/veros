@@ -1,0 +1,40 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_column_saved_v2.py",
+    "sha256": "066819fb88d174ab95341eb999d034225f86e525e5831955551015b8b35852f9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1.json",
+    "sha256": "5af31a90fc8de0ed5fbe77bf7137754772e637fad3d44b68c866e434a1be7a5f"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-guard.json",
+    "sha256": "f2f2e69e212c0008248c1ad0acb521b09c69ce3879f8f775b483bd92227ecb12"
+  },
+  "solver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "gate_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_saved_v1.py",
+    "sha256": "e820ed652edb4e218079cee2afb8c0a5616de909cbb36c133b7745854b222844"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "maximum_saved_pairs": 1793
+  },
+  "independent_method": "Longdouble pivoted dense4x4 tracer/momentum solves, independent3x3matrix exponentials for constant-source endpoint/mean at all interfaces and saved steps, full KE/PE/TKE/heat recovery with original tolerances, unchanged original temporal and added source gates. No native adoption inferred.",
+  "prior_report_writer_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-saved-v1-guard.json",
+    "sha256": "3bab25fc6545fc62cc88975919d190e65072ae5ee7971c34b7b08c2f9b71bd34"
+  },
+  "change": "Serialize NumPy bool scalars returned by frozen gate helper; equations, inputs, checks and acceptance thresholds unchanged."
+}

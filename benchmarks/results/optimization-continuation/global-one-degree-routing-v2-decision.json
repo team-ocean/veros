@@ -1,0 +1,285 @@
+{
+  "status": "verified_paired_routing_comparison",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "common_steps": 1,
+  "common_model_hours": 0.5,
+  "same_first_step_eke_metrics": true,
+  "scope": "Paired routing change at fixed PR 918 head. The existing first-step native mixing terms are unchanged. Stage counts describe this sampled startup, without an isolated EKE mechanism intervention or long-run stability result.",
+  "initialization": "Identical immutable fills share JAX CPU storage during model-state construction. Time averaging is disabled in both runs. Stock numerical kernels are unchanged apart from read-only observations.",
+  "lanes": {
+    "off": {
+      "status": "resource_stop",
+      "measured_steps": 1,
+      "resource_budget": {
+        "timeout_seconds": 1100,
+        "process_memory_mib": 10500,
+        "available_reserve_mib": 1800,
+        "sampled_peak_process_tree_mib": 9799.125,
+        "seconds": 49.50488141699316
+      },
+      "first_step_tke": {
+        "step": 1,
+        "wet": 3283827,
+        "stages": {
+          "incoming": 0,
+          "implicit_rhs": 2972738,
+          "implicit_solution": 2941849,
+          "before_advection": 2933391,
+          "endpoint": 2933391
+        },
+        "final_minimum": -0.0001620237007085063,
+        "final_maximum": 0.0011517961845925032,
+        "final_negative_cells_split_by_first_stage": {
+          "implicit": 2933391,
+          "later_before_advection": 0,
+          "advection": 0
+        },
+        "argmin_owned_index": [
+          279,
+          83,
+          113
+        ],
+        "argmin_stage_values": [
+          0.0,
+          -0.00017068897082530814,
+          -0.0001620237007085063,
+          -0.0001620237007085063,
+          -0.0001620237007085063
+        ],
+        "argmin_source_increments": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.1084788431521115e-08,
+          "P_diss_adv": -5.735532348105436e-05,
+          "P_diss_nonlin": 4.961364802244745e-07,
+          "P_diss_v": 0.00017020391913351516,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "interior_negative_rhs": 2964342,
+        "interior_negative_rhs_without_vertical_conversion": 45767,
+        "interior_negative_rhs_without_both_vertical_terms": 313,
+        "interior_nonzero_advection_work": 3246705
+      },
+      "first_negative_eke_implicit": null,
+      "first_negative_eke_endpoint": null,
+      "last_matched_tke": {
+        "step": 1,
+        "wet": 3283827,
+        "stages": {
+          "incoming": 0,
+          "implicit_rhs": 2972738,
+          "implicit_solution": 2941849,
+          "before_advection": 2933391,
+          "endpoint": 2933391
+        },
+        "final_minimum": -0.0001620237007085063,
+        "final_maximum": 0.0011517961845925032,
+        "final_negative_cells_split_by_first_stage": {
+          "implicit": 2933391,
+          "later_before_advection": 0,
+          "advection": 0
+        },
+        "argmin_owned_index": [
+          279,
+          83,
+          113
+        ],
+        "argmin_stage_values": [
+          0.0,
+          -0.00017068897082530814,
+          -0.0001620237007085063,
+          -0.0001620237007085063,
+          -0.0001620237007085063
+        ],
+        "argmin_source_increments": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.1084788431521115e-08,
+          "P_diss_adv": -5.735532348105436e-05,
+          "P_diss_nonlin": 4.961364802244745e-07,
+          "P_diss_v": 0.00017020391913351516,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        }
+      },
+      "last_matched_eke": {
+        "step": 1,
+        "wet": 3283827,
+        "stages": {
+          "incoming": 0,
+          "implicit_rhs": 0,
+          "implicit_solution": 0,
+          "before_advection": 0,
+          "endpoint": 0
+        },
+        "final_minimum": 1.2924643347567588e-118,
+        "final_maximum": 0.00019609932647286028,
+        "final_negative_cells_split_by_first_stage": {
+          "implicit": 0,
+          "later_before_advection": 0,
+          "advection": 0
+        },
+        "argmin_owned_index": [
+          31,
+          79,
+          54
+        ],
+        "argmin_stage_values": [
+          0.0,
+          0.0,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118
+        ],
+        "argmin_source_increments": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        }
+      }
+    },
+    "on": {
+      "status": "resource_stop",
+      "measured_steps": 1,
+      "resource_budget": {
+        "timeout_seconds": 1100,
+        "process_memory_mib": 10500,
+        "available_reserve_mib": 1800,
+        "sampled_peak_process_tree_mib": 9926.7265625,
+        "seconds": 48.39586292199965
+      },
+      "first_step_tke": {
+        "step": 1,
+        "wet": 3283827,
+        "stages": {
+          "incoming": 0,
+          "implicit_rhs": 2972029,
+          "implicit_solution": 2940331,
+          "before_advection": 2932576,
+          "endpoint": 2932576
+        },
+        "final_minimum": -0.00016130856957491293,
+        "final_maximum": 0.0011576220605739823,
+        "final_negative_cells_split_by_first_stage": {
+          "implicit": 2932576,
+          "later_before_advection": 0,
+          "advection": 0
+        },
+        "argmin_owned_index": [
+          279,
+          83,
+          113
+        ],
+        "argmin_stage_values": [
+          0.0,
+          -0.00017068897082530814,
+          -0.00016130856957491293,
+          -0.00016130856957491293,
+          -0.00016130856957491293
+        ],
+        "argmin_source_increments": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.1084788431521115e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.961364802244745e-07,
+          "P_diss_v": 0.00017020391913351516,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "interior_negative_rhs": 2964342,
+        "interior_negative_rhs_without_vertical_conversion": 45767,
+        "interior_negative_rhs_without_both_vertical_terms": 313,
+        "interior_nonzero_advection_work": 0
+      },
+      "first_negative_eke_implicit": null,
+      "first_negative_eke_endpoint": null,
+      "last_matched_tke": {
+        "step": 1,
+        "wet": 3283827,
+        "stages": {
+          "incoming": 0,
+          "implicit_rhs": 2972029,
+          "implicit_solution": 2940331,
+          "before_advection": 2932576,
+          "endpoint": 2932576
+        },
+        "final_minimum": -0.00016130856957491293,
+        "final_maximum": 0.0011576220605739823,
+        "final_negative_cells_split_by_first_stage": {
+          "implicit": 2932576,
+          "later_before_advection": 0,
+          "advection": 0
+        },
+        "argmin_owned_index": [
+          279,
+          83,
+          113
+        ],
+        "argmin_stage_values": [
+          0.0,
+          -0.00017068897082530814,
+          -0.00016130856957491293,
+          -0.00016130856957491293,
+          -0.00016130856957491293
+        ],
+        "argmin_source_increments": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 1.1084788431521115e-08,
+          "P_diss_adv": 0.0,
+          "P_diss_nonlin": 4.961364802244745e-07,
+          "P_diss_v": 0.00017020391913351516,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        }
+      },
+      "last_matched_eke": {
+        "step": 1,
+        "wet": 3283827,
+        "stages": {
+          "incoming": 0,
+          "implicit_rhs": 0,
+          "implicit_solution": 0,
+          "before_advection": 0,
+          "endpoint": 0
+        },
+        "final_minimum": 1.2924643347567588e-118,
+        "final_maximum": 0.00019609932647286028,
+        "final_negative_cells_split_by_first_stage": {
+          "implicit": 0,
+          "later_before_advection": 0,
+          "advection": 0
+        },
+        "argmin_owned_index": [
+          31,
+          79,
+          54
+        ],
+        "argmin_stage_values": [
+          0.0,
+          0.0,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118
+        ],
+        "argmin_source_increments": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        }
+      }
+    }
+  },
+  "inputs": {
+    "off": {
+      "path": "global-one-degree-routing-v2-off.json",
+      "sha256": "57d8d60e296004117ed9b2de4f229ad602026c525fee01f60b85f20c16ab9fb8"
+    },
+    "on": {
+      "path": "global-one-degree-routing-v2-on.json",
+      "sha256": "2440a7b033aeee23ab13ea707fa7eec6afae8c8dc90850145579972c494c1691"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_concurrent_decision_v1.py",
+    "sha256": "64ca12cb72c1a8563d5d4fd0a642fb08ea1f6a695be290a66d329522c8be974f"
+  },
+  "native_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-v1-cpu/result.json",
+    "sha256": "b897d804298b12c2eef864cb877c9100a657d3c5dfce2ceda4fac592aa2030e5"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-saved-v1.json",
+    "sha256": "9644cc67e4a65cdfe0039d36714dd6f3f1f085b9fe040b2ca575d369d3d4a875"
+  },
+  "prior_zero_TKE_pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-bank-saved-v1.json",
+    "sha256": "2d56805fabd666ac99113bc4c7c2311fea97919741d12065af1852bcec2c8451"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v5.py",
+    "sha256": "14640325d992c7648c9eebcb85e3be84345930c5a4a5c1b739bbac2d80019202"
+  },
+  "physical_primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "finding": "All four14.0625snative concurrent-bank cases independently verify on the exact mixed-empty sheared input with signed surface forcing. Actual centered PE work splits into physical-TKE and background-bank contributions, plus separate boundary input. Midpoint shear, transported physical-bank endpoint/mean, heat, both per-interface bank identities, maximal feasible background flux and complete energy/inventories pass original criteria. No negative reservoir or clipping occurs.",
+  "cases": [
+    {
+      "label": "ample-heating",
+      "background_specific_energy": 1e-06,
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 327680000000000.06,
+      "remaining_TKE_J": 314510762926791.1,
+      "physical_work_J": 8841200659629.785,
+      "background_work_J": 452758216.0737524,
+      "initial_background_J": 8192000000.0,
+      "remaining_background_J": 7739241783.926248,
+      "PE_change_J": 8849202566039.4,
+      "boundary_PE_input_J": 7549148160.0,
+      "physical_shear_J": 30008337520235.316,
+      "KE_change_J": -30008337520239.336,
+      "heat_J": 34336373933814.445,
+      "recovery_bound_J": 6805.376659339369,
+      "net_transport_J": 7.450580596923828e-09,
+      "energy_residual_J": 29.50260880216956,
+      "PE_work_residual_J": 33.54056740371743,
+      "maximum_physical_bank_relative_error": 9.911499364613188e-17,
+      "maximum_background_bank_relative_error": 6.348934318771266e-17,
+      "maximum_root_residual": 1.8737627415026381e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39180526369994867,
+      "active_background_interfaces": [],
+      "imported_initially_empty_interface_J": 221056762484.5545,
+      "selected_factor": 1.0
+    },
+    {
+      "label": "ample-cooling",
+      "background_specific_energy": 1e-06,
+      "surface_temperature_flux": -0.0001,
+      "initial_TKE_J": 327680000000000.06,
+      "remaining_TKE_J": 314510794124521.7,
+      "physical_work_J": 8841197222596.227,
+      "background_work_J": 452757994.957675,
+      "initial_background_J": 8192000000.0,
+      "remaining_background_J": 7739242005.042325,
+      "PE_change_J": 8834100832514.805,
+      "boundary_PE_input_J": -7549148160.0,
+      "physical_shear_J": 30008351686519.887,
+      "KE_change_J": -30008351686517.062,
+      "heat_J": 34336360339401.992,
+      "recovery_bound_J": 6805.3783375413705,
+      "net_transport_J": 0.0,
+      "energy_residual_J": 86.41033599153161,
+      "PE_work_residual_J": 83.6213684323593,
+      "maximum_physical_bank_relative_error": 1.1855836851088861e-16,
+      "maximum_background_bank_relative_error": 8.97490964620035e-17,
+      "maximum_root_residual": 2.7500281948646705e-16,
+      "maximum_factor_error": 0.0,
+      "maximum_internal_cap_fraction": 0.39180526369982066,
+      "active_background_interfaces": [],
+      "imported_initially_empty_interface_J": 221056883502.64627,
+      "selected_factor": 1.0
+    },
+    {
+      "label": "limited-heating",
+      "background_specific_energy": 1e-08,
+      "surface_temperature_flux": 0.0001,
+      "initial_TKE_J": 327680000000000.06,
+      "remaining_TKE_J": 314510762034173.6,
+      "physical_work_J": 8841200753093.98,
+      "background_work_J": 65593228.0297194,
+      "initial_background_J": 81920000.0,
+      "remaining_background_J": 16326771.970280603,
+      "PE_change_J": 8848815494499.982,
+      "boundary_PE_input_J": 7549148160.0,
+      "physical_shear_J": 30008337078219.125,
+      "KE_change_J": -30008337078208.258,
+      "heat_J": 34336374290951.504,
+      "recovery_bound_J": 6805.374901464362,
+      "net_transport_J": 2.9802322387695312e-08,
+      "energy_residual_J": 28.800780799239874,
+      "PE_work_residual_J": 17.973551704486454,
+      "maximum_physical_bank_relative_error": 1.5414033924813698e-16,
+      "maximum_background_bank_relative_error": 6.947024675738318e-17,
+      "maximum_root_residual": 2.6815980445763174e-16,
+      "maximum_factor_error": 3.0808688933348094e-15,
+      "maximum_internal_cap_fraction": 0.39180524812814815,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 221056759168.458,
+      "selected_factor": 0.14487473549992202
+    },
+    {
+      "label": "limited-cooling",
+      "background_specific_energy": 1e-08,
+      "surface_temperature_flux": -0.0001,
+      "initial_TKE_J": 327680000000000.06,
+      "remaining_TKE_J": 314510793231904.7,
+      "physical_work_J": 8841197316060.352,
+      "background_work_J": 65593260.09790954,
+      "initial_background_J": 81920000.0,
+      "remaining_background_J": 16326739.902090458,
+      "PE_change_J": 8833713761161.328,
+      "boundary_PE_input_J": -7549148160.0,
+      "physical_shear_J": 30008351244503.72,
+      "KE_change_J": -30008351244508.156,
+      "heat_J": 34336360696538.773,
+      "recovery_bound_J": 6805.376579666339,
+      "net_transport_J": -3.725290298461914e-08,
+      "energy_residual_J": -3.5288005135953426,
+      "PE_work_residual_J": 0.8794855181695311,
+      "maximum_physical_bank_relative_error": 6.91983911782112e-17,
+      "maximum_background_bank_relative_error": 7.00357022542456e-17,
+      "maximum_root_residual": 1.3062238708670431e-16,
+      "maximum_factor_error": 3.3861802251067274e-15,
+      "maximum_internal_cap_fraction": 0.39180524812802026,
+      "active_background_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "imported_initially_empty_interface_J": 221056880186.55005,
+      "selected_factor": 0.14487487708179003
+    }
+  ],
+  "maximum_PE_work_residual_J": 83.6213684323593,
+  "maximum_total_energy_residual_J": 86.41033599153161,
+  "minimum_total_energy_recovery_bound_J": 6805.374901464362,
+  "maximum_physical_bank_relative_error": 1.5414033924813698e-16,
+  "maximum_background_bank_relative_error": 8.97490964620035e-17,
+  "maximum_root_residual": 2.7500281948646705e-16,
+  "interpretation": "The finite background bank coexists with the native physical shear/source/transport model without duplicating mixing-work charges in this short stable linear-EOS composition. Background mixing remains separately funded; signed surface PE input is not charged to either internal bank. Ample funds admit full flux; limited funds select about14.487% and exhaust interface2 while preserving nonnegative remaining funds elsewhere. The initial background reservoir still has no inferred physical source or recharge.",
+  "scope": "Four short primal steps only. No repeated depletion/active-set transition, temporal accuracy, active-limiter or full-native derivatives, nonlinear/convective physics or global adoption. Existing V4and V5policy sources unchanged.",
+  "next_action": "Use the saved active limited-bank columns for a bounded product preflight of the background limiter. Specify log background funds and physical-coefficient/forcing controls and original finite-difference scales/budgets. Compare JVP/VJP with independently linearized dense CN and finite differences on strictly active and ample branches. The existing feasible bisection supplies no validated implicit derivative. If its branch iteration suppresses budget sensitivity, introduce a separate version with scalar implicit differentiation, preserve all primal values within original tolerances, and repeat the preflight before full-native products. No boundary derivative, unchanged failed rerun or longer integration is admitted.",
+  "preserved": "Original implementation plan, scientific acceptance criteria and all35matrix outcomes unchanged. Preserve original signed/global, transient-import, finite+0.01/joint and all historical failures and prior evidence. Core/V4/V5sources unchanged. Goal active and incomplete.",
+  "costs": {
+    "native-background-concurrent-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-v1-guard.json",
+        "sha256": "5e6935515b775346a9f7fc9312dcddf75d2d37bd5cb512ba3dbb3d13a7d0ff3c"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 1035.18359375,
+      "seconds": 8.071941262999644
+    },
+    "native-background-concurrent-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-concurrent-saved-v1-guard.json",
+        "sha256": "2ed36c94827eb928a4b916ceef682c3421554d9ab0585ee6c899670728b906e5"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 73.75,
+      "seconds": 0.4123373369993715
+    }
+  },
+  "total_guarded_seconds": 8.484278599999016,
+  "maximum_sampled_process_tree_mib": 1035.18359375,
+  "native_steps": 4,
+  "AD_calls": 0,
+  "independently_reconstructed_pairs": 4,
+  "snapshot_bytes": 271016
+}

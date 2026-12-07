@@ -1,0 +1,132 @@
+{
+  "status": "verified_checkpoint_tke_grid_support_reconciliation",
+  "scope": "Additional support covers exact day-10 to day-20 replay on one published path, the HDF5 geometry comparison on that path, the two-step coupled TKE comparison, and retrospective fixed-grid finite prediction. All original program outcomes, derivative and fitting gates, and matrix classifications are preserved.",
+  "documents": [
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/checkpoint-tke-grid-support-reconciliation-v1-archives/veros-experiments.md",
+        "sha256": "43e49b68ba6a5ada08887f3feb1eaaa1ff43f608555e04de023ad61169e20906"
+      },
+      "current": {
+        "path": "doc/paper/veros-experiments.md",
+        "sha256": "c263b4fba748517dee68c327e7e66f6911dbb13b1fd6db6e0542e43d5bdc90be"
+      }
+    },
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/checkpoint-tke-grid-support-reconciliation-v1-archives/veros-experiment-evidence.json",
+        "sha256": "94f66549b42f6ef5dfc31039600f3e8b57e7ba6fe1959e80ac24c3f4f7135aa9"
+      },
+      "current": {
+        "path": "doc/paper/veros-experiment-evidence.json",
+        "sha256": "0cc53bb2ab1342f9b3797f990b60bf01f12a5d511f3ed03d3133d5931046b141"
+      }
+    },
+    {
+      "before": {
+        "path": "benchmarks/results/optimization-continuation/checkpoint-tke-grid-support-reconciliation-v1-archives/MATRIX.md",
+        "sha256": "a65eaf6053aee696c263a935c5f1ef234e04fcf7525e9e9cced11fd8e1f2254f"
+      },
+      "current": {
+        "path": "benchmarks/ad_demos/MATRIX.md",
+        "sha256": "b35f21cb2d3938b6a41efa9b7621977b8273e6b63e38a59ff9616ebed6f14dae"
+      }
+    }
+  ],
+  "supporting_evidence_added": 14,
+  "selected_reports_verified": 35,
+  "commitments_preserved": 44,
+  "original_inventory_counts": {
+    "all_checks_passed": 18,
+    "checks_failed": 12,
+    "incomplete": 1,
+    "unverified_configuration": 4
+  },
+  "draft_classification_counts": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "guards": [
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-geometry-anchor-v1-capture-guard.json",
+        "sha256": "8a989142477c673013531600835507c8c557fcd1ea076eec52c9230e28e8daa8"
+      },
+      "status": "guard_completed",
+      "seconds": 67.36867530498421
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-geometry-anchor-v1-restore-guard.json",
+        "sha256": "17f8c49d6d0bb4808a0806c9b8cc4c2dbd845ab77be8ae9e03312ad277f27d21"
+      },
+      "status": "guard_completed",
+      "seconds": 39.30923839600291
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-geometry-hdf5-v1-guard.json",
+        "sha256": "2a3a132a5de3fd0594b17e95c8a88950f1e020676d1143df10f8063ab4930fed"
+      },
+      "status": "guard_completed",
+      "seconds": 68.61916471700533
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-geometry-hdf5-split-v1-guard.json",
+        "sha256": "4a8173355ae5edc266e14573eccba7a6c19ee45dfeb2f412f82343acfc2d4f46"
+      },
+      "status": "guard_completed",
+      "seconds": 68.0249821410107
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v1-guard.json",
+        "sha256": "c09cccda1231c9ac1cc5c0b6fe4d24b04cf7e305693e0c2be97db6b3182d4b8e"
+      },
+      "status": "error",
+      "seconds": 42.622161530016456
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v2-guard.json",
+        "sha256": "a33258193fe467d77612a14df6ea9b72e0ad823b7a1db93d1284a3fe2a299bb3"
+      },
+      "status": "error",
+      "seconds": 18.312387512007263
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v3-guard.json",
+        "sha256": "47a979cc6ade398f4b1760d3edfa7ef840bc51d5cb25a3ebc801e8126ee9e8ff"
+      },
+      "status": "guard_completed",
+      "seconds": 75.9079436220054
+    },
+    {
+      "report": {
+        "path": "benchmarks/results/optimization-continuation/fixed-grid-finite-prediction-v1-guard.json",
+        "sha256": "906fa7fcbb2cc843f57a80444e8c8a730f9d6959b17d554190c7fa4522ee1125"
+      },
+      "status": "guard_completed",
+      "seconds": 0.20222843400551938
+    }
+  ],
+  "guarded_seconds": 380.3667816570378,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "previous": {
+    "path": "benchmarks/results/optimization-continuation/published-geometry-support-reconciliation-v1.json",
+    "sha256": "59d59df3a65c6872fc205ff3e38a29a79a1eb0bd7ee7804e8a7e90db264952b9"
+  },
+  "specification": {
+    "path": "benchmarks/results/optimization-continuation/checkpoint-tke-grid-support-reconciliation-v1-specification.json",
+    "sha256": "8d584b8e68c4680ba4aadec4da6a7658ee41110ee45b3546e296903b692014d2"
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/checkpoint_tke_grid_support_reconciliation_v1.py",
+    "sha256": "c0948ceda0dc13649a7d17d95a28a7924ad6e10952596b0dbca2df3a00ca7848"
+  }
+}

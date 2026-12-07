@@ -1,0 +1,53 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 28 items
+
+test/ad_finite_test.py::test_surface_redistribution_balances_applied_flux_and_has_two_sided_products PASSED
+test/ad_finite_test.py::test_adjusted_validation_audits_stability_once_and_checks_changed_state_products PASSED
+test/ad_finite_test.py::test_response_products_against_direct_ad[False-local] PASSED
+test/ad_finite_test.py::test_response_products_against_direct_ad[False-trajectory] PASSED
+test/ad_finite_test.py::test_response_products_against_direct_ad[True-local] PASSED
+test/ad_finite_test.py::test_response_products_against_direct_ad[True-trajectory] PASSED
+test/ad_finite_test.py::test_finite_difference_sweep_resolves_local_branch_without_relaxing_tolerance PASSED
+test/ad_finite_test.py::test_response_audit_rejects_unvalidated_derivatives_and_retains_evidence[False] PASSED
+test/ad_finite_test.py::test_response_audit_rejects_unvalidated_derivatives_and_retains_evidence[True] PASSED
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[False-False] PASSED
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[False-True] PASSED
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[True-False] PASSED
+test/ad_finite_test.py::test_scaled_inverse_recovers_identifiable_controls[True-True] PASSED
+test/ad_finite_test.py::test_inverse_respects_active_domain_and_records_stopping PASSED
+test/ad_finite_test.py::test_dense_inverse_retains_weak_independent_columns PASSED
+test/ad_finite_test.py::test_exact_inverse_ends_starts_only_after_converged_zero_loss PASSED
+test/ad_finite_test.py::test_zero_loss_stopping_certifies_exact_fit_without_masking_other_failures[False] PASSED
+test/ad_finite_test.py::test_zero_loss_stopping_certifies_exact_fit_without_masking_other_failures[True] PASSED
+test/ad_finite_test.py::test_exact_fit_avoids_full_jacobian_but_rejects_nonfinite_gradient[False] PASSED
+test/ad_finite_test.py::test_exact_fit_avoids_full_jacobian_but_rejects_nonfinite_gradient[True] PASSED
+test/ad_finite_test.py::test_regularized_inverse_matches_map_while_exact_twin_recovers_truth PASSED
+test/ad_finite_test.py::test_feasibility_restoration_and_constrained_optimality PASSED
+test/ad_finite_test.py::test_correlated_observation_covariance_and_cost PASSED
+test/ad_finite_test.py::test_constrained_boundary_search_is_independent_of_observation_scale[0.047] PASSED
+test/ad_finite_test.py::test_constrained_boundary_search_is_independent_of_observation_scale[1] PASSED
+test/ad_finite_test.py::test_constrained_boundary_search_is_independent_of_observation_scale[1000] PASSED
+test/ad_finite_test.py::test_scientific_ocean_objective_matches_direct_ad[default] Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+Diffusion grid factor delta_iso1 = 1.3984450707290939
+PASSED
+test/ad_finite_test.py::test_scientific_ocean_objective_matches_direct_ad[fixed] Running model setup
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+Diffusion grid factor delta_iso1 = 1.3984450707290939
+PASSED
+
+======================== 28 passed in 99.94s (0:01:39) =========================

@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive_shadowing_format_compatibility.py",
+    "sha256": "cb8c0fe146ed24a5098de1786b687e1d9d0427253b592b7a19e548dd4300b26c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-verification.json",
+    "sha256": "c877333c0a04f4590773659012982772635190f07abcb5787ed3735c27232e73"
+  },
+  "sources": [
+    {
+      "path": "benchmarks/ad_demos/nonintrusive_shadowing.py",
+      "before": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-format-sources/benchmarks/ad_demos/nonintrusive_shadowing.py",
+        "sha256": "6cd88b9d30707772e98897f208709bb94d454e36f29206a2270d3e170edca63c"
+      },
+      "after_sha256": "faefb71a19bfccca4d22ac0fce5c63bc3dca19caf168acbd2e0b322362c9e8a8",
+      "executable_ast_identical": true,
+      "docstrings_equal_after_standard_dedent": true
+    },
+    {
+      "path": "test/nonintrusive_shadowing_test.py",
+      "before": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonintrusive-shadowing-format-sources/test/nonintrusive_shadowing_test.py",
+        "sha256": "55d2cd4d8d0de34be56913c82bdd54a122a16bd71d517c182371b54ed5dece1a"
+      },
+      "after_sha256": "069086a96d7080184cf6aba51c4cfe21d0539789049e8f52af7c793ab8fef913",
+      "executable_ast_identical": true,
+      "docstrings_equal_after_standard_dedent": true
+    }
+  ],
+  "scope": "Black formatting only. Preserve both pre-format sources and prove identical executable AST and standard-dedented docstrings. Numerical comparison and fifty-regression results remain bound to their exact measured sources."
+}

@@ -1,0 +1,284 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "the accepted state is exactly one native step from the original archived opening",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "native explicit tracer opening matches the verified transport",
+      "passed": true
+    },
+    {
+      "name": "surface flux matches the verified opening",
+      "passed": true
+    },
+    {
+      "name": "native explicit tracer opening matches the verified transport",
+      "passed": true
+    },
+    {
+      "name": "surface flux matches the verified opening",
+      "passed": true
+    },
+    {
+      "name": "the native momentum viscosity matches the verified opening",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(28, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(29, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on u(30, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on v(29, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "independent midpoint and resolved kinetic work on v(30, 5)",
+      "passed": true
+    },
+    {
+      "name": "the measured friction tendency reconstructs the isolated velocity",
+      "passed": true
+    },
+    {
+      "name": "ordinary pressure and other momentum terms are active after friction",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory T0",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory S0",
+      "passed": true
+    },
+    {
+      "name": "live native eddy transfer and friction credit reach turbulence once",
+      "passed": true
+    },
+    {
+      "name": "independent native local turbulence energy at original work precision",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory T1",
+      "passed": true
+    },
+    {
+      "name": "independent tracer boundary inventory S1",
+      "passed": true
+    },
+    {
+      "name": "live native eddy transfer and friction credit reach turbulence once",
+      "passed": true
+    },
+    {
+      "name": "independent native local turbulence energy at original work precision",
+      "passed": true
+    },
+    {
+      "name": "every exterior eddy state remains identical",
+      "passed": true
+    },
+    {
+      "name": "finite donor remains nonnegative",
+      "passed": true
+    },
+    {
+      "name": "same physical donor debit and receiver credit at the original precision",
+      "passed": true
+    },
+    {
+      "name": "native turbulence consumes the explicitly paired rate once",
+      "passed": true
+    },
+    {
+      "name": "finite donor remains nonnegative",
+      "passed": true
+    },
+    {
+      "name": "same physical donor debit and receiver credit at the original precision",
+      "passed": true
+    },
+    {
+      "name": "native turbulence consumes the explicitly paired rate once",
+      "passed": true
+    },
+    {
+      "name": "turbulence surface work and transport require an explicit retained contribution",
+      "passed": true
+    },
+    {
+      "name": "the legacy credit cannot be added to the measured kinetic loss",
+      "passed": true
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 18.45247352300794,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "821e7aa3807b2637af7e1a8ffb793d3e13dfbe5ca88f93b8a4b60f791c87134d"
+  },
+  "faces": {
+    "u-28-5": {
+      "resolved_loss_J": 148398694177.07944,
+      "maximum_pressure_and_other_velocity_change": 0.001825618054127516
+    },
+    "u-29-5": {
+      "resolved_loss_J": 1934257882.7231,
+      "maximum_pressure_and_other_velocity_change": 0.00021586982460236603
+    },
+    "u-30-5": {
+      "resolved_loss_J": 1873527585.7186713,
+      "maximum_pressure_and_other_velocity_change": 0.000251451274303649
+    },
+    "v-29-5": {
+      "resolved_loss_J": 1441768208.0431304,
+      "maximum_pressure_and_other_velocity_change": 9.118647846838822e-05
+    },
+    "v-30-5": {
+      "resolved_loss_J": 1468480178.0788372,
+      "maximum_pressure_and_other_velocity_change": 0.00025422978890166786
+    }
+  },
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "tracers": {
+        "T": {
+          "maximum_prevertical_change": 0.021499995622384582,
+          "surface_inventory": 0.8914195012031106,
+          "mixing_inventory_residual": 4.013391181889592e-14
+        },
+        "S": {
+          "maximum_prevertical_change": 0.0011162150831722784,
+          "surface_inventory": -0.0989540374121134,
+          "mixing_inventory_residual": 3.1263819387072206e-12
+        }
+      },
+      "resolved_vertical_kinetic_loss_J": 75887360133.92284,
+      "named_turbulence_sources_J": {
+        "K_diss_v": 79096111289.7407,
+        "P_diss_v": 112862444585.48566,
+        "P_diss_adv": 5711888401.250736,
+        "P_diss_nonlin": -3614481181.886737,
+        "K_diss_bot": 0.0,
+        "eke_diss_iw": 531248181247.20013,
+        "eke_diss_tke": 0.0
+      },
+      "TKE_surface_work_J": 311370582615.6622,
+      "TKE_advective_energy_J": -556675652.9670457,
+      "TKE_heat_loss_J": 721144306149.0978,
+      "TKE_stock_discrepancy_J": -0.00018662959337234497
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "tracers": {
+        "T": {
+          "maximum_prevertical_change": 0.014190030125828534,
+          "surface_inventory": 1.0853777358839372,
+          "mixing_inventory_residual": 8.160789752298392e-14
+        },
+        "S": {
+          "maximum_prevertical_change": 0.0010664090958343309,
+          "surface_inventory": -0.10700439540774671,
+          "mixing_inventory_residual": 3.3158277013868587e-13
+        }
+      },
+      "resolved_vertical_kinetic_loss_J": 2638132823.260304,
+      "named_turbulence_sources_J": {
+        "K_diss_v": 2638887028.935636,
+        "P_diss_v": 115731779650.04092,
+        "P_diss_adv": 4590114727.257606,
+        "P_diss_nonlin": -2684011771.902321,
+        "K_diss_bot": 0.0,
+        "eke_diss_iw": 590353970318.2996,
+        "eke_diss_tke": 0.0
+      },
+      "TKE_surface_work_J": 262561661737.4695,
+      "TKE_advective_energy_J": -217197165.20852697,
+      "TKE_heat_loss_J": 662885399343.1908,
+      "TKE_stock_discrepancy_J": -3.678351640701294e-05
+    }
+  ],
+  "paired_eddy_exchange": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "turbulence_credit_J": 531248181247.20013,
+      "independently_inferred_donor_debit_J": 531248181247.1926,
+      "paired_stock_error_J": -0.0074825286865234375
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "turbulence_credit_J": 590353970318.2996,
+      "independently_inferred_donor_debit_J": 590353970318.3004,
+      "paired_stock_error_J": 0.0009021759033203125
+    }
+  ],
+  "candidate_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-cpu/candidate-opening.npz",
+    "sha256": "142f88edcf7a85ddfbf10bff0417332ff5952ff24f17288b7f521e79f11b7e17"
+  },
+  "paired_eddy_exchange_verified": true,
+  "second_opening_sources_verified": true,
+  "scope": "Native preview of the changed opening, using the accepted first-step state and paired eddy damping. Observed sources are conditional on ordinary forcing and momentum evaluated at the high parts. The preview uses legacy vertical mixing. No second corrected state is accepted.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_sources_v1.py",
+    "sha256": "87eddb69950ad005d4082be78c4b9e47937d86d5eb7efb94d1e2fd5de38a9b6b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-specification.json",
+    "sha256": "dd6916c14f14cfacaeae57e94db1fb2732114a31e075ad4b47a36aee661caaf8"
+  }
+}

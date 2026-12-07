@@ -1,0 +1,38 @@
+.F.FF....ss.......                                                       [100%]
+=================================== FAILURES ===================================
+_ test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes[False--0.001] _
+test/wgrid_energy_test.py:106: in test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes
+    assert np.min(vs.tke[2:-2, 2:-2, :, vs.taup1]) >= 0
+E   assert Array(-1.30627873e-08, dtype=float64) >= 0
+E    +  where Array(-1.30627873e-08, dtype=float64) = <function min at 0x7814650ceab0>(Array([[[ 1.46188704e-03,  1.50660184e-03,  1.42800797e-03,\n         -2.55364106e-10],\n        [ 0.00000000e+00,  1.70....71320267e-09],\n        [ 1.78316939e-03,  1.47683196e-03,  1.72063188e-03,\n          1.92322201e-09]]], dtype=float64))
+E    +    where <function min at 0x7814650ceab0> = np.min
+_ test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes[True-1e-05] _
+test/wgrid_energy_test.py:95: in test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes
+    np.testing.assert_allclose(eke_rate, eke_source - work(vs.eke_diss_iw), rtol=1e-10, atol=1e-7)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-07
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 93.50123932
+E   Max relative difference among violations: 5.54846843e-06
+E    ACTUAL: array(-16851627.02303)
+E    DESIRED: array(-16851720.524269)
+---------------------------- Captured stdout setup -----------------------------
+Running model setup
+Running model setup
+_ test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes[True--0.001] _
+test/wgrid_energy_test.py:95: in test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes
+    np.testing.assert_allclose(eke_rate, eke_source - work(vs.eke_diss_iw), rtol=1e-10, atol=1e-7)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-10, atol=1e-07
+E   
+E   Mismatched elements: 1 / 1 (100%)
+E   Max absolute difference among violations: 93.50123932
+E   Max relative difference among violations: 5.54846843e-06
+E    ACTUAL: array(-16851627.02303)
+E    DESIRED: array(-16851720.524269)
+=========================== short test summary info ============================
+FAILED test/wgrid_energy_test.py::test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes[False--0.001]
+FAILED test/wgrid_energy_test.py::test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes[True-1e-05]
+FAILED test/wgrid_energy_test.py::test_native_energy_sources_sinks_and_mixing_close_in_occupied_volumes[True--0.001]
+3 failed, 13 passed, 2 skipped in 26.93s

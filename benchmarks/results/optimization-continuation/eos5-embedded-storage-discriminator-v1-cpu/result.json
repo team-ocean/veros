@@ -1,0 +1,34 @@
+{
+  "status": "failed",
+  "stage": "compare one-part and two-part physical storage",
+  "checks": [
+    {
+      "name": "native replay completed before independent observer serialization failed",
+      "passed": true
+    },
+    {
+      "name": "all native routing, ownership and turbulence checks completed successfully",
+      "passed": true
+    },
+    {
+      "name": "preserve the observed native storage failure",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 0.03980436600977555,
+  "native_trace": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "5b31f89675c334816c07024f3d990abfb0d975d6edb5bfd407a5cc4f660d8a6e"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_storage_discriminator_v1.py\", line 116, in <module>\n    import mpmath as mp\nModuleNotFoundError: No module named 'mpmath'\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_storage_discriminator_v1.py",
+    "sha256": "13cebd68711d216bcb0cf4a89486d3abaf523f6f3b767da8816044d999413bc9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-storage-discriminator-v1-specification.json",
+    "sha256": "fd5eee3f4c5ae28f24611306e4f82bf940aa000be14ab6d0d0cf0ba7b625238e"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_dense_spectrum_verified.py",
+    "sha256": "ced066394e09d31cf8ecb770ad9d23b9dd6a5bd146e51383a567420ac851fd28"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/products.json",
+    "sha256": "1f1bd0c3be531eed9025cf446e735f464919298df1066b515bb52ba15305a749"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-native-verification/products.json",
+    "sha256": "76f567e322e25c3dfdb940e1cfce8462aa7e4dd014d3b40a4a7413a70ad33a98"
+  },
+  "cost_pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-dense-cost/products.json",
+    "sha256": "478d86ad77b77fa397ae68a7e29a132901d3e9e3e348ff4790f23b3660e12b2e"
+  },
+  "bounded_arnoldi": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-dominance/products.json",
+    "sha256": "a36682193b202d5fa229649e338d7e7bc1ba30548a5dcc0ce7c30972bad789e6"
+  },
+  "pid": 14,
+  "affinity": [
+    10,
+    11
+  ],
+  "requested_blas_threads": "2",
+  "phase": "complete",
+  "dimension": 20224,
+  "matrix_bytes": 3272081408,
+  "new_ocean_operator_calls": 0,
+  "seconds": 1394.8831419000053,
+  "cpu_seconds": 2754.156729637,
+  "assembled_columns": 20224,
+  "assembly_seconds": 4.714322455009096,
+  "eigenvalue_seconds": 1390.1047734099993,
+  "finite_eigenvalues": 20224,
+  "spectral_radius": 0.9982546811077017,
+  "eigenvalues_on_or_outside_unit_circle": 0,
+  "top": [
+    {
+      "real": 0.9982546811077017,
+      "imag": 0.0,
+      "modulus": 0.9982546811077017
+    },
+    {
+      "real": 0.9982423051281235,
+      "imag": -2.0575681622906425e-05,
+      "modulus": 0.9982423053401756
+    },
+    {
+      "real": 0.9982423051281235,
+      "imag": 2.0575681622906425e-05,
+      "modulus": 0.9982423053401756
+    },
+    {
+      "real": 0.9982390634846716,
+      "imag": 0.0,
+      "modulus": 0.9982390634846716
+    },
+    {
+      "real": 0.9982265758528099,
+      "imag": 2.061681746806514e-05,
+      "modulus": 0.9982265760657141
+    },
+    {
+      "real": 0.9982265758528099,
+      "imag": -2.061681746806514e-05,
+      "modulus": 0.9982265760657141
+    },
+    {
+      "real": 0.9982222059170434,
+      "imag": 4.0924287970692935e-05,
+      "modulus": 0.9982222067559334
+    },
+    {
+      "real": 0.9982222059170434,
+      "imag": -4.0924287970692935e-05,
+      "modulus": 0.9982222067559334
+    },
+    {
+      "real": 0.9982166698720895,
+      "imag": 0.0,
+      "modulus": 0.9982166698720895
+    },
+    {
+      "real": 0.9982118439279861,
+      "imag": 0.0,
+      "modulus": 0.9982118439279861
+    },
+    {
+      "real": 0.9982048112392219,
+      "imag": -4.3106315010841146e-05,
+      "modulus": 0.9982048121699699
+    },
+    {
+      "real": 0.9982048112392219,
+      "imag": 4.3106315010841146e-05,
+      "modulus": 0.9982048121699699
+    },
+    {
+      "real": 0.9982027084329153,
+      "imag": 0.0,
+      "modulus": 0.9982027084329153
+    },
+    {
+      "real": 0.9982021782531598,
+      "imag": -2.0102178115408343e-05,
+      "modulus": 0.9982021784555725
+    },
+    {
+      "real": 0.9982021782531598,
+      "imag": 2.0102178115408343e-05,
+      "modulus": 0.9982021784555725
+    },
+    {
+      "real": 0.9981950974051754,
+      "imag": -6.0802904341345704e-05,
+      "modulus": 0.9981950992570144
+    },
+    {
+      "real": 0.9981950974051754,
+      "imag": 6.0802904341345704e-05,
+      "modulus": 0.9981950992570144
+    },
+    {
+      "real": 0.9981863039316775,
+      "imag": 1.3846881777525377e-05,
+      "modulus": 0.9981863040277198
+    },
+    {
+      "real": 0.9981863039316775,
+      "imag": -1.3846881777525377e-05,
+      "modulus": 0.9981863040277198
+    },
+    {
+      "real": 0.9981851527834857,
+      "imag": -4.1315037262835436e-05,
+      "modulus": 0.9981851536385036
+    }
+  ],
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-dense-spectrum/eigenvalues.npz",
+    "sha256": "51f9303a427a5431447d314e841ebf1f00c5a04d79cfacb7b045c32666fe0098"
+  },
+  "scope": "All eigenvalues of the independently verified 20224-coordinate sparse-plus-pressure representation, computed by the dense real nonsymmetric LAPACK eigensolver. Assembly uses column blocks and an overwritten Fortran array to limit memory. Dominant represented values still require linkage to independently verified original full-state eigenvectors before a native stability certificate or case acceptance."
+}

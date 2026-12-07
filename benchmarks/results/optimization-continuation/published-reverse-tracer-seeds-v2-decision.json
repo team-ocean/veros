@@ -1,0 +1,72 @@
+{
+  "status": "independently_verified_cached_tracer_seed_comparison",
+  "all_comparisons_pass": true,
+  "lanes": {
+    "mixed": {
+      "passing": 54,
+      "tested": 54,
+      "maximum_absolute_error": 2.1827872842550278e-11,
+      "maximum_error_over_budget": 6.120460302921667e-11,
+      "reverse_wrapper_cache_size": 0
+    },
+    "temperature": {
+      "passing": 54,
+      "tested": 54,
+      "maximum_absolute_error": 1.4551915228366852e-11,
+      "maximum_error_over_budget": 4.267246708720039e-11,
+      "reverse_wrapper_cache_size": 0
+    },
+    "salinity": {
+      "passing": 54,
+      "tested": 54,
+      "maximum_absolute_error": 2.1827872842550278e-11,
+      "maximum_error_over_budget": 6.120460302921667e-11,
+      "reverse_wrapper_cache_size": 0
+    }
+  },
+  "original_samples": {
+    "dtemp": {
+      "value": -44734.17371010545,
+      "previous": -44734.17371010545,
+      "bitwise_equal": true
+    },
+    "dsalt": {
+      "value": -51136.33736803075,
+      "previous": -51136.33736803075,
+      "bitwise_equal": true
+    }
+  },
+  "cross_tracer_max_absolute": {
+    "temperature_seed": 0.0,
+    "salinity_seed": 0.0
+  },
+  "mixed_minus_separate_max_absolute": 0.0,
+  "ordinary_fields_and_replay": 137,
+  "reverse_cache_hits": [
+    {
+      "key": "jit_reverse-c61d64693b9b75b2579b9a22254da120c082ad2614826b116b6fbcee859c2bf6",
+      "load_seconds": 8.714931931026513,
+      "cached_compile_seconds": 172
+    }
+  ],
+  "cold_reverse_compiles": 0,
+  "forward_steps": 7,
+  "reverse_calls": 3,
+  "guarded_seconds": 83.69788587000221,
+  "sampled_peak_process_tree_mib": 2651.83203125,
+  "retained_first_attempt_seconds": 85.59146280499408,
+  "cumulative_tracer_seed_guarded_seconds": 169.2893486749963,
+  "linked_cache_guarded_seconds": 353.919096843998,
+  "cumulative_guarded_seconds": 523.2084455189943,
+  "scope": "One pinned build and zero-control day. Both original column locations and all wet levels in the old temperature and salinity history slices. Verification uses dense forward basis maps and three different terminal cotangents. This is separate from the complete-objective and longer-horizon gates.",
+  "sources": {
+    "published-reverse-tracer-seeds-v2-specification.json": "d4600bc580f3fdc581c7b317ca2d4006b74e78b2656c43f708a308a0137fb57e",
+    "published-reverse-tracer-seeds-v2/result.json": "7bf4305c08227181713067515e87ecbf1cc9ec24aff4e9e3d6319e6e19b3f784",
+    "published-reverse-tracer-seeds-v2-guard.json": "749e66969b501ae0215db9019a29e02d90c22e19c443f0a9f8d1e5c8be339993",
+    "published-reverse-cache-v2-decision.json": "f3d9d88fabdc95b52a1a5ea0115a9df88a3b5260f2a4b8a27b122ba13d903e0a",
+    "published-reverse-cache-v2-seed/reverse-cache.json": "26689fa26a5bbdc8d4b5174fce686a9d6e1c01189c6ef7a8b04ec93184ac6367",
+    "published-reverse-tracer-seeds-v2/dense-inputs.npz": "10f2f4277224cd7e5b9268324fe619c7964d040d36fcc1357ff7a3acd8da324b"
+  },
+  "seconds": 0.04042433001450263,
+  "verifier_sha256": "06752e1b4e04bcf9ab36dae4a5c6d622f08a7e3b5eeeb9f9f1a9c75cafd73422"
+}

@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_selective_composition_verification.py",
+    "sha256": "1480aeef5e7c163d44e927e93925b2d7cec97187e81303644712c974d0a6f393"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-selective-backend-opt0-composition-gpu/result.json",
+      "sha256": "454b2d3ae41678419b3e95cefe413260ba68536547a75b31feaf7ee5b9b36bca"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-selective-backend-opt0-composition-gpu-guard.json",
+      "sha256": "2ca56e72131118b2d549e17c07d724356c22445fb35519ae84277185b2ebd11a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-deterministic-gpu-serial-compile/result.json",
+      "sha256": "be0c7d9598b97e2282d5cd56c17a55136a18d68b5374f4c3a4967621f2c5ddc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-history-probe-verification.json",
+      "sha256": "3ea94ea2e869111851824963b4065004ca75559ef9f176f376f0752aa7d9f45c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-selective-composition-experiment.json",
+      "sha256": "fb55586022791ba8d3ad20a075af8f4fec21ec0f6056e53d705b74952706c01e"
+    }
+  ],
+  "additional_passage_sources": {
+    "benchmarks/ad_demos/native_reverse_regression.py": "861e3444ed0a930c270ec8699b3fcf03f98828eb8185a01adcb1520c101b3769",
+    "benchmarks/ad_demos/passage.py": "ce1e90257ec6dc8f60181b8e02712fcceef48c8a33be94bb9a3b747c036a6aca",
+    "benchmarks/ad_demos/passage_forward.py": "fef9fc1fae1700772c9b74b4b5a5a119d13529dd2ab4ed036e949697bde90a8c",
+    "benchmarks/ad_demos/passage_preflight.py": "e21dbbfdbd4c5c13e901bf6165768511ee87310b4353938bdb4392f3e791ace1",
+    "benchmarks/ad_demos/passage_rest_diagnosis.py": "bd23d148a56e830df24479e31b7ab02a39cdc0a99593cb3828cdba5947311163"
+  },
+  "windows": [
+    {
+      "start": 20,
+      "end": 30,
+      "jvp": -0.9196902862139612,
+      "adjoint": -0.9196902862139112,
+      "passes": true
+    },
+    {
+      "start": 10,
+      "end": 20,
+      "jvp": -1.275029900655549,
+      "adjoint": -1.275029900657725,
+      "passes": true
+    },
+    {
+      "start": 0,
+      "end": 10,
+      "jvp": -2.5194621897922582,
+      "adjoint": -2.5194621897923035,
+      "passes": true
+    }
+  ],
+  "boundaries": [
+    {
+      "boundary": 0,
+      "bitwise_primal_fields": 124,
+      "bitwise_tangent_fields": 124
+    },
+    {
+      "boundary": 10,
+      "bitwise_primal_fields": 124,
+      "bitwise_tangent_fields": 124
+    },
+    {
+      "boundary": 20,
+      "bitwise_primal_fields": 124,
+      "bitwise_tangent_fields": 124
+    },
+    {
+      "boundary": 30,
+      "bitwise_primal_fields": 124,
+      "bitwise_tangent_fields": 124
+    }
+  ],
+  "control_gradient_contraction": -2.5194621897923026,
+  "native_jvp": -2.5194621897901315,
+  "original_adjoint": -2.5229610866411996,
+  "resource_budget": {
+    "timeout_seconds": 600.0,
+    "process_memory_mib": 4000.0,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 3084.2890625,
+    "seconds": 163.87536073999945
+  },
+  "original_rtol": 1e-05,
+  "original_atol": 1e-09,
+  "new_ocean_steps": 0,
+  "production_numerical_change_adopted": false,
+  "completed_case": false,
+  "retained_original_finite_difference_scales": [
+    0.01,
+    0.003,
+    0.001,
+    0.0003,
+    0.0001,
+    3e-05,
+    1e-05,
+    3e-06,
+    1e-06,
+    4e-10,
+    3e-10
+  ],
+  "scope": "The selective reverse-only backend-opt0 execution passes the saved zero-control native thirty-day inverse transpose and all three full-state ten-step checkpoint windows. Boundary primals and tangents remain bitwise identical. Process-wide XLA flags and ordinary/tangent compilation are unchanged. This is a scoped reverse-executable workaround. The original finite-scale failures, fitted-point checks, useful finite-update gates, and cause investigation remain open.",
+  "seconds": 3.2721008060034364
+}

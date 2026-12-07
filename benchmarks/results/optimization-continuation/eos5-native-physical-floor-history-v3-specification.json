@@ -1,0 +1,29 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_physical_floor_history_v3.py",
+    "sha256": "ac84c064c468c43028af57af3a2bfb3a85d034d07f7240b70484c6fb3e8312a1"
+  },
+  "checked_numeric_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v2-cpu/result.json",
+    "sha256": "14fe8a2ffb65ed5c5f597d8bfe50dcb51f2abc9d3fbe8a3f0c1d23fa29cd8a0e"
+  },
+  "checked_numeric_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v2-specification.json",
+    "sha256": "154f84859e1c941aa0b7864b2adc0e9ec1e35ff8b4ff9731c8ad4a4e68869525"
+  },
+  "interrupted_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-physical-floor-history-v2-guard.json",
+    "sha256": "0d5085f4e8de3439711858cb1bbc24d66cab4e757452dd154b54b104703ef41e"
+  },
+  "question": "Do saved fullychecked nativecandidateoutputs meet the unchanged allocation screen?",
+  "method": "Resume deterministicenergyallocationpostprocessingonly. No newnative/MP/root/sourcephysics. Preserve timer-shadowingworkerfailureandallcheckednumericdata.",
+  "criteria": "Samefixedfresh-caseallocationbudgets/3PEallowanceandalloriginalnumericchecksfromcachedresult;no criteriachanged.",
+  "budget": {
+    "timeout_seconds": 10,
+    "process_memory_MiB": 512,
+    "new_native_evaluations": 0,
+    "new_MP_evaluations": 0,
+    "new_roots": 0
+  },
+  "stop_rule": "Anylineage/numericcheck/allocationfailurestops;no modelrerunortolerancechange."
+}

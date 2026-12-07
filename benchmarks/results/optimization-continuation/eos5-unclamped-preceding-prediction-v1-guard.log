@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "verified", "stage": "complete", "preceding_shear_finite_prediction_verified": true, "physical_roots": 4, "finite_predictions": [{"beta": 0.001, "actual_change_J": 73696622.61470032, "predicted_change_J": 73657675.61997576, "relative_error": 0.0005287567710594407}, {"beta": 0.0003, "actual_change_J": 22100807.01321411, "predicted_change_J": 22097302.685992725, "relative_error": 0.00015858619810681638}, {"beta": -0.001, "actual_change_J": -73618543.59564209, "predicted_change_J": -73657675.61997576, "relative_error": 0.0005312687918033213}, {"beta": -0.0003, "actual_change_J": -22093791.817382812, "predicted_change_J": -22097302.685992725, "relative_error": 0.00015888222466795495}], "error": null}

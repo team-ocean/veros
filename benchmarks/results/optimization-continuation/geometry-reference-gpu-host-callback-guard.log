@@ -1,0 +1,553 @@
+F
+=================================== FAILURES ===================================
+___ test_geometry_reference_public_error_checkpoint_and_transformed_products ___
+test/geometry_reference_response_test.py:23: in test_geometry_reference_public_error_checkpoint_and_transformed_products
+    assert np.isfinite(initial["error"]) and initial["error"] > 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+env/veros-verification/lib/python3.14/site-packages/jax/_src/array.py:409: in __array__
+    return np.asarray(self._value, dtype=dtype, **kwds)  # pyrefly: ignore[no-matching-overload]
+                      ^^^^^^^^^^^
+env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py:420: in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+env/veros-verification/lib/python3.14/site-packages/jax/_src/array.py:637: in _value
+    npy_value, did_copy = self._single_device_array_to_np_array_did_copy()
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+E     File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_reference_gpu_host_callback.py", line 49, in <module>
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 201, in main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 229, in _main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 377, in pytest_cmdline_main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 330, in wrap_session
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 384, in _main
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 408, in pytest_runtestloop
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 118, in pytest_runtest_protocol
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 139, in runtestprotocol
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 249, in call_and_report
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 361, in from_call
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 250, in <lambda>
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 184, in pytest_runtest_call
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 1707, in runtest
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 167, in pytest_pyfunc_call
+E     File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 22, in test_geometry_reference_public_error_checkpoint_and_transformed_products
+E     File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 19, in result
+E     File "/home/dion/codes/veros/veros/integration.py", line 526, in grid_reference_error
+E     File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 14, in <lambda>
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_reference.py", line 277, in evaluate
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1325, in process_custom_jvp_call
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 77, in _flatten_fun_nokwargs
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 254, in function
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 129, in evaluate
+E     File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 87, in advance
+E     File "/home/dion/codes/veros/veros/integration.py", line 767, in step
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 198, in reraise_with_filtered_traceback
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 174, in _run_python_pjit
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1141, in _pjit_call_impl_python
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1067, in _resolve_and_lower
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1240, in _pjit_lower
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1141, in lower_sharding_computation
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 756, in _cached_lowering_to_hlo
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 1497, in lower_jaxpr_to_module
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2104, in lower_jaxpr_to_fun
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ad_checkpoint.py", line 874, in _remat_lowering
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/lax/control_flow/conditionals.py", line 1114, in _cond_lowering
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2749, in f_lowered
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+E     File "/home/dion/codes/veros/veros/core/special/tdma_.py", line 139, in tdma_xla_encode_cpu
+E     File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 3536, in custom_call
+E   ValueError: Operand 4 of operation "stablehlo.custom_call" must be a Value (contained a None item) [executable_name='jit_squeeze']
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+------------------------------ Captured log call -------------------------------
+ERROR    jax._src.callback:callback.py:95 jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/veros/core/special/tdma_.py", line 62, in solve
+    solution = _tdma(a, b, c, rhs, interior_mask, edge_mask, device=device)
+  File "/home/dion/codes/veros/veros/core/special/tdma_.py", line 94, in _tdma
+    return tdma_p.bind(a, b, c, d, system_depths=None)
+jax._src.source_info_util.JaxStackTraceBeforeTransformation: ValueError: Operand 4 of operation "stablehlo.custom_call" must be a Value (contained a None item)
+
+The preceding stack trace is the source of the JAX operation that, once transformed by JAX, triggered the following exception.
+
+--------------------
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 129, in evaluate
+    cfinal = self.advance(self.coarse, carry, parameters, self.steps)
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 87, in advance
+    carry, _ = model.step(carry, parameters=parameters)
+               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/integration.py", line 767, in step
+    return self._compiled_step(carry, self.validate_parameters(parameters), self.validate_step_inputs(step_inputs))
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+    return fun(*args, **kwargs)  # pyrefly: ignore[not-callable]
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+    executable, pgle_profiler, const_args) = _run_python_pjit(
+                                             ~~~~~~~~~~~~~~~~^
+        p, args_flat, fun, args, kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+    out_flat, compiled, profiler, const_args = _pjit_call_impl_python(
+                                               ~~~~~~~~~~~~~~~~~~~~~~^
+        *args_flat, **p.params)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1141, in _pjit_call_impl_python
+    computation = _resolve_and_lower(
+        arg_types, jaxpr=jaxpr, in_shardings=in_shardings,
+    ...<6 lines>...
+        compiler_options_kvs=compiler_options_kvs,
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1067, in _resolve_and_lower
+    return _pjit_lower(
+        jaxpr, in_shardings, out_shardings, in_layouts, out_layouts,
+    ...<2 lines>...
+        lowering_parameters=lowering_parameters,
+        pgle_profiler=pgle_profiler)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1240, in _pjit_lower
+    return pxla.lower_sharding_computation(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        jaxpr, 'jit', name, in_shardings, out_shardings,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        lowering_parameters=lowering_parameters,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        pgle_profiler=pgle_profiler)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+    return func(*args, **kwargs)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1141, in lower_sharding_computation
+    tuple_args, shape_poly_state) = _cached_lowering_to_hlo(
+                                    ~~~~~~~~~~~~~~~~~~~~~~~^
+        closed_jaxpr, module_name, backend,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        lowering_parameters=lowering_parameters,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        abstract_mesh=abstract_mesh)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 756, in _cached_lowering_to_hlo
+    lowering_result = mlir.lower_jaxpr_to_module(
+        module_name,
+    ...<19 lines>...
+        propagated_out_mem_kinds=propagated_out_mem_kinds,
+        lowering_parameters=lowering_parameters)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 1497, in lower_jaxpr_to_module
+    lower_jaxpr_to_fun(
+    ~~~~~~~~~~~~~~~~~~^
+        ctx, module_name, jaxpr, ordered_effects,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<14 lines>...
+        result_layouts=out_layouts,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        propagated_out_mem_kinds=propagated_out_mem_kinds)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2104, in lower_jaxpr_to_fun
+    out_vals, tokens_out = jaxpr_subcomp(
+                           ~~~~~~~~~~~~~^
+        ctx, jaxpr, name_stack, tokens_in, consts_for_constvars, *args,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dim_var_values=dim_var_values, const_lowering=const_lowering,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        outer_traceback=outer_traceback)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+    cache_entry = _cached_lowering_miss(
+        ctx, eqn, cache_key, avals_in, **eqn.params
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+    cache_entry = _emit_lowering_rule_as_fun(
+        partial(_uncached_lowering, eqn.primitive, eqn.ctx, eqn.effects,
+    ...<2 lines>...
+        inline, **params,
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+    outs = lowering_rule(sub_ctx, *unflattened_args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+    ans = lower_per_platform(ctx, str(primitive), platform_rules, default_rule,
+                             effects, *args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+    output = type_cast(Sequence[IrValues], rule(ctx, *rule_args, **rule_kwargs))
+                                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ad_checkpoint.py", line 874, in _remat_lowering
+    outs, tokens_out = mlir.jaxpr_subcomp(
+                       ~~~~~~~~~~~~~~~~~~^
+        ctx.module_context, jaxpr, ctx.name_stack.extend('checkpoint'),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ctx.tokens_in, (), *args, dim_var_values=ctx.dim_var_values,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        const_lowering=ctx.const_lowering, outer_traceback=ctx.traceback)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+    cache_entry = _cached_lowering_miss(
+        ctx, eqn, cache_key, avals_in, **eqn.params
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+    cache_entry = _emit_lowering_rule_as_fun(
+        partial(_uncached_lowering, eqn.primitive, eqn.ctx, eqn.effects,
+    ...<2 lines>...
+        inline, **params,
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+    outs = lowering_rule(sub_ctx, *unflattened_args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+    ans = lower_per_platform(ctx, str(primitive), platform_rules, default_rule,
+                             effects, *args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+    output = type_cast(Sequence[IrValues], rule(ctx, *rule_args, **rule_kwargs))
+                                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/lax/control_flow/conditionals.py", line 1114, in _cond_lowering
+    out_vals, tokens_out = mlir.jaxpr_subcomp(
+                           ~~~~~~~~~~~~~~~~~~^
+        ctx.module_context, jaxpr, name_stack.extend(f'branch_{i}_fun'),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        tokens_in, consts, *args,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+        dim_var_values=ctx.dim_var_values, const_lowering=ctx.const_lowering,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        outer_traceback=ctx.traceback)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+    cache_entry = _cached_lowering_miss(
+        ctx, eqn, cache_key, avals_in, **eqn.params
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+    cache_entry = _emit_lowering_rule_as_fun(
+        partial(_uncached_lowering, eqn.primitive, eqn.ctx, eqn.effects,
+    ...<2 lines>...
+        inline, **params,
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+    outs = lowering_rule(sub_ctx, *unflattened_args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+    ans = lower_per_platform(ctx, str(primitive), platform_rules, default_rule,
+                             effects, *args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+    output = type_cast(Sequence[IrValues], rule(ctx, *rule_args, **rule_kwargs))
+                                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2749, in f_lowered
+    out, tokens = jaxpr_subcomp(
+                  ~~~~~~~~~~~~~^
+        sub_context, jaxpr, ctx.name_stack, ctx.tokens_in,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        const_lowering=ctx.const_lowering,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        outer_traceback=xc.Traceback())
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+    cache_entry = _cached_lowering_miss(
+        ctx, eqn, cache_key, avals_in, **eqn.params
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+    cache_entry = _emit_lowering_rule_as_fun(
+        partial(_uncached_lowering, eqn.primitive, eqn.ctx, eqn.effects,
+    ...<2 lines>...
+        inline, **params,
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+    outs = lowering_rule(sub_ctx, *unflattened_args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+    ans = lower_per_platform(ctx, str(primitive), platform_rules, default_rule,
+                             effects, *args, **params)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+    output = type_cast(Sequence[IrValues], rule(ctx, *rule_args, **rule_kwargs))
+                                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/core/special/tdma_.py", line 139, in tdma_xla_encode_cpu
+    out = custom_call(
+        kernel,
+    ...<10 lines>...
+        api_version=3,
+    )
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 3536, in custom_call
+    op = hlo.CustomCallOp.build_generic(results=result_types, operands=operands,
+                                        attributes=attributes)
+ValueError: Operand 4 of operation "stablehlo.custom_call" must be a Value (contained a None item)
+=========================== short test summary info ============================
+FAILED test/geometry_reference_response_test.py::test_geometry_reference_public_error_checkpoint_and_transformed_products
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 18.91s
+Exception ignored in atexit callback <function clean_up at 0x7e7211a749e0>:
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 2856, in clean_up
+    clear_backends(_crash=True)
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 2832, in clear_backends
+    effects_barrier()
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/api.py", line 2755, in effects_barrier
+    dispatch.runtime_tokens.block_until_ready()
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 171, in block_until_ready
+    token.block_until_ready()
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_reference_gpu_host_callback.py", line 49, in <module>
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 201, in main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 229, in _main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 377, in pytest_cmdline_main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 330, in wrap_session
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 384, in _main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 408, in pytest_runtestloop
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 118, in pytest_runtest_protocol
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 139, in runtestprotocol
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 249, in call_and_report
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 361, in from_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 250, in <lambda>
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 184, in pytest_runtest_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 1707, in runtest
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 167, in pytest_pyfunc_call
+  File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 22, in test_geometry_reference_public_error_checkpoint_and_transformed_products
+  File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 19, in result
+  File "/home/dion/codes/veros/veros/integration.py", line 526, in grid_reference_error
+  File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 14, in <lambda>
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_reference.py", line 277, in evaluate
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1325, in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 77, in _flatten_fun_nokwargs
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 254, in function
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 129, in evaluate
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 87, in advance
+  File "/home/dion/codes/veros/veros/integration.py", line 767, in step
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 198, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 174, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1141, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1067, in _resolve_and_lower
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1240, in _pjit_lower
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1141, in lower_sharding_computation
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 756, in _cached_lowering_to_hlo
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 1497, in lower_jaxpr_to_module
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2104, in lower_jaxpr_to_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ad_checkpoint.py", line 874, in _remat_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/lax/control_flow/conditionals.py", line 1114, in _cond_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2749, in f_lowered
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/veros/core/special/tdma_.py", line 139, in tdma_xla_encode_cpu
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 3536, in custom_call
+ValueError: Operand 4 of operation "stablehlo.custom_call" must be a Value (contained a None item) [executable_name='jit_pure_callback']
+Exception ignored in atexit callback <function wait_for_tokens at 0x7e7211a5c670>:
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 178, in wait_for_tokens
+    runtime_tokens.block_until_ready()
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 171, in block_until_ready
+    token.block_until_ready()
+jax.errors.JaxRuntimeError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_reference_gpu_host_callback.py", line 49, in <module>
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 201, in main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/config/__init__.py", line 229, in _main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 377, in pytest_cmdline_main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 330, in wrap_session
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 384, in _main
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/main.py", line 408, in pytest_runtestloop
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 118, in pytest_runtest_protocol
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 139, in runtestprotocol
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 249, in call_and_report
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 361, in from_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 250, in <lambda>
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/runner.py", line 184, in pytest_runtest_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 1707, in runtest
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_hooks.py", line 512, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/pluggy/_callers.py", line 121, in _multicall
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/_pytest/python.py", line 167, in pytest_pyfunc_call
+  File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 22, in test_geometry_reference_public_error_checkpoint_and_transformed_products
+  File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 19, in result
+  File "/home/dion/codes/veros/veros/integration.py", line 526, in grid_reference_error
+  File "/home/dion/codes/veros/test/geometry_reference_response_test.py", line 14, in <lambda>
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_reference.py", line 277, in evaluate
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 299, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 389, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1325, in process_custom_jvp_call
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/linear_util.py", line 212, in call_wrapped
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/custom_derivatives.py", line 77, in _flatten_fun_nokwargs
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 254, in function
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 386, in pure_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 731, in bind
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 739, in bind_with_trace
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/core.py", line 1320, in process_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/dispatch.py", line 88, in apply_primitive
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 194, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 142, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1166, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 413, in __call__
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 816, in _wrapped_callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 226, in _callback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 96, in pure_callback_impl
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 129, in evaluate
+  File "/home/dion/codes/veros/benchmarks/ad_demos/geometry_response.py", line 87, in advance
+  File "/home/dion/codes/veros/veros/integration.py", line 767, in step
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/traceback_util.py", line 198, in reraise_with_filtered_traceback
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 266, in cache_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 174, in _run_python_pjit
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1141, in _pjit_call_impl_python
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1067, in _resolve_and_lower
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/pjit.py", line 1240, in _pjit_lower
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/profiler.py", line 420, in wrapper
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 1141, in lower_sharding_computation
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/pxla.py", line 756, in _cached_lowering_to_hlo
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 1497, in lower_jaxpr_to_module
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2104, in lower_jaxpr_to_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ad_checkpoint.py", line 874, in _remat_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/lax/control_flow/conditionals.py", line 1114, in _cond_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2749, in f_lowered
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2282, in jaxpr_subcomp
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2351, in _cached_lowering_miss
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2489, in _emit_lowering_rule_as_fun
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2524, in _uncached_lowering
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 2652, in lower_per_platform
+  File "/home/dion/codes/veros/veros/core/special/tdma_.py", line 139, in tdma_xla_encode_cpu
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/interpreters/mlir.py", line 3536, in custom_call
+ValueError: Operand 4 of operation "stablehlo.custom_call" must be a Value (contained a None item) [executable_name='jit_pure_callback']

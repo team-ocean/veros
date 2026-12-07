@@ -1,0 +1,203 @@
+{
+  "version": 2,
+  "status": "prepared_unrun",
+  "question": "At the already successful fixed finite candidate -0.25, do native JVP/VJP/replay and original three centered difference scales satisfy the unchanged original derivative criteria?",
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "endpoints": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-trials-gpu/result.json",
+    "sha256": "c52a708127aa2b86785a01c2647be2148947c231b0daecc4b55911c62d952dbb"
+  },
+  "endpoint_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-verification.json",
+    "sha256": "223892f39031b8385b2b9fd15854542b947cd193f1b7a753b33c8997733759f3"
+  },
+  "proposal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-verification-proposal.json",
+    "sha256": "7dfd5119208a714a510453f648b62e886d69f22ef03f8bcbee1cbc8164c76574"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_v2.py",
+    "sha256": "ba377670afe54870d097698d10fa0258f4824caf3c525faaccacad8f0bebfc55"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_v2_guard.py",
+    "sha256": "68f6571ab059e488bd0c1b22b8eae136284808d73fd3930fbf963721debe8750"
+  },
+  "coordinate": -0.25,
+  "FD_scales": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "manifest_extensions": {
+    "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+    "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+    "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+  },
+  "geometry_fields": [
+    "dzt",
+    "dzw",
+    "zt",
+    "zw",
+    "ht",
+    "hu",
+    "hv",
+    "hfacT",
+    "hfacU",
+    "hfacV",
+    "maskT",
+    "maskU",
+    "maskV",
+    "maskW",
+    "dxu",
+    "dxt",
+    "dyu",
+    "dyt",
+    "cost",
+    "cosu",
+    "area_t",
+    "xt",
+    "xu",
+    "yt",
+    "yu"
+  ],
+  "FD_endpoint_fields": [
+    "dzt",
+    "dzw",
+    "zt",
+    "zw",
+    "ht",
+    "hu",
+    "hv",
+    "hfacT",
+    "hfacU",
+    "hfacV",
+    "maskT",
+    "maskU",
+    "maskV",
+    "maskW",
+    "dxu",
+    "dxt",
+    "dyu",
+    "dyt",
+    "cost",
+    "cosu",
+    "area_t",
+    "xt",
+    "xu",
+    "yt",
+    "yu",
+    "temp",
+    "salt",
+    "u",
+    "v",
+    "w",
+    "tau",
+    "taum1",
+    "Nsqr",
+    "kappaH",
+    "forc_temp_surface",
+    "forc_salt_surface",
+    "qnet",
+    "qnec",
+    "sst_clim",
+    "sss_clim",
+    "time",
+    "itt"
+  ],
+  "zero_control_fields": [
+    "research_heat_mean",
+    "research_heat_seasonal",
+    "research_salt_mean",
+    "research_salt_seasonal",
+    "research_wind_mean",
+    "research_wind_seasonal"
+  ],
+  "independent_cost_lineage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-trials-specification.json",
+    "sha256": "cd7e14374e6e655f30075accd8979cb6f7b3569fa6566f509279a28e23edb2bc"
+  },
+  "experiment_scope": "Separate fixed-point derivative DIAGNOSTIC, not a rerun or automatic admission of the original study, optimizer or changed physics. Reuse the independently verified ordinary -0.25 endpoint/score. Original finite 5.6228% target result remains preserved whether this derivative diagnostic passes or fails.",
+  "criteria": {
+    "source": "All139original model/source hashes, original settings and native initial carry, explicit manifest extensions and zero research controls. Original forcing data, physical bathymetry, conservative initial remap, fixed50m salinity-restoring conductance and frozen independent30daytarget remain unchanged.",
+    "native": "Exactly30timestepJVP products with30SEPARATEordinarycanonicaltangent-primal advances. Ignore each timestepJVP-returned primal. Candidate canonical endpoint all121fields/profiles/scalar bitwise to saved ordinary endpoint before derivative interpretation. Native JVP/VJP rtol1e-5,atol1e-9; native observer/checkpoint value rtol1e-10,atol1e-9. Checkpoint endpoint all121fields bitwise to saved ordinary; all floating carry gradients finite.",
+    "checkpoint": "BinomialSchedule(30,ram_checkpoints=16), GPU RAM, no disk checkpoints, reverse backend optimizationlevel0. Original same schedule counted30forward+46recomputed+30reverse; assert these exact schedule counts.",
+    "geometry": "Candidate and all6FDinitialgrids preserve positive widths/dzw, total5200m depth within1e-10m, ht/hu/hv within1e-9m, bitwise kbot/maskT/U/V/W, admissible hfac[0,1], and initial physical volume/T/Sinventory within1e-12. Positive wet salinity, finite physical monitors andCFL<=.5 throughout.",
+    "forcing": "Native and all ordinaryFD paths check each actual\u03baH against exact incomingNsqr<0rule and each actual masked heat/salt flux against the original monthly ice predicate/source plus fixed50m conductance,atol1e-12. No source interventions or frozen convection/neutral schedule.",
+    "ordinary": "Original scaled four T/S-region profile-group error norms <=1e-8+2e-3*norm(nativeprofileJVP),scalar np.isclose(rtol2e-3,atol1e-8). Evaluate original ordered scales.01/.003/.001; preserve every failure. Preserve original implementation stoppinggate: two consecutive passing scales at the end, so finest.003/.001must bothpass after allthree are evaluated.",
+    "boundary": "Centered differences atlowerbound -0.25 may extend outward by<=0.01 solely for derivativeverification, as explicitly permitted byoriginal specification. Minus coordinates-.26,-.253,-.251 are derivative-only and cannot be counted as feasible optimizer candidates. No clipping/projected/one-sided substitution; physical inadmissibility stops and remains open."
+  },
+  "counts": {
+    "timestep_JVP_products": 30,
+    "canonical_ordinary_tangent_primal_advances": 30,
+    "geometry_JVP_products": 1,
+    "terminal_JVP_products": 2,
+    "checkpoint_sweeps": 1,
+    "checkpoint_forward_steps": 30,
+    "checkpoint_recomputed_steps": 46,
+    "checkpoint_reverse_steps": 30,
+    "geometry_VJP_contractions": 1,
+    "ordinary_response_calls": 6,
+    "ordinary_response_steps": 180,
+    "additional_fine_steps": 0,
+    "optimizer_calls": 0
+  },
+  "budget": {
+    "timeout_seconds": 420,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 9500,
+    "maximum_active_GPU_bytes": 4294967296,
+    "GPU_allocator_fraction": 0.65,
+    "maximum_artifact_bytes": 268435456,
+    "maximum_timestep_JVP_products": 30,
+    "maximum_canonical_primal_steps": 30,
+    "maximum_ordinary_steps": 180,
+    "maximum_ordinary_responses": 6,
+    "reverse_compiler_optimization_level": 0
+  },
+  "resource_justification": "Combined frozen diagnostic budgets proposal native300s plus original-scaleFD120s. Original full study with same native schedule and8ordinaryresponses measured298.88s/3203MiB; endpoint60ordinary measured23.92s/1287.87MiB. Current GPU compilation cache is reused without assuming a successful compile speedup. Resource failure is preserved, never treated as numerical or scientific completion.",
+  "saved_artifacts": {
+    "native": "One candidate geometry/tangent; all30incomingT/S and correct native input tangents,Nsqr/tangent,clocks,outputK33/tangent,actual\u03baH andice/actualsurfaceforcing; dailyCFL/volume/T/Sinventories/minS; full canonical/checkpoint endpoint and full nativecarrygradient.",
+    "ordinaryFD": "All6ordinaryvalues and16profiles, saved independent-observer/CFL/forcing endpoint fields, exactcoordinates and feasible-candidate flags, alldailyphysicalmonitors. No duplicate ordinarycandidatebaseline orfine model allocated.",
+    "limits": "Archive upperbounds and measured total diskcap checked before every write. Stop if next artifact cannot fit; preserve previous files. Do not omit failed scales to fit the disk budget."
+  },
+  "original_budget_accounting": {
+    "prior_main_ordinary_steps": 450,
+    "prior_main_ordinary_responses": 15,
+    "additional_ordinary_steps": 180,
+    "additional_ordinary_responses": 6,
+    "main_after_steps": 630,
+    "main_after_responses": 21,
+    "original_ordinary_step_cap": 1080,
+    "original_ordinary_response_cap": 36,
+    "remaining_ordinary_steps": 450,
+    "remaining_ordinary_responses": 15,
+    "original_native_sweep_cap": 2,
+    "native_sweep_already_used": 1,
+    "this_diagnostic_native_sweeps": 1,
+    "warning": "This uses the second/final native sweep under the original study accounting. A later fit selecting another point requires a separately justified native validation budget. Remaining15ordinaryresponses cannot silently cover16uncached optimizercalls plus anothervalidation. Independent activity/ablation/localization and all saved verification costs remain linked separately, not described as absent."
+  },
+  "scope": "Fixed-candidate diagnostic only. A native or centeredFD failure remains unresolved and stops before fitting/additional scales. Passing verifies this declared candidate/configuration only and requires independent saved verification/canonical review; it does not erase originalcoordinate0.05 large-scale failures, assert a global smooth radius, change original study admission, or authorize fitting. Finite endpoint5%target acceptance remains a distinct verified scientific result. No global optimum, continuum or excavation capability claim.",
+  "stopping_rule": "Prepared source/spec/guard only until root inspection and explicit serial-slot handoff. Stop immediately on source, settings, native/replay, physical-admissibility, nonfinite/CFL, forcing/coefficient or resource failure. Complete the3frozenordinaryFDscales unless one of those primary failures occurs, then enforce the original final two-consecutive-scale gate before any further work. Preserve all failed checks/partialfiles; do not execute a fit or add scales automatically.",
+  "preserved_v1": {
+    "producer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic.py",
+      "sha256": "d0d9ce47c7f23cf22ae11cd668c2e09934644fb15a3e6ab152c280ff9a58efa8"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_derivative_diagnostic_guard.py",
+      "sha256": "4f947ddb8cc00aed3934723441112ec518f30fa2bbc6a9c200db561401d76fe9"
+    },
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-specification.json",
+      "sha256": "4132f457286682e8ed95d11b6c434004ebb88554c0dd6a61ea660622cb78e310"
+    },
+    "status": "Frozen and unrun; preserved unchanged."
+  },
+  "repair": "Add active-GPU high-water checks after each of the six ordinary finite responses and after the finite-response loop. V1 checked native-stage GPU high water but did not check the ordinary FD stage. No numerical gate, model parameter, source acceptance, count or resource cap changes."
+}

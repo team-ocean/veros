@@ -1,0 +1,88 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-negative-response-decision-v1.json",
+    "sha256": "a2150738def7039bddf2c2452fd6781dc3671caeee3e1f0a2ba86a9bf69c4381"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v2-cpu/result.json",
+    "sha256": "433d057640f032eebe7f02e319fe69812ef22672164bb58054d6a83dfd38837d"
+  },
+  "specs": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v1-specification.json",
+      "sha256": "bc26218d564c5dc5751ad146ce24a946cc6bcf467dcec6f71d399505b6eedce2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v2-specification.json",
+      "sha256": "0144ed025b7f921b0453346d6e4843525759b2314b191900414581753b3b8695"
+    }
+  ],
+  "supporting_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v1-cpu/result.json",
+    "sha256": "71ac4554fc7fca2b4e3a1405b988785a1be9e3c9b46e20abc544c9da06a3f9e9"
+  },
+  "resource_guards": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v1-guard.json",
+      "sha256": "9486c8d589f01d36fc7fe5e8ed17e94073def66f15d4b18ac2907799425eb8db"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v2-guard.json",
+      "sha256": "c3fca287c32ea859c9cd48676fb4584ff56a5d5cda1aac95c2c769231e994193"
+    }
+  ],
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "On the Southern Ocean pair with fixed exterior, both original small controls pass the centered checks and both signs pass the original Taylor and usefulness tests for the first, second incremental, and cumulative mixing response in each column. All small-run physical and cumulative energy checks use the original coast and clocks. Native shared stepping remains a reusable forward prerequisite. The complete corrected coupled Veros path remains open.",
+  "minimum_Taylor_order": "1.9997995181968062581156217062735297870944935422053655504391112652596303262533197",
+  "maximum_useful_error_fraction": "0.00015301911074957777000526943838734140133350084474316018199738203265738517658311944",
+  "cost": {
+    "recorded_UTC": "2026-11-25T14:39:35.743897+00:00",
+    "guarded_seconds": 262.88897088501835,
+    "maximum_RSS_MiB": 1037.9140625,
+    "reserve_MiB": 1500,
+    "note": "Two previous memory preflights stopped before model startup. An initialized attempt without the shared step definition stopped before any physical root. The completed run used the stricter worker cap and original host reserve. Active human effort and earlier cumulative costs were not separately timed."
+  },
+  "next_bounded_decision": {
+    "question": "Can the complete prospective correction advance actual retained physical states through a reusable Veros routine without changing the verified work or mixing?",
+    "method": "Use the existing prepared pair momentum and tracer solves and native half-phase viscosity quadrature in an isolated branch. Demonstrate both retained columns, stage work, complete carried state and both corrected horizons on the accepted zero and signed states before exposing a coupled derivative.",
+    "stop_rule": "Stop before an integration or reverse capability claim at the first physical, accuracy or dependency failure."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+    "branch": "codex/prepared-column-viscosity-windows",
+    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+    },
+    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

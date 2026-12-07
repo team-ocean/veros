@@ -1,0 +1,99 @@
+{
+  "status": "native_conditional_primal_and_mean_direction_verified_and_saved",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-preparation-decision-v1.json",
+    "sha256": "c6b86475649f598cfc81da9a617e04555aefab398729bebeb9afe1277daacbb5"
+  },
+  "results": {
+    "eos5-native-conditional-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-conditional-v1-cpu/result.json",
+      "sha256": "706e87ebbd7fd7a9bfc643ea6548eea50c002403df402c76fe1ff18abae3cd80"
+    },
+    "eos5-native-residual-ad-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-residual-ad-v1-cpu/result.json",
+      "sha256": "ba0e946528ddfc156711d0ea392f7f4937dda410b29ea48fd2afd783ead137c9"
+    },
+    "eos5-coupled-variation-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-coupled-variation-v1-cpu/result.json",
+      "sha256": "23befe21e4e3e53a9a0d1db96d80ed3b372e4f9c6ed2e6082e5bb325609b2e43"
+    },
+    "eos5-native-package-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-package-v1-cpu/result.json",
+      "sha256": "d4cbcbeb400c33f905bd0dd11f885e24716cac4b8f9232be6f77024fb36e51a5"
+    }
+  },
+  "milestone": "A native actual-column calculation that predicts a finite change in mixing caused by changing incoming turbulent energy, with its mixing means solved self-consistently and the original energy and numerical criteria met.",
+  "checklist": [
+    {
+      "done": true,
+      "text": "Identify an actual column with available mixing energy and retained source history."
+    },
+    {
+      "done": true,
+      "text": "Reproduce the accepted column calculation natively."
+    },
+    {
+      "done": true,
+      "text": "Check a mean-equation derivative independently."
+    },
+    {
+      "done": false,
+      "here": true,
+      "text": "Account for how the solved mixing coefficients change with incoming energy."
+    },
+    {
+      "done": false,
+      "text": "Verify finite physical changes and their required numerical accuracy."
+    }
+  ],
+  "verified": {
+    "native_conditional": "Acceptedmeansreproducedwithoriginalroot,moment,event,energy/source/conservation/workcriteria.",
+    "root_residual": 4.6629367034256464e-15,
+    "conditional_derivatives": "One27coefficientdirectionandonefullreversecontractionthroughnativeCN/EOS/shear/transport/funding/eventssatisfyoriginalFD/transpose/Taylorandindependent80digitvariationalequations.",
+    "independent_forward_work_error_J": 2.582025023004123e-07,
+    "independent_reverse_work_error_J": 0.00019464624852188415,
+    "work_limit_J": 0.01,
+    "scope": "Conditionalmeanequations;implicitphysicalcontrolresponse,fullnativeenthalpy/conversiondiagnosticsandfullVerostimestepremainunverified."
+  },
+  "cost": {
+    "scientific_decisions": 3,
+    "engineering_save_cycle": 1,
+    "guarded_seconds": 35.55605678394204,
+    "recorded_utc": "2026-11-16T23:56:07.008109+00:00",
+    "effort": "Approximately54recordedminutesincludingnativeconditionalvalidation,independentvariation,packagingandpublication;earlieraggregaterecordsincomplete,resumptiongapexcluded."
+  },
+  "next_bounded_decision": {
+    "question": "Is the local mean equation invertible and does it give a stable implicit response to incoming turbulent energy?",
+    "motivation": "Conditional derivatives do not include adjustment of solved mixing means. Their implicit response is a required prerequisite to a finite physical prediction.",
+    "inputs": "Unchangedacceptedsecondhalfpoint,27meanlogcoefficientsandoneincomingenergylogamplitude. No newrootorfinitephysicalstate.",
+    "method": "OnecompilednativeJVPprogram;27basismeanproductsandoneincomingenergyproduct. Reusepreviousfullreversecontractiontoextractworkgradient.AssemblelocalJacobian,reportconditioning,solvedirectandadjointresponse,validateJacobiana priori actionagainstexisting80digitmean-directionoracleandnewincomingenergyvariationalreference.",
+    "criteria": "Originalroot/linearizedbackerror1e-13,moment1e-11/1e-16,forward/reverse1e-5/1e-9,independentwork.01J. Reportlocalconditioning;stopifroundoffwouldconsumeoriginal.002relative derivativeallowance. No regularization/tolerancechange/globaluniquenessclaim.",
+    "budget": "60s/1536MiB,oneJVPcompilation,28products,one80digitincomingenergyreference(fourexponentials),zero newroots/ordinaryphysicalpoints/fullVerosteps.",
+    "if_passes": "Nextverifyoriginalsignedfinite,self-consistentphysicalchangesandrequiredaccuracy,beforeclaimingusefulphysicalcontrolresponse.",
+    "if_fails": "Diagnoselocalconditioning,branchorlinearequationerror;do not regularizeorseekaneasierstate."
+  },
+  "engineering": {
+    "draft_PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "6e8bda30ac0fea1fc13987270c2b1c598759a614",
+    "base": "codex/ad-numerical-reliability",
+    "base_head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "publication": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-native-publication-v1.json",
+      "sha256": "a0d33281e9cac8215b899fd17f12d6f06a0b42a9d724180e9c2664fc2134cc3d"
+    },
+    "native_review": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/prepared-native-package-review.json",
+      "sha256": "4ef1ab3b8185ca143f49fb1b5454189e1099336831bad34e3bf4396217a36d1a"
+    },
+    "validation_source_snapshot": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-native-package-v1-source",
+    "validation": "SevennativepreparationtestspassJAX0.6.2fallback,andJAX0.11.2fallback/compiledsolver;17NumPyskips. Originaleventtestsremainunchangedandverified.",
+    "scope": "Six-fileexperimentalnativeconditionalexperiment;no productionphysicalpolicyadoption.",
+    "CI": "Sixsuccessesandtenrunningat23:45:24UTC,newhead6e8bda30. Earlierheadrunsconfirmedcancelledafterbeing superseded;originalfailurelogsretained.No mergeperformed."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_and_criteria": "unchanged"
+  }
+}

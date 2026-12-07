@@ -1,0 +1,81 @@
+{
+  "current": null,
+  "results": [
+    {
+      "case": "closure_equilibrium",
+      "path": "benchmarks/results/optimization-m2/current-verification/closure_equilibrium.json",
+      "status": "error",
+      "failed_checks": [
+        "reference-tendency fit reduced by 90%"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 3011.296875,
+        "seconds": 815.6510092160024
+      }
+    },
+    {
+      "case": "observation_seasonal",
+      "path": "benchmarks/results/optimization-m2/current-verification/observation_seasonal.json",
+      "status": "passed",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 5434.0390625,
+        "seconds": 3052.732116872001
+      }
+    },
+    {
+      "case": "closure_seasonal",
+      "path": "benchmarks/results/optimization-m2/current-verification/closure_seasonal.json",
+      "status": "failed",
+      "failed_checks": [
+        "reference-tendency fit reduced by 90%",
+        "tendency-trained closure transfers to circulation"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 5143.19921875,
+        "seconds": 4397.014539215001
+      }
+    },
+    {
+      "case": "perturbation_equilibrium",
+      "path": "benchmarks/results/optimization-m2/current-verification/perturbation_equilibrium.json",
+      "status": "failed",
+      "failed_checks": [
+        "ten-percent overturning target",
+        "constraint complementarity"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 4301.08984375,
+        "seconds": 5861.987779821997
+      }
+    },
+    {
+      "case": "perturbation_seasonal",
+      "path": "benchmarks/results/optimization-m2/current-verification/perturbation_seasonal.json",
+      "status": "failed",
+      "failed_checks": [
+        "ten-percent overturning target",
+        "constraint complementarity"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 5597.61328125,
+        "seconds": 11025.528176978005
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "status": "completed_bounded_donor_rollout",
+  "ordinary_steps": 8,
+  "AD_calls": 0,
+  "steps": [
+    {
+      "step": 1,
+      "time_seconds": 86400.0,
+      "applied": "legacy_euler",
+      "raw_minimum_m2_s2": 4.594059866322202e-11,
+      "final_minimum_m2_s2": 4.594059866322202e-11,
+      "eke_minimum_m2_s2": 4.221823569041832e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.240474609166439,
+      "maximum_full_step_volume_imbalance_fraction": 4.143568944384183e-05,
+      "maximum_substep_outgoing_fraction": 0.0558933119195715,
+      "maximum_difference_from_matched_euler_m2_s2": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-1.npz",
+        "sha256": "78a3257302a447fd0e16262565967d02295ffe89c1fa089a28017f55469adf73"
+      },
+      "donor_inventory": {
+        "net_j": 0.002724289894104004,
+        "gross_j": 39432767209833.75,
+        "roundoff_limit_j": 197.3007309868065,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 4.595099477611889e-11,
+      "donor_oracle_maximum_error_m2_s2": 2.380162581784584e-19
+    },
+    {
+      "step": 2,
+      "time_seconds": 172800.0,
+      "applied": "post_solve_donor",
+      "raw_minimum_m2_s2": 7.078936964974192e-08,
+      "final_minimum_m2_s2": 7.079457905057764e-08,
+      "eke_minimum_m2_s2": 4.221228547170322e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 1,
+      "maximum_active_diffusivity_m2_s": 12.226205584692268,
+      "maximum_full_step_volume_imbalance_fraction": 1.8228596132217912e-05,
+      "maximum_substep_outgoing_fraction": 0.05589384766380039,
+      "maximum_difference_from_matched_euler_m2_s2": 0.0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-2.npz",
+        "sha256": "389499fd01ade97c475aee8fc2eb63e6de347211b14e03feb41d6eb2cbf7eaba"
+      },
+      "donor_inventory": {
+        "net_j": 0.034380197525024414,
+        "gross_j": 38336556909904.14,
+        "roundoff_limit_j": 193.38280548382278,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 7.079457905057764e-08,
+      "donor_oracle_maximum_error_m2_s2": 1.9566461081574338e-19,
+      "matched_witness": {
+        "owned_index": [
+          68,
+          22,
+          13
+        ],
+        "old_euler_m2_s2": -5.687231281523926e-08,
+        "donor_m2_s2": 2.0991564074893505e-06
+      }
+    },
+    {
+      "step": 3,
+      "time_seconds": 259200.0,
+      "applied": "post_solve_donor",
+      "raw_minimum_m2_s2": 5.930377075239633e-08,
+      "final_minimum_m2_s2": 6.013019469009743e-08,
+      "eke_minimum_m2_s2": 4.2206459327135833e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.201143762472874,
+      "maximum_full_step_volume_imbalance_fraction": 3.452564055214915e-05,
+      "maximum_substep_outgoing_fraction": 0.055899074551497084,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-3.npz",
+        "sha256": "feb28519f8025f7571618fff0ea55f2e054bd40adbb8f6446c298e74e40f14ac"
+      },
+      "donor_inventory": {
+        "net_j": -0.009102404117584229,
+        "gross_j": 38188412793097.0,
+        "roundoff_limit_j": 193.30466481234765,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 6.013019469009743e-08,
+      "donor_oracle_maximum_error_m2_s2": 2.5093351062408648e-19
+    },
+    {
+      "step": 4,
+      "time_seconds": 345600.0,
+      "applied": "post_solve_donor",
+      "raw_minimum_m2_s2": 5.907269012448868e-08,
+      "final_minimum_m2_s2": 5.988106543599816e-08,
+      "eke_minimum_m2_s2": 4.220175016748414e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.18461897769847,
+      "maximum_full_step_volume_imbalance_fraction": 2.3775766648934818e-05,
+      "maximum_substep_outgoing_fraction": 0.05590459286239651,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-4.npz",
+        "sha256": "c46ce58791a54149b55a86c1ee6b5ecdb4eded0e276aec78c1647bd7b72d6f98"
+      },
+      "donor_inventory": {
+        "net_j": 0.05008655786514282,
+        "gross_j": 37871658365038.69,
+        "roundoff_limit_j": 192.72960733677536,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 5.988106543599816e-08,
+      "donor_oracle_maximum_error_m2_s2": 2.60144993925477e-19
+    },
+    {
+      "step": 5,
+      "time_seconds": 432000.0,
+      "applied": "post_solve_donor",
+      "raw_minimum_m2_s2": 5.902996264609605e-08,
+      "final_minimum_m2_s2": 5.983747970494334e-08,
+      "eke_minimum_m2_s2": 4.219899208939394e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.16802246138016,
+      "maximum_full_step_volume_imbalance_fraction": 1.7725595999543094e-05,
+      "maximum_substep_outgoing_fraction": 0.05590894235956222,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-5.npz",
+        "sha256": "86abc2ede64b6b1fc81e9c3e3b8679742c316a933cf62d55b96484320a739b72"
+      },
+      "donor_inventory": {
+        "net_j": -0.0055234432220458984,
+        "gross_j": 37669026416791.38,
+        "roundoff_limit_j": 192.23109010514295,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 5.983747970494334e-08,
+      "donor_oracle_maximum_error_m2_s2": 2.702035101741218e-19
+    },
+    {
+      "step": 6,
+      "time_seconds": 518400.0,
+      "applied": "post_solve_donor",
+      "raw_minimum_m2_s2": 5.899724596353225e-08,
+      "final_minimum_m2_s2": 5.980536854132954e-08,
+      "eke_minimum_m2_s2": 4.219756232581446e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.153985898772241,
+      "maximum_full_step_volume_imbalance_fraction": 1.9128612736477436e-05,
+      "maximum_substep_outgoing_fraction": 0.05591200752928983,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-6.npz",
+        "sha256": "d9ce36971ee9ae1cf2ca4a44e25a8ed70595908500274d4b8f4a868af7530d86"
+      },
+      "donor_inventory": {
+        "net_j": -0.026035010814666748,
+        "gross_j": 37545337605856.8,
+        "roundoff_limit_j": 191.85645352068656,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 5.980536854132954e-08,
+      "donor_oracle_maximum_error_m2_s2": 3.1213164106320967e-19
+    },
+    {
+      "step": 7,
+      "time_seconds": 604800.0,
+      "applied": "post_solve_donor",
+      "raw_minimum_m2_s2": 5.8971771829324814e-08,
+      "final_minimum_m2_s2": 5.978052802437571e-08,
+      "eke_minimum_m2_s2": 4.219702203866175e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.140615999534084,
+      "maximum_full_step_volume_imbalance_fraction": 1.4237525693375625e-05,
+      "maximum_substep_outgoing_fraction": 0.05591405455576462,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-7.npz",
+        "sha256": "2703e8d6156bf870c36200f4be092484af924cfd24e15a6bfbd89d1dd499f6e5"
+      },
+      "donor_inventory": {
+        "net_j": 0.012534737586975098,
+        "gross_j": 37469728686981.21,
+        "roundoff_limit_j": 191.5831728173733,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 5.978052802437571e-08,
+      "donor_oracle_maximum_error_m2_s2": 2.2149911570699954e-19
+    },
+    {
+      "step": 8,
+      "time_seconds": 691200.0,
+      "applied": "post_solve_donor",
+      "raw_minimum_m2_s2": 5.8953701514001675e-08,
+      "final_minimum_m2_s2": 5.976300012462636e-08,
+      "eke_minimum_m2_s2": 4.2197065912175757e-07,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "old_euler_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 12.12850928165167,
+      "maximum_full_step_volume_imbalance_fraction": 1.535029549807976e-05,
+      "maximum_substep_outgoing_fraction": 0.05591534430962838,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/step-8.npz",
+        "sha256": "386205a18c333eb2a64a0c6181656f5e9544f4f5dc0cd36f3d524f1c36d2a545"
+      },
+      "donor_inventory": {
+        "net_j": 0.0014919042587280273,
+        "gross_j": 37415478927218.49,
+        "roundoff_limit_j": 191.36668047619335,
+        "passes": true
+      },
+      "donor_minimum_m2_s2": 5.976300012462636e-08,
+      "donor_oracle_maximum_error_m2_s2": 1.817944463044542e-19
+    }
+  ],
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1-specification.json",
+    "sha256": "80dc557801f54e5839e89d4b31d981717321a1e6fa86697ebed806c9f1237019"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_rollout_v1.py",
+    "sha256": "664119da317eac75af970caf581579131b440c0b605f64f3467d3dc431ebc3ba"
+  },
+  "clocks_seconds": {
+    "tracer": 86400.0,
+    "momentum": 1800.0
+  },
+  "variants": {
+    "set_tke_diffusivities_kernel": {
+      "original": {
+        "path": "/tmp/veros-tke-donor-6yt4y47j/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/set_tke_diffusivities_kernel.py",
+        "sha256": "64961e2801759328928b21e5fd57517a7e23be670d91e1ff2723d7ccc5c1567c"
+      }
+    },
+    "vertmix_tempsalt": {
+      "original": {
+        "path": "/tmp/veros-tke-donor-6yt4y47j/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/vertmix_tempsalt.py",
+        "sha256": "b392cc1d1ae0af5d0cac5c1dc6fbda029ebfc99811a80cb49fadddbb2e85f518"
+      }
+    },
+    "integrate_tke_kernel": {
+      "original": {
+        "path": "/tmp/veros-tke-donor-6yt4y47j/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-donor-rollout-v1/integrate_tke_kernel.py",
+        "sha256": "6d6c918baf925a503dc0fb4799e4e86989ef4c569d1e807ccf439c56384e2825"
+      }
+    }
+  },
+  "input_projection": {
+    "negative_coordinates_replaced": 28156,
+    "correction_linf": 15.415545203095922,
+    "extent": [
+      1684800,
+      1846800
+    ]
+  },
+  "resource_budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4200,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1640.43359375,
+    "seconds": 53.81103069300298
+  }
+}

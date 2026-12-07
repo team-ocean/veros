@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "checks": 27,
+  "native_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "days": [],
+  "error": "AssertionError: independent complete surface forcing forc_salt_surface",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v1.py\", line 57, in <module>\n    for name,pred in [('forc_temp_surface',f['heat']),('forc_salt_surface',f['salt'])]:check(np.allclose(b[name],pred,rtol=128*np.finfo(LD).eps,atol=1e-30),'independent complete surface forcing '+name)\n                                                                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v1.py\", line 11, in check\n    def check(c,n):report['checks']+=1;assert bool(c),n\n                                              ~~~~^^^\nAssertionError: independent complete surface forcing forc_salt_surface\n",
+  "seconds": 0.4426946669991594
+}

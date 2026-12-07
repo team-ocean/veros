@@ -1,0 +1,27 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_resolution_saved_v1.py",
+    "sha256": "9abae8150535b13388a09c1e0b12eefd1e1931af0e2dbdefc594a201df57c557"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-cpu/result.json",
+    "sha256": "40baea4f1abb73b263206da23ade499eca696cf2dae56fc6e1bad6adb2ac50ba"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-guard.json",
+    "sha256": "cc6d0e4298b8d0a6261c5a935610b123ce55e0425cf6920d42e9412ceba37c60"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "question": "Does the existing funding point have a stable physical mixing-work effect on the first time refinement?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 88
+  },
+  "decision_rule": "Audit all88fine physical pairs, reuse coarse proof, contract physical work independently. Compare coarse and half-step effects to1percent of verified coarse prediction. Passing alone does not clear original finest-reference, Taylor or finite-range requirements."
+}

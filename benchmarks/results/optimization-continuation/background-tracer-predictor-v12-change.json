@@ -1,0 +1,69 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v11.py",
+    "sha256": "92230d2fc06afc1882a24f94f81489b5afd6c9d342eb4b559f80add25f79db76"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v12.py",
+    "sha256": "bbfa770c5d72573f5a0326e7ee3bf550b03b15a35ba330b7fd160ee1db886ea7"
+  },
+  "changes": [
+    {
+      "original": "\"\"\"Finite-background candidate using the stored friction-stage mechanical work.\"\"\"",
+      "variant": "\"\"\"Finite-background candidate coupled to the native advective tracer predictor.\"\"\""
+    },
+    {
+      "original": "        assert not s.enable_neutral_diffusion and not s.enable_skew_diffusion",
+      "variant": "        assert not s.enable_neutral_diffusion and not s.enable_skew_diffusion\n        assert not s.enable_hor_diffusion and not s.enable_biharmonic_mixing"
+    },
+    {
+      "original": "    def background(state,turbulent):",
+      "variant": "    def predicted_tracers(state):\n        \"\"\"Native AB advection state supplied to the vertical mixing solve.\"\"\"\n        vs,s=state.variables,state.settings\n        dt=thermodynamics.advect_temperature(state).dtemp[...,vs.tau]\n        ds=thermodynamics.advect_salinity(state).dsalt[...,vs.tau]\n        temp=vs.temp[...,vs.tau]+s.dt_tracer*((1.5+s.AB_eps)*dt-(.5+s.AB_eps)*vs.dtemp[...,vs.taum1])*vs.maskT\n        salt=vs.salt[...,vs.tau]+s.dt_tracer*((1.5+s.AB_eps)*ds-(.5+s.AB_eps)*vs.dsalt[...,vs.taum1])*vs.maskT\n        rho=density.get_rho(state,salt,temp,npx.abs(vs.zt))\n        buoyancy=-s.grav/s.rho_0*(rho[...,1:]-rho[...,:-1])/vs.dzw[:-1]*vs.maskW[...,:-1]\n        npre=update(vs.Nsqr[...,vs.tau],at[...,:-1],buoyancy)\n        npre=update(npre,at[...,-1],buoyancy[...,-1])\n        return temp,salt,npre\n\n    def background(state,turbulent,pre_temp,pre_salt,npre):"
+    },
+    {
+      "original": "temp=cn(state,vs.temp[...,vs.tau],total,vs.maskT,vs.forc_temp_surface)",
+      "variant": "temp=cn(state,pre_temp,total,vs.maskT,vs.forc_temp_surface)"
+    },
+    {
+      "original": "salt=cn_salt(state,vs.salt[...,vs.tau],total,vs.maskT,vs.forc_salt_surface)",
+      "variant": "salt=cn_salt(state,pre_salt,total,vs.maskT,vs.forc_salt_surface)"
+    },
+    {
+      "original": "work=s.dt_mom*extra*.5*(vs.Nsqr[...,vs.tau]+nnew)",
+      "variant": "work=s.dt_mom*extra*.5*(npre+nnew)"
+    },
+    {
+      "original": "capacity=s.dt_mom*background_diffusivity*.5*(vs.Nsqr[...,vs.tau]+nzero)",
+      "variant": "capacity=s.dt_mom*background_diffusivity*.5*(npre+nzero)"
+    },
+    {
+      "original": "        nominal=vs.kappaM",
+      "variant": "        pre_temp,pre_salt,npre=predicted_tracers(state)\n        nominal=vs.kappaM"
+    },
+    {
+      "original": "total,extra,nnew,factor=background(state,kappa)",
+      "variant": "total,extra,nnew,factor=background(state,kappa,pre_temp,pre_salt,npre)"
+    },
+    {
+      "original": "a,gamma,loss=rates(state,.5*(vs.Nsqr[...,vs.tau]+nnew))",
+      "variant": "a,gamma,loss=rates(state,.5*(npre+nnew))"
+    },
+    {
+      "original": "        nmid=.5*(vs.Nsqr[...,vs.tau]+vs.Nsqr[...,vs.taup1])",
+      "variant": "        _,_,npre=predicted_tracers(state)\n        nmid=.5*(npre+vs.Nsqr[...,vs.taup1])"
+    },
+    {
+      "original": "        _,gamma,loss=rates(state,.5*(vs.Nsqr[...,vs.tau]+vs.Nsqr[...,vs.taup1]))",
+      "variant": "        _,_,npre=predicted_tracers(state)\n        _,gamma,loss=rates(state,.5*(npre+vs.Nsqr[...,vs.taup1]))"
+    },
+    {
+      "original": "Stable uncapped flat2x2x4linear-EOS research source-stage variant",
+      "variant": "Stable uncapped flat2x2x4linear-EOS research predictor-stage variant"
+    },
+    {
+      "original": "Tracer-predictor coupling remains scoped to its own validation.",
+      "variant": "Mixing trial, root, TKEloss and work use the ABadvected pre-mixing tracer state. Horizontal diffusion, biharmonic mixing and tracer sources are excluded; derivative and longer-transfer claims require separate validation."
+    }
+  ],
+  "scope": "Research variant only. Same CN, finite-bank root, moment equations, source and thresholds; use the actual ABadvected tracer input in their stratification arguments."
+}

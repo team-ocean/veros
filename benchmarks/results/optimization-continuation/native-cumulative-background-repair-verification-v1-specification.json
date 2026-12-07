@@ -1,0 +1,32 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_cumulative_background_repair_verification_v1.py",
+    "sha256": "5f66f92dc092b61ca26dc77505ce4194c325d3dcf6567fa69493ad22ab4fba46"
+  },
+  "cumulative_JVP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-cumulative-jvp-v1-cpu/result.json",
+    "sha256": "fe605edd35ecf04de7f6f73c6e71c2202f594d329f94749a48a6b7f9fbaff59d"
+  },
+  "failed_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-horizon-finite-v1-cpu/case-1-interval-3-report.json",
+    "sha256": "216f800727c411f79f497a8e9a566f298f5d12cab3a430aa1dbf2ee241030f46"
+  },
+  "repaired_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-repair-primal-v1-cpu/result.json",
+    "sha256": "3a5523c41d9eafa63179b5e1d7f5da8de966e07e297f02c078e8e10d22ac2c23"
+  },
+  "repaired_physical_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-repair-saved-v1-cpu/result.json",
+    "sha256": "eefc68d948c0416b513285af00d6a7be193bbecc6a2b42e552b74388e61e41c0"
+  },
+  "question": "Do saved arrays prove coherent old-policy cumulative tangent composition and an exact-input nonnegative new-policy repair without changing turbulent work?",
+  "criteria": "Exact176-field input/164tangent transfer, original implicit/energy/tracer/funding checks,80digit fused-debit counterexample, existing8epsilonreserve effect, all independent physical checks and unchanged turbulent mixing-work fields.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "stop_rule": "Saved arrays only. Preserve failed finite batch; do not transfer old-policy derivative acceptance to repaired active policy."
+}

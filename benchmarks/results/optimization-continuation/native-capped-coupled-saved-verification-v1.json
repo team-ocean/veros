@@ -1,0 +1,106 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/verify_native_coupled_saved.py",
+    "sha256": "02d58e87c3911b91a0abf5258e73813ffe6817d82c8838630b316d66cb3c34eb"
+  },
+  "native_derivative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-products-v1-cpu/result.json",
+    "sha256": "db231ac7f813a51c22b8d54a536be19d9fe40bbfdbfdd205cce5480c0c7adaf7"
+  },
+  "native_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-coupled-primal-v1-cpu/result.json",
+    "sha256": "a45f347b3b9a33ce2cb34a68f2ddc5a77316a990479faa43f8f3cbc4951e4655"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+    "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+  },
+  "saved_independent_Jacobian_forward_residual": 1.850985942788463e-15,
+  "saved_independent_Jacobian_adjoint_residual": 2.9094275856826862e-15,
+  "native_forward_actual_residual": 1.8511893031425376e-15,
+  "native_adjoint_actual_residual": 2.9228598460043974e-15,
+  "forward_gradient_J": 3585760.273873846,
+  "reverse_gradient_J": 3585760.2738738484,
+  "independent_gradient_J": 3585760.2738739136,
+  "directional_energy_residual_J": 5.678000889020041e-06,
+  "original_directional_energy_bound_J": 0.001033688721742278,
+  "FD": [
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "change_J": -3583.556640625,
+      "prediction_J": -3585.760273873846,
+      "remainder_J": 2.2036332488460464,
+      "prediction_error_fraction": 0.0006145511915288664
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "change_J": 3587.964111328125,
+      "prediction_J": 3585.760273873846,
+      "remainder_J": 2.2038374542789536,
+      "prediction_error_fraction": 0.0006146081405207984
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "change_J": -1075.52978515625,
+      "prediction_J": -1075.728082162154,
+      "remainder_J": 0.19829700590381405,
+      "prediction_error_fraction": 0.00018433748192689
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "change_J": 1075.926513671875,
+      "prediction_J": 1075.728082162154,
+      "remainder_J": 0.19843150972118595,
+      "prediction_error_fraction": 0.00018446251707248323
+    }
+  ],
+  "Taylor_orders": [
+    {
+      "sign": -1,
+      "order": 2.000125591427943
+    },
+    {
+      "sign": 1,
+      "order": 1.9996393665837817
+    }
+  ],
+  "grouped_FD": [
+    {
+      "epsilon": 0.001,
+      "error_to_tolerance": {
+        "coefficient": 1.1090414713512983e-06,
+        "endpoint": 4.425426116641091e-07,
+        "mean_energy": 7.786532719584777e-07,
+        "mean_viscosity": 1.148975134809151e-06,
+        "mean_heat": 3.620064361096226e-07,
+        "temp": 4.356463049381736e-05,
+        "salt": 3.7021544516260545e-09,
+        "u": 3.269243179197199e-09,
+        "production": 3.2081169484405777e-09,
+        "nmid": 4.814660964596916e-08
+      }
+    },
+    {
+      "epsilon": 0.0003,
+      "error_to_tolerance": {
+        "coefficient": 3.0950609692494482e-06,
+        "endpoint": 1.3869627565213499e-06,
+        "mean_energy": 2.533159135674104e-06,
+        "mean_viscosity": 3.123787541607173e-06,
+        "mean_heat": 1.1141745493817622e-06,
+        "temp": 0.0001612221138978486,
+        "salt": 3.7021544516260545e-09,
+        "u": 1.1445299993923088e-08,
+        "production": 1.2189306530696902e-08,
+        "nmid": 2.2759731153499595e-07
+      }
+    }
+  ],
+  "original_cases_unchanged": true,
+  "scope": "Independent saved-array reconstruction of implicit linear equations,actual native finite responses,grouped differences,Taylor and differentiated energy accounting. No numerical worker, new model calls or broader root/full-state/physical adoption claim."
+}

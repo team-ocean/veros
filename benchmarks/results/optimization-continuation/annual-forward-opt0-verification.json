@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_forward_opt0_verification.py",
+    "sha256": "da92db4972a15ef163286db0ea6f8700770577be86c686880144c875ee2e6792"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-forward-opt0-gpu/result.json",
+    "sha256": "626c59ad297da0e6ccce8930fe320f65c3f0bcebc11111d9518695f75a1d0dad"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-forward-opt0-gpu-guard.json",
+    "sha256": "00dafcec5c3a45aa7e728398a961de7a6d06fb7bfd6ec9a30c559761c9f833eb"
+  },
+  "baseline_native_fields_bitwise": 125,
+  "all_original_observation_pairs_bitwise": true,
+  "FD": [
+    {
+      "epsilon": 3e-06,
+      "original_pair_bitwise": true,
+      "remainder_norm": 1.28629961531857e-09,
+      "previous_scale_order": null
+    },
+    {
+      "epsilon": 1e-06,
+      "original_pair_bitwise": true,
+      "remainder_norm": 1.2568552860043012e-09,
+      "previous_scale_order": 0.021078213659716204
+    }
+  ],
+  "decision": "Ordinary backend optimization level zero leaves the measured annual baseline and both original perturbation pairs bitwise unchanged, including the failed Taylor floor. This execution distinction cannot explain the floor. No new AD composition, scientific admission, compiler mechanism or physical adoption is established.",
+  "annual_admission_promoted": false,
+  "new_ocean_steps": 0
+}

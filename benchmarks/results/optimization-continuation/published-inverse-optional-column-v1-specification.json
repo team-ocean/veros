@@ -1,0 +1,14 @@
+{
+  "commitment": "M1 / D4",
+  "allocation": "published-inverse-bounded-allocation-v1-decision.json",
+  "allocation_sha256": "0cd3ef83aa1353c68a7f7274314439fcda18672639211ccccad5bc9823d09777",
+  "original_source": "published-inverse-tke-source-v1-decision.json",
+  "original_source_sha256": "8154663df325c34766e032379dedc1e91cec17784ca7027b8498442a33294655",
+  "producer_sha256": "19f5660f8b1143c3d5e179a2492f5b3266077142b090f75b5d9b9f1de3543f68",
+  "question": "Does the isolated existing option still suppress focal TKE activation when positive-part diffusion is included in addition to the bounded allocation?",
+  "method": "Use the five observed day-17 inputs in the diagnosed wet column. On each path pair both legacy and bounded source allocations with both legacy and optional implicit column solves while holding the other captured inputs fixed. Verify the optional native CPU kernel with independent high-precision complementarity, source, diffusion, boundary and advection accounting. Assess the focal activation threshold and count signed wet energies. No changed ocean timestep or physical policy is admitted by this test.",
+  "comparison_atol_j_per_kg": 2e-15,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "budget": {"timeout_seconds": 30, "process_memory_mib": 1300, "reserve_mib": 1500}
+}

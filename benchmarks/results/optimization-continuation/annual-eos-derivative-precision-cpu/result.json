@@ -1,0 +1,188 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_eos_derivative_precision.py",
+    "sha256": "9c518f32ec179c37a81738d84947c8d6e79ee96ce497ec33f4b8dde2ced10f0a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-specification.json",
+    "sha256": "49f2d8853bccd0f6143b8c9623847ab7f335e81e4cc8868c399957a2d401b297"
+  },
+  "source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "neutral": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-activity-gpu/result.json",
+    "sha256": "4b0a63f180f4e47e65d81587ebbac8b72d71b08e2f26123dec5d7a431a6a2052"
+  },
+  "precision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-precision-cpu/result.json",
+    "sha256": "d5c44ce1fea700138724a97555f378c43873553bdd57b1362066bc69f2d7fcc1"
+  },
+  "mantissa_bits": {
+    "float64": 52,
+    "longdouble": 63
+  },
+  "complex_step": 1e-24,
+  "samples": [
+    {
+      "relative_step": 1,
+      "derivative": "T",
+      "wet_points": 29791,
+      "original_max_error": 3.8650181145849505e-15,
+      "stable_max_error": 1.9168694409543718e-16,
+      "original_RMS_error": 6.441234997243135e-16,
+      "stable_RMS_error": 3.3752189943677254e-17,
+      "extended_original_max_error": 1.5790049389535765e-15,
+      "maximum_improvement": 20.163178733031675,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-000-T.npz",
+        "sha256": "f86d871ac426706a5f2cdb74bbfc6049aeb4a7103c8101a4293449cfcb72ca40"
+      }
+    },
+    {
+      "relative_step": 1,
+      "derivative": "S",
+      "wet_points": 29791,
+      "original_max_error": 1.0520609990821717e-14,
+      "stable_max_error": 9.316007167081697e-16,
+      "original_RMS_error": 2.486571155499398e-15,
+      "stable_RMS_error": 2.0494487126403233e-16,
+      "extended_original_max_error": 1.6810554684387746e-16,
+      "maximum_improvement": 11.293046261274368,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-000-S.npz",
+        "sha256": "6df6f48a16486b169faa58d983edbf805ece70d601198c7756b2b010fb1934ba"
+      }
+    },
+    {
+      "relative_step": 120,
+      "derivative": "T",
+      "wet_points": 29791,
+      "original_max_error": 4.202584460988312e-15,
+      "stable_max_error": 2.086276030405232e-16,
+      "original_RMS_error": 6.533194310095387e-16,
+      "stable_RMS_error": 3.380982569348182e-17,
+      "extended_original_max_error": 1.6325374212200483e-15,
+      "maximum_improvement": 20.143952189164608,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-119-T.npz",
+        "sha256": "1fa088422b4002a0c3760b30ea05e457ea6ba9357447b56bece095a27bcdd452"
+      }
+    },
+    {
+      "relative_step": 120,
+      "derivative": "S",
+      "wet_points": 29791,
+      "original_max_error": 1.1340808934307e-14,
+      "stable_max_error": 8.487134606216529e-16,
+      "original_RMS_error": 2.4875750238446345e-15,
+      "stable_RMS_error": 2.0569507979673615e-16,
+      "extended_original_max_error": 1.7157499379583108e-16,
+      "maximum_improvement": 13.362353091466531,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-119-S.npz",
+        "sha256": "be801b38973710d225ccef5b8fed3ed2989250fe9c4ecb2c1ba7a1c214f40265"
+      }
+    },
+    {
+      "relative_step": 240,
+      "derivative": "T",
+      "wet_points": 29791,
+      "original_max_error": 3.8978965454655734e-15,
+      "stable_max_error": 2.116633691234826e-16,
+      "original_RMS_error": 6.471146624694357e-16,
+      "stable_RMS_error": 3.389094275068652e-17,
+      "extended_original_max_error": 1.6473367808744754e-15,
+      "maximum_improvement": 18.41554616468178,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-239-T.npz",
+        "sha256": "ea73fcdf6509508a13328d80421e22fc86b68325bf625c89052d6c6eaf8eb1dd"
+      }
+    },
+    {
+      "relative_step": 240,
+      "derivative": "S",
+      "wet_points": 29791,
+      "original_max_error": 1.1406240535416501e-14,
+      "stable_max_error": 9.339859614876378e-16,
+      "original_RMS_error": 2.4852755777035916e-15,
+      "stable_RMS_error": 2.042105530969139e-16,
+      "extended_original_max_error": 1.743939194442934e-16,
+      "maximum_improvement": 12.212432526554066,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-239-S.npz",
+        "sha256": "8e789214acb82ebb34095ab754ad701e3b7c3f3630330af42fa9db88f0730c42"
+      }
+    },
+    {
+      "relative_step": 254,
+      "derivative": "T",
+      "wet_points": 29791,
+      "original_max_error": 3.880061419728187e-15,
+      "stable_max_error": 2.0418237413333262e-16,
+      "original_RMS_error": 6.557195033453312e-16,
+      "stable_RMS_error": 3.376450197405926e-17,
+      "extended_original_max_error": 1.6242432746005342e-15,
+      "maximum_improvement": 19.002920483207223,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-253-T.npz",
+        "sha256": "bb733f3628608fe676804983d2012a7efd8cfc0aca934343c16e70b966190dca"
+      }
+    },
+    {
+      "relative_step": 254,
+      "derivative": "S",
+      "wet_points": 29791,
+      "original_max_error": 1.1581122345838413e-14,
+      "stable_max_error": 1.001206496181739e-15,
+      "original_RMS_error": 2.4917934888846603e-15,
+      "stable_RMS_error": 2.0529132271721387e-16,
+      "extended_original_max_error": 1.7330971727180788e-16,
+      "maximum_improvement": 11.567166603497753,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-253-S.npz",
+        "sha256": "ae506870ebf07c428855c13414cce9194ec86de7a75d63d95e65e132b423aff4"
+      }
+    },
+    {
+      "relative_step": 360,
+      "derivative": "T",
+      "wet_points": 29791,
+      "original_max_error": 4.604091630514007e-15,
+      "stable_max_error": 2.2364380312944743e-16,
+      "original_RMS_error": 6.569989452774394e-16,
+      "stable_RMS_error": 3.372832534181407e-17,
+      "extended_original_max_error": 1.595430601866732e-15,
+      "maximum_improvement": 20.586716761604652,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-359-T.npz",
+        "sha256": "8c111cf1b662c647a6926bb3579efb4e7004401471f47dcea2c3fde308f13efc"
+      }
+    },
+    {
+      "relative_step": 360,
+      "derivative": "S",
+      "wet_points": 29791,
+      "original_max_error": 1.1282749907970402e-14,
+      "stable_max_error": 9.821245379459942e-16,
+      "original_RMS_error": 2.4904649894415655e-15,
+      "stable_RMS_error": 2.062683620698656e-16,
+      "extended_original_max_error": 1.7070763205784267e-16,
+      "maximum_improvement": 11.488105094662473,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-derivative-precision-cpu/step-359-S.npz",
+        "sha256": "ea143d2394957892b89b01d0a895846d5511e575ac5ee845d872d625a7958f62"
+      }
+    }
+  ],
+  "new_ocean_steps": 0,
+  "AD_calls": 0,
+  "seconds": 1.7334253028966486,
+  "decision": "Compare source formulas at the same archived binary64 tracer inputs. This bounds only sampled derivative arithmetic, not the annual response. A materially more accurate stable-anomaly derivative warrants a separately admitted process-local native test; otherwise close this numerical hypothesis."
+}

@@ -1,0 +1,104 @@
+{
+  "status": "verified_counterfactual",
+  "model_calls": 0,
+  "neutral_tracer_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "checks": 99,
+  "equations": [
+    {
+      "case": "baseline",
+      "variant": "actual",
+      "complete_wet_values": 28497,
+      "backward_error": 1.612526273249857e-19
+    },
+    {
+      "case": "baseline",
+      "variant": "frozen_K33",
+      "complete_wet_values": 28497,
+      "backward_error": 1.612526273249857e-19
+    },
+    {
+      "case": "baseline",
+      "variant": "frozen_all",
+      "complete_wet_values": 28497,
+      "backward_error": 1.612526273249857e-19
+    },
+    {
+      "case": "baseline",
+      "variant": "even_input",
+      "complete_wet_values": 28497,
+      "backward_error": 1.6930987245255631e-19
+    },
+    {
+      "case": "plus",
+      "variant": "actual",
+      "complete_wet_values": 28497,
+      "backward_error": 1.742865505523866e-19
+    },
+    {
+      "case": "plus",
+      "variant": "frozen_K33",
+      "complete_wet_values": 28497,
+      "backward_error": 1.62054837206456e-19
+    },
+    {
+      "case": "plus",
+      "variant": "frozen_all",
+      "complete_wet_values": 28497,
+      "backward_error": 1.624429993160147e-19
+    },
+    {
+      "case": "minus",
+      "variant": "actual",
+      "complete_wet_values": 28497,
+      "backward_error": 1.6440475526921742e-19
+    },
+    {
+      "case": "minus",
+      "variant": "frozen_K33",
+      "complete_wet_values": 28497,
+      "backward_error": 1.6421086663274588e-19
+    },
+    {
+      "case": "minus",
+      "variant": "frozen_all",
+      "complete_wet_values": 28497,
+      "backward_error": 1.885868265830712e-19
+    }
+  ],
+  "summaries": {
+    "actual": {
+      "even_increment_norm_K": "2.4347160357379731954e-11",
+      "signed_increment_K": "2.1517653948371885177e-11"
+    },
+    "frozen_K33": {
+      "even_increment_norm_K": "5.2067625951645248792e-14",
+      "signed_increment_K": "-2.1714391844205589928e-14"
+    },
+    "frozen_all": {
+      "even_increment_norm_K": "1.8601489928533161756e-13",
+      "signed_increment_K": "1.6989704981463301328e-13"
+    }
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_neutral_counterfactual_saved_v1.py",
+    "sha256": "5b68e73b9ee328951ff5c4a7ff46e0a8a247b9a7117ce6be3fe2343994d87088"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-saved-v1-specification.json",
+    "sha256": "9f62f8690c812132790b731be7b024bed4a7c5cceaece1eeb796f029334b205b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/result.json",
+    "sha256": "99d4232d7af4bd21bf4a0e50e97a992c54e3958499897182e00db08c68303508"
+  },
+  "selected_TDMA_systems": 30,
+  "maximum_selected_TDMA_backward_error": 8.301276695315265e-20,
+  "frozen_K33_signed_increment_remaining_fraction": "-0.0010091430922862569204",
+  "absolute_signed_increment_removed_fraction": "0.9989908569077137431",
+  "same_explicit_fluxes_and_RHS": true,
+  "full_fixed_operator_linearity_pass": true,
+  "scope": "Independent finite-volume flux divergence and complete wet-column matrix action for all ten tracer evaluations, positive diffusion row-excess checks, sampled TDMA residuals and exact actual-output reproduction. K33-only intervention has identical explicit fluxes/RHS, isolating the state dependence of the implicit vertical tensor coefficient at this saved substep. It includes coefficient variation and tracer-coefficient interactions; it does not prove a globally quadratic law or quantify every contribution to the final annual remainder. No physical operator change or inference adoption.",
+  "seconds": 0.9868992439951398
+}

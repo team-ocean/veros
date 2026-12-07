@@ -1,0 +1,54 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "projected_replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1-decision.json",
+    "sha256": "f7661318b450038b3fcb7c418db2ee3af3cc02767cfa55be71a4ff1bb589e008"
+  },
+  "commitment": "A2",
+  "hypothesis": "Prescribed interior tracer mixing accounts for the remaining energy shortages in the seven certified empty-TKE columns after removal of signed surface work.",
+  "competing_explanation": "Advective conversion, an offsetting nonlinear work term, or low turbulent/eddy input can leave some columns negative even with prescribed interior work removed.",
+  "control_rule": "Nearest wrapped horizontal grid distance with the same wet-level mask, positive incoming TKE somewhere in the wet column, and outside the previous certified deficit set. Break ties in owned i,j order. Include the two original archived observations to verify CPU versus GPU.",
+  "comparison": "Replay exactly one phase-zero map after projecting archived TKE history to nonnegative values. Restore the original code and assets. Use CPU in place of the unavailable GPU. Record read-only columns at the native implicit solve before the surface clamp and explicit transport. Verify archived state, original observations, and packed endpoint before interpreting other columns.",
+  "cpu_gpu_column_rtol": 5e-08,
+  "cpu_gpu_column_atol": 1e-13,
+  "cpu_gpu_packed_absolute_tolerance": 5e-08,
+  "budget": {
+    "timeout_seconds": 300,
+    "memory_mib": 3200,
+    "reserve_mib": 1500,
+    "ordinary_steps": 1,
+    "AD_calls": 0,
+    "payload_bytes": 150000
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_interior_source_replay_v1.py",
+    "sha256": "30c3185a2680247f4a1124178d5b11a8242709ce175a75bd2e0d002901f465c6"
+  },
+  "observer_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_column_v1.py",
+    "sha256": "a9f154313f75bdd53b293e4a7cf5ffc10868008818d0593b5cd5778cf0771720"
+  },
+  "projection_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1.py",
+    "sha256": "cba64dae05f0baa8d42ce63dcd56d62a1d4a10af56ca6fb7f2f8bcb0fec47eca"
+  },
+  "original_deficit_support": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-funding-coverage-v2-decision.json",
+    "sha256": "5240849a1133e96021aef19ec30fd3bba6cbdab86c63011d7340f6a4665c35d4"
+  },
+  "boundary_rerouting_bound": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-boundary-rerouting-bound-v1-decision.json",
+    "sha256": "3ecf4f61db1ca833e63c1e9fb136a9ffd6113fdbf23e7cdb20be529a12247354"
+  }
+}

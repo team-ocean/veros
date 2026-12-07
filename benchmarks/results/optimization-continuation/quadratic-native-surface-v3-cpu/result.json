@@ -1,0 +1,150 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "accepted nonlinear zero-forcing primal",
+      "passed": true
+    },
+    {
+      "name": "unchanged nonlinear native settings",
+      "passed": true
+    },
+    {
+      "name": "only prescribed heat-forcing array changes in complete176fieldinput",
+      "passed": true
+    },
+    {
+      "name": "saved positive native source/forcing/settings compatibility",
+      "passed": true
+    },
+    {
+      "name": "saved positive native input exact176fieldmatch",
+      "passed": true
+    },
+    {
+      "name": "reuse completed corrected positive physical audit",
+      "passed": true
+    },
+    {
+      "name": "only boundary diagnostic changes at exact saved native stage",
+      "passed": true
+    },
+    {
+      "name": "old native boundary counterexample and centered recovery at identical physical fields",
+      "passed": true
+    },
+    {
+      "name": "unchanged nonlinear native settings",
+      "passed": true
+    },
+    {
+      "name": "only prescribed heat-forcing array changes in complete176fieldinput",
+      "passed": true
+    },
+    {
+      "name": "original signed-forcing native root,RK and strict stores",
+      "passed": true
+    },
+    {
+      "name": "all original independent signed-boundary nonlinear physical gates",
+      "passed": true
+    },
+    {
+      "name": "only boundary diagnostic changes at exact saved native stage",
+      "passed": true
+    },
+    {
+      "name": "old native boundary counterexample and centered recovery at identical physical fields",
+      "passed": true
+    },
+    {
+      "name": "one reused positive,one missing negative,two completed audits and four isolated kernels only",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 1,
+  "operator_evaluations": 1,
+  "reference_RK45_integrations": 1,
+  "component_kernel_evaluations": 4,
+  "reused_native_intervals": 1,
+  "reused_physical_audits": 1,
+  "AD_calls": 0,
+  "snapshot_bytes": 392453,
+  "timing": {
+    "snapshot_seconds": 0.04201910499250516
+  },
+  "cases": [
+    {
+      "heat_forcing_K_m_s": 0.0001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v1-cpu/case-0-report.json",
+        "sha256": "95204dd14644c2da498470fe2f07fd897a40b40c8340430a86504fdf292ddc7d"
+      },
+      "reused_native": true,
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v2-cpu/case-0-audit/result.json",
+        "sha256": "687390815cf9feb23a75a9743c55f6288907978d80689d801e3953c819078c84"
+      },
+      "audit_specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v2-cpu/case-0-audit-specification.json",
+        "sha256": "6ab5b0b70da76b4d07c0778bee41f37f1bca1e377b0b772ec7099c8191157a27"
+      },
+      "isolated_boundary_comparison": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v3-cpu/case-0-boundary-kernels.npz",
+        "sha256": "3511d27611ba781a5bedc7f7c6c80bcbd436817edb8f5385934f5f958d64a5e0"
+      },
+      "other_diagnostic_outputs_bitwise": {
+        "P_diss_v": true,
+        "P_diss_nonlin": true,
+        "research_background_work": true
+      },
+      "old_boundary_input_J": 871543976.313929,
+      "new_boundary_input_J": 871571428.1603372,
+      "old_native_finite_recovery_error_J": 27451.239545508404,
+      "new_native_finite_recovery_error_J": -0.6068627834320068,
+      "original_PE_bound_J": 464.8836089478129
+    },
+    {
+      "heat_forcing_K_m_s": -0.0001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v3-cpu/case-1-report.json",
+        "sha256": "b228bd63da5efacf9a3105c6535ebf12d2e1c1a998c60dd897491a487148040f"
+      },
+      "reused_native": false,
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v3-cpu/case-1-audit/result.json",
+        "sha256": "ca2544e01c64d89d05321ea318e77a999c1c026d8b4ad3ec89237a79c916b374"
+      },
+      "audit_specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v3-cpu/case-1-audit-specification.json",
+        "sha256": "7d2150b838bb8916abeafb61a9c3a4d63e08ccd20d74ecd5fa312fc686bf681c"
+      },
+      "isolated_boundary_comparison": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v3-cpu/case-1-boundary-kernels.npz",
+        "sha256": "d05f0dce7650c80a26597039b478792903be2d1cb73ea6a04abe90713838a40a"
+      },
+      "other_diagnostic_outputs_bitwise": {
+        "P_diss_v": true,
+        "P_diss_nonlin": true,
+        "research_background_work": true
+      },
+      "old_boundary_input_J": -871543934.9292473,
+      "new_boundary_input_J": -871571407.4679964,
+      "old_native_finite_recovery_error_J": -27471.253759682644,
+      "new_native_finite_recovery_error_J": 1.2849894762039185,
+      "original_PE_bound_J": 464.8836089478129
+    }
+  ],
+  "seconds": 17.16367411101237,
+  "quadratic_signed_surface_native_physical_verified": true,
+  "scope": "Two signed original heat-forcing points,with the successful positive native endpoint reused after a verifier-only boundary-flux bookkeeping correction. One missing negative native interval is new. No positive model rerun. Two signed original heat-forcing points in the oneHquadraticEOS2nonzeroVcase. Only boundary coefficient is centered; independent full physical/RK45audits pass. Old/new isolated native kernels at each exact stage differ only in boundary output and expose old finite-energy recovery failure. No forcing derivative,finite prediction,time/spatial,longer-horizon,physical source/heat-reservoir,pressure-dependentEOS,global or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_surface_v3.py",
+    "sha256": "e9479f38de106aadf82f229063d044ca26408cb16e70c507aac97c65b63de732"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-surface-v3-specification.json",
+    "sha256": "9cfbf520432b63b6670bc3374a0fe71ec47108709e64c66a2c4a0fc4ec2b5563"
+  }
+}

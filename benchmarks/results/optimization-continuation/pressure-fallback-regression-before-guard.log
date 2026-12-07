@@ -1,0 +1,16 @@
+F....                                                                    [100%]
+=================================== FAILURES ===================================
+__ test_fallback_preserves_absolute_and_small_rhs_accuracy[100000000.0-1e-10] __
+test/scipy_jax_residual_test.py:50: in test_fallback_preserves_absolute_and_small_rhs_accuracy
+    assert bool(converged)
+E   assert False
+E    +  where False = bool(Array(False, dtype=bool))
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+=========================== short test summary info ============================
+FAILED test/scipy_jax_residual_test.py::test_fallback_preserves_absolute_and_small_rhs_accuracy[100000000.0-1e-10]
+1 failed, 4 passed in 1.62s

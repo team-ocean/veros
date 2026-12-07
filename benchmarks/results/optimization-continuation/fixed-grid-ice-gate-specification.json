@@ -1,0 +1,52 @@
+{
+  "created_utc": "2026-10-27T11:45:00.476703+00:00",
+  "hypothesis": "The hard sea-ice mask in the surface forcing, triggered by surface temperature below -1.8 C and a cooling flux, may produce finite-response jumps as a vertical-grid coordinate changes. Identical ice activity would exclude this explanation at the tested pair.",
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "verification": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-thirty-day-verification.json",
+    "sha256": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/fixed_grid_ice_gate_probe.py",
+    "sha256": "93f9a90585c1bc8585b4e1a6a1571115fafac165effc46853274b72ea95ab35f"
+  },
+  "coordinate": 0.05,
+  "activity_epsilon": 0.001,
+  "conditional_FD_scales": [
+    0.003,
+    0.001
+  ],
+  "original_model_phase": "Replay alpha=0.05 and alpha +/- 0.001 with unchanged sources, setup and native timesteps. Record pre-step surface T/S and ice masks, plus actual applied heat/salt fluxes. Require saved profile replay before any ablation.",
+  "ablation_phase": "Only if the original ice masks differ, replace exactly the global forcing kernel mask expression by its recorded baseline day-by-day mask. Freeze the baseline mask as prescribed data for thirty steps. All other expressions, native physics, widths, initial states and parameters remain unchanged. This is a separate conditional physical model used only for attribution.",
+  "required_replay": {
+    "original_profiles_rtol": 1e-10,
+    "original_profiles_atol": 1e-09,
+    "conditional_baseline_all_native_fields_rtol": 1e-10,
+    "conditional_baseline_all_native_fields_atol": 1e-09,
+    "conditional_baseline_profile_JVP_rtol": 1e-05,
+    "conditional_baseline_profile_JVP_atol": 1e-09,
+    "conditional_FD_rtol": 0.002,
+    "conditional_FD_atol": 1e-08,
+    "criterion": "Each of all four full-profile groups and the scalar score must pass at both configured conditional scales. Original failed gates remain failed regardless of this result.",
+    "CFL_maximum": 0.5
+  },
+  "physical_interpretation": "Prescribed baseline ice masks suppress one feedback and do not supply an energy-conserving coupled ice model. No default change, physical adoption, grid fitting or original scientific-admission promotion is authorized by this diagnostic.",
+  "budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 9500,
+    "ordinary_calls": 8,
+    "maximum_ordinary_steps": 240,
+    "maximum_tangent_steps": 30,
+    "adjoint_calls": 0,
+    "fine_allocations": 0,
+    "measured_prior_full30_guard_seconds": 298.88,
+    "measured_prior_full30_peak_host_mib": 3203.01
+  },
+  "stopping_rule": "Stop ablation if original replay fails or masks do not differ. Stop on conditional baseline/native/JVP replay failure or resource/native/CFL failure. Preserve every failed condition. A negative conditional finite-difference result excludes this isolated mechanism as a sufficient explanation; a positive result is conditional numerical attribution, not a physical remedy."
+}

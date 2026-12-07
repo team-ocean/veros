@@ -1,0 +1,67 @@
+{
+  "question": "Does ordinary CPU annual symmetric curvature show the same unresolved floor independently of AD?",
+  "hypothesis": "The ordinary CPU symmetric second difference enters a resolved curvature range if accelerator-specific evaluation arithmetic alone creates the GPU floor.",
+  "competing_explanation": "The ordinary CPU even remainder also plateaus. That excludes accelerator-only arithmetic as sufficient without relying on the failed CPU tangent-primal replay.",
+  "why_new": "Saved input survey finds no neutral horizontal-sign/max-arm changes at days1/14/250. Existing unchanged-GPU compiler/LU/EOS interventions do not decide a full backend comparison. No additional amplitudes or altered scientific criteria are introduced.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "EOS_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-anomaly-verification.json",
+    "sha256": "2c0d6c209980646913351a29e28a80776d744017101b6622b621c5aa5cc3d9e6"
+  },
+  "sampled_branch_survey": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu/result.json",
+    "sha256": "7a3ba0dbedab1fc13f204f2718e238c3ceab76965a2299f688e1ccc44d2501f7"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_cpu_curvature_probe.py",
+    "sha256": "3fa47b603aa7d8a44f5b09feec07c5e65a715ce10b7f93beb645537ddc6b5bd4"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_cpu_curvature_guard.py",
+    "sha256": "c58844978ef9c50762fc97038dd3fdd8a2db3da2654eb102ebc3f9af9303190e"
+  },
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "response": "Original frozen day360 global4deg preparation,360day horizon, three120day regional T/S observations, controls8/9/4, original correlated covariance. Only execution device changes; native source bytes, physics, precision and controls remain unchanged.",
+  "reuse": "Exact original172 input, native sources and runtime plus the complete original CPU annual baseline from the failed derivative admission. Require all CPU fixed pressure matrix/mask/scaling arrays bitwise equal to the reused CPU baseline. Reuse oldGPUJacobian for diagnostic only; evaluate symmetric even curvature without AD.",
+  "criteria": "Necessary symmetric criterion: norm(C^-1[(Fplus+Fminus)/2-Fbaseline]) has order>=1.7 or both values<=1e-10. Preserve original full Taylor/FD criteria and CPU primal-replay failure. Passing the even criterion alone cannot admit a CPU derivative. OldGPU product comparisons are diagnostic only.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "ordinary_annual_responses": 4,
+    "new_ordinary_steps": 1440,
+    "new_tangent_steps": 0,
+    "new_AD_calls": 0,
+    "new_preparations": 0
+  },
+  "cost_basis": "The failed CPU derivative admission completes its ordinary annual baseline in under62s including setup and120tangentsteps. Reuse that baseline/operator and compilation cache. Fourordinaryresponses should fit180s; no new AD compilation or product.",
+  "stopping_rule": "Stop source/runtime/full-input/operator/nonfinite/status/resource failure. Measure only declared3e-6/1e-6 pairs. No new baseline, tangent or amplitude. Evaluate necessary symmetric test independently and preserve every failure. This forward-only mechanism test cannot promote CPU derivative support or inference.",
+  "initial_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-backend-gpu/result.json",
+    "sha256": "1b327981483ceeef20b9ec76f3c15cfde890e787b62e1d8b64975b2978eb4a19"
+  },
+  "pressure_operator_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pressure-lu-gpu/result.json",
+    "sha256": "6b41fe57fa26058b0805aeb03afa0a56daa8d1d4dde06738931e3221f4411622"
+  },
+  "repair": "First attempt stopped before integration because independently generated CPU grid metrics were not bitwise GPU metrics. Restore the exact archived full response input for this mixing-only control and rebuild the native fixed pressure matrix from that restored geometry. Compare its coefficients with archived GPU operator at1e-13. This changes no original numerical gate or native source.",
+  "initialization_contract": "The vertical-mixing control changes only kappaH_0; it has zero initial-state derivative. Use the same full archived original input for baseline and each vertical perturbation, including complete diagnostic carry and flags. This explicitly excludes wind/initial-state/preparation controls from the backend test.",
+  "CPU_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-backend-v2-cpu/result.json",
+    "sha256": "702578b7249a275dbec65f4098e4fa7679d9373ca498c63f248b206b8180dd53"
+  }
+}

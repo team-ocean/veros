@@ -1,0 +1,61 @@
+{
+  "current": null,
+  "results": [
+    {
+      "case": "calibration_trajectory",
+      "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/calibration_trajectory.json",
+      "status": "passed",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 8500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 3455.72265625,
+        "seconds": 1154.4180842849964
+      }
+    },
+    {
+      "case": "estimation_trajectory",
+      "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/estimation_trajectory.json",
+      "status": "passed",
+      "failed_checks": [],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 8500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 3521.828125,
+        "seconds": 2298.056665387001
+      }
+    },
+    {
+      "case": "observation_trajectory",
+      "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/observation_trajectory.json",
+      "status": "failed",
+      "failed_checks": [
+        "finite T/S observation prediction"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 8500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 3695.5546875,
+        "seconds": 2167.015590382998
+      }
+    },
+    {
+      "case": "perturbation_trajectory",
+      "path": "benchmarks/results/optimization-m1/corrected-gpu-verification/perturbation_trajectory.json",
+      "status": "error",
+      "failed_checks": [
+        "finite-difference plateau"
+      ],
+      "resource_budget": {
+        "timeout_seconds": 43200,
+        "process_memory_mib": 8500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 3544.02734375,
+        "seconds": 3900.5330868289966
+      }
+    }
+  ]
+}

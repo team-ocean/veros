@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "admission", "native_evaluations": 0, "effect_shift_J": null, "paired_time_screen_passed": null, "seconds": 0.0014062069822102785, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_time_v1.py\", line 27, in <module>\n    first=json.loads(checked(SPEC['accepted_first_time']).read_text());first_saved=json.loads(checked(SPEC['accepted_first_saved']).read_text());check(first['status']=='measured' and first_saved['complete_paired_time_physical_reconstruction_verified'] and first_saved['paired_time_screen_passed'],'matched changed-source/continuity first-time physical prerequisite');baseline=json.loads(checked(first['cases'][0]['coarse'][0]['native']).read_text());s=dict(baseline['settings'],AB_eps=.1);source=json.loads(checked(SPEC['source_specification']).read_text());origin=json.loads(checked(source['native_configuration']).read_text());a=read(origin['cases'][0]['initial']);base=read(source['unperturbed_initial'])\n                             ~~~~^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: 'accepted_first_time'\n"}

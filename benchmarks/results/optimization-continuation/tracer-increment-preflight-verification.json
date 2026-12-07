@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer_increment_preflight_verification.py",
+    "sha256": "3bb81f506536ec428d0f2f913af4eb0cca3b7b6cdaeaf10e1dc12dc2f825b7d1"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-v2-cpu/result.json",
+    "sha256": "ca127223b9a6f90e168f8276f240edfa158b58cd2276f45758b884396214eaeb"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-v2-cpu-guard.json",
+    "sha256": "ea9ba370ee63feaae4f61069e977aedae16c42ebd127f3e8d75b3f32ae872f70"
+  },
+  "initial_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tracer-increment-preflight-cpu/result.json",
+    "sha256": "1375e60527d5b02fd1b8decdfe9aa10e2fa5f35252f2b55fd72d1d3c1bb89e14"
+  },
+  "independent_decimal_digits": 70,
+  "independent_dense_columns": 24,
+  "maximum_saved_reference_error_against_Decimal": 9.4e-17,
+  "maximum_reference_conservative_face_flux_residual": 2.2424219768213523e-16,
+  "cases": [
+    {
+      "label": "constant",
+      "kind": "redi",
+      "metrics": {
+        "temp": {
+          "original_RMS_error": 1.2445408834508207e-15,
+          "candidate_RMS_error": 5.834603688182068e-19,
+          "improvement": 2133.03413558598
+        },
+        "salt": {
+          "original_RMS_error": 4.676859232928179e-15,
+          "candidate_RMS_error": 2.2123110256917007e-18,
+          "improvement": 2114.0152440662873
+        }
+      }
+    },
+    {
+      "label": "constant",
+      "kind": "vertical",
+      "metrics": {
+        "temp": {
+          "original_RMS_error": 2.767583470841661e-15,
+          "candidate_RMS_error": 1.9468095324004952e-18,
+          "improvement": 1421.5995066703408
+        },
+        "salt": {
+          "original_RMS_error": 9.690287930198963e-15,
+          "candidate_RMS_error": 6.710070144217524e-18,
+          "improvement": 1444.1410778022453
+        }
+      }
+    },
+    {
+      "label": "near_constant",
+      "kind": "redi",
+      "metrics": {
+        "temp": {
+          "original_RMS_error": 1.2497487966213672e-15,
+          "candidate_RMS_error": 4.926865464511524e-16,
+          "improvement": 2.5366002088414525
+        },
+        "salt": {
+          "original_RMS_error": 4.691747447882548e-15,
+          "candidate_RMS_error": 1.8396530193207644e-15,
+          "improvement": 2.550343678187114
+        }
+      }
+    },
+    {
+      "label": "near_constant",
+      "kind": "vertical",
+      "metrics": {
+        "temp": {
+          "original_RMS_error": 2.6915349314054394e-15,
+          "candidate_RMS_error": 4.211135967797237e-16,
+          "improvement": 6.391470026111099
+        },
+        "salt": {
+          "original_RMS_error": 9.599300391301402e-15,
+          "candidate_RMS_error": 1.7841988643799887e-15,
+          "improvement": 5.380174028211351
+        }
+      }
+    },
+    {
+      "label": "gradient_forced",
+      "kind": "redi",
+      "metrics": {
+        "temp": {
+          "original_RMS_error": 9.805525090826477e-16,
+          "candidate_RMS_error": 3.9766644659295734e-16,
+          "improvement": 2.465766265883427
+        },
+        "salt": {
+          "original_RMS_error": 4.647874017144708e-15,
+          "candidate_RMS_error": 2.009147232267512e-15,
+          "improvement": 2.3133566034875126
+        }
+      }
+    },
+    {
+      "label": "gradient_forced",
+      "kind": "vertical",
+      "metrics": {
+        "temp": {
+          "original_RMS_error": 2.537474012103082e-15,
+          "candidate_RMS_error": 2.821722878104298e-16,
+          "improvement": 8.992640743685712
+        },
+        "salt": {
+          "original_RMS_error": 9.707036585190014e-15,
+          "candidate_RMS_error": 1.5431084511163189e-15,
+          "improvement": 6.290573146798418
+        }
+      }
+    }
+  ],
+  "precision_admission": true,
+  "production_sources_changed": false,
+  "new_ocean_steps": 0,
+  "decision": "Actual native isolated kernels pass constant/dry/forced controls and the declared>=2x near-constant precision gain. Independent dense Decimal and conservative face-flux equations validate the logical reference. Admit a separately versioned complete annual comparison with fresh baseline/product and unchanged criteria. No production adoption or original-case promotion follows."
+}

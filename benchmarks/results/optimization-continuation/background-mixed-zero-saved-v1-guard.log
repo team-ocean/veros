@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_mixed_zero_saved_v1.py", line 72, in <module>
+    r['seconds']=time.perf_counter()-START;OUT.write_text(json.dumps(r,indent=2)+'\n');print(json.dumps({k:r.get(k) for k in ('status','seconds','checks','ordinary_checked','mixed_zero_right_products_admitted','all_native_JVP_groups_pass','all_original_scale_FD_groups_pass','all_VJP_checks_pass','error')}),flush=True)
+                                                          ~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/usr/lib/python3.14/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.14/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/usr/lib/python3.14/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type longdouble is not JSON serializable
+when serializing list item 0
+when serializing dict item 'independent_factor_derivative'
+when serializing list item 0
+when serializing dict item 'directions'
+when serializing list item 0
+when serializing dict item 'cases'

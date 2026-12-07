@@ -1,0 +1,417 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "NumPy/JAX64bitwise parity",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "original masked/fractional mathematical and closed-volume precision",
+      "passed": true
+    },
+    {
+      "name": "independent original-equation velocity directional derivative",
+      "passed": true
+    },
+    {
+      "name": "finite full velocity reverse and linear transpose",
+      "passed": true
+    },
+    {
+      "name": "fully wet scientific outputs bitwise preserved",
+      "passed": true
+    },
+    {
+      "name": "fully wet scientific outputs bitwise preserved",
+      "passed": true
+    },
+    {
+      "name": "fully wet scientific outputs bitwise preserved",
+      "passed": true
+    },
+    {
+      "name": "fully wet scientific outputs bitwise preserved",
+      "passed": true
+    },
+    {
+      "name": "eight manufactured plus four saved cases with bounded derivatives",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "label": "False-full-False",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/False-full-False.npz",
+        "sha256": "f2333a55b0fa537fc9634e6f40a558d15edf86d6dd200b949756d0a131089053"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 8.845140293950924e-15,
+          "surface_volume_m3_s": -4.4909686863423004e-17,
+          "volume_bound_m3_s": 1.2564276644910452e-13,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 8.845140293950924e-15,
+          "surface_volume_m3_s": -4.4909686863423004e-17,
+          "volume_bound_m3_s": 1.2564276644910452e-13,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 0.0,
+      "transpose_absolute_error": 5.522654816098038e-18
+    },
+    {
+      "label": "True-full-False",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/True-full-False.npz",
+        "sha256": "0f48ca4ae19bb9ad89737012657e187bf6f357b41e7c0be3a1aafa3143854011"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 1.4364598159394573e-15,
+          "surface_volume_m3_s": 1.4826464708739273e-17,
+          "volume_bound_m3_s": 2.317568752223296e-13,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 1.4364598159394573e-15,
+          "surface_volume_m3_s": 1.4826464708739273e-17,
+          "volume_bound_m3_s": 2.317568752223296e-13,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 0.0,
+      "transpose_absolute_error": 1.9542744159051217e-17
+    },
+    {
+      "label": "False-stepped-False",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/False-stepped-False.npz",
+        "sha256": "7b46780e9e24daa5a5c0c54033af8c1ba40b1a432ecf7bfc0547058cf3c8cefa"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 8.78784974336803e-15,
+          "surface_volume_m3_s": 1.5460130953215412e-09,
+          "volume_bound_m3_s": 1.3221927078084652e-05,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 8.78784974336803e-15,
+          "surface_volume_m3_s": 1.5460130953215412e-09,
+          "volume_bound_m3_s": 1.3221927078084652e-05,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 0.0,
+      "transpose_absolute_error": 2.8324781756183803e-18
+    },
+    {
+      "label": "True-stepped-False",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/True-stepped-False.npz",
+        "sha256": "bc1a4d34bd6c8f91c5cd245eab7eadcbd8304ecfd95fa1c54fba2b4ef7133ccd"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 4.931200078074634e-15,
+          "surface_volume_m3_s": -1.8500401210985729e-09,
+          "volume_bound_m3_s": 7.651038774732379e-06,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 4.931200078074634e-15,
+          "surface_volume_m3_s": -1.8500401210985729e-09,
+          "volume_bound_m3_s": 7.651038774732379e-06,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 0.0,
+      "transpose_absolute_error": 1.5720931501039814e-18
+    },
+    {
+      "label": "True-full-True",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/True-full-True.npz",
+        "sha256": "eff1d9561a4018d3dca7151b1ce5802c8b76c5efd2a4304e53a694f857894b13"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 8.673617379884035e-19,
+          "local_bound_m_s": 1.462858564608362e-15,
+          "surface_volume_m3_s": -4.6132802439258214e-17,
+          "volume_bound_m3_s": 2.317568752223296e-13,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 8.673617379884035e-19,
+          "local_bound_m_s": 1.462858564608362e-15,
+          "surface_volume_m3_s": -4.6132802439258214e-17,
+          "volume_bound_m3_s": 2.317568752223296e-13,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 1.3877787807814457e-17,
+      "transpose_absolute_error": 1.7862230791698686e-17
+    },
+    {
+      "label": "False-stepped-True",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/False-stepped-True.npz",
+        "sha256": "99b047fa23088b6335697af29d1f90bd7877fb0199dbaaa8cdbd07b58253370b"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 6.938893903907228e-18,
+          "local_bound_m_s": 8.952052413309587e-15,
+          "surface_volume_m3_s": -2.696282308534137e-09,
+          "volume_bound_m3_s": 1.3222400116413629e-05,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 6.938893903907228e-18,
+          "local_bound_m_s": 8.952052413309587e-15,
+          "surface_volume_m3_s": -2.696282308534137e-09,
+          "volume_bound_m3_s": 1.3222400116413629e-05,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 1.3877787807814457e-17,
+      "transpose_absolute_error": 3.3203691532368573e-18
+    },
+    {
+      "label": "True-partial-False",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/True-partial-False.npz",
+        "sha256": "3685059832b8c163f85e549d7b8d65c88651b942b0c74f6573d7b07ff0be1128"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 4.266639674077029e-15,
+          "surface_volume_m3_s": -2.59660737356171e-10,
+          "volume_bound_m3_s": 7.583871238111779e-06,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 0.0,
+          "local_bound_m_s": 4.266639674077029e-15,
+          "surface_volume_m3_s": -2.59660737356171e-10,
+          "volume_bound_m3_s": 7.583871238111779e-06,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 0.0,
+      "transpose_absolute_error": 5.421010862427522e-19
+    },
+    {
+      "label": "False-partial-True",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/False-partial-True.npz",
+        "sha256": "6abd441b13d2c9141298adc8593eb707591f5d571326b4533a39a5242060c7c9"
+      },
+      "backends": {
+        "numpy": {
+          "local_error_m_s": 3.469446951953614e-18,
+          "local_bound_m_s": 8.985701529612346e-15,
+          "surface_volume_m3_s": 2.3874235921539366e-09,
+          "volume_bound_m3_s": 1.3459574551606381e-05,
+          "passed": true
+        },
+        "jax": {
+          "local_error_m_s": 3.469446951953614e-18,
+          "local_bound_m_s": 8.985701529612346e-15,
+          "surface_volume_m3_s": 2.3874235921539366e-09,
+          "volume_bound_m3_s": 1.3459574551606381e-05,
+          "passed": true
+        }
+      },
+      "maximum_directional_error": 6.938893903907228e-18,
+      "transpose_absolute_error": 7.48099499014998e-18
+    },
+    {
+      "label": "failed-source-half",
+      "fully_wet_bitwise_preserved": true
+    },
+    {
+      "label": "accepted-source-full",
+      "fully_wet_bitwise_preserved": true
+    },
+    {
+      "label": "accepted-active-third",
+      "fully_wet_bitwise_preserved": true
+    },
+    {
+      "label": "accepted-original-first",
+      "fully_wet_bitwise_preserved": true
+    }
+  ],
+  "native_model_steps": 0,
+  "ODE_integrations": 0,
+  "AD_calls": 16,
+  "seconds": 6.257462369016139,
+  "general_masked_fractional_continuity_and_velocity_AD_verified": true,
+  "scope": "Eight manufactured full/stepped/fractional domains with closed/periodicx and Cartesian/spherical metrics,plus four accepted saved fully wet states. Original full/partial-cell continuity equations reconstructed independently at80digits. NumPy/JAX64agree,original local/global-volume bounds and velocity JVP/VJPchecks pass; fully wet research outputs unchanged. No geometry derivative,production kernel integration or full-model/ODEclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_general_continuity_v1.py",
+    "sha256": "1fb29f72629de660dc497fba9449fc17583818a9c0d67d7e90efa59576e7bffe"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-specification.json",
+    "sha256": "ee27024fbfca93d8c3b6ae59f43c965ccc52da96aebff7d4204c28b546d6612d"
+  }
+}

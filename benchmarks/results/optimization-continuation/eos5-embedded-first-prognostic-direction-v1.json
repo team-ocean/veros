@@ -1,0 +1,56 @@
+{
+  "verified": true,
+  "first_prognostic_seed_verified": true,
+  "actual_second_opening_derivative_verified": false,
+  "two_step_mixing_tangent_accepted": false,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-prognostic-direction-v1-specification.json",
+    "sha256": "504a3af3b822bd7c4abd25e500b1c80b474a62725522c851440999d32870fd1d"
+  },
+  "relative_face_depth_balance": {
+    "u-28-5": 2.5044116556529676e-17,
+    "u-29-5": 3.808721978466695e-17,
+    "u-30-5": 7.82082091070536e-17,
+    "v-29-5": 9.115038943158784e-17,
+    "v-30-5": 1.157651956761414e-16
+  },
+  "observations": {
+    "0.001": {
+      "momentum_roundoff": {
+        "u": 9.324138683375338e-17,
+        "v": 3.0140820395097023e-16
+      },
+      "continuity_roundoff": 3.793241169490169e-21,
+      "energy_direction_error_J": {
+        "tke": 5.449442977281829,
+        "eke": 60.693693441839024
+      },
+      "tracer_direction_errors": {
+        "temp": 3.0145499134053834e-14,
+        "salt": 2.0260711850106007e-15
+      }
+    },
+    "0.0003": {
+      "momentum_roundoff": {
+        "u": 9.324138683375338e-17,
+        "v": 3.0140820395097023e-16
+      },
+      "continuity_roundoff": 3.793241169490169e-21,
+      "energy_direction_error_J": {
+        "tke": 0.14731263964448632,
+        "eke": 1.638733977761881
+      },
+      "tracer_direction_errors": {
+        "temp": 8.141215701802386e-16,
+        "salt": 5.565887309960095e-17
+      }
+    }
+  },
+  "peak_memory_mib": 98.55859375,
+  "seconds": 0.31572335000237217,
+  "scope": "Independent prognostic and turbulence-history directions assembled on the original rotated grid. Equation-of-state diagnostics and the second opening still require derivatives. The barotropic comparison bounds differences from measured first rotated velocities at the existing binary64 roundoff scale.",
+  "directions": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-prognostic-direction-v1-directions.npz",
+    "sha256": "ee98543643ad463907b770bac880f2a7dd67ad7e6c90bb1cc3ac8fda5d4d6c91"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_streamed_preflight_saved_v2.py",
+    "sha256": "d6215740ab9adf8fa3f03678e3648c0056923a061bd81eb212b74baa994e5b83"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-v2-cpu/result.json",
+    "sha256": "c25d74d34e22dee68978594e92493ea371c8f74352a538d1801edecb7d534a86"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-v2-guard.json",
+    "sha256": "63025d57ca195f3b6b11cdd12a2a06c723715c353a01ae8472dbb97c2a579110"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "question": "Does captured full-carry tangent propagation match the retained independently verified two-step derivatives?",
+  "criteria": "Exact full150field primal and analytic funding tangent; all90feature groups at1e-10rtol1e-12atol; finite complete floating tangents and original transpose bounds."
+}

@@ -1,0 +1,14 @@
+{
+  "commitment": "G3",
+  "question": "Can the similar 10-to-5 km advection correction predict the 5-to-2.5 km transport correction after the scale factor is calibrated at early times?",
+  "identity": {"path": "passage-flux-identity-order-decision-v1.json", "sha256": "de285ab7b98d48d38d720cb9adb207546444eb2c64670d9049690460335673c2"},
+  "history_verification": {"path": "passage-transport-history-v1-verification.json", "sha256": "c48bb1e7ce7dd7c95ced5feb5b75bdd980b024b073fb8dc88fb9e892a9f5ca33"},
+  "storage_verification": {"path": "passage-transport-storage-v1-verification.json", "sha256": "9cb2091c58ebd7c607cd220cbc8f884e048f278a6fca5274c5104e991a2a82a6"},
+  "producer_sha256": "343815b33e68dc1d84c672fcd1454745bc425ff44759855c8d46024b6ee8de44",
+  "training_end_seconds": 7200,
+  "comparison_fraction": 0.1,
+  "method": "Take the median least-squares scalar from the 10-to-5 km and 5-to-2.5 km cumulative advection shear differences over the first two hours, omitting zero-norm samples. Verify the four-hour saved differences against the independently reconstructed operator and compare the fitted correction, the exact 5 km shear correction averaged to 10 km, and the complete 5 km shear correction. Lift each 10 km value uniformly to its pair of transverse 5 km cells. Use the same measured net-storage shift in all lanes and the original three transport magnitudes. Reconstruct the native endpoint from archived velocity and geometry.",
+  "decision": "If the fitted correction passes and the projected shear is resolved, require an additional held-out case before a new integration. If the area-optimal projection fails, the tested representation loses important spatial detail. If the projection passes and the fitted stencil fails, quantify calibration and directional error. This is a fixed-field, storage-conditioned diagnostic. Preserve the original coupled spatial gate and the rejected quadratic refinement forecast.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0
+}

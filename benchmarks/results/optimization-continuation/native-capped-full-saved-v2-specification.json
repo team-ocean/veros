@@ -1,0 +1,34 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_saved_v2.py",
+    "sha256": "724847bed5dc7a10a46a0d1a0db75e790c8d728a9b64a868c4b7684b0329a08f"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v3-cpu/result.json",
+    "sha256": "3fad06d2bb358e20ef798f42accc4bd007afe5590e0d47f7d470e92dde212661"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v2.py",
+    "sha256": "3ad8c87945a895c6c3c25f39ea27a94016fe74f68c4aa1e50f8b683c000c251d"
+  },
+  "question": "Does the changed-code complete nativecaller now pass every original physical/reference/state/free-surface criterion?",
+  "hypothesis": "The independently verified transport correction clears the surface miss while preserving the original physical checks.",
+  "alternative": "A remaining physical/reference/closed-volume mismatch blocks caller acceptance.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_RK45_integrations": 1,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Exactly native parent specification physical/moment/work/inventory/root criteria, plus original native500epsiloncontinuity/free-surface/closed-volume checks. All original inactive-cap and nativeconditionalTaylor failures remain retained.",
+  "stop_rule": "One independent saved-field audit; identical criterion code exceptextra captured summaries. No newmodelcalls or criterionchanges. Stop firstoriginalgate miss.",
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+    "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+  }
+}

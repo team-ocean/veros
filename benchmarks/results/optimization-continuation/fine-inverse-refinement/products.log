@@ -1,0 +1,29 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 93, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ~~~~~~~~^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/callback.py", line 71, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 283, in <lambda>
+    lambda u: self._solution(u)["observations"], output, inputs, vmap_method="sequential"
+              ~~~~~~~~~~~~~~^^^
+  File "/home/dion/codes/veros/veros/adjustment.py", line 248, in _solution
+    result = self.solve(inputs)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_inverse_refinement.py", line 50, in capture
+    raise RuntimeError('Captured fine engine')
+RuntimeError: Captured fine engine
+{'iteration': 1, 'inner_info': 0, 'inner_original_residual': 7.98839217784334e-10, 'operator_calls': 315, 'seconds': 22.703174521999244, 'candidates': [{'value_real': 1.0001517127043884, 'value_imag': 0.0, 'modulus': 1.0001517127043884, 'original_residual': 0.00025688365479902643, 'resolved_candidate': False}, {'value_real': 0.9998496669608777, 'value_imag': 0.0, 'modulus': 0.9998496669608777, 'original_residual': 0.00025153810780687995, 'resolved_candidate': False}], 'snapshot': {'path': 'benchmarks/results/optimization-continuation/fine-inverse-refinement/iteration-1.npz', 'sha256': 'effb75a99cad1a03e62d6988edcc0caefbfb80bbf6ef4534846ef5ab2dad0c48'}}
+{'iteration': 2, 'inner_info': 0, 'inner_original_residual': 1.218712035865716e-09, 'operator_calls': 313, 'seconds': 20.961908778999714, 'candidates': [{'value_real': 1.0004031649802243, 'value_imag': 0.0, 'modulus': 1.0004031649802243, 'original_residual': 0.0002611920541717967, 'resolved_candidate': False}, {'value_real': 0.999799625117884, 'value_imag': -0.0002811530820546598, 'modulus': 0.9997996646493321, 'original_residual': 0.00025066176429116476, 'resolved_candidate': False}, {'value_real': 0.999799625117884, 'value_imag': 0.0002811530820546598, 'modulus': 0.9997996646493321, 'original_residual': 0.00025066176429116476, 'resolved_candidate': False}], 'snapshot': {'path': 'benchmarks/results/optimization-continuation/fine-inverse-refinement/iteration-2.npz', 'sha256': '5a98adfdcfc03fccc21fc8ad1d4b8522e316ea44d147a43f96852a2647cdab4f'}}
+{'iteration': 3, 'inner_info': 0, 'inner_original_residual': 9.201110163813146e-10, 'operator_calls': 291, 'seconds': 19.47166979600115, 'candidates': [{'value_real': 1.0005694640275606, 'value_imag': -0.0006449034861049324, 'modulus': 1.0005696718594395, 'original_residual': 0.00026413225178703115, 'resolved_candidate': False}, {'value_real': 1.0005694640275606, 'value_imag': 0.0006449034861049324, 'modulus': 1.0005696718594395, 'original_residual': 0.00026413225178703115, 'resolved_candidate': False}, {'value_real': 0.9994309611479202, 'value_imag': -0.0004800013104597613, 'modulus': 0.9994310764141335, 'original_residual': 0.0002437511221897374, 'resolved_candidate': False}, {'value_real': 0.9994309611479202, 'value_imag': 0.0004800013104597613, 'modulus': 0.9994310764141335, 'original_residual': 0.0002437511221897374, 'resolved_candidate': False}], 'snapshot': {'path': 'benchmarks/results/optimization-continuation/fine-inverse-refinement/iteration-3.npz', 'sha256': 'dab047a8a289391b2e5b51ae6fd29c8444066367dae24eb2647721b483528f61'}}
+{'iteration': 4, 'inner_info': 0, 'inner_original_residual': 9.064399022797904e-10, 'operator_calls': 280, 'seconds': 18.897875791999468, 'candidates': [{'value_real': 1.00101682206019, 'value_imag': -0.001001049640266492, 'modulus': 1.0010173226012946, 'original_residual': 0.00027169002467310915, 'resolved_candidate': False}, {'value_real': 1.00101682206019, 'value_imag': 0.001001049640266492, 'modulus': 1.0010173226012946, 'original_residual': 0.00027169002467310915, 'resolved_candidate': False}, {'value_real': 0.9994342883240583, 'value_imag': -0.0009052022542242758, 'modulus': 0.9994346982514356, 'original_residual': 0.0002441491236796521, 'resolved_candidate': False}, {'value_real': 0.9994342883240583, 'value_imag': 0.0009052022542242758, 'modulus': 0.9994346982514356, 'original_residual': 0.0002441491236796521, 'resolved_candidate': False}, {'value_real': 0.9990966259814182, 'value_imag': 0.0, 'modulus': 0.9990966259814182, 'original_residual': 0.00023644496132595847, 'resolved_candidate': False}], 'snapshot': {'path': 'benchmarks/results/optimization-continuation/fine-inverse-refinement/iteration-4.npz', 'sha256': '4d92d5b85cb424b56bd11134f3f00b8d4f7048d93fe07a0f8b8017b4b56012cb'}}

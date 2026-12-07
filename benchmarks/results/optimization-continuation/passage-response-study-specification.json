@@ -1,0 +1,87 @@
+{
+  "question": "Does the four-hour depth response of a realizable 175 m passage pass native differentiation, useful finite prediction and matched physical spatial/time refinements?",
+  "hypothesis": "The fixed-topology coarse response is differentiable; physically matched whole-cell fine realizations test whether coarse transport is sufficiently resolved.",
+  "prior_evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-native-verification.json",
+      "sha256": "f51b2ffc6c761429c140b447461a08044c0c0dfea52fc5184b09a0394b7d9671"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-native-geometry-tests.log",
+      "sha256": "ce2e3e4973404193432161764dfd1cdf623f69021cc07e03e21eefe5a48442e8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-initial-test-attempt.json",
+      "sha256": "9bcc40a5ada757b74e8363bccaa432bfab86491670dd344fa056a9e2cc388853"
+    }
+  ],
+  "source": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_response.py",
+    "sha256": "7df3cdc39d5d18b8d3332cdcd950cc6a383c07931221280a06e9556367739113"
+  },
+  "tests": {
+    "path": "/home/dion/codes/veros/test/passage_response_test.py",
+    "sha256": "e170812436f3261a9749b8f7d4ed4d3cca5885dfc8d6115b6553328d5a4c0bfe"
+  },
+  "physical_domain_m": [
+    120000,
+    120000,
+    800
+  ],
+  "ridge_x_m": [
+    60000,
+    70000
+  ],
+  "aperture_y_m": [
+    40000,
+    80000
+  ],
+  "depth_m": 175,
+  "horizon_hours": 4,
+  "coarse_steps": 48,
+  "FD_scales_m": [
+    1,
+    0.3,
+    0.1
+  ],
+  "FD_rtol": 0.002,
+  "FD_atol_sv_per_m": 1e-09,
+  "transpose_rtol": 1e-05,
+  "transpose_atol_sv_per_m": 1e-09,
+  "useful_depths_m": [
+    155,
+    195
+  ],
+  "useful_change_gate": "paired exchange prediction error <= 20% of actual change + 1e-6 Sv",
+  "time_refinement_gate": "eastward, westward and paired transports differ <= 5% between 300 and 150 s on coarse grid",
+  "spatial_refinement_gate": "same three transports differ <= 10% for 2x vs 4x and coarse vs 4x, each with matched domain, initial field and physical opening",
+  "initialization": "Distinct fixed-basin initial-value problems. Analytic physical cell averages. Added depth adds initial water inventory. No excavation-event redistribution.",
+  "maximum_CFL": 0.5,
+  "inventory_relative_tolerance": 1e-12,
+  "storage_balance": "abs(net+west_storage_rate) <= 1e-5 max(E,W,abs(storage),1e-6 Sv)",
+  "numerical_stop": "Stop at any derivative, primal, finite-gradient, inventory, rest or CFL prerequisite failure; no optimizer, tolerance changes or unchanged rerun.",
+  "scientific_stop": "Retain useful-change and refinement misses as outcomes. No design optimum or annual exchange claim.",
+  "reverse_compiler_options": null,
+  "checkpoint_storage": "GPU, 16 slots",
+  "budget": {
+    "timeout_seconds": 1200,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 9500,
+    "maximum_active_GPU_bytes": 8589934592,
+    "maximum_ordinary_steps": 900,
+    "maximum_tangent_steps": 48,
+    "maximum_checkpoint_steps": 48,
+    "maximum_spatial_refinement": 4
+  },
+  "resource_basis": "Prior native GPU checkpoint regression passed with <= 2.5 GiB host; thirty-day grid worker peaked 3.13 GiB host. New passage starts at 2304 cells; largest realization has 147456 cells. Hard guard caps compilation/RSS despite device checkpoint storage.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_response_study.py",
+    "sha256": "4c73f8f858d2cbc5dd2145fae58661f72fb4bb68459e763bb7ff8c53536c902c"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_response_study_guard.py",
+    "sha256": "87fc7cba38224b774cf8cbae523c6c95668523f4b330242b1ce5e63e7e1c3adb"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/energy_limited_column_verification.py",
+    "sha256": "6d866a476d798c71965b9aa9453f5ec19494380cfb9bbea010efb266fd89f4eb"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/energy-limited-column-validation/result.json",
+    "sha256": "311e410b011bb7caf32dc3ed15be39ea982be6619208c47f308f96e157e4961f"
+  },
+  "cases": [
+    {
+      "label": "exhausted",
+      "independent_PE_gain_J": 0.0,
+      "total_balance_residual_J": 0.0,
+      "nonnegative_reservoirs": true
+    },
+    {
+      "label": "limited",
+      "independent_PE_gain_J": 0.10000000000001918,
+      "total_balance_residual_J": 1.917910275039958e-14,
+      "nonnegative_reservoirs": true
+    },
+    {
+      "label": "feasible",
+      "independent_PE_gain_J": 0.40181759999999755,
+      "total_balance_residual_J": 1.532107773982716e-13,
+      "nonnegative_reservoirs": true
+    },
+    {
+      "label": "background",
+      "independent_PE_gain_J": 0.20000000000009344,
+      "total_balance_residual_J": 9.342526752220692e-14,
+      "nonnegative_reservoirs": true
+    },
+    {
+      "label": "source_and_dissipation",
+      "independent_PE_gain_J": 0.2917043620456603,
+      "total_balance_residual_J": 1.3175571744739045e-13,
+      "nonnegative_reservoirs": true
+    }
+  ],
+  "unfunded_PE_gain_if_energy_alone_clipped_J": 0.401817600000026,
+  "positive_and_exhausted_controls": true,
+  "tests": 13,
+  "initial_fixture_failure_preserved": true,
+  "production_change_adopted": false,
+  "new_ocean_steps": 0,
+  "decision": "Coupling actual two-layer heat/salt fluxes to declared finite work reservoirs can retain nonnegative energy and close independent PE accounting. This prerequisite does not implement native multilevel turbulence, shear/eddy/wave production, energy transport or global preparation; native coupling and physical source validation remain open."
+}

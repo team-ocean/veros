@@ -1,0 +1,108 @@
+{
+  "status": "verified_scoped_convection_switch_attribution",
+  "section_results": {
+    "60000": {
+      "eastward": {
+        "native_error_sv_per_m": 4.512149099451454e-09,
+        "conditioned_error_sv_per_m": 6.382645079778745e-09,
+        "passes": true
+      },
+      "westward": {
+        "native_error_sv_per_m": 1.4175691467020746e-09,
+        "conditioned_error_sv_per_m": 4.577343116953653e-09,
+        "passes": true
+      },
+      "net": {
+        "native_error_sv_per_m": 3.0945799527493795e-09,
+        "conditioned_error_sv_per_m": 1.8053019628250927e-09,
+        "passes": true
+      },
+      "paired": {
+        "native_error_sv_per_m": 4.512149099451454e-09,
+        "conditioned_error_sv_per_m": 6.382645079778745e-09,
+        "passes": true
+      },
+      "storage": {
+        "native_error_sv_per_m": -3.0945793609918337e-09,
+        "conditioned_error_sv_per_m": -1.8053022817973718e-09,
+        "passes": true
+      }
+    },
+    "65000": {
+      "eastward": {
+        "native_error_sv_per_m": -1.7784405522372915e-06,
+        "conditioned_error_sv_per_m": 1.2058180328799323e-09,
+        "passes": true
+      },
+      "westward": {
+        "native_error_sv_per_m": -1.781473749909706e-06,
+        "conditioned_error_sv_per_m": -6.071033983694185e-10,
+        "passes": true
+      },
+      "net": {
+        "native_error_sv_per_m": 3.0331976724144033e-09,
+        "conditioned_error_sv_per_m": 1.8129214312493508e-09,
+        "passes": true
+      },
+      "paired": {
+        "native_error_sv_per_m": -1.7784405522372915e-06,
+        "conditioned_error_sv_per_m": 1.2058180328799323e-09,
+        "passes": true
+      },
+      "storage": {
+        "native_error_sv_per_m": -3.033197180620298e-09,
+        "conditioned_error_sv_per_m": -1.8129218458482615e-09,
+        "passes": true
+      }
+    },
+    "70000": {
+      "eastward": {
+        "native_error_sv_per_m": 1.7008874403576235e-05,
+        "conditioned_error_sv_per_m": 7.74052842655859e-09,
+        "passes": true
+      },
+      "westward": {
+        "native_error_sv_per_m": 1.7006829165004417e-05,
+        "conditioned_error_sv_per_m": 5.945732299301315e-09,
+        "passes": true
+      },
+      "net": {
+        "native_error_sv_per_m": 2.0452385718176813e-09,
+        "conditioned_error_sv_per_m": 1.7947961272572754e-09,
+        "passes": true
+      },
+      "paired": {
+        "native_error_sv_per_m": 1.7008874403576235e-05,
+        "conditioned_error_sv_per_m": 7.74052842655859e-09,
+        "passes": true
+      },
+      "storage": {
+        "native_error_sv_per_m": -2.045237849522194e-09,
+        "conditioned_error_sv_per_m": -1.7947967797301428e-09,
+        "passes": true
+      }
+    }
+  },
+  "controlled_radius_m": 0.1,
+  "all_conditional_comparisons_pass": true,
+  "east_directional_error_norm_reduction_fraction": 0.9995771331045181,
+  "original_local_derivative_gate_passes": false,
+  "original_coupled_gate_passes": false,
+  "ordinary_steps": 576,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-195-convection-control-v1/result.json",
+    "sha256": "c98fc0bc943d7827a3a74b28aea0318b084b248aef47c1f5e1efed3f98b9dd2a"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-195-convection-control-v1-guard.json",
+    "sha256": "6b0c691948fae44a9050eab05d8a25b520458f1cbd52110fcae454deade8d2c3"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_195_convection_control_v1_verify.py",
+    "sha256": "02dacd7f7027e043ba119357b85cb6cb781a2a778905c69ac9e909dfadca0cd9"
+  },
+  "guarded_seconds": 38.95110563199705,
+  "host_seconds": 0.05219180099811638
+}

@@ -1,0 +1,226 @@
+{
+  "source_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v3-specification.json",
+    "sha256": "8737042e4448de34dea7587217da7ee348a102f7cfd592170abaada54de7970a"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v18.py",
+      "sha256": "77dc54716cdffe21f42fc192472224a2094b8fb462f7e90d6fa622595f494333"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v5.py",
+      "sha256": "492f6854770e978c25e2ac18c89eb91f989a55cc225297cd7181666691651ac5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_simulation_v4.py",
+      "sha256": "a0e13a1f39b071dc747e4c4eed226e27c0c1e69fa0e5d37d1f44e410ef79ed8e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_moments_v2.py",
+      "sha256": "b02ab5cce8b66cf05c4885f1d271a91d20e8c33a2044ab5e3cf86fa7cf732c41"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v3.py",
+      "sha256": "062babd421d15baabb676fafc65af3643a757f35bd1562b37ea58404b94be515"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_tangent_checks_v1.py",
+      "sha256": "6047bfa1b298d97868147eeae9e68a6ca7211e0d49f9f4d4cc11cf9943cb598d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v2.py",
+      "sha256": "67883983fbbcc3c979bab6747e2caa07f3efeac86a7184b2cd2e0e26fd1f6614"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v2.py",
+      "sha256": "1fd0cb03b3c4cd92b92b8a41b5a8c96de2ac3eded2947d4e72b0c3892816e0eb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py",
+      "sha256": "a735706c95dee48ccdb057168797c32b70a11222b36923ea36eef22cf3079cb8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v19.py",
+      "sha256": "d6e1737afc78a4bd7c67fbab0c6648db2d0ca555f93e05f4cc6af4fc9c6ea7d7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_moments_v3.py",
+      "sha256": "41b17c4c77b47782365759aa01afd242899f5f5508e5bb485abd206f5e92c45f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v6.py",
+      "sha256": "65f005b58f08fedadd24630a911a121ee3030b92bec79d7a524acc724f0d7c0b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v4.py",
+      "sha256": "992795b9e909827b54dccd648180e885bad0827945ac40ec3865e933e1ebe5e3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v4.py",
+      "sha256": "f9600a169f80eb174f99ca1309ce65b955b74d8bbd2c8205a4989dc57de7fb94"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_contribution_probe_v7.py",
+      "sha256": "a24e4127dd4cfbb389147bcf3bde44ec28e1bc84b586ae814482ce3cae5d5829"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/compensated_face_prefix_v2.py",
+      "sha256": "110dca8d8d9574f45a217666807c31675f7b209385bc120118fe236bc1982217"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_tangent_checks_v2.py",
+      "sha256": "eedcd77b469f0fab12546d27e61042ea1f3c0c2ba59c677633513d855dccaade"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/compensated_face_prefix_v2.py",
+      "sha256": "110dca8d8d9574f45a217666807c31675f7b209385bc120118fe236bc1982217"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_thermodynamics_v1.py",
+      "sha256": "12b45178abdb4840283bcd7899272b9a8ff3af1f045c689d5f308a3206c9f81c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_reference_v1.py",
+      "sha256": "e2b1e046a1734ce7ca750a2496176bbd598ee129b9d2ef4634b827fbf5694776"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_physical_v1.py",
+      "sha256": "e32d7ef63e0d7a27836077831c1620f44632a5983712223b9e4d7f887a913085"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_simulation_v1.py",
+      "sha256": "7c378dc530136f7981b57a85102cda8592140d1442fbe0550247f538632c0da5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_policy_v1.py",
+      "sha256": "b39b236bf1c4ea1fbb35be68d7d9dfdc75b91e030f47de36003b6b8e0b2c1ab9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_pressure_probe_v1.py",
+      "sha256": "b6a1b02e7dc6621c5c4863d049fc90638fa0ddd9dd37bc4a4549041199b60b51"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_probe_v1.py",
+      "sha256": "4cd8dac8c8dc2460ab475c9b43e2fc8e304681e376681cad4d8112088a99dc38"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_transport_reference_v1.py",
+      "sha256": "4ae3b876cda966120649278c7bf068e4797743027839de6c1fad35c1bcfbcd4c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_audit_v1.py",
+      "sha256": "eca5deb666e6545b4f07d9dbebd9ea146281fa075db06d9ddb607779625ca6f4"
+    }
+  ],
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_physical_v1.py",
+    "sha256": "e32d7ef63e0d7a27836077831c1620f44632a5983712223b9e4d7f887a913085"
+  },
+  "audit_template": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-half-v1-cpu/audit-specification.json",
+    "sha256": "b694f9b9b803c2ddedc88f5663fcc66e569e88e6f0bf4d2e1eb74ac23805e05b"
+  },
+  "audit_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_audit_v1.py",
+    "sha256": "eca5deb666e6545b4f07d9dbebd9ea146281fa075db06d9ddb607779625ca6f4"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_time_pair_v1.py",
+    "sha256": "a439df9e070546bffdb6786d2f17996e28c3ca311d2ba601888f4b2afb7365e3"
+  },
+  "points": [
+    {
+      "control": 1.0,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/native-report.json",
+        "sha256": "1bec9d7a95783612cd5a02f7c79db5c50aff499d5dd484bdfa8d4f40330a2077"
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/independent-audit/result.json",
+        "sha256": "8f2e82a84751596b3b66d0f4c2337ab50cb634b9ef836432c4787cbf10e66711"
+      }
+    },
+    {
+      "control": 1.001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/case-1-report.json",
+        "sha256": "60ce73a7123e772e914fdd687d8880162224cd0ce5c1480d738780603af40151"
+      },
+      "audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/case-1-audit/result.json",
+        "sha256": "6367ecc5cbf4d625a27ea8f8c8bda13bea57e97c615403987c1326ee90fb1fe7"
+      }
+    }
+  ],
+  "effect_budget_J": 20.373741152299484,
+  "priority_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-decision-v1.json",
+    "sha256": "e9818dd705f3eee3b0d22df10f02a7448de102145294e462b752d4977af89d63"
+  },
+  "spatial_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-meridional-reference-v1-cpu/result.json",
+    "sha256": "448a719d13cbb08ada9b536c858e68c1a7e65b8aa66f7497a5c9b6de933d8a28"
+  },
+  "spatial_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-meridional-pair-v1-cpu/result.json",
+    "sha256": "05fe0909c303fd4ce8e7317c9c0738a2849b80054bfbbb6a0bc193984f89339a"
+  },
+  "question": "Does the useful nonlinear meridional response survive uniform time halving at exactly the original duration?",
+  "hypothesis": "Centered nonlinear/source/moment coupling retains the useful effect within its frozen1percentnumericalbudget.",
+  "alternative": "Temporal source/stratification/cap or history feedback exceeds that budget despite the passing spatial screen.",
+  "physics": "Same64x2x4quadraticEOS2zero-forcingcase and originalH=.87890625s. Coarse accepted startup AB_eps=-.5 versus two .439453125sintervals,first startup-.5thenoriginalsubsequent.1. All physical input fields,complete carry histories and finaltime preserved.",
+  "response": "Cumulative physical mixing-work effects for meridional amplitude1and1.001at matched duration. Coarse endpoints reused;four missing finer intervals only.",
+  "independent_checks": "Original full nonlinear RK45physical audit at each fine step,including strict stores,source,finite conversion/enthalpy,inventory,pressure,continuity,free surface and .01Jpointwork. Exact176fieldhistory transfer before second phase. Six point-work budgets imply .06Jallowance for paired temporal decision.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_MiB": 2500,
+    "native_evaluations": 4,
+    "operator_evaluations": 4,
+    "reference_RK45_integrations": 4,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 268435456
+  },
+  "cost_basis": "Nonlinearordinarybaseline15.17s;two finer-gridpoints30.32s. Four same-shapehalfsteps in two phases with shared source kernels bounded120s2500MiB.",
+  "stop_rule": "Stop first source,input/history/phase/time,root,physical,pointwork,decision precision or resource miss. Temporal scientificfailure remainsfailed;no extra halving,coarse rerun,radius/tolerance change,ADorlongerhorizon."
+}

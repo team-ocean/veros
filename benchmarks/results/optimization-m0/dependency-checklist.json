@@ -1,0 +1,2259 @@
+{
+  "cases": [
+    {
+      "case": "sensitivity_local",
+      "task": "sensitivity",
+      "response": "local",
+      "status": "smoke_passed",
+      "missing_capabilities": {},
+      "hidden_blockers": [],
+      "failed_checks": [],
+      "seconds": 49.945709784995415,
+      "peak_rss_mib": 2026.359375,
+      "evidence": "smoke/sensitivity_local.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "sensitivity_trajectory",
+      "task": "sensitivity",
+      "response": "trajectory",
+      "status": "smoke_passed",
+      "missing_capabilities": {},
+      "hidden_blockers": [
+        "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+      ],
+      "failed_checks": [],
+      "seconds": 128.4668833780015,
+      "peak_rss_mib": 3234.71875,
+      "evidence": "smoke/sensitivity_trajectory.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "sensitivity_equilibrium",
+      "task": "sensitivity",
+      "response": "equilibrium",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "equilibrium_response": "A JAX-transformable fixed-point response, including initial-state adjustment, with a scaled full-state residual and stability estimate on the admissible prognostic tangent space. Fix conserved inventories and solver gauges, and exclude the clock. Steady forcing is obtained by holding the annual phase at zero."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: equilibrium_response"
+      ],
+      "seconds": 0.47597771100117825,
+      "peak_rss_mib": 529.54296875,
+      "evidence": "smoke/sensitivity_equilibrium.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "sensitivity_seasonal",
+      "task": "sensitivity",
+      "response": "seasonal",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "periodic_response": "A JAX-transformable 360-day Poincare response, including the derivative of the phase-zero state. Return phase-resolved observations, a scaled full-state cycle residual, and stability estimate on the admissible prognostic tangent space with conserved inventories, solver gauges, and phase fixed."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: periodic_response"
+      ],
+      "seconds": 0.48648447600135114,
+      "peak_rss_mib": 530.0234375,
+      "evidence": "smoke/sensitivity_seasonal.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "sensitivity_statistics",
+      "task": "sensitivity",
+      "response": "statistics",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "statistical_response": "A JAX-transformable invariant-statistics response for means, variances, and smooth exceedance frequencies. Return standard errors, effective sample size, split-window drift, and method metadata. Validate against independent long forward ensembles."
+      },
+      "hidden_blockers": [
+        "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+      ],
+      "failed_checks": [
+        "required capability: statistical_response"
+      ],
+      "seconds": 0.4918460230110213,
+      "peak_rss_mib": 529.91015625,
+      "evidence": "smoke/sensitivity_statistics.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "estimation_local",
+      "task": "estimation",
+      "response": "local",
+      "status": "smoke_failed",
+      "missing_capabilities": {},
+      "hidden_blockers": [],
+      "failed_checks": [
+        "observable combinations recovered",
+        "no transport diagnostic deteriorates"
+      ],
+      "seconds": 73.39102470698708,
+      "peak_rss_mib": 1984.01171875,
+      "evidence": "smoke/estimation_local.json",
+      "optimizer": {
+        "method": "normalized gradient descent with finite backtracking",
+        "stopping": "iteration_limit",
+        "max_iterations": 24,
+        "accepted_iterations": 24,
+        "accepted_steps": [
+          0.3,
+          0.1,
+          0.01,
+          0.01,
+          0.003,
+          0.003,
+          0.01,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003,
+          0.003
+        ],
+        "gradient_norm": 0.06635421188365102,
+        "projected_gradient_norm": 0.06635421188365104,
+        "gradient_tolerance": 1e-12,
+        "radius": 1,
+        "control_norm": 0.24725716083610283
+      },
+      "identifiability": {
+        "numerical_rank": 8,
+        "numerical_cutoff": 0.00010593967241051739,
+        "observation_singular_values": [
+          105.93967241051739,
+          26.475075593549672,
+          0.03335324200561182,
+          0.023584303596724115,
+          0.011707106151661179,
+          0.007153450551621071,
+          0.000276143735611043,
+          0.00015443900900517375
+        ],
+        "objective_singular_values": [
+          4.711272440148252,
+          3.6870988750953035,
+          1.4897112787332714,
+          0.2545840241768015,
+          0.0009275723268372847,
+          0.00022512654798546313,
+          0.00010444553315899961,
+          1.9469771973679198e-05
+        ],
+        "weak_observation_combinations": [
+          [
+            4.098442888612188e-25,
+            -1.0743016976171673e-24,
+            1.7689498680091094e-22,
+            3.2697677144877357e-15,
+            1.0000000000000004,
+            -7.160037515977487e-17,
+            2.1346432684988013e-22,
+            -6.049848122467896e-17
+          ],
+          [
+            -1.140198149277534e-39,
+            -1.3906390216157848e-32,
+            -2.6520051466466088e-34,
+            -2.2309362021496507e-16,
+            -5.734965419541295e-18,
+            -1.0000000000000004,
+            -5.290298259285652e-29,
+            -2.2616395081378826e-16
+          ],
+          [
+            5.234494497846978e-11,
+            0.0002628654033902199,
+            -9.185318397339623e-07,
+            1.110224641217322e-16,
+            -2.134644042849249e-22,
+            -1.3496599989549625e-30,
+            0.9999999654504675,
+            1.2051006809789495e-18
+          ],
+          [
+            4.011874889856321e-05,
+            -6.696053711507943e-10,
+            -0.9999999991948212,
+            7.445841315994529e-19,
+            1.768951665047065e-22,
+            7.432099171414108e-36,
+            -9.185316968132029e-07,
+            2.819100606265532e-22
+          ],
+          [
+            1.1366863511716381e-26,
+            2.1335575789534054e-22,
+            -2.83016983701214e-22,
+            -1.3063741359264605e-16,
+            -6.139294801699155e-17,
+            1.9189723082250437e-16,
+            1.2051006662706886e-18,
+            -0.9999999999999998
+          ],
+          [
+            1.913219617239414e-23,
+            -3.796478232479661e-26,
+            7.445744926769036e-19,
+            0.9999999999999999,
+            -3.1587454120462353e-15,
+            -1.104644485824116e-17,
+            -1.6035307553259734e-22,
+            -1.3201638323079824e-16
+          ]
+        ],
+        "null_combinations": [],
+        "observation_error_scope": "physical observation scales in ResearchOcean.observe",
+        "objective_scale_scope": "truth/baseline difference floored at 1e-3; mean squared residual",
+        "prior_weight": 0.0005
+      },
+      "diagnostic_evidence": "diagnosis/estimation_local.json"
+    },
+    {
+      "case": "estimation_trajectory",
+      "task": "estimation",
+      "response": "trajectory",
+      "status": "smoke_failed",
+      "missing_capabilities": {},
+      "hidden_blockers": [
+        "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+      ],
+      "failed_checks": [
+        "observable combinations recovered",
+        "no transport diagnostic deteriorates"
+      ],
+      "seconds": 131.723202898007,
+      "peak_rss_mib": 3221.53515625,
+      "evidence": "smoke/estimation_trajectory.json",
+      "optimizer": {
+        "method": "normalized gradient descent with finite backtracking",
+        "stopping": "backtracking_exhausted",
+        "max_iterations": 24,
+        "accepted_iterations": 4,
+        "accepted_steps": [
+          0.3,
+          0.1,
+          0.01,
+          0.001
+        ],
+        "gradient_norm": 0.012392921049463575,
+        "projected_gradient_norm": 0.012392921049463575,
+        "gradient_tolerance": 1e-12,
+        "radius": 1,
+        "control_norm": 0.23825051459175722
+      },
+      "identifiability": {
+        "numerical_rank": 6,
+        "numerical_cutoff": 6.170565747386008e-05,
+        "observation_singular_values": [
+          61.70565747386008,
+          15.430538004555943,
+          0.09718960958175993,
+          0.01845892918452357,
+          0.001482275204037539,
+          7.513375847937627e-05,
+          3.83424630124766e-05,
+          5.732230565500806e-14
+        ],
+        "objective_singular_values": [
+          4.814980400692089,
+          3.7396875192484846,
+          0.17550634670095333,
+          0.011245473509158789,
+          0.007281042829780852,
+          0.003898566052987209,
+          0.0007601624285537381,
+          5.766616221335637e-12
+        ],
+        "weak_observation_combinations": [
+          [
+            2.3992379338762995e-08,
+            -0.002980419957846886,
+            1.4903277462097707e-06,
+            -1.9437272468777728e-05,
+            -3.2963823266198324e-06,
+            -3.2963822965133617e-06,
+            -0.9995812781353843,
+            0.02878167987357352
+          ],
+          [
+            0.00016048991228069753,
+            -2.3267847093499938e-08,
+            -0.9996561682898477,
+            -0.026220392127604665,
+            6.987698463435248e-05,
+            6.987698406103846e-05,
+            -2.1152072553641253e-07,
+            2.672247584109352e-05
+          ],
+          [
+            2.65402169796758e-09,
+            -4.3500228495318004e-07,
+            -0.0036389404541414165,
+            0.13784833209265435,
+            0.022784602365719664,
+            0.022784602157577393,
+            -0.028494588177945982,
+            -0.9895121917872366
+          ],
+          [
+            -1.0167341202904194e-07,
+            -2.103400562340936e-09,
+            0.002448286220472913,
+            -0.08956801135201944,
+            0.7041215539805963,
+            0.7041215472804461,
+            0.0005707657023330047,
+            0.019923236154573837
+          ],
+          [
+            8.972139405236246e-09,
+            9.030930636489787e-10,
+            0.025851179189342696,
+            -0.9860466009894674,
+            -0.06077580863045785,
+            -0.060775809109269996,
+            -0.004015651111564863,
+            -0.14014383279408396
+          ],
+          [
+            -5.2952026422752213e-17,
+            -3.0310000885955773e-19,
+            1.941093748628879e-11,
+            -7.379177117099333e-10,
+            -0.707106777867839,
+            0.7071067845052559,
+            -2.82799475690418e-12,
+            -9.869355155027773e-11
+          ]
+        ],
+        "null_combinations": [
+          [
+            8.972139405236246e-09,
+            9.030930636489787e-10,
+            0.025851179189342696,
+            -0.9860466009894674,
+            -0.06077580863045785,
+            -0.060775809109269996,
+            -0.004015651111564863,
+            -0.14014383279408396
+          ],
+          [
+            -5.2952026422752213e-17,
+            -3.0310000885955773e-19,
+            1.941093748628879e-11,
+            -7.379177117099333e-10,
+            -0.707106777867839,
+            0.7071067845052559,
+            -2.82799475690418e-12,
+            -9.869355155027773e-11
+          ]
+        ],
+        "observation_error_scope": "physical observation scales in ResearchOcean.observe",
+        "objective_scale_scope": "truth/baseline difference floored at 1e-3; mean squared residual",
+        "prior_weight": 0.0005
+      },
+      "diagnostic_evidence": "diagnosis/estimation_trajectory.json"
+    },
+    {
+      "case": "estimation_equilibrium",
+      "task": "estimation",
+      "response": "equilibrium",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "equilibrium_response": "A JAX-transformable fixed-point response, including initial-state adjustment, with a scaled full-state residual and stability estimate on the admissible prognostic tangent space. Fix conserved inventories and solver gauges, and exclude the clock. Steady forcing is obtained by holding the annual phase at zero."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: equilibrium_response"
+      ],
+      "seconds": 0.4779779599921312,
+      "peak_rss_mib": 529.60546875,
+      "evidence": "smoke/estimation_equilibrium.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "estimation_seasonal",
+      "task": "estimation",
+      "response": "seasonal",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "periodic_response": "A JAX-transformable 360-day Poincare response, including the derivative of the phase-zero state. Return phase-resolved observations, a scaled full-state cycle residual, and stability estimate on the admissible prognostic tangent space with conserved inventories, solver gauges, and phase fixed."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: periodic_response"
+      ],
+      "seconds": 0.47224060699227266,
+      "peak_rss_mib": 529.66015625,
+      "evidence": "smoke/estimation_seasonal.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "estimation_statistics",
+      "task": "estimation",
+      "response": "statistics",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "statistical_response": "A JAX-transformable invariant-statistics response for means, variances, and smooth exceedance frequencies. Return standard errors, effective sample size, split-window drift, and method metadata. Validate against independent long forward ensembles."
+      },
+      "hidden_blockers": [
+        "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+      ],
+      "failed_checks": [
+        "required capability: statistical_response"
+      ],
+      "seconds": 0.48866490699583665,
+      "peak_rss_mib": 529.40625,
+      "evidence": "smoke/estimation_statistics.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "calibration_local",
+      "task": "calibration",
+      "response": "local",
+      "status": "smoke_passed",
+      "missing_capabilities": {},
+      "hidden_blockers": [],
+      "failed_checks": [],
+      "seconds": 71.09990145899064,
+      "peak_rss_mib": 2034.80078125,
+      "evidence": "smoke/calibration_local.json",
+      "optimizer": {
+        "method": "normalized gradient descent with finite backtracking",
+        "stopping": "iteration_limit",
+        "max_iterations": 24,
+        "accepted_iterations": 24,
+        "accepted_steps": [
+          0.3,
+          0.1,
+          0.03,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "gradient_norm": 0.000979258001626528,
+        "projected_gradient_norm": 0.0009792580016265147,
+        "gradient_tolerance": 1e-12,
+        "radius": 1,
+        "control_norm": 0.41618610147370877
+      },
+      "identifiability": {
+        "numerical_rank": 2,
+        "numerical_cutoff": 1e-06,
+        "observation_singular_values": [
+          0.03335324200561181,
+          0.0005494538508302202,
+          2.3610733861028835e-13
+        ],
+        "objective_singular_values": [
+          0.31249999999999234,
+          0.034340865676888765,
+          1.4756708663143022e-11
+        ],
+        "weak_observation_combinations": [
+          [
+            0.0,
+            1.1731007632448276e-34,
+            1.0
+          ],
+          [
+            -3.516409210525381e-10,
+            -1.0,
+            1.1731007632448276e-34
+          ],
+          [
+            1.0,
+            -3.516409210525381e-10,
+            4.1251023287484666e-44
+          ]
+        ],
+        "null_combinations": [
+          [
+            1.0,
+            -3.516409210525381e-10,
+            4.1251023287484666e-44
+          ]
+        ],
+        "observation_error_scope": "physical observation scales in ResearchOcean.observe",
+        "objective_scale_scope": "truth/baseline difference floored at 1e-3; mean squared residual",
+        "prior_weight": 0.0005
+      },
+      "diagnostic_evidence": "diagnosis/calibration_local.json"
+    },
+    {
+      "case": "calibration_trajectory",
+      "task": "calibration",
+      "response": "trajectory",
+      "status": "smoke_failed",
+      "missing_capabilities": {},
+      "hidden_blockers": [
+        "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+      ],
+      "failed_checks": [
+        "training misfit reduced by 90%",
+        "withheld region and response improve by 50%",
+        "observable combinations recovered"
+      ],
+      "seconds": 133.60747068701312,
+      "peak_rss_mib": 3215.0859375,
+      "evidence": "smoke/calibration_trajectory.json",
+      "optimizer": {
+        "method": "normalized gradient descent with finite backtracking",
+        "stopping": "backtracking_exhausted",
+        "max_iterations": 24,
+        "accepted_iterations": 2,
+        "accepted_steps": [
+          0.03,
+          0.003
+        ],
+        "gradient_norm": 4.388605634061875e-07,
+        "projected_gradient_norm": 4.3886056340634334e-07,
+        "gradient_tolerance": 1e-12,
+        "radius": 1,
+        "control_norm": 0.03299999988831572
+      },
+      "identifiability": {
+        "numerical_rank": 1,
+        "numerical_cutoff": 1e-06,
+        "observation_singular_values": [
+          6.293609720371484e-05,
+          7.899266049474251e-07,
+          3.749642254821295e-15
+        ],
+        "objective_singular_values": [
+          0.0064233885229710245,
+          8.062154651542741e-05,
+          3.8269626009546456e-13
+        ],
+        "weak_observation_combinations": [
+          [
+            -7.793952964660797e-13,
+            -0.008312004290506159,
+            0.9999654546956481
+          ],
+          [
+            8.259481650255455e-11,
+            -0.9999654546956481,
+            -0.00831200429050627
+          ],
+          [
+            1.0,
+            8.258548490243236e-11,
+            1.465896841161146e-12
+          ]
+        ],
+        "null_combinations": [
+          [
+            8.259481650255455e-11,
+            -0.9999654546956481,
+            -0.00831200429050627
+          ],
+          [
+            1.0,
+            8.258548490243236e-11,
+            1.465896841161146e-12
+          ]
+        ],
+        "observation_error_scope": "physical observation scales in ResearchOcean.observe",
+        "objective_scale_scope": "truth/baseline difference floored at 1e-3; mean squared residual",
+        "prior_weight": 0.0005
+      },
+      "diagnostic_evidence": "diagnosis/calibration_trajectory.json"
+    },
+    {
+      "case": "calibration_equilibrium",
+      "task": "calibration",
+      "response": "equilibrium",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "equilibrium_response": "A JAX-transformable fixed-point response, including initial-state adjustment, with a scaled full-state residual and stability estimate on the admissible prognostic tangent space. Fix conserved inventories and solver gauges, and exclude the clock. Steady forcing is obtained by holding the annual phase at zero."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: equilibrium_response"
+      ],
+      "seconds": 0.4795200969965663,
+      "peak_rss_mib": 529.73828125,
+      "evidence": "smoke/calibration_equilibrium.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "calibration_seasonal",
+      "task": "calibration",
+      "response": "seasonal",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "periodic_response": "A JAX-transformable 360-day Poincare response, including the derivative of the phase-zero state. Return phase-resolved observations, a scaled full-state cycle residual, and stability estimate on the admissible prognostic tangent space with conserved inventories, solver gauges, and phase fixed."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: periodic_response"
+      ],
+      "seconds": 0.4794420279940823,
+      "peak_rss_mib": 529.859375,
+      "evidence": "smoke/calibration_seasonal.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "calibration_statistics",
+      "task": "calibration",
+      "response": "statistics",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "statistical_response": "A JAX-transformable invariant-statistics response for means, variances, and smooth exceedance frequencies. Return standard errors, effective sample size, split-window drift, and method metadata. Validate against independent long forward ensembles."
+      },
+      "hidden_blockers": [
+        "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+      ],
+      "failed_checks": [
+        "required capability: statistical_response"
+      ],
+      "seconds": 0.4786223580013029,
+      "peak_rss_mib": 529.77734375,
+      "evidence": "smoke/calibration_statistics.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "perturbation_local",
+      "task": "perturbation",
+      "response": "local",
+      "status": "smoke_failed",
+      "missing_capabilities": {},
+      "hidden_blockers": [],
+      "failed_checks": [
+        "ten-percent overturning target"
+      ],
+      "seconds": 63.667917429993395,
+      "peak_rss_mib": 2066.19140625,
+      "evidence": "smoke/perturbation_local.json",
+      "optimizer": null,
+      "identifiability": null,
+      "diagnostic_evidence": "diagnosis/perturbation_local.json"
+    },
+    {
+      "case": "perturbation_trajectory",
+      "task": "perturbation",
+      "response": "trajectory",
+      "status": "smoke_failed",
+      "missing_capabilities": {},
+      "hidden_blockers": [
+        "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+      ],
+      "failed_checks": [
+        "ten-percent overturning target",
+        "minimum-cost stationarity",
+        "constraint complementarity"
+      ],
+      "seconds": 142.8283796809992,
+      "peak_rss_mib": 3282.1328125,
+      "evidence": "smoke/perturbation_trajectory.json",
+      "optimizer": null,
+      "identifiability": null,
+      "diagnostic_evidence": "diagnosis/perturbation_trajectory.json"
+    },
+    {
+      "case": "perturbation_equilibrium",
+      "task": "perturbation",
+      "response": "equilibrium",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "equilibrium_response": "A JAX-transformable fixed-point response, including initial-state adjustment, with a scaled full-state residual and stability estimate on the admissible prognostic tangent space. Fix conserved inventories and solver gauges, and exclude the clock. Steady forcing is obtained by holding the annual phase at zero."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: equilibrium_response"
+      ],
+      "seconds": 0.47959104098845273,
+      "peak_rss_mib": 529.9375,
+      "evidence": "smoke/perturbation_equilibrium.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "perturbation_seasonal",
+      "task": "perturbation",
+      "response": "seasonal",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "periodic_response": "A JAX-transformable 360-day Poincare response, including the derivative of the phase-zero state. Return phase-resolved observations, a scaled full-state cycle residual, and stability estimate on the admissible prognostic tangent space with conserved inventories, solver gauges, and phase fixed."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: periodic_response"
+      ],
+      "seconds": 0.4840033009968465,
+      "peak_rss_mib": 529.65625,
+      "evidence": "smoke/perturbation_seasonal.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "perturbation_statistics",
+      "task": "perturbation",
+      "response": "statistics",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "statistical_response": "A JAX-transformable invariant-statistics response for means, variances, and smooth exceedance frequencies. Return standard errors, effective sample size, split-window drift, and method metadata. Validate against independent long forward ensembles."
+      },
+      "hidden_blockers": [
+        "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+      ],
+      "failed_checks": [
+        "required capability: statistical_response"
+      ],
+      "seconds": 0.476635314989835,
+      "peak_rss_mib": 529.62890625,
+      "evidence": "smoke/perturbation_statistics.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "closure_local",
+      "task": "closure",
+      "response": "local",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "with_tracer_closure": "Install a pure JAX conservative vertical tracer-flux law with dynamic trainable weights. It must act inside every timestep and preserve carry/checkpoint differentiation.",
+        "reference_tracer_tendencies": "Return coarse-grid tracer tendencies from an independent higher-resolution Veros reference, conservatively projected to the experiment grid, plus closure-only heat/salt budget residuals. No reference generated by the fitted closure."
+      },
+      "hidden_blockers": [
+        "no independent refined-model tendency/reference dataset or conservative closure budget validation"
+      ],
+      "failed_checks": [
+        "required capability: with_tracer_closure",
+        "required capability: reference_tracer_tendencies"
+      ],
+      "seconds": 0.48944745599874295,
+      "peak_rss_mib": 529.953125,
+      "evidence": "smoke/closure_local.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "closure_trajectory",
+      "task": "closure",
+      "response": "trajectory",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "with_tracer_closure": "Install a pure JAX conservative vertical tracer-flux law with dynamic trainable weights. It must act inside every timestep and preserve carry/checkpoint differentiation.",
+        "reference_tracer_tendencies": "Return coarse-grid tracer tendencies from an independent higher-resolution Veros reference, conservatively projected to the experiment grid, plus closure-only heat/salt budget residuals. No reference generated by the fitted closure."
+      },
+      "hidden_blockers": [
+        "no independent refined-model tendency/reference dataset or conservative closure budget validation",
+        "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+      ],
+      "failed_checks": [
+        "required capability: with_tracer_closure",
+        "required capability: reference_tracer_tendencies"
+      ],
+      "seconds": 0.4823011709959246,
+      "peak_rss_mib": 529.63671875,
+      "evidence": "smoke/closure_trajectory.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "closure_equilibrium",
+      "task": "closure",
+      "response": "equilibrium",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "equilibrium_response": "A JAX-transformable fixed-point response, including initial-state adjustment, with a scaled full-state residual and stability estimate on the admissible prognostic tangent space. Fix conserved inventories and solver gauges, and exclude the clock. Steady forcing is obtained by holding the annual phase at zero.",
+        "with_tracer_closure": "Install a pure JAX conservative vertical tracer-flux law with dynamic trainable weights. It must act inside every timestep and preserve carry/checkpoint differentiation.",
+        "reference_tracer_tendencies": "Return coarse-grid tracer tendencies from an independent higher-resolution Veros reference, conservatively projected to the experiment grid, plus closure-only heat/salt budget residuals. No reference generated by the fitted closure."
+      },
+      "hidden_blockers": [
+        "no independent refined-model tendency/reference dataset or conservative closure budget validation",
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: equilibrium_response",
+        "required capability: with_tracer_closure",
+        "required capability: reference_tracer_tendencies"
+      ],
+      "seconds": 0.48986585199600086,
+      "peak_rss_mib": 529.859375,
+      "evidence": "smoke/closure_equilibrium.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "closure_seasonal",
+      "task": "closure",
+      "response": "seasonal",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "periodic_response": "A JAX-transformable 360-day Poincare response, including the derivative of the phase-zero state. Return phase-resolved observations, a scaled full-state cycle residual, and stability estimate on the admissible prognostic tangent space with conserved inventories, solver gauges, and phase fixed.",
+        "with_tracer_closure": "Install a pure JAX conservative vertical tracer-flux law with dynamic trainable weights. It must act inside every timestep and preserve carry/checkpoint differentiation.",
+        "reference_tracer_tendencies": "Return coarse-grid tracer tendencies from an independent higher-resolution Veros reference, conservatively projected to the experiment grid, plus closure-only heat/salt budget residuals. No reference generated by the fitted closure."
+      },
+      "hidden_blockers": [
+        "no independent refined-model tendency/reference dataset or conservative closure budget validation",
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: periodic_response",
+        "required capability: with_tracer_closure",
+        "required capability: reference_tracer_tendencies"
+      ],
+      "seconds": 0.4839591380005004,
+      "peak_rss_mib": 529.87890625,
+      "evidence": "smoke/closure_seasonal.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "closure_statistics",
+      "task": "closure",
+      "response": "statistics",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "statistical_response": "A JAX-transformable invariant-statistics response for means, variances, and smooth exceedance frequencies. Return standard errors, effective sample size, split-window drift, and method metadata. Validate against independent long forward ensembles.",
+        "with_tracer_closure": "Install a pure JAX conservative vertical tracer-flux law with dynamic trainable weights. It must act inside every timestep and preserve carry/checkpoint differentiation.",
+        "reference_tracer_tendencies": "Return coarse-grid tracer tendencies from an independent higher-resolution Veros reference, conservatively projected to the experiment grid, plus closure-only heat/salt budget residuals. No reference generated by the fitted closure."
+      },
+      "hidden_blockers": [
+        "no independent refined-model tendency/reference dataset or conservative closure budget validation",
+        "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+      ],
+      "failed_checks": [
+        "required capability: statistical_response",
+        "required capability: with_tracer_closure",
+        "required capability: reference_tracer_tendencies"
+      ],
+      "seconds": 0.48925910801335704,
+      "peak_rss_mib": 530.0390625,
+      "evidence": "smoke/closure_statistics.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "observation_local",
+      "task": "observation",
+      "response": "local",
+      "status": "smoke_failed",
+      "missing_capabilities": {},
+      "hidden_blockers": [],
+      "failed_checks": [
+        "future-transport variance reduced by 20%"
+      ],
+      "seconds": 56.003523406994645,
+      "peak_rss_mib": 2060.55859375,
+      "evidence": "smoke/observation_local.json",
+      "optimizer": null,
+      "identifiability": null,
+      "diagnostic_evidence": "diagnosis/observation_local.json"
+    },
+    {
+      "case": "observation_trajectory",
+      "task": "observation",
+      "response": "trajectory",
+      "status": "smoke_passed",
+      "missing_capabilities": {},
+      "hidden_blockers": [
+        "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+      ],
+      "failed_checks": [],
+      "seconds": 132.1431449149968,
+      "peak_rss_mib": 3472.8359375,
+      "evidence": "smoke/observation_trajectory.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "observation_equilibrium",
+      "task": "observation",
+      "response": "equilibrium",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "equilibrium_response": "A JAX-transformable fixed-point response, including initial-state adjustment, with a scaled full-state residual and stability estimate on the admissible prognostic tangent space. Fix conserved inventories and solver gauges, and exclude the clock. Steady forcing is obtained by holding the annual phase at zero."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: equilibrium_response"
+      ],
+      "seconds": 0.48380598599032965,
+      "peak_rss_mib": 529.546875,
+      "evidence": "smoke/observation_equilibrium.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "observation_seasonal",
+      "task": "observation",
+      "response": "seasonal",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "periodic_response": "A JAX-transformable 360-day Poincare response, including the derivative of the phase-zero state. Return phase-resolved observations, a scaled full-state cycle residual, and stability estimate on the admissible prognostic tangent space with conserved inventories, solver gauges, and phase fixed."
+      },
+      "hidden_blockers": [
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: periodic_response"
+      ],
+      "seconds": 0.4864076300000306,
+      "peak_rss_mib": 529.671875,
+      "evidence": "smoke/observation_seasonal.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "observation_statistics",
+      "task": "observation",
+      "response": "statistics",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "statistical_response": "A JAX-transformable invariant-statistics response for means, variances, and smooth exceedance frequencies. Return standard errors, effective sample size, split-window drift, and method metadata. Validate against independent long forward ensembles."
+      },
+      "hidden_blockers": [
+        "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+      ],
+      "failed_checks": [
+        "required capability: statistical_response"
+      ],
+      "seconds": 0.47629424498882145,
+      "peak_rss_mib": 529.76171875,
+      "evidence": "smoke/observation_statistics.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "geometry_local",
+      "task": "geometry",
+      "response": "local",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "with_vertical_grid": "Rebuild vertical coordinates, metrics, density, masks, pressure operators, and solver coefficients inside AD. Conservatively remap prognostic fields and histories to the new fixed-count levels.",
+        "with_wet_geometry": "Apply a continuous channel-opening geometry, rebuild masks and all geometry-dependent operators, and conservatively remap state. Also support a realized discrete geometry for forward validation.",
+        "grid_reference_error": "Return a tracer/transport error against an independently refined Veros solution, conservatively mapped to the candidate grid. This is the accuracy objective for grid design. Statistical objectives must also support forward=True and seed for independent ensemble validation of invariant derivatives."
+      },
+      "hidden_blockers": [
+        "partial-cell settings reject neutral/skew mixing, TKE, energy conservation, and other enabled physics",
+        "independent refined-grid projection and discrete geometry realization remain unvalidated"
+      ],
+      "failed_checks": [
+        "required capability: with_vertical_grid",
+        "required capability: with_wet_geometry",
+        "required capability: grid_reference_error"
+      ],
+      "seconds": 0.490658822003752,
+      "peak_rss_mib": 529.921875,
+      "evidence": "smoke/geometry_local.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "geometry_trajectory",
+      "task": "geometry",
+      "response": "trajectory",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "with_vertical_grid": "Rebuild vertical coordinates, metrics, density, masks, pressure operators, and solver coefficients inside AD. Conservatively remap prognostic fields and histories to the new fixed-count levels.",
+        "with_wet_geometry": "Apply a continuous channel-opening geometry, rebuild masks and all geometry-dependent operators, and conservatively remap state. Also support a realized discrete geometry for forward validation.",
+        "grid_reference_error": "Return a tracer/transport error against an independently refined Veros solution, conservatively mapped to the candidate grid. This is the accuracy objective for grid design. Statistical objectives must also support forward=True and seed for independent ensemble validation of invariant derivatives."
+      },
+      "hidden_blockers": [
+        "partial-cell settings reject neutral/skew mixing, TKE, energy conservation, and other enabled physics",
+        "independent refined-grid projection and discrete geometry realization remain unvalidated",
+        "matrix objective uses direct trajectory AD; checkpoint adapter and scientific-window resource evidence remain required"
+      ],
+      "failed_checks": [
+        "required capability: with_vertical_grid",
+        "required capability: with_wet_geometry",
+        "required capability: grid_reference_error"
+      ],
+      "seconds": 0.5009745919960551,
+      "peak_rss_mib": 530.1796875,
+      "evidence": "smoke/geometry_trajectory.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "geometry_equilibrium",
+      "task": "geometry",
+      "response": "equilibrium",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "equilibrium_response": "A JAX-transformable fixed-point response, including initial-state adjustment, with a scaled full-state residual and stability estimate on the admissible prognostic tangent space. Fix conserved inventories and solver gauges, and exclude the clock. Steady forcing is obtained by holding the annual phase at zero.",
+        "with_vertical_grid": "Rebuild vertical coordinates, metrics, density, masks, pressure operators, and solver coefficients inside AD. Conservatively remap prognostic fields and histories to the new fixed-count levels.",
+        "with_wet_geometry": "Apply a continuous channel-opening geometry, rebuild masks and all geometry-dependent operators, and conservatively remap state. Also support a realized discrete geometry for forward validation.",
+        "grid_reference_error": "Return a tracer/transport error against an independently refined Veros solution, conservatively mapped to the candidate grid. This is the accuracy objective for grid design. Statistical objectives must also support forward=True and seed for independent ensemble validation of invariant derivatives."
+      },
+      "hidden_blockers": [
+        "partial-cell settings reject neutral/skew mixing, TKE, energy conservation, and other enabled physics",
+        "independent refined-grid projection and discrete geometry realization remain unvalidated",
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: equilibrium_response",
+        "required capability: with_vertical_grid",
+        "required capability: with_wet_geometry",
+        "required capability: grid_reference_error"
+      ],
+      "seconds": 0.4816240520012798,
+      "peak_rss_mib": 529.9140625,
+      "evidence": "smoke/geometry_equilibrium.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "geometry_seasonal",
+      "task": "geometry",
+      "response": "seasonal",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "periodic_response": "A JAX-transformable 360-day Poincare response, including the derivative of the phase-zero state. Return phase-resolved observations, a scaled full-state cycle residual, and stability estimate on the admissible prognostic tangent space with conserved inventories, solver gauges, and phase fixed.",
+        "with_vertical_grid": "Rebuild vertical coordinates, metrics, density, masks, pressure operators, and solver coefficients inside AD. Conservatively remap prognostic fields and histories to the new fixed-count levels.",
+        "with_wet_geometry": "Apply a continuous channel-opening geometry, rebuild masks and all geometry-dependent operators, and conservatively remap state. Also support a realized discrete geometry for forward validation.",
+        "grid_reference_error": "Return a tracer/transport error against an independently refined Veros solution, conservatively mapped to the candidate grid. This is the accuracy objective for grid design. Statistical objectives must also support forward=True and seed for independent ensemble validation of invariant derivatives."
+      },
+      "hidden_blockers": [
+        "partial-cell settings reject neutral/skew mixing, TKE, energy conservation, and other enabled physics",
+        "independent refined-grid projection and discrete geometry realization remain unvalidated",
+        "no measured full-state convergence, constrained stability, branch independence, or sensitivity residual"
+      ],
+      "failed_checks": [
+        "required capability: periodic_response",
+        "required capability: with_vertical_grid",
+        "required capability: with_wet_geometry",
+        "required capability: grid_reference_error"
+      ],
+      "seconds": 0.48162372199294623,
+      "peak_rss_mib": 529.80078125,
+      "evidence": "smoke/geometry_seasonal.json",
+      "optimizer": null,
+      "identifiability": null
+    },
+    {
+      "case": "geometry_statistics",
+      "task": "geometry",
+      "response": "statistics",
+      "status": "smoke_failed",
+      "missing_capabilities": {
+        "statistical_response": "A JAX-transformable invariant-statistics response for means, variances, and smooth exceedance frequencies. Return standard errors, effective sample size, split-window drift, and method metadata. Validate against independent long forward ensembles.",
+        "with_vertical_grid": "Rebuild vertical coordinates, metrics, density, masks, pressure operators, and solver coefficients inside AD. Conservatively remap prognostic fields and histories to the new fixed-count levels.",
+        "with_wet_geometry": "Apply a continuous channel-opening geometry, rebuild masks and all geometry-dependent operators, and conservatively remap state. Also support a realized discrete geometry for forward validation.",
+        "grid_reference_error": "Return a tracer/transport error against an independently refined Veros solution, conservatively mapped to the candidate grid. This is the accuracy objective for grid design. Statistical objectives must also support forward=True and seed for independent ensemble validation of invariant derivatives."
+      },
+      "hidden_blockers": [
+        "partial-cell settings reject neutral/skew mixing, TKE, energy conservation, and other enabled physics",
+        "independent refined-grid projection and discrete geometry realization remain unvalidated",
+        "no validated invariant estimator, independent ensemble derivative, or resolved sampling uncertainty"
+      ],
+      "failed_checks": [
+        "required capability: statistical_response",
+        "required capability: with_vertical_grid",
+        "required capability: with_wet_geometry",
+        "required capability: grid_reference_error"
+      ],
+      "seconds": 0.49099654499150347,
+      "peak_rss_mib": 529.80859375,
+      "evidence": "smoke/geometry_statistics.json",
+      "optimizer": null,
+      "identifiability": null
+    }
+  ],
+  "partial_cell_guards": [
+    {
+      "setup": "acc",
+      "physics": "default",
+      "settings": {
+        "identifier": "acc_basic",
+        "description": "My ACC basic setup",
+        "nx": 30,
+        "ny": 42,
+        "nz": 15,
+        "dt_mom": 4800.0,
+        "dt_tracer": 43200.0,
+        "runlen": 630720000.0,
+        "AB_eps": 0.1,
+        "x_origin": 0.0,
+        "y_origin": -40.0,
+        "pi": 3.141592653589793,
+        "radius": 6370000.0,
+        "degtom": 111177.4733520388,
+        "omega": 7.292123516990375e-05,
+        "rho_0": 1024.0,
+        "grav": 9.81,
+        "coord_degree": true,
+        "enable_cyclic_x": true,
+        "enable_partial_cells": true,
+        "eq_of_state_type": 3,
+        "enable_implicit_vert_friction": true,
+        "enable_explicit_vert_friction": false,
+        "enable_hor_friction": true,
+        "enable_hor_diffusion": false,
+        "enable_biharmonic_friction": false,
+        "enable_biharmonic_mixing": false,
+        "enable_hor_friction_cos_scaling": true,
+        "enable_ray_friction": false,
+        "enable_bottom_friction": true,
+        "enable_bottom_friction_var": false,
+        "enable_quadratic_bottom_friction": false,
+        "enable_tempsalt_sources": false,
+        "enable_momentum_sources": false,
+        "enable_superbee_advection": false,
+        "enable_conserve_energy": true,
+        "enable_store_bottom_friction_tke": false,
+        "enable_store_cabbeling_heat": false,
+        "enable_noslip_lateral": false,
+        "enable_streamfunction": false,
+        "A_h": 219872.23064520778,
+        "K_h": 0.0,
+        "r_ray": 0.0,
+        "r_bot": 1e-05,
+        "r_quad_bot": 0.0,
+        "hor_friction_cosPower": 1.0,
+        "A_hbi": 0.0,
+        "K_hbi": 0.0,
+        "biharmonic_friction_cosPower": 0.0,
+        "kappaH_0": 0.0,
+        "kappaM_0": 0.0,
+        "enable_neutral_diffusion": true,
+        "enable_skew_diffusion": true,
+        "enable_TEM_friction": false,
+        "K_iso_0": 1000.0,
+        "K_iso_steep": 500.0,
+        "K_gm_0": 1000.0,
+        "iso_dslope": 0.005,
+        "iso_slopec": 0.01,
+        "enable_idemix": false,
+        "tau_v": 172800.0,
+        "tau_h": 1296000.0,
+        "gamma": 1.57,
+        "jstar": 5.0,
+        "mu0": 0.3333333333333333,
+        "enable_idemix_hor_diffusion": false,
+        "enable_eke_diss_bottom": false,
+        "enable_eke_diss_surfbot": false,
+        "eke_diss_surfbot_frac": 1.0,
+        "enable_idemix_superbee_advection": false,
+        "enable_idemix_upwind_advection": false,
+        "enable_tke": true,
+        "c_k": 0.1,
+        "c_eps": 0.7,
+        "alpha_tke": 30.0,
+        "mxl_min": 1e-08,
+        "kappaM_min": 0.0002,
+        "kappaM_max": 100.0,
+        "tke_mxl_choice": 2,
+        "enable_tke_superbee_advection": false,
+        "enable_tke_upwind_advection": false,
+        "enable_tke_hor_diffusion": false,
+        "K_h_tke": 2000.0,
+        "enable_eke": false,
+        "eke_lmin": 100.0,
+        "eke_c_k": 1.0,
+        "eke_cross": 1.0,
+        "eke_crhin": 1.0,
+        "eke_c_eps": 1.0,
+        "eke_k_max": 10000.0,
+        "alpha_eke": 1.0,
+        "enable_eke_superbee_advection": false,
+        "enable_eke_upwind_advection": false,
+        "enable_eke_isopycnal_diffusion": false,
+        "restart_input_filename": null,
+        "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+        "restart_frequency": 0.0,
+        "kappaH_min": 2e-05,
+        "enable_kappaH_profile": true,
+        "enable_Prandtl_tke": false,
+        "Prandtl_tke0": 10.0
+      },
+      "error": "Partial cells do not support these options: enable_tke, enable_neutral_diffusion, enable_skew_diffusion, enable_conserve_energy, enable_hor_friction"
+    },
+    {
+      "setup": "acc",
+      "physics": "fixed",
+      "settings": {
+        "identifier": "acc_basic",
+        "description": "My ACC basic setup",
+        "nx": 30,
+        "ny": 42,
+        "nz": 15,
+        "dt_mom": 4800.0,
+        "dt_tracer": 43200.0,
+        "runlen": 630720000.0,
+        "AB_eps": 0.1,
+        "x_origin": 0.0,
+        "y_origin": -40.0,
+        "pi": 3.141592653589793,
+        "radius": 6370000.0,
+        "degtom": 111177.4733520388,
+        "omega": 7.292123516990375e-05,
+        "rho_0": 1024.0,
+        "grav": 9.81,
+        "coord_degree": true,
+        "enable_cyclic_x": true,
+        "enable_partial_cells": true,
+        "eq_of_state_type": 3,
+        "enable_implicit_vert_friction": true,
+        "enable_explicit_vert_friction": false,
+        "enable_hor_friction": true,
+        "enable_hor_diffusion": false,
+        "enable_biharmonic_friction": false,
+        "enable_biharmonic_mixing": false,
+        "enable_hor_friction_cos_scaling": true,
+        "enable_ray_friction": false,
+        "enable_bottom_friction": true,
+        "enable_bottom_friction_var": false,
+        "enable_quadratic_bottom_friction": false,
+        "enable_tempsalt_sources": false,
+        "enable_momentum_sources": false,
+        "enable_superbee_advection": false,
+        "enable_conserve_energy": true,
+        "enable_store_bottom_friction_tke": false,
+        "enable_store_cabbeling_heat": false,
+        "enable_noslip_lateral": false,
+        "enable_streamfunction": false,
+        "A_h": 219872.23064520778,
+        "K_h": 0.0,
+        "r_ray": 0.0,
+        "r_bot": 1e-05,
+        "r_quad_bot": 0.0,
+        "hor_friction_cosPower": 1.0,
+        "A_hbi": 0.0,
+        "K_hbi": 0.0,
+        "biharmonic_friction_cosPower": 0.0,
+        "kappaH_0": 1e-05,
+        "kappaM_0": 0.0,
+        "enable_neutral_diffusion": true,
+        "enable_skew_diffusion": true,
+        "enable_TEM_friction": false,
+        "K_iso_0": 1000.0,
+        "K_iso_steep": 500.0,
+        "K_gm_0": 1000.0,
+        "iso_dslope": 0.005,
+        "iso_slopec": 0.01,
+        "enable_idemix": false,
+        "tau_v": 172800.0,
+        "tau_h": 1296000.0,
+        "gamma": 1.57,
+        "jstar": 5.0,
+        "mu0": 0.3333333333333333,
+        "enable_idemix_hor_diffusion": false,
+        "enable_eke_diss_bottom": false,
+        "enable_eke_diss_surfbot": false,
+        "eke_diss_surfbot_frac": 1.0,
+        "enable_idemix_superbee_advection": false,
+        "enable_idemix_upwind_advection": false,
+        "enable_tke": false,
+        "c_k": 0.1,
+        "c_eps": 0.7,
+        "alpha_tke": 30.0,
+        "mxl_min": 1e-08,
+        "kappaM_min": 0.0002,
+        "kappaM_max": 100.0,
+        "tke_mxl_choice": 2,
+        "enable_tke_superbee_advection": false,
+        "enable_tke_upwind_advection": false,
+        "enable_tke_hor_diffusion": false,
+        "K_h_tke": 2000.0,
+        "enable_eke": false,
+        "eke_lmin": 100.0,
+        "eke_c_k": 1.0,
+        "eke_cross": 1.0,
+        "eke_crhin": 1.0,
+        "eke_c_eps": 1.0,
+        "eke_k_max": 10000.0,
+        "alpha_eke": 1.0,
+        "enable_eke_superbee_advection": false,
+        "enable_eke_upwind_advection": false,
+        "enable_eke_isopycnal_diffusion": false,
+        "restart_input_filename": null,
+        "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+        "restart_frequency": 0.0,
+        "kappaH_min": 2e-05,
+        "enable_kappaH_profile": true,
+        "enable_Prandtl_tke": false,
+        "Prandtl_tke0": 10.0
+      },
+      "error": "Partial cells do not support these options: enable_neutral_diffusion, enable_skew_diffusion, enable_conserve_energy, enable_hor_friction"
+    },
+    {
+      "setup": "global_4deg",
+      "physics": "default",
+      "settings": {
+        "identifier": "global_4deg",
+        "description": "My global 4 degree setup",
+        "nx": 90,
+        "ny": 40,
+        "nz": 15,
+        "dt_mom": 1800.0,
+        "dt_tracer": 86400.0,
+        "runlen": 0.0,
+        "AB_eps": 0.1,
+        "x_origin": 4.0,
+        "y_origin": -76.0,
+        "pi": 3.141592653589793,
+        "radius": 6370000.0,
+        "degtom": 111177.4733520388,
+        "omega": 7.292123516990375e-05,
+        "rho_0": 1024.0,
+        "grav": 9.81,
+        "coord_degree": true,
+        "enable_cyclic_x": true,
+        "enable_partial_cells": true,
+        "eq_of_state_type": 5,
+        "enable_implicit_vert_friction": true,
+        "enable_explicit_vert_friction": false,
+        "enable_hor_friction": true,
+        "enable_hor_diffusion": false,
+        "enable_biharmonic_friction": false,
+        "enable_biharmonic_mixing": false,
+        "enable_hor_friction_cos_scaling": true,
+        "enable_ray_friction": false,
+        "enable_bottom_friction": false,
+        "enable_bottom_friction_var": false,
+        "enable_quadratic_bottom_friction": false,
+        "enable_tempsalt_sources": false,
+        "enable_momentum_sources": false,
+        "enable_superbee_advection": false,
+        "enable_conserve_energy": true,
+        "enable_store_bottom_friction_tke": false,
+        "enable_store_cabbeling_heat": false,
+        "enable_noslip_lateral": false,
+        "enable_streamfunction": false,
+        "A_h": 1758977.8451616622,
+        "K_h": 0.0,
+        "r_ray": 0.0,
+        "r_bot": 0.0,
+        "r_quad_bot": 0.0,
+        "hor_friction_cosPower": 1.0,
+        "A_hbi": 0.0,
+        "K_hbi": 0.0,
+        "biharmonic_friction_cosPower": 0.0,
+        "kappaH_0": 0.0,
+        "kappaM_0": 0.0,
+        "enable_neutral_diffusion": true,
+        "enable_skew_diffusion": true,
+        "enable_TEM_friction": false,
+        "K_iso_0": 1000.0,
+        "K_iso_steep": 1000.0,
+        "K_gm_0": 0.0,
+        "iso_dslope": 0.004,
+        "iso_slopec": 0.001,
+        "enable_idemix": false,
+        "tau_v": 172800.0,
+        "tau_h": 1296000.0,
+        "gamma": 1.57,
+        "jstar": 5.0,
+        "mu0": 0.3333333333333333,
+        "enable_idemix_hor_diffusion": true,
+        "enable_eke_diss_bottom": false,
+        "enable_eke_diss_surfbot": true,
+        "eke_diss_surfbot_frac": 0.2,
+        "enable_idemix_superbee_advection": true,
+        "enable_idemix_upwind_advection": false,
+        "enable_tke": true,
+        "c_k": 0.1,
+        "c_eps": 0.7,
+        "alpha_tke": 30.0,
+        "mxl_min": 1e-08,
+        "kappaM_min": 0.0002,
+        "kappaM_max": 100.0,
+        "tke_mxl_choice": 2,
+        "enable_tke_superbee_advection": true,
+        "enable_tke_upwind_advection": false,
+        "enable_tke_hor_diffusion": false,
+        "K_h_tke": 2000.0,
+        "enable_eke": true,
+        "eke_lmin": 100.0,
+        "eke_c_k": 0.4,
+        "eke_cross": 2.0,
+        "eke_crhin": 1.0,
+        "eke_c_eps": 0.5,
+        "eke_k_max": 10000.0,
+        "alpha_eke": 1.0,
+        "enable_eke_superbee_advection": true,
+        "enable_eke_upwind_advection": false,
+        "enable_eke_isopycnal_diffusion": false,
+        "restart_input_filename": null,
+        "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+        "restart_frequency": 0.0,
+        "kappaH_min": 2e-05,
+        "enable_kappaH_profile": true,
+        "enable_Prandtl_tke": true,
+        "Prandtl_tke0": 10.0
+      },
+      "error": "Partial cells do not support these options: enable_tke, enable_eke, enable_neutral_diffusion, enable_skew_diffusion, enable_conserve_energy, enable_hor_friction"
+    },
+    {
+      "setup": "global_4deg",
+      "physics": "fixed",
+      "settings": {
+        "identifier": "global_4deg",
+        "description": "My global 4 degree setup",
+        "nx": 90,
+        "ny": 40,
+        "nz": 15,
+        "dt_mom": 1800.0,
+        "dt_tracer": 86400.0,
+        "runlen": 0.0,
+        "AB_eps": 0.1,
+        "x_origin": 4.0,
+        "y_origin": -76.0,
+        "pi": 3.141592653589793,
+        "radius": 6370000.0,
+        "degtom": 111177.4733520388,
+        "omega": 7.292123516990375e-05,
+        "rho_0": 1024.0,
+        "grav": 9.81,
+        "coord_degree": true,
+        "enable_cyclic_x": true,
+        "enable_partial_cells": true,
+        "eq_of_state_type": 5,
+        "enable_implicit_vert_friction": true,
+        "enable_explicit_vert_friction": false,
+        "enable_hor_friction": true,
+        "enable_hor_diffusion": false,
+        "enable_biharmonic_friction": false,
+        "enable_biharmonic_mixing": false,
+        "enable_hor_friction_cos_scaling": true,
+        "enable_ray_friction": false,
+        "enable_bottom_friction": false,
+        "enable_bottom_friction_var": false,
+        "enable_quadratic_bottom_friction": false,
+        "enable_tempsalt_sources": false,
+        "enable_momentum_sources": false,
+        "enable_superbee_advection": false,
+        "enable_conserve_energy": true,
+        "enable_store_bottom_friction_tke": false,
+        "enable_store_cabbeling_heat": false,
+        "enable_noslip_lateral": false,
+        "enable_streamfunction": false,
+        "A_h": 1758977.8451616622,
+        "K_h": 0.0,
+        "r_ray": 0.0,
+        "r_bot": 0.0,
+        "r_quad_bot": 0.0,
+        "hor_friction_cosPower": 1.0,
+        "A_hbi": 0.0,
+        "K_hbi": 0.0,
+        "biharmonic_friction_cosPower": 0.0,
+        "kappaH_0": 1e-05,
+        "kappaM_0": 0.0,
+        "enable_neutral_diffusion": true,
+        "enable_skew_diffusion": true,
+        "enable_TEM_friction": false,
+        "K_iso_0": 1000.0,
+        "K_iso_steep": 1000.0,
+        "K_gm_0": 0.0,
+        "iso_dslope": 0.004,
+        "iso_slopec": 0.001,
+        "enable_idemix": false,
+        "tau_v": 172800.0,
+        "tau_h": 1296000.0,
+        "gamma": 1.57,
+        "jstar": 5.0,
+        "mu0": 0.3333333333333333,
+        "enable_idemix_hor_diffusion": true,
+        "enable_eke_diss_bottom": false,
+        "enable_eke_diss_surfbot": true,
+        "eke_diss_surfbot_frac": 0.2,
+        "enable_idemix_superbee_advection": true,
+        "enable_idemix_upwind_advection": false,
+        "enable_tke": false,
+        "c_k": 0.1,
+        "c_eps": 0.7,
+        "alpha_tke": 30.0,
+        "mxl_min": 1e-08,
+        "kappaM_min": 0.0002,
+        "kappaM_max": 100.0,
+        "tke_mxl_choice": 2,
+        "enable_tke_superbee_advection": true,
+        "enable_tke_upwind_advection": false,
+        "enable_tke_hor_diffusion": false,
+        "K_h_tke": 2000.0,
+        "enable_eke": false,
+        "eke_lmin": 100.0,
+        "eke_c_k": 0.4,
+        "eke_cross": 2.0,
+        "eke_crhin": 1.0,
+        "eke_c_eps": 0.5,
+        "eke_k_max": 10000.0,
+        "alpha_eke": 1.0,
+        "enable_eke_superbee_advection": true,
+        "enable_eke_upwind_advection": false,
+        "enable_eke_isopycnal_diffusion": false,
+        "restart_input_filename": null,
+        "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+        "restart_frequency": 0.0,
+        "kappaH_min": 2e-05,
+        "enable_kappaH_profile": true,
+        "enable_Prandtl_tke": true,
+        "Prandtl_tke0": 10.0
+      },
+      "error": "Partial cells do not support these options: enable_neutral_diffusion, enable_skew_diffusion, enable_conserve_energy, enable_hor_friction"
+    }
+  ],
+  "global_profile_evidence": [
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent-finite_difference-forcing.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "forcing",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent-finite_difference-initial.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "initial",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": [
+        "finite difference 0.001",
+        "finite difference 0.0001"
+      ]
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent-finite_difference-parameters.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "parameters",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0-tangent.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p0.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat"
+      },
+      "status": "resource_stop",
+      "error": null,
+      "stop_reason": "available_memory_reserve",
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h1-p30-tangent-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-heat-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h1-p30-tangent-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": [
+        "finite-difference scale agreement"
+      ]
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-default/global_4deg-default-transport-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h1-p0-checkpoint-tangent-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "checkpoint",
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-heat-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h1-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h30-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h30-p30-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 30,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "global-fixed/global_4deg-fixed-transport-h7-p0-finite_difference.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "fixed",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 7,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint"
+      },
+      "status": "error",
+      "error": "RuntimeError: Variable forc_tke_surface is not active in this configuration. Check your settings and try again.",
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-heat-h1-p0-tangent-finite_difference-nonstable.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "nonstable",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": []
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-heat-h1-p0-tangent-finite_difference-surface.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 1,
+        "lane": "profile",
+        "objective": "heat",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "surface",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": [
+        "finite difference 0.001",
+        "finite difference 0.0001"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-finite_difference-nonstable.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "nonstable",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": [
+        "finite-difference scale agreement"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-finite_difference-surface.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "finite_difference"
+        ],
+        "neutral_policy": "surface",
+        "control_family": "joint"
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": [
+        "finite-difference scale agreement"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-tangent-finite_difference-fdscan.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "default",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001,
+          1e-05,
+          1e-06
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": [
+        "finite difference 0.001",
+        "finite difference 0.0001",
+        "finite difference 1e-05",
+        "finite difference 1e-06"
+      ]
+    },
+    {
+      "evidence": "neutral-controls/global_4deg-default-transport-h30-p0-tangent-finite_difference-nonstable-fdscan.json",
+      "config": {
+        "mode": "smoke",
+        "setup": "global_4deg",
+        "physics": "default",
+        "device": "cpu",
+        "spinup_steps": 0,
+        "steps": 30,
+        "lane": "profile",
+        "objective": "transport",
+        "products": [
+          "tangent",
+          "finite_difference"
+        ],
+        "neutral_policy": "nonstable",
+        "control_family": "joint",
+        "fd_epsilons": [
+          0.001,
+          0.0001,
+          1e-05,
+          1e-06
+        ]
+      },
+      "status": "measured",
+      "error": null,
+      "stop_reason": null,
+      "failed_checks": [
+        "finite difference 0.001"
+      ]
+    }
+  ]
+}

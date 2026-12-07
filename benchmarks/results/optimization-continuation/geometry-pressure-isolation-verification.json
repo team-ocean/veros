@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_pressure_isolation_verification.py",
+    "sha256": "3c4e78728d7b54823f29f88f17fa1752640d491487d35e8bc9be1b2be1dca29a"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-operator-conditioning.json",
+      "sha256": "c479aaee8d74fd66986eb19e87961a073142116bef571ca92285233ac5854407"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-operator-conditioning-guard.json",
+      "sha256": "744ecb9b9dafaf7e95b376f6d8906a8fd452f0bbf46df8b9f7562faec4ceb4c9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-tests.json",
+      "sha256": "99ca213047eb969527912b75c5b26a2b2185dbdfb3e20e0f0d402770bddec693"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-tests-guard.json",
+      "sha256": "c2ef109addbc9cb8b4fa86d5bcfe761664f1014381361ac4544d24840b24a98f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-eager-tests.json",
+      "sha256": "505077e9ad5759346b7ea7245b9ac0a80a5982f7bda8ea8fd89c8f684091648e"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-eager-tests-guard.json",
+      "sha256": "b056e9f48fc9e9cc5ffbe7aae0e7f0ffa5d1b138ec8a1f1402c7fcfeaaa16ea2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-eager-remaining-tests.json",
+      "sha256": "6623bac0bbf3c0d093a416365f4530c7b5484d091deed29a7d36caddf5cb5053"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-eager-remaining-tests-guard.json",
+      "sha256": "67117ecc5bb7c327d7950d409b387c1c6da2eff0015f5023fb49d6274979aed0"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-compiled-tests.json",
+      "sha256": "117b6e457197de513286c77b76a2041f6ed64e8240d1c3e64ecf4b566d4c6dcf"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-pressure-coefficient-compiled-tests-guard.json",
+      "sha256": "6b1ec042eda8e1419e2204a94ceb3dd6c242336a61d41d06c69801b64dec0960"
+    }
+  ],
+  "compiled_passes": 3,
+  "staged_eager_passes": 3,
+  "preserved_resource_stops": 2,
+  "test_source": {
+    "path": "test/scipy_jax_residual_test.py",
+    "sha256": "91e2eb05d35c54ffec11b860f4083ccf30384d7f57f351f5e274852eee250a3e"
+  },
+  "estimated_pressure_condition_lower_bound": 1950.0350379998345,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Source-bound isolated pressure checks only. Preserve partial reports with terminal resource guards; combine eager passes at identical test source and verify all compiled checks complete. The saved-geometry LU estimate and four-coordinate coefficient/boundary regressions do not validate the native GPU pressure call, its actual timestep RHS, or the unresolved geometry trajectory transpose."
+}

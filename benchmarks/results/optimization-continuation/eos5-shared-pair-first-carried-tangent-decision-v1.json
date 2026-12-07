@@ -1,0 +1,124 @@
+{
+  "status": "verified_first_quarter_carried_sensitivity",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-viscosity-windows-decision-v1.json",
+    "sha256": "6b4d95ea1629931dc8decff474b04a158543f53af6f80e581f70bd9ce04cfcdc"
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/result.json",
+    "sha256": "e92067da311b830499f14fb7992ae8a8915d555e3f821f0b477a3d51a63c65e2"
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "Actual 225-second momentum and 10800-second tracer opening quarter of the prospective coarse pair. Independent linear and variational equations verify the west log-TKE direction through both implicit tracer roots, work, carried staggered velocity, squared shear and subsequent viscosity. The saved positive root independently checks the direction. The rest of the trajectory and negative/smaller finite controls remain open.",
+  "carry": {
+    "mechanical": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/first-lead-kinematic-directions.npz",
+      "sha256": "8bd1d6b285eb54be57884ace81ebde21827d418cac2246c9f4eb3f238c8b607f"
+    },
+    "columns": [
+      {
+        "side": "west",
+        "root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-lead1-west-physical-root.npz",
+          "sha256": "7bcdf0b2e749bdc5ce4b8d06bb4018dacd7cae8db496247ef22710def5e574d0"
+        },
+        "derivative": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/first-lead-west-implicit-derivative.npz",
+          "sha256": "9a6294daeb3e0c8c9c375efcb3dd6d4985b97393626e39e5d351f8b07189e48d"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/first-lead-west-linear-system.npz",
+          "sha256": "de1c359be21cd62da7163c02be44b92f33d181fcc69360d4fad66efc7f216351"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/first-lead-west-tracer-carry-direction.npz",
+          "sha256": "f72b2a7f4628ee6094a654173ca9746e0d6aec4930884a385f480e4b0a3c8c6a"
+        },
+        "work_derivative_error_J": 1.2570014452751174e-05
+      },
+      {
+        "side": "east",
+        "root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-lead1-east-physical-root.npz",
+          "sha256": "5d8e77c9fa426ed83aab36bd20c9327ce244232f2d3b1db4b5044f05d2b2f7da"
+        },
+        "derivative": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/first-lead-east-implicit-derivative.npz",
+          "sha256": "d2b2a8879fb164219bae39dbe96098273f41fed60fa34634be82446d64a060e4"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/first-lead-east-linear-system.npz",
+          "sha256": "8cac5145f8582cb7776147f75e810d29961a069a429eb87db2c3369b14e0e4c6"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/first-lead-east-tracer-carry-direction.npz",
+          "sha256": "ab6d6f2ef2d1cd371d8463156756038146fa15bd3a26a5910dc5e49c76bd4247"
+        },
+        "work_derivative_error_J": -9.079543578896461e-09
+      }
+    ]
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-25T08:20:49.098388+00:00",
+    "activation_start_UTC": "2026-11-25T08:15:54+00:00",
+    "active_minutes": 4.9,
+    "guard": {
+      "timeout_seconds": 90,
+      "process_memory_mib": 1536,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 883.8359375,
+      "seconds": 8.3600288000016
+    },
+    "guarded_seconds": 8.3600288000016,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+    "branch": "codex/prepared-column-viscosity-windows",
+    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+    },
+    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+  },
+  "next_bounded_decision": {
+    "question": "Does the next predictor propagate the verified carried sensitivity when velocity, tracer stratification and shear all change?",
+    "method": "Take the independently verified first-quarter tangent as actual second-quarter input. Differentiate the native face solve with both inherited velocity and live viscosity variations. Include the carried tracer, stratification and preceding shear in the implicit root. Verify the local forward derivative with independent linearized momentum, thermodynamics and event equations, plus the retained positive state.",
+    "criteria": "Unchanged .01 J signed work precision, physical and derivative conservation, event continuity and conditional moments. Require the original finite secant tolerance on the saved positive branch. Later opposite and smaller controls remain required.",
+    "cap": {
+      "timeout_seconds": 90,
+      "process_memory_miB": 1536,
+      "conditional_JVP_products": 42,
+      "new_physical_roots": 0
+    },
+    "stop_rule": "First independent miss stops carried propagation before the third quarter and final correction."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

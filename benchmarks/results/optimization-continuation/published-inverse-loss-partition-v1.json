@@ -1,0 +1,980 @@
+{
+  "status": "verified_observation_loss_partition",
+  "parent": {
+    "path": "published-inverse-ordinary-v1-decision.json",
+    "sha256": "40125c5a92f16facbcb8cd5b57fd6de3ff299d19442ff98334f9ea871bd7af56"
+  },
+  "producer_sha256": "ff4c4ae459ca539996699e7e580335ad24b343af38d326690fc658e265352474",
+  "radius_order": [
+    1e-05,
+    3e-06
+  ],
+  "total_centered_gap": -0.19360134854764813,
+  "fixed_linear_gap": -0.1935131083480638,
+  "quadratic_gap": -8.824019958434091e-05,
+  "absolute_quadratic_gap_bound": 9.28836332913802e-05,
+  "contributions": [
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 4,
+      "fixed_linear_gap": -0.13155675443749018,
+      "quadratic_gap": -8.513312988973882e-05,
+      "observation_product_gap": 0.2999089244931167,
+      "normalization_scale": 0.04749359027837231,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 4,
+      "fixed_linear_gap": -0.030564312530373814,
+      "quadratic_gap": -4.262942823574375e-06,
+      "observation_product_gap": 0.3422513208740333,
+      "normalization_scale": 0.23328631535410999,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 12,
+      "fixed_linear_gap": -0.018277568094543915,
+      "quadratic_gap": -3.345873873171488e-08,
+      "observation_product_gap": -8.115977987197667,
+      "normalization_scale": 9.25084091377332,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 7,
+      "fixed_linear_gap": 0.015348719732212439,
+      "quadratic_gap": -4.908557437284888e-08,
+      "observation_product_gap": 1.9519483716551667,
+      "normalization_scale": 2.64944515149392,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 5,
+      "fixed_linear_gap": -0.012386912535191074,
+      "quadratic_gap": 9.400745060057973e-07,
+      "observation_product_gap": -0.37290222869766665,
+      "normalization_scale": 0.6271777901983508,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 7,
+      "fixed_linear_gap": 0.011499936604669308,
+      "quadratic_gap": -2.7745494089547344e-08,
+      "observation_product_gap": 1.9413388251853334,
+      "normalization_scale": 3.5169375491692807,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 5,
+      "fixed_linear_gap": -0.010292045074926644,
+      "quadratic_gap": 6.510910587114906e-07,
+      "observation_product_gap": -0.4135961983419167,
+      "normalization_scale": 0.8372084850704962,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 8,
+      "fixed_linear_gap": -0.010138202144187609,
+      "quadratic_gap": -1.960325759443619e-08,
+      "observation_product_gap": -2.4327610418806667,
+      "normalization_scale": 4.999162670563273,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 8,
+      "fixed_linear_gap": -0.009550861083751446,
+      "quadratic_gap": -1.8606018812213144e-08,
+      "observation_product_gap": -2.231976717228833,
+      "normalization_scale": 4.868620173041298,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 11,
+      "fixed_linear_gap": 0.009046165325404443,
+      "quadratic_gap": -1.3325693151676082e-08,
+      "observation_product_gap": 3.999784288574167,
+      "normalization_scale": 9.211509667116283,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 7,
+      "fixed_linear_gap": 0.007695081327761827,
+      "quadratic_gap": -1.358593547086466e-08,
+      "observation_product_gap": 1.1551791509048333,
+      "normalization_scale": 3.1274825158368027,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 13,
+      "fixed_linear_gap": -0.0070614216658893515,
+      "quadratic_gap": -1.0368185258173062e-07,
+      "observation_product_gap": -2.3643993322623333,
+      "normalization_scale": 6.975694378948846,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "atlantic_heat_transport",
+      "level_bottom_up": null,
+      "fixed_linear_gap": 0.006868815347561772,
+      "quadratic_gap": 5.406237587255154e-07,
+      "observation_product_gap": -0.47675543973798334,
+      "normalization_scale": 1.4460142676665535,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "atlantic_heat_transport",
+      "level_bottom_up": null,
+      "fixed_linear_gap": -0.0060042379328676876,
+      "quadratic_gap": -6.660104975338149e-07,
+      "observation_product_gap": -0.2796404764139833,
+      "normalization_scale": 0.970288540154865,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 8,
+      "fixed_linear_gap": -0.005485247606903741,
+      "quadratic_gap": -3.822646916753478e-09,
+      "observation_product_gap": -1.3427814249985,
+      "normalization_scale": 5.099972695050847,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 12,
+      "fixed_linear_gap": 0.005014426942793347,
+      "quadratic_gap": 5.915401702251855e-08,
+      "observation_product_gap": 3.3064106585183333,
+      "normalization_scale": 13.737074280202037,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 10,
+      "fixed_linear_gap": 0.003885232070340429,
+      "quadratic_gap": -3.4175213426332316e-09,
+      "observation_product_gap": 1.7707425847586666,
+      "normalization_scale": 9.495049419936752,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 14,
+      "fixed_linear_gap": -0.002863409985039455,
+      "quadratic_gap": -4.274557928954615e-09,
+      "observation_product_gap": -2.4546428287793334,
+      "normalization_scale": 17.859263093102427,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 0,
+      "fixed_linear_gap": -0.002217050619281721,
+      "quadratic_gap": -6.343514433122597e-08,
+      "observation_product_gap": -0.0193133677192,
+      "normalization_scale": 0.181485178544859,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 14,
+      "fixed_linear_gap": -0.002052290880812669,
+      "quadratic_gap": 1.9294334945234233e-08,
+      "observation_product_gap": -0.9316390599898333,
+      "normalization_scale": 9.457308057343152,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 14,
+      "fixed_linear_gap": -0.00204165208983651,
+      "quadratic_gap": 2.6492726264010624e-08,
+      "observation_product_gap": -0.4924103238911667,
+      "normalization_scale": 5.024631015963539,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 12,
+      "fixed_linear_gap": -0.0019059280627530613,
+      "quadratic_gap": 9.338021617276558e-10,
+      "observation_product_gap": -2.9584627247233333,
+      "normalization_scale": 32.33838742547986,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 0,
+      "fixed_linear_gap": -0.0018928821425851017,
+      "quadratic_gap": -4.384722460649285e-08,
+      "observation_product_gap": -0.016127808090283333,
+      "normalization_scale": 0.177504977368551,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 13,
+      "fixed_linear_gap": 0.0016441531732409485,
+      "quadratic_gap": 4.3073508393043755e-09,
+      "observation_product_gap": 0.867651481631,
+      "normalization_scale": 10.994153603309162,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 3,
+      "fixed_linear_gap": -0.0016313615847830818,
+      "quadratic_gap": -2.8157205872182548e-08,
+      "observation_product_gap": -0.005257814730283333,
+      "normalization_scale": 0.06714502039440126,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 11,
+      "fixed_linear_gap": 0.0010026260236226645,
+      "quadratic_gap": -5.15527145124478e-10,
+      "observation_product_gap": 1.47056105847,
+      "normalization_scale": 30.55644676708993,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 10,
+      "fixed_linear_gap": 0.0009911586518201246,
+      "quadratic_gap": -1.5845898633518502e-09,
+      "observation_product_gap": 0.6095839097585,
+      "normalization_scale": 12.812948525762504,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 14,
+      "fixed_linear_gap": -0.0007226346269267957,
+      "quadratic_gap": 9.659163512995047e-09,
+      "observation_product_gap": -0.716123158065,
+      "normalization_scale": 20.645609695089863,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 14,
+      "fixed_linear_gap": -0.0006394788939685504,
+      "quadratic_gap": 4.258026426152169e-09,
+      "observation_product_gap": -0.630366423995,
+      "normalization_scale": 20.536461730158415,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 14,
+      "fixed_linear_gap": 0.0006371700269128531,
+      "quadratic_gap": 1.165081610341204e-08,
+      "observation_product_gap": 0.6387216104083333,
+      "normalization_scale": 20.884064935245707,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 1,
+      "fixed_linear_gap": 0.0005214602884100359,
+      "quadratic_gap": -2.7369045173150676e-08,
+      "observation_product_gap": 0.0014399514131,
+      "normalization_scale": 0.05752880600819173,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 10,
+      "fixed_linear_gap": 0.0004634172591399685,
+      "quadratic_gap": -1.9372694854624018e-10,
+      "observation_product_gap": 0.6462323667183333,
+      "normalization_scale": 29.051948413871198,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 6,
+      "fixed_linear_gap": -0.0003868745813583935,
+      "quadratic_gap": -2.7154510538530963e-09,
+      "observation_product_gap": -0.01987738124125,
+      "normalization_scale": 1.070404025352812,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 9,
+      "fixed_linear_gap": -0.0003773444329693684,
+      "quadratic_gap": 5.601542164459847e-11,
+      "observation_product_gap": -0.1391345252855,
+      "normalization_scale": 7.681671412608911,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 3,
+      "fixed_linear_gap": 0.000352186725814509,
+      "quadratic_gap": -1.8009566077810605e-08,
+      "observation_product_gap": -0.004627270948783333,
+      "normalization_scale": 0.27372263357371923,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 12,
+      "fixed_linear_gap": -0.0003366072991326528,
+      "quadratic_gap": -4.705064134953241e-09,
+      "observation_product_gap": -0.56388536359,
+      "normalization_scale": 34.900050509091145,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 8,
+      "fixed_linear_gap": -0.0003102677832881817,
+      "quadratic_gap": -5.591552734384342e-11,
+      "observation_product_gap": -0.3616758286233333,
+      "normalization_scale": 24.285193314192394,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 8,
+      "fixed_linear_gap": -0.0003071570927439224,
+      "quadratic_gap": 1.4492774586354842e-11,
+      "observation_product_gap": -0.35852671540666664,
+      "normalization_scale": 24.317545475661213,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 13,
+      "fixed_linear_gap": 0.0003054798045982647,
+      "quadratic_gap": -1.5315541423524468e-09,
+      "observation_product_gap": 0.5701585031316667,
+      "normalization_scale": 38.884083234888465,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 7,
+      "fixed_linear_gap": 0.0002909432970020625,
+      "quadratic_gap": -5.513090979829759e-12,
+      "observation_product_gap": 0.3186392071683333,
+      "normalization_scale": 22.816531208690762,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 7,
+      "fixed_linear_gap": 0.0002790332918676323,
+      "quadratic_gap": -1.3858466699066754e-11,
+      "observation_product_gap": 0.31134572255166665,
+      "normalization_scale": 23.245861368052775,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 0,
+      "fixed_linear_gap": -0.0002598621739036859,
+      "quadratic_gap": -7.545737133201012e-10,
+      "observation_product_gap": -0.00207593879055,
+      "normalization_scale": 0.16642947356837898,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 11,
+      "fixed_linear_gap": 0.00022258628855024014,
+      "quadratic_gap": 7.259571831475714e-10,
+      "observation_product_gap": 0.15349957942833334,
+      "normalization_scale": 14.367048058466288,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 13,
+      "fixed_linear_gap": -0.00020559165885297592,
+      "quadratic_gap": 3.78988354139168e-10,
+      "observation_product_gap": -0.0904689747495,
+      "normalization_scale": 9.167542680460103,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 8,
+      "fixed_linear_gap": -0.00018371013771444853,
+      "quadratic_gap": 1.1773103316329035e-10,
+      "observation_product_gap": -0.21614456377166666,
+      "normalization_scale": 24.51150383569116,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 13,
+      "fixed_linear_gap": 0.00018365050591575055,
+      "quadratic_gap": -2.132790149346745e-09,
+      "observation_product_gap": 0.32816326504666665,
+      "normalization_scale": 37.226876421503384,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 1,
+      "fixed_linear_gap": 0.00018271593705984054,
+      "quadratic_gap": 2.728561036579094e-09,
+      "observation_product_gap": 0.0015497821753,
+      "normalization_scale": 0.1767066911164356,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 7,
+      "fixed_linear_gap": 0.00017113136817708245,
+      "quadratic_gap": -9.586274708022934e-11,
+      "observation_product_gap": 0.18624122873166668,
+      "normalization_scale": 22.67279014891902,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 2,
+      "fixed_linear_gap": -0.00017050797433298257,
+      "quadratic_gap": 1.8429838732557386e-08,
+      "observation_product_gap": -0.0005498260540833333,
+      "normalization_scale": 0.06717990466357723,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 4,
+      "fixed_linear_gap": -0.0001693759136138543,
+      "quadratic_gap": 1.7662286850295246e-09,
+      "observation_product_gap": -0.0069195694649333336,
+      "normalization_scale": 0.8511109644241621,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 6,
+      "fixed_linear_gap": -0.00015493455456003412,
+      "quadratic_gap": -9.823850478114342e-10,
+      "observation_product_gap": -0.012872732520333333,
+      "normalization_scale": 1.730936835030104,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 9,
+      "fixed_linear_gap": -0.00015384807151910476,
+      "quadratic_gap": -2.3297465434628994e-09,
+      "observation_product_gap": -0.056031334655,
+      "normalization_scale": 7.587481990856218,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 5,
+      "fixed_linear_gap": -0.00010114163241932696,
+      "quadratic_gap": 1.6918834358156301e-09,
+      "observation_product_gap": -0.09114456846666667,
+      "normalization_scale": 18.77412031987376,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 6,
+      "fixed_linear_gap": -9.987816815145306e-05,
+      "quadratic_gap": 3.330490206433029e-11,
+      "observation_product_gap": -0.008829720513166666,
+      "normalization_scale": 1.8417689680895097,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 4,
+      "fixed_linear_gap": 9.660894703107939e-05,
+      "quadratic_gap": -1.99740012308174e-09,
+      "observation_product_gap": 0.0756986366,
+      "normalization_scale": 16.324108456117667,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 5,
+      "fixed_linear_gap": -9.298749186598675e-05,
+      "quadratic_gap": 1.5170141167478094e-09,
+      "observation_product_gap": -0.08316625528166667,
+      "normalization_scale": 18.6329395878869,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "atlantic_heat_transport",
+      "level_bottom_up": null,
+      "fixed_linear_gap": 9.118886063173998e-05,
+      "quadratic_gap": 1.3135351500664439e-08,
+      "observation_product_gap": -0.02095435551333333,
+      "normalization_scale": 4.787307025991017,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 5,
+      "fixed_linear_gap": -9.01372829493729e-05,
+      "quadratic_gap": 4.063729604367847e-09,
+      "observation_product_gap": -0.006147194145033333,
+      "normalization_scale": 1.4207943760643988,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 4,
+      "fixed_linear_gap": 8.346971767236255e-05,
+      "quadratic_gap": -1.739756590579632e-09,
+      "observation_product_gap": 0.06594414878166667,
+      "normalization_scale": 16.459100033667376,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 13,
+      "fixed_linear_gap": 8.12565215706639e-05,
+      "quadratic_gap": 5.292623118902105e-10,
+      "observation_product_gap": 0.15639550199,
+      "normalization_scale": 40.09819226581305,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 10,
+      "fixed_linear_gap": 7.90257580892979e-05,
+      "quadratic_gap": -2.1054605189406418e-10,
+      "observation_product_gap": 0.050463821733,
+      "normalization_scale": 13.303632193562933,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 1,
+      "fixed_linear_gap": 7.639783112975108e-05,
+      "quadratic_gap": 2.2117334644018411e-10,
+      "observation_product_gap": 0.0009271095591333333,
+      "normalization_scale": 0.2528184661308117,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 9,
+      "fixed_linear_gap": -5.196900931259482e-05,
+      "quadratic_gap": -2.456829533763815e-10,
+      "observation_product_gap": -0.06627762939666666,
+      "normalization_scale": 26.569372093634513,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 10,
+      "fixed_linear_gap": 4.7871777755411096e-05,
+      "quadratic_gap": -2.8556975368350782e-11,
+      "observation_product_gap": 0.06925582237333333,
+      "normalization_scale": 30.139462130476037,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 12,
+      "fixed_linear_gap": -4.7241284660608044e-05,
+      "quadratic_gap": 1.8698937644213526e-09,
+      "observation_product_gap": -0.032378975520166664,
+      "normalization_scale": 14.27907803205769,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 11,
+      "fixed_linear_gap": 4.5549836916579286e-05,
+      "quadratic_gap": 2.1505282555227075e-10,
+      "observation_product_gap": 0.07282040274833333,
+      "normalization_scale": 33.30619441518611,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "overturning",
+      "level_bottom_up": null,
+      "fixed_linear_gap": 4.396856255999039e-05,
+      "quadratic_gap": -3.861694329681711e-09,
+      "observation_product_gap": -0.07729961254428333,
+      "normalization_scale": 36.62636440468891,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 11,
+      "fixed_linear_gap": 4.3240833464293315e-05,
+      "quadratic_gap": 2.914473338737127e-10,
+      "observation_product_gap": 0.069190100155,
+      "normalization_scale": 33.33562987600917,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 2,
+      "fixed_linear_gap": 3.296522309385375e-05,
+      "quadratic_gap": 3.189722861672885e-09,
+      "observation_product_gap": -0.00045223325525,
+      "normalization_scale": 0.28580198363038767,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 9,
+      "fixed_linear_gap": -2.2271423201374597e-05,
+      "quadratic_gap": -3.431495170040097e-10,
+      "observation_product_gap": -0.028760200408333332,
+      "normalization_scale": 26.903123182684475,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 3,
+      "fixed_linear_gap": -2.1763125962913533e-05,
+      "quadratic_gap": 1.2854643882055495e-09,
+      "observation_product_gap": -0.0007302136174166667,
+      "normalization_scale": 0.6990164796226703,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_temperature",
+      "level_bottom_up": 11,
+      "fixed_linear_gap": -1.658922370415536e-05,
+      "quadratic_gap": 9.012895642187621e-10,
+      "observation_product_gap": -0.011546274637,
+      "normalization_scale": 14.50021969446224,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "overturning",
+      "level_bottom_up": null,
+      "fixed_linear_gap": 1.2435015778380645e-05,
+      "quadratic_gap": -1.0757733423379715e-09,
+      "observation_product_gap": -0.024862132660933334,
+      "normalization_scale": 41.65343304214363,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 0,
+      "fixed_linear_gap": -1.0217312665715383e-05,
+      "quadratic_gap": -9.576048158633041e-11,
+      "observation_product_gap": -0.0038576306183333332,
+      "normalization_scale": 7.865796729338325,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 0,
+      "fixed_linear_gap": -8.62153302582396e-06,
+      "quadratic_gap": -8.601818559493776e-11,
+      "observation_product_gap": -0.0032630410333333334,
+      "normalization_scale": 7.884911108518421,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_temperature",
+      "level_bottom_up": 9,
+      "fixed_linear_gap": 7.1187740172672436e-06,
+      "quadratic_gap": -7.887686533045457e-10,
+      "observation_product_gap": 0.0029401605931666666,
+      "normalization_scale": 8.60447958347836,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "overturning",
+      "level_bottom_up": null,
+      "fixed_linear_gap": 6.571873072442084e-06,
+      "quadratic_gap": 5.168159958285685e-10,
+      "observation_product_gap": -0.0030862576676333334,
+      "normalization_scale": 9.783669592156102,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 9,
+      "fixed_linear_gap": -6.13584753695202e-06,
+      "quadratic_gap": -2.3385672734080295e-10,
+      "observation_product_gap": -0.007910744055,
+      "normalization_scale": 26.85972342369639,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 10,
+      "fixed_linear_gap": 5.980962502449295e-06,
+      "quadratic_gap": -4.420693797359555e-11,
+      "observation_product_gap": 0.008716892475,
+      "normalization_scale": 30.36332805767153,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 12,
+      "fixed_linear_gap": 3.886517728870801e-06,
+      "quadratic_gap": 3.669258711335691e-10,
+      "observation_product_gap": 0.006570161003333333,
+      "normalization_scale": 35.21876491629439,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 6,
+      "fixed_linear_gap": 3.3985404600199383e-06,
+      "quadratic_gap": 1.576017421998552e-13,
+      "observation_product_gap": 0.0033849842083333334,
+      "normalization_scale": 20.75023239236765,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 6,
+      "fixed_linear_gap": -2.6188079871040128e-06,
+      "quadratic_gap": -4.140720376835214e-12,
+      "observation_product_gap": -0.0025644750466666667,
+      "normalization_scale": 20.401099941391102,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 6,
+      "fixed_linear_gap": -2.1556369782440457e-06,
+      "quadratic_gap": 1.841352549157898e-11,
+      "observation_product_gap": -0.002139588526666667,
+      "normalization_scale": 20.67823173479435,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 5,
+      "fixed_linear_gap": -2.075438133996969e-06,
+      "quadratic_gap": 6.594937669729537e-11,
+      "observation_product_gap": -0.0019169567883333333,
+      "normalization_scale": 19.24249106863658,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 4,
+      "fixed_linear_gap": -2.0431964832961378e-06,
+      "quadratic_gap": 1.398097252369189e-11,
+      "observation_product_gap": -0.00170032391,
+      "normalization_scale": 17.337253211458496,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 3,
+      "fixed_linear_gap": -1.8401049484113939e-06,
+      "quadratic_gap": -2.8867315804751136e-12,
+      "observation_product_gap": -0.001261527875,
+      "normalization_scale": 14.282789007146791,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 3,
+      "fixed_linear_gap": -1.5641862861403438e-06,
+      "quadratic_gap": -2.2736341069449785e-11,
+      "observation_product_gap": -0.001051597035,
+      "normalization_scale": 14.006178008732599,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 0,
+      "fixed_linear_gap": -1.0996286916725071e-06,
+      "quadratic_gap": -2.932707885644408e-12,
+      "observation_product_gap": -0.000416897915,
+      "normalization_scale": 7.898459993760654,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 1,
+      "fixed_linear_gap": 9.208826165150306e-07,
+      "quadratic_gap": -2.385038957766717e-12,
+      "observation_product_gap": 0.000401109895,
+      "normalization_scale": 9.074398838646054,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 1,
+      "fixed_linear_gap": 8.840956854381011e-07,
+      "quadratic_gap": 8.682431543715465e-12,
+      "observation_product_gap": 0.00039809386,
+      "normalization_scale": 9.380910030370238,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 1,
+      "fixed_linear_gap": 3.967673380657033e-07,
+      "quadratic_gap": 5.367075036812563e-13,
+      "observation_product_gap": 0.00018603477333333334,
+      "normalization_scale": 9.768254774546582,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 30,
+      "group": "north_salinity",
+      "level_bottom_up": 2,
+      "fixed_linear_gap": 3.0305455443620016e-07,
+      "quadratic_gap": 6.544980311233208e-12,
+      "observation_product_gap": 0.000164815755,
+      "normalization_scale": 11.330176406317177,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 3,
+      "fixed_linear_gap": -1.9328474336911639e-07,
+      "quadratic_gap": 1.525210707204301e-11,
+      "observation_product_gap": -0.00014064653333333333,
+      "normalization_scale": 15.159686481386803,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 20,
+      "group": "north_salinity",
+      "level_bottom_up": 2,
+      "fixed_linear_gap": 1.6687264869915667e-07,
+      "quadratic_gap": 1.6300548621886173e-12,
+      "observation_product_gap": 9.415326166666666e-05,
+      "normalization_scale": 11.754630252549802,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_temperature",
+      "level_bottom_up": 2,
+      "fixed_linear_gap": 7.090156305781234e-08,
+      "quadratic_gap": -4.322209324898011e-12,
+      "observation_product_gap": 1.3966768333333333e-06,
+      "normalization_scale": 0.41039199663415116,
+      "uses_scale_floor": false
+    },
+    {
+      "day": 10,
+      "group": "north_salinity",
+      "level_bottom_up": 2,
+      "fixed_linear_gap": 8.169905321326423e-10,
+      "quadratic_gap": -6.167667775773701e-13,
+      "observation_product_gap": 4.9032e-07,
+      "normalization_scale": 12.503204869871793,
+      "uses_scale_floor": false
+    }
+  ],
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0
+}

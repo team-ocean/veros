@@ -1,0 +1,884 @@
+{
+  "status": "verified_uncompensated_water",
+  "checks": 104,
+  "model_calls": 0,
+  "geometry_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "events": [
+    {
+      "policy": "domain",
+      "opening_m": 0.0,
+      "global_nominal_volume_gain_m3": "0.0",
+      "components": [
+        {
+          "remote_basin": false,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "0.0014190673828125",
+                "-0.0042667388916015625",
+                "-0.0042705535888671875"
+              ],
+              "surface_aware_storage_change": [
+                "0.0014190673828125",
+                "-0.0042667388916015625",
+                "-0.0042705535888671875"
+              ],
+              "pressure_only_storage_change": [
+                "0.0014190673828125",
+                "-0.0042667388916015625",
+                "-0.0042705535888671875"
+              ],
+              "pressure_only_relative_change": [
+                "4.7683715820312500913e-17",
+                "-1.4291060060294623772e-16",
+                "-1.425799141582260735e-16"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.0",
+                "-0.03972625732421875",
+                "0.022705078125"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "-0.03972625732421875",
+                "0.022705078125"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "-0.03972625732421875",
+                "0.022705078125"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "-3.6491638488590118286e-16",
+                "2.08441154937206233e-16"
+              ]
+            }
+          }
+        },
+        {
+          "remote_basin": false,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "0.001422882080078125",
+                "-0.005702972412109375",
+                "-0.004261016845703125"
+              ],
+              "surface_aware_storage_change": [
+                "0.001422882080078125",
+                "-0.005702972412109375",
+                "-0.004261016845703125"
+              ],
+              "pressure_only_storage_change": [
+                "0.001422882080078125",
+                "-0.005702972412109375",
+                "-0.004261016845703125"
+              ],
+              "pressure_only_relative_change": [
+                "3.6150459351578379586e-17",
+                "-1.4454005505143388526e-16",
+                "-1.0773201976393418512e-16"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.0",
+                "-0.03972625732421875",
+                "0.02269744873046875"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "-0.03972625732421875",
+                "0.02269744873046875"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "-0.03972625732421875",
+                "0.02269744873046875"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "-3.5449615687659503921e-16",
+                "2.0242445000774784651e-16"
+              ]
+            }
+          }
+        },
+        {
+          "remote_basin": true,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "-7.62939453125e-06",
+                "-0.0028533935546875",
+                "-0.005680084228515625"
+              ],
+              "surface_aware_storage_change": [
+                "-7.62939453125e-06",
+                "-0.0028533935546875",
+                "-0.005680084228515625"
+              ],
+              "pressure_only_storage_change": [
+                "-7.62939453125e-06",
+                "-0.0028533935546875",
+                "-0.005680084228515625"
+              ],
+              "pressure_only_relative_change": [
+                "-1.5582913666768791028e-19",
+                "-5.816604604304264822e-17",
+                "-1.1556160946687062342e-16"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.0",
+                "-0.0397186279296875",
+                "0.02269744873046875"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "-0.0397186279296875",
+                "0.02269744873046875"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "-0.0397186279296875",
+                "0.02269744873046875"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "-3.445883183794376091e-16",
+                "1.9680778935270489835e-16"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "policy": "domain",
+      "opening_m": 75.0,
+      "global_nominal_volume_gain_m3": "30000000000.0",
+      "components": [
+        {
+          "remote_basin": false,
+          "nominal_volume_before_m3": "6400000000000.0",
+          "nominal_volume_after_m3": "6430000000000.0",
+          "nominal_volume_gain_m3": "30000000000.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "30000000000.0",
+            "30000000000.0",
+            "30000000000.0"
+          ],
+          "reference_mass_change_kg": [
+            "30720000000000.0",
+            "30720000000000.0",
+            "30720000000000.0"
+          ],
+          "target_wet_surface_area_m2": "16400000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-1.8292682926829268293",
+            "-1.8292682926829268293",
+            "-1.8292682926829268293"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-17.945121951219513106",
+            "-17.945121951219513106",
+            "-17.945121951219513106"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "73.17073170731707317",
+            "73.17073170731707317",
+            "73.17073170731707317"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "152523364485.9870987",
+                "152822429906.53586197",
+                "153121495327.09885406"
+              ],
+              "surface_aware_storage_change": [
+                "152523364485.9870987",
+                "152822429906.53586197",
+                "153121495327.09885406"
+              ],
+              "pressure_only_storage_change": [
+                "-180314565762.47430038",
+                "-180912696603.6076088",
+                "-181510827444.72689438"
+              ],
+              "pressure_only_relative_change": [
+                "-0.0026087176759617231377",
+                "-0.0026101208535839049858",
+                "-0.0026115162788433311622"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "358878504672.9219818",
+                "359077881619.88337708",
+                "359277258567.02586365"
+              ],
+              "surface_aware_storage_change": [
+                "358878504672.9219818",
+                "359077881619.88337708",
+                "359277258567.02586365"
+              ],
+              "pressure_only_storage_change": [
+                "-673261910189.1706848",
+                "-673660664083.3300934",
+                "-674059417977.3102875"
+              ],
+              "pressure_only_relative_change": [
+                "-0.0030491934338277657826",
+                "-0.0030492317138766024825",
+                "-0.0030492699495933623288"
+              ]
+            }
+          }
+        },
+        {
+          "remote_basin": true,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "-152523364485.97817612",
+                "-152822429906.54143524",
+                "-153121495327.10462189"
+              ],
+              "surface_aware_storage_change": [
+                "-152523364485.97817612",
+                "-152822429906.54143524",
+                "-153121495327.10462189"
+              ],
+              "pressure_only_storage_change": [
+                "-152523364485.97817612",
+                "-152822429906.54143524",
+                "-153121495327.10462189"
+              ],
+              "pressure_only_relative_change": [
+                "-0.003115264797507724221",
+                "-0.0031152647975077756717",
+                "-0.0031152647975078250878"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "-358878504672.88450623",
+                "-359077881619.964386",
+                "-359277258566.95376587"
+              ],
+              "surface_aware_storage_change": [
+                "-358878504672.88450623",
+                "-359077881619.964386",
+                "-359277258566.95376587"
+              ],
+              "pressure_only_storage_change": [
+                "-358878504672.88450623",
+                "-359077881619.964386",
+                "-359277258566.95376587"
+              ],
+              "pressure_only_relative_change": [
+                "-0.0031152647975076780054",
+                "-0.0031152647975080194599",
+                "-0.0031152647975075764258"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "policy": "components",
+      "opening_m": 0.0,
+      "global_nominal_volume_gain_m3": "0.0",
+      "components": [
+        {
+          "remote_basin": false,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            }
+          }
+        },
+        {
+          "remote_basin": false,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            }
+          }
+        },
+        {
+          "remote_basin": true,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "policy": "components",
+      "opening_m": 75.0,
+      "global_nominal_volume_gain_m3": "30000000000.0",
+      "components": [
+        {
+          "remote_basin": false,
+          "nominal_volume_before_m3": "6400000000000.0",
+          "nominal_volume_after_m3": "6430000000000.0",
+          "nominal_volume_gain_m3": "30000000000.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "30000000000.0",
+            "30000000000.0",
+            "30000000000.0"
+          ],
+          "reference_mass_change_kg": [
+            "30720000000000.0",
+            "30720000000000.0",
+            "30720000000000.0"
+          ],
+          "target_wet_surface_area_m2": "16400000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-1.8292682926829268293",
+            "-1.8292682926829268293",
+            "-1.8292682926829268293"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-17.945121951219513106",
+            "-17.945121951219513106",
+            "-17.945121951219513106"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "73.17073170731707317",
+            "73.17073170731707317",
+            "73.17073170731707317"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "0.00447845458984375",
+                "0.002437591552734375",
+                "0.004734039306640625"
+              ],
+              "surface_aware_storage_change": [
+                "0.00447845458984375",
+                "0.002437591552734375",
+                "0.004734039306640625"
+              ],
+              "pressure_only_storage_change": [
+                "-331227857224.1354332",
+                "-332123658157.26340485",
+                "-333019459090.3871193"
+              ],
+              "pressure_only_relative_change": [
+                "-0.0047920696936362187286",
+                "-0.0047917194447896962978",
+                "-0.0047913711310196119592"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.010833740234375",
+                "0.007720947265625",
+                "0.0040740966796875"
+              ],
+              "surface_aware_storage_change": [
+                "0.010833740234375",
+                "0.007720947265625",
+                "0.0040740966796875"
+              ],
+              "pressure_only_storage_change": [
+                "-1030171073094.85702515",
+                "-1030768273716.9441986",
+                "-1031365474339.0316925"
+              ],
+              "pressure_only_relative_change": [
+                "-0.0046656298600310553677",
+                "-0.004665629860031069428",
+                "-0.0046656298600310858617"
+              ]
+            }
+          }
+        },
+        {
+          "remote_basin": true,
+          "nominal_volume_before_m3": "3200000000000.0",
+          "nominal_volume_after_m3": "3200000000000.0",
+          "nominal_volume_gain_m3": "0.0",
+          "surface_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "total_water_storage_change_m3": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "reference_mass_change_kg": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "target_wet_surface_area_m2": "8000000000.0",
+          "unapplied_uniform_height_correction_m": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "unapplied_pressure_correction_m2_s2": [
+            "-0.0",
+            "-0.0",
+            "-0.0"
+          ],
+          "minimum_top_thickness_with_correction_m": [
+            "100.0",
+            "100.0",
+            "100.0"
+          ],
+          "tracers": {
+            "temp": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            },
+            "salt": {
+              "nominal_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "surface_aware_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_storage_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ],
+              "pressure_only_relative_change": [
+                "0.0",
+                "0.0",
+                "0.0"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-cpu/result.json",
+    "sha256": "2e54eb15c7635230e66994a7be9071274e5372e9203fd8cf2702c09e6c86a33a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-event-water-budget-v1-specification.json",
+    "sha256": "12f4f0fed40414ad33b0418d63d564b47cb201dea846e469bbeffedca549c906"
+  },
+  "grav": 9.81,
+  "rho_0": 1024.0,
+  "finding": "Both75m maps add3e10m3 of nominal water and3.072e13kg of reference mass, with zero compensation in any pressure history or SSH. The component map preserves nominal tracer inventories, not a source-free closed-water event.",
+  "closed_water_event_admissible": false,
+  "pressure_only_correction_adopted": false,
+  "pressure_only_scope": "An unapplied algebraic uniform-height correction closes the linear free-surface water-storage diagnostic, but changes temperature/salinity storage if interpreted using top-cell surface-volume concentrations. This explicitly stated finite-volume interpretation is not an assertion that the native fixed-volume tracer equations already implement that storage.",
+  "scope": "Saved-state geometric and linear free-surface accounting only. Existing domain/component conventions and criteria unchanged. No dynamics, pressure solve, new remap or physical excavation adoption. A common-ocean event needs an explicit water/reservoir and tracer-storage convention before energy/work accounting.",
+  "seconds": 0.04785939599969424
+}

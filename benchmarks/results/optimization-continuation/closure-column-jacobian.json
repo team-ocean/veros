@@ -1,0 +1,72 @@
+{
+  "status": "measured",
+  "seconds": 0.10586473899820703,
+  "parent_report": {
+    "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/reference.json",
+    "sha256": "483264fa96510421340e20779d2ecd15a7f363f7e38badd87eb7dfa767997b84"
+  },
+  "weights_snapshot": {
+    "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/reference-target.npz",
+    "sha256": "7137f10f76f2620bbf4b298dee7ec48ace8269a941401510514300fc58423961"
+  },
+  "dataset": {
+    "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/closure_seasonal-reference.npz",
+    "sha256": "1597cd0f73c78320d0ed40be98a6793d7f5ab348e47aa813d6cf494a5db3e0a6"
+  },
+  "equation_of_state_source": {
+    "path": "veros/core/density/gsw.py",
+    "sha256": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3"
+  },
+  "weights": [
+    25.779999408012443,
+    -94.52975471069577
+  ],
+  "records": [
+    {
+      "subset": "train",
+      "columns": 640,
+      "minimum_Nsqr": 3.0655657310157694e-06,
+      "maximum_Nsqr": 3.74386438152198e-06,
+      "minimum_positive_diffusivity": 1.0003207415378811e-05,
+      "maximum_positive_diffusivity": 1.0978993967553473e-05,
+      "minimum_scalar_effective_diffusivity": -1.4883428198521174e-05,
+      "nonmonotone_face_fraction": 0.015625,
+      "largest_instantaneous_column_eigenvalue": 1.0727448149011544e-10,
+      "positive_column_fraction": 0.0046875,
+      "largest_after_linear_restoring": -1.1573001329259173e-06,
+      "finite_difference_steps": [
+        0.001,
+        0.0001,
+        1e-05
+      ],
+      "jacobian_relative_comparisons": [
+        0.002731546919276486,
+        2.7295216613605344e-05
+      ]
+    },
+    {
+      "subset": "heldout",
+      "columns": 640,
+      "minimum_Nsqr": 3.1255673268391564e-06,
+      "maximum_Nsqr": 3.678934560984955e-06,
+      "minimum_positive_diffusivity": 1.0005484345107652e-05,
+      "maximum_positive_diffusivity": 1.0584286764072963e-05,
+      "minimum_scalar_effective_diffusivity": -5.096569783384726e-06,
+      "nonmonotone_face_fraction": 0.007291666666666667,
+      "largest_instantaneous_column_eigenvalue": 3.361877082225475e-11,
+      "positive_column_fraction": 0.0,
+      "largest_after_linear_restoring": -1.1573737886365852e-06,
+      "finite_difference_steps": [
+        0.001,
+        0.0001,
+        1e-05
+      ],
+      "jacobian_relative_comparisons": [
+        0.002710064119347267,
+        2.7077831210883887e-05
+      ]
+    }
+  ],
+  "ordinary_timesteps": 0,
+  "scope": "Native nonlinear-EOS, shared vertical tracer-flux Jacobian on saved training/withheld columns. Coarse uniform 500-m grid, native baseline plus historical fitted law, zero boundary flux. Scalar effective diffusivity is a buoyancy-gradient reduction. Column spectra exclude advection, momentum and pressure coupling; subtracting the stated linear restoring is a column diagnostic, not a full ocean stability certificate."
+}

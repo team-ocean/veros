@@ -1,0 +1,351 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_reference_verification.py",
+    "sha256": "5896852c4aaa2a3b92b3a115169ec008e2e09ce71f7d1589c478ae87d42de72f"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_column_reference.py",
+    "sha256": "193e4e69f9bc57dac4a717ba5809c2c623f0c1a9b4bc9f5c42c782da66e6668e"
+  },
+  "allocation": [
+    {
+      "power": -1e-09,
+      "rate": -1.546158612908081e-11,
+      "integrated_residual": 0.0,
+      "derivative_residual": 1.6155871338926322e-27
+    },
+    {
+      "power": 0,
+      "rate": 0.0,
+      "integrated_residual": 0.0,
+      "derivative_residual": 0.0
+    },
+    {
+      "power": 1e-09,
+      "rate": 1.546158612908081e-11,
+      "integrated_residual": 0.0,
+      "derivative_residual": 4.8467614016778965e-27
+    }
+  ],
+  "columns": [
+    {
+      "levels": 1,
+      "iterations": 2,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 0.0
+    },
+    {
+      "levels": 2,
+      "iterations": 1,
+      "energy_residual": 1.0755285551056204e-16,
+      "independent_convex_oracle_error": 0.0
+    },
+    {
+      "levels": 3,
+      "iterations": 2,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 1.1102230246251565e-15
+    },
+    {
+      "levels": 4,
+      "iterations": 2,
+      "energy_residual": 1.6653345369377348e-16,
+      "independent_convex_oracle_error": 3.1050162441204066e-12
+    },
+    {
+      "levels": 5,
+      "iterations": 3,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 2.1135457203835806e-08
+    },
+    {
+      "levels": 6,
+      "iterations": 2,
+      "energy_residual": 1.5612511283791264e-16,
+      "independent_convex_oracle_error": 9.989231664064846e-14
+    },
+    {
+      "levels": 7,
+      "iterations": 2,
+      "energy_residual": 8.326672684688674e-17,
+      "independent_convex_oracle_error": 1.592768572589165e-08
+    },
+    {
+      "levels": 8,
+      "iterations": 2,
+      "energy_residual": 2.7755575615628914e-17,
+      "independent_convex_oracle_error": 4.144117937698866e-09
+    },
+    {
+      "levels": 9,
+      "iterations": 3,
+      "energy_residual": 1.457167719820518e-16,
+      "independent_convex_oracle_error": 4.439552170332206e-09
+    },
+    {
+      "levels": 10,
+      "iterations": 3,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 1.3884063487790144e-07
+    },
+    {
+      "levels": 11,
+      "iterations": 2,
+      "energy_residual": 5.828670879282072e-16,
+      "independent_convex_oracle_error": 1.6981886563627313e-08
+    },
+    {
+      "levels": 12,
+      "iterations": 2,
+      "energy_residual": 2.393918396847994e-16,
+      "independent_convex_oracle_error": 1.418707476497083e-08
+    },
+    {
+      "levels": 13,
+      "iterations": 2,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 2.5727218383453376e-08
+    },
+    {
+      "levels": 14,
+      "iterations": 3,
+      "energy_residual": 8.326672684688674e-17,
+      "independent_convex_oracle_error": 7.031132392976147e-08
+    },
+    {
+      "levels": 15,
+      "iterations": 2,
+      "energy_residual": 1.474514954580286e-16,
+      "independent_convex_oracle_error": 3.604993598083084e-08
+    },
+    {
+      "levels": 1,
+      "iterations": 1,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 0.0
+    },
+    {
+      "levels": 2,
+      "iterations": 1,
+      "energy_residual": 1.734723475976807e-17,
+      "independent_convex_oracle_error": 2.0816681711721685e-17
+    },
+    {
+      "levels": 3,
+      "iterations": 2,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 8.820513208718239e-10
+    },
+    {
+      "levels": 4,
+      "iterations": 2,
+      "energy_residual": 1.3877787807814457e-16,
+      "independent_convex_oracle_error": 3.469446951953614e-17
+    },
+    {
+      "levels": 5,
+      "iterations": 2,
+      "energy_residual": 2.4448758989548125e-16,
+      "independent_convex_oracle_error": 2.2870594307278225e-14
+    },
+    {
+      "levels": 6,
+      "iterations": 2,
+      "energy_residual": 8.326672684688674e-17,
+      "independent_convex_oracle_error": 6.181417988582183e-08
+    },
+    {
+      "levels": 7,
+      "iterations": 2,
+      "energy_residual": 3.3306690738754696e-16,
+      "independent_convex_oracle_error": 5.841200034772953e-08
+    },
+    {
+      "levels": 8,
+      "iterations": 2,
+      "energy_residual": 4.440892098500626e-16,
+      "independent_convex_oracle_error": 3.19887518973605e-08
+    },
+    {
+      "levels": 9,
+      "iterations": 2,
+      "energy_residual": 2.220446049250313e-16,
+      "independent_convex_oracle_error": 9.426626146336048e-13
+    },
+    {
+      "levels": 10,
+      "iterations": 2,
+      "energy_residual": 3.191891195797325e-16,
+      "independent_convex_oracle_error": 5.1508216358797654e-08
+    },
+    {
+      "levels": 11,
+      "iterations": 2,
+      "energy_residual": 1.942890293094024e-16,
+      "independent_convex_oracle_error": 6.619641756966388e-08
+    },
+    {
+      "levels": 12,
+      "iterations": 2,
+      "energy_residual": 3.3306690738754696e-16,
+      "independent_convex_oracle_error": 1.6321798218532635e-09
+    },
+    {
+      "levels": 13,
+      "iterations": 3,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 1.5622038720963793e-07
+    },
+    {
+      "levels": 14,
+      "iterations": 3,
+      "energy_residual": 6.995272416876475e-16,
+      "independent_convex_oracle_error": 1.5177488996154231e-07
+    },
+    {
+      "levels": 15,
+      "iterations": 2,
+      "energy_residual": 1.1102230246251565e-16,
+      "independent_convex_oracle_error": 1.2842132723900335e-07
+    },
+    {
+      "levels": 1,
+      "iterations": 1,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 0.0
+    },
+    {
+      "levels": 2,
+      "iterations": 2,
+      "energy_residual": 8.326672684688674e-17,
+      "independent_convex_oracle_error": 0.0
+    },
+    {
+      "levels": 3,
+      "iterations": 2,
+      "energy_residual": 2.220446049250313e-16,
+      "independent_convex_oracle_error": 1.1102230246251565e-16
+    },
+    {
+      "levels": 4,
+      "iterations": 1,
+      "energy_residual": 2.7755575615628914e-17,
+      "independent_convex_oracle_error": 5.301361627463308e-09
+    },
+    {
+      "levels": 5,
+      "iterations": 2,
+      "energy_residual": 2.220446049250313e-16,
+      "independent_convex_oracle_error": 7.485366682047356e-08
+    },
+    {
+      "levels": 6,
+      "iterations": 2,
+      "energy_residual": 1.1102230246251565e-16,
+      "independent_convex_oracle_error": 5.0379297400482415e-09
+    },
+    {
+      "levels": 7,
+      "iterations": 2,
+      "energy_residual": 9.71445146547012e-17,
+      "independent_convex_oracle_error": 1.4582243190730537e-09
+    },
+    {
+      "levels": 8,
+      "iterations": 3,
+      "energy_residual": 4.579669976578771e-16,
+      "independent_convex_oracle_error": 9.688133673080301e-08
+    },
+    {
+      "levels": 9,
+      "iterations": 2,
+      "energy_residual": 3.3306690738754696e-16,
+      "independent_convex_oracle_error": 1.6653345369377348e-16
+    },
+    {
+      "levels": 10,
+      "iterations": 2,
+      "energy_residual": 2.7755575615628914e-17,
+      "independent_convex_oracle_error": 1.4818655746928755e-08
+    },
+    {
+      "levels": 11,
+      "iterations": 3,
+      "energy_residual": 0.0,
+      "independent_convex_oracle_error": 6.079542991255238e-08
+    },
+    {
+      "levels": 12,
+      "iterations": 2,
+      "energy_residual": 8.326672684688674e-17,
+      "independent_convex_oracle_error": 5.933711214045623e-08
+    },
+    {
+      "levels": 13,
+      "iterations": 2,
+      "energy_residual": 5.551115123125783e-17,
+      "independent_convex_oracle_error": 1.3479507196545448e-07
+    },
+    {
+      "levels": 14,
+      "iterations": 3,
+      "energy_residual": 1.1796119636642288e-16,
+      "independent_convex_oracle_error": 9.662204190040435e-08
+    },
+    {
+      "levels": 15,
+      "iterations": 2,
+      "energy_residual": 1.1102230246251565e-16,
+      "independent_convex_oracle_error": 1.221937428186326e-07
+    },
+    {
+      "levels": 1,
+      "iterations": 1,
+      "energy_residual": 8.367204126233453e-17,
+      "independent_convex_oracle_error": 0.0
+    },
+    {
+      "levels": 2,
+      "iterations": 2,
+      "energy_residual": 2.220446049250313e-16,
+      "independent_convex_oracle_error": 5.551115123125783e-17
+    },
+    {
+      "levels": 3,
+      "iterations": 3,
+      "energy_residual": 8.500145032286355e-17,
+      "independent_convex_oracle_error": 1.1610355843405529e-08
+    }
+  ],
+  "limiting_rates": [
+    {
+      "energy": -1e-08,
+      "rate": 3.5e-05
+    },
+    {
+      "energy": -1e-20,
+      "rate": 3.5e-05
+    },
+    {
+      "energy": 0,
+      "rate": 3.5e-05
+    },
+    {
+      "energy": 1e-25,
+      "rate": 3.5e-05
+    },
+    {
+      "energy": 1e-20,
+      "rate": 3.5000000000000004e-05
+    },
+    {
+      "energy": 1e-08,
+      "rate": 3.5e-05
+    }
+  ],
+  "new_ocean_evaluations": 0,
+  "adopted": false,
+  "scope": "Independent NumPy/SciPy reference equations and derivatives for a proposed change to TKE damping and numerical-work redistribution. Native kernel, saved-column and trajectory integration remain unverified. No M1 acceptance or full energy-positivity claim.",
+  "seconds": 0.05993854600092163
+}

@@ -1,0 +1,58 @@
+{
+  "version": 2,
+  "question": "Do independent saved physical quadrature and exact original tolerance checks verify the two fixed narrow-radius ORIGINAL-model finite differences?",
+  "radius": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+    "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+  },
+  "radius_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu-guard.json",
+    "sha256": "4319052ca9addf0f8f414bec534705fefe84df7c97c059eaa5536534b634fb70"
+  },
+  "hotspot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis.json",
+    "sha256": "8c58a8415682a24bab23827a51e128cedb6c27f8720d04d418f5a2d801bfd4fb"
+  },
+  "prior_activity": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/result.json",
+    "sha256": "7ee3a335af647cb95d0a3cadfe8132eb36e8be27617f9b41a9a1af965d55d448"
+  },
+  "observer_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+    "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_verification_v2.py",
+    "sha256": "65be0180140259f269723b491bfa743058e40774f8b8d1b251aad303a1320ca4"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_verification_v2_guard.py",
+    "sha256": "f6e611aec954a863840228d54ca322669c30685cb5743def82241d345bec2b7b"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "new_AD_calls": 0,
+    "device": "SavedCPU NumPy only"
+  },
+  "checks": [
+    "Frozen139original source lineage plus separate extensions; exact original settings/config/initialfieldrestore, unchanged frozen target/nativeJVP/VJP and all3largerfailedscales.",
+    "Fresh121field baseline and16profiles/scalarbitwise;5endpoints independently integrated with NumPy longdouble cellwise conservativequadratic and independent sphericalareas.",
+    "BothFDscales original1e-8+2e-3norm profilegroups andscalar tolerances from exactsavedvalues AND independently reconstructed physicalprofiles.",
+    "Full30stepconv/ice mask parity directly; originalbaseline rawNsqr/actualkappa baseline30steps; all5laststep rawNsqr/actualkappa/ice/actualmaskedflux reconstruction.",
+    "All5savedgeometry/topology/depth/width/volume, allrecordedfiniteCFL/inventories, endpointCFL/inventory andconservative initialinventory independently checked. Intermediateactualresponsekappa/flux/dailyCFL/inventory monitors qualified asproducer evidence, not claimed rawarrayindependence."
+  ],
+  "scope": "Independent saved evidence for a narrowly conditioned original thirty-day derivative admission. Native local complex coefficient parity and measuredfinitecurvature are retained as a conditioning explanation; no globally isolated causal mechanism or globalradius proof. No errorconvergenceorder established by2FDerrorlevels. Large failedscales remain preserved. Useful finite changes, optimization andfittedpointvalidation remain unperformed. No physical adoption orwholeG2completion.",
+  "stopping_rule": "Wait rootserialCPUhandoff, stop/preserve on hash/schema/source/baseline/gate/geometry/monitor/resource failure. No model/AD/GPU andno newscales. Versionfixes separately; preserveanyfailedv1.",
+  "preserved_v1_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification.json",
+    "sha256": "369bd37949099f77052b2e47107a793c37b079580a9a7eb699d3428890b31f60"
+  },
+  "preserved_v1_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-guard.json",
+    "sha256": "f4246a447c479965b666e8741db90a682ab705d812066ecb84e8b4ac793ffdbd"
+  },
+  "repair": "Rename the local last-step clock from time to pre_step_seconds to avoid shadowing imported time module. V1 failed before checks/array reads. All criteria, numerical methods and budgets unchanged."
+}

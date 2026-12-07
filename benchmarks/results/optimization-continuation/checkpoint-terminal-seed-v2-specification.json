@@ -1,0 +1,18 @@
+{
+  "extends": "checkpoint-terminal-seed-v1-specification.json",
+  "purpose": "Verify the saved follow-up on the publicly visible PR #890 head. Diagnose which code the unfixed two-rank run reaches before the timeout.",
+  "pr": "https://github.com/team-ocean/veros/pull/890",
+  "base_commit": "c1494e56cd4f8888f29141f6c78c55242d836f4e",
+  "fixed_commit": "944317878ce98060b6af76a2bd982c123fce249a",
+  "fixed_checkpoint_git_blob": "e829f07633962e768a80f4ef5f9a2c7c4ae07bae",
+  "test_kernel_git_blob": "6a4a05c777d78e108500015ef6afc3d36d366ed6",
+  "budget": {
+    "baseline_timeout_seconds": 25,
+    "traceback_after_seconds": 14,
+    "fixed_timeout_seconds": 90,
+    "process_memory_mib": 4096,
+    "available_reserve_mib": 1500,
+    "ocean_simulations": 0
+  },
+  "stop": "Require a traceback in the mixed-seed case to attribute the unfixed timeout. Require the full targeted checkpoint regression to pass on the saved commit."
+}

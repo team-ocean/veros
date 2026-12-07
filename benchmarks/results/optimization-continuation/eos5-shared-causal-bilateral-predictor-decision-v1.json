@@ -1,0 +1,112 @@
+{
+  "status": "bilateral_causal_energy_and_midpoint_sensitivity_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-time-decision-v1.json",
+    "sha256": "98f5ab18435f30595b5c95943465ba062e8d84df8d24fed6824670c240fa4d82"
+  },
+  "results": {
+    "eos5-shared-face-causal-bilateral-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-bilateral-v1-cpu/result.json",
+      "sha256": "a90d0f6ef793697dd142019fcacd13a1bd4b7539b8cac161db704fde0e390141"
+    },
+    "eos5-shared-early-work-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-early-work-tangent-v1-cpu/result.json",
+      "sha256": "1702ba4f753ef9b2a1ee857eeec9ef8feb5bc3d6ad9c6c0408fc844d6ec9f1c6"
+    },
+    "eos5-shared-midpoint-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-midpoint-tangent-v1-cpu/result.json",
+      "sha256": "7054bad1277af76b7abae7ef43d96d1b01e8ece838b31eca81c3d767c0bc2288"
+    }
+  },
+  "milestone": "Verify the corrected shared-face response through both live columns.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Resolve the signed eastern response at matched time with causal work timing."
+    },
+    {
+      "done": true,
+      "step": "Advance both columns with scheduled work and verify their combined energy budget."
+    },
+    {
+      "done": false,
+      "step": "Differentiate the predictor and correction and test the original finite controls.",
+      "here": true
+    },
+    {
+      "done": false,
+      "step": "Verify a reusable calculation before a coupled Veros rollout."
+    }
+  ],
+  "patch_energy_J": {
+    "0.0": {
+      "residual_J": 0.0003216266632080078,
+      "bound_J": 929.7672178956258
+    },
+    "0.001": {
+      "residual_J": 0.002738773822784424,
+      "bound_J": 929.7672178956258
+    },
+    "-0.001": {
+      "residual_J": 0.0053021907806396484,
+      "bound_J": 929.7672178956258
+    }
+  },
+  "scope": "The prescribed 110\u00b0E/114\u00b0E pair closes the combined energy budget for zero and signed \u00b10.001. Both initial-to-midpoint viscosity sensitivities agree with independent variational solutions and actual signed half steps. The sensitivity through full momentum, scheduled tracer correction and original finite controls remains open.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T08:19:15.398024+00:00",
+    "activation_start_UTC": "2026-11-24T08:09:51+00:00",
+    "active_minutes": 9.4,
+    "guards": {
+      "eos5-shared-face-causal-bilateral-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 920.18359375,
+        "seconds": 18.147689486999298
+      },
+      "eos5-shared-early-work-tangent-v1": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 713.87890625,
+        "seconds": 1.6633333649951965
+      },
+      "eos5-shared-midpoint-tangent-v1": {
+        "timeout_seconds": 75,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 891.66015625,
+        "seconds": 5.843308996001724
+      }
+    },
+    "total_guarded_seconds": 25.654331847996218,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "success": 16,
+    "candidate": "The public event repair is in PR910. The coupled scheduling experiment needs the corrected finite derivative and a reusable implementation before PR assessment."
+  },
+  "next_bounded_decision": {
+    "question": "Does the full native momentum calculation transmit the verified causal midpoint viscosity tangent to both columns\u2019 work schedules?",
+    "method": "Differentiate the saved full native momentum calculation at the mean of initial and predicted midpoint viscosities. Compare with independent facewise variational solutions and the saved signed full stages, then form the later source tangent from the fixed early rate and the remaining work.",
+    "criteria": "Keep the original work, fitted direction, native moment and energy accuracy. Compare all layers, both physical columns and the once-counted shared face.",
+    "cap": {
+      "timeout_seconds": 60,
+      "process_memory_mib": 1536,
+      "face_groups": 1,
+      "independent_wet_face_solves": 5,
+      "new_tracer_roots": 0,
+      "new_controls": 0
+    },
+    "stop_rule": "If the independently resolved directional credit or saved signed response fails, stop before differentiating the final tracer roots. If it passes, differentiate those roots and run the original smaller controls."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

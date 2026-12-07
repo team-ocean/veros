@@ -1,0 +1,20 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+1 [('input_tke', 0.0), ('sqrttke', 0.0), ('mxl', 0.0), ('forcing', 9.974703386955673e-06), ('implicit_tke', 1.643282094780478e-05), ('full_tke', 1.6432820947525168e-05), ('advection_east', 0.0), ('advection_north', 0.0), ('advection_top', 0.0)]
+2 [('input_tke', 1.6432820854901742e-05), ('sqrttke', 2.7055871621457774e-05), ('mxl', 2.6839971564482866e-05), ('forcing', 7.013559375258974e-06), ('implicit_tke', 6.2560422777030355e-06), ('full_tke', 6.216230701527357e-06), ('advection_east', 4.58900399988145e-05), ('advection_north', 2.0976395554118208e-05), ('advection_top', 1.7736897985697538e-05)]
+3 [('input_tke', 6.2162062402772445e-06), ('sqrttke', 0.0012796185409325227), ('mxl', 0.00030037224899360175), ('forcing', 7.233465658359311e-06), ('implicit_tke', 0.0004561501310511911), ('full_tke', 0.00045915522603800536), ('advection_east', 5.578215410697845e-06), ('advection_north', 6.2070938943018185e-06), ('advection_top', 7.077085614826005e-06)]
+4 [('input_tke', 0.0004591552260019008), ('sqrttke', 0.0026262808528843143), ('mxl', 2.2066176304354547e-05), ('forcing', 8.615154511466872e-06), ('implicit_tke', 0.7936062870163372), ('full_tke', 0.7940482338041477), ('advection_east', 0.0007860521960567233), ('advection_north', 0.00020603631293678121), ('advection_top', 1.1226623321288038e-05)]

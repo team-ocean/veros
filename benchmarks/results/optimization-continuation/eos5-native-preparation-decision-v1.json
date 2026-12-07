@@ -1,0 +1,70 @@
+{
+  "status": "native_CN_carry_and_path_EOS5_precision_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-decision-v2.json",
+    "sha256": "9fa79778b86e93412ac0eb3c135fde18df232654e095c43b0252f9107e9eb955"
+  },
+  "results": {
+    "eos5-native-cn-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-cn-v1-cpu/result.json",
+      "sha256": "1eac81c3dc89c42cd8424affa1eff9da857d7304aa36e01d197018da8ff1ae90"
+    },
+    "eos5-native-stability-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v1-cpu/result.json",
+      "sha256": "bb2e6e294583897ca41c9d0fd647b9746ce0d82cd5c58444a34865f5bf0d8462"
+    },
+    "eos5-native-stability-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-stability-v2-cpu/result.json",
+      "sha256": "467a330977bf58e72bab9958a8d158b2678f00d8df2e1f75d95c3603f8130eb6"
+    }
+  },
+  "verified": {
+    "native_CN": "Fourfieldsandhigh/lowcarrypassoriginalCN/inventory/KEsource/enthalpycriteria.",
+    "carry_energy_error_J": 2.214163156253175e-05,
+    "direct_density_difference_work_error_J": 0.3329246897529084,
+    "path_density_difference_work_error_J": 5.6801856468736604e-05,
+    "original_work_limit_J": 0.01,
+    "path_maximum_relative_Nmid_error": 3.236937391907114e-16
+  },
+  "interpretation": "Nativeprescribedpreparationretainsactual-columnprecisionusingresidualCNcarryandequivalentdensitypathintegration. Directfloat64densitysubtractionremainsfailed. Thisremovesprecisionobstaclestocomposednativeconditionalrootmapping;coupledderivativesarenotyetverified.",
+  "cost": {
+    "scientific_decisions": 3,
+    "guarded_seconds": 5.819383225025376,
+    "recorded_utc": "2026-11-16T22:57:43.127244+00:00",
+    "recorded_active_effort": "Approximately11minutes,includingtargetedCIdiagnosis;earlierresumptiongapnotcountedasactiveeffort."
+  },
+  "next_bounded_decision": {
+    "question": "Does one composednativepreparedmeanmap reproduce the acceptedactual-columncoupledroot?",
+    "inputs": "Sameacceptedsecond-half incomingcarry,inputmeanmu/kh,sourcehistory,finiteEKErateand900s/43200sclocks.",
+    "method": "ComposeverifiednativeCNcarry,pathEOS5N,midpointM,conservativeQ,zeroenergybackgroundfraction,andcompilednative-historyeventmap. Evaluateonceatacceptedmeanpoint;do not solveanewroot.",
+    "criteria": "Originalroot/mapping/event1e-13,moments1e-11/1e-16,physicalroot1e-10,strictpositiveenergy,backgroundsupport/localbank500eps/conservativetransport/resolvedKEsource;independent.01Jwork. RequirebitwiseCNcarrylineageforreusingindependentEOSreference.",
+    "reuse": "Existing80digitmoments/CN/pressureandnativeEOSreference,notnewADororacle assertions.",
+    "budget": "30s/1536MiB,onecompiledcomposedmap,CN/EOS/eventonce,zero root/parameterAD/newMP/fullnativeVerosteps.",
+    "stop_rule": "Stopfirstroot/moment/energy/precision/lineage/resourcefailure;diagnosecompositionwithoutnewrootstarts,radius/physics/tolerancechange. Ifpasses,nextonecoupledmean-residualdirectionalderivativebeforewholecolumncontrolAD."
+  },
+  "engineering": {
+    "draft_PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "dd61c3fd2f14b316303aaab14c581a50b2586e3b",
+    "base": "codex/ad-numerical-reliability",
+    "base_head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "publication": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-stacked-publication-v1.json",
+      "sha256": "0c29e4e84d4bcab50e2cbe1ec6d6ea1d52ea137984c6e80c90f8c7614b31e894"
+    },
+    "previous_head": "cc8720f7259058c3bc9e502dd9c6d743ee7e15e6",
+    "previous_head_preserved_ref": "codex/prepared-column-events-unstacked-cc8720f7",
+    "source_equivalence": "Fourcomponentfilesarebitwiseidenticalbefore/afterrebase;fourfilePRdiffverified.",
+    "retained_CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-ci-v2.json",
+      "sha256": "bffb4f6c7f242731b0ddb2fd1dec414c8117343b79e3fa2d462593605cfc6633"
+    },
+    "CI_diagnosis": "UnstackedNumPyjobsinstalledpytest9.2.0andalltestchildrenexited3;theexistingPR887setup.pyfixpinspytest<9.2forpytest-forkedreportserialization. Stacknowexplicit,withoutduplicatingthefix;newheadCIrunning.",
+    "next_increment": "Nativepreparationhelpersremainresearchartifactsuntilonecomposedconditionalmapanddirectionalderivativepassoriginalcriteria;thenassessfocusedfollow-upcommit."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_and_criteria": "unchanged"
+  }
+}

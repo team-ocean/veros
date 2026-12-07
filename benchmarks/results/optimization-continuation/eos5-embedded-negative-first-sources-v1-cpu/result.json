@@ -1,0 +1,122 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "original small negative log turbulence control",
+      "passed": true
+    },
+    {
+      "name": "apply the original negative control only in the western incoming turbulence",
+      "passed": true
+    },
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "retain the admitted initial native state",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same rhs",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same delta",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same width",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same coefficient",
+      "passed": true
+    },
+    {
+      "name": "both native eddy laws share the same forcing",
+      "passed": true
+    },
+    {
+      "name": "the live signed turbulence reads the paired donor rate once",
+      "passed": true
+    },
+    {
+      "name": "independent native turbulence budget for the signed second opening",
+      "passed": true
+    },
+    {
+      "name": "the measured signed donor retains finite positive stock",
+      "passed": true
+    },
+    {
+      "name": "the live signed turbulence reads the paired donor rate once",
+      "passed": true
+    },
+    {
+      "name": "independent native turbulence budget for the signed second opening",
+      "passed": true
+    },
+    {
+      "name": "the measured signed donor retains finite positive stock",
+      "passed": true
+    },
+    {
+      "name": "native eddy update is unchanged in every exterior column",
+      "passed": true
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 0,
+  "seconds": 19.110996522009373,
+  "control": -0.0003,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-first-sources-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "2f43dece010c15659eaa118d4e576e8fb53c22b94d5232411de2c7039e0045ca"
+  },
+  "controlled_turbulence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-first-sources-v1-cpu/signed-opening-turbulence.npy",
+    "sha256": "1b5a203567b1ac5fc3d25906b5354c10dd27ce01738a46de988a6679e637f239"
+  },
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "uncompensated_paired_error_J": -0.005205303430557251,
+      "legacy_debit_qualifies": true,
+      "native_turbulent_budget_error_J": -4.503130912780762e-05
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "uncompensated_paired_error_J": -0.0025480985641479492,
+      "legacy_debit_qualifies": true,
+      "native_turbulent_budget_error_J": -6.973743438720703e-05
+    }
+  ],
+  "first_negative_signed_native_sources_measured": true,
+  "complete_paired_compensated_transfer_accepted": false,
+  "raw_paired_debit_passed": true,
+  "scope": "Measure both physical eddy systems and TKE sources at the original small negative opening. Ordinary stock work is explicitly reported. This preview retains the legacy vertical evolution and does not admit a corrected signed step.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_negative_first_sources_v1.py",
+    "sha256": "5b74d43c9b2c2cb9f29b0ed9e92c9dd413e55d8e8276dca3ea893bd765e4fd08"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-first-sources-v1-specification.json",
+    "sha256": "b15ae595079e57ce22c067e019cc573a5488b32e0b663c4fe38fe4604189b6fb"
+  }
+}

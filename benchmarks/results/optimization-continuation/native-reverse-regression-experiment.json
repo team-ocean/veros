@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-26T22:02:57.734108+00:00",
+  "hypothesis": "A reusable full-native regression reproduces the coefficient-replay error with independently constructed tracer seeds, without any archived scientific seed or tangent dependency.",
+  "why_new": "Earlier one-step checks depend on saved objective cotangents. This regression constructs both tracer seeds directly, retains all 124 input gradients, and compares history entries with independent dense Redi/vertical transposes from its own ordinary endpoint.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/native_reverse_regression_original.py",
+    "sha256": "6de4fc3e427fe468056d8f83329ab11aa6998adb6ac213cefa88cd8429383b11"
+  },
+  "regression_module": {
+    "path": "benchmarks/ad_demos/native_reverse_regression.py",
+    "sha256": "9ae4904cc53ac0109c71ee3433d3e8d89728db25ea8b6ce55d87eb1d655c9ea4"
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "two_history_entries": true,
+    "ordinary_coefficient_oracle_independent_of_AD": true,
+    "original_expected_status": "failed",
+    "remedy_expected_status": "passed"
+  },
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_ordinary_calls": 1,
+    "maximum_reverse_calls": 1,
+    "prior_native_observer_seconds": 155.14,
+    "prior_native_observer_peak_mib": 2192
+  },
+  "stopping_rule": "Do not overlap the live candidate. Stop at failed admission, 360 seconds, 4000 MiB or 1500 MiB reserve. Preserve unexpected passes or failed references and reconsider whether the regression exercises the mechanism.",
+  "completed_capability": false
+}

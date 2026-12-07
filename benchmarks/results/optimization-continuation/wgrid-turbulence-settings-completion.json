@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_turbulence_settings_completion.py",
+    "sha256": "6efed76eb7b7eecb5edd2894dfeffb5ed0c487b1159200570d192524a56bbccc"
+  },
+  "remapping_stage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-energy-remap-completion.json",
+    "sha256": "8692f39569096230454671b523a1b409c2300f69e3ab20b044bdd0bba0e4b3b8"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-turbulence-settings-verification.json",
+    "sha256": "6ed12a675baaa625a823213b390268d3acc3e524b9650a8cddf25cb9e7de32a5"
+  },
+  "native_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-turbulence-settings-verification-guard.log",
+    "sha256": "15cdd63218e0f15e8745a11c22d9501a364c4f0a90ba78d2d9f8203b64edb131"
+  },
+  "guards": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-energy-remap-guard-verification.json",
+    "sha256": "ed186002ce1c1e9ab8f898d964cce3d8e58c6e1a68679ec20d1c44197c98d828"
+  },
+  "verified": {
+    "closed_and_cyclic_coupled_tests": 2,
+    "guard_and_inventory_regressions": 46
+  },
+  "configuration": "Nonlinear EOS5, neutral/skew diffusion, harmonic friction, global_4deg turbulence coefficients and mixing-length choice, native energy advection, dt_mom=150 s and dt_tracer=300 s. Two timesteps on an 8x10x4 nonuniform stepped basin, independent energy-record contents/rates, geometry finite differences and checkpoint pullbacks.",
+  "scope": "Allocated-field native preflight. Basin metrics, forcing and timestep sizes differ from the global setup. Public partial-cell setup and full-horizon geometry acceptance remain unverified.",
+  "complete_partial_cell_turbulence_support": false,
+  "public_turbulence_guards_removed": false,
+  "remaining": [
+    "Coupled newly wet and discrete-channel energy verification",
+    "Public partial-cell turbulence setup acceptance",
+    "Declared global geometry, setup-specific references, and all five geometry matrix cases"
+  ],
+  "new_ocean_operator_calls": 0
+}

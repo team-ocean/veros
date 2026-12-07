@@ -1,0 +1,99 @@
+{
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+    "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    }
+  ],
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "original_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-primal-v2-cpu/initial.npz",
+    "sha256": "d3ef77dc308da9661f7c74f12abb1ed65ffa1d513959c2f3d8c18f8d8067fa7a"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_saved_v1.py",
+    "sha256": "14af9c504cb7b28e7db0744668e9310764fe113a29e23b804e1dc3f412341c10"
+  },
+  "solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "version": 1,
+  "status": "frozen_before_run",
+  "question": "Does one14.0625s step at1e4positive initial energy retain physical/root accuracy and the expected clipping regime?",
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-verification-v1.json",
+    "sha256": "c85cc26c6ce3a5b4e7f4b7907cdcf405dbe90f1991db7ed2fa97035e8bbda3db"
+  },
+  "weak_producer_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-v1-cpu/result.json",
+    "sha256": "a998250899482bb82c689dad5a56cd098657ea814b5182c93efc57d4ec7e4835"
+  },
+  "scaling_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-decision-v1.json",
+    "sha256": "4a1f0e294643f6585af8651ba52b2a050dd98be9c68607311efe2b7afb401853"
+  },
+  "energy_multiplier": 10000.0,
+  "dt_seconds": 14.0625,
+  "prediction": "Saved weak-response scaling predicts1.13%relative full-hour stratification change; initial internal mixing-length cap threshold6.55308e4exceeds the selected1e4amplitude. Firststep must remain stable and physically valid; the full-hour target is not a first-step requirement.",
+  "competing_explanation": "Nonlinear buoyancy feedback, a new clipping regime or root/energy failure invalidates the weak-response projection.",
+  "criteria": "Original root residual<=1e-10, W-bank relative residual<=500binary64eps, PE-work recovery<=464.8836089478129J, tracer inventory relative<=1e-12, dense tracer rtol1e-12/atol1e-11, strict factors and positive stable banks. All145initialfields exact to weak input except tke*1e4; original settings/runtime/sources unchanged. No internal mixing-length cap may be newly activated. Report actual relative N2change without pretending a single step establishes the full-hour1%target.",
+  "independent": "Frozen long-double dense tracer and EOS/rate/bank/PE calculations from raw initial and endpoint arrays, with independent initial mixing-length cap margins and actual stratification-change calculation.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3000,
+    "CPU_cores": 4,
+    "maximum_new_native_steps": 1,
+    "maximum_column_TS_solve_pairs": 1024,
+    "maximum_snapshot_bytes": 4194304,
+    "AD_calls": 0
+  },
+  "cost_basis": "Previous small native firststep/setup about3s;60sbounded allowance at observed~1GiBpeak. No full-hour run in this preflight.",
+  "stopping": "Stop/preserve on source/runtime/input/nonfinite/root/physical/new-internal-clip/resource failure. Only independently verified success can admit separately specified full-hour comparison. No AD or production adoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_preflight_v1.py",
+    "sha256": "079145467e485c21cb475b7a252d86c8d71f2710b3021b047be44fdb7319d8ee"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_preflight_v1_guard.py",
+    "sha256": "09108f6a3a9c1d4754ae69da348796c4809cbdec49597ed79a6be89a7e667aba"
+  }
+}

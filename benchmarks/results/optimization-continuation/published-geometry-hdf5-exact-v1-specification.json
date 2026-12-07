@@ -1,0 +1,24 @@
+{
+  "commitment": "L4",
+  "question": "Does direct reconstruction from the saved fractions recover the published native continuation through the standard HDF5 reader?",
+  "split_sha256": "c966a78db87a7916dff11ca93dade1ba12e10836d91dea25f0420415e159e495",
+  "producer_sha256": "ea021b9f37431b65274fc79749169644d0d8cfc991a63be212d457a45e29403b",
+  "production_sources": {
+    "veros/core/geometry.py": {
+      "original": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "candidate": "fb8f2f2709e1a7170384a9bbb3f4f4fe352b9b4e370951179fd56a63560fa244"
+    },
+    "veros/restart.py": {
+      "original": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "candidate": "e20b15c666438a915e05709768389e3744c42b5622cfc1d57041fe26fe6050e2"
+    }
+  },
+  "method": "Run the published stack with only the candidate geometry and restart files overlaid. Read the original immutable HDF5 checkpoint through the standard API. Require the eight restored geometry fields to match the verified day-10 carry bitwise and all other restored fields to match the ordinary HDF5 lane. Continue the same ten daily steps and compare all 137 original day-20 field digests. Retain the original restart discrepancy and omitted day-10 fields.",
+  "budget": {
+    "timeout_seconds": 130,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "native_steps": 10,
+    "native_products": 0
+  }
+}

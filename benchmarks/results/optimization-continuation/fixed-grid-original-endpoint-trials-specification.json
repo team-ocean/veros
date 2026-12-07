@@ -1,0 +1,218 @@
+{
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-verification.json",
+    "sha256": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+  },
+  "observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-observer-secant-split.json",
+    "sha256": "ab8285339fcac9a65f0b54ef15126afe767c50908941857c9e9f9cb9670e906e"
+  },
+  "hotspot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-hotspot-neutral-diagnosis.json",
+    "sha256": "8c58a8415682a24bab23827a51e128cedb6c27f8720d04d418f5a2d801bfd4fb"
+  },
+  "manifest_extensions": {
+    "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+    "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+    "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+  },
+  "coordinate": 0.05,
+  "hotspot_column": [
+    80,
+    12
+  ],
+  "geometry_fields": [
+    "dzt",
+    "dzw",
+    "zt",
+    "zw",
+    "ht",
+    "hu",
+    "hv",
+    "hfacT",
+    "hfacU",
+    "hfacV",
+    "maskT",
+    "maskU",
+    "maskV",
+    "maskW",
+    "dxu",
+    "dxt",
+    "dyu",
+    "dyt",
+    "cost",
+    "cosu",
+    "area_t",
+    "xt",
+    "xu",
+    "yt",
+    "yu"
+  ],
+  "zero_control_fields": [
+    "research_heat_mean",
+    "research_heat_seasonal",
+    "research_salt_mean",
+    "research_salt_seasonal",
+    "research_wind_mean",
+    "research_wind_seasonal"
+  ],
+  "version": 1,
+  "question": "What finite scientific score changes do the two original admissible bound coordinates achieve under the unchanged original thirty-day model?",
+  "radius": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-study-gpu/result.json",
+    "sha256": "143576d7c4bdb7ce9114ba529782db8ed8fcdaa2bc1a397665d2472e3b67a7ed"
+  },
+  "radius_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2.json",
+    "sha256": "ca9ca1194466e58f0c3c9b880b1afd330c56add3eb67adb5cde6ca9132c307c2"
+  },
+  "useful_changes": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-useful-changes.json",
+    "sha256": "e549c88cada1a9bf50f2d84be64ec6209daae5ceaed86483111a7714afb9bf98"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_endpoint_trials.py",
+    "sha256": "147197bed6405981c007381b7455c004f733328a1cfb333591769199ec3f7545"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_endpoint_trials_guard.py",
+    "sha256": "4d5a997b3118dd74bedd733ccbe85c48673f4198636d96c2b6cb06424fbc82f0"
+  },
+  "responses": [
+    [
+      "lower-bound",
+      -0.25
+    ],
+    [
+      "upper-bound",
+      0.25
+    ]
+  ],
+  "scientific_criteria": {
+    "baseline_coordinate": 0.0,
+    "baseline_value": 0.21650592926655957,
+    "relative_score_reduction": 0.05,
+    "bounds": [
+      -0.25,
+      0.25
+    ],
+    "target": "Unchanged original independent aligned2x refined thirty-day16fixedphysicalT/Smeans; comparisonunits.05K/.02gkg. No newnoise/priors/targets.",
+    "native_prediction": "Reuse admitted nativegradient at.05 andreport signed predicted/achievedfinitechanges. No fabricated quantitative prediction passcriterion andno impliedderivative validity atbounds."
+  },
+  "admission": {
+    "original_physics": "All139sourcehashes unchanged,exactoriginalsettings/config/nativeinitialcarry,zeroheat/salt/windcontrols, original50m restoringconductance; no source/debug/model interventions.",
+    "geometry": "Positive normalized15widths,sumdepth5200m to1e-10m, allht/hu/hv deptherrors<=1e-9m; kbot/maskT/U/V/W bitwiseunchanged; hfacadmissible[0,1] andchangedcell counts/maxima recorded.",
+    "initial_remap": "Volume andheat/salt inventories conservewithoriginalrtol1e-12. Save initialT/S withgeometry forindependent reconstruction. No forcedtrajectory closedbudgetclaim.",
+    "trajectory": "Exactly30ordinarydaily stepsperbound, exactinputNsqr<0\u2192actual\u03baH everyfullfield, independently reconstructed originalmonthlyice predicate\u2192actualmaskedheat/saltflux within1e-12absolute eachstep. AllwetSpositive/finite,profiles/inventories/CFL/hotspotK33finite,allfloatingendpointfieldsfinite,CFL<=.5.",
+    "saved": "Full endpoints,geometryoncepercoordinate,initialT/S,all30fullconv/ice masks,dailyprofiles/CFL/volume/inventories/minimumS/inputNsqrmargin/hotspotK33. Perstepactual\u03ba/fluxaudits viahardasserts; rawactualintermediatefields notsaved andmustremainqualified."
+  },
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 2500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 4000,
+    "minimum_free_GPU_mib": 9500,
+    "maximum_active_GPU_bytes": 3221225472,
+    "GPU_allocator_fraction": 0.65,
+    "maximum_artifact_bytes": 134217728,
+    "ordinary_trajectory_steps": 60,
+    "ordinary_responses": 2,
+    "new_AD_calls": 0,
+    "new_fine_steps": 0,
+    "optimizer_calls": 0
+  },
+  "main_campaign_counts": {
+    "previous_ordinary_steps": 390,
+    "previous_ordinary_responses": 13,
+    "new_steps": 60,
+    "new_responses": 2,
+    "cumulative_ordinary_steps": 450,
+    "cumulative_ordinary_responses": 15,
+    "original_total_maximum_steps": 1080,
+    "original_total_maximum_responses": 36,
+    "remaining_ordinary_steps_after_stage": 630,
+    "remaining_ordinary_responses_after_stage": 21,
+    "remaining_scope": "Up to16fitresponses480steps plus5fittedordinary/FDresponses150steps. Separatecanonicaltangentprimal,JVP,VJP/checkpointreplay budget retainsoriginaldefinitions; noautomaticadmission."
+  },
+  "scope": "Original-bound finite-trial research campaign, notfitting. Reuse originalcoordinate0score/target,both newradius numericaladmissions andallsavedordinarytrials. Report everyendpointwhether5%targetpassesorfails. Targetmiss is finite evidence, notinfeasibility. Usefulfiniteprediction quality ismeasured withoutinventedpasscriterion. No newderivative/candidatevalidation/globaloptimum/continuumclaim orautomaticoptimizeradmission. Forcedinventorychanges areopenledgers, notclosedenergy/heat/saltbudgets.",
+  "stopping_rule": "Source/spec/guardpreparedonlyuntilrootinspectionandexplicitserialGPUadmission. Stop/preserve onhash/source/settings/domain/topology/remap/nonfinite/positiveS/CFL/\u03ba/forcing/resource failure. An endpointscientifictargetmiss isretained anddoesnotstopsecondfrozenboundtrial. No thirdcoordinate/AD/fine/optimizer automatically.",
+  "independent_diagnostic_costs": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/result.json",
+        "sha256": "7ee3a335af647cb95d0a3cadfe8132eb36e8be27617f9b41a9a1af965d55d448"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu-guard.json",
+        "sha256": "c3370f3f6029e4c93dad8d5cf94467f5c7f7a13db72d28e95ac846e23214fddf"
+      },
+      "resource_cost": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1386.73046875,
+        "seconds": 21.422483999980614
+      },
+      "reported_operation_counts": {
+        "ordinary_calls": 3,
+        "new_forward_steps": 90,
+        "new_AD_calls": 0
+      },
+      "scope": "Independent diagnosticcampaign cost retained separately frommainoriginal1080step envelope; these kernel/JVP counts mustnotbe hidden or silently treated asmain budget allowance."
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu/result.json",
+        "sha256": "2b33105d2a3156df53380939b3d48587483148f085de828e3ee9fd0669885150"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu-guard.json",
+        "sha256": "4f8bdf385d881a92d6e6e60d2d8ec309414740e8dd0860c35b071607f32834e4"
+      },
+      "resource_cost": {
+        "timeout_seconds": 900,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1893.40625,
+        "seconds": 98.83817863999866
+      },
+      "reported_operation_counts": {
+        "ordinary_calls": 5,
+        "new_forward_steps": 180,
+        "new_tangent_steps": 30,
+        "adjoint_calls": 0
+      },
+      "scope": "Independent diagnosticcampaign cost retained separately frommainoriginal1080step envelope; these kernel/JVP counts mustnotbe hidden or silently treated asmain budget allowance."
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu/result.json",
+        "sha256": "60f156f53353d210c9b7e2be5754b052d2ee858968a8d23bd07b9eaedf5f64db"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-localized-convection-study-gpu-guard.json",
+        "sha256": "9a506bc3ef75263ff0332192e21795284934257ab95962d04bf69fb82a33514b"
+      },
+      "resource_cost": {
+        "timeout_seconds": 300,
+        "process_memory_mib": 4000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1553.16796875,
+        "seconds": 33.89498273492791
+      },
+      "reported_operation_counts": {
+        "ordinary_step_calls": 90,
+        "tangent_product_calls": 30,
+        "tangent_primal_step_calls": 30,
+        "observation_JVP_calls": 30,
+        "geometry_JVP_calls": 1,
+        "adjoint_calls": 0
+      },
+      "scope": "Independent diagnosticcampaign cost retained separately frommainoriginal1080step envelope; these kernel/JVP counts mustnotbe hidden or silently treated asmain budget allowance."
+    }
+  ]
+}

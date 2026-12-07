@@ -1,0 +1,134 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_v2.py",
+    "sha256": "c0432f05bdd1e99602a25c70d9c60b02399e57dec1de313437717883635e8786"
+  },
+  "spatial_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-products-saved-v1.json",
+    "sha256": "31c9852f7e9605f9a9d60e71f0b3943fd5d38d4545a1801ef6c2aa06709cb5c5"
+  },
+  "prior": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-v1-cpu/result.json",
+    "sha256": "0a2e8d42f5f525b2ecf13c1771fecde05ceb89c6f55a7bc1153d62c7e0ffc8a6"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v12.py",
+    "sha256": "bbfa770c5d72573f5a0326e7ee3bf550b03b15a35ba330b7fd160ee1db886ea7"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "stage_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    }
+  ],
+  "question": "Does a second successive V12resolved-circulation step preserve mixing and actual native free-surface/ABhistory budgets?",
+  "hypothesis": "Consistent advective predictor and stored friction work preserve original physical budgets under actual successive histories.",
+  "alternative": "A remaining pressure/ABhistory or geometry-stage interaction breaks a physical criterion; isolate it before a second step.",
+  "physics": "Exact verified V12resolved-circulation endpoint resumed without field changes. Same fine timestep, closure, forcing, masks, geometry and disabled horizontal TKEadvection.",
+  "dt_seconds": 0.87890625,
+  "independent_check": "Exact150field resumption; independent ABpre-mixing/CN/pressure/source/spectral moments and original root/bank/PE/inventory/positivity/cap/global work criteria. Audit before any next native step.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 3000,
+    "native_evaluations": 1,
+    "AD_calls": 0,
+    "maximum_snapshot_bytes": 33554432
+  },
+  "stop_rule": "One further native step, the second and final step allowed in this continuation batch. Independent original physical/free-surface audit before any new horizon/ADspec. Stop first mismatch; no extra continuation or scale sweep.",
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-tracer-predictor-v12-change.json",
+    "sha256": "7eb8c0d915fffbf87bff26bdd11c327d49c6a31dcfbb514346480f2f861527d7"
+  },
+  "pressure_source_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v4.json",
+    "sha256": "952d7dcc8c5ba4a925dd982e8199b333ec0953d2a97a9e8f0eb35a765fc54d00"
+  },
+  "circulation_amplitude_m_s": 0.1,
+  "counterexample": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v1-cpu/result.json",
+    "sha256": "f98da59998d4393c7855c27f57a9d2e6b57843c2f649cc91164a77566b87d37b"
+  },
+  "counterexample_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v2.json",
+    "sha256": "5693883730320464dfb917fd21377ddecfc32d3487f765e2c9ff96fbbde49a5f"
+  },
+  "resume_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-saved-v3.json",
+    "sha256": "de7313129d41f71a6ce22f4723f8a2f65abb6148e6e83532cd294d357ce7df22"
+  },
+  "circulation_product_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-products-saved-v1.json",
+    "sha256": "a93a522a6066c8e1fc27226062424f74225caddf7601f3e0551dd2f4db10c414"
+  },
+  "boundary_convention": "Unchanged native pressure/free-surface equation. Explicit Wtop=delta(psi)/(gdt), closed total surface volume and surface PE ledger, not a rigid-lid assumption."
+}

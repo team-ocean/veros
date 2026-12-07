@@ -1,0 +1,251 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "complete bounded physical timestep batch",
+      "passed": true
+    },
+    {
+      "name": "complete one versus two interval horizon",
+      "passed": true
+    },
+    {
+      "name": "independent original physical audit retained",
+      "passed": true
+    },
+    {
+      "name": "complete176field captures",
+      "passed": true
+    },
+    {
+      "name": "exact physical step clock",
+      "passed": true
+    },
+    {
+      "name": "original .01Jpoint work from saved arrays",
+      "passed": true
+    },
+    {
+      "name": "same exact physical horizon",
+      "passed": true
+    },
+    {
+      "name": "complete one versus two interval horizon",
+      "passed": true
+    },
+    {
+      "name": "independent original physical audit retained",
+      "passed": true
+    },
+    {
+      "name": "complete176field captures",
+      "passed": true
+    },
+    {
+      "name": "exact physical step clock",
+      "passed": true
+    },
+    {
+      "name": "original .01Jpoint work from saved arrays",
+      "passed": true
+    },
+    {
+      "name": "independent original physical audit retained",
+      "passed": true
+    },
+    {
+      "name": "complete176field captures",
+      "passed": true
+    },
+    {
+      "name": "exact176field complete time/history chain",
+      "passed": true
+    },
+    {
+      "name": "exact physical step clock",
+      "passed": true
+    },
+    {
+      "name": "original .01Jpoint work from saved arrays",
+      "passed": true
+    },
+    {
+      "name": "same exact physical horizon",
+      "passed": true
+    },
+    {
+      "name": "complete one versus two interval horizon",
+      "passed": true
+    },
+    {
+      "name": "independent original physical audit retained",
+      "passed": true
+    },
+    {
+      "name": "complete176field captures",
+      "passed": true
+    },
+    {
+      "name": "exact physical step clock",
+      "passed": true
+    },
+    {
+      "name": "original .01Jpoint work from saved arrays",
+      "passed": true
+    },
+    {
+      "name": "same exact physical horizon",
+      "passed": true
+    },
+    {
+      "name": "complete one versus two interval horizon",
+      "passed": true
+    },
+    {
+      "name": "independent original physical audit retained",
+      "passed": true
+    },
+    {
+      "name": "complete176field captures",
+      "passed": true
+    },
+    {
+      "name": "exact physical step clock",
+      "passed": true
+    },
+    {
+      "name": "original .01Jpoint work from saved arrays",
+      "passed": true
+    },
+    {
+      "name": "independent original physical audit retained",
+      "passed": true
+    },
+    {
+      "name": "complete176field captures",
+      "passed": true
+    },
+    {
+      "name": "exact176field complete time/history chain",
+      "passed": true
+    },
+    {
+      "name": "exact physical step clock",
+      "passed": true
+    },
+    {
+      "name": "original .01Jpoint work from saved arrays",
+      "passed": true
+    },
+    {
+      "name": "same exact physical horizon",
+      "passed": true
+    },
+    {
+      "name": "matched changed coarse useful physical effect",
+      "passed": true
+    },
+    {
+      "name": "decision separated from conservative sum of original point-work budgets",
+      "passed": true
+    },
+    {
+      "name": "producer decision and saved-array reconstruction agree",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "control": 1.0,
+      "resolution": "coarse",
+      "cumulative_work_J": 1686346364306.7559,
+      "intervals": [
+        {
+          "time_seconds": 0.87890625,
+          "physical_work_J": 1686346364306.7559,
+          "minimum_funding_fraction": 1.0,
+          "limited_columns": 0,
+          "minimum_physical_background": 5.680465165500766e-09
+        }
+      ]
+    },
+    {
+      "control": 1.0,
+      "resolution": "fine",
+      "cumulative_work_J": 1686346735238.3584,
+      "intervals": [
+        {
+          "time_seconds": 0.439453125,
+          "physical_work_J": 843752305537.9879,
+          "minimum_funding_fraction": 1.0,
+          "limited_columns": 0,
+          "minimum_physical_background": 7.840202004091718e-09
+        },
+        {
+          "time_seconds": 0.87890625,
+          "physical_work_J": 842594429700.3706,
+          "minimum_funding_fraction": 1.0,
+          "limited_columns": 0,
+          "minimum_physical_background": 5.680465204434958e-09
+        }
+      ]
+    },
+    {
+      "control": 1.001,
+      "resolution": "coarse",
+      "cumulative_work_J": 1686346368295.05,
+      "intervals": [
+        {
+          "time_seconds": 0.87890625,
+          "physical_work_J": 1686346368295.05,
+          "minimum_funding_fraction": 1.0,
+          "limited_columns": 0,
+          "minimum_physical_background": 5.68046516252242e-09
+        }
+      ]
+    },
+    {
+      "control": 1.001,
+      "resolution": "fine",
+      "cumulative_work_J": 1686346739226.8413,
+      "intervals": [
+        {
+          "time_seconds": 0.439453125,
+          "physical_work_J": 843752306531.2406,
+          "minimum_funding_fraction": 1.0,
+          "limited_columns": 0,
+          "minimum_physical_background": 7.840202003347293e-09
+        },
+        {
+          "time_seconds": 0.87890625,
+          "physical_work_J": 842594432695.6007,
+          "minimum_funding_fraction": 1.0,
+          "limited_columns": 0,
+          "minimum_physical_background": 5.6804652014570866e-09
+        }
+      ]
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "seconds": 0.16987462200631853,
+  "coarse_effect_J": 3988.294089794159,
+  "fine_effect_J": 3988.4828567504883,
+  "effect_shift_J": 0.1887669563293457,
+  "original_effect_shift_limit_J": 35.8576027387391,
+  "conservative_sum_point_work_budget_J": 0.06,
+  "decision_separated_from_sum_point_precision": true,
+  "paired_time_screen_passed": true,
+  "minimum_funding_fraction": 1.0,
+  "complete_paired_time_physical_reconstruction_verified": true,
+  "scope": "Independent saved-array work reconstruction and exact176field histories for changed probe7coarse1interval and fine2intervals at original controls/Hhorizon. Original independent physical audits retained. Original frozen effect budget unchanged. All earlier source/time/continuity failures remain failed and older discrete forward/reverse/finite evidence stays in its original scope. Changed-map derivative and three-interval accuracy remain open. No continuum, spatial, longer-horizon or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_continuity_first_time_saved_v1.py",
+    "sha256": "b67dfcfe85ed43c95285cadb486bd7787a2da4a58db40668d91fa87566bb66c6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-first-time-saved-v1-specification.json",
+    "sha256": "cca0127b231f7a34fc8b7a6e32176174be79ced48e2047ee2b7c1df4643a13ee"
+  }
+}

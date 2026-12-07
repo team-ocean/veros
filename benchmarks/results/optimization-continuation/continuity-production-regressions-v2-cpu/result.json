@@ -1,0 +1,42 @@
+{
+  "status": "running",
+  "cases": [
+    {
+      "backend": "numpy",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "numpy",
+        "test/continuity_test.py",
+        "test/pressure_transport_test.py",
+        "test/bathymetry_test.py",
+        "test/pyom_consistency/momentum_test.py",
+        "--pyom2-lib",
+        "/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v2-cpu/numpy.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 48,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 25
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v2-cpu/numpy.log",
+        "sha256": "42be26b1eb65edf6f270182d0c487aeb73a9f061a2539b753f172642077e333b"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v2-cpu/numpy.xml",
+        "sha256": "0446413a0b24af7860a705aec2d32ad90a6fe67471de62b65ddc7d65c0ada328"
+      }
+    }
+  ],
+  "native_model_steps": 0,
+  "ODE_integrations": 0,
+  "seconds": 5.816888147994177
+}

@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid_energy_completion.py",
+    "sha256": "a9b1b5005bfe87f2f81f5436f4019d8370d9398b50daedcfcdf05a58873e3fb1"
+  },
+  "geometry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-geometry-corrected-verification.json",
+    "sha256": "2193b0027aa59257981ff5145ab0b65eb432960ee11ca7c149a73f8ef22b4207"
+  },
+  "kernels": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-energy-corrected-verification.json",
+    "sha256": "3ad254a331fb5ca7caec5f096c149f242c5dbf810c35f822fe59406a7c592eae"
+  },
+  "guards": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-energy-guard-verification.json",
+    "sha256": "552f24d547406b6f3caa9f2e90ad1e22e2827eac8ca6fd7e48cb1f7724ac21ac"
+  },
+  "tke_pyom": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-tke-pyom-corrected-verification.json",
+    "sha256": "c4fcd235fb8840dea51fa9db03ed76ab57b6b989e0ef94d76c10cc866cbd4096"
+  },
+  "eke_pyom": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-eke-pyom-verification.json",
+    "sha256": "d0cc9d38fab56030b239a61ab68bdba7a2261bddf0bf79784f4956af3189e1a0"
+  },
+  "fortran_test_sources": [
+    {
+      "node": "test/pyom_consistency/tke_test.py::test_integrate_tke[env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so-eke+no-idemix]",
+      "source": {
+        "path": "/home/dion/codes/veros/test/pyom_consistency/tke_test.py",
+        "sha256": "2d0dfef1c3e8a4916da5f6551aae1c3423944a2544ddac7e56329b742f22f584"
+      },
+      "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+      "binding": "Selected test source is unchanged at the recorded Git revision. Raw report test snapshots are superseded by this node-specific binding."
+    },
+    {
+      "node": "test/pyom_consistency/eke_test.py::test_integrate_eke",
+      "source": {
+        "path": "/home/dion/codes/veros/test/pyom_consistency/eke_test.py",
+        "sha256": "dadd53f8dd738b0f33de18ff02cc515e5d49cccc964d45b266fb355f58dc0924"
+      },
+      "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+      "binding": "Selected test source is unchanged at the recorded Git revision. Raw report test snapshots are superseded by this node-specific binding."
+    }
+  ],
+  "current_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "a7fc3c86f67bb1d3c7a6695ceef290cdb365726fd3daf49b9553ee8eb0341bd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/eke.py",
+      "sha256": "fc96dcedeadb50b75756539986d9f4a77651f0be2ca6a574578b8be86d27c1f6"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/diagnostics/energy.py",
+      "sha256": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6"
+    }
+  ],
+  "source_equivalence": "Kernel tests differ only by fixture-lint comments; Python ASTs are identical.",
+  "verified": {
+    "geometry_tests": 12,
+    "kernel_and_transport_tests": 20,
+    "inapplicable_transport_fixtures": 2,
+    "guard_and_inventory_tests": 46,
+    "original_pyom_energy_cases": 2
+  },
+  "physical_convention": "Prognostic TKE/EKE use native W intervals clipped by physical bathymetry. Existing work-density fields retain nominal W quadrature. Sources convert by nominal/occupied width and reported sinks by occupied/nominal width. Each model energy uses its native timestep in its power budget.",
+  "retained_failure": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-energy-verification-guard.json",
+      "sha256": "b65a630e5cc8c66c03beab4574e693411b3da46f4b633908c0cf2b0d113b7654"
+    },
+    "log": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wgrid-energy-verification-guard.log",
+      "sha256": "eedc40a0c7cb514c43be556dd34394f932ff187bc9ec5e27fd3df8f168a342dc"
+    },
+    "finding": "Native surface clipping occurs before explicit lateral mixing; strong negative surface forcing can yield a small negative final TKE value. No general positivity guarantee is claimed. Cyclic random-field halos were also corrected in the fixture."
+  },
+  "complete_partial_cell_turbulence_support": false,
+  "remaining": [
+    "Turbulent advection and its occupied-volume CFL/flux normalization",
+    "Geometry-aware EKE diffusivity integral",
+    "TKE/EKE state and multistep-history remapping and wet-column initialization",
+    "Coupled native timestep, diagnostics, checkpoint and full-setting verification",
+    "Setup-specific geometry references and all five matrix cases"
+  ],
+  "public_turbulence_guards_removed": false,
+  "new_ocean_operator_calls": 0
+}

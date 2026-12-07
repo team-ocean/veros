@@ -1,0 +1,29 @@
+{
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py"
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "JAX_PLATFORMS": "cpu",
+    "VEROS_BACKEND": "numpy"
+  },
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "numpy": "2.5.3",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_saved_quadrature_diagnosis.py",
+    "sha256": "1cf8288b7bbfc9d655b59155628a7c2766df4c2da7af76dd9de223947677da3c"
+  },
+  "specification_sha256": "5e95f3a10ac719f0501f85f9739ba959af86ad40d894369edb2612472290b498",
+  "guard": {
+    "resource_budget": {
+      "timeout_seconds": 30,
+      "process_memory_mib": 400,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 72.59765625,
+      "seconds": 0.403735583066009
+    }
+  },
+  "exit_status": 0
+}

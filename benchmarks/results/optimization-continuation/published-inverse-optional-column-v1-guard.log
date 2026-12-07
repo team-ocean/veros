@@ -1,0 +1,12 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+UserWarning: Could not use custom TDMA implementation, falling back to pure JAX (/tmp/veros-published-reverse-20261130/veros/core/operators.py:137)
+verified_optional_frozen_column 8.419630598962721454813772390146469909767271818931E-21 True
+base {'legacy': {'legacy_implicit_focal': 1.2402869809173443e-07, 'optional_implicit_focal': 6.291356564576181e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}, 'bounded': {'legacy_implicit_focal': 1.2402869809173425e-07, 'optional_implicit_focal': 6.291356564576181e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}}
+-1e-05 {'legacy': {'legacy_implicit_focal': 1.2347067011813397e-07, 'optional_implicit_focal': 6.264616933956871e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}, 'bounded': {'legacy_implicit_focal': 1.2347067011813378e-07, 'optional_implicit_focal': 6.264616933956871e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}}
+1e-05 {'legacy': {'legacy_implicit_focal': 9.189282882419688e-06, 'optional_implicit_focal': 9.189289925439284e-06, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}, 'bounded': {'legacy_implicit_focal': 6.317753976268246e-08, 'optional_implicit_focal': 6.318460005707197e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}}
+-3e-06 {'legacy': {'legacy_implicit_focal': 1.2386116792735358e-07, 'optional_implicit_focal': 6.283323834306459e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}, 'bounded': {'legacy_implicit_focal': 1.238611679273534e-07, 'optional_implicit_focal': 6.283323834306459e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}}
+3e-06 {'legacy': {'legacy_implicit_focal': 1.2419607034737957e-07, 'optional_implicit_focal': 6.299372032068215e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}, 'bounded': {'legacy_implicit_focal': 1.2419607034737938e-07, 'optional_implicit_focal': 6.299372032068215e-08, 'optional_implicit_active_levels': 7, 'optional_final_negative_levels': 7}}

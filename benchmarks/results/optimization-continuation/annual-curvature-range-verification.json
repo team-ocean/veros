@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_curvature_range_verification.py",
+    "sha256": "ab1037dcb3548c30a32ecdce16d9e7227009d1ec1f9e07ca93acbfd6e24089d7"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-curvature-range-gpu/result.json",
+    "sha256": "c5b9a2f1b9fcb24a4bac9dbe4f559be7bff54dde8c7ca82411127b721dced860"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-curvature-range-gpu-guard.json",
+    "sha256": "2698928cb23a11fff1a613866ca921f66c5b2a43f1a47f56deb51327018d6273"
+  },
+  "checks": [
+    {
+      "name": "exact full original input including diagnostics and parameters",
+      "passed": true,
+      "detail": {
+        "compared_fields": 172,
+        "model_fields": 125
+      }
+    }
+  ],
+  "samples": [
+    {
+      "epsilon": 3e-07,
+      "all12_groups_pass": true,
+      "remainder_norm": 1.3158985878050114e-09,
+      "order": null,
+      "even_norm": 8.082681487232601e-10,
+      "odd_norm": 5.439916275872755e-10
+    },
+    {
+      "epsilon": 1e-07,
+      "all12_groups_pass": true,
+      "remainder_norm": 7.782226721136301e-10,
+      "order": 0.4781143987051593,
+      "even_norm": 6.914118396737141e-10,
+      "odd_norm": 1.8854623157857744e-10
+    }
+  ],
+  "annual_Taylor_gate_passed": false,
+  "smaller_amplitude_hypothesis": "rejected as sufficient at both independently selected scales",
+  "original_failures_preserved": true,
+  "new_ocean_steps": 0,
+  "decision": "Stop smaller-amplitude trials under this hypothesis. All finite-difference groups pass but the full annual Taylor floor remains unresolved. A conditioning/error-attribution investigation needs its own admission; no noisy inference or matrix promotion follows."
+}

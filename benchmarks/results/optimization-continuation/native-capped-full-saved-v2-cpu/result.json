@@ -1,0 +1,250 @@
+{
+  "status": "failed",
+  "stage": "native-state-equations",
+  "checks": [
+    {
+      "name": "complete native capture measured",
+      "passed": true
+    },
+    {
+      "name": "original mean-viscosity constitutive root tolerance",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative capped trajectory/coefficient and stable state",
+      "passed": true
+    },
+    {
+      "name": "actual constitutive geometric cap enforced in new active regime",
+      "passed": true
+    },
+    {
+      "name": "original local energy/work/nonlinear-heat bank identity",
+      "passed": true
+    },
+    {
+      "name": "original ample finite background remains feasible",
+      "passed": true
+    },
+    {
+      "name": "original CNmixing PEwork recovery",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original face-to-energy-source conservative mapping",
+      "passed": true
+    },
+    {
+      "name": "original global friction/mixing/energy/background/heat recovery",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative temp reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative salt reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative u reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative nmid reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative production reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative end reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative mean reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative target reference",
+      "passed": true
+    },
+    {
+      "name": "independent fullnative heat reference",
+      "passed": true
+    },
+    {
+      "name": "original fullnative constitutive root",
+      "passed": true
+    },
+    {
+      "name": "original ample finite background selection",
+      "passed": true
+    },
+    {
+      "name": "no hidden surface energy correction",
+      "passed": true
+    },
+    {
+      "name": "original fullnative physical energy bank identity",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative fullnative energy stores",
+      "passed": true
+    },
+    {
+      "name": "original native work debits exactly once",
+      "passed": true
+    },
+    {
+      "name": "original finitebackground debit",
+      "passed": true
+    },
+    {
+      "name": "exact periodic background ownership",
+      "passed": true
+    },
+    {
+      "name": "independent full512node joint energy operator",
+      "passed": true
+    },
+    {
+      "name": "original conservative full512node energy transport",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained temp",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained salt",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained u",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained v",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained tke",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained Nsqr",
+      "passed": true
+    },
+    {
+      "name": "complete incoming history retained w",
+      "passed": true
+    },
+    {
+      "name": "native ABhistory pre-mix temp",
+      "passed": true
+    },
+    {
+      "name": "native actual premix temp",
+      "passed": true
+    },
+    {
+      "name": "independent native tracer advection temp",
+      "passed": true
+    },
+    {
+      "name": "original complete forced tracer inventory temp",
+      "passed": true
+    },
+    {
+      "name": "native ABhistory pre-mix salt",
+      "passed": true
+    },
+    {
+      "name": "native actual premix salt",
+      "passed": true
+    },
+    {
+      "name": "independent native tracer advection salt",
+      "passed": true
+    },
+    {
+      "name": "original complete forced tracer inventory salt",
+      "passed": true
+    },
+    {
+      "name": "independent native linear EOS/stratification",
+      "passed": true
+    },
+    {
+      "name": "native hydrostatic quadrature",
+      "passed": true
+    },
+    {
+      "name": "native friction-stage ownership u",
+      "passed": true
+    },
+    {
+      "name": "native explicit/pressure momentum u",
+      "passed": true
+    },
+    {
+      "name": "native friction-stage ownership v",
+      "passed": true
+    },
+    {
+      "name": "native explicit/pressure momentum v",
+      "passed": false
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_RK45_integrations": 1,
+  "seconds": 0.11420252500101924,
+  "independent_physical": {
+    "root_residual": 4.529451775169743e-15,
+    "physical_bank_relative_error": 7.749873392027159e-16,
+    "global_energy_residual_J": -0.12763738632202148,
+    "original_global_bound_J": 6951.720936138759,
+    "mixing_work_J": 1686343917762.4883,
+    "cap_active_initial_count": 4,
+    "cap_active_sample_count": 528,
+    "initial_empty_energy_count": 64,
+    "floor_active_initial_count": 64,
+    "maximum_free_length_cap_ratio": 1.0059535944830047,
+    "maximum_actual_length_cap_ratio": 1.0,
+    "minimum_ODE_energy": 0.0,
+    "maximum_viscosity": 4.77573178957962
+  },
+  "native_reference_maximum_absolute_errors": {
+    "temp": 7.105427357601002e-15,
+    "salt": 0.0,
+    "u": 8.881784197001252e-16,
+    "nmid": 1.6263032587282567e-19,
+    "production": 1.734723475976807e-18,
+    "end": 5.551115123125783e-16,
+    "mean": 5.551115123125783e-16,
+    "target": 5.329070518200751e-15,
+    "heat": 3.903127820947816e-18
+  },
+  "physical_bank_relative_error": 7.096552548783905e-16,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_saved_v2.py\", line 39, in <module>\n    oldv=a[name][r][:,:,:,t0].astype(L);actual=b[name][r][:,:,:,t1].astype(L);check(np.allclose(friction[name],oldv+dt*b['d'+name+'_mix'][r].astype(L),rtol=crit['native_equation_rtol'],atol=crit['native_equation_atol']),'native friction-stage ownership '+name);psi=b['psi'][:,:,t1].astype(L);grad=(psi[3:-1,2:-2]-psi[2:-2,2:-2])/(a['dxu'][2:-2,None]*a['cost'][None,2:-2]) if axis==0 else (psi[2:-2,3:-1]-psi[2:-2,2:-2])/a['dyu'][None,2:-2];mask=a['maskU' if axis==0 else 'maskV'][r];expected=friction[name]+dt*((L('1.5')+L(s['AB_eps']))*b['d'+name][r][:,:,:,t0].astype(L)-(L('.5')+L(s['AB_eps']))*a['d'+name][r][:,:,:,tm].astype(L))-dt*grad[...,None]*mask;check(np.allclose(expected,actual,rtol=crit['native_equation_rtol'],atol=crit['native_equation_atol']),'native explicit/pressure momentum '+name);facevol=a['area_'+name][r][...,None].astype(L)*h*mask;extra_ke+=rho/2*np.sum((actual-friction[name])*(actual+friction[name])*facevol);friction_ke+=rho/2*np.sum((friction[name]-oldv)*(friction[name]+oldv)*facevol)\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_saved_v2.py\", line 14, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: native explicit/pressure momentum v\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_saved_v2.py",
+    "sha256": "724847bed5dc7a10a46a0d1a0db75e790c8d728a9b64a868c4b7684b0329a08f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-specification.json",
+    "sha256": "bcfbf33acfd5e56ce61fc3e959a373895f445df459bd4e0998d965d245169409"
+  }
+}

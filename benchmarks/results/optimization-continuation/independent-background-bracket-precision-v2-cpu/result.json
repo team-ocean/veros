@@ -1,0 +1,221 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "previous accepted factor unchanged within original bounds",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "previous accepted factor unchanged within original bounds",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "previous accepted factor unchanged within original bounds",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "previous accepted factor unchanged within original bounds",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "previous accepted factor unchanged within original bounds",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "previous accepted factor unchanged within original bounds",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "original funding precision against eighty-digit independent CN root",
+      "passed": true
+    },
+    {
+      "name": "maximum twelve scalar saved cases",
+      "passed": true
+    },
+    {
+      "name": "old absolute bracket precision failure demonstrated",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "regime": "saved-ample",
+      "column": 0,
+      "factor": 1.0,
+      "old_factor": 1.0,
+      "high_precision_factor": "1",
+      "relative_error": 0.0,
+      "old_relative_error": 0.0,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-ample",
+      "column": 54,
+      "factor": 1.0,
+      "old_factor": 1.0,
+      "high_precision_factor": "1",
+      "relative_error": 0.0,
+      "old_relative_error": 0.0,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-ample",
+      "column": 126,
+      "factor": 1.0,
+      "old_factor": 1.0,
+      "high_precision_factor": "1",
+      "relative_error": 0.0,
+      "old_relative_error": 0.0,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-active",
+      "column": 0,
+      "factor": 0.31608204142891994,
+      "old_factor": 0.31608204142891994,
+      "high_precision_factor": "0.31608204142892024833486700114479463787466107385978412003506511421517478457667750",
+      "relative_error": 9.901145124541623e-16,
+      "old_relative_error": 9.901145124541623e-16,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-active",
+      "column": 54,
+      "factor": 0.3170156492636009,
+      "old_factor": 0.3170156492636009,
+      "high_precision_factor": "0.31701564926360087035292235374659078082191049530698223085755941570260440647392296",
+      "relative_error": 1.0935077434269628e-17,
+      "old_relative_error": 1.0935077434269628e-17,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-active",
+      "column": 126,
+      "factor": 0.315949206170405,
+      "old_factor": 0.315949206170405,
+      "high_precision_factor": "0.31594920617040513382855863334120008628858109926419634458150155460396486494024196",
+      "relative_error": 4.0497221020405583e-16,
+      "old_relative_error": 4.0497221020405583e-16,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "scaled-near-empty",
+      "column": 0,
+      "factor": 6.321029008293187e-16,
+      "old_factor": 6.320898665590491e-16,
+      "high_precision_factor": "6.321029008293186061402922497072789324895230695935822613336530897478329791856889E-16",
+      "relative_error": 2.2413292422707504e-16,
+      "old_relative_error": 2.062048798134e-05,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "scaled-near-empty",
+      "column": 54,
+      "factor": 6.339174019108009e-16,
+      "old_factor": 6.338788001436502e-16,
+      "high_precision_factor": "6.339174019108001893261810407473441721777759725912833343238073645317572736798957E-16",
+      "relative_error": 1.1253112413408542e-15,
+      "old_relative_error": 6.0894001385142154e-05,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "scaled-near-empty",
+      "column": 126,
+      "factor": 6.318447250278642e-16,
+      "old_factor": 6.318188160159277e-16,
+      "high_precision_factor": "6.318447250278643027851130869166106267546985465281947113898178796286577920685526E-16",
+      "relative_error": 1.4804276589942899e-16,
+      "old_relative_error": 4.100534658329431e-05,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-near-empty",
+      "column": 0,
+      "factor": 7.272026490082994e-15,
+      "old_factor": 7.2720150214034e-15,
+      "high_precision_factor": "7.272026490082991306417998245961371097129094843704986022636538123031408000511925E-15",
+      "relative_error": 4.086532616983256e-16,
+      "old_relative_error": 1.5770954090075842e-06,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-near-empty",
+      "column": 54,
+      "factor": 5.0482167127426805e-15,
+      "old_factor": 5.0482079454183815e-15,
+      "high_precision_factor": "5.048216712742679328105438758072639807828957327423600284002481711223398454271095E-15",
+      "relative_error": 2.2270059803186835e-16,
+      "old_relative_error": 1.7367171016504249e-06,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    },
+    {
+      "regime": "saved-near-empty",
+      "column": 126,
+      "factor": 1.3408056427792315e-15,
+      "old_factor": 1.340778616604199e-15,
+      "high_precision_factor": "1.3408056427792298026367617112204735292946339274412723577023304760165258592333210E-15",
+      "relative_error": 1.267169992534519e-15,
+      "old_relative_error": 2.0156668624040325e-05,
+      "original_relative_tolerance": 1.1102230246251565e-13
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "seconds": 0.448337273002835,
+  "independent_tight_funding_bracket_verified": true,
+  "scope": "Twelve scalar saved-input funding roots only, with actual stored banks and explicitly scaled near-empty numerical precision cases. No new ocean interval or ODE/AD call. The independent reference uses a verified infeasible tight bracket and unchanged64bisections/longdouble physical affordability. High-precision CN independently checks fractions at original500epsilonrelative bounds; native strict nonnegative-store criteria unchanged. No derivative, time-accuracy or all-input robustness claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/independent_background_bracket_precision_v2.py",
+    "sha256": "13434d1cc58694cc9d925a44a968b06594e43d07806736ba7862c6fd529261ae"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/independent-background-bracket-precision-v2-specification.json",
+    "sha256": "54fc7abbcdad2273334209bd4e2c25efbbddd3a5680ae2aa802ebb5687896782"
+  }
+}

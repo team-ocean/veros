@@ -1,0 +1,47 @@
+{
+  "status": "frozen_verifier_plan_not_implemented_not_executed",
+  "created_utc": "2026-10-31T00:44:45.700088+00:00",
+  "campaign_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-specification.json",
+    "sha256": "52354c5df3efa67e69dad3370605575cbc2184e7310919079a9d9a75072a421c"
+  },
+  "campaign_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_boundary_campaign_v2.py",
+    "sha256": "b1480088c34215a6f017fdebd3555aacf1f3f9cc1a096a0168a318667bb3e762"
+  },
+  "source_review": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-source-review-v1.json",
+    "sha256": "50460a9c7a0db917e1de69c570c5a9c8a2f44bdee08bcafc7326853fc645aedf"
+  },
+  "expected_report": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu/result.json",
+  "expected_guard": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-boundary-campaign-v2-cpu-guard.json",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "native_kernel_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "admission": "Afterworkerterminal,freezeactualreport/guard/source/payloadhashesinaseparateverifierproducer/spec/guard. RootmusthandoffserialCPUslotbeforeexecution. Preservefailednativeattemptsandverifycompletedsliceswithoutoceanrepeat.",
+  "stages": [
+    "Verifyactualprimaryreport/guardstatus,counters12ordinary+4AD,sourcearchivesandalllinkedhashes;original7provenanceidentitykeys andalloriginalcriticalnumericalsources; exactfrozenamplitudes andabsenceofunadmittedthreshold/policychanges.",
+    "Independentlyreconstructeachof12completeinitialstates: allfields exceptuhistory byteidenticaltooriginalunshearedcarry;u=archivedamplitude2u/2*declaredamplitude,withouterFDamplitudesusing\u00b1.001/\u00b1.0003logcontrols. Checktime/itt/historyphase beforeandafter andoldbanksunchangedundertransport0.",
+    "Useindependentlongdoubledenseconservative4layerT/SandU/Vfrictionsystems;physicalnew-gradientWproductionandoccupiedvolumes(surfacehalfwidth);linearEOSNsqr,nominal/fullwork,consumingbank andindependentroot. Check4columnsseparately;fundedlambda1allslack versuslimitedlambda<1withbindinginterface2,uniqueverticalgapandpositiveslope. Do notclaimglobaluniqueactivecolumn.",
+    "ReconstructactualKE/PE/TKEchanges,physicalshear,BEheat,TKEheat,actualmixingflux,Wbankbalance andT/Sinventories. ApplyunchangedbulkstaterecoveryboundandrelativeWbankcriterion. RejectnegativeTKE/nonstableoutput/nonzeroadvectionbeyondexistingtolerance. Reportbelowrecoveryfloorrelativeenergyaccuracyasunresolved.",
+    "Reconstructall84featuresfromcompleteendpoints. Verify4frozenofflinefactorpredictions,fullordinaryphysicalchecks andexactfirst4+next8evaluationorderbeforeAD.",
+    "Fromsavedproductsverify2JVPprimalreplays/finitevectors;normalizedcos(arange84+.5)seed,completeone-scalarVJPgradientagainstseed\u00b7JVP;all24FDfeaturegroupsatunchangedL2error<=1e-8+2e-3*groupnorm. NoADorproducerimportsneeded.",
+    "CompareouterandinnerordinarycrossingjumpsforT/S/U/V/TKE/factorandphysicalenergyledgers. Reportouterstrict-sideADresponses andsame-sideouter/innerfinitequotientswiththeirfinitescales; noextrapolatedderivativeatthetransition. Preservehourlytemporalnegative andrefinedfrozenoldstatealreadyfundedoutcome.",
+    "Reportscopedevidencepassorfailure,exactresourcecostandhashes;scientificnegativesdonotbecomeimplementationfailuresandneitherimpliesphysicaladoptionorwholegoalcompletion."
+  ],
+  "tolerances": {
+    "initial": "Alloriginalunshearedinitialfields schema,dtype,shape,bytes exact;settings identical.",
+    "predicted_factors": "rtol1e-8 atol1e-12 against frozenofflinefactors",
+    "primal": "rtol1e-10 atol1e-9 finiteall",
+    "transpose": "rtol1e-5 atol1e-9,normalizedcos(arange84+.5)seed,onescalarcontrolcompletegradient",
+    "FD": "Every6featuregroup andbothouterpoints atlogscales.001,.0003: L2error<=1e-8+2e-3*JVPgroupnorm",
+    "physical": "Inherited independent native/root/bank/energy/positivity/stability gates, including500epsrelativeWbank andbulkstatephysicalenergyrecoverybound;no newrelativeenergyclaimbelowrecoveryfloor."
+  },
+  "scope": "The hourlyPE/heatallocation is temporallyinadequate(62.16%initialbankPEexcess). This probesonly preserved3600sdiscreteconstrainedpolicy, not aphysicalturbulencethreshold. Fourhomogeneouscolumnstiedgloballybuteachuniqueverticalinterface2. Refinedinitialstatesalreadyfundallnominalfluxatzero-shear;do notforce atransitionbychangingphysics. No uniquederivativeatcrossing,no global/nonlinearEOS/publicadoption,no originalmatrixpromotion."
+}

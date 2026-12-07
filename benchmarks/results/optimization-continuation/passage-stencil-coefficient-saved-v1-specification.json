@@ -1,0 +1,12 @@
+{
+  "commitment": "G3",
+  "question": "Can any time-independent nonnegative multiplier of the coarse-velocity stencil indicator meet the endpoint and both held-out hourly transport comparisons?",
+  "holdout": {"path": "passage-stencil-holdout-saved-v1-decision.json", "sha256": "9c1e870ddff0ed936e0f84d513765a9c3449d90b293ada013eb006d8f9452da3"},
+  "producer_sha256": "6ba41c3f6cc902677125ca998919de93457a4ab4befcfc2ccad6f6b1171e7cdd",
+  "method": "Reconstruct the archived coarse lane and preserve the measured fine net-storage shift. Given fixed net transport, convert each joint comparison to an interval on gross transport. The gross transport is the sum of absolute affine cell fluxes, so enumerate its positive-coefficient breakpoints with a reverse-triangle upper bound. Intersect the endpoint and two hour ranges, then separately intersect all defined snapshots in training and testing. Verify the computed feasible intervals by directly evaluating the three physical transports. This is a feasibility calculation on saved trajectories, not a held-out fit.",
+  "decision": "If the joint endpoint and hourly intervals are empty, scalar recalibration cannot rescue those comparisons. If endpoints and hours permit a common value but some individual held-out times do not, report both scopes and retain the need for independently predicted amplitude and storage. Preserve the original coupled spatial gate and the rejected frozen coefficient.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0,
+  "timeout_seconds": 45,
+  "memory_mib": 700
+}

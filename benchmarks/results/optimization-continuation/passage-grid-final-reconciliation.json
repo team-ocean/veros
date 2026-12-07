@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_grid_final_reconciliation.py",
+    "sha256": "2fdb83a96df5ed59c9843546038e56a4bfbec2193c49c07acb9521dba06ce80b"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+      "sha256": "5bf0449a161efd0be8bf5c1e0c524c9330dbfae48a3838eca38a54aeefb5e298"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-triage/assessment-passage-grid-oct27.json",
+      "sha256": "a47b8d069cb35fb1d45d82d701eb436e4ab40efed8d80b95878dfa409ddc3459"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-checkpoint-api-acceptance.json",
+      "sha256": "ff4bcbc9e00e65734435697ebc9577a8a2acc23784a75984eff7976d315d92d8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-public-device-checkpoint-verification.json",
+      "sha256": "8d6ea2bca03c3d0ded9640b893bbf98edf5e56a54beec59651685dc1e104534a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-pilot-final-verification.json",
+      "sha256": "d6828f87152b45c3ec40ba28a6103faa3b2161ee69ab6e77ad8a61b09caa1138"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-verification.json",
+      "sha256": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-ice-gate-verification.json",
+      "sha256": "08b029648302e9a4397f75098e1eae42e8ad784172b4515d28d0b211e7277526"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-verification.json",
+      "sha256": "a5e6d0a7083baf09a7696e2ae1687e06551f92bb0f3e1d9b69419cb6d1ff45f4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-startup-source-verification.json",
+      "sha256": "32107c2f5d1f86886e96eae62908971d1811178626b887d35df8cfda9f7faa88"
+    }
+  ],
+  "current_linked_report_hashes_verified": 146,
+  "case_count": 35,
+  "original_inventory_counts_unchanged": true,
+  "draft_classification_counts": {
+    "complete": 18,
+    "scientific_target_missed": 11,
+    "verification_unresolved": 3,
+    "incomplete": 3
+  },
+  "historical_editable_document_references": [
+    {
+      "report": "annual-pilot-final-verification",
+      "historical_reference": {
+        "path": "doc/paper/veros-experiment-evidence.json",
+        "sha256": "872a2b2bfcbedce6f0412bc36a5e235dd830afbbe9f940298104dac59341791a"
+      },
+      "current_document": {
+        "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+        "sha256": "5bf0449a161efd0be8bf5c1e0c524c9330dbfae48a3838eca38a54aeefb5e298"
+      },
+      "scope": "Earlier editable document snapshot; immutable numerical parents are checked separately."
+    }
+  ],
+  "retained_failed_scientific_gates": [
+    "thirty-day fixed-grid ordinary differences",
+    "passage fine spatial refinement",
+    "passage coarse/fine realization"
+  ],
+  "passage_tests": {
+    "passed": 4,
+    "seconds": 12.12,
+    "log": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-startup-tests.log",
+      "sha256": "aae0384eba31d5941f01f1958c62f4699199a4d1e7c5ec15b915654c28a0532f"
+    }
+  },
+  "evidence_tests": {
+    "passed": 42,
+    "seconds": 1.2,
+    "log": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-grid-evidence-tests.log",
+      "sha256": "b0f6266698132bf9b0ce0cdc4b60e0e88e00a457f1871aa49c5e7668c7431af9"
+    }
+  },
+  "documents": [
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-completion-gates.md",
+      "sha256": "12502029b7039246376a3715eb691836206b28c7a178830b704646ff8f2ee76c"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-implementation-plan.md",
+      "sha256": "eea77833d768e2795ad0d11735608f95401f0bc102f3c6f435ba5c0b70137036"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-capabilities.md",
+      "sha256": "451b9482ac5e02854487a490584c598aaa3c78995e987eb6bb11d18c29851a01"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/design/geometry-study-specifications.md",
+      "sha256": "f075f29fb5ce62cb9364bb9f2c1d4b9d754113f06b8332f9b042334f13e62357"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/design/optimization-continuation.md",
+      "sha256": "3e472efbb82c497df81cd814c14b332223ec06450b6a1de512a355b5cdd3b867"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/paper/veros-experiments.md",
+      "sha256": "b0b1d7d68a6b92b988794bc5146e978a4c07cda094860cde7d6de8b1bbfd4e10"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/paper/differentiable-ocean.md",
+      "sha256": "81662216c7579de65bf2bf73e921c75e1182c61542e681cac4ffd7933796e401"
+    },
+    {
+      "path": "/home/dion/codes/veros/doc/paper/evidence-notes.md",
+      "sha256": "bd2b541925b5d2bec2137b0b39a203f6ec2092ea336445532e33143487837147"
+    }
+  ],
+  "recorded_guarded_worker_hours": 80.04505479142594,
+  "new_ocean_steps": 0,
+  "scope": "Current support links, immutable numerical parents and document reconciliation for bounded grid/passage investigations. Historical editable-document hashes remain historical. Scientific failures and unsupported global/noisy capabilities remain explicit; no additional original matrix completion."
+}

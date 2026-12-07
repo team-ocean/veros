@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_finite_shear_saved_v2.py",
+    "sha256": "4cb7ff055cd1f72e9307a54b9a1ba32a75ab32e533bc97554ff53e7bfa112035"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v2-cpu/result.json",
+    "sha256": "c45266a5081fdd0842f6fd10b9f937b7495f73b20311579aa2bcb379b6e494f9"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-finite-shear-v2-guard.json",
+    "sha256": "954dc79f06c6d97c9b0aa8164426c2fecb78d490e23e14c5b5ee6809f3bd5a07"
+  },
+  "question": "Independently reconstruct every ordinary finite-shear transition and compare its mixing-work effect with the saved native-hour derivative.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "unchanged_criteria": "All physical/root/source/energy and original-resolution temporal checks retained. New finite-trial10% prediction budget applies only to the declared0.005/0.01logshear changes. Preserve all failures."
+}

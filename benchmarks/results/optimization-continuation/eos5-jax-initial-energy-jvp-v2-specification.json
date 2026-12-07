@@ -1,0 +1,57 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_initial_energy_jvp_v2.py",
+    "sha256": "7d0ce4f1677f291844be6b6962dd54e154778b2317c5a8883aca4feca159ddbb"
+  },
+  "compiled_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/result.json",
+    "sha256": "0540a6269e0d8bf77278bfee057567f4a0e6c08089bff33560360244e24b880c"
+  },
+  "float64_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-float64-event-v1-cpu/result.json",
+    "sha256": "85335f6f2934fedcfe37afcb639c2b63459936b0346e5371b09a33c3a1f38476"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v2.py",
+      "sha256": "ebf6a4589c72fba139659e668a057eebfa7e1432e025cf084a7a2fd429871cd7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_float64_v2.py",
+      "sha256": "371f51e86d1e155f54c370ced8ef7b32b8ce6a43bbff9b3cbf90eeb3a1f80c68"
+    }
+  ],
+  "question": "Does the interval-certified compiledcomponent retain the independentJVP and pass alloriginalsignedFD/Taylorchecks?",
+  "hypothesis": "NativeforwardADthroughcontinuousphysicalfloorevents givescorrectmoments;event-timevariation cancelsatcontinuousflow/integrands.",
+  "alternative": "AD/eventdomain/precision ororiginalFD/Taylorfailure blocks derivativeuse;preservefirstmiss anddiagnose it without choosingeasierpoint/scales.",
+  "physics": "Sameacceptedsecond-halfpreparedinputs,N/M/Q/fraction/history fixed. IncomingenergyE0(alpha)=exp(alpha)*E0,alpha0. Oneconditionalcomponent,not newphysicaltrajectory orcoupledcontrolcase.",
+  "controls": "Incominglogenergyonefield,originalsignedradii.001and.0003. No source/forcing/otherinputvariation.",
+  "observations": "No inference.",
+  "criteria": "Originalmoment1e-11/1e-16,pointwork.01J,FD1e-8+.002norm,Taylor>=1.8atresolvedremainders;continuousflow/integrands checked1e-13attransverseevents.",
+  "independent_checks": "80digitpiecewisevariationalmatrixexponentials fromverifiedeventsequence,notJAXAD. FourordinaryindependentNumPyfloat64integrationsatfixedoriginalscales. Reusedunperturbedprimalandoracle;zero newroot/CN/EOS/native/fulltrajectory.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "JAX_JVP_compilations": 1,
+    "JAX_JVP_evaluations": 1,
+    "JAX_primal_compilations": 1,
+    "JAX_primal_evaluations": 4,
+    "ordinary_new_integrations": 2,
+    "ordinary_reused": 2,
+    "MP_variational_references": 0,
+    "CN_solves": 0,
+    "EOS_calls": 0,
+    "root_evaluations": 0,
+    "native_steps": 0
+  },
+  "stop_rule": "Stopfirstnativebranch/positivity/finiteJVP/reference/moment/pointwork/FD/Taylor/resource miss. Do notchangeoriginalscales,observer,physics/tolerances orselecteasierstate. Acomponentpassdoesnotclearcoupledroot/fullinputreverse/usefulupdate gates.",
+  "previous_derivative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/result.json",
+    "sha256": "58266d6bcdfb0076f0659bdbef4c9041757226ae299714dc8497d3dd014930b7"
+  },
+  "interval_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-interval-guard-v1-cpu/result.json",
+    "sha256": "9f8cb21a7fb51b6f60448c5fd805f9a5562533d773227a8fc763f73d1747ad50"
+  },
+  "method": "Identicalpositive-semigroupguardasverifiedNumPycase,allinputradiifixed;reusecompletedMPtangentandtwoordinaryrays,compilechangedJVPandprimal,verifyallfourcompiledfinitepoints."
+}

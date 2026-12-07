@@ -1,0 +1,178 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "changed-map physical and original signed finite prerequisites",
+      "passed": true
+    },
+    {
+      "name": "post-limit complete tangent retained",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "saved actual176field ordinary checkpoint replay",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "exact176field adjoint phase connection",
+      "passed": true
+    },
+    {
+      "name": "exact164field downstream gradient connection",
+      "passed": true
+    },
+    {
+      "name": "linear auxiliary objective value excluded from physical work",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "saved actual176field ordinary checkpoint replay",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "exact176field adjoint phase connection",
+      "passed": true
+    },
+    {
+      "name": "exact164field downstream gradient connection",
+      "passed": true
+    },
+    {
+      "name": "linear auxiliary objective value excluded from physical work",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "saved actual176field ordinary checkpoint replay",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "exact176field adjoint phase connection",
+      "passed": true
+    },
+    {
+      "name": "exact164field downstream gradient connection",
+      "passed": true
+    },
+    {
+      "name": "linear auxiliary objective value excluded from physical work",
+      "passed": true
+    },
+    {
+      "name": "verified phase reverse",
+      "passed": true
+    },
+    {
+      "name": "all164finite raw cotangents preserved",
+      "passed": true
+    },
+    {
+      "name": "all176fields replay and raw endpoint match",
+      "passed": true
+    },
+    {
+      "name": "saved actual176field ordinary checkpoint replay",
+      "passed": true
+    },
+    {
+      "name": "one checkpoint forward recompute reverse per phase",
+      "passed": true
+    },
+    {
+      "name": "complete initial circulation seed contraction",
+      "passed": true
+    },
+    {
+      "name": "original cumulative forward reverse contraction",
+      "passed": true
+    },
+    {
+      "name": "original cumulative signed work differences at both radii",
+      "passed": true
+    },
+    {
+      "name": "original cumulative signed work differences at both radii",
+      "passed": true
+    },
+    {
+      "name": "four changed-objective driver reverse requests",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.6747579929942731,
+  "cumulative_reverse_derivative_J": 65238520.299693085,
+  "cumulative_forward_derivative_J": 65238520.29969322,
+  "transpose_absolute_error_J": 1.3610406313091516e-07,
+  "physical_cumulative_baseline_work_J": 6717672648578.646,
+  "per_phase_contractions_J": [
+    65238520.299693085,
+    61252419.15174288,
+    49171047.12893376,
+    28813136.79817938
+  ],
+  "initial_gradient": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-vjp-phase1-v1-cpu/complete-input-gradient.npz",
+    "sha256": "0a6b09f58bba78c594e840a42e5b40583ec426d77a0df54de2564f15a81e973a"
+  },
+  "complete_floating_gradient_fields": 164,
+  "complete_replayed_fields": 176,
+  "complete_cumulative_native_work_reverse_and_replay_verified": true,
+  "scope": "Frozen time-accurate V19instantaneous-viscosity source/probe7continuity across four intervals through the first post-limit near-depleted-bank interval. Complete initial164floating physical cumulative-work cotangents are finite; exact176field replay and164field cotangent transfer link every phase. Original circulation contraction matches staged forward derivative and original actual signed work differences. Auxiliary adjoint-objective scalar values are excluded from physical cumulative work. No arbitrary near-zero-bank input derivative accuracy, normalized adaptive diagnostic accuracy, four-interval time/spatial accuracy beyond separately retained three-interval results, longer-horizon, inference or production adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_vjp_saved_v1.py",
+    "sha256": "72a36c107a7108481b6f1910554c0d290aa69c4153db77902ea2f5c4e8ea2b9f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-vjp-saved-v1-specification.json",
+    "sha256": "82feb44823dc94449fbecbd459431b876ef9155fdd9719b88be126d033bf86b6"
+  }
+}

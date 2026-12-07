@@ -1,0 +1,81 @@
+{
+  "status": "verified",
+  "checks": 504,
+  "cases": [
+    {
+      "label": "predicted_shear",
+      "summary": {
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 319227251378902.75,
+        "PE_gain_J": 8358334399059.938,
+        "TKE_heat_J": 32640576631821.14,
+        "physical_shear_J": 32546162409765.438,
+        "actual_mixing_work_J": 8358334399041.552,
+        "KE_change_J": -32546162409763.242,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 6805.710254702742,
+        "maximum_bank_relative_error": 7.641066233783313e-17,
+        "maximum_root_residual": 1.3928247590753536e-16,
+        "maximum_internal_cap_fraction": 0.391692111276048,
+        "energy_residual_J": 20.578125,
+        "endpoint_gradient_clock_credit_error_J": -20759036995.41121,
+        "endpoint_gradient_clock_error_recovery_ratio": 3050238.140988551,
+        "momentum_CFL": 0.00047618777643841474
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-cpu/predicted_shear-initial.npz",
+        "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-cpu/predicted_shear-endpoint.npz",
+        "sha256": "db2bab69dfd6f36d6a1099680db4ba41ca0cba4fd47564f3150da934a694f26b"
+      }
+    },
+    {
+      "label": "hourly_shear",
+      "summary": {
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 104700989991620.69,
+        "PE_gain_J": 721039268488262.0,
+        "TKE_heat_J": 2556405439708906.0,
+        "physical_shear_J": 3054465698188790.0,
+        "actual_mixing_work_J": 721039268488264.2,
+        "KE_change_J": -3054465698188781.5,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 7062.087241197667,
+        "maximum_bank_relative_error": 5.419042688530783e-16,
+        "maximum_root_residual": 5.430995672442132e-16,
+        "maximum_internal_cap_fraction": 0.3906404981299302,
+        "energy_residual_J": 7.0,
+        "endpoint_gradient_clock_credit_error_J": -415103060861895.2,
+        "endpoint_gradient_clock_error_recovery_ratio": 58779089904.2331,
+        "momentum_CFL": 0.10916624589715045
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-cpu/hourly_shear-initial.npz",
+        "sha256": "b2faa8d1e52c518e8fa76785eb964346269b09d779743f7945cce9cfed2ba404"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-cpu/hourly_shear-endpoint.npz",
+        "sha256": "6232cba51c2a50b90c144b15dfa98c583ebc8bf75ca50200af890e70818c6464"
+      }
+    }
+  ],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_solver_saved_v3.py",
+    "sha256": "881e139de2e72d87b8c3ec8114841a9718bdcdee5be10609933223161e07cd28"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-solver-saved-v3-specification.json",
+    "sha256": "87650d3a373188255829c793b5c38dbe7cc274b6711d017b90d7167244c224aa"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-cpu/result.json",
+    "sha256": "7daadb063649783da3d6fadb85cdb46b2d0fbce45589ee0263454e1c98a2065a"
+  },
+  "fine_carry_bitwise_preserved": true,
+  "decision": "Evidence-selected coarse iteration repair passes original native source/root/equation/energy checks and matches the converged column; all145fine endpoint fields are bitwise preserved. Coarse temporal failure remains. Admit native original-resolution full-hour validation with this policy; no AD/adoption follows.",
+  "seconds": 0.07617193198530003
+}

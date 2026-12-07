@@ -1,0 +1,72 @@
+{
+  "status": "measured_native_diffusivity_candidate",
+  "ordinary_steps": 1,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1-specification.json",
+    "sha256": "52e8e871126248a77d9819fbc7ef3ba7794cc5011cb9596995da71eb410d433e"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_native_diffusivity_v1.py",
+    "sha256": "eb0e8e71a0a2981dee2badd38a987655815744566c27f9958cb09f98ba07a903"
+  },
+  "variants": {
+    "set_tke_diffusivities_kernel": {
+      "original": {
+        "path": "/tmp/veros-interior-source-u1nkewut/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1/set_tke_diffusivities_kernel.py",
+        "sha256": "64961e2801759328928b21e5fd57517a7e23be670d91e1ff2723d7ccc5c1567c"
+      }
+    },
+    "vertmix_tempsalt": {
+      "original": {
+        "path": "/tmp/veros-interior-source-u1nkewut/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1/vertmix_tempsalt.py",
+        "sha256": "b392cc1d1ae0af5d0cac5c1dc6fbda029ebfc99811a80cb49fadddbb2e85f518"
+      }
+    },
+    "integrate_tke_kernel": {
+      "original": {
+        "path": "/tmp/veros-interior-source-u1nkewut/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1/integrate_tke_kernel.py",
+        "sha256": "0ecf01420af640f675e096d101305ae8ae3d1009e0dd4e491e9c90fe09452b5b"
+      }
+    }
+  },
+  "input_projection": {
+    "negative_coordinates_replaced": 28156,
+    "correction_linf": 15.415545203095922,
+    "extent": [
+      1684800,
+      1846800
+    ]
+  },
+  "tracer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1/tracer.npz",
+    "sha256": "690a907e36bc031718aca0834d40200ce1c95757b42b2ae10622c91d31d7bc5f"
+  },
+  "tke": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1/tke.npz",
+    "sha256": "e55e255ae3f9be498d0b73b823b3db2def7c900fc67c3f2a48acc26d7fe005f0"
+  },
+  "mapped": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1/mapped.npz",
+    "sha256": "1f719766ab9232b09f6b00f38851fccca99e2640854e5ba9aa2b6a912433fcbf"
+  },
+  "resource_budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2011.49609375,
+    "seconds": 29.4985488490056
+  }
+}

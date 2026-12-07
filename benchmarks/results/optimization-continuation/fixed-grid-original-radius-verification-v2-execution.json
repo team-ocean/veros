@@ -1,0 +1,45 @@
+{
+  "status": "verified",
+  "exit_status": 0,
+  "session_id": 2876,
+  "checks": 374,
+  "complete_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2-guard.log",
+    "sha256": "98b6cd34761a09a6e69487331309586cc8705abf614db8600ba7e89ffaa416aa"
+  },
+  "artifacts": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2.json",
+      "sha256": "ca9ca1194466e58f0c3c9b880b1afd330c56add3eb67adb5cde6ca9132c307c2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2-guard.json",
+      "sha256": "1f1d2e78af013d8ec3c55abb9793d198bd4549f2827ace1701b2b208fde98a6d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification-v2-specification.json",
+      "sha256": "c84b9d264c6e2e4aab973f2f8ee3c77b43991e8aaca5d79c7a96933c778940dc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_verification_v2.py",
+      "sha256": "65be0180140259f269723b491bfa743058e40774f8b8d1b251aad303a1320ca4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_verification_v2_guard.py",
+      "sha256": "f6e611aec954a863840228d54ca322669c30685cb5743def82241d345bec2b7b"
+    }
+  ],
+  "resource_budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 339.61328125,
+    "seconds": 1.406404518056661
+  },
+  "new_model_steps": 0,
+  "new_AD_calls": 0,
+  "previous_failed_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-radius-verification.json",
+    "sha256": "369bd37949099f77052b2e47107a793c37b079580a9a7eb699d3428890b31f60"
+  }
+}

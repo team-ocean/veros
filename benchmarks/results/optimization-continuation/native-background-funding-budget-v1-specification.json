@@ -1,0 +1,33 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_budget_v1.py",
+    "sha256": "751b0acf17303252ae9d6a6daf9fddf8c28d447a540dd9bca77c4af6bd16feb4"
+  },
+  "coarse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-v1-cpu/result.json",
+    "sha256": "800270abb4084315efb9036c4f6991e4b6c80bd641066b7e919d3f904fd73493"
+  },
+  "coarse_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-saved-v1.json",
+    "sha256": "b072740223a47a7b6585ac32efaaf1b5c20c2c917648195875cd43bdc2fb428f"
+  },
+  "fine": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-cpu/result.json",
+    "sha256": "40baea4f1abb73b263206da23ade499eca696cf2dae56fc6e1bad6adb2ac50ba"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-saved-v1.json",
+    "sha256": "5ffdd899311d618268bfc8c9bd639c9b27cc2d2a1910ac30a1ac00a3c667b521"
+  },
+  "question": "Which signed source, heat and physical-reservoir terms account for the25.23J timestep-sensitive funding effect, and how much arises in the first matched interval?",
+  "hypothesis": "Initial finite-bank expenditure timing seeds the later mixing-effect error.",
+  "alternative": "The discrepancy develops mainly under later physical source/heat evolution.",
+  "criteria": "Reconstruct original physical_work_J target within.01J, matched-time differential physical energy identity within.0001J; retain all original scientific gates. This budget decomposition alone cannot establish causality.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "next_rule": "If differential budget residual is small enough, use a matched-time initial-interval intervention to distinguish timing from later integration. Otherwise quantify arithmetic floor before new native work."
+}

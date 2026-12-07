@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "path": "benchmarks/results/optimization-m1/global-acceptance/estimation_trajectory.json",
+      "status": "resource_stop",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1200,
+        "sampled_peak_process_tree_mib": 6638.11328125,
+        "seconds": 5892.448153812002
+      }
+    },
+    {
+      "path": "benchmarks/results/optimization-m1/global-acceptance/calibration_local.json",
+      "status": "passed",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1200,
+        "sampled_peak_process_tree_mib": 5899.44140625,
+        "seconds": 217.08809477699106
+      }
+    },
+    {
+      "path": "benchmarks/results/optimization-m1/global-acceptance/calibration_trajectory.json",
+      "status": "resource_stop",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1200,
+        "sampled_peak_process_tree_mib": 5368.35546875,
+        "seconds": 14400.513407829014
+      }
+    },
+    {
+      "path": "benchmarks/results/optimization-m1/global-acceptance/perturbation_local.json",
+      "status": "resource_stop",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1200,
+        "sampled_peak_process_tree_mib": 6650.37890625,
+        "seconds": 187.39490289599053
+      }
+    }
+  ]
+}

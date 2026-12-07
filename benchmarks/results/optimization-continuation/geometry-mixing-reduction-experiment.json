@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-10-26T21:44:12.883905+00:00",
+  "hypothesis": "The native reverse error in tracer seed groups is reproduced by the two sequential implicit mixing solves with frozen native coefficients, and independent dense column transposes identify the erroneous product.",
+  "why_new": "All native tracer seed contributions fail independent history differences. Dense reconstruction of Redi followed by vertical mixing matches those differences at both selected entries; the native full-state reverse does not. Previous small primitive tests do not cover the frozen full-size two-solve composition.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_mixing_reduction_gpu.py",
+    "sha256": "083f7baf809201b9fe24e1b944f93d4118566c39cf909afc0831410b1d29ada3"
+  },
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "differentiate_all_coefficients": true,
+    "native_column_shape": true,
+    "compare_independent_dense_and_saved_two_scale_fd": true
+  },
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1500,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 3500,
+    "maximum_reverse_executables": 1,
+    "new_ocean_steps": 0
+  },
+  "stopping_rule": "Stop at incompatible evidence, resource guard or completed comparison. If the reduction passes, retain it as an exclusion of the isolated two-solve mechanism and test a controlled materialization boundary in the full reverse. If it fails, reduce the affected primitive before broader native runs.",
+  "completed_capability": false
+}

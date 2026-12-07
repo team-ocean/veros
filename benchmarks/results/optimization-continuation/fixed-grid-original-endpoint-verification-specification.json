@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "question": "Do independent saved physical quadrature, geometry and remap checks verify the two original bounded endpoint outcomes?",
+  "study": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-trials-gpu/result.json",
+    "sha256": "c52a708127aa2b86785a01c2647be2148947c231b0daecc4b55911c62d952dbb"
+  },
+  "study_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-trials-gpu-guard.json",
+    "sha256": "7f0a2ef84aaaa289c6d7ebc8f2275ec1c4441a92d65d3fa3484f5b3e5c42c98b"
+  },
+  "study_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-original-endpoint-trials-specification.json",
+    "sha256": "cd7e14374e6e655f30075accd8979cb6f7b3569fa6566f509279a28e23edb2bc"
+  },
+  "observer_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+    "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_endpoint_verification.py",
+    "sha256": "6d768489b74a4ca1d9b291cccd2036c44bf4c6a549fab64da50554dd5b3f5553"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_endpoint_verification_guard.py",
+    "sha256": "e46cd85f4a9bdfb53fe5d5254b122cfb1a838e0ba7819d8f35c9bca390e7d592"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "new_AD_calls": 0,
+    "optimizer_calls": 0,
+    "device": "SavedCPU NumPy only"
+  },
+  "checks": [
+    "All139 original source snapshot hashes, separate manifest extensions, original settings/config, frozen target/nativegradient, passed narrow-radius prerequisite, prior large-scale failures and independent diagnostic costs retained.",
+    "Two complete121field finite endpoints at exactly\u00b1.25. Nativegeometry keeps ht/hu/hv physical depths, kbot and all wetmasks fixed; positive widths sum to5200m, all hfac fractions remainadmissible and representationchanges exactly matchrecorded counts/maxima.",
+    "Independently integrate initial T/S over actual area*dzt*hfacT volumes and compareoriginalreference inventories at1e-12, then independently reconstruct physicalfixedregion/depthprofiles and scores using NumPy longdouble polynomialquadrature.",
+    "Recompute original5%target againstcoordinate0baseline, signednativeprediction from.05, all fullconv/ice schedule differences, endpointactual\u03ba/ice/forcing/CFL/inventories and recordedfinitepositiveS/daily monitors with honest intermediateevidence qualification."
+  ],
+  "scope": "Independent verification of finite original bound candidates under unchanged target, scientificbaseline0 andbounds\u00b1.25. An accepted endpoint geometry is a moving-level representation of unchanged physical domain andbathymetry; hfac changes are recorded, not treated as excavation. A positive finitecandidate scientificresult doesnotestablish optimization, candidate derivatives, globaloptimality, continuumconvergence, or fittedpointvalidation. All original large-FD failures stay preserved. Intermediate actual\u03ba/forcing and daily fullstate diagnostics retain primaryproducer hardassert scope; no independent fulltrajectoryrawreconstruction claim.",
+  "stopping_rule": "Source/spec/guard only untilrootserialCPUhandoff. Stop/preserve onhash/schema/source/domain/remap/numericalquadrature/target/monitor/resource failure. No model/AD/GPU/fit or new trial automatically."
+}

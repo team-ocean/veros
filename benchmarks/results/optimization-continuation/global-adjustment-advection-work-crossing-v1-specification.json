@@ -1,0 +1,82 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "projection_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1.py",
+    "sha256": "cba64dae05f0baa8d42ce63dcd56d62a1d4a10af56ca6fb7f2f8bcb0fec47eca"
+  },
+  "one_step_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_native_diffusivity_v1.py",
+    "sha256": "eb0e8e71a0a2981dee2badd38a987655815744566c27f9958cb09f98ba07a903"
+  },
+  "inventory_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v2.py",
+    "sha256": "e2a4f328ba2e4504f0a676a6f254ad2210d3b7c19917cf3e8c14fed866937eff"
+  },
+  "transport_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_transport_v1.py",
+    "sha256": "f52b2d1fb60c4703eb7f257ed2a988b636eedb8711956f82f52ae9bbf0e1cbe7"
+  },
+  "transport_substeps": 2,
+  "sign_margin_m2_s2": 1e-14,
+  "roundoff_ulps": 64,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_advection_work_crossing_v1.py",
+    "sha256": "4dfaf3d828d1dcbb78fa063b6e299d65bed702c398a239b8b0d4c6861e532063"
+  },
+  "admitted_rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-admitted-donor-v1-result.json",
+    "sha256": "3cdbed9b52d3ea16041fb88f656614b646d71d46edadf105b531f8b038423459"
+  },
+  "allocation_prediction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-advection-work-v1-decision.json",
+    "sha256": "de2e92e17ca35c610eac02d990d91020556edba9b219721ac66b4637d9880924"
+  },
+  "allocation_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_advection_work_v1.py",
+    "sha256": "207c96b669bd53be7564f4fe62d23db261b2cce602bfedb080924aad58fadba2"
+  },
+  "lanes": [
+    {
+      "label": "withheld",
+      "iteration": 360,
+      "state": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/iteration-360.npz",
+        "sha256": "5777b13842552a323690cfb926fb708f98b187c8a0e392cdb9735b48c44d602c"
+      },
+      "residual": 1.6674756220944857,
+      "maximum_steps": 16
+    }
+  ],
+  "reference_iteration": 3600,
+  "question": "The numerical tracer-advection debit fell nearly fivefold over the first eight steps. Does the revised native model retain positivity and signed work conservation when that exchange crosses from a TKE debit to a credit?",
+  "intervention": "Restore exactly the preceding EKE-admissible sample. Select the archived bounded branch inside advect_temp_salt_enthalpy while preserving the original choice of implicit TKE solver and keeping post-solve donor-cell transport. Observe global preallocation work. No changes to the archived input projection, pressure algorithm, EKE, or partial-cell wave guard.",
+  "gate": "Preserve the short-run gates. Independently compare every available repeated prefix array and report the first sign-changing steps and all measured budgets. If the sign remains unchanged, report that outcome over this bounded horizon.",
+  "budget": {
+    "timeout_seconds": 240,
+    "memory_mib": 4200,
+    "reserve_mib": 1500,
+    "ordinary_steps": 16,
+    "AD_calls": 0,
+    "step_payload_bytes": 10000000
+  },
+  "frozen_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_native_advection_work_v1.py",
+    "sha256": "723a62361c7701b08ce269cdaa955587b582a4b1d87bb4e83dcfcb64a8b050d3"
+  },
+  "short_rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-advection-work-v1-result.json",
+    "sha256": "151be5e0cdb52ad5732e9bd6322f8fbbbdc43c1337163df816ff7372cec9bef1"
+  },
+  "scope": "Repeat the short-run carry and first eight steps using the frozen worker, because no native restart was written at step eight. Continue unchanged to at most sixteen steps to seek the sign change and measure its immediate aftermath. No parameter tuning, forcing shifts or model changes are included."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "measured",
+  "runtime": {
+    "python": "3.10.21 (main, Sep 24 2026, 17:54:40) [Clang 22.1.3 ]",
+    "jax": "0.6.2",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "pytest_returncode": 1,
+  "old_runtime_surface_failure_reproduced": true,
+  "log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-jax062-reproduction-v1-cpu/pytest.log",
+    "sha256": "947f69cb3815bc752bc19314098627af07e2e6917c751b1f9ac5d135c146d5a9"
+  },
+  "source_commit": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "native_model_steps": 0,
+  "AD_calls": 0,
+  "selected_kernel_test_cases": 1,
+  "seconds": 2.5797597570053767,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_jax062_reproduction_v1.py",
+    "sha256": "ece850d912e9c73037a0b8c8af717aaa00a01b650b83ef53a554073d91fc1126"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-jax062-reproduction-v1-specification.json",
+    "sha256": "2953853dd025beada80f7f7b2f7c5f8504092df54644b5d280c77720ed860f78"
+  },
+  "scope": "Exact old numerical-library versions,Python3.10.21locally versus3.10.22inCI. One existing failing64bitcase,no test/source/tolerance change. Kernel unit test only. No unchanged CI rerun."
+}

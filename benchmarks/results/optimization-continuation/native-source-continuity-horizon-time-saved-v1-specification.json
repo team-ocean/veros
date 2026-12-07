@@ -1,0 +1,22 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_continuity_horizon_time_saved_v1.py",
+    "sha256": "ffd69597a944631fd3bee599a9a16afb41150f38665ade20b21f7044059525e8"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-continuity-horizon-time-v1-cpu/result.json",
+    "sha256": "9484ed4b00f7d4e7e6f3b7fa3908866e22d3434288fda7a7a59233781a77cfe3"
+  },
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-verification-v1-cpu/result.json",
+    "sha256": "731130e74bdb86f762313a3e8ca5e2b95f74a460d7d197102bb8b3fddbbfe65a"
+  },
+  "horizon_seconds": 2.63671875,
+  "effect_shift_limit_J": 35.8576027387391,
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500
+  },
+  "question": "Does saved physical cumulative work independently confirm changed source+continuity time accuracy through the first limiting debit?",
+  "scope": "Changed map threeHversus sixH/2intervals at original controls1/1.001and common2.63671875s. Original frozen35.8576027387391Jbudget and .01Jpoint-work checks. No new native/ODE/ADcalls."
+}

@@ -1,0 +1,152 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "prior_shear": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-friction-handoff-v1-cpu/result.json",
+    "sha256": "04d6aa5d685bf88216c5fa72b6dffe36f3f362197efd95378152407b3a6c6c92"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "first": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/result.json",
+    "sha256": "0c248f0d57cf40642767780daafbf517d094cb0f3d5791856ad7e9f180410980"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_two_interval_tangent_v1.py",
+    "sha256": "3cc26f692dfe7a4a9983b6e800226ee2206dbf672d63c5ec3b8356903ecbe715"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-coupled-typed",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_signed_v2.py",
+      "sha256": "256115f2450c3ed225c4a341316233f239798a5f98029765345778400e097637"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_prepared_pair_coupled_tangent_v2.py",
+      "sha256": "d0bc6d19baafb75173290094e379767644a3b6ba0c983e538a75d99aa6bf90e6"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-coupled-typed/benchmarks/ad_demos/prepared_pair.py",
+      "sha256": "e29445e125ee2606a0f45dca8966ed14b394a018d898085362e327db9011a18a"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-coupled-typed/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "a4b593059264ff1884c8fd867abfb0e083a990582aeb9235d25b05ca0990d2cf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-coupled-typed/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-prospective-coupled-typed/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_coupled_tangent_v2.py",
+      "sha256": "6bdcf7db99af08d071cab32725e59e7329594b464d0fa52043c03fc6da6ddb2e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_prepared_pair_coupled_two_intervals.py",
+      "sha256": "8cc1d4872dda9ae58f6671b0a8cc1114eca23dc20ae709a1f99a1ada561f7c44"
+    }
+  ],
+  "previous_device_dtype_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-coupled-tangent-v1-cpu/result.json",
+    "sha256": "d1baa02faa3e4e2cb4e86245f29876347252f99a3d73c6db165a3e6670f32243"
+  },
+  "leads": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-lead-tangent-v1-cpu/result.json",
+      "sha256": "e92067da311b830499f14fb7992ae8a8915d555e3f821f0b477a3d51a63c65e2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead2-carried-tangent-v1-cpu/result.json",
+      "sha256": "c9cce1ac4baf15cede0fe92625eec58a9ae1b8d61682795f4215e391e89e29ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-lead3-carried-tangent-v1-cpu/result.json",
+      "sha256": "6ed223d7cff22ac0624283d4f2f9a873bf91bfac1c1cec0896ef99550c261f7e"
+    }
+  ],
+  "forecast": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-provisional-tangent-v1-cpu/result.json",
+    "sha256": "b1a3cb9da5ac01e28a8fa4653da7baef6accbccfdec4c0d7029cedef9838d2de"
+  },
+  "corrected": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-decision-v1.json",
+    "sha256": "8764e01e6e3a82c9e9f274e1d4284277aa2dca5217287b75076cb59d2741025e"
+  },
+  "mechanical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-viscosity-work-tangent-v3-cpu/result.json",
+    "sha256": "d163f81d92fbf277aa435c4ec1525e30697c5fed05978d76f663bba2a4b013fa"
+  },
+  "question": "Does the reusable corrected mixing derivative preserve the full coupled response across two actual intervals?",
+  "method": "Run the same reusable forward and derivative entry point twice, carrying its live entire tracer and momentum state and derivative. Compare the independent physical branches, output layers and work in every quarter and correction. Re-evaluate the unchanged original signed, centered and Taylor work criteria against the archives using the reusable derivative.",
+  "criteria": "Original 1e-13 residual, 1e-11 relative plus 1e-16 absolute moment, independent .01 J work, original exact live handoffs, centered 1e-8 + .002 norm, 500 epsilon reporting floor, Taylor order at least 1.8, useful one-sided error at most .1.",
+  "budget": {
+    "timeout_seconds": 245,
+    "process_memory_mib": 1536,
+    "reserve_miB": 1500,
+    "physical_roots": 20,
+    "full_coupled_products": 2
+  },
+  "stop_rule": "First original physical or derivative miss stops before saying the reusable trajectory derivative is established.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-v1-sources.zip",
+    "sha256": "cdafd8c87cf795de41845a93006141eb9604b6b104265c57f2f97bfc2468be01"
+  },
+  "first_reusable_derivative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-coupled-tangent-decision-v1.json",
+    "sha256": "1f77d3fa5d69b4356767670ab1fe8a3b0c541ee3d8f40b6a49d76e30140d7af8"
+  },
+  "second_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/result.json",
+    "sha256": "2d03f8f7053055cdd28fdef17e1e52720d9be2e66418fdb4d35eef49584a02ab"
+  },
+  "second_leads": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-v1-cpu/result.json",
+      "sha256": "f828f273d60d206ed9b1e3e8e2f310f35600abed8407f40ea4012db5dbf4dd34"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-lead2-tangent-v1-cpu/result.json",
+      "sha256": "82e196159183724bdca9338c30d6a430e7eecb5e50b05350ac1c48e98c6eab51"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-lead3-tangent-v1-cpu/result.json",
+      "sha256": "cb2541e47d91bb9fd8f39304f7e3e67585e9e7296914ae4070226c533e9ce8ce"
+    }
+  ],
+  "second_forecast": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-provisional-tangent-v1-cpu/result.json",
+    "sha256": "addc83819bd1211b26ed972caf2be5f69c48a45eccbb3acce1c6a9452154c263"
+  },
+  "second_corrected": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-corrected-tangent-v1-cpu/result.json",
+    "sha256": "822f8ae264685cd0f850845c3d9154bfe2bfe43d366f9c822b862067ebd3a4ec"
+  },
+  "second_momentum": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-viscosity-work-tangent-v1-cpu/result.json",
+    "sha256": "7373eb43ca6b4a23c0d64ee3e067cbdb97f79d87398c35a18ee6ef9d013f3453"
+  },
+  "negative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-negative-v1-cpu/result.json",
+    "sha256": "ef167eef6e3f33467e6534ab5a06144ab6e2866c3650804333ccbe042c18bfa0"
+  },
+  "small": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-small-controls-v2-cpu/result.json",
+    "sha256": "433d057640f032eebe7f02e319fe69812ef22672164bb58054d6a83dfd38837d"
+  },
+  "signed_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-original-controls-decision-v1.json",
+    "sha256": "ee800404f7e2a866dfb56dad1c15de71afafb44e973cf35fa02dd3ce33de1cbf"
+  }
+}

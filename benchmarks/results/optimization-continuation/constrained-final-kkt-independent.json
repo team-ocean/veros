@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/constrained_final_kkt_independent.py",
+    "sha256": "2b8e8616dc14a558028187fb915cb689da0298398df9ca5f4a46c7a4a90f0bbc"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-terminal-constraint-resume/result.json",
+    "sha256": "b07382e80ee498af06d38a5d8e1d4c5ae61f64c4e1fd79fd416e3d78ead9b503"
+  },
+  "controls": [
+    0.09325589127663668,
+    0.03668706116271719,
+    0.22484395698539278,
+    -0.12314297449138473
+  ],
+  "active_set_candidates": [
+    {
+      "active": [],
+      "multipliers": [
+        0.0,
+        0.0
+      ],
+      "residual": 0.27524824953846994,
+      "vector": [
+        0.09325589127663668,
+        0.03668706116271719,
+        0.22484395698539278,
+        -0.12314297449138473
+      ]
+    },
+    {
+      "active": [
+        0
+      ],
+      "multipliers": [
+        0.05390833672742813,
+        0.0
+      ],
+      "residual": 0.007891319926777525,
+      "vector": [
+        0.006464429084502274,
+        -0.00030169464377856337,
+        0.00011743488203244667,
+        0.004514341168830122
+      ]
+    }
+  ],
+  "best": {
+    "active": [
+      0
+    ],
+    "multipliers": [
+      0.05390833672742813,
+      0.0
+    ],
+    "residual": 0.007891319926777525,
+    "vector": [
+      0.006464429084502274,
+      -0.00030169464377856337,
+      0.00011743488203244667,
+      0.004514341168830122
+    ]
+  },
+  "slacks": [
+    5.991656808035373e-06,
+    0.9242384011260082
+  ],
+  "complementarity": [
+    3.230002527627581e-07,
+    0.0
+  ],
+  "minimum_scaled_cost": 0.03788079943699591,
+  "target_gate_passed": true,
+  "stationarity_gate_passed": false,
+  "complementarity_gate_passed": true,
+  "new_ocean_steps": 0,
+  "seconds": 0.0007696160027990118,
+  "completed_case": false,
+  "scope": "Independent exhaustive active-set least-squares reconstruction of the reported two-column nonnegative KKT multiplier problem. Uses retained derivatives without certifying their finite-difference accuracy. The target is reached; stationarity still fails, so no constrained minimum is certified."
+}

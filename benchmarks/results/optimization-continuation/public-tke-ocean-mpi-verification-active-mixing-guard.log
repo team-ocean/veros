@@ -1,0 +1,80 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________ test_positive_tke_compiled_ocean_and_checkpoint_mpi ______________
+
+    def test_positive_tke_compiled_ocean_and_checkpoint_mpi():
+        pytest.importorskip("mpi4py")
+        pytest.importorskip("mpi4jax")
+        launcher = str(Path(sys.executable).with_name("mpiexec"))
+        if not Path(launcher).exists():
+            pytest.skip("requires mpiexec")
+        kernel = Path(__file__).with_name("integration_kernel.py")
+        environment = dict(
+            os.environ,
+            PYTHONPATH=str(kernel.parents[2]),
+            JAX_PLATFORMS="cpu",
+            VEROS_DEVICE="cpu",
+            VEROS_USE_SPECIAL_TDMA="0",
+            VEROS_LINEAR_SOLVER="scipy_jax",
+            UCX_TLS="tcp,self",
+            OPENBLAS_NUM_THREADS="1",
+            OMP_NUM_THREADS="1",
+        )
+        results = []
+        for ranks in (1, 2):
+            completed = subprocess.run(
+                [launcher, "-n", str(ranks), sys.executable, str(kernel), "pressure", "scipy_jax", "positive_diffusion"],
+                env=environment,
+                capture_output=True,
+                text=True,
+                timeout=450,
+            )
+>           assert completed.returncode == 0, completed.stdout + completed.stderr
+E           AssertionError: Importing core modules
+E              Using computational backend jax on cpu
+E               Kernels are compiled during first iteration, be patient
+E              Runtime settings are now locked
+E             
+E             Running model setup
+E              Running diagnostic "averages" every 10.0 minutes
+E              Writing output for diagnostic "averages" every 30.0 minutes
+E             Forward trajectory
+E             Reverse derivative
+E             Forward derivative
+E             Checkpointed ocean replay
+E             Traceback (most recent call last):
+E               File "/home/dion/codes/veros/test/distributed/integration_kernel.py", line 169, in <module>
+E                 np.testing.assert_allclose(
+E                 ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+E                     result.parameter_gradient["kappaH_0"] * sim.state.settings.kappaH_0,
+E                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 ...<2 lines>...
+E                     atol=1e-5,
+E                     ^^^^^^^^^^
+E                 )
+E                 ^
+E               File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+E                 assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+E                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                                      verbose=verbose, header=header, equal_nan=equal_nan,
+E                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                                      strict=strict)
+E                                      ^^^^^^^^^^^^^^
+E               File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+E                 raise AssertionError(msg)
+E             AssertionError: 
+E             Not equal to tolerance rtol=2e-05, atol=1e-05
+E             
+E             Mismatched elements: 1 / 1 (100%)
+E             Max absolute difference among violations: 1.33008676
+E             Max relative difference among violations: 1.
+E              ACTUAL: array(0.)
+E              DESIRED: array(-1.330087)
+E             
+E           assert 1 == 0
+E            +  where 1 = CompletedProcess(args=['/home/dion/codes/veros/env/veros-verification/bin/mpiexec', '-n', '1', '/home/dion/codes/veros...iolations: 1.33008676\nMax relative difference among violations: 1.\n ACTUAL: array(0.)\n DESIRED: array(-1.330087)\n').returncode
+
+test/distributed/tke_energy_mpi_test.py:80: AssertionError
+=========================== short test summary info ============================
+FAILED test/distributed/tke_energy_mpi_test.py::test_positive_tke_compiled_ocean_and_checkpoint_mpi
+1 failed in 69.17s (0:01:09)

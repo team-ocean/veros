@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_limiter_products_saved_v1.py",
+    "sha256": "ce08a9485db44c972d21179b2f8c7cbc973bf4f8260e2ee74551f6d7a1b70e36"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v2-cpu/result.json",
+    "sha256": "cbd74c28f53ee4fd4e961a9995c7127f53407c23762872fee214886b459a698f"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-v2-guard.json",
+    "sha256": "51ff1bd4bf10571b41f691bfeef2a7577db92b85b3768193b8e0ea60ad8d80a6"
+  },
+  "output_name": "background-limiter-products-saved-v1.json",
+  "question": "Independently verify all ordinary limiter observations and classify actual JVP/VJP against exact implicit linearized CN and original FD budgets.",
+  "criteria": "Frozen parent original feature-group FD1e-8+.002norm and transpose1e-5/1e-9, dense primal tolerances and smooth-branch identity. Scientific product failures are retained, not verifier exceptions.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on provenance, dense primal, branch or transpose self-consistency mismatch. Record a verified negative product decision if independent analytic/FD comparisons fail."
+}

@@ -1,0 +1,425 @@
+{
+  "status": "measured_counterfactual",
+  "stage": "coefficient_interventions_complete",
+  "native_calls_requested": 0,
+  "native_calls_completed": 0,
+  "neutral_tracer_calls": 10,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "saved_bytes": 11800253,
+  "checks": 227,
+  "evaluations": [
+    {
+      "case": "baseline",
+      "variant": "actual",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-actual.npz",
+        "sha256": "ff980b692d29212b408b63ffcedd53267e5aef93efa2bfd90eae97f475ee5dda"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.0589364099490307e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-actual-linear-0.npz",
+            "sha256": "a0eb16321ff7ca0cd0a048023aff8468f83855714447617a1412448f3c6e2866"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-actual-linear-1.npz",
+            "sha256": "75475801d446053ba254b72934802efe0eb98df13fe8dddf455ecbdb36b79953"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-actual-linear-2.npz",
+            "sha256": "a63dd11571c8bad514631d5e5eaaf79c8f46131f1ab35df771465d9b8d8181dc"
+          }
+        }
+      ]
+    },
+    {
+      "case": "baseline",
+      "variant": "frozen_K33",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_K33.npz",
+        "sha256": "099a04daff6ab6daa699d09c37e2e858a5ed54de2ab2c49bf16e50c14e6d0a9a"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.0589364099490307e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_K33-linear-0.npz",
+            "sha256": "87e8d154a725c0c5a3a29d02e12832d6cd928549958b0b7755037aeb715bf3a3"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_K33-linear-1.npz",
+            "sha256": "c3530bbaa70ad8ad91e9e742cb89900e87057243d0ad606d06ae441c77387c1b"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_K33-linear-2.npz",
+            "sha256": "28528b1485de81214b1b4ff454bdc005abbe75614f1d6f03b98d2367845909d6"
+          }
+        }
+      ]
+    },
+    {
+      "case": "baseline",
+      "variant": "frozen_all",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_all.npz",
+        "sha256": "c980eb3c552dbcf28263d9283b6faf8fbae8c69c8e7374b41c70d919311ac77b"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.0589364099490307e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_all-linear-0.npz",
+            "sha256": "f928cdde44a81a57787c36a37054347acf8305250502fd88cee4cddf40ca14d3"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_all-linear-1.npz",
+            "sha256": "ff89d68967758e80973f5b6e43795070f3cfeb979084f49ac007a92d40589583"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-frozen_all-linear-2.npz",
+            "sha256": "14296333ecfb0f4832545d27275561c9c49fa586e51c5998180bfb007a940b6e"
+          }
+        }
+      ]
+    },
+    {
+      "case": "baseline",
+      "variant": "even_input",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-even_input.npz",
+        "sha256": "25e7ab954661ee88854a4c41eef377014fe7da9c8d6f3fada2e793cb7a0dab78"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.0431811148783059e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-even_input-linear-0.npz",
+            "sha256": "3dc7678e09945119cf86ad8b99c9b450b17c8b7edcaaf3e47a1135f22edf6938"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-even_input-linear-1.npz",
+            "sha256": "963d0ce71345f2400d872f5837e581e3b5523dd96551d0a86633e7e4c794c62a"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/baseline-even_input-linear-2.npz",
+            "sha256": "cbfb811636c50c8cfafcb8fafc538b9357ba26560db97ba3ecd230b567edee8e"
+          }
+        }
+      ]
+    },
+    {
+      "case": "plus",
+      "variant": "actual",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-actual.npz",
+        "sha256": "1c29e3dbf9de767460b470723132f92229c8ef7f1cfda1f1a73410d95f684a7b"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.1160974540552926e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-actual-linear-0.npz",
+            "sha256": "aae98f2f1c23a50f923680191189b34b0c564f5619b4df07e83cf08b69026612"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-actual-linear-1.npz",
+            "sha256": "ccc989037c68d22118b49263ac8c3865509af7e7ff7de9f6a91e3b362f770775"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-actual-linear-2.npz",
+            "sha256": "d70d757c6f22e68e6c708f3e6794bc9516bace002850f3617c2fec3f767be10f"
+          }
+        }
+      ]
+    },
+    {
+      "case": "plus",
+      "variant": "frozen_K33",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_K33.npz",
+        "sha256": "1df517987827ff1ca57aa4938c54979479cd9da95861d9412223a1a602dab753"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.1501517935185276e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_K33-linear-0.npz",
+            "sha256": "3fc95855b7a8ef174c0cc3e04c1ab03a8011a6d49ee48e00b690dd2747295ee1"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_K33-linear-1.npz",
+            "sha256": "7dd22c676be7453ecb2f2b02da761a528f390e4eaab7153498986db27e26538f"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_K33-linear-2.npz",
+            "sha256": "ab75d98b70f5942a6fed2d6e78521ee74041d0662d35d35dec458919df67b193"
+          }
+        }
+      ]
+    },
+    {
+      "case": "plus",
+      "variant": "frozen_all",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_all.npz",
+        "sha256": "757c2275bb8fc27c0eb619a696d5d6bfc2dfb740a449441f8cb99ad18f1084af"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.123615114996595e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_all-linear-0.npz",
+            "sha256": "0ed076565b5c9a5de1422e9e2183061c70d3debaaab1cbe8c88ad1573c3c9d7c"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_all-linear-1.npz",
+            "sha256": "779bf9a2420f6930ac69dc0125e0ef551fa151a3cbf7ba997348e9ea9aab70ea"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/plus-frozen_all-linear-2.npz",
+            "sha256": "8198b56cfb061d191f9c74af1efb56b36217006b536466c4081545b4b9d48303"
+          }
+        }
+      ]
+    },
+    {
+      "case": "minus",
+      "variant": "actual",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-actual.npz",
+        "sha256": "c90a00cd7c565d83e8a89ae0d6f566d251c534af5a910fb15b194ca482d83e1e"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.0527610068997596e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-actual-linear-0.npz",
+            "sha256": "7221290bea4b197b02f0d78cac795c49f50db9a98f1d04c0159684621a229547"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-actual-linear-1.npz",
+            "sha256": "4ff1df1620aee467530ea59c34cf96157236ad003eb17d55e2cf21457ac120dc"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-actual-linear-2.npz",
+            "sha256": "a2f33ff3e52e37c3c13e10ed7bde7265fd2a2e284667c378b5e4d4558e4cb5d4"
+          }
+        }
+      ]
+    },
+    {
+      "case": "minus",
+      "variant": "frozen_K33",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_K33.npz",
+        "sha256": "f2d3a4f6d788cb1b5790c1464a4935e07bac27582a8ba4c87386d802e0d0473f"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.0912125147661768e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_K33-linear-0.npz",
+            "sha256": "ce827b4e102ee3cdc56e6c6c44d117ce0af3c3e6f6a93abf1540b80be91f2919"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_K33-linear-1.npz",
+            "sha256": "9249a4b5402380c1d13550505a6f38f3796f25c1828aca3376b3a2c39c2308de"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_K33-linear-2.npz",
+            "sha256": "23b9c54f252ab0ff6ef974685b16b4aaec71434f891d84faf8592e7c55c33da9"
+          }
+        }
+      ]
+    },
+    {
+      "case": "minus",
+      "variant": "frozen_all",
+      "output": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_all.npz",
+        "sha256": "e245870bd77a8acc952008da18c7f3546a17276f0f118a050e69bf57a006c2a5"
+      },
+      "solver_monitors": [
+        {
+          "kind": "TDMA",
+          "componentwise_backward_error": 1.187886698122145e-19,
+          "minimum_pivot": 1.0
+        }
+      ],
+      "selected_linear_samples": [
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_all-linear-0.npz",
+            "sha256": "23047f264bddf486ea1dfccda2e5930fcf38eecce5703afc96ebd36e80445e7d"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_all-linear-1.npz",
+            "sha256": "f3ceb0f5d79436b9065c5b98472ece6a655fee7d3195c5f9b87a08eee077690e"
+          }
+        },
+        {
+          "kind": "TDMA",
+          "arrays": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/minus-frozen_all-linear-2.npz",
+            "sha256": "f73a2c93648ef98209fd8121bc56d474c193d8ec7c72ccf311043314913466f8"
+          }
+        }
+      ]
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_neutral_counterfactual_v1.py",
+    "sha256": "aa5e06599242448ecac7c04fca0d1a79a41d660da40c67e139591004f80d8540"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-specification.json",
+    "sha256": "9ecbad98f96250ca4a0a04e488115725be9c1a094c7af6eca74a7ae6ba63fdf9"
+  },
+  "seconds": 2.761729532998288,
+  "summaries": {
+    "actual": {
+      "southern_even_output_norm_K": "2.2548867575509757061e-11",
+      "southern_even_increment_norm_K": "2.4347160357379731954e-11",
+      "projected_increment_K": "2.1517653948371885177e-11"
+    },
+    "frozen_K33": {
+      "southern_even_output_norm_K": "1.8709518007890681528e-12",
+      "southern_even_increment_norm_K": "5.2067625951645248792e-14",
+      "projected_increment_K": "-2.1714391844205589928e-14"
+    },
+    "frozen_all": {
+      "southern_even_output_norm_K": "1.6544611151326099533e-12",
+      "southern_even_increment_norm_K": "1.8601489928533161756e-13",
+      "projected_increment_K": "1.6989704981463301328e-13"
+    }
+  },
+  "frozen_K33_signed_increment_remaining_fraction": "-0.0010091430922862569204",
+  "profiles": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/southern-profile-counterfactuals.npz",
+    "sha256": "1eef2fa111656f5c9af9693266877703fccd18477461c94920bbe1917d7382c9"
+  },
+  "scope": "One saved day255 isopycnal temperature substep on three incoming paths. Actual output reproduces numerically exactly. Freeze K33 alone or all seven neutral tensor/coefficient fields at their baseline values while retaining each original tracer input; directly apply the baseline operator to the even tracer input. Ten pure neutral-tracer evaluations and zero full-model, forcing, AD or GPU calls. Diagnostic interventions are not changed physical trajectories or an adopted closure. Independent saved oracle required; unchanged annual Taylor and inference stops remain."
+}

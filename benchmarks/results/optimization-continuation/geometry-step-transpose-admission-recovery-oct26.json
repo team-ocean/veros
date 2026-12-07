@@ -1,0 +1,21 @@
+{
+  "status": "restarted_admission",
+  "observed_at": "2026-10-25T23:25:47.006834+00:00",
+  "previous": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-step-transpose-admission.json",
+    "sha256": "dda13a5380a06faa552c6eda0e88fc95bcc0004f568b30a7fb864042b3d927ec",
+    "recorded_status": "waiting_for_resources",
+    "recorded_pid": 977263,
+    "matching_live_processes": []
+  },
+  "native_probe_result_present": false,
+  "native_probe_guard_present": false,
+  "source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_geometry_step_transpose_when_ready_oct26.py",
+    "sha256": "561b5af8fb76dc50d9860e94dd834ead57096c6e6f80f5eabe18e343e1b24550"
+  },
+  "pid": 1044831,
+  "admission_output": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-step-transpose-admission-oct26.json",
+  "log": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-step-transpose-admission-oct26.log",
+  "scope": "The old tool session and native queue/child handles are missing. Preserve its stale waiting report and restart one unchanged numerical producer through a new bounded resource-admission record. Detach the queue from the invoking terminal; keep the original 5000-MiB admission threshold, 1500-MiB reserve, 4000-MiB child cap and 600-second child limit."
+}

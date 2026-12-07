@@ -1,0 +1,445 @@
+{
+  "status": "verified_surface_bounded_seasonal_run",
+  "rollout_status": "completed_seasonal_transfer",
+  "verified_native_steps": 360,
+  "matched_solution_step": 176,
+  "annual_residual": {
+    "maximum": 22.09503899183187,
+    "worst_field": "salt",
+    "fields": [
+      {
+        "field": "dHd",
+        "maximum_scaled": 0.5832913461732228,
+        "maximum_physical": 6.751057247375263e-06
+      },
+      {
+        "field": "temp",
+        "maximum_scaled": 5.485095086559145,
+        "maximum_physical": 5.485095086559145
+      },
+      {
+        "field": "dtemp",
+        "maximum_scaled": 0.03972344256314429,
+        "maximum_physical": 4.597620667030589e-07
+      },
+      {
+        "field": "salt",
+        "maximum_scaled": 22.09503899183187,
+        "maximum_physical": 2.2095038991831872
+      },
+      {
+        "field": "dsalt",
+        "maximum_scaled": 0.26348124245405535,
+        "maximum_physical": 3.0495514172923073e-07
+      },
+      {
+        "field": "u",
+        "maximum_scaled": 0.29931325302263717,
+        "maximum_physical": 0.02993132530226372
+      },
+      {
+        "field": "v",
+        "maximum_scaled": 0.39028620600713343,
+        "maximum_physical": 0.03902862060071335
+      },
+      {
+        "field": "w",
+        "maximum_scaled": 0.00434142628660637,
+        "maximum_physical": 4.34142628660637e-05
+      },
+      {
+        "field": "du",
+        "maximum_scaled": 0.0327910140770852,
+        "maximum_physical": 1.8217230042825112e-06
+      },
+      {
+        "field": "dv",
+        "maximum_scaled": 0.04190831106429806,
+        "maximum_physical": 2.3282395035721143e-06
+      },
+      {
+        "field": "psi",
+        "maximum_scaled": 0.07671276614422406,
+        "maximum_physical": 0.30685106457689626
+      },
+      {
+        "field": "K_diss_v",
+        "maximum_scaled": 20.365455205792134,
+        "maximum_physical": 2.3571128710407562e-07
+      },
+      {
+        "field": "tke",
+        "maximum_scaled": 0.9282646254121686,
+        "maximum_physical": 0.0009282646254121686
+      },
+      {
+        "field": "dtke",
+        "maximum_scaled": 0.05795717739796433,
+        "maximum_physical": 6.708006643282908e-10
+      },
+      {
+        "field": "eke",
+        "maximum_scaled": 16.863540391256137,
+        "maximum_physical": 0.01686354039125614
+      },
+      {
+        "field": "deke",
+        "maximum_scaled": 1.1440953579866617,
+        "maximum_physical": 1.3241844421141918e-08
+      }
+    ]
+  },
+  "original_root_residual_threshold": 1e-10,
+  "positive_debit_steps": 226,
+  "negative_credit_steps": 134,
+  "minimum_debit_capacity_over_requested_power": 13.122406785946998,
+  "maximum_relative_signed_power_defect": 1.283093988301478e-14,
+  "monthly_observables": [
+    {
+      "end_day": 30,
+      "revised": {
+        "heat": 1215.0290593356306,
+        "acc": 127.65892098049116,
+        "amoc": 11.733336711904414
+      },
+      "difference_from_legacy": {
+        "heat": 0.04106016402397472,
+        "acc": 0.028547700194209824,
+        "amoc": -0.009936147398754258
+      },
+      "difference_from_surface_uncapped": {
+        "heat": 1.464584329369245e-07,
+        "acc": 9.285443525186565e-09,
+        "amoc": 6.036781741158848e-08
+      }
+    },
+    {
+      "end_day": 60,
+      "revised": {
+        "heat": 1210.7054797118726,
+        "acc": 129.92824749623523,
+        "amoc": 12.891876972527777
+      },
+      "difference_from_legacy": {
+        "heat": 0.025716399889688546,
+        "acc": 0.10143441455801394,
+        "amoc": -0.04288923496065955
+      },
+      "difference_from_surface_uncapped": {
+        "heat": 1.3534622667066287e-07,
+        "acc": 6.936249974387465e-08,
+        "amoc": 4.9010500546842195e-08
+      }
+    },
+    {
+      "end_day": 90,
+      "revised": {
+        "heat": 1211.4323958680636,
+        "acc": 132.00750083870736,
+        "amoc": 11.915026889018348
+      },
+      "difference_from_legacy": {
+        "heat": -0.0023891538562565984,
+        "acc": 0.1269069995868506,
+        "amoc": -0.05497240102834411
+      },
+      "difference_from_surface_uncapped": {
+        "heat": 1.2002965377178043e-07,
+        "acc": 5.912031042498711e-08,
+        "amoc": -1.4162829131691979e-08
+      }
+    },
+    {
+      "end_day": 120,
+      "revised": {
+        "heat": 1216.6093758592258,
+        "acc": 131.53025882232063,
+        "amoc": 12.76820627951376
+      },
+      "difference_from_legacy": {
+        "heat": -0.04132046533686662,
+        "acc": 0.1285418178487987,
+        "amoc": -0.12579336835770505
+      },
+      "difference_from_surface_uncapped": {
+        "heat": 6.580071385542396e-07,
+        "acc": 2.0499174979704549e-07,
+        "amoc": 1.119301611396395e-07
+      }
+    },
+    {
+      "end_day": 150,
+      "revised": {
+        "heat": 1225.2633056667646,
+        "acc": 130.96641007270085,
+        "amoc": 12.884462302411263
+      },
+      "difference_from_legacy": {
+        "heat": -0.1303970741385001,
+        "acc": 0.11423256656229341,
+        "amoc": -0.10586495805160645
+      },
+      "difference_from_surface_uncapped": {
+        "heat": 5.191072887100745e-07,
+        "acc": 7.764879228489008e-08,
+        "amoc": -6.377031702697877e-08
+      }
+    },
+    {
+      "end_day": 180,
+      "revised": {
+        "heat": 1234.7913943650822,
+        "acc": 132.016426281616,
+        "amoc": 15.74701733225708
+      },
+      "difference_from_legacy": {
+        "heat": -0.35568219624815356,
+        "acc": 0.08936634306962787,
+        "amoc": -0.1146028270707653
+      },
+      "difference_from_surface_uncapped": null
+    },
+    {
+      "end_day": 210,
+      "revised": {
+        "heat": 1242.8092996753999,
+        "acc": 132.80496665120276,
+        "amoc": 14.483072993016936
+      },
+      "difference_from_legacy": {
+        "heat": -0.7929921362685945,
+        "acc": 0.04334673115806709,
+        "amoc": -0.08739648367168762
+      },
+      "difference_from_surface_uncapped": null
+    },
+    {
+      "end_day": 240,
+      "revised": {
+        "heat": 1246.9353620987802,
+        "acc": 133.3720448552363,
+        "amoc": 15.940465071460835
+      },
+      "difference_from_legacy": {
+        "heat": -1.4497442783713268,
+        "acc": -0.026986983406885656,
+        "amoc": -0.041943768513498014
+      },
+      "difference_from_surface_uncapped": null
+    },
+    {
+      "end_day": 270,
+      "revised": {
+        "heat": 1245.7111297658062,
+        "acc": 134.15498441378534,
+        "amoc": 13.85645761460199
+      },
+      "difference_from_legacy": {
+        "heat": -2.266768369604506,
+        "acc": -0.10652343705231715,
+        "amoc": 0.04926142879167017
+      },
+      "difference_from_surface_uncapped": null
+    },
+    {
+      "end_day": 300,
+      "revised": {
+        "heat": 1239.2671337791057,
+        "acc": 133.19996830766115,
+        "amoc": 13.754456771827401
+      },
+      "difference_from_legacy": {
+        "heat": -3.101860464011679,
+        "acc": -0.1796119593489891,
+        "amoc": 0.12570117903164757
+      },
+      "difference_from_surface_uncapped": null
+    },
+    {
+      "end_day": 330,
+      "revised": {
+        "heat": 1229.8948535615843,
+        "acc": 130.48873103749594,
+        "amoc": 11.661425570361935
+      },
+      "difference_from_legacy": {
+        "heat": -3.609804499799793,
+        "acc": -0.26534191944452346,
+        "amoc": 0.0661245137706512
+      },
+      "difference_from_surface_uncapped": null
+    },
+    {
+      "end_day": 360,
+      "revised": {
+        "heat": 1220.1028574037184,
+        "acc": 127.21532659270602,
+        "amoc": 12.817869215098655
+      },
+      "difference_from_legacy": {
+        "heat": -3.791287916582405,
+        "acc": -0.32596967370020025,
+        "amoc": 0.0012671010741840405
+      },
+      "difference_from_surface_uncapped": null
+    }
+  ],
+  "sampled_source_budgets": [
+    {
+      "step": 1,
+      "forcing_day": 0,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 4.0653244659516474e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0007202301113731209,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6445488829001730.0,
+      "finite_enthalpy_closure_defect_j": -5936.831041533849,
+      "native_eke_isoneutral_charge_j": -6491818730868767.0,
+      "prior_witness_finite_charge_m2_s2": -1.2015241347216176e-06
+    },
+    {
+      "step": 31,
+      "forcing_day": 30,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 2.779027008514845e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0013121379190038193,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6287897266935717.0,
+      "finite_enthalpy_closure_defect_j": 8290.804544580635,
+      "native_eke_isoneutral_charge_j": -6290549434530852.0,
+      "prior_witness_finite_charge_m2_s2": -1.0574990676836462e-06
+    },
+    {
+      "step": 69,
+      "forcing_day": 68,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 4.211908599671688e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0005871723799162117,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6166735831298885.0,
+      "finite_enthalpy_closure_defect_j": 16555.98869811138,
+      "native_eke_isoneutral_charge_j": -6166434606228364.0,
+      "prior_witness_finite_charge_m2_s2": -9.70829287428521e-07
+    },
+    {
+      "step": 91,
+      "forcing_day": 90,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 3.878841692284141e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.0024222960431230043,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6123605393603868.0,
+      "finite_enthalpy_closure_defect_j": 8144.923270360101,
+      "native_eke_isoneutral_charge_j": -6122140774766926.0,
+      "prior_witness_finite_charge_m2_s2": -1.0169645933783905e-06
+    },
+    {
+      "step": 176,
+      "forcing_day": 175,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 2.4320823133194835e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.005167373696038212,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6622289254700930.0,
+      "finite_enthalpy_closure_defect_j": 5033.413732535671,
+      "native_eke_isoneutral_charge_j": -6625505864927797.0,
+      "prior_witness_finite_charge_m2_s2": -1.9437515626836278e-06
+    },
+    {
+      "step": 181,
+      "forcing_day": 180,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 3.443426099813962e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.005408716433665491,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6675412914114224.0,
+      "finite_enthalpy_closure_defect_j": 20785.63549171784,
+      "native_eke_isoneutral_charge_j": -6680540246516829.0,
+      "prior_witness_finite_charge_m2_s2": -2.003336634389128e-06
+    },
+    {
+      "step": 271,
+      "forcing_day": 270,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 3.3237301799715624e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.015013151798113434,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6699859528086020.0,
+      "finite_enthalpy_closure_defect_j": -2361.4924855295103,
+      "native_eke_isoneutral_charge_j": -6698480620808928.0,
+      "prior_witness_finite_charge_m2_s2": -1.68342827725296e-06
+    },
+    {
+      "step": 360,
+      "forcing_day": 359,
+      "stage_negative_levels": {
+        "incoming": 0,
+        "rhs": 0,
+        "implicit": 0,
+        "after_horizontal": 0,
+        "final": 0
+      },
+      "maximum_implicit_column_defect_m3_s2": 3.427813588530171e-15,
+      "minimum_wet_rhs_column_integral_m3_s2": 0.01272057463567495,
+      "witnessed_eke_deficits": [],
+      "finite_enthalpy_change_j": -6357676110023013.0,
+      "finite_enthalpy_closure_defect_j": 20450.163247364573,
+      "native_eke_isoneutral_charge_j": -6362001032691395.0,
+      "prior_witness_finite_charge_m2_s2": -1.9249536003975662e-05
+    }
+  ],
+  "scope": "The earlier linked-closure series uses the same restart and earlier research changes but leaves the surface debit uncapped, and stops on step 176. Legacy differences additionally reflect the other interventions and initial TKE projection.",
+  "host_seconds": 4.308658066001954,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-annual-check-v1-specification.json",
+    "sha256": "5f115d046719079e41cd2c86616017254b14bc8c56f0101db9468216dad7de31"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_work_annual_check_v1.py",
+    "sha256": "3447716c2ba0d775ab18c42a6145366e669d0a33272d9171a2bc389516d1eb1c"
+  }
+}

@@ -1,0 +1,24 @@
+[{"observable": "heat", "first_annual_mean": 1223.0366148274109, "last_annual_mean": 1243.6611447789764, "split_mean_change": 10.712094307210464, "calendar_phase_split_range": [10.599507558336654, 10.86109612057976], "descriptive_annual_slope": 0.7140494823315862, "descriptive_linear_r_squared": 0.9982963154692943, "original_drift_screen_passed": false, "stationary_effective_sample_size_validated": false}, {"observable": "acc", "first_annual_mean": 137.77756693320913, "last_annual_mean": 123.06568370075833, "split_mean_change": -7.643911036045836, "calendar_phase_split_range": [-7.783555388876977, -7.522834473792813], "descriptive_annual_slope": -0.5093460964382568, "descriptive_linear_r_squared": 0.9866448341531509, "original_drift_screen_passed": false, "stationary_effective_sample_size_validated": false}, {"observable": "amoc", "first_annual_mean": 13.302600457481164, "last_annual_mean": 13.774991280992632, "split_mean_change": 0.2668810572751088, "calendar_phase_split_range": [0.23391355020194204, 0.2959854542673419], "descriptive_annual_slope": 0.017386443513985782, "descriptive_linear_r_squared": 0.9786532970149711, "original_drift_screen_passed": false, "stationary_effective_sample_size_validated": false}]
+	Command being timed: "env/veros-verification/bin/python benchmarks/results/optimization-continuation/global_sampling_reconstruction.py"
+	User time (seconds): 0.08
+	System time (seconds): 0.03
+	Percent of CPU this job got: 85%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 40368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 6328
+	Voluntary context switches: 163
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 9128
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_solver_saved_v2.py",
+    "sha256": "907c60eea4a99c7188750cbbc95ce1c9108c440eacfccca262a2ffd2c7deff71"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-cpu/result.json",
+    "sha256": "7daadb063649783da3d6fadb85cdb46b2d0fbce45589ee0263454e1c98a2065a"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-solver-v2-guard.json",
+    "sha256": "9e23cc3f842c8d01946f252198bae66b8dc3c3d61b5057fae4037b5068a3a487"
+  },
+  "solver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "native_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_saved_v1.py",
+    "sha256": "2cbc275c14db95922db5f434d98ef005ed84e880e45f54f8b543aab1df600540"
+  },
+  "column_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_saved_v1.py",
+    "sha256": "c7bf525751fb351403a039a6aebb3706ab8a940507980ac5d5b5d14f880e3d6f"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "independent_method": "Reuse unchanged independent native midpoint audit at both timesteps, original root/PE/energy/solver/source tolerances. Exact equality of all145fine endpoint fields versus V1. Coarse endpoint agreement with independently verified column; original coarse time failure retained.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_saved_native_pairs": 2,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  }
+}

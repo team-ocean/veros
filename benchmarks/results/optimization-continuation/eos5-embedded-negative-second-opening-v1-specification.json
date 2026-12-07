@@ -1,0 +1,746 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_negative_second_opening_v1.py",
+    "sha256": "42675b66e7a995b19c6bd3a062aee6bd4819d5115e4222bb0532e0ba5c7003ac"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_native_boundary_body.py",
+      "sha256": "42160a4500bdf7e720c19d9edce661f556dd157c1a11f742ef6094a0161673f2"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_native_boundary.py",
+      "sha256": "1b7c4b4be394ba47e9b9a42939802f96a028281e2f0b5942890daa85de92031f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/__init__.py",
+      "sha256": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/__main__.py",
+      "sha256": "212ecd328a39f347e84d71b55f9503e33122dfc054baac8d09826ecc44a8bf44"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/adjusted_geometry_reference.py",
+      "sha256": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/baseline.py",
+      "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/bathymetry.py",
+      "sha256": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/chaotic_response.py",
+      "sha256": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/column.py",
+      "sha256": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/common.py",
+      "sha256": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/feasibility.py",
+      "sha256": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/finite_response.py",
+      "sha256": "efff444b8865732d57b73a38b23c966567d76e09e7a4b267cf61315d3323f7c8"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/geometry_evidence.py",
+      "sha256": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/geometry_reference.py",
+      "sha256": "df48d4bb8295a6b37633350144f157dc07efffef612be1aee451137a8cbba142"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/geometry_response.py",
+      "sha256": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/geometry_setup.py",
+      "sha256": "3372f9c0f4175e6a445fc7844ea2c15815cb756222ce4564ff67aab36e76c68c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/grid_reference.py",
+      "sha256": "f8ccdb0a13b0e158dad0436ad680103469c7f93d4f349440a8a0cc46baee49e5"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/inverse.py",
+      "sha256": "97ada7d3fc84a2159fe53051476f455d0e4f6eb7c29ead681769e18a88bf1436"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/m1.py",
+      "sha256": "bea29b8aaece42f459fc2b9de6cb8711b2d72b051fe089f4aa949173285fa742"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/m2.py",
+      "sha256": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/matrix.py",
+      "sha256": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/observation_evidence.py",
+      "sha256": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/ocean.py",
+      "sha256": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/provenance.py",
+      "sha256": "daa266f05c2e1b369a8b38180ffaff372f8ab1c2fe8c4f3c28adc8831c3f4edd"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/research.py",
+      "sha256": "be453ba526831d0a79465fa5e5316c1c4891b8cdbe8c211712ddf97ff73be6f2"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/responses.py",
+      "sha256": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/statistical_case_evidence.py",
+      "sha256": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/statistical_evidence.py",
+      "sha256": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/statistical_reference.py",
+      "sha256": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/tracer_reference.py",
+      "sha256": "43ecfebaa83b22b40900ed3fbf8e300023d5a39bd446688af4284818a15da4e9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/benchmarks/ad_demos/triage.py",
+      "sha256": "f0e06ca0cd9675961859378fa68c652fa0219c9dff669a08c79b26094c4f3402"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/__init__.py",
+      "sha256": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/_distributed_jax.py",
+      "sha256": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/_version.py",
+      "sha256": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/adjustment.py",
+      "sha256": "74025c2c015e4ca1b5d0ad11558c2f8d84cf09b335eb63f2737f8fcee4858684"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/backend.py",
+      "sha256": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/checkpointing.py",
+      "sha256": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/cli/__init__.py",
+      "sha256": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/cli/veros.py",
+      "sha256": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/cli/veros_copy_setup.py",
+      "sha256": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/cli/veros_create_mask.py",
+      "sha256": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/cli/veros_resubmit.py",
+      "sha256": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/cli/veros_run.py",
+      "sha256": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/__init__.py",
+      "sha256": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/advection.py",
+      "sha256": "ac07213987396a3adf8583d95443e0bba821683270871726d57d4296ca10ca5e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/density/__init__.py",
+      "sha256": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/density/get_rho.py",
+      "sha256": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/density/nonlinear_eq1.py",
+      "sha256": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/density/nonlinear_eq2.py",
+      "sha256": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/density/nonlinear_eq3.py",
+      "sha256": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/diffusion.py",
+      "sha256": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/eke.py",
+      "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/__init__.py",
+      "sha256": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/island.py",
+      "sha256": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/line_integrals.py",
+      "sha256": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/poisson_matrix.py",
+      "sha256": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solve_stream.py",
+      "sha256": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solvers/__init__.py",
+      "sha256": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solvers/base.py",
+      "sha256": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solvers/petsc_.py",
+      "sha256": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solvers/petsc_jax.py",
+      "sha256": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solvers/scipy.py",
+      "sha256": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/solvers/scipy_jax.py",
+      "sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/external/streamfunction_init.py",
+      "sha256": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/idemix.py",
+      "sha256": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/isoneutral/__init__.py",
+      "sha256": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/isoneutral/diffusion.py",
+      "sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/isoneutral/friction.py",
+      "sha256": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/special/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/special/tdma_.py",
+      "sha256": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/tke_energy.py",
+      "sha256": "4763828ff5a9374ca04f225bc51a6bdde29b2c4b1b098aafa5ac3c6c0febae9d"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/__init__.py",
+      "sha256": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/api.py",
+      "sha256": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/averages.py",
+      "sha256": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/base.py",
+      "sha256": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/cfl_monitor.py",
+      "sha256": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/energy.py",
+      "sha256": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/overturning.py",
+      "sha256": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/snapshot.py",
+      "sha256": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/diagnostics/tracer_monitor.py",
+      "sha256": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/distributed.py",
+      "sha256": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/integration.py",
+      "sha256": "31eca9fbf5b13d497f2ba0a16bf1fcf6c72df655a5ed83cf25261b3c43600512"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/io_tools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/io_tools/hdf5.py",
+      "sha256": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/io_tools/netcdf.py",
+      "sha256": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/logs.py",
+      "sha256": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/ocean_response.py",
+      "sha256": "02124e3e7e1efe8898e50683d8602c6adb2f2896c202c18fe521f542f196e1c9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/plugins.py",
+      "sha256": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/progress.py",
+      "sha256": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/pyom_compat.py",
+      "sha256": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/remapping.py",
+      "sha256": "0e512bb95135632024a2129a0928de3e034b805ee5382b9ca3ca5fd6d5914e37"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/restart.py",
+      "sha256": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/routines.py",
+      "sha256": "a102a620b2f0bc53416ad9911fdae265bd6b5acde69e158e7c1d52ecd9f0712d"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/runtime.py",
+      "sha256": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/settings.py",
+      "sha256": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/acc/__init__.py",
+      "sha256": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/acc/acc.py",
+      "sha256": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/acc_basic/__init__.py",
+      "sha256": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/acc_basic/acc_basic.py",
+      "sha256": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_1deg/__init__.py",
+      "sha256": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_1deg/global_1deg.py",
+      "sha256": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_4deg/__init__.py",
+      "sha256": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_4deg/assets.json",
+      "sha256": "05aef808c56c37a864e63427f07c242c3f428457d8c799bd4a340ffef66c38b7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_4deg/global_4deg.py",
+      "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_flexible/__init__.py",
+      "sha256": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/global_flexible/global_flexible.py",
+      "sha256": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/north_atlantic/__init__.py",
+      "sha256": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/setups/north_atlantic/north_atlantic.py",
+      "sha256": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/signals.py",
+      "sha256": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/state.py",
+      "sha256": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/statistics.py",
+      "sha256": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/time.py",
+      "sha256": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/timer.py",
+      "sha256": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/tools/__init__.py",
+      "sha256": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/tools/assets.py",
+      "sha256": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/tools/filelock.py",
+      "sha256": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/tools/setup.py",
+      "sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/wet_geometry.py",
+      "sha256": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+      "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-assets/global_4deg/forcing_4deg_global_open_itf.nc",
+      "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_native_boundary_v1.py",
+      "sha256": "a2fe97d3e432e59fd3a3fbc36f831c6399ded01c62913468ab8e18b4edbec1da"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_native_paired_eddy_v2.py",
+      "sha256": "bc3d066cd73678940f6123897235bfaad6eb72bc212c6bc7f8b9678fbade0a11"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_paired_eddy_v2.py",
+      "sha256": "f0a387f83cbdc335327c4064b4e4e968d2d46f1f7f9d01925de799604b36658b"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_full_step_injection.py.txt",
+      "sha256": "1b0e9aebf5c01f738883fbd33c94772d879a8eaa33654fa8da02039322118c1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_full_step_audit.py.txt",
+      "sha256": "7b086cd3c29351f08f779864984a122946d447017608e00f54a931013a978bf6"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_full_step_replay.py",
+      "sha256": "adff550eb86dc1ac14609b49f497ba75f397032ad7b9dbe9faf67c9dad3953a7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_full_step_replay_v1.py",
+      "sha256": "9b95291377c2c3cf0955d8ad47b25e5353525f8e5e73e8a5d8517bacdcb205bb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-full-step-replay-v1-specification.json",
+      "sha256": "28ac05fc0eae0097cb80edb326951e8e4ce49b11652e08c06205ebea892f63f4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_compensated_carry_parts.py.txt",
+      "sha256": "4c40f5d3dd0decc7253024c7d2b145e58d07c7d252d9174a3438cc03b932afde"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_compensated_eos.py.txt",
+      "sha256": "691e976289db737f09967b376152748cdbac499b4e9c3c6c262b81714613e614"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_compensated_audit.py.txt",
+      "sha256": "0f12e2cc16d7ec106600c02745e1353e54922f97bedd58a45d8a824dbf0f7539"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_compensated_carry.py",
+      "sha256": "d88bac3de4133ab669b09df07c685411b65bcc46e72e17fc4c59fa8c0c4c7834"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_compensated_carry_v1.py",
+      "sha256": "d5027687a61f7f11de748df5752652d47802084ed15393dc2eb381b37f0dd3e4"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded_second_opening.py.txt",
+      "sha256": "445d6a034a9e280c3b73ac7c61e56707416ba1a3a989c7637802724dc07d406d"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_second_opening.py",
+      "sha256": "7fab4eb45db1e6c6d01153495670cd922297711f3404c27f5f277f8e55f32547"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_opening_v1.py",
+      "sha256": "45107ad44d7a48f134a1129f5207bf45cd12837c3619a3baa6610b69a9c70a7f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-v1-specification.json",
+      "sha256": "4ad80d4b6ba43e1ab77f281c25d8faf20504f086ebadfcff17a0a4e723c47944"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_second_opening_v2.py",
+      "sha256": "7ace938900783fa36544bf58163eaad98d22f86c7f04d054e5c760a788468462"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_opening_v2.py",
+      "sha256": "278ad832fa22f11128e2dcbf6a50837ab8bb8ea4916659987f068c91c624ad18"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-v2-specification.json",
+      "sha256": "33cc41107ec09f03ac73b3eb66506b2f21f16888d260d4eb70b310d608f5f531"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_signed_second_opening.py",
+      "sha256": "7318a7118e41b07dc655dfd9f2322f462cc29a719b3262a242715dd4d46e8545"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_signed_second_opening_v1.py",
+      "sha256": "6a637884e2ac9240a06da7e16ef23fab09d8044c062161be70d98312023c6e20"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-second-opening-v1-specification.json",
+      "sha256": "e814279b10c7948e0550f0c086e2775319c4258ba3a5b111939642a4e84962f3"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_negative_second_opening.py",
+      "sha256": "fa6e8e2d05b467b3dd332b3c7df8336b63db81900162fea6b2e76f64b2186794"
+    }
+  ],
+  "historical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "source_root": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source",
+  "asset_directory": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-assets",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-first-live-decision-v1.json",
+    "sha256": "98e0c242418c796d5a68e3c253dad2d67a4765587465fd34362e9ac7fd4fbd25"
+  },
+  "question": "Does the original small negative native state retain its tracer and eddy stock until the new opening?",
+  "method": "Start from the full retained signed native state with both tracer and eddy stock parts. Run one next native forcing and momentum prefix without advancing time. Compare the directional tracer transport with two independent centered calculations at the same actual momentum and forcing. Preserve the full native input before thermodynamics for the subsequent eddy and energy test. Release unused setup caches before compiling the unchanged native prefix.",
+  "criteria": "The original embedded step still passes. The next opening retains both incoming low parts at the right time level. The transported parts are finite, reproduce the ordinary high calculation, and differ from both independent centered calculations by at most .01 J of pressure work in each selected cell. This is a conditional transport check, before the second vertical step.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1600,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "native_openings": 1,
+    "iteration_products": 1,
+    "independent_forwards": 5,
+    "new_physical_column_roots": 0
+  },
+  "stop_rule": "Stop before generating the next signed mixing correction if either stock has been lost, transport work does not pass the original bound, or timing and state are inconsistent.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-second-opening-v1-sources.zip",
+    "sha256": "e42688b75b05e67d5c82703eefbd31133803eda2d7711b0e6e2e1ce1c7a4d997"
+  },
+  "eddy_kernel": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/eke.py",
+    "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+  },
+  "previous_driver_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v1-cpu/result.json",
+    "sha256": "d45904dc12e4aba43351ba4bec89565c55c1fb1e43b931021c8964c19f4c06fb"
+  },
+  "native_exchange": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-cpu/result.json",
+    "sha256": "206ab8f7c60534a9cf4e78f7dabd924375b8cf6f1a60e2474a1f798e92114bb6"
+  },
+  "paired_boundary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v2-cpu/result.json",
+    "sha256": "9d891034244cc5e34860d4af9eb406cf1744856954ecc97ba11b5aa5fdf0e476"
+  },
+  "forced_pair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-first-pair-v1-cpu/result.json",
+    "sha256": "dbb4115b29e1f8ccb9b557f688d83f388ab5020ab8a55aa50c712822cd043627"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "dynamics_source": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/veros.py",
+    "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+  },
+  "thermodynamics_source": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/thermodynamics.py",
+    "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+  },
+  "independent_radii": [
+    67108864,
+    134217728
+  ],
+  "previous_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-v1-cpu/result.json",
+    "sha256": "6efc3a8a628daab55f359d23597d48c5acc6dad860c001c96bccb4a79a3bf03c"
+  },
+  "accepted_record": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-negative-first-live-v2-cpu/result.json",
+    "sha256": "bc36de5dcdcdd6b92fdedd9960e4b52e7987238cf6427442a9d80b5c2aafc43b"
+  }
+}

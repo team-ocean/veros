@@ -1,0 +1,42 @@
+....F.........F...F.                                                     [100%]
+=================================== FAILURES ===================================
+______ test_constant_energies_dilute_with_changed_covered_w_volume[False] ______
+test/wgrid_remapping_test.py:125: in test_constant_energies_dilute_with_changed_covered_w_volume
+    assert np.max(abs(old_depth - new_depth)) > 0.1
+E   assert np.float64(7.105427357601002e-15) > 0.1
+E    +  where np.float64(7.105427357601002e-15) = <function max at 0x7242e43d69b0>(array([[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00,\n        0.00000000e+00, 0.00000000e+00, 0.0000...e+00,\n        0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00,\n        0.00000000e+00, 0.00000000e+00]]))
+E    +    where <function max at 0x7242e43d69b0> = np.max
+E    +    and   array([[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00,\n        0.00000000e+00, 0.00000000e+00, 0.0000...e+00,\n        0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00,\n        0.00000000e+00, 0.00000000e+00]]) = abs((array([[  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.],\n       [  0.,   0... 0.,   0.,   0.],\n       [  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.]]) - array([[  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.],\n       [  0.,   0... 0.,   0.,   0.],\n       [  0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,   0.,\n          0.,   0.,   0.]])))
+______ test_constant_energies_dilute_with_changed_covered_w_volume[True] _______
+test/wgrid_remapping_test.py:125: in test_constant_energies_dilute_with_changed_covered_w_volume
+    assert np.max(abs(old_depth - new_depth)) > 0.1
+E   assert np.float64(7.105427357601002e-15) > 0.1
+E    +  where np.float64(7.105427357601002e-15) = <function max at 0x7242e43d69b0>(array([[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 7.10542736e-15,\n        0.00000000e+00, 0.00000000e+00, 0.0000...e+00,\n        7.10542736e-15, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00,\n        0.00000000e+00, 0.00000000e+00]]))
+E    +    where <function max at 0x7242e43d69b0> = np.max
+E    +    and   array([[0.00000000e+00, 0.00000000e+00, 0.00000000e+00, 7.10542736e-15,\n        0.00000000e+00, 0.00000000e+00, 0.0000...e+00,\n        7.10542736e-15, 0.00000000e+00, 0.00000000e+00, 0.00000000e+00,\n        0.00000000e+00, 0.00000000e+00]]) = abs((array([[  0.,   0., 186.,  45., 378., 297., 186.,  45., 378., 297., 186.,\n         45.,   0.,   0.],\n       [  0.,   0...97.,   0.,   0.],\n       [  0.,   0., 297., 186.,  45., 378., 297., 186.,  45., 378., 297.,\n        186.,   0.,   0.]]) - array([[  0.,   0., 186.,  45., 378., 297., 186.,  45., 378., 297., 186.,\n         45.,   0.,   0.],\n       [  0.,   0...97.,   0.,   0.],\n       [  0.,   0., 297., 186.,  45., 378., 297., 186.,  45., 378., 297.,\n        186.,   0.,   0.]])))
+__________ test_energy_remap_identity_and_rebuilt_diffusivities[True] __________
+test/wgrid_remapping_test.py:166: in test_energy_remap_identity_and_rebuilt_diffusivities
+    np.testing.assert_allclose(
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-12, atol=1e-15
+E   
+E   Mismatched elements: 300 / 2016 (14.9%)
+E   First 5 mismatches are at indices:
+E    [0, 2, 2, 0]: 0.0006493451252466808 (ACTUAL), 0.0009396108475506864 (DESIRED)
+E    [0, 2, 2, 1]: 0.0007396259938651265 (ACTUAL), 0.0007005931255877845 (DESIRED)
+E    [0, 2, 2, 2]: 0.0010188795537099033 (ACTUAL), 0.0005996604382691353 (DESIRED)
+E    [0, 2, 3, 0]: 0.0009043322228879146 (ACTUAL), 0.0014373224599158565 (DESIRED)
+E    [0, 2, 3, 1]: 0.00142953477716015 (ACTUAL), 0.0005451014413602602 (DESIRED)
+E   Max absolute difference among violations: 0.00090763
+E   Max relative difference among violations: 1.62251146
+E    ACTUAL: array([[[[0.      , 0.      , 0.      ],
+E            [0.      , 0.      , 0.      ],
+E            [0.      , 0.      , 0.      ],...
+E    DESIRED: array([[[[0.      , 0.      , 0.      ],
+E            [0.      , 0.      , 0.      ],
+E            [0.      , 0.      , 0.      ],...
+=========================== short test summary info ============================
+FAILED test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[False]
+FAILED test/wgrid_remapping_test.py::test_constant_energies_dilute_with_changed_covered_w_volume[True]
+FAILED test/wgrid_remapping_test.py::test_energy_remap_identity_and_rebuilt_diffusivities[True]
+3 failed, 17 passed in 34.45s

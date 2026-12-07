@@ -1,0 +1,36 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+0.0 {'year': 1, 'heat': 1213.9387147729237, 'amoc': 13.605738887581373}
+0.0 {'year': 2, 'heat': 1212.9518155470134, 'amoc': 13.348338418307572}
+0.0 {'year': 3, 'heat': 1211.9072247876109, 'amoc': 13.142525528718801}
+0.0 {'year': 4, 'heat': 1210.8661337170206, 'amoc': 12.982922986304281}
+0.0 {'year': 5, 'heat': 1209.8667917473774, 'amoc': 12.870556160906071}
+0.0 {'year': 6, 'heat': 1208.9247058696428, 'amoc': 12.793582282464506}
+0.0 {'year': 7, 'heat': 1208.0580212340763, 'amoc': 12.750131276245448}
+0.0 {'year': 8, 'heat': 1207.273515052589, 'amoc': 12.731506809575484}
+0.0 {'year': 9, 'heat': 1206.5678517970036, 'amoc': 12.728531974413832}
+0.0 {'year': 10, 'heat': 1205.9371450542262, 'amoc': 12.734726600975813}
+0.2 {'year': 1, 'heat': 1227.7258295644408, 'amoc': 12.195319720242315}
+0.2 {'year': 2, 'heat': 1221.4687484876943, 'amoc': 12.493632639599651}
+0.2 {'year': 3, 'heat': 1217.658310537635, 'amoc': 12.483235220047293}
+0.2 {'year': 4, 'heat': 1214.9017123582244, 'amoc': 12.457148829872772}
+0.2 {'year': 5, 'heat': 1212.879998466016, 'amoc': 12.498037414548287}
+0.2 {'year': 6, 'heat': 1211.3437147238806, 'amoc': 12.534045500034678}
+0.2 {'year': 7, 'heat': 1210.0762239626235, 'amoc': 12.562508585523666}
+0.2 {'year': 8, 'heat': 1208.9921266180024, 'amoc': 12.581865187601048}
+0.2 {'year': 9, 'heat': 1208.0264490011941, 'amoc': 12.601589261357594}
+0.2 {'year': 10, 'heat': 1207.149405007511, 'amoc': 12.62399075373862}

@@ -1,0 +1,110 @@
+{
+  "verified": true,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-opening-tangent-decision-v1.json",
+    "sha256": "e378ee5a09cf956a224adc5cb8c5d5931ce21386071271dcc140e03406bd967c"
+  },
+  "results": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-lead2-tangent-v1-cpu/result.json",
+      "sha256": "82e196159183724bdca9338c30d6a430e7eecb5e50b05350ac1c48e98c6eab51"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-lead3-tangent-v1-cpu/result.json",
+      "sha256": "cb2541e47d91bb9fd8f39304f7e3e67585e9e7296914ae4070226c533e9ce8ce"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-provisional-tangent-v1-cpu/result.json",
+      "sha256": "addc83819bd1211b26ed972caf2be5f69c48a45eccbb3acce1c6a9452154c263"
+    }
+  ],
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "The complete inherited second-interval response reaches all three short forecasts and their merged four-phase full forecast. Carried momentum, heat, salt, stratification and squared shear are active. Native faces, ordered work and both tracer roots agree with separately calculated variations and the original matched positive states.",
+  "phase_directions": {
+    "west": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-provisional-tangent-v1-cpu/forecast-west-phase-input-derivatives.npz",
+      "sha256": "35eebbf26714ccb3140a8f13490157325a36abab52355a08db8d96f71757d319"
+    },
+    "east": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-second-provisional-tangent-v1-cpu/forecast-east-phase-input-derivatives.npz",
+      "sha256": "8d01eaeb4ba7ce9833fe7c4bbd40928227195a2926316f1943cdbc6489b60fa8"
+    }
+  },
+  "costs": {
+    "recorded_UTC": "2026-11-25T08:44:18.302928+00:00",
+    "active_minutes": 3.0,
+    "guarded_seconds": 23.601767265994567,
+    "guards": {
+      "eos5-shared-pair-second-lead2-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 872.6953125,
+        "seconds": 6.263303940009791
+      },
+      "eos5-shared-pair-second-lead3-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 886.75,
+        "seconds": 6.286524105002172
+      },
+      "eos5-shared-pair-second-provisional-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 966.8046875,
+        "seconds": 11.051939220982604
+      }
+    },
+    "note": "Earlier cumulative effort remains incomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Does the verified second forecast direction propagate through all eight final momentum updates with the inherited first-interval velocity and shear?",
+    "method": "Reuse exact native half-phase viscosity quadratures and carry both the original opening and ending derivatives. Compare with independent 80-digit variational moments and the opening-to-closing kinetic energy change before using the resulting friction direction in the final tracer calculation.",
+    "caps": {
+      "timeout_seconds": 90,
+      "process_memory_miB": 1536,
+      "reserve_miB": 1500,
+      "new_physical_roots": 0
+    },
+    "stop_rule": "First original physical or derivative miss stops before the corrected tracer calculation."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+    "branch": "codex/prepared-column-viscosity-windows",
+    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+    },
+    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "status": "verified_history_products_but_funding_effect_not_time_resolved",
+  "question": "Can original funding sensitivities propagate through the full actual depletion history, and does the resulting physical mixing effect meet the original numerical-contamination screen?",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-depletion-decision-v1.json",
+    "sha256": "9693202db207981bec337b68af33f88008e6aead90dca0b89d0c00bdfac75f33"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+    "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+  },
+  "mechanism": {
+    "failed_fused_carry_attempt": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-v1-cpu/result.json",
+      "sha256": "ed3975e49c0a1eafa58dba34eec946df4e898936630c897ce926670fc201625d"
+    },
+    "failure": "Exact primal replay fails:12TKEvalues differ by at most1.35525e-20and12tke_dissvalues by5.29396e-23. Preserve failure.",
+    "repair": "Evaluate ordinary native step separately and propagate its exact carry plus the local JVP tangent. Check AD candidate at original equation parity and strict nonnegative reservoirs. No core/policy/physical-equation change.",
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-v2-cpu/result.json",
+      "sha256": "c25d74d34e22dee68978594e92493ea371c8f74352a538d1801edecb7d534a86"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-saved-v2.json",
+      "sha256": "20935f0b1760902eaa0bc6d5a9ca5bd7e535e240cc78e4a2abb7eb3fb9cef6ab"
+    },
+    "feature_group_comparisons": 90,
+    "maximum_product_error": 2.710505431213761e-20
+  },
+  "history": {
+    "forward_measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-v1-cpu/result.json",
+      "sha256": "800270abb4084315efb9036c4f6991e4b6c80bd641066b7e919d3f904fd73493"
+    },
+    "forward_independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-saved-v1.json",
+      "sha256": "b072740223a47a7b6585ac32efaaf1b5c20c2c917648195875cd43bdc2fb428f"
+    },
+    "reverse_measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-v1-cpu/result.json",
+      "sha256": "feda90fa7406949458e0a6d68760f45b357baefeb8413fdf037f559b8b335ae8"
+    },
+    "reverse_independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-saved-v1.json",
+      "sha256": "17d65b81ba0ec4f55695d6801674406971746ed4608a91f0fb4715e91eac840d"
+    },
+    "steps": 22,
+    "horizon_seconds": 309.375,
+    "controls": "Three initial internal background-bank funds, point(1,1,1), normalized1e-8specificenergy; all3basis directions and original central differences0.001and0.0003.",
+    "new_physical_pairs": 264,
+    "reused_physical_pairs": 22,
+    "final208feature_group_checks": 90,
+    "whole_window_allocation_checks": 48,
+    "whole_window_allocation_metrics": [
+      "PE_change_J",
+      "physical_shear_J",
+      "heat_J",
+      "remaining_TKE_J",
+      "integrated_interface1_import_J",
+      "physical_work_J",
+      "background_work_J",
+      "remaining_background_J"
+    ],
+    "maximum_transpose_error": 1.8031637381149546e-17,
+    "maximum_control_pullback_error": 1.6432439176733427e-17,
+    "checkpoint_statistics": {
+      "ram_storage_device": "cpu:0",
+      "ram_storage_platform": "cpu",
+      "ram_saves": 15,
+      "disk_saves": 0,
+      "ram_restores": 27,
+      "disk_restores": 0,
+      "disk_bytes_written": 0,
+      "disk_bytes_read": 0,
+      "peak_ram_checkpoints": 4,
+      "peak_disk_checkpoints": 0,
+      "peak_ram_bytes": 456064,
+      "peak_disk_bytes": 0,
+      "forward_steps": 22,
+      "recomputed_steps": 50,
+      "reverse_steps": 22,
+      "state_bytes": 114016,
+      "adjoint_bytes": 113128,
+      "parameter_bytes": 0,
+      "forward_signatures": 2,
+      "reverse_signatures": 0,
+      "reverse_compiler_options": {
+        "xla_backend_optimization_level": 0
+      },
+      "ranks": 1,
+      "input_peak_ram_bytes": 0,
+      "input_peak_disk_bytes": 0,
+      "forward_memory": {
+        "argument_bytes": 114016,
+        "output_bytes": 115232,
+        "alias_bytes": 0,
+        "temporary_bytes": 362096,
+        "generated_code_bytes": 0
+      },
+      "reverse_memory": {
+        "argument_bytes": 183408,
+        "output_bytes": 115114,
+        "alias_bytes": 0,
+        "temporary_bytes": 3671448,
+        "generated_code_bytes": 0
+      },
+      "memory_profile_signatures": 2
+    },
+    "baseline_energy_residual_J": 191.4351001754403,
+    "forward_and_final_observer_reverse_admitted": true,
+    "cumulative_objective_reverse_admitted": false
+  },
+  "physical_effect_resolution": {
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-specification.json",
+      "sha256": "a9713510d79f08b424e872e0aa4217ae9e4d72d1849f27eec8cea5263c9a385d"
+    },
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-cpu/result.json",
+      "sha256": "40baea4f1abb73b263206da23ade499eca696cf2dae56fc6e1bad6adb2ac50ba"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-saved-v1.json",
+      "sha256": "5ffdd899311d618268bfc8c9bd639c9b27cc2d2a1910ac30a1ac00a3c667b521"
+    },
+    "target": "physical_work_J",
+    "funding_increment": 0.001,
+    "coarse_dt_seconds": 14.0625,
+    "half_dt_seconds": 7.03125,
+    "matched_horizon_seconds": 309.375,
+    "new_physical_pairs": 88,
+    "predicted_change_J": 743.1035261598602,
+    "coarse_actual_change_J": 742.518424987793,
+    "half_timestep_actual_change_J": 767.7516098022461,
+    "coarse_prediction_error_fraction": 0.0007873750446196644,
+    "paired_numerical_contamination_fraction_of_prediction": 0.03395648644658004,
+    "maximum_prediction_error_fraction": 0.1,
+    "maximum_numerical_contamination_fraction": 0.01,
+    "paired_resolution_pass": false,
+    "finite_point_admitted": false,
+    "scope": "First-refinement discriminator, not a finest-time-reference or full finite-point/Taylor/range acceptance. All88physical pairs pass. Physical mixing-work target is distinct from direct background work."
+  },
+  "decision": "Admit the tested full22step discrete initial-funding products, complete final208feature checkpoint contraction and forward cumulative energy allocations. The physical mixing finite point is not admitted: timestep halving shifts its effect by3.40percent against the original1percent screen, despite0.079percent coarse prediction error.",
+  "limits": [
+    "Correct discrete derivatives do not establish time-resolved useful change.",
+    "No cumulative-objective reverse, finite-range/Taylor/time convergence or longer-hour/global admission.",
+    "All-zero/multiple-empty funding exclusions and original native-hour failures retain their scope.",
+    "No tiny-background PE/heat recoverability, physical funding-source interpretation or core/default-policy claim."
+  ],
+  "cost": {
+    "guarded_seconds": 168.2290330720134,
+    "peak_process_tree_mib": 2449.81640625,
+    "native_step_or_checkpoint_product_requests": 532,
+    "associated_native_AD_requests": 80,
+    "control_JVP_requests": 10,
+    "observer_JVP_requests": 72,
+    "control_VJP_requests": 1,
+    "new_independent_physical_pairs": 352,
+    "reused_physical_pairs": 22,
+    "checkpoint_forward_steps": 22,
+    "checkpoint_recomputed_steps": 50,
+    "checkpoint_reverse_steps": 22,
+    "components": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-v1-guard.json",
+          "sha256": "9da0f14dbb8ac2c4b04799ed28331a30d110bab0b5cb5d9189ca7db50db8b686"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1431.22265625,
+          "seconds": 16.485882732988102
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-v2-guard.json",
+          "sha256": "63025d57ca195f3b6b11cdd12a2a06c723715c353a01ae8472dbb97c2a579110"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1461.49609375,
+          "seconds": 22.739551112026675
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-streamed-preflight-saved-v2-guard.json",
+          "sha256": "8cd4ab28deb3d8338a762db4369b730640b3592a41761ce5e0e3517a21835906"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 83.06640625,
+          "seconds": 0.6232898549933452
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-v1-guard.json",
+          "sha256": "0f23909f6d8169cad42e2f903f4ae37f31e21a6b373f546d0c9b3d800f38aa33"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1602.4140625,
+          "seconds": 39.34926232500584
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-forward-saved-v1-guard.json",
+          "sha256": "9b34c076b586b7d195d33fb3275c825fcf03f8fe21f23c519ff003c7793859ca"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 91.01953125,
+          "seconds": 7.067051902995445
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-v1-guard.json",
+          "sha256": "c9f47ef7d2ddab886c1992e14ed87175ab8510a84d678d9e2a925a4553321ca7"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2449.81640625,
+          "seconds": 67.34588673798135
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-history-reverse-saved-v1-guard.json",
+          "sha256": "3a5c9d57779d28b99c07b787a4850a505c4a7b643e3e18726769df99fb8ab791"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 73.03515625,
+          "seconds": 0.4149190339958295
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-guard.json",
+          "sha256": "cc6d0e4298b8d0a6261c5a935610b123ce55e0425cf6920d42e9412ceba37c60"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 2000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1082.12890625,
+          "seconds": 11.914936168002896
+        }
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-saved-v1-guard.json",
+          "sha256": "eae94d16c82d342b17c0794f88c0e82d7331a5b93144961785ba74e4e0794a6c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 90.48046875,
+          "seconds": 2.288253204023931
+        }
+      }
+    ]
+  },
+  "next_action": "Use saved coarse/half-step baseline and+0.001limiting-fund trajectories to reconstruct matched-time signed physical source, heat and final-TKE effects. Localize the25.233J mixing-effect discrepancy before any new integrator, finer timestep or horizon. Distinguish timing of initial background expenditure from later source/transport response; preserve original physical_work_J target and1percent contamination limit.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "core_plan_hashes_exact": 102,
+    "prior_decisions_failures_and_evidence": "retained",
+    "I2_G2_G3_G4": "unchanged"
+  }
+}

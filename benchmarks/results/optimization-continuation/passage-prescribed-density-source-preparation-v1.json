@@ -1,0 +1,33 @@
+{
+  "status": "verified_source_structure_only",
+  "created_utc": "2026-10-30T07:42:20.669417+00:00",
+  "adapter": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_runtime_v1.py",
+    "sha256": "c4bcb7547bdcbac4d771effde6ec90a6927f7b767c63937bf690d7ae868bbfa8"
+  },
+  "driver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_v1.py",
+    "sha256": "c9e9cdcba64b7f07f700429167a1783afd7ffcba5fdbfdb934e4c6cf41b9400a"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_v1_guard.py",
+    "sha256": "01a802ae8d7a2aa5b0e87ee141bed3a2ec1b1bfca241674ec9717f3e9dc27869"
+  },
+  "prior_factory": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/independent_resolution_setup.py",
+    "sha256": "7b1dbf8b92f38b8c40009ea623f4e5bdb2960e83ce27746d74a4d2c2194cadd9"
+  },
+  "prior_pressure_variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-front-gpu/experimental_prepare_forcing.py",
+    "sha256": "50cd240171ccfc4b5feaaa45dde3350e8bc6d3cf8ea493b1536fe5b7813ec61f"
+  },
+  "metadata_additions": 2,
+  "restored_factory_AST_identical": true,
+  "pressure_density_arguments_replaced": 1,
+  "restored_pressure_AST_identical": true,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "runtime_validation_performed": false,
+  "scope": "Pure Python AST parsing and restoration proofs. No native setup, compiled timestep, numerical probe or first-step acceptance was executed."
+}

@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_spectrum_certificate.py",
+    "sha256": "77cfe763be9e99e2965e762ee58664b6c141c8c7c3a6ef35249229a98f2d4ebb"
+  },
+  "matrix": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-jacobian/products.json",
+    "sha256": "1f1bd0c3be531eed9025cf446e735f464919298df1066b515bb52ba15305a749"
+  },
+  "spectrum": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-dense-spectrum/products.json",
+    "sha256": "43ba7ad1437c4200d24aa2bc6ccd3bd065d3e729fa79c1f58055ae399ab48336"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-current-verification/products.json",
+    "sha256": "299656edfa040fcff99a57b1862f185ac6a2df336f5a3e5cf51b516c1c15ba14"
+  },
+  "reduction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-sparse-reduction-current/products.json",
+    "sha256": "f17f05b74392be7cd342ebc910379012a03eed5fbd66890658c8b1dd91d31f8a"
+  },
+  "full_dimension": 76032,
+  "represented_dimension": 20224,
+  "finite_eigenvalues": 20224,
+  "spectral_radius": 0.9982546811077017,
+  "eigenvalues_on_or_outside_unit_circle": 0,
+  "dominant_matches": [
+    {
+      "dense_value": [
+        0.9982546811077017,
+        0.0
+      ],
+      "native_value": [
+        0.9982546811077045,
+        0.0
+      ],
+      "value_difference": 2.886579864025407e-15,
+      "original_full_state_residual": 5.596004052990952e-14
+    },
+    {
+      "dense_value": [
+        0.9982423051281235,
+        -2.0575681622906425e-05
+      ],
+      "native_value": [
+        0.9982423051281105,
+        -2.057568162229098e-05
+      ],
+      "value_difference": 1.3004180994674357e-14,
+      "original_full_state_residual": 6.163208296447195e-14
+    },
+    {
+      "dense_value": [
+        0.9982423051281235,
+        2.0575681622906425e-05
+      ],
+      "native_value": [
+        0.9982423051281105,
+        2.057568162229098e-05
+      ],
+      "value_difference": 1.3004180994674357e-14,
+      "original_full_state_residual": 6.163208296447195e-14
+    },
+    {
+      "dense_value": [
+        0.9982390634846716,
+        0.0
+      ],
+      "native_value": [
+        0.9982390634846674,
+        0.0
+      ],
+      "value_difference": 4.218847493575595e-15,
+      "original_full_state_residual": 6.203622242984292e-14
+    }
+  ],
+  "original_inverse_residual": 2.6285595169841243e-10,
+  "source_archives_verified": true,
+  "new_ocean_operator_calls": 0,
+  "seconds": 0.1658295709930826,
+  "history_argument": "The native image satisfies current-w continuity. On this image space the retained coordinates and omitted histories form a triangular decomposition: omitted histories have no retained feedback and are nilpotent after three steps. Current T/S/u/v, previous AB tendencies, and current surface pressure supply the represented block. Source dependency structure plus the recorded native probes support this reduction; the probes alone are not an exhaustive full-Jacobian assembly.",
+  "scope": "Numerical stability certificate for the recorded saved basin root. All represented eigenvalues are computed, their largest-modulus values match original full-state eigenpairs, and omitted-history structure is separately checked. Reuse at a fresh root still requires independently verified native operator products. This does not certify a fitted coarse branch, closure transfer, or a completed matrix case."
+}

@@ -1,0 +1,222 @@
+{
+  "status": "verified_local_coefficient_mechanism",
+  "question": "What generates the localized even Southern-temperature response in the changed-source annual wind paths?",
+  "previous_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-year-decision-v1.json",
+    "sha256": "0c86f203bace94ae99b90bcdeb87c0ae13ed1a009a8db2dc2ee6f8358a2d6fa1"
+  },
+  "chronology": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-even-growth-v1.json",
+    "sha256": "3070fd59a18c4a8ee6308f8445457b9f5f740b230f61c997b806c20f0a58cdab"
+  },
+  "replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v2-cpu/result.json",
+    "sha256": "5e356afa9be73f2f7743b4b9bcb26239fa7d3e81d5c2255f38a5fe9d69553c56"
+  },
+  "stage_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-saved-v2.json",
+    "sha256": "05ba2f88e47f781138c7aae7dad5f123c34b54fbddc5337c974ad106ab9caaf0"
+  },
+  "counterfactual": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-cpu/result.json",
+    "sha256": "99d4232d7af4bd21bf4a0e50e97a992c54e3958499897182e00db08c68303508"
+  },
+  "counterfactual_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-saved-v1.json",
+    "sha256": "338d66c5a6b9105eb99a83af1b8eda6c17536a7bd224b8720b96abc72aebab3d"
+  },
+  "finding": {
+    "chronology": "Brief excursions near days124and255 rather than monotonic late-year growth.",
+    "largest_daily_southern_profile_norm_K": 4.297688763881714e-11,
+    "largest_norm_day": 124,
+    "terminal_southern_profile_norm_K": 2.548888940022487e-12,
+    "daily_heat_affinity_verified_days": 360,
+    "heat_affinity_scope": "Same captured source active set on all three paths; even heat flux matches the affine response to incoming even temperature within the original backward bound.",
+    "day255_stage": "isopycnal",
+    "largest_cell": {
+      "index": [
+        16,
+        7,
+        13
+      ],
+      "latitude": -58.0,
+      "longitude": 58.0,
+      "depth_m": 65.0,
+      "signed_contribution_K": "1.18558589576435874916e-11"
+    },
+    "captured_neutral_choices_match_days": [
+      254,
+      255,
+      256,
+      257
+    ],
+    "captured_neutral_scope": "All16slope calls perday/path; face-supported stability, absolute-slope sign and lateral steep-floor choices. All7returned tensor/coefficient fields reconstructed. Not full annual neutral identity.",
+    "actual_even_increment_profile_norm_K": 2.4347160357379733e-11,
+    "frozen_K33_even_increment_profile_norm_K": 5.206762595164525e-14,
+    "profile_norm_reduction_fraction": 0.9978614497466082,
+    "projected_increment_actual_K": 2.1517653948371884e-11,
+    "projected_increment_frozen_K33_K": -2.171439184420559e-14,
+    "absolute_projected_increment_reduction_fraction": 0.9989908569077137,
+    "identical_explicit_fluxes_and_RHS": true,
+    "maximum_complete_column_backward_error": 1.885868265830712e-19
+  },
+  "interpretation": "State dependence of the implicit vertical neutral tensor coefficient K33 causes most of this saved isopycnal increment. The intervention isolates coefficient variation and its interaction with the tracer; it does not attribute every contribution to the final annual remainder, establish a globally quadratic law, or justify freezing a physical mixing coefficient.",
+  "admission": {
+    "original_Taylor_obstruction_preserved": true,
+    "second_radius_admission_run": "parked",
+    "reopening_condition": "Corrected independent evidence changes the fixed first-radius remainder, or a separately justified scientific response/source is specified. No criterion relaxation or parameter search aimed at the Taylor gap.",
+    "full_annual_neutral_identity_verified": false,
+    "remaining_controls_verified": false,
+    "full_objective_reverse_verified": false,
+    "useful_changes_verified": false,
+    "fitting_admitted": false,
+    "physical_operator_change_adopted": false
+  },
+  "coverage": {
+    "completed_full_model_steps": 51,
+    "retained_failed_partial_steps": 1,
+    "pure_neutral_tracer_evaluations": 10,
+    "independently_verified_replay_selected_systems": 1020,
+    "counterfactual_selected_TDMA_systems": 30,
+    "independent_complete_wet_column_equation_checks": 10,
+    "global_replay_T_S_inventories": "Frozen-source runtime monitors; no new all-step independent salt inventory claim.",
+    "exact_numerical_replay": "All64observation features at every one of51replayed steps; no claim of raw long-double padding-byte identity."
+  },
+  "retained_failures": [
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-cpu/result.json",
+        "sha256": "9ba49c03253e5418c993c55d243fc69d29a55b3f8881c917d63f9efb59761544"
+      },
+      "reason": "Capture wrapper read a return value from an in-place routine; first ordinary step was not completed."
+    },
+    {
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-saved-v1-guard.json",
+        "sha256": "d16f3640b936f734b20244c61f85958b2273fc59a46108b0ca1cb1d8ad7bc9e0"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-saved-v1-guard.log",
+        "sha256": "11916e5ef9e0a936f2d07bc8d21463074ffb3defa8dcd37c695ab80c7f77521a"
+      },
+      "reason": "Verifier calendar-time scalar replaced elapsed-time module; no result JSON was written. Corrected saved-only verifier preserves all inputs and numerical checks."
+    }
+  ],
+  "cost": {
+    "guarded_seconds": 87.45658339899819,
+    "peak_process_tree_mib": 1009.62109375,
+    "completed_full_model_steps": 51,
+    "failed_partial_model_steps": 1,
+    "pure_neutral_tracer_evaluations": 10,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-even-growth-v1-guard.json",
+          "sha256": "6cd3d5ef6e2b07e4dd9c167e7d4a6721f0dea8e8866c873c43128c1cafd61281"
+        },
+        "resource_budget": {
+          "timeout_seconds": 90,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 172.40234375,
+          "seconds": 4.557048294002016
+        },
+        "retained_failure": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v1-guard.json",
+          "sha256": "82a45392949e0365ca1dface66bcaf7e7cef1953186e916f6406896b67527144"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 716.23828125,
+          "seconds": 3.522192096002982
+        },
+        "retained_failure": true
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v2-guard.json",
+          "sha256": "0aa491d86e76a21591d6798df454c9c0d77e18f8e2044d903e985b86b9c5161c"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1009.62109375,
+          "seconds": 60.93217694800114
+        },
+        "retained_failure": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-saved-v1-guard.json",
+          "sha256": "d16f3640b936f734b20244c61f85958b2273fc59a46108b0ca1cb1d8ad7bc9e0"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 608.2265625,
+          "seconds": 7.044645308997133
+        },
+        "retained_failure": true
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-saved-v2-guard.json",
+          "sha256": "733c081591a3a98eb2b3a1785f577550cfddcc2b845bf8bad1680bcb81bfcc7a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 608.2421875,
+          "seconds": 7.045486420000088
+        },
+        "retained_failure": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-v1-guard.json",
+          "sha256": "9b4e2c2289511836d8d3188992b011ff99998ed33cce709dbea441dd037f13ae"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 911.13671875,
+          "seconds": 3.112150771994493
+        },
+        "retained_failure": false
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-neutral-counterfactual-saved-v1-guard.json",
+          "sha256": "47c60f0e9c071f77f572cabbd9a21a8b64b4277c2d6cf17744bb47dc35e72bab"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1500,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 484.12890625,
+          "seconds": 1.2428835600003367
+        },
+        "retained_failure": false
+      }
+    ]
+  },
+  "next_action": "G4: test the existing domain-pooling remap on a declared local wet-geometry event with a separate untouched disconnected basin. Determine whether global conservation also preserves that untouched basin and every prognostic history. Reuse the current wet-geometry/remapping interfaces and a minimal three-basin fixture; preserve default fixed-concentration bathymetry semantics and all original cases. This is a separate common-ocean event discriminator, not a new criterion for old passage studies.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "plan_core_criteria_covariance_noise_priors": "unchanged",
+    "previous_evidence": "preserved",
+    "model_inference_adoption": false
+  }
+}

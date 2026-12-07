@@ -1,0 +1,33 @@
+{
+  "current": null,
+  "results": [
+    {
+      "stage": "reference",
+      "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/reference.json",
+      "status": "passed",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 6500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 2576.83984375,
+        "seconds": 2402.2367083960053
+      }
+    },
+    {
+      "stage": "audit",
+      "path": "benchmarks/results/optimization-m2/seasonal-closure-resume/audit.json",
+      "status": "passed",
+      "resource_budget": {
+        "timeout_seconds": 14400,
+        "process_memory_mib": 9000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 5344.828125,
+        "seconds": 762.2354813239945
+      }
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/seasonal_closure_resume_guard.py",
+    "sha256": "41fddcb39972d46d01f0670388565ce9d76f90e18948185ab455416aeacd76b9"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "commitment": "G3",
+  "question": "Does resolving only the passage-normal direction recover enough of the momentum-advection transport correction?",
+  "identity": {"path": "passage-flux-identity-order-decision-v1.json", "sha256": "de285ab7b98d48d38d720cb9adb207546444eb2c64670d9049690460335673c2"},
+  "history_verification": {"path": "passage-transport-history-v1-verification.json", "sha256": "c48bb1e7ce7dd7c95ced5feb5b75bdd980b024b073fb8dc88fb9e892a9f5ca33"},
+  "storage_verification": {"path": "passage-transport-storage-v1-verification.json", "sha256": "9cb2091c58ebd7c607cd220cbc8f884e048f278a6fca5274c5104e991a2a82a6"},
+  "producer_sha256": "6810026971cb570a2016581de6ab9f29c61588c27167fd52a5e64bc4b556fdd5",
+  "heldout_start_seconds": 7200,
+  "comparison_fraction": 0.1,
+  "method": "Apply the original independent directional momentum operator on the same saved fine velocity under four aligned widths (5 km by 5 km, 2.5 by 5, 5 by 2.5, and 2.5 by 2.5). Verify exact wet blocks and face measures, commuting occupied continuity, both archived square operator histories, and the complete correction. Accumulate each Adams-Bashforth difference and put all shear increments on the same 5 km section. Compare normal-only, transverse-only, their additive sum and the full correction using the same measured fine net storage. Screen the final two one-hour integrals and the endpoint at the original 10 percent scale.",
+  "decision": "If only one axis passes those comparisons, retain an anisotropic resolution hypothesis and require a case independent of the fine mean flow and storage before making a forward forecast. If neither single axis passes, retain the joint and interaction evidence and withhold further integration until a discriminating hypothesis exists. Preserve the original coupled spatial gate. No geometry, physics, or transport is changed in a native run.",
+  "maximum_new_ocean_steps": 0,
+  "maximum_new_ocean_products": 0,
+  "timeout_seconds": 55,
+  "memory_mib": 700
+}

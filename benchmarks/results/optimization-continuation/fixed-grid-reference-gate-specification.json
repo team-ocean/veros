@@ -1,0 +1,92 @@
+{
+  "created_utc": "2026-10-27T09:09:51.737693+00:00",
+  "hypothesis": "The dedicated fixed-domain observation and forcing family can compare a native coarse trajectory with a distinct frozen refined solution, retaining source/geometry/initial-inventory compatibility and native full-state checkpoint products for the actual scientific objective.",
+  "parent": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-native-preflight-gpu/result.json",
+    "sha256": "aaad9dbc77fecd1639f83211048be983aed3aac2dd949f396d15b8ad6be95827"
+  },
+  "native_verification": {
+    "path": "benchmarks/results/optimization-continuation/fixed-grid-native-verification.json",
+    "sha256": "618e0b8b4d78e961a5c5d2a8c2d251e9a124e684464536d3f6b1da91b76c259c"
+  },
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/fixed_grid_reference_gate.py",
+    "sha256": "a84544ad2b8d422e330e752c2f71718d58ec3ea4ebbcd45d3c6823b13d21b35e"
+  },
+  "reference": {
+    "grid": [
+      180,
+      80,
+      30
+    ],
+    "refinement": 2,
+    "dt_tracer_seconds": 43200,
+    "dt_momentum_seconds": 900,
+    "native_steps": 2,
+    "independent_from_candidate": true,
+    "initialization": "Reconstruct the original frozen coarse physical initial data once onto the reference grid, preserving cell and face inventories. No reference reconstruction from a candidate coordinate.",
+    "forcing": "Aligned repeated monthly fields. RefinedGeometry retains coarse-reference surface salinity conductance; candidate uses the independently installed reference-width law."
+  },
+  "coordinate": 0.05,
+  "admissible_coordinates": [
+    -0.25,
+    0.25
+  ],
+  "regions_degrees": [
+    [
+      -80.0,
+      20.0,
+      15.0,
+      65.0
+    ],
+    [
+      -180.0,
+      180.0,
+      -65.0,
+      -30.0
+    ]
+  ],
+  "depth_edges_m": [
+    0.0,
+    200.0,
+    1000.0,
+    3000.0,
+    5200.0
+  ],
+  "objective": "Mean squared coarse/refined T/S fixed-region fixed-depth profile difference, scaled by 0.05 K and 0.02 g/kg. These are fixed comparison units, not a noisy observation model.",
+  "FD_scales": [
+    0.01,
+    0.003,
+    0.001
+  ],
+  "criteria": {
+    "domain_alignment": 1e-10,
+    "depth_absolute_m": 1e-09,
+    "regional_area_relative": 1e-12,
+    "tracer_history_inventory_relative": 1e-12,
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "FD_rtol": 0.002,
+    "FD_atol": 1e-08,
+    "FD_required": "Two adjacent configured passing scales; record all three.",
+    "fine_AD_calls": 0
+  },
+  "budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 9500,
+    "maximum_fine_steps": 2,
+    "maximum_coarse_steps_including_replay": 16,
+    "GPU_allocator_fraction": 0.8,
+    "measured_static_global_preflight_seconds": 136.88,
+    "measured_static_global_preflight_peak_host_mib": 1411.79,
+    "measured_prior_native_one_step_reverse_seconds": 185.96,
+    "reference_note": "Fine forward-only allocation/compilation has eight times the cells; no fine adjoint or differentiated reference is admitted."
+  },
+  "stopping_rule": "Stop on native/source/domain/inventory/objective/finite-difference failure or a resource guard. No optimization or thirty-day fine integration until this gate passes. Preserve all errors and the independent fine initial/endpoint snapshots. A one-day pass cannot promote the thirty-day study or original matrix cell.",
+  "next_if_passed": "Measure a separate complete thirty-day fixed-reference grid experiment, followed by independently evaluated useful candidate changes and a withheld horizon."
+}

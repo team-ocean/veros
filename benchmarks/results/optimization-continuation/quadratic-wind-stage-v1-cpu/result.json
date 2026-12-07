@@ -1,0 +1,162 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "accepted heated friction state",
+      "passed": true
+    },
+    {
+      "name": "native stress units and original startup/fullwet scope",
+      "passed": true
+    },
+    {
+      "name": "component input explicit tendencies and stresses initially zero",
+      "passed": true
+    },
+    {
+      "name": "native isolated source matches stored friction credit",
+      "passed": true
+    },
+    {
+      "name": "original component-scaled friction energy/source identity",
+      "passed": true
+    },
+    {
+      "name": "positive resolved surface velocity and designed work",
+      "passed": true
+    },
+    {
+      "name": "post-wind recomputation is distinguished from actual friction loss",
+      "passed": true
+    },
+    {
+      "name": "post-wind recomputation is distinguished from actual friction loss",
+      "passed": true
+    },
+    {
+      "name": "zero-stress native provisional state recovers captured friction",
+      "passed": true
+    },
+    {
+      "name": "independent native wind momentum increment and closed-wall meridional control",
+      "passed": true
+    },
+    {
+      "name": "uniform stress preserves periodic pressure divergence within original equation bounds",
+      "passed": true
+    },
+    {
+      "name": "original total mechanical energy with explicit wind work and one friction credit",
+      "passed": true
+    },
+    {
+      "name": "independent native wind momentum increment and closed-wall meridional control",
+      "passed": true
+    },
+    {
+      "name": "uniform stress preserves periodic pressure divergence within original equation bounds",
+      "passed": true
+    },
+    {
+      "name": "original total mechanical energy with explicit wind work and one friction credit",
+      "passed": true
+    },
+    {
+      "name": "independent native wind momentum increment and closed-wall meridional control",
+      "passed": true
+    },
+    {
+      "name": "uniform stress preserves periodic pressure divergence within original equation bounds",
+      "passed": true
+    },
+    {
+      "name": "original total mechanical energy with explicit wind work and one friction credit",
+      "passed": true
+    },
+    {
+      "name": "nine bounded native component calls without new root/interval/AD",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "new_roots": 0,
+  "wind_kernel_calls": 3,
+  "pressure_prepare_calls": 3,
+  "shear_kernel_calls": 3,
+  "cases": [
+    {
+      "sign": 0,
+      "stress_Pa": 0.0,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/case-0.npz",
+        "sha256": "686b9fd55ec16a8b53f910e0e2195529ed13573726ef1150c9e49db26285a8ed"
+      },
+      "actual_wind_KE_change_J": 0.0,
+      "independent_wind_work_J": 0.0,
+      "total_mechanical_recovery_error_J": -0.769866943359375,
+      "original_component_energy_bound_J": 6269.47867621861,
+      "pressure_RHS_change_max": 0.0
+    },
+    {
+      "sign": 1,
+      "stress_Pa": 123.77899536836233,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/case-1.npz",
+        "sha256": "9054e29ae3be264d21b56b501a2fda2d05c7d0fa78ca9f9a76595b66996f2ec0"
+      },
+      "postwind_recomputed_source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/postwind-source-1.npz",
+        "sha256": "1db2f5a848f756386392758175ddc9b6a57ae403cd5e20181f08c3f8b3e5c74b"
+      },
+      "postwind_source_credit_J": 4953739111655.482,
+      "postwind_credit_friction_residual_J": 1583187724.1365838,
+      "actual_wind_KE_change_J": 9830400000001.514,
+      "independent_wind_work_J": 9830400000000.002,
+      "total_mechanical_recovery_error_J": 0.7402095794677734,
+      "original_component_energy_bound_J": 6271.661463502865,
+      "pressure_RHS_change_max": 4.1448326252734506e-21
+    },
+    {
+      "sign": -1,
+      "stress_Pa": -123.77899536836233,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/case--1.npz",
+        "sha256": "cc22f0eb0687f27bd44759077cad8f828440976fe6642ba1cd206e169a9c780e"
+      },
+      "postwind_recomputed_source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-cpu/postwind-source--1.npz",
+        "sha256": "f60d979a9d31f6e42aea9f99f255278581c3ce985384933527e73ad0534b5957"
+      },
+      "postwind_source_credit_J": 4950573046570.161,
+      "postwind_credit_friction_residual_J": -1582877361.18431,
+      "actual_wind_KE_change_J": -9826547365573.92,
+      "independent_wind_work_J": -9826547365572.41,
+      "total_mechanical_recovery_error_J": -2.2787599563598633,
+      "original_component_energy_bound_J": 6269.4786762186095,
+      "pressure_RHS_change_max": 4.223781818129052e-21
+    }
+  ],
+  "seconds": 4.295032877998892,
+  "design": {
+    "initial_TKE_J": 983040000000000.4,
+    "positive_wind_work_target_J": 9830400000000.004,
+    "stress_Pa": 123.77899536836233,
+    "stress_design": "Positive root of exact quadratic startup wind work at1percentinitialTKE. Negative uses same magnitude.",
+    "friction_KE_change_J": -4952155923931.346,
+    "stored_friction_credit_J": 4952155923930.575,
+    "friction_recovery_error_J": -0.769866943359375,
+    "original_component_bound_J": 6269.47867621861
+  },
+  "native_wind_stage_energy_ownership_verified": true,
+  "scope": "Captured heated quadraticEOS2friction state,isolated zero/opposite uniform zonal surface stress,original startup phase. Actual native wind and extracted pressure preparation agree with independent mechanical work and stored friction credit. Post-wind source recomputation fails that credit. No new coupled trajectory,wind-fed mixing response,physical bank recharge,wind derivative,longer-horizon,global or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_wind_stage_v1.py",
+    "sha256": "89ffe566714ef8732dee6632578054c4380e23a1782e0bdf6a35b179b474672c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-wind-stage-v1-specification.json",
+    "sha256": "224ffa7bbd8e7a65eb2e5f396ef9c3ccdc1da99a6bfb04c831bacb9aa59cdb57"
+  }
+}

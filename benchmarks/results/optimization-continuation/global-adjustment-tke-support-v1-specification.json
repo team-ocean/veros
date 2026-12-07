@@ -1,0 +1,35 @@
+{
+  "commitment": "A2",
+  "checkpoint_count": 11,
+  "maximum_checkpoint_disk_bytes": 300000000,
+  "question": "Does declining packed-map residual coincide with spatial spread of negative TKE, or with intensification on persistent interfaces?",
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "phase": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2-decision.json",
+    "sha256": "afbec88eb543071896d0fdd8ab173099b33d7db3ffa540eea99098badade256c"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "prior": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-preparation-tke-saved-v1-decision.json",
+    "sha256": "588e52307206b6571b015493ed7b55859d8dd4a1437a9c2fa2717e079d5caa3c"
+  },
+  "span": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/prepared-linear-span-v1.json",
+    "sha256": "13764d46f36d5833649f165e92e746d7842cad6d566ea4751ce6115541ae0978"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_support_v1.py",
+    "sha256": "859f9ffcabd8ac8192278e43e6b5d0c4fe5f3e9f9d604c41f972d6f0939f868b"
+  },
+  "weights": "Unweighted packed coordinate deficit is primary. A separate nominal measure uses archived area_t times dzw with a half top layer. The phase payload lacks the occupied W-grid cell thickness of the partial geometry, so the nominal measure is not physical energy.",
+  "comparison": "Reconstruct every original field maximum and TKE mask. Compare support and cumulative deficit for always-negative, intermittently negative, newly negative and recovered cohorts. Count the number of coordinates any correction at the saved span radius necessarily leaves infeasible. Compare map residual and positivity diagnostics separately.",
+  "maximum_ordinary_steps": 0,
+  "maximum_AD_calls": 0,
+  "maximum_host_seconds": 45
+}

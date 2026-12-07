@@ -1,0 +1,62 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_event_v2.py",
+    "sha256": "ec287db54ec59d2722905223c67c74b852d72dd68656c21bec6917df11c87a14"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v1.py",
+    "sha256": "ef77f33b1151ad94ab1b55671c3871abf56d24a030e917b4c53b5b42671e96d1"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-cpu/result.json",
+    "sha256": "74a5f99b9762e96c4180cd02108719f181b4c532a626c9c7f79e5734b6c6fee6"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-guard.json",
+    "sha256": "ceef4fb716a71c5668bd1b0598f3f626f61418dd06063a7f375e038a27c93b92"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v2.json",
+    "sha256": "e7b31d5c394a89e2bcb508ce636cb569996fca6fa0584862a58b7ce027be572a"
+  },
+  "native_configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "scalar_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-scalar-moments-v2.json",
+    "sha256": "929103eb8c331ae837f3e4c4a23286ddb663166d59e10b66d5ee242f1487d25c"
+  },
+  "cap_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-continuum-cap-v3.json",
+    "sha256": "a1ed8d44e2ae5d551f2922b8f2dd9bf6997a06aa229b95c9b72be8db0279ae18"
+  },
+  "maximum_RK_trials": 512,
+  "question": "Does the same bounded native solver reproduce a known capped-to-free transition as well as the independently verified64cellprimal?",
+  "hypothesis": "Native adaptive error control retains original physical moments at the nonsmooth constitutive transition; accepted/rejected trace is consistent.",
+  "alternative": "Cap-release integration fails moment/positive/energy or finite trial limits; isolate before derivatives.",
+  "criteria": "Same original1e-11/1e-16moments,500epsenergybank,strictnonnegativeattemptedenergies,status/exacthorizon,<=512trials,maxstepdt/32andfrozenSciPyerrorcriterion. Saved64work<=.01J; source-freeevent reference exact analytic moments,original2.63671875shorizon. Requireadaptive rejection exercised. No criterion relaxation.",
+  "budget": {
+    "native_conditional_forward_calls": 1,
+    "native_ocean_steps": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000
+  },
+  "stop_rule": "Stop first independent saved-state or native cap-event moment/status/positive/bank/trace/resource failure before products.",
+  "parent_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-specification.json",
+    "sha256": "00cf685b94fca4635a58d5555e2622ab38cff4495642d235df6a478a753c942c"
+  },
+  "provenance_adapter_correction": {
+    "previous": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_event_v1.py",
+      "sha256": "c90efa3b41e2584f470cfea81fe71687211acedc25d929067839b4d1524ea620"
+    },
+    "previous_failure": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v1-cpu/result.json",
+      "sha256": "239ce94c257aefa08b7f37bf8568579ce13e5ebd4b3ed965b5717b04e0b6e584"
+    },
+    "reason": "Original measured primal report did not repeat producer/specification references. Bind its exact frozen specification/producer explicitly. The first event worker stopped before any numerical work; all physics and criteria unchanged. New reports include both references."
+  }
+}

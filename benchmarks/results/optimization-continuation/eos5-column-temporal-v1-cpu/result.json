@@ -1,0 +1,331 @@
+{
+  "status": "failed",
+  "stage": "half-1-root",
+  "checks": [
+    {
+      "name": "pinned80digitreference",
+      "passed": true
+    },
+    {
+      "name": "acceptedcoarsephysicalpoint reused",
+      "passed": true
+    },
+    {
+      "name": "archivedEOScoefficients",
+      "passed": true
+    },
+    {
+      "name": "strict incomingphysical/donor stores",
+      "passed": true
+    },
+    {
+      "name": "exact carriedsource/tracerclocks",
+      "passed": true
+    },
+    {
+      "name": "strictfiniteEKEdonor",
+      "passed": true
+    },
+    {
+      "name": "actualfinitedonorwithdrawalidentity",
+      "passed": true
+    },
+    {
+      "name": "originalrootiterationaccuracy withoutobserverreevaluation",
+      "passed": true
+    }
+  ],
+  "halves": [
+    {
+      "phase": 1,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/initial-carry.npz",
+        "sha256": "6b32a47259159e3c92c5391255835412f6a70cee3978ee5ccf2fc360582bed37"
+      },
+      "root_requests": 34,
+      "piecewise_evaluations": 32,
+      "trials": [
+        {
+          "request": 1,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-1.npz",
+            "sha256": "0401dd097bb4303a01431f20bb1f528936d3e42aa9043b9ef685bf895c4e6c9e"
+          }
+        },
+        {
+          "request": 4,
+          "residual": 0.18195054988307072,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-4.npz",
+            "sha256": "a65d370dcf2029550b87156c1d2a739741a06de589d8f87edf0f7ffbee696940"
+          }
+        },
+        {
+          "request": 5,
+          "residual": 0.18195054988307044,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-5.npz",
+            "sha256": "205533972571b7b5198a1f48f623509e8ee9f337c87f0324f2fa97288e822c66"
+          }
+        },
+        {
+          "request": 6,
+          "residual": 0.1819505425304301,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-6.npz",
+            "sha256": "1cac917c33eba8225af465ca5cb0d0a2386f7f5da05a8f062c08a7cc5db917b9"
+          }
+        },
+        {
+          "request": 7,
+          "residual": 0.18195054988302742,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-7.npz",
+            "sha256": "68b2fe01ae71eb5b004076479a41d401f1222bf1b558eb92012a556a28d47bbb"
+          }
+        },
+        {
+          "request": 8,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-8.npz",
+            "sha256": "9fcedd977c0715a67a67939e6810eb324f7d6948e6085304da2bc75e28887079"
+          }
+        },
+        {
+          "request": 9,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-9.npz",
+            "sha256": "5312bef9ace0a54ce09a075b3ac2d09b3dd502efbb042215a6630c446d4b2bfb"
+          }
+        },
+        {
+          "request": 10,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-10.npz",
+            "sha256": "6caf48464ac9b71ba05c9da8d3354c1587c88306b37711baf7290e39c969d78c"
+          }
+        },
+        {
+          "request": 11,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-11.npz",
+            "sha256": "f659547e1036c99b792eb0c5354083cb7fba59447c34b5b2797c5b94ae394b29"
+          }
+        },
+        {
+          "request": 12,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-12.npz",
+            "sha256": "12c9fc93606908dbf252dbfa012fdcdf3c519b3c6bd9ae2baf015a6df26b1a64"
+          }
+        },
+        {
+          "request": 13,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-13.npz",
+            "sha256": "8a385b357e9e121d56c5c37498814e327bedbf1093e1ce06b9d9229c67ed710f"
+          }
+        },
+        {
+          "request": 14,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-14.npz",
+            "sha256": "69ed356d1587d4015ceaa6bd5515c3ce8d97421739c69fe3217191ab32904931"
+          }
+        },
+        {
+          "request": 15,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-15.npz",
+            "sha256": "2c8f6bcc09f73ad3dd7df94eb0a5b5f16ecf8abcdd10907314ec38db815ac5d8"
+          }
+        },
+        {
+          "request": 16,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-16.npz",
+            "sha256": "7e276cd85336a05c8074661efac47d773bc1ed5e25dab7604dc76a7c5c6e11c0"
+          }
+        },
+        {
+          "request": 17,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-17.npz",
+            "sha256": "a1ab3677422b07baa01b239fa716362363a8791341b1be5bee6f1279ab558e5d"
+          }
+        },
+        {
+          "request": 18,
+          "residual": 0.1819505498830718,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-18.npz",
+            "sha256": "f8a36d0c9d461599f32e540739ed6bd9d7c1e8f8ae7e41849b602aaacd6d7dce"
+          }
+        },
+        {
+          "request": 19,
+          "residual": 0.18195054988300458,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-19.npz",
+            "sha256": "56d8e1618d4ff3acdaac7f3409a9aab2b991a5586388e176b6ae714bd90c675f"
+          }
+        },
+        {
+          "request": 20,
+          "residual": 0.18195054988314532,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-20.npz",
+            "sha256": "8c4c0e688e29c17f5fc9c54cd37df80a680e82f6f958d606721e574b22b7771b"
+          }
+        },
+        {
+          "request": 21,
+          "residual": 0.18195054988301365,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-21.npz",
+            "sha256": "e7c14886b7654de320bc72b8f70e8003998cf9363ff2dc91c491e0513d6b4367"
+          }
+        },
+        {
+          "request": 22,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-22.npz",
+            "sha256": "374227b28071a42bf59f34410a44e29965aac3e44d6fe59c18198d2b04763264"
+          }
+        },
+        {
+          "request": 23,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-23.npz",
+            "sha256": "8aee818986df1740bc56b7542ba855afb54eb6bb48ff4ae07a3303f2d5689db2"
+          }
+        },
+        {
+          "request": 24,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-24.npz",
+            "sha256": "cc0851a9317887936e799941027eccce35b85d044b7071dabea1405f92fc9d26"
+          }
+        },
+        {
+          "request": 25,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-25.npz",
+            "sha256": "34a83eab87e5c562c7599e9e54a688eb7c4521e6bf9ec20d605af89e23fe17ee"
+          }
+        },
+        {
+          "request": 26,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-26.npz",
+            "sha256": "6bc06074fe4284263510640ec4bfb8ed729b09a3d6dc659194c7b4979d74c9dd"
+          }
+        },
+        {
+          "request": 27,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-27.npz",
+            "sha256": "52b5c1faa7723b53ba43d0e5ecf4495e8134f85f1d88e233aa8374f313557cd5"
+          }
+        },
+        {
+          "request": 28,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-28.npz",
+            "sha256": "eeb01a2de87238e28182892842ae4ef2a6b4c637c63c106d8a5f4a9c2522d51d"
+          }
+        },
+        {
+          "request": 29,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-29.npz",
+            "sha256": "1b3f149269653f8a0f9f5889bac2890058652721fcc38ef0bc3d3c3adc944031"
+          }
+        },
+        {
+          "request": 30,
+          "residual": 0.18195054988307047,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-30.npz",
+            "sha256": "24756196321edf40039d4604fd385a69e23c09b962cc31241aee86971174ba85"
+          }
+        },
+        {
+          "request": 31,
+          "residual": 5.058762359716948e-06,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-31.npz",
+            "sha256": "40dc6f63a4aa2b1835cefa8277effc5f7103df637f3fd9d6ed53111ad5b114a7"
+          }
+        },
+        {
+          "request": 32,
+          "residual": 2.758811934363658e-11,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-32.npz",
+            "sha256": "954beec4e33b0364e9ce19acbc96431fe71dcc2fddbe5f63e00b072ed0b72230"
+          }
+        },
+        {
+          "request": 33,
+          "residual": 1.536531318846458e-15,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-33.npz",
+            "sha256": "a1791667222dae96272fbe16cfce6e08eadd699bf4fd46dd5127a7070ff12cc8"
+          }
+        },
+        {
+          "request": 34,
+          "residual": 2.361934432759672e-16,
+          "fields": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-34.npz",
+            "sha256": "562e0aeca86d7f36141c81b8ea2212ceea6d1ff84b8bb5621954ada73ea73a1d"
+          }
+        }
+      ],
+      "root_residual": 2.361934432759672e-16,
+      "root_solver_success": true,
+      "root_message": "The solution converged.",
+      "accepted_fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-cpu/half-1-request-1.npz",
+        "sha256": "0401dd097bb4303a01431f20bb1f528936d3e42aa9043b9ef685bf895c4e6c9e"
+      }
+    }
+  ],
+  "root_requests": 34,
+  "piecewise_evaluations": 32,
+  "MP_mapping_checks": 0,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 5.754641170002287,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_temporal_v1.py\", line 45, in <module>\n    z0=np.r_[np.log(np.asarray(guess_mu,dtype=float)/s['kappaM_min']),np.log(np.asarray(guess_kh[:-1],dtype=float)/bg[:-1])];solution=root(evaluate,z0,method='hybr',options=dict(xtol=1e-12,maxfev=63));v,res,mu,kh,best=min(cache.values(),key=lambda x:np.max(abs(x[1])));entry.update(root_residual=float(np.max(abs(res))),root_solver_success=bool(solution.success),root_message=str(solution.message),accepted_fields=best['fields']);save();check(np.max(abs(res))<=1e-13,'originalrootiterationaccuracy withoutobserverreevaluation');reference,comparisons,relative,event_gap=reference_mapping(v,E0,data,s,bg,900.);report['MP_mapping_checks']+=1;entry.update(independent_moments=comparisons,relative_mapping_error=max(relative),event_gap=event_gap,reference=snapshot('half-'+str(phase)+'-80digit-moments',reference));save();check(all(c['passed'] for c in comparisons) and max(relative)<=1e-13 and event_gap<=1e-13,'originalindependentmoment/mapping/eventaccuracy');check(v['monotonicity_certified'] and v['stage_minimum']>=0 and np.all(v['end']>=0),'strictcontinuousphysicalenergy');flow=L(900)*(v['Q'].astype(L)@v['mean'].astype(L));source=L(900)*v['M'].astype(L)*v['mean_mu'].astype(L);work=L(43200)*kh.astype(L)*v['N'].astype(L);heat=L(900)*v['heat'].astype(L);bank=v['end'].astype(L)-E0-flow-source-debit+work+heat;scale=np.max(E0+source+debit+np.maximum(flow,0));entry['local_bank_relative_error']=float(np.max(abs(bank))/scale);check(np.max(abs(bank))<=500*eps*scale,'originallocal500epsenergybank');check(abs(np.sum(flow*weights))<=500*eps*np.sum(abs(flow*weights)),'conservativeverticalenergytransport');check(np.all(v['source0'][:-1]-L(48)*L(v['fraction'])*bg[:-1]*v['N'][:-1]>=0),'selfconsistentbackgroundsupportatzeroenergy')\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_reference_v2.py\", line 9, in reference_mapping\n    E = mp.matrix([exact(x) for x in energy0])\n                   ^^^^^\nUnboundLocalError: cannot access local variable 'exact' where it is not associated with a value\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_temporal_v1.py",
+    "sha256": "c57460edcf988c282c4d345ad0cd15241073d2934addddb77f204eb9dce4966d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-temporal-v1-specification.json",
+    "sha256": "3ff38a0bb033ee8687fea162c567a0ef54e55e3b1b03739f20463259eb6ef550"
+  }
+}

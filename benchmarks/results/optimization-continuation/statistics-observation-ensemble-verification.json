@@ -1,0 +1,735 @@
+{
+  "status": "passed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-completion/result.json",
+    "sha256": "349522fa97fb661be07562c9421576ac7fe6cbe12e18dcf92edb7491ac29a33f"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics_observation_ensemble_verification.py",
+    "sha256": "30bd17cb3c5be74d9208cda63417817a443ab58080fb9f2092fcf84c13d05c06"
+  },
+  "verifier": {
+    "path": "benchmarks/ad_demos/observation_evidence.py",
+    "sha256": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2"
+  },
+  "validation": {
+    "valid": true,
+    "evidence": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-completion/result.json",
+        "sha256": "349522fa97fb661be07562c9421576ac7fe6cbe12e18dcf92edb7491ac29a33f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation/result.json",
+        "sha256": "f3ba6576c4ce9bf515d29937e2a2e9a1eb7e06074916161b0c5dcc5644735438"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-plan.json",
+        "sha256": "6fb0d1c9771cc75aeb53c66f5f26c6dd9d4c7e9fb0695d36ef9d3220b4a52f10"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/result.json",
+        "sha256": "6d36b7666957ea259191e760a1d46d5c0fa5d2ed2a3337eaa9b738c6ff4c2aea"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-information-bound.json",
+        "sha256": "d6f54869be9aeb05c031d0bf8f28b38ca1db9d4e49963d659530021d3b9a49ac"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-plan.npz",
+        "sha256": "82b2249e80c26b75c40f31a79b25594638df5f0fc946b6b48d39f1882455d45f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-completion/complete-ensemble.npz",
+        "sha256": "0f07b8504cc9600d5e61999f8e8e654bf0b598581a6821f1a69cff0162a6e818"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics_observation_ensemble_completion.py",
+        "sha256": "a9371533bd670d6d9e235ce9f692c6f297101fffed59fc669a1d46cd3708067f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-completion-guard.json",
+        "sha256": "241e8a3fbb96bf31548057152283a0229c05a57ae65d6104b6aef9006f47ec8b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics_observation_ensemble_profile_thresholds.py",
+        "sha256": "bf4c0735e3c1de3ec605ec7438a4c816870221781db8a86770108a7c2548a60f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds-guard.json",
+        "sha256": "2944877243db6d77281cf80b74336a9ae421d65bfdeef01921e65415ec3e2602"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics_observation_ensemble_plan.py",
+        "sha256": "b09f57b90e99f12f39f4e2f7f832f12a72c8241833ec765095f7a4b33dcfb3b4"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-plan-guard.json",
+        "sha256": "4b282204741c1f0d7f0c65029d321b386782cededfc4b685affd4746cdf9fbaa"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation/sources/b04d3f980ffd5c39827c42781922f159645fbefdadb175f36cb126328e47870b.zip",
+        "sha256": "c182a5602387484ab0339046eb296686962be6eb5d3991fa46387097aa2f20b7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-completion/sources/b04d3f980ffd5c39827c42781922f159645fbefdadb175f36cb126328e47870b.zip",
+        "sha256": "a4aa08499c46d2add0ec7021f239ea3a6e54246e97f4a71a177a31e61dbff288"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/sources/d10f70d93046fdb51dea366393217080c110eb912286f77d567d5626aa6a0945.zip",
+        "sha256": "22b5fbffb50013d487faee50d46c275c9b36d2924c4152fe399e6afdd11658c6"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation/sources/b04d3f980ffd5c39827c42781922f159645fbefdadb175f36cb126328e47870b.zip",
+        "sha256": "c182a5602387484ab0339046eb296686962be6eb5d3991fa46387097aa2f20b7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/adjusted_basin.py",
+        "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/baseline.py",
+        "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/feasibility.py",
+        "sha256": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/finite_response.py",
+        "sha256": "6177967ee3f17a8cccccdcdeb70cb2acb6baa5e38b8bb52ce52138c361cdea71"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/inverse.py",
+        "sha256": "6918dffc494c448988987653debbe9275d9ea6bf6171861f8d6de0bcf2641dcd"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/m1.py",
+        "sha256": "c0ca253c548561aec14a5a33a8802b62a5ffa8b99083df07c2096cf739b8d5e9"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/m2.py",
+        "sha256": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/provenance.py",
+        "sha256": "903afc0a1e670dd41fad3f9773b79a947f1f6e4b4822dfa5ffcd4fb679d2a80b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/tracer_reference.py",
+        "sha256": "bace63447b694c9b3e80595409987baf97b1b7a9feab66aa036ec4a310a4244e"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/triage.py",
+        "sha256": "50648056a06e468f9441dd4d482770323d5317d58f74fced854b7487cc70b893"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/adjustment.py",
+        "sha256": "8fefc315b53c4f3c2a0a5a36400778cf47a023a4bfbaab73301dd02ad63fa1dd"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/ocean_response.py",
+        "sha256": "398a9688e1f704ce74fba9091cbafe0811cefd7d853bff966e6df3ea28f7b35e"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/remapping.py",
+        "sha256": "ea74f23910963469492d253ffb6ba2ed43cbdd1dc7f34a61f956df5fefd2d8b2"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/statistics.py",
+        "sha256": "5af642a30254b2fd1b7a955fd39bca33f847367c1b76bf898dc5a21454f74b31"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/wet_geometry.py",
+        "sha256": "6559e184021323e95d3189b269f1c33d38adefbf3e6a6e3fa3d9567cf92f1b15"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/__init__.py",
+        "sha256": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/__main__.py",
+        "sha256": "5b8dfe91771dbaa7b9754845bf6d4a9fff7e742704bfa14570690433f1026b48"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/bathymetry.py",
+        "sha256": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/column.py",
+        "sha256": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/common.py",
+        "sha256": "05a00fcd9c3118530a1b61839ae722185ac34ecfb058674ecc8e26d241963339"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/matrix.py",
+        "sha256": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/ocean.py",
+        "sha256": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/research.py",
+        "sha256": "4b4672541a4f83d294567ec0e27f791390eefabc172a9d6df83ae2132a74a27c"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/research_ocean.py",
+        "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/benchmarks/ad_demos/responses.py",
+        "sha256": "9eee32345e9df6e7e69cc8d32884b67be8aa44ee02aacded7805417793f8af03"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/__init__.py",
+        "sha256": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/_distributed_jax.py",
+        "sha256": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/_version.py",
+        "sha256": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/backend.py",
+        "sha256": "9ac0a9be4ff53e005e34d4a030643dcca0faacb81aa19c6c6422e24c6b446d68"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/checkpointing.py",
+        "sha256": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/cli/__init__.py",
+        "sha256": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/cli/veros.py",
+        "sha256": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/cli/veros_copy_setup.py",
+        "sha256": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/cli/veros_create_mask.py",
+        "sha256": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/cli/veros_resubmit.py",
+        "sha256": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/cli/veros_run.py",
+        "sha256": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/__init__.py",
+        "sha256": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/advection.py",
+        "sha256": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/density/__init__.py",
+        "sha256": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/density/get_rho.py",
+        "sha256": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/density/gsw.py",
+        "sha256": "fb3ce844379f5488bf618b085ea6ededbeed0210e73f076c87d88f132295efd3"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/density/linear_eq.py",
+        "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/density/nonlinear_eq1.py",
+        "sha256": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/density/nonlinear_eq2.py",
+        "sha256": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/density/nonlinear_eq3.py",
+        "sha256": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/diffusion.py",
+        "sha256": "db559408c67530b64227ed23e7247986408397480cd34af4d1d8453452ce16eb"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/eke.py",
+        "sha256": "03c0661740b2854283e9f3c3a32c2b10ada50bb2ee2de2de572cabd5baecdbc7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/__init__.py",
+        "sha256": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/island.py",
+        "sha256": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/line_integrals.py",
+        "sha256": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/poisson_matrix.py",
+        "sha256": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solve_pressure.py",
+        "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solve_stream.py",
+        "sha256": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solvers/__init__.py",
+        "sha256": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solvers/base.py",
+        "sha256": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solvers/petsc_.py",
+        "sha256": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solvers/petsc_jax.py",
+        "sha256": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solvers/scipy.py",
+        "sha256": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/solvers/scipy_jax.py",
+        "sha256": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/external/streamfunction_init.py",
+        "sha256": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/friction.py",
+        "sha256": "65afa7cbc55c7ea4abb68882d81b0251ee686b950762abb9df06958013ac2c98"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/geometry.py",
+        "sha256": "93604bfbd34417e6d4eaf37c10689495eeca35bf17adbf726585c9de612da2c8"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/idemix.py",
+        "sha256": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/isoneutral/__init__.py",
+        "sha256": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/isoneutral/diffusion.py",
+        "sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/isoneutral/friction.py",
+        "sha256": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/isoneutral/isoneutral.py",
+        "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/momentum.py",
+        "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/numerics.py",
+        "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/operators.py",
+        "sha256": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/special/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/special/tdma_.py",
+        "sha256": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/thermodynamics.py",
+        "sha256": "0a0b807270c50e976b220cf9d2e3123da85a7320d0923fc4c5ab1e756de7b561"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/tke.py",
+        "sha256": "4bd74df44aacbc49f67b66f187550d22496121df747ad25ec5fdde58b47ef319"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/utilities.py",
+        "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/__init__.py",
+        "sha256": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/api.py",
+        "sha256": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/averages.py",
+        "sha256": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/base.py",
+        "sha256": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/cfl_monitor.py",
+        "sha256": "34602d9e089074e1a6c4a2b86f1ef48b39cfde42141436f48df6f591dd7fd50c"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/energy.py",
+        "sha256": "02ab85d92134af9b6f74b9e7e8d24a6e12683266c8038b4fa65e1fad3b595881"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/overturning.py",
+        "sha256": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/snapshot.py",
+        "sha256": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/diagnostics/tracer_monitor.py",
+        "sha256": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/distributed.py",
+        "sha256": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/integration.py",
+        "sha256": "bc4a71cb519cefe5cfb31af8d3cb7ff6cf1f8cc627ad6f642668da113f8af3a1"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/io_tools/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/io_tools/hdf5.py",
+        "sha256": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/io_tools/netcdf.py",
+        "sha256": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/logs.py",
+        "sha256": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/plugins.py",
+        "sha256": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/progress.py",
+        "sha256": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/pyom_compat.py",
+        "sha256": "43a7efb31a9ac2bdda94315e17014f38ef3a3458ab2b743a08203266d979057a"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/restart.py",
+        "sha256": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/routines.py",
+        "sha256": "0902a625bf11d2921c155f82007fcf91b43ff38f83cc408ed66834a80dd13454"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/runtime.py",
+        "sha256": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/settings.py",
+        "sha256": "014f11942753335af35d401b819e55182c3f6b73c1c666f9798866b78aff9de0"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/acc/__init__.py",
+        "sha256": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/acc/acc.py",
+        "sha256": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/acc_basic/__init__.py",
+        "sha256": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/acc_basic/acc_basic.py",
+        "sha256": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/global_1deg/__init__.py",
+        "sha256": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/global_1deg/global_1deg.py",
+        "sha256": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/global_4deg/__init__.py",
+        "sha256": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/global_4deg/global_4deg.py",
+        "sha256": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/global_flexible/__init__.py",
+        "sha256": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/global_flexible/global_flexible.py",
+        "sha256": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/north_atlantic/__init__.py",
+        "sha256": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/setups/north_atlantic/north_atlantic.py",
+        "sha256": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/signals.py",
+        "sha256": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/state.py",
+        "sha256": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/time.py",
+        "sha256": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/timer.py",
+        "sha256": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/tools/__init__.py",
+        "sha256": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/tools/assets.py",
+        "sha256": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/tools/filelock.py",
+        "sha256": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/tools/setup.py",
+        "sha256": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/variables.py",
+        "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/veros.py",
+        "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so",
+        "sha256": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation-ensemble-profile-thresholds/physics/veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so",
+        "sha256": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+      }
+    ],
+    "empirical_variance": 1.873399042249897e-07,
+    "confidence_bounds": [
+      1.2411946494101365e-07,
+      2.5092371011592094e-07
+    ],
+    "failed_checks": [
+      "future-transport variance reduced by 20%"
+    ],
+    "samples": 64,
+    "completion_guard_succeeded": true,
+    "inherited_parent_stop_metadata": {
+      "returncode": -15,
+      "stop_reason": null
+    },
+    "scope": "Original archived-source fixed-mixing basin; no current-source or global claim"
+  },
+  "rejected_damage": [
+    {
+      "name": "status",
+      "reason": "Recorded status disagrees with the original checks"
+    },
+    {
+      "name": "unfinished",
+      "reason": "Ensemble is incomplete"
+    },
+    {
+      "name": "sample_count",
+      "reason": "Missing or duplicated ensemble samples"
+    },
+    {
+      "name": "parent_digest",
+      "reason": "Observation evidence changed: /home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-observation/result.json"
+    },
+    {
+      "name": "configuration",
+      "reason": "The original statistical observation configuration changed"
+    },
+    {
+      "name": "retained_prefix",
+      "reason": "The original check prefix was changed or truncated"
+    },
+    {
+      "name": "target_failure",
+      "reason": "The original check prefix was changed or truncated"
+    },
+    {
+      "name": "missing_check",
+      "reason": "The original check prefix was changed or truncated"
+    },
+    {
+      "name": "prefix_length",
+      "reason": "The original check prefix was changed or truncated"
+    },
+    {
+      "name": "climate_seed",
+      "reason": "Ensemble phase, seed, thresholds or windows changed"
+    },
+    {
+      "name": "climate_windows",
+      "reason": "Ensemble phase, seed, thresholds or windows changed"
+    },
+    {
+      "name": "climate_burnin",
+      "reason": "Ensemble phase, seed, thresholds or windows changed"
+    },
+    {
+      "name": "event_threshold",
+      "reason": "Ensemble phase, seed, thresholds or windows changed"
+    },
+    {
+      "name": "climate_control",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=1e-14\n\nMismatched elements: 1 / 16 (6.25%)\nMismatch at index:\n [2]: 0.0 (ACTUAL), 0.01446022208283882 (DESIRED)\nMax absolute difference among violations: 0.01446022\nMax relative difference among violations: 1.\n ACTUAL: array([ 0.      ,  0.      ,  0.      ,  0.      ,  0.004877,  0.      ,\n        0.012751,  0.      , -0.009772,  0.01069 ,  0.      ,  0.      ,\n        0.      ,  0.      ,  0.      ,  0.      ])\n DESIRED: array([ 0.      ,  0.      ,  0.01446 ,  0.      ,  0.004877,  0.      ,\n        0.012751,  0.      , -0.009772,  0.01069 ,  0.      ,  0.      ,\n        0.      ,  0.      ,  0.      ,  0.      ])"
+    },
+    {
+      "name": "climate_statistic",
+      "reason": "\nArrays are not equal\n\nMismatched elements: 1 / 60 (1.67%)\nMismatch at index:\n [0, 19]: 0.0 (ACTUAL), 0.8434835337768144 (DESIRED)\nMax absolute difference among violations: 0.84348353\nMax relative difference among violations: 1.\n ACTUAL: array([[1.301042e+02, 1.510898e+02, 1.709637e+02, 1.901032e+02,\n        1.750127e+03, 1.750091e+03, 1.750111e+03, 1.750063e+03,\n        1.310766e+02, 1.502039e+02, 1.701101e+02, 1.910894e+02,...\n DESIRED: array([[1.301042e+02, 1.510898e+02, 1.709637e+02, 1.901032e+02,\n        1.750127e+03, 1.750091e+03, 1.750111e+03, 1.750063e+03,\n        1.310766e+02, 1.502039e+02, 1.701101e+02, 1.910894e+02,..."
+    },
+    {
+      "name": "missing_climate",
+      "reason": "Missing or duplicated ensemble samples"
+    },
+    {
+      "name": "duplicate_mapping",
+      "reason": "The new sample mapping is inconsistent"
+    },
+    {
+      "name": "profile_mapping",
+      "reason": "The new sample mapping is inconsistent"
+    },
+    {
+      "name": "reported_variance",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=0\n\nMismatched elements: 1 / 1 (100%)\nMax absolute difference among violations: 1.87339904e-07\nMax relative difference among violations: 1.\n ACTUAL: array(0.)\n DESIRED: array(1.873399e-07)"
+    },
+    {
+      "name": "reported_interval",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=0\n\nMismatched elements: 2 / 2 (100%)\nMismatch at indices:\n [0]: 0.0 (ACTUAL), 1.2411946494101365e-07 (DESIRED)\n [1]: 1.0 (ACTUAL), 2.5092371011592094e-07 (DESIRED)\nMax absolute difference among violations: 0.99999975\nMax relative difference among violations: 3985274.04450665\n ACTUAL: array([0., 1.])\n DESIRED: array([1.241195e-07, 2.509237e-07])"
+    },
+    {
+      "name": "final_outcome",
+      "reason": "The ensemble outcome was changed"
+    },
+    {
+      "name": "source_manifest",
+      "reason": "The replay or completion uses different numerical sources"
+    },
+    {
+      "name": "runtime",
+      "reason": "The archived-source runtime changed: scipy"
+    },
+    {
+      "name": "producer",
+      "reason": "Observation evidence changed: /home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics_observation_ensemble_completion.py"
+    },
+    {
+      "name": "posterior_seed",
+      "reason": "The posterior seed or measurement error model changed"
+    },
+    {
+      "name": "measurement_model",
+      "reason": "The posterior seed or measurement error model changed"
+    },
+    {
+      "name": "selection",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=1e-14\n\nMismatched elements: 1 / 12 (8.33%)\nMismatch at index:\n [0]: 0 (ACTUAL), 15 (DESIRED)\nMax absolute difference among violations: 15\nMax relative difference among violations: 1.\n ACTUAL: array([ 0,  7,  2, 11, 10,  3,  9,  1,  6, 47, 39, 14])\n DESIRED: array([15,  7,  2, 11, 10,  3,  9,  1,  6, 47, 39, 14])"
+    },
+    {
+      "name": "model_settings",
+      "reason": "Original case metadata changed: model_settings"
+    },
+    {
+      "name": "array_statistics",
+      "reason": "\nArrays are not equal\n\nMismatched elements: 1 / 60 (1.67%)\nMismatch at index:\n [2, 19]: 0.12092978061158668 (ACTUAL), 0.1309297806115867 (DESIRED)\nMax absolute difference among violations: 0.01\nMax relative difference among violations: 0.07637682\n ACTUAL: array([[1.301042e+02, 1.510898e+02, 1.709637e+02, 1.901032e+02,\n        1.750127e+03, 1.750091e+03, 1.750111e+03, 1.750063e+03,\n        1.310766e+02, 1.502039e+02, 1.701101e+02, 1.910894e+02,...\n DESIRED: array([[1.301042e+02, 1.510898e+02, 1.709637e+02, 1.901032e+02,\n        1.750127e+03, 1.750091e+03, 1.750111e+03, 1.750063e+03,\n        1.310766e+02, 1.502039e+02, 1.701101e+02, 1.910894e+02,..."
+    },
+    {
+      "name": "array_predictions",
+      "reason": "\nArrays are not equal\n\nMismatched elements: 1 / 64 (1.56%)\nMismatch at index:\n [63]: 0.8534835337768144 (ACTUAL), 0.8434835337768144 (DESIRED)\nMax absolute difference among violations: 0.01\nMax relative difference among violations: 0.0118556\n ACTUAL: array([0.84328 , 0.843118, 0.841882, 0.842476, 0.842822, 0.842912,\n       0.842633, 0.842501, 0.842789, 0.842499, 0.84277 , 0.84288 ,\n       0.842653, 0.84296 , 0.842155, 0.843156, 0.842799, 0.843017,...\n DESIRED: array([0.84328 , 0.843118, 0.841882, 0.842476, 0.842822, 0.842912,\n       0.842633, 0.842501, 0.842789, 0.842499, 0.84277 , 0.84288 ,\n       0.842653, 0.84296 , 0.842155, 0.843156, 0.842799, 0.843017,..."
+    },
+    {
+      "name": "array_controls",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=1e-14\n\nMismatched elements: 1 / 320 (0.312%)\nMismatch at index:\n [63, 4]: 0.020689559237580313 (ACTUAL), 0.010689559237580314 (DESIRED)\nMax absolute difference among violations: 0.01\nMax relative difference among violations: 0.93549227\n ACTUAL: array([[ 0.012408,  0.007773,  0.008794, -0.010825,  0.00867 ],\n       [-0.001663, -0.001897,  0.010004, -0.004371, -0.012796],\n       [-0.004644, -0.01197 , -0.016514, -0.001451,  0.003982],...\n DESIRED: array([[ 0.012408,  0.007773,  0.008794, -0.010825,  0.00867 ],\n       [-0.001663, -0.001897,  0.010004, -0.004371, -0.012796],\n       [-0.004644, -0.01197 , -0.016514, -0.001451,  0.003982],..."
+    },
+    {
+      "name": "array_full_controls",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=1e-14\n\nMismatched elements: 1 / 1024 (0.0977%)\nMismatch at index:\n [63, 15]: 0.01 (ACTUAL), 0.0 (DESIRED)\nMax absolute difference among violations: 0.01\nMax relative difference among violations: inf\n ACTUAL: array([[ 0.      ,  0.      ,  0.012408, ...,  0.      ,  0.      ,\n         0.      ],\n       [ 0.      ,  0.      , -0.001663, ...,  0.      ,  0.      ,...\n DESIRED: array([[ 0.      ,  0.      ,  0.012408, ...,  0.      ,  0.      ,\n         0.      ],\n       [ 0.      ,  0.      , -0.001663, ...,  0.      ,  0.      ,..."
+    },
+    {
+      "name": "array_covariance",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=1e-14\n\nMismatched elements: 1 / 25 (4%)\nMismatch at index:\n [4, 4]: 1.0099990402478483 (ACTUAL), 0.9999990402478484 (DESIRED)\nMax absolute difference among violations: 0.01\nMax relative difference among violations: 0.01000001\n ACTUAL: array([[ 9.784212e-01,  2.876735e-04,  1.318109e-02, -6.812270e-05,\n        -5.910513e-06],\n       [ 2.876735e-04,  9.999870e-01, -7.191327e-04,  9.284736e-07,...\n DESIRED: array([[ 9.784212e-01,  2.876735e-04,  1.318109e-02, -6.812270e-05,\n        -5.910513e-06],\n       [ 2.876735e-04,  9.999870e-01, -7.191327e-04,  9.284736e-07,..."
+    },
+    {
+      "name": "array_confidence_bounds",
+      "reason": "\nNot equal to tolerance rtol=1e-12, atol=1e-14\n\nMismatched elements: 1 / 2 (50%)\nMismatch at index:\n [1]: 0.010000250923710116 (ACTUAL), 2.5092371011592094e-07 (DESIRED)\nMax absolute difference among violations: 0.01\nMax relative difference among violations: 39852.75044507\n ACTUAL: array([1.241195e-07, 1.000025e-02])\n DESIRED: array([1.241195e-07, 2.509237e-07])"
+    },
+    {
+      "name": "array_missing_sample",
+      "reason": "The ensemble must contain all 64 climates and 60 statistics"
+    }
+  ],
+  "seconds": 1.9389239699812606,
+  "scope": "Complete original numerical program on its archived physical source and declared basin. The failed 20% information target remains an ordinary scientific failure. Independent reconstruction and damaged-copy checks do not establish current-source or global support."
+}

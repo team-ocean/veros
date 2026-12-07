@@ -1,0 +1,53 @@
+{
+  "status": "verified_saved_geometry_loss_counterfactual",
+  "affected_path": "1e-05",
+  "comparisons": [
+    {
+      "radius": 1e-05,
+      "ordinary": -3.0685767660514744,
+      "branch_counterfactual": -2.8709456661978994,
+      "original_interval": [
+        -3.0747262285084913,
+        -3.062451852346781
+      ],
+      "counterfactual_interval": [
+        -2.8766990743465928,
+        -2.8652152257464065
+      ]
+    },
+    {
+      "radius": 3e-06,
+      "ordinary": -2.8749754175038262,
+      "branch_counterfactual": -2.8749754175038262,
+      "original_interval": [
+        -2.880736901306439,
+        -2.8692369336365533
+      ],
+      "counterfactual_interval": [
+        -2.880736901306439,
+        -2.8692369336365533
+      ]
+    }
+  ],
+  "counterfactual_intervals_intersect": true,
+  "counterfactual_intersection": [
+    -2.8766990743465928,
+    -2.8692369336365533
+  ],
+  "original_difference_gap": -0.1936013485476482,
+  "counterfactual_difference_gap": 0.004029751305926865,
+  "absolute_gap_reduction_fraction": 0.9791853138619275,
+  "trained_loss_correction": 3.952621997071499e-06,
+  "correction_by_day": {
+    "10": 0.0,
+    "20": 3.09132172794179e-06,
+    "30": 8.61300269129709e-07
+  },
+  "original_gate_changed": false,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "specification_sha256": "82caa1152ce81367b10c38f267bc52dd3df7da82976fc3f47dfe02e25b6aadb1",
+  "producer_sha256": "25bf23b7fb805f4b7c996ebdbc2879b9cf634404f9c1d3d83b98e2385de21950",
+  "scope": "Pure saved-observation counterfactual on one positive geometry trajectory. The removal is inferred from independent momentum probes of that trajectory. It does not rerun or alter the geometry control map, identify a physical policy, clear the original centered failure, or admit fitting.",
+  "seconds": 0.0031597449851687998
+}

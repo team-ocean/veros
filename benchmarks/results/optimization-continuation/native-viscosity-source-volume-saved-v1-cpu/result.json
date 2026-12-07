@@ -1,0 +1,64 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "captured native surface-volume failure",
+      "passed": true
+    },
+    {
+      "name": "all512wet physical continuity nodes",
+      "passed": true
+    },
+    {
+      "name": "eighty-digit sum confirms genuine stored volume failure",
+      "passed": true
+    },
+    {
+      "name": "once-rounded high-precision face-prefix continuity satisfies original volume bound",
+      "passed": true
+    },
+    {
+      "name": "candidate stays within original local continuity precision",
+      "passed": true
+    },
+    {
+      "name": "original free-surface equation with reference continuity",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_ODE_integrations": 0,
+  "seconds": 0.042737497002235614,
+  "native_volume_failure_and_high_precision_face_prefix_remedy_verified": true,
+  "stored_volume": {
+    "rate_m3_s": 1.9587636894413674e-10,
+    "original_bound_m3_s": 9.955749961953288e-11,
+    "error_to_bound": 1.9674697505732293,
+    "passed": false
+  },
+  "eighty_digit_stored_rate_m3_s": "1.95876369052556953409549578282167203724384307861328125000000E-10",
+  "face_prefix_reference_volume": {
+    "rate_m3_s": 8.208711488322251e-15,
+    "original_bound_m3_s": 9.955749961952298e-11,
+    "error_to_bound": 8.245196514268969e-05,
+    "passed": true
+  },
+  "maximum_reference_change_m_s": 6.982231550560107e-20,
+  "original_local_continuity_bound_m_s": 2.785989555926729e-17,
+  "reference_free_surface_error_m_s": 2.4436656089953207e-21,
+  "original_free_surface_bound_m_s": 2.785989555926729e-17,
+  "arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-volume-saved-v1-cpu/continuity-reference.npz",
+    "sha256": "0b13157362921a004bccd5f08c252d65a0f815dcddb039c7fcc0f81c87849984"
+  },
+  "scope": "Saved512wet-node half-step only. Native stored surface volume genuinely fails unchanged500epsilonrelative budget. Mathematically equivalent continuity evaluates divergence after thickness-weighted face-prefix sums in80digit arithmetic,then rounds Wonce; it passes original global/local/free-surface checks. This is an independent reference remedy,not an implemented native64bit kernel or passing failed source-time batch. No source/tolerance/input change,ocean/ODE/ADrerun or production claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_viscosity_source_volume_saved_v1.py",
+    "sha256": "1cea0ba68520585fd5ff9ea77e2f88aff253a3cb305e31398342bed1bd174862"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-volume-saved-v1-specification.json",
+    "sha256": "66e50a3814418b37efb572a3a402e9a875c0e5cf901559ab7f9d3787e55c7185"
+  }
+}

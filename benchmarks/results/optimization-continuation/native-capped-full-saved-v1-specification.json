@@ -1,0 +1,30 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_full_saved_v1.py",
+    "sha256": "f06ba865795c39ba7f8adfdbb3be69857e5ab57215bad5e4726155191b57fa12"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v1-cpu/result.json",
+    "sha256": "9bfbe02098de59b2a3cac97a3d61180c9cd81e937a823613c62a9715be9d2779"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v2.py",
+    "sha256": "3ad8c87945a895c6c3c25f39ea27a94016fe74f68c4aa1e50f8b683c000c251d"
+  },
+  "question": "Does independently reconstructing the complete captured native interval preserve original physical/reference/free-surface criteria?",
+  "hypothesis": "Native fullstate composition preserves the verified capped physical meanroot and native resolved dynamics.",
+  "alternative": "Saved stage fields expose a physics,energy,pressure/history or nativefree-surface discrepancy.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_RK45_integrations": 1,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Exactly native parent specification physical/moment/work/inventory/root criteria, plus original native500epsiloncontinuity/free-surface/closed-volume checks. All original inactive-cap and nativeconditionalTaylor failures remain retained.",
+  "stop_rule": "Stop first independent criterion miss; no new native worker or relaxed tolerance. Capture failed residual and its bound before failing where available."
+}

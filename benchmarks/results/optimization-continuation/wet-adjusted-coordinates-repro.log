@@ -1,0 +1,50 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 1 item
+
+test/wet_geometry_test.py::test_adjusted_coordinates_retain_new_wet_topology_and_prognostic_fields Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FAILED
+
+=================================== FAILURES ===================================
+___ test_adjusted_coordinates_retain_new_wet_topology_and_prognostic_fields ____
+
+    def test_adjusted_coordinates_retain_new_wet_topology_and_prognostic_fields():
+        import jax.numpy as jnp
+        from veros.ocean_response import OceanMap, canonical
+    
+        sim, prepared, initial, channel = channel_basin()
+        opened = prepared.with_wet_geometry(initial, opening_m=75., channel=channel)
+        opened = canonical(prepared, opened)
+        adapter = OceanMap(prepared, {}, lambda c: c.variables.temp[6, 7, -1, c.variables.tau])
+        inputs = adapter.inputs.pack((opened, {}))
+        recovered, _ = adapter.inputs.unpack(inputs)
+        for name in ('kbot', 'maskT', 'maskU', 'maskV', 'maskW', 'maskZ'):
+>           np.testing.assert_array_equal(getattr(recovered.variables, name), getattr(opened.variables, name), err_msg=name)
+E           AssertionError: 
+E           Arrays are not equal
+E           kbot
+E           Mismatched elements: 1 / 168 (0.595%)
+E           Mismatch at index:
+E            [6, 7]: 0 (ACTUAL), 4 (DESIRED)
+E           Max absolute difference among violations: 4
+E           Max relative difference among violations: 1.
+E            ACTUAL: array([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+E                  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+E                  [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0],...
+E            DESIRED: array([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+E                  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+E                  [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0],...
+
+test/wet_geometry_test.py:217: AssertionError
+=========================== short test summary info ============================
+FAILED test/wet_geometry_test.py::test_adjusted_coordinates_retain_new_wet_topology_and_prognostic_fields
+============================== 1 failed in 7.30s ===============================

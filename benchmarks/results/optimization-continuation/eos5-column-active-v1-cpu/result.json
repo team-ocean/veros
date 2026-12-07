@@ -1,0 +1,766 @@
+{
+  "status": "failed",
+  "stage": "coupled-root",
+  "checks": [
+    {
+      "name": "pinned independent80digitreference",
+      "passed": true
+    },
+    {
+      "name": "accepted fixedcoefficient control",
+      "passed": true
+    },
+    {
+      "name": "declared native constitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "immutable constitutive source",
+      "passed": true
+    },
+    {
+      "name": "accepted unchangedactiveprofile",
+      "passed": true
+    },
+    {
+      "name": "identical14wetlevelgeometry",
+      "passed": true
+    },
+    {
+      "name": "unchangednonnegative incomingphysicalTKE",
+      "passed": true
+    },
+    {
+      "name": "nonnegativecapturedEKEdonor/rate",
+      "passed": true
+    },
+    {
+      "name": "same finite nonnegativeEKEdonor",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "root_trials": 65,
+  "DOP853_integrations": 64,
+  "RK45_integrations": 0,
+  "high_precision_column_solves": 0,
+  "pressure_integrals": 0,
+  "trial_summaries": [
+    {
+      "trial": 1,
+      "residual": 1.8577432992172105,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2954,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-1.npz",
+        "sha256": "7d2e5517769efa2d0c20adf148a1eafec34f12cf18d0c06dc78dc8d608fe7ed2"
+      }
+    },
+    {
+      "trial": 2,
+      "residual": 1.8577432992172105,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2954,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-2.npz",
+        "sha256": "7d2e5517769efa2d0c20adf148a1eafec34f12cf18d0c06dc78dc8d608fe7ed2"
+      }
+    },
+    {
+      "trial": 3,
+      "residual": 1.8577432992172105,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2954,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-3.npz",
+        "sha256": "7d2e5517769efa2d0c20adf148a1eafec34f12cf18d0c06dc78dc8d608fe7ed2"
+      }
+    },
+    {
+      "trial": 4,
+      "residual": 1.857743299217209,
+      "background_fraction": 0.13731939576537713,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2882,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-4.npz",
+        "sha256": "8e20fc5a4615c4593bbf7dc03641e6e4f74aa5af3ef7b39ad21df67c1e6bc039"
+      }
+    },
+    {
+      "trial": 5,
+      "residual": 1.8577432992172078,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3074,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-5.npz",
+        "sha256": "3889af401ea1ee9cc3953724f9095fe30bbd6abf0cf1811c9b385953310656e7"
+      }
+    },
+    {
+      "trial": 6,
+      "residual": 1.8577432992172147,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2954,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-6.npz",
+        "sha256": "8ce613f5fe2a124217ad491d767934274facd20d714d09e1a68c42ffe1bc8dc0"
+      }
+    },
+    {
+      "trial": 7,
+      "residual": 1.8577432992172107,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3002,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-7.npz",
+        "sha256": "5798d10aaed6382fd4d4288d1d21b72884206e8638cc40238a8c0efd16eec5ca"
+      }
+    },
+    {
+      "trial": 8,
+      "residual": 1.8577432992172096,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2954,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-8.npz",
+        "sha256": "a48f3e165fe0744476101c11efe8c4bdd8e0c60a5be5802fc240e1a57583d42a"
+      }
+    },
+    {
+      "trial": 9,
+      "residual": 1.857743299217212,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3050,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-9.npz",
+        "sha256": "df4146e4e8fe210904d72f853d64f37b05246028bf281e68b25c296e89e81dac"
+      }
+    },
+    {
+      "trial": 10,
+      "residual": 1.857743299217211,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2978,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-10.npz",
+        "sha256": "ee0c72c1cc5e4946c1d370138c75b22f494b5761915444f948ef2bc869a161fd"
+      }
+    },
+    {
+      "trial": 11,
+      "residual": 1.8577432992172103,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2870,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-11.npz",
+        "sha256": "4df7580d282500d5fe77901b517409224e9d0cb18d73e63e169acbb3a219d1c8"
+      }
+    },
+    {
+      "trial": 12,
+      "residual": 1.857743299217211,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2750,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-12.npz",
+        "sha256": "7107f2583447b3e376e71cda57f1354e758a1da3b0e9f1f020646f553c0ddcfd"
+      }
+    },
+    {
+      "trial": 13,
+      "residual": 1.8577432992172112,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3038,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-13.npz",
+        "sha256": "fd27d44ffbaccf6c96ccbbb43393cb3c8ddcdbbb90cd8d242525614ebc070a62"
+      }
+    },
+    {
+      "trial": 14,
+      "residual": 1.8577432992172083,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2930,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-14.npz",
+        "sha256": "8f1aabefca756150a4854400ac6160f2ffb83751e6a0dcf5005be131e302d68f"
+      }
+    },
+    {
+      "trial": 15,
+      "residual": 1.857743299206221,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3050,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-15.npz",
+        "sha256": "d0a7d8d92563515c09006e27e453dc34b7b5257167c1806c94d172337eed8d0c"
+      }
+    },
+    {
+      "trial": 16,
+      "residual": 1.8577432992096887,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2990,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-16.npz",
+        "sha256": "64bae3a4e3a47e3ddc39cc49f904681b3a974e0a5053b5e9075f8f23213b50cf"
+      }
+    },
+    {
+      "trial": 17,
+      "residual": 1.857743299213705,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2786,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-17.npz",
+        "sha256": "140fead5422658c4ad787e4b7f358ada79bafc0ee629dc9f00ecc25c7cad62c2"
+      }
+    },
+    {
+      "trial": 18,
+      "residual": 1.8577432992172396,
+      "background_fraction": 0.13731939576536728,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3050,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-18.npz",
+        "sha256": "a7e9dd80abfcbd7196ebe0eed391121eeae8bcff06f547f754515ccaf57e4d37"
+      }
+    },
+    {
+      "trial": 19,
+      "residual": 1.8577432992170075,
+      "background_fraction": 0.1373193957654427,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3086,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-19.npz",
+        "sha256": "a45fb4b28cb39256adbea2a0589535d248a03ba622966a6ac3fd75a5a7a0108c"
+      }
+    },
+    {
+      "trial": 20,
+      "residual": 1.857743299217262,
+      "background_fraction": 0.13731939576536048,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3110,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-20.npz",
+        "sha256": "5e84c1c945d793e9afad327982df63c02c90dc81c8115a9cf6c5531e37e8f91c"
+      }
+    },
+    {
+      "trial": 21,
+      "residual": 1.8577432992172103,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3050,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-21.npz",
+        "sha256": "ccfdce1dee765b2053e9879546e1ab131142c420568f7a6d11cce2d297f01d8c"
+      }
+    },
+    {
+      "trial": 22,
+      "residual": 1.85774329921721,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2774,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-22.npz",
+        "sha256": "8c7150bbeea93c32fd8a7c6a9df08ed1050ed192b4183984e415fb98ddc68afb"
+      }
+    },
+    {
+      "trial": 23,
+      "residual": 1.8577432992172134,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2930,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-23.npz",
+        "sha256": "2d4117351f0a8b602e9d2a260646d1e8c2e2075cdb0c48f4ebb95e770c028c90"
+      }
+    },
+    {
+      "trial": 24,
+      "residual": 1.8577432992172105,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3038,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-24.npz",
+        "sha256": "06f5e5fcd41aa78b10b07fb8ea91f4e4d6c0e81f98158c8877b6ee360ff78ae6"
+      }
+    },
+    {
+      "trial": 25,
+      "residual": 1.8577432992172118,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2798,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-25.npz",
+        "sha256": "1b6e03fd9dfc10717b974f2f4640436f590c5edf5831e9127fc6fa971cf7eef2"
+      }
+    },
+    {
+      "trial": 26,
+      "residual": 1.8577432992172105,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2798,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-26.npz",
+        "sha256": "f1b3c46e0d03237d0a6c83f79ed98773107cf2dfc69b59bf7f4eba96bbe7e149"
+      }
+    },
+    {
+      "trial": 27,
+      "residual": 1.85774329921721,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3050,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-27.npz",
+        "sha256": "187f80459e748a17dea391f604ecdd1a121e2d678a5f8da1e44eb6ebcf9abc96"
+      }
+    },
+    {
+      "trial": 28,
+      "residual": 1.8577432992172127,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3014,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-28.npz",
+        "sha256": "19d5de2af3ccac294a8db9d527cefb7a74fb47ae62c616f6407740a790cc11fb"
+      }
+    },
+    {
+      "trial": 29,
+      "residual": 1.857743299217922,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2774,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-29.npz",
+        "sha256": "f6f81da9e522a95223b6f7343d1454b923e4b8e710ab8b7b574aa2f25284f2ff"
+      }
+    },
+    {
+      "trial": 30,
+      "residual": 1.8577433141055577,
+      "background_fraction": 0.13731939576537716,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3026,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-30.npz",
+        "sha256": "3964df8d0ed65e89c2e427e4130bc8cebc03724f9c2303344a53c671f9a5866c"
+      }
+    },
+    {
+      "trial": 31,
+      "residual": 0.012566186523332933,
+      "background_fraction": 0.13731656935708508,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3122,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-31.npz",
+        "sha256": "2f244f8e1d34f83fc81d55fd98a1e77ee2a8439518c2be6b54e4422f19b1d2bf"
+      }
+    },
+    {
+      "trial": 32,
+      "residual": 4.474121649631988e-05,
+      "background_fraction": 0.1373165694989609,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3014,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-32.npz",
+        "sha256": "689e7ba680db218233270e72363f141c75883be72d128f95b3079f4966fa1626"
+      }
+    },
+    {
+      "trial": 33,
+      "residual": 1.8450866664320504e-07,
+      "background_fraction": 0.13731656949897988,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2858,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-33.npz",
+        "sha256": "5e0a9d56815f063415a205e70b0147323b69707f26a198389bc057be092a84f8"
+      }
+    },
+    {
+      "trial": 34,
+      "residual": 4.3694248229140494e-10,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3170,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-34.npz",
+        "sha256": "d4afb1aeb05043e3abd3982c6d457c0c7a1bba7b8a198599f2bbb45ac2db68ed"
+      }
+    },
+    {
+      "trial": 35,
+      "residual": 8.42215186477097e-12,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3110,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-35.npz",
+        "sha256": "81de49f3a56f62c6b2011524fced47facce5615a8fe62df7549cd58bb570e35b"
+      }
+    },
+    {
+      "trial": 36,
+      "residual": 1.9279466911639846e-11,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3038,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-36.npz",
+        "sha256": "459fbd48587f8812d0ab2e15d23ef3cc323606477006ccacddff3dde39e0568f"
+      }
+    },
+    {
+      "trial": 37,
+      "residual": 1.0710765607826095e-11,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3062,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-37.npz",
+        "sha256": "8758920c42d19ed01f6dd9b1aae4aee373b5e3e5d2a546cac0d1b248b9c65bb8"
+      }
+    },
+    {
+      "trial": 38,
+      "residual": 5.69992034273643e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3050,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-38.npz",
+        "sha256": "be7d21e54d6d9a829a2bfafe393fdc660cb255fb4538abdc346f41fb591fef2b"
+      }
+    },
+    {
+      "trial": 39,
+      "residual": 7.777445354436853e-12,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3026,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-39.npz",
+        "sha256": "813c07295f5165e167f27f4c4d8e121418c6712aca6baa55120b35d396f6404c"
+      }
+    },
+    {
+      "trial": 40,
+      "residual": 7.35269159373985e-09,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2978,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-40.npz",
+        "sha256": "86685cb41031cf65778af3f7a57b98c6d01de705517493a6e7ce08f5c185cdfd"
+      }
+    },
+    {
+      "trial": 41,
+      "residual": 8.42215186477097e-12,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3110,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-41.npz",
+        "sha256": "0cc659721869fd05b39f6c8ead95f53f94adfda6f7ccafb28b090837edf1a3d7"
+      }
+    },
+    {
+      "trial": 42,
+      "residual": 2.4867885528609804e-12,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2882,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-42.npz",
+        "sha256": "4cc746f68250bba0775253312ded3c97c71f00fd98a939545ec7833488cf55ee"
+      }
+    },
+    {
+      "trial": 43,
+      "residual": 6.817379994094388e-11,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2894,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-43.npz",
+        "sha256": "1fe5ff5f3341c205816a1f422e63429d97ea7fdf9fa61c4fe3d55f3a9d0e7eb8"
+      }
+    },
+    {
+      "trial": 44,
+      "residual": 1.645991121315155e-10,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3074,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-44.npz",
+        "sha256": "6761cf6b9ad7d85dd85e2e37b5ea76c1c30f2a6787a52befbf015805ee14e716"
+      }
+    },
+    {
+      "trial": 45,
+      "residual": 1.1224204835860621e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2558,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-45.npz",
+        "sha256": "d32475a10a612064803d9f5800407cb4189e6f59546114d8a28da74ba1bc8459"
+      }
+    },
+    {
+      "trial": 46,
+      "residual": 3.5580382037341188e-09,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2786,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-46.npz",
+        "sha256": "fc36f841e46b4dd643e5ca69d586ace090e806dbad71fc41544c516602f00c3b"
+      }
+    },
+    {
+      "trial": 47,
+      "residual": 1.3254667784592431e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3074,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-47.npz",
+        "sha256": "bdf9260e131f3becdf8deebd098296f91657540bbbbacfecd7cb5fbceca8bb8b"
+      }
+    },
+    {
+      "trial": 48,
+      "residual": 1.0916542840433203e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2870,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-48.npz",
+        "sha256": "61f5a29ddbe24bc8089304ee85ac6d40e7ce465abf983453f62d26bbee5fe1dd"
+      }
+    },
+    {
+      "trial": 49,
+      "residual": 5.03726328585357e-09,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2894,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-49.npz",
+        "sha256": "7de147edefaadd02eb92e9690a3a09abc877de65755fa703af87b3544095b2cd"
+      }
+    },
+    {
+      "trial": 50,
+      "residual": 8.42215186477097e-12,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3110,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-50.npz",
+        "sha256": "b0d46134cb98614e3da12380d5dd9f1a696fd90cdaf554bf749f59ae3ce5785c"
+      }
+    },
+    {
+      "trial": 51,
+      "residual": 8.42215186477097e-12,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3110,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-51.npz",
+        "sha256": "7c1650b7d15de38fc42a004ccdf0421485283e007fdcbdb9723379de848788af"
+      }
+    },
+    {
+      "trial": 52,
+      "residual": 2.94194797298854e-08,
+      "background_fraction": 0.13731656949897134,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3134,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-52.npz",
+        "sha256": "03ae8f8a36436e41a2b4f411db15c7fab2a0cb5500be26ac732b055847368e7c"
+      }
+    },
+    {
+      "trial": 53,
+      "residual": 2.4128084710399253e-08,
+      "background_fraction": 0.13731656949900092,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3014,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-53.npz",
+        "sha256": "220acf16e1010149be506bcd3b6dfa61e26b5fdf814838ddddc1859048f7e708"
+      }
+    },
+    {
+      "trial": 54,
+      "residual": 1.364954181227347e-08,
+      "background_fraction": 0.1373165694989738,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3050,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-54.npz",
+        "sha256": "f3ad13c294dd2c501fe5ca3031ce6d1f8ef9a9d3aa6ea9fba1e734cf2ea22124"
+      }
+    },
+    {
+      "trial": 55,
+      "residual": 2.1548703720423314e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3230,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-55.npz",
+        "sha256": "30887f8f144b2dfa600587305f28341a2334cb3e1676306550ecf550161215d8"
+      }
+    },
+    {
+      "trial": 56,
+      "residual": 1.38164109997015e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2822,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-56.npz",
+        "sha256": "d8d20545a662c3933d3b12c1c769bc45522464c7b8e1a73aaed0b310ba0ab11c"
+      }
+    },
+    {
+      "trial": 57,
+      "residual": 1.238494781072778e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2798,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-57.npz",
+        "sha256": "a0025e78a7a57bb722ae4a3334bcf3025b241b63ce2dd59a4223bb0585580991"
+      }
+    },
+    {
+      "trial": 58,
+      "residual": 1.1432871492707884e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3038,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-58.npz",
+        "sha256": "dd6cf10fc2ee3a25a90265480115c1e3feee5e308343b3d29cb7261fd3cc0717"
+      }
+    },
+    {
+      "trial": 59,
+      "residual": 2.7970520383428966e-09,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2966,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-59.npz",
+        "sha256": "4357ce90f2508017043fb23258e349265515da08d1f406155559ae3fa033bab5"
+      }
+    },
+    {
+      "trial": 60,
+      "residual": 2.4886339686660695e-09,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3098,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-60.npz",
+        "sha256": "b16fd5585a5e69b561790a863118cecc5f8cadf9c08598a7c25ae3e443f36b2a"
+      }
+    },
+    {
+      "trial": 61,
+      "residual": 6.743062686528766e-09,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2906,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-61.npz",
+        "sha256": "90cd45ad25eeca2a4b973fac4378586a1f0aae67f50793d156ec8cc2e5d9d3f5"
+      }
+    },
+    {
+      "trial": 62,
+      "residual": 4.506462768667511e-09,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3134,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-62.npz",
+        "sha256": "8f7b3053d60ba2f553504287c6a34e6ecae05b45f1e7577a1d8d302f6e42a8cb"
+      }
+    },
+    {
+      "trial": 63,
+      "residual": 9.660378057721896e-10,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 2870,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-63.npz",
+        "sha256": "5c5d8ad81b695ef126087857c262d8ffcf612bb5a3ba6b6cd714e3a0bf4c4616"
+      }
+    },
+    {
+      "trial": 64,
+      "residual": 2.7694550592173012e-08,
+      "background_fraction": 0.1373165694989799,
+      "minimum_stage_energy": 0.0,
+      "rhs_calls": 3182,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-cpu/trial-64.npz",
+        "sha256": "56900e869def4928bc84021b38de234dcbb54a9a52458af9e8139dbcd5fd9d4a"
+      }
+    }
+  ],
+  "seconds": 8.012437741999747,
+  "initialization": "Unchanged captured nonnegativeTKE/T/S/U/V with finite EKE donor;freshzero prior-sourcehistory. CapturedPr10matches nativefreshzero-historyrule. No signedstate clipping.",
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_active_v1.py\", line 40, in <module>\n    result=root(evaluate,initial,method='hybr',options=dict(xtol=1e-12,maxfev=63));residual=evaluate(result.x);mu,kh=unpack(result.x);report.update(root_solver_success=bool(result.success),root_message=str(result.message),root_residual=float(np.max(abs(residual))));save();check(np.max(abs(residual))<=1e-13,'original complete coupledroot iterationprecision');v=conditional(data,mu,kh,s,observer=observer);report['DOP853_integrations']+=1;report['RK45_integrations']=1;ind=conditional(data,mu,kh,s,method='RK45',observer=observer);report['independent_RK45']=snapshot('independent-RK45',ind);report['accepted_root']=snapshot('accepted-root',{**v,'mu':mu,'kh':kh,'T0':T,'S0':S,'U0':U,'V0':V,'energy0':energy0,'h':h,'d':d,'pressure':p,'bg':bg,'EKE_initial':eke0,'EKE_debit':eke_debit,'EKE_final':eke_end});save()\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/optimize/_root.py\", line 254, in root\n    sol = _root_hybr(_wrapped_fun, x0, args=args, jac=jac, **options)\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/optimize/_minpack_py.py\", line 250, in _root_hybr\n    retval = _minpack._hybrd(func, x0, args, 1, xtol, maxfev,\n                             ml, mu, epsfcn, factor, diag)\n  File \"/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/scipy/optimize/_root.py\", line 216, in _wrapped_fun\n    return fun(*fargs)\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_active_v1.py\", line 39, in evaluate\n    report['root_trials']+=1;assert report['root_trials']<=64;mu,kh=unpack(z);report['DOP853_integrations']+=1;assert report['DOP853_integrations']<=128;v=conditional(data,mu,kh,s,observer=observer);residual=np.r_[np.log(v['mean_mu']/mu),np.log(v['mean_kh'][:-1]/kh[:-1])];item=dict(trial=report['root_trials'],residual=float(np.max(abs(residual))),background_fraction=v['fraction'],minimum_stage_energy=v['stage_minimum'],rhs_calls=v['rhs_calls']);report['trial_summaries'].append(item);item['fields']=snapshot('trial-'+str(report['root_trials']),{**v,'input_mu':mu,'input_kh':kh,'root_coordinates':z,'root_residual':residual});save();return residual\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_active_v1.py",
+    "sha256": "5bee355fd7ebbaf9524dc41af008e85ef15ec0493a474b06ebf6e4cbdc385ae0"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v1-specification.json",
+    "sha256": "c4183f1db56aa448b9930be7c0cac15d36ac051a777dfcefaa445dd0a90f61f7"
+  }
+}

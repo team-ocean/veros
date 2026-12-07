@@ -1,0 +1,137 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/energy_limited_column.py",
+    "sha256": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5"
+  },
+  "cases": [
+    {
+      "tracers": [
+        [
+          5.0,
+          35.0
+        ],
+        [
+          7.0,
+          34.9
+        ]
+      ],
+      "energy": 0.0,
+      "background_energy": 0.0,
+      "dissipated": 0.0,
+      "potential_gain": 0.0,
+      "turbulent_work": 0.0,
+      "background_work": 0.0,
+      "turbulent_diffusivity": 0.0,
+      "background_diffusivity": 0.0,
+      "turbulent_limited": true,
+      "background_limited": false,
+      "budget_residual": 0.0,
+      "label": "exhausted"
+    },
+    {
+      "tracers": [
+        [
+          5.0414781897723575,
+          34.997926090511385
+        ],
+        [
+          6.9585218102276425,
+          34.902073909488614
+        ]
+      ],
+      "energy": 0.0,
+      "background_energy": 0.0,
+      "dissipated": 0.0,
+      "potential_gain": 0.10000000000000002,
+      "turbulent_work": 0.10000000000000002,
+      "background_work": 0.0,
+      "turbulent_diffusivity": 0.021636539372279086,
+      "background_diffusivity": 0.0,
+      "turbulent_limited": true,
+      "background_limited": false,
+      "budget_residual": 1.3877787807814457e-17,
+      "label": "limited"
+    },
+    {
+      "tracers": [
+        [
+          5.166666666666667,
+          34.99166666666667
+        ],
+        [
+          6.833333333333333,
+          34.90833333333333
+        ]
+      ],
+      "energy": 1.5981824000001557,
+      "background_energy": 0.0,
+      "dissipated": 0.0,
+      "potential_gain": 0.40181759999984434,
+      "turbulent_work": 0.40181759999984434,
+      "background_work": 0.0,
+      "turbulent_diffusivity": 0.1,
+      "background_diffusivity": 0.0,
+      "turbulent_limited": false,
+      "background_limited": false,
+      "budget_residual": 0.0,
+      "label": "feasible"
+    },
+    {
+      "tracers": [
+        [
+          5.082956379544714,
+          34.99585218102276
+        ],
+        [
+          6.917043620455286,
+          34.904147818977236
+        ]
+      ],
+      "energy": 0.0,
+      "background_energy": 0.0,
+      "dissipated": 0.0,
+      "potential_gain": 0.19999999999999998,
+      "turbulent_work": 0.0,
+      "background_work": 0.19999999999999998,
+      "turbulent_diffusivity": 0.0,
+      "background_diffusivity": 0.045230334574231604,
+      "turbulent_limited": true,
+      "background_limited": true,
+      "budget_residual": -2.7755575615628914e-17,
+      "label": "background"
+    },
+    {
+      "tracers": [
+        [
+          5.120993688863488,
+          34.99395031555682
+        ],
+        [
+          6.879006311136512,
+          34.906049684443175
+        ]
+      ],
+      "energy": 0.0,
+      "background_energy": 0.008295637954471446,
+      "dissipated": 0.0,
+      "potential_gain": 0.2917043620455286,
+      "turbulent_work": 0.2,
+      "background_work": 0.09170436204552856,
+      "turbulent_diffusivity": 0.04718759040390504,
+      "background_diffusivity": 0.021636539372279086,
+      "turbulent_limited": true,
+      "background_limited": true,
+      "budget_residual": 0.0,
+      "label": "source_and_dissipation"
+    }
+  ],
+  "transported_energy": [
+    0.0,
+    0.30000000000000004
+  ],
+  "new_ocean_steps": 0,
+  "production_change_adopted": false,
+  "seconds": 0.7530588710214943,
+  "scope": "Two-layer linear-EOS finite-reservoir prerequisite. No native turbulence or global-ocean adoption."
+}

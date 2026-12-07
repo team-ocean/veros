@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_ad_hour_saved_v1.py",
+    "sha256": "11885b47acb0034268ed4d02ae9bb42f5c3820f79d7e4f3639cbd98063909f7b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-cpu/result.json",
+    "sha256": "a8c2870393d494ec3f4a8bebf92f014ad7f438ea0980a7cb73ddece4784965f8"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-hour-v1-guard.json",
+    "sha256": "68bf3ff61232a5639d16a33443ed22ba0d2ba6ba86f53716d91b454a6c4ca933"
+  },
+  "question": "Independently verify exact-hour full-carry products, all4096FDphysical pairs, original120terminal group decisions and56cumulative allocation checks; passing the verifier does not override a failed scientific gate.",
+  "criteria": "Original1e-8+.002norm FD group/endpoint allocation budget; unchanged original physics, fullcarry transpose and replay criteria.",
+  "budget": {
+    "timeout_seconds": 180,
+    "memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_steps": 0,
+    "AD_calls": 0
+  }
+}

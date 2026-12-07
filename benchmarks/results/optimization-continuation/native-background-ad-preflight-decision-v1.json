@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_ad_preflight_decision_v1.py",
+    "sha256": "7d53a2d69f976b8fa6c965aec2690f5c27972b25c4a379bb707b5cccc2693078"
+  },
+  "native_products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-v1-cpu/result.json",
+    "sha256": "c2de80058f0f7eeb537e90889b86316960001b9490a8eced9d516a2265a5e13d"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-saved-v2.json",
+    "sha256": "72faaef1bd18b61d96a7a274542de72222166e8357b204adba062bfdda84e5ef"
+  },
+  "limiter_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-limiter-products-decision-v1.json",
+    "sha256": "5928534f2243c9803e353fb6a6c9a6c7355908f0c4823946ba02ddbd45b430dd"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "retained_verifier_syntax_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-saved-v1-guard.json",
+    "sha256": "560c0d2c74687dc8119f3bff3816c97aeff7d65e0f39fbe4f6794bccbe9f129e"
+  },
+  "finding": "Full-native V6one14.0625slimited-heating products verify for initial log physical energy, stratification, zonal shear and background funds. All120original-scale208feature-group checks and64derived allocation checks pass, with independent concurrent energy/source/transport/heat/boundary/inventory reconstruction of all17ordinary physical pairs. The full150carry checkpoint reverse and independent four-control cotangent composition agree with the forward products.",
+  "background_factor_log_background_sensitivity": [
+    0.14487473595998085,
+    0.14487473595998085,
+    0.14487473595998085,
+    0.14487473595998085
+  ],
+  "maximum_transpose_absolute_error": 1.620814593650266e-12,
+  "maximum_control_composition_error": 6.465938895416912e-13,
+  "maximum_FD_budget_fraction": 0.23232852606816534,
+  "baseline_physics": {
+    "label": "limited-controlled",
+    "background_specific_energy": 1e-08,
+    "surface_temperature_flux": 0.0001,
+    "initial_TKE_J": 327680000000000.06,
+    "remaining_TKE_J": 314510762034173.6,
+    "physical_work_J": 8841200753093.98,
+    "background_work_J": 65593228.0297194,
+    "initial_background_J": 81920000.0,
+    "remaining_background_J": 16326771.970280603,
+    "PE_change_J": 8848815494499.982,
+    "boundary_PE_input_J": 7549148160.0,
+    "physical_shear_J": 30008337078219.125,
+    "KE_change_J": -30008337078208.258,
+    "heat_J": 34336374290951.504,
+    "recovery_bound_J": 6805.374901464362,
+    "net_transport_J": 2.9802322387695312e-08,
+    "energy_residual_J": 28.800780799239874,
+    "PE_work_residual_J": 17.973551704486454,
+    "maximum_physical_bank_relative_error": 1.5414033924813698e-16,
+    "maximum_background_bank_relative_error": 6.947024675738318e-17,
+    "maximum_root_residual": 2.6815980445763174e-16,
+    "maximum_factor_error": 3.0808688933348094e-15,
+    "maximum_internal_cap_fraction": 0.39180524812814815,
+    "active_background_interfaces": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "imported_initially_empty_interface_J": 221056759168.458,
+    "selected_factor": 0.14487473549992202
+  },
+  "checkpoint_statistics": {
+    "ram_storage_device": "cpu:0",
+    "ram_storage_platform": "cpu",
+    "ram_saves": 1,
+    "disk_saves": 0,
+    "ram_restores": 1,
+    "disk_restores": 0,
+    "disk_bytes_written": 0,
+    "disk_bytes_read": 0,
+    "peak_ram_checkpoints": 1,
+    "peak_disk_checkpoints": 0,
+    "peak_ram_bytes": 114016,
+    "peak_disk_bytes": 0,
+    "forward_steps": 1,
+    "recomputed_steps": 1,
+    "reverse_steps": 1,
+    "state_bytes": 114016,
+    "adjoint_bytes": 113128,
+    "parameter_bytes": 0,
+    "forward_signatures": 1,
+    "reverse_signatures": 0,
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "ranks": 1,
+    "input_peak_ram_bytes": 0,
+    "input_peak_disk_bytes": 0,
+    "forward_memory": {
+      "argument_bytes": 114016,
+      "output_bytes": 115232,
+      "alias_bytes": 0,
+      "temporary_bytes": 354808,
+      "generated_code_bytes": 0
+    },
+    "reverse_memory": {
+      "argument_bytes": 183408,
+      "output_bytes": 115114,
+      "alias_bytes": 0,
+      "temporary_bytes": 3667544,
+      "generated_code_bytes": 0
+    },
+    "memory_profile_signatures": 2
+  },
+  "allocation_rows": [
+    "PE_gain",
+    "physical_shear",
+    "heat",
+    "remaining_TKE",
+    "empty_interface_import",
+    "physical_work",
+    "background_work",
+    "remaining_background"
+  ],
+  "control_columns": [
+    "log_initial_physical_TKE",
+    "log_initial_stratification",
+    "log_initial_zonal_shear",
+    "log_initial_background_funds"
+  ],
+  "allocation_derivatives_per_initial_physical_bank": [
+    [
+      0.02695393155577183,
+      0.011867698879688502,
+      0.0027940284243059897,
+      2.0012632259343528e-07
+    ],
+    [
+      0.09137668658328242,
+      -0.051237460113825725,
+      0.19272387039472857,
+      2.2853422004215492e-10
+    ],
+    [
+      0.10470565566869589,
+      0.04642693012420005,
+      0.009782017053979939,
+      -1.8464943083268033e-10
+    ],
+    [
+      0.9597170995334402,
+      -0.10953208921557567,
+      0.1801478249332947,
+      4.6150714363430986e-10
+    ],
+    [
+      0.0013488160530612102,
+      -0.0004189848361339118,
+      0.00013985646094910898,
+      1.7145107167922605e-12
+    ],
+    [
+      0.02695393138114629,
+      0.011867698977549905,
+      0.0027940284074539274,
+      -4.832349275947511e-11
+    ],
+    [
+      1.7462555057201455e-10,
+      -9.785363969681801e-11,
+      1.6852053979473925e-11,
+      2.0017464608619483e-07
+    ],
+    [
+      -1.7462555057201455e-10,
+      9.785363969681801e-11,
+      -1.6852053979473925e-11,
+      4.982535391380514e-08
+    ]
+  ],
+  "interpretation": "The repaired background-budget response survives the full physical moment-root, midpoint shear, transported TKE and native stage composition. The selected-factor log-budget derivative is about0.144875. This clears the local derivative gate for the declared smooth fixed-pattern control family; it does not establish a composed response through subsequent background depletion or a useful finite-hour change.",
+  "scope": "One14.0625snative limited-heating map with208physical/background features and150carry fields. Original1e-3/3e-4scales and1e-8+.002norm/transpose/physical criteria unchanged. Scoped reverse-only compiler option0 validated by full replay and contraction. Derived allocations retain original initial-physical-bank normalization. No all-input Frechet, empty-bank/active-transition, time-accuracy, complete-hour, nonlinear/global or background supply claim.",
+  "next_action": "Freeze a56.25s matched-resolution depletion prefix at the existing14.0625/7.03125/3.515625ssteps:4/8/16transitions, reusing the verified first coarse pair. Keep the exact limited-heating input and V6policy; capture full150carry at every step. Independently reconstruct both bank debits, signed boundary PE input, physical source/transport/heat, total energy, inventories and actual flux as the limiting background interface exhausts and physical turbulence continues. Generalize only the audit assumptions that currently require equal initial background funds and positive import at the initially empty interface; keep all physical thresholds. Compare matched-window allocation/source refinement before admitting the existing one-hour horizon. No longer ADor global run follows from local products.",
+  "preserved": "Implementation plan, original acceptance criteria,35matrix outcomes and prior evidence unchanged. Preserve V5active product failures, original loader and verifier syntax launch failures, signed/global, transient-import, finite+0.01/joint and all historical failures. Core/V4/V5/V6sources unchanged. Goal active and incomplete.",
+  "costs": {
+    "native-background-ad-preflight-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-v1-guard.json",
+        "sha256": "0bfbbeb42614edbd0c1b4e1154361501edd7fa75564f5e115441a38ba782139a"
+      },
+      "timeout_seconds": 180,
+      "process_memory_mib": 3000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 2437.9375,
+      "seconds": 55.15572510600032
+    },
+    "native-background-ad-preflight-saved-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-saved-v1-guard.json",
+        "sha256": "560c0d2c74687dc8119f3bff3816c97aeff7d65e0f39fbe4f6794bccbe9f129e"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 7.67578125,
+      "seconds": 0.205753084999742
+    },
+    "native-background-ad-preflight-saved-v2": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-saved-v2-guard.json",
+        "sha256": "ca938e0180ef4712fb9503a165e3395ea43899f68c3fca97fc253d0255ff6199"
+      },
+      "timeout_seconds": 120,
+      "process_memory_mib": 1000,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 86.4921875,
+      "seconds": 0.8262003830004687
+    }
+  },
+  "total_guarded_seconds": 56.18767857400053,
+  "maximum_sampled_process_tree_mib": 2437.9375,
+  "requested_native_evaluations": 22,
+  "native_AD_requests": 5,
+  "ordinary_physical_pairs": 17,
+  "checkpoint_counts": {
+    "forward_steps": 1,
+    "recomputed_steps": 1,
+    "reverse_steps": 1
+  },
+  "snapshot_bytes": 1187413
+}

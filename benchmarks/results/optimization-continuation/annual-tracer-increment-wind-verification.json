@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_tracer_increment_wind_verification.py",
+    "sha256": "c9a67c435930e243ace6eff616208a9f879b898a58111a90822db920003bfb21"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-gpu/result.json",
+    "sha256": "4d8b54e2e0ab88e4f7861118716d13d34b0801f68cb33dff0e6abce23e43aee1"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-wind-gpu-guard.json",
+    "sha256": "65323dd37beee3f39323e0e747bcdd0d581660212e9c9806d0962b68301d541d"
+  },
+  "candidate_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-gpu/result.json",
+    "sha256": "cc34445e9f7e82cd2eed7f5e31f548391d0ba1adf6df94c5336b50700376d515"
+  },
+  "samples": [
+    {
+      "control": 2,
+      "epsilon": 0.003,
+      "passing_groups": 6,
+      "remainder_norm": 0.23252602378852474,
+      "order": null,
+      "adjacent_pair_resolved": false,
+      "positive_remainder": 0.002943238461030819,
+      "negative_remainder": 0.23252602378852474,
+      "positive_change_norm": 0.01968649450496852,
+      "negative_change_norm": 0.22694591211481685
+    },
+    {
+      "control": 2,
+      "epsilon": 0.001,
+      "passing_groups": 5,
+      "remainder_norm": 0.23267670717467193,
+      "order": -0.0005896695119776469,
+      "adjacent_pair_resolved": false,
+      "positive_remainder": 0.0007790847471400679,
+      "negative_remainder": 0.23267670717467193,
+      "positive_change_norm": 0.0061790201903217275,
+      "negative_change_norm": 0.23064162677208908
+    }
+  ],
+  "wind_group_diagnostics": [
+    {
+      "epsilon": 0.003,
+      "first_two_group_derivative_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05
+      ],
+      "first_two_group_errors": [
+        6.941019711092372e-09,
+        3.352407732942245e-09
+      ],
+      "first_two_group_error_times_epsilon": [
+        2.0823059133277115e-11,
+        1.0057223198826735e-11
+      ],
+      "first_two_fixed_thresholds": [
+        7.18305084755137e-08,
+        3.425530086916567e-08
+      ]
+    },
+    {
+      "epsilon": 0.001,
+      "first_two_group_derivative_norms": [
+        3.091525423775685e-05,
+        1.2127650434582834e-05
+      ],
+      "first_two_group_errors": [
+        1.8070199002794183e-08,
+        9.29990725790546e-09
+      ],
+      "first_two_group_error_times_epsilon": [
+        1.8070199002794184e-11,
+        9.29990725790546e-12
+      ],
+      "first_two_fixed_thresholds": [
+        7.18305084755137e-08,
+        3.425530086916567e-08
+      ]
+    }
+  ],
+  "isopycnal_gate_passed": true,
+  "original_large_wind_gate_passed": false,
+  "original_criteria_preserved": true,
+  "new_ocean_steps": 0,
+  "decision": "The original0.003/0.001 wind pair fails with a large nearly amplitude-independent negative-side response departure. Tiny scales avoid that departure but fail weak-group resolution. Only the two remaining original0.0003/0.0001 scales and new activity diagnostics are justified by this bracketed interval hypothesis; all failures/noise/prior/thresholds remain unchanged. No fit or native reverse admission follows."
+}

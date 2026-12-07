@@ -1,0 +1,56 @@
+{
+  "status": "verified",
+  "checks": 11729,
+  "physical_pairs": 88,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "paired_time_resolution_pass": false,
+  "coarse_prediction_pass": true,
+  "predicted_physical_work_change_J": 743.1035261598602,
+  "coarse_physical_work_change_J": 742.518424987793,
+  "half_timestep_physical_work_change_J": 767.7516098022461,
+  "coarse_prediction_error_fraction": 0.0007873750446196644,
+  "paired_numerical_contamination_fraction_of_prediction": 0.03395648644658004,
+  "maximum_numerical_contamination_fraction": 0.01,
+  "coarse_physical_work_J": [
+    137111776449410.39,
+    137111776450152.9
+  ],
+  "half_timestep_physical_work_J": [
+    137129516233927.97,
+    137129516234695.72
+  ],
+  "fine_physics": [
+    {
+      "label": "baseline",
+      "physical_work_J": 137129516233927.97,
+      "energy_residual_J": -221.20159616321325,
+      "maximum_physical_bank_relative_error": 3.510855173014565e-16,
+      "maximum_background_bank_relative_error": 1.863403670977332e-15
+    },
+    {
+      "label": "funding-plus",
+      "physical_work_J": 137129516234695.72,
+      "energy_residual_J": -378.85073222965,
+      "maximum_physical_bank_relative_error": 3.30588658298078e-16,
+      "maximum_background_bank_relative_error": 1.8979459008823716e-15
+    }
+  ],
+  "finite_point_admitted": false,
+  "decision": "Paired time-resolution discriminator fails original1percent numerical-effect threshold. A correct coarse derivative does not admit this physical-mixing point. Localize the temporal effect before further funding optimization or horizon extension.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_resolution_saved_v1.py",
+    "sha256": "9abae8150535b13388a09c1e0b12eefd1e1931af0e2dbdefc594a201df57c557"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-saved-v1-specification.json",
+    "sha256": "c36e9a8453db7ba29dbc9e045e5fc712eee627f2f6f86cab1413129da6cff76b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-resolution-v1-cpu/result.json",
+    "sha256": "40baea4f1abb73b263206da23ade499eca696cf2dae56fc6e1bad6adb2ac50ba"
+  },
+  "seconds": 1.8318749550089706,
+  "scope": "Physical work is original target, distinct from direct background work. Matched original+0.001funding point at dt14.0625and7.03125s over309.375s. First refinement discriminator only, not a finest-reference or full finite-point gate."
+}

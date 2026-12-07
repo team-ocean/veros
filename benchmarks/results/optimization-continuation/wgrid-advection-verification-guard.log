@@ -1,0 +1,95 @@
+FFFF.......FFFF...................                                       [100%]
+=================================== FAILURES ===================================
+________ test_energy_advection_constant_and_inventory[False-tke-upwind] ________
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 4.073699080701151e-11 <= (1e-13 * 1)
+E    +  where 4.073699080701151e-11 = abs(4.073699080701151e-11)
+E    +    where 4.073699080701151e-11 = float(Array(4.07369908e-11, dtype=float64))
+E    +      where Array(4.07369908e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [ 0.00000000e+00,  0.00....00000000e+00],\n        [-0.00000000e+00, -0.00000000e+00, -0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(3.48606997354348e-10, 1)
+---------------------------- Captured stdout setup -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+_______ test_energy_advection_constant_and_inventory[False-tke-superbee] _______
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 4.073699080701151e-11 <= (1e-13 * 1)
+E    +  where 4.073699080701151e-11 = abs(4.073699080701151e-11)
+E    +    where 4.073699080701151e-11 = float(Array(4.07369908e-11, dtype=float64))
+E    +      where Array(4.07369908e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[-0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [ 0.00000000e+00,  0.00....00000000e+00],\n        [-0.00000000e+00, -0.00000000e+00, -0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(3.48606997354348e-10, 1)
+________ test_energy_advection_constant_and_inventory[False-eke-upwind] ________
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 4.073699080701151e-11 <= (1e-13 * 1)
+E    +  where 4.073699080701151e-11 = abs(4.073699080701151e-11)
+E    +    where 4.073699080701151e-11 = float(Array(4.07369908e-11, dtype=float64))
+E    +      where Array(4.07369908e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [ 0.00000000e+00,  0.00....00000000e+00],\n        [-0.00000000e+00, -0.00000000e+00, -0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(3.48606997354348e-10, 1)
+_______ test_energy_advection_constant_and_inventory[False-eke-superbee] _______
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 4.073699080701151e-11 <= (1e-13 * 1)
+E    +  where 4.073699080701151e-11 = abs(4.073699080701151e-11)
+E    +    where 4.073699080701151e-11 = float(Array(4.07369908e-11, dtype=float64))
+E    +      where Array(4.07369908e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[-0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00],\n        [ 0.00000000e+00,  0.00....00000000e+00],\n        [-0.00000000e+00, -0.00000000e+00, -0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(3.48606997354348e-10, 1)
+________ test_energy_advection_constant_and_inventory[True-tke-upwind] _________
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 1.886489038126077e-11 <= (1e-13 * 1)
+E    +  where 1.886489038126077e-11 = abs(-1.886489038126077e-11)
+E    +    where -1.886489038126077e-11 = float(Array(-1.88648904e-11, dtype=float64))
+E    +      where Array(-1.88648904e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[-0.00000000e+00,  0.00000000e+00, -5.29395592e-23,\n         -2.11758237e-22],\n        [ 0.00000000e+00,  0.00....58818678e-22],\n        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(4.2539540931611786e-10, 1)
+---------------------------- Captured stdout setup -----------------------------
+Running model setup
+Running model setup
+_______ test_energy_advection_constant_and_inventory[True-tke-superbee] ________
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 1.886489038126077e-11 <= (1e-13 * 1)
+E    +  where 1.886489038126077e-11 = abs(-1.886489038126077e-11)
+E    +    where -1.886489038126077e-11 = float(Array(-1.88648904e-11, dtype=float64))
+E    +      where Array(-1.88648904e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[-0.00000000e+00,  0.00000000e+00, -5.29395592e-23,\n         -2.11758237e-22],\n        [ 0.00000000e+00,  0.00....58818678e-22],\n        [-0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(4.2539540931611786e-10, 1)
+________ test_energy_advection_constant_and_inventory[True-eke-upwind] _________
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 1.886489038126077e-11 <= (1e-13 * 1)
+E    +  where 1.886489038126077e-11 = abs(-1.886489038126077e-11)
+E    +    where -1.886489038126077e-11 = float(Array(-1.88648904e-11, dtype=float64))
+E    +      where Array(-1.88648904e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[-0.00000000e+00,  0.00000000e+00, -5.29395592e-23,\n         -2.11758237e-22],\n        [ 0.00000000e+00,  0.00....58818678e-22],\n        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(4.2539540931611786e-10, 1)
+_______ test_energy_advection_constant_and_inventory[True-eke-superbee] ________
+test/wgrid_advection_test.py:94: in test_energy_advection_constant_and_inventory
+    assert abs(float(jnp.sum(rate * volume))) <= 1e-13 * max(activity, 1)
+E   AssertionError: assert 1.886489038126077e-11 <= (1e-13 * 1)
+E    +  where 1.886489038126077e-11 = abs(-1.886489038126077e-11)
+E    +    where -1.886489038126077e-11 = float(Array(-1.88648904e-11, dtype=float64))
+E    +      where Array(-1.88648904e-11, dtype=float64) = <function sum at 0x755f19ab3d70>((Array([[[-0.00000000e+00,  0.00000000e+00, -5.29395592e-23,\n         -2.11758237e-22],\n        [ 0.00000000e+00,  0.00....58818678e-22],\n        [-0.00000000e+00,  0.00000000e+00,  0.00000000e+00,\n          0.00000000e+00]]], dtype=float64) * array([[[1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00, 3.48e+10, 4.80e+10, 3.60e+10],\n        [0.00e+00,...4e+10, 3.60e+10],\n        [0.00e+00, 0.00e+00, 0.00e+00, 1.80e+10],\n        [1.92e+10, 4.80e+10, 4.80e+10, 3.60e+10]]])))
+E    +        where <function sum at 0x755f19ab3d70> = <module 'jax.numpy' from '/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/numpy/__init__.py'>.sum
+E    +  and   1 = max(4.2539540931611786e-10, 1)
+=========================== short test summary info ============================
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[False-tke-upwind]
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[False-tke-superbee]
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[False-eke-upwind]
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[False-eke-superbee]
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[True-tke-upwind]
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[True-tke-superbee]
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[True-eke-upwind]
+FAILED test/wgrid_advection_test.py::test_energy_advection_constant_and_inventory[True-eke-superbee]
+8 failed, 26 passed in 37.92s

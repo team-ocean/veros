@@ -1,0 +1,333 @@
+{
+  "status": "published_focused_pressure_transport_fix_with_compatible_test_runner",
+  "pressure_commit": {
+    "sha": "92e1ac32956b08138dd3f494bb83b4622add8626",
+    "url": "https://github.com/team-ocean/veros/commit/92e1ac32956b08138dd3f494bb83b4622add8626",
+    "author": "Dion H\u00e4fner <mail@dionhaefner.de>",
+    "files": [
+      "veros/core/external/solve_pressure.py",
+      "veros/core/external/transport.py",
+      "test/pressure_transport_test.py"
+    ]
+  },
+  "compatibility_commit": {
+    "sha": "bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+    "url": "https://github.com/team-ocean/veros/commit/bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+    "author": "Dion H\u00e4fner <mail@dionhaefner.de>",
+    "original_commit": "0ad4905a1f70d3a8301bdbd669f316c910ce9565",
+    "file": "setup.py",
+    "change": "Apply the independently verified pytest<9.2 constraint as a separate commit; numerical code unchanged.",
+    "prior_verified_cause": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-pytest-compatibility-publication-v1.json",
+      "sha256": "0d9022239cb0f5fff52f923cc7ac8cadef3b2a5b89244d0c1f0bb15f3e9154b6"
+    }
+  },
+  "local_worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/pressure-transport-rounding",
+  "local_branch": "dion/pressure-transport-rounding",
+  "tested_sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/pressure-transport-rounding/veros/core/external/solve_pressure.py",
+      "sha256": "f9fc59a9478ac716bfa7597dd2d223dfc0283c565471694a117aba7780d748f1"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/pressure-transport-rounding/veros/core/external/transport.py",
+      "sha256": "08ce65e78aa10f98bcf29400d43609c575d1bae3f12a584c42b3bb016c2ef959"
+    }
+  ],
+  "exact_scientific_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-cpu/result.json",
+    "sha256": "1b643e0046d7e3df9a4bb2b9b14f56dc3005b0bebefd15a55cced976aeee3c2b"
+  },
+  "validation": {
+    "JAX_direct_passed": 28,
+    "JAX_native_TDMA_skips": 4,
+    "NumPy_direct_passed": 4,
+    "NumPy_direct_JAX_skip": 1,
+    "forked_NumPy_passed": 4,
+    "forked_NumPy_JAX_skip": 1,
+    "forked_JAX_passed": 5,
+    "junit": [
+      {
+        "artifact": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pressure-contribution-jax-v1.junit.xml",
+          "sha256": "0b850386ce81af299a94cbb8571b54f857659663218aa65447eb6f65e0086551"
+        },
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "6",
+        "time": "22.137",
+        "timestamp": "2026-11-15T09:10:17.719111+01:00",
+        "hostname": "Ahab"
+      },
+      {
+        "artifact": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pressure-existing-pr-regressions-v1.junit.xml",
+          "sha256": "e387d04c7a6d4402131bca1ed3da845674922ea92534111a808d901a8706c2e7"
+        },
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "4",
+        "tests": "25",
+        "time": "2.746",
+        "timestamp": "2026-11-15T09:14:54.881984+01:00",
+        "hostname": "Ahab"
+      },
+      {
+        "artifact": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pressure-variable-thickness-regression-v1.junit.xml",
+          "sha256": "50902e7aaeb351dc3ab73c88a3a09bfa06c83ee03c252ce096fa8dee9282cba6"
+        },
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "1",
+        "time": "35.340",
+        "timestamp": "2026-11-15T09:28:10.836457+01:00",
+        "hostname": "Ahab"
+      },
+      {
+        "artifact": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pressure-forked-numpy-v1.junit.xml",
+          "sha256": "345410f1e61f23035007ce7c04aaf5c553f667b38844c9c90abb380c592ce7ea"
+        },
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "1",
+        "tests": "5",
+        "time": "3.286",
+        "timestamp": "2026-11-15T09:24:36.760893+01:00",
+        "hostname": "Ahab"
+      },
+      {
+        "artifact": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pressure-forked-jax-v1.junit.xml",
+          "sha256": "8ba3a545354539f6e7cbf922ae086fb5ebcf4b6a3fb7634aaffa91e30ae0224f"
+        },
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "5",
+        "time": "10.761",
+        "timestamp": "2026-11-15T09:25:15.496837+01:00",
+        "hostname": "Ahab"
+      }
+    ],
+    "junit_recorded_seconds": 74.27000000000001,
+    "forked_coverage_scope": "Reportserializationandtestexecutionverified; localparentcoveragecollector reportsnochilddata,so no line-coverageclaim.",
+    "formatting": "SerialBlacklibraryformat/equivalencecheck,flake8andgitdiffwhitespacepassed; no committedsourcechangesafterexactscientificverification.",
+    "integration": "Existingcompletecompiledpressure-stepdiagnostics/continuation and existingfractional-depthtrajectorygradient pass. Testworktreehasno nativeTDMAextension; integrationusespureJAXfallback. ScientificfullstepusesfrozennativeTDMAenvironment."
+  },
+  "review": {
+    "scope": "Threepressureimplementation/regressionfiles; test-runnerconstraint separate.",
+    "coupling": "Allprepare_forcing/barotropic_velocity_updatecallerssearched. Pressurepassesconsumeduloc/vlocdirectly,matchingexistingstreamfunctioninterface. No newcheckpointvariablesor research-state dependency.",
+    "reuse": "Wholeveros/testsearchfoundnoexistingtwo-sum/two-product/weighted-transportaccumulator to reuse; helpersprivate to pressure correction.",
+    "simplicity": "Only wet-column rounding correction is generalized; originalpressureforcing/solveandvelocity-gradientarithmeticpreserved. No unrelatedcleanup or physicsinterface.",
+    "prose": "Zeroem-dash/semicolon/juxtapositiontells in checked docstrings. Updated barotropic docstring reduced3to1line: Apply surface pressure while preserving its integrated face transports. Newmodule/functiondocstringsone lineeach; mechanismexplanationnotduplicated."
+  },
+  "CI": {
+    "verified_head": "bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+    "snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pressure-pr887-after-compat-v1.json",
+      "sha256": "4997280c538b0442ebaa5f089f870866a3f60907f288fedc40f81d891b9a7eb7"
+    },
+    "success": 14,
+    "pending": 2,
+    "checks": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:26:47Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460671/job/132751813402",
+        "name": "Build documentation",
+        "startedAt": "2026-11-15T08:25:48Z",
+        "status": "COMPLETED",
+        "workflowName": "Build documentation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:28:23Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460650/job/132751814058",
+        "name": "Test pip install (ubuntu-latest, 3.10, false)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Test installation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:27:49Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460665/job/132751813734",
+        "name": "Test conda env (ubuntu-latest)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Test with Conda"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:29:36Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460701/job/132751813645",
+        "name": "Run tests (ubuntu-24.04, 3.10, numpy)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Tests"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:26:13Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460657/job/132751813345",
+        "name": "pre-commit",
+        "startedAt": "2026-11-15T08:25:48Z",
+        "status": "COMPLETED",
+        "workflowName": "pre-commit"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460701/job/132751813738",
+        "name": "Run tests (ubuntu-24.04, 3.10, jax)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Tests"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:28:34Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460650/job/132751813989",
+        "name": "Test pip install (ubuntu-latest, 3.14, false)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Test installation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:29:16Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460665/job/132751813717",
+        "name": "Test conda env (macos-latest)",
+        "startedAt": "2026-11-15T08:25:50Z",
+        "status": "COMPLETED",
+        "workflowName": "Test with Conda"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:26:55Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460650/job/132751813787",
+        "name": "Test pip install (macos-latest, 3.10, false)",
+        "startedAt": "2026-11-15T08:25:50Z",
+        "status": "COMPLETED",
+        "workflowName": "Test installation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:32:11Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460665/job/132751813420",
+        "name": "Test conda env (windows-latest)",
+        "startedAt": "2026-11-15T08:25:48Z",
+        "status": "COMPLETED",
+        "workflowName": "Test with Conda"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:30:54Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460701/job/132751813601",
+        "name": "Run tests (ubuntu-24.04, 3.14, numpy)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Tests"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460701/job/132751813361",
+        "name": "Run tests (ubuntu-24.04, 3.14, jax)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Tests"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:26:19Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460650/job/132751813936",
+        "name": "Test pip install (macos-latest, 3.14, false)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Test installation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:27:41Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460650/job/132751814027",
+        "name": "Test pip install (windows-latest, 3.10, false)",
+        "startedAt": "2026-11-15T08:25:50Z",
+        "status": "COMPLETED",
+        "workflowName": "Test installation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:27:00Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460650/job/132751814049",
+        "name": "Test pip install (windows-latest, 3.14, false)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Test installation"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-11-15T08:28:50Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/team-ocean/veros/actions/runs/43694460650/job/132751813951",
+        "name": "Test pip install (ubuntu-latest, 3.10, true)",
+        "startedAt": "2026-11-15T08:25:49Z",
+        "status": "COMPLETED",
+        "workflowName": "Test installation"
+      }
+    ],
+    "retained_initial_failures": [
+      {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr887-numpy310-92e1ac32.log",
+        "sha256": "1c952f95d37562117ab1080d9a5532e2ceca34d2b126e4721ee3358dee05360e"
+      },
+      {
+        "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr887-numpy314-92e1ac32.log",
+        "sha256": "e4e36fac8eadf7490b738e6f8823982fbec08dfdb74c3643b31604b5f5b35bd2"
+      }
+    ],
+    "failure_fingerprint": "CIinstalledpytest9.2.0/pytest-forked1.7.5; allforkedNumPychildrenexited3includingunchangedtests. Samepreviouslyverifiedreportserializationincompatibility. NumPychecksnowpassaftercompatibleconstraint; twoJAXjobsstillrunningat snapshot."
+  },
+  "pull_request": {
+    "number": 887,
+    "url": "https://github.com/team-ocean/veros/pull/887",
+    "head_branch": "codex/ad-numerical-reliability",
+    "base_branch": "dion/ad-demos",
+    "draft": false,
+    "body": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-numerical-reliability-pressure-v3.md",
+      "sha256": "945d239fa86acf2ae0812ee8766406987c4d96a4a1432556e0a8857110d84bcd"
+    },
+    "body_readback_exact": true,
+    "merge": "not requested or performed"
+  },
+  "limits": [
+    "PressuretransportcorrectionandfocusedlocalJVP/VJP/geometryregressions,not a fullnativecapped-modeladjoint claim.",
+    "Scientificresearchsource/bank/cappedphysicsnotincludedincommit. Alloriginalscientificfailuresandprotectedcampaignsourcesretained."
+  ],
+  "recorded_utc": "2026-11-15T08:35:47.245264+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_neighbor_admission_v1.py",
+    "sha256": "c2af05199f5b56254a9bdf5643b98f5fca4ccd4405598a1f1b9178607295b5f8"
+  },
+  "original_selector": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_history_column_v1.py",
+    "sha256": "1285d24308fc855988025432d53b50109b0d84078bffd29f88d5d323596ee8b0"
+  },
+  "original_admission": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-cpu/result.json",
+    "sha256": "79519fd040fc3f6e6823809003912c902e97b6cfb054324a85d6ca34cc8a3b39"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "question": "Does one of the originally eligible friction-history profiles admit an actual neighboring column under the same complete wet, stable, positive-energy criteria?",
+  "hypothesis": "At least one history-sensitive physical seed shares an active velocity face with a second fully admissible column.",
+  "alternative": "The immediate neighbors of all admitted seeds fail a fixed domain gate. Progress to a local mixed-regime remedy or a clearly separate verified physical case.",
+  "criteria": "Original geometry, strict positivity, stable stratification, uncapped free length, nonnegative finite donor/source and current-phase interior Pr at the history-sensitive seed. No changed admission thresholds.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "native_calls": 0,
+    "roots": 0,
+    "trajectories": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "One frozen archive. Preserve failures. Do not change scale, search additional archives, or seed states automatically.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staged-neighbor-admission-v1-sources.zip",
+    "sha256": "723f8f44b3d99ac37aa2418d6d21055cfed44717d6a31b90464a2a094a58cdf4"
+  }
+}

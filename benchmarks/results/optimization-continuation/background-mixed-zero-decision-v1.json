@@ -1,0 +1,350 @@
+{
+  "status": "verified_research_mixed_zero_one_step_precision_repair",
+  "question": "Can native sensitivities remain trustworthy with one depleted internal background-energy bank, and what numerical repair is required for coupled admission?",
+  "suboperator": {
+    "V6_measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/result.json",
+      "sha256": "7dfb6937987076e21b9139b05fe5f28483b52d0a31f735f7bf4662e2149f6a78"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v2.json",
+      "sha256": "bc718778c29fddd72665d3ddd1c9d54c989266322a4e06ab520c3405ba0491c2"
+    },
+    "cases": "Each of three internal W-interface banks depleted in turn, other internal banks positive, plus a positive control. These are vertical reservoirs, not separate heat/momentum process sources.",
+    "right_products_admitted": true,
+    "ordinary_points": 26,
+    "independent_checks": 810
+  },
+  "retained_scientific_failures": {
+    "V6_physical": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1.json",
+      "sha256": "3e999b09e4942a75f1cd0489adb88785d3a1022fde1af00ca268f3a9fc951be4"
+    },
+    "V6_measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-cpu/result.json",
+      "sha256": "252a2f9b9e3463897b37e5567e5e1a78b8cbcf17b4a2021adedbc8846b74ab04"
+    },
+    "V6_failure": "Absolute48bisection precision leaves limiting-bank relative slack up to4.55033e-11 versus original500eps=1.11022e-13 at original inward finite scales.",
+    "V7_physical": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v3.json",
+      "sha256": "ceefc98604fc07384ce4c7b1d86646cada736d706b5b583267593c0083bfcb1c"
+    },
+    "V7_measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v2-cpu/result.json",
+      "sha256": "31ccbf72d0021e9dedd9b6f063b07d2af171560347b3e6821bf599e5987dfe69"
+    },
+    "V7_failure": "Additional refinement repairs underspend but one actual native stage leaves background specific energy\u22121.18645e-27, about\u22120.5343epsrelative. Strictnonnegative criterion retained."
+  },
+  "repair": {
+    "policy": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v9.py",
+      "sha256": "826fa14f17cd1e109613bfcca5334315a8ff83501c7940b3074adc31d188f160"
+    },
+    "source_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-source.json",
+      "sha256": "4fdd8c8a76db3ce7bb847cb020ec93c1e1224e7f216427c436b370f4ba01397c"
+    },
+    "mechanism_probe": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-probe-v1-cpu/result.json",
+      "sha256": "3a465cde8ca05cf400888eb5895fe5d738e6ecdfecc212ddb1ecd1c557bce04e"
+    },
+    "algorithm": "Keep the original48step search. For unresolved columns, estimate a bank-scaled upper bracket from positive zero-background work capacities, explicitly verify infeasibility or retain the known old upper bound, and perform48relative-bracket bisections. Back off only refined factors by8eps to cover the measured stage-order rounding discrepancy. No reservoir clipping, energy padding, physical-equation or implicit-derivative change.",
+    "relative_exhaustion_criterion_eps": 500,
+    "roundoff_reserve_eps": 8,
+    "positive_control_unchanged": true,
+    "root_arithmetic_probe_bank_specific_energy": 1e-22,
+    "residual_probe_relative_slack": [
+      3.173834747220176e-15,
+      3.173834747220176e-15,
+      3.173834747220176e-15,
+      3.173834747220176e-15
+    ],
+    "limits": "The1e-22probe validates root arithmetic, not physical PE/heat signal recoverability at that energy. Earlier tiny-bank physical precision limits remain."
+  },
+  "coupled": {
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-specification.json",
+      "sha256": "29cba46005de5eb9098cba074e01023b0b6b056cd81f2de3ee8d69e07937d093"
+    },
+    "measurements": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-cpu/result.json",
+      "sha256": "3e08cd95b5bdd2b73382c78619f51aff195c0a0c53eb7de06b85842a273b2cc1"
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v4.json",
+      "sha256": "154f401d5d06353fc8d708e8c7fdfe6a79e837ac519e703e52075d2a7e725080"
+    },
+    "physical_helper_transform": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+      "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+    },
+    "time_seconds": 14.0625,
+    "full_state_fields": 150,
+    "feature_count": 208,
+    "independent_physical_pairs": 26,
+    "independent_checks": 3626,
+    "feature_group_checks": 300,
+    "derived_allocation_checks": 160,
+    "checkpoint_reverse_cases": 4,
+    "maximum_transpose_error": 1.269871794523647e-16,
+    "maximum_independent_control_pullback_error": 3.6239457615327986e-17,
+    "all_original_FD_scales_and_physical_checks_pass": true,
+    "all_depleted_bank_tangents_feasible": true,
+    "positive150field_primal_and_common_fund_derivative_control_replayed": true
+  },
+  "decision": "The unique-depleted-interface physical cone derivative is well defined in the tested directions. V6suboperator products pass, but V6coupled admission exposes inadequate primal funding precision. The separateV9numerical repair passes every original one-step physical, finite-response/allocation and complete checkpoint criterion while keeping the resolvedpositive control unchanged. Admit only this research one-step feasible-cone scope; no fullFrechet-gradient or physical/global policy adoption.",
+  "limits": {
+    "all_zero_corner": "Still nonadditive and unsupported; unchanged implicit constraint cannot supply a single physical Jacobian there.",
+    "multiple_zero_or_tied_funding_limits": "Not admitted.",
+    "two_step_depletion_transition": "Next question, not verified.",
+    "V9_hour_or_finite_useful_range": "Not verified; original V6scoped evidence and failures remain separate.",
+    "nonlinear_EOS_horizontal_transport_signed_deficits_global_adoption": "Open.",
+    "core_or_default_policy_change": false,
+    "original_cases_promoted": false
+  },
+  "retained_tooling_failures": [
+    {
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v1-guard.json",
+        "sha256": "7e8b72b7de5aa202eb014c925094981e88f74071f339ce29fb97d33a479dcc5e"
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v1-guard.log",
+        "sha256": "40cb720e19e70b7d896f2d591afeaca82c041df0a0a6cd38794e3e7952978dce"
+      },
+      "reason": "Extended-precision number serialization; corrected saved-only verifier retained."
+    },
+    {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v2.json",
+        "sha256": "37f4e1b844710e658bf48b61667d3b318e34e187d99ccb7b32e1aa2919a82146"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v2-guard.json",
+        "sha256": "cc19cb57c51247e2fc9341d0fb9901e04122e9a4a25180d6d512b3df8b20d15f"
+      },
+      "reason": "Indented source snippet in AST provenance check; corrected checker retained."
+    }
+  ],
+  "cost": {
+    "guarded_seconds": 183.6265790980542,
+    "peak_process_tree_mib": 2398.34375,
+    "full_native_map_evaluation_requests": 120,
+    "full_native_AD_requests": 42,
+    "suboperator_evaluation_requests": 40,
+    "suboperator_AD_requests": 14,
+    "small_root_probe_evaluations": 7,
+    "native_model_horizon_per_request_seconds": 14.0625,
+    "counts_scope": "Driver-requested one-step/product evaluations, including failed versions. Each checkpoint report independently records primal and recomputed steps; these request totals are not a claim of instrumenting all internal kernel invocations.",
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-guard.json",
+          "sha256": "07dd903b6eb4f936d7d41c4d7551ac72e808abbdc0de263de01754d15c8c9c35"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 704.90234375,
+          "seconds": 3.550579591013957
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v1-guard.json",
+          "sha256": "7e8b72b7de5aa202eb014c925094981e88f74071f339ce29fb97d33a479dcc5e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 82.40234375,
+          "seconds": 0.624244231992634
+        },
+        "status": "error",
+        "returncode": 1
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v2-guard.json",
+          "sha256": "22e2b261820af7bc4c1ee90cf3dd3ed95d6bd58c94ae5db7530dc7019ba41bba"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 82.51953125,
+          "seconds": 0.6237937140103895
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v1-guard.json",
+          "sha256": "8cfe0c0a0176cb23b10e9319c1b8103d16f4ee0610da65fb60328ca1e540f051"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2262.421875,
+          "seconds": 53.82930937700439
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v1-guard.json",
+          "sha256": "3a197c9bf0a674eae5096a53b55d8b4fb522296d65af0be8c431918fec2b8930"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 73.296875,
+          "seconds": 0.41601567101315595
+        },
+        "status": "error",
+        "returncode": 1
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v7-probe-v1-guard.json",
+          "sha256": "cf0b97e483b7d2c6ef43f01ac6cb3f221a44880921466b529ce80adf30916075"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 679.609375,
+          "seconds": 1.6665503900148906
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v2-guard.json",
+          "sha256": "1dc821643a9731f1b4c88ba0598496725e3403cf2a133201cd1ac8d9776df4a0"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2298.2578125,
+          "seconds": 56.7371250599972
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v2-guard.json",
+          "sha256": "cc19cb57c51247e2fc9341d0fb9901e04122e9a4a25180d6d512b3df8b20d15f"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 73.02734375,
+          "seconds": 0.41501017700647935
+        },
+        "status": "error",
+        "returncode": 1
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v3-guard.json",
+          "sha256": "b40132e2d68d0d384fc117587ce6163de8254793993d146c2f3e4c6fb697f4df"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 91.296875,
+          "seconds": 1.0392238009953871
+        },
+        "status": "error",
+        "returncode": 1
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v8-probe-v1-guard.json",
+          "sha256": "9480790a1b357d5f0ea93d6a29113aebbfa0105dfdce64b0fd9ff8311f959714"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 679.609375,
+          "seconds": 1.6640443390060682
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-relative-root-v9-probe-v1-guard.json",
+          "sha256": "7339419a24620a68e00002707ecfd15589cd8767c0459ed82a69b5786baf038a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 685.3515625,
+          "seconds": 1.880581496981904
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-v3-guard.json",
+          "sha256": "79f7d25e2465f3d7de3aeb6894bcd62f19a81c1a5f1986522a4fb6828865421d"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 2398.34375,
+          "seconds": 59.93389969901182
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-zero-saved-v4-guard.json",
+          "sha256": "b8eec493bf7cf02d204d9575a5c097bc85edb1165ae631ee7e02f63d6adffba8"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 93.76171875,
+          "seconds": 1.2462015500059351
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      }
+    ]
+  },
+  "next_action": "Freeze a bounded two-step native V9 composition starting from the canonical positive-fund state, where the first step exhausts one interface bank to roundoff. Verify the second-step bank-scaled root and independent energy/source/transport equations before complete two-step checkpoint and original-scale finite-response products. Reuse existing positive/one-step evidence. Test propagation across actual depletion, not a longer blind integration. Preserve all-zero nonsmooth exclusion, native-hour ordinary-difference failures, tiny-signal precision floors and all original criteria.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "prior_V4_V5_V6_policies_and_all_evidence": "unchanged",
+    "G3_simple_finer_forecast": "Still unadmitted.",
+    "G4_physical_excavation": "Still parked."
+  }
+}

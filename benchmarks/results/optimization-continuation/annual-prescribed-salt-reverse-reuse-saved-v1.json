@@ -1,0 +1,51 @@
+{
+  "status": "verified",
+  "checks": 346,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_reverse_reuse_saved_v1.py",
+    "sha256": "0d093f8907aca9e0fc9170c56fc8fcb45d3a5c77024ead131eeeed8fe12cf381"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-reverse-reuse-saved-v1-specification.json",
+    "sha256": "2d568cbd97210ec7c91788646f69d1362c52a1a3a8a37c374f6aad273d673050"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-reverse-reuse-v3-gpu/result.json",
+    "sha256": "a5b403f05646b80023fa4f0b0730bb8087a1ad9d3d7af3a5ffeffdb5e54faf41"
+  },
+  "two_step_reverse_passes": true,
+  "gradient": [
+    0.008521569006201239,
+    0.007835695900646188,
+    0.0400064046660355
+  ],
+  "JVP_contraction": [
+    0.008521569006201208,
+    0.007835695900646181,
+    0.04000640466603336
+  ],
+  "maximum_absolute_contraction_difference": 2.1314432152846202e-15,
+  "full_endpoint_fields": 172,
+  "full_floating_cotangent_fields": 153,
+  "compile_seconds": {
+    "compile-reverse": 96.29734933000145,
+    "compile-forward": 17.98729055700096,
+    "compile-terminal": 1.7225928130064858
+  },
+  "execution_seconds": {
+    "forward": 0.053628688991011586,
+    "terminal": 0.0047376189977512695,
+    "reverse": 0.23980649799341336
+  },
+  "memory_profile_reuses": {
+    "forward": 1,
+    "terminal": 0,
+    "reverse": 1
+  },
+  "invocation_accounting": "Two forward wrapper calls and two reverse calls. Each reverse recomputes its primal internally, giving2forward+2recomputed+2reverse as required. No criterion change.",
+  "scope": "Existing two-day terminalseed objective, three annual controls, same source/runtime/operator and originaltranspose/replay criteria. Independent completecotangent schema/finiteness, analyticcontrolmap andJVPcontraction, full172bitwise replay and physicalobjective. Previously verified ordinaryreference and60FD/6Taylor checks reused. No annual/model adoption, generalperformance claim or originalfailure clearance.",
+  "seconds": 0.4607249260006938
+}

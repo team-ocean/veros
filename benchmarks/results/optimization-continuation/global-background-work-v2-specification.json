@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "question": "Does externally funding consuming interior prescribed-diffusivity work eliminate the frozen first-step global TKE deficits, or is additional source treatment required?",
+  "hypothesis": "Prescribed tracer diffusivity requires consuming interior buoyancy work while incoming physical TKE is zero.",
+  "alternative": "Surface or other source terms still create a negative interior solution after interior background work is funded.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_background_work_v2.py",
+    "sha256": "9934fcbf1c5a3226f15e374143d59544ede8cce208c9ea996803df0dfc93f744"
+  },
+  "inputs": {
+    "raw": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/products.json",
+      "sha256": "0dfad8518e547cec41543e8904df9af29f69366b9d6f13c3b922d39f2907db63"
+    },
+    "sign_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign-verification.json",
+      "sha256": "5e1db4135d0433ed96870fffa62db2f926e56af07e21cfb02bbdcdef5e383eba"
+    },
+    "archive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/sources/58ada00664dad1c21307f7b1cbfcb2234f58cc97faa6df93ce152078f693c433.zip",
+      "sha256": "bdfba82320e1a64fcf57ad16f83384e10238e6a9d279bcc3edd37ad3a226f6a8"
+    },
+    "snapshots": [
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/midpoint_partial_cells-tke-day-1-before.npz",
+        "sha256": "568a8874455a43cb45a0c643405e9b3f0080094003fb50384fdb877a3b34398d"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/midpoint_partial_cells-tke-day-1-after.npz",
+        "sha256": "021959051da8c35eb90d42738b50162901481bd0d9905b9404fae296f7d58c7a"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/midpoint_partial_cells-eke-day-1-before.npz",
+        "sha256": "568a8874455a43cb45a0c643405e9b3f0080094003fb50384fdb877a3b34398d"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/midpoint_partial_cells-eke-day-1-after.npz",
+        "sha256": "021959051da8c35eb90d42738b50162901481bd0d9905b9404fae296f7d58c7a"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/full_cell_limit-tke-day-1-before.npz",
+        "sha256": "edf4d1bfa71fa1ef3fbd933183620d28ef38dd20ac1bbff268a25e0f99010cd6"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/full_cell_limit-tke-day-1-after.npz",
+        "sha256": "d7cf258b73499de738f3e4bd09389226a661339b199f487a887b5c3b1ce81bb6"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/full_cell_limit-eke-day-1-before.npz",
+        "sha256": "edf4d1bfa71fa1ef3fbd933183620d28ef38dd20ac1bbff268a25e0f99010cd6"
+      },
+      {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-partial-energy-sign/full_cell_limit-eke-day-1-after.npz",
+        "sha256": "d7cf258b73499de738f3e4bd09389226a661339b199f487a887b5c3b1ce81bb6"
+      }
+    ]
+  },
+  "response": "One saved day-one momentum substep in each matched partial/full-cell global case; all owned wet columns.",
+  "controls": "Frozen source diagnostic split only. No ocean update, new EOS evaluation or counterfactual ocean trajectory.",
+  "physics": {
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "dt_mom": 1800.0,
+    "alpha_tke": 30.0,
+    "c_eps": 0.7,
+    "c_k": 0.1,
+    "kappaH_min": 2e-05,
+    "kappaM_min": 0.0002,
+    "kappaM_max": 100.0,
+    "eq_of_state_type": 5
+  },
+  "observations": [
+    "Independently reconstructed tracer diffusivity",
+    "Reconstructed interior dynamic-enthalpy work split into linear/NL parts",
+    "Native dense-column reconstruction before/after surface correction",
+    "Frozen-column residual negativity after positive interior prescribed work is externally funded"
+  ],
+  "criteria": {
+    "original_negative_threshold": -1e-12,
+    "dense_solve_rtol": 1e-13,
+    "dense_solve_atol": 1e-20,
+    "diagnostic_rtol": 1e-13,
+    "diagnostic_atol": 1e-20,
+    "discrete_budget_eps_multiplier": 500
+  },
+  "independence": "NumPy dense linear solves and algebra from frozen stored fields; no native TDMA, JAX or producer routines. Verify complete archived source manifest and raw snapshot hashes; do not require current-source identity.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 512,
+    "available_reserve_mib": 1500,
+    "new_ocean_calls": 0,
+    "AD_calls": 0
+  },
+  "decision_rule": "No residual below original sign threshold admits a native finite background-bank pilot. Residual negatives require locating remaining source funding before pilot selection. Frozen diagnostic establishes neither a coupled remedy nor global admissibility.",
+  "stop_rule": "Stop on provenance, coefficient, diagnostic, column or energy-budget mismatch. Preserve failures and version any repair.",
+  "scope": "Attribution of one saved zero-TKE substep. Nonlinear EOS diagnostic accounting is not exact finite PE recovery; instant source removal is not a new physical model.",
+  "previous_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-background-work-v1.json",
+    "sha256": "70f993ce5b076e75af9579c4e615f71ded2cb5884ec62c57ce3a7bf79aa43bd6"
+  },
+  "repair": "Correct wet support in surface source/clip inventory sums only; same raw states, physical and numerical criteria, source decomposition and dense solves."
+}

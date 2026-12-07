@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_plus_prefix_saved_v1.py",
+    "sha256": "299661dbb74a2b0e5ab5deeb49e58b6255443371938299aa6054b9a42dd49089"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/result.json",
+    "sha256": "e9ed072da8bf4ef520bb3e96ff87f8848e270b1636dfca0675423a0cb6ed5f3c"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-guard.json",
+    "sha256": "a7104a084b3fe6ade2e25ea1e0ff6b2b5006623483d7f0a7f43ff2530bffc050"
+  },
+  "budget_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "question": "Independently reconstruct the original-radius wind path through day 120 before its paired derivative comparison.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Same source, linear backward-error, inventory, schema, precision and physical-observation reconstruction criteria as the verified baseline. Differences from the native baseline describe the perturbation and are not a perturbed native/reference accuracy gate. Independently verify the exact saved controlled input and lossless promotion.",
+  "scope": "One wind perturbation only. All daily sources/local temperature budgets and 2400 selected systems reconstructed, with full global inventory reconstruction at 0/1 and 119/120; other global inventories and unsaved TDMA retain runtime-monitor scope. A paired comparison is required before continuation. No annual sensitivity or fitting clearance.",
+  "cost_basis": "Reference225MBcompressedoutputs include120smallsource frames and2400smalllinearsamples. Nativeannual635MBsaved audit took5.39s/819.67MiB.120s/1500MiB cap accommodatesdense source/linear checks and retainedcompleteLPstates."
+}

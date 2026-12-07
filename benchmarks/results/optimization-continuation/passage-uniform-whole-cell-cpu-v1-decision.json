@@ -1,0 +1,98 @@
+{
+  "status": "verified_admissible_whole_cell_aperture_comparison",
+  "metric_admissible": true,
+  "section_passes": true,
+  "fixed_baseline_change_within_scale": true,
+  "sections": {
+    "60000": {
+      "whole_sv": {
+        "eastward": 0.15659204901780505,
+        "westward": 0.10299305222902826,
+        "paired": 0.10299305222902826
+      },
+      "partial_sv": {
+        "eastward": 0.15520765317923935,
+        "westward": 0.10148320145712413,
+        "paired": 0.10148320145712413
+      },
+      "endpoint_relative_errors": {
+        "eastward": 0.008919636436786721,
+        "westward": 0.014877839388443332,
+        "paired": 0.014877839388443332
+      },
+      "fixed_baseline_change_relative_errors": {
+        "eastward": 0.04593634626822495,
+        "westward": 0.026922181872072518,
+        "paired": 0.026922181872072518
+      },
+      "finished_directional_flux_lost_aggregating_to_partial_layers_sv": 0.0015269157966133415,
+      "net_difference_sv": -0.00012545493333842445
+    },
+    "65000": {
+      "whole_sv": {
+        "eastward": 0.1588258519515189,
+        "westward": 0.10491441846429975,
+        "paired": 0.10491441846429975
+      },
+      "partial_sv": {
+        "eastward": 0.1591614861894866,
+        "westward": 0.10512451349561458,
+        "paired": 0.10512451349561458
+      },
+      "endpoint_relative_errors": {
+        "eastward": 0.002108765418086883,
+        "westward": 0.001998535111637853,
+        "paired": 0.001998535111637853
+      },
+      "fixed_baseline_change_relative_errors": {
+        "eastward": 0.016138306664113974,
+        "westward": 0.0044807829304666,
+        "paired": 0.0044807829304666
+      },
+      "finished_directional_flux_lost_aggregating_to_partial_layers_sv": 0.000556919478830586,
+      "net_difference_sv": -0.0001255392066528832
+    },
+    "70000": {
+      "whole_sv": {
+        "eastward": 0.16782523134158367,
+        "westward": 0.11454584613508395,
+        "paired": 0.11454584613508395
+      },
+      "partial_sv": {
+        "eastward": 0.16631226052013076,
+        "westward": 0.11291047902360148,
+        "paired": 0.11291047902360148
+      },
+      "endpoint_relative_errors": {
+        "eastward": 0.009097169485407692,
+        "westward": 0.014483749653923945,
+        "paired": 0.014483749653923945
+      },
+      "fixed_baseline_change_relative_errors": {
+        "eastward": 0.033654612040326375,
+        "westward": 0.023118633530572766,
+        "paired": 0.023118633530572766
+      },
+      "finished_directional_flux_lost_aggregating_to_partial_layers_sv": 1.3877787807814458e-18,
+      "net_difference_sv": -0.0001223962900295389
+    }
+  },
+  "original_coupled_gate_passes": false,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-uniform-whole-cell-cpu-v1/result.json",
+    "sha256": "e16686ceb42b52e6cbfccb3039efeaf078b876c744666f165e7b93363e73dea5"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-uniform-whole-cell-cpu-v1-guard.json",
+    "sha256": "d42daa44eaa675c8c303125b8201a2e045fed1dde564c5283634d3e2a0be7e0d"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_uniform_whole_cell_cpu_v1_verify.py",
+    "sha256": "783cb9e852088d475411aa0b39fd9f6f7d6fd95b10577e90b53ece11e92fe39f"
+  },
+  "ordinary_steps": 192,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "guarded_seconds": 27.532546512999033,
+  "host_seconds": 0.08790312600103789
+}

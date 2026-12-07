@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_transport_decision_v1.py",
+    "sha256": "4863108755466b2a6236bed8797cd946830810e4d606180938b49c349f25ecb8"
+  },
+  "column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-v1.json",
+    "sha256": "c9f8bda27564ef2ad6d8072545808b140861f30658bfe835ac5e3808f682ae1e"
+  },
+  "column_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-saved-v1.json",
+    "sha256": "673a241dd9b1fdc80a79f284d189c86c127d178b04caedec662108d7c940ae5a"
+  },
+  "native_binding": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-cpu/result.json",
+    "sha256": "99d925beceb9fa890ca856717fbf32ff588c5b26f5e1857338f28bb7a74194cb"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-saved-v1.json",
+    "sha256": "934c01c27682334f14f27f9fac7c859a0789ab94c98ffe8720e1be28336aaf89"
+  },
+  "prior_boundary_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-boundary-decision-v1.json",
+    "sha256": "b9f743e312a5caa99247b04d271b22d47ab4884bd7a03bf68ccb304122573864"
+  },
+  "candidate_policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_transport_policy_v4.py",
+    "sha256": "43b6c62f60c9d67bc23281e056a996d58a6b1f252815a9c1bd21185beb18c8e2"
+  },
+  "coupled_energy_primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "finding": "Native-stencil vertical TKE transport imports energy into an initially empty interface and funds its actual concurrent mixing while all banks remain nonnegative. A coupled four-bank matrix mean preserves the original no-transport physical control and exact all-zero state. Applying transport only at the endpoint conserves the total bank but misses the within-step flux and has the lower local order.",
+  "imported_energy_J": 221056819115.669,
+  "empty_interface_mixing_work_J": 2900603778.009465,
+  "imported_initial_bank_fraction": 0.0006746118747426421,
+  "empty_interface_mixing_initial_bank_fraction": 8.8519402405074e-06,
+  "full_native_energy": {
+    "initial_bank_J": 327680000000000.06,
+    "remaining_TKE_J": 314510777481808.56,
+    "PE_gain_J": 8841199050410.256,
+    "TKE_heat_J": 34336367554251.992,
+    "physical_shear_J": 30008344086472.605,
+    "actual_mixing_work_J": 8841199050412.041,
+    "KE_change_J": -30008344086462.883,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 6805.374891523888,
+    "maximum_bank_relative_error": 2.890878000927658e-16,
+    "maximum_root_residual": 2.0304631346587842e-16,
+    "maximum_internal_cap_fraction": 0.3918052454899186,
+    "energy_residual_J": 7.8671875,
+    "endpoint_gradient_clock_credit_error_J": -80293140448.70815,
+    "endpoint_gradient_clock_error_recovery_ratio": 11798488.948597593,
+    "momentum_CFL": 0.0004761880501388416
+  },
+  "coupled_local_order": 2.971500801679399,
+  "delayed_transport_local_order": 2.0526637543784068,
+  "independent_continuous_reference_discrepancy_J": [
+    0.3257976461719485,
+    0.2319462935962997
+  ],
+  "native_column_maximum_errors": {
+    "temp": 7.105427357601002e-15,
+    "salt": 7.105427357601002e-15,
+    "u": 3.0357660829594124e-18,
+    "v": 0.0,
+    "tke": 2.7755575615628914e-17,
+    "Nsqr": 1.3552527156068805e-18
+  },
+  "coefficient_convention": "All four Wviscosities use A(Nmid)*mean TKE because native vertical diffusion uses the surface coefficient in its final neighbor link. The earlier no-transport unused surface diagnostic keeps its historical incoming convention; physical fields and active interfaces match.",
+  "scope": "Six native-stencil column pilots and three14.0625snative mechanism cases in the homogeneous stable uncapped linear-EOS tile. Native default alpha_tke1 with a fixed-total-energy empty-bank redistribution. Native TDMA/pressure/source/history/diagnostics and all145carry fields retained. No transported-bank full-hour accuracy or AD, horizontal transport/advection, signed-deficit repair, nonlinear EOS or global adoption is established.",
+  "next_action": "Freeze the original256/512/1024step one-hour transported-bank primal test with the exact mixed-empty initial native carry and V4policy. First measure16compiled steps with full-carry source/budget monitoring to admit a measured whole-batch time/memory cap. Reuse the verified first native pair and complete-carry restart; retain32fine fixed-point iterations and all4mean Wcoefficients. Require unchanged1%initial-bank fine allocation/source differences, resolved order0.8, root/source/PE/bank checks and independent reconstruction of every transition. A weighted-symmetric4x4spectral energy oracle may reduce verification cost only after matching the current saved Radau pilots. No AD or larger/global horizon before original native-hour accuracy passes; preserve all coarse failures.",
+  "preserved": "Original implementation plan, scientific criteria,35case outcomes and all previous work/failures unchanged. Earlier V2full-hour/finite and V3zero-boundary evidence retain policy scope. No default core source changes, numerical floors, artificial work source, coarse-hour or physical-adoption claim.",
+  "costs": {
+    "column_mechanism": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-v1-guard.json",
+        "sha256": "d53b4f4b45c09fd715a23d9832a6ffb55f151745585bfa278eda94a6b9245efb"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 74.02734375,
+        "seconds": 0.4138826160051394
+      }
+    },
+    "independent_column": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-saved-v1-guard.json",
+        "sha256": "f3cd2237686d45b44176428c6e110bb6f53ba0e10b77cd150268efd554afde76"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 86.90234375,
+        "seconds": 0.8286142579745501
+      }
+    },
+    "native_binding": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-v1-guard.json",
+        "sha256": "ceddf6eeba427d2a7b0e092c87e1c2fa1caeb56cfd79804e6e8ec258bfce2409"
+      },
+      "resource_budget": {
+        "timeout_seconds": 180,
+        "process_memory_mib": 3000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1158.11328125,
+        "seconds": 15.135751062014606
+      }
+    },
+    "independent_native": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-saved-v1-guard.json",
+        "sha256": "4946a129d42cd813c3a8f6fdcb3f3967241f3bdabcb541ba7d99980ed864786a"
+      },
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 1000,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 86.390625,
+        "seconds": 0.8271920940023847
+      }
+    }
+  },
+  "total_guarded_seconds": 17.20544002999668,
+  "maximum_sampled_process_tree_mib": 1158.11328125,
+  "column_steps": 6,
+  "native_steps": 3,
+  "AD_calls": 0,
+  "decision": "Local native transported-bank funding verified; proceed to separately specified original-resolution common-hour accuracy with short measured timing admission. Goal remains active and incomplete."
+}

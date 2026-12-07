@@ -1,0 +1,236 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "use the accepted negative carry",
+      "passed": true
+    },
+    {
+      "name": "retained state exactly reproduces the verified tracer and equation-of-state carry",
+      "passed": true
+    },
+    {
+      "name": "signed second-opening centered momentum response",
+      "passed": true
+    },
+    {
+      "name": "actual negative momentum boundary",
+      "passed": true
+    },
+    {
+      "name": "same native streamfunction mode",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solver passes its original residual check",
+      "passed": true
+    },
+    {
+      "name": "pressure response and tendency are finite",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solver passes its original residual check",
+      "passed": true
+    },
+    {
+      "name": "pressure response and tendency are finite",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solver passes its original residual check",
+      "passed": true
+    },
+    {
+      "name": "pressure response and tendency are finite",
+      "passed": true
+    },
+    {
+      "name": "zero retained density produces zero pressure and momentum",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "the omitted isolated vertical-friction response is below the work precision",
+      "passed": true
+    },
+    {
+      "name": "isolated density pressure reproduces the independently observed work",
+      "passed": true
+    },
+    {
+      "name": "compare all originally affected wet momentum faces",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 12.379517034001765,
+  "accepted_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-first-live-v1-cpu/accepted-signed-state.npz",
+    "sha256": "010735de923fcf5ad5a4b3ab3176ded9ce243e6cfceb74e28c3d12b3744a93c5"
+  },
+  "linear_solves": 3,
+  "pressure_correction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-pressure-v1-cpu/linear-pressure-correction.npz",
+    "sha256": "5f20eb6456c09cadbed1b859db32bb2fc03c2285f718aab7af10d244970bfb65"
+  },
+  "faces": [
+    {
+      "face": [
+        "u",
+        28,
+        5
+      ],
+      "residual_work_J": [
+        1.388174348295036e-05,
+        1.3880295373377212e-05
+      ],
+      "rounded_velocity_work_error_J": 0.00048680889893953206,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "u",
+        29,
+        5
+      ],
+      "residual_work_J": [
+        4.255991657729164e-05,
+        4.256080570053312e-05
+      ],
+      "rounded_velocity_work_error_J": 0.0018467488395980645,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "u",
+        30,
+        5
+      ],
+      "residual_work_J": [
+        8.785333620039368e-07,
+        8.784806571839939e-07
+      ],
+      "rounded_velocity_work_error_J": 0.0019328583348201924,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "v",
+        29,
+        5
+      ],
+      "residual_work_J": [
+        3.0753672580450185e-05,
+        3.075338781032838e-05
+      ],
+      "rounded_velocity_work_error_J": 2.6554377030563776e-05,
+      "binary64_adequate": true
+    },
+    {
+      "face": [
+        "v",
+        30,
+        5
+      ],
+      "residual_work_J": [
+        4.422071991083636e-09,
+        4.36750221211269e-09
+      ],
+      "rounded_velocity_work_error_J": 0.00020453699500684328,
+      "binary64_adequate": true
+    }
+  ],
+  "independent_density_pressure_response_verified": true,
+  "existing_velocity_fields_adequate_at_measured_opening": true,
+  "scope": "An isolated native streamfunction calculation with only the retained density direction reproduces the independently observed negative-branch momentum work. The correction is stored for the full grid. Rounding is evaluated at the measured native velocity. The corrected second step and its actual post-friction momentum remain to be verified.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_large_negative_second_pressure_v1.py",
+    "sha256": "10f6ab1877f1df709a7144edbf87e0966cde04b91132b5861a5106ca00ab1954"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-pressure-v1-specification.json",
+    "sha256": "75955a6276384dd7235bf524ec2f50f8b8b6047fd2e64a2d6f9c9550bd4483e0"
+  }
+}

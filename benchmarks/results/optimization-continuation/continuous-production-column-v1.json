@@ -1,0 +1,60 @@
+{
+  "status": "measured",
+  "shadow_steps": 256,
+  "column_steps": 1794,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "levels": [
+    {
+      "steps": 256,
+      "dt_seconds": 14.0625,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-steps-256.npz",
+        "sha256": "9fbacb7879bf741789c316dd57b1a1937472b8046988014bd8f6cafbe4f8595a"
+      }
+    },
+    {
+      "steps": 512,
+      "dt_seconds": 7.03125,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-steps-512.npz",
+        "sha256": "e15a72d94162d007bee09814cd73047146b1fdfed716d517e14c44253caba1d7"
+      }
+    },
+    {
+      "steps": 1024,
+      "dt_seconds": 3.515625,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-steps-1024.npz",
+        "sha256": "68c569a4bc6c838fcd7d8fa408b6514a0e01474722b11c906706dad9ee144f7c"
+      }
+    },
+    {
+      "steps": 1,
+      "dt_seconds": 3600.0,
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-steps-1.npz",
+        "sha256": "fabe4556cb174e2c07c9bd2fec31605a2024fc4dd683853d93d3b901d52c76f6"
+      }
+    }
+  ],
+  "shadow_maximum_absolute_errors": {
+    "T": 6.874500968478969e-13,
+    "S": 1.6342482922482304e-13,
+    "U": 1.9895196601282805e-13,
+    "V": 0.0,
+    "E": 1.0901002323038256e-14,
+    "N2": 7.787282103877136e-17
+  },
+  "zero_source_maximum_absolute_error": 7.105427357601002e-15,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_column_v1.py",
+    "sha256": "4d27332407815241cb49ef64ba94a539551e30c4701c96a1ae3737f94c651c00"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1-specification.json",
+    "sha256": "7a9fd0f2c821aa492cd6a4057c35cd16b481c4bfca765c1085445577a0f7a779"
+  },
+  "decision": "Shadow matches saved native trajectory. Joint rule awaits independent column energy and unchanged temporal-gate reconstruction; no native binding or derivatives admitted by this report alone.",
+  "seconds": 4.1538087369990535
+}

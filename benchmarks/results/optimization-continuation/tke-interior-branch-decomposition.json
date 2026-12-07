@@ -1,0 +1,107 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke_interior_branch_decomposition_program.py",
+    "sha256": "066cf1eca8472c3cfdd884a614f9d35cc593891042a2371fa13ebd891ca3825a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-column-growth/result.json",
+    "sha256": "b89f84f4235cc872e511618cdd3d2a2200f7003f22c80253d14fac6d9ef7dcad"
+  },
+  "snapshots": [
+    {
+      "day": 851,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-column-growth/state-851-base.npz",
+      "sha256": "f5cd9052bf24eecee2f2a6e6ef25b1a405e255437505380ff2b0fd464c50803b"
+    },
+    {
+      "day": 851,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-column-growth/state-851-plus.npz",
+      "sha256": "5a1688633828a166dc0a529fe40f6eebbb5899591a1089353732ed48d894fc8f"
+    },
+    {
+      "day": 851,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-column-growth/state-851-minus.npz",
+      "sha256": "b4999f11638842281321a4899a9020a6d892b9a6cc74ac922a797361d414af61"
+    }
+  ],
+  "interior_index": [
+    72,
+    12,
+    11
+  ],
+  "source_day": 850,
+  "output_day": 851,
+  "new_ocean_evaluations": 0,
+  "primal_max_reconstruction_error": {
+    "base": 2.710505431213761e-20,
+    "plus": 2.710505431213761e-20,
+    "minus": 1.0842021724855044e-19
+  },
+  "tangent_max_reconstruction_error": 1.6940658945086007e-21,
+  "old_energy": {
+    "base": -9.288319964185976e-09,
+    "plus": -2.5781416466181213e-08,
+    "minus": 7.15236910753258e-09
+  },
+  "damping_rate": {
+    "base": 0.0,
+    "plus": 0.0,
+    "minus": 3.6500860797137115e-05
+  },
+  "coefficient_only_99_percent_expectation_met": false,
+  "failed_expectation_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke_interior_damping_branch_audit.py",
+    "sha256": "ad9fd6a6baedb63c5ae1417573da0a941e4421d6e6fa8f0c951edd6f5e699799"
+  },
+  "exact_defect_contributions": {
+    "coefficients": 0.017561780180165402,
+    "advection": 1.3320513767233171e-07,
+    "incoming_tke": -5.925919112001022e-05,
+    "K_diss_v": -2.1064513617984516e-11,
+    "P_diss_v": -3.5405612689821266e-09,
+    "P_diss_adv": 0.0019597651824734045,
+    "P_diss_nonlin": 5.033121923899597e-11,
+    "eke_diss_tke": 0.0,
+    "eke_diss_iw": 6.563995924028977e-08,
+    "K_diss_bot": 0.0,
+    "surface_flux_and_correction": 0.0
+  },
+  "exact_defect_reconstruction_error": 5.481291444426532e-14,
+  "binary_energy_allocation": {
+    "base": {
+      "local_eligible": false,
+      "local_dissipation": 0.0,
+      "allocation_rate": 2.182057493491041e-12,
+      "eligible_volume": 5.2110504892942266e+17,
+      "reconstructed_total_power": 1137081.176912462
+    },
+    "plus": {
+      "local_eligible": false,
+      "local_dissipation": 0.0,
+      "allocation_rate": 2.182056849901212e-12,
+      "eligible_volume": 5.2110504892942266e+17,
+      "reconstructed_total_power": 1137080.8415345529
+    },
+    "minus": {
+      "local_eligible": true,
+      "local_dissipation": 2.181993592827144e-12,
+      "allocation_rate": 2.181993592827144e-12,
+      "eligible_volume": 5.2112046333293677e+17,
+      "reconstructed_total_power": 1137081.5120835805
+    }
+  },
+  "native_tangent": -0.016301665279230108,
+  "actual_secant": 0.003160816226091072,
+  "branch_removed_secant": -0.01440096395405479,
+  "actual_defect": 0.01946248150532118,
+  "branch_removed_defect": 0.0019007013251753184,
+  "defect_reduction_fraction": 0.9023402373096332,
+  "base_floor_transition_energy": 2.7278417866760665e-25,
+  "scope": "Independent full-column primal/tangent/source/advection reconstruction from day-851 time histories. The coefficient intervention isolates the lagged buoyancy-damping branch in this paired defect; it establishes neither a model remedy nor a unique ten-year explanation.",
+  "next_gate": "Resolve both lagged damping and binary energy redistribution at this saved column before any new model trajectory. Preserve energy diagnostics and differentiate the actual implicit equation.",
+  "seconds": 0.7871157610061346
+}

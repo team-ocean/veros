@@ -1,0 +1,62 @@
+{
+  "status": "verified",
+  "checks": 142,
+  "physical_pairs": 1,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "second_step_physics_admitted": true,
+  "metric": {
+    "label": "limited-second-step",
+    "background_pattern": [
+      3.3355365213523866e-09,
+      3.314767130644569e-09,
+      2.2279592811232955e-22,
+      0.0
+    ],
+    "surface_temperature_flux": 0.0001,
+    "initial_TKE_J": 314510762034173.6,
+    "remaining_TKE_J": 302023526437806.9,
+    "physical_work_J": 8524205599774.606,
+    "background_work_J": 1.463885600342532e-06,
+    "initial_background_J": 16326771.970280603,
+    "remaining_background_J": 16326771.97027914,
+    "PE_change_J": 8531754747954.769,
+    "boundary_PE_input_J": 7549148160.0,
+    "physical_shear_J": 28922776474241.06,
+    "KE_change_J": -28922776474241.254,
+    "heat_J": 32885806470833.188,
+    "recovery_bound_J": 6793.7373869433195,
+    "net_transport_J": -2.9802322387695312e-08,
+    "energy_residual_J": 19.942830588668585,
+    "PE_work_residual_J": 20.16213747501821,
+    "maximum_physical_bank_relative_error": 1.1207193936773534e-16,
+    "maximum_background_bank_relative_error": 6.677568348598227e-17,
+    "maximum_root_residual": 2.4195282194397095e-16,
+    "maximum_factor_error": 7.062233077780416e-23,
+    "maximum_internal_cap_fraction": 0.39407020149752764,
+    "active_background_interfaces": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "imported_initially_empty_interface_J": 206148696966.65393,
+    "selected_factor": 3.2359557842060993e-15
+  },
+  "decision": "Admit two-step sensitivity experiment only. No tiny PE signal resolution or longer-window sensitivity claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_primal_saved_v1.py",
+    "sha256": "9201805a7cb1107257015b4ca8e494ac879dec10298e3078f1977883f046713a"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-primal-saved-v1-specification.json",
+    "sha256": "d674714966b19460ea579d8b2456913e35ca5cf0e3b832b2ff4e48d29db7f721"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-primal-v1-cpu/result.json",
+    "sha256": "311b0d9b0a81d55e28fe349b6df3e0c540ea1247a9f62db1b824ff108e54ddbd"
+  },
+  "seconds": 0.0527408110210672,
+  "scope": "Independent saved second-step physical audit. Interface1 import names the initially empty physical TKE interface at the start of the two-step window."
+}

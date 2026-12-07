@@ -1,0 +1,69 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_continuation_saved_v3.py",
+    "sha256": "aaa323082344eca16d981ddd94fdddb095d346d55ab1b346cd17d43e0daee5ca"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-v1-cpu/result.json",
+    "sha256": "0a2e8d42f5f525b2ecf13c1771fecde05ceb89c6f55a7bc1153d62c7e0ffc8a6"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-v1-guard.json",
+    "sha256": "56b80f9cb98c3d87797608cc3e35b0b3a4225dd42cdee5896aa21de019ef818b"
+  },
+  "calibration": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v2.json",
+    "sha256": "6dbaec3a9ae0b8631721196ed702ad0284368f019886bca344294660566f4bff"
+  },
+  "kernel_order": {
+    "path": "/home/dion/codes/veros/veros/veros.py",
+    "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+  },
+  "question": "Does the first successive V12resolved-transport step retain the original physical criteria?",
+  "criteria": "Original root1e-10, Wbank500epsilon, spectral endpoint/mean1e-11+1e-16, PE464.8836089478129Jand nativeCNcriteria retained. Mechanical face-friction source credit500epsilon from spatial audit. Independent stage identities must close before a verified physical miss is reported.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop trajectory on any verified original physical/source mismatch. Do not silently replace a stage, add power, change tolerance or claim general advection validation.",
+  "previous_failed_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v1-guard.json",
+    "sha256": "51f8d76b51ab64eae68807fe26fb310fbc41d03a12cad0e01fcd6b619ac820da"
+  },
+  "previous_failed_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v1-guard.log",
+    "sha256": "8c0354c2b911a186d127e5494e046b3b89f95752cd5a9614d5e5a2d1a03dbb1b"
+  },
+  "correction": "Initial-fixture all-Wghost equality incorrectly required native-unupdated outer west Wrow0to stay periodic. Verify updated Wregion and full Uhalos, independently reconstruct actual centered tracer transport using only its consumed interior Wcells, and verify endpoint continuity. Native states and every original physical threshold unchanged.",
+  "previous_local_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-stage-saved-v3.json",
+    "sha256": "d138ce595b76bf8322fe4656877b7893cb6cdc1b8cc69a1b76304bae189d35e3"
+  },
+  "prior_failed_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v1.json",
+    "sha256": "a57a1e52cf812871f6fcb33ff6c9dab35fd7f71707d97ba7fa207b8d5db7979b"
+  },
+  "counterexample_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v2.json",
+    "sha256": "5693883730320464dfb917fd21377ddecfc32d3487f765e2c9ff96fbbde49a5f"
+  },
+  "retained_failed_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-saved-v1.json",
+    "sha256": "7a233a0cf746e312a189c1fabfeae8a583429e4c1c56472f813d3673e393f2e3"
+  },
+  "advection_source": {
+    "path": "/home/dion/codes/veros/veros/core/advection.py",
+    "sha256": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d"
+  },
+  "momentum_source": {
+    "path": "/home/dion/codes/veros/veros/core/momentum.py",
+    "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+  },
+  "retained_closed_surface_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-continuation-saved-v2.json",
+    "sha256": "50e6d07d15adf2a154462ef16a9617a34e49c729bdba0094ad82d16baac89f26"
+  },
+  "boundary_correction": "The actual unchanged native pressure equation includes a free surface. Replace inherited rigid-lid Wtop=0assumptions with Wtop=(psi_new-psi_old)/(g*dt), closed total surface volume and explicit surface gravitational PE. Use unchanged500epsilon Wscale and original global recovery bound; native model, all original root/bank/PE/inventory and thresholds unchanged. Retain prior stricter rigid-lid audit failure, do not claim rigid-lid closure."
+}

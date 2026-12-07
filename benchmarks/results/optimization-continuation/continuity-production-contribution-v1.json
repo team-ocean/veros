@@ -1,0 +1,124 @@
+{
+  "status": "focused_continuity_contribution_published_CI_pending",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-time-decision-v1.json",
+    "sha256": "9af31e13855cf806a482b4568e83160cecf00c60b68674310b6930704fbff332"
+  },
+  "question": "Can the proven continuity correction be saved as a separable supported production contribution without disturbing the scientific campaign?",
+  "commit": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "parent_commit": "bae1c8b3fd50b78321aa2bcd0bc54ecb034a9891",
+  "author": "Dion H\u00e4fner <mail@dionhaefner.de>",
+  "PR": "https://github.com/team-ocean/veros/pull/887",
+  "public_commit": "https://github.com/team-ocean/veros/commit/26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "publication": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr887-continuity-publication-v1.json",
+    "sha256": "5ae7829110e6588b1ed9a56ec1e0d896b7acb03290aa4d2f2c6c4b56769c04ce"
+  },
+  "description": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-numerical-reliability-continuity-v1.md",
+    "sha256": "cb7cdb90b07b51ee12a3601f38f13121ebb0e245c45c1c5464127e23f8de4290"
+  },
+  "review_patch": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/continuity-production-26ea2512.patch",
+    "sha256": "80cf75370646af3f4a1111a38ce4e90c1ffdadadc6971bbdea3eee82b59706c4"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix",
+  "original_pressure_worktree_preserved": true,
+  "production_change": "Compensated face-transport products,metric divisions and vertical scan preserve small surface fluxes through cancellation. Existing full-cell wet-mask and partial-cell equations retained. Shared arithmetic moves to solver-independent coretransport; existing pressure arithmetic functions are AST-identical.",
+  "validation": {
+    "manufactured_and_saved_general": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-general-continuity-v1-cpu/result.json",
+      "sha256": "14d7aec8eb4666770cb82d2bb56b5f98bf3a38951451d2c1a5ab8ad957db936f"
+    },
+    "genuine_precision_and_velocity_derivatives": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-cpu/result.json",
+      "sha256": "675b5946a539253c2b85b7fbaff5110dbcf59b45fecfee80f573b2aec4a51d47"
+    },
+    "actual_production_saved_outputs": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-saved-v1-cpu/result.json",
+      "sha256": "223239a756a752043911a4cfbebcf27c6060b82dcc44820669b4ed76a704304c"
+    },
+    "native_reference_and_checkpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-cpu/result.json",
+      "sha256": "69ab3621b8f37c3928e6f5cb8be9ab9862751f3a11ed87d1bdefa9771896590b"
+    },
+    "final_default_environment": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-final-checks-v1-cpu/result.json",
+      "sha256": "46d73e20807dc53f6bae7a1d99ce4ab91e972c95e46b2bbaa1e0ea677f1174fc"
+    },
+    "focused_passed": {
+      "numpy": 20,
+      "jax": 29
+    },
+    "native_PyOM_momentum_passed": {
+      "numpy": 3,
+      "jax": 3
+    },
+    "isolated_disk_checkpoint_passed": 1,
+    "saved_outputs_bitwise_per_backend": 4,
+    "pressure_functions_AST_unchanged": [
+      "_two_sum",
+      "_two_product",
+      "_weighted_sum",
+      "preserve_transport"
+    ],
+    "Black": "passed",
+    "flake8": "passed --jobs1",
+    "whitespace": "passed"
+  },
+  "retained_stops": {
+    "inactive_fraction_fixture": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v1-cpu/result.json",
+      "sha256": "2f40241c2f31f94a8504b9cb73056d69fd548524aa9985f0b05e6822963a1b9e"
+    },
+    "quantized_input_scope": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v2-cpu/result.json",
+      "sha256": "540650495fea137ad89869e3491307dbc02dfe6119c135a200f6c0ce1806119c"
+    },
+    "native_loader": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v1-cpu/result.json",
+      "sha256": "4b495d6ee26e9e5b33686080881fe78d8b67519441db28720e30ca53a1a2276d"
+    },
+    "combined_resource_stop": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v2-guard.json",
+      "sha256": "319856113324120a6ad2eee19b545e828c4723f7fdc17ba6f2f4663cbe3d0c7a"
+    },
+    "combined_JAX_completed_progress_markers": 44,
+    "interpretation": "The combined run stopped at its240secondcap without a recorded assertion failure. It is not relabeled passed. Fresh selected disk-checkpoint and JAXPyOMgroups passed. Broad wrapper model-call zero placeholders were not instrumented counts and must not be interpreted as zero integrations."
+  },
+  "source_retention": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-source-retention-v1.json",
+    "sha256": "da31e6c2bc25ded043f49dc57ff5c148e389d326dfc20c7d8d3527f4c35bb0fa"
+  },
+  "remote_CI": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-ci-v1.json",
+    "sha256": "342ba6986e5fee586c061c21e3093c003df63cd2e6e2a3a531b640070261e3ea"
+  },
+  "scientific_scope": "Original V19source/probe7paired-time success and all older finite/reverse/failure scopes are unchanged. This contribution contains numerical continuity and tests only,not experimental source physics. Generic velocity/partial-cell arithmetic checks do not establish changed-map full derivatives,annual response or physical adoption.",
+  "review": {
+    "tidy_scope": "Six-file isolated diff only; old pressure worktree and campaign artifacts excluded.",
+    "coupling": "Repository-wide search found no stale externaltransport imports; pressure and momentum now share a neutral coremodule.",
+    "YAGNI": "No new settings,backend layer or production state. Scan uses two-dimensional residual carries.",
+    "reuse": "All four preexisting pressure arithmetic functions retained exactly; no duplicated compensated primitives.",
+    "simplification": "Wet-mask and fractional-face equations share the same scan while retaining their original mask order.",
+    "deslop": "Repository-wide prose/import search completed. New docstrings are one line; old momentum continuity docstring reduced from five source lines to one. New names clarify pair arithmetic and independent reference helpers. No em-dash or semicolon prose splices introduced."
+  },
+  "cost": {
+    "recorded_utc": "2026-11-16T00:17:31.612164+00:00",
+    "activation_start_utc": "2026-11-15T23:26:55+00:00",
+    "active_window_minutes": 50.61020273333334,
+    "decision_stages": 4,
+    "guarded_seconds": 386.09599071601406,
+    "maximum_sampled_process_tree_MiB": 2153.984375,
+    "remote_CI_compute_not_included": true,
+    "prior_usage_review_stop": "Prepared test did not execute before a temporary approval-review usage limit; resumed through the approval process. No bypass."
+  },
+  "next_action": "Poll existing exact-head26ea2512CIjobs from continuity-production-ci-v1; never rerun unchanged jobs. Inspect and fix any real failure before declaring contribution ready. All16success permits a new CIacceptance record; pending is a verified wait,not goal completion. In the next bounded scientific cycle,return to changed-map cumulative circulation JVPusing frozen V19/probe7and independently checked source/tracer/funding/bank tangents,then original signed finite/reverse/spatial gates; no old derivative reuse. Preserve old pressure worktree and all source histories.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "plan_criteria": "unchanged",
+    "merge": "not requested or performed"
+  }
+}

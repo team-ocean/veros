@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_burst_saved_v1.py",
+    "sha256": "a79591857ca2bb4699bf1922359990a47f8b3332733f28a57d7a4c430b6e16d9"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v2-cpu/result.json",
+    "sha256": "5e356afa9be73f2f7743b4b9bcb26239fa7d3e81d5c2255f38a5fe9d69553c56"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-burst-replay-v2-guard.json",
+    "sha256": "0aa491d86e76a21591d6798df454c9c0d77e18f8e2044d903e985b86b9c5161c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-even-growth-v1.json",
+    "sha256": "3070fd59a18c4a8ee6308f8445457b9f5f740b230f61c997b806c20f0a58cdab"
+  },
+  "pressure_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_baseline_prefix_saved_v1.py",
+    "sha256": "0ac998de1b47693331842e8f946714dbfb7a08f1546f05a479b62d34e8fcc8e2"
+  },
+  "question": "Do independent thermal and neutral reconstructions identify the process stage of the day255even burst and any captured neutral branch changes?",
+  "criteria": "Unchanged500epsLDinput-scaled thermal budgets and128epsLDsource/linear/coefficient reconstruction bounds, exact archived numerical observation replay. Count face-supported changes in stability, absolute-slope sign and lateral steep-floor selection from captured actual arguments. Reconstruct all fourAi tensors and K11/K22/K33 without producer/model code. Attribution remains scoped to actual stages unless a distinct counterfactual supports intrinsic curvature.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "51saved thermal steps,1020selectedlinear systems and192neutral operand records. Annual saved audit240days/4800samples took7.04s/766MiB;120s/1500MiB permits richer coefficient reconstruction.",
+  "stop_rule": "Stop on provenance, exact replay, source/budget/linear/tensor reconstruction or resource failure. Preserve all negative results. No full annual neutral identity, Taylor or fit clearance. Use the dominant actual stage and captured branch support to choose the next causal test."
+}

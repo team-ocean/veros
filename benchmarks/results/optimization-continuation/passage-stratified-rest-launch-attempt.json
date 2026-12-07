@@ -1,0 +1,9 @@
+{
+  "status": "error",
+  "stage": "guard_import",
+  "returncode": 1,
+  "error": "ModuleNotFoundError: No module named 'benchmarks'",
+  "command": "env/veros-verification/bin/python benchmarks/results/optimization-continuation/passage_stratified_rest_guard.py",
+  "new_model_steps": 0,
+  "correction": "Set PYTHONPATH to repository before guard import; no numerical source or criterion change."
+}

@@ -1,0 +1,54 @@
+{
+  "status": "verified_saved_surface_heat_and_salt_work",
+  "columns": {
+    "focal": {
+      "owned_index": [
+        23,
+        23
+      ],
+      "input_temp": 26.234541128320824,
+      "input_salt": 33.026412495580864,
+      "final_temp": 26.234563028332172,
+      "final_salt": 33.02641410159996,
+      "adjusted_prescribed_heat_flux_w_m2": -11.185339385287465,
+      "sst_feedback_heat_flux_w_m2": 32.90404952403123,
+      "applied_heat_flux_w_m2": 21.718710138743766,
+      "salinity_restoring_flux_psu_m_s": -1.2832568929188056e-06,
+      "heat_work_debit_w_m2": 0.0005649915471873633,
+      "salt_work_debit_w_m2": 0.0003251567861198861,
+      "archived_work_debit_w_m2": 0.0008901483333082609,
+      "reconstructed_work_debit_w_m2": 0.0008901483333072493
+    },
+    "comparison": {
+      "owned_index": [
+        33,
+        11
+      ],
+      "input_temp": 19.019757466581865,
+      "input_salt": 35.40858037358168,
+      "final_temp": 19.019724117567584,
+      "final_salt": 35.40857618638188,
+      "adjusted_prescribed_heat_flux_w_m2": 59.345743721707166,
+      "sst_feedback_heat_flux_w_m2": -37.10783116102423,
+      "applied_heat_flux_w_m2": 22.237912560682936,
+      "salinity_restoring_flux_psu_m_s": 1.7743866052012789e-06,
+      "heat_work_debit_w_m2": 0.00047505522993650966,
+      "salt_work_debit_w_m2": -0.0004552760107781841,
+      "archived_work_debit_w_m2": 1.9779219157277952e-05,
+      "reconstructed_work_debit_w_m2": 1.977921915832559e-05
+    }
+  },
+  "scope": "Two archived phase-zero columns, using the original forcing data and occupied surface W metric. Specific-volume derivatives are reconstructed independently by pressure quadrature. This is the archived signed forcing term and does not change boundary energetics.",
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-boundary-work-v3-specification.json",
+    "sha256": "cfb5dbee69bce005f3fa8c932cb18755067561bb7fe0e3bce6d873e0578da641"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_boundary_work_v3.py",
+    "sha256": "1dbb0b45dfeeced612fc358ee96a67d09f58fb769f5c85d65ac15edc50e8480a"
+  },
+  "host_seconds": 0.32024944099248387
+}

@@ -1,0 +1,25 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_root_saved_v1.py",
+    "sha256": "b798dac4cce2a8622af3a201a9e4df5293ad5c0cba591414a63f0b5d456a169b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-v1.json",
+    "sha256": "e06cc72d6c28da8369302a6087852287d216a3d64eee918c1e492fea8cd1ee78"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-root-v1-guard.json",
+    "sha256": "c9c997759fba079bb7b7c2bcbecbf2c6d551a9fa3dd1aa74ca1ebde5e064ab1c"
+  },
+  "question": "Do independent90digit residual-preserving roots verify coupled binary64finite responses and native reserve retention?",
+  "criteria": "Each finite work error<1percent of original verified curvature, coefficient/field relative2e-13, normalized90digit root1e-65, native positive limiting reserve unchanged, original Taylor1.8and fullnativefailure retained.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "maximum_reference_evaluations": 600,
+    "reference_roots": 8,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on root/reference/reserve/field failure. Full37step experiment admitted only after all independent checks pass."
+}

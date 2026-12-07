@@ -1,0 +1,38 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently verify the saved native coupled-rate JVPs, VJP, finite-difference groups and physical endpoints.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_derivatives_saved_v1.py",
+    "sha256": "26a878e95941a895af377694d4fbc420b29bf4bc02f7c8735c862493329edf46"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_derivatives_saved_v1_guard.py",
+    "sha256": "d10df94b8959e72bda753898f60e4fbf8aa412e833f1d854da0dbc74bb331ed2"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu/result.json",
+    "sha256": "8aaf32b1449d6dacb6a04a7dedea40dcd1432060115f5e5a2009cd5fa0a6dc90"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-cpu-guard.json",
+    "sha256": "97af11616e6e72a7d2bcf9f7d0367b851ab638dd4a3053abed10c9cfd4650e34"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-derivatives-v3-specification.json",
+    "sha256": "2830161ed0a4092ec96cdd3a4e7fb67458b51dd89496c01fb8dfcf99de854e77"
+  },
+  "independent_solver_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-saved-verification.json",
+    "sha256": "90dc195ba8493e236f1b259639f4f1ff27180f7e6f0044831d2c788faa90db71"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Independent longdouble dense reconstruction of all nine saved physical endpoints, native tangent/adjoint algebra and original four-group finite-difference tolerances. Unsheared stable linear-EOS fixture only; no native rerun, global uniqueness, full temporal convergence or production support."
+}

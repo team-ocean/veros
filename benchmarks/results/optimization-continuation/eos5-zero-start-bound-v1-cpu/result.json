@@ -1,0 +1,124 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "acceptedfreshzerophysicalreference",
+      "passed": true
+    },
+    {
+      "name": "stablepositivebackgroundandfraction",
+      "passed": true
+    },
+    {
+      "name": "sameconstitutivebranches",
+      "passed": true
+    },
+    {
+      "name": "nonnegativefiniteEKEpower",
+      "passed": true
+    },
+    {
+      "name": "exactbinaryzeroenergysupport",
+      "passed": true
+    },
+    {
+      "name": "strictlystableMetzlercomparison",
+      "passed": true
+    },
+    {
+      "name": "bootstrapfloor/background/geometricdomain",
+      "passed": true
+    },
+    {
+      "name": "independentsavedmomentconsistency end",
+      "passed": true
+    },
+    {
+      "name": "independentsavedmomentconsistency mean",
+      "passed": true
+    },
+    {
+      "name": "independentsavedmomentconsistency mean_mu",
+      "passed": true
+    },
+    {
+      "name": "independentsavedmomentconsistency mean_kh",
+      "passed": true
+    },
+    {
+      "name": "independentsavedmomentconsistency heat",
+      "passed": true
+    }
+  ],
+  "new_roots": 0,
+  "new_ODE_integrations": 0,
+  "new_native_steps": 0,
+  "new_AD": 0,
+  "MP_matrix_exponentials": 1,
+  "seconds": 0.1438588900200557,
+  "minimum_length_m": 1e-08,
+  "maximum_startup_threshold_specific_energy": 2.996748031777005e-20,
+  "maximum_rawviscosity_to_floor": 0.017921713902723718,
+  "maximum_length_to_minimum_layer": 0.00543942683144153,
+  "maximum_energy_end_error_bound": 4.4392050712655465e-21,
+  "maximum_energy_mean_error_bound": 4.235725347420708e-21,
+  "maximum_kh_mean_error_bound": 5.991230325203857e-21,
+  "maximum_heat_mean_error_bound": 1.0512602968871974e-22,
+  "independent_work_error_bound_J": 0.004361802909497321,
+  "original_work_precision_J": 0.01,
+  "local_bank_defect_bound": 4.731861281555645e-19,
+  "original_local_bank_bound": 5.187275171388419e-19,
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-bound-v1-cpu/80digit-startup-bounds.npz",
+    "sha256": "64e9eb4407bc91c5acd17cbac97e4cc12a6135e68159cf923310a3e154b4a1be"
+  },
+  "moment_comparisons": [
+    {
+      "moment": "end",
+      "analytic_defect_fits_original_moment_precision": true,
+      "saved_reference_agrees_with_bound_plus_original_precision": true,
+      "maximum_saved_difference": 8.229923431539339e-23,
+      "maximum_bound": 4.4392050712655465e-21
+    },
+    {
+      "moment": "mean",
+      "analytic_defect_fits_original_moment_precision": true,
+      "saved_reference_agrees_with_bound_plus_original_precision": true,
+      "maximum_saved_difference": 8.717514784470316e-23,
+      "maximum_bound": 4.235725347420708e-21
+    },
+    {
+      "moment": "mean_mu",
+      "analytic_defect_fits_original_moment_precision": true,
+      "saved_reference_agrees_with_bound_plus_original_precision": true,
+      "maximum_saved_difference": 5.421010862427522e-20,
+      "maximum_bound": 0.0
+    },
+    {
+      "moment": "mean_kh",
+      "analytic_defect_fits_original_moment_precision": true,
+      "saved_reference_agrees_with_bound_plus_original_precision": true,
+      "maximum_saved_difference": 1.2989921426729615e-22,
+      "maximum_bound": 5.991230325203857e-21
+    },
+    {
+      "moment": "heat",
+      "analytic_defect_fits_original_moment_precision": true,
+      "saved_reference_agrees_with_bound_plus_original_precision": true,
+      "maximum_saved_difference": 2.231321895769518e-25,
+      "maximum_bound": 1.0512602968871974e-22
+    }
+  ],
+  "minimum_length_startup_bound_passed": true,
+  "scientific_interpretation": "Uniform native minimum-length defect fits original moments,localbank and independentwork ceilings;admit one nativezero-start conditional withoutpositiveenergyseed.",
+  "next": "Oneboundednativezero-startconditionalatthesavedacceptedmeans,withfullsource/CN/EOS/physicalbudgetchecksandreferencecomparison.",
+  "scope": "Oneacceptedfresh98E/2Scolumnconditional. For all trajectories in the floor-viscosity,Pr10,below-background,geometricallyuncapped domain,r(E) differs from the affine buoyancy-length model only below E*=N*ell_min^2/2. Uniformvariation-of-constantsbounds andbootstrapbarrier coverthatminimum-lengthregionforzeroenergyinitialization. Savedfull-lawDOP853/RK45momentsareindependentcomparisons. Notnewroot/native/AD/globalinitializationproof.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_zero_start_bound_v1.py",
+    "sha256": "89d1d82a61e1806fa15caf969abf36e831b50a523b32db7fde7c0dcd44366ce6"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-zero-start-bound-v1-specification.json",
+    "sha256": "8b28a04f3ceeb73db885d9b72efc69bb7072dfea474352e23ecbb7174f81c06f"
+  }
+}

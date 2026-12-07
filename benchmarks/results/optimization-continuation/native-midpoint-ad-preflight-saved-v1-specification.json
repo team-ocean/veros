@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_ad_preflight_saved_v1.py",
+    "sha256": "1f9462dc2749223e79db9d083659e966c88100a93c9d856b33bf84e0073adf85"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-preflight-v1-cpu/result.json",
+    "sha256": "0f988d38041c5f0f675ba900061619de6b544b2d4633755e0c9d9ab401e1b237"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-preflight-v1-guard.json",
+    "sha256": "c54436d72f077c282a45546e08ecfbd775ea5c57134aa51d0f7548bb5cc41d21"
+  },
+  "solver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "native_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_production_saved_v1.py",
+    "sha256": "2cbc275c14db95922db5f434d98ef005ed84e880e45f54f8b543aab1df600540"
+  },
+  "column_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_column_saved_v1.py",
+    "sha256": "c7bf525751fb351403a039a6aebb3706ab8a940507980ac5d5b5d14f880e3d6f"
+  },
+  "eos": {
+    "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+    "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+  },
+  "independent_checks": "All13physical pairs use unchanged frozen native midpoint LD dense/source/matrix-exponential audit. Exact full145field baseline replay and analytic control family/EOS/enthalpy. Reconstruct92features, all36original-tolerance feature-group FD checks and VJP contraction. No repeated native model or AD calls.",
+  "derived_diagnostics": "Project declared field derivatives to PEgain with centered initial temperature derivative subtracted, physical shear via CN kinetic energy identity, and TKEheat via complete energy identity. Normalize by fixed baseline initial bank. Compare with independently reconstructed native transfer FD values at the same original scales, applying original1e-8+.002*absoluteDerivative criterion to each of18scalar comparisons. This supplements the original36feature-group checks without changing them.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_saved_physical_pairs": 13,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Preserve and stop on any full-carry/control/physical/product/FD failure; no full-hour derivative support from a local preflight."
+}

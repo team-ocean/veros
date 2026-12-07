@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "checks": 48,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "cases": [],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v1.py\", line 165, in <module>\n    try:run()\n        ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v1.py\", line 161, in run\n    for entry in raw['cases']:result['cases'].append(pair(entry,raw,primary,next(q for q in screen['cases'] if q['label']==entry['label']),reference))\n                                                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v1.py\", line 82, in pair\n    check(abs(mixpe-boundary-rho*np.sum((work+bgwork)*wv))<=LD(crit['PE_recovery_bound_J']),'original actual mixing PEwork recovery')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v1.py\", line 18, in check\n    result['checks']+=1;assert bool(okay),name\n                               ~~~~^^^^^^\nAssertionError: original actual mixing PEwork recovery\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_primal_saved_v1.py",
+    "sha256": "7ee7bd619558ad9515a997f645107cafd36107a49804d5dfe812180770339c0d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-saved-v1-specification.json",
+    "sha256": "ac55273b6216dd4416f9b0957945d2a2b2842913d5c3bdbe31fa2aaa4263e447"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+    "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+  },
+  "seconds": 0.03755852600443177
+}

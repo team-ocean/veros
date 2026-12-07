@@ -1,0 +1,109 @@
+{
+  "status": "verified_saved_passage_stencil_holdout",
+  "outcomes": {
+    "coarse_velocity": {
+      "relative_RMS_errors": [
+        0.05643471716241468,
+        0.06304814022197294,
+        0.08540784757933002
+      ],
+      "full_window_integrated_relative_errors": [
+        0.045579953033810156,
+        0.05106483327493625,
+        0.06757719108910852
+      ],
+      "defined_steps": 96,
+      "simultaneous_pass_steps": 75,
+      "consecutive_passing_steps_at_end": 0,
+      "early_first_pass_step": 1,
+      "blocks": [
+        {
+          "first_step": 1,
+          "last_step": 48,
+          "simultaneous_pass_steps": 48,
+          "defined_steps": 48,
+          "integrated_relative_errors": [
+            0.01746068209063582,
+            0.017717699663913827,
+            0.027008506985562116
+          ]
+        },
+        {
+          "first_step": 49,
+          "last_step": 96,
+          "simultaneous_pass_steps": 27,
+          "defined_steps": 48,
+          "integrated_relative_errors": [
+            0.06703860707097274,
+            0.08158603689324956,
+            0.09634003158323973
+          ]
+        }
+      ],
+      "endpoint_relative_errors": [
+        0.10773909038982069,
+        0.16217453354759326,
+        0.16217453354759326
+      ],
+      "endpoint_passes": false,
+      "all_holdout_integrals_pass": true
+    },
+    "fine_velocity": {
+      "relative_RMS_errors": [
+        0.023479354136757048,
+        0.0262308324798607,
+        0.035533465926693694
+      ],
+      "full_window_integrated_relative_errors": [
+        0.017748939567340236,
+        0.01988476467145198,
+        0.026314715152985915
+      ],
+      "defined_steps": 96,
+      "simultaneous_pass_steps": 96,
+      "consecutive_passing_steps_at_end": 96,
+      "early_first_pass_step": 1,
+      "blocks": [
+        {
+          "first_step": 1,
+          "last_step": 48,
+          "simultaneous_pass_steps": 48,
+          "defined_steps": 48,
+          "integrated_relative_errors": [
+            0.004206031221934062,
+            0.004267943118169382,
+            0.0065059671237025565
+          ]
+        },
+        {
+          "first_step": 49,
+          "last_step": 96,
+          "simultaneous_pass_steps": 48,
+          "defined_steps": 48,
+          "integrated_relative_errors": [
+            0.028083936709633366,
+            0.03417817279637262,
+            0.04035894341783383
+          ]
+        }
+      ],
+      "endpoint_relative_errors": [
+        0.046149568263514885,
+        0.06946675231319258,
+        0.06946675231319258
+      ],
+      "endpoint_passes": true,
+      "all_holdout_integrals_pass": true
+    }
+  },
+  "coefficient": 2.0358268531865193,
+  "verified_native_operator_rows": 384,
+  "heldout_native_times": 96,
+  "cpu_peak_rss_mib": 187.61328125,
+  "original_coupled_gate_changed": false,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "seconds": 3.6860236789998453,
+  "specification_sha256": "b7860a9cd5b7166cec46ecefedf54772c3325a769982fac95b2a10a3d2f88005",
+  "producer_sha256": "a412d90c6fc680b0d58834bf7c476879e802342f4d46eccb39b7f8164a9ab8bf"
+}

@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_face_prefix_continuity_v1.py",
+    "sha256": "24065814235f867234f9e970ebf3c909c3f47d5eb6be6d5843995041879b34c0"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/compensated_face_prefix_v1.py",
+    "sha256": "25b7a221be9c2d9e233bf739b5014bb2574b6f29a8e6eaaef7c7e6a4543bfe00"
+  },
+  "reference_mechanism": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-volume-saved-v1-cpu/result.json",
+    "sha256": "8dcdcba8e020bb3e3b3c26f02fcbed53a4300d14877ff826ee3c799b702439d9"
+  },
+  "cases": [
+    {
+      "label": "failed-source-half",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/baseline-fine0-report.json",
+        "sha256": "4da720ff7e77b56b07b1d654b2dfcb91495551c71c5ef0a8229226349e2c09a9"
+      }
+    },
+    {
+      "label": "accepted-source-full",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-primal-v1-cpu/native-report.json",
+        "sha256": "892da0f01f1be199dc33bc212853d8349ee65181a9a68396f7bab5c4059e5f53"
+      }
+    },
+    {
+      "label": "accepted-active-third",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-matched-v1-cpu/ordinary-report.json",
+        "sha256": "2886db778f27137492496073255223b8358d7a404693c7ee2687daa0229f3728"
+      }
+    },
+    {
+      "label": "accepted-original-first",
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+        "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+      }
+    }
+  ],
+  "question": "Does compensated64bitface-prefix continuity recover the original volume/local/free-surface precision on the actual counterexample without changing velocities?",
+  "hypothesis": "Error-free prefix products and sums preserve the cancellation lost by layerwise divergence accumulation.",
+  "alternative": "Represented velocity/metric compatibility or compiled arithmetic prevents the original precision.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 3000,
+    "saved_cases": 4,
+    "backend_kernel_calls": 8,
+    "native_model_steps": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "criteria": "Original500epsilonlocal continuity,global surface volume and free-surface kinematics. NumPy/JAX64bitwise parity. Independent80digit reference per saved state.",
+  "stop_rule": "Stop first mismatch or missing wet-state scope; no tolerance,pressure,velocity,input or physical-policy change. No unchanged failed model retry.",
+  "scope": "All-wet saved research64x2x4states only. Production topology/backend/derivative support remains separate."
+}

@@ -1,0 +1,84 @@
+{
+  "version": 4,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_products_v4.py",
+    "sha256": "ff995cf88e97410bcc094481a705142aea9644d38a28cdf3c8c76f653a900ba8"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_prescribed_salt_policy_v1.py",
+    "sha256": "b26acfd9fe42973d7aef300b475ecdcfd58f00104a0b3143f277dfcb8c23b9e6"
+  },
+  "source_preflight": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-preflight-v1.json",
+    "sha256": "1eca016b8770c29d07065deeb02e93b12e9eaee6343e5949929bd159423cc8a5"
+  },
+  "annual_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "incoming": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-crossing-baseline-v1-cpu/checkpoint-171.npz",
+    "sha256": "a761ca68a879cdbfae8c0922ae943de3f886a6e3615d31f507f708c40c4d8294"
+  },
+  "GPU_operator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-original-gpu-operator-recovery-v2-gpu/complete-original-GPU-operator.npz",
+    "sha256": "f6745cafc1582a188570d9dc6f55279b627368d9475b2150daf75e1fca0952b0"
+  },
+  "control_indices": [
+    8,
+    9,
+    4
+  ],
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "question": "Do actual one/two-step native threecontrol JVP/checkpoint VJP products for the separately prescribedsalt source agree with independent extended ordinaryreferences at the existing two scales?",
+  "physics": "Sameglobal4deg geometry/linearEOSoption5/prescribedpositive mixing and existing annual controlfamily, newheatcap and imposedclimatological saltboundary only. Incoming savedpre172state cast tobinary64, then originalcontrol preparation/EOS initialization applied. NumPyreference will start from actualsaved controlledGPUinputs and parameters. No changedannual/reference admission.",
+  "criteria": {
+    "primal_rtol": 1e-10,
+    "primal_atol": 1e-09,
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "Taylor_floor": 1e-10,
+    "minimum_Taylor_order": 1.7
+  },
+  "observations": "Same64physicalweighted features; derivativeprofile checks use original firstwindow60x60Cholesky and four15level groups, plus separately declared four-scalar block at same numericalbudget. Fullseeded reverse and all172checkpoint replay.",
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "minimum_free_GPU_mib": 6500,
+    "GPU_fraction": 0.45,
+    "maximum_timestep_or_product_evaluations": 30,
+    "ordinary_steps": 24,
+    "timestep_JVP_products": 0,
+    "checkpoint_sweeps": 1,
+    "maximum_snapshot_bytes": 805306368
+  },
+  "cost_basis": "V3 completed one-step reverse in250.76s; second sweep hit3000MiB at262.79s. Matched original successful annual preflight used4000MiB with3137.18MiB peak. One fresh two-step reverse compile plus24ordinary FDsteps capped360s/4000MiB, no repeated successful JVP/one-step reverse. Earlier failures retained.",
+  "stop_rule": "Stop on source/runtime/operator/restore/schema/status/replay/finiteness/transpose/resource failure. Record scientific FD/Taylor outcomes independently; no annual extension, originalgate change, prior/noise change or originalnegative path run.",
+  "revision": "V3 isolated one-step reverse passed; two-step compilation exceeded3000MiB. Reuse that complete one-step reverse and V2forward products without repeating either. Do24FDordinary steps first, then only two-step checkpoint sweep. Raise host cap to4000MiB, matching originalsuccessful annual preflight whose recorded peak3137.18MiB exceeded the earlier3000MiB cap. No physics/tolerance/operator change.",
+  "reused_forward": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-gpu/result.json",
+    "sha256": "64302c5cb5b3cb6c19fa09c7d532b8153c0162f9182bde8cb97887014757429f"
+  },
+  "reused_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v2-guard.json",
+    "sha256": "3ecf5fd3e2cf20cdc33cc5c04d3d056957aad7143aabfec98e2b2d9bb457b372"
+  },
+  "reused_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v3-gpu/result.json",
+    "sha256": "0481166426fde0215c85f3002029bda24446718551f8a0067cb5b0762aa2259c"
+  },
+  "reused_reverse_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-ice-prescribed-salt-products-v3-guard.json",
+    "sha256": "73b887efd360dece84907c68a1eea8e89172f38d49509976090d39dcd0d06e28"
+  },
+  "matched_memory_basis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu-guard.json",
+    "sha256": "66bd6d7ea5766fc1281ed85f08ad8a9f567052bd70eedb2a4511dcf4b6eac553"
+  }
+}

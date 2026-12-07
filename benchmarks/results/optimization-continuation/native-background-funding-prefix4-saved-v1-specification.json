@@ -1,0 +1,31 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_prefix4_saved_v1.py",
+    "sha256": "ff4ab8cd69aa64f37a56a989e3c286f88da478e3a26dd15cd0ee439fd35a7e63"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix4-v1-cpu/result.json",
+    "sha256": "02b616f9d5eef6a37afe00f961b8a743d9ea134790e68c49b8f1d3394a1fc571"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix4-v1-guard.json",
+    "sha256": "9b114b35d69ad91f46b7fef3d326650680ae20c39e0847585e3839a666f90e56"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "finite_criteria_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-specification.json",
+    "sha256": "9959527534ab5d9e2b8bd3a7614c7c61a999a7c1e4eff3efa980c1ef365cd1b4"
+  },
+  "question": "Does the matched first-interval2to4refinement resolve the physical funding effect under unchanged thresholds?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 50
+  },
+  "decision_rule": "Independently audit all50native pairs with phase-specific timesteps, original physical criteria and exact transition carry; compare effect change to1percent of original743.103526Jprediction. Order/remaining error are descriptive estimates only."
+}

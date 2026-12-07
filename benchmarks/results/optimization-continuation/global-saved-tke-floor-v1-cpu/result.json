@@ -1,0 +1,124 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "accepted exact source-demand ownership",
+      "passed": true
+    },
+    {
+      "name": "frozen diffusivity kernel",
+      "passed": true
+    },
+    {
+      "name": "zero-energy turbulence contribution and order of floor application",
+      "passed": true
+    },
+    {
+      "name": "declared constitutive branches",
+      "passed": true
+    },
+    {
+      "name": "nonempty incoming stable/nonpositiveTKE support",
+      "passed": true
+    },
+    {
+      "name": "separate scalar and array floor/profile calculations",
+      "passed": true
+    },
+    {
+      "name": "stored incoming sqrtTKEexactly zero",
+      "passed": true
+    },
+    {
+      "name": "captured heat and momentum diffusivities equal independent prescribed floors at original equation tolerances",
+      "passed": true
+    },
+    {
+      "name": "captured demand weighting matches exact original diagnostic group",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "roots": 0,
+  "AD_calls": 0,
+  "seconds": 0.07131262702750973,
+  "nodes": 13364,
+  "kappaH_maximum_absolute_error": 1.3552527156068805e-20,
+  "kappaM_maximum_absolute_error": 0.0,
+  "kappaH_mismatched_nodes": 0,
+  "kappaM_mismatched_nodes": 0,
+  "maximum_stored_sqrttke": 0.0,
+  "minimum_stored_mixing_length": 1e-08,
+  "maximum_stored_mixing_length": 1e-08,
+  "depth_profile_m2_s": [
+    0.00012882017135756491,
+    0.00012712600174824792,
+    0.00012322455788374195,
+    0.00010753651519465253,
+    5.178457160452335e-05,
+    3.7912536906210286e-05,
+    3.428174579708261e-05,
+    3.268785146307318e-05,
+    3.181877667554011e-05,
+    3.129209920873049e-05,
+    3.095793030750122e-05,
+    3.0746977859206314e-05,
+    3.0611354132481723e-05,
+    3.052294937336187e-05,
+    3.0462809824520265e-05
+  ],
+  "global_stable_unfunded_diffusivity_floor_verified": true,
+  "demand_weighted_floor_supported_fraction": 1.0,
+  "captured_vertical_mixing_positive_debit_W": 397469370077.05054,
+  "source_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "archived_sources": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/sources/8c957e0c8d9b99b96a2e2f1e56986eea3e2c5e6502cff8acfc27ffce82ec4908.zip",
+    "sha256": "eef6bd86859c2aa974f130f1399dd2bba2014c0e3ef92bdbb98668ea474c87b2"
+  },
+  "reconstruction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-floor-v1-cpu/floor-reconstruction.npz",
+    "sha256": "45f1fc41d7131e152549e1c2744e61a1e0024d28a0dcad2bdc3466ad9e5dd8a2"
+  },
+  "selected_column": {
+    "interior_index": [
+      24,
+      19
+    ],
+    "native_index": [
+      26,
+      21
+    ],
+    "longitude": 98.0,
+    "latitude": -2.0,
+    "kbot": 2,
+    "selected_negative_deficit_J": 860809190941068.9,
+    "profiles": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-demand-v1-cpu/selected-column.npz",
+      "sha256": "dc002f53d5b50e8f1555e6eaffddf053e0583729cf346bd79af58c469de8902f"
+    },
+    "selection": "Maximum column-integrated endpoint deficit restricted to incoming stable/nonpositiveTKE cells;no repair or positive-part initial condition."
+  },
+  "settings": {
+    "kappaH_min": 2e-05,
+    "kappaM_min": 0.0002,
+    "enable_kappaH_profile": true,
+    "enable_Prandtl_tke": true,
+    "tke_mxl_choice": 2,
+    "eq_of_state_type": 5,
+    "dt_mom": 1800.0,
+    "dt_tracer": 86400.0
+  },
+  "scope": "Independent depth-floor/profile reconstruction where archivedincomingTKE<=0andN>0. Stored heatdiffusivity andviscosity equal their prescribedfloors. CapturedP_diss_vweighting only,not a reconstructed finitePEbudget or proof of historicalcause. Does not adopt signedenergyclipping,externalrecharge or a replacement globalinitialization.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_saved_tke_floor_v1.py",
+    "sha256": "ce91f6dab2cc047bcbfffca8debfbb482e86d0797bf7dfaebb7e41c5ef9e00e2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-saved-tke-floor-v1-specification.json",
+    "sha256": "9d2760dc4d3f09d9496d76713771948ca8b4576356a4c21fe7c171cccd4925ef"
+  }
+}

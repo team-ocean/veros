@@ -1,0 +1,101 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_production_isolated_v1.py",
+    "sha256": "e28a04b7d0c5be0d5ac1bb09b03a220d518b3db80fb2f33d52032239d6385b95"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/transport.py",
+      "sha256": "ee454efe26fb5c9060ad0788964c0ffd32954cd057ff8a35c9a9f118a1378955"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/external/solve_pressure.py",
+      "sha256": "3c1a37cc3c17808e9bab35e3ff15e7d5821a50b0984561b6920d725d684a2ca9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/test/continuity_test.py",
+      "sha256": "71c50bcfce1bb92ddfede9194c39fac155f1c454ac2e5f59af2e61847af31e79"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/test/pressure_transport_test.py",
+      "sha256": "002a5d0d064d6833759649df729d6608ff453fd286865d2d4c8713b9bc516529"
+    }
+  ],
+  "tests": [
+    "test/continuity_test.py",
+    "test/pressure_transport_test.py",
+    "test/bathymetry_test.py",
+    "test/pyom_consistency/momentum_test.py"
+  ],
+  "question": "Does fresh-process isolation complete the remaining JAXchecks without the combined collection context?",
+  "hypothesis": "The nested PyOMconftest applies its fork marker to every collected item; selecting disk checkpoint alone avoids that execution context.",
+  "alternative": "The disk checkpoint itself remains too slow or fails,requiring a baseline comparison before a production claim.",
+  "budget": {
+    "timeout_seconds": 240,
+    "process_memory_MiB": 4000,
+    "pytest_groups": 2
+  },
+  "stop_rule": "Same total240s4000MiBguard,two selected fresh JAXprocesses only. Do not repeat completed NumPy/focused tests or increase failed-run budget. Capture each group and stop first failure. No test/tolerance change.",
+  "scope": "Focused production and pressure tests only; broader momentum/partial-cell/CIcoverage remains separate.",
+  "retained_fixture_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v1-cpu/result.json",
+    "sha256": "2f40241c2f31f94a8504b9cb73056d69fd548524aa9985f0b05e6822963a1b9e"
+  },
+  "change": "Expose existing cached LAPACK/BLAS/Fortran shared-library directories to the compiled PyOMmodule. V1stopped at dynamic loading before any native-reference comparison. Production code and test criteria unchanged.",
+  "retained_quantized_input_tests": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v2-cpu/result.json",
+    "sha256": "540650495fea137ad89869e3491307dbc02dfe6119c135a200f6c0ce1806119c"
+  },
+  "pyom2_lib": "/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so",
+  "cost_basis": "Focused actual precision/derivative/pressure suite took20.57s at886MiB. Additional existing bathymetry/geometry/restart/adjoint and70x60x50PyOMmomentum tests add full integration and native reference coverage; budget240s4000MiB for two serialized backends.",
+  "frozen_sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-regressions-v1-sources/veros/core/transport.py",
+      "sha256": "ee454efe26fb5c9060ad0788964c0ffd32954cd057ff8a35c9a9f118a1378955"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-regressions-v1-sources/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-regressions-v1-sources/veros/core/external/solve_pressure.py",
+      "sha256": "3c1a37cc3c17808e9bab35e3ff15e7d5821a50b0984561b6920d725d684a2ca9"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-regressions-v1-sources/test/continuity_test.py",
+      "sha256": "71c50bcfce1bb92ddfede9194c39fac155f1c454ac2e5f59af2e61847af31e79"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-regressions-v1-sources/test/pressure_transport_test.py",
+      "sha256": "002a5d0d064d6833759649df729d6608ff453fd286865d2d4c8713b9bc516529"
+    }
+  ],
+  "retained_loader_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v1-cpu/result.json",
+    "sha256": "4b495d6ee26e9e5b33686080881fe78d8b67519441db28720e30ca53a1a2276d"
+  },
+  "runtime_library_path": "/home/dion/codes/veros/env/verification-work/openblas/usr/lib/x86_64-linux-gnu/openblas-pthread:/home/dion/codes/veros/env/verification-work/fortran/usr/lib/x86_64-linux-gnu",
+  "retained_combined_resource_stop": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-regressions-v2-guard.json",
+    "sha256": "319856113324120a6ad2eee19b545e828c4723f7fdc17ba6f2f4663cbe3d0c7a"
+  },
+  "isolated_groups": [
+    [
+      "disk-checkpoint",
+      [
+        "test/bathymetry_test.py::test_checkpointed_depth_control_gradient[disk]"
+      ]
+    ],
+    [
+      "pyom-momentum",
+      [
+        "test/pyom_consistency/momentum_test.py"
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_transport_compensation_probe_v1.py",
+    "sha256": "8f2ca39862c8604d2f8dd333b9caff2e12ca50c494f005d127e002eb6e63a105"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_transport_compensation_v1.py",
+    "sha256": "00a8e030ab0feb013e8692692e70608ecba2a690682fd5641c371071505f368c"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v2-cpu/result.json",
+    "sha256": "9e08e6aefaf47547e0bbf6f1f734a2104cdc4e1da1f7019f66719dba0e9f8029"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-pressure-capture-saved-v1-cpu/result.json",
+    "sha256": "01ded07847f1f72dc36f1a43e037305b126d1deca5080c5c887ad4696e0b8e08"
+  },
+  "question": "Does compiled native error-compensated weighted accumulation match independent decimal arithmetic and predict the unchanged surface gate?",
+  "hypothesis": "Accurate transport accumulation can compensate barotropic velocity rounding while preserving the actual pressure-forcing transport.",
+  "alternative": "Compiler transforms or finite accumulation invalidate the diagnostic correction; do not modify the timestep.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "compiled_arithmetic_kernels": 2,
+    "timeout_seconds": 60,
+    "process_memory_mib": 1024
+  },
+  "criteria": {
+    "decimal_absolute_error": 1e-25,
+    "original_surface_eps": 500
+  },
+  "scope": "Bounded real finitefloat64velocities[-4,4],fourpositiveintegerlayerthicknesses40/60/80/120; no overflow/extremevalue,arbitrarypartial-cell orADsupportclaim.",
+  "stop_rule": "Stop firstdecimal/nativefinite/originalsurfacecriterionmiss. No fulltimestep orphysical/criterionchange."
+}

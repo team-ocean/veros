@@ -1,0 +1,27 @@
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+______________ test_partial_cell_energy_coupled_preflight[False] _______________
+test/wgrid_partial_coupled_test.py:20: in test_partial_cell_energy_coupled_preflight
+    state = energy_state(candidate(basin, 0.3))
+                         ^^^^^^^^^
+E   UnboundLocalError: cannot access local variable 'candidate' where it is not associated with a value
+---------------------------- Captured stdout setup -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+_______________ test_partial_cell_energy_coupled_preflight[True] _______________
+test/wgrid_partial_coupled_test.py:20: in test_partial_cell_energy_coupled_preflight
+    state = energy_state(candidate(basin, 0.3))
+                         ^^^^^^^^^
+E   UnboundLocalError: cannot access local variable 'candidate' where it is not associated with a value
+---------------------------- Captured stdout setup -----------------------------
+Running model setup
+Running model setup
+=========================== short test summary info ============================
+FAILED test/wgrid_partial_coupled_test.py::test_partial_cell_energy_coupled_preflight[False]
+FAILED test/wgrid_partial_coupled_test.py::test_partial_cell_energy_coupled_preflight[True]
+2 failed in 4.60s

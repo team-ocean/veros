@@ -1,0 +1,19 @@
+{
+  "commitment": "G3 / M3",
+  "question": "How much of the failed coarse-only predictor is due to missing fine velocity structure, and how much is due to differences in the coarse representation of the two trajectories?",
+  "predictor_decision": {
+    "path": "passage-coarse-prolongation-v1-decision.json",
+    "sha256": "d61b7a59c28710c8fb81b667a579a6d4b96783395931e6fa888a864c7bd0a102"
+  },
+  "producer_sha256": "982542e153bedebb858a434da7bd3e9a958f24f5a5f99e5ece901dbb1117acc3",
+  "method": "Restrict both horizontal velocities of the archived fine run to coincident coarse face transports. Apply the same linear-normal reconstruction used by the frozen predictor, now to these exact restricted inputs. Compare the archived same-field correction with the re-lifted field and the original coarse predictor. Mirror the unresolved fine velocity about the lifted field, verify that both fine fields have the same coarse normal transports, and reconstruct their vertical velocities by occupied continuity. Check the quadratic identity directly with the unresolved velocities and measure the resulting ambiguity in accumulated shear. Compare the difference with the original predictor error using a signed projection, not a variance attribution.",
+  "decision": "If the exact restricted trajectory still yields a large unresolved error, a change to the supplied coarse trajectory alone is insufficient for this reconstruction. If the mirrored fields produce materially different corrections with identical coarse transports, retain the bound for this pair of admissible diagnostic inputs. The result cannot establish reachable alternative ocean trajectories or rule out a closure informed by additional structure or dynamics.",
+  "scope": "Fixed-density passage, archived 192-step argument sequence, and one coincident face. The mirrored field is a continuity-consistent diagnostic construction, not a second model trajectory or a pressure/energy-consistent solution. No fine values are reintroduced to the frozen coarse prediction. No model or AD calls, tolerance change, or coupled spatial promotion.",
+  "budget": {
+    "timeout_seconds": 75,
+    "process_memory_mib": 640,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0
+  }
+}

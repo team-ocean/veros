@@ -1,0 +1,137 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "closure_local",
+      "validation": {
+        "valid": true,
+        "evidence": [
+          {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-local-aligned/result.json",
+            "sha256": "822ee7b16c247480aea8aaac9b3c5365bd112cf4f4741b839f995ddd2e791990"
+          },
+          {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_local.json",
+            "sha256": "5986d37961a17a9af4891f6b5e5d286716de5e0a78294e4cbbd9f8b3d6256e94"
+          },
+          {
+            "path": "benchmarks/results/optimization-continuation/closure-local-aligned/closure_local-reference.npz",
+            "sha256": "2a78de3f280650af991a9cab752d9f527f5811fbf1bff979efc08fd75f5d8b8b"
+          },
+          {
+            "path": "benchmarks/results/optimization-continuation/closure-local-aligned/sources/d6b4f64d7d0c6bcdb36c5d3e9f011208c60b9f5855e9b671f070ad8f89c1611e.zip",
+            "sha256": "c67aa41586085a2f75836e4715c3db0d747c608db3f0bd5feb48dbc3ebb093ae"
+          }
+        ],
+        "geometry": {
+          "valid": true,
+          "evidence": [
+            {
+              "path": "benchmarks/results/optimization-continuation/closure-local-aligned/closure_local-reference.npz",
+              "sha256": "2a78de3f280650af991a9cab752d9f527f5811fbf1bff979efc08fd75f5d8b8b"
+            }
+          ],
+          "relative_error": 0.0
+        }
+      },
+      "checks": 26,
+      "failed_checks": [
+        {
+          "name": "reference-tendency fit reduced by 90%",
+          "passed": false,
+          "detail": [
+            0.9998549443127928,
+            0.9976709967285061,
+            0.9942687479200292,
+            0.9934944680084031,
+            0.9929744736143282,
+            0.992967916619832,
+            0.992967882298855,
+            0.9929678803083062,
+            0.9929678801897215
+          ]
+        },
+        {
+          "name": "withheld reference tendencies improve",
+          "passed": false,
+          "detail": [
+            1.2118275564686734,
+            1.2030845324646926
+          ]
+        },
+        {
+          "name": "tendency-trained closure transfers to circulation",
+          "passed": false,
+          "detail": [
+            0.907003521338425,
+            0.9045223946841134
+          ]
+        }
+      ],
+      "aligned_reference_relative_error": 0.0,
+      "column_primal_loss": 0.5265576545337599,
+      "column_dual_lower_bound": 0.5265576545337374,
+      "max_dual_violation": 0.0,
+      "training_threshold": 0.09998970443450599,
+      "training_target_excluded": true
+    },
+    {
+      "case": "closure_trajectory",
+      "validation": {
+        "valid": true,
+        "evidence": [
+          {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/result.json",
+            "sha256": "7d5d796b5b88b67872e5b4297cb9b22e03f062f2e544645400594127d9c55f52"
+          },
+          {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-m2/analytic-reference-verification/closure_trajectory.json",
+            "sha256": "8826ef4ad21bd62652c206af76c09cffe6f6ced3ac8e52daf0f1cdfbda9a2488"
+          },
+          {
+            "path": "benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/closure_trajectory-reference.npz",
+            "sha256": "7d68f9da61ea9d0fbfe58d694b5bd9228287a44ede00df0426b9835d28ed4e60"
+          },
+          {
+            "path": "benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/sources/02da6a968938ee1e67ccb9007051c520c6c2de9a5ef95dd7f2ef9bc021e1afb4.zip",
+            "sha256": "5f01e5cc5a557c6438ac7b5fbd252abb7b95dfc98cbc3f82c844161ba698849f"
+          }
+        ],
+        "geometry": {
+          "valid": true,
+          "evidence": [
+            {
+              "path": "benchmarks/results/optimization-continuation/closure-trajectory-aligned-refined/closure_trajectory-reference.npz",
+              "sha256": "7d68f9da61ea9d0fbfe58d694b5bd9228287a44ede00df0426b9835d28ed4e60"
+            }
+          ],
+          "relative_error": 0.0
+        }
+      },
+      "checks": 27,
+      "failed_checks": [
+        {
+          "name": "tendency-trained closure transfers to circulation",
+          "passed": false,
+          "detail": [
+            0.9001712027654089,
+            0.900136330069521
+          ]
+        }
+      ],
+      "aligned_reference_relative_error": 0.0,
+      "column_primal_loss": 0.11795791349097658,
+      "column_dual_lower_bound": 0.11795791349096785,
+      "max_dual_violation": 0.0,
+      "training_threshold": 19.287373198308387,
+      "training_target_excluded": false
+    }
+  ],
+  "new_ocean_operator_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned_finite_closure_refined_audit.py",
+    "sha256": "d565c79ea2c63d4769ce0383403bc057d3fba93041f2997b22b64b21d0b5c740"
+  },
+  "seconds": 0.12731172899657395,
+  "scope": "Original finite scientific programs on corrected same-domain references; independent saved-face and source checks; independently reconstructed primal/dual column diffusion bounds. Scientific failures are retained, not acceptance passes."
+}

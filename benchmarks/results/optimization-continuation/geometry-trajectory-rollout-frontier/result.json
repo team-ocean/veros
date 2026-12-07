@@ -1,0 +1,1353 @@
+{
+  "status": "measured",
+  "config": {
+    "setup": "global_4deg",
+    "mode": "study",
+    "physics": "default",
+    "device": "cpu",
+    "steps": null,
+    "spinup_steps": 0,
+    "neutral_policy": "nonstable",
+    "ram_checkpoints": 4,
+    "disk_checkpoints": 0,
+    "artifact_directory": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_trajectory_rollout_frontier.py",
+    "sha256": "651468749cabcc0cbcc010ec7ec63f657492e38a521c33f1fc68b62e748ed115"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-validation-resume/result.json",
+    "sha256": "3feaa19ce90c39c71d234fcd8e194858d999eba681999fcf6df78958e91688cc"
+  },
+  "provenance": {
+    "commit": "975858b99fa9689c4696e0f8a61b7835876c5c44",
+    "working_tree": "M ../../../../../.gitignore\n M ../../../../ad_demos/MATRIX.md\n M ../../../../ad_demos/README.md\n M ../../../../ad_demos/__main__.py\n M ../../../../ad_demos/common.py\n M ../../../../ad_demos/research.py\n M ../../../../ad_demos/research_ocean.py\n M ../../../../ad_demos/responses.py\n M ../../../../../doc/design/optimization-capabilities.md\n M ../../../../../doc/design/optimization-implementation-plan.md\n M ../../../../../doc/tutorial/differentiation.rst\n M ../../../../../test/ad_matrix_test.py\n M ../../../../../test/bathymetry_test.py\n M ../../../../../test/checkpointing_test.py\n M ../../../../../test/distributed/integration_kernel.py\n M ../../../../../test/pyom_consistency/advection_test.py\n M ../../../../../test/tdma_ad_test.py\n M ../../../../../veros/backend.py\n M ../../../../../veros/checkpointing.py\n M ../../../../../veros/core/advection.py\n M ../../../../../veros/core/density/gsw.py\n M ../../../../../veros/core/diffusion.py\n M ../../../../../veros/core/eke.py\n M ../../../../../veros/core/external/solvers/scipy_jax.py\n M ../../../../../veros/core/friction.py\n M ../../../../../veros/core/geometry.py\n M ../../../../../veros/core/isoneutral/diffusion.py\n M ../../../../../veros/core/isoneutral/isoneutral.py\n M ../../../../../veros/core/operators.py\n M ../../../../../veros/core/thermodynamics.py\n M ../../../../../veros/core/tke.py\n M ../../../../../veros/diagnostics/cfl_monitor.py\n M ../../../../../veros/diagnostics/energy.py\n M ../../../../../veros/integration.py\n M ../../../../../veros/pyom_compat.py\n M ../../../../../veros/routines.py\n M ../../../../../veros/settings.py\n M ../../../../../veros/setups/global_4deg/global_4deg.py\n?? ../../../../ad_demos/adjusted_basin.py\n?? ../../../../ad_demos/adjusted_geometry_reference.py\n?? ../../../../ad_demos/baseline.py\n?? ../../../../ad_demos/chaotic_response.py\n?? ../../../../ad_demos/feasibility.py\n?? ../../../../ad_demos/finite_response.py\n?? ../../../../ad_demos/geometry_evidence.py\n?? ../../../../ad_demos/geometry_reference.py\n?? ../../../../ad_demos/geometry_response.py\n?? ../../../../ad_demos/geometry_setup.py\n?? ../../../../ad_demos/grid_reference.py\n?? ../../../../ad_demos/inverse.py\n?? ../../../../ad_demos/m1.py\n?? ../../../../ad_demos/m2.py\n?? ../../../../ad_demos/observation_evidence.py\n?? ../../../../ad_demos/provenance.py\n?? ../../../../ad_demos/statistical_case_evidence.py\n?? ../../../../ad_demos/statistical_evidence.py\n?? ../../../../ad_demos/statistical_reference.py\n?? ../../../../ad_demos/tracer_reference.py\n?? ../../../../ad_demos/triage.py\n?? ../../../\n?? ../../../../../doc/design/chaotic-response-feasibility.md\n?? ../../../../../doc/design/optimization-assessment.md\n?? ../../../../../doc/design/optimization-baseline.md\n?? ../../../../../doc/design/optimization-continuation.md\n?? ../../../../../doc/design/optimization-m1.md\n?? ../../../../../doc/design/optimization-m2.md\n?? ../../../../../doc/design/optimization-resume.md\n?? ../../../../../test/ad_baseline_test.py\n?? ../../../../../test/ad_feasibility_test.py\n?? ../../../../../test/ad_finite_test.py\n?? ../../../../../test/ad_provenance_test.py\n?? ../../../../../test/ad_triage_test.py\n?? ../../../../../test/adjusted_geometry_reference_test.py\n?? ../../../../../test/adjustment_stability_test.py\n?? ../../../../../test/adjustment_test.py\n?? ../../../../../test/chaotic_response_test.py\n?? ../../../../../test/closure_fit_refinement_test.py\n?? ../../../../../test/control_objective_test.py\n?? ../../../../../test/cycle_reverse_test.py\n?? ../../../../../test/density_anomaly_test.py\n?? ../../../../../test/distributed/tke_energy_kernel.py\n?? ../../../../../test/distributed/tke_energy_mpi_test.py\n?? ../../../../../test/energy_projection_test.py\n?? ../../../../../test/friction_energy_test.py\n?? ../../../../../test/geometry_reference_initial_test.py\n?? ../../../../../test/geometry_reference_response_test.py\n?? ../../../../../test/geometry_reference_scope_test.py\n?? ../../../../../test/grid_reference_measure_test.py\n?? ../../../../../test/grid_reference_test.py\n?? ../../../../../test/neutral_policy_test.py\n?? ../../../../../test/ocean_adjustment_test.py\n?? ../../../../../test/optimization_progress_test.py\n?? ../../../../../test/partial_energy_test.py\n?? ../../../../../test/partial_friction_test.py\n?? ../../../../../test/partial_neutral_test.py\n?? ../../../../../test/pyom_compat_policy_test.py\n?? ../../../../../test/reference_alignment_verifier_test.py\n?? ../../../../../test/remapping_test.py\n?? ../../../../../test/research_geometry_setup_test.py\n?? ../../../../../test/scipy_jax_residual_test.py\n?? ../../../../../test/statistical_reference_test.py\n?? ../../../../../test/statistical_response_test.py\n?? ../../../../../test/tke_energy_policy_test.py\n?? ../../../../../test/tke_energy_test.py\n?? ../../../../../test/tracer_closure_test.py\n?? ../../../../../test/tracing_thread_context_test.py\n?? ../../../../../test/wet_geometry_test.py\n?? ../../../../../test/wgrid_advection_test.py\n?? ../../../../../test/wgrid_coupled_remapping_test.py\n?? ../../../../../test/wgrid_eke_diffusivity_test.py\n?? ../../../../../test/wgrid_energy_test.py\n?? ../../../../../test/wgrid_geometry_test.py\n?? ../../../../../test/wgrid_partial_coupled_test.py\n?? ../../../../../test/wgrid_public_turbulence_test.py\n?? ../../../../../test/wgrid_remapping_test.py\n?? ../../../../../test/wgrid_transport_test.py\n?? ../../../../../test/wgrid_turbulence_helpers.py\n?? ../../../../../test/wgrid_turbulence_settings_test.py\n?? ../../../../../test/wgrid_wet_geometry_test.py\n?? ../../../../../veros/adjustment.py\n?? ../../../../../veros/core/tke_energy.py\n?? ../../../../../veros/ocean_response.py\n?? ../../../../../veros/remapping.py\n?? ../../../../../veros/statistics.py\n?? ../../../../../veros/wet_geometry.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "74025c2c015e4ca1b5d0ad11558c2f8d84cf09b335eb63f2737f8fcee4858684",
+      "veros/ocean_response.py": "5f01c9dd28c0c041a21037dc58fd1d50a4e39bfbfecbc654db53c62a6807163e",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "ad22db75f3b7d1bffc51dcaa489e2c0994c6735d3a51441147ef55cc7de8ee97",
+      "veros/pyom_compat.py": "a8812c7e994fbae8b321f454c96047b295d50e79e4a57e08448ff7aaeee5f5cf",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "a102a620b2f0bc53416ad9911fdae265bd6b5acde69e158e7c1d52ecd9f0712d",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "7c866c0dc4bf871bfd41b35db93cf5e06bf6fa045e3b0fc2346057727c328977",
+      "veros/remapping.py": "0e512bb95135632024a2129a0928de3e034b805ee5382b9ca3ca5fd6d5914e37",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ac07213987396a3adf8583d95443e0bba821683270871726d57d4296ca10ca5e",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "3d61a6372e598eb93d39977e4084ad9a34e64262373f4577922ff6055c73dfd2",
+      "veros/core/tke.py": "f6fd5e086ea2bf13f384f2a7dcb8f583ed31201f3fbaeee44de1d0942c0a53d7",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "ef425852d3e48aa2ea606abb591614db480f521dc02535a6e8d92efee53d40b7",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "d1f7f58b404d3bec17f81de2bb939417f2c6f14d4dff84f0730783822bd621e7",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "23baa526e3666f572ef895253263300249a77fc74ad2abbd24e170bdda7d4256",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "5b8dfe91771dbaa7b9754845bf6d4a9fff7e742704bfa14570690433f1026b48",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "42da9df101047089fda0a835ad3e80663ca39b467438f192bc7386f329ffdf0a",
+      "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+      "benchmarks/ad_demos/finite_response.py": "82a631598bf5e1687e2ef68dd5765a3d1d67d61c2d89f75b8df355e6b85674ca",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/geometry_reference.py": "df48d4bb8295a6b37633350144f157dc07efffef612be1aee451137a8cbba142",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "3372f9c0f4175e6a445fc7844ea2c15815cb756222ce4564ff67aab36e76c68c",
+      "benchmarks/ad_demos/grid_reference.py": "f8ccdb0a13b0e158dad0436ad680103469c7f93d4f349440a8a0cc46baee49e5",
+      "benchmarks/ad_demos/inverse.py": "4489c9a42354c0093c24f17cd2a8253e37adce183986af8af1abbf34d8f01a67",
+      "benchmarks/ad_demos/m1.py": "c0ca253c548561aec14a5a33a8802b62a5ffa8b99083df07c2096cf739b8d5e9",
+      "benchmarks/ad_demos/m2.py": "b2d296c0f42c24911882c5a4941cc788636f2fd52547624de8be5bf2ae885859",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/provenance.py": "daa266f05c2e1b369a8b38180ffaff372f8ab1c2fe8c4f3c28adc8831c3f4edd",
+      "benchmarks/ad_demos/research.py": "33abc2c73de777c9c8107fc5b7527ab747b101a13d9491344c002848fc71c667",
+      "benchmarks/ad_demos/research_ocean.py": "7c11b2420a6dc24b70705b6195a925e823c6ca2ed66276cbc50f95d6eba4adf5",
+      "benchmarks/ad_demos/responses.py": "d789c1ace5de66fe7a1204490ced2df9e0b9780ccf68dca86517c68430b54133",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "43ecfebaa83b22b40900ed3fbf8e300023d5a39bd446688af4284818a15da4e9",
+      "benchmarks/ad_demos/triage.py": "f4aeafe96bb3261c2aad0bf80458d023934f99153555d456597373c5a0ad186b"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/sources/740687904dac56d81027f43569a7423079a6cee09f3e9cedbdc25a08afda2c05.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets",
+      "JAX_PLATFORMS": "cpu",
+      "JAX_COMPILATION_CACHE_DIR": "/home/dion/codes/veros/.cache/optimization-debug/resume/jax-cpu",
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {
+      "forcing": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/forcing_4deg_global_open_itf.nc",
+        "md5": "cfcc6d8cde8da5a74ecec00309d92dd7",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/forcing_4deg_global_open_itf.nc",
+        "present": true,
+        "bytes": 843269,
+        "sha256": "b2ec1401f084056dc57ea5b27d4dd02e168d321df400842725dae40307a56d2d",
+        "actual_md5": "cfcc6d8cde8da5a74ecec00309d92dd7"
+      },
+      "ecmwf": {
+        "url": "https://sid.erda.dk/share_redirect/gsdZADr8to/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27",
+        "path": "/home/dion/codes/veros/.cache/optimization-debug/resume/assets/global_4deg/ecmwf_4deg_monthly_nc4.nc",
+        "present": true,
+        "bytes": 903426,
+        "sha256": "3a7cb036d822244abdc715adbb6ef7d953649ef1ded9f1493e2896c42d277a29",
+        "actual_md5": "d1b4e0e199d7a5883cf7c88d3d6bcb27"
+      }
+    },
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "measurements": [
+    {
+      "model": "coarse",
+      "day": 0,
+      "epsilon": 1e-05,
+      "fields": {
+        "temp": {
+          "tangent_norm": 192.50606929183766,
+          "secant_norm": 192.50606912916373,
+          "relative_error": 3.7159841923266875e-09,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 373.5841377082186,
+          "secant_norm": 373.58413748642204,
+          "relative_error": 7.038104786152832e-09,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 0,
+      "epsilon": 1e-07,
+      "fields": {
+        "temp": {
+          "tangent_norm": 192.50606929183766,
+          "secant_norm": 192.5060632029879,
+          "relative_error": 4.3904742171856327e-07,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 373.5841377082186,
+          "secant_norm": 373.584132516482,
+          "relative_error": 6.956274375834449e-07,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 1,
+      "epsilon": 1e-05,
+      "fields": {
+        "temp": {
+          "tangent_norm": 235.64291414849347,
+          "secant_norm": 235.6429139485408,
+          "relative_error": 2.4486404254185156e-08,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 456.69408315974664,
+          "secant_norm": 456.6940828884588,
+          "relative_error": 7.3398734331390036e-09,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 5.909477173183178,
+          "secant_norm": 5.90947717515758,
+          "relative_error": 3.4513660690158006e-09,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 4.713399311314033,
+          "secant_norm": 4.713399312375959,
+          "relative_error": 3.01091772713901e-09,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.03263963431805571,
+          "secant_norm": 0.03263963432606612,
+          "relative_error": 4.776269865597754e-09,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.029079738834869355,
+          "secant_norm": 0.029079738761066468,
+          "relative_error": 4.635000313900011e-07,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 0.07746538283979673,
+          "secant_norm": 0.07746539658827424,
+          "relative_error": 3.2357771247691635e-06,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.002762639108244568,
+          "secant_norm": 0.002762639108832312,
+          "relative_error": 4.201642294551263e-09,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0021928664891039773,
+          "secant_norm": 0.0021928664891533367,
+          "relative_error": 3.524804393533179e-09,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 1,
+      "epsilon": 1e-07,
+      "fields": {
+        "temp": {
+          "tangent_norm": 235.64291414849347,
+          "secant_norm": 235.6429069115482,
+          "relative_error": 5.224782098063764e-07,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 456.69408315974664,
+          "secant_norm": 456.69407741204924,
+          "relative_error": 6.921565982652018e-07,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 5.909477173183178,
+          "secant_norm": 5.9094771250949805,
+          "relative_error": 3.020600002319593e-07,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 4.713399311314033,
+          "secant_norm": 4.713399288224215,
+          "relative_error": 2.4852667145904925e-07,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.03263963431805571,
+          "secant_norm": 0.03263963346242928,
+          "relative_error": 4.2673695378812094e-07,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.029079738834869355,
+          "secant_norm": 0.02907966885697936,
+          "relative_error": 4.9136506608131854e-05,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 0.07746538283979673,
+          "secant_norm": 0.0774651092470391,
+          "relative_error": 0.00022426515291353762,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.002762639108244568,
+          "secant_norm": 0.00276263905110712,
+          "relative_error": 4.0048667084651604e-07,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0021928664891039773,
+          "secant_norm": 0.0021928664454829217,
+          "relative_error": 3.4126222248402616e-07,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 2,
+      "epsilon": 1e-05,
+      "fields": {
+        "temp": {
+          "tangent_norm": 236.30889670340622,
+          "secant_norm": 236.3090116268972,
+          "relative_error": 1.500263386949617e-05,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 452.99614885155,
+          "secant_norm": 452.9961514308467,
+          "relative_error": 1.6478300745913998e-06,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 11.054900719771162,
+          "secant_norm": 11.054900715228529,
+          "relative_error": 1.81922769859467e-07,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 8.905787448326837,
+          "secant_norm": 8.9057874624219,
+          "relative_error": 7.978052791663392e-07,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.05818425689938184,
+          "secant_norm": 0.05818425692123137,
+          "relative_error": 1.751501997788794e-08,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.41584802904810697,
+          "secant_norm": 0.41584519614967824,
+          "relative_error": 4.84634886653867e-05,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 1.5797508624114625,
+          "secant_norm": 1.5797528061122588,
+          "relative_error": 4.247248756035229e-05,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.00022551464715863146,
+          "secant_norm": 0.00022551464714438388,
+          "relative_error": 9.552051965062378e-09,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.000370994799396721,
+          "secant_norm": 0.0003709947990572238,
+          "relative_error": 6.303957284170512e-08,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.003909071166569435,
+          "secant_norm": 0.0039090711673868865,
+          "relative_error": 4.194407575110143e-09,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0031070580147074694,
+          "secant_norm": 0.0031070580147481964,
+          "relative_error": 3.5191215487403824e-09,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 6.462383415841136e-09,
+          "secant_norm": 6.462383580751918e-09,
+          "relative_error": 8.308554723051828e-07,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 4.0746208526237026e-08,
+          "secant_norm": 4.074621642127088e-08,
+          "relative_error": 0.0003209861782045182,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 2,
+      "epsilon": 1e-07,
+      "fields": {
+        "temp": {
+          "tangent_norm": 236.30889670340622,
+          "secant_norm": 236.30889158128903,
+          "relative_error": 1.0615981035763019e-06,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 452.99614885155,
+          "secant_norm": 452.9961483762515,
+          "relative_error": 9.809262712654886e-07,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 11.054900719771162,
+          "secant_norm": 11.05490062854359,
+          "relative_error": 2.93518396960681e-07,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 8.905787448326837,
+          "secant_norm": 8.905787410487454,
+          "relative_error": 2.4341012404657994e-07,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.05818425689938184,
+          "secant_norm": 0.058184254768546474,
+          "relative_error": 4.224350095819848e-07,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.41584802904810697,
+          "secant_norm": 0.41584788192000977,
+          "relative_error": 6.825324754151744e-06,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 1.5797508624114625,
+          "secant_norm": 1.5797517522656837,
+          "relative_error": 2.1169750018448925e-05,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.00022551464715863146,
+          "secant_norm": 0.00022551464536100222,
+          "relative_error": 7.610961838649344e-07,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.000370994799396721,
+          "secant_norm": 0.00037099480531636224,
+          "relative_error": 5.702596244507381e-06,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.003909071166569435,
+          "secant_norm": 0.0039090710849626256,
+          "relative_error": 3.9908066273592564e-07,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0031070580147074694,
+          "secant_norm": 0.0031070579565191407,
+          "relative_error": 3.415111882899756e-07,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 6.462383415841136e-09,
+          "secant_norm": 6.462340243274102e-09,
+          "relative_error": 0.00010276929789144047,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 4.0746208526237026e-08,
+          "secant_norm": 4.074725886697473e-08,
+          "relative_error": 0.00040158500387499655,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "epsilon": 1e-05,
+      "fields": {
+        "temp": {
+          "tangent_norm": 331.8833085549227,
+          "secant_norm": 331.8857898293155,
+          "relative_error": 4.660087172737417e-05,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 450.93258067470896,
+          "secant_norm": 450.93259772892907,
+          "relative_error": 4.362942744353219e-06,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 21.310021333506448,
+          "secant_norm": 21.310021269297216,
+          "relative_error": 4.993069567897552e-07,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 17.48412701409101,
+          "secant_norm": 17.484126994441088,
+          "relative_error": 7.088383179758359e-07,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.10535872851614114,
+          "secant_norm": 0.10535872859208167,
+          "relative_error": 1.2893714562075406e-07,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.7793761119246316,
+          "secant_norm": 43.53277005415046,
+          "relative_error": 0.9998575470428918,
+          "passed": false
+        },
+        "eke": {
+          "tangent_norm": 15.819941076257358,
+          "secant_norm": 15.81971541364772,
+          "relative_error": 5.0482440454538506e-05,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0004146554314104277,
+          "secant_norm": 0.0004146554676828102,
+          "relative_error": 4.83380340496383e-06,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.000403199769272992,
+          "secant_norm": 0.0004031997678654611,
+          "relative_error": 7.777745292739838e-07,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.004511945823628134,
+          "secant_norm": 0.004511945813485508,
+          "relative_error": 8.43127789447714e-07,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.003650489907430914,
+          "secant_norm": 0.0036504899179152475,
+          "relative_error": 7.352948432014517e-07,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 7.878717820110721e-07,
+          "secant_norm": 8.899866938621257e-07,
+          "relative_error": 0.4651491599031378,
+          "passed": false
+        },
+        "deke": {
+          "tangent_norm": 6.322115682036567e-06,
+          "secant_norm": 6.322051780241584e-06,
+          "relative_error": 7.548072818953316e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "epsilon": 1e-07,
+      "fields": {
+        "temp": {
+          "tangent_norm": 331.8833085549227,
+          "secant_norm": 331.883254167972,
+          "relative_error": 1.2820957442337682e-06,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 450.93258067470896,
+          "secant_norm": 450.93258358897594,
+          "relative_error": 1.7744569003029645e-06,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 21.310021333506448,
+          "secant_norm": 21.310021118194218,
+          "relative_error": 3.12964469160089e-07,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 17.48412701409101,
+          "secant_norm": 17.48412689653629,
+          "relative_error": 2.4328671649137493e-07,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.10535872851614114,
+          "secant_norm": 0.10535872366826925,
+          "relative_error": 3.5879601892214404e-07,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.7793761119246316,
+          "secant_norm": 0.7793759077482005,
+          "relative_error": 6.0579705283928514e-06,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 15.819941076257358,
+          "secant_norm": 15.819933293718465,
+          "relative_error": 2.9802962403970175e-06,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0004146554314104277,
+          "secant_norm": 0.00041465542809733725,
+          "relative_error": 9.280146271326247e-07,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.000403199769272992,
+          "secant_norm": 0.000403199762658382,
+          "relative_error": 1.0452252537376523e-05,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.004511945823628134,
+          "secant_norm": 0.004511945569674906,
+          "relative_error": 1.9032886222798426e-06,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.003650489907430914,
+          "secant_norm": 0.0036504898452022136,
+          "relative_error": 7.380523316985588e-07,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 7.878717820110721e-07,
+          "secant_norm": 7.878715226627867e-07,
+          "relative_error": 3.768066875048346e-06,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 6.322115682036567e-06,
+          "secant_norm": 6.322108407035718e-06,
+          "relative_error": 7.347165277426759e-06,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "fine",
+      "day": 0,
+      "epsilon": 1e-05,
+      "fields": {
+        "temp": {
+          "tangent_norm": 302.9569637379688,
+          "secant_norm": 302.9569632839093,
+          "relative_error": 1.0114116755928141e-08,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 1044.6295578539052,
+          "secant_norm": 1044.629557257834,
+          "relative_error": 1.1313937440576148e-08,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "fine",
+      "day": 0,
+      "epsilon": 1e-07,
+      "fields": {
+        "temp": {
+          "tangent_norm": 302.9569637379688,
+          "secant_norm": 302.9569429307471,
+          "relative_error": 9.699866014760618e-07,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 1044.6295578539052,
+          "secant_norm": 1044.6295144363958,
+          "relative_error": 1.0932772056595549e-06,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 0.0,
+          "secant_norm": 0.0,
+          "relative_error": 0.0,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "epsilon": 1e-05,
+      "fields": {
+        "temp": {
+          "tangent_norm": 655.818612117691,
+          "secant_norm": 652.0711174616066,
+          "relative_error": 0.010444609355454998,
+          "passed": false
+        },
+        "salt": {
+          "tangent_norm": 1579.5291688192494,
+          "secant_norm": 1576.207158157914,
+          "relative_error": 0.004185934203321089,
+          "passed": false
+        },
+        "u": {
+          "tangent_norm": 20.818701221291708,
+          "secant_norm": 20.818701223351876,
+          "relative_error": 3.198251693530545e-07,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 17.202419037332536,
+          "secant_norm": 17.202419055568107,
+          "relative_error": 2.8996597593295476e-07,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.19743280955479992,
+          "secant_norm": 0.19743280965941132,
+          "relative_error": 5.531681076594076e-09,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.32370800817085305,
+          "secant_norm": 0.3238912545243019,
+          "relative_error": 0.004076050188039835,
+          "passed": false
+        },
+        "eke": {
+          "tangent_norm": 79.97444143128877,
+          "secant_norm": 79.560627673877,
+          "relative_error": 0.0070286920175462566,
+          "passed": false
+        },
+        "dtemp": {
+          "tangent_norm": 0.0013804720046053198,
+          "secant_norm": 0.0013804720049165598,
+          "relative_error": 1.2233001376697133e-08,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.002387685709039416,
+          "secant_norm": 0.0023876857090301255,
+          "relative_error": 2.89004653478726e-08,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.014905950317986019,
+          "secant_norm": 0.014905950320557854,
+          "relative_error": 5.028812344851365e-09,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.011862829271755066,
+          "secant_norm": 0.011862829272645642,
+          "relative_error": 4.1395315572160165e-09,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 1.4647623151182279e-08,
+          "secant_norm": 1.46476174613746e-08,
+          "relative_error": 0.0003830698896986002,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 1.5340841803432008e-07,
+          "secant_norm": 1.534080725984395e-07,
+          "relative_error": 0.00052042865080044,
+          "passed": true
+        }
+      }
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "epsilon": 1e-07,
+      "fields": {
+        "temp": {
+          "tangent_norm": 655.818612117691,
+          "secant_norm": 655.8376975577753,
+          "relative_error": 3.7540446245737787e-05,
+          "passed": true
+        },
+        "salt": {
+          "tangent_norm": 1579.5291688192494,
+          "secant_norm": 1579.554552473926,
+          "relative_error": 2.7507712545421808e-05,
+          "passed": true
+        },
+        "u": {
+          "tangent_norm": 20.818701221291708,
+          "secant_norm": 20.81870110945534,
+          "relative_error": 3.5946568469426287e-07,
+          "passed": true
+        },
+        "v": {
+          "tangent_norm": 17.202419037332536,
+          "secant_norm": 17.20241894727621,
+          "relative_error": 2.938200881903174e-07,
+          "passed": true
+        },
+        "w": {
+          "tangent_norm": 0.19743280955479992,
+          "secant_norm": 0.19743280393726156,
+          "relative_error": 3.5701545535328657e-07,
+          "passed": true
+        },
+        "tke": {
+          "tangent_norm": 0.32370800817085305,
+          "secant_norm": 0.32371150004183097,
+          "relative_error": 2.958632557414466e-05,
+          "passed": true
+        },
+        "eke": {
+          "tangent_norm": 79.97444143128877,
+          "secant_norm": 79.9781054336751,
+          "relative_error": 4.639070357886368e-05,
+          "passed": true
+        },
+        "dtemp": {
+          "tangent_norm": 0.0013804720046053198,
+          "secant_norm": 0.0013804719394530155,
+          "relative_error": 6.507349108200023e-07,
+          "passed": true
+        },
+        "dsalt": {
+          "tangent_norm": 0.002387685709039416,
+          "secant_norm": 0.0023876855902899745,
+          "relative_error": 2.556312080286494e-06,
+          "passed": true
+        },
+        "du": {
+          "tangent_norm": 0.014905950317986019,
+          "secant_norm": 0.014905949810919625,
+          "relative_error": 4.840367090724516e-07,
+          "passed": true
+        },
+        "dv": {
+          "tangent_norm": 0.011862829271755066,
+          "secant_norm": 0.011862828790796805,
+          "relative_error": 4.14988579474001e-07,
+          "passed": true
+        },
+        "dtke": {
+          "tangent_norm": 1.4647623151182279e-08,
+          "secant_norm": 1.4647680663361849e-08,
+          "relative_error": 0.00019657761004265273,
+          "passed": true
+        },
+        "deke": {
+          "tangent_norm": 1.5340841803432008e-07,
+          "secant_norm": 1.5341196100127575e-07,
+          "relative_error": 0.0007366917224776487,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-base.npz",
+      "sha256": "4d68ff6fd2f5e2a352d8cdbc7b735b534dc5ee19c5a32c561965228cb18f723d"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "tangent",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-tangent.npz",
+      "sha256": "32104113eef8a25e56007797d215baafcd543f518234b8ccd1eb3411161aae9d"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "plus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-plus-1e-5.npz",
+      "sha256": "3230d255716017e887ab8e8a16fbf47d2bca5356ffa9e4ea8ef00a2837c1f786"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "minus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-minus-1e-5.npz",
+      "sha256": "3d816876c24fee39f26139807f8844fd8f6e68e291c4bbd73beb0c86ccfd312e"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "plus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-plus-1e-7.npz",
+      "sha256": "425a0b6be338503a2af39d52154b30d124ef85345c38dea0c1f93c5899c6fdcf"
+    },
+    {
+      "model": "coarse",
+      "day": 4,
+      "role": "minus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/coarse-day-4-minus-1e-7.npz",
+      "sha256": "26e44f65717f971faded2f973e394b03d851191f7ef98d2bfa8f4cd6b534d7cc"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-base.npz",
+      "sha256": "0c72645c42a663fd50181c0fa837d4315e59973f7904ddca05a23d3383380081"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "tangent",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-tangent.npz",
+      "sha256": "1a4a5454ddfe8c062e5af1821884a45cc28acdd68caee83edeeb17569f31dadf"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "plus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-plus-1e-5.npz",
+      "sha256": "4b4e044013894ab1de85f08662932bc77991bbc2a5cbf0648dbc80e91e520d9d"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "minus-1e-5",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-minus-1e-5.npz",
+      "sha256": "68413c7f73d08b606167539407102a5847ad50411c8a1e4817b80b366f181d68"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "plus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-plus-1e-7.npz",
+      "sha256": "d358aa125613351156b4d39ecbacba80ded2bd8189fa85229b75cbdd1705c495"
+    },
+    {
+      "model": "fine",
+      "day": 1,
+      "role": "minus-1e-7",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-rollout-frontier/fine-day-1-minus-1e-7.npz",
+      "sha256": "105a133211fe82f84a667b9bbd8ba261d931438606cdd3efda2317bdac278284"
+    }
+  ],
+  "completed_case": false,
+  "scope": "Independent complete paired native states and streamed geometry tangents at the fitted thirty-day grid objective. Use archived sources and unchanged tolerances. Test prognostic fields at increasing horizons and stop each model at its first failed two-scale field gate. The scalar objective, inverse fit, design and full-state transpose are not repeated or accepted here.",
+  "seconds": 162.42650178799886
+}

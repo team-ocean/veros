@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-10-26T19:39:33.264936+00:00",
+  "hypothesis": "Disabling backend optimization repairs the full-state transpose through all three native checkpoint windows and the original thirty-day inverse objective, without changing the physical model or boundary primals/tangents.",
+  "competing_explanation": "The agreeing one-step products are limited to the measured seed or execution, and later windows or the composed objective still fail.",
+  "prior_evidence": [
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-backend-execution-verification.json",
+      "sha256": "9bbb92f6c76ca9468f6b674a22b6ccb8d6bcdda816142e78da4aef05f9adbc74"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu-guard.json",
+      "sha256": "b8a1e1ee4b47032ad84603594e950febf02b817553c8c6878e0446815438e38a"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-native-step-backend-opt0-reverse-released-gpu-guard.json",
+      "sha256": "98b6f2158972d6da157652e34fcb22cd285543baffa1ff4b0862cedcb5a90e2d"
+    }
+  ],
+  "why_new": "All 21 one-step active-field rays now agree, but no backend-opt0 checkpoint-window or complete inverse-objective measurement exists. The saved original full-horizon failure prevents extrapolating that local success.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_inverse_backend_opt0_composition_gpu.py",
+    "sha256": "2c7cf68ccafee16edb87bc86ac4c18e9a52a40615e3f54af56cea30bc8d4d434"
+  },
+  "physical_scope": "Original global_4deg geometry_trajectory zero-control initial inverse. Default TKE, named nonstable neutral policy, unchanged controls/observations/horizon. Only add --xla_backend_optimization_level=0 to the recorded deterministic single-thread-compiler configuration.",
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "windows": 3,
+    "window_steps": 10,
+    "full_response_steps": 30,
+    "require_native_window_primals_bitwise": true,
+    "require_saved_boundary_primal_and_tangent_bitwise": true,
+    "ordinary_finite_differences": "Reuse only if native boundary primal and tangent compatibility passes; retain all original failed scales."
+  },
+  "budget": {
+    "maximum_complete_response_jvp_calls": 1,
+    "maximum_complete_response_vjp_calls": 1,
+    "maximum_window_adjoint_calls": 3,
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "measured_original_composition_seconds": 162.61697048303904,
+    "measured_original_composition_peak_mib": 3082.109375,
+    "measured_opt0_one_step_seconds": 151.18054197897436,
+    "measured_opt0_one_step_peak_mib": 2211.40234375
+  },
+  "stopping_rule": "Do not launch below admission or alongside another numerical ocean job. Stop at failed source/provenance prerequisite, failed numerical gate, 600 seconds, 4000 MiB process tree, or the unchanged 1500 MiB available-memory reserve. Retain failures and do not extend to fitting on an unresolved composition.",
+  "decision_if_pass": "Treat backend-opt0 as a scoped workaround for this composition, then isolate an execution mechanism and add a native regression before any broader adoption.",
+  "decision_if_fail": "Retain the original discrepancy and compare saved failing-window products and reverse intermediates. Do not repeat full geometry optimization.",
+  "status": "specified_not_launched",
+  "completed_capability": false,
+  "metadata_source_compatibility": {
+    "path": "benchmarks/results/optimization-continuation/geometry-history-probe-verification.json",
+    "sha256": "3ea94ea2e869111851824963b4065004ca75559ef9f176f376f0752aa7d9f45c"
+  }
+}

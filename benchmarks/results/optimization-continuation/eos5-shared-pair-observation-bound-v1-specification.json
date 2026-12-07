@@ -1,0 +1,59 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_observation_bound_v1.py",
+    "sha256": "c4261c54c48dfac1c86091e6c9d9f72aa3da1ef1816cacdd18460b4f5f448382"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_pair_observation_v1.py",
+      "sha256": "272337ef9635275eb3b568f3507af5b5e2d5dd64860a4dbd3c83236f4972fa27"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-observation-bound-v1-sources.zip",
+    "sha256": "2cb5ceba85a0ab0301eb89df5a4eab026a57bc774b7847fcc81e2a41db0c6275"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-advance-decision-v1.json",
+    "sha256": "def0c061cfb8d5b62f9621050b24b86b4b1566f1637eb647b25eeb9e2b5b48d4"
+  },
+  "entry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-entry-v1-cpu/result.json",
+    "sha256": "e107e413c3b4b60166db06a784c897f0d696030f94044bcca4b359708290047c"
+  },
+  "carry": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-carry-v1-cpu/result.json",
+    "sha256": "233485cfcbba0d8fa20fc9570ad647eca371cc1269a2aa4c2fa32a61ff5ec2ac"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "EOS_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "historical_settings": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "question": "Can checked work, pressure and turbulence budgets identify the two-interval mixing response to one percent before fine steps?",
+  "hypothesis": "On admitted roots, direct recovered density work, independently integrated pressure less conversion and the closed turbulence budget agree within the original work precision.",
+  "alternative": "One route disagrees or the uncertainty extends across the required comparison precision.",
+  "method": "Use outward 60-digit intervals on exact stored binary state and geometry. Independently recompute signed kinetic work from face endpoints. Recover density work from endpoint EOS and pressure work from analytic enthalpy differences; check the latter against archived 80-digit pressure integration. Surround recorded binary64 scalar terms by adjacent floats. Admit a new matched-time comparison only when every coarse and future fine root meets all observed work witnesses.",
+  "work_limit_J": "0.01",
+  "criteria": "Existing per-root physical gates, original one-interval pressure ceilings and original work threshold remain requirements. Use at most 12 times the 0.01 J work agreement in the newly checked two-interval observable, conditional on admission of every realised fine root.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "coarse_eastern_roots": 4,
+    "new_time_integrations": 0,
+    "new_physical_roots": 0
+  },
+  "stop_rule": "Stop at the first missing work witness or non-resolving budget. Passing licenses a bounded time-finer comparison checked per root."
+}

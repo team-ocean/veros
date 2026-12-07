@@ -1,0 +1,60 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_physical_floor_history_v1.py",
+    "sha256": "a4dd03e033c5b6e9864be22409b71029f02371adbb94379daf56a57a8e51fc5c"
+  },
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_physical_floor_history_v1.py",
+      "sha256": "6735642af7817a85fc45e9736e91438e7c543eabc2c69acaccf4f09752a068ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "5c0118cc79fb22aa134010fb4f5062caf3b856d9afb80a150bd670e5ed5aeac2"
+    }
+  ],
+  "branch_identity": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-floor-history-normalization-v1-cpu/result.json",
+    "sha256": "3927772a28497943d3b8d0999d2d47c185881844b9bcb2d44815aecef09c9346"
+  },
+  "counterfactual": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-attribution-v1-cpu/result.json",
+    "sha256": "fcf1722e9fad892a566cd01613df3bb5934887d9e0aee5223b4d3da2627a5c54"
+  },
+  "native_history": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-v3-cpu/result.json",
+    "sha256": "059fdebfd135282bc3ed28b56d0a6fda35415ea79dd6cafa1f86e256561b7227"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-history-decision-v1.json",
+    "sha256": "6c63e53d83eaa7bc3f741fd0a16f07149e82e45591536bda9ea89a35e5508f74"
+  },
+  "question": "Does direct native physical-floor-history normalization reproduce the proved separate candidate at actual nonzero history?",
+  "physics": "Same actual freshcolumn/state,powers,history andcoarse/finehorizons. Only candidateRi denominatorusesphysicalviscosity;nativeprototypecomputesPrfromactualhistory. Provenpositivefloor/free-length/below-backgroundbranch.No defaultnativecodechange.",
+  "criteria": "Originalroot1e-13,moments1e-11/1e-16,mapping1e-13,physicalbank/source500eps,transportconservation,independentwork.01J,PE464.8836089478129J. Pressure/CNreferencesreusedonlywithbitwisepreparation/carrylineageandquantifiedmoment/source/globaldifferences. Samefrozenfreshcase1%allocationbudgets/3PEallowance;originalnativefailureretained.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "independent_checks": "One80digitcandidateaffinepropagationfromactualhistoryandphysicalnormalizer,PrcomparisonandexactMPintervalbarriers. IndependentearlierCFpressure/CN/sourceoraclesreusedwithcheckedlineage.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_MiB": 1536,
+    "native_conditionals": 1,
+    "MP_matrix_exponentials": 1,
+    "new_roots": 0,
+    "new_AD": 0,
+    "new_pressure_integrals": 0
+  },
+  "stop_rule": "Firstadmission/root/lineage/moment/source/bank/energy/work/time/resourcefailurestops. No forcedPr,historyfreeze,seed,supply/tolerance/capchange. Successonlypromotesexplicitcandidatewithinthisregime,neveroriginalnativecaseorfullglobalpolicy."
+}

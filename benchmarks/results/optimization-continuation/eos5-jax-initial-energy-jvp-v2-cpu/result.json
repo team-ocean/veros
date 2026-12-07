@@ -1,0 +1,292 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "acceptedcompiledCPUprimal",
+      "passed": true
+    },
+    {
+      "name": "CPUfloat64tangent runtime",
+      "passed": true
+    },
+    {
+      "name": "validfinitecompiledforwardtangent",
+      "passed": true
+    },
+    {
+      "name": "originalprimalmomentcompatibility",
+      "passed": true
+    },
+    {
+      "name": "sameverifiednativeeventsequence",
+      "passed": true
+    },
+    {
+      "name": "continuousphysicalflow/integrandsattransverseevents",
+      "passed": true
+    },
+    {
+      "name": "originalmomentaccuracyforindependentJVP",
+      "passed": true
+    },
+    {
+      "name": "originalindependentpointworkprecisionfortangent",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite branch 0.001",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite moments 0.001",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite branch -0.001",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite moments -0.001",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite branch 0.0003",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite moments 0.0003",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite branch -0.0003",
+      "passed": true
+    },
+    {
+      "name": "compiled original finite moments -0.0003",
+      "passed": true
+    },
+    {
+      "name": "originaltwo-radiusfinite-differencegate",
+      "passed": true
+    },
+    {
+      "name": "originalTaylorordergate",
+      "passed": true
+    }
+  ],
+  "JAX_JVP_evaluations": 1,
+  "ordinary_integrations": 2,
+  "MP_variational_references": 0,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "native_steps": 0,
+  "seconds": 2.2084595120104495,
+  "compilation_seconds": 1.2851544609875418,
+  "execution_seconds": 0.01470411999616772,
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/compiled-jvp-primal.npz",
+    "sha256": "62c05e3476d41d2b1881bfa133d128dace7f9cd9ea69cf2c32124f3e3fec8e09"
+  },
+  "tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/compiled-tangent.npz",
+    "sha256": "3114b5f08251554f7103c007b87cb8cf61ce29bf4d5d3093028c40a2f5b3a42b"
+  },
+  "reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/independent80digit-variation.npz",
+    "sha256": "394c17a33a482e9b5f6458c5ca8b22f49ea820856376596f498badb7b3e71fbc"
+  },
+  "reference_reused": true,
+  "maximum_relative_event_continuity_gap": 5.805606219197091e-17,
+  "minimum_normalized_event_transversality": 0.002225108325994896,
+  "independent_tangent_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 7.013677987373538e-20,
+      "maximum_original_tolerance_fraction": 0.0003758622916959023
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 2.306815346847231e-20,
+      "maximum_original_tolerance_fraction": 0.00011872691841083087
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 1.9865066954227957e-17,
+      "maximum_original_tolerance_fraction": 0.00023597103426309675
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 2.1382949995707662e-18,
+      "maximum_original_tolerance_fraction": 0.00025131473951128244
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 5.67736264516669e-24,
+      "maximum_original_tolerance_fraction": 5.675488981025983e-08
+    }
+  ],
+  "work_tangent_J": 462246587708.4039,
+  "work_tangent_reference_error_J": 0.0001834129134365121,
+  "ordinary_cases": [
+    {
+      "alpha": 0.001,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v1-cpu/ordinary-0.001.npz",
+        "sha256": "f6559db065ed726d4bbb72689ded311d2a267f9e3810f148f3a34342cf3697a2"
+      },
+      "compiled_fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/compiled-ordinary-0.001.npz",
+        "sha256": "9832a6a67c6b7fe750404199dd62ad534bcd82452f95fd37e32c29f39feaa368"
+      }
+    },
+    {
+      "alpha": -0.001,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-interval-guard-v1-cpu/fields.npz",
+        "sha256": "cc5b836880be9a8b46f512e098726f42ca0168330bd7670a0d5d949ada335797"
+      },
+      "compiled_fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/compiled-ordinary--0.001.npz",
+        "sha256": "003d7530efec3398124ebba199d8c3abd04d8c4b7117b34839ae9f220dfd6004"
+      }
+    },
+    {
+      "alpha": 0.0003,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/ordinary-0.0003.npz",
+        "sha256": "f800f711b05018387d8da53e2f12479d5a083bc6578d6b31229ce9a3b736ecb7"
+      },
+      "compiled_fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/compiled-ordinary-0.0003.npz",
+        "sha256": "c5030fa3242abf86c87ce8678171503de137e8a91ba72129a2aab2e299d7c90b"
+      }
+    },
+    {
+      "alpha": -0.0003,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/ordinary--0.0003.npz",
+        "sha256": "e4d5e981eefee92cf762258e91aafc5da71326dd8817bcb78a0d77f9ae235158"
+      },
+      "compiled_fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-cpu/compiled-ordinary--0.0003.npz",
+        "sha256": "2aa860f19c9e3bd0a8e56d24fdfbdd4303284c9ffe26e5eca95c637b2b0599a4"
+      }
+    }
+  ],
+  "primal_compilation_seconds": 0.6656119499821216,
+  "JAX_primal_evaluations": 4,
+  "ordinary_reused": 2,
+  "original_finite_difference_comparisons": [
+    {
+      "radius": 0.001,
+      "moment": "end",
+      "error": 1.4432585663826667e-12,
+      "bound": 2.7320466257615957e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "mean",
+      "error": 1.5715629040908684e-12,
+      "bound": 2.8859180002717806e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "mean_mu",
+      "error": 1.4013745094909602e-09,
+      "bound": 1.682686899645435e-05,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "mean_kh",
+      "error": 1.4013742911326427e-10,
+      "bound": 1.6916868996454351e-06,
+      "passed": true
+    },
+    {
+      "radius": 0.001,
+      "moment": "heat",
+      "error": 6.639295786203483e-16,
+      "bound": 1.0007967046414307e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "end",
+      "error": 1.298247144146782e-13,
+      "bound": 2.7320466257615957e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "mean",
+      "error": 1.4144179330912755e-13,
+      "bound": 2.8859180002717806e-08,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "mean_mu",
+      "error": 1.26128107957868e-10,
+      "bound": 1.682686899645435e-05,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "mean_kh",
+      "error": 1.2613172117002802e-11,
+      "bound": 1.6916868996454351e-06,
+      "passed": true
+    },
+    {
+      "radius": 0.0003,
+      "moment": "heat",
+      "error": 5.96818620541992e-17,
+      "bound": 1.0007967046414307e-08,
+      "passed": true
+    }
+  ],
+  "original_Taylor_comparisons": [
+    {
+      "sign": 1,
+      "remainders_J": [
+        231125.2187321972,
+        20796.41890068339
+      ],
+      "roundoff_floor_J": 0.14527203470233244,
+      "resolved": true,
+      "order": 2.000193711840005,
+      "passed": true
+    },
+    {
+      "sign": -1,
+      "remainders_J": [
+        230971.2485226799,
+        20792.26000814153
+      ],
+      "roundoff_floor_J": 0.14527203470233244,
+      "resolved": true,
+      "order": 1.9998063298376993,
+      "passed": true
+    }
+  ],
+  "compiled_initial_log_energy_JVP_verified": true,
+  "scope": "One compiledCPUJAXconditionaleventcomponent derivative for incominglogenergy;allpreparedcoefficients/history/sourceheldfixed. Independent80digitcontinuous-eventvariationalreference,originalFDscales/Taylor/moment/pointwork criteria. No coupledroot/control/usefulphysicalupdate,fullinputVJP,nativeVerostimestep,global orinferenceclaim. Event-timefirstvariation cancelsbecause physicalflowandobservedintegrandsarecontinuous atcheckedtransverseevents.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_initial_energy_jvp_v2.py",
+    "sha256": "7d0ce4f1677f291844be6b6962dd54e154778b2317c5a8883aca4feca159ddbb"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-initial-energy-jvp-v2-specification.json",
+    "sha256": "2202b196aae8e185b3cf12850ecc39fc56c8dd102f6e7f80d04ec1bf14624e0f"
+  }
+}

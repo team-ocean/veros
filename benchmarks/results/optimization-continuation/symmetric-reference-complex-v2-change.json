@@ -1,0 +1,21 @@
+{
+  "original": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v1.py",
+    "sha256": "f665eb1240e9de205d04d78f7765e661c86b2cc5219a8a22ec6e6c6edc7b4e81"
+  },
+  "variant": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+    "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+  },
+  "changes": [
+    {
+      "original": "fz=np.zeros(shape);",
+      "variant": "fz=np.zeros(shape,dtype=np.result_type(field,u,v,w));"
+    }
+  ],
+  "reason": "Preserve complex vertical flux for an independent complex directional calculation. All ordinary real-array calculations remain identical; native policy and previously accepted physical evidence unchanged.",
+  "retained_checker_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-jvp-v1-cpu/result.json",
+    "sha256": "067e47222c30df50e3f5b9678051e223867f4eba3bc03bcc5ead702909412380"
+  }
+}

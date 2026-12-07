@@ -1,0 +1,95 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_reference_v2.py",
+    "sha256": "6e4688377a9c2de2656f4e6e1940834d34c55c54b9d263be02d4af5ad1496cbe"
+  },
+  "native_baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+    "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+  },
+  "native_points": [
+    {
+      "control": 1.0,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+        "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+      },
+      "physical_audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-saved-v1-cpu/result.json",
+        "sha256": "36d984f62f2735053a14ab257d317335294dd5652ad988983352ed824b21415c"
+      }
+    },
+    {
+      "control": 1.001,
+      "native": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-cpu/useful-coarse-report.json",
+        "sha256": "15f3ca5840b9c83eaa784ace96806db9f44a27b9191e0a6a673fdff200bcf5a8"
+      },
+      "physical_audit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-paired-time-v1-cpu/useful-coarse-audit/result.json",
+        "sha256": "5b69749c844a0c2ea5a42e2ba242481d98c59d931c6dbc625d598e3cb64f5790"
+      }
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-response-decision-v1.json",
+    "sha256": "153abe78f716d09ec7ea16e19276ffbd9cfad1c1ee36a7f4c7c15b2d9b672596"
+  },
+  "fixture_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_reference_v1.py",
+    "sha256": "460c9759e7c7ba072fd2cb12608e7a7bce1b4a0fc16aad79f76851da2756fea5"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_coupled_reference_v2.py",
+    "sha256": "3ad8c87945a895c6c3c25f39ea27a94016fe74f68c4aa1e50f8b683c000c251d"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_tke_coupled_moments_v1.py",
+      "sha256": "d333d6b9ed7bae533f448ddb5d909b2c66e2050e7ef2fe9c0136272268a51454"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/accurate_spatial_projection_v1.py",
+      "sha256": "99062fbea1fdcef45f114024a75eac05fed7895da91f9bf99d084c7915889414"
+    }
+  ],
+  "question": "Does the changed symmetric native circulation response retain the original1%paired spatial allowance at32versus64columns?",
+  "hypothesis": "The new symmetric response remains spatially stable at the unchanged domain, horizon and control inputs.",
+  "alternative": "The changed numerical formulation exposes a remaining physical/reference/grid-response error, blocking longer integrations.",
+  "physics": "Same stable linearEOS,capped conditional moments/CN friction/energy/source/background and symmetric half tracer transport before/after CN. Initial ysymmetry and zeroV must be proved against actual snapshots before reduction; no assumption for evolved states.",
+  "response": "Actual +.001 physical mixing work effect at32and64columns over .87890625s, same200km domain and original continuous fields; no control renormalization or old-map spatial promotion.",
+  "controls": [
+    1.0,
+    1.001
+  ],
+  "horizon_seconds": 0.87890625,
+  "frozen_prediction_J": 3585.7602738739124,
+  "effect_allowance_J": 35.8576027387391,
+  "point_work_J": 0.01,
+  "iteration_relative_tolerance": 1e-13,
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "local_roots": 2,
+    "maximum_fixed_point_iterations": 16,
+    "conditional_integrations": 36,
+    "timeout_seconds": 120,
+    "process_memory_mib": 1024
+  },
+  "criteria": "Original physical/root1e-10,moment1e-11/1e-16,bank500epsilon,strict energy/background positivity,inventory1e-12,PE464.8836J,global/source recovery and pointwork .01J unchanged. Each root must satisfy original iteration1e-13and .01Jmomentwork. Original numerical-effect allowance35.8576027387391J; include four .01Jpoint precisions in decisive pass/fail.",
+  "observations": "Actual64initial/end,pre/post-CN,finalposttransport,full512incomingoperator,source,moments/nativeaudits; full32root coefficients,fields,moment matrices,iteration/costs,invariant checks,independentRK45/DOP853 and terminalstage captures.",
+  "stop_rule": "Firstcalibration/physical/root/precision/spatial miss stops this path. Max two missing32roots and36conditional integrations; no new native/AD calls or other scales. A passing pair is not a continuum bound.",
+  "projection_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-projection-v1-cpu/result.json",
+    "sha256": "b0eec76d4ced284cde7462bb4134b3af3ed6763a9f1624898bbd9c015e30a43a"
+  },
+  "retained_reference_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-cpu/result.json",
+    "sha256": "a82245f61cfcd0e7b5849f8eef103cb1726c5849a90f3ba2218a30646ab1f594"
+  },
+  "change": "Only independent reference occupied-transport projection and face assembly now accumulate in longdouble before rounding final operator entries. Exact80digit depth-integral identity verifies closure at unchanged500epsilon tolerance, original fields untouched. Rounded operators retain original1e-12/1e-18matching thresholds. All root/physical/response criteria and cost caps unchanged."
+}

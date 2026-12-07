@@ -1,0 +1,18 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"epsilon": 1e-09, "step": 960, "fields": {"temp": {"tangent_norm": 43159.35634227411, "secant_norm": 104014.75016406276, "relative_error": 1.4485987150557864}, "salt": {"tangent_norm": 2616.3643940611796, "secant_norm": 6686.277661491797, "relative_error": 1.6847319921015245}, "tke": {"tangent_norm": 110.53022204677798, "secant_norm": 168.5339022508376, "relative_error": 0.6939319694073502}, "eke": {"tangent_norm": 613.2780468319892, "secant_norm": 1369.8644463870712, "relative_error": 1.2408184135501703}}, "heat": 4.895014171779621, "heat_ad": 4.876248296795837, "heat_passed": false, "amoc": -0.4390372509988083, "amoc_ad": -0.3208876725825162, "amoc_passed": false}
+{"epsilon": 1e-10, "step": 960, "fields": {"temp": {"tangent_norm": 43159.35634227411, "secant_norm": 5395695.582328995, "relative_error": 126.01723547448631}, "salt": {"tangent_norm": 2616.3643940611796, "secant_norm": 252791.61039567462, "relative_error": 97.61302464395787}, "tke": {"tangent_norm": 110.53022204677798, "secant_norm": 4063.9794987736436, "relative_error": 37.248294897074146}, "eke": {"tangent_norm": 613.2780468319892, "secant_norm": 69910.7324518764, "relative_error": 114.97326099541738}}, "heat": 4.899902705801651, "heat_ad": 4.876248296795837, "heat_passed": false, "amoc": -0.33576696978343534, "amoc_ad": -0.3208876725825162, "amoc_passed": false}

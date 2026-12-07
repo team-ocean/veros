@@ -1,0 +1,37 @@
+{
+  "commitment": "D3 / M1",
+  "question": "At the archived positive day-10 geometry state, does the cached default CUDA reverse match independent pressure responses to the old zonal and meridional momentum histories?",
+  "anchor": "published-geometry-anchor-v1-decision.json",
+  "anchor_sha256": "9e163675529cf4582a511aa4e8eeec39d75442e3220d6c556a36c9c7c1ca569f",
+  "tracer_reference": "published-reverse-tracer-seeds-v2-decision.json",
+  "tracer_reference_sha256": "ab66b191526c675705953bbcdc822025c4899f6408b0d49d873af488eeda4259",
+  "cache_input_spec": "published-reverse-tracer-seeds-v2-specification.json",
+  "cache_input_spec_sha256": "d4600bc580f3fdc581c7b317ca2d4006b74e78b2656c43f708a308a0137fb57e",
+  "oracle_sha256": "bf118f8d26a84e6a2fcb21cabf00e6cbc416750f7e8b613c43cd70b4de3cf4d6",
+  "anchor_day": 10,
+  "gravity": 9.81,
+  "dt_mom": 1800,
+  "dt_tracer": 86400,
+  "adams_bashforth_epsilon": 0.1,
+  "pressure_weights": [[86, 27, 1], [87, 28, -1]],
+  "rays": [
+    {"field": "du", "face": [86, 27], "amplitude": 0.00001},
+    {"field": "dv", "face": [86, 27], "amplitude": 0.00001}
+  ],
+  "scales": [0.0003, 0.0001],
+  "rtol": 0.00001,
+  "atol": 1e-9,
+  "oracle_relative_residual_limit": 2e-10,
+  "method": "Assemble the area-weighted symmetric pressure system on the verified cyclic wet topology. With unchanged geometry, old momentum tendencies enter the pressure RHS through the Adams-Bashforth term and occupied face thickness. Solve both ordinary directional systems and the corresponding symmetric dual system in SciPy before GPU admission. In a separate guarded worker, restore the exact day-10 carry and test the archived executable through the unchanged checkpoint integrator. Verify every native replay field and invariant geometry. Compare all wet old momentum-history entries at the two faces to the sparse oracle, plus two centered native step differences per momentum direction at the original adjacent verification scales.",
+  "decision": "Require the exact archived executable cache key with no cold compilation, unchanged topology, 137 native replay fields, passing wet-profile comparison, and both centered differences within the unchanged tolerance of the independent result. Their difference must be less than one quarter of that tolerance. Preserve any mismatch. This is a separate one-step pressure slice at the archived nonzero state and cannot certify the original thirty-day finite objective.",
+  "budget": {
+    "oracle_timeout_seconds": 40,
+    "gpu_timeout_seconds": 205,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "maximum_forward_steps": 11,
+    "maximum_reverse_calls": 1
+  }
+}

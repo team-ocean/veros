@@ -1,0 +1,132 @@
+{
+  "status": "verified",
+  "checks": 12,
+  "clocks": [
+    {
+      "step": 101,
+      "time_seconds": 1420.3125,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 3.428259338787348e-06,
+      "fine_error_norm": 3.0847685078340836e-07,
+      "epsilon_squared_vector_residual_fraction": 0.0002154963288957071,
+      "Richardson_error_norm": 7.306588701208857e-11,
+      "original_group_budget": 3.275667883666363e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 102,
+      "time_seconds": 1434.375,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 3.660589162957641e-06,
+      "fine_error_norm": 3.293815507034427e-07,
+      "epsilon_squared_vector_residual_fraction": 0.00021694785215119997,
+      "Richardson_error_norm": 7.854299569893768e-11,
+      "original_group_budget": 2.7332481626267404e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 103,
+      "time_seconds": 1448.4375,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 3.9040527122504245e-06,
+      "fine_error_norm": 3.512879485205888e-07,
+      "epsilon_squared_vector_residual_fraction": 0.00021856433688033515,
+      "Richardson_error_norm": 8.4390991536153e-11,
+      "original_group_budget": 2.4432069647484773e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 104,
+      "time_seconds": 1462.5,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 4.159242928293783e-06,
+      "fine_error_norm": 3.742493860402373e-07,
+      "epsilon_squared_vector_residual_fraction": 0.0002203336238740459,
+      "Richardson_error_norm": 9.06350505787983e-11,
+      "original_group_budget": 2.499075981666963e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 105,
+      "time_seconds": 1476.5625,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 4.426775390784797e-06,
+      "fine_error_norm": 3.9832124825000814e-07,
+      "epsilon_squared_vector_residual_fraction": 0.00022222739193738692,
+      "Richardson_error_norm": 9.729403019865747e-11,
+      "original_group_budget": 2.884975026021914e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 106,
+      "time_seconds": 1490.625,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 4.7072883747944044e-06,
+      "fine_error_norm": 4.235609605095949e-07,
+      "epsilon_squared_vector_residual_fraction": 0.00022422485099827312,
+      "Richardson_error_norm": 1.0438922318674446e-10,
+      "original_group_budget": 3.497404097656022e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 107,
+      "time_seconds": 1504.6875,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 5.001442877752022e-06,
+      "fine_error_norm": 4.500279906162361e-07,
+      "epsilon_squared_vector_residual_fraction": 0.00022631185956294877,
+      "Richardson_error_norm": 1.1194475322471574e-10,
+      "original_group_budget": 4.243692058690684e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 108,
+      "time_seconds": 1518.75,
+      "original_coarse_budget_passes": false,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 5.309922608984841e-06,
+      "fine_error_norm": 4.777838498551011e-07,
+      "epsilon_squared_vector_residual_fraction": 0.00022847519341023543,
+      "Richardson_error_norm": 1.199853885244402e-10,
+      "original_group_budget": 5.069557798239105e-06,
+      "curvature_explains_gap": true
+    },
+    {
+      "step": 256,
+      "time_seconds": 3600.0,
+      "original_coarse_budget_passes": true,
+      "original_fine_budget_passes": true,
+      "coarse_error_norm": 0.00016044773621150417,
+      "fine_error_norm": 1.4445312814422475e-05,
+      "epsilon_squared_vector_residual_fraction": 0.0003474646321545674,
+      "Richardson_error_norm": 5.515643190573315e-09,
+      "original_group_budget": 0.00036816301683307293,
+      "curvature_explains_gap": true
+    }
+  ],
+  "new_model_steps": 0,
+  "AD_calls": 0,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_import_curvature_v1.py",
+    "sha256": "db656dfc9defea0ae972aed749b997f7199cf49ae7ae1d8a3381383ce19496e8"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-import-curvature-v1-specification.json",
+    "sha256": "064a474c2ad48d3200d63ca3f222ea171bc1be0ca4452621e0d3f9d9b83ac7ed"
+  },
+  "verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-ad-hour-saved-v1.json",
+    "sha256": "f39c52f93eb45a5ddb3ac46849beffba9772cb472daa6c125ad5dda7e34390ad"
+  },
+  "finite_difference_curvature_supported": true,
+  "decision": "Saved vector errors scale quadratically and the two-scale extrapolation agrees with the tangent.",
+  "scope": "Diagnostic using only original saved0.001/0.0003shear-control samples and independent physical observer derivatives. Richardson is a discriminator, not replacement of any original gate. Coarse import-group failures at steps101-108remain failed; exact-hour final gates retain their separately verified pass.",
+  "seconds": 0.5991506650000247
+}

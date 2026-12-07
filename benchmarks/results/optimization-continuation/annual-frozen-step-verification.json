@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_frozen_step_verification.py",
+    "sha256": "baa74ddfbaefc1b2298b51208f916a2988b3fb3ff9dd8804badf23f4393c8926"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu/result.json",
+    "sha256": "d7c75539ff4fccf3950c6e3a2849a06e0d0ca5832d17ee0abc69e0c9aa061ac6"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-frozen-step-gpu-guard.json",
+    "sha256": "6322c28a404781c29e0415a31045bd9e11f8bde4fdb1dfe7b665a3391cd043b2"
+  },
+  "all125_input_and_tangent_context_primals_bitwise": true,
+  "independent_longdouble_profile_maximum_error": 6.821210263296962e-13,
+  "frozen_step_profile_Taylor_order": 2.0000379468424136,
+  "FD": [
+    {
+      "epsilon": 3e-06,
+      "all4_profile_groups_pass": true,
+      "profile_remainder": 7.52965424077529e-09,
+      "temp_even_max": 7.002026225499947e-08,
+      "temp_odd_max": 8.846074717736626e-12
+    },
+    {
+      "epsilon": 1e-06,
+      "all4_profile_groups_pass": true,
+      "profile_remainder": 8.365933716179079e-10,
+      "temp_even_max": 7.780056154871318e-09,
+      "temp_odd_max": 3.248644910480887e-13
+    },
+    {
+      "epsilon": 3e-07,
+      "all4_profile_groups_pass": true,
+      "profile_remainder": 7.576681487774257e-11,
+      "temp_even_max": 7.002073365569572e-10,
+      "temp_odd_max": 9.908667190612664e-14
+    },
+    {
+      "epsilon": 1e-07,
+      "all4_profile_groups_pass": true,
+      "profile_remainder": 8.854495613326687e-12,
+      "temp_even_max": 7.779332733548472e-11,
+      "temp_odd_max": 7.578514707313091e-14
+    }
+  ],
+  "decision": "The selected full-state one-step ray has verified products and resolved quadratic curvature. Its profile remainder falls below1e-10 at3e-7/1e-7. This local linear state/parameter ray is distinct from the nonlinear annual control curve. A separately admitted annual test at those amplitudes can discriminate range from a persistent floor; no original annual failure is promoted.",
+  "annual_admission_promoted": false,
+  "new_ocean_steps": 0
+}

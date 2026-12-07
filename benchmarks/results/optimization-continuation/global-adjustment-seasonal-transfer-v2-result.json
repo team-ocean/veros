@@ -1,0 +1,134 @@
+{
+  "status": "error",
+  "ordinary_steps": 1,
+  "AD_calls": 0,
+  "steps": [
+    {
+      "step": 1,
+      "forcing_day": 0,
+      "time_seconds": 86400.0,
+      "raw_minimum_m2_s2": 4.828598463799198e-10,
+      "final_minimum_m2_s2": 4.828666080509605e-10,
+      "eke_minimum_m2_s2": 2.5691307120531735e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.4759019697323583,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001295375136415727,
+      "maximum_substep_outgoing_fraction": 0.04900777845434366,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 2.710505431213761e-20,
+          "flux_S": 6.776263578034403e-21,
+          "forc_tke_surface": 0.0,
+          "wind_x": 0.0,
+          "wind_y": 0.0
+        },
+        "maximum_salinity_error_over_roundoff_limit": 0.0006167502145691703,
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 295577709158.1135,
+        "heat_input_w": 6548342917791532.0
+      },
+      "transport_inventory": {
+        "net_j": 0.012230873107910156,
+        "gross_j": 16289812776231.328,
+        "roundoff_limit_j": 82.35051170638906,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 18484143124.868294,
+        "surface_signed_power_w": 761278066.0631961,
+        "surface_fraction": 0.041185466965952225,
+        "global_power_defect_w": 2.6132911443710327e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 2.363439289720962e-07
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2/step-1.npz",
+        "sha256": "559b65ebfb9dc7ec7843130a1e9e9f6bc4f9fddf7d22701a227d978267eeaa70"
+      }
+    }
+  ],
+  "archived_year": 30,
+  "pressure_solver": "scipy_jax",
+  "independently_checked_forcing": true,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2-specification.json",
+    "sha256": "3499aa8edff1c500fa926638b6783ad9eb037a9dcd05f549c75061f641f87758"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_transfer_v2.py",
+    "sha256": "8918f9a6e2f81cb862b1d0a710acc413ffac774aa5d92c969ed9d20e20663eba"
+  },
+  "clocks_seconds": {
+    "tracer": 86400.0,
+    "momentum": 1800.0
+  },
+  "variants": {
+    "set_tke_diffusivities_kernel": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-tda2rf1p/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2/set_tke_diffusivities_kernel.py",
+        "sha256": "64961e2801759328928b21e5fd57517a7e23be670d91e1ff2723d7ccc5c1567c"
+      }
+    },
+    "vertmix_tempsalt": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-tda2rf1p/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2/vertmix_tempsalt.py",
+        "sha256": "b392cc1d1ae0af5d0cac5c1dc6fbda029ebfc99811a80cb49fadddbb2e85f518"
+      }
+    },
+    "advect_temp_salt_enthalpy": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-tda2rf1p/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2/advect_temp_salt_enthalpy.py",
+        "sha256": "e50eb049328cb52d600aa0334262f782f4b064529711165add07e6fddd8f21c8"
+      }
+    },
+    "integrate_tke_kernel": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-tda2rf1p/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-transfer-v2/integrate_tke_kernel.py",
+        "sha256": "7095a21c942ec210c45ec8d0d002cf26c438bcea0d7f11ea878c02ff47d752c8"
+      }
+    }
+  },
+  "input_projection": {
+    "negative_coordinates_replaced": 43181,
+    "correction_linf": 14.053667782076618,
+    "extent": [
+      1684800,
+      1846800
+    ]
+  },
+  "incoming_minimum_eke_by_slot_m2_s2": [
+    2.5550762679186143e-06,
+    2.541721514024385e-06,
+    2.529064180867578e-06
+  ],
+  "incoming_zero_tke_columns": 178,
+  "stop_reason": null,
+  "returncode": 1,
+  "resource_budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4200,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2342.375,
+    "seconds": 28.095473395005683
+  }
+}

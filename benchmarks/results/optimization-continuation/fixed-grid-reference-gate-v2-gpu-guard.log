@@ -1,0 +1,57 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Running model setup
+Diffusion grid factor delta_iso1 = 0.004910569907130814
+E1027 10:12:22.441888 1302505 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 1s:
+
+  %reduce-window.2 = f64[94,44,1,15]{3,2,1,0} reduce-window(%constant.3446, %constant.793), window={size=1x1x1x15 pad=0_0x0_0x0_0x14_0}, to_apply=%region_51.63_scalarized_rw_wrapper, metadata={op_type="cumsum" op_name="jit(<lambda>)/jit(cumsum)/cumsum" stack_frame_id=169}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1027 10:12:22.598462 1302463 slow_operation_alarm.cc:140] The operation took 1.156656038s
+Constant folding an instruction is taking > 1s:
+
+  %reduce-window.2 = f64[94,44,1,15]{3,2,1,0} reduce-window(%constant.3446, %constant.793), window={size=1x1x1x15 pad=0_0x0_0x0_0x14_0}, to_apply=%region_51.63_scalarized_rw_wrapper, metadata={op_type="cumsum" op_name="jit(<lambda>)/jit(cumsum)/cumsum" stack_frame_id=169}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1027 10:12:24.610171 1302505 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 2s:
+
+  %reduce-window.4 = f64[94,44,3,15]{3,2,1,0} reduce-window(%constant.3456, %constant.790), window={size=1x1x1x15 pad=0_0x0_0x0_0x14_0}, to_apply=%region_54.73_scalarized_rw_wrapper, metadata={op_type="cumsum" op_name="jit(<lambda>)/jit(cumsum)/cumsum" stack_frame_id=162}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1027 10:12:26.123862 1302463 slow_operation_alarm.cc:140] The operation took 3.513798904s
+Constant folding an instruction is taking > 2s:
+
+  %reduce-window.4 = f64[94,44,3,15]{3,2,1,0} reduce-window(%constant.3456, %constant.790), window={size=1x1x1x15 pad=0_0x0_0x0_0x14_0}, to_apply=%region_54.73_scalarized_rw_wrapper, metadata={op_type="cumsum" op_name="jit(<lambda>)/jit(cumsum)/cumsum" stack_frame_id=162}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1027 10:12:45.460971 1302505 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 4s:
+
+  %reduce-window.16 = f64[94,44,3,15]{3,2,1,0} reduce-window(%broadcast.304, %constant.980), window={size=1x1x1x15 pad=0_0x0_0x0_0x14_0}, to_apply=%region_54.73.clone.3_scalarized_rw_wrapper, metadata={op_type="cumsum" op_name="jit(<lambda>)/jit(cumsum)/cumsum" stack_frame_id=162}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1027 10:12:45.773031 1302463 slow_operation_alarm.cc:140] The operation took 4.312137522s
+Constant folding an instruction is taking > 4s:
+
+  %reduce-window.16 = f64[94,44,3,15]{3,2,1,0} reduce-window(%broadcast.304, %constant.980), window={size=1x1x1x15 pad=0_0x0_0x0_0x14_0}, to_apply=%region_54.73.clone.3_scalarized_rw_wrapper, metadata={op_type="cumsum" op_name="jit(<lambda>)/jit(cumsum)/cumsum" stack_frame_id=162}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+{"status": "passed", "stage": "complete", "seconds": 504.1262320659589}

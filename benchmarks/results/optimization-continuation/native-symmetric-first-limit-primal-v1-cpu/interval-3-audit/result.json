@@ -1,0 +1,43 @@
+{
+  "status": "failed",
+  "stage": "independent-capped-RK45",
+  "checks": [
+    {
+      "name": "complete native capture measured",
+      "passed": true
+    },
+    {
+      "name": "original mean-viscosity constitutive root tolerance",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative capped trajectory/coefficient and stable state",
+      "passed": true
+    },
+    {
+      "name": "actual constitutive geometric cap enforced in new active regime",
+      "passed": true
+    },
+    {
+      "name": "original local energy/work/nonlinear-heat bank identity",
+      "passed": true
+    },
+    {
+      "name": "original nonnegative finite background remains feasible",
+      "passed": false
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "reference_RK45_integrations": 1,
+  "seconds": 0.12915629800409079,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v1.py\", line 22, in <module>\n    nx,ny,nz=64,2,4;r=(slice(2,-2),slice(2,-2));t0,t1,tm=int(a['tau']),int(b['tau']),int(a['taum1']);dt=L(s['dt_mom']);rho=L(s['rho_0']);g=L(s['grav']);eps=L(np.finfo(float).eps);bt=L(1.67e-4);bs=L(.78e-3);h=a['dzt'].astype(L);width=a['dzw'].astype(L).copy();width[-1]/=2;area=a['area_t'][r].astype(L);vol=area[...,None]*h;wv=area[...,None]*width;data=from_snapshot(a,s);limits=np.array([40.,100.,160.,80.]);k=b['kappaM'][r].reshape(-1,nz);report['stage']='independent-capped-RK45';report['reference_RK45_integrations']=1;save();v=conditional(data,s,k,cn,limits,method='RK45');physical_summary=physical(data,s,k,v,crit,limits);report['independent_physical']=physical_summary\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_physical_v2.py\", line 7, in physical\n    final_bg=data['bank'].astype(L)-bgwork;check(np.all(final_bg>=0),'original nonnegative finite background remains feasible')\n                                           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v1.py\", line 16, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: original nonnegative finite background remains feasible\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_background_audit_v1.py",
+    "sha256": "6839bde167e377827df44769ecd679e530632591f4db17dbf1c93dc4f48f4c6e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-cpu/interval-3-audit-specification.json",
+    "sha256": "7811aaddbbfa22de71ea1d301864b28d8cc528c507413d579da5b816e0f724af"
+  }
+}

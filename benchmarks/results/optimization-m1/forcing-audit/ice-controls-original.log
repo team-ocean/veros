@@ -1,0 +1,17 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+[{'epsilon': 0.001, 'field_jvp_norm': 0.00022753047263822623, 'right_derivative_discrepancy': 3.2660514346349354e-16, 'left_derivative_discrepancy': 9.146147227135128e-06, 'one_sided_derivative_discrepancy': 9.146147227135128e-06, 'applied_heat_plus': -258.3984375, 'applied_heat_minus': 394881250530607.0, 'applied_salt_plus': -5.909241735935211e-05, 'applied_salt_minus': 30141085.936151676}, {'epsilon': 1e-05, 'field_jvp_norm': 0.00022753047263822623, 'right_derivative_discrepancy': 3.099010802293375e-14, 'left_derivative_discrepancy': 9.146147227135128e-06, 'one_sided_derivative_discrepancy': 9.146147227135126e-06, 'applied_heat_plus': -2.30712890625, 'applied_heat_minus': 3948812505305.736, 'applied_salt_plus': -3.536115400493145e-07, 'applied_salt_minus': 301410.85936135566}, {'epsilon': 1e-07, 'field_jvp_norm': 0.00022753047263822623, 'right_derivative_discrepancy': 3.01079037149758e-12, 'left_derivative_discrepancy': 9.146147227135623e-06, 'one_sided_derivative_discrepancy': 9.146147227135128e-06, 'applied_heat_plus': -0.022852420806884766, 'applied_heat_minus': 39488125053.057076, 'applied_salt_plus': -3.069544618483633e-10, 'applied_salt_minus': 3014.1085936099103}]

@@ -1,0 +1,14 @@
+{
+  "commitment": "L4",
+  "question": "Can the omitted day-10 GM streamfunction be recovered from fields already available after HDF5 restore, using the previous rather than the current history slot?",
+  "observer": {"path": "published-geometry-hdf5-observer-v1-decision.json", "sha256": "46db2d2ab028fdac88f790872ecd13ecf2d972745cfc07c416fc4e96872d9a13"},
+  "restart_spec_sha256": "63a152bb263438726a5c054cd806fe0f865f165051f72883cd29c5755509beb8",
+  "restart_native_sha256": "2516e5ef6b97591e19c67caef24e5ceaa9b65b3242c7fb64712b4c335daeb968",
+  "published_head": "6d15f6779e789ec290dc8c7e75e3c85989398a30",
+  "producer_sha256": "9fa7f607a6af79cb4cc6c3c3151f8961293df34499bd1e5f96ef08f94e9c81e0",
+  "method": "Use the published kernels with the captured settings and CPU JAX, loading only dependency fields that match digests from the verified HDF5 reader. Derive eddy diffusivity, neutral slopes and GM streamfunction from the previous history slot and compare with the current-slot control. Compare full arrays with the original CUDA archive and independently propagate the recovered streamfunction through the two immediate transports. Stop on dependency mismatch and do not integrate the ocean.",
+  "relative_field_tolerance": 1e-10,
+  "relative_observation_tolerance_against_omission": 1e-8,
+  "decision": "Passing the field and transport criteria only on the previous slot supports a history-based reconstruction for this single configuration. If reconstruction misses either criterion, retain the original read-time limitation. An auxiliary kernel comparison supplies no general restart guarantee.",
+  "budget": {"maximum_ocean_steps": 0, "maximum_ocean_products": 0, "maximum_diagnostic_calls": 2, "timeout_seconds": 45, "process_memory_mib": 1400, "reserve_mib": 1500}
+}

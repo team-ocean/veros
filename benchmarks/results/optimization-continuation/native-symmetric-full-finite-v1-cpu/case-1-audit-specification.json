@@ -1,0 +1,76 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_current_state_audit_v1.py",
+    "sha256": "0f0fd888f9066e6f52d8d5525e5958324ca93a83619fb2ad57fe06e2901c7bfc"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-finite-v1-cpu/case-1-report.json",
+    "sha256": "c32e8c5b24294914b7a3cef6d31bfea7af7b7ea3ca21affe4daf173c57989de1"
+  },
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_physical_reference_v1.py",
+    "sha256": "8902c1b4f49881e8cbecc2a99bdab702029eb746259d75ed0ce293eca856db9f"
+  },
+  "question": "Does independently reconstructing the complete symmetric native interval preserve original physical and stage consistency criteria?",
+  "hypothesis": "Actual mixing-stage stratification and exact conservative transport/mixing separation recover original source/energy/work/pressure budgets.",
+  "alternative": "A physical/reference/stage/diagnostic inconsistency blocks further time or derivative work.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_RK45_integrations": 1,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "criteria": "Exactly parent original physical/moment/root/source/energy/background/inventory/PE/global/pressure/continuity/free-surface criteria, plus new exact staged tracer and diagnostic equations. No tolerance changes.",
+  "stop_rule": "One saved interval and one independent RK45 integration only. Stop first original physical/reference/stage failure before any more native steps or AD.",
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v1-cpu/result.json",
+    "sha256": "8509796e6c91684bd3300faf5c9b9f8ff72d9fb5efa8a0872df8d7f9fa4494e2"
+  },
+  "retained_closed_face_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v2-cpu/result.json",
+    "sha256": "231bbb381956107486734e1b4e3b8967af813ee4af7577a72965d5e2f39864b8"
+  },
+  "change": "Independent symmetric half tracer transport replaces the old AB prestate. Actual postmix observers are used for mixing/reference work; final post-transport EOS and effective transport/enthalpy/dissipation diagnostics are independently reconstructed. Total PE change is split into before/after transport and actual mixing. Original physical recovery thresholds and point-work accuracy retained.",
+  "prototype_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v3-cpu/result.json",
+    "sha256": "34484f3eda8482e8f8066b89de0df00e86682490ae855cf3bb02585f425a6f66"
+  },
+  "retained_primal_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v4-cpu/result.json",
+    "sha256": "1b643e0046d7e3df9a4bb2b9b14f56dc3005b0bebefd15a55cced976aeee3c2b"
+  },
+  "native_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-finite-v1-cpu/result.json",
+    "sha256": "b9f97042fe5500766278e2e31579f5d1015dfaee050c0d32a29d4922783037d3"
+  },
+  "control": 0.999,
+  "epsilon": 0.001,
+  "sign": -1,
+  "primary_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-specification.json",
+    "sha256": "b81f488296dbf165c618501676b3e0db022235f635c2fb99af83028770dafb25"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_full_saved_v1.py",
+      "sha256": "f33f4c5cb67182418e4b80c6c2fa497b2c809cbb554005df45308f3be5ddcc34"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v1.py",
+      "sha256": "f665eb1240e9de205d04d78f7765e661c86b2cc5219a8a22ec6e6c6edc7b4e81"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    }
+  ],
+  "retained_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-saved-v5-cpu/result.json",
+    "sha256": "e90eb37142ea5f399c0b771dec80c17c5646c8235b6a50c847931ac46b68beca"
+  }
+}

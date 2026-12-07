@@ -1,0 +1,42 @@
+{
+  "status": "provenance_prose_clarified_without_changing_frozen_specs_or_results",
+  "recorded_utc": "2026-11-16T00:48:48.500742+00:00",
+  "affected_specifications": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-jvp-v1-specification.json",
+      "sha256": "1b76d92942a7cc37d279c349c3cee28388c7620e167a710d8c2ea9778d80db9b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-finite-v1-specification.json",
+      "sha256": "c225f17ad9b7236e0b0b027c6d10a895968646ab1ef32d6271606f91ef8265ac"
+    }
+  ],
+  "superseded_prose": {
+    "native-source-cumulative-jvp-v1": {
+      "physics": "Explicit accepted ample V17prefix, then repaired V18active phase. All ordinary/AD third inputs and164tangents are cached exact original-control values; funded branch in both policies returns1. No state/seed reset or altered initial control.",
+      "response": "One repaired baseline third ordinary interval,one independent physical audit and one matched third JVP. Cumulative physical-work derivative reuses the unchanged accepted first two contributions.",
+      "independent_checks": "Changed full-state symmetric NumPy oracle calibrated on six prior frozen tracer maps before native call. Then one512-node SciPyRK45/CN/source/available-energy/root/moment audit and actual tracer/postmix/post-transport,enthalpy,pressure,continuity/free-surface/history/inventory checks at original tolerances."
+    },
+    "native-source-horizon-finite-v1": {
+      "physics": "Explicit accepted ample V17prefix, then repaired V18active phase. All ordinary/AD third inputs and164tangents are cached exact original-control values; funded branch in both policies returns1. No state/seed reset or altered initial control.",
+      "response": "One repaired baseline third ordinary interval,one independent physical audit and one matched third JVP. Cumulative physical-work derivative reuses the unchanged accepted first two contributions.",
+      "independent_checks": "Changed full-state symmetric NumPy oracle calibrated on six prior frozen tracer maps before native call. Then one512-node SciPyRK45/CN/source/available-energy/root/moment audit and actual tracer/postmix/post-transport,enthalpy,pressure,continuity/free-surface/history/inventory checks at original tolerances."
+    }
+  },
+  "reason": "These inherited narrative fields describe the preceding V17/V18experiment. They do not describe the executed changed-source experiments. Source hashes,producers,questions,budgets,recorded stages and new primary decisions identify the actual calculations.",
+  "actual_physics": "V19instantaneous-viscosity production and probe7compensated continuity are installed for every new step. Three new JVPsteps compose complete176primal/164tangent fields; no old model derivative is reused. Only the unchanged initial-control seed is reused after exact input and original finite-input-difference checks.",
+  "actual_response": "Three new modelJVPsteps,three exact seed transfers,nine new signed ordinary steps with nine independent physical audits,three already accepted positive steps reused. Saved finite verification makes no model or ADcalls.",
+  "actual_independent_checks": "Each new JVPstage has independent complex CNfriction/source,tracer/funding,root and energy-bank directional checks. Nine signed ordinary intervals have separate full native physical audits. Existing accepted baseline and positive trajectories retain their independent audits. Saved actual volume/free-surface and both original signed-difference scales verify.",
+  "actual_finite_control": "The finite batch uses the original four signed controls0.999,0.9997,1.0003,1.001,not only baseline1. Its inherited baseline-onlycontrol prose is superseded for this batch.",
+  "primary_decisions": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-response-decision-v1.json",
+      "sha256": "e7ab4762b0aaac3db217f1886fa7b97e72c98ded5efd316159f9a310c08495ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-reverse-decision-v1.json",
+      "sha256": "1a9be8f1a45e48726eaa9ba0b28811467eab24cd0dbf8b8c1ce22c4cfbc87483"
+    }
+  ],
+  "scope": "Provenance clarification only. Original frozen files,raw arrays,resource bounds,scientific acceptance and all failures remain unchanged. No new numerical evaluation or acceptance claim."
+}

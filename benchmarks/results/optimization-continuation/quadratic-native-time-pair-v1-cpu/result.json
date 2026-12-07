@@ -1,0 +1,267 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "reused admitted coarse physical interval",
+      "passed": true
+    },
+    {
+      "name": "reused coarse scalar-work precision",
+      "passed": true
+    },
+    {
+      "name": "only uniform timestep and original startup/next phase settings differ",
+      "passed": true
+    },
+    {
+      "name": "complete176fieldinitial/history/clock transfer without reset",
+      "passed": true
+    },
+    {
+      "name": "only four missing finer intervals",
+      "passed": true
+    },
+    {
+      "name": "original finer native root,RK and strict nonnegative stores",
+      "passed": true
+    },
+    {
+      "name": "all original complete nonlinear finer physical gates",
+      "passed": true
+    },
+    {
+      "name": "independent finer point-work precision",
+      "passed": true
+    },
+    {
+      "name": "only uniform timestep and original startup/next phase settings differ",
+      "passed": true
+    },
+    {
+      "name": "complete176fieldinitial/history/clock transfer without reset",
+      "passed": true
+    },
+    {
+      "name": "only four missing finer intervals",
+      "passed": true
+    },
+    {
+      "name": "original finer native root,RK and strict nonnegative stores",
+      "passed": true
+    },
+    {
+      "name": "all original complete nonlinear finer physical gates",
+      "passed": true
+    },
+    {
+      "name": "independent finer point-work precision",
+      "passed": true
+    },
+    {
+      "name": "exact matched final physical duration",
+      "passed": true
+    },
+    {
+      "name": "reused admitted coarse physical interval",
+      "passed": true
+    },
+    {
+      "name": "reused coarse scalar-work precision",
+      "passed": true
+    },
+    {
+      "name": "only uniform timestep and original startup/next phase settings differ",
+      "passed": true
+    },
+    {
+      "name": "complete176fieldinitial/history/clock transfer without reset",
+      "passed": true
+    },
+    {
+      "name": "only four missing finer intervals",
+      "passed": true
+    },
+    {
+      "name": "original finer native root,RK and strict nonnegative stores",
+      "passed": true
+    },
+    {
+      "name": "all original complete nonlinear finer physical gates",
+      "passed": true
+    },
+    {
+      "name": "independent finer point-work precision",
+      "passed": true
+    },
+    {
+      "name": "only uniform timestep and original startup/next phase settings differ",
+      "passed": true
+    },
+    {
+      "name": "complete176fieldinitial/history/clock transfer without reset",
+      "passed": true
+    },
+    {
+      "name": "only four missing finer intervals",
+      "passed": true
+    },
+    {
+      "name": "original finer native root,RK and strict nonnegative stores",
+      "passed": true
+    },
+    {
+      "name": "all original complete nonlinear finer physical gates",
+      "passed": true
+    },
+    {
+      "name": "independent finer point-work precision",
+      "passed": true
+    },
+    {
+      "name": "exact matched final physical duration",
+      "passed": true
+    },
+    {
+      "name": "time decision separated from original point-work uncertainty",
+      "passed": true
+    },
+    {
+      "name": "bounded four finer intervals/operators/audits and no AD",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 4,
+  "operator_evaluations": 4,
+  "reference_RK45_integrations": 4,
+  "AD_calls": 0,
+  "snapshot_bytes": 1745418,
+  "timing": {
+    "snapshot_seconds": 0.14464255404891446
+  },
+  "cases": [
+    {
+      "control": 1.0,
+      "coarse": {
+        "control": 1.0,
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/native-report.json",
+          "sha256": "1bec9d7a95783612cd5a02f7c79db5c50aff499d5dd484bdfa8d4f40330a2077"
+        },
+        "audit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-primal-v1-cpu/independent-audit/result.json",
+          "sha256": "8f2e82a84751596b3b66d0f4c2337ab50cb634b9ef836432c4787cbf10e66711"
+        }
+      },
+      "intervals": [
+        {
+          "interval": 1,
+          "native": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-0-interval-0-report.json",
+            "sha256": "0b115d1df044fa090eaa1ef8a9b00b0ebc5ac795a113b74850dcaed1db6b02fa"
+          },
+          "audit": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-0-interval-0-audit/result.json",
+            "sha256": "1bb7b2d7b9d73aeca382a12112633e3c40cf5abde64494e586b7c9e188125bff"
+          },
+          "audit_specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-0-interval-0-audit-specification.json",
+            "sha256": "c1ec7a5626dbe1417a5348f1621a9120e2c04ceb57bcf5c5ae5b6d7fe62d1daa"
+          },
+          "mixing_work_J": 981484242927.7179
+        },
+        {
+          "interval": 2,
+          "native": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-0-interval-1-report.json",
+            "sha256": "259abede111d809d8a899f9b690a973cb1de0651fab96188bea43e2106732d7a"
+          },
+          "audit": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-0-interval-1-audit/result.json",
+            "sha256": "a56b80e50785b98847220ff9205088dcdfd0bd031588f59f4cf8b5aabf12d4f6"
+          },
+          "audit_specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-0-interval-1-audit-specification.json",
+            "sha256": "f36892bd4c1b6d637fb4ad7f9d5105608764ba03b683149d78d8e338970aa682"
+          },
+          "mixing_work_J": 978730485116.6602
+        }
+      ],
+      "total_mixing_work_J": 1960214728044.378,
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-0-interval-1-endpoint.npz",
+        "sha256": "4579c62c995a60b4ec2405cde8de14295daf82cf57061378000f409009dafc6c"
+      }
+    },
+    {
+      "control": 1.001,
+      "coarse": {
+        "control": 1.001,
+        "native": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/case-1-report.json",
+          "sha256": "60ce73a7123e772e914fdd687d8880162224cd0ce5c1480d738780603af40151"
+        },
+        "audit": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-control-v1-cpu/case-1-audit/result.json",
+          "sha256": "6367ecc5cbf4d625a27ea8f8c8bda13bea57e97c615403987c1326ee90fb1fe7"
+        }
+      },
+      "intervals": [
+        {
+          "interval": 1,
+          "native": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-1-interval-0-report.json",
+            "sha256": "25f025126c2cb834b9e5293577d305fa3e13baa2dec51e3930e4e8b49ef18625"
+          },
+          "audit": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-1-interval-0-audit/result.json",
+            "sha256": "f12c91051a4299fd0d79b1c46b49f9de36bed2ceb6c5d3108249fead314d40bf"
+          },
+          "audit_specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-1-interval-0-audit-specification.json",
+            "sha256": "c7b276fb5d883ec22ad98b07c98cad45704d95bb8c14944caef58c724400c61a"
+          },
+          "mixing_work_J": 981484243438.3352
+        },
+        {
+          "interval": 2,
+          "native": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-1-interval-1-report.json",
+            "sha256": "1780a51ecd336220d04f366a133e20660b08f12af79d5534e4caed6bfc8ce1fc"
+          },
+          "audit": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-1-interval-1-audit/result.json",
+            "sha256": "f77f3e8323817653ee91d7f66225fefd41d93762686bf8af4b66f97ca1bcd748"
+          },
+          "audit_specification": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-1-interval-1-audit-specification.json",
+            "sha256": "6b37e0018a9967afbac1a7447147db241a9397684af9a181e6b54a11e275cda9"
+          },
+          "mixing_work_J": 978730486644.7025
+        }
+      ],
+      "total_mixing_work_J": 1960214730083.0378,
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-cpu/case-1-interval-1-endpoint.npz",
+        "sha256": "4a329f8ea83337af90df429d85d8f1eaa393059d80abd33f356d416a9e3b3ea0"
+      }
+    }
+  ],
+  "seconds": 48.825928522011964,
+  "quadratic_uniform_time_screen_passed": true,
+  "coarse_effect_J": 2038.4177514314651,
+  "fine_effect_J": 2038.6597561836243,
+  "effect_shift_J": 0.24200475215911865,
+  "frozen_effect_budget_J": 20.373741152299484,
+  "point_allowance_J": 0.06,
+  "horizon_seconds": 0.87890625,
+  "scope": "Same nonlinearEOS2zero-forcing64x2x4case and meridional control through the originalH. Compare one coarse startup interval with two uniform half intervals using original startup thenAB_eps=.1phase,complete history and clock preserved. Four independent physical audits. Paired temporal screen only,not a continuum error bound,full finer sensitivity,longer-horizon,inference,broaderEOS or adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_native_time_pair_v1.py",
+    "sha256": "a439df9e070546bffdb6786d2f17996e28c3ca311d2ba601888f4b2afb7365e3"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic-native-time-pair-v1-specification.json",
+    "sha256": "9a2337719495ddd6ec171a0e8d84d4d7288695557ec5b67acbf4f327ebd6e52c"
+  }
+}

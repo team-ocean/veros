@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_policy_v1.py",
+    "sha256": "3919576f237e2fb908dc2ce0214604820f644b2bec55e3e3b57bf71e3c714dc3"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "f3983f141fb581e6d634cdf625a5d7fec17b647996a8e3a60aef5ed8decfcd96"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "44ee264b1f93d035cbedf3f1e1ba1ec292d62dc3ce0883d047877d52fb8afe59"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/bathymetry_helpers.py",
+      "sha256": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/wet_geometry_test.py",
+      "sha256": "9f4401cc87a4ef69d7cfc84b4208697f6fb0c49571bbaea7783524210e38e0b5"
+    }
+  ],
+  "question": "Does the explicit component policy conserve each merged/untouched basin while the existing domain default numerically reproduces its original saved outputs?",
+  "hypothesis": "Component-scoped pooling removes remote transfer; defaultdomain outputs remain exact.",
+  "alternative": "Component labels, staggered faces or history broadcasting violate locality/conservation or change the old domain calculation.",
+  "physics": "Existing8x10x4partial-cell fixture with two land walls, three basins, no forcing/timesteps. Zero-depthcontrol and75mopening through firstwallonly. AllavailableT/S/momentum/tendencyhistories are nonzero and vary bybasin/history. No defaultpolicy or scientificcriteria changed.",
+  "opening_depths_m": [
+    0.0,
+    75.0
+  ],
+  "criteria": "Unchanged global inventory1e-12/1e-3 plus explicitlyselectedcomponentlocalinventories. Independent graph partition/remotegeometry, exactoriginaldomainnumericoutputs forbothdepths, exactremotecomponentdata andseparatelegacy/componentpooling equations. No fullphysicalexcavationadoption.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 2000,
+    "reserve_mib": 1500,
+    "maximum_geometry_calls": 4,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_archive_bytes": 16777216
+  },
+  "cost_basis": "Originaltwo-eventproducer measured5.39s/1016.74MiB. Fourpolicy/depthcases reuseonesetup andremainunder90s/2000MiB. No trajectories.",
+  "stop_rule": "Stop on provenance/status/topology/geometry/globalorcomponentinventory/default-replay/resourcefailure. Independentlyauditbeforeclaimingfix. Preserve originaldomaincounterexample anddefaultsemantics.",
+  "legacy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-cpu/result.json",
+    "sha256": "6ee44d6161043346f91748969f01892b789cf1519a27f6af5d87f25cedecd75c"
+  },
+  "redistribution_policies": [
+    "domain",
+    "components"
+  ]
+}

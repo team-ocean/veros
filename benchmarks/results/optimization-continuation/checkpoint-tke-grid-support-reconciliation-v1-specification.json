@@ -1,0 +1,131 @@
+{
+  "commitment": "M5",
+  "previous": {
+    "path": "benchmarks/results/optimization-continuation/published-geometry-support-reconciliation-v1.json",
+    "sha256": "59d59df3a65c6872fc205ff3e38a29a79a1eb0bd7ee7804e8a7e90db264952b9"
+  },
+  "producer_sha256": "c0948ceda0dc13649a7d17d95a28a7924ad6e10952596b0dbca2df3a00ca7848",
+  "documents": [
+    {
+      "path": "doc/paper/veros-experiments.md",
+      "sha256": "43e49b68ba6a5ada08887f3feb1eaaa1ff43f608555e04de023ad61169e20906",
+      "edits": [
+        [
+          "activation while seven wet levels still end with negative TKE. The coupled\nphysical response and thirty-day acceptance remain open.",
+          "activation while seven wet levels still end with negative TKE. A two-step coupled\ncomparison starts both policies from the same day-16 carry. The optional policy\nreturns the focal day-18 diffusivity to background. Outside the focal column,\n914 of 26,166 wet interior interfaces fall below the comparison cutoff of 1%\nabove background, with no gains. The largest diffusivity change elsewhere is\nabout 1,000 times the focal change. Long-run physical adoption and thirty-day\nacceptance remain open.\n[Coupled TKE comparison](../../benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v3-decision.json)"
+        ],
+        [
+          "[Frozen optional column](../../benchmarks/results/optimization-continuation/published-inverse-optional-column-v1-decision.json)\n\n#### 33. Equilibrium geometry",
+          "[Frozen optional column](../../benchmarks/results/optimization-continuation/published-inverse-optional-column-v1-decision.json)\n\nFor the larger positive geometry perturbation, a fresh process restores the\nfull carry at day 10 and reproduces all 137 original model fields at day 20.\nThe standard HDF5 restart completes the same window and matches 63 fields.\nReplacing the eight rebuilt geometry arrays recovers all 137. The standard\nrestart's largest normalized observation difference is `4.03e-12` on this\npath, which separates the bitwise replay requirement from the measured\nsize of the physical response difference.\n[Array checkpoint](../../benchmarks/results/optimization-continuation/published-geometry-anchor-v1-decision.json) \u00b7\n[Restart comparison](../../benchmarks/results/optimization-continuation/published-geometry-hdf5-split-v1-decision.json)\n\n#### 33. Equilibrium geometry"
+        ],
+        [
+          "passes the complete 30-day scalar/profile checks at `3e-7` and `1e-7`. A larger\nfeasible change still has a wrong-direction score prediction. Fitting remains\nprecluded by the original numerical stopping rule. These results establish no\ncontinuum accuracy or completed original geometry cell.",
+          "passes the complete 30-day scalar/profile checks at `3e-7` and `1e-7`. At the\nlarger feasible step, the local tangent predicts a score increase and the\nobserved score falls. A quadratic trained on smaller positive steps predicts\n6.2 times the observed decrease at the lower bound and the wrong sign at the\noriginal audit point. Even the best rescaling of the local tangent exceeds\nthe comparison allowance in each profile group at both points and steps.\nFitting remains precluded by the original numerical stopping rule.\n[Finite-prediction verification](../../benchmarks/results/optimization-continuation/fixed-grid-finite-prediction-v1-verification.json)"
+        ]
+      ]
+    },
+    {
+      "path": "doc/paper/veros-experiment-evidence.json",
+      "sha256": "94f66549b42f6ef5dfc31039600f3e8b57e7ba6fe1959e80ac24c3f4f7135aa9"
+    },
+    {
+      "path": "benchmarks/ad_demos/MATRIX.md",
+      "sha256": "a65eaf6053aee696c263a935c5f1ef234e04fcf7525e9e9cced11fd8e1f2254f",
+      "edits": [
+        [
+          "to agree under the original tolerance.\n[Geometry trajectory evidence](../../doc/paper/veros-experiments.md#32-trajectory-geometry-geometry_trajectory)",
+          "to agree under the original tolerance. A separate full-carry restart replays\nthe published path from day 10 to day 20 bitwise. The optional TKE policy\nsuppresses the diagnosed focal activation and changes diffusivity across the\nwet interior. The fixed-domain grid study retains a verified lower-bound\nscore improvement and fails its finite-prediction and fitting prerequisites.\n[Geometry trajectory evidence](../../doc/paper/veros-experiments.md#32-trajectory-geometry-geometry_trajectory) \u00b7\n[Fixed-grid prediction evidence](../results/optimization-continuation/fixed-grid-finite-prediction-v1-verification.json)"
+        ]
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "benchmarks/results/optimization-continuation/published-geometry-anchor-v1-decision.json",
+      "sha256": "9e163675529cf4582a511aa4e8eeec39d75442e3220d6c556a36c9c7c1ca569f",
+      "role": "exact",
+      "status": "verified_fresh_process_geometry_anchor"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-geometry-hdf5-v1-decision.json",
+      "sha256": "e55970109aeb3910da42729a24963b6197ed61d8400f0df188c7d31bbeaeca19",
+      "role": "hdf5",
+      "status": "verified_hdf5_checkpoint_comparison"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-geometry-hdf5-split-v1-decision.json",
+      "sha256": "90df0d0ff5743c447fb7678642fe9ec51946b767528cf62638bccc7f4959cae5",
+      "role": "split",
+      "status": "verified_split_restart_lane_summary"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v3-decision.json",
+      "sha256": "b641489e97cf3037b2391c8e70f67f36355230d5aab757291695f3ad56adc769",
+      "role": "tke",
+      "status": "verified_coupled_tke_comparison"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-finite-prediction-v1-decision.json",
+      "sha256": "3d9c8debc0b7c1b74efd5222afb2d96ec14e96899e0e3c9e0fb157a4b7fbdec4",
+      "role": "grid",
+      "status": "evaluated_archived_finite_predictions"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-finite-prediction-v1-verification.json",
+      "sha256": "91d68783ed5a4fb731e61a5740f47f9163756f1e10a0b9f03d266121ce6e31fa",
+      "role": "grid_check",
+      "status": "independently_verified_finite_prediction_comparison"
+    }
+  ],
+  "guards": [
+    {
+      "path": "benchmarks/results/optimization-continuation/published-geometry-anchor-v1-capture-guard.json",
+      "sha256": "8a989142477c673013531600835507c8c557fcd1ea076eec52c9230e28e8daa8",
+      "status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-geometry-anchor-v1-restore-guard.json",
+      "sha256": "17f8c49d6d0bb4808a0806c9b8cc4c2dbd845ab77be8ae9e03312ad277f27d21",
+      "status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-geometry-hdf5-v1-guard.json",
+      "sha256": "2a3a132a5de3fd0594b17e95c8a88950f1e020676d1143df10f8063ab4930fed",
+      "status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-geometry-hdf5-split-v1-guard.json",
+      "sha256": "4a8173355ae5edc266e14573eccba7a6c19ee45dfeb2f412f82343acfc2d4f46",
+      "status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v1-guard.json",
+      "sha256": "c09cccda1231c9ac1cc5c0b6fe4d24b04cf7e305693e0c2be97db6b3182d4b8e",
+      "status": "error",
+      "returncode": 1
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v2-guard.json",
+      "sha256": "a33258193fe467d77612a14df6ea9b72e0ad823b7a1db93d1284a3fe2a299bb3",
+      "status": "error",
+      "returncode": 1
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/published-inverse-coupled-tke-v3-guard.json",
+      "sha256": "47a979cc6ade398f4b1760d3edfa7ef840bc51d5cb25a3ebc801e8126ee9e8ff",
+      "status": "guard_completed",
+      "returncode": 0
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/fixed-grid-finite-prediction-v1-guard.json",
+      "sha256": "906fa7fcbb2cc843f57a80444e8c8a730f9d6959b17d554190c7fa4522ee1125",
+      "status": "guard_completed",
+      "returncode": 0
+    }
+  ],
+  "scope": "Additional support covers exact day-10 to day-20 replay on one published path, the HDF5 geometry comparison on that path, the two-step coupled TKE comparison, and retrospective fixed-grid finite prediction. All original program outcomes, derivative and fitting gates, and matrix classifications are preserved."
+}

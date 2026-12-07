@@ -1,0 +1,29 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_upward_diagnosis_v1.py",
+    "sha256": "dfead9a440bb77f278624d5c364f8a69e63eb7ed543021b548c744b9722327e6"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-comparison-v1-cpu/result.json",
+    "sha256": "cdb5a4ffa9d9a385b5a3175260156e64b864027f746ef87392edaf7076d3ea7e"
+  },
+  "question": "Is the preceding-shear trial rejected because its physical energy trajectory crosses the background threshold upward?",
+  "hypothesis": "Fullconstitutivelawhasapositive,free-length,uncappedtrajectorywithanactualupwardbackgrounddiffusivitycrossingunsupportedbytheexistingdownward-eventintegrator.",
+  "alternative": "Independentfull-lawcalculationdoesnotcrossthethreshold;diagnosecertificateorcoefficientimplementationinstead.",
+  "method": "Replaythefrozenrejectedrequest2onlywithindependentfull-lawDOP853andRK45;locateoneupwardrawthermal=backgroundevent.Nomeansolve,newguess,shorterclockorcriterionrelaxation.",
+  "criteria": "Keeporiginalfull-lawrtol2.3e-14,atol2e-15andpositive/free-length/uncappedconstraints.Agreementwithin1microsecondonlydiagnoseseventexistence,notoriginaleventprecisionorphysicalacceptance.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "full_law_ODEs": 2,
+    "RHS_per_ODE": 6000,
+    "new_roots": 0,
+    "new_AD": 0,
+    "new_native_calls": 0
+  },
+  "stop_rule": "Firstindependenttrajectory/domainfailurestops.Aconfirmedupwardcrossingjustifiesbidirectionaleventrepair,notacceptanceofthefailedroot.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-upward-diagnosis-v1-sources.zip",
+    "sha256": "4a446d9b5f9a0d83c2b86e40c55b5d046f27e675df8ec0ea3f5c733d37e0480b"
+  }
+}

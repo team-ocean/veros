@@ -1,0 +1,40 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_rhs_reverse_v1.py",
+    "sha256": "30b4ffce6c140f17a84ad582c5d6b82c32e1cc742545d6ffc4b2a778007537c5"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_rhs_diagnostic_v1.py",
+    "sha256": "68b36f25289b294474fc739a53c039416f9694c0fcefb44878f3293e50e13d86"
+  },
+  "original_primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+    "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+  },
+  "primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-cpu/result.json",
+    "sha256": "74a5f99b9762e96c4180cd02108719f181b4c532a626c9c7f79e5734b6c6fee6"
+  },
+  "failed_adaptive_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-reverse-capture-v1-cpu/result.json",
+    "sha256": "d7ef061067de85d3356d0db2d2b9146e978f4cceda96df5c39234692179a11c0"
+  },
+  "failed_fixed_reverse": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-fixed32-reverse-v1-cpu/result.json",
+    "sha256": "ec680af33dc10c58650617605175b5a557b2e68df7d1757ff825df8c0fd722de"
+  },
+  "reverse_compiler_options": {
+    "xla_backend_optimization_level": 0
+  },
+  "question": "Does the complete physical RHSreverse itself become nonfinite at initially empty energy cells,or only inside RK/timeintegration?",
+  "hypothesis": "Empty-energy constitutive derivatives are the nonfinite source,even with value-safe square roots.",
+  "alternative": "Both local RHSreverses are finite; integrated RK/compiled reverse remains implicated.",
+  "budget": {
+    "native_RHS_reverse_calls": 2,
+    "AD_calls": 2,
+    "native_ocean_steps": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 3000
+  },
+  "stop_rule": "Capture exactly the two complete reverses without outputprojection. Preserve finite/nonfinite cases and source identity; no larger run or support promotion."
+}

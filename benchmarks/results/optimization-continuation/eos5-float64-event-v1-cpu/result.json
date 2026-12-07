@@ -1,0 +1,96 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "frozencomparisondependency",
+      "passed": true
+    },
+    {
+      "name": "accepted carriedhistoryphysical/time case",
+      "passed": true
+    },
+    {
+      "name": "bitwise frozenpreparedsource recovery",
+      "passed": true
+    },
+    {
+      "name": "allfloatingeventoutputsarefloat64",
+      "passed": true
+    },
+    {
+      "name": "strict continuouspositiveenergy",
+      "passed": true
+    },
+    {
+      "name": "original saved80digitmomentcriteria",
+      "passed": true
+    },
+    {
+      "name": "originalmapping/eventaccuracy",
+      "passed": true
+    }
+  ],
+  "prepared_integrations": 1,
+  "CN_solves": 0,
+  "EOS_calls": 0,
+  "root_evaluations": 0,
+  "ODE_integrations": 0,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "seconds": 0.05550738700549118,
+  "input_representation_maximum_absolute_errors": {
+    "energy": 4.301339185275744e-22,
+    "previous_source": 0.0
+  },
+  "fields": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-float64-event-v1-cpu/float64-event.npz",
+    "sha256": "cd7386a01f0a5f8dbb76a55728a26666b6671edf86c8dc88274ded1bb4808bdb"
+  },
+  "original_moment_comparisons": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 8.937796066146171e-20,
+      "maximum_original_tolerance_fraction": 0.0005260497743070694
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 2.4175328596351422e-20,
+      "maximum_original_tolerance_fraction": 0.00014081311889532658
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 1.467804653670283e-17,
+      "maximum_original_tolerance_fraction": 0.00036824784543174717
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 1.5328567840194134e-18,
+      "maximum_original_tolerance_fraction": 0.0002890593753492024
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 3.097511106637247e-23,
+      "maximum_original_tolerance_fraction": 3.0947563575700593e-07
+    }
+  ],
+  "relative_mapping_error": 3.773607317532979e-15,
+  "maximum_native_event_gap": 1.9295849684279193e-15,
+  "segment_count": 4,
+  "reference_segment_count": 4,
+  "minimum_segment_Pr": 1.0,
+  "float64_native_history_event_precision_verified": true,
+  "scope": "One preparedsecond-halfactualcolumn eventintegration,allintegration/affine/propagatorarithmeticfloat64,actualnativePrhistory retained. Originalmomentsandmapping/eventcriteria versusreused80digitmomentsandindependentnativeeventsurfaces. No newCN/EOS/root/ODE/native/AD;notfullphysicalfloat64carry,EOS,nativecomposition,global orderivative support.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_float64_event_v1.py",
+    "sha256": "fb3be00b00ae16bb52a632451cc9bd2a06ceff04ed64d3c9d3a1899275b92eb2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-float64-event-v1-specification.json",
+    "sha256": "45d7ab88f2951cd319629d3125553a008955d05dc9e2c0469857de85640a1197"
+  }
+}

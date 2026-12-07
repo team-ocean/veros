@@ -1,0 +1,609 @@
+{
+  "status": "failed",
+  "stage": "finite-exhaustion-0.0",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1.py",
+    "sha256": "4a1d1eab0d6e8e05c6aea6844569b14168778fbe4eadac6ead905a5baa6ace6e"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-specification.json",
+    "sha256": "fe22d2d18950b8807d9a75d41cfea75a64b351794b9e6502570a3bc1a451837b"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_policy_v1.py",
+    "sha256": "9afd25d70b6901829a107fb86a3b83a26d750006b28b021cc58a51d26c8bb736"
+  },
+  "evaluations": [
+    {
+      "label": "FD-0-0.001-1",
+      "index": 0,
+      "epsilon": 0.001,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.001-1.npz",
+        "sha256": "d158fd33c674252a5dc9d20a8ab68be42d36eac6b9e0196d1e4b66687e648fc5"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.001-1-input.npz",
+        "sha256": "06c7ea3959a54a71a8508acd99e0aae4f835040380e64158db0078b1645dc62f"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.001-1-endpoint.npz",
+        "sha256": "62e0e46dd3da493a0d5cf74e7d2b137fe2e23f0120c5b6af3ea719b5b5113dd8"
+      }
+    },
+    {
+      "label": "FD-0-0.001--1",
+      "index": 0,
+      "epsilon": 0.001,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.001--1.npz",
+        "sha256": "8abf73cb13b31eb92ef50cf586d54c4c2530074a1c271eb447a3387ea1cba19a"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.001--1-input.npz",
+        "sha256": "07ad041e2f56119a53003141b1c7feb4363edced0859aba01eb51815b50d211f"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.001--1-endpoint.npz",
+        "sha256": "2c7f5bbf7c9aadfce0301c62e33d21ed54094bee283cd29e71a9303d1330ba1c"
+      }
+    },
+    {
+      "label": "FD-0-0.0003-1",
+      "index": 0,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.0003-1.npz",
+        "sha256": "20829db6999eac42e102403ce0d3e40e5d463a1dabb78c08b14ae63ac1c09d87"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.0003-1-input.npz",
+        "sha256": "9270de601721efc16748715145a0d98796495f4bb999a9ab68c322f48132cdf9"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.0003-1-endpoint.npz",
+        "sha256": "f79f2783f7568d8c058904fa2eecbeb789884d7860d51f526180dabbf01ce653"
+      }
+    },
+    {
+      "label": "FD-0-0.0003--1",
+      "index": 0,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.0003--1.npz",
+        "sha256": "b953ecfaa4c0ed0583037f54891de54151be49280bb8b61a979a53b519000a30"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.0003--1-input.npz",
+        "sha256": "050a57b9b0833f8598e9b5800e244f08c091e0bf53a64718841ca2e129c37a11"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-0-0.0003--1-endpoint.npz",
+        "sha256": "213f3be568dd27221c47b53d6ffa5b842ff3c7ba543e94ea3f6c975c3b6190e9"
+      }
+    },
+    {
+      "label": "FD-1-0.001-1",
+      "index": 1,
+      "epsilon": 0.001,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.001-1.npz",
+        "sha256": "dfb86503145ce8529cf548e226fe43ad5367b075f790c430ff4bd870217ffac8"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.001-1-input.npz",
+        "sha256": "509cfb7e314f3f674c5ba22bda9ffcd1b6c449209ea4a25a4c36c9eda473387f"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.001-1-endpoint.npz",
+        "sha256": "1c59b5bf70745121f7665f5ffe65a0e8202e86f196cc23db00ead94be727dbd6"
+      }
+    },
+    {
+      "label": "FD-1-0.001--1",
+      "index": 1,
+      "epsilon": 0.001,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.001--1.npz",
+        "sha256": "a5e3931fff3bdd6cf35db8d6e3f43b926b9ca33b6431b868787fc20ec0e6b147"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.001--1-input.npz",
+        "sha256": "d2615cc9582d95eff40771f35e0f495dc9e27b8c1b37a54c9364c126f8b36f2a"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.001--1-endpoint.npz",
+        "sha256": "951fb91dd96b0222dfaea3641d2497cc6fe6f1ac80a5d30112530f8d982bdd8c"
+      }
+    },
+    {
+      "label": "FD-1-0.0003-1",
+      "index": 1,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.0003-1.npz",
+        "sha256": "3b896dc3ec29263ce2bf06b47f9ad31c471ffc02383b7511a5d6e37d759bc5e2"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.0003-1-input.npz",
+        "sha256": "e765d96f46cfd66e52420f0c5ff8859e18db71340cb0beb1c9e848b92bcdd425"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.0003-1-endpoint.npz",
+        "sha256": "e7222f551554282407185b497dc5fa866b827be364d3127d6d3ec7decf6be952"
+      }
+    },
+    {
+      "label": "FD-1-0.0003--1",
+      "index": 1,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.0003--1.npz",
+        "sha256": "ecf2397f200961930fd2947083db9c420bddfac955d6faa3b375c123c1b1dfde"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.0003--1-input.npz",
+        "sha256": "fbd0e05fa5487aa672e2e36fc2f66d804a6ef340f6a0c8d2628467af277e4b62"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-1-0.0003--1-endpoint.npz",
+        "sha256": "00be77d4ed34b1053f843f352b40bdcd2a13b871317c559607842e7531209f5f"
+      }
+    },
+    {
+      "label": "FD-2-0.001-1",
+      "index": 2,
+      "epsilon": 0.001,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.001-1.npz",
+        "sha256": "c527d48b0e3b0a1e71a9c1bf03e7e6c581db314a2afd612cc87d27e91710c245"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.001-1-input.npz",
+        "sha256": "7cd160ac1d5baadea99a7ba6cec500f229fee70a6b6e3cca0a797fe76d7a1434"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.001-1-endpoint.npz",
+        "sha256": "8eef7419b685cf19f3203b70d94868af6650be7ed551c4621df066f33b3a0f29"
+      }
+    },
+    {
+      "label": "FD-2-0.001--1",
+      "index": 2,
+      "epsilon": 0.001,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.001--1.npz",
+        "sha256": "a93b5d626e016788efc186d9e54bd0330f4414c2b73aeacdb43ca32bfe45c7bb"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.001--1-input.npz",
+        "sha256": "136e686defab5af394aef64bd4f440d6afbbf2807c9ee8200e552771591bcc0d"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.001--1-endpoint.npz",
+        "sha256": "df25267b7d81371e9ad0ab666280e859229b6927692b6054ff835f9c5594c4e8"
+      }
+    },
+    {
+      "label": "FD-2-0.0003-1",
+      "index": 2,
+      "epsilon": 0.0003,
+      "sign": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.0003-1.npz",
+        "sha256": "31751a42a1993163a6ad474c73677bf7e92c171fdb47125bacdc5c8df4197ea1"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.0003-1-input.npz",
+        "sha256": "477abbed7a5e23302adb5c7950e49a9933d849cbc8709a0d713fd3818dafc3a8"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.0003-1-endpoint.npz",
+        "sha256": "a40d960faf0c517b29fbb0210e0a9c7f68777ed218b258e851709799182a8bd1"
+      }
+    },
+    {
+      "label": "FD-2-0.0003--1",
+      "index": 2,
+      "epsilon": 0.0003,
+      "sign": -1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.0003--1.npz",
+        "sha256": "442ca0803502974e1d903af809de5e37c2d001f3d66b1425e6ca78cfd1770749"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.0003--1-input.npz",
+        "sha256": "83f9fe801ce543a9776390d379531ca98440a91cc9c29c3a54683fc30fc4454b"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/FD-2-0.0003--1-endpoint.npz",
+        "sha256": "4a6544e721827d891da58bb5dc0f0b672a5b9cc2786587d22c337986483ec98f"
+      }
+    },
+    {
+      "label": "finite-exhaustion-0.0",
+      "energy_multiplier": 0.0,
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/finite-exhaustion-0.0-input.npz",
+        "sha256": "89d90c04a686bde8f31914c7d6315e6965801a385f5bffb96b6c43785ff57272"
+      },
+      "endpoint": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/finite-exhaustion-0.0-endpoint.npz",
+        "sha256": "61667554cad0f6d2600a5965794f44baee805611d4b681f80bc291a8913ec132"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/finite-exhaustion-0.0.npz",
+        "sha256": "799937b840e2d57363275774e02122ec32d46cac1c0d71466ea00e888cd3b9c4"
+      }
+    }
+  ],
+  "products": [
+    {
+      "kind": "JVP",
+      "index": 0,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/JVP-0.npz",
+        "sha256": "ff4d9920ec3361ee177fabe1b3e4d0f43d5646f60fc1baa52f519d36d5b010e5"
+      }
+    },
+    {
+      "kind": "JVP",
+      "index": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/JVP-1.npz",
+        "sha256": "b8e97ffa86335b0674d60cb506d7eb4e2b77a01b73aa2c42b4696025af4f41a6"
+      }
+    },
+    {
+      "kind": "JVP",
+      "index": 2,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/JVP-2.npz",
+        "sha256": "b40aae1bd570b60248b62802b61ab5b4d72c59a40f892a6536a7c3d07c3f0986"
+      }
+    },
+    {
+      "kind": "VJP",
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/VJP.npz",
+        "sha256": "03a065f70cdeb93b4ad96ac6d281f52d9b8c9e174f58a3bef9f458c26985c0d3"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "finite limited baseline",
+      "passed": true,
+      "detail": {
+        "factors": [
+          0.2148748229530947,
+          0.2148748229530947,
+          0.17643166806784644,
+          0.17643166806784644
+        ],
+        "minimum_TKE": 6.596767852555979e-17
+      }
+    },
+    {
+      "name": "JVP primal replay 0",
+      "passed": true,
+      "detail": {
+        "maximum_error": 5.551115123125783e-17
+      }
+    },
+    {
+      "name": "JVP primal replay 1",
+      "passed": true,
+      "detail": {
+        "maximum_error": 5.551115123125783e-17
+      }
+    },
+    {
+      "name": "JVP primal replay 2",
+      "passed": true,
+      "detail": {
+        "maximum_error": 5.551115123125783e-17
+      }
+    },
+    {
+      "name": "complete native transpose",
+      "passed": true,
+      "detail": {
+        "gradient": [
+          -0.020540521040673984,
+          -0.05815890197502397,
+          -4.4093291200421945
+        ],
+        "forward": [
+          -0.020540521040674,
+          -0.05815890197502405,
+          -4.409329120042194
+        ],
+        "maximum_error": 8.881784197001252e-16
+      }
+    },
+    {
+      "name": "finite differences 0 0.001",
+      "passed": true,
+      "detail": {
+        "errors": [
+          6.454601717550942e-11,
+          1.2306961248880968e-11,
+          1.0190054869129822e-11,
+          0.0,
+          6.983013508014502e-08,
+          1.4222465808097092e-10
+        ],
+        "norms": [
+          0.0003836687284543837,
+          3.241346846641221e-19,
+          6.125265233363961e-05,
+          0.0,
+          0.4213466723017604,
+          1.4681937732189297e-05
+        ]
+      }
+    },
+    {
+      "name": "finite differences 0 0.0003",
+      "passed": true,
+      "detail": {
+        "errors": [
+          1.4935686332612843e-11,
+          5.5545680771698435e-11,
+          9.956810040517066e-13,
+          0.0,
+          8.972094050744279e-09,
+          9.324635624839926e-10
+        ],
+        "norms": [
+          0.0003836687284543837,
+          3.241346846641221e-19,
+          6.125265233363961e-05,
+          0.0,
+          0.4213466723017604,
+          1.4681937732189297e-05
+        ]
+      }
+    },
+    {
+      "name": "finite differences 1 0.001",
+      "passed": true,
+      "detail": {
+        "errors": [
+          1.7387803333108803e-10,
+          1.1234667163654691e-11,
+          2.1988925559480069e-07,
+          0.0,
+          2.573179633511042e-07,
+          1.945960260047069e-07
+        ],
+        "norms": [
+          0.00025823600092529956,
+          2.7701561904983003e-19,
+          1.319335602120279,
+          0.0,
+          0.38554044265524656,
+          0.29173162448080986
+        ]
+      }
+    },
+    {
+      "name": "finite differences 1 0.0003",
+      "passed": true,
+      "detail": {
+        "errors": [
+          2.4267360861865425e-11,
+          2.9007785906456316e-11,
+          1.9789844844892575e-08,
+          0.0,
+          2.3669398926007503e-08,
+          1.7156879139014846e-08
+        ],
+        "norms": [
+          0.00025823600092529956,
+          2.7701561904983003e-19,
+          1.319335602120279,
+          0.0,
+          0.38554044265524656,
+          0.29173162448080986
+        ]
+      }
+    },
+    {
+      "name": "finite differences 2 0.001",
+      "passed": true,
+      "detail": {
+        "errors": [
+          6.564556573325071e-06,
+          1.507288731331072e-11,
+          1.2802636540823544e-12,
+          0.0,
+          3.189175680855677e-08,
+          2.936137657546869e-08
+        ],
+        "norms": [
+          39.3873641288783,
+          5.208922783068219e-19,
+          3.062632616681981e-05,
+          0.0,
+          0.2887542190754104,
+          0.26876724175235944
+        ]
+      }
+    },
+    {
+      "name": "finite differences 2 0.0003",
+      "passed": true,
+      "detail": {
+        "errors": [
+          5.908113932885243e-07,
+          4.10232038714246e-11,
+          3.6740800937368916e-13,
+          0.0,
+          2.527725811011583e-09,
+          2.9886296616798326e-09
+        ],
+        "norms": [
+          39.3873641288783,
+          5.208922783068219e-19,
+          3.062632616681981e-05,
+          0.0,
+          0.2887542190754104,
+          0.26876724175235944
+        ]
+      }
+    },
+    {
+      "name": "finite-exhaustion-0.0 finite nonnegative banks",
+      "passed": false,
+      "detail": {
+        "minimum_TKE": 0.0,
+        "factors": [
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ]
+      }
+    }
+  ],
+  "native_evaluations": 18,
+  "AD_calls": 4,
+  "production_sources_changed": false,
+  "seconds": 21.468114890973084,
+  "settings": {
+    "identifier": "native_finite_energy_v1",
+    "description": "",
+    "nx": 2,
+    "ny": 2,
+    "nz": 4,
+    "dt_mom": 3600.0,
+    "dt_tracer": 3600.0,
+    "runlen": 3600.0,
+    "AB_eps": 0.1,
+    "x_origin": 0.0,
+    "y_origin": 0.0,
+    "pi": 3.141592653589793,
+    "radius": 6370000.0,
+    "degtom": 111177.4733520388,
+    "omega": 7.292123516990375e-05,
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "coord_degree": false,
+    "enable_cyclic_x": true,
+    "enable_partial_cells": false,
+    "eq_of_state_type": 1,
+    "enable_implicit_vert_friction": true,
+    "enable_explicit_vert_friction": false,
+    "enable_hor_friction": false,
+    "enable_hor_diffusion": false,
+    "enable_biharmonic_friction": false,
+    "enable_biharmonic_mixing": false,
+    "enable_hor_friction_cos_scaling": false,
+    "enable_ray_friction": false,
+    "enable_bottom_friction": false,
+    "enable_bottom_friction_var": false,
+    "enable_quadratic_bottom_friction": false,
+    "enable_tempsalt_sources": false,
+    "enable_momentum_sources": false,
+    "enable_superbee_advection": false,
+    "enable_conserve_energy": true,
+    "enable_store_bottom_friction_tke": false,
+    "enable_store_cabbeling_heat": false,
+    "enable_noslip_lateral": false,
+    "enable_streamfunction": false,
+    "A_h": 0.0,
+    "K_h": 0.0,
+    "r_ray": 0.0,
+    "r_bot": 0.0,
+    "r_quad_bot": 0.0,
+    "hor_friction_cosPower": 3.0,
+    "A_hbi": 0.0,
+    "K_hbi": 0.0,
+    "biharmonic_friction_cosPower": 0.0,
+    "kappaH_0": 0.0,
+    "kappaM_0": 0.0,
+    "enable_neutral_diffusion": false,
+    "enable_neutral_nonstable_zero_slope": false,
+    "enable_skew_diffusion": false,
+    "enable_TEM_friction": false,
+    "K_iso_0": 0.0,
+    "K_iso_steep": 0.0,
+    "K_gm_0": 0.0,
+    "iso_dslope": 0.0008,
+    "iso_slopec": 0.001,
+    "enable_idemix": false,
+    "tau_v": 172800.0,
+    "tau_h": 1296000.0,
+    "gamma": 1.57,
+    "jstar": 5.0,
+    "mu0": 0.3333333333333333,
+    "enable_idemix_hor_diffusion": false,
+    "enable_eke_diss_bottom": false,
+    "enable_eke_diss_surfbot": false,
+    "eke_diss_surfbot_frac": 1.0,
+    "enable_idemix_superbee_advection": false,
+    "enable_idemix_upwind_advection": false,
+    "enable_tke": true,
+    "enable_tke_positive_diffusion": false,
+    "c_k": 0.1,
+    "c_eps": 0.7,
+    "alpha_tke": 0.0,
+    "mxl_min": 1e-12,
+    "kappaM_min": 0.0,
+    "kappaM_max": 100.0,
+    "tke_mxl_choice": 1,
+    "enable_tke_superbee_advection": false,
+    "enable_tke_upwind_advection": false,
+    "enable_tke_hor_diffusion": false,
+    "K_h_tke": 2000.0,
+    "enable_eke": false,
+    "eke_lmin": 100.0,
+    "eke_c_k": 1.0,
+    "eke_cross": 1.0,
+    "eke_crhin": 1.0,
+    "eke_c_eps": 1.0,
+    "eke_k_max": 10000.0,
+    "alpha_eke": 1.0,
+    "enable_eke_superbee_advection": false,
+    "enable_eke_upwind_advection": false,
+    "enable_eke_isopycnal_diffusion": false,
+    "restart_input_filename": null,
+    "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+    "restart_frequency": 0.0,
+    "kappaH_min": 0.0,
+    "enable_kappaH_profile": false,
+    "enable_Prandtl_tke": false,
+    "Prandtl_tke0": 1.0
+  },
+  "initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/initial.npz",
+    "sha256": "1c30d7d33cfa9c5ffff7360b0e68ba31b62504c799a24c91fbb52f4965e0609a"
+  },
+  "maximum_column_TS_pairs": 3760,
+  "baseline_input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/baseline-input.npz",
+    "sha256": "1c30d7d33cfa9c5ffff7360b0e68ba31b62504c799a24c91fbb52f4965e0609a"
+  },
+  "baseline_endpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/baseline-endpoint.npz",
+    "sha256": "cbf66a45e0774a862410c8d8ecb091c75bb6fc7a7d5044b2d4ae57b33fec62d4"
+  },
+  "baseline_features": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-derivatives-v1-cpu/baseline-features.npz",
+    "sha256": "b1d027086812e43765846ae5e8bdf168d99643c5fa5593b3d87f2819e573e02b"
+  },
+  "error": "AssertionError: finite-exhaustion-0.0 finite nonnegative banks",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1.py\", line 166, in <module>\n    check(label+' finite nonnegative banks', np.isfinite(values).all() and np.min(values[64:80])>=0,\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n          dict(minimum_TKE=float(np.min(values[64:80]*1e-6)), factors=values[-4:].tolist()))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1.py\", line 46, in check\n    assert passed, name\n           ^^^^^^\nAssertionError: finite-exhaustion-0.0 finite nonnegative banks\n"
+}

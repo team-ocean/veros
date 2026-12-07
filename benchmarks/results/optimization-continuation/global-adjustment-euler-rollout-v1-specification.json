@@ -1,0 +1,55 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "projection_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1.py",
+    "sha256": "cba64dae05f0baa8d42ce63dcd56d62a1d4a10af56ca6fb7f2f8bcb0fec47eca"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_rollout_v1.py",
+    "sha256": "9ae63a9cad99c373cf1007c9d9302bd03f1f7a58fd3885c0074576a3abbfb0f4"
+  },
+  "one_step_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_native_diffusivity_v1.py",
+    "sha256": "eb0e8e71a0a2981dee2badd38a987655815744566c27f9958cb09f98ba07a903"
+  },
+  "inventory_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v2.py",
+    "sha256": "e2a4f328ba2e4504f0a676a6f254ad2210d3b7c19917cf3e8c14fed866937eff"
+  },
+  "unpack_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_finite_tracer_budget_v2.py",
+    "sha256": "895aac91b2461e4e665e2ea4426500b92875944c1f5e6c46f488c36b9e06666a"
+  },
+  "one_step_candidate": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-native-diffusivity-v1-result.json",
+    "sha256": "2616127c639577bf5d72fc9f2f8beb3c5b42fde1e66bcf059e925a5a75b6c199"
+  },
+  "saved_euler_witness": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-inventory-v2-decision.json",
+    "sha256": "a635d26652c8a42714e8b98aa6f8c32bf0b0095425d4657066a80b3a64169616"
+  },
+  "sign_margin_m2_s2": 1e-14,
+  "roundoff_ulps": 64,
+  "question": "Will the unchanged forward-Euler transport comparison stay conservative and nonnegative after the source and mixing coefficients respond to the updated TKE?",
+  "origin": "Use the same projected archived phase-zero carry, native source bundle and changed surface accounting and tracer diffusivity as the verified one-step case. Remove only the Adams\u2013Bashforth extrapolation from TKE advection. Carry the whole model continuously, including all three registered history slots, without reinitalization.",
+  "gate": "Match the first raw RHS, solution, tendency and Euler state to the saved reconstruction. Use at most four successive coupled steps so the three time slots are populated by the revised dynamics. Stop at the first new raw or post-transport TKE negative level or failed occupied-volume inventory check. Report EKE separately. A short forward pass does not clear the original global preparation or root criteria.",
+  "budget": {
+    "timeout_seconds": 240,
+    "memory_mib": 4000,
+    "reserve_mib": 1500,
+    "ordinary_steps": 4,
+    "AD_calls": 0,
+    "step_payload_bytes": 8000000
+  }
+}

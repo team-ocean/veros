@@ -1,0 +1,32 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_first_limit_verification_v1.py",
+    "sha256": "798d370015d17cfefe2872fbf55343454c14ffd721e97ecf9c566aa6f2e43325"
+  },
+  "native_continuation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-primal-v1-cpu/result.json",
+    "sha256": "294f76e833593f77cf6dd8bc12824623247f13ce3fdd9d7978a8ac8bb752a00d"
+  },
+  "prefix_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-primal-v1-cpu/result.json",
+    "sha256": "f3249313304c9510247700e837cd777e4e804a95d533f919f160b64e68e8ec07"
+  },
+  "prefix_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-saved-v1-cpu/result.json",
+    "sha256": "36d984f62f2735053a14ab257d317335294dd5652ad988983352ed824b21415c"
+  },
+  "corrected_final_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-first-limit-saved-v2-cpu/result.json",
+    "sha256": "100e9a9bd9df8f41f3a2d27aae59d0ed587e289d5fc65450fcb8917707b09211"
+  },
+  "question": "Do the accepted prefix and saved continued intervals form a coherent original-input physical trajectory through the first limiting debit?",
+  "criteria": "Exact176-field state/history transfer,original500epsilonphysical/background bank identities and strict nonnegative stores,original .01Jmixwork agreement, actual first limiter and unique vertical binding-interface gap. Native raw failures preserved.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "stop_rule": "Saved arrays only. No native/AD/energy rerun; no longer-response derivative or accuracy claim."
+}

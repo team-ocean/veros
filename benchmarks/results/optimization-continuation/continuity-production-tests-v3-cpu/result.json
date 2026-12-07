@@ -1,0 +1,78 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "backend": "numpy",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "numpy",
+        "test/continuity_test.py",
+        "test/pressure_transport_test.py",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-cpu/numpy.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 9
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-cpu/numpy.log",
+        "sha256": "45fd982dbbeb94cef9d164fb02ea2dc13d2a660385400d64b3ecfa5f36653c6d"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-cpu/numpy.xml",
+        "sha256": "1aa58af4345a9f5ade01379a6c96fa746ecd7a7cecb2647aec0c324c4a52c67f"
+      }
+    },
+    {
+      "backend": "jax",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "jax",
+        "test/continuity_test.py",
+        "test/pressure_transport_test.py",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-cpu/jax.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-cpu/jax.log",
+        "sha256": "2f372e1026fc288b72f178119461c7d322e3775fb0d462ecea1343860c5dedd4"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-cpu/jax.xml",
+        "sha256": "52d28138df5904fc7aec3ccfc2fbb5823ebb0a013273b1ada69885843060254a"
+      }
+    }
+  ],
+  "native_model_steps": 0,
+  "ODE_integrations": 0,
+  "seconds": 20.389810037013376,
+  "production_continuity_and_pressure_regressions_verified": true,
+  "scope": "Actual isolated production kernel,shared compensated arithmetic and pressure regression on NumPy/JAXCPU. Native continuity tests independently reconstruct original full/partial-cell equations at80digits,check global volume and preserve other slots. Velocity derivatives tested on JAX. No complete ocean integration,geometry derivatives or remote CIclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_production_tests_v3.py",
+    "sha256": "0c64192777bfa8fa8d8de5ed23d0841db50967fb0b86f8cfee5f24cc19cde1d3"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-tests-v3-specification.json",
+    "sha256": "e52d0da15f163ad4eba2b3b164b1e5fbddd95dadcfd1313b72b7b4bfcc57dc98"
+  }
+}

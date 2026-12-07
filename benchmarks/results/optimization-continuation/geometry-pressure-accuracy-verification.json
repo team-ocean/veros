@@ -1,0 +1,75 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_pressure_accuracy_verification.py",
+    "sha256": "490f25b44b4ada5218a0c8c48ba3e4f1f12afa567314fc7fa063c825a52bc1bb"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-accuracy-regression/result.json",
+      "sha256": "c92306d87e52df5556634d85644e5b7056246b6830eb6149b8fb48141b49a678"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-ordinary-gpu/result.json",
+      "sha256": "89e4adbd0805276a2b7cace05c5c1548c90a7082c9b4c05017eed79ad6a32099"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-jvp-split-gpu/result.json",
+      "sha256": "1c6b17737a896934a6ca5d794a7cda3f48e6e9d7db061283c7b5504d20191e91"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-jvp-primal-gpu/result.json",
+      "sha256": "ac8b19424d021e5e77b9d5321bf0c3a3ed0b038755ad32613b5d2ec5a140c414"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-capture-gpu/result.json",
+      "sha256": "b4d4fc75a16ff54aa6bc063d3a6f0b7588380016903229e178d7aa40ecd0dfb6"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-inverse-transpose-localization-gpu/result.json",
+      "sha256": "d6c680bddbfd001044114dc226f20d31c99f6eff48e8ac72288f75b5d03667d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-ordinary-gpu-guard.json",
+      "sha256": "890245b939ba8f238a46ac821db479da2b4c85704d58a6b10878b6beb10809b4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-jvp-split-gpu-guard.json",
+      "sha256": "e3d10bd539c11873697651d1e1384bbbc7a67532e9a6646fcdee871ac4c1b3fd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-pressure-reverse-observer-gpu-guard.json",
+      "sha256": "468506b583e471259b68f25948b280b90a032df65bf2969b3a20b1cb49a9ffc8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-jvp-gpu-guard.json",
+      "sha256": "d859dff8917566c1ba978c81da12d0b77520413245e710e6d710664f2dd8fff7"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-reverse-split-gpu-guard.json",
+      "sha256": "0330e8b3a632e1a7dadd93f4cd5ab90f033b888fb880dbb163f022d23ccc6b78"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-reverse-split-gpu/result.json",
+      "sha256": "c3972eb0277184e680f198b7ed22fdc30cd50664d0a106e3bcf8f737ebda51ba"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-reverse-contracted-gpu/result.json",
+      "sha256": "68dc91950dfad4a9ab150448b65dcd98baf1b71b8ed7636ba6415668968597d5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-pressure-accuracy-reverse-contracted-gpu-guard.json",
+      "sha256": "3d10efd5e642577d048ed7b5ca37d9dad7b70ed0a3dd81c41846ab8946af8357"
+    }
+  ],
+  "ordinary_bitwise_equal_fields": 124,
+  "tangent_bitwise_equal_fields": 124,
+  "jvp_contraction": -2.5353567590306003,
+  "analytic_counterexample_restored": true,
+  "full_checkpoint_reverse_completed": false,
+  "production_change_adopted": false,
+  "original_trajectory_gate_cleared": false,
+  "completed_case": false,
+  "contracted_reverse_completed": false,
+  "scope": "The sole runtime override tightens relative pressure admission. The ordinary primal and physical JVP remain bitwise unchanged. Preserve all terminal resource stops and explicitly scope any contracted-output reverse result. No native cause, production remedy or full trajectory acceptance follows from the analytic example or forward parity alone."
+}

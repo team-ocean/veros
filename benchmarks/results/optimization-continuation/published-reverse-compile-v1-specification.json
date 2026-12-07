@@ -1,0 +1,22 @@
+{
+  "commitment": "M1 / L5",
+  "input_specification": "published-reverse-v1-specification.json",
+  "input_specification_sha256": "f68166938545848d0cfbb84287c2ccdb16f454855f1eba661a38fd51b2c75001",
+  "lowering_result": "published-reverse-lowering-v1/result.json",
+  "lowering_result_sha256": "5e68d53ab0d43116f23d15048cec7ae8955353924cb995ecc3cf9d6222e3fe85",
+  "producer_sha256": "282218ed3be2bc44885c1c458d5bc33a7101f034bb5073530c833af5ebea1135",
+  "question": "Can cold executable generation alone account for the earlier reverse-phase timeout on the published typed-CUDA stack?",
+  "comparison": "The staged worker spent approximately 147 seconds after entering native reverse, then hit its wall limit. Tracing and lowering the same signature separately took 9.11 seconds. The alternative is that dispatch or later work accounts for a material share of the gap.",
+  "method": "Reproduce the archived StableHLO hash, save the exact compressed graph, and time the default CUDA Lowered.compile call with a cold cache. Inspect the returned executable handle and stop before dispatch. Device initialization during setup is in scope. No trajectory integration, scientific response, or correctness gate is assessed.",
+  "decision": "A compile exceeding the prior 147-second reverse-phase allowance can account for the timeout by itself. A compile finishing well within it motivates stage instrumentation beyond executable generation. A smaller margin warrants matched-stage evidence before a dispatch conclusion. A graph mismatch or other failure stops the worker before compilation.",
+  "budget": {
+    "timeout_seconds": 225,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_trajectory_steps": 0,
+    "reverse_compilations": 1,
+    "reverse_executions": 0
+  }
+}

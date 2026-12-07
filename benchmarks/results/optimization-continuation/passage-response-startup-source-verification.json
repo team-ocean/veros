@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "original_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_response_study.py",
+    "sha256": "4c73f8f858d2cbc5dd2145fae58661f72fb4bb68459e763bb7ff8c53536c902c"
+  },
+  "corrected_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_response_study_v2.py",
+    "sha256": "f5c5448ac2d5a62e5cc902f72cfbd6e2421ff22bfb4b2accabc28b8920d2c16f"
+  },
+  "native_numerical_sources_unchanged": 139,
+  "only_module_function_changed": "diagnostics",
+  "all_passage_dynamics_and_initialization_AST_unchanged": true,
+  "only_producer_functional_change": "First-step monitor supplies input psi to storage diagnostic.",
+  "physical_equations_changed": false,
+  "numerical_criteria_changed": false,
+  "geometry_tests": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-startup-tests.log",
+    "sha256": "aae0384eba31d5941f01f1958c62f4699199a4d1e7c5ec15b915654c28a0532f"
+  },
+  "scope": "AST comparison after output/spec path normalization; archive-to-current byte comparison for every other numerical source. No ocean integration."
+}

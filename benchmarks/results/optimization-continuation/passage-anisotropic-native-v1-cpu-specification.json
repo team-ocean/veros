@@ -1,0 +1,74 @@
+{
+  "commitment": "G3",
+  "question": "Does the archived numerical source on CPU reproduce the independent anisotropic initial condition, and do the coupled and prescribed-density first steps agree on that backend?",
+  "candidate_spacing_m": [
+    2500,
+    5000,
+    25
+  ],
+  "reference_spacing_m": [
+    2500,
+    2500,
+    25
+  ],
+  "dt_seconds": 75,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "source_snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/sources/486a53e769ebe280991f77458d0355fa5add563842aab0a4e976299236047f3c.zip",
+    "sha256": "bef35d38a1f8c2b5d4767ff7d5901766dbaf0a350e5f3c4ec847e3a922dd9024"
+  },
+  "initial_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-initial-saved-v1-decision.json",
+    "sha256": "93aca43c287b5b7a7f4413131a9813032f8d26aa8afce7c3023e77d1807ecd41"
+  },
+  "initial_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-initial-saved-v1/initial-oracle.npz",
+    "sha256": "dcde3ae3fd9c7d1cc4a92b806fee6ce7f10240ece17feee87ad6d2d478e79748"
+  },
+  "initial_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-initial-saved-v1-specification.json",
+    "sha256": "bed1e317fede94311d49058f58ad9aa12bf1600eca6b52e91431541db67785cd"
+  },
+  "stencil_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-stencil-saved-v1-decision.json",
+    "sha256": "4e82fcc2f48b5c60d244f603a84d46685798ca178800b842d24ad47dcc74d901"
+  },
+  "worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_v1.py",
+    "sha256": "e39631cca2454898d112e1a78229b9f6d235a7885f55e5fda49a78f60c11c009"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_anisotropic_native_v1_guard.py",
+    "sha256": "02895d27b5b24647d08f1e1244e8cd0e027835285f6dd85c61d17c42ece6aa4c"
+  },
+  "budget": {
+    "timeout_seconds": 150,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_disk_bytes": 1073741824,
+    "coupled_steps": 1,
+    "prescribed_steps": 1,
+    "pressure_evaluations": 2,
+    "ad_calls": 0,
+    "optimization_calls": 0
+  },
+  "comparison": {
+    "independent": "Recompute entrance flux and west-reservoir storage using saved native face velocity, wet face area, surface pressure and west wet surface area. Require absolute model/reconstruction agreement within 1e-12 Sv.",
+    "first_step": "Bitwise agreement of the CPU coupled and fixed pressure paths. The original independent initialization tolerances and archived initial inventory tolerance apply."
+  },
+  "decision": "Save CPU-only preflight evidence. Keep the four-hour GPU comparison and all original coupled and derivative gates pending.",
+  "runtime_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_density_runtime_v1.py",
+    "sha256": "c4bcb7547bdcbac4d771effde6ec90a6927f7b767c63937bf690d7ae868bbfa8"
+  },
+  "initial_inventory_relative_tolerance": 4e-15,
+  "device": "cpu",
+  "gpu_admission_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-anisotropic-native-v1-gpu-admission-decision.json",
+    "sha256": "5ce6246229ae6f7bc4b24b449cc5ca4655217034e95d5741caee91074c77584e"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "status": "independently_verified_pressure_crossing_holdouts",
+  "all_holdouts_pass": true,
+  "results": {
+    "du_recipient_on": {
+      "alpha": -0.00011043207961804115,
+      "predicted_input_tke": 6.6844825789515e-13,
+      "actual_input_tke": 6.7391411556362e-13,
+      "day18_kappaH": 0.0001119807409434493,
+      "predicted_pressure_jump": 0,
+      "measured_pressure_jump": -4.217731451434622e-13,
+      "error_fraction_of_predicted_jump": 2.694479251867191e-07,
+      "spatial_l2_error_fraction_of_archived_jump": 1.2782879396812247e-05,
+      "changed_recipients": 0,
+      "changed_diffusivity": 0,
+      "passes": true
+    },
+    "du_recipient_off": {
+      "alpha": -0.00013497254175538363,
+      "predicted_input_tke": -6.6844825789515e-13,
+      "actual_input_tke": -6.609857844420328e-13,
+      "day18_kappaH": 5.178463141449076e-05,
+      "predicted_pressure_jump": 1.5653234102700418e-06,
+      "measured_pressure_jump": 1.5653242926918456e-06,
+      "error_fraction_of_predicted_jump": 5.637313017913995e-07,
+      "spatial_l2_error_fraction_of_archived_jump": 1.4786556167985244e-05,
+      "changed_recipients": 1,
+      "changed_diffusivity": 2,
+      "passes": true
+    },
+    "dv_recipient_on": {
+      "alpha": -3.490098543177352e-05,
+      "predicted_input_tke": 6.684482578951492e-13,
+      "actual_input_tke": 6.699959796268197e-13,
+      "day18_kappaH": 0.00011198068237332262,
+      "predicted_pressure_jump": 0,
+      "measured_pressure_jump": -1.2644444785597184e-13,
+      "error_fraction_of_predicted_jump": 8.077848131981765e-08,
+      "spatial_l2_error_fraction_of_archived_jump": 9.76695048135446e-06,
+      "changed_recipients": 0,
+      "changed_diffusivity": 0,
+      "passes": true
+    },
+    "dv_recipient_off": {
+      "alpha": -4.265675997216764e-05,
+      "predicted_input_tke": -6.684482578951516e-13,
+      "actual_input_tke": -6.664496205487643e-13,
+      "day18_kappaH": 5.178463141449076e-05,
+      "predicted_pressure_jump": 1.5653234102700418e-06,
+      "measured_pressure_jump": 1.5653236694981099e-06,
+      "error_fraction_of_predicted_jump": 1.6560671510679014e-07,
+      "spatial_l2_error_fraction_of_archived_jump": 2.201108630530625e-05,
+      "changed_recipients": 1,
+      "changed_diffusivity": 2,
+      "passes": true
+    }
+  },
+  "estimated_negative_threshold_magnitudes": {
+    "du": 0.0001227023106867124,
+    "dv": 3.877887270197058e-05
+  },
+  "prediction_jump": 1.5653234102700418e-06,
+  "forward_steps": 40,
+  "reverse_calls": 0,
+  "guarded_seconds": 40.933929844002705,
+  "combined_window_and_holdout_seconds": 109.91029386900482,
+  "linked_cache_and_pressure_seconds": 695.197134476959,
+  "sources": {
+    "published-anchor-pressure-crossing-v1-specification.json": "a02b63e25602a084dd7527b6be6a794970c0a664c13b1dbef0f2bf7ad9174e5c",
+    "published-anchor-pressure-crossing-v1/native.json": "d5eba6b673c7217c03205647f95374808c8a55803ee6e10e8e344580c6f32385",
+    "published-anchor-pressure-crossing-v1-guard.json": "beae995bb69abfa2865da2eed0412a4f16b91a1a37a2edd6fa7a5b2cdf3f4191",
+    "published-anchor-pressure-window-v1-decision.json": "1b4f25adebd09746f2454ac436e2f35701f6cc6313b86df07ceaeb788106adfe",
+    "published-anchor-pressure-crossing-v1/holdout-pressures.npz": "a25fc3ecd42586c5dc6a933b7980eb642c4f281320e739822660375acf1d2c0d"
+  },
+  "seconds": 0.019174823013599962,
+  "verifier_sha256": "71fa612d05a333fe3eef9726dff3ac28b9d5d2b979109a7a34cd5c0ee5ca8a9d",
+  "scope": "Held-out negative old-momentum perturbations, the archived day-10 to day-20 path and the sampled pressure observation. The predicted jump is trained on one previous crossing. No centered derivative scale or original geometry objective is admitted by this test."
+}

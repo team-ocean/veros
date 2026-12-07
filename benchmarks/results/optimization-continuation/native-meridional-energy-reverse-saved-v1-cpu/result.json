@@ -1,0 +1,55 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "new2Dreverseandoriginalfiniteprerequisites",
+      "passed": true
+    },
+    {
+      "name": "all164finite input cotangents and raw capture",
+      "passed": true
+    },
+    {
+      "name": "actual176fieldbitwiseinitialandcheckpointreplay",
+      "passed": true
+    },
+    {
+      "name": "one forward,recomputeandreverse",
+      "passed": true
+    },
+    {
+      "name": "original2Dzonal forward/reversecontraction",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "original actualwork differencesatbothradii",
+      "passed": true
+    },
+    {
+      "name": "one new complete-inputreverse request",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "seconds": 0.15661015498335473,
+  "physical_work_derivative_J": 4001340.621723338,
+  "forward_work_derivative_J": 4001340.621723338,
+  "forward_reverse_absolute_error_J": 1.3915268937125802e-10,
+  "complete_input_fields": 164,
+  "complete_replayed_fields": 176,
+  "meridional_complete_input_reverse_and_replay_verified": true,
+  "scope": "Distinct fixed-nonzeroVstructural case atoneH. All164inputcotangentsfinite,all176fieldsreplaybitwiseandoriginalconstructedzonal-controlcontractionpassesbothoriginalsignedradii. No separatemeridional-controlaccuracy,arbitrary-input/diagnosticprecision,refinement,longer-horizon,inferenceorphysical-adoptionclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_meridional_energy_reverse_saved_v1.py",
+    "sha256": "e91a6db59685ff4f3fecab7365c0372d7634ced8cc12290e8bb13d77ff21a272"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-reverse-saved-v1-specification.json",
+    "sha256": "d80bd1abb6005eeda6a9336558b07d3292b14d8b81f0d55bde81959f472d8336"
+  }
+}

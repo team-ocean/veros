@@ -1,0 +1,23 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_decimal_history_saved_v1.py",
+    "sha256": "55e7fa29a38e3e23d49b0e622e8fd833e7968a9307c31e9dcd7178d0ff4e74b4"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-history-v1.json",
+    "sha256": "ffc5010acccdc35a6cac20b0fc4ce1b9bfe2fcad6c0ed7f02e1cb65ae05f69c6"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-history-v1-guard.json",
+    "sha256": "10130accdbe74f90f7f57861d07dcce66e74fe7b751958b06255eeb8d655bb90"
+  },
+  "question": "Does independent90digit full-window propagation reproduce the70digit reference and quantitatively explain the original native Taylor failure?",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "reference_root_replays": 407
+  },
+  "criteria": "Augmented9component direct propagator, independent90digit moment arithmetic. Require all407root work values within1e-24J, coefficients/fractions within1e-38, derivative within1e-17Jpernormalizedfund, all original-radius referenceTaylororders>=1.8. Compare native exact stored-field objective and conditional exactCNstage arithmetic to reference. No replacement of failed native gate or scheme adoption."
+}

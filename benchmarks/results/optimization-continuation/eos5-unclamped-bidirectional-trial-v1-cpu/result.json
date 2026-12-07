@@ -1,0 +1,83 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "checks": [
+    {
+      "name": "bidirectionalintervalcertification",
+      "passed": true
+    },
+    {
+      "name": "originalindependentmomentsmappingandeventprecision",
+      "passed": false
+    }
+  ],
+  "root_trials": [],
+  "native_conditionals": 1,
+  "native_JVP_products": 0,
+  "root_iterates": 0,
+  "physical_roots": 0,
+  "MP_event_references": 1,
+  "MP_event_exponentials": 2,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "full_law_ODEs": 0,
+  "new_AD": 0,
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v1-cpu/frozen_rejected_trial-inputs.npz",
+    "sha256": "3fd64597ea8e947b8140729e5fc77519a1024043e67740a5f9f6dfdb9c106604"
+  },
+  "accepted": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v1-cpu/frozen_rejected_trial-conditional.npz",
+    "sha256": "66af8d9a061dfc5d3422f7972b25cfefc3ba532b369487a8aa8739352831b71a"
+  },
+  "accepted_event": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v1-cpu/frozen_rejected_trial-events.npz",
+    "sha256": "a685cf891ce46e0459728ba5fdb691e6b30d505fb34114078f87304b7e42b79a"
+  },
+  "seconds": 1.0939293409974198,
+  "independent_moments": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 2.89824447493926e-20,
+      "maximum_original_tolerance_fraction": 5.7495279765419636e-05
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 3.262086840206262e-20,
+      "maximum_original_tolerance_fraction": 5.4143408857212104e-05
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 5.008056730147826e-18,
+      "maximum_original_tolerance_fraction": 9.190094080894834e-05
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 4.574375861153623e-19,
+      "maximum_original_tolerance_fraction": 8.270122004356576e-05
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 1.3157609050664881e-23,
+      "maximum_original_tolerance_fraction": 1.3120636936713847e-07
+    }
+  ],
+  "relative_mapping_error": 9.23656562222439e-16,
+  "event_gap": 0.14832254002436346,
+  "event_segments": 2,
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_bidirectional_trial_v1.py\", line 40, in <module>\n    q=jnp.zeros(2*n-1,dtype=jnp.float64);compiled=jax.jit(evaluate).lower(q).compile();out,event=compiled(q);jax.block_until_ready((out,event));out,event=host_tree(out),host_tree(event);report['native_conditionals']+=1;report.update(accepted=snapshot('conditional',out),accepted_event=snapshot('events',event));check(int(event['status'])==0 and bool(event['continuous_branch_certified']),'bidirectionalintervalcertification');count=int(event['segment_count']);v={k:out[k] for k in ('N','M','Q','fraction','end','mean','mean_mu','mean_kh','heat')};v.update(segment_dt=event['segment_dt'][:count],segment_probe=(event['energy_path'][:count]+event['energy_path'][1:count+1])/2,segment_event_threshold=event['segment_event_threshold'][:count]);data=dict(lagged_shear=lagged_shear,eke_rate=host['eke_rate']);reference,comparisons,relative,event_gap=preceding_reference(v,host['energy'],data,settings,host['bg'],float(host['dt_mom']));report.update(independent_moments=comparisons,relative_mapping_error=max(relative),event_gap=event_gap,MP_event_references=1,MP_event_exponentials=count,event_segments=count);check(all(x['passed'] for x in comparisons) and max(relative)<=1e-13 and event_gap<=1e-13,'originalindependentmomentsmappingandeventprecision');report['ODEs']=[]\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_bidirectional_trial_v1.py\", line 30, in check\n    def check(v,name):report['checks'].append(dict(name=name,passed=bool(v)));save();assert bool(v),name\n                                                                                            ~~~~^^^\nAssertionError: originalindependentmomentsmappingandeventprecision\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_bidirectional_trial_v1.py",
+    "sha256": "20b3491204125b6bc8e4383e71d24509798fdb0f9443b7932d60415d7972d05b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-bidirectional-trial-v1-specification.json",
+    "sha256": "34abf3aec715a132255a004c3261dca9951773c7e1d8486f5ec28d5a765deb6d"
+  }
+}

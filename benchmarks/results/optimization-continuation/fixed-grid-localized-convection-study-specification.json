@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "question": "At which timestep does the preserved frozen-convection grid profile central difference first depart from the canonical tangent, and do saved incoming tracers and actual neutral tensors supply a discriminating operator/branch explanation?",
+  "hypothesis": "The remaining frozen-convection error may arise at an unsaved interior stage rather than exactly-on-boundary neutral/observer branches at the two inspected saved inputs. Daily products and ordinary pairs can localize onset; native coefficient and tracer archives permit subsequent independent branch/operator reconstruction without rerunning the ocean.",
+  "competing_explanations": [
+    "Finite-amplitude neutral-orientation or observer-reconstruction branch changes.",
+    "A geometry/normalization dependency shared by internally consistent JVP/VJP is missing.",
+    "Primal evaluation or iterative-solve arithmetic is amplified over the response.",
+    "Smooth finite-step curvature, which must be distinguished from a near-constant derivative offset."
+  ],
+  "parentscope": "Separate conditional model with the exact existing baseline convective schedule. It is neither an adopted physical convection policy nor completion of the original fixed-domain grid or global geometry cell.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+    "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+  },
+  "conditional": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu/result.json",
+    "sha256": "2b33105d2a3156df53380939b3d48587483148f085de828e3ee9fd0669885150"
+  },
+  "activity": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-activity-gpu/result.json",
+    "sha256": "7ee3a335af647cb95d0a3cadfe8132eb36e8be27617f9b41a9a1af965d55d448"
+  },
+  "saved_diagnoses": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-activity-diagnosis-v2.json",
+      "sha256": "40871db6bcd56949a0ddcb82e77e474401d737450419842026e2fc9f652f64e9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-saved-quadrature-diagnosis.json",
+      "sha256": "dc2a9ca8a2a418ee4ffc8e84185c6f336830379ab0f11ef41f8d14042f3fc28f"
+    }
+  ],
+  "frozen_schedule": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu/baseline-full-convective-schedule.npz",
+    "sha256": "f37edccb96489a63441fccb1c89f8e567b95f206b977366562e1f9d81cbe0c9e"
+  },
+  "frozen_override": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-convection-ablation-gpu/prescribed_convection_routine.py",
+    "sha256": "a322b6b1176df89138ff892016cd05490b3fd1eba6ddc015814d2d5c828c6fd4"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_localized_convection_study.py",
+    "sha256": "05cb43857d73f2e701b23cd089f08dd9d64075e989f179e66c19d6c92817ccb9"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_localized_convection_study_guard.py",
+    "sha256": "45337f20180fc2ad198d743ab56ee8b7c31c614865a4bfa5e6a84cd1ac63898f"
+  },
+  "manifest_extensions": {
+    "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+    "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+    "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6"
+  },
+  "source_compatibility": "Require every one of139original source hashes before setup and after the experiment. Freeze and report exact manifest extensions separately, without asserting whole-map equality. Frozen schedule and override bytes come directly from the accepted conditional attribution report; restoring the one predicate must reproduce the original function AST.",
+  "coordinate": 0.05,
+  "epsilon": 0.001,
+  "regions_degrees": [
+    [
+      -80,
+      20,
+      15,
+      65
+    ],
+    [
+      -180,
+      180,
+      -65,
+      -30
+    ]
+  ],
+  "depth_edges_m": [
+    0,
+    200,
+    1000,
+    3000,
+    5200
+  ],
+  "comparison_units": {
+    "temperature_K": 0.05,
+    "salinity_g_kg": 0.02
+  },
+  "response": "Same thirty daily steps, fixed initial preparation, source/runtime/settings, physical observations, independent frozen day30 target and zero physical defaults as the preceding studies.",
+  "execution": {
+    "ordinary_paths": "Baseline, plus and minus advanced in lockstep using prepared.step, each30times.",
+    "canonical_tangent": "Initialize carry,direction with jax.jvp(move). For each of30steps: discard the returned timestep primal via _,direction=tangent_step(carry,direction); advance carry separately with prepared.step. Do not propagate the timestep JVP primal or reset the tangent carry from the ordinary path.",
+    "counting": "90pure ordinary trajectory steps +30timestep JVP products +30separate canonical tangent-primal advances. Total explicit ordinary prepared.step calls120. Also30local observation JVPs and1geometry-initialization JVP. No reverse products.",
+    "observation_diagnostics": "Daily16physical profiles and their tangents; four tracer/region groups. All daily failure flags are provisional until mandatory terminal bitwise parity.",
+    "capture": "At first daily profile-group central-difference failure under unchanged tolerance, archive full baseline/plus/minus carries and all floating tangent carry leaves. This is a provisional capture trigger, not a causal diagnosis or scientific promotion. No additional timestep evaluations."
+  },
+  "geometry_fields": [
+    "dzt",
+    "dzw",
+    "zt",
+    "zw",
+    "ht",
+    "hu",
+    "hv",
+    "hfacT",
+    "hfacU",
+    "hfacV",
+    "maskT",
+    "maskU",
+    "maskV",
+    "maskW",
+    "dxu",
+    "dxt",
+    "dyu",
+    "dyt",
+    "cost",
+    "cosu",
+    "area_t",
+    "xt",
+    "xu",
+    "yt",
+    "yu"
+  ],
+  "saved_data": {
+    "geometry": "Once per ordinary coordinate, plus fixed physical regions/depth edges.",
+    "daily": "For each of90ordinary path steps, archive incoming tau T/S/Nsqr/carried oldK33, clocks/slot, and actual outputK33/Kiso. Output tensors correspond to incoming tracers at that timestep, whereas input carriedK33 generally belongs to the preceding step.",
+    "profiles": "All30baseline/plus/minus profiles and30canonical profile tangents in JSON.",
+    "disk": "Count all artifacts, source archives and metadata inside the study directory. Before each ZIP write admit an uncompressed payload plus4096bytes per field, then enforce actual disk cap."
+  },
+  "FD_rtol": 0.002,
+  "FD_atol": 1e-08,
+  "mandatory_gate": {
+    "baseline": "All121native endpoint fields and physical profiles bitwise identical to the original admission-ordinary snapshot.",
+    "tangent_primal": "All121native endpoint fields bitwise identical to the original tangent-state snapshot; every daily observation primal bitwise agrees with ordinary baseline.",
+    "tangent": "Full terminal16-entry profile tangent bitwise identical to the original recorded array.",
+    "pair": "Both terminal frozen-convection plus/minus0.001 profiles bitwise identical to the previous conditional run.",
+    "failures": "Retain original and conditional terminal group/scalar FD outcomes. Do not infer a remedy from localization. A failed mandatory gate invalidates interpretation of provisional histories."
+  },
+  "budget": {
+    "timeout_seconds": 300,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_GPU_mib": 8000,
+    "maximum_active_GPU_bytes": 3221225472,
+    "GPU_allocator_fraction": 0.65,
+    "maximum_artifact_bytes": 536870912,
+    "ordinary_trajectory_steps": 90,
+    "tangent_product_steps": 30,
+    "separate_tangent_primal_steps": 30,
+    "maximum_explicit_ordinary_step_calls": 120,
+    "observation_JVP_calls": 30,
+    "geometry_JVP_calls": 1,
+    "adjoint_calls": 0,
+    "fine_model_allocations": 0,
+    "full_carry_capture_events": 1,
+    "full_carry_capture_files": 4,
+    "prior_measured_frozen_study_guard_seconds": 98.83817863999866,
+    "prior_measured_peak_host_mib": 1893.40625,
+    "prior_measured_peak_active_GPU_bytes": 534773760
+  },
+  "scope": "Temporal/operator localization in an explicitly frozen-convection diagnostic model. End-of-run bitwise gates must admit interpretation of the saved histories. Neither a first failing day, a branch change, nor a local coefficient discrepancy alone proves causality. No new epsilon, fit, VJP, fine reference, physical-policy adoption, continuum accuracy or original-matrix promotion. All original and conditional failures remain failed.",
+  "stopping_rule": "Do not execute until root inspects this frozen specification and releases the serial compute slot. Stop on source/hash/native/CFL/disk/host/device/wall-budget or mandatory parity failure, retaining every completed artifact and log. Profile finite-difference failures are expected diagnostic observations, so continue the bounded30days to test terminal parity. No changes to physical defaults, numerical gates, epsilon or masks during the run."
+}

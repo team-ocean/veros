@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_year_baseline_continuation_saved_v1.py",
+    "sha256": "3a291398bfba833c9dc0b49fb9c3b110c8325b230a6a88d76e772de95dc2ca7c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-cpu/result.json",
+    "sha256": "1d0161ad2760cc227a110094359bf4aa63980a5782c3e718f79c68ed248f839e"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-continuation-v1-guard.json",
+    "sha256": "cacddf843508b9b13bc26a5e76a9c19cc20ffe88cabf9960011b63fe7e34a6a6"
+  },
+  "budget_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_ice_crossing_saved_v2.py",
+    "sha256": "0ee00081e08d4e725ed124148200ffe8c598cd239d91c5f51d12cd39f58deb20"
+  },
+  "question": "Independently verify the remaining240baseline days and combine with the verifiedprefix for full-year primal agreement.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "criteria": "Same original dailyprimal1e-10/1e-9,128epsLDsource/linear backwarderrors,500epsLPphysical recovery andcomplete172field/precision/clock checks. Reconstruct240sources/localbudgets and4800selectedlinear samples; independentlyrecompute fullglobalbudgets at120/121,239/240,359/360. Native-reference branchcounts diagnostic only.",
+  "scope": "Referencebaseline values only, combinedwithindependentlyverifiedfirst120days. Alloriginalannualderivative, Taylor, reverse, usefulchange andinference requirements remain. No repeatedmodelcalls ororiginalcase promotion.",
+  "cost_basis": "First120day savedaudit took3.93s/507.63MiB; this240dayaudit has411.7MBcompressedinputs and4800smalllinearsamples.120s/1500MiB hardcap accountsforretainedfullLPstates."
+}

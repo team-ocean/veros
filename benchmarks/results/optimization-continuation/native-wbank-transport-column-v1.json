@@ -1,0 +1,96 @@
+{
+  "status": "measured",
+  "cases": [
+    {
+      "label": "original-no-transport",
+      "alpha_tke": 0.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 0.0
+    },
+    {
+      "label": "empty-no-transport",
+      "alpha_tke": 0.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 0.0
+    },
+    {
+      "label": "empty-no-transport-half",
+      "alpha_tke": 0.0,
+      "dt_seconds": 7.03125,
+      "root_residual": 0.0
+    },
+    {
+      "label": "empty-coupled",
+      "alpha_tke": 1.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 3.748745962037035e-15
+    },
+    {
+      "label": "empty-coupled-half",
+      "alpha_tke": 1.0,
+      "dt_seconds": 7.03125,
+      "root_residual": 0.0
+    },
+    {
+      "label": "all-zero",
+      "alpha_tke": 1.0,
+      "dt_seconds": 14.0625,
+      "root_residual": 0.0
+    }
+  ],
+  "column_steps": 6,
+  "matrix_moments": 198,
+  "continuous_rhs_calls": 167,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "continuous_reference": {
+    "method": "DOP853",
+    "rtol": 2.5e-13,
+    "steps": 11,
+    "nfev": 167
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_transport_column_v1.py",
+    "sha256": "9e36aed603cf5ca6b1c92a896bfc23286597d569dc42f0566978449a297a50df"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-v1-specification.json",
+    "sha256": "381fe25a9ddb5791504b6eaba3fcc204de8231634c539328374a2252f62bacb4"
+  },
+  "native_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-ad-hour-v1-cpu/result.json",
+    "sha256": "a68885a87bbfdcb556b59380ef446b9b6ce94c33796427e81351da7017e228b4"
+  },
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "local_errors": [
+    {
+      "dt_seconds": 14.0625,
+      "coupled_bank_error_norm_J": 3780991659.91912,
+      "late_bank_error_norm_J": 7607612967.7898035
+    },
+    {
+      "dt_seconds": 7.03125,
+      "coupled_bank_error_norm_J": 482053061.9374911,
+      "late_bank_error_norm_J": 1833728559.4417176
+    }
+  ],
+  "coupled_local_order": 2.971500802237769,
+  "late_transport_local_order": 2.052663754390576,
+  "bottom_coefficient_convention": "All four W coefficients use A(Nmid)*mean energy, including the surface coefficient used by native TKE transport. Its no-transport physical/active-interface control matches V3; the unused old no-transport surface diagnostic retains its historical incoming convention.",
+  "decision": "Coupled native-stencil transport column and delayed-transport control measured. Independent native dense equations, matrix/ODE moments, zero/import/budget/control parity and resolved local order are required before a native binding.",
+  "arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-transport-column-v1.npz",
+    "sha256": "a87352ed137329e9ce2d081da46d39341720c4436a766e8729e150b6c40d6669"
+  },
+  "seconds": 0.06416995998006314
+}

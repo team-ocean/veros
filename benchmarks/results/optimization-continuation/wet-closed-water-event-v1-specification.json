@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_closed_water_event_v1.py",
+    "sha256": "7dffaa8aed5b108b1c3db7420d25c2ec6ec7af239ce4e3856a3debf342432b67"
+  },
+  "legacy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-policy-v1-cpu/result.json",
+    "sha256": "2e54eb15c7635230e66994a7be9071274e5372e9203fd8cf2702c09e6c86a33a"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "eb53e2cc4255d2baf561055b7d6e5d7f2a7f6a7e1f5d916e1cf489709af3855c"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "a2f3f684dc819b484681401c39313589e1c1b3588c4468ec2512555d5c16d01d"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "c47cb8a11f09b9832531c2883d8a419949f40bb3ff37d3840dab2ac9b96581ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/component_pooling_test.py",
+      "sha256": "893837fba0149f66a932ca37d9ed39693b5a0155c4e3f8b5f2c5167e1ab3c102"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/bathymetry_helpers.py",
+      "sha256": "367fc924008b9ad7b00b7655a3c6854922be6a1df02fcf0aac1def6c1a701241"
+    }
+  ],
+  "question": "Does closed-water remapping close every connected-component pressure-history water budget while retaining the previous tracer/momentum maps and defaults?",
+  "hypothesis": "Component area-mean initialization followed by uniform pressure-history correction closes native water without modifying existing nominal inventories.",
+  "alternative": "A units, area, history, or component ownership error leaves a storage residual or changes legacy fields.",
+  "physics": "Same archived 8x10x4 three-basin inputs. Native linear-free-surface pressure psi=g*eta, reference-volume tracer/momentum conventions. Newly wet pressures use component old-area mean. No water source; no energy/work closure claim.",
+  "pressure_seeds_m": {
+    "zero": [
+      0,
+      0,
+      0
+    ],
+    "history": [
+      0.2,
+      -0.1,
+      0.4
+    ]
+  },
+  "opening_depths_m": [
+    0,
+    75
+  ],
+  "criteria": "Original inventory rtol1e-12/atol1e-3; independent long-double water identities per component and all histories within 500eps(binary64) input-sum bounds. Exact archived legacy defaults and exact non-pressure fields versus components. New column pressures agree with independent analytic mean and offset; all actual top-cell water positive. Untouched C exact.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 2500,
+    "reserve_mib": 1500,
+    "maximum_geometry_calls": 10,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_archive_bytes": 4000000
+  },
+  "cost_basis": "Prior four-event producer6.23s/1054MiB and focused water tests29.85s/1491MiB;10small event maps within90s/2500MiB.",
+  "stop_rule": "Stop on provenance, status, legacy mismatch or resource cap. Retain failed data. Only admit native closed-water support after independent saved-array verification; preserve original passage failures."
+}

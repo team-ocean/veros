@@ -1,0 +1,24 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_constant_salt_operator_v1.py",
+    "sha256": "e532a485d571903e485b7f4ebbd1aa10fb53f64d8709967a37460dbd4b3bd81d"
+  },
+  "native_probe": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-cpu/result.json",
+    "sha256": "7f3d15164113eb44f17b2498686c32e19ccf3c16a38b9ba35d2527e52828aa09"
+  },
+  "native_probe_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-constant-salt-probe-v1-guard.json",
+    "sha256": "1e2402c91d3196025c62b86391af311426acd70bdf363fedbdcdcfe48bb24e0f"
+  },
+  "question": "Does the exact native salt operator preserve the equation/inventory of a nonconstant profile and its real-valued constant-shift derivative?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "native_steps": 0,
+    "operator_calls": 1,
+    "operator_AD_calls": 1
+  },
+  "repair": "Correct only the operator harness tangent mask dtype frombooltofloat64. Reuse all15ordinary native pairs and3native JVPsteps; retain failed probe/guard unchanged.",
+  "scope": "No new model timestep. Frozen V10CN/saltoperator extracted directly and sampled at same fine timestep/geometry with retained physical coefficient."
+}

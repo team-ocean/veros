@@ -1,0 +1,85 @@
+{
+  "status": "waiting_for_resources",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/run_post_ci_stages.py",
+    "sha256": "aafb8313ae984c74ab4891232096c44fdcd394e3fa7448b7cbb3ca8f5718a96d"
+  },
+  "stages": [
+    {
+      "producer": "gpu_default_allocator_limit",
+      "result_path": "gpu-default-allocator-limit.json",
+      "timeout": 90,
+      "memory": 1500,
+      "minimum_available_mib": 3000,
+      "status": "returned",
+      "available_memory_mib": 6091.52734375,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu-default-allocator-limit-guard.json",
+        "sha256": "52f62e33cd9ba0cf6dabcc5048d17f936ad99ad9998633b1da19397c494c22cd"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "checkpoint_bulk_production_verification_focused",
+      "result_path": "checkpoint-bulk-production-verification-focused/result.json",
+      "timeout": 600,
+      "memory": 2500,
+      "minimum_available_mib": 5000,
+      "status": "returned",
+      "available_memory_mib": 6416.43359375,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-bulk-production-verification-focused-guard.json",
+        "sha256": "20128e20ebd3c8a6111c7be58f9dc7682b99638e40e12ad98668b29656b76c5f"
+      },
+      "numerical_status": "passed"
+    },
+    {
+      "producer": "global_equilibrium_saved_product_audit_gpu",
+      "result_path": "global-equilibrium-saved-product-audit-gpu/result.json",
+      "timeout": 240,
+      "memory": 5000,
+      "minimum_available_mib": 6500,
+      "status": "returned",
+      "available_memory_mib": 7878.50390625,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-saved-product-audit-gpu-guard.json",
+        "sha256": "cd92284f64e3202a6d6f3f24248520256faf2cbb70c8df16ddcaa830af8037fc"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "global_fine_checkpoint_vjp_gpu_expanded_allocator",
+      "result_path": "global-fine-checkpoint-vjp-gpu-expanded-allocator/result.json",
+      "timeout": 600,
+      "memory": 11000,
+      "minimum_available_mib": 8500,
+      "status": "returned",
+      "available_memory_mib": 9673.34765625,
+      "cuda_compute_pids": [],
+      "returncode": 0,
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-fine-checkpoint-vjp-gpu-expanded-allocator-guard.json",
+        "sha256": "60de39dad7db4f2cef11720da00302e5bf39274638a959eb65128e01ac9930a7"
+      },
+      "numerical_status": "measured"
+    },
+    {
+      "producer": "public_tke_terminal_heat_optimization",
+      "result_path": "public-tke-terminal-heat-optimization/result.json",
+      "timeout": 14400,
+      "memory": 10000,
+      "minimum_available_mib": 10500,
+      "status": "waiting_for_resources",
+      "available_memory_mib": 5348.30078125,
+      "cuda_compute_pids": []
+    }
+  ],
+  "scope": "Run the remaining required heat stage after production transfer verification, with small saved-state numerical/resource probes first. Preserve the numerical workers and thresholds. Wait for shared-memory headroom and an idle CUDA compute queue; do not interrupt unrelated CI jobs.",
+  "seconds": 1126.467727277006
+}

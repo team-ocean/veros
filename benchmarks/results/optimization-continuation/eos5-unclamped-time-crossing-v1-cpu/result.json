@@ -1,0 +1,168 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "frozen second half-step trial",
+      "passed": true
+    },
+    {
+      "name": "downward-only interval certificate failed",
+      "passed": true
+    },
+    {
+      "name": "two-direction interval certificate",
+      "passed": true
+    },
+    {
+      "name": "crosses a mixing threshold upward",
+      "passed": true
+    },
+    {
+      "name": "original independent moments, mapping and event precision",
+      "passed": true
+    },
+    {
+      "name": "full-law DOP853/end",
+      "passed": true
+    },
+    {
+      "name": "full-law DOP853/mean",
+      "passed": true
+    },
+    {
+      "name": "full-law DOP853/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "full-law DOP853/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "full-law DOP853/heat",
+      "passed": true
+    },
+    {
+      "name": "full-law RK45/end",
+      "passed": true
+    },
+    {
+      "name": "full-law RK45/mean",
+      "passed": true
+    },
+    {
+      "name": "full-law RK45/mean_mu",
+      "passed": true
+    },
+    {
+      "name": "full-law RK45/mean_kh",
+      "passed": true
+    },
+    {
+      "name": "full-law RK45/heat",
+      "passed": true
+    }
+  ],
+  "root_trials": [],
+  "native_conditionals": 1,
+  "native_JVP_products": 0,
+  "root_iterates": 0,
+  "physical_roots": 0,
+  "MP_event_references": 1,
+  "MP_event_exponentials": 4,
+  "MP_CN_solves": 0,
+  "pressure_integrals": 0,
+  "MP_work_density_evaluations": 0,
+  "full_law_ODEs": 2,
+  "new_AD": 0,
+  "seconds": 0.9746982299984666,
+  "events": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-cpu/common-event-trace.npz",
+    "sha256": "5d10645a758952d22e9ff1658e768a26eae90e78f9c4d0dd8f186850ecfd1a97"
+  },
+  "upward_events": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "moments": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-cpu/common-corrected-conditional.npz",
+    "sha256": "687cfbbb3bb1dce2c55411b3682ac9731ef6708dcfed951f8f5e39906bc18287"
+  },
+  "event_gap": 2.406149800493453e-16,
+  "relative_mapping_error": 3.158545437664295e-16,
+  "independent_moments": [
+    {
+      "moment": "end",
+      "passed": true,
+      "maximum_absolute_error": 8.291983640378862e-21,
+      "maximum_original_tolerance_fraction": 2.99860358789576e-05
+    },
+    {
+      "moment": "mean",
+      "passed": true,
+      "maximum_absolute_error": 4.134278356970399e-21,
+      "maximum_original_tolerance_fraction": 1.435430850569288e-05
+    },
+    {
+      "moment": "mean_mu",
+      "passed": true,
+      "maximum_absolute_error": 7.761362605408661e-19,
+      "maximum_original_tolerance_fraction": 8.97688932044711e-06
+    },
+    {
+      "moment": "mean_kh",
+      "passed": true,
+      "maximum_absolute_error": 2.727700171014774e-19,
+      "maximum_original_tolerance_fraction": 3.1223896689755246e-05
+    },
+    {
+      "moment": "heat",
+      "passed": true,
+      "maximum_absolute_error": 1.0397211931626217e-24,
+      "maximum_original_tolerance_fraction": 1.0371296540172591e-08
+    }
+  ],
+  "independent_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-cpu/common-80-digit-moments.npz",
+    "sha256": "a68979bca9650cf48c933876ef4323d2b541edd1cee3c3e9933a304b4cd7131c"
+  },
+  "independent_ODEs": [
+    {
+      "method": "DOP853",
+      "nfev": 866,
+      "minimum_stage_energy": 1.1873114233597587e-06,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-cpu/common-DOP853.npz",
+        "sha256": "c73e06b58fd816ca3a356a46011a0f41015f55f6a8a165cbbb489bb4d1e979a4"
+      }
+    },
+    {
+      "method": "RK45",
+      "nfev": 842,
+      "minimum_stage_energy": 1.1873114233597587e-06,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-cpu/common-RK45.npz",
+        "sha256": "bcdc10b5f3c6ab8cf7166703b2b2d9b42dc0ed9d39c3e67c016c08a6d063f068"
+      }
+    }
+  ],
+  "bidirectional_frozen_trial_verified": true,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_time_crossing_v1.py",
+    "sha256": "34de2e230763da0bf9d3016d3a48863c19aee06ec5b9564c0590aa88b5f8a9bc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-time-crossing-v1-specification.json",
+    "sha256": "4e31428771b4c11d8e12cd0bc42662ecc0b49528ba1e3345b4834a71860d3b8e"
+  }
+}

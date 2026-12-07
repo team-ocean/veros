@@ -1,0 +1,155 @@
+{
+  "status": "scoped_native_finite_physical_response_and_matched_time_screen_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-implicit-decision-v1.json",
+    "sha256": "fb3d542ba4e9a27c953c79bdf1ab93aaf264eaa566421fbe05539c7b00f01aed"
+  },
+  "finite_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-finite-v1-cpu/result.json",
+    "sha256": "5ccb8942e3811fc9444816534fe072eeb53dd4ceb52a66bf6fe8279d6de0a945"
+  },
+  "matched_time_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-time-response-v2-cpu/result.json",
+    "sha256": "b2bb3eb5cad6d1e7631a7b82f127ed13e6b70dedac04d1e4a514251517e11823"
+  },
+  "interrupted_time_worker": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-time-response-v1-guard.json",
+    "sha256": "bc61278b1a97aafd5f264a23daf63cb5dfb9df26607d7a74540d389090c49fd0"
+  },
+  "milestone": "A native actual-column calculation that predicts a finite change in mixing caused by changing incoming turbulent energy, with its mixing means solved self-consistently and the original energy and numerical criteria met.",
+  "milestone_met_in_declared_scope": true,
+  "checklist": [
+    {
+      "done": true,
+      "text": "Identify an actual column with available mixing energy and retained source history."
+    },
+    {
+      "done": true,
+      "text": "Reproduce the accepted column calculation natively."
+    },
+    {
+      "done": true,
+      "text": "Check a mean-equation derivative independently."
+    },
+    {
+      "done": true,
+      "text": "Account for how the solved mixing coefficients change with incoming energy."
+    },
+    {
+      "done": true,
+      "text": "Verify finite physical changes and their required numerical accuracy."
+    }
+  ],
+  "verified": {
+    "prediction_relative_error": 0.000500070995658755,
+    "Taylor_orders": [
+      2.00019381597141,
+      1.999806256551599
+    ],
+    "physical_FD": true,
+    "matched_time_response": [
+      {
+        "beta": 0.001,
+        "coarse_change_J": 462513288.4790039,
+        "fine_change_J": 462512822.7504883,
+        "shift_J": -465.728515625,
+        "allowance_J": 2789.301653686877,
+        "budget_J": 4622821.146016798,
+        "passed": true
+      },
+      {
+        "beta": -0.001,
+        "coarse_change_J": -462051094.7668457,
+        "fine_change_J": -462050630.73168945,
+        "shift_J": 464.03515625,
+        "allowance_J": 2789.301653686877,
+        "budget_J": 4622821.146016798,
+        "passed": true
+      }
+    ],
+    "matched_time_allocation": [
+      {
+        "beta": 0.0,
+        "differences_J": {
+          "mixing_work_J": 465085.94775390625,
+          "dissipation_J": -61892.3642578125,
+          "friction_credit_J": -54.59827172756195,
+          "finite_enthalpy_change_J": 276238.1884765625,
+          "nonlinear_pressure_conversion_J": -188847.75946044922,
+          "physical_TKE_final_J": -403248.1904296875
+        },
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 26721953517.79098,
+        "passed": true
+      },
+      {
+        "beta": 0.001,
+        "differences_J": {
+          "mixing_work_J": 464620.21923828125,
+          "dissipation_J": -61166.8203125,
+          "friction_credit_J": -54.85210680961609,
+          "finite_enthalpy_change_J": 275570.9733886719,
+          "nonlinear_pressure_conversion_J": -189049.24615478516,
+          "physical_TKE_final_J": -403508.2575683594
+        },
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 26721953517.79098,
+        "passed": true
+      },
+      {
+        "beta": -0.001,
+        "differences_J": {
+          "mixing_work_J": 465549.98291015625,
+          "dissipation_J": -62613.788818359375,
+          "friction_credit_J": -54.34509992599487,
+          "finite_enthalpy_change_J": 276903.34375,
+          "nonlinear_pressure_conversion_J": -188646.64004516602,
+          "physical_TKE_final_J": -402990.5400390625
+        },
+        "allowance_J": 1394.6508268434386,
+        "budget_J": 26721953517.79098,
+        "passed": true
+      }
+    ]
+  },
+  "interpretation": "A self-consistent native column response now predicts the declared finite incoming-energy changes and passes independent physical,precision,FD,Taylor and matched-duration checks. This completes the stated short-column milestone. It does not establish a continuum error bound,full-step derivative,longer-horizon usefulness,representative initial/source policy or global adoption.",
+  "effort": {
+    "recorded_activation_start_UTC": "2026-11-17 00:28:09 UTC",
+    "decision_boundary_UTC": "2026-11-17T01:06:49.382011+00:00",
+    "decision_cycles": 2,
+    "finite_guard_seconds": 12.447237496991875,
+    "time_guard_seconds": [
+      11.828138898999896,
+      7.064190213015536
+    ],
+    "repair": "First time worker exited on NumPy Boolean JSON serialization after four completed roots. Resume reused those roots and audits,then calculated only the missing negative control. Two actual compilations due to worker exit;one unchanged numerical program. Original total map/root/independent-call/time budgets retained.",
+    "aggregate_effort": "Current activation approximately37minutes at this boundary. Larger aggregate active effort remains incompletely recorded."
+  },
+  "next_bounded_decision": {
+    "question": "Can the verified mean solve and incoming-energy response be exposed as a small reproducible experimental example without weakening its domain or validation?",
+    "milestone": "Make the verified self-consistent column response reproducible through a focused, tested Veros example.",
+    "checklist": [
+      "Retain independent finite physical and matched-time evidence.",
+      "Package the mean solve and local physical response.",
+      "Compare the public interface with the independent physical references.",
+      "Save a focused commit and update the existing draft PR."
+    ],
+    "method": "Use the existing native preparation/event interface. Add log-mean coordinates, bounded host Newton corrections, local implicit incoming-energy response and direct/adjoint observation calculation. Keep full Veros integration and physical policy out of the interface.",
+    "validation": "Reproduce the accepted base and four signed physical roots and implicit response using archived independent references and original gates. Check failure at unsupported event status and exhausted root cap. No new physical case,scale,horizon or tolerance.",
+    "budget": "One compiled public residual map, at most96 primal calls and28 JVPs for one local linearization;90seconds/1536MiB for the targeted current-JAX worker. No new MP oracle calculation. Changed interface may then receive a bounded compatibility check on the already supported JAX version.",
+    "stop_rule": "Stop publication of the response increment on reference/domain/precision failure. Fix the same interface or retain a local patch with the missing check;do not broaden the physics or change criteria."
+  },
+  "engineering": {
+    "draft_PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "6e8bda30ac0fea1fc13987270c2b1c598759a614",
+    "CI": "14 successes,two JAX jobs still in progress at latest observation;not terminal. No merge.",
+    "response_increment": "Finite physical and time checks now remove the missing validation for assessing a focused experimental mean-solve/response increment."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria": "unchanged;new response screen freezes1%ofpre-refinementeffect separately from historical cases",
+    "original_policy_failures": "retained"
+  }
+}

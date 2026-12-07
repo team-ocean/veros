@@ -1,0 +1,18 @@
+{
+  "commitment": "M1 / L4",
+  "parent": "published-geometry-hdf5-v1-decision.json",
+  "parent_sha256": "e55970109aeb3910da42729a24963b6197ed61d8400f0df188c7d31bbeaeca19",
+  "question": "Do rebuilt partial-cell geometry or the omitted fields change the same ordinary endpoint, and how large are their effects?",
+  "method": "Reuse the two verified day-10 artifacts. Reproduce the original and the HDF5 day-20 field hashes. In two separate diagnostic carries, replace only the eight geometry mismatches or only the fifty omitted changed fields of the HDF5 start with their exact originals. Advance each for ten unchanged steps. Compare bitwise hashes and wet, owned current-slot changes of temperature, salinity, TKE, velocity and surface pressure against a freshly advanced full-carry reference.",
+  "decision": "If one replacement recovers the original endpoint, report which replacement was sufficient on this path. If both endpoints still differ, retain their measured effects and prefer the full-carry encoding for exact replay. Changes in bitwise identity alone do not measure scientific error for other restart use cases.",
+  "budget": {
+    "timeout_seconds": 200,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_steps": 40,
+    "native_products": 0
+  },
+  "producer_sha256": "2fb564df721d9ab4478e90101461d5dc07905cd3a48938e35607b3ebf6d14ad5"
+}

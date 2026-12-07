@@ -1,0 +1,44 @@
+{
+  "status": "verified_native_surface_debit_match",
+  "step": 176,
+  "witnesses": [
+    {
+      "owned_index": [
+        70,
+        35,
+        14
+      ],
+      "prior_raw_tke_m2_s2": -3.4449035368902153e-09,
+      "predicted_raw_tke_m2_s2": 4.7470048402931154e-08,
+      "native_raw_tke_m2_s2": 4.747004840293115e-08
+    },
+    {
+      "owned_index": [
+        72,
+        35,
+        14
+      ],
+      "prior_raw_tke_m2_s2": -1.2546782244218275e-09,
+      "predicted_raw_tke_m2_s2": 5.524942178352265e-08,
+      "native_raw_tke_m2_s2": 5.524942178352265e-08
+    }
+  ],
+  "maximum_prefix_minimum_energy_difference_m2_s2": 0.0,
+  "maximum_incoming_tke_difference_m2_s2": 0.0,
+  "maximum_matched_rhs_defect_m2_s2": 2.168404344971009e-19,
+  "signed_power_w": 103783260795.39023,
+  "signed_power_defect_w": -5.825608968734741e-05,
+  "surface_fraction": 0.04484655951678446,
+  "exact_surface_correction": 0.0,
+  "host_seconds": 0.10544223000761122,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-surface-work-match-check-v1-specification.json",
+    "sha256": "2376e4fb71c3f9ae0380f0f501f0ac39378a60b8f871add0480bdc909bb7fa5c"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_surface_work_match_check_v1.py",
+    "sha256": "9e6772e4b23c0b21f9920b2d2566a6c89f3e61ec27069ef7841395daa4b98503"
+  }
+}

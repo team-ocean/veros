@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.638" timestamp="2026-11-16T00:36:59.616472+01:00" hostname="Ahab"><testcase classname="test.continuity_test" name="test_native_continuity_matches_exact_equation_and_closed_volume[float32-False-full-False]" time="0.532"><failure message="RuntimeError: Variable hfacU is not active in this configuration. Check your settings and try again.">cyclic = False, kind = 'full', spherical = False, dtype = 'float32'
+
+    @pytest.mark.parametrize("cyclic,kind,spherical", CASES)
+    @pytest.mark.parametrize("dtype", ("float32", "float64"))
+    def test_native_continuity_matches_exact_equation_and_closed_volume(cyclic, kind, spherical, dtype):
+        from veros.core.momentum import vertical_velocity_kernel
+        from veros.core.operators import numpy as npx
+        from veros.routines import tracing_context
+        from veros.state import get_default_state
+    
+        state = get_default_state()
+        with state.settings.unlock():
+            state.settings.nx, state.settings.ny, state.settings.nz = 4, 3, 4
+            state.settings.enable_partial_cells = kind == "partial"
+            state.settings.enable_cyclic_x = cyclic
+            state.settings.coord_degree = spherical
+        state.initialize_variables()
+        arrays, _ = manufactured(cyclic, kind, spherical)
+        arrays = tuple(value.astype(dtype) for value in arrays)
+        u, v, dz, dx, dy, cost, cosu, mask, fu, fv = arrays
+        vs = state.variables
+        with vs.unlock():
+            vs.u = npx.asarray(np.repeat(u[..., None], 3, axis=-1))
+            vs.v = npx.asarray(np.repeat(v[..., None], 3, axis=-1))
+            vs.w = npx.full_like(vs.u, 123)
+            for name, value in zip(("dzt", "dxt", "dyt", "cost", "cosu", "maskW", "hfacU", "hfacV"), arrays[2:]):
+&gt;               setattr(vs, name, npx.asarray(value))
+
+test/continuity_test.py:113: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = VerosVariables(
+    tau = &lt;class 'numpy.ndarray'&gt; with shape (), dtype int32,
+    taup1 = &lt;class 'numpy.ndarray'&gt; with...lass 'numpy.ndarray'&gt; with shape (7,), dtype float64,
+    yu = &lt;class 'numpy.ndarray'&gt; with shape (7,), dtype float64
+)
+key = 'hfacU'
+val = array([[[0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0...       [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.],
+        [0., 0., 0., 0.]]], dtype=float32)
+
+    def __setattr__(self, key, val):
+        if key.startswith("_") or key not in self.__metadata__:
+            return super().__setattr__(key, val)
+    
+        var = self.__metadata__[key]
+    
+        # check whether variable is active
+        if not var.active:
+&gt;           raise RuntimeError(
+                f"Variable {key} is not active in this configuration. Check your settings and try again."
+            )
+E           RuntimeError: Variable hfacU is not active in this configuration. Check your settings and try again.
+
+veros/state.py:237: RuntimeError</failure></testcase></testsuite></testsuites>

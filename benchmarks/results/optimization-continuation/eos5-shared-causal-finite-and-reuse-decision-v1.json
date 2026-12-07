@@ -1,0 +1,298 @@
+{
+  "status": "original_bilateral_finite_response_and_reusable_event_stages_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-scheduled-tangent-decision-v1.json",
+    "sha256": "82efaef73ace642bda790a8ff6e7a595f800266e3440919aa67b0b485ec397d6"
+  },
+  "results": {
+    "eos5-shared-causal-small-controls-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/result.json",
+      "sha256": "9f052e1bc644bff3999c941e4aa5f7946569fbc30b009b86f10a29badfde3f2f"
+    },
+    "eos5-shared-preceding-shear-reuse-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-preceding-shear-reuse-v1-cpu/result.json",
+      "sha256": "05f393e0419a8d35b517e3e704f80da1809a538ab325bd75b223fe5623446d26"
+    },
+    "eos5-shared-preceding-shear-reuse-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-preceding-shear-reuse-v2-cpu/result.json",
+      "sha256": "2e15a9b12cd93b4bc02f57a54d0142f2a5b12a79a7e3856c789b8658fd9e793b"
+    }
+  },
+  "milestone": "Verify the corrected shared-face response through both live columns.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Resolve the signed eastern response at matched time with causal work timing."
+    },
+    {
+      "done": true,
+      "step": "Advance both columns with scheduled work and verify their combined energy budget."
+    },
+    {
+      "done": true,
+      "step": "Differentiate the predictor and correction and test the original finite controls."
+    },
+    {
+      "done": false,
+      "step": "Verify a reusable calculation before a coupled Veros rollout.",
+      "here": true
+    }
+  ],
+  "physical": {
+    "smaller_controls": [
+      -0.0003,
+      0.0003
+    ],
+    "combined_energy": {
+      "0.0003": {
+        "residual_J": 0.004209041595458984,
+        "bound_J": 929.7672178956258,
+        "allocated_momentum_J": 43632919961.94327,
+        "exterior_share_J": 42179929326.10966,
+        "west_donor_change_J": -192210601540.11786,
+        "east_donor_change_J": -203466768375.85675,
+        "east_endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/0.0003-full-scheduled/east-0.0003-beta-east-0.0003-carry.npz",
+          "sha256": "51bdfd6a6d723bfe68c98a0ebb7591da044a9e6c932faf10b7e1628487c84e8a"
+        }
+      },
+      "-0.0003": {
+        "residual_J": 0.003952085971832275,
+        "bound_J": 929.7672178956258,
+        "allocated_momentum_J": 43632221718.36914,
+        "exterior_share_J": 42179686080.95569,
+        "west_donor_change_J": -192210601540.11786,
+        "east_donor_change_J": -203466768375.85675,
+        "east_endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-causal-small-controls-v1-cpu/-0.0003-full-scheduled/east--0.0003-beta-east--0.0003-carry.npz",
+          "sha256": "6d118f9c5e1c8ec85fd9db0ab01b2c91619188e5b32ce3c1194f3cc83d9ca042"
+        }
+      }
+    },
+    "Taylor_orders": [
+      2.000194082438216,
+      1.9998059756865383,
+      2.000193344003434,
+      1.9998053983100692
+    ],
+    "prediction": {
+      "west": {
+        "centered": {
+          "end": {
+            "error": 1.0279693723152918e-13,
+            "limit": 2.413556698426894e-08
+          },
+          "mean": {
+            "error": 2.660774030639353e-13,
+            "limit": 4.583564153952486e-08
+          },
+          "mean_mu": {
+            "error": 1.0314423710482814e-11,
+            "limit": 1.397702744835872e-06
+          },
+          "mean_kh": {
+            "error": 4.09226410147898e-13,
+            "limit": 6.408607804780073e-08
+          },
+          "heat": {
+            "error": 4.804841074656277e-16,
+            "limit": 1.0064778657055355e-08
+          },
+          "work": {
+            "error": 1468.2739444300532,
+            "limit": 193586567.34594318
+          },
+          "N": {
+            "error": 7.065584539699682e-17,
+            "limit": 1.0008943262458038e-08
+          },
+          "cn_delta": {
+            "error": 2.649462632230839e-12,
+            "limit": 3.5181008213612556e-07
+          }
+        },
+        "signed": {
+          "0.0003": {
+            "effect_J": 29042384.498443604,
+            "prediction_J": 29037985.101891473,
+            "relative_error": 0.00015150488357551544,
+            "Taylor_order": 2.000194082438216,
+            "remainders_J": [
+              48893.607545989995,
+              4399.3965521296195
+            ]
+          },
+          "-0.0003": {
+            "effect_J": -29033586.58630371,
+            "prediction_J": -29037985.101891473,
+            "relative_error": 0.00015147454523201228,
+            "Taylor_order": 1.9998059756865383,
+            "remainders_J": [
+              48860.98016152954,
+              4398.515587762959
+            ]
+          }
+        }
+      },
+      "east": {
+        "centered": {
+          "end": {
+            "error": 1.4763850970076498e-16,
+            "limit": 1.0019143630423474e-08
+          },
+          "mean": {
+            "error": 3.730619006237147e-16,
+            "limit": 1.0049947270631962e-08
+          },
+          "mean_mu": {
+            "error": 8.5457519133697e-16,
+            "limit": 1.0105922755292979e-08
+          },
+          "mean_kh": {
+            "error": 9.217528744176518e-16,
+            "limit": 1.0123103289390273e-08
+          },
+          "heat": {
+            "error": 1.0005263453097016e-18,
+            "limit": 1.0000133159839792e-08
+          },
+          "work": {
+            "error": 2.985610204254044,
+            "limit": 392705.0404155084
+          },
+          "N": {
+            "error": 1.0518047903776855e-17,
+            "limit": 1.0000088409660889e-08
+          },
+          "cn_delta": {
+            "error": 1.9716594257700775e-14,
+            "limit": 1.263712548810085e-08
+          }
+        },
+        "signed": {
+          "0.0003": {
+            "effect_J": 58914.61544799805,
+            "prediction_J": 58905.75606232475,
+            "relative_error": 0.00015039932029600048,
+            "Taylor_order": 2.000193344003434,
+            "remainders_J": [
+              98.46053565901519,
+              8.859385673295652
+            ]
+          },
+          "-0.0003": {
+            "effect_J": -58896.89846801758,
+            "prediction_J": -58905.75606232475,
+            "relative_error": 0.0001503689095816272,
+            "Taylor_order": 1.9998053983100692,
+            "remainders_J": [
+              98.39465843278168,
+              8.857594307173098
+            ]
+          }
+        }
+      }
+    }
+  },
+  "scope": "Both original control radii and signs meet all unchanged physical, centered and Taylor criteria in the fixed-exterior pair. From signed converged states the reusable event calculation preserves the admitted profiles and chained reverse mixing work. The predictor, momentum and tracer outer solves have not yet been verified together in a reusable entry point.",
+  "cost": {
+    "recorded_UTC": "2026-11-24T08:34:31.327964+00:00",
+    "activation_start_UTC": "2026-11-24T08:24:29+00:00",
+    "active_minutes": 10.0,
+    "numerical_guards": {
+      "eos5-shared-causal-small-controls-v1": {
+        "timeout_seconds": 240,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 956.984375,
+        "seconds": 49.05927379700006
+      },
+      "eos5-shared-preceding-shear-reuse-v1": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 600.171875,
+        "seconds": 1.0400881069945171
+      },
+      "eos5-shared-preceding-shear-reuse-v2": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 985.57421875,
+        "seconds": 24.51790124400577
+      }
+    },
+    "numerical_guarded_seconds": 74.61726314800035,
+    "regressions": {
+      "jax-current": {
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-preceding-shear-jax-current-v3-guard.json",
+          "sha256": "f7b0b744746787efcb7190ce40ec66d98a6c08a6d69c0bac8e6aa7e4fb5a5d37"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-preceding-shear-jax-current-v3-guard.log",
+          "sha256": "0831c0a3b538433470d316c1e423384aba4290264ae86020c834c081a9068cac"
+        },
+        "tests": 51,
+        "measured": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 3072,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1024.828125,
+          "seconds": 32.88953094500175
+        }
+      },
+      "jax-minimum": {
+        "guard": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-preceding-shear-jax-minimum-v3-guard.json",
+          "sha256": "1c65b80f098161f91bf966a2508bb504632543729c074f0c95efaf398106d9e5"
+        },
+        "log": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-preceding-shear-jax-minimum-v3-guard.log",
+          "sha256": "dc947d31b491d79414fbc5cfa81f4105f1bdcd2073237eded3f1c2a8f1910d81"
+        },
+        "tests": 51,
+        "measured": {
+          "timeout_seconds": 120,
+          "process_memory_mib": 3072,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 475.15234375,
+          "seconds": 30.647420145003707
+        }
+      }
+    },
+    "regression_guarded_seconds": 63.53695109000546,
+    "effort": "Earlier cumulative effort records remain incomplete."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-preceding-shear",
+    "branch": "codex/prepared-column-preceding-shear",
+    "commit": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "parent": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "candidate": "Focused experimental event solver with forward stages and reverse work, plus analytic and regression coverage. Saved locally on the dependent branch, pending review of the stack and the paired entry point."
+  },
+  "next_bounded_decision": {
+    "question": "Can one array-level call reproduce the corrected forward calculation without archived intermediate budgets or tracer roots?",
+    "method": "Compose native face-work allocation, the half-step pair predictor, and the scheduled full root on the isolated branch. Reuse the verified preceding-shear integrator. Feed only initial columns, original native face velocities/geometry and the fixed exterior and donor data. First verify baseline and one original \u00b10.001 sign against saved physical states and work.",
+    "criteria": "Reuse the original per-layer physical admission, positive energy, each native root cap, signed allocation, both clock and energy checks. Compare raw tracer fields and mixing work with saved verified outputs. No calibration from intermediate physical states.",
+    "cap": {
+      "timeout_seconds": 150,
+      "process_memory_mib": 1536,
+      "controls": [
+        0,
+        0.001
+      ],
+      "native_momentum_stages_at_most": 6,
+      "roots_at_most": 8,
+      "root_iterates_each": 16
+    },
+    "stop_rule": "First mismatch stops before introducing a coupled Veros step or interchangeable reverse outer solve. A pass admits reusable paired forward integration, with public reverse outer verification still separate."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

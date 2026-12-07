@@ -1,0 +1,61 @@
+{
+  "status": "evidence_synthesis",
+  "version": 1,
+  "created_utc": "2026-10-28T14:58:39.384602+00:00",
+  "primary": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis.json",
+    "sha256": "660827dd5113242271392751d045c44630e24c04616521d70614bb9f6461558c"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis-guard.json",
+    "sha256": "1bbfc1f8d2fc268aa6742cce34bf8dc8bdf69b34a8114c4c8e2763670de53fae"
+  },
+  "retained_launch_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-smooth-transport-diagnosis-launch-failure.json",
+    "sha256": "08e1daca529a9270c91b0d910b411342d369edfa5521c09bbf887c96c31f9075"
+  },
+  "conclusions": [
+    {
+      "finding": "The endpoint mismatch is not wholly a signed-volume-storage effect.",
+      "evidence": "Exactly0.0127707240Sv (34.03%) of fine-minus-coarse paired exchange is the absolute-net term;0.0247572104Sv (65.97%) is the gross absolute-flux term. This algebra is not a causal attribution."
+    },
+    {
+      "finding": "Depth-uniform velocity differences are insufficient to account for all remaining disagreement.",
+      "evidence": "After removing the occupied-depth mean in each y column, paired shear diagnostics are0.142887990419201 and0.169469589965628Sv, a15.685174% mismatch. The squared velocity difference is84.49% shear and15.51% depth mean. Diagnostic subtraction does not supply an altered physical solution."
+    },
+    {
+      "finding": "The tested comparison has matching physical opening and no partial-cell or y-sign cancellation mismatch.",
+      "evidence": "Both h2v2/h4v2 have only whole wet cells and area7e6m2. Conservative fine-to-coarse y averaging loses exactly0 paired exchange. This excludes these representation artifacts, not unresolved dynamics near the step or sidewalls."
+    },
+    {
+      "finding": "An endpoint final-step momentum budget closes without a missing depth-uniform term.",
+      "evidence": "Maximum reconstructed acceleration errors are1.46e-19 and1.71e-19m/s2. Surface-pressure and internal AB accelerations differ across grids; their time integrals are not archived."
+    },
+    {
+      "finding": "Temporal averaging changes the descriptive mismatch but cannot promote the endpoint gate.",
+      "evidence": "Full0-4h mean paired mismatch is7.99%, but mean eastward mismatch10.99% exceeds the preserved10% three-transport screen. Later windows differ. A single finite-record7200s DFT peak does not identify a wave mode or stationary period."
+    }
+  ],
+  "physical_scale_inference": {
+    "assumptions": "Hydrostatic, linear-EOS, uniform background stratification, zero rotation; flat-column long-wave mode estimate only. The ridge and free surface make this an order-of-magnitude diagnostic, not an eigenanalysis.",
+    "background_N_s_inverse": 0.0018101215428804774,
+    "modes": [
+      {
+        "column_depth_m": 175,
+        "estimated_first_internal_mode_speed_m_s": 0.10083142690129467,
+        "estimated_four_hour_propagation_m": 1451.9725473786432
+      },
+      {
+        "column_depth_m": 800,
+        "estimated_first_internal_mode_speed_m_s": 0.46094366583448987,
+        "estimated_four_hour_propagation_m": 6637.588788016654
+      }
+    ],
+    "interpretation": "New internal adjustment near the sharp ridge can occur on scales smaller than the initial40km smooth front and comparable to or below the2.5/5km meshes. The saved data do not establish that this is the unique cause."
+  },
+  "unresolved": "Complete evolving internal pressure and momentum-advection budgets are not saved. The terminal states retain sufficient histories for a bounded independent final-step force partition, but not a complete causal trajectory reconstruction.",
+  "original_smooth_endpoint_ten_percent_failure_retained": true,
+  "physical_policy_adopted": false,
+  "model_calls": 0,
+  "AD_calls": 0
+}

@@ -1,0 +1,23 @@
+{
+  "status": "running",
+  "new_ocean_steps": 8,
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "platform": "cuda"
+  },
+  "phase": "standard",
+  "anchor_bitwise_fields": 137,
+  "last_call": {
+    "day": 18,
+    "failure_code": 0,
+    "failed_iteration": -1
+  },
+  "settings": {
+    "kappaH_min": 2e-05,
+    "pi": 3.141592653589793,
+    "dt_tracer": 86400.0,
+    "dt_mom": 1800.0
+  }
+}

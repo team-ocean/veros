@@ -1,0 +1,6 @@
+{
+  "status": "failed",
+  "checks": [],
+  "error": "UnboundLocalError(\"cannot access local variable 'time' where it is not associated with a value\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_verification.py\", line 189, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_original_radius_verification.py\", line 41, in run\n    started = time.perf_counter()\n              ^^^^\nUnboundLocalError: cannot access local variable 'time' where it is not associated with a value\n"
+}

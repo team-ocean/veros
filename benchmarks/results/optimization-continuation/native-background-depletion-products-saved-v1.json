@@ -1,0 +1,570 @@
+{
+  "status": "verified",
+  "checks": 3478,
+  "physical_pairs": 26,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "two_step_funding_products_admitted": true,
+  "all_original_scale_feature_and_allocation_groups_pass": true,
+  "all_depleted_bank_tangents_feasible": true,
+  "cases": [
+    {
+      "label": "positive-two-step",
+      "zero_interface": null,
+      "first_step_physics": {
+        "label": "limited-mixed",
+        "background_pattern": [
+          1e-08,
+          1e-08,
+          1e-08,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 327680000000000.06,
+        "remaining_TKE_J": 314510762034173.6,
+        "physical_work_J": 8841200753093.98,
+        "background_work_J": 65593228.0297194,
+        "initial_background_J": 81920000.0,
+        "remaining_background_J": 16326771.970280603,
+        "PE_change_J": 8848815494499.982,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 30008337078219.125,
+        "KE_change_J": -30008337078208.258,
+        "heat_J": 34336374290951.504,
+        "recovery_bound_J": 6805.374901464362,
+        "net_transport_J": 2.9802322387695312e-08,
+        "energy_residual_J": 28.800780799239874,
+        "PE_work_residual_J": 17.973551704486454,
+        "maximum_physical_bank_relative_error": 1.5414033924813698e-16,
+        "maximum_background_bank_relative_error": 6.947024675738318e-17,
+        "maximum_root_residual": 2.6815980445763174e-16,
+        "maximum_factor_error": 3.0808688933348094e-15,
+        "maximum_internal_cap_fraction": 0.39180524812814815,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 221056759168.458,
+        "selected_factor": 0.14487473549992202
+      },
+      "last_step_physics": {
+        "label": "limited-mixed",
+        "background_pattern": [
+          3.3355365213523866e-09,
+          3.314767130644569e-09,
+          2.2279592811232955e-22,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 314510762034173.6,
+        "remaining_TKE_J": 302023526437806.9,
+        "physical_work_J": 8524205599774.606,
+        "background_work_J": 1.463885600342532e-06,
+        "initial_background_J": 16326771.970280603,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 8531754747954.769,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 28922776474241.06,
+        "KE_change_J": -28922776474241.254,
+        "heat_J": 32885806470833.188,
+        "recovery_bound_J": 6793.7373869433195,
+        "net_transport_J": -2.9802322387695312e-08,
+        "energy_residual_J": 19.942830588668585,
+        "PE_work_residual_J": 20.16213747501821,
+        "maximum_physical_bank_relative_error": 1.1207193936773534e-16,
+        "maximum_background_bank_relative_error": 6.677568348598227e-17,
+        "maximum_root_residual": 2.4195282194397095e-16,
+        "maximum_factor_error": 7.062233077780416e-23,
+        "maximum_internal_cap_fraction": 0.39407020149752764,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 206148696966.65393,
+        "selected_factor": 3.2359557842060993e-15
+      },
+      "baseline_allocation_metrics": {
+        "label": "limited-mixed",
+        "background_pattern": [
+          3.3355365213523866e-09,
+          3.314767130644569e-09,
+          2.2279592811232955e-22,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 314510762034173.6,
+        "remaining_TKE_J": 302023526437806.9,
+        "physical_work_J": 8524205599774.606,
+        "background_work_J": 1.463885600342532e-06,
+        "initial_background_J": 16326771.970280603,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 17380570242454.75,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 28922776474241.06,
+        "KE_change_J": -28922776474241.254,
+        "heat_J": 32885806470833.188,
+        "recovery_bound_J": 6793.7373869433195,
+        "net_transport_J": -2.9802322387695312e-08,
+        "energy_residual_J": 19.942830588668585,
+        "PE_work_residual_J": 20.16213747501821,
+        "maximum_physical_bank_relative_error": 1.1207193936773534e-16,
+        "maximum_background_bank_relative_error": 6.677568348598227e-17,
+        "maximum_root_residual": 2.4195282194397095e-16,
+        "maximum_factor_error": 7.062233077780416e-23,
+        "maximum_internal_cap_fraction": 0.39407020149752764,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 206148696966.65393,
+        "selected_factor": 3.2359557842060993e-15
+      },
+      "window_energy_residual_J": 48.74361138790846,
+      "FD": [
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "epsilon": 0.001,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            6.519563198961602e-24,
+            7.24514609626193e-36,
+            1.229460252117504e-18,
+            2.52696581028389e-19,
+            6.639262647616182e-25,
+            0.0,
+            1.6571503580792788e-23,
+            6.646347018530135e-21,
+            6.304125009024125e-24,
+            2.290828310699655e-25,
+            2.1377757023877105e-13,
+            3.72784581492034e-15,
+            2.0400700797017655e-14,
+            2.152272784741678e-15,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            3.2777772934316708e-24,
+            2.0853323941947816e-24,
+            1.0275841877561276e-24,
+            6.94189352954771e-24,
+            1.7477579332579935e-26,
+            2.6639518119721383e-25,
+            1.5478767166624714e-21,
+            5.921708457084698e-21
+          ]
+        },
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "epsilon": 0.0003,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            6.519563198961602e-24,
+            7.24514609626193e-36,
+            1.229460252117504e-18,
+            2.52696581028389e-19,
+            6.639262647616182e-25,
+            0.0,
+            1.6571503580792788e-23,
+            6.646347018530135e-21,
+            6.304125009024125e-24,
+            2.290828310699655e-25,
+            6.207059806658714e-14,
+            3.72784581492034e-15,
+            2.0400700797017655e-14,
+            2.152272784741678e-15,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            3.2777772934316708e-24,
+            2.0853323941947816e-24,
+            1.0275841877561276e-24,
+            6.94189352954771e-24,
+            1.7477579332579935e-26,
+            2.6639518119721383e-25,
+            1.5478767166624714e-21,
+            1.9804190204682664e-21
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "epsilon": 0.001,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            6.519563198955077e-24,
+            7.103006848681179e-36,
+            1.2294602521174745e-18,
+            2.5269658102840114e-19,
+            6.639262647616038e-25,
+            0.0,
+            1.6571503580792135e-23,
+            6.6463470185304544e-21,
+            6.304125009023716e-24,
+            2.290828310699576e-25,
+            2.137775634801224e-13,
+            3.72784581492052e-15,
+            2.0400700797018633e-14,
+            2.152272784741782e-15,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            3.2777772935024087e-24,
+            2.0853323941946993e-24,
+            1.0275841877560618e-24,
+            6.941893529547544e-24,
+            1.7477579332579333e-26,
+            2.6639518119743423e-25,
+            1.547876716662546e-21,
+            1.1849252414897017e-20
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "epsilon": 0.0003,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            6.519563198955077e-24,
+            7.103006848681179e-36,
+            1.2294602521174745e-18,
+            2.5269658102840114e-19,
+            6.639262647616038e-25,
+            0.0,
+            1.6571503580792135e-23,
+            6.6463470185304544e-21,
+            6.304125009023716e-24,
+            2.290828310699576e-25,
+            6.216099724967966e-14,
+            3.72784581492052e-15,
+            2.0400700797018633e-14,
+            2.152272784741782e-15,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            3.2777772935024087e-24,
+            2.0853323941946993e-24,
+            1.0275841877560618e-24,
+            6.941893529547544e-24,
+            1.7477579332579333e-26,
+            2.6639518119743423e-25,
+            1.547876716662546e-21,
+            3.9550025402089126e-21
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "epsilon": 0.001,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            6.9412820055035776e-12,
+            1.879919374710394e-11,
+            7.489407354035516e-09,
+            1.709116411274615e-12,
+            6.767819499095566e-13,
+            0.0,
+            3.195246856472514e-13,
+            5.901602182250951e-14,
+            1.9340017425961276e-13,
+            5.376836057346627e-15,
+            1.982285083161853e-12,
+            2.723361369621993e-12,
+            1.4903642269912404e-11,
+            1.5723334198518853e-12,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            2.0325238716155733e-10,
+            4.693455714458552e-14,
+            4.639679768197101e-14,
+            3.8884003595447584e-15,
+            3.443302713777272e-16,
+            1.2710104459253303e-14,
+            1.1307945296922224e-18,
+            1.1531682268101424e-19
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "epsilon": 0.0003,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            1.1148582543695602e-11,
+            3.349530578546307e-11,
+            4.1251494510460497e-08,
+            7.77998700134721e-12,
+            3.381742007599415e-12,
+            0.0,
+            6.896304808862121e-13,
+            1.7580088287901688e-13,
+            6.346019542541786e-13,
+            1.1570901302711097e-14,
+            6.971464470210573e-13,
+            3.661933493358249e-12,
+            2.003999447553665e-11,
+            2.114218288144891e-12,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            2.619346040812493e-10,
+            2.3445917353387307e-14,
+            1.357644304303205e-13,
+            3.0197040999763023e-13,
+            9.170844829511916e-16,
+            3.904024443628327e-14,
+            1.520508592295718e-18,
+            3.1416384288249347e-21
+          ]
+        }
+      ],
+      "minimum_depleted_bank_derivative": null,
+      "depleted_bank_tangents_feasible": null,
+      "checkpoint_statistics": {
+        "ram_storage_device": "cpu:0",
+        "ram_storage_platform": "cpu",
+        "ram_saves": 1,
+        "disk_saves": 0,
+        "ram_restores": 2,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 1,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 114016,
+        "peak_disk_bytes": 0,
+        "forward_steps": 2,
+        "recomputed_steps": 3,
+        "reverse_steps": 2,
+        "state_bytes": 114016,
+        "adjoint_bytes": 113128,
+        "parameter_bytes": 0,
+        "forward_signatures": 2,
+        "reverse_signatures": 0,
+        "reverse_compiler_options": {
+          "xla_backend_optimization_level": 0
+        },
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 114016,
+          "output_bytes": 115232,
+          "alias_bytes": 0,
+          "temporary_bytes": 362096,
+          "generated_code_bytes": 0
+        },
+        "reverse_memory": {
+          "argument_bytes": 183408,
+          "output_bytes": 115114,
+          "alias_bytes": 0,
+          "temporary_bytes": 3671448,
+          "generated_code_bytes": 0
+        },
+        "memory_profile_signatures": 2
+      },
+      "maximum_transpose_error": 3.646307431340312e-17,
+      "maximum_carry_composition_error": 1.4487651529837553e-17
+    }
+  ],
+  "feature_group_checks": 90,
+  "derived_allocation_checks": 48,
+  "decision": "Admit only the tested two-step28.125s native V9 three-interface funding products and complete checkpoint contraction. No longer-window/all-zero/mixed-tie/nonlinear/global claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_products_saved_v1.py",
+    "sha256": "6f211c8c666e56677100a88c2a9d5b207e8d34538a921fe96807b75de97653fa"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-saved-v1-specification.json",
+    "sha256": "f340960aca8e786a8f6f51fa315449b1fd91c85d0ab7107e2187e339a4fd4f5a"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-products-v1-cpu/result.json",
+    "sha256": "d17641e7911960d0679b0c96119f82b2fced69ee34afde23a5c69844797a5912"
+  },
+  "seconds": 0.6512454939947929,
+  "scope": "Two-step28.125sV9map from positive initial funding across near-exhaustion. Independent26physicalpairs and208finalstepfeatures. PE allocation is whole-window PE change; work, source, heat and transport allocations observe the last step; reservoirs observe final time. No cumulative-work derivative, longer-window or physical-source claim."
+}

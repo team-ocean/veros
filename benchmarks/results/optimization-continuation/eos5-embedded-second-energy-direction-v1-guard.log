@@ -1,0 +1,17 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"status": "verified", "stage": "complete", "error": null, "comparisons": {"west": {"donor_credit": {"0.001": {"observed_work_J": 2680260.9856107687, "error_J": 0.27837189568017096}, "0.0003": {"observed_work_J": 804078.1266248749, "error_J": 0.18801760637131615}}, "compensated_stock": {"0.001": {"observed_work_J": 346388703.84449273, "error_J": 57.456229549267995}, "0.0003": {"observed_work_J": 103916568.53962864, "error_J": 56.47703565826919}}, "explicit_turbulence_transport": {"0.001": {"observed_work_J": 5787500.098154262, "error_J": 0.9655729941467504}, "0.0003": {"observed_work_J": 1736249.765857332, "error_J": 0.02608295158995466}}}, "east": {"donor_credit": {"0.001": {"observed_work_J": 1121.3999941602715, "error_J": 0.46814081865214746}, "0.0003": {"observed_work_J": 336.3038186169065, "error_J": 0.2610800753628463}}, "compensated_stock": {"0.001": {"observed_work_J": 899990.6198624327, "error_J": 123.86892583968215}, "0.0003": {"observed_work_J": 269980.43107505026, "error_J": 70.0563266024757}}, "explicit_turbulence_transport": {"0.001": {"observed_work_J": 36735.550042183066, "error_J": 0.006122928602828077}, "0.0003": {"observed_work_J": 11020.663342099004, "error_J": 0.00016679363959088797}}}}}

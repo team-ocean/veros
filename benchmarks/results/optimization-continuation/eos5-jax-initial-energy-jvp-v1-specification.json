@@ -1,0 +1,49 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_initial_energy_jvp_v1.py",
+    "sha256": "3acf2d139ecefe2fbeaea27995fbc849ee6bc4aca4c6429d3eaaf5b20aa58a47"
+  },
+  "compiled_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-jax-event-check-v2-cpu/result.json",
+    "sha256": "0540a6269e0d8bf77278bfee057567f4a0e6c08089bff33560360244e24b880c"
+  },
+  "float64_primal": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-float64-event-v1-cpu/result.json",
+    "sha256": "85335f6f2934fedcfe37afcb639c2b63459936b0346e5371b09a33c3a1f38476"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_event_v1.py",
+      "sha256": "5f70bf7d853ced71674ae91b271ea12685b1fac461972483420eae1c971c8b22"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_event_float64_v1.py",
+      "sha256": "a382cb2d0570617c1ce8154b280c66dfa20c89586a102b42a5fd8c4b331802a9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_initial_energy_variation_v1.py",
+      "sha256": "f771fbd05073e2908c5dcef3a571da7b2a83c6d266f7305f0d1e39a8e88590d7"
+    }
+  ],
+  "question": "Does the compiledcomponent incominglogenergyJVP agreewith independentvariation andoriginalfinite scales?",
+  "hypothesis": "NativeforwardADthroughcontinuousphysicalfloorevents givescorrectmoments;event-timevariation cancelsatcontinuousflow/integrands.",
+  "alternative": "AD/eventdomain/precision ororiginalFD/Taylorfailure blocks derivativeuse;preservefirstmiss anddiagnose it without choosingeasierpoint/scales.",
+  "physics": "Sameacceptedsecond-halfpreparedinputs,N/M/Q/fraction/history fixed. IncomingenergyE0(alpha)=exp(alpha)*E0,alpha0. Oneconditionalcomponent,not newphysicaltrajectory orcoupledcontrolcase.",
+  "controls": "Incominglogenergyonefield,originalsignedradii.001and.0003. No source/forcing/otherinputvariation.",
+  "observations": "No inference.",
+  "criteria": "Originalmoment1e-11/1e-16,pointwork.01J,FD1e-8+.002norm,Taylor>=1.8atresolvedremainders;continuousflow/integrands checked1e-13attransverseevents.",
+  "independent_checks": "80digitpiecewisevariationalmatrixexponentials fromverifiedeventsequence,notJAXAD. FourordinaryindependentNumPyfloat64integrationsatfixedoriginalscales. Reusedunperturbedprimalandoracle;zero newroot/CN/EOS/native/fulltrajectory.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "JAX_JVP_compilations": 1,
+    "JAX_JVP_evaluations": 1,
+    "ordinary_integrations": 4,
+    "MP_variational_references": 1,
+    "CN_solves": 0,
+    "EOS_calls": 0,
+    "root_evaluations": 0,
+    "full_native_steps": 0
+  },
+  "stop_rule": "Stopfirstnativebranch/positivity/finiteJVP/reference/moment/pointwork/FD/Taylor/resource miss. Do notchangeoriginalscales,observer,physics/tolerances orselecteasierstate. Acomponentpassdoesnotclearcoupledroot/fullinputreverse/usefulupdate gates."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "producer": "global_forward_determinism_baseline",
+    "result_path": "global-forward-determinism-baseline/result.json",
+    "timeout": 300,
+    "memory": 4000,
+    "minimum_available_mib": 4500
+  },
+  {
+    "producer": "global_forward_determinism_deterministic",
+    "result_path": "global-forward-determinism-deterministic/result.json",
+    "timeout": 300,
+    "memory": 4000,
+    "minimum_available_mib": 4500
+  }
+]

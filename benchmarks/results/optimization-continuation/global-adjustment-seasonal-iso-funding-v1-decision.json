@@ -1,0 +1,36 @@
+{
+  "status": "verified_archived_isoneutral_source_choice",
+  "witness_owned_index": [
+    18,
+    39,
+    13
+  ],
+  "incoming_eke_m2_s2": 4.9795910034425e-06,
+  "eke_linked_diffusivity_at_witness_m2_s": 0.4198788849160491,
+  "independent_steep_slope_floor_m2_s": 1000.0,
+  "vertical_native_charge_split": {
+    "iso_temp": {
+      "explicit_cross_charge_m2_s2": -3.793521465672324e-07,
+      "implicit_diagonal_charge_m2_s2": 2.805142978704265e-06,
+      "configured_isoneutral_diffusivity_m2_s": 1000.0,
+      "native_K33_m2_s": 0.0003888752436828774
+    },
+    "iso_salt": {
+      "explicit_cross_charge_m2_s2": -3.644768151101188e-05,
+      "implicit_diagonal_charge_m2_s2": 5.1696284990857154e-05,
+      "configured_isoneutral_diffusivity_m2_s": 1000.0,
+      "native_K33_m2_s": 0.0003888752436828774
+    }
+  },
+  "scope": "The alternate coefficient is recovered from the observed damping on the matched EKE replay. The linked-computation mode has not been used to recompute the native tracer fluxes, steep-slope fallback or EKE trajectory.",
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-funding-v1-specification.json",
+    "sha256": "0e9174e770598053091b0fdbd803354f1a3d797f3e4bc99f5cf87ef7ea9dec7d"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_funding_v1.py",
+    "sha256": "82dbabdb1b2288e4555024cc3488e4d9c6bd1f5278fb8c7678175cbf668e7ae1"
+  }
+}

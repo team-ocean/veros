@@ -1,0 +1,83 @@
+{
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_native_viscosity_windows_v1.py",
+    "sha256": "b879f1006750ac61e9a12a9aa76994781dd2c8536408bcb09e51f064d2f6ea9f"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "a4b593059264ff1884c8fd867abfb0e083a990582aeb9235d25b05ca0990d2cf"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows/test/prepared_column_preceding_shear_test.py",
+      "sha256": "897c5ee8c119f51f75deb893eeb1040f0f57341e9766af4aff7449ca9a30d69c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v2.py",
+      "sha256": "6e99ee29c888a3fde881003035279c09827d3879fcfbd9f74b9df00cc396971a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_dense_forecast_viscosity_v1.py",
+      "sha256": "e7c2d026fd16f1bc97e3775435b76b69a577d09824c5599b7f5d6bd9ee25e686"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_variation_event_v1.py",
+      "sha256": "04a1a6bcd264e5bd0c6d7e64aded9042b1859f79b02621cfabbb1368af1acd5a"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_native_viscosity_windows_v1.py",
+      "sha256": "46c90ad2932010806b9275403f463a74cb9175e80408cb6c052d51a5508bdd9a"
+    }
+  ],
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-native-viscosity-windows-v1-sources.zip",
+    "sha256": "34111e4ece3e6ae56ed69f08f2df8952607b14300e3d6e6194db7390ebb39725"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-response-decision-v1.json",
+    "sha256": "0ada98146c8e73d2cf8b53dd7394ffc9a44e11066aade3f3a3eef49029a175c3"
+  },
+  "energy_reconciliation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-energy-audit-v1-cpu/result.json",
+    "sha256": "31daa09ad2d8641f26120c323867fc00e74b67edbb1b0f04c1978f917da76a40"
+  },
+  "first": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/result.json",
+    "sha256": "0c248f0d57cf40642767780daafbf517d094cb0f3d5791856ad7e9f180410980"
+  },
+  "second": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-second-v2-cpu/result.json",
+    "sha256": "2d03f8f7053055cdd28fdef17e1e52720d9be2e66418fdb4d35eef49584a02ab"
+  },
+  "criterion": "Original independent 80-digit phase moments and directions with absolute 1e-16 and relative 1e-11. Original event continuity/transversality and 500 eps bank. Reverse physical work error <=0.01 J.",
+  "question": "Can the native event calculation return independently correct subwindow viscosity and sensitivities?",
+  "method": "On one eligible baseline phase per column, clock and horizon, split at its fixed midpoint. Use the identical accepted phase physics. Independently integrate the original phase mean on both halves and check augmented variational equations through both windows for an initial energy and a source direction separately. Check reverse products with physical mixing and viscosity cotangents.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_miB": 1536,
+    "forecast_phases": 8,
+    "physical_roots": 0,
+    "fixed_phase_input_directions": 2,
+    "native_forward_directions": 16,
+    "native_reverse_products": 16
+  },
+  "stop_rule": "First physical, moment or derivative miss stops before a new outer solve."
+}

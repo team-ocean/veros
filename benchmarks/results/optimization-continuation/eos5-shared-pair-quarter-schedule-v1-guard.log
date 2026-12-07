@@ -1,0 +1,6 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+{"status": "failed", "stage": "first interval signed mixing", "beta": 0.001, "physical_roots": 8, "momentum_stages": 0, "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_schedule_v1.py\", line 435, in <module>\n    check(\n    ~~~~~^\n        all(same_time[\"quarter_timed\"][key] for key in (\"frozen_budget_passed\", \"finer_one_percent_passed\")),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        \"quarter-timed mixing passes original and independent first-interval comparison\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_schedule_v1.py\", line 70, in check\n    assert value, name\n           ^^^^^\nAssertionError: quarter-timed mixing passes original and independent first-interval comparison\n"}

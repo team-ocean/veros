@@ -1,0 +1,12 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Running model setup
+Diffusion grid factor delta_iso1 = 0.004910569907130814
+{'status': 'passed', 'seconds': 89.74527851099992, 'checks': [{'name': 'finite independent reference', 'passed': True, 'detail': {'error': 2.629298802827425, 'remap_budget_residual': 3.8086959054966195e-16, 'projection_geometry_residual': 1.6971186841511666e-15, 'projection_horizontal_residual': 0.0, 'field_errors': [7.360959221178694, 0.9738334326049909, 1.076524053672101, 1.1058785038539145], 'operator_change_norm': 0.13192631205616454}}, {'name': 'physical initial and projected inventories', 'passed': True, 'detail': {'actual': 3.8086959054966195e-16, 'expected': 0, 'rtol': 1e-05, 'atol': 1e-08}}, {'name': 'projection physical geometry', 'passed': True, 'detail': {'actual': 1.6971186841511666e-15, 'expected': 0, 'rtol': 1e-05, 'atol': 1e-08}}, {'name': 'geometry-dependent operator changes', 'passed': True, 'detail': 0.13192631205616454}]}

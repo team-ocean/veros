@@ -1,0 +1,30 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_symmetric_spatial_projection_v1.py",
+    "sha256": "994d3f9d0d9ee53df6e1d0a7ea4e13816c2db6ad7528da78846eb09cf52d9cd1"
+  },
+  "projection": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/accurate_spatial_projection_v1.py",
+    "sha256": "99062fbea1fdcef45f114024a75eac05fed7895da91f9bf99d084c7915889414"
+  },
+  "parent_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-specification.json",
+    "sha256": "bdd0c0c1d4c8840fc8e1e3e50072814949b4cf9cc9882733e6b937ca270518db"
+  },
+  "retained_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-spatial-reference-v1-cpu/result.json",
+    "sha256": "a82245f61cfcd0e7b5849f8eef103cb1726c5849a90f3ba2218a30646ab1f594"
+  },
+  "question": "Is the marginal64-column projected-surface closure miss caused by reference cancellation rather than the actual stored transport?",
+  "hypothesis": "Accurate occupied-face projection reproduces80digit depth-integral closure within the unchanged500epsilon tolerance and native operator accuracy.",
+  "alternative": "Higher precision retains a real projected-transport miss; do not proceed to spatial roots.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reference_ODE_integrations": 0,
+    "timeout_seconds": 15,
+    "process_memory_mib": 512
+  },
+  "criteria": "Original500epsilon surface closure and1e-12/1e-18operator matching unchanged; decimal projection identity error<=1e-22m/s independently verifies reference arithmetic. All actual field values retained.",
+  "stop_rule": "Tiny saved-input arithmetic only; no ocean/energy/root calls. Stop first unchanged closure/operator/decimal identity miss. Preserve original failed reference."
+}

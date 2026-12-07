@@ -1,0 +1,94 @@
+{
+  "status": "failed",
+  "stage": "ordinary-perturbations",
+  "checks": 783,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "local_roots": 3,
+  "moment_solves": 276,
+  "FD": [
+    {
+      "epsilon": 0.001,
+      "sign": -1,
+      "control": 0.999,
+      "coefficient": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-arrays/coefficient-0.001--1.npz",
+        "sha256": "c4a587b3a33e971d09eb84302c46fea7281ccafb850a8dd1634e1e7ec37ceac1"
+      },
+      "reused_root": false,
+      "mixing_work_J": 1686343914178.932,
+      "physical_work_change_J": -3583.556396484375,
+      "predicted_change_J": -3892.489657062855,
+      "remainder_J": 308.93326057847963,
+      "prediction_error_fraction": 0.07936649491615877,
+      "root_residual": 1.9524150837088408e-14
+    },
+    {
+      "epsilon": 0.001,
+      "sign": 1,
+      "control": 1.001,
+      "coefficient": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-arrays/coefficient-0.001-1.npz",
+        "sha256": "0d9b61e12835983889805ed86ca24969424b47efdb252564a5b29ac02e66f644"
+      },
+      "reused_root": true,
+      "mixing_work_J": 1686343921350.4526,
+      "physical_work_change_J": 3587.96435546875,
+      "predicted_change_J": 3892.489657062855,
+      "remainder_J": 304.52530159410463,
+      "prediction_error_fraction": 0.07823406827595515,
+      "root_residual": 6.796413092473545e-14
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": -1,
+      "control": 0.9997,
+      "coefficient": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-arrays/coefficient-0.0003--1.npz",
+        "sha256": "a2fada2c76f1c90eb6dcb00bfe1089c3fedf0db6ce02bf7c4bb2a187eb34b73a"
+      },
+      "reused_root": false,
+      "mixing_work_J": 1686343916686.9587,
+      "physical_work_change_J": -1075.529541015625,
+      "predicted_change_J": -1167.7468971188564,
+      "remainder_J": 92.21735610323138,
+      "prediction_error_fraction": 0.07897032852817357,
+      "root_residual": 7.015152956094244e-15
+    },
+    {
+      "epsilon": 0.0003,
+      "sign": 1,
+      "control": 1.0003,
+      "coefficient": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-arrays/coefficient-0.0003-1.npz",
+        "sha256": "23c9993d321edff972ac70951c68229a90696b2eb3c201cd1738b6f084d570a6"
+      },
+      "reused_root": false,
+      "mixing_work_J": 1686343918838.4146,
+      "physical_work_change_J": 1075.92626953125,
+      "predicted_change_J": 1167.7468971188564,
+      "remainder_J": 91.82062758760638,
+      "prediction_error_fraction": 0.07863059008262185,
+      "root_residual": 6.18981250982457e-15
+    }
+  ],
+  "seconds": 8.2120724829947,
+  "baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-arrays/baseline.npz",
+    "sha256": "e6539f9226bff44cb68157e9baf50decb4316411d137048a29b2f0259f89316d"
+  },
+  "completed_columns": 256,
+  "reference_derivative": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-arrays/derivative.npz",
+    "sha256": "8dc6f3a530d22d4df50e1ae81bcb779dbd440c23594c1d4029c120f78702d787"
+  },
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_reference_sensitivity_v1.py\", line 77, in <module>\n    plus,minus=cases[(epsilon,1)],cases[(epsilon,-1)];fd=(plus[0]-minus[0])/(2*epsilon);work_fd=(L(plus[1])-L(minus[1]))/(2*L(str(epsilon)));coefficient_error=float(np.linalg.norm(fd-dk));coefficient_bound=SPEC['criteria']['FD_absolute']+SPEC['criteria']['FD_relative']*float(np.linalg.norm(dk));objective_error=float(abs(work_fd-L(gradient)));objective_bound=SPEC['criteria']['FD_absolute']+SPEC['criteria']['FD_relative']*abs(gradient);check(coefficient_error<=coefficient_bound and objective_error<=objective_bound,'original relative/absolute viscosity and physical-work FDcriteria');errors.append(dict(epsilon=epsilon,coefficient_error_to_tolerance=coefficient_error/coefficient_bound,work_error_to_tolerance=objective_error/objective_bound))\n                                                                                                                                                                                                                                                                                                                                                                                                                                                      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_reference_sensitivity_v1.py\", line 15, in check\n    def check(okay,name):result['checks']+=1;save();assert bool(okay),name\n                                                           ~~~~^^^^^^\nAssertionError: original relative/absolute viscosity and physical-work FDcriteria\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_capped_reference_sensitivity_v1.py",
+    "sha256": "d2776e02c6669d53cac7ae76464f6d1864d507779adf0bed2c6a3ffcc36ab015"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-reference-sensitivity-v1-specification.json",
+    "sha256": "e5717dec857ca80a2234ddbc047e5ec7567e164c82d876ee64ee3e14be202940"
+  }
+}

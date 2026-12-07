@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_closed_water_tests_v1.py",
+    "sha256": "cbac62585b60c6248d33419068a83f4fb8a0971b3b0f33e31dee34856c36a281"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/wet_geometry.py",
+      "sha256": "eb53e2cc4255d2baf561055b7d6e5d7f2a7f6a7e1f5d916e1cf489709af3855c"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/integration.py",
+      "sha256": "a2f3f684dc819b484681401c39313589e1c1b3588c4468ec2512555d5c16d01d"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/closed_water_event_test.py",
+      "sha256": "04fbd82fb67e318b76678285d0544abcac80b5c68483174b87522a42990621b5"
+    },
+    {
+      "path": "/home/dion/codes/veros/test/component_pooling_test.py",
+      "sha256": "893837fba0149f66a932ca37d9ed39693b5a0155c4e3f8b5f2c5167e1ab3c102"
+    }
+  ],
+  "targets": [
+    "test/closed_water_event_test.py",
+    "test/component_pooling_test.py::test_component_pooling_preserves_histories_and_untouched_basin"
+  ],
+  "question": "Does opt-in water conservation preserve all native free-surface history inventories, nominal tracer/momentum fields, and fixed-topology geometry derivatives?",
+  "physics": "Native linear-free-surface pressure mode only; conserve addswater toexistingtemp/salt/momentum inventoryrequest and requirescomponentpooling. Allpreviousdefaults unchanged. Pressure is initialized in newly wet cells byoldcomponentareamean, thenuniformlyadjustedforeachhistory. Reference-volume tracer convention unchanged; no variable-volume or energy/work adoption.",
+  "criteria": "Originalinventory1e-12/1e-3, rest1e-12, analyticJVP/VJP1e-10/1e-12 and original0.01/0.001FDcriteria. Closedwaterexplicitstorage=referencecellvolume+area*psi/grav. Rejectunprovidedcomponents,non-free-surfaceformulationandnonpositiveactualtopsurfacewater.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 2500,
+    "reserve_mib": 1500,
+    "maximum_tests": 5,
+    "explicit_native_steps": 3,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Compatiblecomponentgeometry8focusedchecks measured32.52s/1446.89MiB; newfivechecksincludes3reststepsandtheaddedpressuremap.120s/2500MiB retainsboundedlocalvalidation.",
+  "stop_rule": "Stoponbudget/testfailure. Resolvebeforetwo-stepcoupledproductsorcommon-oceantrajectory. Do not reinterprettheunchangedreference-volume tracercriteriaasvariablevolumephysics."
+}

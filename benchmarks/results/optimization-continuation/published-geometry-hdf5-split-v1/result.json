@@ -1,0 +1,377 @@
+{
+  "status": "completed_split_replay",
+  "new_ocean_steps": 40,
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "platform": "cuda"
+  },
+  "lanes": {
+    "reference": {
+      "day10_matches": 137,
+      "failure_code": 0,
+      "day20_mismatches": [],
+      "day20_matches": 137,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "salt": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "tke": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "u": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "v": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "w": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "psi": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        }
+      },
+      "normalized_observation_max_absolute": 0.0
+    },
+    "standard_hdf5": {
+      "day10_matches": 79,
+      "failure_code": 0,
+      "day20_mismatches": [
+        "Ai_bx",
+        "Ai_by",
+        "Ai_ez",
+        "Ai_nz",
+        "B1_gm",
+        "B2_gm",
+        "Hd",
+        "K_33",
+        "K_diss_h",
+        "K_diss_v",
+        "K_gm",
+        "L_rhines",
+        "L_rossby",
+        "Nsqr",
+        "P_diss_adv",
+        "P_diss_iso",
+        "P_diss_nonlin",
+        "P_diss_skew",
+        "P_diss_v",
+        "Prandtlnumber",
+        "dHd",
+        "deke",
+        "dsalt",
+        "dsalt_iso",
+        "dsalt_vmix",
+        "dtemp",
+        "dtemp_iso",
+        "dtemp_vmix",
+        "dtke",
+        "du",
+        "du_adv",
+        "du_cor",
+        "du_mix",
+        "dv",
+        "dv_adv",
+        "dv_cor",
+        "dv_mix",
+        "eke",
+        "eke_diss_iw",
+        "eke_len",
+        "forc_rho_surface",
+        "forc_salt_surface",
+        "forc_temp_surface",
+        "hfacT",
+        "hfacU",
+        "hfacV",
+        "ht",
+        "hu",
+        "hur",
+        "hv",
+        "hvr",
+        "int_drhodS",
+        "int_drhodT",
+        "kappaH",
+        "kappaM",
+        "mxl",
+        "p_hydro",
+        "prho",
+        "psi",
+        "rho",
+        "salt",
+        "sqrteke",
+        "sqrttke",
+        "ssh",
+        "temp",
+        "tke",
+        "tke_diss",
+        "tke_surf_corr",
+        "u",
+        "u_wgrid",
+        "v",
+        "v_wgrid",
+        "w",
+        "w_wgrid"
+      ],
+      "day20_matches": 63,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 1.0555112339716288e-11,
+          "rms": 1.2474933943354407e-13
+        },
+        "salt": {
+          "max_absolute": 3.907985046680551e-12,
+          "rms": 1.0668476031756663e-13
+        },
+        "tke": {
+          "max_absolute": 7.046614810754526e-14,
+          "rms": 5.961472631629572e-16
+        },
+        "u": {
+          "max_absolute": 6.290801213282293e-14,
+          "rms": 1.9250461193697355e-15
+        },
+        "v": {
+          "max_absolute": 2.2820634271170093e-13,
+          "rms": 3.22840860687937e-15
+        },
+        "w": {
+          "max_absolute": 1.7661822796378318e-16,
+          "rms": 1.1365939518874786e-17
+        },
+        "psi": {
+          "max_absolute": 1.6768808563938364e-12,
+          "rms": 2.297977690176727e-13
+        }
+      },
+      "normalized_observation_max_absolute": 4.028777311759768e-12
+    },
+    "restore_geometry": {
+      "day10_matches": 87,
+      "failure_code": 0,
+      "day20_mismatches": [],
+      "day20_matches": 137,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "salt": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "tke": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "u": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "v": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "w": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        },
+        "psi": {
+          "max_absolute": 0.0,
+          "rms": 0.0
+        }
+      },
+      "normalized_observation_max_absolute": 0.0
+    },
+    "restore_omitted_fields": {
+      "day10_matches": 129,
+      "failure_code": 0,
+      "day20_mismatches": [
+        "Ai_bx",
+        "Ai_by",
+        "Ai_ez",
+        "Ai_nz",
+        "B1_gm",
+        "B2_gm",
+        "Hd",
+        "K_33",
+        "K_diss_h",
+        "K_diss_v",
+        "K_gm",
+        "L_rhines",
+        "L_rossby",
+        "Nsqr",
+        "P_diss_adv",
+        "P_diss_iso",
+        "P_diss_nonlin",
+        "P_diss_skew",
+        "P_diss_v",
+        "Prandtlnumber",
+        "dHd",
+        "deke",
+        "dsalt",
+        "dsalt_iso",
+        "dsalt_vmix",
+        "dtemp",
+        "dtemp_iso",
+        "dtemp_vmix",
+        "dtke",
+        "du",
+        "du_adv",
+        "du_cor",
+        "du_mix",
+        "dv",
+        "dv_adv",
+        "dv_cor",
+        "dv_mix",
+        "eke",
+        "eke_diss_iw",
+        "eke_len",
+        "forc_rho_surface",
+        "forc_salt_surface",
+        "forc_temp_surface",
+        "hfacT",
+        "hfacU",
+        "hfacV",
+        "ht",
+        "hu",
+        "hur",
+        "hv",
+        "hvr",
+        "int_drhodS",
+        "int_drhodT",
+        "kappaH",
+        "kappaM",
+        "mxl",
+        "p_hydro",
+        "prho",
+        "psi",
+        "rho",
+        "salt",
+        "sqrteke",
+        "sqrttke",
+        "ssh",
+        "temp",
+        "tke",
+        "tke_diss",
+        "tke_surf_corr",
+        "u",
+        "u_wgrid",
+        "v",
+        "v_wgrid",
+        "w",
+        "w_wgrid"
+      ],
+      "day20_matches": 63,
+      "physical_fields": {
+        "temp": {
+          "max_absolute": 1.0555112339716288e-11,
+          "rms": 1.2474933943354407e-13
+        },
+        "salt": {
+          "max_absolute": 3.907985046680551e-12,
+          "rms": 1.0668476031756663e-13
+        },
+        "tke": {
+          "max_absolute": 7.046614810754526e-14,
+          "rms": 5.961472631629572e-16
+        },
+        "u": {
+          "max_absolute": 6.290801213282293e-14,
+          "rms": 1.9250461193697355e-15
+        },
+        "v": {
+          "max_absolute": 2.2820634271170093e-13,
+          "rms": 3.22840860687937e-15
+        },
+        "w": {
+          "max_absolute": 1.7661822796378318e-16,
+          "rms": 1.1365939518874786e-17
+        },
+        "psi": {
+          "max_absolute": 1.6768808563938364e-12,
+          "rms": 2.297977690176727e-13
+        }
+      },
+      "normalized_observation_max_absolute": 4.028777311759768e-12
+    }
+  },
+  "blocks": {
+    "geometry": [
+      "hfacT",
+      "hfacU",
+      "hfacV",
+      "ht",
+      "hu",
+      "hur",
+      "hv",
+      "hvr"
+    ],
+    "omitted_fields": [
+      "Ai_bx",
+      "Ai_by",
+      "Ai_ez",
+      "Ai_nz",
+      "B1_gm",
+      "B2_gm",
+      "K_11",
+      "K_22",
+      "K_33",
+      "K_diss_h",
+      "K_gm",
+      "L_rhines",
+      "L_rossby",
+      "P_diss_adv",
+      "P_diss_iso",
+      "P_diss_nonlin",
+      "P_diss_skew",
+      "P_diss_v",
+      "Prandtlnumber",
+      "dsalt_iso",
+      "dsalt_vmix",
+      "dtemp_iso",
+      "dtemp_vmix",
+      "du_adv",
+      "du_cor",
+      "du_mix",
+      "dv_adv",
+      "dv_cor",
+      "dv_mix",
+      "eke_diss_iw",
+      "eke_len",
+      "forc_rho_surface",
+      "forc_salt_surface",
+      "forc_temp_surface",
+      "forc_tke_surface",
+      "kappaH",
+      "kappaM",
+      "mxl",
+      "p_hydro",
+      "prho",
+      "sqrteke",
+      "sqrttke",
+      "ssh",
+      "surface_taux",
+      "surface_tauy",
+      "tke_diss",
+      "tke_surf_corr",
+      "u_wgrid",
+      "v_wgrid",
+      "w_wgrid"
+    ]
+  },
+  "producer_sha256": "2fb564df721d9ab4478e90101461d5dc07905cd3a48938e35607b3ebf6d14ad5",
+  "specification_sha256": "c966a78db87a7916dff11ca93dade1ba12e10836d91dea25f0420415e159e495",
+  "seconds": 66.62400729299407
+}

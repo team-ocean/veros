@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/refined_bottom_native_grid_verification.py",
+    "sha256": "7e31b8cde265cce1c1e9934eff341c6245fde08d8c5603ad675f6f97eb6f6887"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-refined-bottom-survey.json",
+    "sha256": "b4a2c5d0fed003358d94fc8ad115eb300c7776bb71b58d7ce654330f46b0fae8"
+  },
+  "native_fine_widths_bitwise_equal": true,
+  "native_fine_faces_bitwise_equal": true,
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Native one-dimensional grid and refinement routines reproduce all offline survey widths and faces bitwise. No three-dimensional refined setup, remapping, timestep or derivative is evaluated."
+}

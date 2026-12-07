@@ -1,0 +1,11 @@
+..........F
+=================================== FAILURES ===================================
+___ test_gradient_start_escapes_a_weakly_identified_nonlinear_inverse_basin ____
+test/optimization_progress_test.py:263: in test_gradient_start_escapes_a_weakly_identified_nonlinear_inverse_basin
+    assert float(cold[0]) < 0.02 and not cold_diagnostic["converged"]
+E   assert (0.010003040845105214 < 0.02 and not True)
+E    +  where 0.010003040845105214 = float(Array(0.01000304, dtype=float64))
+=========================== short test summary info ============================
+FAILED test/optimization_progress_test.py::test_gradient_start_escapes_a_weakly_identified_nonlinear_inverse_basin
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 10 passed, 2 deselected in 3.73s

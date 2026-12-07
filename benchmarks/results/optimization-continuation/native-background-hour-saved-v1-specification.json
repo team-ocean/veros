@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_hour_saved_v1.py",
+    "sha256": "f4385fd4424749dddb574b9f8686ac8e723b45fc27e6fe1c7e9e13db3a72a036"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-v1-cpu/result.json",
+    "sha256": "a2307f87b228b42156b00a69f9c1d1f5c9bc10c74df2fc76b3b5bafec714731d"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-v1-guard.json",
+    "sha256": "bb6d437cff3952eb47f58e89306fc4457d61c6651fde4b50f0aed8ec494ba685"
+  },
+  "question": "Independently verify exact native V6one-hour accuracy with1764new transitions and28hash-identical verified prefix pairs.",
+  "criteria": "Unchanged physical/source/temporal gates and previously declared own-background screen. Complete150carry journals, physical reservoir/native/source/heat/boundary/energy/inventory checks and direct endpoint PE recovery. No derivative or default adoption claim.",
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on provenance, prefix identity, physical/native/bank/source/energy or numerical-decision mismatch. Retain verified negative gates without relaxing thresholds."
+}

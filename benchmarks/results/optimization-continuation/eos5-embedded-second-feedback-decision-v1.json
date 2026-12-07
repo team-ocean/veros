@@ -1,0 +1,250 @@
+{
+  "verified": true,
+  "moving_boundary_rollout_accepted": false,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-opening-decision-v1.json",
+    "sha256": "8b6bf5ac1bc7cb7b1e95d1201aa19c8ecccb31df222baceeacf7f7b93a21d6bb"
+  },
+  "milestone": "Verify a short embedded Veros rollout.",
+  "checklist": [
+    {
+      "step": "Measure the native momentum, tracer, and turbulence boundaries in one ordinary step.",
+      "done": true
+    },
+    {
+      "step": "Close the eddy-to-turbulence energy transfer at the native clocks.",
+      "done": true
+    },
+    {
+      "step": "Verify the corrected vertical solve with the measured surface fluxes and retained turbulence sources.",
+      "done": true,
+      "here": false
+    },
+    {
+      "step": "Run one embedded step, then a short rollout with independent energy and response checks.",
+      "done": false,
+      "here": true
+    }
+  ],
+  "runs": {
+    "second-sources-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-cpu/result.json",
+        "sha256": "28aa5c69f657846b9167c380f2f2d7af6548cd053a6b85d93e8b9a8959bf70ce"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-specification.json",
+        "sha256": "dd6916c14f14cfacaeae57e94db1fb2732114a31e075ad4b47a36aee661caaf8"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-guard.json",
+        "sha256": "c05d1d6b904fd5ab38e33899cba85e2da154054e8bd49deb16a23db00bac4771"
+      }
+    },
+    "second-feedback-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-feedback-v1-cpu/result.json",
+        "sha256": "b101966f3f5fb7cefad0c369745846cd604f90af96dca96734fec9c2b8f35c8a"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-feedback-v1-specification.json",
+        "sha256": "664bc7dfac978e6a6800b9c9cde5977d6d7a70c77a240776a51e6d13e8befacd"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-feedback-v1-guard.json",
+        "sha256": "336104ef70ef4eb5dc0752f7e08c2a52ee479ff825bbdc52de0344478e743cf6"
+      }
+    },
+    "surface-feedback-v1": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v1-cpu/result.json",
+        "sha256": "35ea268e92dd4e07ebb5f9f86641b1d325723a2407a8d2b4f58e53dc1a9f576b"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v1-specification.json",
+        "sha256": "b556efb3abef17b2aa31c5aa3b3aca809f9dbe974e976f2154faee99379bd7ab"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v1-guard.json",
+        "sha256": "c413b6bdd91c6262cfdc66d886b9f59285fe5e174dd97ac4afd66cb06b57f1d9"
+      }
+    },
+    "surface-feedback-v2": {
+      "result": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v2-cpu/result.json",
+        "sha256": "5ce89edf44d8334b8bb639bf5c29a06eeb1d4a36db4e00ccdecd4f377f5f141b"
+      },
+      "specification": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v2-specification.json",
+        "sha256": "8e58a3e7a5c50a9795af87761a4e2f9cd84afa9936467d721e135ca5fd4896f0"
+      },
+      "guard": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-surface-feedback-v2-guard.json",
+        "sha256": "64e2b547f3d4308a4bbfb826dad15b2c42d7aa7cdb5f9ed8ca6d3490f6c6b58e"
+      }
+    }
+  },
+  "captured_sources": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "821e7aa3807b2637af7e1a8ffb793d3e13dfbe5ca88f93b8a4b60f791c87134d"
+  },
+  "candidate_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-sources-v1-cpu/candidate-opening.npz",
+    "sha256": "142f88edcf7a85ddfbf10bff0417332ff5952ff24f17288b7f521e79f11b7e17"
+  },
+  "amplified_differences": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-feedback-v1-cpu/amplified-native-differences.npz",
+    "sha256": "919c9bca299eed7bbcf46209b746d8d621743bc3348755f93c2b4d41839d7a8f"
+  },
+  "corrected_surface_flux": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "native_surface": [
+        1.0317355337998966e-05,
+        -1.1453013589364975e-06
+      ],
+      "analytic_offsets": [
+        5.489854546271048e-23,
+        -5.1926256825752516e-20
+      ],
+      "binary64_surface": [
+        1.0317355337998966e-05,
+        -1.1453013589365494e-06
+      ],
+      "uncorrected_pressure_error_J": 0.09813144208282538,
+      "rounding_pressure_error_J": 9.371840012566578e-05,
+      "represented": true
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "native_surface": [
+        1.2562242313471496e-05,
+        -1.2384767987007722e-06
+      ],
+      "analytic_offsets": [
+        8.234781819406572e-23,
+        4.897732730568199e-20
+      ],
+      "binary64_surface": [
+        1.2562242313471496e-05,
+        -1.2384767987007232e-06
+      ],
+      "uncorrected_pressure_error_J": 0.09242000324590997,
+      "rounding_pressure_error_J": 0.00010293786723995814,
+      "represented": true
+    }
+  ],
+  "scope": "The new opening reproduces the saved tracer fields and closes the measured face friction, paired eddy debit and turbulence budgets at the native clocks. Both independent perturbation radii distinguish material surface heat and salt restoring and two momentum energy responses after native pressure. The observed turbulence-source feedback remains below the original work threshold. Analytic surface restoring agrees with the independent forecasts and can use the existing binary64 forcing input at both cells. The native momentum correction and second corrected vertical step remain open.",
+  "cost": {
+    "recorded_UTC": "2026-11-25T21:46:19.023641+00:00",
+    "guarded_seconds": 44.396614391036564,
+    "note": "Includes failed saved-only month indexing. Active effort records are incomplete."
+  },
+  "engineering": {
+    "commit": "5dad1d2cb94aa6c1182b01f082df6eccecb48ae0",
+    "local_pr_draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-native-forcing.md",
+      "sha256": "ace882def0fe2c4c39210d9b7bb3ca05e6718c5735a7369434b5c7df8c5bd3b0"
+    },
+    "focused_regressions": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-native-forcing-regressions-v1.json",
+      "sha256": "213d914eb1aa727d24cd18e7654c8e1efa0b5faecbd49d56c75119d380f50a17"
+    },
+    "prior": {
+      "prior": {
+        "commit": "26922bf4d78bf56fd712244d482926222e298601",
+        "local_only": true,
+        "prior": {
+          "commit": "26922bf4d78bf56fd712244d482926222e298601",
+          "prior": {
+            "head": "70175948ede996d44e1e52102f99320a2a578b50",
+            "prior": {
+              "head": "37d874b96c99a2b8571b8df6e519a2fc3f01ca7a",
+              "regression": {
+                "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-derivative-regressions-v1.json",
+                "sha256": "ee9c0f5ca8f1364a94ca813acb41092e48303661c5122c66abf23ed10c46f07c"
+              },
+              "prior": {
+                "prior": {
+                  "prior": {
+                    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+                    "branch": "codex/prepared-column-viscosity-windows",
+                    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+                    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+                    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+                    "draft": {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+                      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+                    },
+                    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+                  },
+                  "branch": "codex/prepared-column-prospective",
+                  "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                  "local_pr_draft": {
+                    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective.md",
+                    "sha256": "5593e512a9a0b0c3c5f3a93511c0c0d45b9fecde0d3e208c040ebb434ebf471f"
+                  },
+                  "regression_attempts": [
+                    {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-supervisor-v1.log",
+                      "sha256": "fce8c56d81def20f0df1faff794bb8b40b84c81eefae8c7ce903e13924ef20dd"
+                    },
+                    {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-legacy-regression-v1.json",
+                      "sha256": "0d7f744ea8d0ca68b279a65d42d1269f89347731f6a0c772268c6208a0444e78"
+                    },
+                    {
+                      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-pair-direct-test_paired_advance_from_initial_state-v1.json",
+                      "sha256": "e22f575bed704ae0227f97712f05877ea69fe05618c58aa380259539ddba9929"
+                    }
+                  ],
+                  "focused_regressions_verified": false,
+                  "focused_regression_guard": null,
+                  "forward_candidate_saved": true,
+                  "disposition": "Forward candidate saved in commit b590e777 with a local PR draft. The focused regression runner is pending after memory preflight or startup stops."
+                },
+                "head": "b590e777d45cae3e83fd9f4efae6d770fcbf6e2f",
+                "focused_tests_verified": true,
+                "regression": {
+                  "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prepared-prospective-regressions-v2.json",
+                  "sha256": "512e19b69e4736f3beb34ab137bb8e0ca5f48642aea36682676a76f7f93d3e1b"
+                },
+                "disposition": "The unchanged original forward candidate passes both signed replays. The compilation experiments remain isolated. Reusable trajectory differentiation remains open."
+              },
+              "local_only": true
+            },
+            "local_pr_draft": {
+              "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-momentum.md",
+              "sha256": "60f7b1763768e7def8321c8220544a4156b745a4869c18b6b4ad9fade2532e29"
+            },
+            "local_only": true
+          },
+          "local_only": true
+        },
+        "local_pr_draft": {
+          "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-prospective-coupled-typed.md",
+          "sha256": "b9e2d1fd90cfa04806eac7cb75b23197ab1ea358aeb4db26957d95f3fb3b6d60"
+        }
+      },
+      "disposition": "The local eddy intervention is research evidence. No isolated change to Veros is ready until the corrected vertical calculation uses the same debit."
+    },
+    "local_only": true
+  },
+  "next_bounded_decision": {
+    "question": "Which part of the native momentum update requires retaining the compensated density response?",
+    "method": "Separate isolated vertical friction from the remaining momentum response at the same recorded opening. Verify which work survives replacing friction so the next correction can include it once.",
+    "stop_rule": "Do not accept a second corrected step if materially changed momentum is lost or if the compensated term includes any friction the prospective solver already replaces."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

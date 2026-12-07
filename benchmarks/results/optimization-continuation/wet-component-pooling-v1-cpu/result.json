@@ -1,0 +1,854 @@
+{
+  "status": "measured_domain_pooling",
+  "model_calls": 0,
+  "geometry_calls": 2,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "checks": 65,
+  "events": [
+    {
+      "depth_m": 0.0,
+      "component_count": 3,
+      "component_labels": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-cpu/opening-0.0.npz",
+        "sha256": "a6af7489b5de1855fd8dbe9068c2ba47594ac625dbea9d0833e37dc5e2e8a525"
+      },
+      "inventories": [
+        {
+          "name": "temp",
+          "grid": "T",
+          "global_before": [
+            118080000000000.0,
+            118368000000000.0,
+            118656000000000.0
+          ],
+          "global_after": [
+            118080000000000.0,
+            118368000000000.0,
+            118656000000000.0
+          ],
+          "remote_before": [
+            48960000000000.0,
+            49056000000000.0,
+            49152000000000.0
+          ],
+          "remote_after": [
+            48960000000000.0,
+            49056000000000.0,
+            49152000000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "salt",
+          "grid": "T",
+          "global_before": [
+            336000000000000.0,
+            336192000000000.06,
+            336384000000000.0
+          ],
+          "global_after": [
+            336000000000000.0,
+            336191999999999.94,
+            336384000000000.0
+          ],
+          "remote_before": [
+            115200000000000.0,
+            115264000000000.02,
+            115328000000000.0
+          ],
+          "remote_after": [
+            115200000000000.0,
+            115263999999999.98,
+            115328000000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "u",
+          "grid": "U",
+          "global_before": [
+            960000000.0,
+            -1920000000.0,
+            2880000000.0
+          ],
+          "global_after": [
+            960000000.0,
+            -1920000000.0,
+            2880000000.0
+          ],
+          "remote_before": [
+            480000000.00000006,
+            -960000000.0000001,
+            1440000000.0
+          ],
+          "remote_after": [
+            480000000.00000006,
+            -960000000.0000001,
+            1440000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "v",
+          "grid": "V",
+          "global_before": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "global_after": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "remote_before": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "remote_after": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "du",
+          "grid": "U",
+          "global_before": [
+            960000000.0,
+            -1920000000.0,
+            2880000000.0
+          ],
+          "global_after": [
+            960000000.0,
+            -1920000000.0,
+            2880000000.0
+          ],
+          "remote_before": [
+            480000000.00000006,
+            -960000000.0000001,
+            1440000000.0
+          ],
+          "remote_after": [
+            480000000.00000006,
+            -960000000.0000001,
+            1440000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "dv",
+          "grid": "V",
+          "global_before": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "global_after": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "remote_before": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "remote_after": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "dtemp",
+          "grid": "T",
+          "global_before": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "global_after": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "remote_before": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "remote_after": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "dsalt",
+          "grid": "T",
+          "global_before": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "global_after": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "remote_before": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "remote_after": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "dHd",
+          "grid": "T",
+          "global_before": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "global_after": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "remote_before": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "remote_after": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        }
+      ]
+    },
+    {
+      "depth_m": 75.0,
+      "component_count": 2,
+      "component_labels": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-cpu/opening-75.0.npz",
+        "sha256": "f6553bdf3198e0026267876a93b37ebe5e3c75b69a8786fe4483dc89b6cba446"
+      },
+      "inventories": [
+        {
+          "name": "temp",
+          "grid": "T",
+          "global_before": [
+            118080000000000.0,
+            118368000000000.0,
+            118656000000000.0
+          ],
+          "global_after": [
+            118079999999999.95,
+            118367999999999.98,
+            118655999999999.88
+          ],
+          "remote_before": [
+            48960000000000.0,
+            49056000000000.0,
+            49152000000000.0
+          ],
+          "remote_after": [
+            48807476635514.01,
+            48903177570093.45,
+            48998878504672.914
+          ],
+          "expected_remote_factor": 0.9968847352024922,
+          "remote_unchanged": false
+        },
+        {
+          "name": "salt",
+          "grid": "T",
+          "global_before": [
+            336000000000000.0,
+            336192000000000.06,
+            336384000000000.0
+          ],
+          "global_after": [
+            335999999999999.8,
+            336192000000000.25,
+            336384000000000.75
+          ],
+          "remote_before": [
+            115200000000000.0,
+            115264000000000.02,
+            115328000000000.0
+          ],
+          "remote_after": [
+            114841121495327.2,
+            114904922118380.02,
+            114968722741432.86
+          ],
+          "expected_remote_factor": 0.9968847352024922,
+          "remote_unchanged": false
+        },
+        {
+          "name": "u",
+          "grid": "U",
+          "global_before": [
+            960000000.0,
+            -1920000000.0,
+            2880000000.0
+          ],
+          "global_after": [
+            959999999.9999994,
+            -1919999999.9999988,
+            2879999999.999997
+          ],
+          "remote_before": [
+            480000000.00000006,
+            -960000000.0000001,
+            1440000000.0
+          ],
+          "remote_after": [
+            474074074.07407457,
+            -948148148.1481491,
+            1422222222.2222228
+          ],
+          "expected_remote_factor": 0.9876543209876543,
+          "remote_unchanged": false
+        },
+        {
+          "name": "v",
+          "grid": "V",
+          "global_before": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "global_after": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "remote_before": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "remote_after": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "du",
+          "grid": "U",
+          "global_before": [
+            960000000.0,
+            -1920000000.0,
+            2880000000.0
+          ],
+          "global_after": [
+            959999999.9999994,
+            -1919999999.9999988,
+            2879999999.999997
+          ],
+          "remote_before": [
+            480000000.00000006,
+            -960000000.0000001,
+            1440000000.0
+          ],
+          "remote_after": [
+            474074074.07407457,
+            -948148148.1481491,
+            1422222222.2222228
+          ],
+          "expected_remote_factor": 0.9876543209876543,
+          "remote_unchanged": false
+        },
+        {
+          "name": "dv",
+          "grid": "V",
+          "global_before": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "global_after": [
+            1728000000.0,
+            -3456000000.0,
+            5184000000.0
+          ],
+          "remote_before": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "remote_after": [
+            864000000.0000001,
+            -1728000000.0000002,
+            2592000000.0
+          ],
+          "expected_remote_factor": 1.0,
+          "remote_unchanged": true
+        },
+        {
+          "name": "dtemp",
+          "grid": "T",
+          "global_before": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "global_after": [
+            1919999999.9999983,
+            -3839999999.9999967,
+            5760000000.000014
+          ],
+          "remote_before": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "remote_after": [
+            957009345.7943919,
+            -1914018691.5887837,
+            2871028037.38318
+          ],
+          "expected_remote_factor": 0.9968847352024922,
+          "remote_unchanged": false
+        },
+        {
+          "name": "dsalt",
+          "grid": "T",
+          "global_before": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "global_after": [
+            1919999999.9999983,
+            -3839999999.9999967,
+            5760000000.000014
+          ],
+          "remote_before": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "remote_after": [
+            957009345.7943919,
+            -1914018691.5887837,
+            2871028037.38318
+          ],
+          "expected_remote_factor": 0.9968847352024922,
+          "remote_unchanged": false
+        },
+        {
+          "name": "dHd",
+          "grid": "T",
+          "global_before": [
+            1920000000.0,
+            -3840000000.0,
+            5760000000.0
+          ],
+          "global_after": [
+            1919999999.9999983,
+            -3839999999.9999967,
+            5760000000.000014
+          ],
+          "remote_before": [
+            960000000.0000001,
+            -1920000000.0000002,
+            2880000000.0
+          ],
+          "remote_after": [
+            957009345.7943919,
+            -1914018691.5887837,
+            2871028037.38318
+          ],
+          "expected_remote_factor": 0.9968847352024922,
+          "remote_unchanged": false
+        }
+      ]
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet_component_pooling_v1.py",
+    "sha256": "18d1735c5975d3eb1bcc537aea259d16c075867ee6a9d2e0befaf086b402488c"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-specification.json",
+    "sha256": "685343f23ffff174bfa8f3476926b01920233bea7e7d3fdcb9a27cb7226b8ef8"
+  },
+  "fields": [
+    [
+      "temp",
+      "T"
+    ],
+    [
+      "salt",
+      "T"
+    ],
+    [
+      "u",
+      "U"
+    ],
+    [
+      "v",
+      "V"
+    ],
+    [
+      "du",
+      "U"
+    ],
+    [
+      "dv",
+      "V"
+    ],
+    [
+      "dtemp",
+      "T"
+    ],
+    [
+      "dsalt",
+      "T"
+    ],
+    [
+      "dHd",
+      "T"
+    ]
+  ],
+  "initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-component-pooling-v1-cpu/initial.npz",
+    "sha256": "9c8aef617839ae70e55857ad1e46d83777c85c711ecd895525ed337751a65b80"
+  },
+  "old_component_labels": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  ],
+  "old_component_count": 3,
+  "runtime": {
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "devices": [
+      "cpu:0"
+    ],
+    "float_type": "float64"
+  },
+  "seconds": 4.772781978994317,
+  "remote_locality_passed": false,
+  "scope": "Existing explicit domain-pooling policy on a separate three-basin common-ocean event discriminator. Global inventory criteria unchanged; untouched-basin locality is a separate physical-sufficiency question. No timesteps, products, pressure validation or original passage reclassification."
+}

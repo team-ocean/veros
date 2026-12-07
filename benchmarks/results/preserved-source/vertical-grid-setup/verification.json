@@ -1,0 +1,34 @@
+{
+  "status": "verified_local_vertical_grid_setup_guard",
+  "base": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+  "commit": "beada8f34ccb4fca5920ca1cacc31e726f60cfd9",
+  "branch": "codex/validate-vertical-grid-setup",
+  "regression_witness": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-whole-cell-step2-v1-decision.json",
+    "sha256": "d2ed8014c142e1483a8cdb737512ce09df9cd98fd7aea9959148e6765a4d110c"
+  },
+  "patch": {
+    "path": "/home/dion/codes/veros/build/optimization-vertical-grid-setup-pr/vertical-grid-setup.patch",
+    "sha256": "5554643c67fcf0626c85a1039397f3f4af1aaa6f87ca3ae0f65a5b6c607eac1e"
+  },
+  "review_draft": {
+    "path": "/home/dion/codes/veros/build/optimization-vertical-grid-setup-pr/pr-codex-validate-vertical-grid-setup.md",
+    "sha256": "753766532cf895ca880fe780a45b26e4e234a5d9eb2ed1407e815ab95842df4f"
+  },
+  "verification": [
+    {
+      "backend": "numpy",
+      "result": "4 passed, 7 deselected",
+      "pytest_seconds": 2.22,
+      "selection": "vertical-grid setup and ACC Basic setup"
+    },
+    {
+      "backend": "jax cpu",
+      "result": "19 passed, 14 deselected",
+      "pytest_seconds": 83.03,
+      "selection": "vertical-grid setup, grid reference and metric tests, full-cell parity, and resting basin"
+    }
+  ],
+  "runtime_note": "Tests ran with MPI initialization disabled and runtime_settings.mpi_comm=None. Ordinary test entry exited during MPI initialization in the local sandbox.",
+  "local_only": true
+}

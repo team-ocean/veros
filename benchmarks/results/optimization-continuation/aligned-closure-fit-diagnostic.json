@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned_closure_fit_diagnostic.py",
+    "sha256": "0afcca21269323f1b13dd8ee34c95e37eeda75ff1d34c8b25327f98eb3297de0"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/closure-trajectory-aligned/result.json",
+    "sha256": "cd4d732ac2ddd0bdab5b688eca71de6e45145517093f38f8a334c6a040a4f116"
+  },
+  "dataset": "benchmarks/results/optimization-continuation/closure-trajectory-aligned/closure_trajectory-reference.npz",
+  "dataset_sha256": "7d68f9da61ea9d0fbfe58d694b5bd9228287a44ede00df0426b9835d28ed4e60",
+  "initial_point": [
+    26.236567200943604,
+    -95.82664353164581
+  ],
+  "initial_loss": 0.2558548214679722,
+  "initial_gradient": [
+    2.2531524535625985e-07,
+    -1.4340745143302802e-06
+  ],
+  "initial_hessian": [
+    [
+      0.10470483632261253,
+      0.032121550259287895
+    ],
+    [
+      0.032121550259287895,
+      0.009870368053606086
+    ]
+  ],
+  "initial_hessian_eigenvalues": [
+    1.4675913766944507e-05,
+    0.11456052846245167
+  ],
+  "final_point": [
+    26.20788966101725,
+    -95.73317589112881
+  ],
+  "final_loss": 0.25585475118078793,
+  "final_gradient": [
+    5.419133024264777e-13,
+    1.7722628919969452e-13
+  ],
+  "trace": [
+    {
+      "point": [
+        26.207845852660395,
+        -95.73302915962952
+      ],
+      "loss": 0.255854751181038,
+      "gradient_norm": 1.3323475238989029e-07
+    },
+    {
+      "point": [
+        26.20788966101725,
+        -95.73317589112881
+      ],
+      "loss": 0.25585475118078793,
+      "gradient_norm": 5.701571580978922e-13
+    }
+  ],
+  "scipy": {
+    "success": true,
+    "message": "Optimization terminated successfully.",
+    "iterations": 2
+  },
+  "seconds": 8.607415142003447,
+  "new_reference_rollouts": 0,
+  "scope": "Saved corrected tendency dataset reconstructed through native EOS; same objective, unbounded weights and original 1e-7 gradient criterion. Diagnoses exact-curvature refinement, not independent full circulation acceptance."
+}

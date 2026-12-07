@@ -1,0 +1,375 @@
+{
+  "status": "opening_prospective_trajectory_derivative_verified",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-three-lead-tangent-decision-v1.json",
+    "sha256": "9e3d80b8ce8330925e1ae825e6086660db6b57fd6d51848f99098255b92aa891"
+  },
+  "milestone": "Verify the corrected mixing response over two consecutive intervals.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Carry both columns and their shared momentum through two energy-checked corrected intervals."
+    },
+    {
+      "done": true,
+      "step": "Establish that the time-accuracy target is resolvable over two intervals."
+    },
+    {
+      "done": true,
+      "step": "Compare signed mixing at matched time with half-size steps."
+    },
+    {
+      "done": false,
+      "step": "Verify the response derivative through the reusable two-interval calculation.",
+      "here": true
+    }
+  ],
+  "scope": "Original positive western turbulence control and two fixed-exterior ocean columns over the opening coarse prospective interval. Native fixed viscosity windows were differentiated and checked independently. Their ordered mechanical work direction reconciles with staggered kinetic energy loss. The final corrected tracer derivatives pass both column roots and produce the first fully verified physical carry for the second interval.",
+  "results": {
+    "eos5-shared-pair-viscosity-work-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-viscosity-work-tangent-v1-cpu/result.json",
+      "sha256": "07da56bf128e82b5c23ca571612388de6ce07ecc0f8f8ced649f477b6d2117b5"
+    },
+    "eos5-shared-pair-viscosity-work-tangent-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-viscosity-work-tangent-v2-cpu/result.json",
+      "sha256": "e1c45743188f118141efef67c0ec22f28214c4fab22b512aafd0cce0d891f0ad"
+    },
+    "eos5-shared-pair-viscosity-work-tangent-v3": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-viscosity-work-tangent-v3-cpu/result.json",
+      "sha256": "d163f81d92fbf277aa435c4ec1525e30697c5fed05978d76f663bba2a4b013fa"
+    },
+    "eos5-shared-pair-first-corrected-tangent-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/result.json",
+      "sha256": "d8dbcfb38458acb1ba1bd5c233958d4d0f948aca69f0e363c3f8bb390376a3a4"
+    }
+  },
+  "independent_paired_finite_check": {
+    "verified": true,
+    "observed_by": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/result.json",
+      "sha256": "0c248f0d57cf40642767780daafbf517d094cb0f3d5791856ad7e9f180410980"
+    },
+    "predicted_slope_J": "96684894405.68178195",
+    "independent_positive_secant_bounds_J": [
+      "96733733548.71503281558037373403902461317925515954095207071917392304406484266",
+      "96733733548.71503281558037373403902461317925515954095298595933912933480434185"
+    ],
+    "maximum_error_J": "48839143.03325086558037373403902461317925515954095298595933912933480434185",
+    "tolerance_J": "193369788.81136357390",
+    "method": "An output variable shadowed the positive interval in the terminal aggregate check. Both completed roots and all stage checks are preserved. Reevaluate the paired secant from independently observed archived density work with the identical original tolerance. No numerical model rerun."
+  },
+  "first_interval_carry": {
+    "mechanical": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-viscosity-work-tangent-v3-cpu/corrected-kinematic-directions.npz",
+      "sha256": "a0f527e006d13526ecfd50628deaa3cdee64db62551c0534549a548a59445a13"
+    },
+    "columns": [
+      {
+        "side": "west",
+        "inputs": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-west-inputs.npz",
+          "sha256": "17666c102f42c42b053177bc40feb0d8584c80979db13ca7e97b2fcfd7534a86"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-west-tracer-carry-direction.npz",
+          "sha256": "59cc9e6c4fe2f9c986ce06dc50bb090570a2166d62c9123f8fc7ea96c8b029dd"
+        },
+        "corrected_root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-corrected-west-physical-root.npz",
+          "sha256": "48e9f3ec4d29ce5b8b6ddae75efc08b70c537cac40d4373768d53d13203e0e4d"
+        },
+        "corrected_endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-corrected-west-beta-0.0-coarse1-corrected-west-carry.npz",
+          "sha256": "c6d4c8392cf3090ec28ddb101ea9e9adf10e864649ba0b1794ee6c6ed8b46e37"
+        },
+        "phases": [
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.285062685431255,
+            "background_limited": true,
+            "MP_augmented_exponentials": 2,
+            "maximum_event_continuity_gap": 6.213647539731097e-17,
+            "minimum_event_transversality": 0.004471403626434506
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.28506350487905935,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.285064325520825,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.28506514771686864,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.28506597175196235,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.2850667978500277,
+            "background_limited": true,
+            "MP_augmented_exponentials": 2,
+            "maximum_event_continuity_gap": 4.2787323448844696e-18,
+            "minimum_event_transversality": 0.056102924247614754
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.28506762618728,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 80,
+            "MP_density_directional_queries": 20,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.28506845690144333,
+            "background_limited": true,
+            "MP_augmented_exponentials": 2,
+            "maximum_event_continuity_gap": 9.66012028647805e-18,
+            "minimum_event_transversality": 0.030833601024979507
+          }
+        ],
+        "outputs": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-west-implicit-derivative.npz",
+          "sha256": "7796ae2a64075442b6232e81b2a82e9afe40952d3c0abc07ab794fee445ceb92"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-west-linear-system.npz",
+          "sha256": "2e2bb0deb53941a7025472dcecc47827d49a5a5e5d14882b438b0d09115f1a9c"
+        },
+        "slope_J": 96593374381.00005,
+        "independent_work_slope_error_J": -6.259680572657411e-06,
+        "differentiated_local_budget_max": 1.4965351642309377e-20
+      },
+      {
+        "side": "east",
+        "inputs": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-east-inputs.npz",
+          "sha256": "98a267c2c060dc61822320ce1afb5abc3dd626e074e1fe42667876e592432a7b"
+        },
+        "carry": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-east-tracer-carry-direction.npz",
+          "sha256": "7de69d51e3d00128af7ea904dc679695be09e25d3573bc1369f4ad436495d44f"
+        },
+        "corrected_root": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-corrected-east-physical-root.npz",
+          "sha256": "fa6a27a4a37734138325d4da812837c8549ba8c503984b61c75a5d472b72f189"
+        },
+        "corrected_endpoint": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-prospective-dense-v1-cpu/0.0-coarse1-corrected-east-beta-0.0-coarse1-corrected-east-carry.npz",
+          "sha256": "a474c348873e03a70c28a5219b4064c6772ebee918d8171d2f537cfecac43953"
+        },
+        "phases": [
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.19244677403230667,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.19244673899794687,
+            "background_limited": true,
+            "MP_augmented_exponentials": 2,
+            "maximum_event_continuity_gap": 4.569289247110122e-17,
+            "minimum_event_transversality": 0.008102721084435596
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.1924467050927187,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.1924466720944229,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.19244663982545485,
+            "background_limited": true,
+            "MP_augmented_exponentials": 2,
+            "maximum_event_continuity_gap": 1.4476154653131594e-17,
+            "minimum_event_transversality": 0.05711393272674532
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.19244660814458348,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.19244657693965223,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          },
+          {
+            "MP_CN_tangent_solves": 2,
+            "MP_density_evaluations": 72,
+            "MP_density_directional_queries": 18,
+            "background_limiter": 6,
+            "background_limiter_relative_gap": 0.1924465461210499,
+            "background_limited": true,
+            "MP_augmented_exponentials": 1,
+            "maximum_event_continuity_gap": 0.0,
+            "minimum_event_transversality": 1.0
+          }
+        ],
+        "outputs": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-east-implicit-derivative.npz",
+          "sha256": "cda446aaa8a2abcda3c93637fe3895fff9a9db032b447f2dca506060deeb144c"
+        },
+        "linear_system": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-v1-cpu/corrected-east-linear-system.npz",
+          "sha256": "b866f6bfa088516a334c7633892c169ee8075b20cce1043bc5894942751ad54f"
+        },
+        "slope_J": 91520024.68173195,
+        "independent_work_slope_error_J": 2.313989399143041e-08,
+        "differentiated_local_budget_max": 1.9409663826586083e-23
+      }
+    ]
+  },
+  "costs": {
+    "recorded_UTC": "2026-11-25T08:39:45.726439+00:00",
+    "active_start_UTC": "2026-11-25T08:32:24.074782+00:00",
+    "active_minutes": 7.4,
+    "guarded_seconds": 40.32103280501906,
+    "guards": {
+      "eos5-shared-pair-viscosity-work-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 223.6484375,
+        "seconds": 1.0390386850049254
+      },
+      "eos5-shared-pair-viscosity-work-tangent-v2": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 809.0234375,
+        "seconds": 10.224878954002634
+      },
+      "eos5-shared-pair-viscosity-work-tangent-v3": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 830.828125,
+        "seconds": 10.217615289991954
+      },
+      "eos5-shared-pair-first-corrected-tangent-v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 993.1328125,
+        "seconds": 18.839499876019545
+      }
+    },
+    "failed_work_attempts": "The first stopped at a missing wet mask in archive intake. The second reached the final velocity comparison, where extended-precision host arithmetic had to be kept off the native device. All files are retained. Earlier cumulative effort remains incomplete."
+  },
+  "next_bounded_decision": {
+    "question": "Does the verified first corrected interval transfer its full response through the first quarter of the second corrected interval?",
+    "method": "Start at the actual carried momentum, heat, salt, turbulence, stratification and shear. Independently check the next physical lead\u2019s friction and tracer variations using the retained second coarse baseline and positive controls.",
+    "criteria": "Unchanged differentiated energy, independent moment and 0.01 J work limits, original positive control, 42 conditional products and zero fresh roots.",
+    "caps": {
+      "timeout_seconds": 90,
+      "process_memory_miB": 1536,
+      "reserve_miB": 1500
+    },
+    "stop_rule": "A miss stops before carrying the second lead; diagnose the first failed physical or derivative check."
+  },
+  "engineering": {
+    "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-viscosity-windows",
+    "branch": "codex/prepared-column-viscosity-windows",
+    "commit": "e05bd1f3f0dfa9c6fd940b1d1b6345ce2256c448",
+    "base": "f08e53278c9143430154e8b2f5e4f348307f1110",
+    "related_PR": "https://github.com/team-ocean/veros/pull/910",
+    "draft": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-viscosity-windows.md",
+      "sha256": "a348376bdc4a71d1d8d97006009c7a4f096c046968679ac65f70ce7134370164"
+    },
+    "candidate": "Portable native scope is ready to propose as a focused stacked PR after its prerequisite is published. The branch and review text are saved locally."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

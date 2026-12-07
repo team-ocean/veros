@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_burst_saved_v1.py", line 167, in <module>
+    report['seconds']=time.perf_counter()-START;OUT.write_text(json.dumps(report,indent=2)+'\n')
+                      ^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.longdouble' object has no attribute 'perf_counter'

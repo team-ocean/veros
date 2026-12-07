@@ -1,0 +1,177 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "pinned independent reference",
+      "passed": true
+    },
+    {
+      "name": "accepted actualEOS5increment/carry/conversion",
+      "passed": true
+    },
+    {
+      "name": "actual source/consumer clocks and donorbranch",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative finite EKEdonor and transfer request",
+      "passed": true
+    },
+    {
+      "name": "finite EKEdebit cannot overdraw donor",
+      "passed": true
+    },
+    {
+      "name": "independent finite CNfriction source equals resolvedKEloss",
+      "passed": true
+    },
+    {
+      "name": "independent80digit mechanical source reference",
+      "passed": true
+    },
+    {
+      "name": "incoming actualcolumn stable",
+      "passed": true
+    },
+    {
+      "name": "original fundingbracket and strict retainedTKE",
+      "passed": true
+    },
+    {
+      "name": "original local500eps energybank identity",
+      "passed": true
+    },
+    {
+      "name": "independent original selectedtracerCN equations",
+      "passed": true
+    },
+    {
+      "name": "original finiteEOS5conversion and complete source/donor/TKEenergy recovery",
+      "passed": true
+    },
+    {
+      "name": "original independent pointwork precision",
+      "passed": true
+    },
+    {
+      "name": "original isolated inventory",
+      "passed": true
+    },
+    {
+      "name": "original isolated inventory",
+      "passed": true
+    },
+    {
+      "name": "original fundingbracket and strict retainedTKE",
+      "passed": true
+    },
+    {
+      "name": "original local500eps energybank identity",
+      "passed": true
+    },
+    {
+      "name": "independent original selectedtracerCN equations",
+      "passed": true
+    },
+    {
+      "name": "original finiteEOS5conversion and complete source/donor/TKEenergy recovery",
+      "passed": true
+    },
+    {
+      "name": "original independent pointwork precision",
+      "passed": true
+    },
+    {
+      "name": "original isolated inventory",
+      "passed": true
+    },
+    {
+      "name": "original isolated inventory",
+      "passed": true
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "increment_column_solves": 266,
+  "high_precision_column_solves": 6,
+  "pressure_integrals": 56,
+  "funding_roots": 2,
+  "cases": [
+    {
+      "consumer_dt_seconds": 86400.0,
+      "selected_feasible_fraction": 0.0011833807313985254,
+      "feasible_boundary_bracket": [
+        0.0011833807313985276,
+        0.0011833807313985278
+      ],
+      "full_profile_feasible": false,
+      "full_profile_minimum_specific_bank": -0.0015749325008589186,
+      "minimum_retained_TKE": 2.3328270419842662e-23,
+      "limiting_interface": 2,
+      "mixing_work_J": 47402390387.5692,
+      "retained_TKE_J": 139851053529.18082,
+      "nonlinear_pressure_conversion_J": -13490196864.44244,
+      "finite_enthalpy_change_J": 33912193523.126762,
+      "finite_energy_error_J": -4.554051754997288e-06,
+      "carry_energy_error_J": -4.1843515071244354e-10,
+      "work_reference_error_J": -8.641438580191772e-08,
+      "total_energy_residual_J": 4.569051754997289e-06,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-cpu/clock-86400.npz",
+        "sha256": "16dc4c69e5a129aeca9d3027f56552e9a79cf844bd02327d33c4d3352cf48dbd"
+      }
+    },
+    {
+      "consumer_dt_seconds": 1800.0,
+      "selected_feasible_fraction": 0.05680227510712923,
+      "feasible_boundary_bracket": [
+        0.05680227510712933,
+        0.05680227510712934
+      ],
+      "full_profile_feasible": false,
+      "full_profile_minimum_specific_bank": -2.91418518341405e-05,
+      "minimum_retained_TKE": 2.3328270419842662e-23,
+      "limiting_interface": 2,
+      "mixing_work_J": 47402390387.56921,
+      "retained_TKE_J": 139851053529.1808,
+      "nonlinear_pressure_conversion_J": -13490196864.442442,
+      "finite_enthalpy_change_J": 33912193523.126766,
+      "finite_energy_error_J": -4.553940817096273e-06,
+      "carry_energy_error_J": -1.5907486828847544e-09,
+      "work_reference_error_J": -8.869128351087733e-08,
+      "total_energy_residual_J": 4.553940817096273e-06,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-cpu/clock-1800.npz",
+        "sha256": "19967621ba96426fd945497b9c339f33aaebb40fd2711af2f4725af6a6fd6c75"
+      }
+    }
+  ],
+  "seconds": 4.255790622992208,
+  "minimum_incoming_EKE": 3.6617449470874885e-05,
+  "minimum_captured_EKE_transfer_rate": 6.819081920845404e-12,
+  "source": {
+    "source_dt_seconds": 1800.0,
+    "initial_TKE_J": 0.0,
+    "initial_background_J": 0.0,
+    "resolved_KE_change_J": -2207439133.9910016,
+    "friction_credit_J": 2207439133.9910016,
+    "source_recovery_bound_J": 1.534546290564324,
+    "friction_reference_error_J": -2.3965555750865374e-11,
+    "EKE_initial_J": 227834843898735.25,
+    "finite_EKE_debit_J": 185046004782.759,
+    "EKE_final_J": 227649797893952.47,
+    "available_J": 187253443916.75
+  },
+  "actual_column_two_clock_funding_verified": true,
+  "consumer_clock_fraction_ratio": 48.00000000000001,
+  "scope": "Distinct fresh physicalcolumn with actualcapturedprofiles,zero initialTKE/background,fixedviscosityCNsource and finitecapturedrateEKEdonor debit at1800s. Two closedtraceroperatorclocks86400s/1800s,selectedfeasibleboundaryfractions,strictnonnegativefinalstores and completeenergy/conversion accounting. No globalmaximality/uniqueness proof of the scalar branch,prognosticTKEconstitutive/moment dynamics,fullnative/global/AD,transport,sourceclimate oradoption claim. Originalsignedstate and failures preserved.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_funding_v1.py",
+    "sha256": "46fb7c5d53eb6b2f2f7b51876f8feacbf3b933a65138c576857ee0f8f3511f50"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-specification.json",
+    "sha256": "0ccef652c9f6a0848ab018bbd9f0c1c5ee3aa437a1602ac9686f3b844b5bd9de"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_pressure_capture_saved_v1.py",
+    "sha256": "880985ac90c8770818283c60dd5c125a4f12804876501df1124e90de42b34795"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-full-primal-v2-cpu/result.json",
+    "sha256": "9e08e6aefaf47547e0bbf6f1f734a2104cdc4e1da1f7019f66719dba0e9f8029"
+  },
+  "question": "Do captured exact pressure intermediates causally reconstruct the original free-surface failure and predict a conservative rounding correction?",
+  "hypothesis": "Actual pressure solve residual is small; transporting the same rounded depth integral into the velocity update removes the mismatch.",
+  "alternative": "Pressure solve or remaining unmeasured terms dominate; do not change the timestep.",
+  "criteria": "Original500epsilon surface bound,exact168fieldparity and highprecision residual-decomposition equality.",
+  "budget": {
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "timeout_seconds": 60,
+    "process_memory_mib": 512
+  },
+  "stop_rule": "Saved fields only; a predicted correction is not native acceptance. Native accumulator must pass an independent arithmetic check before timestep testing."
+}

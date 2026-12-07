@@ -1,0 +1,194 @@
+{
+  "status": "independently_verified_phase_zero_global_adjustment_reference",
+  "fields": {
+    "dHd": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "temp": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "dtemp": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "salt": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "dsalt": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "u": {
+      "coordinates": 162000,
+      "active_coordinates": 79509,
+      "inactive_coordinates": 82491,
+      "maximum_absolute_error": 0.0
+    },
+    "v": {
+      "coordinates": 162000,
+      "active_coordinates": 77580,
+      "inactive_coordinates": 84420,
+      "maximum_absolute_error": 0.0
+    },
+    "w": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "du": {
+      "coordinates": 162000,
+      "active_coordinates": 79509,
+      "inactive_coordinates": 82491,
+      "maximum_absolute_error": 0.0
+    },
+    "dv": {
+      "coordinates": 162000,
+      "active_coordinates": 77580,
+      "inactive_coordinates": 84420,
+      "maximum_absolute_error": 0.0
+    },
+    "psi": {
+      "coordinates": 10800,
+      "active_coordinates": 6960,
+      "inactive_coordinates": 3840,
+      "maximum_absolute_error": 1.1102230246251565e-16
+    },
+    "K_diss_v": {
+      "coordinates": 54000,
+      "active_coordinates": 28499,
+      "inactive_coordinates": 25501,
+      "maximum_absolute_error": 0.0
+    },
+    "tke": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "dtke": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "eke": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    },
+    "deke": {
+      "coordinates": 162000,
+      "active_coordinates": 85497,
+      "inactive_coordinates": 76503,
+      "maximum_absolute_error": 0.0
+    }
+  },
+  "pressure_connected_components": 1,
+  "tke": {
+    "prepared": {
+      "current": {
+        "negative": 9383,
+        "minimum": -0.015415545203095923
+      },
+      "previous": {
+        "negative": 9384,
+        "minimum": -0.015414383204531815
+      },
+      "next": {
+        "negative": 9389,
+        "minimum": -0.015413220582886942
+      }
+    },
+    "constructed": {
+      "current": {
+        "negative": 9383,
+        "minimum": -0.015415545203095923
+      },
+      "previous": {
+        "negative": 9384,
+        "minimum": -0.015414383204531815
+      },
+      "next": {
+        "negative": 9389,
+        "minimum": -0.015413220582886942
+      }
+    },
+    "mapped": {
+      "current": {
+        "negative": 9381,
+        "minimum": -0.015416706579949152
+      },
+      "previous": {
+        "negative": 9383,
+        "minimum": -0.015415545203095923
+      },
+      "next": {
+        "negative": 9384,
+        "minimum": -0.015414383204531815
+      }
+    }
+  },
+  "density": {
+    "maximum_absolute_reconstruction_error": {
+      "rho": 6.983302824892235e-14,
+      "Nsqr": 5.9562959804228374e-18
+    },
+    "maximum_change_from_stored_inputs": {
+      "rho": 28.502760719421932,
+      "Nsqr": 0.0011255268561136667
+    }
+  },
+  "phase_zero_forcing_maximum_errors": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "fields_bitwise_in_packed_replay": 16,
+  "midpoint_forcing_convention_relative_difference": {
+    "x": 0.16874409242574515,
+    "y": 0.2646000079184723
+  },
+  "root_residual": 0.41863090159755245,
+  "original_root_threshold": 1e-12,
+  "current_tke_scaled_correction_norm_lower_bound": 15.415545203095922,
+  "verified_span_candidate_norm": 4.468236489604604,
+  "guarded_seconds": 161.44974407501286,
+  "verification_seconds": 1.1953352820128202,
+  "guard_returncode": -15,
+  "guard_stop_reason": "timeout",
+  "sources": {
+    "global-adjustment-phase-zero-v2-specification.json": "a760ad4b3d1b3e3897d89adf70574dde373f77697ad68b87f88a1fed2fd25c12",
+    "global-adjustment-phase-zero-v2/native.json": "4f2a655c2314ac974d65ba8934eb8aef7c01aed6171217f54b803408d3374be0",
+    "global-adjustment-phase-zero-v2-guard.json": "141239f8efd57d4f1e6470d87a32a2dfa61e35d58054b2db0ed206cb91d434c7",
+    "global-adjustment-phase-zero-v2/phase-zero.npz": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd",
+    "global-equilibrium-prepared-linear-gpu/result.json": "9818aa400a115e6a2220e22c7047b289e579c580ef1da5f84214ba5f160a3ad0",
+    "prepared-linear-span-v1.json": "13764d46f36d5833649f165e92e746d7842cad6d566ea4751ce6115541ae0978"
+  },
+  "verifier_sha256": "14260cf97884dd6ac8ce2e57f3e2560152a769074d4b84db8539682eec9c5cd5",
+  "new_ocean_steps": 1,
+  "new_ocean_products": 0,
+  "interrupted_attempt": {
+    "launcher_exit": 143,
+    "guard_result_present": false,
+    "native_result_present": false,
+    "source": "global-adjustment-phase-zero-v1-specification.json",
+    "log": "global-adjustment-phase-zero-v1-guard.log",
+    "log_sha256": "ec7ce459fd2c77fdd8d3e5f7e5b956098c844ae480910b595d5611ec5a0c5fb6",
+    "observed_completed_steps": null
+  },
+  "scope": "One ordinary phase-zero mapping on the original prepared state and source snapshot. No new transpose or physical, root or implicit-admission result."
+}

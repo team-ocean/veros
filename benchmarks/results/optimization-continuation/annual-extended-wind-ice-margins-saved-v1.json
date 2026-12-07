@@ -1,0 +1,82 @@
+{
+  "status": "verified",
+  "checks": 119,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-ice-margins-v2.json",
+    "sha256": "4474c7dfd96774d53c5a45d2a43d9be10ab926581d417f500f89772b4eafb232"
+  },
+  "checkpoint_count": 12,
+  "native_ice_changes": [
+    {
+      "sign": "minus",
+      "input_step": 172,
+      "count": 1,
+      "indices": [
+        [
+          14,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 173,
+      "count": 1,
+      "indices": [
+        [
+          14,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 180,
+      "count": 1,
+      "indices": [
+        [
+          15,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 181,
+      "count": 1,
+      "indices": [
+        [
+          15,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 188,
+      "count": 1,
+      "indices": [
+        [
+          13,
+          6
+        ]
+      ]
+    },
+    {
+      "sign": "minus",
+      "input_step": 189,
+      "count": 1,
+      "indices": [
+        [
+          13,
+          6
+        ]
+      ]
+    }
+  ],
+  "decision": "Reconstruction validates sampled local margins and archived mask counts only. It cannot establish unsampled daily margins, neutral branch identity, or an accepted Taylor order. A wider-scale case requires separate admission; original failures remain.",
+  "seconds": 1.8676842090208083
+}

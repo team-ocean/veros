@@ -1,0 +1,3724 @@
+{
+  "status": "completed_seasonal_transfer",
+  "ordinary_steps": 73,
+  "AD_calls": 0,
+  "steps": [
+    {
+      "step": 1,
+      "forcing_day": 0,
+      "time_seconds": 86400.0,
+      "raw_minimum_m2_s2": 4.828598463799198e-10,
+      "final_minimum_m2_s2": 4.828666080509605e-10,
+      "eke_minimum_m2_s2": 2.5691307120531735e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.4759019697323583,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001295375136415727,
+      "maximum_substep_outgoing_fraction": 0.04900777845434366,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 2.710505431213761e-20,
+          "flux_S": 6.776263578034403e-21,
+          "forc_tke_surface": 0.0,
+          "wind_x": 0.0,
+          "wind_y": 0.0
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.002131230979174513,
+          "flux_S": 0.0003559407143782606,
+          "forc_tke_surface": 0.0,
+          "wind_x": 0.0,
+          "wind_y": 0.0
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 295577709158.1135,
+        "heat_input_w": 6548342917791532.0
+      },
+      "transport_inventory": {
+        "net_j": 0.012227416038513184,
+        "gross_j": 16289812776231.328,
+        "roundoff_limit_j": 82.35051170638906,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 18484143124.868294,
+        "surface_signed_power_w": 761278066.0631961,
+        "surface_fraction": 0.041185466965952225,
+        "global_power_defect_w": 2.6132911443710327e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 2.363439289720962e-07
+      }
+    },
+    {
+      "step": 2,
+      "forcing_day": 1,
+      "time_seconds": 172800.0,
+      "raw_minimum_m2_s2": 3.3457172203982514e-10,
+      "final_minimum_m2_s2": 3.345765470091508e-10,
+      "eke_minimum_m2_s2": 2.5840328824850405e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.482927413207162,
+      "maximum_full_step_volume_imbalance_fraction": 8.335718942037859e-05,
+      "maximum_substep_outgoing_fraction": 0.049527423439962866,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 6.098637220230962e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010475474880751491,
+          "flux_S": 0.015255037295026279,
+          "forc_tke_surface": 0.0031971223251398106,
+          "wind_x": 0.0010711886820872303,
+          "wind_y": 0.0035958091322891533
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 294557822002.5292,
+        "heat_input_w": 6453446045149747.0
+      },
+      "transport_inventory": {
+        "net_j": -0.008310392498970032,
+        "gross_j": 15168758081425.203,
+        "roundoff_limit_j": 75.6865635478804,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 20803622645.23792,
+        "surface_signed_power_w": 365492464.3377073,
+        "surface_fraction": 0.01756869323052112,
+        "global_power_defect_w": -5.476176738739014e-07,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.8224062263275498e-07
+      }
+    },
+    {
+      "step": 3,
+      "forcing_day": 2,
+      "time_seconds": 259200.0,
+      "raw_minimum_m2_s2": 3.327732199131563e-10,
+      "final_minimum_m2_s2": 3.3277817874023843e-10,
+      "eke_minimum_m2_s2": 2.603756741541541e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.4945102330167535,
+      "maximum_full_step_volume_imbalance_fraction": 9.993954018790472e-05,
+      "maximum_substep_outgoing_fraction": 0.050100602090585096,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010431462292139732,
+          "flux_S": 0.015071292443506966,
+          "forc_tke_surface": 0.0031716319820086526,
+          "wind_x": 0.001690507037821735,
+          "wind_y": 0.0027344958978750026
+        },
+        "ice_mask_wet_cells": 8,
+        "wind_input_w": 293613545206.48016,
+        "heat_input_w": 6373476080691865.0
+      },
+      "transport_inventory": {
+        "net_j": -0.0031850412487983704,
+        "gross_j": 15726345871810.238,
+        "roundoff_limit_j": 77.12877225039759,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 22810756371.761112,
+        "surface_signed_power_w": 468530220.62268275,
+        "surface_fraction": 0.020539880966100106,
+        "global_power_defect_w": -1.5139579772949219e-05,
+        "maximum_allocation_error_m2_s3": 1.9387045606711586e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.2796021228735478e-07
+      }
+    },
+    {
+      "step": 4,
+      "forcing_day": 3,
+      "time_seconds": 345600.0,
+      "raw_minimum_m2_s2": 3.316043989439101e-10,
+      "final_minimum_m2_s2": 3.3160952353980496e-10,
+      "eke_minimum_m2_s2": 2.6447765974262077e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.505334278846802,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010459980478627391,
+      "maximum_substep_outgoing_fraction": 0.05065010825221903,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.009520576014895046,
+          "flux_S": 0.015017375904515514,
+          "forc_tke_surface": 0.0032591099728287963,
+          "wind_x": 0.011208231608407497,
+          "wind_y": 0.009789254998247452
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 292745223603.6701,
+        "heat_input_w": 6254307822912265.0
+      },
+      "transport_inventory": {
+        "net_j": -0.005286365747451782,
+        "gross_j": 15658980401009.963,
+        "roundoff_limit_j": 77.71882913391094,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 24386658759.14067,
+        "surface_signed_power_w": 540329763.2524486,
+        "surface_fraction": 0.02215677713741415,
+        "global_power_defect_w": -8.133798837661743e-05,
+        "maximum_allocation_error_m2_s3": 2.003328046026864e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.2672854910507851e-07
+      }
+    },
+    {
+      "step": 5,
+      "forcing_day": 4,
+      "time_seconds": 432000.0,
+      "raw_minimum_m2_s2": 3.3051428822644837e-10,
+      "final_minimum_m2_s2": 3.3051957532318063e-10,
+      "eke_minimum_m2_s2": 2.7205595354139722e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.513333775343447,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001167547277240166,
+      "maximum_substep_outgoing_fraction": 0.05117255499723752,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010493923133840012,
+          "flux_S": 0.015264568750064982,
+          "forc_tke_surface": 0.003826867206926902,
+          "wind_x": 0.004685167444414645,
+          "wind_y": 0.002038597510244002
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 291952858491.91925,
+        "heat_input_w": 6141636424909429.0
+      },
+      "transport_inventory": {
+        "net_j": -0.009332597255706787,
+        "gross_j": 15497116288811.664,
+        "roundoff_limit_j": 77.81589137810735,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 25481400928.573174,
+        "surface_signed_power_w": 582855195.8749264,
+        "surface_fraction": 0.02287375005435242,
+        "global_power_defect_w": -0.00017064251005649567,
+        "maximum_allocation_error_m2_s3": 4.3943970041879595e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.2967453118821135e-07
+      }
+    },
+    {
+      "step": 6,
+      "forcing_day": 5,
+      "time_seconds": 518400.0,
+      "raw_minimum_m2_s2": 3.294707929248344e-10,
+      "final_minimum_m2_s2": 3.2947623527964377e-10,
+      "eke_minimum_m2_s2": 2.7195404807523116e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.5196777515446613,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011809943544695727,
+      "maximum_substep_outgoing_fraction": 0.051653843917215676,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010172568689510319,
+          "flux_S": 0.015430416574669627,
+          "forc_tke_surface": 0.0036338991908481874,
+          "wind_x": 0.0020223919667220185,
+          "wind_y": 0.002354325378549096
+        },
+        "ice_mask_wet_cells": 7,
+        "wind_input_w": 291235746379.40717,
+        "heat_input_w": 6028526200890966.0
+      },
+      "transport_inventory": {
+        "net_j": -0.01142650842666626,
+        "gross_j": 15328774705616.934,
+        "roundoff_limit_j": 77.98645398903312,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 26073386350.456223,
+        "surface_signed_power_w": 605056592.2859118,
+        "surface_fraction": 0.02320590751631787,
+        "global_power_defect_w": -0.00023310445249080658,
+        "maximum_allocation_error_m2_s3": 6.139231108792002e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.3294701496280113e-07
+      }
+    },
+    {
+      "step": 7,
+      "forcing_day": 6,
+      "time_seconds": 604800.0,
+      "raw_minimum_m2_s2": 3.2846785945923226e-10,
+      "final_minimum_m2_s2": 3.284734466132996e-10,
+      "eke_minimum_m2_s2": 2.7130148000221868e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.5244921598707726,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011029277206695607,
+      "maximum_substep_outgoing_fraction": 0.052083216537257615,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 6.098637220230962e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.011086418975738713,
+          "flux_S": 0.015220435175761838,
+          "forc_tke_surface": 0.003109768741449979,
+          "wind_x": 0.018932999855564927,
+          "wind_y": 0.01068740176644781
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 290593274723.12616,
+        "heat_input_w": 5884438715466629.0
+      },
+      "transport_inventory": {
+        "net_j": 0.0004578530788421631,
+        "gross_j": 15300888953004.943,
+        "roundoff_limit_j": 78.36643576796003,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 26229049444.026268,
+        "surface_signed_power_w": 611693705.0683064,
+        "surface_fraction": 0.023321230392801033,
+        "global_power_defect_w": -0.0002594161778688431,
+        "maximum_allocation_error_m2_s3": 6.914712933060466e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.3636433302672765e-07
+      }
+    },
+    {
+      "step": 8,
+      "forcing_day": 7,
+      "time_seconds": 691200.0,
+      "raw_minimum_m2_s2": 3.275158594784567e-10,
+      "final_minimum_m2_s2": 3.2752157899653555e-10,
+      "eke_minimum_m2_s2": 2.7066542848342487e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.5271205759780733,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010217803126474604,
+      "maximum_substep_outgoing_fraction": 0.05246014192848518,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 8.809142651444724e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.01566768631873824,
+          "flux_S": 0.01548531595131478,
+          "forc_tke_surface": 0.00320133311158522,
+          "wind_x": 0.018017986447454695,
+          "wind_y": 0.02767420319007061
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 290025350783.4781,
+        "heat_input_w": 5805055541625450.0
+      },
+      "transport_inventory": {
+        "net_j": 0.006102755665779114,
+        "gross_j": 15291234169564.719,
+        "roundoff_limit_j": 78.78603571733453,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 25825805736.256638,
+        "surface_signed_power_w": 599352300.023509,
+        "surface_fraction": 0.02320749664673901,
+        "global_power_defect_w": -0.00023141875863075256,
+        "maximum_allocation_error_m2_s3": 6.009984138080592e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.3993923275059252e-07
+      }
+    },
+    {
+      "step": 9,
+      "forcing_day": 8,
+      "time_seconds": 777600.0,
+      "raw_minimum_m2_s2": 3.2662595515204563e-10,
+      "final_minimum_m2_s2": 3.2663179315330726e-10,
+      "eke_minimum_m2_s2": 2.7005061323520777e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.529726818933779,
+      "maximum_full_step_volume_imbalance_fraction": 9.888407938067953e-05,
+      "maximum_substep_outgoing_fraction": 0.05275946020890725,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 6.098637220230962e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.009322137140276906,
+          "flux_S": 0.015153876462536353,
+          "forc_tke_surface": 0.0029293097954613315,
+          "wind_x": 0.003619402390050343,
+          "wind_y": 0.004650528664187939
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 289532353837.1882,
+        "heat_input_w": 5691568022181680.0
+      },
+      "transport_inventory": {
+        "net_j": 0.00669899582862854,
+        "gross_j": 15245890040626.863,
+        "roundoff_limit_j": 79.08163935908091,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 24827094137.699257,
+        "surface_signed_power_w": 567340999.3691082,
+        "surface_fraction": 0.022851687604777578,
+        "global_power_defect_w": -0.00014883093535900116,
+        "maximum_allocation_error_m2_s3": 3.812785635986612e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.4324324995946568e-07
+      }
+    },
+    {
+      "step": 10,
+      "forcing_day": 9,
+      "time_seconds": 864000.0,
+      "raw_minimum_m2_s2": 3.258151723111949e-10,
+      "final_minimum_m2_s2": 3.258211139927574e-10,
+      "eke_minimum_m2_s2": 2.6946172219506993e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.5323725561267367,
+      "maximum_full_step_volume_imbalance_fraction": 0.00014212762173126587,
+      "maximum_substep_outgoing_fraction": 0.052982025361249206,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.759824041329242e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.016600328722884753,
+          "flux_S": 0.015175946062895428,
+          "forc_tke_surface": 0.002804856178937898,
+          "wind_x": 0.004026930628640875,
+          "wind_y": 0.004833135046887929
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 289114273524.0619,
+        "heat_input_w": 5565080315495645.0
+      },
+      "transport_inventory": {
+        "net_j": 0.00023864209651947021,
+        "gross_j": 15187166842375.5,
+        "roundoff_limit_j": 79.30483783914313,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 23204058201.717186,
+        "surface_signed_power_w": 516019770.4591784,
+        "surface_fraction": 0.022238341499289598,
+        "global_power_defect_w": -7.241778075695038e-05,
+        "maximum_allocation_error_m2_s3": 1.8740810753154533e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.4511298705854222e-07
+      }
+    },
+    {
+      "step": 11,
+      "forcing_day": 10,
+      "time_seconds": 950400.0,
+      "raw_minimum_m2_s2": 3.251074686466529e-10,
+      "final_minimum_m2_s2": 3.2511349878481456e-10,
+      "eke_minimum_m2_s2": 2.689031505008872e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.5381725655195626,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010395091543682084,
+      "maximum_substep_outgoing_fraction": 0.05312825247624996,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.082197683525802e-20,
+          "flux_S": 6.818615225397118e-20,
+          "forc_tke_surface": 1.2705494208814505e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.009115269990287521,
+          "flux_S": 0.007257567954258497,
+          "forc_tke_surface": 0.0023663998828105247,
+          "wind_x": 0.0028010736007599963,
+          "wind_y": 0.003117541391689317
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 288770200595.81213,
+        "heat_input_w": 5497179711773884.0
+      },
+      "transport_inventory": {
+        "net_j": 0.007386133074760437,
+        "gross_j": 15139721075830.277,
+        "roundoff_limit_j": 79.57275112005567,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 20986909926.47086,
+        "surface_signed_power_w": 448444651.4464074,
+        "surface_fraction": 0.021367826565109646,
+        "global_power_defect_w": -2.1694228053092957e-05,
+        "maximum_allocation_error_m2_s3": 5.816113682013476e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.4745464766291693e-07
+      }
+    },
+    {
+      "step": 12,
+      "forcing_day": 11,
+      "time_seconds": 1036800.0,
+      "raw_minimum_m2_s2": 3.245525402853921e-10,
+      "final_minimum_m2_s2": 3.245586443885062e-10,
+      "eke_minimum_m2_s2": 2.6837894256490336e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.576329693020911,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010734978159753134,
+      "maximum_substep_outgoing_fraction": 0.05319175739676463,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.082197683525802e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.009695258215006324,
+          "flux_S": 0.015371453372449143,
+          "forc_tke_surface": 0.0028119090380245145,
+          "wind_x": 0.0034470105464139257,
+          "wind_y": 0.004339214263432346
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 288499554607.6451,
+        "heat_input_w": 5358349813482218.0
+      },
+      "transport_inventory": {
+        "net_j": -0.011797472834587097,
+        "gross_j": 15148388012942.6,
+        "roundoff_limit_j": 80.03088235914483,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 18141644061.94857,
+        "surface_signed_power_w": 366672536.007452,
+        "surface_fraction": 0.020211648666205183,
+        "global_power_defect_w": -4.995614290237427e-06,
+        "maximum_allocation_error_m2_s3": 1.2924697071141057e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.502424073544507e-07
+      }
+    },
+    {
+      "step": 13,
+      "forcing_day": 12,
+      "time_seconds": 1123200.0,
+      "raw_minimum_m2_s2": 3.2425733568728725e-10,
+      "final_minimum_m2_s2": 3.242635025022625e-10,
+      "eke_minimum_m2_s2": 2.6789275174229427e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.64057005504906,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010913772393460547,
+      "maximum_substep_outgoing_fraction": 0.05317070603221949,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 6.776263578034403e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010137813978405755,
+          "flux_S": 0.01540540218921824,
+          "forc_tke_surface": 0.0034894051124975583,
+          "wind_x": 0.018082936859634108,
+          "wind_y": 0.02415686769426412
+        },
+        "ice_mask_wet_cells": 7,
+        "wind_input_w": 288302028098.2908,
+        "heat_input_w": 5269132842099872.0
+      },
+      "transport_inventory": {
+        "net_j": 0.006188824772834778,
+        "gross_j": 15215362997379.01,
+        "roundoff_limit_j": 80.58222997300213,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 14675928844.523777,
+        "surface_signed_power_w": 275008823.6385988,
+        "surface_fraction": 0.018738767852585797,
+        "global_power_defect_w": -1.9846484065055847e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.5343556413909997e-07
+      }
+    },
+    {
+      "step": 14,
+      "forcing_day": 13,
+      "time_seconds": 1209600.0,
+      "raw_minimum_m2_s2": 3.2452465087789383e-10,
+      "final_minimum_m2_s2": 3.245308809007684e-10,
+      "eke_minimum_m2_s2": 2.674477655302066e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 2.789007824002084,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010938863936211696,
+      "maximum_substep_outgoing_fraction": 0.05306499868430236,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.912791094074942e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010896334378159274,
+          "flux_S": 0.015417315861294342,
+          "forc_tke_surface": 0.0034892427360673347,
+          "wind_x": 0.009028275521297032,
+          "wind_y": 0.007305320196089528
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 288177513798.0872,
+        "heat_input_w": 5141361428064938.0
+      },
+      "transport_inventory": {
+        "net_j": -0.002383291721343994,
+        "gross_j": 15217474073613.38,
+        "roundoff_limit_j": 80.99526319363663,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 10632520301.438297,
+        "surface_signed_power_w": 179657554.21694276,
+        "surface_fraction": 0.01689698670903453,
+        "global_power_defect_w": -1.8496066331863403e-06,
+        "maximum_allocation_error_m2_s3": 3.2311742677852644e-27,
+        "minimum_surface_raw_tke_m2_s2": 1.569801073999543e-07
+      }
+    },
+    {
+      "step": 15,
+      "forcing_day": 14,
+      "time_seconds": 1296000.0,
+      "raw_minimum_m2_s2": 3.2666063273152595e-10,
+      "final_minimum_m2_s2": 3.2666698015626203e-10,
+      "eke_minimum_m2_s2": 2.670466358812489e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.1558506271215703,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001316295723821626,
+      "maximum_substep_outgoing_fraction": 0.05287547902734882,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 7.453889935837843e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013755164207858094,
+          "flux_S": 0.015407237908720162,
+          "forc_tke_surface": 0.00424010651369923,
+          "wind_x": 0.024982587514470068,
+          "wind_y": 0.022583099332867892
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 288125986538.9229,
+        "heat_input_w": 5038145389545657.0
+      },
+      "transport_inventory": {
+        "net_j": -0.0013563930988311768,
+        "gross_j": 15245425182196.812,
+        "roundoff_limit_j": 81.57284831137724,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 6116992175.263561,
+        "surface_signed_power_w": 89137845.77972381,
+        "surface_fraction": 0.014572169331879707,
+        "global_power_defect_w": -6.672926247119904e-07,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.608063307322762e-07
+      }
+    },
+    {
+      "step": 16,
+      "forcing_day": 15,
+      "time_seconds": 1382400.0,
+      "raw_minimum_m2_s2": 3.562345419023735e-10,
+      "final_minimum_m2_s2": 3.5624201893624977e-10,
+      "eke_minimum_m2_s2": 2.6669148566675995e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.1813437160450233,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001082514996308913,
+      "maximum_substep_outgoing_fraction": 0.052603967855591564,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 6.776263578034403e-20,
+          "forc_tke_surface": 1.2705494208814505e-21,
+          "wind_x": 2.7755575615628914e-17,
+          "wind_y": 1.3877787807814457e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.00493538617763651,
+          "flux_S": 0.006271052173087696,
+          "forc_tke_surface": 0.002444356734567475,
+          "wind_x": 0.008593316160442076,
+          "wind_y": 0.01183252415328298
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 288147566374.3993,
+        "heat_input_w": 4939431726868009.0
+      },
+      "transport_inventory": {
+        "net_j": -0.0018178224563598633,
+        "gross_j": 15319297804402.627,
+        "roundoff_limit_j": 82.16390985926695,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": 1089848604.4860592,
+        "surface_signed_power_w": 12105233.711187469,
+        "surface_fraction": 0.011107261743841882,
+        "global_power_defect_w": -2.1222513169050217e-07,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.6484344456666537e-07
+      }
+    },
+    {
+      "step": 17,
+      "forcing_day": 16,
+      "time_seconds": 1468800.0,
+      "raw_minimum_m2_s2": 7.949017768919345e-10,
+      "final_minimum_m2_s2": 7.955347480035133e-10,
+      "eke_minimum_m2_s2": 2.663839034867905e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.208486923987487,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010837284655937776,
+      "maximum_substep_outgoing_fraction": 0.05225548907434279,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010669134574563777,
+          "flux_S": 0.01515894695210011,
+          "forc_tke_surface": 0.003119748214803922,
+          "wind_x": 0.003246760809694268,
+          "wind_y": 0.004311237692998784
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 288242417925.8748,
+        "heat_input_w": 4844071924664839.0
+      },
+      "transport_inventory": {
+        "net_j": 0.008584186434745789,
+        "gross_j": 15594809037432.984,
+        "roundoff_limit_j": 82.99901375807076,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -4428868802.984909,
+        "surface_signed_power_w": -57756011.13681781,
+        "surface_fraction": 0.013040804256358236,
+        "global_power_defect_w": 3.2922253012657166e-07,
+        "maximum_allocation_error_m2_s3": 8.077935669463161e-28,
+        "minimum_surface_raw_tke_m2_s2": 1.6912264580661646e-07
+      }
+    },
+    {
+      "step": 18,
+      "forcing_day": 17,
+      "time_seconds": 1555200.0,
+      "raw_minimum_m2_s2": 1.0420970730770899e-09,
+      "final_minimum_m2_s2": 1.0430062234073009e-09,
+      "eke_minimum_m2_s2": 2.661249041063157e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.236671314373274,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010913940008924959,
+      "maximum_substep_outgoing_fraction": 0.051840648576602366,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.2705494208814505e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.024021631196322654,
+          "flux_S": 0.015201671557369529,
+          "forc_tke_surface": 0.003016590655485469,
+          "wind_x": 0.003757720679144322,
+          "wind_y": 0.00514577958816481
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 288410932928.8471,
+        "heat_input_w": 4727404908373052.0
+      },
+      "transport_inventory": {
+        "net_j": 0.008991539478302002,
+        "gross_j": 15887463416630.191,
+        "roundoff_limit_j": 83.7433427884527,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -10363617841.379429,
+        "surface_signed_power_w": -153554333.48877534,
+        "surface_fraction": 0.01481667269470994,
+        "global_power_defect_w": -1.2386590242385864e-07,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.7386172115654566e-07
+      }
+    },
+    {
+      "step": 19,
+      "forcing_day": 18,
+      "time_seconds": 1641600.0,
+      "raw_minimum_m2_s2": 1.2319058306942485e-09,
+      "final_minimum_m2_s2": 1.233094970560861e-09,
+      "eke_minimum_m2_s2": 2.6591489602655485e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.2614530249812237,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001101824311353365,
+      "maximum_substep_outgoing_fraction": 0.051456924451707194,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.012011911029047652,
+          "flux_S": 0.015376121781622488,
+          "forc_tke_surface": 0.0033608349107157017,
+          "wind_x": 0.003937297289493094,
+          "wind_y": 0.0036859051534113094
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 288652739013.8027,
+        "heat_input_w": 4605615790509013.0
+      },
+      "transport_inventory": {
+        "net_j": 0.007042884826660156,
+        "gross_j": 16067524845049.416,
+        "roundoff_limit_j": 84.58129098527206,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -16669803105.111328,
+        "surface_signed_power_w": -269483701.5147549,
+        "surface_fraction": 0.01616597987483879,
+        "global_power_defect_w": 1.6149133443832397e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.7902264745983398e-07
+      }
+    },
+    {
+      "step": 20,
+      "forcing_day": 19,
+      "time_seconds": 1728000.0,
+      "raw_minimum_m2_s2": 1.3780864071155712e-09,
+      "final_minimum_m2_s2": 1.3795573685485518e-09,
+      "eke_minimum_m2_s2": 2.6575369769741834e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.28250644593241,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011384747277835615,
+      "maximum_substep_outgoing_fraction": 0.05087344496060285,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.011786679529398235,
+          "flux_S": 0.015360700494940118,
+          "forc_tke_surface": 0.002523311069610849,
+          "wind_x": 0.0041082726122407785,
+          "wind_y": 0.0037403920068150467
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 288967976034.22516,
+        "heat_input_w": 4504689024858685.0
+      },
+      "transport_inventory": {
+        "net_j": -0.0031693875789642334,
+        "gross_j": 16238684906906.635,
+        "roundoff_limit_j": 85.3945196667807,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -23161592860.191284,
+        "surface_signed_power_w": -400916462.5219006,
+        "surface_fraction": 0.017309537601404395,
+        "global_power_defect_w": 6.712973117828369e-06,
+        "maximum_allocation_error_m2_s3": 6.462348535570529e-27,
+        "minimum_surface_raw_tke_m2_s2": 1.845639600937586e-07
+      }
+    },
+    {
+      "step": 21,
+      "forcing_day": 20,
+      "time_seconds": 1814400.0,
+      "raw_minimum_m2_s2": 1.4909936099367432e-09,
+      "final_minimum_m2_s2": 1.49274629582427e-09,
+      "eke_minimum_m2_s2": 2.6564062406188553e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.3003490353892193,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001117492919741638,
+      "maximum_substep_outgoing_fraction": 0.0503492585565055,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010538038878268714,
+          "flux_S": 0.015138188560742779,
+          "forc_tke_surface": 0.0027657779815678895,
+          "wind_x": 0.004415458689714002,
+          "wind_y": 0.0034036801958328253
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 289356873562.38135,
+        "heat_input_w": 4402101863382276.0
+      },
+      "transport_inventory": {
+        "net_j": 0.0038557499647140503,
+        "gross_j": 16290126875072.697,
+        "roundoff_limit_j": 85.99691953757885,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -29879162807.12256,
+        "surface_signed_power_w": -548434582.940804,
+        "surface_fraction": 0.018355085330907225,
+        "global_power_defect_w": 2.251937985420227e-05,
+        "maximum_allocation_error_m2_s3": 3.2311742677852644e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.9047973358159242e-07
+      }
+    },
+    {
+      "step": 22,
+      "forcing_day": 21,
+      "time_seconds": 1900800.0,
+      "raw_minimum_m2_s2": 1.5162139697424412e-09,
+      "final_minimum_m2_s2": 1.5169789026225918e-09,
+      "eke_minimum_m2_s2": 2.6557453101149645e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.3145057899123285,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011232330008052704,
+      "maximum_substep_outgoing_fraction": 0.049677942228081584,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 6.776263578034403e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.012641123972219542,
+          "flux_S": 0.015240774737470835,
+          "forc_tke_surface": 0.0030164281649486596,
+          "wind_x": 0.0034897722751606203,
+          "wind_y": 0.003538180304986048
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 289819128730.163,
+        "heat_input_w": 4298522792913020.0
+      },
+      "transport_inventory": {
+        "net_j": 0.014631882309913635,
+        "gross_j": 16322410232983.91,
+        "roundoff_limit_j": 86.58940212983725,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -36641515892.324524,
+        "surface_signed_power_w": -707083081.9728085,
+        "surface_fraction": 0.019297320669009892,
+        "global_power_defect_w": 0.0001670047640800476,
+        "maximum_allocation_error_m2_s3": 3.554291694563791e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.9672859722234867e-07
+      }
+    },
+    {
+      "step": 23,
+      "forcing_day": 22,
+      "time_seconds": 1987200.0,
+      "raw_minimum_m2_s2": 1.5191324437228097e-09,
+      "final_minimum_m2_s2": 1.519902809796103e-09,
+      "eke_minimum_m2_s2": 2.6555384918797587e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.3258262885904175,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011281934662172364,
+      "maximum_substep_outgoing_fraction": 0.048958406737519444,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.082197683525802e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.2705494208814505e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.012899159525603799,
+          "flux_S": 0.015338407829230809,
+          "forc_tke_surface": 0.003148519803235772,
+          "wind_x": 0.004120153753496957,
+          "wind_y": 0.0032916111704872895
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 290354731377.72687,
+        "heat_input_w": 4209821745696858.5
+      },
+      "transport_inventory": {
+        "net_j": -0.004834368824958801,
+        "gross_j": 16326331453209.494,
+        "roundoff_limit_j": 87.2007647257594,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -43338715605.85072,
+        "surface_signed_power_w": -872932169.6169914,
+        "surface_fraction": 0.02014208675577699,
+        "global_power_defect_w": -3.203749656677246e-07,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.9883387955422258e-07
+      }
+    },
+    {
+      "step": 24,
+      "forcing_day": 23,
+      "time_seconds": 2073600.0,
+      "raw_minimum_m2_s2": 1.5185189452106473e-09,
+      "final_minimum_m2_s2": 1.5192913315038892e-09,
+      "eke_minimum_m2_s2": 2.6557667263675973e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.334469210505727,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001132192181299233,
+      "maximum_substep_outgoing_fraction": 0.048216526565619776,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.785736151986797e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.01942765067469015,
+          "flux_S": 0.015186744646326938,
+          "forc_tke_surface": 0.0034954811498943248,
+          "wind_x": 0.03867805555249478,
+          "wind_y": 0.04607838693346513
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 290963553732.4611,
+        "heat_input_w": 4110093392628150.0
+      },
+      "transport_inventory": {
+        "net_j": -0.009883686900138855,
+        "gross_j": 16353229714687.926,
+        "roundoff_limit_j": 88.03688027987839,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -49952144482.658424,
+        "surface_signed_power_w": -1044448673.5749583,
+        "surface_fraction": 0.020908985678033364,
+        "global_power_defect_w": 8.333474397659302e-06,
+        "maximum_allocation_error_m2_s3": 1.2924697071141057e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.9881924420335926e-07
+      }
+    },
+    {
+      "step": 25,
+      "forcing_day": 24,
+      "time_seconds": 2160000.0,
+      "raw_minimum_m2_s2": 1.5159843999402758e-09,
+      "final_minimum_m2_s2": 1.5167559060571868e-09,
+      "eke_minimum_m2_s2": 2.656408867535008e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.435844553366137,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011342596559595426,
+      "maximum_substep_outgoing_fraction": 0.04744511385161289,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.082197683525802e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.01691557690910995,
+          "flux_S": 0.015068945269325305,
+          "forc_tke_surface": 0.0036084559249890905,
+          "wind_x": 0.039996992820977455,
+          "wind_y": 0.04743952227206763
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 291645362478.0397,
+        "heat_input_w": 4014763493219395.5
+      },
+      "transport_inventory": {
+        "net_j": -0.003956586122512817,
+        "gross_j": 16387903955867.307,
+        "roundoff_limit_j": 88.86500308071491,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -56433851698.53964,
+        "surface_signed_power_w": -1219135995.3184257,
+        "surface_fraction": 0.02160292020879329,
+        "global_power_defect_w": -7.789582014083862e-06,
+        "maximum_allocation_error_m2_s3": 3.877409121342317e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.8756585793682483e-07
+      }
+    },
+    {
+      "step": 26,
+      "forcing_day": 25,
+      "time_seconds": 2246400.0,
+      "raw_minimum_m2_s2": 1.5123971214256024e-09,
+      "final_minimum_m2_s2": 1.5131651106559416e-09,
+      "eke_minimum_m2_s2": 2.657442965300556e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 3.6413946427240558,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011339250705913525,
+      "maximum_substep_outgoing_fraction": 0.046661112757653486,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 4.163336342344337e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.028410125475520197,
+          "flux_S": 0.015438049015564666,
+          "forc_tke_surface": 0.003790384480969166,
+          "wind_x": 0.051056850353350836,
+          "wind_y": 0.04902499107472817
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 292399953737.20123,
+        "heat_input_w": 3921334365283469.0
+      },
+      "transport_inventory": {
+        "net_j": 0.0018660128116607666,
+        "gross_j": 16391805147713.807,
+        "roundoff_limit_j": 89.61271342482159,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -62686098168.58108,
+        "surface_signed_power_w": -1392706987.1313684,
+        "surface_fraction": 0.02221715863357735,
+        "global_power_defect_w": -4.507601261138916e-06,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.7711768654395372e-07
+      }
+    },
+    {
+      "step": 27,
+      "forcing_day": 26,
+      "time_seconds": 2332800.0,
+      "raw_minimum_m2_s2": 1.5082399054448297e-09,
+      "final_minimum_m2_s2": 1.5090018812714644e-09,
+      "eke_minimum_m2_s2": 2.658847587723938e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 4.5086253242600645,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011299452017483811,
+      "maximum_substep_outgoing_fraction": 0.04587636632147937,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.082197683525802e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.015634742745762497,
+          "flux_S": 0.015301508324331,
+          "forc_tke_surface": 0.0035449218439984804,
+          "wind_x": 0.05398206111248042,
+          "wind_y": 0.05580802320731101
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 293227094603.4581,
+        "heat_input_w": 3836299366158464.5
+      },
+      "transport_inventory": {
+        "net_j": 0.0014163553714752197,
+        "gross_j": 16343519719945.094,
+        "roundoff_limit_j": 90.57561067189451,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -68691394572.67198,
+        "surface_signed_power_w": -1563501341.9854226,
+        "surface_fraction": 0.022761240352040284,
+        "global_power_defect_w": -3.896653652191162e-06,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.674840882687219e-07
+      }
+    },
+    {
+      "step": 28,
+      "forcing_day": 27,
+      "time_seconds": 2419200.0,
+      "raw_minimum_m2_s2": 1.5037853206629e-09,
+      "final_minimum_m2_s2": 1.5045388490961297e-09,
+      "eke_minimum_m2_s2": 2.6606032398263094e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 4.917771165328559,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011242163925180383,
+      "maximum_substep_outgoing_fraction": 0.04525650681253729,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.03353787340561424,
+          "flux_S": 0.015181837925461678,
+          "forc_tke_surface": 0.00496271680673277,
+          "wind_x": 0.07320526861443036,
+          "wind_y": 0.08392444081460093
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 294126651362.6197,
+        "heat_input_w": 3737683967422623.5
+      },
+      "transport_inventory": {
+        "net_j": 0.0038763582706451416,
+        "gross_j": 16383234468949.29,
+        "roundoff_limit_j": 91.57566197507475,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -74394736857.92892,
+        "surface_signed_power_w": -1728551350.1648815,
+        "surface_fraction": 0.023234860733036572,
+        "global_power_defect_w": -4.2691826820373535e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.5867188215789118e-07
+      }
+    },
+    {
+      "step": 29,
+      "forcing_day": 28,
+      "time_seconds": 2505600.0,
+      "raw_minimum_m2_s2": 1.4991949426107366e-09,
+      "final_minimum_m2_s2": 1.4999538404625177e-09,
+      "eke_minimum_m2_s2": 2.6626937075157186e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 5.697945371713992,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011170159058635137,
+      "maximum_substep_outgoing_fraction": 0.04528228747999109,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.024635007155661817,
+          "flux_S": 0.015185816083984784,
+          "forc_tke_surface": 0.003973414363743585,
+          "wind_x": 0.06554580318021702,
+          "wind_y": 0.10084478731800756
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 295098760265.0988,
+        "heat_input_w": 3646591408316388.5
+      },
+      "transport_inventory": {
+        "net_j": 0.023714005947113037,
+        "gross_j": 16424926909090.771,
+        "roundoff_limit_j": 92.54672332475826,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -79795692613.40952,
+        "surface_signed_power_w": -1887008111.962214,
+        "surface_fraction": 0.023647994649339078,
+        "global_power_defect_w": -1.3597309589385986e-05,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.507138592695083e-07
+      }
+    },
+    {
+      "step": 30,
+      "forcing_day": 29,
+      "time_seconds": 2592000.0,
+      "raw_minimum_m2_s2": 1.4945773366976197e-09,
+      "final_minimum_m2_s2": 1.495340654216158e-09,
+      "eke_minimum_m2_s2": 2.665107297668341e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 5.7508947948810745,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011103463777763788,
+      "maximum_substep_outgoing_fraction": 0.04531530223979225,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.022265981009322464,
+          "flux_S": 0.015273969006757418,
+          "forc_tke_surface": 0.004232366739356259,
+          "wind_x": 0.06019796783889923,
+          "wind_y": 0.07737399905515142
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 296143878392.1717,
+        "heat_input_w": 3562959317389237.5
+      },
+      "transport_inventory": {
+        "net_j": 0.0013587772846221924,
+        "gross_j": 16466076162110.72,
+        "roundoff_limit_j": 93.48400249450424,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -84854480585.96637,
+        "surface_signed_power_w": -2036568899.8583624,
+        "surface_fraction": 0.02400072318862535,
+        "global_power_defect_w": -1.3336539268493652e-06,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.4364706663046472e-07
+      },
+      "observables": {
+        "heat": 1215.0219910777078,
+        "acc": 127.64286742102028,
+        "amoc": 11.702808450291386
+      }
+    },
+    {
+      "step": 31,
+      "forcing_day": 30,
+      "time_seconds": 2678400.0,
+      "raw_minimum_m2_s2": 1.489994813380462e-09,
+      "final_minimum_m2_s2": 1.490761162156616e-09,
+      "eke_minimum_m2_s2": 2.6678379465072045e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 5.8267565051684995,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011027195824939467,
+      "maximum_substep_outgoing_fraction": 0.045355812129331624,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 2.710505431213761e-20,
+          "flux_S": 1.6940658945086007e-21,
+          "forc_tke_surface": 0.0,
+          "wind_x": 0.0,
+          "wind_y": 0.0
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.005601503862705624,
+          "flux_S": 0.00015874128407487322,
+          "forc_tke_surface": 0.0,
+          "wind_x": 0.0,
+          "wind_y": 0.0
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 297262512156.43835,
+        "heat_input_w": 3469095954998771.5
+      },
+      "transport_inventory": {
+        "net_j": 0.0028061717748641968,
+        "gross_j": 16512811675653.566,
+        "roundoff_limit_j": 94.36543583534863,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -89619848881.88133,
+        "surface_signed_power_w": -2178536140.306863,
+        "surface_fraction": 0.024308634387212216,
+        "global_power_defect_w": -9.618699550628662e-06,
+        "maximum_allocation_error_m2_s3": 7.754818242684634e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.375608890236278e-07
+      }
+    },
+    {
+      "step": 32,
+      "forcing_day": 31,
+      "time_seconds": 2764800.0,
+      "raw_minimum_m2_s2": 1.4854895042305061e-09,
+      "final_minimum_m2_s2": 1.4862574066603812e-09,
+      "eke_minimum_m2_s2": 2.670886167614673e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 5.932986740305482,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001093289866836131,
+      "maximum_substep_outgoing_fraction": 0.045403723672861614,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.743384504624082e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.02868991799128403,
+          "flux_S": 0.015331284739875191,
+          "forc_tke_surface": 0.0031565784498270794,
+          "wind_x": 0.0015569535059607518,
+          "wind_y": 0.0026577543284096294
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 296840577387.57605,
+        "heat_input_w": 3323833740078821.5
+      },
+      "transport_inventory": {
+        "net_j": 0.005500659346580505,
+        "gross_j": 16523602669006.729,
+        "roundoff_limit_j": 95.04925428286113,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -94103652979.2367,
+        "surface_signed_power_w": -2312908413.217893,
+        "surface_fraction": 0.024578306367428904,
+        "global_power_defect_w": -2.428889274597168e-06,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.4199045219560022e-07
+      }
+    },
+    {
+      "step": 33,
+      "forcing_day": 32,
+      "time_seconds": 2851200.0,
+      "raw_minimum_m2_s2": 1.4810929968703463e-09,
+      "final_minimum_m2_s2": 1.4818635551631704e-09,
+      "eke_minimum_m2_s2": 2.6742627982195004e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 6.06013360323801,
+      "maximum_full_step_volume_imbalance_fraction": 7.566483628763895e-05,
+      "maximum_substep_outgoing_fraction": 0.045478951441081945,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010974396041186264,
+          "flux_S": 0.015454971022319026,
+          "forc_tke_surface": 0.003015165305241675,
+          "wind_x": 0.0032610141285971564,
+          "wind_y": 0.003932690218214428
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 296517755211.4218,
+        "heat_input_w": 3180437240450120.0
+      },
+      "transport_inventory": {
+        "net_j": -0.0038028210401535034,
+        "gross_j": 16550598090212.246,
+        "roundoff_limit_j": 95.62537706514281,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -98450629150.40103,
+        "surface_signed_power_w": -2445379375.7858634,
+        "surface_fraction": 0.024838636348886167,
+        "global_power_defect_w": -1.1913478374481201e-05,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.4722782529987709e-07
+      }
+    },
+    {
+      "step": 34,
+      "forcing_day": 33,
+      "time_seconds": 2937600.0,
+      "raw_minimum_m2_s2": 1.476822611775005e-09,
+      "final_minimum_m2_s2": 1.477596153420431e-09,
+      "eke_minimum_m2_s2": 2.67798776602902e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 6.203477245460378,
+      "maximum_full_step_volume_imbalance_fraction": 9.541296428199109e-05,
+      "maximum_substep_outgoing_fraction": 0.04556549666357782,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014676346860416445,
+          "flux_S": 0.015205583261777875,
+          "forc_tke_surface": 0.0028087678545878855,
+          "wind_x": 0.00617290402610397,
+          "wind_y": 0.010256755288721811
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 296293860014.9262,
+        "heat_input_w": 3046249065186166.5
+      },
+      "transport_inventory": {
+        "net_j": -0.0014779269695281982,
+        "gross_j": 16671504734546.084,
+        "roundoff_limit_j": 96.21911502471639,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -102479055440.74188,
+        "surface_signed_power_w": -2567794622.231697,
+        "surface_fraction": 0.025056774881346507,
+        "global_power_defect_w": 1.1444091796875e-05,
+        "maximum_allocation_error_m2_s3": 7.754818242684634e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.52657645169452e-07
+      }
+    },
+    {
+      "step": 35,
+      "forcing_day": 34,
+      "time_seconds": 3024000.0,
+      "raw_minimum_m2_s2": 1.4726934849502839e-09,
+      "final_minimum_m2_s2": 1.4734701745955872e-09,
+      "eke_minimum_m2_s2": 2.6820865070015784e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 6.360273656108362,
+      "maximum_full_step_volume_imbalance_fraction": 8.53655931385366e-05,
+      "maximum_substep_outgoing_fraction": 0.04565981284856588,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.743384504624082e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014478945508815066,
+          "flux_S": 0.015336615797882836,
+          "forc_tke_surface": 0.004159980531021196,
+          "wind_x": 0.0027388163123342486,
+          "wind_y": 0.0035191849586273766
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 296168846072.2491,
+        "heat_input_w": 2903737808307364.5
+      },
+      "transport_inventory": {
+        "net_j": 0.004046693444252014,
+        "gross_j": 16730325560187.857,
+        "roundoff_limit_j": 96.69572077609733,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -106128919129.32175,
+        "surface_signed_power_w": -2677295041.8227367,
+        "surface_fraction": 0.025226819078034333,
+        "global_power_defect_w": 1.0542571544647217e-05,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.582016890500154e-07
+      }
+    },
+    {
+      "step": 36,
+      "forcing_day": 35,
+      "time_seconds": 3110400.0,
+      "raw_minimum_m2_s2": 1.4687185959413186e-09,
+      "final_minimum_m2_s2": 1.4694984198266018e-09,
+      "eke_minimum_m2_s2": 2.6865930572282846e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 6.531892020339717,
+      "maximum_full_step_volume_imbalance_fraction": 6.429513355170928e-05,
+      "maximum_substep_outgoing_fraction": 0.04575792540873089,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.0186702124817295e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.012571151904120543,
+          "flux_S": 0.014898311568954386,
+          "forc_tke_surface": 0.00308836923969769,
+          "wind_x": 0.005603925993488717,
+          "wind_y": 0.003815300664901752
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 296142776690.7707,
+        "heat_input_w": 2775292525333446.0
+      },
+      "transport_inventory": {
+        "net_j": -0.02237921953201294,
+        "gross_j": 16770582260769.04,
+        "roundoff_limit_j": 97.07543719551529,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -109291487600.5514,
+        "surface_signed_power_w": -2769351024.9198756,
+        "surface_fraction": 0.02533912828638178,
+        "global_power_defect_w": 3.285706043243408e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.637977675630569e-07
+      }
+    },
+    {
+      "step": 37,
+      "forcing_day": 36,
+      "time_seconds": 3196800.0,
+      "raw_minimum_m2_s2": 1.4649104106071582e-09,
+      "final_minimum_m2_s2": 1.465693158275852e-09,
+      "eke_minimum_m2_s2": 2.6904504764027873e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 6.728206535195287,
+      "maximum_full_step_volume_imbalance_fraction": 7.518748054661144e-05,
+      "maximum_substep_outgoing_fraction": 0.04586900053077566,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.912791094074942e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.021317679386906912,
+          "flux_S": 0.015169369638081746,
+          "forc_tke_surface": 0.004087058727829503,
+          "wind_x": 0.008180094800755003,
+          "wind_y": 0.00846674282079115
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 296216306809.63617,
+        "heat_input_w": 2651790949584560.5
+      },
+      "transport_inventory": {
+        "net_j": -0.004069238901138306,
+        "gross_j": 16787597587091.846,
+        "roundoff_limit_j": 97.47696638764648,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -111909779886.37262,
+        "surface_signed_power_w": -2841581005.935146,
+        "surface_fraction": 0.025391712938943673,
+        "global_power_defect_w": 2.9802322387695312e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.6940185482810845e-07
+      }
+    },
+    {
+      "step": 38,
+      "forcing_day": 37,
+      "time_seconds": 3283200.0,
+      "raw_minimum_m2_s2": 1.4612806430811017e-09,
+      "final_minimum_m2_s2": 1.4620659171932593e-09,
+      "eke_minimum_m2_s2": 2.6831163281736703e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 6.995952395527205,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010584550738282815,
+      "maximum_substep_outgoing_fraction": 0.04596642213543855,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 8.046812998915853e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.020570407614221593,
+          "flux_S": 0.015440122694994368,
+          "forc_tke_surface": 0.003432369631319617,
+          "wind_x": 0.01707667319325472,
+          "wind_y": 0.016492821487741758
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 296390092235.23285,
+        "heat_input_w": 2525483363365490.5
+      },
+      "transport_inventory": {
+        "net_j": -0.015245378017425537,
+        "gross_j": 16788321779971.36,
+        "roundoff_limit_j": 97.76633057035595,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -113935408660.18698,
+        "surface_signed_power_w": -2892133365.429647,
+        "surface_fraction": 0.025383973247995725,
+        "global_power_defect_w": 2.9802322387695312e-08,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.7497527480176336e-07
+      }
+    },
+    {
+      "step": 39,
+      "forcing_day": 38,
+      "time_seconds": 3369600.0,
+      "raw_minimum_m2_s2": 1.457840236564646e-09,
+      "final_minimum_m2_s2": 1.458627457675034e-09,
+      "eke_minimum_m2_s2": 2.676344017254031e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 7.736411742650239,
+      "maximum_full_step_volume_imbalance_fraction": 0.00013017876687062036,
+      "maximum_substep_outgoing_fraction": 0.04604124429993774,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013548826003891378,
+          "flux_S": 0.015202129784636455,
+          "forc_tke_surface": 0.0031087604399873464,
+          "wind_x": 0.004100367849986734,
+          "wind_y": 0.0030795463384223794
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 296663090139.9861,
+        "heat_input_w": 2391138517381230.0
+      },
+      "transport_inventory": {
+        "net_j": 0.012374043464660645,
+        "gross_j": 16777310487765.951,
+        "roundoff_limit_j": 98.00839619114777,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -115336256084.7945,
+        "surface_signed_power_w": -2920036314.123803,
+        "surface_fraction": 0.025317592344743796,
+        "global_power_defect_w": -1.0870397090911865e-05,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.8048682647913252e-07
+      }
+    },
+    {
+      "step": 40,
+      "forcing_day": 39,
+      "time_seconds": 3456000.0,
+      "raw_minimum_m2_s2": 1.4545991437684777e-09,
+      "final_minimum_m2_s2": 1.4553875427527647e-09,
+      "eke_minimum_m2_s2": 2.6702131885840282e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.116063887368743,
+      "maximum_full_step_volume_imbalance_fraction": 0.00014509679447643762,
+      "maximum_substep_outgoing_fraction": 0.04610741215858553,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.743384504624082e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.015123753189552279,
+          "flux_S": 0.01523340721960458,
+          "forc_tke_surface": 0.002617635980828401,
+          "wind_x": 0.003131444201545083,
+          "wind_y": 0.0038978449150106824
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 297034827389.2567,
+        "heat_input_w": 2280602708027588.0
+      },
+      "transport_inventory": {
+        "net_j": -0.006132364273071289,
+        "gross_j": 16747372951886.729,
+        "roundoff_limit_j": 98.17843572138669,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -116088008849.66637,
+        "surface_signed_power_w": -2924776190.456943,
+        "surface_fraction": 0.025194472878284267,
+        "global_power_defect_w": -1.862645149230957e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.7896523047710505e-07
+      }
+    },
+    {
+      "step": 41,
+      "forcing_day": 40,
+      "time_seconds": 3542400.0,
+      "raw_minimum_m2_s2": 1.4515673508313092e-09,
+      "final_minimum_m2_s2": 1.4523559593609893e-09,
+      "eke_minimum_m2_s2": 2.6648074020996545e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.185352805467963,
+      "maximum_full_step_volume_imbalance_fraction": 0.00014958593446105076,
+      "maximum_substep_outgoing_fraction": 0.04639428580608931,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.904850160194433e-20,
+          "flux_S": 6.860966872759833e-20,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 2.7755575615628914e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.017089454774389726,
+          "flux_S": 0.007998804712024698,
+          "forc_tke_surface": 0.0031284015664535497,
+          "wind_x": 0.0031327746541623827,
+          "wind_y": 0.0028213547460110918
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 297505157455.8138,
+        "heat_input_w": 2161533708171024.2
+      },
+      "transport_inventory": {
+        "net_j": -0.016512930393218994,
+        "gross_j": 16726705219637.156,
+        "roundoff_limit_j": 98.34214296618768,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -116230583480.26752,
+        "surface_signed_power_w": -2908728515.961942,
+        "surface_fraction": 0.025025500422234025,
+        "global_power_defect_w": -8.568167686462402e-06,
+        "maximum_allocation_error_m2_s3": 1.0339757656912846e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.757610271609899e-07
+      }
+    },
+    {
+      "step": 42,
+      "forcing_day": 41,
+      "time_seconds": 3628800.0,
+      "raw_minimum_m2_s2": 1.4487543680515643e-09,
+      "final_minimum_m2_s2": 1.4495420072979885e-09,
+      "eke_minimum_m2_s2": 2.660212537347931e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.234284727440881,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001449293405425895,
+      "maximum_substep_outgoing_fraction": 0.047032512760107864,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.743384504624082e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014719141929424582,
+          "flux_S": 0.015153198888199534,
+          "forc_tke_surface": 0.003231740114335088,
+          "wind_x": 0.002954025669652722,
+          "wind_y": 0.004630404377558735
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 298073282513.7163,
+        "heat_input_w": 2045948651897128.8
+      },
+      "transport_inventory": {
+        "net_j": 0.01730024814605713,
+        "gross_j": 16739201903698.281,
+        "roundoff_limit_j": 98.57575592606796,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -115812077166.4008,
+        "surface_signed_power_w": -2874327817.545751,
+        "surface_fraction": 0.024818895298940772,
+        "global_power_defect_w": -2.942979335784912e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.730278037084208e-07
+      }
+    },
+    {
+      "step": 43,
+      "forcing_day": 42,
+      "time_seconds": 3715200.0,
+      "raw_minimum_m2_s2": 1.4461687879404135e-09,
+      "final_minimum_m2_s2": 1.4469540581726852e-09,
+      "eke_minimum_m2_s2": 2.6565151274130423e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.277362583748378,
+      "maximum_full_step_volume_imbalance_fraction": 0.00013399896593972727,
+      "maximum_substep_outgoing_fraction": 0.047748059690559605,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.743384504624082e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.016766047972786847,
+          "flux_S": 0.01529874385362035,
+          "forc_tke_surface": 0.0031742850728112932,
+          "wind_x": 0.022160075506394775,
+          "wind_y": 0.023330877793723663
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 298738693509.4209,
+        "heat_input_w": 1947221141270359.8
+      },
+      "transport_inventory": {
+        "net_j": -0.003165692090988159,
+        "gross_j": 16767999686220.367,
+        "roundoff_limit_j": 98.70955149570511,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -114855826962.15501,
+        "surface_signed_power_w": -2822961874.670507,
+        "surface_fraction": 0.024578307860694544,
+        "global_power_defect_w": 4.470348358154297e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.7076229376564505e-07
+      }
+    },
+    {
+      "step": 44,
+      "forcing_day": 43,
+      "time_seconds": 3801600.0,
+      "raw_minimum_m2_s2": 1.4438205710163441e-09,
+      "final_minimum_m2_s2": 1.4446018496155324e-09,
+      "eke_minimum_m2_s2": 2.6538016237871337e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.31943547328809,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001201331418994868,
+      "maximum_substep_outgoing_fraction": 0.048534264053972445,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.0186702124817295e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013649605664002952,
+          "flux_S": 0.01541445267251677,
+          "forc_tke_surface": 0.003658548813461323,
+          "wind_x": 0.009028896542886418,
+          "wind_y": 0.014658706371692594
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 299501047750.9078,
+        "heat_input_w": 1824295076221945.2
+      },
+      "transport_inventory": {
+        "net_j": 0.017256200313568115,
+        "gross_j": 16779951258969.773,
+        "roundoff_limit_j": 98.72848195067675,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -113471816381.18309,
+        "surface_signed_power_w": -2759622924.8012934,
+        "surface_fraction": 0.02431989733495549,
+        "global_power_defect_w": 2.1830201148986816e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.6895136719579444e-07
+      }
+    },
+    {
+      "step": 45,
+      "forcing_day": 44,
+      "time_seconds": 3888000.0,
+      "raw_minimum_m2_s2": 1.4417200440104519e-09,
+      "final_minimum_m2_s2": 1.442495486200244e-09,
+      "eke_minimum_m2_s2": 2.652154967258399e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.361399435958848,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010616909144020719,
+      "maximum_substep_outgoing_fraction": 0.04938281704304089,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 6.776263578034403e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 4.235164736271502e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.017320377872348653,
+          "flux_S": 0.015320320677631059,
+          "forc_tke_surface": 0.0042274891405647335,
+          "wind_x": 0.01550022966608299,
+          "wind_y": 0.021745952639993658
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 300359887872.33325,
+        "heat_input_w": 1719671111162041.8
+      },
+      "transport_inventory": {
+        "net_j": 0.024384021759033203,
+        "gross_j": 16795611761160.062,
+        "roundoff_limit_j": 98.71832417796023,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -111728487525.18185,
+        "surface_signed_power_w": -2687033115.339989,
+        "surface_fraction": 0.024049668753766792,
+        "global_power_defect_w": 5.677342414855957e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.675636754485163e-07
+      }
+    },
+    {
+      "step": 46,
+      "forcing_day": 45,
+      "time_seconds": 3974400.0,
+      "raw_minimum_m2_s2": 1.4398779949513883e-09,
+      "final_minimum_m2_s2": 1.4406455397718803e-09,
+      "eke_minimum_m2_s2": 2.6516538383638625e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.403005014063606,
+      "maximum_full_step_volume_imbalance_fraction": 9.39752101180174e-05,
+      "maximum_substep_outgoing_fraction": 0.05031404156599662,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 2.710505431213761e-20,
+          "flux_S": 3.3881317890172014e-21,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 2.7755575615628914e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.00786457264677734,
+          "flux_S": 0.00025616492691777406,
+          "forc_tke_surface": 0.0031468579390333466,
+          "wind_x": 0.014413114373857127,
+          "wind_y": 0.014024850979982217
+        },
+        "ice_mask_wet_cells": 7,
+        "wind_input_w": 301314918976.61993,
+        "heat_input_w": 1634043937320468.8
+      },
+      "transport_inventory": {
+        "net_j": 0.01651519536972046,
+        "gross_j": 16820449429305.152,
+        "roundoff_limit_j": 98.72329065857896,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -109655612498.86893,
+        "surface_signed_power_w": -2606251706.185924,
+        "surface_fraction": 0.023767608850963347,
+        "global_power_defect_w": -1.66967511177063e-05,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.6479822847589373e-07
+      }
+    },
+    {
+      "step": 47,
+      "forcing_day": 46,
+      "time_seconds": 4060800.0,
+      "raw_minimum_m2_s2": 1.438307286197311e-09,
+      "final_minimum_m2_s2": 1.4390646711654033e-09,
+      "eke_minimum_m2_s2": 2.652371646111665e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.442895752992094,
+      "maximum_full_step_volume_imbalance_fraction": 8.518100186198552e-05,
+      "maximum_substep_outgoing_fraction": 0.05129247588321358,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.016236165763898493,
+          "flux_S": 0.015071488171186564,
+          "forc_tke_surface": 0.003111959718764377,
+          "wind_x": 0.0031156161004722532,
+          "wind_y": 0.005488952084160133
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 302365836540.8642,
+        "heat_input_w": 1517966894245047.8
+      },
+      "transport_inventory": {
+        "net_j": 0.018311232328414917,
+        "gross_j": 16837079036137.71,
+        "roundoff_limit_j": 98.66728199931231,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -107296450792.64299,
+        "surface_signed_power_w": -2518969019.555887,
+        "surface_fraction": 0.02347672267765828,
+        "global_power_defect_w": -6.094574928283691e-06,
+        "maximum_allocation_error_m2_s3": 7.754818242684634e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.6216417982995166e-07
+      }
+    },
+    {
+      "step": 48,
+      "forcing_day": 47,
+      "time_seconds": 4147200.0,
+      "raw_minimum_m2_s2": 1.4370245004225442e-09,
+      "final_minimum_m2_s2": 1.4377692849717465e-09,
+      "eke_minimum_m2_s2": 2.6543751403052533e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.479657167788465,
+      "maximum_full_step_volume_imbalance_fraction": 7.843119308993972e-05,
+      "maximum_substep_outgoing_fraction": 0.0523053224162449,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.912791094074942e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013884697564463328,
+          "flux_S": 0.015332571944768914,
+          "forc_tke_surface": 0.0033032711600701646,
+          "wind_x": 0.0032844894892467376,
+          "wind_y": 0.005220668617226694
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 303512148062.0621,
+        "heat_input_w": 1432587706875912.0
+      },
+      "transport_inventory": {
+        "net_j": 0.0016509294509887695,
+        "gross_j": 16821975163798.121,
+        "roundoff_limit_j": 98.49066875214676,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -104724593173.3183,
+        "surface_signed_power_w": -2427849761.23968,
+        "surface_fraction": 0.02318318637172082,
+        "global_power_defect_w": -4.626810550689697e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.6052667236146005e-07
+      }
+    },
+    {
+      "step": 49,
+      "forcing_day": 48,
+      "time_seconds": 4233600.0,
+      "raw_minimum_m2_s2": 1.4360500761203523e-09,
+      "final_minimum_m2_s2": 1.4367796696568872e-09,
+      "eke_minimum_m2_s2": 2.657723251579417e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.51249373537862,
+      "maximum_full_step_volume_imbalance_fraction": 7.403993947468994e-05,
+      "maximum_substep_outgoing_fraction": 0.05333917114056318,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.870439446712227e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013525521144831883,
+          "flux_S": 0.015308105830190728,
+          "forc_tke_surface": 0.00261681239901104,
+          "wind_x": 0.00447606211391112,
+          "wind_y": 0.0037021678627570946
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 304753491342.3884,
+        "heat_input_w": 1324143856468786.5
+      },
+      "transport_inventory": {
+        "net_j": 0.021801769733428955,
+        "gross_j": 16790687574829.428,
+        "roundoff_limit_j": 98.26163181082035,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -101984448846.31952,
+        "surface_signed_power_w": -2334316630.7761855,
+        "surface_fraction": 0.022888946865749795,
+        "global_power_defect_w": 6.2212347984313965e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.5976034672748455e-07
+      }
+    },
+    {
+      "step": 50,
+      "forcing_day": 49,
+      "time_seconds": 4320000.0,
+      "raw_minimum_m2_s2": 1.435410250794884e-09,
+      "final_minimum_m2_s2": 1.4361219535666378e-09,
+      "eke_minimum_m2_s2": 2.6624659858048775e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.540776599382196,
+      "maximum_full_step_volume_imbalance_fraction": 7.28787391255114e-05,
+      "maximum_substep_outgoing_fraction": 0.05438052331238453,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.955142741437657e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014502542888886116,
+          "flux_S": 0.015323697022144376,
+          "forc_tke_surface": 0.0032614845951138565,
+          "wind_x": 0.0032976757287942037,
+          "wind_y": 0.0036914737436565164
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 306089622837.38416,
+        "heat_input_w": 1238916455777898.8
+      },
+      "transport_inventory": {
+        "net_j": -0.010324239730834961,
+        "gross_j": 16750148032389.62,
+        "roundoff_limit_j": 98.00281709980221,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -99148817199.02344,
+        "surface_signed_power_w": -2240800939.5103164,
+        "surface_fraction": 0.022600379942125895,
+        "global_power_defect_w": 5.587935447692871e-06,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.597274445090653e-07
+      }
+    },
+    {
+      "step": 51,
+      "forcing_day": 50,
+      "time_seconds": 4406400.0,
+      "raw_minimum_m2_s2": 1.4351365351593107e-09,
+      "final_minimum_m2_s2": 1.4358275813556158e-09,
+      "eke_minimum_m2_s2": 2.668643404145345e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.563896692358185,
+      "maximum_full_step_volume_imbalance_fraction": 7.413988453062679e-05,
+      "maximum_substep_outgoing_fraction": 0.05541631869500164,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.870439446712227e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.0135094953839553,
+          "flux_S": 0.015233220009399999,
+          "forc_tke_surface": 0.0029229529582849387,
+          "wind_x": 0.002835315419127308,
+          "wind_y": 0.004285751316398446
+        },
+        "ice_mask_wet_cells": 7,
+        "wind_input_w": 307520396108.586,
+        "heat_input_w": 1162002141515435.5
+      },
+      "transport_inventory": {
+        "net_j": -0.0030195415019989014,
+        "gross_j": 16725225214089.898,
+        "roundoff_limit_j": 97.78437231866455,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -96242708945.09836,
+        "surface_signed_power_w": -2147784371.041685,
+        "surface_fraction": 0.022316333305485908,
+        "global_power_defect_w": -4.090368747711182e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.6031107642705664e-07
+      }
+    },
+    {
+      "step": 52,
+      "forcing_day": 51,
+      "time_seconds": 4492800.0,
+      "raw_minimum_m2_s2": 1.4352670567124446e-09,
+      "final_minimum_m2_s2": 1.4359346604493296e-09,
+      "eke_minimum_m2_s2": 2.676284732739262e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.581954894673535,
+      "maximum_full_step_volume_imbalance_fraction": 7.756652487250414e-05,
+      "maximum_substep_outgoing_fraction": 0.056434409382206625,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.828087799349512e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.015175455463453787,
+          "flux_S": 0.015461910119373142,
+          "forc_tke_surface": 0.002795524978564987,
+          "wind_x": 0.0032298694273912394,
+          "wind_y": 0.005568888028083081
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 309045804927.4441,
+        "heat_input_w": 1058400777412104.6
+      },
+      "transport_inventory": {
+        "net_j": -0.00080832839012146,
+        "gross_j": 16715435956938.824,
+        "roundoff_limit_j": 97.61738189288819,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -93293367661.11879,
+        "surface_signed_power_w": -2055896609.164752,
+        "surface_fraction": 0.022036899950194137,
+        "global_power_defect_w": -6.601214408874512e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.61430306216971e-07
+      }
+    },
+    {
+      "step": 53,
+      "forcing_day": 52,
+      "time_seconds": 4579200.0,
+      "raw_minimum_m2_s2": 1.435847086290479e-09,
+      "final_minimum_m2_s2": 1.4364884937808436e-09,
+      "eke_minimum_m2_s2": 2.685407637077903e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.594968524448381,
+      "maximum_full_step_volume_imbalance_fraction": 8.283705415853258e-05,
+      "maximum_substep_outgoing_fraction": 0.05742403073008152,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.701032857261367e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014351309708273974,
+          "flux_S": 0.015170976999143713,
+          "forc_tke_surface": 0.003066528008757354,
+          "wind_x": 0.005695641761233206,
+          "wind_y": 0.004030229906000685
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 310666043584.8774,
+        "heat_input_w": 991890890417982.5
+      },
+      "transport_inventory": {
+        "net_j": 0.010552018880844116,
+        "gross_j": 16689502689867.818,
+        "roundoff_limit_j": 97.408120049643,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -90315752523.58028,
+        "surface_signed_power_w": -1965387828.652079,
+        "surface_fraction": 0.021761296050087628,
+        "global_power_defect_w": -4.41819429397583e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.630271349324108e-07
+      }
+    },
+    {
+      "step": 54,
+      "forcing_day": 53,
+      "time_seconds": 4665600.0,
+      "raw_minimum_m2_s2": 1.4369293816660049e-09,
+      "final_minimum_m2_s2": 1.4375419338953797e-09,
+      "eke_minimum_m2_s2": 2.6960176985775068e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.60303168035468,
+      "maximum_full_step_volume_imbalance_fraction": 8.947234629284153e-05,
+      "maximum_substep_outgoing_fraction": 0.05837618359810099,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.828087799349512e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014349111063843862,
+          "flux_S": 0.01491846303234025,
+          "forc_tke_surface": 0.003590982363513373,
+          "wind_x": 0.042036437855081016,
+          "wind_y": 0.04282351061639336
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 312381667177.75256,
+        "heat_input_w": 902022551103384.2
+      },
+      "transport_inventory": {
+        "net_j": -0.009815484285354614,
+        "gross_j": 16653189707444.104,
+        "roundoff_limit_j": 97.16394479319464,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -87314361988.90298,
+        "surface_signed_power_w": -1876161394.663767,
+        "surface_fraction": 0.021487431757243023,
+        "global_power_defect_w": -5.990266799926758e-06,
+        "maximum_allocation_error_m2_s3": 5.169878828456423e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.650577605619546e-07
+      }
+    },
+    {
+      "step": 55,
+      "forcing_day": 54,
+      "time_seconds": 4752000.0,
+      "raw_minimum_m2_s2": 1.4385754689591577e-09,
+      "final_minimum_m2_s2": 1.4391566736711678e-09,
+      "eke_minimum_m2_s2": 2.708108104777538e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.606484274330096,
+      "maximum_full_step_volume_imbalance_fraction": 9.685166003515966e-05,
+      "maximum_substep_outgoing_fraction": 0.059283940847314025,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.828087799349512e-20,
+          "flux_S": 1.376428539288238e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013959298481107656,
+          "flux_S": 0.014820739569768692,
+          "forc_tke_surface": 0.003361263821651572,
+          "wind_x": 0.046821652330948205,
+          "wind_y": 0.04472113087467383
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 314194085747.6073,
+        "heat_input_w": 825397045180789.8
+      },
+      "transport_inventory": {
+        "net_j": 0.014059066772460938,
+        "gross_j": 16642465975480.676,
+        "roundoff_limit_j": 96.8942965324563,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -84312053415.06628,
+        "surface_signed_power_w": -1788834512.0910306,
+        "surface_fraction": 0.021216830092900714,
+        "global_power_defect_w": -1.087784767150879e-06,
+        "maximum_allocation_error_m2_s3": 7.754818242684634e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.6749349714597004e-07
+      }
+    },
+    {
+      "step": 56,
+      "forcing_day": 55,
+      "time_seconds": 4838400.0,
+      "raw_minimum_m2_s2": 1.4408558974079852e-09,
+      "final_minimum_m2_s2": 1.4414035025908576e-09,
+      "eke_minimum_m2_s2": 2.7216595479163965e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.605327661773952,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010428500083510268,
+      "maximum_substep_outgoing_fraction": 0.06014267770721642,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.019525930137829012,
+          "flux_S": 0.015106974989341066,
+          "forc_tke_surface": 0.0035577011563194443,
+          "wind_x": 0.05256793123170072,
+          "wind_y": 0.05826428648320791
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 316103081904.5197,
+        "heat_input_w": 752884013354892.8
+      },
+      "transport_inventory": {
+        "net_j": -0.011224925518035889,
+        "gross_j": 16680302254023.889,
+        "roundoff_limit_j": 96.58234700272894,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -81337306389.7113,
+        "surface_signed_power_w": -1704138745.8444207,
+        "surface_fraction": 0.020951502102606934,
+        "global_power_defect_w": 5.759298801422119e-06,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.7031378664088936e-07
+      }
+    },
+    {
+      "step": 57,
+      "forcing_day": 56,
+      "time_seconds": 4924800.0,
+      "raw_minimum_m2_s2": 1.4438485268881544e-09,
+      "final_minimum_m2_s2": 1.444360589530842e-09,
+      "eke_minimum_m2_s2": 2.736640328023587e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.599828702931488,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011120584679427503,
+      "maximum_substep_outgoing_fraction": 0.060950202073671564,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.039846036163087e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014972829317540723,
+          "flux_S": 0.01498599313466033,
+          "forc_tke_surface": 0.003370200204900978,
+          "wind_x": 0.05484790317834799,
+          "wind_y": 0.06329104641270482
+        },
+        "ice_mask_wet_cells": 6,
+        "wind_input_w": 318107326903.33887,
+        "heat_input_w": 678484281698301.8
+      },
+      "transport_inventory": {
+        "net_j": 0.0032845139503479004,
+        "gross_j": 16730349052445.94,
+        "roundoff_limit_j": 96.26791879001478,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -78381898510.26924,
+        "surface_signed_power_w": -1621587579.9560716,
+        "surface_fraction": 0.020688291694588367,
+        "global_power_defect_w": -2.942979335784912e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.7349559451950578e-07
+      }
+    },
+    {
+      "step": 58,
+      "forcing_day": 57,
+      "time_seconds": 5011200.0,
+      "raw_minimum_m2_s2": 1.4476385662933745e-09,
+      "final_minimum_m2_s2": 1.4481462439162025e-09,
+      "eke_minimum_m2_s2": 2.753006641044493e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.590344716710652,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011719699317774094,
+      "maximum_substep_outgoing_fraction": 0.06170678390877054,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.082197683525802e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013535622955155622,
+          "flux_S": 0.014993120775265316,
+          "forc_tke_surface": 0.0037704332636147183,
+          "wind_x": 0.0789588970401003,
+          "wind_y": 0.08158396727520141
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 320207496327.1166,
+        "heat_input_w": 601491325300697.4
+      },
+      "transport_inventory": {
+        "net_j": 0.009029209613800049,
+        "gross_j": 16837727287527.287,
+        "roundoff_limit_j": 96.07774109673356,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -75436872383.17767,
+        "surface_signed_power_w": -1540772686.058298,
+        "surface_fraction": 0.020424662865554968,
+        "global_power_defect_w": 8.27014446258545e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.7152950601139734e-07
+      }
+    },
+    {
+      "step": 59,
+      "forcing_day": 58,
+      "time_seconds": 5097600.0,
+      "raw_minimum_m2_s2": 1.4523346045551779e-09,
+      "final_minimum_m2_s2": 1.4528649712941198e-09,
+      "eke_minimum_m2_s2": 2.770703067533409e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.577595988520518,
+      "maximum_full_step_volume_imbalance_fraction": 0.00012190397665664448,
+      "maximum_substep_outgoing_fraction": 0.06241513539506801,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.015628102645399697,
+          "flux_S": 0.01512195978252623,
+          "forc_tke_surface": 0.0035546001246011846,
+          "wind_x": 0.10906864191600847,
+          "wind_y": 0.08765045011951428
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 322403222554.4612,
+        "heat_input_w": 535167188954417.3
+      },
+      "transport_inventory": {
+        "net_j": 0.0011844933032989502,
+        "gross_j": 16957017390283.219,
+        "roundoff_limit_j": 95.96979836837099,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -72494123729.59917,
+        "surface_signed_power_w": -1461378904.134813,
+        "surface_fraction": 0.020158584295545266,
+        "global_power_defect_w": -3.46451997756958e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.657925164841589e-07
+      }
+    },
+    {
+      "step": 60,
+      "forcing_day": 59,
+      "time_seconds": 5184000.0,
+      "raw_minimum_m2_s2": 1.4580403138545355e-09,
+      "final_minimum_m2_s2": 1.458593698220611e-09,
+      "eke_minimum_m2_s2": 2.7896633204280312e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.560847556044141,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001250450801773354,
+      "maximum_substep_outgoing_fraction": 0.06308030545902919,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.251604272976662e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.015495013991802777,
+          "flux_S": 0.01511118277996067,
+          "forc_tke_surface": 0.003823454790535323,
+          "wind_x": 0.15880246443934845,
+          "wind_y": 0.24213317830243708
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 324693057443.3948,
+        "heat_input_w": 462496019761100.8
+      },
+      "transport_inventory": {
+        "net_j": 0.0037137866020202637,
+        "gross_j": 17067600267946.393,
+        "roundoff_limit_j": 95.8281541044906,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -69534157829.71436,
+        "surface_signed_power_w": -1382809303.4362772,
+        "surface_fraction": 0.019886762802574058,
+        "global_power_defect_w": 1.1369585990905762e-05,
+        "maximum_allocation_error_m2_s3": 3.877409121342317e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.606035629536579e-07
+      },
+      "observables": {
+        "heat": 1210.7186374522953,
+        "acc": 129.86444522530374,
+        "amoc": 12.851995890101197
+      }
+    },
+    {
+      "step": 61,
+      "forcing_day": 60,
+      "time_seconds": 5270400.0,
+      "raw_minimum_m2_s2": 1.464846805118694e-09,
+      "final_minimum_m2_s2": 1.4654234121019517e-09,
+      "eke_minimum_m2_s2": 2.8098110887001415e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.542461142035911,
+      "maximum_full_step_volume_imbalance_fraction": 0.00012650949996562033,
+      "maximum_substep_outgoing_fraction": 0.06370913060762251,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 1.3552527156068805e-20,
+          "flux_S": 3.3881317890172014e-21,
+          "forc_tke_surface": 1.0587911840678754e-22,
+          "wind_x": 0.0,
+          "wind_y": 0.0
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.0024900690172489524,
+          "flux_S": 0.00024119910640320425,
+          "forc_tke_surface": 0.0011916414928832102,
+          "wind_x": 0.0,
+          "wind_y": 0.0
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 327076288221.3966,
+        "heat_input_w": 395140735357370.1
+      },
+      "transport_inventory": {
+        "net_j": -0.00502622127532959,
+        "gross_j": 17138790502658.037,
+        "roundoff_limit_j": 95.62774986490109,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -66530682949.65411,
+        "surface_signed_power_w": -1304332612.4359252,
+        "surface_fraction": 0.01960497855437551,
+        "global_power_defect_w": 1.0449439287185669e-05,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.5597589066915943e-07
+      }
+    },
+    {
+      "step": 62,
+      "forcing_day": 61,
+      "time_seconds": 5356800.0,
+      "raw_minimum_m2_s2": 1.4728487006903874e-09,
+      "final_minimum_m2_s2": 1.4734485664055615e-09,
+      "eke_minimum_m2_s2": 2.831060998029002e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.5164222697153,
+      "maximum_full_step_volume_imbalance_fraction": 0.0001264010089271752,
+      "maximum_substep_outgoing_fraction": 0.06431005204872663,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.039846036163087e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013929236737017955,
+          "flux_S": 0.015401043698571445,
+          "forc_tke_surface": 0.003606321134646482,
+          "wind_x": 0.0010619054159368823,
+          "wind_y": 0.0023668245350843523
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 325375432993.0405,
+        "heat_input_w": 212767455964790.3
+      },
+      "transport_inventory": {
+        "net_j": 0.034444063901901245,
+        "gross_j": 17160063202783.053,
+        "roundoff_limit_j": 95.16092023253056,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -63399469929.45291,
+        "surface_signed_power_w": -1223633677.7246337,
+        "surface_fraction": 0.019300377102304152,
+        "global_power_defect_w": 9.10833477973938e-06,
+        "maximum_allocation_error_m2_s3": 2.5849394142282115e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.5162725637304164e-07
+      }
+    },
+    {
+      "step": 63,
+      "forcing_day": 62,
+      "time_seconds": 5443200.0,
+      "raw_minimum_m2_s2": 1.4821516967338238e-09,
+      "final_minimum_m2_s2": 1.482775068165238e-09,
+      "eke_minimum_m2_s2": 2.85332165208545e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.488396143661195,
+      "maximum_full_step_volume_imbalance_fraction": 0.00012120563741789984,
+      "maximum_substep_outgoing_fraction": 0.064800991082945,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.421010862427522e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014625785614561015,
+          "flux_S": 0.015262865067267138,
+          "forc_tke_surface": 0.0032723500458315792,
+          "wind_x": 0.002227875164105966,
+          "wind_y": 0.003157961563462517
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 323781367854.7476,
+        "heat_input_w": 13827622565186.2
+      },
+      "transport_inventory": {
+        "net_j": 0.00890803337097168,
+        "gross_j": 17146805566936.238,
+        "roundoff_limit_j": 94.53806368924448,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -60143416236.46742,
+        "surface_signed_power_w": -1141196771.141176,
+        "surface_fraction": 0.018974591776667677,
+        "global_power_defect_w": 1.2323260307312012e-05,
+        "maximum_allocation_error_m2_s3": 1.2924697071141057e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.4736894612097543e-07
+      }
+    },
+    {
+      "step": 64,
+      "forcing_day": 63,
+      "time_seconds": 5529600.0,
+      "raw_minimum_m2_s2": 1.492861045692137e-09,
+      "final_minimum_m2_s2": 1.493507726191811e-09,
+      "eke_minimum_m2_s2": 2.8764963856933695e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.452612694515853,
+      "maximum_full_step_volume_imbalance_fraction": 0.00016355984966999048,
+      "maximum_substep_outgoing_fraction": 0.06520862986338036,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.912791094074942e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013623306693640114,
+          "flux_S": 0.015396768753116042,
+          "forc_tke_surface": 0.003844042682017066,
+          "wind_x": 0.006731576844627017,
+          "wind_y": 0.008668140382627563
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 322294742579.26953,
+        "heat_input_w": -170635250159999.4
+      },
+      "transport_inventory": {
+        "net_j": 0.005985856056213379,
+        "gross_j": 17094997770515.826,
+        "roundoff_limit_j": 93.72509037496717,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -56689705277.12441,
+        "surface_signed_power_w": -1055344292.5227934,
+        "surface_fraction": 0.018616154156452264,
+        "global_power_defect_w": 0.0005622692406177521,
+        "maximum_allocation_error_m2_s3": 1.2536956159006826e-24,
+        "minimum_surface_raw_tke_m2_s2": 1.431822259967943e-07
+      }
+    },
+    {
+      "step": 65,
+      "forcing_day": 64,
+      "time_seconds": 5616000.0,
+      "raw_minimum_m2_s2": 1.5050769638896556e-09,
+      "final_minimum_m2_s2": 1.5057464971566266e-09,
+      "eke_minimum_m2_s2": 2.9004816651060416e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.410350258574432,
+      "maximum_full_step_volume_imbalance_fraction": 0.00015624862668697453,
+      "maximum_substep_outgoing_fraction": 0.06554171218087725,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.997494388800372e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013641328969607854,
+          "flux_S": 0.015010831854846375,
+          "forc_tke_surface": 0.003040943212190274,
+          "wind_x": 0.004141784791483447,
+          "wind_y": 0.0033532109283258144
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 320915175531.75745,
+        "heat_input_w": -351694101080663.4
+      },
+      "transport_inventory": {
+        "net_j": -0.031497180461883545,
+        "gross_j": 17011307997287.785,
+        "roundoff_limit_j": 92.75809136413488,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -53023386161.95003,
+        "surface_signed_power_w": -966268415.2523471,
+        "surface_fraction": 0.01822343847111274,
+        "global_power_defect_w": 0.0002449937164783478,
+        "maximum_allocation_error_m2_s3": 5.299125799167834e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.3906921673872978e-07
+      }
+    },
+    {
+      "step": 66,
+      "forcing_day": 65,
+      "time_seconds": 5702400.0,
+      "raw_minimum_m2_s2": 1.518895348883011e-09,
+      "final_minimum_m2_s2": 1.5195868980786468e-09,
+      "eke_minimum_m2_s2": 2.9251676548873646e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.364261476675606,
+      "maximum_full_step_volume_imbalance_fraction": 0.00013058721823270514,
+      "maximum_substep_outgoing_fraction": 0.06580771375965669,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.870439446712227e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 2.541098841762901e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.0141619829351012,
+          "flux_S": 0.015096081486581632,
+          "forc_tke_surface": 0.002714003512759355,
+          "wind_x": 0.006446692709598645,
+          "wind_y": 0.005080327623638906
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 319643760429.48846,
+        "heat_input_w": -529340812429338.44
+      },
+      "transport_inventory": {
+        "net_j": 0.007900834083557129,
+        "gross_j": 16905089873062.98,
+        "roundoff_limit_j": 91.68006626159449,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -49188566771.842545,
+        "surface_signed_power_w": -875692939.5408914,
+        "surface_fraction": 0.017802774038990138,
+        "global_power_defect_w": 0.00010586529970169067,
+        "maximum_allocation_error_m2_s3": 2.3264454728053903e-25,
+        "minimum_surface_raw_tke_m2_s2": 1.350413608003531e-07
+      }
+    },
+    {
+      "step": 67,
+      "forcing_day": 66,
+      "time_seconds": 5788800.0,
+      "raw_minimum_m2_s2": 1.5344003862783691e-09,
+      "final_minimum_m2_s2": 1.5351126205263617e-09,
+      "eke_minimum_m2_s2": 2.9504406563775563e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.313499556131534,
+      "maximum_full_step_volume_imbalance_fraction": 0.00011177129129398343,
+      "maximum_substep_outgoing_fraction": 0.06601551688618283,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.912791094074942e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.014030725942394148,
+          "flux_S": 0.01522124250047243,
+          "forc_tke_surface": 0.0028100321744337796,
+          "wind_x": 0.011554130786138558,
+          "wind_y": 0.011249557024166596
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 318482094344.6399,
+        "heat_input_w": -693124983203339.4
+      },
+      "transport_inventory": {
+        "net_j": 0.003659576177597046,
+        "gross_j": 16781247241481.285,
+        "roundoff_limit_j": 90.53474146308699,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -45220189655.68232,
+        "surface_signed_power_w": -784905448.9064661,
+        "surface_fraction": 0.01735741169780423,
+        "global_power_defect_w": 3.860890865325928e-05,
+        "maximum_allocation_error_m2_s3": 7.754818242684634e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.31108813434637e-07
+      }
+    },
+    {
+      "step": 68,
+      "forcing_day": 67,
+      "time_seconds": 5875200.0,
+      "raw_minimum_m2_s2": 1.5516540523669378e-09,
+      "final_minimum_m2_s2": 1.5523850511154799e-09,
+      "eke_minimum_m2_s2": 2.976185663787732e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.258984344788836,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010503816153485016,
+      "maximum_substep_outgoing_fraction": 0.06617465349271964,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 9.020900888258299e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.02279325593454345,
+          "flux_S": 0.015350562496259637,
+          "forc_tke_surface": 0.003539400040433767,
+          "wind_x": 0.019835192795062944,
+          "wind_y": 0.025623294965373713
+        },
+        "ice_mask_wet_cells": 2,
+        "wind_input_w": 317432410314.0159,
+        "heat_input_w": -878261976245364.0
+      },
+      "transport_inventory": {
+        "net_j": -0.009116560220718384,
+        "gross_j": 16640251702047.459,
+        "roundoff_limit_j": 89.33431372216567,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -41139048455.24906,
+        "surface_signed_power_w": -694727373.548233,
+        "surface_fraction": 0.01688729806922869,
+        "global_power_defect_w": 1.3008713722229004e-05,
+        "maximum_allocation_error_m2_s3": 1.2924697071141057e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.2727855162951258e-07
+      }
+    },
+    {
+      "step": 69,
+      "forcing_day": 68,
+      "time_seconds": 5961600.0,
+      "raw_minimum_m2_s2": 1.5723236598133432e-09,
+      "final_minimum_m2_s2": 1.5730709953261931e-09,
+      "eke_minimum_m2_s2": 3.0026676181316333e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.201332977486361,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010538187135187503,
+      "maximum_substep_outgoing_fraction": 0.06629472849185321,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.008082300641051e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.013130656511201388,
+          "flux_S": 0.015277305893103822,
+          "forc_tke_surface": 0.0028428638203714537,
+          "wind_x": 0.005077915166076543,
+          "wind_y": 0.00324739681069775
+        },
+        "ice_mask_wet_cells": 3,
+        "wind_input_w": 316496293045.7137,
+        "heat_input_w": -1040728565663304.4
+      },
+      "transport_inventory": {
+        "net_j": -0.00999218225479126,
+        "gross_j": 16492384092297.379,
+        "roundoff_limit_j": 88.04115841013254,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -36969958612.07464,
+        "surface_signed_power_w": -606026848.0042089,
+        "surface_fraction": 0.016392413482612785,
+        "global_power_defect_w": 2.942979335784912e-07,
+        "maximum_allocation_error_m2_s3": 1.2924697071141057e-26,
+        "minimum_surface_raw_tke_m2_s2": 1.235580398977774e-07
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/step-69.npz",
+        "sha256": "3142428ea4b17e8d1629a091fbdc956c88d75b665db3e620f449b19ab331131c"
+      }
+    },
+    {
+      "step": 70,
+      "forcing_day": 69,
+      "time_seconds": 6048000.0,
+      "raw_minimum_m2_s2": 1.5959460840865702e-09,
+      "final_minimum_m2_s2": 1.596706519867166e-09,
+      "eke_minimum_m2_s2": 3.0293910685730656e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.140069911582748,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010681053829847257,
+      "maximum_substep_outgoing_fraction": 0.06638519400795026,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.828087799349512e-20,
+          "flux_S": 1.3806637040245096e-19,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.01955983538621255,
+          "flux_S": 0.015382597665578713,
+          "forc_tke_surface": 0.0030615838799069664,
+          "wind_x": 0.0037570877672009548,
+          "wind_y": 0.004357524261948001
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 315674307179.9282,
+        "heat_input_w": -1197243975238098.5
+      },
+      "transport_inventory": {
+        "net_j": -0.010640382766723633,
+        "gross_j": 16337079139619.91,
+        "roundoff_limit_j": 86.68132635500024,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -32729652442.59796,
+        "surface_signed_power_w": -519358645.42537296,
+        "surface_fraction": 0.01586813811531413,
+        "global_power_defect_w": 4.353001713752747e-06,
+        "maximum_allocation_error_m2_s3": 6.462348535570529e-27,
+        "minimum_surface_raw_tke_m2_s2": 1.1995146973851526e-07
+      }
+    },
+    {
+      "step": 71,
+      "forcing_day": 70,
+      "time_seconds": 6134400.0,
+      "raw_minimum_m2_s2": 1.6218108014520168e-09,
+      "final_minimum_m2_s2": 1.6225800614041203e-09,
+      "eke_minimum_m2_s2": 3.0562442857901527e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.075367696246241,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010622514938433584,
+      "maximum_substep_outgoing_fraction": 0.06645405012861932,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.785736151986797e-20,
+          "flux_S": 3.3881317890172014e-21,
+          "forc_tke_surface": 1.6940658945086007e-21,
+          "wind_x": 2.7755575615628914e-17,
+          "wind_y": 2.7755575615628914e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010066622655447293,
+          "flux_S": 0.000272018156476175,
+          "forc_tke_surface": 0.0030384419353486707,
+          "wind_x": 0.002480158823924605,
+          "wind_y": 0.00443441968554022
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 314967533853.2788,
+        "heat_input_w": -1358422779944663.5
+      },
+      "transport_inventory": {
+        "net_j": -0.013047277927398682,
+        "gross_j": 16156648145201.371,
+        "roundoff_limit_j": 85.26098428376196,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -28519022874.452194,
+        "surface_signed_power_w": -437133870.07916665,
+        "surface_fraction": 0.015327799693682994,
+        "global_power_defect_w": 1.216307282447815e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.1647449995373407e-07
+      }
+    },
+    {
+      "step": 72,
+      "forcing_day": 71,
+      "time_seconds": 6220800.0,
+      "raw_minimum_m2_s2": 1.6493610723318784e-09,
+      "final_minimum_m2_s2": 1.6501335626072083e-09,
+      "eke_minimum_m2_s2": 3.083121127296286e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 8.007087177432371,
+      "maximum_full_step_volume_imbalance_fraction": 0.00010334849309493724,
+      "maximum_substep_outgoing_fraction": 0.066509938080477,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 4.7791187070863727e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.010958253748136686,
+          "flux_S": 0.015104262518434162,
+          "forc_tke_surface": 0.0032293664790830506,
+          "wind_x": 0.002706291553651201,
+          "wind_y": 0.0031317655078662056
+        },
+        "ice_mask_wet_cells": 4,
+        "wind_input_w": 314377083005.91766,
+        "heat_input_w": -1520680468078428.5
+      },
+      "transport_inventory": {
+        "net_j": -0.005186975002288818,
+        "gross_j": 15952884232067.611,
+        "roundoff_limit_j": 83.8119629250175,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -24314045181.748146,
+        "surface_signed_power_w": -358885205.9788702,
+        "surface_fraction": 0.014760407134896458,
+        "global_power_defect_w": 1.6223639249801636e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.1312524870260044e-07
+      }
+    },
+    {
+      "step": 73,
+      "forcing_day": 72,
+      "time_seconds": 6307200.0,
+      "raw_minimum_m2_s2": 1.6779952489207081e-09,
+      "final_minimum_m2_s2": 1.6787638019967152e-09,
+      "eke_minimum_m2_s2": 3.109922459203802e-06,
+      "raw_negative_levels": 0,
+      "final_negative_levels": 0,
+      "eke_negative_levels": 0,
+      "transport_only_negative_levels": 0,
+      "maximum_active_diffusivity_m2_s": 7.9352080007957335,
+      "maximum_full_step_volume_imbalance_fraction": 9.92954938467477e-05,
+      "maximum_substep_outgoing_fraction": 0.06656013613010245,
+      "maximum_surface_tke_correction_m3_s3": 0.0,
+      "forcing_budget": {
+        "maximum_field_errors": {
+          "flux_T": 5.082197683525802e-20,
+          "flux_S": 1.3891340334970526e-19,
+          "forc_tke_surface": 3.3881317890172014e-21,
+          "wind_x": 5.551115123125783e-17,
+          "wind_y": 5.551115123125783e-17
+        },
+        "maximum_error_over_roundoff_limit": {
+          "flux_T": 0.016292250686789127,
+          "flux_S": 0.015436306587121728,
+          "forc_tke_surface": 0.004315587641168391,
+          "wind_x": 0.020233462344839755,
+          "wind_y": 0.03020927399964952
+        },
+        "ice_mask_wet_cells": 5,
+        "wind_input_w": 313904304372.9651,
+        "heat_input_w": -1673017821259445.5
+      },
+      "transport_inventory": {
+        "net_j": 0.002244293689727783,
+        "gross_j": 15764493453815.87,
+        "roundoff_limit_j": 82.37381059023656,
+        "passes": true
+      },
+      "work_budget": {
+        "global_signed_power_w": -20193833426.282417,
+        "surface_signed_power_w": -286208206.5556644,
+        "surface_fraction": 0.014173049787721948,
+        "global_power_defect_w": 2.3301690816879272e-06,
+        "maximum_allocation_error_m2_s3": 0.0,
+        "minimum_surface_raw_tke_m2_s2": 1.0991415975549135e-07
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/step-73.npz",
+        "sha256": "50c152a100c3fac8e71a7dd80b667cecd81c2c5899fb20cddabdb888f8bf84c8"
+      }
+    }
+  ],
+  "archived_year": 30,
+  "pressure_solver": "scipy_jax",
+  "independently_checked_forcing": true,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1-specification.json",
+    "sha256": "f942f2fb60e2e124e562d2471ba3786b315ec3d572ff1c35115bd305d650085f"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_iso_linked_v1.py",
+    "sha256": "605103a6cf0190cc4eb2a70b5133107e8c0e359dc077a361d30770ec1688e677"
+  },
+  "clocks_seconds": {
+    "tracer": 86400.0,
+    "momentum": 1800.0
+  },
+  "variants": {
+    "set_tke_diffusivities_kernel": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-uh87eysy/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/set_tke_diffusivities_kernel.py",
+        "sha256": "64961e2801759328928b21e5fd57517a7e23be670d91e1ff2723d7ccc5c1567c"
+      }
+    },
+    "vertmix_tempsalt": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-uh87eysy/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/vertmix_tempsalt.py",
+        "sha256": "b392cc1d1ae0af5d0cac5c1dc6fbda029ebfc99811a80cb49fadddbb2e85f518"
+      }
+    },
+    "advect_temp_salt_enthalpy": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-uh87eysy/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/advect_temp_salt_enthalpy.py",
+        "sha256": "e50eb049328cb52d600aa0334262f782f4b064529711165add07e6fddd8f21c8"
+      }
+    },
+    "integrate_tke_kernel": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-uh87eysy/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/integrate_tke_kernel.py",
+        "sha256": "7095a21c942ec210c45ec8d0d002cf26c438bcea0d7f11ea878c02ff47d752c8"
+      }
+    },
+    "integrate_eke_kernel": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-uh87eysy/veros/core/eke.py",
+        "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/integrate_eke_kernel.py",
+        "sha256": "7b0bc9c4b82d03cd6282bfbe6db32c9b0f1327655aadf8f7a8ff44e9f1a5e184"
+      }
+    },
+    "set_eke_diffusivities_kernel": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-uh87eysy/veros/core/eke.py",
+        "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/set_eke_diffusivities_kernel.py",
+        "sha256": "499c50feb2b6a6a11e25f74461099b101fb090061bbfae5a48ad69224ba3c9db"
+      }
+    },
+    "isoneutral_diffusion_kernel": {
+      "original": {
+        "path": "/tmp/veros-seasonal-transfer-uh87eysy/veros/core/isoneutral/diffusion.py",
+        "sha256": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f"
+      },
+      "variant": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/isoneutral_diffusion_kernel.py",
+        "sha256": "7a22cb93a3cd8789eede24493e91d0cec00ad9799711f96058f2090f3eb807dc"
+      }
+    }
+  },
+  "input_projection": {
+    "negative_coordinates_replaced": 43181,
+    "correction_linf": 14.053667782076618,
+    "extent": [
+      1684800,
+      1846800
+    ]
+  },
+  "incoming_minimum_eke_by_slot_m2_s2": [
+    2.5550762679186143e-06,
+    2.541721514024385e-06,
+    2.529064180867578e-06
+  ],
+  "incoming_zero_tke_columns": 178,
+  "matched_source_stages": {
+    "iso_temp": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/iso_temp.npz",
+      "sha256": "a23564ca6e31d9bc2472279a79a51bc650f4844a2dcf9a89f37cf4db5c5df705"
+    },
+    "iso_salt": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/iso_salt.npz",
+      "sha256": "d2b791173a6afe2bdb17de5dc4e1cd41321a25a573ec1187bb7b80c6856c62f8"
+    },
+    "eke_split": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-seasonal-iso-linked-v1/eke_split.npz",
+      "sha256": "08e136e80ecce5baa15e9a39000b399db3ac031341552fd67ca76cc21d52b823"
+    }
+  },
+  "resource_budget": {
+    "timeout_seconds": 240,
+    "process_memory_mib": 4200,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2468.54296875,
+    "seconds": 52.863492675998714
+  }
+}

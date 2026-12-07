@@ -1,0 +1,152 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke_surface_constraint_failure_field_program.py",
+    "sha256": "7ea1768462e2bdd3bc354b3301e5a363a954b3318e25550643d8b67760160bad"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/result.json",
+    "sha256": "222608c598f251279a90f83e7555ec9efc0aafae8c7a02c8d8a2dcbeebf25382"
+  },
+  "snapshots": [
+    {
+      "step": 1080,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/state-1080-base.npz",
+      "sha256": "b1c8366e4dfd113e4936bb825f61f4a9aede6a877853d53d3180af77f3b3dc38"
+    },
+    {
+      "step": 1080,
+      "case": "plus-0",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/state-1080-plus-0.npz",
+      "sha256": "3900fbe45c3fc7476290118b27c2179515be5c048f8a953912caa3d5aa8e7426"
+    },
+    {
+      "step": 1080,
+      "case": "minus-0",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/state-1080-minus-0.npz",
+      "sha256": "a536863ce303584b104d2c003b94e82004ac36aa1a154f05601f6d0294bc681e"
+    },
+    {
+      "step": 1080,
+      "case": "plus-1",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/state-1080-plus-1.npz",
+      "sha256": "55457873d46571bc0842036b16d75835ee3ca810fcb966de3dd142ff6a0c1a5d"
+    },
+    {
+      "step": 1080,
+      "case": "minus-1",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/state-1080-minus-1.npz",
+      "sha256": "91413eed61007f3604c04aa04e826d1ca72ee7a62d27ee0ca8620ac8209ecce9"
+    },
+    {
+      "step": 1080,
+      "case": "plus-2",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/state-1080-plus-2.npz",
+      "sha256": "867cf355e7a13efdd780c32e589898c409577da1172fe19ceb970ee36671060f"
+    },
+    {
+      "step": 1080,
+      "case": "minus-2",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/tke-surface-constraint-long/state-1080-minus-2.npz",
+      "sha256": "2570561447d8e427ff76074f120d9cd1f8d30b3d8b98a3339050c096314df250"
+    }
+  ],
+  "measurements": [
+    {
+      "step": 1080,
+      "samples": [
+        {
+          "epsilon": 1e-05,
+          "fields": {
+            "temp": {
+              "tangent_norm": 212253.57925675611,
+              "secant_norm": 81.46413274059547,
+              "error_norm": 212251.09070201666,
+              "relative_error": 0.9999882755581877
+            },
+            "salt": {
+              "tangent_norm": 34821.77287178314,
+              "secant_norm": 28.076217125816306,
+              "error_norm": 34821.478390462085,
+              "relative_error": 0.9999915431841411
+            },
+            "tke": {
+              "tangent_norm": 2721.3570044772405,
+              "secant_norm": 0.03429499484259599,
+              "error_norm": 2721.3312290761573,
+              "relative_error": 0.9999905284749334
+            },
+            "eke": {
+              "tangent_norm": 2087.78729332189,
+              "secant_norm": 0.25968093961736244,
+              "error_norm": 2087.7801938082052,
+              "relative_error": 0.9999965995033557
+            }
+          }
+        },
+        {
+          "epsilon": 3e-06,
+          "fields": {
+            "temp": {
+              "tangent_norm": 212253.57925675611,
+              "secant_norm": 196.4629504232543,
+              "error_norm": 212132.26845358586,
+              "relative_error": 0.9994284628622281
+            },
+            "salt": {
+              "tangent_norm": 34821.77287178314,
+              "secant_norm": 12.890095556413645,
+              "error_norm": 34820.417762218414,
+              "relative_error": 0.9999610844177946
+            },
+            "tke": {
+              "tangent_norm": 2721.3570044772405,
+              "secant_norm": 0.7914825687059864,
+              "error_norm": 2720.681553380341,
+              "relative_error": 0.9997517962193905
+            },
+            "eke": {
+              "tangent_norm": 2087.78729332189,
+              "secant_norm": 2.421743550435704,
+              "error_norm": 2087.6977354452188,
+              "relative_error": 0.9999571039267469
+            }
+          }
+        },
+        {
+          "epsilon": 1e-06,
+          "fields": {
+            "temp": {
+              "tangent_norm": 212253.57925675611,
+              "secant_norm": 45.431072470807045,
+              "error_norm": 212221.02240833006,
+              "relative_error": 0.9998466134303127
+            },
+            "salt": {
+              "tangent_norm": 34821.77287178314,
+              "secant_norm": 10.219717315571756,
+              "error_norm": 34818.44569986938,
+              "relative_error": 0.9999044513923512
+            },
+            "tke": {
+              "tangent_norm": 2721.3570044772405,
+              "secant_norm": 0.4166062117110813,
+              "error_norm": 2721.004009139263,
+              "relative_error": 0.9998702870158539
+            },
+            "eke": {
+              "tangent_norm": 2087.78729332189,
+              "secant_norm": 0.45680018629151936,
+              "error_norm": 2087.6904487747543,
+              "relative_error": 0.9999536137864975
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "new_ocean_evaluations": 0,
+  "scope": "Independent full-field secants at the saved day-1080 scalar gate failure. Passing earlier scalar products does not imply full-state derivative agreement. These are diagnostics, not replacement scientific gates.",
+  "seconds": 1.434340024003177
+}

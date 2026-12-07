@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_wind_conditioning_verification.py",
+    "sha256": "4420c0c8c06c668e6c55dc3c7530145adb458c58317cb76abef97ee21cc58539"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu/result.json",
+    "sha256": "b15affac368bd8e4a4c132c12f40b9b74a8a6759acce12c03033586b199cb53f"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-gpu-guard.json",
+    "sha256": "932d2674e4ead7f9795f6520a37ad2700551e418b289069a78830ae6a08b4b65"
+  },
+  "observer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_profile_observation.py",
+    "sha256": "141f1c83756031aea92c099193873b7a2935fa09b21afd2942697d4bb2231d7e"
+  },
+  "extended_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-conditioning-extended-reference.npz",
+    "sha256": "5dbe821392c4bd1d89c3172cd9ebfb3f9338c665ae2f1f6c339c2ba649c068a0"
+  },
+  "reference_precision_note": "Independent longdouble references remain extended until subtraction. Producer display reference arrays were first rounded to float64; its display error norms remain preserved.",
+  "original_observation_group_errors": [
+    7.428036985229507e-14,
+    1.0416312635323816e-12,
+    6.94262075581769e-14,
+    1.4901946844797798e-12,
+    1.8530856487045338e-13,
+    1.6434607469361395e-12,
+    1.4279219619601462e-13,
+    9.548975584196421e-13,
+    1.3355364200791475e-13,
+    1.6234039891932393e-12,
+    6.375223247681716e-14,
+    1.567657689825498e-12
+  ],
+  "centered_observation_group_errors": [
+    3.965037279745357e-15,
+    1.6146575981844316e-15,
+    1.7418338316098227e-14,
+    3.913914557768783e-15,
+    2.996355469260737e-15,
+    4.399334537342776e-15,
+    3.1003799437194026e-14,
+    7.300557284306177e-15,
+    3.904373393624141e-15,
+    2.6041197769790227e-15,
+    9.10618512127212e-15,
+    2.6907566217368266e-15
+  ],
+  "precision_improvement": [
+    18.733838955750123,
+    645.1096905645026,
+    3.985811177752381,
+    380.7427736310369,
+    61.84465320337071,
+    373.5703054600616,
+    4.605635399147644,
+    130.79789956204593,
+    34.20616538008594,
+    623.3983565366227,
+    7.000981379995389,
+    582.6085039283888
+  ],
+  "first_two_groups_improve_at_least5": true,
+  "affine_derivative_bitwise_unchanged": true,
+  "all360_native_baseline_sign_masks_bitwise": true,
+  "local_Nsqr_diagnostics": {
+    "minimum_positive_estimated_switch": [
+      9.682619584925543e-05,
+      254
+    ],
+    "minimum_negative_estimated_switch_magnitude": [
+      2.295495449549989e-05,
+      227
+    ],
+    "exact_zero_Nsqr_nonzero_product_cell_steps": 0,
+    "scope": "First-order branch diagnostics only, not certified feasible control radii or a whole-response differentiability proof."
+  },
+  "new_ocean_steps": 0,
+  "decision": "Admit one separately budgeted centered evaluation at the already tested3e-6/1e-6 wind pair. The same physical profiles, derivative, covariance, noise and priors are retained; the numerical evaluation subtracts a fixed physical reference before reduction. No physics freeze, source adoption, fit or case promotion follows yet."
+}

@@ -1,0 +1,176 @@
+{
+  "status": "verified_flux_algebra_quadratic_forecast_rejected",
+  "question": "Does the inspected common-footprint remainder reveal an algebraic defect, and does the saved trajectory support a simple finer-grid error forecast?",
+  "decision_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-directional-advection-decision-v1.json",
+    "sha256": "0a1ee385b201f5c32741c1bc622445840dcdaf14c9b93adcc518a78c6ed55c93"
+  },
+  "flux_identity_evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-flux-covariance-v1.json",
+    "sha256": "f1e4626a95c27d5e16ea9711c222e7f08541b4caf27d4f15800287a373461717"
+  },
+  "static_order_evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-static-order-v2.json",
+    "sha256": "d9511bba3e56467ae59cf6317a7794592acdf39dda3b0206723df8f05235fbee"
+  },
+  "identities": {
+    "zonal": "E[(m0\u00b2+m1\u00b2)/2]-c\u00b2 = Var_y(M)+E_y[D\u00b2]+(E_y[M]-c)(E_y[M]+c), M=(m0+m1)/2, D=(m1-m0)/2.",
+    "vertical": "E[a b]-a0 b0 = Cov(a,b)+(Ea-a0)Eb+a0(Eb-b0).",
+    "inputs": 192,
+    "maximum_zonal_AB_acceleration_error_m_s2": 2.895132143935597e-24,
+    "maximum_vertical_AB_acceleration_error_m_s2": 5.790264287871194e-24,
+    "maximum_cumulative_velocity_error_m_s": 8.470329472543003e-21,
+    "scope": "Uniform Cartesian common fully wet slab and the retained fixed-density trajectories only. Meridional remainder is outside the two-direction identity."
+  },
+  "static_forecast": {
+    "stencil_widths_m": [
+      2500,
+      5000,
+      10000
+    ],
+    "same_saved_velocity_field": true,
+    "terminal_order": {
+      "zonal": {
+        "norm_ratio": 0.44985366675481947,
+        "observed_order": -1.1524723125121044,
+        "cosine": 0.9968445673449148
+      },
+      "meridional": {
+        "norm_ratio": 0.6724155339092017,
+        "observed_order": -0.5725750412905173,
+        "cosine": 0.7253265226894519
+      },
+      "vertical": {
+        "norm_ratio": 0.5231592573923549,
+        "observed_order": -0.9346779039113541,
+        "cosine": 0.999844271062607
+      },
+      "total": {
+        "norm_ratio": 0.46987620225061255,
+        "observed_order": -1.089647393256947,
+        "cosine": 0.9982141413480552
+      }
+    },
+    "last_quarter_total_order_span": 0.011714525617321225,
+    "five_km_geometry_control_exact": true,
+    "all192_five_km_operator_controls_passed": true,
+    "continuity_commutes_both_maps": true,
+    "quadratic_model_screen": {
+      "minimum_cosine": 0.95,
+      "order_min": 1.75,
+      "order_max": 2.25,
+      "maximum_last_quarter_order_span": 0.25,
+      "minimum_directional_cosine": 0.9,
+      "directional_order_min": 1.5,
+      "directional_order_max": 2.5
+    },
+    "quadratic_model_screen_passed": false,
+    "original_passage_criterion_changed": false
+  },
+  "decision": "The independently derived nonlinear identities account for all inspected zonal/vertical remainders, with no unexplained algebraic residual on this support. The static norm ratio is0.46988(observedorder\u22121.08965), not the ratio4expected under a leading quadratic model. Thus a simple quarter-error forecast for a finer ocean response is unsupported. Keep that refinement route unadmitted; a new validated error/physical-resolution hypothesis is required before another passage integration.",
+  "limits": {
+    "implementation_bug": "No algebraic defect found on inspected support; this is not a general consistency proof.",
+    "continuum_nonconvergence": "Not proved. The result rejects a static asymptotic forecast on these stencils, not every finer physical run.",
+    "original_coupled_spatial_gates": "Remain failed under unchanged10%criterion.",
+    "physical_or_energetic_adoption": false,
+    "original_cases_promoted": false
+  },
+  "retained_failed_comparison": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-static-order-v1.json",
+      "sha256": "013aa3a450ebe40592b6458acf33c489830f6ee31b8f55faedeaa3832b9e1597"
+    },
+    "guard": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-static-order-v1-guard.json",
+      "sha256": "1e66160e2769ebe00c96e2d422915bcec5de79b3010ea57be391f0e70943c9a3"
+    },
+    "correction": "Cast geometry comparison arrays to longdouble before error subtraction; boolean subtraction had stopped the reporter before any order estimate. Inputs, physics, tolerances and caps unchanged.",
+    "ocean_calls": 0
+  },
+  "fields": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-flux-covariance-v1-fields.npz",
+      "sha256": "6bdae56676e9df1fc9480bc98a9db2459248352293e760b3fc62b7d8ff60f0fb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-static-order-v2-fields.npz",
+      "sha256": "2ac2cf3ef6029f28b68017916a9fc6a43d0fc4d56efdf4597388bb0a429b6c71"
+    }
+  ],
+  "cost": {
+    "guarded_seconds": 6.869953400018858,
+    "peak_process_tree_mib": 194.171875,
+    "verified_checks": 2736,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "runs": [
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-flux-covariance-v1-guard.json",
+          "sha256": "cc855c1cefb7149ade57785e2f63a97deb301199555ab9e3dbb612974e112657"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 194.171875,
+          "seconds": 2.5004521530063357
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-static-order-v1-guard.json",
+          "sha256": "1e66160e2769ebe00c96e2d422915bcec5de79b3010ea57be391f0e70943c9a3"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 101.7109375,
+          "seconds": 0.4159245580085553
+        },
+        "status": "error",
+        "returncode": 1
+      },
+      {
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-static-order-v2-guard.json",
+          "sha256": "a9960683d92770255be6baeff31624687ed2b456bded9eccc6e8884ef209ad8f"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 1000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 181.04296875,
+          "seconds": 3.9535766890039667
+        },
+        "status": "clean_terminal",
+        "returncode": null
+      }
+    ]
+  },
+  "G3_reopening_condition": "An independently supported numerical-error or physical-resolution hypothesis that predicts a useful passage response under original criteria. No automatic finer ladder or removal of physical momentum advection.",
+  "next_action": {
+    "commitment": "D4 mixed-zero funding sensitivities",
+    "question": "At a native V6 background-funding point with exactly one zero source and other sources positive, does an inward native sensitivity match independently reconstructed physical right derivatives and preserve remaining-source nonnegativity?",
+    "evidence": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-boundary-decision-v1.json",
+      "sha256": "73aa856a18d474bbc7d7baebe81d0958b3ab3cb217a3bb7499de46efa38484d8"
+    },
+    "method": "Use the existing boundary driver/oracle and accepted positive-family control. Freeze a versioned one-step mixed-zero test before numerical work, retaining original derivative/physical/source criteria. Distinguish a unique active funding limit from the already excluded all-zero nonsmooth corner. A mismatch requires a concrete derivative remedy or explicit scoped rejection; no full-Frechet/global adoption claim."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "implementation_plan_and_criteria": "unchanged",
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "all_prior_work_and_failures": "preserved"
+  }
+}

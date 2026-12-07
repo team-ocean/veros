@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "cases": [
+    {
+      "label": "disk-checkpoint",
+      "backend": "jax",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "jax",
+        "test/bathymetry_test.py::test_checkpointed_depth_control_gradient[disk]",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-cpu/disk-checkpoint.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-cpu/disk-checkpoint.log",
+        "sha256": "78eb881914c899f07fb9025e24ad7e0a224953671d0b673583345cd18ca1298c"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-cpu/disk-checkpoint.xml",
+        "sha256": "305433b69e89b4fc61f0493332647613b8b0b26680f8b5c0b55499d7e7841c8f"
+      }
+    },
+    {
+      "label": "pyom-momentum",
+      "backend": "jax",
+      "command": [
+        "/home/dion/codes/veros/env/veros-verification/bin/python",
+        "-m",
+        "pytest",
+        "-x",
+        "-q",
+        "--backend",
+        "jax",
+        "test/pyom_consistency/momentum_test.py",
+        "--pyom2-lib",
+        "/home/dion/codes/veros/env/verification-work/pyom/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so",
+        "--junitxml=/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-cpu/pyom-momentum.xml"
+      ],
+      "returncode": 0,
+      "statistics": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-cpu/pyom-momentum.log",
+        "sha256": "d3bc560cc4044fce150ae51df06278a9e6bc6035a0e74c52acf7f678b16ad372"
+      },
+      "junit": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-cpu/pyom-momentum.xml",
+        "sha256": "e55a1944ee16b857aeef79ebd9c71f20c0dcbffe102ac1406d5f46d286bc2182"
+      }
+    }
+  ],
+  "model_call_count_instrumented": false,
+  "seconds": 73.45017148298211,
+  "isolated_checkpoint_and_pyom_regressions_verified": true,
+  "scope": "Only the timed-out disk checkpoint case and previously unexecuted JAXPyOMmomentum comparisons,in separate fresh pytest processes. Disk group does not collect PyOMconftest and its global fork marker. Existing original assertions retained. Model call counts are not instrumented. No full-suite or remote CIclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_production_isolated_v1.py",
+    "sha256": "e28a04b7d0c5be0d5ac1bb09b03a220d518b3db80fb2f33d52032239d6385b95"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-production-isolated-v1-specification.json",
+    "sha256": "eecfdd55394130be27eda3fee1c8594cf0a474119ae0dbe5896a822f9fe55d17"
+  }
+}

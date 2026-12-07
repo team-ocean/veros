@@ -1,0 +1,43 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_cumulative_work_vjp_verification_v1.py",
+    "sha256": "52dfc4a236e4f5065dd6d069748d392ae2cd667a74b12c1ffc49b1f4a04ef92b"
+  },
+  "phases": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-phase1-v1-cpu/result.json",
+      "sha256": "38aafa8e5226223ef709ba46840849fd097d43befffb247b74c7ba010f5bae13"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-cumulative-work-vjp-phase2-v1-cpu/result.json",
+      "sha256": "12adcd47b335ea3c957b91bc7d76bc00f50b17e2eeb470affcafac8af2dbd1e8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-work-vjp-v2-cpu/result.json",
+      "sha256": "9348572aace34b4f631405367951ba1f9cceabab67c870fbaf956eba388ab151"
+    }
+  ],
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-repaired-horizon-finite-verification-v1-cpu/result.json",
+    "sha256": "731130e74bdb86f762313a3e8ca5e2b95f74a460d7d197102bb8b3fddbbfe65a"
+  },
+  "matched": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-active-background-matched-v1-cpu/result.json",
+    "sha256": "59640f4c1a6e008146d374f8b852dd778c76fc2776b07b5d1784924ea07c4d0d"
+  },
+  "first_JVP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-symmetric-full-jvp-v1-cpu/result.json",
+    "sha256": "067e47222c30df50e3f5b9678051e223867f4eba3bc03bcc5ead702909412380"
+  },
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500
+  },
+  "scope": "Saved arrays only; no native, reverse or independent ODE calls."
+}

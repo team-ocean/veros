@@ -1,0 +1,51 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_vjp_saved_v1.py",
+    "sha256": "72a36c107a7108481b6f1910554c0d290aa69c4153db77902ea2f5c4e8ea2b9f"
+  },
+  "phases": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-vjp-phase1-v1-cpu/result.json",
+      "sha256": "06744bfd12743d70c69292d8f748146341860a228dd269627273a019aa7af341"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-vjp-phase2-v1-cpu/result.json",
+      "sha256": "fae784af9a1751279981e75102efb1fe8b5a2caf01f2e94d1bd30504f88e82dc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-vjp-phase3-v1-cpu/result.json",
+      "sha256": "9096de3f7f4c05516bf5fc7d143937678836a178831b4192f54eb70e4c2c00ab"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-work-vjp-v1-cpu/result.json",
+      "sha256": "b3aa4fc6aa0124f8f8c60a82426695ec360d57dbeb58a24b5d78f7c4b73962b7"
+    }
+  ],
+  "finite": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-saved-v1-cpu/result.json",
+    "sha256": "ef8884c2062c07beb7221fa00d9a4894e8931ebcda3d782c9de4adb73275597b"
+  },
+  "jvp": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-cumulative-jvp-v1-cpu/result.json",
+    "sha256": "deb894456a42e59d2a97fb7c3e860e21612e2631250c5719083f7e7d1a1169f6"
+  },
+  "postlimit_JVP": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-jvp-v2-cpu/result.json",
+    "sha256": "f2db96812cf8afa8f2117f6d019ef3776a99254890b5d9f2da36c06832967784"
+  },
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09,
+    "physical_work_value_J": 0.01
+  },
+  "question": "Do all four full-input reverse phases form an exact replay/cotangent chain for the post-limit original cumulative response?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Saved verification only. Original transpose and both signed FD bounds. Complete176fieldreplay and164cotangent transfers,rawcaptures and counts. Stop first mismatch. No model rerun,criterion/source/control change or arbitrary-input precision claim."
+}

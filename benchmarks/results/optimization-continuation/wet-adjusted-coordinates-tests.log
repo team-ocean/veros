@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 7 items
+
+test/wet_geometry_test.py::test_adjusted_coordinates_retain_new_wet_topology_and_prognostic_fields Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+PASSED
+test/ocean_adjustment_test.py::test_adjusted_ocean_rejects_distributed_state_before_constructing_a_map PASSED
+test/ocean_adjustment_test.py::test_enthalpy_advection_history_has_prognostic_coordinates[False] PASSED
+test/ocean_adjustment_test.py::test_enthalpy_advection_history_has_prognostic_coordinates[True] PASSED
+test/ocean_adjustment_test.py::test_native_equilibrium_observation_products_and_initial_state_independence Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+PASSED
+test/ocean_adjustment_test.py::test_native_cycle_checkpoint_budget_preserves_transpose[1] Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073

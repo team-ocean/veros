@@ -1,0 +1,21 @@
+configured
+creating paired states
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+[1792150242.432926] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.432948] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.432952] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.432956] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.432959] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.432962] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.432966] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.432969] [Ahab:15   :0]            sock.c:114  UCX  WARN  getifaddrs error: Operation not permitted
+[1792150242.433472] [Ahab:15   :0]        mm_iface.c:705  UCX  ERROR Failed to auto-bind unix domain socket: Operation not permitted
+[1792150242.433585] [Ahab:15   :0]      ucp_worker.c:1415 UCX  ERROR uct_iface_open(sysv/memory) failed: Input/output error
+Abort(673334671): Fatal error in internal_Init_thread: Other MPI error, error stack:
+internal_Init_thread(71).: MPI_Init_thread(argc=0x7370b6741fe8, argv=0x7370b6741ff0, required=1, provided=0x7ffc78c9e3cc) failed
+MPII_Init_thread(289)....: 
+MPID_Init(549)...........: 
+MPIDI_UCX_init_local(245): 
+MPIDI_UCX_init_worker(86):  ucx function returned with failed status(ucx_init.c 86 MPIDI_UCX_init_worker Input/output error)

@@ -1,0 +1,35 @@
+{
+  "status": "completed_coupled_tke_comparison",
+  "new_ocean_steps": 10,
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "numpy": "2.5.3",
+    "platform": "cuda"
+  },
+  "phase": "optional",
+  "anchor_bitwise_fields": 137,
+  "last_call": {
+    "day": 18,
+    "failure_code": 0,
+    "failed_iteration": -1
+  },
+  "settings": {
+    "kappaH_min": 2e-05,
+    "pi": 3.141592653589793,
+    "dt_tracer": 86400.0,
+    "dt_mom": 1800.0
+  },
+  "payload": "696943765d3d36b5dcd4128949094785de5503366e8b1eb7eb65d8b83c225156",
+  "target": {
+    "owned_x": 84,
+    "owned_y": 25,
+    "lon": -22.0,
+    "lat": 22.0,
+    "signed_contribution_k": 0.01623612148469552
+  },
+  "level": 4,
+  "specification_sha256": "7df33b3ccb542b227bc2f66c89d304780ad79598344e51a3b6d7686ba0435ddc",
+  "producer_sha256": "4f00cc8720fcb81e64fd1467de668eef12b817c72716dfa6e7ec5cbceb32f33f",
+  "seconds": 74.61224465799751
+}

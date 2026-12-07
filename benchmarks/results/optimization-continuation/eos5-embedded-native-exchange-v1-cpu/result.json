@@ -1,0 +1,116 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "same admitted ordinary boundaries",
+      "passed": true
+    },
+    {
+      "name": "same unequal clocks and direct interior eddy transfer",
+      "passed": true
+    },
+    {
+      "name": "same complete wet turbulence column",
+      "passed": true
+    },
+    {
+      "name": "strictly positive native eddy loss in this column",
+      "passed": true
+    },
+    {
+      "name": "actual opening finite donor covers the native TKE credit",
+      "passed": true
+    },
+    {
+      "name": "the independent turbulence credit matches the ordinary-step energy ledger",
+      "passed": true
+    },
+    {
+      "name": "the unmodified two clocks do not close a paired transfer",
+      "passed": true
+    },
+    {
+      "name": "the mismatch follows the two native clocks",
+      "passed": true
+    },
+    {
+      "name": "finite positive turbulent stock and independent pressure-dependent density",
+      "passed": true
+    },
+    {
+      "name": "same complete wet turbulence column",
+      "passed": true
+    },
+    {
+      "name": "strictly positive native eddy loss in this column",
+      "passed": true
+    },
+    {
+      "name": "actual opening finite donor covers the native TKE credit",
+      "passed": true
+    },
+    {
+      "name": "the independent turbulence credit matches the ordinary-step energy ledger",
+      "passed": true
+    },
+    {
+      "name": "the unmodified two clocks do not close a paired transfer",
+      "passed": true
+    },
+    {
+      "name": "the mismatch follows the two native clocks",
+      "passed": true
+    },
+    {
+      "name": "finite positive turbulent stock and independent pressure-dependent density",
+      "passed": true
+    }
+  ],
+  "native_steps": 0,
+  "candidate_steps": 0,
+  "seconds": 0.09331370299332775,
+  "native_exchange_discriminator_verified": true,
+  "columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "native_eddy_debit_J": 18376321770688.844,
+      "native_TKE_credit_J": 382840036889.35095,
+      "unmatched_paired_stock_J": 17993481733799.492,
+      "credit_to_debit_ratio": 0.020833333333333332,
+      "minimum_prevertical_N_squared": 4.0049732209815565e-07,
+      "free_mixing_length_domain": true,
+      "retained_nonvertical_source_has_sink": false,
+      "negative_retained_source_layers": 0
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "native_eddy_debit_J": 19485878678217.12,
+      "native_TKE_credit_J": 405955805796.19,
+      "unmatched_paired_stock_J": 19079922872420.93,
+      "credit_to_debit_ratio": 0.020833333333333332,
+      "minimum_prevertical_N_squared": 5.043788505531565e-07,
+      "free_mixing_length_domain": true,
+      "retained_nonvertical_source_has_sink": false,
+      "negative_retained_source_layers": 0
+    }
+  ],
+  "profiles": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-cpu/native-exchange-and-support.npz",
+    "sha256": "1f9bcc6e5ebec9fe6d3c6136e0fa7a2618efd39f002750c18625625380bd6c0a"
+  },
+  "scope": "Saved rate and geometry analysis of one ordinary step. No source, clock, or physical update was changed.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_native_exchange_v1.py",
+    "sha256": "b90686a17bcef6b01b70ba02f0d620921781282979b669cdfe7b6bf3c19047db"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-specification.json",
+    "sha256": "e9a50687a7075096d3b10dcb8a3eff4bb857a54c6e2b098fb5d93e015089016d"
+  }
+}

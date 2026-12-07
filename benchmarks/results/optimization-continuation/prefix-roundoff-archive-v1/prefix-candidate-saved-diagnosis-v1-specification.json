@@ -1,0 +1,23 @@
+{
+  "producer": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/prefix_candidate_saved_diagnosis_v1.py",
+    "sha256": "4656d8b166cfed4323ae361c07eea7eb602a48feef74f118033aa18b3960fd8a"
+  },
+  "raw": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v1-cpu/result.json",
+    "sha256": "6f07ead09f8008690247624f29ae5407ccef2dba95a3644209ecd2517dacdacc"
+  },
+  "proof": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-saved-v1.json",
+    "sha256": "1a6a52727e0faa98dcc422e8c36f9f105f819b0243c8f8e24a1a932b5372f8cc"
+  },
+  "question": "Does an independent saved-tangent product-rule identity expose an observer error, and do failed Taylor residuals scale like curvature or fixed derivative bias?",
+  "criteria": "Direct d(kappaM*midpointNsqr) physical-work product rule versus sum of total-work minus background-work feature derivatives.500binary64epsilon times absolute contributing arithmetic terms. Residual scaling diagnostic only; original Taylor>=1.8gate remains failed.",
+  "budget": {
+    "timeout_seconds": 60,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "repository_mutations": 0
+  },
+  "scope": "Read-only saved-state analysis. No substitute for blocked same-branch native diagnostic or original Taylor gate."
+}

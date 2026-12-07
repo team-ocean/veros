@@ -1,0 +1,570 @@
+{
+  "status": "verified",
+  "checks": 1910,
+  "physical_pairs": 14,
+  "FD": [],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "exact_depletion_products_admitted": true,
+  "all_original_scale_feature_and_allocation_groups_pass": true,
+  "all_depleted_bank_tangents_feasible": true,
+  "cases": [
+    {
+      "label": "exact-depletion-two-step",
+      "zero_interface": null,
+      "first_step_physics": {
+        "label": "limited-mixed",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          3.037663711397684e-301,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 156911556317208.25,
+        "remaining_TKE_J": 151867015667013.84,
+        "physical_work_J": 4371647180831.05,
+        "background_work_J": 2.0359113979899667e-285,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 4379196329039.1206,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 15055731197333.66,
+        "KE_change_J": -15055731197338.16,
+        "heat_J": 15728624666697.045,
+        "recovery_bound_J": 6640.588194575752,
+        "net_transport_J": 0.0,
+        "energy_residual_J": 43.58342507109046,
+        "PE_work_residual_J": 48.070974826812744,
+        "maximum_physical_bank_relative_error": 1.0597301795461573e-16,
+        "maximum_background_bank_relative_error": 1.930582240060751e-15,
+        "maximum_root_residual": 2.754217601835799e-16,
+        "maximum_factor_error": 4.5593218855340284e-294,
+        "maximum_internal_cap_fraction": 0.42323074358820895,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 64645399630.42992,
+        "selected_factor": 4.5593218855340284e-294
+      },
+      "last_step_physics": {
+        "label": "limited-mixed",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          0.0,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 151867015667013.84,
+        "remaining_TKE_J": 147037510531923.78,
+        "physical_work_J": 4228540190212.51,
+        "background_work_J": 0.0,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 4236089338413.722,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 14585600108092.668,
+        "KE_change_J": -14585600108097.498,
+        "heat_J": 15186565052970.213,
+        "recovery_bound_J": 6635.116353767321,
+        "net_transport_J": -5.587935447692871e-09,
+        "energy_residual_J": 36.38775112852454,
+        "PE_work_residual_J": 41.21216559410095,
+        "maximum_physical_bank_relative_error": 6.585701965164847e-17,
+        "maximum_background_bank_relative_error": 0.0,
+        "maximum_root_residual": 2.432260667589441e-16,
+        "maximum_factor_error": 0.0,
+        "maximum_internal_cap_fraction": 0.4239695420843451,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 61564440705.7624,
+        "selected_factor": 0.0
+      },
+      "baseline_allocation_metrics": {
+        "label": "limited-mixed",
+        "background_pattern": [
+          3.335536521352238e-09,
+          3.314767130644419e-09,
+          0.0,
+          0.0
+        ],
+        "surface_temperature_flux": 0.0001,
+        "initial_TKE_J": 151867015667013.84,
+        "remaining_TKE_J": 147037510531923.78,
+        "physical_work_J": 4228540190212.51,
+        "background_work_J": 0.0,
+        "initial_background_J": 16326771.97027914,
+        "remaining_background_J": 16326771.97027914,
+        "PE_change_J": 8615285667452.843,
+        "boundary_PE_input_J": 7549148160.0,
+        "physical_shear_J": 14585600108092.668,
+        "KE_change_J": -14585600108097.498,
+        "heat_J": 15186565052970.213,
+        "recovery_bound_J": 6635.116353767321,
+        "net_transport_J": -5.587935447692871e-09,
+        "energy_residual_J": 36.38775112852454,
+        "PE_work_residual_J": 41.21216559410095,
+        "maximum_physical_bank_relative_error": 6.585701965164847e-17,
+        "maximum_background_bank_relative_error": 0.0,
+        "maximum_root_residual": 2.432260667589441e-16,
+        "maximum_factor_error": 0.0,
+        "maximum_internal_cap_fraction": 0.4239695420843451,
+        "active_background_interfaces": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "imported_initially_empty_interface_J": 61564440705.7624,
+        "selected_factor": 0.0
+      },
+      "window_energy_residual_J": 79.971176199615,
+      "FD": [
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "epsilon": 0.001,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.436920886779049e-14,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.497794580757088e-24
+          ]
+        },
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "epsilon": 0.0003,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            6.216099683598042e-14,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.6346109955116447e-20
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "epsilon": 0.001,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.436920886779049e-14,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.995589161514176e-24
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "epsilon": 0.0003,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            6.216099683598042e-14,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            8.191039693532716e-21
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "epsilon": 0.001,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            1.6132882634632527e-11,
+            3.759838749394572e-11,
+            1.0052933474282404e-07,
+            9.55499162084002e-12,
+            3.3305041829655356e-12,
+            0.0,
+            1.0502582265708897e-12,
+            1.1773222747443645e-13,
+            4.85673281054745e-13,
+            1.1165099581463346e-14,
+            1.2936321294144056e-11,
+            1.0297409287688503e-15,
+            5.509240002162909e-15,
+            5.945212024202708e-16,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            4.245629325273031e-10,
+            3.5585015869849847e-13,
+            2.4540558635824916e-13,
+            1.347187627828718e-12,
+            1.7355532939272767e-15,
+            5.592739425223102e-14,
+            8.735486513210631e-22,
+            4.488992862051641e-21
+          ]
+        },
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "epsilon": 0.0003,
+          "groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "errors": [
+            4.1985937137803504e-11,
+            1.3398122314078955e-10,
+            3.3389518331588266e-07,
+            2.5350852021371496e-11,
+            3.0512059082901474e-12,
+            0.0,
+            2.4275351284519814e-12,
+            5.351820686491519e-13,
+            2.0567041445572544e-12,
+            3.589218359919353e-14,
+            3.786152629619854e-12,
+            9.439504270201154e-16,
+            5.0502503176648845e-15,
+            5.449900331417258e-16,
+            0.0
+          ],
+          "allocation_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "allocation_errors_per_initial_physical_bank": [
+            3.4059860678918767e-10,
+            1.2518163284142992e-12,
+            1.115650239240077e-12,
+            4.0908160901163096e-12,
+            4.398132184941487e-15,
+            2.8420585615349935e-13,
+            8.007709506379715e-22,
+            3.762120823467739e-22
+          ]
+        }
+      ],
+      "minimum_depleted_bank_derivative": null,
+      "depleted_bank_tangents_feasible": null,
+      "checkpoint_statistics": {
+        "ram_storage_device": "cpu:0",
+        "ram_storage_platform": "cpu",
+        "ram_saves": 1,
+        "disk_saves": 0,
+        "ram_restores": 2,
+        "disk_restores": 0,
+        "disk_bytes_written": 0,
+        "disk_bytes_read": 0,
+        "peak_ram_checkpoints": 1,
+        "peak_disk_checkpoints": 0,
+        "peak_ram_bytes": 114016,
+        "peak_disk_bytes": 0,
+        "forward_steps": 2,
+        "recomputed_steps": 3,
+        "reverse_steps": 2,
+        "state_bytes": 114016,
+        "adjoint_bytes": 113128,
+        "parameter_bytes": 0,
+        "forward_signatures": 2,
+        "reverse_signatures": 0,
+        "reverse_compiler_options": {
+          "xla_backend_optimization_level": 0
+        },
+        "ranks": 1,
+        "input_peak_ram_bytes": 0,
+        "input_peak_disk_bytes": 0,
+        "forward_memory": {
+          "argument_bytes": 114016,
+          "output_bytes": 115232,
+          "alias_bytes": 0,
+          "temporary_bytes": 362096,
+          "generated_code_bytes": 0
+        },
+        "reverse_memory": {
+          "argument_bytes": 183408,
+          "output_bytes": 115114,
+          "alias_bytes": 0,
+          "temporary_bytes": 3671448,
+          "generated_code_bytes": 0
+        },
+        "memory_profile_signatures": 2
+      },
+      "maximum_transpose_error": 3.469446951953614e-17,
+      "maximum_carry_composition_error": 1.6432439176733427e-17
+    }
+  ],
+  "feature_group_checks": 90,
+  "derived_allocation_checks": 48,
+  "decision": "Admit only tested local two-step V9 inward funding products across actual zero depletion and complete checkpoint contraction. The prior20step derivative is excluded; no hour/global/all-zero/multiple-empty claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_exact_depletion_products_saved_v1.py",
+    "sha256": "24b258e382cb8ce9bf8ad5a872f7df74596afbbb2f1500f7db1c445bb2ba7139"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-saved-v1-specification.json",
+    "sha256": "f6fe0cd9fe257fd9165d166c5d8ebd342104e9bc777a5fe0f576546f751c569e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-exact-depletion-products-v1-cpu/result.json",
+    "sha256": "04ab8149f736f81a6e1a2b894e9d0614aeda39d411e1ca226cd5ad073d272c52"
+  },
+  "seconds": 0.3867555489996448,
+  "scope": "Local28.125sV9map from retainedstep20 through exact depletion atstep21 and post-depletionstep22. Independent inward funding increments; no differentiation of prior20steps. Independent14physicalpairs and208finalstepfeatures. PE allocation is whole-window PE change; work, source, heat and transport allocations observe the last step; reservoirs observe final time. No cumulative-work derivative, longer-window or physical-source claim."
+}

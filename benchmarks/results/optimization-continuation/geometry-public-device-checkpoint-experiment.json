@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-10-27T08:08:43.032393+00:00",
+  "hypothesis": "The public checkpoint_device option reproduces the already verified device-copy prototype through all three native checkpoint windows and the complete thirty-day inverse objective.",
+  "why_new": "Storage payloads and the prototype full workflow pass all bitwise gates. The public API now passes 93 targeted tests including a full native one-step checkpoint traversal. This checks the new finite-response wiring without process-local overrides.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_inverse_public_device_checkpoint_composition_gpu.py",
+    "sha256": "8b4223bc4e350c6bc11197c41646160f66c108c734a09cd8140cccf5a47221d0"
+  },
+  "prerequisites": [
+    {
+      "path": "benchmarks/results/optimization-continuation/device-api-regressions-guard.json",
+      "sha256": "aba0222ad118d2861ddc9c9435c5e07ab975361afa25a932b7e6c42828b5bd75"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/device-checkpoint-api-source-compatibility.json",
+      "sha256": "9dc38ce21e878e8c9132c947365d17da6bb236b6b11b746df67d051c7a15dd31"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/geometry-device-checkpoint-verification.json",
+      "sha256": "39ec9cdbb47273bca8f49fb5a476e6a1b0a35d1e6d291e03616739d5c073a852"
+    }
+  ],
+  "criteria": {
+    "rtol": 1e-05,
+    "atol": 1e-09,
+    "all_124_boundary_primals_and_tangents_bitwise": true,
+    "all_124_window_gradients_and_terminal_seeds_bitwise_host": true,
+    "all_parameter_and_control_gradients_bitwise_host": true,
+    "public_checkpoint_storage_platform": "gpu",
+    "reverse_compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "logical_checkpoint_capacity": 16,
+    "expected_peak_used_slots_per_window": 10,
+    "no_process_local_checkpoint_or_reverse_override": true
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "admission_free_gpu_mib": 6000,
+    "device_active_byte_cap": 6442450944,
+    "maximum_complete_JVP_calls": 1,
+    "maximum_complete_VJP_calls": 1,
+    "maximum_window_adjoints": 3,
+    "measured_prototype_seconds": 405.37,
+    "measured_prototype_peak_host_mib": 3623,
+    "measured_prototype_peak_device_bytes": 4821936128
+  },
+  "stopping_rule": "Run serially after public API regressions. Stop at source/API incompatibility, numerical failure or resource limits. Preserve all prior results and original finite-scale failures. This is correctness validation, not a paired performance claim or complete geometry optimization.",
+  "completed_capability": false
+}

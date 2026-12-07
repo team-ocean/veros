@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "checks": 3,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "columns": [],
+  "error": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_saved_v1.py\", line 200, in <module>\n    run()\n    ~~~^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_saved_v1.py\", line 39, in run\n    check(a.keys()==previous.keys() and all(np.array_equal(a[n],previous[n]) for n in a),'exact admitted endpoint resumed')\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_saved_v1.py\", line 28, in check\n    result['checks']+=1;assert bool(okay),name\n                               ~~~~^^^^^^\nAssertionError: exact admitted endpoint resumed\n",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_saved_v1.py",
+    "sha256": "662ca029c13fa6c155f9a99d2d64cd5023c2cfbd3cf2610fe4aefc4d6bb0eea5"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-saved-v1-specification.json",
+    "sha256": "3bde4871f4bbcf5cd930d6a06675868fdbbebbdad5b0c0d827636238f5047bbe"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-transport-forward-v1-cpu/result.json",
+    "sha256": "f98da59998d4393c7855c27f57a9d2e6b57843c2f649cc91164a77566b87d37b"
+  },
+  "seconds": 0.027378239999961806
+}

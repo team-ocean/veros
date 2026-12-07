@@ -1,0 +1,30 @@
+{
+  "commitment": "D2 / M1",
+  "question": "Does the same cached default CUDA reverse match independent tracer history derivatives when either terminal tracer cotangent is zero?",
+  "cache_decision": "published-reverse-cache-v2-decision.json",
+  "cache_decision_sha256": "f3d9d88fabdc95b52a1a5ea0115a9df88a3b5260f2a4b8a27b122ba13d903e0a",
+  "cache_profile": "published-reverse-cache-v2-specification.json",
+  "cache_profile_sha256": "80ec508de1a9693fd650b1892372190f64d878803a246750f87b8f6c8269f03d",
+  "manifest": "published-reverse-cache-v2-seed/reverse-cache.json",
+  "manifest_sha256": "26689fa26a5bbdc8d4b5174fce686a9d6e1c01189c6ef7a8b04ec93184ac6367",
+  "original": "published-reverse-v1-specification.json",
+  "original_sha256": "f68166938545848d0cfbb84287c2ccdb16f454855f1eba661a38fd51b2c75001",
+  "producer_sha256": "278feea2658bff212d9df0555c29d2e989162885a060d958006174481cade834",
+  "columns": [[87, 29], [82, 33]],
+  "dt_tracer": 86400,
+  "adams_bashforth_epsilon": 0.1,
+  "rtol": 1e-5,
+  "atol": 1e-9,
+  "method": "Reproduce the 137-field ordinary baseline on the pinned build. Assemble independent dense Redi and vertical mixing matrices from the two archived global column locations and the current ordinary fields. Save inputs and the reference before dispatching the reverse. Reproduce the original mixed terminal seed and then set the salinity or temperature seed to zero, holding every other input and argument schema fixed. Use one checkpointed reverse driver, require the exact verified persistent cache entry and one executable signature, and deny cold reverse compilation. Compare both old tracer histories on every wet level of both columns in all three lanes, including expected cross-tracer zeros, at the original tolerances. Require bitwise forward replay in each lane. Report the mixed-versus-separated check and retain all failures.",
+  "decision": "A source, replay, or cache mismatch stops the experiment. A lane outside tolerance identifies a new selected counterexample on the cached build. If the mixed and separate lanes pass, extend the verified column and cotangent scope on this build. The legacy failure, wider response gates and unique compiler mechanism remain open.",
+  "budget": {
+    "timeout_seconds": 195,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "maximum_forward_steps": 7,
+    "maximum_reverse_calls": 3,
+    "cold_reverse_compiles": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "question": "Can one local slope satisfy the original centered and Taylor accuracy conditions for the saved embedded work? Does the earlier fixed-exterior derivative qualify?",
+  "method": "Test conservative open slope neighborhoods about an extrapolated centered estimate using the original formulae and interval arithmetic. Check incompatibility of the earlier derivative against the current centered measurements.",
+  "success": "A positive neighborhood for each observation establishes compatibility, with no independent derivative claim. Reject a reused derivative whenever the smallest possible centered mismatch exceeds the original tolerance.",
+  "stop_rule": "If no witness is found, diagnose the individual limiting observation before any native replay or derivative run. If the old derivative fails, localize the missing native directions.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_mib": 128,
+    "model_calls": 0,
+    "product_calls": 0
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_common_taylor_precision_v1.py",
+    "sha256": "f1cfb9ecabda5ef59d3e76a768d0080acb86b0ca3fc0179bc8e3ae71b670a31a"
+  },
+  "signed_work": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-signed-observations-v1.json",
+    "sha256": "a8590b8e2c5981b525950db25daf810c16723535a3abff18bb99158aab516171"
+  },
+  "fixed_exterior_tangent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-v1-cpu/result.json",
+    "sha256": "c0c490f0c393a75fe527ba971c0c4720ab91d54d9dabea3f7f4940154b17461b"
+  },
+  "original_criteria": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_two_interval_tangent_v1.py",
+    "sha256": "3cc26f692dfe7a4a9983b6e800226ee2206dbf672d63c5ec3b8356903ecbe715"
+  }
+}

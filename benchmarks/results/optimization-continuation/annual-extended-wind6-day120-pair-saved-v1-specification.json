@@ -1,0 +1,29 @@
+{
+  "status": "prepared_not_run",
+  "question": "Independently reconstruct the four day-120 revised \u00b16e-6 wind profile-group comparisons.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_day120_pair_saved_v1.py",
+    "sha256": "9c18940eb582399fd949ba036edcf3fa617a26439eaae466eb902bddc12472d3"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_extended_wind6_day120_pair_saved_v1_guard.py",
+    "sha256": "30431f9f6acb4d352175bacde7d4ee727608fc5e7defaeb1584082b23e1ecd7c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-day120-pair-v1.json",
+    "sha256": "0115b6376154f4c8d339778ba4adee67412c8eb3127c834e339cacb1c8af3472"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-day120-pair-v1-specification.json",
+    "sha256": "e033476b7579292fa58c9f0f72286e620e08d07dd84bfe7c0b8236672305af11"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "scope": "Independent float64 triangular solve after extended subtraction; four groups at one revised scale and time, with original failed Taylor gate retained."
+}

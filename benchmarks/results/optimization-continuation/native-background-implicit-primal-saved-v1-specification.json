@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_implicit_primal_saved_v1.py",
+    "sha256": "e7e804480cb310268a1eb47d2e75aaf478b2da22721db5632385535445a9745b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-implicit-primal-v1-cpu/result.json",
+    "sha256": "154cf2b059508e293be4f2f70b4f8eee3b4492e0460ed1163b593664bd7608dc"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-implicit-primal-v1-guard.json",
+    "sha256": "f52bf19fe1ed37458b07aa10361afb0456a7efd4d8dfca5db45e5a85284f9257"
+  },
+  "question": "Verify full150field V5primal parity and unchanged independent native physical/background/source/energy criteria after the scalar implicit derivative repair.",
+  "criteria": "Original concurrent-bank criteria and declared V4parity tolerances applied to all150fields. No physical, numeric or source-accounting thresholds changed.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on any provenance,150field parity, physical/native equation, reservoir, source or energy mismatch."
+}

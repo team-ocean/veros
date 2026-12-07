@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device_checkpoint_api_acceptance.py",
+    "sha256": "cee6d7770b8df98f77536bac0acde1c58d7fb7e5521674b5895222fc17153b6a"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-reverse-regression-original/result.json",
+      "sha256": "f6c8230e79fed3d26b98a407be73fcd978df417eec3a82a21adfa79f8897754c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-api-regression-artifacts/test_full_native_reverse_match0/native-reverse.json",
+      "sha256": "cd3f33c056aab863f417c5ea27a8de3bcc8bae397c1f9cb75bf4179d4613c9e8"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-checkpoint-api-source-compatibility.json",
+      "sha256": "9dc38ce21e878e8c9132c947365d17da6bb236b6b11b746df67d051c7a15dd31"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-public-device-checkpoint-verification.json",
+      "sha256": "8d6ea2bca03c3d0ded9640b893bbf98edf5e56a54beec59651685dc1e104534a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-memory-verification.json",
+      "sha256": "2b6aeefd4189ea710e40603b28d7f6fac7b54b67d8bacac3af17016c38fdb499"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-api-regressions-guard.json",
+      "sha256": "aba0222ad118d2861ddc9c9435c5e07ab975361afa25a932b7e6c42828b5bd75"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-api-regression-experiment.json",
+      "sha256": "6670a0878b23b7312e4e1df342b452a607ea62da64424d140078aeabf1db9c46"
+    }
+  ],
+  "native_test_source": {
+    "path": "test/native_reverse_regression_test.py",
+    "sha256": "d1bf278b817328cb565217d022515021fddcbc5b2070714fd610e34a6f4f7905"
+  },
+  "tests": [
+    {
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-api-support-regressions.log",
+        "sha256": "b055bc9ae649729c262830fb86c95d334129c35c1feea162757f4a942a9e9ee1"
+      },
+      "passed": 64
+    },
+    {
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-api-checkpoint-regressions.log",
+        "sha256": "a09c8ad54abc171f6e58a81c6e2731931b85522f424541bf6fbfc61122f5fdd4"
+      },
+      "passed": 24
+    },
+    {
+      "log": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/device-api-native-regressions.log",
+        "sha256": "cba9cc4069eb92129536936e21a1127ddba5e7f4f3f5a7ead836372d50f912af"
+      },
+      "passed": 5
+    }
+  ],
+  "total_targeted_test_passes": 93,
+  "negative_samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "independent_dense_transpose": -44734.17371010546,
+      "native_adjoint": -44734.223996481924,
+      "passed": true
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "independent_dense_transpose": -51136.33736803076,
+      "native_adjoint": -50960.86613347721,
+      "passed": false
+    }
+  ],
+  "positive_samples": [
+    {
+      "field": "dtemp",
+      "index": [
+        87,
+        29,
+        5,
+        0
+      ],
+      "independent_dense_transpose": -44734.17371010546,
+      "native_adjoint": -44734.17371010545,
+      "passed": true
+    },
+    {
+      "field": "dsalt",
+      "index": [
+        82,
+        33,
+        12,
+        0
+      ],
+      "independent_dense_transpose": -51136.33736803076,
+      "native_adjoint": -51136.33736803075,
+      "passed": true
+    }
+  ],
+  "public_reverse_compiler_options": {
+    "xla_backend_optimization_level": 0
+  },
+  "public_checkpoint_device_verified": true,
+  "default_RAM_location_changed": false,
+  "default_compilation_policy_changed": false,
+  "physical_equations_changed": false,
+  "unique_compiler_transformation_identified": false,
+  "resource_budget": {
+    "timeout_seconds": 600.0,
+    "process_memory_mib": 4000.0,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 2456.52734375,
+    "seconds": 193.2435345769627
+  },
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "The optional public device checkpoint and reverse compilation APIs pass independent storage, native dense-column and complete thirty-day inverse-composition checks. The original negative control and unchanged oracle remain preserved. This is scoped numerical and storage acceptance, not annual inference, useful finite geometry-update validation or a completed matrix cell."
+}

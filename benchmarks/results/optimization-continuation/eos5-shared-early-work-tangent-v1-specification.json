@@ -1,0 +1,69 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_early_work_tangent_v1.py",
+    "sha256": "93c5d8cca0cf01645bf11036f9bd9759f358cc432d981955d5ea4328d89bf4bd"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_linear_momentum_v1.py",
+      "sha256": "0a19c91b285392997811e4551c4fc12f6ef662521c9b5e58cded8dc2eec1f89c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    }
+  ],
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "bilateral": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-bilateral-v1-cpu/result.json",
+    "sha256": "a90d0f6ef793697dd142019fcacd13a1bd4b7539b8cac161db704fde0e390141"
+  },
+  "initial_stage": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0-half-1-momentum/result.json",
+    "sha256": "efccb71f4e4fc503e3cf8269c154332d1c4aab93e140fb1a7e6eda961d71f925"
+  },
+  "signed_first_half": {
+    "0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/+0.001-half-1-momentum/result.json",
+      "sha256": "3bec0478803d94566a7c48e644bcdc1dc479b1e7535a6b9e6b475e84d22a350e"
+    },
+    "-0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-causal-negative-time-v1-cpu/negative-half-1-momentum/result.json",
+      "sha256": "a3b2353942a3906be24a21c56af85497333dcf6497135d7de5c45f76e5888ce2"
+    }
+  },
+  "question": "Do both tracer owners receive the predicted independently verified early-friction response?",
+  "physics": "Use the same archived pair and original 450-second predictor. Vary only western log incoming TKE. Solve the five wet momentum faces in residual form, track shared and exterior work, and retain dry faces.",
+  "criteria": "Original work consistency, 0.01 J independent observer precision, finite difference 1e-8+0.002 norm, Taylor at least 1.8, prediction within 10%. First stage only.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1536,
+    "native_face_groups": 5,
+    "native_face_solves": 25,
+    "MP_reference_systems": 5,
+    "MP_tangent_systems": 5,
+    "directional_products": 1,
+    "physical_roots": 0
+  },
+  "stop_rule": "First baseline, variation or finite response miss stops before differentiating the midpoint.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-early-work-tangent-v1-sources.zip",
+    "sha256": "1b79f76e0c600f6543f71f301a823853e47203e4356c04ac91653f44f181d161"
+  }
+}

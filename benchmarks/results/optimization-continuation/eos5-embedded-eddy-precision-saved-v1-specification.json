@@ -1,0 +1,84 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_eddy_precision_saved_v1.py",
+    "sha256": "6b047142b901cd131822df7a800e57d1f79a48a316a7e2b7c89f626dc79e64dc"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_eddy_precision_v2.py",
+      "sha256": "62c4affc0e14d30b4377e70f61e3a2dfb7da16db0d4150376b1f39f3d65dc591"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-v2-specification.json",
+      "sha256": "c2e186d1f0540dea369604a2a549226e66eafc7969d8765f997f9821a611607d"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/build_embedded_eddy_precision_saved.py",
+      "sha256": "2950060dbdb5166f0e457bae36d396367ccd645250c974d688746907bbaf50ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "historical": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "source_root": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source",
+  "asset_directory": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-assets",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-live-decision-v1.json",
+    "sha256": "2deb7575e86b5810d2a63001771656b0c2b01206a2a1a7134b32507029e68132"
+  },
+  "question": "Does the rejected small positive control fail because the donor and receiver physics differ or because binary64 roundoff is material?",
+  "method": "Reuse both retained native signed outputs. Measure the observation-induced differences using the original representability check, retain the energy failure in both executions and solve the captured physical and rounded tridiagonal systems at 80 digits. Compare each intermediary to the final measured stock.",
+  "criteria": "Original .01 J physical donor/receiver precision, unchanged original representability check and native cost. Both finite stock failures remain negative.",
+  "budget": {
+    "timeout_seconds": 20,
+    "process_memory_mib": 768,
+    "reserve_miB": 1500,
+    "native_steps": 0,
+    "physical_roots": 0,
+    "signed_corrected_steps": 0
+  },
+  "stop_rule": "Stop if the independent exact physical system fails. Never accept a native run from saved high-precision reconstruction alone.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-saved-v1-sources.zip",
+    "sha256": "bc0814d7181d281d7b00bff3de9a21d137f1b3a69c694243a1153019451b9ade"
+  },
+  "eddy_kernel": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/eke.py",
+    "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+  },
+  "previous_driver_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-paired-eddy-v1-cpu/result.json",
+    "sha256": "d45904dc12e4aba43351ba4bec89565c55c1fb1e43b931021c8964c19f4c06fb"
+  },
+  "native_exchange": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-native-exchange-v1-cpu/result.json",
+    "sha256": "206ab8f7c60534a9cf4e78f7dabd924375b8cf6f1a60e2474a1f798e92114bb6"
+  },
+  "original_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-two-interval-tangent-decision-v1.json",
+    "sha256": "a3859cdc4642edb8beff9f0a8710dd536f491ec6b1989fd8a355c62b68145286"
+  },
+  "control": 0.0003,
+  "rejected_signed_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-signed-opening-v1-cpu/result.json",
+    "sha256": "e5f1a9c136af9249963fd3d52c69163de02a14487d5ba8e5eb348616e95fc1f7"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "previous_attempt": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-v1-cpu/result.json",
+    "sha256": "52f4ea029937bf344e9203650327d67b2db5512d20e412de0088944dc29749f1"
+  },
+  "observed_run": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-eddy-precision-v2-cpu/result.json",
+    "sha256": "90d909267851f4325e6797743a593162e641aaf40e889cf8847c6b959c1d54e5"
+  }
+}

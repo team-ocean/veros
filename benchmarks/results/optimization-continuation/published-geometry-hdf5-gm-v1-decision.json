@@ -1,0 +1,50 @@
+{
+  "status": "independently_verified_restart_gm_history_comparison",
+  "sources": {
+    "published-geometry-hdf5-gm-v1-specification.json": "c6d0464d3fc2790990c2367eb4cc85de26ab9b4199bf457a2e92995263a92baa",
+    "published-geometry-hdf5-gm-v1/native.json": "344f9d5c3a9a8d3960df6b8178d5fb26dc38481216de58842d7a4f1a3c147c35",
+    "published-geometry-hdf5-gm-v1-guard.json": "8aa803ae1589ea3e98c5fbc256f6c8adcef830df99bc681bf0239c6bd1baccdc",
+    "published-geometry-hdf5-gm-v1/diagnostics.npz": "21038f14c205078b1cd6ffef9c7c03766df4ca98fdff07bcff6d9496623403fe",
+    "published-geometry-hdf5-observer-v1-decision.json": "46db2d2ab028fdac88f790872ecd13ecf2d972745cfc07c416fc4e96872d9a13"
+  },
+  "verifier_sha256": "e1a11c35293bf0f0bac977cf772160ef405330839315d05b721ac80a5aebf3a4",
+  "lanes": {
+    "current": {
+      "relative_l2": {
+        "K_gm": 0.1371572248840353,
+        "Ai_nz": 0.09219302777765682,
+        "B1_gm": 0.1337991701167908
+      },
+      "physical_transport_error": {
+        "atlantic_heat": -0.001032405641214416,
+        "amoc_below_1000m": -0.005658643254101726
+      },
+      "fraction_of_omission_error": {
+        "atlantic_heat": 0.03162746708236648,
+        "amoc_below_1000m": 0.4958148557470222
+      },
+      "passes": false
+    },
+    "previous": {
+      "relative_l2": {
+        "K_gm": 1.2330651916106591e-16,
+        "Ai_nz": 6.0788401722768805e-15,
+        "B1_gm": 2.8195072774514192e-15
+      },
+      "physical_transport_error": {
+        "atlantic_heat": -2.7258348469172904e-17,
+        "amoc_below_1000m": 4.175063321299148e-18
+      },
+      "fraction_of_omission_error": {
+        "atlantic_heat": 8.350521195470613e-16,
+        "amoc_below_1000m": 3.658223933597717e-16
+      },
+      "passes": true
+    }
+  },
+  "seconds": 0.1142495900276117,
+  "guarded_seconds": 2.2079025100101717,
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "scope": "One HDF5 restart on the fixed published nonstable geometry path with its original saved settings."
+}

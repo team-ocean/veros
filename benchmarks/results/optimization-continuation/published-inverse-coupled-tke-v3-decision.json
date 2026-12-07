@@ -1,0 +1,111 @@
+{
+  "status": "verified_coupled_tke_comparison",
+  "target": {
+    "owned_x": 84,
+    "owned_y": 25,
+    "lon": -22.0,
+    "lat": 22.0,
+    "signed_contribution_k": 0.01623612148469552
+  },
+  "level": 4,
+  "daily": {
+    "17": {
+      "focal": {
+        "background_m2_per_s": 5.178463141449076e-05,
+        "standard_kappaH_m2_per_s": 5.178463141449076e-05,
+        "optional_kappaH_m2_per_s": 5.178463141449076e-05,
+        "standard_final_tke_j_per_kg": 9.189282882419686e-06,
+        "optional_final_tke_j_per_kg": 6.318460005707197e-08,
+        "standard_vertical_temperature_increment_k": -4.40297207360274e-06,
+        "optional_vertical_temperature_increment_k": -4.40297207360274e-06,
+        "optional_minus_standard_temperature_k": 0.0
+      },
+      "nonfocal": {
+        "compared_interfaces": 26166,
+        "activation_gains": 0,
+        "activation_losses": 0,
+        "max_absolute_kappaH_change_m2_per_s": 0.0,
+        "max_change_owned_xyz": [
+          0,
+          2,
+          2
+        ],
+        "max_absolute_temperature_change_k": 0.0
+      },
+      "power_m5_s3": {
+        "standard": -4481145848.060842,
+        "optional": -4481145848.060832
+      },
+      "surface_power_share": {
+        "standard": 0.027868007536438536,
+        "optional": 0.09353338866618523
+      },
+      "negative_tke_volume_share": {
+        "standard": 0.6321451551816905,
+        "optional": 0.6323751863064918
+      },
+      "allocation_vs_frozen_max_absolute_rate": 1.3234889800848443e-23,
+      "redistributed_work_l1_fraction": 0.49905927011627105,
+      "tracer_and_diffusivity_exactly_match": true
+    },
+    "18": {
+      "focal": {
+        "background_m2_per_s": 5.178463141449076e-05,
+        "standard_kappaH_m2_per_s": 0.00011198073293463058,
+        "optional_kappaH_m2_per_s": 5.178463141449076e-05,
+        "standard_final_tke_j_per_kg": 1.1689792357268664e-05,
+        "optional_final_tke_j_per_kg": 1.3381631919879758e-07,
+        "standard_vertical_temperature_increment_k": 1.1477232110923552e-05,
+        "optional_vertical_temperature_increment_k": -4.417008477197725e-06,
+        "optional_minus_standard_temperature_k": -1.5894240588121278e-05
+      },
+      "nonfocal": {
+        "compared_interfaces": 26166,
+        "activation_gains": 0,
+        "activation_losses": 914,
+        "max_absolute_kappaH_change_m2_per_s": 0.06028773846160185,
+        "max_change_owned_xyz": [
+          20,
+          17,
+          0
+        ],
+        "max_absolute_temperature_change_k": 0.016039028974386582
+      },
+      "power_m5_s3": {
+        "standard": -3682092588.507078,
+        "optional": -3682092588.5070786
+      },
+      "surface_power_share": {
+        "standard": 0.026650437483465385,
+        "optional": 0.08687005044968776
+      },
+      "negative_tke_volume_share": {
+        "standard": 0.6178525342907123,
+        "optional": 0.6190974978060315
+      }
+    }
+  },
+  "focal_suppressed": true,
+  "new_ocean_steps": 10,
+  "new_ocean_products": 0,
+  "guarded_seconds": 75.9079436220054,
+  "sampled_peak_process_tree_mib": 1841.203125,
+  "cumulative_guarded_seconds": 136.84249266402912,
+  "cumulative_ocean_steps": 18,
+  "payload": {
+    "path": "published-inverse-coupled-tke-v3/comparison.npz",
+    "sha256": "696943765d3d36b5dcd4128949094785de5503366e8b1eb7eb65d8b83c225156",
+    "bytes": 3207464
+  },
+  "scope": "Two steps from a single shared day-16 carry on the existing positive path. Interior interfaces require a wet tracer cell on each side. The one-percent excess above background is a descriptive cutoff for comparing activations.",
+  "sources": {
+    "published-inverse-coupled-tke-v3-specification.json": "7df33b3ccb542b227bc2f66c89d304780ad79598344e51a3b6d7686ba0435ddc",
+    "published-inverse-coupled-tke-v3/result.json": "70ec46e07270a2b0f516857941e5c33fb59df83045cd7c483c9f52e5d59c3877",
+    "published-inverse-coupled-tke-v3-guard.json": "47a979cc6ade398f4b1760d3edfa7ef840bc51d5cb25a3ebc801e8126ee9e8ff",
+    "published-inverse-optional-column-v1-decision.json": "631254500e8a1fc85576ca5a4019aadb94a48cfc38ab2ad10b04ffcdd990074a",
+    "published-inverse-vertical-closure-v1-decision.json": "dcbd9994a26788cf77171348e2a68b36656fb7021d0dac4fb209e33c196a9c1d",
+    "published-geometry-anchor-v1-decision.json": "9e163675529cf4582a511aa4e8eeec39d75442e3220d6c556a36c9c7c1ca569f",
+    "published-inverse-bounded-allocation-v1/result.json": "405499496c591e8f9abb4578aaa4d040853ffbcaece6cfcc9efab3516d9e8347"
+  },
+  "verifier_sha256": "1f715fcdfa55f19f59fcfeedc91dd5644fad73e78b236da0432d743538c3ad87"
+}

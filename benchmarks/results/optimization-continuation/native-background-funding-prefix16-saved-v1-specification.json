@@ -1,0 +1,31 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_funding_prefix16_saved_v1.py",
+    "sha256": "fe9ffb3f50862f10d02d253cf8ee2205393d0e50b73acdf8f25008d1210a3f46"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix16-v1-cpu/result.json",
+    "sha256": "d5d343bea080c02cf66e943fd898d4d75b2fab90ff628c32a1d71303c5fb3f10"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-funding-prefix16-v1-guard.json",
+    "sha256": "18c9e25bdbb77fc26c8cd35430f2a19591d7e391b168f1f1867780cf70dc0cb4"
+  },
+  "physical_helper_transform": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-mixed-pair-audit-v1-transform.json",
+    "sha256": "75c1d640b667b99176b052ea0f2b9dbfe91e8850c2a4f228bd57402b05fe574c"
+  },
+  "finite_criteria_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-specification.json",
+    "sha256": "9959527534ab5d9e2b8bd3a7614c7c61a999a7c1e4eff3efa980c1ef365cd1b4"
+  },
+  "question": "Does8to16initial refinement robustly resolve the original physical funding effect?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "new_native_steps": 0,
+    "AD_calls": 0,
+    "new_physical_pairs": 74
+  },
+  "decision_rule": "Independent74physical pairs, first2ample steps and unique limiting third step, original1percent effect threshold. Signed reversal prevents a certified geometric error model. No finest reference or scheme admission."
+}

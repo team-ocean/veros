@@ -1,0 +1,224 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_gpu_configured_gate_replay.py",
+    "sha256": "079bf6fe84d076a951d9e3f4f04e0d148dbb018fd90c0a424367c1d7672aac7c"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-grid-audit-deterministic-gpu/result.json",
+      "sha256": "a84456bc377966da6fe56faf5aa5cc02dc9b3d79debb2db628aa730be49afbb3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-grid-gpu-finer-window/result.json",
+      "sha256": "faf8ac4735ac610e29f740924ffca365c704e3e0c597c20a7c517b3ddf2ec46f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-gpu-grid-audit-verification.json",
+      "sha256": "7a0e48d5721b66d476df7138956ca72c081b26c0989a73d91838f5facba702dd"
+    }
+  ],
+  "checks": [
+    {
+      "name": "forward/reverse primal",
+      "passed": true,
+      "detail": {
+        "actual": 6.435842989152735,
+        "expected": 6.435842989152735,
+        "rtol": 1e-10,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "forward/reverse directional derivative",
+      "passed": true,
+      "detail": {
+        "actual": 102.08273935000348,
+        "expected": 102.08273935000348,
+        "rtol": 1e-05,
+        "atol": 1e-09
+      }
+    },
+    {
+      "name": "finite gradient",
+      "passed": true,
+      "detail": [
+        102.08273935000348
+      ]
+    },
+    {
+      "name": "finite-difference plateau",
+      "passed": true,
+      "detail": {
+        "epsilons": [
+          0.01,
+          0.003,
+          0.001,
+          0.0003,
+          0.0001,
+          3e-05,
+          1e-05,
+          3e-06,
+          1e-06,
+          4e-10,
+          3e-10
+        ],
+        "derivatives": [
+          43.09614934958352,
+          43.251928262371116,
+          44.34079312569716,
+          39.929145252251,
+          65.792209242157,
+          22.245357610580403,
+          246.2326244625501,
+          -476.3583898581558,
+          25.364246680759095,
+          101.94564636911707,
+          102.03482059267799
+        ],
+        "ad": 102.08273935000348,
+        "original_scale_matches": 0
+      }
+    },
+    {
+      "name": "Taylor remainder",
+      "passed": true,
+      "detail": {
+        "epsilons": [
+          0.01,
+          0.003,
+          0.001,
+          0.0003,
+          0.0001,
+          3e-05,
+          1e-05,
+          3e-06,
+          1e-06,
+          4e-10,
+          3e-10
+        ],
+        "remainders": [
+          0.5777230828806184,
+          0.17453605753897994,
+          0.057490633830344945,
+          0.018032646529180803,
+          0.002318715504800898,
+          0.002990655633846607,
+          0.003568989502485664,
+          0.00027019327314035236,
+          0.0005205424554034799,
+          2.40311157849934e-10,
+          2.494075902935603e-10
+        ],
+        "orders": [
+          0.9941780249924175,
+          1.0108291347040972,
+          0.9630103182241903,
+          1.8670557955077702,
+          -0.21136629279136168,
+          -0.16092106935624637,
+          2.143653281490955,
+          -0.5968747379827148,
+          1.8645656498394003,
+          -0.1291491402921056
+        ],
+        "unresolved_tolerance": 6.435842989152735e-09
+      }
+    }
+  ],
+  "metrics": {
+    "gradient_audits": [
+      {
+        "point": [
+          0.3166666666505974
+        ],
+        "direction": [
+          1.0
+        ],
+        "value": 6.435842989152735,
+        "derivative": 102.08273935000348,
+        "samples": [
+          {
+            "epsilon": 0.01,
+            "plus": 6.878947299772151,
+            "minus": 6.017024312780481,
+            "central_difference": 43.09614934958352
+          },
+          {
+            "epsilon": 0.003,
+            "plus": 6.567555149663765,
+            "minus": 6.308043580089539,
+            "central_difference": 43.251928262371116
+          },
+          {
+            "epsilon": 0.001,
+            "plus": 6.480435094672393,
+            "minus": 6.391753508420999,
+            "central_difference": 44.34079312569716
+          },
+          {
+            "epsilon": 0.0003,
+            "plus": 6.448435164428555,
+            "minus": 6.4244776772772045,
+            "central_difference": 39.929145252251
+          },
+          {
+            "epsilon": 0.0001,
+            "plus": 6.443732547582934,
+            "minus": 6.430574105734503,
+            "central_difference": 65.792209242157
+          },
+          {
+            "epsilon": 3e-05,
+            "plus": 6.435914815699388,
+            "minus": 6.434580094242754,
+            "central_difference": 22.245357610580403
+          },
+          {
+            "epsilon": 1e-05,
+            "plus": 6.440432806048721,
+            "minus": 6.43550815355947,
+            "central_difference": 246.2326244625501
+          },
+          {
+            "epsilon": 3e-06,
+            "plus": 6.4358790440976446,
+            "minus": 6.4387371944367935,
+            "central_difference": -476.3583898581558
+          },
+          {
+            "epsilon": 1e-06,
+            "plus": 6.435424529436681,
+            "minus": 6.43537380094332,
+            "central_difference": 25.364246680759095
+          },
+          {
+            "epsilon": 4e-10,
+            "plus": 6.435843030226142,
+            "minus": 6.435842948669625,
+            "central_difference": 101.94564636911707
+          },
+          {
+            "epsilon": 3e-10,
+            "plus": 6.435843020026964,
+            "minus": 6.435842958806072,
+            "central_difference": 102.03482059267799
+          }
+        ],
+        "gradient_method": "streamed control Jacobian transpose"
+      }
+    ]
+  },
+  "additional_gradient_scales": [
+    4e-10,
+    3e-10
+  ],
+  "source_bound_cached_value_lookups": 22,
+  "new_ocean_steps": 0,
+  "new_ad_evaluations": 0,
+  "devices": [
+    "cuda:0"
+  ],
+  "completed_case": false,
+  "scope": "Execute the current unchanged gradient_checks program on preserved native GPU measurements, using explicit additional scales 4e-10 and 3e-10. Require exact cached keys on GPU and preserve the measured three-check derivative prefix. All eleven paired scales are consumed. This verifies composition of the fitted-point configured audit, with no new ocean or AD evaluation. It does not promote the default nine-scale audit, CPU case, inverse stage, optimization or complete geometry case."
+}

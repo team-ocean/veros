@@ -1,0 +1,112 @@
+{
+  "status": "verified_nonnegative_input_projection_replay",
+  "source_coefficients_bitwise_at_both_columns": [
+    "K_diss_bot",
+    "K_diss_v",
+    "P_diss_adv",
+    "P_diss_nonlin",
+    "P_diss_v",
+    "a",
+    "b",
+    "b_edge",
+    "c",
+    "dzt",
+    "edge",
+    "eke_diss_iw",
+    "eke_diss_tke",
+    "forcing",
+    "iteration",
+    "kappaM",
+    "mxl",
+    "nominal_width",
+    "sqrttke",
+    "surface_forcing",
+    "tau",
+    "water",
+    "width"
+  ],
+  "per_column": {
+    "focal": {
+      "prediction_maximum_error_m2_per_s2": 1.0164395367051604e-20,
+      "implicit_wet_solution_m2_per_s2": [
+        -1.0445455000173478e-05,
+        -2.7064931286560296e-05,
+        -2.934446436062701e-05
+      ]
+    },
+    "comparison": {
+      "prediction_maximum_error_m2_per_s2": 8.470329472543003e-22,
+      "implicit_wet_solution_m2_per_s2": [
+        2.8462481782407144e-07,
+        1.6406187694414948e-06,
+        4.819329018791265e-06
+      ]
+    }
+  },
+  "projected_input_negative_coordinates": 0,
+  "pre_advection": {
+    "count": 8152,
+    "minimum_m2_per_s2": -4.2467164428255407e-05,
+    "unweighted_deficit_sum": 0.0074332598798248235,
+    "by_level": [
+      150,
+      512,
+      822,
+      934,
+      885,
+      864,
+      765,
+      715,
+      481,
+      288,
+      259,
+      352,
+      488,
+      637,
+      0
+    ]
+  },
+  "final": {
+    "count": 8130,
+    "minimum_m2_per_s2": -5.113603410228202e-05,
+    "unweighted_deficit_sum": 0.00824277031668457,
+    "by_level": [
+      151,
+      513,
+      822,
+      932,
+      885,
+      858,
+      766,
+      708,
+      478,
+      298,
+      258,
+      368,
+      475,
+      604,
+      14
+    ]
+  },
+  "projected_packed_map_residual_linf": 0.41863090159755245,
+  "original_root_accepted": false,
+  "original_physical_gate_passed": false,
+  "projected_map_physical_gate_passed": false,
+  "ordinary_steps": 1,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1/native.json",
+    "sha256": "f2e03a514e5de65e4d654e56860a9be1a4cf207cb4ebde395dc4582266ac6d8f"
+  },
+  "resource_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1-guard.json",
+    "sha256": "498ba73e5cd60a35b1d3f38e8d1022b3cd0acc7e7ac91803caa613c03dd1e811"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1_verify.py",
+    "sha256": "655c35db00d4fc86f7a9c0a3db3f05f592dd022af19ac95ef691b47875877f12"
+  },
+  "guarded_seconds": 47.56237086699912,
+  "host_seconds": 0.4960763320013939
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_hour_saved_v1.py",
+    "sha256": "20a329b26b3b592647d619b548a05597eb4dbef891032b6976128148f8e33a54"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-v1-cpu/result.json",
+    "sha256": "82e462c566f012039c5e4f7fae1864e3389c27d75832c700651ba22ee915b252"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-hour-v1-guard.json",
+    "sha256": "8d2f65c3895f5045239fc2e63506d584e70c2e28e657e7b19d699c85b3ae323e"
+  },
+  "output_file": "native-wbank-hour-saved-v1.json",
+  "question": "Independently reconstruct all original-resolution native transported-bank hour allocation/source gates, covering1775newpairs plus17already verified prefix pairs.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "Radau-calibrated spectral/native full-carry source/root/TDMA/transport/EOS/PE/bank/history/diagnostic checks for every new transition, frozen-prefix reference reuse, independent allocations and original1%bank/order0.8 refinement/source gates. No single3600scomparison rerun; original coarse failures retained."
+}

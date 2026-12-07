@@ -1,0 +1,23 @@
+{
+  "status": "reproduced",
+  "failed_regressions": 2,
+  "producer_reporting_error": "KeyError: 'setup' after pytest returned",
+  "files": [
+    {
+      "path": "benchmarks/results/optimization-continuation/staggered-grid-repro.json",
+      "sha256": "dc0efb7acba90658e2b76490cfbe6158afe25dfc40731bdd06398b98c5f299c1"
+    },
+    {
+      "path": "benchmarks/results/optimization-continuation/staggered-grid-repro.log",
+      "sha256": "12b22b2cbdd198bb88f6e01ea46c0239486e0b8d5000c16b2161c657cc467c59"
+    },
+    {
+      "path": "veros/remapping.py",
+      "sha256": "ea74f23910963469492d253ffb6ba2ed43cbdd1dc7f34a61f956df5fefd2d8b2"
+    },
+    {
+      "path": "test/remapping_test.py",
+      "sha256": "7d75689b1d49775f5248cbad09fb3966c46087bfde4eab9d0438823b53bb31e7"
+    }
+  ]
+}

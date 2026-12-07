@@ -1,0 +1,229 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "preserve the rejected end-of-step transport",
+      "passed": true
+    },
+    {
+      "name": "localize the original nonpositive layer",
+      "passed": true
+    },
+    {
+      "name": "independently retained face phases reproduce the rejected physical sources",
+      "passed": true
+    },
+    {
+      "name": "the same signed transport fits the available production in every phase",
+      "passed": true
+    },
+    {
+      "name": "the original signed tracer-clock transport enters the momentum-clock budget once",
+      "passed": true
+    },
+    {
+      "name": "unchanged implicit root acceptance",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent forced tracer solve and inventory",
+      "passed": true
+    },
+    {
+      "name": "original independent pressure-density mixing work",
+      "passed": true
+    },
+    {
+      "name": "the corrected tracer solve receives eight actual work phases",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 1/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 2/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 3/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 4/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 5/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 6/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 7/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 8/DOP853",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 1/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 2/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 3/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 4/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 5/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 6/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 7/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "independent continuous turbulence on resolved work phase 8/RK45",
+      "passed": true
+    },
+    {
+      "name": "original independent physical event positions",
+      "passed": true
+    },
+    {
+      "name": "same independent accumulated forced turbulence",
+      "passed": true
+    },
+    {
+      "name": "original finite pressure-energy check with explicit surface work",
+      "passed": true
+    },
+    {
+      "name": "original independent combined kinetic, tracer and turbulence energy bound",
+      "passed": true
+    },
+    {
+      "name": "the same physical eddy debit is consumed exactly once",
+      "passed": true
+    },
+    {
+      "name": "the retained native transport and vertical work leave positive turbulence",
+      "passed": true
+    }
+  ],
+  "physical_roots": 1,
+  "momentum_stages": 0,
+  "seconds": 10.616075274010655,
+  "resolved_input": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-transport-funded-column-v1-cpu/common-transport-funded-input.npz",
+    "sha256": "b940a0fb93c1109fbe10865abb40a5b25d3697294e482aa28d4f936072c6ca33"
+  },
+  "resolved_root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-transport-funded-column-v1-cpu/common-transport-funded-root.npz",
+    "sha256": "20b015cbf3def32933ab80b74fc807355f591c74262057ab4daaac8475c559c6"
+  },
+  "resolved_trace": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-transport-funded-column-v1-cpu/common-transport-funded-events.npz",
+    "sha256": "ad92592945d934a0b93ecb8c9916010856ddff6f894acf4c62bd2fe965d882a1"
+  },
+  "funded_west_column_verified": true,
+  "native_steps": 0,
+  "audit": {
+    "work_J": 296855043669.8098,
+    "combined_energy_error_J": -0.013924097894503247,
+    "pressure_energy_error_J": 0.014280363562522538,
+    "minimum_turbulence_after_native_advection": 2.615751631682114e-11
+  },
+  "native_transport_work_J": -556675652.9670457,
+  "original_minimum_after_transport": -5.036162612047505e-11,
+  "corrected_minimum": 2.615751631682114e-11,
+  "scope": "The native signed Adams-Bashforth transport is distributed uniformly over the western vertical solve while keeping its integral, wind, donor debit, surface forcing and all eight friction phases fixed. This separate research split satisfies the original independent gates in the failed column. Shared friction feedback and the second live step remain open.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_transport_funded_column_v1.py",
+    "sha256": "004ddc261232d2b9897d8242e7f6a947514fecc9be212c70cc48cf11b62a2901"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-transport-funded-column-v1-specification.json",
+    "sha256": "0a95144d10b22c88e7daccba1ee3092a45bf843653a9bd944b257cab0727bdaf"
+  }
+}

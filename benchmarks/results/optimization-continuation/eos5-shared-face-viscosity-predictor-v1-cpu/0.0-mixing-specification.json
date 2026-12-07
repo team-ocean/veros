@@ -1,0 +1,117 @@
+{
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events",
+  "configuration": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/baseline.py",
+    "sha256": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_native.py",
+      "sha256": "255102b4d29064a5fa8511e652b858298847abad52dd29a1cb7a789cb08a9d1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/prepared-column-events/benchmarks/ad_demos/prepared_column_events.py",
+      "sha256": "bb5e22cf01f0779e53d324ed64ef09f9f17dabeb2007b1c42b59bf8b273795d1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_candidate_history_reference_v1.py",
+      "sha256": "1781273f83266fa7cc6f189e8a938ee118dc092b1bc90b473654926dc32caab9"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_candidate_history_ode_v1.py",
+      "sha256": "677662c5048212168742fa9a4c8c4938b7c83f073b53de6423afabaa7a482ce4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_physical_column_audit_v2.py",
+      "sha256": "24aa66c39e644c086129219396a2cf95bc2c133d9e3adf6e77cfb5cf41fd8bd4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+      "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+      "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_preceding_shear_events_v1.py",
+      "sha256": "711f1cb4ec79524dc7f95d51498e7dfc6a72ea0979aad3aec40ac683727b102a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v1.py",
+      "sha256": "4bc9588cb95b34023ed6a96b2ccdbbc23b21e21db7d1222cd1aed8c563be0c11"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_jax_preceding_shear_events_v2.py",
+      "sha256": "f3d075acd49a6bad807838ce891b8091d15388fe047f64a85138376b22426b0a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v2.py",
+      "sha256": "6e99ee29c888a3fde881003035279c09827d3879fcfbd9f74b9df00cc396971a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staged_column_audit_v2.py",
+      "sha256": "cfc2aecae4c56e9d63aed1d8d9e6a80993f6c35bf3929ea823269880645dbd3e"
+    }
+  ],
+  "EOS_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "PE_recovery_bound_J": 464.8836089478129,
+  "criteria": "All original physical/moment/source/inventory/work/PE checks unchanged. New actual-column scope retains original1percent temporal fraction; budgets frozen now from saved per-model coarse mixing work. No promotion or replacement of original active-column absolute budgets. Both time screens must pass and contrast remain resolved before judging robustness. Finite control prediction gates still open. Originalroot1e-13,moments1e-11/1e-16,mapping/events1e-13,strictpositiveTKE/nonnegativeEKE,bank/source500eps,inventory1e-12,independentwork.01J,PE/global464.8836089478129J. No controlresponseclaimfrompreconditionerAD. Existing tolerances retained with local source compared to physical staggered kinetic loss. Independent T/S CN, moments, pressure/conversion, finite donor and work.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_time_mixing_worker_v1.py",
+    "sha256": "fb167a73a82e01211e8967886d06c0c34a723c138881d4849c49feee1dbf5515"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-carried-funded-mixing-decision-v1.json",
+    "sha256": "23cae33cd5f52f6c118aa5519bddef718ba9c9420ca5ca658506abe683d89098"
+  },
+  "measured_work": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-momentum/result.json",
+    "sha256": "b3c1ae8c8cb7934059c2ca887c4772f8d84e28191ced4c6d877651487a3233ad"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "question": "Do both live adjacent columns admit physical vertical mixing with their separately owned spatial friction credit and finite donor?",
+  "physics": "Use one already verified native staggered momentum prediction. Solve both tracer/TKE roots with allocated work, own preceding shear and finite eddy donor. Boundary momentum work assigned outside the patch remains in its ledger.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_MiB": 1536,
+    "root_iterates_per_column": 16,
+    "physical_roots": 2,
+    "native_conditionals": 70,
+    "initial_preconditioner_products": 40,
+    "full_law_ODEs": 4,
+    "maximum_rhs_per_ODE": 6000,
+    "MP_event_references": 2,
+    "MP_CN_solves": 4,
+    "pressure_integrals": 42,
+    "MP_work_density_evaluations": 76,
+    "native_friction_stage_calls": 0,
+    "new_control_AD": 0
+  },
+  "stop_rule": "First numerical-domain, root, energy, independent precision or resource miss stops. Preserve the source ledger and prior physical evidence. A pass admits a separate causal second interval.",
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-sources.zip",
+    "sha256": "0690aa98156b1d5dece1a0979fba7d04a58c32b6097a884c96723fb071260c01"
+  },
+  "out": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-cpu/0.0-mixing",
+  "dt_mom": 900.0,
+  "dt_tracer": 43200.0
+}

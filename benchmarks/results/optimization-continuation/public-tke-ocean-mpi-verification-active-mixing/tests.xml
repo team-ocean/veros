@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="69.173" timestamp="2026-10-20T15:46:31.421707+02:00" hostname="Ahab"><testcase classname="test.distributed.tke_energy_mpi_test" name="test_positive_tke_compiled_ocean_and_checkpoint_mpi" time="69.134"><failure message="AssertionError: Importing core modules&#10;   Using computational backend jax on cpu&#10;    Kernels are compiled during first iteration, be patient&#10;   Runtime settings are now locked&#10;  &#10;  Running model setup&#10;   Running diagnostic &quot;averages&quot; every 10.0 minutes&#10;   Writing output for diagnostic &quot;averages&quot; every 30.0 minutes&#10;  Forward trajectory&#10;  Reverse derivative&#10;  Forward derivative&#10;  Checkpointed ocean replay&#10;  Traceback (most recent call last):&#10;    File &quot;/home/dion/codes/veros/test/distributed/integration_kernel.py&quot;, line 169, in &lt;module&gt;&#10;      np.testing.assert_allclose(&#10;      ~~~~~~~~~~~~~~~~~~~~~~~~~~^&#10;          result.parameter_gradient[&quot;kappaH_0&quot;] * sim.state.settings.kappaH_0,&#10;          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;      ...&lt;2 lines&gt;...&#10;          atol=1e-5,&#10;          ^^^^^^^^^^&#10;      )&#10;      ^&#10;    File &quot;/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py&quot;, line 1780, in assert_allclose&#10;      assert_array_compare(compare, actual, desired, err_msg=str(err_msg),&#10;      ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;                           verbose=verbose, header=header, equal_nan=equal_nan,&#10;                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^&#10;                           strict=strict)&#10;                           ^^^^^^^^^^^^^^&#10;    File &quot;/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py&quot;, line 988, in assert_array_compare&#10;      raise AssertionError(msg)&#10;  AssertionError: &#10;  Not equal to tolerance rtol=2e-05, atol=1e-05&#10;  &#10;  Mismatched elements: 1 / 1 (100%)&#10;  Max absolute difference among violations: 1.33008676&#10;  Max relative difference among violations: 1.&#10;   ACTUAL: array(0.)&#10;   DESIRED: array(-1.330087)&#10;  &#10;assert 1 == 0&#10; +  where 1 = CompletedProcess(args=['/home/dion/codes/veros/env/veros-verification/bin/mpiexec', '-n', '1', '/home/dion/codes/veros...iolations: 1.33008676\nMax relative difference among violations: 1.\n ACTUAL: array(0.)\n DESIRED: array(-1.330087)\n').returncode">def test_positive_tke_compiled_ocean_and_checkpoint_mpi():
+        pytest.importorskip("mpi4py")
+        pytest.importorskip("mpi4jax")
+        launcher = str(Path(sys.executable).with_name("mpiexec"))
+        if not Path(launcher).exists():
+            pytest.skip("requires mpiexec")
+        kernel = Path(__file__).with_name("integration_kernel.py")
+        environment = dict(
+            os.environ,
+            PYTHONPATH=str(kernel.parents[2]),
+            JAX_PLATFORMS="cpu",
+            VEROS_DEVICE="cpu",
+            VEROS_USE_SPECIAL_TDMA="0",
+            VEROS_LINEAR_SOLVER="scipy_jax",
+            UCX_TLS="tcp,self",
+            OPENBLAS_NUM_THREADS="1",
+            OMP_NUM_THREADS="1",
+        )
+        results = []
+        for ranks in (1, 2):
+            completed = subprocess.run(
+                [launcher, "-n", str(ranks), sys.executable, str(kernel), "pressure", "scipy_jax", "positive_diffusion"],
+                env=environment,
+                capture_output=True,
+                text=True,
+                timeout=450,
+            )
+&gt;           assert completed.returncode == 0, completed.stdout + completed.stderr
+E           AssertionError: Importing core modules
+E              Using computational backend jax on cpu
+E               Kernels are compiled during first iteration, be patient
+E              Runtime settings are now locked
+E             
+E             Running model setup
+E              Running diagnostic "averages" every 10.0 minutes
+E              Writing output for diagnostic "averages" every 30.0 minutes
+E             Forward trajectory
+E             Reverse derivative
+E             Forward derivative
+E             Checkpointed ocean replay
+E             Traceback (most recent call last):
+E               File "/home/dion/codes/veros/test/distributed/integration_kernel.py", line 169, in &lt;module&gt;
+E                 np.testing.assert_allclose(
+E                 ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+E                     result.parameter_gradient["kappaH_0"] * sim.state.settings.kappaH_0,
+E                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                 ...&lt;2 lines&gt;...
+E                     atol=1e-5,
+E                     ^^^^^^^^^^
+E                 )
+E                 ^
+E               File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+E                 assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+E                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                                      verbose=verbose, header=header, equal_nan=equal_nan,
+E                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                                      strict=strict)
+E                                      ^^^^^^^^^^^^^^
+E               File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+E                 raise AssertionError(msg)
+E             AssertionError: 
+E             Not equal to tolerance rtol=2e-05, atol=1e-05
+E             
+E             Mismatched elements: 1 / 1 (100%)
+E             Max absolute difference among violations: 1.33008676
+E             Max relative difference among violations: 1.
+E              ACTUAL: array(0.)
+E              DESIRED: array(-1.330087)
+E             
+E           assert 1 == 0
+E            +  where 1 = CompletedProcess(args=['/home/dion/codes/veros/env/veros-verification/bin/mpiexec', '-n', '1', '/home/dion/codes/veros...iolations: 1.33008676\nMax relative difference among violations: 1.\n ACTUAL: array(0.)\n DESIRED: array(-1.330087)\n').returncode
+
+test/distributed/tke_energy_mpi_test.py:80: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,51 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_production_saved_v1.py",
+    "sha256": "043406ecd1a5697bfbecde6126853e2677a148e4f699c1dd8c4c24bc6c8c0f9d"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/transport.py",
+      "sha256": "ee454efe26fb5c9060ad0788964c0ffd32954cd057ff8a35c9a9f118a1378955"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-prefix/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    }
+  ],
+  "saved_validation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-face-prefix-continuity-v2-cpu/result.json",
+    "sha256": "622b7b0dfbbc3647fcfa52c8bab3046e4e35f8a60bfdf8c375e9ebf66b304718"
+  },
+  "question": "Does the production streaming scan preserve the already validated scientific continuity outputs on both backends?",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 3000,
+    "saved_cases": 4,
+    "backend_runs": 2,
+    "native_model_steps": 0,
+    "ODE_integrations": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Capture each output before checking. Stop first package-path,bitwise or original global-volume mismatch. No source/physics/tolerance change or new model integration.",
+  "scope": "Actual isolated production module,not prototype imports. Retained scientific source paths remain untouched.",
+  "frozen_sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-saved-v1-sources/veros/core/transport.py",
+      "sha256": "ee454efe26fb5c9060ad0788964c0ffd32954cd057ff8a35c9a9f118a1378955"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-saved-v1-sources/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/continuity-production-saved-v1-sources/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    }
+  ]
+}

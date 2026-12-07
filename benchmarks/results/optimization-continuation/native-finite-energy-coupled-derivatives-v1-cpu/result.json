@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "stage": "admission",
+  "evaluations": [],
+  "products": [],
+  "checks": [
+    {
+      "name": "verified native coupled primal",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "production_sources_changed": false,
+  "seconds": 0.0010130590526387095,
+  "error": "KeyError: 'specification'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_derivatives_v1.py\", line 34, in <module>\n    prior_spec=json.loads(checked(parent['specification']).read_text())\n                                  ~~~~~~^^^^^^^^^^^^^^^^^\nKeyError: 'specification'\n"
+}

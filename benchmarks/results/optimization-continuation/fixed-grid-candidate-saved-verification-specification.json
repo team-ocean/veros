@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "question": "Do independent saved native, physical and finite-difference reconstructions verify the completed negative candidate derivative diagnostic?",
+  "study": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu/result.json",
+    "sha256": "184cf6ffbbe3ce1153df7f0102979dc931e7c4bfb3f2d9544c814890abedff2a"
+  },
+  "study_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-candidate-derivative-diagnostic-v2-gpu-guard.json",
+    "sha256": "0c64b3d998e3f110f935e0c13846ed4677052408f5985bad40fe0216905cb025"
+  },
+  "observer_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_native_verification.py",
+    "sha256": "b0e240d4cd8d02aa8bcd5802b4234972d70ac061f565ce2f4ef656cc9c1743be"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_saved_verification.py",
+    "sha256": "71b0841c5c543ded4e4fb35e32d760ae471081ac5ca718e601af5ea45cf96612"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed_grid_candidate_saved_verification_guard.py",
+    "sha256": "e9f4362fcfc42e1c40187cf470be26afde7c4afe5a8b4493f78d4f611967e859"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 800,
+    "available_reserve_mib": 1500,
+    "new_model_steps": 0,
+    "new_AD_calls": 0,
+    "device": "SavedCPU NumPy only"
+  },
+  "scope": "An independent verifier pass means the primary negative candidate derivative outcome was faithfully reconstructed. All121field native replay/JVP/VJP and physical finite target evidence are separate from failed original FD admission. No fit, additional scales, continuum claim or original-study admission promotion. All30candidate \u03ba/ice/surfaceforcing arrays can be independently reconstructed from saved inputs; intermediate ordinaryFD raw fields are not all saved and their daily source/CFL monitors retain producer evidence scope. Forced inventory changes are open ledgers, not closed budgets.",
+  "stopping_rule": "Wait root serial CPU handoff behind prior verifiers. Stop/preserve on source/hash/schema/native/physical/reconstruction/resource failure. No model/AD/GPU/newscales or fit."
+}

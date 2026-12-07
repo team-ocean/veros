@@ -1,0 +1,16 @@
+{
+  "status": "admission_deferred",
+  "stage": "GPU memory preflight",
+  "ordinary_steps": 0,
+  "pressure_evaluations": 0,
+  "AD_calls": 0,
+  "safe_free_GPU_mib": 7000,
+  "observed_free_GPU_mib": 3522,
+  "followup_free_GPU_mib": 3524,
+  "followup_compute_process_count": 2,
+  "worker_launched": false,
+  "guard_process_seconds": 0.00646,
+  "decision": "Keep the guarded GPU comparison pending. A separate bounded CPU preflight can verify initialization and first-step parity without making a native GPU trajectory claim.",
+  "original_worker_sha256": "6ce7a8fff1e14a40e59ede403e37f4cd08eb20826a09058bfa1a82e51227414e",
+  "original_guard_sha256": "57a4174152902412212f682dfcf88894d1c943ac609b35da8427e16a2245b6b3"
+}

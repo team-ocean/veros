@@ -1,0 +1,48 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_alignment_v1.py",
+    "sha256": "27eb21990c2cedf869331593d4ba048b05d6497c7193c0325550f28d6e22da86"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    }
+  ],
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-historical-shear-decision-v1.json",
+    "sha256": "743d0b8206c25aedfe331aecfdda4a47c7a39677113cd1a96ac4d081469b868f"
+  },
+  "historical_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "original_selection": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/result.json",
+    "sha256": "b23cbfb4e34ef4c53a5b20a859ad93dc45c4242044f172c623b053a575cb3f8e"
+  },
+  "source_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "question": "Does the selected actual column retain admissible unrestricted response at the unique water/history-aligned snapshot time level?",
+  "hypothesis": "Currenttauwater/TKE/EKEandstoredmomentumfrictionremainpositive/stable/free/uncappedwithinteriorPrandtlresponse.",
+  "alternative": "Correcttimealignmentremovestheunclippedregimeorbreaksphysicaladmission;recordthespecificbarrierwithoutchangingthestatetopass.",
+  "physics": "Sameoriginalglobaldefault3600scapture,physicalfields/clocks/sourcesunchanged.Retainkbot>=2,atleast4wetlevels,nonnegativeEKE/EKEpower;positiveTKE/stableN/free-length/uncapped/previous-frictionrequirementsmatchcurrenteventmethod.No nativeintegrationorenergyseeding.",
+  "method": "Reconstructprecedingviscosityfromtaum1andcheckstorednativefield.Thenusecurrenttauwater/TKE/EKEwithstoredfrictionfromprecedingmomentumstage.Evaluatecurrentnormalizerandrecorded-stress-equivalentPrandtldiagnostics,separatelongdoubleformula;saveunchangedalignedinputs.No full3Dshearclaimfromscalarfieldratios.",
+  "criteria": "Originalnativeviscosity1e-12/1e-11andindependentformula1e-11/1e-16.Strictpositive/stable/free/uncappedregimeandnonnegativeEKE/sourceadmission.Nointerior-Prpointcloserthan1e-8toclamplimits;thisisregimeselection,notarelaxedphysicalcriterion.",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "selected_columns": 1,
+    "new_native_calls": 0,
+    "new_roots": 0,
+    "new_trajectories": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "Firstprovenance/appliedviscosity/formula/resourcefailurestops.A failedaligneddomainisverifiednegativeadmission;noswitchtotimelevel/seed/source/criterion/cap. Passingonlyadmitsanindependentphysicalcolumnrootandowncausalhistory.",
+  "selection": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-history-column-v1-cpu/result.json",
+    "sha256": "79519fd040fc3f6e6823809003912c902e97b6cfb054324a85d6ca34cc8a3b39"
+  }
+}

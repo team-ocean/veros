@@ -1,0 +1,84 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_mapping_v1.py",
+    "sha256": "194254a40e601d872992824a2496df55aa97d833a68f988bbd4c4daf6692c51c"
+  },
+  "helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_piecewise_v1.py",
+    "sha256": "978691524ff40dbeacb92dff18ee0133837c23dc6653548d235e8f487affb2e4"
+  },
+  "increment_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_increment_column_v1.py",
+    "sha256": "a4af51ffb05e195998dff41f051ac9c3a32545ccdeb304ffba618bcd19b677e4"
+  },
+  "funding_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-cpu/result.json",
+    "sha256": "b2f0e54f2996da68f7f068c42a72bfa692d1e6ac8dd3e32f80d1915dd9fe9030"
+  },
+  "reference_dependency": {
+    "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-dependency-v1.json",
+    "sha256": "9b0781305cd1452a73b3a33ffabc98ae5de207edebdf90a247370ed3e9166bc5"
+  },
+  "energy_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_energy_v2.py",
+    "sha256": "b1f72b5a95da04def6aa66d1625919d18a7f51d8ff060c887865eb050ccdaa58"
+  },
+  "stable_density_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "question": "Does history-aware exacteventpropagation retain originalindependentaccuracy with the generatednativePrandtl branches?",
+  "hypothesis": "Adding the actualnativePrbranches removes the fixedPr10restriction without law oraccuracychanges.",
+  "alternative": "Nonmonotone/cap/floororindependentmomenterror prevents the extension;stopbeforetemporalroots.",
+  "physics": "Acceptedactualcolumn initialstate/meaninputs,finiteEKE andclocks unchanged;only previousfrictionsource input replaced byactualgeneratedM*meanviscosity. This is a controlledmappingtest,not a nexttimeinterval or selfconsistentroot.",
+  "controls": "No controlperturbation or inference.",
+  "observations": "No inference.",
+  "response": "Independent80digitevent/momentaccuracy andbackwardzero-historycompatibility;updatedmap notadmittedasphysicalroot.",
+  "PE_recovery_bound_J": 464.8836089478129,
+  "criteria": "Originalroot1e-10/iteration1e-13,strictall-stage/stores,localbank500eps,moment1e-11/1e-16,equation1e-12/1e-11,inventory1e-12,finitePE464.8836J,pointwork.01J;unchanged.",
+  "independent_checks": "Nativebranchcoefficientverificationalreadyfrozen;genericpositiveeventmapping versus independentlyrebuilt80digitnativeformula/matrixexp andeventboundaries. Original1e-11/1e-16momentand1e-13mapping/eventcriteria. Continuouspositivity/monotone/free-lengthcertificate.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 512,
+    "history_piecewise_mappings": 1,
+    "zero_history_compatibility_mappings": 1,
+    "MP_reference_evaluations": 1,
+    "maximum_segments": 57,
+    "maximum_event_bisections": 80,
+    "ODE_integrations": 0,
+    "root_trials": 0,
+    "native_model_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stopfirstsource/branch/coefficient,continuouspositivity,independentmapping/eventorresourcemiss. No fixedPr10substitution,historyresetinupdatedcase,source/forcing/tolerancechange orroot. Passpermits separatelyspecifiedpairedtimehalvingwithactualupdatedhistories.",
+  "candidate_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/result.json",
+    "sha256": "b23cbfb4e34ef4c53a5b20a859ad93dc45c4242044f172c623b053a575cb3f8e"
+  },
+  "scope_change": "New actual170E/54Ssame14level/kbot2profile,unmodifiedincomingnonnegativeTKEretainedratherthan freshzeroTKE. Sourcepowersunscaled,EKEdonorfinite. This is a distinctphysicalreferencecase,notcontinuationof98E/2S or nativeglobaltrajectory.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-prognostic-decision-v1.json",
+    "sha256": "5390611dec0622e622c01529af2dfca594cb0590065aaede8374601ccb4b0f72"
+  },
+  "point": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-cpu/accepted-root.npz",
+    "sha256": "4864e2f5ba87d7ae483a5d221759dbe7bb952bd4f88f7d278c5f530ed0b86e0b"
+  },
+  "original_DOP853_root_residual": 2.4867885528609804e-12,
+  "affine_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prandtl_affine_v1.py",
+    "sha256": "eadaba6b69ba4e4649abe6b65e6c325d4db25e548f62ebf8aa9cd05fc46ba515"
+  },
+  "reference_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_history_reference_v1.py",
+    "sha256": "4c269dd5f27ce68e297968e590bdb8de9f07f638f648ad920c0e56754bcd64e3"
+  },
+  "history_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-history-v1-cpu/result.json",
+    "sha256": "7e95f3fb85d369699420ac3a6a2dd2c6940b072fe627897b6cba1d62f63ab431"
+  },
+  "branch_coefficients": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prandtl-affine-check-v1-cpu/result.json",
+    "sha256": "8d70978e55d4344e875aa46724d33a1009dbe5f3a5636a0a31da2210c2d284e3"
+  }
+}

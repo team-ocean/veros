@@ -1,0 +1,31 @@
+{
+  "status": "verified",
+  "checks": 1026,
+  "cases": [
+    {
+      "label": "plus-6e-6",
+      "amplitude": 6e-06,
+      "forcing_error": 7.940933880509066e-21,
+      "projection_error": 0.0
+    },
+    {
+      "label": "minus-6e-6",
+      "amplitude": -6e-06,
+      "forcing_error": 7.940933880509066e-21,
+      "projection_error": 0.0
+    }
+  ],
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-firststep-v1-cpu/result.json",
+    "sha256": "821020fa600623f2002d8775c2ba336fa6776816ac053528d095c3b59a03eef4"
+  },
+  "primary_spec": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind6-firststep-v1-specification.json",
+    "sha256": "2d116df75683934f814ba2f6513d970905bc84a8f428630f7b7a18b3d40db25c"
+  },
+  "decision": "Two revised-scale first-step control/forcing/physical checks verified from raw saved arrays. Linear solver checks here are recorded runtime monitors; raw selected systems were not retained. This does not establish annual perturbation, tangent agreement or fitting admission.",
+  "seconds": 1.445403358899057
+}

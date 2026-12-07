@@ -1,0 +1,181 @@
+{
+  "status": "verified_native_staggered_friction_and_actual_work_distinguished",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-upward-crossings-public-decision-v1.json",
+    "sha256": "5225ec84731f347e78b9945e26d4d7586f5417befba808844817cb59bef6699e"
+  },
+  "milestone": "Verify reverse differentiation through upward mixing-threshold crossings.",
+  "checklist": [
+    {
+      "done": true,
+      "step": "Reproduce the upward crossings in a saved physical column and verify the mixing calculation independently."
+    },
+    {
+      "done": true,
+      "step": "Check the forward and reverse derivatives through those crossings and retain the downward-crossing regression."
+    },
+    {
+      "done": true,
+      "step": "Save the verified repair in the existing experimental Veros interface."
+    },
+    {
+      "done": false,
+      "here": true,
+      "step": "Verify the published commit on the remote compatibility matrix."
+    }
+  ],
+  "results": {
+    "eos5-staggered-friction-history-v1": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-v1-cpu/result.json",
+      "sha256": "bd14362dc586a996a3cabb0f46ebc723603eea9cfb994fb439e4fde63fbfa157"
+    },
+    "eos5-staggered-friction-history-v2": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-v2-cpu/result.json",
+      "sha256": "871d3842049cf36b0ed7abc5e67307270e9fdb984cffadc8e1f18a351ff5ca99"
+    }
+  },
+  "interpretation": "The archived native friction diagnostic is reproduced from the preceding velocities and the actual applied viscosity on three wet and one dry face. In the active layer the initial Prandtl number is 3.37 using stored power divided by current viscosity and 8.34 using the preceding midpoint shear. The native old-shear times new-shear power exceeds the separately checked kinetic work by 6.40% integrated over this column. A conservative embedded formulation needs separate, consistent quantities for shear diagnosis and kinetic energy credit.",
+  "correction": "Sample 3600 indexes the saved rollout state. The archived momentum step is 1800 seconds.",
+  "verified": {
+    "phase": {
+      "current": 1,
+      "previous": 0,
+      "archived_momentum_seconds": 1800.0,
+      "archive_sample_step": 3600
+    },
+    "faces": [
+      {
+        "component": "u",
+        "index": [
+          25,
+          5
+        ],
+        "bottom": 11,
+        "weight": 0.5,
+        "kinetic_work_per_area": 0.0004291028847181995,
+        "stored_form_work_per_area": 0.000431788030112183,
+        "kinetic_work_minus_stored_form_per_area": -2.685145393983466e-06
+      },
+      {
+        "component": "u",
+        "index": [
+          26,
+          5
+        ],
+        "bottom": 11,
+        "weight": 0.5,
+        "kinetic_work_per_area": 0.0022410424220867405,
+        "stored_form_work_per_area": 0.002424890501854858,
+        "kinetic_work_minus_stored_form_per_area": -0.00018384807976811764
+      },
+      {
+        "component": "v",
+        "index": [
+          26,
+          4
+        ],
+        "dry": true,
+        "weight": 0.46050263701726474,
+        "kinetic_work_per_area": 0,
+        "stored_form_work_per_area": 0
+      },
+      {
+        "component": "v",
+        "index": [
+          26,
+          5
+        ],
+        "bottom": 11,
+        "weight": 0.538888190001831,
+        "kinetic_work_per_area": 0.0002471540946160528,
+        "stored_form_work_per_area": 0.00024849326990754734,
+        "kinetic_work_minus_stored_form_per_area": -1.339175291494509e-06
+      }
+    ],
+    "native_power": [
+      2.8036517379204605e-11,
+      8.976422659675158e-10,
+      2.5555079073233994e-08,
+      0.0
+    ],
+    "reconstructed_power": [
+      2.8036517379204602e-11,
+      8.976422659675157e-10,
+      2.5555079073233997e-08,
+      0.0
+    ],
+    "total_archived_power_W": 71489899.71771316,
+    "total_actual_kinetic_loss_W": 67188913.72377415,
+    "preceding_midpoint_shear_squared": [
+      3.091479250503955e-09,
+      2.339811758834532e-08,
+      1.0857973385970366e-06,
+      0.0
+    ],
+    "Pr_using_current_viscosity": [
+      10.0,
+      10.0,
+      3.3691169809247232,
+      10.0
+    ],
+    "Pr_using_preceding_centered_shear": [
+      10.0,
+      10.0,
+      8.344191797026696,
+      10.0
+    ]
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-24T01:01:22.205447+00:00",
+    "guards": {
+      "eos5-staggered-friction-history-v1": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 7.90625,
+        "seconds": 0.20663724200130673
+      },
+      "eos5-staggered-friction-history-v2": {
+        "timeout_seconds": 30,
+        "process_memory_mib": 512,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 9.23046875,
+        "seconds": 0.20799080000142567
+      }
+    },
+    "guarded_seconds": 0.4146280420027324,
+    "effort": "Approximately four minutes since verified publication. Earlier aggregate effort is incomplete."
+  },
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "head": "0c919055aaa9d36ef9f2a5687e3b3f1fc380c682",
+    "CI_snapshot": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-directional-ci-v2.json",
+      "sha256": "5f22da26a68ee380f969e42060b72458c514ddac18086cbaaf939af3c676e6cf"
+    },
+    "success": 12,
+    "running": 4,
+    "new_increment": "The archive comparison is research evidence. A public source-accounting change requires a native-stage conservative work check and a coupled validation."
+  },
+  "next_bounded_decision": {
+    "question": "Can the actual staggered momentum stage hand off both preceding shear and conservative friction work for funded mixing?",
+    "hypothesis": "With the same discrete face solve, mapping the velocity-midpoint times stress gives the exact resolved work while the squared midpoint shear can be carried independently for the closure.",
+    "alternative": "Wet-face, boundary or coefficient handling prevents a conservative handoff. Find the first offending interface before embedding a coupled rollout.",
+    "inputs": "Same archived 1800-second momentum stage, saved masks/velocities/viscosity and geometry. Use the exact native friction calculation in an isolated copy and compare the selected row and area-integrated mapped credit with an independent calculation.",
+    "method": "Recover the after-friction velocity before the pressure or advection stages alter it. Compare area-integrated mapped power with independently resolved face kinetic loss and verify saved dry-interface zeros. Keep the legacy diagnostic separate from the proposed work credit.",
+    "criteria": "Original per-face and global 500 eps energy-work gates, original masks and phase alignment. Preserve separate scientific decisions and the global insufficient-funding case.",
+    "budget": {
+      "timeout_seconds": 60,
+      "process_memory_MiB": 1536,
+      "native_friction_stage_calls": 1,
+      "full_VerOS_steps": 0
+    },
+    "stop_rule": "First source or consistency failure stops. A pass admits a short conservative staged mixing calculation with independent source and carried shear. No direct global law substitution."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_sources": 102,
+    "failures": "retained"
+  }
+}

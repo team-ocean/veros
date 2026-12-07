@@ -1,0 +1,20 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Running model setup
+E1027 14:08:32.706943 1340893 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_reverse for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1027 14:08:33.018952 1340860 slow_operation_alarm.cc:140] The operation took 2m0.312075199s
+
+********************************
+[Compiling module jit_reverse for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+Running model setup
+Running model setup
+Running model setup
+{"status": "measured", "stage": "complete", "seconds": 491.97706123802345}

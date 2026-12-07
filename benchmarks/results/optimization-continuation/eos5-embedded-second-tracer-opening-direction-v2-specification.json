@@ -1,0 +1,97 @@
+{
+  "question": "Does reconstructed absolute enthalpy materially affect second-opening advective work? At what representation scale is the separate failed signed tracer check?",
+  "method": "Reuse the verified pressure and surface momentum product. Differentiate the admitted native tracer transport prefix at its original baseline and separately at independently reconstructed high diagnostic values. Contract the tracer change and advective transfer to turbulence both at the original scales. Retain both enthalpy baselines and slopes prior to checking both original signed columns. Preserve every original pass or failure and quantify endpoint discrepancies in their native storage precision.",
+  "criteria": "Original represented baseline and 0.01 J advective work at zero. Compare both original signed scales using 0.01 J plus the original 0.2 percent centered tolerance. Judge replacement of absolute enthalpy diagnostics separately at the original 0.01 J work floor.",
+  "stop_rule": "Retain tracer work failure and advective energy results independently. Do not admit the complete opening on a material unexplained mismatch.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1850,
+    "reserve_mib": 1500,
+    "native_steps": 0,
+    "tracer_products": 2
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_tracer_opening_direction_v2.py",
+    "sha256": "7968e6fc9154d3cb238d985f0757de5b8d05fc52f4b915f19144d7515c1ea2b0"
+  },
+  "opening_setup_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_second_momentum_opening_direction_v1.py",
+    "sha256": "9c5baf1093a10f90b0cbda66f69ececc3d4c8c6b910c5d33cfbb3cd0daa0ffa0"
+  },
+  "second_momentum": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-momentum-opening-direction-v1-cpu/result.json",
+    "sha256": "900c7ef414d7a116bd7eeb9926fcbedc31c57b4164fe972e46f242bccd8fc77e"
+  },
+  "first_prognostic_seed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-prognostic-direction-v1.json",
+    "sha256": "0f9f1a8fbec361ae01a0daa7b143d6ed90a6a226cc1f1eb6501b254a2b982ec3"
+  },
+  "first_thermodynamic_seed": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-first-density-direction-v3.json",
+    "sha256": "b371e477d2a1d30daafb6ebddfedaa2b651a99e935c227f32e2abc38d55af111"
+  },
+  "zero_second_opening": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/result.json",
+    "sha256": "93ba6302bdbfe3457f2e59bd496e4d516b09e65ae6e898fc7ec1fd98f0506c61"
+  },
+  "equation_of_state": {
+    "path": "/home/dion/codes/veros/veros/core/density/gsw.py",
+    "sha256": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902"
+  },
+  "signed_observations": {
+    "0": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-opening-v1-cpu/result.json",
+        "sha256": "93ba6302bdbfe3457f2e59bd496e4d516b09e65ae6e898fc7ec1fd98f0506c61"
+      },
+      "sources": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-second-eddy-v1-cpu/result.json",
+        "sha256": "0986510ccd31c41dacc46c180d0a9372d5ad71dd049d57f01552a3727cb50dd1"
+      }
+    },
+    "0.001": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-second-opening-v1-cpu/result.json",
+        "sha256": "8b5a7f8e81f0259b364a6dfd89add704288e6e8874b1d208a89fe773f019f87b"
+      },
+      "sources": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-second-eddy-v1-cpu/result.json",
+        "sha256": "393ca5851be97703cd244725410eda168717c3a3c9e7aede339abefc623de5e6"
+      }
+    },
+    "-0.001": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-opening-v1-cpu/result.json",
+        "sha256": "d6d19f4d19252c4c5b4ca66f0ea61807e3a7cd44f7d089dc7d02bb00acf166df"
+      },
+      "sources": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-second-eddy-v1-cpu/result.json",
+        "sha256": "9de0efa14320f3d0817d4bd2e483f63067fd0883a17a609d2aecd6f68d19fdcb"
+      }
+    },
+    "0.0003": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-second-opening-v1-cpu/result.json",
+        "sha256": "f4a4604a97e50248f7e236d69190503d0c6310fb408c77fd8cde74954b876abf"
+      },
+      "sources": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-second-eddy-v1-cpu/result.json",
+        "sha256": "2e3b219732acf8941b793256a22fe1b125489e2fdaf0a9cce5c79b1ac82037aa"
+      }
+    },
+    "-0.0003": {
+      "opening": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-opening-v1-cpu/result.json",
+        "sha256": "fb1f16c928e6da5884b77dc4108eaf1b4cce46cc9e72bc25113505d2b889c599"
+      },
+      "sources": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-second-eddy-v1-cpu/result.json",
+        "sha256": "a658025b643d78e53e68e0b5469c803a68f355c5aedce094b32b75fe88a932d1"
+      }
+    }
+  },
+  "retained_failed_signed_tracer_check": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-tracer-opening-direction-v1-cpu/result.json",
+    "sha256": "378aace33fd59dbce6cde895ff4a9ec9ebe6608ff7af3fea0152d706ee146038"
+  }
+}

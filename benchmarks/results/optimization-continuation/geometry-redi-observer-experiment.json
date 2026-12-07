@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-10-26T21:55:38.920937+00:00",
+  "hypothesis": "The full-state reverse recomputes the implicit Redi diffusivity differently from the ordinary native coefficient before constructing the wrong transpose matrices.",
+  "why_new": "A bitwise-replaying native observer finds accurate transpose solutions for matrices that differ substantially from the ordinary Redi matrices and reproduce the wrong tracer-history gradients. Differentiated diagonal construction from the saved ordinary diffusivity also passes the reduced GPU test. K33 itself has not been observed in the native reverse.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_step_redi_observer_gpu.py",
+    "sha256": "202bc87a7ccd43bf4438a7174635a61c004accb3eea0544cd7f6b575b26ceb13"
+  },
+  "criteria": {
+    "require_full_124_gradient_bitwise_replay_before_attribution": true,
+    "compare_K33_to_ordinary_native_field": true,
+    "reconstruct_native_transpose_matrices_from_observed_K33": true,
+    "retain_primal_K33_sums": true,
+    "original_rtol": 1e-05,
+    "original_atol": 1e-09
+  },
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_native_reverse_calls": 1,
+    "previous_native_observer_seconds": 151.06,
+    "previous_native_observer_peak_mib": 2173
+  },
+  "stopping_rule": "Stop at incompatible source or resource limits. Reject observational attribution if any original gradient field changes bitwise; an agreeing changed gradient can motivate a separate identity-boundary remedy test, not retrospective attribution. Preserve all failures.",
+  "completed_capability": false
+}

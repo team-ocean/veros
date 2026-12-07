@@ -1,0 +1,36 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_jax062_prefix_fix_v1.py",
+    "sha256": "a65a8aabcffabbcba716c8649b650c04eb7b8ece51d90be2054eef4cfbf7b3c8"
+  },
+  "worktree": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair",
+  "python": "/tmp/veros-jax062-repro/bin/python",
+  "node": "test/continuity_test.py::test_native_continuity_matches_exact_equation_and_closed_volume[float64-False-full-False]",
+  "commit": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/veros/core/transport.py",
+      "sha256": "b4e8d3f690c9f70e21162f7d747ed67ef9011a5eed75c60d67dcae1aac1d65f5"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/test/continuity_test.py",
+      "sha256": "173a96d9ac3e8db5c63d26a1fd54d48c0121ad80a74669a506f871d979265dd7"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/worktrees/continuity-ci-repair/veros/core/momentum.py",
+      "sha256": "9bc1d5def50adc28d72073d7bece145682bc4af584ff5b59359b0f52863c07a0"
+    }
+  ],
+  "CI_job": "https://github.com/team-ocean/veros/actions/runs/43778895589/job/133011366360",
+  "question": "Does accumulating face-transport prefixes before geometric division repair the exact old-runtime surface failure without changing equations or tolerance?",
+  "hypothesis": "Canceling vertical face transports before division retains the small surface residual on the old numerical runtime.",
+  "alternative": "The unchanged error-free primitives still lose the residual and a smaller arithmetic discriminator is needed.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 2500,
+    "pytest_cases": 1,
+    "native_model_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "One exact reproducedcase only. Stop on any failure; no unchanged retry or test/tolerance change. Passing permits all focusedold/newruntimecoverage."
+}

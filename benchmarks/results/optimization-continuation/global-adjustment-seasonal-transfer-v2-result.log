@@ -1,0 +1,49 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_transfer_v2.py", line 31, in <module>
+    main()
+    ~~~~^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_transfer_v2.py", line 27, in main
+    exec(compile(derived, str(source), "exec"), {"__file__": str(Path(__file__).resolve()), "__name__": "__main__"})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_transfer_v1.py", line 397, in <module>
+    worker(spec, Path(sys.argv[1]))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_transfer_v1.py", line 377, in worker
+    measure(spec, output, report, model, captures, settings, ocean)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_transfer_v1.py", line 207, in measure
+    forcing_budget = verify(expected_forcing, tracer, tke_stage, vs, wet[..., -1], area, rho)
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_seasonal_forcing_v2.py", line 65, in verify
+    np.testing.assert_allclose(actual[name][wet], expected[name][wet], rtol=2e-13, atol=1e-20, err_msg=name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=2e-13, atol=1e-20
+flux_T
+Mismatched elements: 2 / 2320 (0.0862%)
+Mismatch at indices:
+ [1008]: 7.181338515754187e-08 (ACTUAL), 7.181338515757635e-08 (DESIRED)
+ [1877]: 1.2576251271986873e-07 (ACTUAL), 1.257625127198302e-07 (DESIRED)
+Max absolute difference among violations: 3.85399991e-20
+Max relative difference among violations: 4.80089998e-13
+ ACTUAL: array([ 1.431421e-05,  2.852434e-05,  2.579309e-05, ..., -4.281679e-05,
+       -4.297631e-05,  0.000000e+00], shape=(2320,))
+ DESIRED: array([ 1.431421e-05,  2.852434e-05,  2.579309e-05, ..., -4.281679e-05,
+       -4.297631e-05,  0.000000e+00], shape=(2320,))

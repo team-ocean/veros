@@ -1,0 +1,311 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "all original ordinary-step settings and clocks",
+      "passed": true
+    },
+    {
+      "name": "same admitted native archived state",
+      "passed": true
+    },
+    {
+      "name": "independently admitted replacement and conservative eddy transfer",
+      "passed": true
+    },
+    {
+      "name": "ordinary step advances its original clocks and passes native sanity checks",
+      "passed": true
+    },
+    {
+      "name": "full native sequence observed exactly once",
+      "passed": true
+    },
+    {
+      "name": "the native clock rotation carries the equation-of-state density",
+      "passed": true
+    },
+    {
+      "name": "the native clock rotation carries the equation-of-state enthalpy",
+      "passed": true
+    },
+    {
+      "name": "the native clock rotation carries the equation-of-state stability",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the native continuation state has both verified tracer parts",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/velocity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening friction_open/viscosity",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/S",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_T",
+      "passed": true
+    },
+    {
+      "name": "the verified replacement uses the exact observed opening tracer_open/surface_S",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure solve receives the exact resolved face update",
+      "passed": true
+    },
+    {
+      "name": "native pressure is given the corresponding friction tendency",
+      "passed": true
+    },
+    {
+      "name": "the native pressure and other momentum terms are active",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "the measured opening TKE and native explicit transport are retained exactly",
+      "passed": true
+    },
+    {
+      "name": "independent embedded turbulent stock with corrected work and native explicit transport",
+      "passed": true
+    },
+    {
+      "name": "the embedded pair keeps positive turbulence and nonnegative eddies",
+      "passed": true
+    },
+    {
+      "name": "the host EKE state contains one paired debit",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "the measured opening TKE and native explicit transport are retained exactly",
+      "passed": true
+    },
+    {
+      "name": "independent embedded turbulent stock with corrected work and native explicit transport",
+      "passed": true
+    },
+    {
+      "name": "the embedded pair keeps positive turbulence and nonnegative eddies",
+      "passed": true
+    },
+    {
+      "name": "the host EKE state contains one paired debit",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "replacement friction credited to this owner exactly once",
+      "passed": true
+    },
+    {
+      "name": "the owner work survives later native terms",
+      "passed": true
+    },
+    {
+      "name": "independent exterior native turbulence stock balance",
+      "passed": true
+    },
+    {
+      "name": "the carried low parts materially affect the pressure energy",
+      "passed": true
+    },
+    {
+      "name": "native equation-of-state enthalpy correction agrees with independent pressure integration",
+      "passed": true
+    },
+    {
+      "name": "native density correction agrees with independent evaluation",
+      "passed": true
+    },
+    {
+      "name": "original embedded tracer inventory with surface flux",
+      "passed": true
+    },
+    {
+      "name": "original embedded tracer inventory with surface flux",
+      "passed": true
+    },
+    {
+      "name": "live tracer carry meets the original finite pressure energy bound",
+      "passed": true
+    },
+    {
+      "name": "original independent work precision from live two-part tracer storage",
+      "passed": true
+    },
+    {
+      "name": "the carried low parts materially affect the pressure energy",
+      "passed": true
+    },
+    {
+      "name": "native equation-of-state enthalpy correction agrees with independent pressure integration",
+      "passed": true
+    },
+    {
+      "name": "native density correction agrees with independent evaluation",
+      "passed": true
+    },
+    {
+      "name": "original embedded tracer inventory with surface flux",
+      "passed": true
+    },
+    {
+      "name": "original embedded tracer inventory with surface flux",
+      "passed": true
+    },
+    {
+      "name": "live tracer carry meets the original finite pressure energy bound",
+      "passed": true
+    },
+    {
+      "name": "original independent work precision from live two-part tracer storage",
+      "passed": true
+    }
+  ],
+  "native_steps": 1,
+  "candidate_steps": 1,
+  "seconds": 25.02606594801182,
+  "boundaries": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-compensated-carry-v1-cpu/ordinary-step-boundaries.npz",
+    "sha256": "4cfaebf850e24c442cdf34c0b8c8e8b065177992e413eeb4f58049eb3617c9b8"
+  },
+  "embedded_columns": [
+    {
+      "cell": [
+        29,
+        5
+      ],
+      "embedded_turbulence_balance_error_J": -0.0003633350133895874,
+      "native_enthalpy_correction_error_J": 2.4935717464473888e-11,
+      "represented_work_error_J": 6.334693562764964e-05
+    },
+    {
+      "cell": [
+        30,
+        5
+      ],
+      "embedded_turbulence_balance_error_J": -0.0003130639670416713,
+      "native_enthalpy_correction_error_J": 4.545028528175791e-11,
+      "represented_work_error_J": 1.807497793217546e-06
+    }
+  ],
+  "one_captured_boundary_embedded_step_verified": true,
+  "scope": "One native step at the identical opening with fixed precomputed physical products. The returned state retains both tracer parts and the equation-of-state contributions for the selected columns. Consumption by the next step and live generation at a moving boundary remain separate.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_compensated_carry_v1.py",
+    "sha256": "d5027687a61f7f11de748df5752652d47802084ed15393dc2eb381b37f0dd3e4"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-compensated-carry-v1-specification.json",
+    "sha256": "02c1b5f7ee5fb6559bd306ff9ef1105b47a2d6b5ff05b0fec546bc178a7e6b8c"
+  }
+}

@@ -1,0 +1,24 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"repeat": 0, "method": "host", "seconds": 21.63808892799716}
+{"repeat": 0, "method": "bulk", "seconds": 18.859221140002774}
+{"repeat": 1, "method": "bulk", "seconds": 18.699566193005012}
+{"repeat": 1, "method": "host", "seconds": 21.126154580997536}
+{"repeat": 2, "method": "host", "seconds": 21.5783484450003}
+{"repeat": 2, "method": "bulk", "seconds": 18.737028913004906}
+{"repeat": 3, "method": "bulk", "seconds": 18.677968736003095}
+{"repeat": 3, "method": "host", "seconds": 21.228279785005725}

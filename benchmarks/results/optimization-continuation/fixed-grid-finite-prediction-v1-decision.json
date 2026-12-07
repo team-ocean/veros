@@ -1,0 +1,271 @@
+{
+  "status": "evaluated_archived_finite_predictions",
+  "audit": {
+    "base_coordinate": 0.05,
+    "base_score": 0.2216408612142142,
+    "holdouts": [
+      {
+        "step": 0.003,
+        "training_steps": [
+          0.001
+        ],
+        "tangent": {
+          "predicted_score_change": 0.00030778638903270915,
+          "observed_score_change": 5.841549710580601e-06,
+          "same_direction": true,
+          "group_error_over_budget": [
+            [
+              561.6402757295776,
+              3.8624844254125597
+            ],
+            [
+              305.2747049140019,
+              7.970375961998857
+            ]
+          ],
+          "scalar_error_over_budget": 490.48647939993833,
+          "within_comparison_budgets": false
+        },
+        "quadratic": {
+          "predicted_score_change": -0.0023558359508240026,
+          "observed_score_change": 5.841549710580601e-06,
+          "same_direction": false,
+          "group_error_over_budget": [
+            [
+              474.7569956228444,
+              8.636515498955506
+            ],
+            [
+              537.1395264081954,
+              14.630330322169558
+            ]
+          ],
+          "scalar_error_over_budget": 501.23661255151615,
+          "within_comparison_budgets": false
+        },
+        "best_groupwise_rescaling_residual_over_generous_budget": [
+          [
+            481.67646077170957,
+            1.2318896861972086
+          ],
+          [
+            180.69006718626943,
+            2.0292089888559977
+          ]
+        ],
+        "groups_excluding_any_tangent_rescaling": 4
+      },
+      {
+        "step": 0.01,
+        "training_steps": [
+          0.001,
+          0.003
+        ],
+        "tangent": {
+          "predicted_score_change": 0.0010318988904142524,
+          "observed_score_change": 0.0005329341470422338,
+          "same_direction": true,
+          "group_error_over_budget": [
+            [
+              209.56495215046496,
+              38.96480524519544
+            ],
+            [
+              122.58666267085161,
+              181.27983255592065
+            ]
+          ],
+          "scalar_error_over_budget": 241.75845722927252,
+          "within_comparison_budgets": false
+        },
+        "quadratic": {
+          "predicted_score_change": -0.004916601836770324,
+          "observed_score_change": 0.0005329341470422338,
+          "same_direction": false,
+          "group_error_over_budget": [
+            [
+              520.288062712268,
+              51.6739083354786
+            ],
+            [
+              628.7555907900953,
+              160.46637481200528
+            ]
+          ],
+          "scalar_error_over_budget": 554.1917716297232,
+          "within_comparison_budgets": false
+        },
+        "best_groupwise_rescaling_residual_over_generous_budget": [
+          [
+            202.14682969334666,
+            11.281759706196498
+          ],
+          [
+            54.78346342385691,
+            110.67913441296467
+          ]
+        ],
+        "groups_excluding_any_tangent_rescaling": 4
+      }
+    ]
+  },
+  "candidate": {
+    "base_coordinate": -0.25,
+    "base_score": 0.2043322051397911,
+    "holdouts": [
+      {
+        "step": 0.003,
+        "training_steps": [
+          0.001
+        ],
+        "tangent": {
+          "predicted_score_change": 0.0001412662087637172,
+          "observed_score_change": -2.649937604370087e-05,
+          "same_direction": false,
+          "group_error_over_budget": [
+            [
+              1564.084906538379,
+              10.886497445710253
+            ],
+            [
+              308.18796389990393,
+              6.840219349911449
+            ]
+          ],
+          "scalar_error_over_budget": 593.7292944881088,
+          "within_comparison_budgets": false
+        },
+        "quadratic": {
+          "predicted_score_change": -0.00018880810634115845,
+          "observed_score_change": -2.649937604370087e-05,
+          "same_direction": true,
+          "group_error_over_budget": [
+            [
+              229.35490708583646,
+              8.368038499434922
+            ],
+            [
+              903.0253056884869,
+              9.971743816924787
+            ]
+          ],
+          "scalar_error_over_budget": 429.7904357218981,
+          "within_comparison_budgets": false
+        },
+        "best_groupwise_rescaling_residual_over_generous_budget": [
+          [
+            463.1909307880524,
+            2.403875170233739
+          ],
+          [
+            66.30181809388958,
+            1.1099899541218001
+          ]
+        ],
+        "groups_excluding_any_tangent_rescaling": 4
+      },
+      {
+        "step": 0.01,
+        "training_steps": [
+          0.001,
+          0.003
+        ],
+        "tangent": {
+          "predicted_score_change": 0.00047297718440931304,
+          "observed_score_change": -0.00025346787300682656,
+          "same_direction": false,
+          "group_error_over_budget": [
+            [
+              2558.1862763752206,
+              25.855076705147447
+            ],
+            [
+              326.741661205994,
+              14.095589340877163
+            ]
+          ],
+          "scalar_error_over_budget": 767.8681916804412,
+          "within_comparison_budgets": false
+        },
+        "quadratic": {
+          "predicted_score_change": -0.0015672000520918514,
+          "observed_score_change": -0.00025346787300682656,
+          "same_direction": true,
+          "group_error_over_budget": [
+            [
+              286.9712170214089,
+              13.120561390768602
+            ],
+            [
+              632.0225959155093,
+              6.569433684413247
+            ]
+          ],
+          "scalar_error_over_budget": 419.1201580537677,
+          "within_comparison_budgets": false
+        },
+        "best_groupwise_rescaling_residual_over_generous_budget": [
+          [
+            416.4855206095468,
+            13.978922452870458
+          ],
+          [
+            101.11738672748653,
+            1.687077672497407
+          ]
+        ],
+        "groups_excluding_any_tangent_rescaling": 4
+      }
+    ]
+  },
+  "new_ocean_steps": 0,
+  "new_ocean_products": 0,
+  "new_optimization_calls": 0,
+  "original_fitting_admitted": false,
+  "sources": {
+    "original_spec": {
+      "name": "fixed-grid-thirty-day-study-specification.json",
+      "digest": "c24c4f9924a21274f66ceca512d9a092822092824cf3aabfc2c6dfddbf789550"
+    },
+    "audit": {
+      "name": "fixed-grid-thirty-day-study-gpu/result.json",
+      "digest": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+    },
+    "audit_verification": {
+      "name": "fixed-grid-thirty-day-verification.json",
+      "digest": "2053dee0db77c1cf37ffba533c14dcbbcdc23f9b215e349c5e6a8097cfdb69cd"
+    },
+    "candidate": {
+      "name": "fixed-grid-candidate-derivative-diagnostic-v2-gpu/result.json",
+      "digest": "184cf6ffbbe3ce1153df7f0102979dc931e7c4bfb3f2d9544c814890abedff2a"
+    },
+    "candidate_verification": {
+      "name": "fixed-grid-candidate-saved-verification.json",
+      "digest": "2d5e66c8c935f277473a7a7be895cc6457c31b96b1a16fede19ffe582f4818de"
+    },
+    "endpoints": {
+      "name": "fixed-grid-original-endpoint-trials-gpu/result.json",
+      "digest": "c52a708127aa2b86785a01c2647be2148947c231b0daecc4b55911c62d952dbb"
+    },
+    "endpoint_verification": {
+      "name": "fixed-grid-original-endpoint-verification.json",
+      "digest": "223892f39031b8385b2b9fd15854542b947cd193f1b7a753b33c8997733759f3"
+    },
+    "reference": {
+      "name": "fixed-grid-reference-thirty-day-gpu/result.json",
+      "digest": "2dcd5b76fd787fadcba69b719da16113296c636735bbf97597eca5854201b1ee"
+    },
+    "reference_verification": {
+      "name": "fixed-grid-reference-thirty-day-verification.json",
+      "digest": "155cfd66cbcbb776c02d3d86328865a3421882ecc1d84893c5487cac2bbc6be2"
+    },
+    "candidate_decision": {
+      "name": "fixed-grid-candidate-radius-v1-decision.json",
+      "digest": "95aa0a6ce27fee73f8740bcaf00bce07b2d11c5033741b62e97811ee33e7d3af"
+    }
+  },
+  "producer_sha256": "672f34190c3cb79acb117b014d93951d66f1f7c0a17488167de2dbe7e2a9fce7",
+  "specification_sha256": "bf540c482941c1c445d13e473bc2fecaed91d7f7fce462e87d6bccca0ac6e713",
+  "scope": "Retrospective checks at the two original archived evaluation coordinates. The outcomes are public in earlier reports and test responses are held out only from the fits. No new ocean, AD, optimization or physical-model calls. Original bounds, stop condition and classifications apply.",
+  "seconds": 0.043944812001427636
+}

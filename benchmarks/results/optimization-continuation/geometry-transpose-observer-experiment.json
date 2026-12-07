@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-10-26T21:50:00.111947+00:00",
+  "hypothesis": "Observed native transpose operands and residuals distinguish replayed coefficient differences, inaccurate tridiagonal solutions, and later cotangent assembly as explanations of the full-graph failure.",
+  "prior_evidence": [
+    "geometry-native-step-transpose-barrier-v2-gpu/result.json",
+    "geometry-seed-partition-verification.json"
+  ],
+  "why_new": "The frozen two-stage mixing composition passes independent dense and ordinary FD checks, while a transpose-input identity barrier leaves the original failing gradient bitwise unchanged. No native transpose coefficients or solution residuals at these counterexamples have been observed.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/geometry_native_step_transpose_observer_gpu.py",
+    "sha256": "8007d886d66515e4ea87c1cc8e881d144ca2735137f97f4c4e256efe5ead1401"
+  },
+  "criteria": {
+    "require_all_124_gradient_fields_bitwise_before_attribution": true,
+    "compare_observed_coefficients_to_saved_ordinary_native_matrices": true,
+    "evaluate_independent_transposed_matrix_residuals": true,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "budget": {
+    "timeout_seconds": 360,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "admission_available_mib": 5000,
+    "maximum_native_reverse_calls": 1,
+    "measured_barrier_reverse_seconds": 179.8,
+    "measured_barrier_peak_mib": 2232
+  },
+  "stopping_rule": "Stop at incompatible sources or resource limits. Reject observer attribution if any full gradient field changes bitwise. Do not repeat unchanged optimization or alter numerical tolerances.",
+  "completed_capability": false
+}

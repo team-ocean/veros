@@ -1,0 +1,353 @@
+{
+  "status": "native_capped_primals_and_reference_JVP_verified_reverse_RK_path_unresolved",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-capped-spatial-sensitivity-decision-v1.json",
+    "sha256": "364cbf224a66e69fd26224b6e5ed62a6524c85bd12960cf673a597d4ca929e97"
+  },
+  "question": "Can a bounded device-native capped conditional-moment primitive reproduce and differentiate the verified physical reference before whole-model integration?",
+  "native_primal": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-cpu/result.json",
+      "sha256": "74a5f99b9762e96c4180cd02108719f181b4c532a626c9c7f79e5734b6c6fee6"
+    },
+    "specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-specification.json",
+      "sha256": "00cf685b94fca4635a58d5555e2622ab38cff4495642d235df6a478a753c942c"
+    },
+    "primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v1.py",
+      "sha256": "ef77f33b1151ad94ab1b55671c3871abf56d24a030e917b4c53b5b42671e96d1"
+    },
+    "coefficients": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped-dop853-coefficients-v1.json",
+      "sha256": "10f166c3edc8e1c4f79d2610ddd51789736248997eb314cc9afa6ee650b8b7bb"
+    },
+    "input": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-cpu/conditional-input.npz",
+      "sha256": "abbe94f209a30a6558a86e123d14bf784f30f56c52a25351e4c3ebe115ebb067"
+    },
+    "output": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-cpu/conditional-output.npz",
+      "sha256": "d7b9d4ed4986748096e8f0d997a3d631f9701dc14b106b94cf934d3f652d6dd0"
+    },
+    "moment_maximum_absolute_errors": {
+      "endpoint": 3.3306690738754696e-16,
+      "mean_energy": 5.551115123125783e-16,
+      "mean_viscosity": 5.329070518200751e-15,
+      "mean_heat": 2.6020852139652106e-18
+    },
+    "work_difference_J": -0.00010216236114501953,
+    "declared_work_budget_J": 0.01,
+    "physical_bank_relative_error": 7.067030113926733e-16,
+    "root_residual": 6.868184406325948e-14,
+    "statistics": {
+      "accepted": 32,
+      "rejected": 0,
+      "trials": 32,
+      "minimum_stage_energy": 0.0,
+      "maximum_attempted_error_norm": 2.051536323509974e-06
+    },
+    "independent_verification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v2-cpu/result.json",
+      "sha256": "ed21cda1a30b219fa93226acc5a5c9db5acef9098f06c9d1efcf254fb4e9351b"
+    },
+    "scope": "One64cellconditional moment evaluation; exactsavedE/source/Q/Nmid/caps/parameters/flagand originalinterval. Nativeoceansteps0."
+  },
+  "cap_release": {
+    "report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v2-cpu/result.json",
+      "sha256": "ed21cda1a30b219fa93226acc5a5c9db5acef9098f06c9d1efcf254fb4e9351b"
+    },
+    "input": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v2-cpu/event-input.npz",
+      "sha256": "e9d1b5deda431245a2d2c3a6c2e070c97251fba0be0b3e9f6702cced2ccee19b"
+    },
+    "output": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v2-cpu/event-output.npz",
+      "sha256": "70d54b1f5f2130eeee7f8745b429064764097440974bc965e5da76f4329cf1c3"
+    },
+    "statistics": {
+      "trials": 50,
+      "accepted": 40,
+      "rejected": 10
+    },
+    "analytic_moment_absolute_errors": {
+      "endpoint": 8.326672684688674e-17,
+      "mean_energy": 4.0245584642661925e-15,
+      "mean_viscosity": 8.459899447643693e-14,
+      "mean_heat": 6.787105599759258e-17
+    },
+    "energy_bank_defect": 3.460129589533817e-19,
+    "scope": "Existing source-freecontinuumpeak4nodecalibration and2.63671875shorizon. Adaptiveerrorcontrollerexercised,not a longer ocean trajectory."
+  },
+  "derivative": {
+    "first_unsupported_report": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v1-cpu/result.json",
+      "sha256": "418aad848b3297cdeb76a2f68c3ebcfda5d5644b34599842523493937fe7bd7f"
+    },
+    "guard_change": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-ULP-guard-v2-change.json",
+      "sha256": "64a0de5c8a7cfa884d14543c01aca65da2b692a7771f5e4bd58c87abb279ac30"
+    },
+    "tested_primitive": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_capped_conditional_moments_v2.py",
+      "sha256": "44a059a591d01d9ea131fd30d67dc4c0cf557fb55c7adcce2ff323ebab5b30d7"
+    },
+    "failed_products": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v2-cpu/result.json",
+      "sha256": "c9b26f29485706d0b607a63a77bf32f57d49264460ec0a87c8c775b932e5d5fd"
+    },
+    "native_JVP": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v2-cpu/coupled64-jvp.npz",
+      "sha256": "868e85afe19267cf386d1da335ec35c3fa880ebe656764aaa8fe0d4748e29acf"
+    },
+    "JVP_reference_error_to_tolerance": [
+      1.4293983973086065e-13,
+      1.5758610178072547e-13,
+      1.9530293017252042e-13,
+      6.139711027409686e-14
+    ],
+    "verified_subset": "Native conditional moment JVPthrough total64cellreference circulation direction passes all4original relative/absolute moment-group criteria and primal parity. Nativeouterroot/fullmodelnotdifferentiated.",
+    "unresolved": "First complete component VJPproducesnonfinitecotangents,so nofullconditionalproduct/FD/Taylorclaim.",
+    "guard_correction": "Detach only time argument of nextafterusedexclusivelyinBooleanminimum-stepvalidity/status. Allphysicalrates,RKstages,errornormandadaptivenumericstepupdatesremaindifferentiated. Savedprimalparityretained."
+  },
+  "reverse_diagnosis": {
+    "same_complete_reverse_capture": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-reverse-capture-v1-cpu/result.json",
+      "sha256": "d7ef061067de85d3356d0db2d2b9146e978f4cceda96df5c39234692179a11c0"
+    },
+    "nonfinite_counts": {
+      "energy": 256,
+      "production": 256,
+      "transport": 65536,
+      "nmid": 256,
+      "limits": 4,
+      "parameters": 4,
+      "dt_seconds": 1
+    },
+    "fixed32_diagnostic": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-fixed32-reverse-v1-cpu/result.json",
+      "sha256": "ec680af33dc10c58650617605175b5a557b2e68df7d1757ff825df8c0fd722de"
+    },
+    "fixed32_primal_bitwise_exact": false,
+    "fixed32_primal_maximum_absolute_differences": [
+      3.469446951953614e-18,
+      1.1102230246251565e-16,
+      2.6645352591003757e-15,
+      8.673617379884035e-19
+    ],
+    "fixed32_reverse_nonfinite": true,
+    "physical_RHS_diagnostic": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-cpu/result.json",
+      "sha256": "c5c36df9fa8180d848a01f1977cfa8f86053500a1cc36df3de07e95c30cc66e2"
+    },
+    "RHS_cases": [
+      {
+        "label": "incoming",
+        "empty_energy_count": 64,
+        "minimum_energy": 0.0,
+        "output": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-cpu/incoming-reverse.npz",
+          "sha256": "d52d491636eddffc449fb366ddcb137a6983558f33a02e6d7c6d59e818469b2e"
+        },
+        "primal_finite": true,
+        "nonfinite_counts": {
+          "energy": 0,
+          "production": 0,
+          "transport": 0,
+          "nmid": 0,
+          "limits": 0,
+          "parameters": 0,
+          "dt_seconds": 0
+        }
+      },
+      {
+        "label": "positive_endpoint",
+        "empty_energy_count": 0,
+        "minimum_energy": 5.555101337275128e-07,
+        "output": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-cpu/positive_endpoint-reverse.npz",
+          "sha256": "ad02ce5a496fe80ce2b83886e586a3a210e29311c775e15230b0af5b8b98da28"
+        },
+        "primal_finite": true,
+        "nonfinite_counts": {
+          "energy": 0,
+          "production": 0,
+          "transport": 0,
+          "nmid": 0,
+          "limits": 0,
+          "parameters": 0,
+          "dt_seconds": 0
+        }
+      }
+    ],
+    "inference": "The originalfailureisreproducedwithoutoutputprojection. Itpersistswhenadaptivecontrollerisremovedon thelocallymatching32stepbranch. IdenticalphysicalRHSreversesarefiniteatincoming64emptycellsandpositiveendpoint. AdaptivecontrolaloneandemptylocalconstitutiveRHS aloneare not sufficient explanations; the integratedRK/compiledreversepath remains implicated. No uniquecompilermechanismclaimed."
+  },
+  "scientific_decision": "Native capped conditional values and the tested forward sensitivity are verified. Reverse differentiation remains unusable, so stop native whole-model/root integration and conditional downstreamproducts until oneRKstepdiscriminator yields a concretefix. This is a narrowed implementation obstacle,not a new physical-policy failure or permission to alter the energy model.",
+  "limits": [
+    "Standalone frozen-input conditional moments only. No native larger-grid oceanstep,outerimplicitroot,symmetric-fullstateorcompleteobserver/replay/time/longhorizon/adoptionclaim.",
+    "The fixed32branchisdiagnosticonly;itdoesnotreplace theadaptive cap-release model orclear reverseacceptance.",
+    "LocalRHSfinitecotangentsdo not proveintegratedcotangentscorrect. Native JVPmatches one prescribedinputdirection; arbitraryinitiallyempty-energyperturbationsandallothercontrolsremainunverified.",
+    "A single Boolean machine-precision guard is detached; numericaladaptationandphysicaldependencies are retained,with all unsupported/nonfinitefailures preserved.",
+    "Original uncappedcap/coarsespatial,fundingTaylor,annual/inference/source/heat/nonlinear/globalfailures remain unchanged."
+  ],
+  "cost": {
+    "guarded_seconds": 14.710025540996867,
+    "peak_process_tree_mib": 1495.1484375,
+    "conditional_requests_or_attempts": 7,
+    "local_RHS_reverse_calls": 2,
+    "derivative_attempts": 7,
+    "unsupported_before_derivative_execution": 1,
+    "native_ocean_steps": 0,
+    "agent_elapsed_since_first_clock_minutes": 30.141923216666665,
+    "agent_start_utc": "2026-11-14T20:40:47+00:00",
+    "recorded_utc": "2026-11-14T21:10:55.515393+00:00",
+    "components": [
+      {
+        "stem": "native-capped-conditional-primal-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-primal-v1-guard.json",
+          "sha256": "ceef4fb716a71c5668bd1b0598f3f626f61418dd06063a7f375e038a27c93b92"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 681.38671875,
+          "seconds": 1.4501066480006557
+        }
+      },
+      {
+        "stem": "native-capped-conditional-event-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v1-guard.json",
+          "sha256": "7d885750f17e28d5fcab3d691e5fdee26a4bee6f61ec13d520ffa9a45a39a793"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 190.41796875,
+          "seconds": 0.8266227589992923
+        }
+      },
+      {
+        "stem": "native-capped-conditional-event-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-event-v2-guard.json",
+          "sha256": "a63250f78797d767eb72947fafc26082ed7ac850393064e3a8a5a83863a53c0e"
+        },
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 686.27734375,
+          "seconds": 1.2425118659957661
+        }
+      },
+      {
+        "stem": "native-capped-conditional-products-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v1-guard.json",
+          "sha256": "72697c226b4bf213d3f7ee647360e04fc70bac0e8b0f3d176a2c2783da8abaf1"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 586.51171875,
+          "seconds": 1.0330504859957728
+        }
+      },
+      {
+        "stem": "native-capped-conditional-products-v2",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-products-v2-guard.json",
+          "sha256": "d242aaf690c57ae73190c63e3ccaa14675f52f08aa4028249a2918e4fcb2c399"
+        },
+        "status": "error",
+        "stop_reason": null,
+        "returncode": 1,
+        "resource_budget": {
+          "timeout_seconds": 180,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1495.1484375,
+          "seconds": 3.944295202003559
+        }
+      },
+      {
+        "stem": "native-capped-conditional-reverse-capture-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-conditional-reverse-capture-v1-guard.json",
+          "sha256": "2dbc377288eb7fc4aca76adfe27d2d0e5f6a6766e7e7eb451f876200a28a0bf3"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 1487.921875,
+          "seconds": 3.1044278019980993
+        }
+      },
+      {
+        "stem": "native-capped-fixed32-reverse-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-fixed32-reverse-v1-guard.json",
+          "sha256": "99866689e13456dd29f26099f2c53c1fa80f04a65db0a526ac16184410462ac3"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 770.7109375,
+          "seconds": 2.0744261510044453
+        }
+      },
+      {
+        "stem": "native-capped-rhs-reverse-v1",
+        "guard": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-capped-rhs-reverse-v1-guard.json",
+          "sha256": "c812e9caa41e116e25c2dbfc985ac5dc7fad3ceb94d64e7c52ea26e22344ec7a"
+        },
+        "resource_budget": {
+          "timeout_seconds": 60,
+          "process_memory_mib": 3000,
+          "available_reserve_mib": 1500,
+          "sampled_peak_process_tree_mib": 628.36328125,
+          "seconds": 1.0345846269992762
+        }
+      }
+    ],
+    "interpretation": "Forward/eventimplementation and derivative/reductioncycles,including oneprovenanceadapterfailureand unsupportedguard. A chat checkpoint wasposted after thefirst3decisions. Subsequentcompletecapture/fixedbranch/localRHSdiagnostics narrowthenonfinite reverse; boundednexttestisnotanunchangedrerun."
+  },
+  "engineering": {
+    "status": "No production-ready capped-moment increment yet; native primal/JVPprototypeisresearch-onlypending integratedreverseandcaller tests.",
+    "existing_contribution": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint-device-storage-ci-v1.json",
+      "sha256": "84d1ef292d0131adc34df61df396a0f1baf0763979354da8cf0548955dd10776"
+    },
+    "url": "https://github.com/team-ocean/veros/pull/881",
+    "draft": true,
+    "latest_verified_checks": "All16pass at retained snapshot; no new PRchangeor merge.",
+    "next_save_condition": "A value-preserving reversefixwith focused regressionsand a supportednativecaller cantrigger a focused engineeringcommit/PRassessment."
+  },
+  "ledger_reassessment": "D4nativeconditionalprimal/JVPsubset advances; integrated reversefailure is the current actionabledependency. Original D5/I2/I5/A1/G2/G3/G4results unchanged. No campaigncompletionorphysicaladoptionfollows.",
+  "next_action": "One bounded RKreverse discriminator,not more integratedproductreruns: at exactly saved64cellinput, compare completeVJPofone12stageDOP853step using innerlax.fori_loopversus statically expanded identicalstages. SamephysicalRHS,coefficients,original h=dt/32,complete7inputcotangents,4partialmomentoutputs(originaldt normalizer),cosineseedandreversecompileroption. No inputprojection,energyfloorchange,clipping or numericalcriterionrelaxation. RequirephysicalRHSASTidentity and original moment primal parity; recordbitwiseprimalsandall nonfinitefieldlocations. Max2RKreversecalls/2AD,60s3000MiB,no nativeoceansteps. If rollednonfinite/unrolledfinite,savefocusedstaticstagefixandverifyfulladaptiveprimalandVJPbeforeanyFD/capreleaseproducts. If bothsingle-stepmapsfinite,chooseone bounded outer-loop reproduction; if bothnonfinite,identifythefirststage/formula/compiled derivative distinction. Do not treat reduced finite reverses as fullgradientacceptance or switchtofixedstepproduction. Keep originalprimal/caprelease/JVPevidence and everyfailedreverse; fullmodelcouplingwaits.",
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_hashes_exact": 102,
+    "source_manifest": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/wet-closed-water-current-source-v1.json",
+      "sha256": "1de7bf8fb4398160cec5b0333a2a2f246d5544a908249d916763e4450c0ae099"
+    },
+    "original_plan_criteria_and_prior_evidence": "unchanged and retained"
+  }
+}

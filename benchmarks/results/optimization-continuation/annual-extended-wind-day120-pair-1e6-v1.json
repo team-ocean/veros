@@ -1,0 +1,44 @@
+{
+  "status": "measured",
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "groups": [
+    {
+      "group": 0,
+      "native_norm": 3.0915254237756855e-05,
+      "reference_error": 1.1130012048104638e-09,
+      "native_ordinary_error": 5.646298642761042e-07,
+      "tolerance": 7.183050847551371e-08,
+      "passed": true
+    },
+    {
+      "group": 1,
+      "native_norm": 1.2127650434582833e-05,
+      "reference_error": 1.0894437923131414e-09,
+      "native_ordinary_error": 9.653640774744222e-07,
+      "tolerance": 3.425530086916567e-08,
+      "passed": true
+    },
+    {
+      "group": 2,
+      "native_norm": 5.127997255008744,
+      "reference_error": 1.974925154101133e-10,
+      "native_ordinary_error": 1.6887594976070233e-07,
+      "tolerance": 0.010256004510017487,
+      "passed": true
+    },
+    {
+      "group": 3,
+      "native_norm": 0.5232021790278908,
+      "reference_error": 2.794500406515952e-09,
+      "native_ordinary_error": 7.446658224098203e-07,
+      "tolerance": 0.0010464143580557817,
+      "passed": true
+    }
+  ],
+  "all_four_pass": true,
+  "epsilon": 1e-06,
+  "decision": "This is the first four groups at day120 for one original scale only. It cannot establish two adjacent scales, all twelve groups, an annual Taylor gate or fitting admission. Archived native failures remain unchanged; the extended forward and native tangent are different arithmetic implementations.",
+  "seconds": 0.020655271015129983
+}

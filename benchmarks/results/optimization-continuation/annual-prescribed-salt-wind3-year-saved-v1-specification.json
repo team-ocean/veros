@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_prescribed_salt_wind3_year_saved_v1.py",
+    "sha256": "c092dff88ea96ddf56794434424bedfb3e67181f661960cee86c27f3b32f74f6"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-native-v1-gpu/result.json",
+    "sha256": "860b750a0464fcfb3cd64de7d2933308de4b8b2c30f1b840385c9cf84efeee29"
+  },
+  "native_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-saved-v1.json",
+    "sha256": "5d8bab538e133d500a58217e8863d889def6b397b2701ddb447760537f3c0231"
+  },
+  "baseline": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-year-baseline-decision-v1.json",
+    "sha256": "7f9db9210f568b0033ada8fae5708012ccc5d1802249ca9a3a303fbcc09aeb54"
+  },
+  "first_window": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-day120-saved-v1.json",
+    "sha256": "56f427fbe05295276bec081812fe78292c2962eb9f15cdb615ee255750fd133b"
+  },
+  "paths": [
+    [
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-v1-cpu/result.json",
+          "sha256": "e9ed072da8bf4ef520bb3e96ff87f8848e270b1636dfca0675423a0cb6ed5f3c"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-prefix-saved-v1.json",
+          "sha256": "cfd565a21f8dbb54759bdb602e2358b0cbfefddb84f5d9d77d3d857528cb3bc4"
+        }
+      },
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-v1-cpu/result.json",
+          "sha256": "1db58e88961b7c1b29e0d49ba92459d5a56e0ff151d28f0948fecf38a00f5796"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-plus-continuation-saved-v1.json",
+          "sha256": "bc78f9da7ba19e3091d52df1f80d2553b6dbb309d46147dbf2518a22bf14c930"
+        }
+      }
+    ],
+    [
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-v1-cpu/result.json",
+          "sha256": "d1d2e2a868dfd106586abd02093806d5f35547813c1816f9d0138298579f13ba"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-prefix-saved-v1.json",
+          "sha256": "b8d596fe3fc040a80ff01fdc8e0ca4340577c90ff8743977555626ce8a3437b2"
+        }
+      },
+      {
+        "parent": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-v1-cpu/result.json",
+          "sha256": "3b8cdf8379c5847c965c8c0658fbe8153b6e9fe74dbe749ff82b07ca438a4ee5"
+        },
+        "verification": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-prescribed-salt-wind3-minus-continuation-saved-v1.json",
+          "sha256": "9e72abf3c22074f82c63820a32caef17a6f17e68dc1683c9e03e623020d6592d"
+        }
+      }
+    ]
+  ],
+  "question": "Does the changed-source wind sensitivity predict the independent ordinary response at all three annual windows at the original \u00b13e-6 radius?",
+  "criteria": "Unchanged original group budget: error <= 1e-8 + .002 times native tangent norm. Twelve 15-feature profiles whitened together using the full original 180x180 Cholesky covariance, plus three separate unwhitened four-feature scalar groups. Lossless extended subtraction before whitening; independent SciPy triangular solve and backward residual. One-radius Taylor remainder is diagnostic only; original two-radius criterion remains unchanged.",
+  "scope": "Wind only, one original radius, full original annual horizon. Six captured source/convection predicates compared with baseline, without a complete neutral-branch or original-case claim. No second-radius, all-control, Taylor, full-objective reverse, useful-change or fitting acceptance.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1500,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0
+  },
+  "cost_basis": "Saved-data comparison with no new model evaluations. First-window comparator took 0.21 guarded seconds; retain its 60-second/1500-MiB cap. All ordinary trajectory and saved-audit costs are recorded separately.",
+  "stop_rule": "Stop on provenance, input/radius/restart mismatch, verification, shape, precision or whitening failure. Preserve any failed group, stop integration and localize it. All-group pass admits the original \u00b11e-6 wind pair and unchanged two-radius Taylor decision only."
+}

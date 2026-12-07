@@ -1,0 +1,139 @@
+{
+  "status": "verified",
+  "checks": 160,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "cases": [
+    {
+      "label": "interval-2",
+      "maximum_root_residual": 6.501962546984636e-16,
+      "maximum_physical_bank_relative_error": 1.2550572439234744e-16,
+      "maximum_internal_cap_fraction": 0.8727414995483599,
+      "global_energy_residual_J": 3.613346892846221,
+      "original_global_recovery_bound_J": 6952.240544418529,
+      "mixing_work_J": 1681949711284.6401,
+      "maximum_native_reference_endpoint_error": 5.551115123125783e-17,
+      "maximum_operator_error": 7.533961019132976e-21,
+      "background_selection": [
+        {
+          "i": 2,
+          "j": 2,
+          "factor": 1.0,
+          "active_interface": null
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "factor": 1.0,
+          "active_interface": null
+        },
+        {
+          "i": 3,
+          "j": 2,
+          "factor": 1.0,
+          "active_interface": null
+        },
+        {
+          "i": 3,
+          "j": 3,
+          "factor": 1.0,
+          "active_interface": null
+        }
+      ]
+    },
+    {
+      "label": "interval-3",
+      "maximum_root_residual": 3.2501032577963485e-16,
+      "maximum_physical_bank_relative_error": 1.512090678724689e-16,
+      "maximum_internal_cap_fraction": 0.8719909571785981,
+      "global_energy_residual_J": 5.6990718753825265,
+      "original_global_recovery_bound_J": 6950.037586553839,
+      "mixing_work_J": 1677447691048.2957,
+      "maximum_native_reference_endpoint_error": 5.551115123125783e-17,
+      "maximum_operator_error": 8.756533964486351e-21,
+      "background_selection": [
+        {
+          "i": 2,
+          "j": 2,
+          "factor": 0.3154584529894855,
+          "independent_factor": 0.315458452989489,
+          "active_interface": 2,
+          "retained_limiting_energy": 1.512593454106977e-23,
+          "full_mixing_overdraw": 2.9557577177806578e-09
+        },
+        {
+          "i": 2,
+          "j": 3,
+          "factor": 0.3154584529894855,
+          "independent_factor": 0.315458452989489,
+          "active_interface": 2,
+          "retained_limiting_energy": 1.512593454106977e-23,
+          "full_mixing_overdraw": 2.9557577177806578e-09
+        },
+        {
+          "i": 3,
+          "j": 2,
+          "factor": 0.31729772758368213,
+          "independent_factor": 0.3172977275836838,
+          "active_interface": 2,
+          "retained_limiting_energy": 6.945409088604426e-24,
+          "full_mixing_overdraw": 2.9429882797184076e-09
+        },
+        {
+          "i": 3,
+          "j": 3,
+          "factor": 0.31729772758368213,
+          "independent_factor": 0.3172977275836838,
+          "active_interface": 2,
+          "retained_limiting_energy": 6.945409088604426e-24,
+          "full_mixing_overdraw": 2.9429882797184076e-09
+        }
+      ]
+    }
+  ],
+  "free_surface_equation_error_m_s": 6.068693241035776e-19,
+  "free_surface_equation_bound_m_s": 1.7763564324749114e-17,
+  "surface_volume_rate_m3_s": 0.0,
+  "free_surface_PE_change_J": 9.449015694660725e-07,
+  "global_energy_including_surface_after_resolved_work_J": 5.6990718753825265,
+  "unused_outer_W_halo_error_m_s": 6.323768202606806e-08,
+  "independent_tracer_advection_maximum_errors": {
+    "temp": 4.2364882252515865e-20,
+    "salt": 4.3340987687071116e-20
+  },
+  "endpoint_continuity_residual": 2.917879610780805e-22,
+  "initial_continuity_residual": 2.917879610780805e-22,
+  "maximum_predictor_change": 1.7571649157012946e-05,
+  "tracer_inventory_checks": [
+    {
+      "tracer": "temp",
+      "advection_residual": -1.52587890625e-05,
+      "global_residual": 0.0039062498315161065
+    },
+    {
+      "tracer": "salt",
+      "advection_residual": 0.0,
+      "global_residual": -0.011383056640625
+    }
+  ],
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-v14-change.json",
+    "sha256": "4455e52e68a03d2cb242de25376d5b67147fa89c092cb0c97e237ce2c02d40ee"
+  },
+  "successive_joint_transport_admitted": true,
+  "decision": "Joint native conservative TKEtransport composes through the first limiting finite-background debit with original physical gates. Coherent multi-interval sensitivities and paired time accuracy remain separate next checks.",
+  "scope": "Baseline three-interval2.63671875sresearch trajectory, two resumed native intervals. Independent actual-operator/funded-CN/source/exponential/ODEand scalar feasible-limit references. No new derivative, time/spatial convergence, physical adoption or original case reclassification.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_continuation_saved_v1.py",
+    "sha256": "2deaec9241bfbcdb128e27245adbda9ba655ba30807ea5a10874aebc6194e868"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-saved-v1-specification.json",
+    "sha256": "267db6ac3ea7a875c2a2e645a909c2a53a33dd0ca4102bc8270eb9f90b0deb6c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-v1-cpu/result.json",
+    "sha256": "25d7c8a9bcd81087d8e985042b47996a59fd8852534c61f7926aa7d1955e8cbd"
+  },
+  "seconds": 0.09690945600596024
+}

@@ -1,0 +1,196 @@
+{
+  "status": "verified",
+  "checks": 34091,
+  "pairs_checked": 1793,
+  "levels": [
+    {
+      "steps": 256,
+      "allocation": {
+        "PE_gain_J": 833367629799119.9,
+        "TKE_heat_J": 2952286113693566.0,
+        "BE_heat_J": 1712251742928.2673,
+        "physical_shear_J": 3480598457280262.5,
+        "KE_change_J": -3482310709023186.0,
+        "actual_mixing_work_J": 833367629799714.5,
+        "independent_recovery_bound_J": 1564378.1376280151,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 22624713786982.117
+      },
+      "maximum_internal_cap_fraction": 0.45801552063445916,
+      "internal_cap_steps": 0,
+      "maximum_active_mean_factor": 1.0047646979267617,
+      "maximum_root_residual": 4.440892098500626e-16,
+      "maximum_PE_work_error_J": 115.99532794952393,
+      "maximum_bank_relative_error": 1.9756570374528277e-16,
+      "maximum_matrix_equation_error": 1.4287182548144983e-14,
+      "maximum_exponential_error": 1.3877787807814457e-17,
+      "maximum_relative_buoyancy_change": 0.20451053761720728
+    },
+    {
+      "steps": 512,
+      "allocation": {
+        "PE_gain_J": 836543362048885.5,
+        "TKE_heat_J": 2962049661178804.0,
+        "BE_heat_J": 864765909080.7494,
+        "physical_shear_J": 3493505299896049.5,
+        "KE_change_J": -3494370065805092.0,
+        "actual_mixing_work_J": 836543362050208.2,
+        "independent_recovery_bound_J": 3126918.903313875,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 22592276667037.477
+      },
+      "maximum_internal_cap_fraction": 0.4592809852432989,
+      "internal_cap_steps": 0,
+      "maximum_active_mean_factor": 1.0023587474741449,
+      "maximum_root_residual": 2.220446049250313e-16,
+      "maximum_PE_work_error_J": 134.84937572479248,
+      "maximum_bank_relative_error": 2.06451520347118e-16,
+      "maximum_matrix_equation_error": 1.448494102440634e-14,
+      "maximum_exponential_error": 1.3877787807814457e-17,
+      "maximum_relative_buoyancy_change": 0.20522017631523937
+    },
+    {
+      "steps": 1024,
+      "allocation": {
+        "PE_gain_J": 838146542922188.2,
+        "TKE_heat_J": 2966974432991891.5,
+        "BE_heat_J": 434567027167.1227,
+        "physical_shear_J": 3500017709276251.0,
+        "KE_change_J": -3500452276303391.0,
+        "actual_mixing_work_J": 838146542921499.0,
+        "independent_recovery_bound_J": 6251988.611220908,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 22576733362860.75
+      },
+      "maximum_internal_cap_fraction": 0.4599227033849964,
+      "internal_cap_steps": 0,
+      "maximum_active_mean_factor": 1.0011733621807661,
+      "maximum_root_residual": 1.1102230246251565e-16,
+      "maximum_PE_work_error_J": 113.98837077617645,
+      "maximum_bank_relative_error": 2.3715212110652364e-16,
+      "maximum_matrix_equation_error": 1.432187701766452e-14,
+      "maximum_exponential_error": 1.3877787807814457e-17,
+      "maximum_relative_buoyancy_change": 0.20557468029117879
+    },
+    {
+      "steps": 1,
+      "allocation": {
+        "PE_gain_J": 426573065486055.9,
+        "TKE_heat_J": 1598968504590008.8,
+        "BE_heat_J": 48668940824793.64,
+        "physical_shear_J": 1755547162394154.5,
+        "KE_change_J": -1804216103218951.8,
+        "actual_mixing_work_J": 426573065486123.9,
+        "independent_recovery_bound_J": 6950.570630497205,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 57685592318022.625
+      },
+      "maximum_internal_cap_fraction": 0.3906404981299302,
+      "internal_cap_steps": 0,
+      "maximum_active_mean_factor": 0.3764188315558514,
+      "maximum_root_residual": 4.657385588302532e-14,
+      "maximum_PE_work_error_J": 68.00888061523438,
+      "maximum_bank_relative_error": 1.670643219212386e-14,
+      "maximum_matrix_equation_error": 1.5269036035547856e-14,
+      "maximum_exponential_error": 6.938893903907228e-18,
+      "maximum_relative_buoyancy_change": 0.08007225197691364
+    }
+  ],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 3175732249765.625,
+        "fine_difference_J": 1603180873302.75,
+        "fine_difference_initial_bank_fraction": 0.00489251975495224,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 0.9861520803371358,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 9763547485238.0,
+        "fine_difference_J": 4924771813087.5,
+        "fine_difference_initial_bank_fraction": 0.015029210855369568,
+        "fine_pair_passed": false,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 0.9873485520026942,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 847485833847.518,
+        "fine_difference_J": 430198881913.6267,
+        "fine_difference_initial_bank_fraction": 0.0013128627988086752,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 0.9781854778732401,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 32437119944.640625,
+        "fine_difference_J": 15543304176.726562,
+        "fine_difference_initial_bank_fraction": 4.743439995338917e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4691297.04094189,
+        "fine_recovery_floor_J": 9378907.514534783,
+        "order_resolved": true,
+        "observed_order": 1.06135250726562,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": false,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -1.2560225751835095,
+      "TKE_heat_J": -4.174822779546761,
+      "BE_heat_J": 0.14719962706795203,
+      "remaining_TKE_J": 0.10714373460437585
+    },
+    "passed": false,
+    "scope": "Separate homogeneous four-layer column screening only. Native binding and all145field integration remain unverified."
+  },
+  "source_transfer_gates": {
+    "passed": false,
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_initial_bank_fraction": 0.01987429620422821,
+        "observed_order": 0.9868728215585042,
+        "passed": false
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_initial_bank_fraction": 0.01856143340545349,
+        "observed_order": 0.9874853069270968,
+        "passed": false
+      }
+    ]
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous_production_column_saved_v2.py",
+    "sha256": "066819fb88d174ab95341eb999d034225f86e525e5831955551015b8b35852f9"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-saved-v2-specification.json",
+    "sha256": "3f44e5a7354c7a2b2b65f10976cdd8d65f57285de0e2cf5d3a61fbf0b5a74e95"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuous-production-column-v1.json",
+    "sha256": "5af31a90fc8de0ed5fbe77bf7137754772e637fad3d44b68c866e434a1be7a5f"
+  },
+  "decision": "Independent column equations and energy recovery verified. Original column temporal/source gates fail; native binding is not admitted. Identify remaining discretization error before further integration.",
+  "seconds": 1.486753827004577
+}

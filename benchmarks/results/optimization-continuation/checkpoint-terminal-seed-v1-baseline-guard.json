@@ -1,0 +1,24 @@
+{
+  "status": "resource_stop",
+  "stop_reason": "timeout",
+  "returncode": 0,
+  "resource_budget": {
+    "timeout_seconds": 25,
+    "process_memory_mib": 4096,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1347.07421875,
+    "seconds": 27.197827509000035
+  },
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/mpiexec.gforker",
+    "-n",
+    "2",
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "test/distributed/checkpointing_kernel.py"
+  ],
+  "git_blobs": {
+    "veros/checkpointing.py": "422b47c9e58f8e7306721555902f004d2f2c9ffc",
+    "test/distributed/checkpointing_kernel.py": "6a4a05c777d78e108500015ef6afc3d36d366ed6"
+  },
+  "stage": "baseline"
+}

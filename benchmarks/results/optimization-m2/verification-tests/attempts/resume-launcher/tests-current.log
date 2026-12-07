@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 103 items
+
+test/ad_finite_test.py::test_surface_redistribution_balances_applied_flux_and_has_two_sided_products PASSED [  0%]
+test/ad_finite_test.py::test_adjusted_validation_audits_stability_once_and_checks_changed_state_products PASSED [  1%]
+test/ad_finite_test.py::test_response_products_against_direct_ad[False-local] PASSED [  2%]
+test/ad_finite_test.py::test_response_products_against_direct_ad[False-trajectory] 

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "observer": {
+    "original_source": {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py",
+      "sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917"
+    },
+    "original_method_ast_sha256": "95b7b9a26b1d31e30fd3948c71f65d2273a8a8809083871d5844db4848ffadb8",
+    "observed_source": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-solve-observer-smoke/observed_pressure_method.py",
+      "sha256": "216050ea27a762571a3ebcc7dbe42fcf028b3e9267f2bd7b37989a3d6344b7cc"
+    },
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_solve_observer.py",
+      "sha256": "3bb939ccc72c29837c1006bc515e055ca8c35ffbafc5ae4dde542cd77b9c040d"
+    },
+    "scope": "Same numerical return expression, tolerances and solver branches; add solve direction tags and an ordered diagnostic callback."
+  },
+  "records": [
+    {
+      "tag": 0,
+      "residual_norm": 0.0,
+      "bicgstab_accepted": true
+    },
+    {
+      "tag": 0,
+      "residual_norm": 0.0,
+      "bicgstab_accepted": true
+    },
+    {
+      "tag": 1,
+      "residual_norm": 0.0,
+      "bicgstab_accepted": true
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_solve_observer_smoke.py",
+    "sha256": "9a0c41b4bfc66af27211273c222938baf1e431be564af5ac20d33036c88879ad"
+  },
+  "scope": "Small native CPU solver check of observer effects and JIT/VJP propagation; no ocean evidence."
+}

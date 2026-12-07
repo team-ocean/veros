@@ -1,0 +1,25 @@
+{
+  "status": "failed_before_mutation",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal_campaign_oct29_31_reconciliation_v1.py",
+    "sha256": "dba4d1c6d4f8f111a855b7db08f677d27187d4e89fd06ddf4d9d548c3f865abe"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/goal-campaign-oct29-31-reconciliation-specification-v1.json",
+    "sha256": "b335708411f40b767171dfd8f06f3b0e7de8d7403ce4f4c505efded07fbb2ad5"
+  },
+  "error": "KeyError: 'archive' while reading Oct27 direct historical document references",
+  "initial_index": {
+    "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+    "sha256": "1aee5a6d1287a682b3d3237e0ac1a10f2cfc11ce40a950b5ad328a81006410fd"
+  },
+  "current_index": {
+    "path": "/home/dion/codes/veros/doc/paper/veros-experiment-evidence.json",
+    "sha256": "1aee5a6d1287a682b3d3237e0ac1a10f2cfc11ce40a950b5ad328a81006410fd"
+  },
+  "index_unchanged": true,
+  "archive_created": false,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0
+}

@@ -1,0 +1,134 @@
+{
+  "status": "actual_profile_finite_source_funding_verified_and_full_floor_supply_bound_failed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-increment-decision-v1.json",
+    "sha256": "afed88476df82f5a54ac78112545e2db3dcd902abb0c3d4a4fa9e18c8a68633f"
+  },
+  "funding_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-cpu/result.json",
+    "sha256": "b2f0e54f2996da68f7f068c42a72bfa692d1e6ac8dd3e32f80d1915dd9fe9030"
+  },
+  "capacity_result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-capacity-v1-cpu/result.json",
+    "sha256": "991398465edabcdf71f651e7a9530aa58c39553ed23049cfe6647eacce46ebcd"
+  },
+  "verified": {
+    "source": {
+      "source_dt_seconds": 1800.0,
+      "initial_TKE_J": 0.0,
+      "initial_background_J": 0.0,
+      "resolved_KE_change_J": -2207439133.9910016,
+      "friction_credit_J": 2207439133.9910016,
+      "source_recovery_bound_J": 1.534546290564324,
+      "friction_reference_error_J": -2.3965555750865374e-11,
+      "EKE_initial_J": 227834843898735.25,
+      "finite_EKE_debit_J": 185046004782.759,
+      "EKE_final_J": 227649797893952.47,
+      "available_J": 187253443916.75
+    },
+    "cases": [
+      {
+        "consumer_dt_seconds": 86400.0,
+        "selected_feasible_fraction": 0.0011833807313985254,
+        "feasible_boundary_bracket": [
+          0.0011833807313985276,
+          0.0011833807313985278
+        ],
+        "full_profile_feasible": false,
+        "full_profile_minimum_specific_bank": -0.0015749325008589186,
+        "minimum_retained_TKE": 2.3328270419842662e-23,
+        "limiting_interface": 2,
+        "mixing_work_J": 47402390387.5692,
+        "retained_TKE_J": 139851053529.18082,
+        "nonlinear_pressure_conversion_J": -13490196864.44244,
+        "finite_enthalpy_change_J": 33912193523.126762,
+        "finite_energy_error_J": -4.554051754997288e-06,
+        "carry_energy_error_J": -4.1843515071244354e-10,
+        "work_reference_error_J": -8.641438580191772e-08,
+        "total_energy_residual_J": 4.569051754997289e-06,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-cpu/clock-86400.npz",
+          "sha256": "16dc4c69e5a129aeca9d3027f56552e9a79cf844bd02327d33c4d3352cf48dbd"
+        }
+      },
+      {
+        "consumer_dt_seconds": 1800.0,
+        "selected_feasible_fraction": 0.05680227510712923,
+        "feasible_boundary_bracket": [
+          0.05680227510712933,
+          0.05680227510712934
+        ],
+        "full_profile_feasible": false,
+        "full_profile_minimum_specific_bank": -2.91418518341405e-05,
+        "minimum_retained_TKE": 2.3328270419842662e-23,
+        "limiting_interface": 2,
+        "mixing_work_J": 47402390387.56921,
+        "retained_TKE_J": 139851053529.1808,
+        "nonlinear_pressure_conversion_J": -13490196864.442442,
+        "finite_enthalpy_change_J": 33912193523.126766,
+        "finite_energy_error_J": -4.553940817096273e-06,
+        "carry_energy_error_J": -1.5907486828847544e-09,
+        "work_reference_error_J": -8.869128351087733e-08,
+        "total_energy_residual_J": 4.553940817096273e-06,
+        "fields": {
+          "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-funding-v1-cpu/clock-1800.npz",
+          "sha256": "19967621ba96426fd945497b9c339f33aaebb40fd2711af2f4725af6a6fd6c75"
+        }
+      }
+    ],
+    "clock_fraction_ratio": 48.00000000000001,
+    "finite_credit_fraction_of_full_profile_work": 0.004675722944490756,
+    "generous_legacy_accounting_fraction": 0.048234940025153605,
+    "generous_credits_J": {
+      "vertical_friction": 3935723299.9959784,
+      "vertical_mixing_release": 0.0,
+      "advection_release": 0.0,
+      "nonlinear_conversion": 237805369460.72028,
+      "EKE_transfer": 185046004782.75934,
+      "EKE_direct": 0.0,
+      "bottom_friction": 0.0,
+      "signed_dissipation_release": 0.0,
+      "surface_TKE_input": 30606662408.51415,
+      "surface_correction": 1474320061430.4734
+    },
+    "full_profile_work_J": 40048019555432.45,
+    "even_generous_legacy_credits_insufficient": true
+  },
+  "interpretation": "A distinct fresh actual-profile column can fund a reduced mixing profile from exactly withdrawn resolved KE and finite EKE,with strict stores and original finiteenergy/pointwork criteria. The selected feasible fraction is0.11834percentat86400stracerclock and5.68023percentat1800s,with identical1800ssource budgets. Their exact48ratio follows from coefficient-times-clock invariance of this fixed-source CNoperator,not an additional empirical convergence result. Even with unlimitedredistribution,the finite mechanical/EKEcredit is only0.46757percentoffull-profilework. A generous accounting comparison granting every capturedpositivelegacycredit,including unadopted correction/conversion,stillcovers only4.82349percent. Redistributionalone cannot restore that demand under frozen powers.",
+  "scope": "One actual14wetlevelprofile,newzeroTKE/background,closedtracerboundaries,fixedviscosityCNmechanicalsource and frozenratefiniteEKEdebit. A physical operator-level columnfunding mechanism and a conditional totalenergybound,not a prognosticTKEclosure,native/globaltrajectory,proof of historicalcause,globalmaximality/uniqueness,derivative,inference or adoption claim. Existing source/consumerclockratio is preserved and interpreted explicitly;no criterion ororiginalmatrixcase is reclassified.",
+  "cost": {
+    "activation_start_utc": "2026-11-16T16:23:50+00:00",
+    "recorded_utc": "2026-11-16T16:50:45.569915+00:00",
+    "activation_minutes": 26.92616525,
+    "scientific_decisions_this_activation": 5,
+    "guarded_seconds_this_pair": 4.761996413959423,
+    "total_guarded_seconds_this_activation": 10.766224984952714,
+    "native_intervals": 0,
+    "AD_calls": 0,
+    "preceding_aggregate_active_effort": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "Does an actual-profile prognostic turbulence column retain nonnegative energy and exact source/consumer work when viscosity,thermal mixing and source evolve together at the unequal clocks?",
+    "scope": "A separate independent14levelEOS5column,not a native/global continuation. Start physicalTKE/backgroundzero with capturedT/S/U/V and finite nonnegativeEKEdonor;retain all signed historicalevidence. Use verifiedincrement/paththermodynamics.",
+    "leading_explanation": "The accepted coupled positive-source/consuming-work formulation can extend if the1800ssource and86400stracer work factors are explicit and any background fraction uses its self-consistent source rather than a frozen old budget.",
+    "alternative": "Source feedback,clock-scaled sink or activefloor/transport coupling breaks positivity,root convergence or original energy/precision gates;then the saved first failure selects the next fix.",
+    "required_physics_specification": "Beforelaunch freeze the actual native mixing-length/floor/cap conventions,Prandtl law,mean-coefficient CNsource and concurrentenergy transport/dissipation. Separate evolving turbulence-funded thermal mixing from a finite supported background fraction. Integrate EKEwithdrawal once on sourceclock;keep EOS5conversion out of TKE. Do not silently treat the fixed-viscosity/frozen-rate operator test as this prognostic law.",
+    "minimal_experiment": "One native-style reference root for the actual1800s/86400sclockpair,with complete root/energy-stage captures and separate RK45check;no sensitivities,clock sweep,longerhorizon or globalpreparation. Use the accepted fixedcoefficientcase as a control,not a repeated experiment.",
+    "checks": "Originalroot1e-10/native iteration1e-13,strict all-stage/nonnegative stores,localbank500eps,inventory1e-12,finitePE464.8836J,.01Jpointwork and independent finiteKE/EKEwithdrawal/enthalpyconversion. Include conservativeverticalenergytransport if using it;declare exclusions beforelaunch.",
+    "budget": "60s1024MiB,one coupledreference root,maximum64roottrials and128conditionalDOP853integrations,one finalindependentRK45integration,zero nativeintervals/AD. Stop first originalphysical/reference/resource miss;no automatic solver/tolerance/forcing escalation.",
+    "exit": "Ifpass,recordonly a coupled actual-column reference physical mechanism and decide nativeportableimplementation prerequisites. Iffail,diagnose savedfeedback/funding/precision first. Park redistribution alone as a full-profile remedy under unchanged capturedpowers;reopen only with an independently specified changedenergy supply or boundaryimport."
+  },
+  "engineering": {
+    "new_production_increment": "None. The residual-preserving/path-conversion helper is a research NumPy-longdouble mechanism;portablefloat64/JAX andderivatives remain missing.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "last_verified": "All16CIchecks passed at this head;open/non-draft/unmerged. No mergeperformed.",
+    "save_condition": "A separate production commit/PR becomes appropriate after a portable native interface has meaningful equation/energy and derivative validation;do not publish referencephysics as supportedglobalpolicy."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_criteria": "unchanged"
+  }
+}

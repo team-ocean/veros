@@ -1,0 +1,61 @@
+{
+  "status": "proposal_only_not_admitted",
+  "question": "Can an independent extended-arithmetic ordinary forward reference resolve the annual wind finite differences under the original twelve-group criteria?",
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-salt-advection-verification.json",
+      "sha256": "05ac34206824b6cab68fc83cab3d8a51727f4ee4b66c71db4ca0b7089ed550ac"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-cpu-curvature-verification.json",
+      "sha256": "95ca850bcef7030dcd5471a106e5325a970a4f2d587ccbc7ddca984c6e38252d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-wind-centered-saved-reconstruction/result.json",
+      "sha256": "cdbfe196cddde4030f697a90a1b21755de968f914ae77b3ecf108e7ffb110d59"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-tracer-increment-verification.json",
+      "sha256": "719d33d1f2c280320e35e6971136e8466f37723ac93f0cc0c12deda8c676a3d0"
+    }
+  ],
+  "hypothesis": "The weak early North Atlantic wind signal at original3e-6/1e-6amplitudes is near binary64 state/projection resolution. Float64 CPU, better EOS derivatives, affine projections and salinity-advection arithmetic do not resolve it. A full ordinary extended-arithmetic reference can discriminate ideal-map derivative error from evaluation resolution without changing observations, noise, priors, physics or criteria.",
+  "competing_explanation": "Independent source parity, active-path equivalence, residual accuracy or affordable whole-model precision cannot be established, or the higher-precision responses still reject the native product. Preserve those failures rather than accepting a derivative from internal transpose agreement.",
+  "primary_source_inventory": [
+    {
+      "path": "/home/dion/codes/veros/veros/runtime.py",
+      "sha256": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/variables.py",
+      "sha256": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy.py",
+      "sha256": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141"
+    }
+  ],
+  "known_constraints": [
+    "Supported publicruntime float_type is onlyfloat32/64; any longdouble path is an explicit process-local reference experiment, never new production support.",
+    "Native NumPy TDMA calls scipy.linalg.lapack.dgtsv and downcasts; an independently verified longdoubleThomas/pivoted solver would be necessary.",
+    "Native SciPy pressure path castsRHS/solutiontofloat64. Use a separately verified extended residual/operator and refinement withdoublepreconditioner, or anotherindependentaccuratesolver. No implicit downcast accepted.",
+    "ResearchOcean callbacks importjax.numpy and compiledintegration. A source-audited ordinary NumPy callback clone must preserve all forcing/mask/phase/source semantics and use native ordinary timestep routines. Scalar constant-folding conventions remain explicit.",
+    "NumPy longdouble wider thanbinary64 has already been measured in localpreflights; whole-model suitability and cost are unproven."
+  ],
+  "first_feasibility_stage": "Before a full campaign, inventory every float64solver/downcast and JAX-only callback, freeze process-local source variants/restoredAST audits. Reuse complete frozen day250 native input+parameter+diagnostic context and archived ordinary native endpoint. Verify originalbinary64inputs cast losslessly, dimensions/masks/flags and timephase exact. Independently validate extended pressure andwettridiagonal solves/residuals, constanttracers andphysical budgets. Compare each native endpoint field under its originalprimalcriteria and record every difference; no bitwise crossprecisionclaim. Run at most5ordinarytimesteps only after a separate resource-admitted specification. No fullannualorADinfeasibilitystage.",
+  "future_admission": "Only after source/solver/primal/cost preflight: exact original frozen annualpreparation, fresh extended baseline and original\u00b13e-6/\u00b11e-6windpairs; same12groups, FD1e-8+2e-3norm, originalTaylor/replay/oldproductcriteria. Record convection/iceandotherrelevantbranches; independently project/whiten differences inextendedarithmetic before anybinary64conversion. ComparetoexistingnativeJVP without newADiflineageverified. No scales/noise/prior tuning. A successful reference would validate only its actual physical/response/source/runtimecomposition; retain every nativebinary64failure and require nativecheckpoint/usefulchange gates beforeinference.",
+  "resource_rule": "No numerical work admitted bythisproposal. Firstboundsetup/5stepreferencecost using measured componentcosts; then separatelyadmitfullhorizonfromthatmeasurement. Resourceorprecisionfailuredoesnotcompletegoal.",
+  "production_sources_changed": false
+}

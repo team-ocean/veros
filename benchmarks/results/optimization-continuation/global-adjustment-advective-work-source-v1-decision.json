@@ -1,0 +1,99 @@
+{
+  "status": "verified_saved_column_advection_work_source_screen",
+  "issue": "https://github.com/team-ocean/veros/issues/922",
+  "native_observation": {
+    "path": "global-adjustment-tke-projection-v1/native.json",
+    "sha256": "f2e03a514e5de65e4d654e56860a9be1a4cf207cb4ebde395dc4582266ac6d8f"
+  },
+  "funding_reference": {
+    "path": "global-adjustment-funding-screen-v1-decision.json",
+    "sha256": "7bf3d95f409720829279e38aa2e7b352312bf65bb18beb3f3baede23353dc3b8"
+  },
+  "implicit_columns": {
+    "path": "global-adjustment-tke-projection-v1/implicit-columns.npz",
+    "sha256": "d3ac0cf21387999e71591a299c81600fff80809ec75f18ea4571037d68c50d57"
+  },
+  "calculation": "Recover the wet tridiagonal matrix and verify its original solution. Add dt_mom * P_diss_adv * nominal_width / occupied_width to the archived RHS before solving with the same matrix. Report the unclamped implicit state.",
+  "scope": "Two columns in one archived projected global_4deg step with partial cells. Other terms and coefficients are frozen. No alternate heat budget, complete routing policy, EKE onset, or global_1deg intervention is tested.",
+  "columns": {
+    "focal": {
+      "horizontal_owned_indices": [
+        23,
+        23
+      ],
+      "wet_levels": [
+        12,
+        13,
+        14
+      ],
+      "signed_rhs_change_m2_per_s2": [
+        0.0,
+        0.0,
+        -1.2728646215868191e-06
+      ],
+      "original_rhs_m2_per_s2": [
+        -1.0422144565901662e-05,
+        -2.713399024075701e-05,
+        -2.9358532336169814e-05
+      ],
+      "revised_rhs_m2_per_s2": [
+        -1.0422144565901662e-05,
+        -2.713399024075701e-05,
+        -3.0631396957756635e-05
+      ],
+      "original_tke_m2_per_s2": [
+        -1.0445455000173478e-05,
+        -2.70649312865603e-05,
+        -2.9344464360627006e-05
+      ],
+      "revised_tke_m2_per_s2": [
+        -1.0445467602811466e-05,
+        -2.707392910331931e-05,
+        -3.060957695955814e-05
+      ],
+      "original_width_integral_rhs_m3_per_s2": -0.0029880042412378364,
+      "revised_width_integral_rhs_m3_per_s2": -0.003032554502993375
+    },
+    "comparison": {
+      "horizontal_owned_indices": [
+        33,
+        11
+      ],
+      "wet_levels": [
+        12,
+        13,
+        14
+      ],
+      "signed_rhs_change_m2_per_s2": [
+        -1.2728646215868194e-06,
+        -1.2728646215868191e-06,
+        -1.2728646215868191e-06
+      ],
+      "original_rhs_m2_per_s2": [
+        1.8542389251886427e-06,
+        8.886475013994365e-06,
+        2.617044383418463e-05
+      ],
+      "revised_rhs_m2_per_s2": [
+        5.813743036018234e-07,
+        7.613610392407546e-06,
+        2.4897579212597812e-05
+      ],
+      "original_tke_m2_per_s2": [
+        2.8462481782407144e-07,
+        1.6406187694414948e-06,
+        4.819329018791265e-06
+      ],
+      "revised_tke_m2_per_s2": [
+        8.943242668596214e-08,
+        1.4060801225841271e-06,
+        4.584753172173164e-06
+      ],
+      "original_width_integral_rhs_m3_per_s2": 0.0013865260663870438,
+      "revised_width_integral_rhs_m3_per_s2": 0.0011637747576093505
+    }
+  },
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "host_seconds": 0.029811690001224633
+}

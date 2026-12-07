@@ -1,0 +1,425 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "accepted coarse meridional response and finer baseline",
+      "passed": true
+    },
+    {
+      "name": "reuse exact finer baseline",
+      "passed": true
+    },
+    {
+      "name": "reused independently verified coarse point",
+      "passed": true
+    },
+    {
+      "name": "reconstructed coarse physical work",
+      "passed": true
+    },
+    {
+      "name": "reused independently verified coarse point",
+      "passed": true
+    },
+    {
+      "name": "reconstructed coarse physical work",
+      "passed": true
+    },
+    {
+      "name": "only accepted meridional amplitude and actual continuity differ",
+      "passed": true
+    },
+    {
+      "name": "original mode-energy and inventory invariants preserved at new control",
+      "passed": true
+    },
+    {
+      "name": "same original shared Vface",
+      "passed": true
+    },
+    {
+      "name": "nested actual continuity at new control",
+      "passed": true
+    },
+    {
+      "name": "same finer baseline thermodynamic and geometry inputs",
+      "passed": true
+    },
+    {
+      "name": "positive conservative finer transport",
+      "passed": true
+    },
+    {
+      "name": "bounded new reference integrations",
+      "passed": true
+    },
+    {
+      "name": "bounded new reference integrations",
+      "passed": true
+    },
+    {
+      "name": "bounded new reference integrations",
+      "passed": true
+    },
+    {
+      "name": "bounded new reference integrations",
+      "passed": true
+    },
+    {
+      "name": "original fine constitutive root and point-work convergence",
+      "passed": true
+    },
+    {
+      "name": "original mean-viscosity constitutive root tolerance",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative capped trajectory/coefficient and stable state",
+      "passed": true
+    },
+    {
+      "name": "actual constitutive geometric cap enforced in new active regime",
+      "passed": true
+    },
+    {
+      "name": "original local energy/work/nonlinear-heat bank identity",
+      "passed": true
+    },
+    {
+      "name": "original nonnegative finite background remains feasible",
+      "passed": true
+    },
+    {
+      "name": "original CNmixing PEwork recovery",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original face-to-energy-source conservative mapping",
+      "passed": true
+    },
+    {
+      "name": "original global friction/mixing/energy/background/heat recovery",
+      "passed": true
+    },
+    {
+      "name": "bounded new reference integrations",
+      "passed": true
+    },
+    {
+      "name": "original mean-viscosity constitutive root tolerance",
+      "passed": true
+    },
+    {
+      "name": "strict nonnegative capped trajectory/coefficient and stable state",
+      "passed": true
+    },
+    {
+      "name": "actual constitutive geometric cap enforced in new active regime",
+      "passed": true
+    },
+    {
+      "name": "original local energy/work/nonlinear-heat bank identity",
+      "passed": true
+    },
+    {
+      "name": "original nonnegative finite background remains feasible",
+      "passed": true
+    },
+    {
+      "name": "original CNmixing PEwork recovery",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original forced tracer inventory",
+      "passed": true
+    },
+    {
+      "name": "original face-to-energy-source conservative mapping",
+      "passed": true
+    },
+    {
+      "name": "original global friction/mixing/energy/background/heat recovery",
+      "passed": true
+    },
+    {
+      "name": "original independent moment criteria",
+      "passed": true
+    },
+    {
+      "name": "original independent point-work precision",
+      "passed": true
+    },
+    {
+      "name": "original global inventory through both transport halves temp",
+      "passed": true
+    },
+    {
+      "name": "original global inventory through both transport halves salt",
+      "passed": true
+    },
+    {
+      "name": "stable actual final tracer state",
+      "passed": true
+    },
+    {
+      "name": "reused finer reference baseline work",
+      "passed": true
+    },
+    {
+      "name": "meridional-control decision separated from point-work uncertainty",
+      "passed": true
+    }
+  ],
+  "calibration": [],
+  "solutions": [
+    {
+      "control": 1.001,
+      "nx": 64,
+      "ny": 4,
+      "input": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-control-row-reference-v1-cpu/input-1.001.npz",
+        "sha256": "262fc01d067e1254de4e53178de3b90cd787d67ff4c58cb2c8bbdc81308245cf"
+      },
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-control-row-reference-v1-cpu/solution-1.001.npz",
+        "sha256": "4b2681d5930db578112fff890fca9929d04ca6dbaff4af43c955476860114ab0"
+      },
+      "iterations": [
+        {
+          "iteration": 1,
+          "root_relative": 1.3682189253414933e-05,
+          "moment_work_J": 2137.915818452835
+        },
+        {
+          "iteration": 2,
+          "root_relative": 4.479177320857483e-09,
+          "moment_work_J": 0.18696963787078857
+        },
+        {
+          "iteration": 3,
+          "root_relative": 6.490653478081037e-13,
+          "moment_work_J": 5.316734313964844e-05
+        },
+        {
+          "iteration": 4,
+          "root_relative": 2.731817717011861e-15,
+          "moment_work_J": 2.3245811462402344e-05
+        }
+      ],
+      "work_J": 1686347433155.1223,
+      "coarse_invariants": {
+        "area": 40000000000.0,
+        "TKE": 960000000000.0004,
+        "bank": 80000.0,
+        "temp": 163200000000000.0,
+        "salt": 420000000000000.0,
+        "U_KE": 55134917636768.37,
+        "V_KE": 12024012000.000053
+      },
+      "fine_invariants": {
+        "area": 40000000000.0,
+        "TKE": 960000000000.0004,
+        "bank": 80000.0,
+        "temp": 163200000000000.0,
+        "salt": 420000000000000.0,
+        "U_KE": 55134917636768.37,
+        "V_KE": 12024012000.000053
+      },
+      "physical": {
+        "root_residual": 2.731817717011861e-15,
+        "physical_bank_relative_error": 1.6304887971936843e-15,
+        "global_energy_residual_J": -0.4069638252258301,
+        "original_global_bound_J": 6953.088035889472,
+        "mixing_work_J": 1686347433155.1223,
+        "cap_active_initial_count": 16,
+        "cap_active_sample_count": 2144,
+        "initial_empty_energy_count": 256,
+        "floor_active_initial_count": 256,
+        "maximum_free_length_cap_ratio": 1.005955442879388,
+        "maximum_actual_length_cap_ratio": 1.0,
+        "minimum_ODE_energy": 0.0,
+        "maximum_viscosity": 4.775735688409439
+      },
+      "independent_physical": {
+        "root_residual": 2.7462097195936603e-15,
+        "physical_bank_relative_error": 1.8773131825456714e-15,
+        "global_energy_residual_J": -0.3603489398956299,
+        "original_global_bound_J": 6953.088035889472,
+        "mixing_work_J": 1686347433155.1223,
+        "cap_active_initial_count": 16,
+        "cap_active_sample_count": 2112,
+        "initial_empty_energy_count": 256,
+        "floor_active_initial_count": 256,
+        "maximum_free_length_cap_ratio": 1.0059554428793875,
+        "maximum_actual_length_cap_ratio": 1.0,
+        "minimum_ODE_energy": 0.0,
+        "maximum_viscosity": 4.775735688409439
+      }
+    }
+  ],
+  "native_evaluations": 0,
+  "AD_calls": 0,
+  "local_roots": 1,
+  "conditional_integrations": 5,
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "longdouble_mantissa_bits": 64,
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "seconds": 1.7247629780031275,
+  "meridional_control_reference_screen_passed": true,
+  "coarse_effect_J": 2141.8637104034424,
+  "fine_effect_J": 2137.4609040021896,
+  "effect_shift_J": -4.402806401252747,
+  "effect_budget_J": 21.407770437178744,
+  "point_precision_allowance_J": 0.04,
+  "finer_baseline": {
+    "control": 1.0,
+    "nx": 64,
+    "ny": 4,
+    "input": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-v1-cpu/input-1.0.npz",
+      "sha256": "3ec11555ae89e0d60b4c80cfdafea9a91360f914a14e32c22624e814e7543049"
+    },
+    "fields": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-row-reference-v1-cpu/solution-1.0.npz",
+      "sha256": "25f1d2940d373aaf22389ed387731606141f8396b9d258f26a077a89121d0b6f"
+    },
+    "iterations": [
+      {
+        "iteration": 1,
+        "root_relative": 0.0035670492811813847,
+        "moment_work_J": 2640.8329433202744
+      },
+      {
+        "iteration": 2,
+        "root_relative": 8.449530860868051e-07,
+        "moment_work_J": 1.0755243301391602
+      },
+      {
+        "iteration": 3,
+        "root_relative": 1.2901427239406317e-10,
+        "moment_work_J": 0.0001671314239501953
+      },
+      {
+        "iteration": 4,
+        "root_relative": 1.233701753194368e-14,
+        "moment_work_J": 6.127357482910156e-05
+      }
+    ],
+    "work_J": 1686347431017.6616,
+    "coarse_invariants": {
+      "area": 40000000000.0,
+      "TKE": 960000000000.0004,
+      "bank": 80000.0,
+      "temp": 163200000000000.0,
+      "salt": 420000000000000.0,
+      "U_KE": 55134917636768.37,
+      "V_KE": 12000000000.000057
+    },
+    "fine_invariants": {
+      "area": 40000000000.0,
+      "TKE": 960000000000.0004,
+      "bank": 80000.0,
+      "temp": 163200000000000.0,
+      "salt": 420000000000000.0,
+      "U_KE": 55134917636768.37,
+      "V_KE": 12000000000.000055
+    },
+    "physical": {
+      "root_residual": 1.233701753194368e-14,
+      "physical_bank_relative_error": 2.6062624255113225e-15,
+      "global_energy_residual_J": -0.01347804069519043,
+      "original_global_bound_J": 6953.085305786305,
+      "mixing_work_J": 1686347431017.6616,
+      "cap_active_initial_count": 16,
+      "cap_active_sample_count": 2144,
+      "initial_empty_energy_count": 256,
+      "floor_active_initial_count": 256,
+      "maximum_free_length_cap_ratio": 1.005955442811607,
+      "maximum_actual_length_cap_ratio": 1.0,
+      "minimum_ODE_energy": 0.0,
+      "maximum_viscosity": 4.775735688350522
+    },
+    "independent_physical": {
+      "root_residual": 1.2425467124655995e-14,
+      "physical_bank_relative_error": 2.0526858126774383e-15,
+      "global_energy_residual_J": 0.0249483585357666,
+      "original_global_bound_J": 6953.085305786305,
+      "mixing_work_J": 1686347431017.6616,
+      "cap_active_initial_count": 16,
+      "cap_active_sample_count": 2112,
+      "initial_empty_energy_count": 256,
+      "floor_active_initial_count": 256,
+      "maximum_free_length_cap_ratio": 1.0059554428116073,
+      "maximum_actual_length_cap_ratio": 1.0,
+      "minimum_ODE_energy": 0.0,
+      "maximum_viscosity": 4.775735688350522
+    }
+  },
+  "coarse_positive": {
+    "control": 1.001,
+    "epsilon": 0.001,
+    "sign": 1,
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/case-1-report.json",
+      "sha256": "e9e5e2ac70cce4a73e98987b8cc39914c3932c1158f5db5bfb0c53b2539b90d1"
+    },
+    "initial": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/input-1.npz",
+      "sha256": "e08cd2b8a89661891251fb1bb76a323a56e4d8452a76f40ceba089e3b3cdc4a4"
+    },
+    "endpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/case-1-endpoint.npz",
+      "sha256": "d433f19595f49258d82c29b81727c59c600d60fd663d598725091b1d9087ce14"
+    },
+    "audit": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/case-1-audit/result.json",
+      "sha256": "9f648ef3edee3c167269c99bf7b3c161c1d4a984ad08ab0550819a02ca062bc7"
+    },
+    "audit_specification": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-control-v1-cpu/case-1-audit-specification.json",
+      "sha256": "9519ec9f51d11224031384b34506d7648d549eb0f26d4a93ba26a4f727067fcf"
+    },
+    "mixing_work_J": 1686347435798.9053
+  },
+  "coarse_baseline": {
+    "native": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/native-report.json",
+      "sha256": "d4670cb480ffafe853902edf64f5c99b05c8a3f6ac97d15abfa2469b207e8a23"
+    },
+    "audit": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/independent-audit/result.json",
+      "sha256": "6f7ca33e22d2873cbbea44f27ea908a6886a0777f50f8623a39de53f47048f52"
+    }
+  },
+  "scope": "One prescribed sine meridional continuation for the new meridional-amplitude control through oneH. Both baselines and coarse positive point reused; one finer reference root only. No finer native point,derivative transfer,continuum bound,longer-time,inference or physical-adoption claim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional_control_row_reference_v1.py",
+    "sha256": "797a228878f7f66b7deab3845bf8d329f3da7b8b878dc5f3fc2e39dd9ad1c6bc"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/meridional-control-row-reference-v1-specification.json",
+    "sha256": "97e7384a9c770455217cb57764c5b6da88e2c858894d0919c2fe84f922dd6b76"
+  }
+}

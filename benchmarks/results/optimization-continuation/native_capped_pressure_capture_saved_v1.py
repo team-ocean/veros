@@ -1,0 +1,19 @@
+"""Exact-native pressure intermediate residual decomposition."""
+from pathlib import Path
+import json,hashlib,time,numpy as np
+B=Path(__file__).resolve().parent;SP=B/'native-capped-pressure-capture-saved-v1-specification.json';S=json.loads(SP.read_text());START=time.perf_counter();OUT=B/'native-capped-pressure-capture-saved-v1-cpu';OUT.mkdir(exist_ok=False);L=np.longdouble
+
+def ref(p):p=Path(p);return dict(path=str(p),sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+def read(v):
+ assert ref(v['path'])==v
+ with np.load(v['path'],allow_pickle=False) as z:return {k:z[k] for k in z.files}
+raw=json.loads(Path(S['native']['path']).read_text());assert ref(S['native']['path'])==S['native'];assert all(raw['original_field_bitwise_parity'].values());a=read(raw['initial']);b=read(raw['endpoint']);s=raw['settings'];r=(slice(2,-2),slice(2,-2));t0,t1=int(a['tau']),int(b['tau']);dt=L(s['dt_mom']);g=L(s['grav']);h=a['dzt'].astype(L);H=np.sum(h);dx=L(a['dxt'][2]);psi=b['psi'][r][:,:,t1].astype(L);psiold=a['psi'][r][:,:,t0].astype(L);u=b['u'][r][:,:,:,t1].astype(L);w=b['w'][r][:,:,-1,t1].astype(L);star=b['research_pressure_provisional_u'][r].astype(L);uloc=b['research_pressure_uloc'][r].astype(L);rhs=b['research_pressure_rhs'][r].astype(L);D=lambda q:(q-np.roll(q,1,axis=0))/dx;grad=(np.roll(psi,-1,axis=0)-psi)/dx;wanted=(psi-psiold)/(g*dt);bound=500*L(np.finfo(float).eps)*np.max(abs(b['w'][r][:,:,:,t1].astype(L)))
+assert np.array_equal(psi[:,0],psi[:,1]) and np.all(b['research_pressure_provisional_v']==0) and np.all(b['v']==0)
+pressure=dt*(H*D(grad)-psi/(g*dt*dt)-rhs);forcing=dt*(rhs+psiold/(g*dt*dt)-D(uloc));transport=dt*D(uloc)-D(np.sum(star*h,axis=-1));update=-D(np.sum((u-star+dt*grad[...,None])*h,axis=-1));vertical=w+D(np.sum(u*h,axis=-1));reconstructed=pressure+forcing+transport+update+vertical;error=w-wanted;assert np.max(abs(reconstructed-error))<L('1e-18')
+desired=dt*uloc-dt*H*grad;candidate=np.asarray(u,dtype=float).copy();level=np.argmin(abs(candidate),axis=-1);ii,jj=np.indices(level.shape)
+for _ in range(2):
+ residual=desired-np.sum(candidate.astype(L)*h,axis=-1);candidate[ii,jj,level]=np.asarray(candidate[ii,jj,level].astype(L)+residual/h[level],dtype=float)
+corrected=-D(np.sum(candidate.astype(L)*h,axis=-1));predicted=np.max(abs(corrected-wanted));assert predicted<=bound
+p=OUT/'decomposition.npz';np.savez_compressed(p,pressure=pressure,forcing=forcing,transport=transport,velocity_update=update,vertical_velocity=vertical,actual=error,reconstructed=reconstructed,corrected_velocity=candidate,desired_transport=desired,corrected_surface=corrected)
+report=dict(status='verified_discriminator_not_native_fix',producer=ref(__file__),specification=ref(SP),native=S['native'],original_fields_bitwise_exact=len(raw['original_field_bitwise_parity']),maximum_components_m_s={n:float(np.max(abs(v))) for n,v in dict(pressure=pressure,forcing=forcing,transport=transport,velocity_update=update,vertical_velocity=vertical).items()},actual_surface_error_m_s=float(np.max(abs(error))),original_surface_bound_m_s=float(bound),reconstruction_error_m_s=float(np.max(abs(reconstructed-error))),candidate_surface_error_m_s=float(predicted),candidate_maximum_velocity_change_m_s=float(np.max(abs(candidate.astype(L)-u))),decomposition=ref(p),native_evaluations=0,AD_calls=0,seconds=time.perf_counter()-START,decision='Exact native intermediates and168bitwise-originalfields identify transport assembly/update rounding,not pressure solve convergence,as dominant. Preserving the actually consumed provisional transport through the barotropic update predicts the unchanged free-surface gate. Next test a native accurate weighted-transport accumulator/correction in isolation before any timestep change; no relaxed tolerance or pressure-iteration rerun.')
+(OUT/'result.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))

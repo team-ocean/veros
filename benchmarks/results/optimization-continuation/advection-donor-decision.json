@@ -1,0 +1,102 @@
+{
+  "status": "candidate_not_adopted",
+  "production_advection_restored": true,
+  "production_source": {
+    "path": "/home/dion/codes/veros/veros/core/advection.py",
+    "sha256": "467e6da955d8ac419209bf3e630d7170cb6aa6c23347da6b6dd59aeb971d1c25"
+  },
+  "known_full_horizon_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-m1/derivative-path/long-ablation-donor-superbee-3600-gpu.json",
+    "sha256": "6e456cd9185731a40598b879dabfbfcdcb2cbf27d55ff05c8275ab3b024bc868"
+  },
+  "parent_terminal_products": {
+    "heat": {
+      "jvp": 0.07031376042766818,
+      "finite_differences": [
+        {
+          "epsilon": 1e-05,
+          "value": 4.111255407224235,
+          "passed": false
+        },
+        {
+          "epsilon": 3e-06,
+          "value": 4.106405261457742,
+          "passed": false
+        },
+        {
+          "epsilon": 1e-06,
+          "value": 4.172717126493808,
+          "passed": false
+        },
+        {
+          "epsilon": 3e-07,
+          "value": 4.152540213908651,
+          "passed": false
+        }
+      ]
+    },
+    "amoc": {
+      "jvp": -6.353851594589315,
+      "finite_differences": [
+        {
+          "epsilon": 1e-05,
+          "value": -1.2000183936322628,
+          "passed": false
+        },
+        {
+          "epsilon": 3e-06,
+          "value": -1.1910125137977918,
+          "passed": false
+        },
+        {
+          "epsilon": 1e-06,
+          "value": -1.2444587911275562,
+          "passed": false
+        },
+        {
+          "epsilon": 3e-07,
+          "value": -1.1517132788204285,
+          "passed": false
+        }
+      ]
+    }
+  },
+  "candidate_short_window": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-frontier/products.json",
+    "sha256": "e208f0741afc50fa886f52062539850f67bc3f7ea51756746c984001a827ac2a"
+  },
+  "candidate_last_day": 120,
+  "candidate_tests": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-verification.json",
+    "sha256": "4518d0d0e49ba830e2b5e0de0f24e7a03aff232f571e06d73165791a3ebea036"
+  },
+  "candidate_pyom_timeout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pyom-verification-guard.json",
+    "sha256": "f8dc3b5cc5637a6f52def7320ab3d0cc53df22a6957a047535bb8ad9e75d84fe"
+  },
+  "worker_reports": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pilot-guard.json",
+      "sha256": "50f99291d6ff3b711fcc6618b481d757a77e637ea1b1a8291cf09385553e5605"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pilot-corrected-guard.json",
+      "sha256": "d0e1a43db7df1a739154b9d8c860b1708a3066960dad7f99b14c1a46ad19626c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-frontier-guard.json",
+      "sha256": "f7b32d0af319ecdfab9a887986efb64479435fd2181b566e5691d008c4eef3d2"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-verification-guard.json",
+      "sha256": "78afe9d8763afdfed478f267b25aa813239855b23c123e7605b39a3ff92bbd05"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/advection-donor-pyom-verification-guard.json",
+      "sha256": "f8dc3b5cc5637a6f52def7320ab3d0cc53df22a6957a047535bb8ad9e75d84fe"
+    }
+  ],
+  "guarded_worker_seconds": 359.0883102680091,
+  "decision": "The donor-form hypothesis already has a completed ten-year failure. The new candidate improves early TKE products and completes the 120-day small-scale diagnostic but provides no full-horizon derivative remedy. Its masked-face arithmetic, device and preparation differ from the old experiment; the old failure does not exclude every such variant. No new long run is justified by the short-window improvement alone. Retain the candidate and all measurements as experimental evidence; production retains its original flux.",
+  "cost_assessment": "The historical donor-form result should have been checked before repeating this hypothesis. The repeated short-window exploration, regression work, and timed-out optional PyOM comparison are recorded costs, not M1 completion progress."
+}

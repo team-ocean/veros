@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_work_funding_decision_v1.py",
+    "sha256": "4a35ac9474d944e2c89556b619e759cd78a9cef2ec383fd0834fb0c9d4c774ff"
+  },
+  "background_reconstruction": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-background-work-v2.json",
+    "sha256": "a969f2127ecd8c5a5f8a55e65fafcd42b79a6d43d60e8f91ac0e64e768a2deed"
+  },
+  "surface_discriminator": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-surface-work-v1.json",
+    "sha256": "38d653b30b0d0231d7a768ebdf2183ed280f4803648b5eeacad1499c79c20af2"
+  },
+  "retained_inventory_mask_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-background-work-v1.json",
+    "sha256": "70f993ce5b076e75af9579c4e615f71ded2cb5884ec62c57ce3a7bf79aa43bd6"
+  },
+  "finite_mixing_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-decision-v1.json",
+    "sha256": "18219c8ee9ce3d555f0711a41fdb7715b09aeef4fb80acc1d887b564ce31b39e"
+  },
+  "finding": "In both matched saved global first-day substeps, incoming physical TKE is zero and all tracer diffusivity is prescribed. Externally funding consuming interior background work reduces negative-energy inventory by about 99.5% but leaves 2412 negative cells in 1173 columns. Every residual column has a negative surface RHS; remaining interior sources are nonnegative. Independently tridiagonal funding of consuming surface work also removes all negative values before surface clipping.",
+  "cases": [
+    {
+      "case": "midpoint_partial_cells",
+      "original_negative_cells": 24713,
+      "original_negative_energy_J": 454912431742705.44,
+      "interior_background_work_J": 457390669280871.3,
+      "residual_negative_cells": 2412,
+      "residual_negative_energy_J": 2167192317582.6267,
+      "negative_inventory_reduction_fraction": 0.9952360230972795,
+      "residual_negative_columns": 1173,
+      "surface_consuming_work_J": 583041669745633.6,
+      "all_work_funded_negative_cells": 0,
+      "maximum_native_column_error": 5.421010862427522e-20
+    },
+    {
+      "case": "full_cell_limit",
+      "original_negative_cells": 24712,
+      "original_negative_energy_J": 454914709025940.56,
+      "interior_background_work_J": 457392972011338.9,
+      "residual_negative_cells": 2412,
+      "residual_negative_energy_J": 2167192293709.3916,
+      "negative_inventory_reduction_fraction": 0.9952360469980192,
+      "residual_negative_columns": 1173,
+      "surface_consuming_work_J": 583041664336793.6,
+      "all_work_funded_negative_cells": 0,
+      "maximum_native_column_error": 5.421010862427522e-20
+    }
+  ],
+  "interpretation": "A finite interior background-work bank alone is insufficient for the frozen first-step zero-TKE source problem. Surface clipping leaves an interior deficit because vertical diffusion transmits the surface drain before clipping. The replacement study needs an explicit thermodynamic boundary-work interpretation alongside interior background mixing. This calculation does not choose an external reservoir or establish an ocean repair.",
+  "scope": "One saved first-day momentum substep in matched partial/full-cell global geometries, using complete historical source and raw-state hashes. Nonlinear dynamic-enthalpy diagnostic work is reconstructed from stored endpoint fields; it is not exact finite ocean PE recovery. Fixed-source funding is an algebraic discriminator, not a trajectory or global positivity claim.",
+  "next_action": "Freeze a small native stable linear-EOS zero-TKE column test with signed prescribed surface heat forcing. Independently recover exact PE change and tracer boundary energy input, separating them from turbulent mixing work. Use zero-forcing and opposite-sign controls to decide which boundary term belongs in the physical TKE budget before adding a finite background-work bank. Keep explicit source/heat/PE balances and inventory criteria; do not inherit nonlinear/global support or prescribe an unlimited external energy repair.",
+  "preserved": "Original implementation plan, criteria, all35matrix outcomes, original signed/global failures, transient import failures and the +0.01/joint finite-trial failures remain unchanged. V1 land-forcing inventory failure retained; V2 repairs only wet surface support. Native core sources unchanged. Goal active and incomplete.",
+  "costs": {
+    "global-background-work-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-background-work-v1-guard.json",
+        "sha256": "0cf518faa2d6cf537498ad4a5351ebd35b3369203a13656a895077ad4f19ea45"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 512,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 170.26171875,
+      "seconds": 0.8260798280002746
+    },
+    "global-background-work-v2": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-background-work-v2-guard.json",
+        "sha256": "4a771e89ae28893d8d62190e5412501657c7113a58125e5ef098fc558629c03a"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 512,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 294.5546875,
+      "seconds": 1.448351790000288
+    },
+    "global-surface-work-v1": {
+      "report": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-surface-work-v1-guard.json",
+        "sha256": "5c82dbf7c22761e035d94020f96921165d062ddd945d8bc94c701644ba7f350d"
+      },
+      "timeout_seconds": 60,
+      "process_memory_mib": 512,
+      "available_reserve_mib": 1500,
+      "sampled_peak_process_tree_mib": 166.72265625,
+      "seconds": 1.0343117759998677
+    }
+  },
+  "total_guarded_seconds": 3.3087433940004303,
+  "maximum_sampled_process_tree_mib": 294.5546875,
+  "new_ocean_calls": 0,
+  "AD_calls": 0
+}

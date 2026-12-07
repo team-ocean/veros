@@ -1,0 +1,48 @@
+{
+  "commitment": "M3 / G3",
+  "question": "Is the four-hour horizontal refinement failure confined to the western section or the lateral wall strips of the passage?",
+  "hypotheses": {
+    "localized": "Directional transport agrees elsewhere in the passage, or the disagreement contracts enough in the common 30 km interior to motivate an investigation of wall-adjacent flow.",
+    "interior": "A failing directional exchange difference remains in the common interior throughout the ridge, making changes to section placement or a wall-only fix insufficient on these saved fields."
+  },
+  "configuration": "Saved 4-hour coupled linear-EOS smooth-front endpoints, with a sharp-front comparison. Fixed 175 m aperture depth, 25 m vertical layers, 75 s timesteps, open-face shared hydrostatic pressure treatment, and 5 km versus 2.5 km horizontal spacing.",
+  "sections_m": [60000, 65000, 70000],
+  "transverse_bounds_m": [40000, 45000, 75000, 80000],
+  "aperture_depth_m": 175,
+  "section_gate": 0.1,
+  "validation": {
+    "ordinary_checks": "Require exact analytical wet support and identical coarse/fine cross-section area. Verify directional fluxes by independent signed/absolute sums, confirm the western entrance against the saved report, and require net flux to balance the free-surface storage tendency west of every section.",
+    "rtol": 1e-12,
+    "atol_sv": 1e-12,
+    "storage_rtol": 1e-5
+  },
+  "runtime": {
+    "python": "3.14.4",
+    "numpy": "2.5.3",
+    "longdouble_mantissa_bits_excluding_leading_bit": 63
+  },
+  "parents": {
+    "smooth": {
+      "report": "passage-smooth-front-gpu/result.json",
+      "report_sha256": "aaf0a69dc818aec1d7760adb19aea349caa3be5a0ea1321fe913553e7e57ff63",
+      "verification": "passage-smooth-front-verification.json",
+      "verification_sha256": "7cf7f264f5ec26d3b6ec037ff4a4f52e0318a695423def7acffad21da4be5bac"
+    },
+    "sharp": {
+      "report": "passage-resolution-axes-gpu/result.json",
+      "report_sha256": "117cd0bef3c6a859350869f3eb48f5069da90cb6554f66ab4dbf73313adf2f34",
+      "verification": "passage-resolution-axes-verification.json",
+      "verification_sha256": "7cb246fb352dfb5aa12cb003c483d146fd7710c8035fe7ef33390748b97d22d4"
+    }
+  },
+  "decision": "The smooth case governs the decision. If all three complete common sections exceed 10% in at least one of eastward, westward, or paired flux, changing the section within the ridge does not explain the failure. If the common 30 km interior also fails at every complete-failing section, do not pursue a wall-only correction. Where a strip passes, record its signed contribution and scope only. The sharp result tests qualitative transfer of the finding.",
+  "budget": {
+    "timeout_seconds": 25,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "ad_calls": 0,
+    "gpu_calls": 0
+  },
+  "stop": "Stop on incompatible lineage, support, flux or storage. Preserve the original west-section 10% acceptance and all prior failures. This is a saved-state diagnostic, with no admission for a new integration."
+}

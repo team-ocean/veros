@@ -1,0 +1,77 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "actualunclippedprofileselected",
+      "passed": true
+    },
+    {
+      "name": "precedingappliedviscosityisnativefield",
+      "passed": true
+    },
+    {
+      "name": "independentalignedPrandtlformula",
+      "passed": true
+    }
+  ],
+  "new_native_calls": 0,
+  "new_roots": 0,
+  "new_trajectories": 0,
+  "new_AD": 0,
+  "counts": {},
+  "seconds": 0.02168144399911398,
+  "time_alignment": {
+    "current_water_index": 1,
+    "preceding_water_index": 0,
+    "applied_viscosity_index": "storedfieldcomputedfromprecedingTKE/N",
+    "source_index": "storedfrictionafterprecedingmomentumstage",
+    "current_time_seconds": 342144000.0,
+    "iteration": 3960
+  },
+  "aligned_domain_admitted": true,
+  "aligned_unclipped_active_nodes": [
+    2
+  ],
+  "current_Pr": [
+    10.0,
+    10.0,
+    3.3691169809247232,
+    10.0
+  ],
+  "recorded_stress_equivalent_Pr": [
+    10.0,
+    10.0,
+    4.647002672221754,
+    10.0
+  ],
+  "current_viscosity": [
+    0.013723917754069554,
+    0.00498354412277269,
+    0.009502989924417022,
+    0.012531558496982056
+  ],
+  "preceding_applied_viscosity": [
+    0.016827578949347378,
+    0.006296089472790164,
+    0.013107416519785423,
+    0.016647441480202283
+  ],
+  "minimum_incoming_TKE": 2.6258891232404135e-05,
+  "minimum_incoming_EKE": 0.00023186556156109303,
+  "aligned_state": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-alignment-v1-cpu/aligned-incoming-state.npz",
+    "sha256": "6d395e10d8384f9ea68e54c6ba7bc960cbea3123982b48fe76764c307dc7af82"
+  },
+  "unclipped_physical_column_admitted": true,
+  "stage": "complete",
+  "unclamped_time_alignment_verified": true,
+  "scope": "Uniqueconsistentcapturetimelevel:currenttauwater/TKE/EKEwithstoredfrictionandtheviscosityappliedfromprecedingtaum1.Thisdoesnotreconstructfull3Dkinematicshearfromoneprofile;source/recordedviscosityisonlyastress-equivalentdiagnostic. Newcausalcolumnhistoryandindependentphysicalrootremainrequired.No changedfields/energyseeding/newmodelstep.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_alignment_v1.py",
+    "sha256": "27eb21990c2cedf869331593d4ba048b05d6497c7193c0325550f28d6e22da86"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-alignment-v1-specification.json",
+    "sha256": "95cb16df803c484977e2c2e674aea6efbefa95963718326762dcc494160d1fb2"
+  }
+}

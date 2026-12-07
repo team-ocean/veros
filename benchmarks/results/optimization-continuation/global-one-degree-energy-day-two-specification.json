@@ -1,0 +1,23 @@
+{
+  "objective": "Check the EKE transport timestep margin in the repaired 1\u00b0 cold startup.",
+  "repair_revision": "1d1cbbc055e1d47f40ae4b44535abdf93d451224",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "wet_mask_sha256": "c6f7d3bc25e4c263400d97bdc79159fde7410560d82b826a94d9a9723db4fa83",
+  "fixed_step_seconds": 1800,
+  "maximum_steps": 96,
+  "backend": "JAX CPU float64",
+  "diagnostics": "Use the same diagnostic-only treatment as the archived first day. Compare every saved first-day endpoint field except wall time.",
+  "acceptance": "Finite nonnegative TKE, EKE and wave energy on every wet cell, finite state summaries, and an EKE outgoing fraction at most one for every completed step.",
+  "decision": "If one transport substep crosses the bound, test two on the same EKE input. If that check passes, run the two-substep startup through step 96 and compare integrated floor work, CFL, and energy inventories before changing defaults.",
+  "resource_budget_per_run": {
+    "timeout_seconds": 1300,
+    "memory_mib": 12400,
+    "reserve_mib": 1500
+  },
+  "AD_calls": 0,
+  "lineage": {
+    "benchmarks/results/optimization-continuation/global_one_degree_energy_day_two.py": "12f3a3e14d9eea2c0f8e157a0bd735eb005d44be48ceb5518c64567fed692590",
+    "build/optimization-issue-922-routing/run_energy_day_two.py": "7f2f2f2920f7a1bac05083746861832126b7ddfc7bcaf79e0ecd06f4cf388f62",
+    "benchmarks/results/optimization-continuation/global-one-degree-energy-repair-v4.json": "d20d23bf13443286955ee94dcc5b80f8873c86c0d3ac8e1659982b9b30fa563b"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "name": "archived implicit vertical friction and complete cells",
+      "passed": true
+    },
+    {
+      "name": "matched saved water and friction history",
+      "passed": true
+    },
+    {
+      "name": "archived forward state lineage",
+      "passed": true
+    },
+    {
+      "name": "wet face geometry u/25/5",
+      "passed": true
+    },
+    {
+      "name": "independent resolved kinetic work u/25/5",
+      "passed": true
+    },
+    {
+      "name": "wet face geometry u/26/5",
+      "passed": true
+    },
+    {
+      "name": "independent resolved kinetic work u/26/5",
+      "passed": true
+    },
+    {
+      "name": "native dry face v/26/4",
+      "passed": true
+    },
+    {
+      "name": "wet face geometry v/26/5",
+      "passed": true
+    },
+    {
+      "name": "independent resolved kinetic work v/26/5",
+      "passed": true
+    },
+    {
+      "name": "archived friction power from reconstructed staggered velocities",
+      "passed": true
+    },
+    {
+      "name": "positive stratification and energy for current-viscosity diagnostic",
+      "passed": true
+    },
+    {
+      "name": "bounded four-face reconstruction",
+      "passed": true
+    }
+  ],
+  "face_solves": 3,
+  "new_root_solves": 0,
+  "new_AD": 0,
+  "seconds": 0.06575370200152975,
+  "faces": [
+    {
+      "component": "u",
+      "index": [
+        25,
+        5
+      ],
+      "bottom": 11,
+      "weight": 0.5,
+      "kinetic_work_per_area": 0.0004291028847181995,
+      "stored_form_work_per_area": 0.000431788030112183,
+      "kinetic_work_minus_stored_form_per_area": -2.685145393983466e-06
+    },
+    {
+      "component": "u",
+      "index": [
+        26,
+        5
+      ],
+      "bottom": 11,
+      "weight": 0.5,
+      "kinetic_work_per_area": 0.0022410424220867405,
+      "stored_form_work_per_area": 0.002424890501854858,
+      "kinetic_work_minus_stored_form_per_area": -0.00018384807976811764
+    },
+    {
+      "component": "v",
+      "index": [
+        26,
+        4
+      ],
+      "dry": true,
+      "weight": 0.46050263701726474,
+      "kinetic_work_per_area": 0,
+      "stored_form_work_per_area": 0
+    },
+    {
+      "component": "v",
+      "index": [
+        26,
+        5
+      ],
+      "bottom": 11,
+      "weight": 0.538888190001831,
+      "kinetic_work_per_area": 0.0002471540946160528,
+      "stored_form_work_per_area": 0.00024849326990754734,
+      "kinetic_work_minus_stored_form_per_area": -1.339175291494509e-06
+    }
+  ],
+  "phase": {
+    "current": 1,
+    "previous": 0,
+    "archived_momentum_seconds": 1800.0,
+    "archive_sample_step": 3600
+  },
+  "native_power": [
+    2.8036517379204605e-11,
+    8.976422659675158e-10,
+    2.5555079073233994e-08,
+    0.0
+  ],
+  "reconstructed_power": [
+    2.8036517379204602e-11,
+    8.976422659675157e-10,
+    2.5555079073233997e-08,
+    0.0
+  ],
+  "maximum_power_error": 4.06597735249393e-24,
+  "power_bound": 2.8371837183220893e-21,
+  "preceding_midpoint_shear_squared": [
+    3.091479250503955e-09,
+    2.339811758834532e-08,
+    1.0857973385970366e-06,
+    0.0
+  ],
+  "preceding_unweighted_viscosity_normalization": [
+    3.0909974874797452e-09,
+    2.3384671293091163e-08,
+    1.0840380307742019e-06,
+    0.0
+  ],
+  "actual_kinetic_power": [
+    2.8293349012973528e-11,
+    9.253208525540872e-10,
+    2.371229675473787e-08,
+    0.0
+  ],
+  "total_archived_power_W": 71489899.71771316,
+  "total_actual_kinetic_loss_W": 67188913.72377415,
+  "Pr_using_current_viscosity": [
+    10.0,
+    10.0,
+    3.3691169809247232,
+    10.0
+  ],
+  "Pr_using_preceding_centered_shear": [
+    10.0,
+    10.0,
+    8.344191797026696,
+    10.0
+  ],
+  "staggered_friction_lineage_verified": true,
+  "scope": "Archived native backward-Euler friction stage. The midpoint shear is a distinct diagnostic; the archived old-by-new power and actual kinetic work are reported separately.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_staggered_friction_history_v2.py",
+    "sha256": "6ef47a3d8c9fddc04aa25f4111c1c3dd07e05bc7dbed2993fb5df2834584a8ee"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-staggered-friction-history-v2-specification.json",
+    "sha256": "9fbbae7a35e57c4bba1188ab1e76dc62838323ba39cf20f9a3a1f8429be3f73a"
+  }
+}

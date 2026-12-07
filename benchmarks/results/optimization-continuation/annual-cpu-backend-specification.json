@@ -1,0 +1,55 @@
+{
+  "question": "Does the same full annual response retain its tiny-scale Taylor floor on JAX CPU?",
+  "hypothesis": "Accelerator-specific arithmetic or native solver execution produces the remaining floor despite GPU ordinary-opt0, independent pressureLU and improved EOS derivative experiments. A CPU implementation of the same equations may enter a resolved range.",
+  "competing_explanation": "The same floor persists with exact input, fresh CPU product and full native primal replay. This rejects accelerator arithmetic as a sufficient sole explanation; it does not identify the unique remaining source.",
+  "why_new": "Saved input survey finds no neutral horizontal-sign/max-arm changes at days1/14/250. Existing unchanged-GPU compiler/LU/EOS interventions do not decide a full backend comparison. No additional amplitudes or altered scientific criteria are introduced.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "localization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-local-defect-v2-gpu/result.json",
+    "sha256": "848470396b1505e157b8e5a5f367c4daf064d6bd1937bd7b3560569e67f109f8"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "EOS_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-eos-anomaly-verification.json",
+    "sha256": "2c0d6c209980646913351a29e28a80776d744017101b6622b621c5aa5cc3d9e6"
+  },
+  "sampled_branch_survey": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-neutral-sampled-branches-cpu/result.json",
+    "sha256": "7a3ba0dbedab1fc13f204f2718e238c3ceab76965a2299f688e1ccc44d2501f7"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_cpu_backend_probe.py",
+    "sha256": "79163e48467bdb494796a61bf8f187dfac999db6f2c7b5737a31d09705dc5922"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_cpu_backend_guard.py",
+    "sha256": "dc6c31fd3e097f549ca44be4570e063822dee4bcd318a5d10c1efa17fc520738"
+  },
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "response": "Original frozen day360 global4deg preparation,360day horizon, three120day regional T/S observations, controls8/9/4, original correlated covariance. Only execution device changes; native source bytes, physics, precision and controls remain unchanged.",
+  "reuse": "Require all172 model/diagnostic/parameter fields and carry flags to match original first-step archive bitwise. Reuse original prepared state/covariance and compare original baseline/product; recompute CPU baseline and fresh streamed vertical JVP. Compare all125 model fields ordinary-versus-tangent primals bitwise at all3boundaries.",
+  "criteria": "Original baseline tolerance1e-10 relative/1e-9 absolute, product1e-5 relative/1e-9 absolute, exact125field replay. All12whitened finite groups must pass1e-8+2e-3 norm at both scales. Taylor order>=1.7 or both remainders<=1e-10. Every old/candidate failed check is retained.",
+  "budget": {
+    "timeout_seconds": 420,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "ordinary_annual_responses": 5,
+    "new_ordinary_steps": 1800,
+    "new_tangent_steps": 360,
+    "maximum_total_primal_steps": 2160,
+    "new_preparations": 0,
+    "maximum_boundary_archive_mib": 256,
+    "CPU_cores": 4
+  },
+  "cost_basis": "GPU fiveordinaryannual+streamedJVP candidate completed154.3guarded seconds at1616MiB. CPU cache and TDMA/pressure implementations differ, so allow420s with same4000MiB/1500MiB limits. No concurrent numerical worker and no GPU reservation.",
+  "stopping_rule": "Stop source/runtime/full-input/primal/nonfinite/status/resource failure. Collect both declared pairs only after product/replay admission. No unchanged repeat or automatic larger budget on timeout. A negative result closes this backend hypothesis as sufficient. A positive result still needs CPU native reverse, other controls and useful finite-update checks before any fit or broader claim."
+}

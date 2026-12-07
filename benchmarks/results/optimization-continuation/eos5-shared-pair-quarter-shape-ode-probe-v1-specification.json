@@ -1,0 +1,51 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_pair_quarter_shape_ode_probe_v1.py",
+    "sha256": "1063b4fa9242fa6c91a2dea4bc46afd5c104c005fe2580805defa7f220dc4e0c"
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-ode-probe-v1-sources.zip",
+    "sha256": "18b3a87b263f99d132fd852510f01a7e54b6a6a054643b962b34a88ca26cc146"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_ode_v1.py",
+      "sha256": "cfae1f420a00d8200c30f0c74953317b7e071bcf22d9cdd0138784f6ac69db47"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_preceding_shear_reference_v2.py",
+      "sha256": "6e99ee29c888a3fde881003035279c09827d3879fcfbd9f74b9df00cc396971a"
+    }
+  ],
+  "failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/result.json",
+    "sha256": "138d06b004f1d2defd53fcd7f27606ae42ffbc0f02bfaae2420cbd5ce5d884d5"
+  },
+  "inputs": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/0.0-four_quarters-west-solver-inputs.npz",
+    "sha256": "ea807d38d54cd1f9e81f084fac78ee5904ad0cc38e0dcd9f6b17e6794cbfef4c"
+  },
+  "root": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/0.0-four_quarters-west-physical-root.npz",
+    "sha256": "23575113740ea5034422028831cf9e82405f8687fa73665e5b8837b367dcaf9e"
+  },
+  "trace": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-pair-quarter-shape-v1-cpu/0.0-four_quarters-west-events.npz",
+    "sha256": "7f161f88919e5bb88557237476790e083d0ed00f4b8d009f65d1062222d95bbe"
+  },
+  "settings": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "mpmath_path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/eos5-reference-deps",
+  "question": "Does the first four-phase miss disappear with converged independent integration?",
+  "method": "Reuse the failed state exactly. Verify the moment with independent 80-digit segment integration. Compare unmodified DOP853 and capped DOP853 at normalized 1/128 and 1/256, with capped independent RK45. Keep the same tolerance and RHS cap at every call.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1536,
+    "reference_phases": 1,
+    "ODEs": 4,
+    "physical_roots": 0
+  },
+  "stop_rule": "If independent caps and 80-digit checks do not agree, stop before continuing the physical trial."
+}

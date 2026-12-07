@@ -1,0 +1,48 @@
+{
+  "verified": true,
+  "tracer_direction_passed_independent_saved_tendency_replay": true,
+  "original_binary64_pressure_comparison_passed": false,
+  "two_step_mixing_tangent_accepted": false,
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-second-tracer-oracle-v1-specification.json",
+    "sha256": "8fc51147c8307566dcc3a961be7647c022b3da8b705c6287ff859a1afc6f70fc"
+  },
+  "endpoint_reconstruction_maximum_input_spacing": 2.6335116506065015,
+  "comparisons": {
+    "(29, 5)": {
+      "0.001": {
+        "pressure_work_J": 103478722.62331617,
+        "discrepancy_J": 16.393852545973843,
+        "original_work_limit_J": 206957.45524663234,
+        "reconstruction_passed": true,
+        "original_binary64_comparison_passed": true
+      },
+      "0.0003": {
+        "pressure_work_J": 31043614.827880036,
+        "discrepancy_J": 3.0729807977747052,
+        "original_work_limit_J": 62087.23965576007,
+        "reconstruction_passed": true,
+        "original_binary64_comparison_passed": true
+      }
+    },
+    "(30, 5)": {
+      "0.001": {
+        "pressure_work_J": 1061364.0778160302,
+        "discrepancy_J": 2.358860305605738,
+        "original_work_limit_J": 2122.7381556320606,
+        "reconstruction_passed": true,
+        "original_binary64_comparison_passed": true
+      },
+      "0.0003": {
+        "pressure_work_J": 318403.3221996186,
+        "discrepancy_J": 5.193459194956517,
+        "original_work_limit_J": 636.8166443992372,
+        "reconstruction_passed": true,
+        "original_binary64_comparison_passed": false
+      }
+    }
+  },
+  "scope": "The conditional replay uses observed native centered advection tendencies and neutral coefficients in independent higher-precision explicit updates and a wet linear solve. The signed pressure comparison keeps its original tolerance and its binary64 failure.",
+  "seconds": 9.158522322002682,
+  "peak_memory_mib": 241.21875
+}

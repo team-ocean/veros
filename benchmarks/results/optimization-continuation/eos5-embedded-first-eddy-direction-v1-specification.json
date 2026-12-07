@@ -1,0 +1,55 @@
+{
+  "question": "Can the first change in eddy supply be predicted independently by differentiating native viscosity and implicit vertical eddy redistribution?",
+  "method": "Differentiate the wet active mixing length and viscosity branch, form the direction of the saved eddy diffusion operator, and solve its linearized balance at fixed measured forcing. Use the two existing signed scales only to check the result.",
+  "success": "Reconstruct captured viscosity and eddy system geometry at binary64 accuracy, meet the original 0.01 J donor work precision, and reconstruct the delivered-rate direction within the original 0.2 percent centered tolerance using the layer volumes and momentum interval. The east column has zero direct donor direction at this opening.",
+  "stop_rule": "Stop on a changed operator input outside vertical diffusivity, unstable selected viscosity branch, or unresolved donor work. Carry an admitted local direction to a subsequent forced mixing derivative.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_mib": 128,
+    "model_calls": 0
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_embedded_first_eddy_direction_v1.py",
+    "sha256": "906e3d49344c728ef5a54cf45760f8d630e71f5ac0437397324bd5fa0ee14607"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/embedded-native-archive-source/veros/core/eke.py",
+      "sha256": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698"
+    }
+  ],
+  "settings": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/result.json",
+    "sha256": "ef008938c27274b5ece96b1225f6bef3441c284ba7ca366b4a8df54554cdff6b"
+  },
+  "archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public-tke-ten-year-forward-comparison-current/default-3600.npz",
+    "sha256": "e0d949993a4c4ec69325cfa433150c148b39e20e6fe9ac483605987c28079c44"
+  },
+  "eddy_runs": {
+    "0": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-zero-first-eddy-v1-cpu/result.json",
+      "sha256": "2c03d948782dae91844435a1f9a9075d8e728d9e6da031a2fde55e093a0ae5cd"
+    },
+    "0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-positive-first-eddy-v1-cpu/result.json",
+      "sha256": "9cdee8b31ae428cfe0076c46f4bcc7e35724ffdd80406a16825386fefbdab85e"
+    },
+    "-0.001": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-large-negative-first-eddy-v1-cpu/result.json",
+      "sha256": "6a0591da97e997f51028e63beb8f8d522b761157968aea04e1d0cd34744e9c2d"
+    },
+    "0.0003": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-positive-first-eddy-v1-cpu/result.json",
+      "sha256": "455b365ed6fa17631e6dce8b3460054bbcc11a18d178f21860b2c87921691008"
+    },
+    "-0.0003": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-embedded-common-small-negative-first-eddy-v1-cpu/result.json",
+      "sha256": "b84d316665c2683380452fb2b26ab46826ac10185e8c2f093c5f8d1d5276ac54"
+    }
+  }
+}

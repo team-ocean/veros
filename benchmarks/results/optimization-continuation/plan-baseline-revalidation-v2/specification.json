@@ -1,0 +1,31 @@
+{
+  "hypothesis": "Current numerical sources retain the accepted native workaround and bounded research decisions.",
+  "discriminating_outcomes": "Any changed numerical dependency, failed regression, damaged linked report, or resource stop leaves revalidation incomplete.",
+  "prior_evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/bounded-plan-completion-audit.json",
+    "sha256": "291cd0a86f30451e029417326af3b280f607c5e6f3353fcf7f0f20aa9abb84ee"
+  },
+  "prior_sandbox_attempt": {
+    "exit_code": 143,
+    "completed_suite": false,
+    "numerical_result_available": false
+  },
+  "prior_test_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan-baseline-revalidation/support.json",
+    "sha256": "320d53a96d17983336c6393ad1e207e7af966916c93d59386e7146a4d357389e"
+  },
+  "criteria": "Unchanged test assertions, independent dense-column native oracle, and every paper-linked report hash. No new fits or ocean campaigns.",
+  "budget": {
+    "per_suite_seconds": 600,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "admission_available_mib": 5500,
+    "minimum_free_gpu_mib": 5000
+  },
+  "prior_measured_native_seconds": 193.24,
+  "stopping_rule": "Run serially. Stop on changed evidence, failed assertion or resource guard. Preserve all earlier results.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/plan_baseline_revalidation.py",
+    "sha256": "73d3ff181f7f95490788b9b3586ffc68590a52d15bf78a04736a8898e4b35723"
+  }
+}

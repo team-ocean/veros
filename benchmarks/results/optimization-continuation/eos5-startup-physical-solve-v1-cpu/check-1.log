@@ -1,0 +1,254 @@
+.......EEEEFFF.                                                          [100%]
+==================================== ERRORS ====================================
+_ ERROR at setup of test_empty_physical_solve_matches_independent_trials[0.001] _
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+
+    @pytest.fixture(scope="module")
+    def physical_startup_points(startup):
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_startup import solve
+    
+        r, args, _, _, _, weights, _, _ = startup
+        points = {}
+        for case in r["physical_solve"]["cases"]:
+            changed = list(args)
+            for i in (0, 1):
+                changed[i] = args[i].at[2:].multiply(jnp.exp(case["alpha"]))
+>           points[case["alpha"]] = solve(tuple(changed), weights, initial=case["initial_log_means"])
+
+test/prepared_column_startup_test.py:133: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (Array([[ 8.24515388e-01,  9.92162755e-01,  1.35763623e+00,
+         1.79171113e+00,  2.54577369e+00,  3.55942628e+00,...Array([590., 590., 490., 490., 390., 390., 290., 290., 190., 190.,  90.,
+       110.,  30.,  70.], dtype=float64), ...)
+weights = Array([1.03170290e+22, 1.03170290e+22, 8.56838003e+21, 8.56838003e+21,
+       6.81973105e+21, 6.81973105e+21, 5.071082... 3.32243307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64)
+initial = [-3.013721211537138e-42, -5.628852782312172e-42, 1.630313277626799e-39, 4.232914885957135e-34, 6.013379977547669e-29, 3.797860984309291e-24, ...]
+max_evaluations = 16
+
+    def solve(args, weights, *, initial=None, max_evaluations=16):
+        """Solve nearby empty-column thermal means at fixed floor viscosity."""
+        if max_evaluations < 2:
+            raise ValueError("at least two evaluations are required for the tighter-work check")
+        if not np.all(np.asarray(args[2]) == np.asarray(args[19])):
+>           raise ValueError("empty-column mean solve requires viscosity at its floor")
+E           ValueError: empty-column mean solve requires viscosity at its floor
+
+benchmarks/ad_demos/prepared_column_startup.py:167: ValueError
+_ ERROR at setup of test_empty_physical_solve_matches_independent_trials[-0.001] _
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+
+    @pytest.fixture(scope="module")
+    def physical_startup_points(startup):
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_startup import solve
+    
+        r, args, _, _, _, weights, _, _ = startup
+        points = {}
+        for case in r["physical_solve"]["cases"]:
+            changed = list(args)
+            for i in (0, 1):
+                changed[i] = args[i].at[2:].multiply(jnp.exp(case["alpha"]))
+>           points[case["alpha"]] = solve(tuple(changed), weights, initial=case["initial_log_means"])
+
+test/prepared_column_startup_test.py:133: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (Array([[ 8.24515388e-01,  9.92162755e-01,  1.35763623e+00,
+         1.79171113e+00,  2.54577369e+00,  3.55942628e+00,...Array([590., 590., 490., 490., 390., 390., 290., 290., 190., 190.,  90.,
+       110.,  30.,  70.], dtype=float64), ...)
+weights = Array([1.03170290e+22, 1.03170290e+22, 8.56838003e+21, 8.56838003e+21,
+       6.81973105e+21, 6.81973105e+21, 5.071082... 3.32243307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64)
+initial = [-3.013721211537138e-42, -5.628852782312172e-42, 1.630313277626799e-39, 4.232914885957135e-34, 6.013379977547669e-29, 3.797860984309291e-24, ...]
+max_evaluations = 16
+
+    def solve(args, weights, *, initial=None, max_evaluations=16):
+        """Solve nearby empty-column thermal means at fixed floor viscosity."""
+        if max_evaluations < 2:
+            raise ValueError("at least two evaluations are required for the tighter-work check")
+        if not np.all(np.asarray(args[2]) == np.asarray(args[19])):
+>           raise ValueError("empty-column mean solve requires viscosity at its floor")
+E           ValueError: empty-column mean solve requires viscosity at its floor
+
+benchmarks/ad_demos/prepared_column_startup.py:167: ValueError
+_ ERROR at setup of test_empty_physical_solve_matches_independent_trials[0.0003] _
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+
+    @pytest.fixture(scope="module")
+    def physical_startup_points(startup):
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_startup import solve
+    
+        r, args, _, _, _, weights, _, _ = startup
+        points = {}
+        for case in r["physical_solve"]["cases"]:
+            changed = list(args)
+            for i in (0, 1):
+                changed[i] = args[i].at[2:].multiply(jnp.exp(case["alpha"]))
+>           points[case["alpha"]] = solve(tuple(changed), weights, initial=case["initial_log_means"])
+
+test/prepared_column_startup_test.py:133: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (Array([[ 8.24515388e-01,  9.92162755e-01,  1.35763623e+00,
+         1.79171113e+00,  2.54577369e+00,  3.55942628e+00,...Array([590., 590., 490., 490., 390., 390., 290., 290., 190., 190.,  90.,
+       110.,  30.,  70.], dtype=float64), ...)
+weights = Array([1.03170290e+22, 1.03170290e+22, 8.56838003e+21, 8.56838003e+21,
+       6.81973105e+21, 6.81973105e+21, 5.071082... 3.32243307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64)
+initial = [-3.013721211537138e-42, -5.628852782312172e-42, 1.630313277626799e-39, 4.232914885957135e-34, 6.013379977547669e-29, 3.797860984309291e-24, ...]
+max_evaluations = 16
+
+    def solve(args, weights, *, initial=None, max_evaluations=16):
+        """Solve nearby empty-column thermal means at fixed floor viscosity."""
+        if max_evaluations < 2:
+            raise ValueError("at least two evaluations are required for the tighter-work check")
+        if not np.all(np.asarray(args[2]) == np.asarray(args[19])):
+>           raise ValueError("empty-column mean solve requires viscosity at its floor")
+E           ValueError: empty-column mean solve requires viscosity at its floor
+
+benchmarks/ad_demos/prepared_column_startup.py:167: ValueError
+_ ERROR at setup of test_empty_physical_solve_matches_independent_trials[-0.0003] _
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+
+    @pytest.fixture(scope="module")
+    def physical_startup_points(startup):
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_startup import solve
+    
+        r, args, _, _, _, weights, _, _ = startup
+        points = {}
+        for case in r["physical_solve"]["cases"]:
+            changed = list(args)
+            for i in (0, 1):
+                changed[i] = args[i].at[2:].multiply(jnp.exp(case["alpha"]))
+>           points[case["alpha"]] = solve(tuple(changed), weights, initial=case["initial_log_means"])
+
+test/prepared_column_startup_test.py:133: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (Array([[ 8.24515388e-01,  9.92162755e-01,  1.35763623e+00,
+         1.79171113e+00,  2.54577369e+00,  3.55942628e+00,...Array([590., 590., 490., 490., 390., 390., 290., 290., 190., 190.,  90.,
+       110.,  30.,  70.], dtype=float64), ...)
+weights = Array([1.03170290e+22, 1.03170290e+22, 8.56838003e+21, 8.56838003e+21,
+       6.81973105e+21, 6.81973105e+21, 5.071082... 3.32243307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64)
+initial = [-3.013721211537138e-42, -5.628852782312172e-42, 1.630313277626799e-39, 4.232914885957135e-34, 6.013379977547669e-29, 3.797860984309291e-24, ...]
+max_evaluations = 16
+
+    def solve(args, weights, *, initial=None, max_evaluations=16):
+        """Solve nearby empty-column thermal means at fixed floor viscosity."""
+        if max_evaluations < 2:
+            raise ValueError("at least two evaluations are required for the tighter-work check")
+        if not np.all(np.asarray(args[2]) == np.asarray(args[19])):
+>           raise ValueError("empty-column mean solve requires viscosity at its floor")
+E           ValueError: empty-column mean solve requires viscosity at its floor
+
+benchmarks/ad_demos/prepared_column_startup.py:167: ValueError
+=================================== FAILURES ===================================
+______________ test_empty_solve_rejects_energy_invalid_near_root _______________
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+
+    def test_empty_solve_rejects_energy_invalid_near_root(startup):
+        import jax
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_startup import evaluate, solve
+    
+        r, args, _, _, _, weights, _, _ = startup
+        case = r["physical_solve"]["energy_rejection"]
+        changed = list(args)
+        for i in (0, 1):
+            changed[i] = args[i].at[2:].multiply(jnp.exp(case["alpha"]))
+        changed = tuple(changed)
+        out, event = jax.jit(evaluate)(jnp.asarray(case["near_root_log_means"]), changed, weights)
+        assert int(event["status"]) == 0
+        assert np.max(abs(np.asarray(out["residual"]))) <= 1e-13
+        cn_work = np.sum(np.asarray(weights, dtype=np.longdouble) * np.asarray(out["N"]) * np.asarray(out["input_kh"]))
+        assert abs(np.longdouble(out["work"]) - cn_work) <= 0.01
+        assert case["original_combined_bank_error"] > case["original_bank_bound"]
+        with pytest.raises(RuntimeError, match="evaluation cap"):
+>           solve(changed, weights, initial=case["initial_log_means"], max_evaluations=2)
+
+test/prepared_column_startup_test.py:173: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (Array([[ 8.24515388e-01,  9.92162755e-01,  1.35763623e+00,
+         1.79171113e+00,  2.54577369e+00,  3.55942628e+00,...Array([590., 590., 490., 490., 390., 390., 290., 290., 190., 190.,  90.,
+       110.,  30.,  70.], dtype=float64), ...)
+weights = Array([1.03170290e+22, 1.03170290e+22, 8.56838003e+21, 8.56838003e+21,
+       6.81973105e+21, 6.81973105e+21, 5.071082... 3.32243307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64)
+initial = [-9.041163634611413e-43, -1.6886558346936512e-42, 4.890939832880397e-40, 1.2698744657871405e-34, 1.8040139932643008e-29, 1.1393582952927873e-24, ...]
+max_evaluations = 2
+
+    def solve(args, weights, *, initial=None, max_evaluations=16):
+        """Solve nearby empty-column thermal means at fixed floor viscosity."""
+        if max_evaluations < 2:
+            raise ValueError("at least two evaluations are required for the tighter-work check")
+        if not np.all(np.asarray(args[2]) == np.asarray(args[19])):
+>           raise ValueError("empty-column mean solve requires viscosity at its floor")
+E           ValueError: empty-column mean solve requires viscosity at its floor
+
+benchmarks/ad_demos/prepared_column_startup.py:167: ValueError
+________________ test_empty_solve_rejects_energy_or_history[9] _________________
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+field = 9
+
+    @pytest.mark.parametrize("field", [9, 10])
+    def test_empty_solve_rejects_energy_or_history(startup, field):
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_startup import solve
+    
+        _, args, _, _, _, weights, _, _ = startup
+        changed = list(args)
+        changed[field] = jnp.full_like(changed[field], 1e-8)
+>       with pytest.raises(ValueError, match="certified empty-start domain"):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'certified empty-start domain'
+E         Actual message: 'empty-column mean solve requires viscosity at its floor'
+
+test/prepared_column_startup_test.py:187: AssertionError
+________________ test_empty_solve_rejects_energy_or_history[10] ________________
+
+startup = ({'description': 'Actual98E/2Scolumn from exactly zero incoming TKE and source history,with finite captured EKE power....43307e+21, 3.32243307e+21, 1.57378409e+21, 1.92351389e+21,
+       5.24594696e+20, 6.12027145e+20], dtype=float64), ...)
+field = 10
+
+    @pytest.mark.parametrize("field", [9, 10])
+    def test_empty_solve_rejects_energy_or_history(startup, field):
+        import jax.numpy as jnp
+        from benchmarks.ad_demos.prepared_column_startup import solve
+    
+        _, args, _, _, _, weights, _, _ = startup
+        changed = list(args)
+        changed[field] = jnp.full_like(changed[field], 1e-8)
+>       with pytest.raises(ValueError, match="certified empty-start domain"):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'certified empty-start domain'
+E         Actual message: 'empty-column mean solve requires viscosity at its floor'
+
+test/prepared_column_startup_test.py:187: AssertionError
+=========================== short test summary info ============================
+FAILED test/prepared_column_startup_test.py::test_empty_solve_rejects_energy_invalid_near_root
+FAILED test/prepared_column_startup_test.py::test_empty_solve_rejects_energy_or_history[9]
+FAILED test/prepared_column_startup_test.py::test_empty_solve_rejects_energy_or_history[10]
+ERROR test/prepared_column_startup_test.py::test_empty_physical_solve_matches_independent_trials[0.001]
+ERROR test/prepared_column_startup_test.py::test_empty_physical_solve_matches_independent_trials[-0.001]
+ERROR test/prepared_column_startup_test.py::test_empty_physical_solve_matches_independent_trials[0.0003]
+ERROR test/prepared_column_startup_test.py::test_empty_physical_solve_matches_independent_trials[-0.0003]
+3 failed, 8 passed, 4 errors in 3.10s

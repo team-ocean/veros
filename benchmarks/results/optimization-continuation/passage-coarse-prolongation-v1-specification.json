@@ -1,0 +1,39 @@
+{
+  "commitment": "G3 / M3",
+  "question": "Does a conservative linear-normal reconstruction from the coarse velocities predict the same-field correction and transport with the fine velocities withheld from the predictor?",
+  "native_case": {
+    "path": "passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "operator_source": {
+    "path": "passage_directional_advection_v2.py",
+    "sha256": "13d26241c54549f180770e5dbe86c0d8eee9fa9ddf47e22f27ce9ded3fdeb7fb"
+  },
+  "archive_decision": {
+    "path": "passage-directional-advection-decision-v1.json",
+    "sha256": "0a1ee385b201f5c32741c1bc622445840dcdaf14c9b93adcc518a78c6ed55c93"
+  },
+  "storage_check": {
+    "path": "passage-transport-storage-v1-verification.json",
+    "sha256": "9cb2091c58ebd7c607cd220cbc8f884e048f278a6fca5274c5104e991a2a82a6"
+  },
+  "storage_comparison": {
+    "path": "passage-transport-storage-v1-decision.json",
+    "sha256": "ccd3e8de7506347619de73fc8972cb26fdf7358e462c6058a8676d16785443bb"
+  },
+  "predictor_sha256": "b870525d770b9bb38ab37df46500f3ceb7f8a867902555fb1dcb24adc0a98d1e",
+  "steps": 192,
+  "dt_seconds": 75,
+  "block_steps": 48,
+  "comparison_fraction": 0.1,
+  "method": "Refine the coarse whole-cell geometry by a factor of two in both horizontal directions. Split occupied face transports uniformly in the transverse direction and linearly interpolate normal transport at internal fine faces. Verify exact coarse normal-face transport recovery and agreement of occupied continuity at each step. Evaluate the identical directional momentum operator on the reconstructed fine field and the supplied coarse field. Freeze the same-field and normal-footprint Adams-Bashforth differences before reading fine velocity evidence. Verify the coarse operator against its archive and score accumulated shear against the archived fine-field operator differences. Condition transport scoring on the same recorded uniform reservoir-storage difference used in the prior oracle comparison. Report the full transport metrics and required normal/common-footprint contributions.",
+  "decision": "Admission to a further predictor test requires all four hourly transport comparisons and the endpoint within the same 10 percent descriptive scale. A failure screens out this reconstruction for these inputs. Check the normal and common-footprint shear errors separately to distinguish a misplaced normal correction from omitted effects within the common footprint. The original coupled spatial gate remains separate.",
+  "scope": "Fixed-density passage with archived coarse velocities. Prediction of the shear term uses coarse geometry and velocities only. Fine velocities are withheld from the predictor process; transport scoring is still conditional on both measured reservoir-storage records. No model or derivative calls, physical stencil change, or new coupled claim.",
+  "budget": {
+    "timeout_seconds_per_worker": 60,
+    "process_memory_mib": 640,
+    "reserve_mib": 1500,
+    "new_ocean_steps": 0,
+    "new_ocean_products": 0
+  }
+}

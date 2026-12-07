@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_ten_year_forward_comparison.py", line 27, in <module>
+    assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == digest, name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: benchmarks/ad_demos/finite_response.py

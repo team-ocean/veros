@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint_bulk_store_smoke.py",
+    "sha256": "b226a1703a9fb948d1266264ac9a93cda1eb21645ed2b0767479028f1b46996e"
+  },
+  "pilot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/checkpoint_bulk_transfer_pilot_gpu.py",
+    "sha256": "2d7660eed6945abd8bf4c68d952a129e102ab9359e47997605c3e9d38873dccb"
+  },
+  "checkpoint_source": {
+    "path": "veros/checkpointing.py",
+    "sha256": "c053566085588c4ed2cd469b654f5facd1f67364186fe03707df0ea34d859ebc"
+  },
+  "statistics": [
+    {
+      "ram_saves": 1,
+      "disk_saves": 1,
+      "ram_restores": 1,
+      "disk_restores": 1,
+      "disk_bytes_written": 860,
+      "disk_bytes_read": 860,
+      "peak_ram_checkpoints": 1,
+      "peak_disk_checkpoints": 1,
+      "peak_ram_bytes": 106,
+      "peak_disk_bytes": 860
+    },
+    {
+      "ram_saves": 1,
+      "disk_saves": 1,
+      "ram_restores": 1,
+      "disk_restores": 1,
+      "disk_bytes_written": 860,
+      "disk_bytes_read": 860,
+      "peak_ram_checkpoints": 1,
+      "peak_disk_checkpoints": 1,
+      "peak_ram_bytes": 106,
+      "peak_disk_bytes": 860
+    }
+  ],
+  "new_ocean_steps": 0,
+  "adopted": false,
+  "scope": "Execute the exact queued AST prototype on CPU RAM and disk paths with nested floating, integer and boolean leaves. Verify full bitwise roundtrips and unchanged storage accounting. No ocean-size transfer timing or performance claim."
+}

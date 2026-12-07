@@ -1,0 +1,30 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/terminal_objective_scope_audit.py",
+    "sha256": "e1a20fcc5a750244f95642923a6f0ce4c7110f88d4f8a5ba375a1c9d2404d35f"
+  },
+  "source": {
+    "path": "/home/dion/codes/veros/benchmarks/ad_demos/research.py",
+    "sha256": "33abc2c73de777c9c8107fc5b7527ab747b101a13d9491344c002848fc71c667"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-diffusion-ten-year-adjoint/result.json",
+      "sha256": "195b1764b843e0a7884de6a60bebd07abeb5e7bed2b2398967b62e8b23c0db16"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/positive-tke-diffusion-long-completion/result.json",
+      "sha256": "0ee8d5a436b27d9ced7dd8c95834acf62dc90bff036a10d573504f6ee4d7a86b"
+    }
+  ],
+  "trajectory_feature": "last observation",
+  "terminal_heat_tangent": 3.901844424774526,
+  "auxiliary_three_boundary_average_tangent": 4.514950514277286,
+  "auxiliary_checkpoint_passes": 25,
+  "auxiliary_checkpoint_verifies_terminal_case_gradient": false,
+  "required_next_gate": "Public terminal heat objective, original four controls, full 3600-step response and independent derivative checks.",
+  "ocean_steps": 0,
+  "seconds": 0.00031655300699640065,
+  "scope": "The trajectory mean_feature implementation selects the terminal observation. The retained three-boundary average checkpoint test is valid auxiliary AD evidence and cannot certify the terminal case gradient. Intermediate per-observation gates are diagnostic gates, not the original terminal objective criterion."
+}

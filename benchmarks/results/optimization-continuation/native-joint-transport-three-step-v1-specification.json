@@ -1,0 +1,259 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_three_step_v1.py",
+    "sha256": "5eba882c9c70dcc3554d2a3340d812e71c19a34d8ddc0afe99c06539ea8ba9ed"
+  },
+  "spatial_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-saved-v4.json",
+    "sha256": "6a8efc1c16e6936b4f1a102dc7cad65df2da4670562f2901ea6420fe1a611d9e"
+  },
+  "homogeneous_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-prefix-candidate-forward-v2-cpu/result.json",
+    "sha256": "9b8f055c42caff9d945513090685e90465ee7d47bccea458b00982f7349ed88b"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v14.py",
+    "sha256": "0d8adede8221c1cb1d69aba4e40cf1be2a966327f5114d3c4ec7af87379ca801"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_advected_wbank_moments_v1.py",
+    "sha256": "e0b8bc9227911c7a742d554b2c0005741e4cb7fc4c3c6077fa2a221795f4f2ac"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "observer_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_observer_v1.py",
+    "sha256": "9e3a7ae5673886f691b0af8e1c0e0380476cab6927c6bb8a926c1cac56a69389"
+  },
+  "question": "Do the native joint-transport circulation derivatives predict the cumulative three-interval mixing response through the first limiting finite-background debit?",
+  "hypothesis": "Joint native operator, coupled moments and funded selection retain circulation dependence under coherent full-carry tangent and checkpoint reverse propagation.",
+  "alternative": "The finite-funding transition or a carried transport/root derivative breaks the original grouped, transpose or finite-work gate; stop and isolate before longer work.",
+  "physics": "Unchanged V14stable linearEOS2x2x4research tile,3x.87890625s, one original initial U/Wcirculation-strength control. Original+.001,+.0003and signed negatives. Joint native upwind spatial TKEtransport/exact moments and finite funded mixing. Same source/rates/CN/forcing, no clipping/new supply. Reuse3complete independently verified baseline states, compute3carried JVPs,1three-step checkpointreverse and4three-step ordinary rays.",
+  "dt_seconds": 0.87890625,
+  "directions": [
+    [
+      1.0
+    ]
+  ],
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "feature_groups": [
+    [
+      "temperature",
+      0,
+      16
+    ],
+    [
+      "salinity",
+      16,
+      32
+    ],
+    [
+      "physical_TKE",
+      32,
+      48
+    ],
+    [
+      "total_diffusivity",
+      48,
+      60
+    ],
+    [
+      "u",
+      60,
+      76
+    ],
+    [
+      "v",
+      76,
+      92
+    ],
+    [
+      "shear_source",
+      92,
+      108
+    ],
+    [
+      "total_work",
+      108,
+      124
+    ],
+    [
+      "heat",
+      124,
+      140
+    ],
+    [
+      "physical_import",
+      140,
+      156
+    ],
+    [
+      "background_remaining",
+      156,
+      172
+    ],
+    [
+      "background_diffusivity",
+      172,
+      184
+    ],
+    [
+      "background_work",
+      184,
+      200
+    ],
+    [
+      "background_factor",
+      200,
+      204
+    ],
+    [
+      "boundary_PE_flux",
+      204,
+      208
+    ]
+  ],
+  "finite_criteria": {
+    "minimum_Taylor_order": 1.8,
+    "maximum_prediction_error_fraction": 0.1
+  },
+  "reverse": {
+    "compiler_options": {
+      "xla_backend_optimization_level": 0
+    },
+    "ram_checkpoints": 2
+  },
+  "independent_check": "15ordinary actual physical pairs(3saved+12new), independent incoming donor-face/native operators, funded CN/source and joint exponential/ODEmoments, scalar feasible-limit selection, original physical criteria. All208observations/8allocations at each step, analytic transported-import derivatives, original groupedFDand cumulative allocations/Taylor/usefulprediction, exact150fieldfinal checkpoint. Fixed2RAMcheckpoint schedule. No time/spatial/longer adoption inference.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3000,
+    "native_evaluations": 16,
+    "AD_calls": 4,
+    "observer_AD_calls": 6,
+    "control_AD_calls": 1,
+    "control_VJP_calls": 1,
+    "maximum_snapshot_bytes": 134217728,
+    "operator_diagnostics": 15
+  },
+  "stop_rule": "Stop any physical/carry/parity/groupedFD/reverse mismatch. Independent finite-work miss retained as negative evidence. No longer trajectory, scale or tolerance changes.",
+  "prior": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/result.json",
+    "sha256": "1e82d1850d2ea5093a62c56ffbbeeeb8f05238199615a18280709acf9acba1e3"
+  },
+  "stage_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    }
+  ],
+  "source_change": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-v14-change.json",
+    "sha256": "4455e52e68a03d2cb242de25376d5b67147fa89c092cb0c97e237ce2c02d40ee"
+  },
+  "circulation_amplitude_m_s": 0.1,
+  "unperturbed_initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-spatial-primal-v1-cpu/spatial-initial.npz",
+    "sha256": "3f9953e3b052147a73eb175af59e357f9b319f9c1d224005af0680f27d8b9749"
+  },
+  "historical_reports": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/result.json",
+      "sha256": "4b42659749afd90873785c2f438eabe08a8bc4d4c4a8f2413edad041806c4840"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-v1-cpu/result.json",
+      "sha256": "25d7c8a9bcd81087d8e985042b47996a59fd8852534c61f7926aa7d1955e8cbd"
+    }
+  ],
+  "historical_states": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-primal-v1-cpu/baseline-endpoint.npz",
+      "sha256": "a274a0cec1db3428b1396722d4a379041b6e6f03a6f1c9a43c5cbf2ceca7d8e5"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-v1-cpu/interval-2-endpoint.npz",
+      "sha256": "b2ccfc8c5b1707a4a8c564c04aae80bd0d90d141a17156b0e39a9107e0f55338"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-v1-cpu/interval-3-endpoint.npz",
+      "sha256": "9194283b906397f75e0a5e591719565f81a5f9669499e43df8a04034670a81ac"
+    }
+  ],
+  "successive_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-continuation-saved-v1.json",
+    "sha256": "60da0cc8d209bff0798a41d931934f4c03a64afebdbb00524cd27cc1b0bd22b6"
+  }
+}

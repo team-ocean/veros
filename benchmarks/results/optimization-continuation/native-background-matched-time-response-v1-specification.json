@@ -1,0 +1,48 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_matched_time_response_v1.py",
+    "sha256": "84d588366c8faf09edb9c638842e38c52f4d2b9fd847e8effa898c480848fe71"
+  },
+  "response_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_history_v1.py",
+    "sha256": "148e473b6aa5ceff62e62a70c89b606ba3b095dbbc7079d108428d1e513c0d91"
+  },
+  "coarse_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-history-saved-v1.json",
+    "sha256": "f176c17271c05a4e851e532376547435cf917eb43f1b8a89d5d2b4bc3b0ab2ea"
+  },
+  "coarse_response": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-history-v1.json",
+    "sha256": "c31d9aab613a6279b2897d3eec296891a9a82aa9159da5747a17fb948488103d"
+  },
+  "native_report": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-forward-v1-cpu/result.json",
+    "sha256": "06f94b099771dd6fa6863a3700345a9f29b89069e5999b6cbea9c346346beab9"
+  },
+  "native_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-matched-time-forward-v1-guard.json",
+    "sha256": "115844e184cdc8b7ca2fe8cdf054f54730e942516772bcf0418c545d36af5323"
+  },
+  "question": "Does the unchanged useful physical funding effect stay within1percent when both timesteps are uniformly halved?",
+  "physics": "Exact same initial state/fund increment and V10physics,74step309.375s halved schedule. Reuse frozen compensated CN/block-moment/increment-root mechanism. Native baseline residuals and retained bank reserves preserved.",
+  "controls": "Original normalized fund2+0.001actual stored initial input, same as37step reference.",
+  "criteria": {
+    "maximum_numerical_error_fraction": 0.01,
+    "maximum_prediction_error_fraction": 0.1,
+    "root_scaled_atol": 2e-15,
+    "finite_balance_atol": 1e-23,
+    "transport_atol": 1e-23,
+    "tracer_inventory_atol": 1e-20,
+    "constraint_transfer_atol": 1e-25
+  },
+  "independent_check": "Separate original-criteria74native pair audit and90digit absolute residual-preserving root replay at the useful point. Reconcile finite energy/source/heat/finalbank response changes between schedules before any further scale.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "maximum_roots": 74,
+    "maximum_primitive_calls": 3000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on root/physical/branch/inventory/budget failure. A scientific time miss is retained as measured negative evidence, not a runtime exception. No adoption before independent verification."
+}

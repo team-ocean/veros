@@ -1,0 +1,879 @@
+{
+  "status": "verified",
+  "checks": 810,
+  "ordinary_checked": 26,
+  "AD_calls": 0,
+  "native_steps": 0,
+  "cases": [
+    {
+      "label": "empty-interface-0",
+      "zero_interface": 0,
+      "active_interfaces": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_independent_remaining": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseline_factor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "directions": [
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "independent_factor_derivative": [
+            0.2173839411472526,
+            0.2173839411472526,
+            0.2173839411472526,
+            0.2173839411472526
+          ],
+          "JVP_errors": [
+            1.7397379110245526e-15,
+            8.275923557159942e-19,
+            3.319745982371449e-18,
+            4.691168697125319e-18,
+            1.6862309234722493e-14,
+            1.6859707409787027e-14
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                2.177545768483266e-12,
+                2.001623288735237e-12,
+                1.4210856875675336e-11,
+                1.1924465978718572e-11,
+                3.170599871140106e-11,
+                3.176524839937543e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                1.2033261811029289e-11,
+                4.987061378757916e-11,
+                1.0592145850927684e-10,
+                7.669490837739914e-11,
+                1.225457011413428e-10,
+                1.2272834564599096e-10
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": -1.6543612251060553e-16
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "independent_factor_derivative": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "JVP_errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.115652222700616e-13
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.1125856358672494e-13
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": 0.0
+        },
+        {
+          "direction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "independent_factor_derivative": [
+            0.2173839411472526,
+            0.2173839411472526,
+            0.2173839411472526,
+            0.2173839411472526
+          ],
+          "JVP_errors": [
+            1.7397379110245526e-15,
+            8.275923557159942e-19,
+            3.319745982371449e-18,
+            4.691168697125319e-18,
+            1.6862309234722493e-14,
+            1.6840332383653102e-14
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                2.177545768483266e-12,
+                2.001623288735237e-12,
+                1.4210856875675336e-11,
+                1.1924465978718572e-11,
+                3.170599871140106e-11,
+                3.198918763295119e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                1.2033261811029289e-11,
+                4.987061378757916e-11,
+                1.0592145850927684e-10,
+                7.669490837739914e-11,
+                1.225457011413428e-10,
+                1.2300411918071014e-10
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": -1.6543612251060553e-16
+        }
+      ],
+      "VJP_expected": [
+        -0.12633286545839176,
+        0.012061592841770056,
+        0.10589574629146849
+      ],
+      "VJP_actual": [
+        -0.1263328654583918,
+        0.01206159284177007,
+        0.10589574629146849
+      ],
+      "VJP_matches": true
+    },
+    {
+      "label": "empty-interface-1",
+      "zero_interface": 1,
+      "active_interfaces": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_independent_remaining": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseline_factor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "directions": [
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "independent_factor_derivative": [
+            0.2167085852605718,
+            0.2167085852605718,
+            0.2167085852605718,
+            0.2167085852605718
+          ],
+          "JVP_errors": [
+            1.7893943705243887e-15,
+            8.24082172679904e-19,
+            3.3097130478511073e-18,
+            4.677689180537297e-18,
+            2.584716452540893e-14,
+            2.584716452540893e-14
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                1.5536681641746541e-12,
+                2.3617257680706493e-12,
+                2.461392515439303e-11,
+                2.8158675660423493e-11,
+                5.1486398792056174e-11,
+                5.145170469184446e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                1.8132951683149517e-11,
+                2.964031111920021e-11,
+                8.204641072104876e-11,
+                9.171199547907254e-11,
+                1.8027736927749379e-10,
+                1.8116520508491174e-10
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": 0.0
+        },
+        {
+          "direction": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "independent_factor_derivative": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "JVP_errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.115652222700616e-13
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.1125856358672494e-13
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": 0.0
+        },
+        {
+          "direction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "independent_factor_derivative": [
+            0.2167085852605718,
+            0.2167085852605718,
+            0.2167085852605718,
+            0.2167085852605718
+          ],
+          "JVP_errors": [
+            1.7893943705243887e-15,
+            8.24082172679904e-19,
+            3.3097130478511073e-18,
+            4.677689180537297e-18,
+            2.584716452540893e-14,
+            2.5774850060732768e-14
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                1.5536681641746541e-12,
+                2.3617257680706493e-12,
+                2.461392515439303e-11,
+                2.8158675660423493e-11,
+                5.1486398792056174e-11,
+                5.104643057592221e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                1.8132951683149517e-11,
+                2.964031111920021e-11,
+                8.204641072104876e-11,
+                9.171199547907254e-11,
+                1.8027736927749379e-10,
+                1.8050119000204215e-10
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": 0.0
+        }
+      ],
+      "VJP_expected": [
+        -0.09286193344176646,
+        -0.021305353614326616,
+        0.10589574629146849
+      ],
+      "VJP_actual": [
+        -0.09286193344176644,
+        -0.021305353614326547,
+        0.10589574629146849
+      ],
+      "VJP_matches": true
+    },
+    {
+      "label": "empty-interface-2",
+      "zero_interface": 2,
+      "active_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "minimum_independent_remaining": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseline_factor": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "directions": [
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "independent_factor_derivative": [
+            0.1448747350401997,
+            0.1448747350401997,
+            0.1448747350401997,
+            0.1448747350401997
+          ],
+          "JVP_errors": [
+            7.923349476524066e-16,
+            5.514343628365795e-19,
+            2.212532089318565e-18,
+            3.1266655915123512e-18,
+            9.301984752148385e-15,
+            9.301984752148385e-15
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                2.8611466223581877e-12,
+                6.8302582375101126e-12,
+                1.4210856155041529e-11,
+                1.1419060446981325e-11,
+                4.1343598889525796e-11,
+                4.126979544340325e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                9.966542565201242e-12,
+                6.933519304939066e-12,
+                6.699061281930369e-11,
+                6.58332133680608e-11,
+                9.823040313596089e-11,
+                9.818159778722137e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": 0.0
+        },
+        {
+          "direction": [
+            1.0,
+            1.0,
+            0.0
+          ],
+          "independent_factor_derivative": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "JVP_errors": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.115652222700616e-13
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.1125856358672494e-13
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": 0.0
+        },
+        {
+          "direction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "independent_factor_derivative": [
+            0.1448747350401997,
+            0.1448747350401997,
+            0.1448747350401997,
+            0.1448747350401997
+          ],
+          "JVP_errors": [
+            7.923349476524066e-16,
+            5.514343628365795e-19,
+            2.212532089318565e-18,
+            3.1266655915123512e-18,
+            9.301984752148385e-15,
+            9.322225970319028e-15
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                2.8611466223581877e-12,
+                6.8302582375101126e-12,
+                1.4210856155041529e-11,
+                1.1419060446981325e-11,
+                4.1343598889525796e-11,
+                4.0831548189878545e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                9.966542565201242e-12,
+                6.933519304939066e-12,
+                6.699061281930369e-11,
+                6.58332133680608e-11,
+                9.823040313596089e-11,
+                9.796625194253051e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": true,
+          "minimum_empty_bank_derivative": 0.0
+        }
+      ],
+      "VJP_expected": [
+        -0.09286193344176646,
+        0.012061592841770056,
+        0.0835891656771607
+      ],
+      "VJP_actual": [
+        -0.09286193344176644,
+        0.01206159284177007,
+        0.08358916567716061
+      ],
+      "VJP_matches": true
+    },
+    {
+      "label": "positive-control",
+      "zero_interface": null,
+      "active_interfaces": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "minimum_independent_remaining": [
+        -1.3425529082647773e-24,
+        -1.3425529082647773e-24,
+        -1.3425529082647773e-24,
+        -1.3425529082647773e-24
+      ],
+      "baseline_factor": [
+        0.14487473549992202,
+        0.14487473549992202,
+        0.14487473549992202,
+        0.14487473549992202
+      ],
+      "directions": [
+        {
+          "direction": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "independent_factor_derivative": [
+            0.14487473595965047,
+            0.14487473595965047,
+            0.14487473595965047,
+            0.14487473595965047
+          ],
+          "JVP_errors": [
+            6.099667212294824e-15,
+            5.496245038319289e-19,
+            2.2125538737161698e-18,
+            3.1279464485529952e-18,
+            6.301243392551826e-14,
+            6.31575063664024e-14
+          ],
+          "JVP_groups_pass": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "ordinary_FD": [
+            {
+              "epsilon": 0.001,
+              "errors": [
+                2.0957130074297087e-12,
+                6.540860590852801e-12,
+                1.0048592324721673e-11,
+                4.132203770603434e-12,
+                1.9185944563803257e-11,
+                1.9499782593647512e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "epsilon": 0.0003,
+              "errors": [
+                1.4569692566128445e-12,
+                1.656766572197726e-11,
+                2.3684756418830558e-11,
+                1.6527015979383386e-11,
+                1.4821902522056806e-11,
+                1.4782106197791396e-11
+              ],
+              "groups_pass": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ],
+          "empty_bank_tangent_nonnegative": null,
+          "minimum_empty_bank_derivative": null
+        }
+      ],
+      "VJP_expected": [
+        -0.09286193344176646,
+        0.012061592841770056,
+        0.08358916334086482
+      ],
+      "VJP_actual": [
+        -0.09286193344176627,
+        0.01206159284177023,
+        0.08358916334086407
+      ],
+      "VJP_matches": true
+    }
+  ],
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_mixed_zero_saved_v2.py",
+    "sha256": "0ed540d826b769e82b07707c2914290736e2dd7fa4f9540ba9ade9d647956a89"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-saved-v2-specification.json",
+    "sha256": "9fbb8220de2ce571ce706cde1287dfb6e20f3be3f3c83e0a7c81d569d3641e11"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-mixed-zero-v1-cpu/result.json",
+    "sha256": "7dfb6937987076e21b9139b05fe5f28483b52d0a31f735f7bf4662e2149f6a78"
+  },
+  "mixed_zero_right_products_admitted": true,
+  "all_native_JVP_groups_pass": true,
+  "all_original_scale_FD_groups_pass": true,
+  "all_VJP_checks_pass": true,
+  "all_depleted_bank_tangents_feasible": true,
+  "decision": "Admit only the tested unique-active feasible-cone suboperator products if all original groups and physical checks pass. The all-zero corner remains nonadditive and unsupported. No fullcoupled timestep/global/Frechet-gradient adoption follows; next require an independently checked native coupled mixed-zero preflight.",
+  "scope": "Three unique depleted internalWbank points and one strictlypositive control, frozenphysicaldiffusivity on archived nativeheating state. Independent denseCN, unique-active implicit work derivative and full three-column transpose, all26ordinary points. No new native model or AD calls in verifier.",
+  "seconds": 0.23409981199074537
+}

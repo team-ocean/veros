@@ -1,0 +1,71 @@
+{
+  "momentum_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-work-v1-specification.json",
+    "sha256": "244b5e448e91b18f84e046407032834c8381f24a383df5372181d7311ee77f3a"
+  },
+  "mixing_specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-mixing-v1-specification.json",
+    "sha256": "efe6b74a54f7577ad8c430566564402cc0b2a35adafe8cf325f03b1998e74b05"
+  },
+  "response_budget_J": 2953.7127321848784,
+  "allocation_budget_J": 1450119519.6491144,
+  "PE_recovery_bound_J": 464.8836089478129,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_face_viscosity_predictor_v1.py",
+    "sha256": "c444dd09d33079fe2eb5295a898557999d36cfbd9e7dd6387763dd1db6447278"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-averaged-viscosity-decision-v1.json",
+    "sha256": "57576e64eb0ee3edafc59c25bb0d09298aa125f9f37460ea6c8ec554f4bc20b4"
+  },
+  "workers": {
+    "momentum": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_viscosity_predictor_momentum_v1.py",
+      "sha256": "6f32f0dd5d13755dde28550287c0e729d7007b755bacd59cfd9c1b058f761a27"
+    },
+    "mixing": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_shared_time_mixing_worker_v1.py",
+      "sha256": "fb167a73a82e01211e8967886d06c0c34a723c138881d4849c49feee1dbf5515"
+    }
+  },
+  "retained_refinement": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-response-time-v2-cpu/result.json",
+    "sha256": "a22a7529165737a19fed012b5daf02e07cb8d7ea030636bd6e6652a8bf06a22a"
+  },
+  "averaged_work_diagnostic": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-averaged-viscosity-v1-cpu/result.json",
+    "sha256": "59e357cf74f794c24481438257f9720618b3ab21247b9519fb1d311e1685085a"
+  },
+  "dt_mom": 900.0,
+  "dt_tracer": 43200.0,
+  "method": {
+    "question": "Does applying a causally predicted mean viscosity recover the refined eastern mixing response in one full interval?",
+    "hypothesis": "A half-step predictor supplies time-averaged momentum viscosity without altering the accepted start. For this pair the improved work transfer is sufficient to recover the paired eastern mixing response within the original 1% limit.",
+    "alternative": "The new stage transfers the right work but eastern mixing is still time sensitive. The source timing or evolving tracer/TKE response needs a separate repair.",
+    "inputs": "Use the original archived pair for both baseline and +0.001, with the saved independently verified first half step as the causal midpoint predictor. Average native start and midpoint physical viscosities for the two live columns. Keep exterior tracer conditions fixed.",
+    "method": "Re-run momentum over the full interval from the unchanged archived velocities with the predicted averages. Count only its resolved work. Spend that measured work in the full-interval column calculation with original clocks, incoming preceding shear and finite EKE. Check the same refined eastern response and retained per-column budgets. Already verified causal midpoint states avoid rerunning predictors.",
+    "criteria": "All original source/physics gates and predeclared paired response allowance. Use the same 2953.7127321848784 J limit and 6 PE allowance. Work-transfer diagnostic success does not substitute for mixing response.",
+    "budget": {
+      "timeout_seconds": 120,
+      "process_memory_MiB": 1536,
+      "native_momentum_stages": 2,
+      "physical_roots": 4,
+      "root_iterates_per_point": 16,
+      "new_control_AD": 0
+    },
+    "stop_rule": "First physical or accuracy miss stops. A positive comparison pass admits signed finite and matched-time validation of the full predictor method; a miss localizes what remains before another repair."
+  },
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_MiB": 1536,
+    "native_stages": 2,
+    "physical_roots": 4,
+    "initial_preconditioner_products": 80,
+    "native_conditionals": 140,
+    "new_control_AD": 0
+  },
+  "source_archive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-shared-face-viscosity-predictor-v1-sources.zip",
+    "sha256": "4e7f05e807b6e204a2e97718d2d77bb2621f79a746003bdded8c3eb8e056e6c2"
+  }
+}

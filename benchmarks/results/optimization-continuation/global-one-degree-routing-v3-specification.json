@@ -1,0 +1,36 @@
+{
+  "issue": "https://github.com/team-ocean/veros/issues/922",
+  "pull_request": "https://github.com/team-ocean/veros/pull/918",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "hypothesis": "Routing tracer-advection work away from TKE could change the early transient even when it leaves the first-step vertical mixing sink in place.",
+  "comparison": "Change only enable_take_P_diss_adv_from_tke on the same global_1deg setup. Compare step-one negative TKE and its source balance, then locate the first negative EKE stage on the common prefix.",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "lanes": [
+    "off",
+    "on"
+  ],
+  "step_seconds": 1800,
+  "steps_per_lane": 48,
+  "timeout_seconds_per_lane": 1100,
+  "process_memory_mib": 10500,
+  "available_reserve_mib": 1800,
+  "ad_calls": 0,
+  "diagnostic_changes": "Disable averages output and sampling in both lanes. Record read-only reductions immediately before and after each turbulence transport stage. Verify final sign counts and minima against the rotated model state.",
+  "memory_changes": "Reuse immutable initial fills of identical shape, dtype and value. Use synchronous CPU dispatch and disable the concurrency-optimized scheduler in both lanes.",
+  "producer": {
+    "path": "benchmarks/results/optimization-continuation/global_one_degree_routing_v2.py",
+    "sha256": "6406016e9ea1195f8465ababf01e3a28d9dc5d768b6e68de1d97095ceaaf3f7a"
+  },
+  "comparison_producer": {
+    "path": "benchmarks/results/optimization-continuation/global_one_degree_routing_compare_v1.py",
+    "sha256": "11bac879ed3d3f86ed8d93eb251b6a3ad83ebd1618b3e8a7064f9dd3bc679f33"
+  },
+  "launcher": {
+    "path": "build/optimization-issue-922-routing/run_pair_v3.py",
+    "sha256": "8c84474da6601859e59493a8a763cd718e8146d3b8df055cf66567592bc9c2f6"
+  },
+  "prior_partial": {
+    "path": "benchmarks/results/optimization-continuation/global-one-degree-routing-v2-decision.json",
+    "sha256": "459e5aa892da5b341f65a5198ce59e740568e34713502d93de6e095e947d17a4"
+  }
+}

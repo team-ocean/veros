@@ -1,0 +1,29 @@
+{
+  "status": "measured",
+  "runtime": {
+    "python": "3.10.21 (main, Sep 24 2026, 17:54:40) [Clang 22.1.3 ]",
+    "jax": "0.6.2",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "pytest_returncode": 0,
+  "old_runtime_single_surface_case_passed": true,
+  "log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-jax062-prefix-fix-v1-cpu/pytest.log",
+    "sha256": "818471def591c9f64bfe0125b52112f949d00ec9633edcbbf0414328a7f152ef"
+  },
+  "source_commit": "26ea2512f233a54e18f4062400c4b70a8f75503c",
+  "native_model_steps": 0,
+  "AD_calls": 0,
+  "selected_kernel_test_cases": 1,
+  "seconds": 1.5819144069973845,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity_jax062_prefix_fix_v1.py",
+    "sha256": "a65a8aabcffabbcba716c8649b650c04eb7b8ece51d90be2054eef4cfbf7b3c8"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/continuity-jax062-prefix-fix-v1-specification.json",
+    "sha256": "c2c9a4d81b2ad2e394bf33e7ab4c9d5d4f7df50c68fa4f1291da7ea24b517b8d"
+  },
+  "scope": "Exact old numerical-library versions,Python3.10.21locally versus3.10.22inCI. One existing failing64bitcase,no test/source/tolerance change. Kernel unit test only. No unchanged CI rerun."
+}

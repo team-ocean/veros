@@ -1,0 +1,17 @@
+Importing core modules
+ Using computational backend jax on gpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+FutureWarning: scatter inputs have incompatible types: cannot safely cast value from dtype=int64 to dtype=int32 with jax_numpy_dtype_promotion=standard. In future JAX releases this will result in an error. (/home/dion/codes/veros/env/veros-verification/lib/python3.14/site-packages/jax/_src/ops/scatter.py:105)
+ removing an annual mean heat flux imbalance of 7.860702e-02 W/m^2
+Initializing streamfunction method
+ Solving for boundary contribution by island 0
+ Solving for boundary contribution by island 1
+ Solving for boundary contribution by island 2
+ Solving for boundary contribution by island 3
+ Solving for boundary contribution by island 4
+ Solving for boundary contribution by island 5
+Diffusion grid factor delta_iso1 = 0.013376791936035174
+{"status": "measured", "products": {"heat": {"value": 1239.6199379093475, "jvp": 4.876325656258318, "original_value": 1239.6199803429852, "original_jvp": 4.876248296795837}, "amoc": {"value": 19.245133707776613, "jvp": -0.32553817789252837, "original_value": 19.245135684816045, "original_jvp": -0.3208876725825162}}, "measurements": [{"epsilon": 1e-07, "fields": {"temp": {"tangent_norm": 33.9520010330608, "secant_norm": 33.95195496664918, "relative_error": 1.3904118551362249e-05}, "salt": {"tangent_norm": 8.647708119463042, "secant_norm": 8.647706450027114, "relative_error": 1.0463865273718694e-05}, "tke": {"tangent_norm": 0.02847776887264564, "secant_norm": 0.028477782476179183, "relative_error": 2.3983707519610723e-05}, "eke": {"tangent_norm": 0.080426856783028, "secant_norm": 0.08042655382613774, "relative_error": 0.00012293754138220875}}, "heat": 4.876318371316302, "heat_passed": true, "amoc": -0.3255736480411997, "amoc_passed": true}, {"epsilon": 1e-08, "fields": {"temp": {"tangent_norm": 33.9520010330608, "secant_norm": 33.95189741270934, "relative_error": 0.00010854748895050618}, "salt": {"tangent_norm": 8.647708119463042, "secant_norm": 8.64770279299855, "relative_error": 9.007855720026301e-05}, "tke": {"tangent_norm": 0.02847776887264564, "secant_norm": 0.02847774730527245, "relative_error": 0.00022625625133854352}, "eke": {"tangent_norm": 0.080426856783028, "secant_norm": 0.08043084936093511, "relative_error": 0.0014227599628975193}}, "heat": 4.876221737504238, "heat_passed": true, "amoc": -0.3259515324316453, "amoc_passed": true}, {"epsilon": 1e-09, "fields": {"temp": {"tangent_norm": 33.9520010330608, "secant_norm": 33.959383348139234, "relative_error": 0.0015290808529234727}, "salt": {"tangent_norm": 8.647708119463042, "secant_norm": 8.64811751774865, "relative_error": 0.0010181838256463347}, "tke": {"tangent_norm": 0.02847776887264564, "secant_norm": 0.02847690667800782, "relative_error": 0.0023575324124210807}, "eke": {"tangent_norm": 0.080426856783028, "secant_norm": 0.08039337030602815, "relative_error": 0.013401832737903059}}, "heat": 4.876369530393276, "heat_passed": true, "amoc": -0.3196891640300237, "amoc_passed": false}], "matches": {"heat": 3, "amoc": 2}, "seconds": 79.40252425000654}

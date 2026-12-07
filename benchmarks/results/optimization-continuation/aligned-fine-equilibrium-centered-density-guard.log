@@ -1,0 +1,10 @@
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+Running model setup
+Diffusion grid factor delta_iso1 = 5.787037037037036
+{'status': 'measured', 'new_ocean_operator_calls': 16, 'iterations': [{'iteration': 0, 'initial_residual': 1.0158610064259221e-12, 'linear_residual': 4.70747266217754e-13, 'trials': [{'scale': 1.0, 'residual': 1.3382073227319324e-12}, {'scale': 0.5, 'residual': 1.1133420574349628e-12}, {'scale': 0.25, 'residual': 1.1009596012634404e-12}, {'scale': 0.125, 'residual': 1.0586306137261303e-12}, {'scale': 0.0625, 'residual': 1.1031288729701494e-12}, {'scale': 0.03125, 'residual': 9.571093917415396e-13}], 'snapshot': {'path': '/home/dion/codes/veros/benchmarks/results/optimization-continuation/aligned-fine-equilibrium-centered-density-stage-0.npz', 'sha256': '6eb14b0d6854b6c79345f90592d08a1ab80b0a7a060fd6343bd748cac559f0f6'}}], 'seconds': 39.0827409249905, 'initial_residual': 1.0158610064259221e-12, 'root_converged': True, 'residual': 5.126263996624303e-13}

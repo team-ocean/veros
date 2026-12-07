@@ -1,0 +1,639 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/response_floor_saved_diagnosis.py",
+    "sha256": "0b6707923b35469af04991647237e52b16166179e624a1b7359a84ecd9c9d373"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+      "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+      "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/result.json",
+      "sha256": "c608edf2b684fb70cc6573c923dcb76db581d97923d83c062ef29373d1a2abcb"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-gpu/result.json",
+      "sha256": "2dcd5b76fd787fadcba69b719da16113296c636735bbf97597eca5854201b1ee"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-scale-verification.json",
+      "sha256": "3c4b7cbb124502ae344e89b00a435427575f3c52659d79e2d8887afbbe16fc74"
+    }
+  ],
+  "linearization": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/linearization.npz",
+    "sha256": "190400e7bb9bc78c00225de6ad869c3cb850658de8e4fbc940fea4a718badc34"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "matches_annual_source": true,
+      "matches_grid_source": true
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/isoneutral/isoneutral.py",
+      "sha256": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "matches_annual_source": true,
+      "matches_grid_source": true
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/advection.py",
+      "sha256": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d",
+      "matches_annual_source": true,
+      "matches_grid_source": true
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solvers/scipy_jax.py",
+      "sha256": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "matches_annual_source": true,
+      "matches_grid_source": true
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/remapping.py",
+      "sha256": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b",
+      "matches_annual_source": true,
+      "matches_grid_source": true
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "matches_annual_source": true,
+      "matches_grid_source": true
+    }
+  ],
+  "annual_samples": [
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+        "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/FD-0-0.003.npz",
+        "sha256": "717c889c5f48f06123f3f7ae5333033c201792bd9aec352693dde7695804487c"
+      },
+      "control": 0,
+      "epsilon": 0.003,
+      "positive_remainder_norm": 0.22693441899813133,
+      "negative_remainder_norm": 0.004817148835078156,
+      "even_remainder_norm": 0.11289232901042537,
+      "odd_remainder_norm": 0.11409005116600322,
+      "positive_remainder_by_observation_time": [
+        0.0017262703351813855,
+        0.21773396359444847,
+        0.06393881148567511
+      ],
+      "negative_remainder_by_observation_time": [
+        0.003960071879696976,
+        0.0018415284911661106,
+        0.0020326156604610628
+      ],
+      "even_remainder_by_observation_time": [
+        0.001819992972033269,
+        0.10849490951276497,
+        0.031148357658098456
+      ],
+      "odd_remainder_by_observation_time": [
+        0.002453306923928701,
+        0.10924554761949401,
+        0.03280139304229479
+      ],
+      "central_derivative_error_norm": 38.030017055334405,
+      "original_groups_passed": 1
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+        "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/FD-0-0.001.npz",
+        "sha256": "70c034313797b203cd1963dd422a65a4dd30beaea652eba8d366916a25d2a60f"
+      },
+      "control": 0,
+      "epsilon": 0.001,
+      "positive_remainder_norm": 0.2326261910966397,
+      "negative_remainder_norm": 0.0011038962984318505,
+      "even_remainder_norm": 0.11659612647618804,
+      "odd_remainder_norm": 0.11603199979459447,
+      "positive_remainder_by_observation_time": [
+        0.0020297566707722764,
+        0.22287916835454458,
+        0.06660105994332498
+      ],
+      "negative_remainder_by_observation_time": [
+        3.25906916108684e-05,
+        0.0010304423498504207,
+        0.0003946054334985892
+      ],
+      "even_remainder_by_observation_time": [
+        0.0010185907924957047,
+        0.11176853357879803,
+        0.03318755917047502
+      ],
+      "odd_remainder_by_observation_time": [
+        0.0010114148235541578,
+        0.11111204997915389,
+        0.03341428385911445
+      ],
+      "central_derivative_error_norm": 116.03199979459447,
+      "original_groups_passed": 0
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+        "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/FD-0-0.0003.npz",
+        "sha256": "5173acab3f27e48d33ad388091202064d08478c01cea741de7d3f4dcf6f52fe1"
+      },
+      "control": 0,
+      "epsilon": 0.0003,
+      "positive_remainder_norm": 0.00085944040305599,
+      "negative_remainder_norm": 0.0011376337707627011,
+      "even_remainder_norm": 0.0009325708347224552,
+      "odd_remainder_norm": 0.0003830611434450974,
+      "positive_remainder_by_observation_time": [
+        6.199245771278309e-05,
+        0.0008338646288708221,
+        0.00019865679527742748
+      ],
+      "negative_remainder_by_observation_time": [
+        1.638033937421596e-06,
+        0.001023552853666044,
+        0.0004965354659807091
+      ],
+      "even_remainder_by_observation_time": [
+        3.090422812740571e-05,
+        0.0008780462834165495,
+        0.00031267877228422565
+      ],
+      "odd_remainder_by_observation_time": [
+        3.110952696642844e-05,
+        0.0003170647503953607,
+        0.00021269222131079028
+      ],
+      "central_derivative_error_norm": 1.2768704781503248,
+      "original_groups_passed": 2
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+        "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/FD-0-0.0001.npz",
+        "sha256": "811dc1ce77893443cead4c1f8d902a92df6418e4eb313eb86941796124da51db"
+      },
+      "control": 0,
+      "epsilon": 0.0001,
+      "positive_remainder_norm": 6.924880215182994e-05,
+      "negative_remainder_norm": 4.040191059738249e-05,
+      "even_remainder_norm": 3.494835682849437e-05,
+      "odd_remainder_norm": 4.4637068056485516e-05,
+      "positive_remainder_by_observation_time": [
+        1.9030646029018342e-06,
+        6.841960262106057e-05,
+        1.051346383246895e-05
+      ],
+      "negative_remainder_by_observation_time": [
+        7.970673975398598e-07,
+        2.0462330969874457e-05,
+        3.482774863183068e-05
+      ],
+      "even_remainder_by_observation_time": [
+        1.3258931697285118e-06,
+        2.9345586631602752e-05,
+        1.8933203573651612e-05
+      ],
+      "odd_remainder_by_observation_time": [
+        6.086813304075625e-07,
+        4.1095146319478634e-05,
+        1.7415117016488118e-05
+      ],
+      "central_derivative_error_norm": 0.4463706805648551,
+      "original_groups_passed": 5
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-0-3e-05.npz",
+        "sha256": "c64ebdf397fba6093207165af7214f3e35cc3e6b27e5cc3bcd50311b1d865508"
+      },
+      "control": 0,
+      "epsilon": 3e-05,
+      "positive_remainder_norm": 6.664023338445915e-05,
+      "negative_remainder_norm": 3.435955508430532e-07,
+      "even_remainder_norm": 3.339626738306141e-05,
+      "odd_remainder_norm": 3.32446793727649e-05,
+      "positive_remainder_by_observation_time": [
+        1.599793087027131e-08,
+        6.612774344976062e-05,
+        8.248757230276197e-06
+      ],
+      "negative_remainder_by_observation_time": [
+        1.489444231212329e-08,
+        1.525997289054675e-07,
+        3.074888305049954e-07
+      ],
+      "even_remainder_by_observation_time": [
+        1.5437760108384392e-08,
+        3.3127664060473456e-05,
+        4.22709246325532e-06
+      ],
+      "odd_remainder_by_observation_time": [
+        7.514418111534872e-10,
+        3.3000132486305654e-05,
+        4.0249176289148635e-06
+      ],
+      "central_derivative_error_norm": 1.1081559790921633,
+      "original_groups_passed": 8
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-0-1e-05.npz",
+        "sha256": "1e2884044bbef807056a85bf9b627a6441c8d9aff5e4718935454c4352f405c3"
+      },
+      "control": 0,
+      "epsilon": 1e-05,
+      "positive_remainder_norm": 6.864892880374668e-05,
+      "negative_remainder_norm": 3.817707662206738e-08,
+      "even_remainder_norm": 3.433326955443968e-05,
+      "odd_remainder_norm": 3.43156676082182e-05,
+      "positive_remainder_by_observation_time": [
+        1.734291008481763e-09,
+        6.803027732929226e-05,
+        9.195476572407684e-06
+      ],
+      "negative_remainder_by_observation_time": [
+        1.6969813053969633e-09,
+        1.7233361844572385e-08,
+        3.4023825084642865e-08
+      ],
+      "even_remainder_by_observation_time": [
+        1.7155502953094792e-09,
+        3.402248059678712e-05,
+        4.609144106658607e-06
+      ],
+      "odd_remainder_by_observation_time": [
+        2.5349768190172552e-11,
+        3.4007797330698036e-05,
+        4.586367201962813e-06
+      ],
+      "central_derivative_error_norm": 3.4315667608218194,
+      "original_groups_passed": 8
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-0-3e-06.npz",
+        "sha256": "4cd0eccea1faa68e0d6f4c77f608c575c98a65aec3b835d80ced3c4bef4a142d"
+      },
+      "control": 0,
+      "epsilon": 3e-06,
+      "positive_remainder_norm": 3.4408334318575186e-09,
+      "negative_remainder_norm": 3.4427433634578943e-09,
+      "even_remainder_norm": 3.441782804481907e-09,
+      "odd_remainder_norm": 6.277976070473455e-12,
+      "positive_remainder_by_observation_time": [
+        1.5773758235362313e-10,
+        1.58097207297432e-09,
+        3.0520453576866947e-09
+      ],
+      "negative_remainder_by_observation_time": [
+        1.5603038195818083e-10,
+        1.5752912811931342e-09,
+        3.0572199407200413e-09
+      ],
+      "even_remainder_by_observation_time": [
+        1.568748029188614e-10,
+        1.5781287153195868e-09,
+        3.054630735018598e-09
+      ],
+      "odd_remainder_by_observation_time": [
+        1.899657747940211e-12,
+        4.173241864891521e-12,
+        4.288162347584892e-12
+      ],
+      "central_derivative_error_norm": 2.092658690157818e-06,
+      "original_groups_passed": 12
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-0-1e-06.npz",
+        "sha256": "52f264d1fa072df8ebf1db44829547b2805a2af6a89686430f8e8246a536ffab"
+      },
+      "control": 0,
+      "epsilon": 1e-06,
+      "positive_remainder_norm": 3.8619875205772705e-10,
+      "negative_remainder_norm": 3.870383287439526e-10,
+      "even_remainder_norm": 3.8658570836524774e-10,
+      "odd_remainder_norm": 5.055896722489063e-12,
+      "positive_remainder_by_observation_time": [
+        1.6352009901088664e-11,
+        1.8131514801358274e-10,
+        3.405978640038029e-10
+      ],
+      "negative_remainder_by_observation_time": [
+        1.9011482061021786e-11,
+        1.8620502807317772e-10,
+        3.3876971379835956e-10
+      ],
+      "even_remainder_by_observation_time": [
+        1.761741149341931e-11,
+        1.8374004723717136e-10,
+        3.3967297767972934e-10
+      ],
+      "odd_remainder_by_observation_time": [
+        2.0097639792932095e-12,
+        3.652770283250306e-12,
+        2.8601065843451805e-12
+      ],
+      "central_derivative_error_norm": 5.055896722489063e-06,
+      "original_groups_passed": 12
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-1-3e-05.npz",
+        "sha256": "68fe02a260753321cc80cc708f93629bb2e4bc8f2c7ae7603ebcbe8767a9522d"
+      },
+      "control": 1,
+      "epsilon": 3e-05,
+      "positive_remainder_norm": 6.858112318010556e-05,
+      "negative_remainder_norm": 8.931070817130889e-08,
+      "even_remainder_norm": 3.4314920284293944e-05,
+      "odd_remainder_norm": 3.4266243774394856e-05,
+      "positive_remainder_by_observation_time": [
+        5.6014652265720715e-09,
+        6.795524203448688e-05,
+        9.244214693672191e-06
+      ],
+      "negative_remainder_by_observation_time": [
+        5.490323749426677e-09,
+        5.47945030967634e-08,
+        7.031231307222063e-08
+      ],
+      "even_remainder_by_observation_time": [
+        5.536120551823633e-09,
+        3.4003203663384944e-05,
+        4.614744206906996e-06
+      ],
+      "odd_remainder_by_observation_time": [
+        3.3377090149284026e-10,
+        3.395204120267286e-05,
+        4.6297257442375065e-06
+      ],
+      "central_derivative_error_norm": 1.1422081258131618,
+      "original_groups_passed": 8
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-1-1e-05.npz",
+        "sha256": "721b61fe5a27c1b9aa32a7d0278dda659b5e4590b61b53b18546bce19bb3a2b4"
+      },
+      "control": 1,
+      "epsilon": 1e-05,
+      "positive_remainder_norm": 2.688292270455703e-05,
+      "negative_remainder_norm": 9.999126812115555e-09,
+      "even_remainder_norm": 1.3443040756571464e-05,
+      "odd_remainder_norm": 1.3439883622190369e-05,
+      "positive_remainder_by_observation_time": [
+        7.881235845574821e-10,
+        2.4979238886608563e-05,
+        9.936254684929907e-06
+      ],
+      "negative_remainder_by_observation_time": [
+        7.122510713261825e-10,
+        6.130657098870933e-09,
+        7.867037495285397e-09
+      ],
+      "even_remainder_by_observation_time": [
+        7.384597520671914e-10,
+        1.2491962844077364e-05,
+        4.966508687167404e-06
+      ],
+      "odd_remainder_by_observation_time": [
+        1.3746774584380395e-10,
+        1.248727635522645e-05,
+        4.969748583915081e-06
+      ],
+      "central_derivative_error_norm": 1.3439883622190367,
+      "original_groups_passed": 8
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-1-3e-06.npz",
+        "sha256": "888213db766523817b90d657f7594aa36dd1af7bdd0e539b33d0759dfbc41ad2"
+      },
+      "control": 1,
+      "epsilon": 3e-06,
+      "positive_remainder_norm": 1.28629961531857e-09,
+      "negative_remainder_norm": 1.0222304551295673e-09,
+      "even_remainder_norm": 1.0550986787467545e-09,
+      "odd_remainder_norm": 4.863411148447194e-10,
+      "positive_remainder_by_observation_time": [
+        4.4888355858039283e-10,
+        5.232122079620478e-10,
+        1.0859646571801418e-09
+      ],
+      "negative_remainder_by_observation_time": [
+        2.2837393515291637e-10,
+        6.435481688389874e-10,
+        7.606879803974556e-10
+      ],
+      "even_remainder_by_observation_time": [
+        2.86145629109749e-10,
+        5.408449241553216e-10,
+        8.595584150306234e-10
+      ],
+      "odd_remainder_by_observation_time": [
+        2.1200526090618306e-10,
+        2.2680255312427996e-10,
+        3.7435551449499705e-10
+      ],
+      "central_derivative_error_norm": 0.00016211370494823978,
+      "original_groups_passed": 12
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/FD-1-1e-06.npz",
+        "sha256": "1ac239d9f74854c51999dd74502ab50c8f044fb6672103722e58d6a96c874dc0"
+      },
+      "control": 1,
+      "epsilon": 1e-06,
+      "positive_remainder_norm": 1.2568552860043012e-09,
+      "negative_remainder_norm": 4.4668390511164206e-10,
+      "even_remainder_norm": 7.906145418787685e-10,
+      "odd_remainder_norm": 5.143291812557352e-10,
+      "positive_remainder_by_observation_time": [
+        6.091937846745516e-10,
+        5.72632263002316e-10,
+        9.384350984696257e-10
+      ],
+      "negative_remainder_by_observation_time": [
+        1.6928348233704561e-10,
+        2.206482527601688e-10,
+        3.4954822592528527e-10
+      ],
+      "even_remainder_by_observation_time": [
+        3.670970454674768e-10,
+        3.5594269833124205e-10,
+        6.03005728450318e-10
+      ],
+      "odd_remainder_by_observation_time": [
+        2.5519941525830275e-10,
+        2.4819644546872315e-10,
+        3.712226954264872e-10
+      ],
+      "central_derivative_error_norm": 0.0005143291812557352,
+      "original_groups_passed": 12
+    }
+  ],
+  "endpoint_activity": [
+    {
+      "label": "annual frozen preparation, day 360",
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/prepared.npz",
+        "sha256": "677fce80e835e85d3eca0b3302edb0d4023801ebaea76c33a076f16d99550476"
+      },
+      "shape": [
+        90,
+        40,
+        14
+      ],
+      "wet_internal_interfaces": 26178,
+      "current_unstable_interfaces": 667,
+      "previous_unstable_interfaces": 666,
+      "stored_convective_diffusivity_interfaces": 666,
+      "current_previous_activity_differences": 17,
+      "stored_diffusivity_vs_previous_activity_differences": 0,
+      "minimum_absolute_wet_Nsqr": 2.584904133622057e-12,
+      "time_seconds": 31104000.0,
+      "iteration": 360
+    },
+    {
+      "label": "grid coordinate 0 endpoint, day 30",
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/baseline.npz",
+        "sha256": "e39dfa63bc292bac4393bb75a5886685dd8abdca096d7ef0aaf65aa61a07b759"
+      },
+      "shape": [
+        90,
+        40,
+        14
+      ],
+      "wet_internal_interfaces": 26178,
+      "current_unstable_interfaces": 536,
+      "previous_unstable_interfaces": 531,
+      "stored_convective_diffusivity_interfaces": 531,
+      "current_previous_activity_differences": 39,
+      "stored_diffusivity_vs_previous_activity_differences": 0,
+      "minimum_absolute_wet_Nsqr": 1.0540095517592046e-11,
+      "time_seconds": 2592000.0,
+      "iteration": 30
+    },
+    {
+      "label": "grid coordinate 0.05 endpoint, day 30",
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-thirty-day-study-gpu/admission-ordinary.npz",
+        "sha256": "ac736ffd61746040ccfdea302a7c67aa3e9dfd7ff6d4ac9849b6b02542d0aa7b"
+      },
+      "shape": [
+        90,
+        40,
+        14
+      ],
+      "wet_internal_interfaces": 26178,
+      "current_unstable_interfaces": 534,
+      "previous_unstable_interfaces": 535,
+      "stored_convective_diffusivity_interfaces": 535,
+      "current_previous_activity_differences": 39,
+      "stored_diffusivity_vs_previous_activity_differences": 0,
+      "minimum_absolute_wet_Nsqr": 5.685058108425875e-12,
+      "time_seconds": 2592000.0,
+      "iteration": 30
+    },
+    {
+      "label": "independent refined reference endpoint, day 30",
+      "source": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fixed-grid-reference-thirty-day-gpu/day-30.npz",
+        "sha256": "03d7e5f48e2146a366c1bb2b60a38867a29ae122197c2069d27bd7cd12645404"
+      },
+      "shape": [
+        180,
+        80,
+        29
+      ],
+      "wet_internal_interfaces": 218700,
+      "current_unstable_interfaces": 6595,
+      "previous_unstable_interfaces": 6641,
+      "stored_convective_diffusivity_interfaces": 6641,
+      "current_previous_activity_differences": 300,
+      "stored_diffusivity_vs_previous_activity_differences": 0,
+      "minimum_absolute_wet_Nsqr": 6.875628599076563e-14,
+      "time_seconds": 2592000.0,
+      "iteration": 60
+    }
+  ],
+  "coarse_activity_comparison": {
+    "coordinates": [
+      0,
+      0.05
+    ],
+    "same_index_current_activity_differences": 22,
+    "same_index_stored_diffusivity_activity_differences": 22,
+    "scope": "Same native topology at different vertical coordinates. These are not the failed +/-0.001 endpoints. No causal inference follows."
+  },
+  "failed_FD_endpoint_activity_available": false,
+  "missing_data": "Annual perturbation files contain observations only. Grid FD files contain profiles only; the ice probe contains surface forcing samples, not 3-D endpoint Nsqr. No complete per-step convective masks are saved.",
+  "source_hypotheses": [
+    "With prognostic TKE disabled, set_tke_diffusivities still switches kappaH from 1e-5 to 1 m2/s at Nsqr<0. Density compensation can leave finite T/S gradients near that boundary. Per-step activity and coefficient differences must be measured before attribution.",
+    "Nonstable neutral quadrature, Superbee branches and pressure-solver rounding remain alternatives. At zero control K_iso_steep equals K_iso_0, suppressing a simple K11/K22 floor-to-taper jump; neutral mask differences alone do not demonstrate a discontinuity."
+  ],
+  "proposed_next_test": "Replay the already tested thirty-day grid coordinates 0.05 and +/-0.001, preserving sources, settings and ordinary endpoint profiles. Record input-slot Nsqr<0 and actual kappaH at every step. Save first changed-interface inputs and independently reconstruct the original vertical T/S mixing solve and its flux. Only if a coefficient jump is observed consider a separately specified frozen-activity diagnostic; do not adopt it as physics or relax a failed gate.",
+  "mechanism_identified": false,
+  "original_numerical_admission_passes": false,
+  "acceptance_criteria_changed": false,
+  "new_ocean_steps": 0,
+  "new_AD_calls": 0,
+  "noisy_fit_performed": false,
+  "grid_fit_performed": false,
+  "scope": "Saved-array arithmetic and source-compatible hypothesis ranking. Positive/negative asymmetry does not identify a branch, compiler transformation or inaccurate derivative. Endpoint activity counts do not establish trajectory mask switching, and refined-grid counts are not compared indexwise. All original scientific and derivative failures remain failed."
+}

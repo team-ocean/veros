@@ -1,0 +1,29 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_compensated_history_saved_v1.py",
+    "sha256": "b4836b097a5a4b3a34b0c5079af7e14542cae04c8a5dc618f305f1fa7a6353e1"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-history-v1.json",
+    "sha256": "c31d9aab613a6279b2897d3eec296891a9a82aa9159da5747a17fb948488103d"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-compensated-history-v1-guard.json",
+    "sha256": "8ac84b84398fe2782decb696f6c067516e5af8b96a5cb032105b669f724bf6d0"
+  },
+  "moment_reference": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-decimal-local-saved-v1.json",
+    "sha256": "93d64a6d12b345c51e7f8c98e52c7e6f41b6c714deae038a5359e2b21b861349"
+  },
+  "question": "Does independent90digit absolute-state replay verify the full37step compensated residual-preserving native-baseline response?",
+  "criteria": "Original radii and minimumTaylor1.8. Full work error<1percent independently resolved original curvature, each finite field relative2e-12, independent root1e-60, nonnegative physical/background energy, exact forced-linear energy identity with explicitly retained baseline defects, conservative transport/inventory, limiting native reserve fixed.",
+  "budget": {
+    "timeout_seconds": 90,
+    "process_memory_mib": 1200,
+    "maximum_reference_roots": 296,
+    "maximum_reference_evaluations": 9000,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "Stop on first independent root/field/budget/physics/curvature error. This verifies only the specified residual-preserving physical map; ordinary native fullwindow failure and all remaining gates stay unchanged."
+}

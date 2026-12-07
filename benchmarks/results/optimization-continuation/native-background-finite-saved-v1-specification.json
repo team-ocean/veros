@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_finite_saved_v1.py",
+    "sha256": "be1d804d61ac3c7a4c170de946b20614a5dd23c179aa93078c65c137ecb9aa5e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-cpu/result.json",
+    "sha256": "794f7640ad00859b785eab78c366ab96d6e3c871ee729478c77bcf698aadeba3"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-finite-v1-guard.json",
+    "sha256": "7e4423189a552fa7cf722a71842d6a5a58c324401638ef9a5a45e2ce88c87323"
+  },
+  "question": "Independently verify1792new V6physical pairs, original time/source and ownbackground screens, cumulative physicalwork finiteprediction at+.005,1percent predicted-effect numericalcontamination, and Taylor1.8using the two previously verified smaller positive trajectories.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "scope": "Same controlray, physicalequations and numericalcriteria; original nativebinary64 FDfailure retained; cached512pairs reused by frozen hash rather than reauditing unchanged physics."
+}

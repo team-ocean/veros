@@ -1,0 +1,114 @@
+{
+  "status": "actual_EOS5_positive_energy_friction_feedback_reference_verified_after_event_mapping_repair",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-prognostic-decision-v1.json",
+    "sha256": "5390611dec0622e622c01529af2dfca594cb0590065aaede8374601ccb4b0f72"
+  },
+  "mapping_diagnosis": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-mapping-v1-cpu/result.json",
+    "sha256": "38bbfce9547c6cb245da712d03dfc315bb26453f645d3b2d7737b752020e963d"
+  },
+  "event_mapping_repair": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-active-piecewise-v1-cpu/result.json",
+    "sha256": "66778e1c1a1902aee810470130fd25a721661de4e5b1f37c33e929b4e46a571f"
+  },
+  "converged_root_with_observer_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-v2-cpu/result.json",
+    "sha256": "f0900dd243f7afdb43163739506cbae158f21505b282de3e9986582bf264df85"
+  },
+  "physical_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v4-cpu/result.json",
+    "sha256": "0e1ada588d2028c36e354b79e8aabfc7bdb63dfbefc104ea792c2ce22fb7b278"
+  },
+  "reused_physical_partial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-cpu/result.json",
+    "sha256": "89c958d9700ec57eaaa41cfb29ba0f49f96576dabf189e038854e3f9639d8f12"
+  },
+  "reused_partial_terminal_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-column-active-saved-v2-guard.json",
+    "sha256": "b669621846694e44d3097339f7de4f9758154f38c764cd474e750c5564e7dee2"
+  },
+  "verified": {
+    "selected_column": {
+      "native_index": [
+        44,
+        8
+      ],
+      "longitude": 170.0,
+      "latitude": -54.0,
+      "kbot": 2,
+      "wet_levels": 14,
+      "active_viscosity_nodes": 11,
+      "maximum_viscosity_to_floor_ratio": 50.2297766687433,
+      "positive_source_excess_proxy_W": 3679689.9162164778,
+      "minimum_incoming_TKE": 1.2804376214710387e-06,
+      "physical_incoming_TKE_J": 2672195351779.098,
+      "profiles": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-feedback-screen-v1-cpu/active-column.npz",
+        "sha256": "16953e7fbd3a154780c761d80f5ee4eed66ba8093a4afb79c4b0bc6a0df763e4"
+      },
+      "selection": "Maximum captured positive-friction source weighted by viscosityexcess among whole-column nonnegativeTKE/EKE,stableN,nonnegativeEKErate andPr10profiles. Prefer identical14wetlevel/kbot2geometry. All inputs unchanged;sourceproxyis not a forward prediction."
+    },
+    "root_residual": 1.9374692822315962e-16,
+    "piecewise_vs80digit_mapping_error": 4.00639273066311e-17,
+    "maximum_event_reference_gap": 5.601387160916661e-18,
+    "local_bank_relative_error": 2.5271326893482327e-17,
+    "finite_energy_error_J": 0.00029797838661688484,
+    "carry_energy_error_J": -2.052162892584096e-07,
+    "work_reference_error_J": 5.900060220951973e-05,
+    "total_energy_residual_J": -0.00038257838661688484,
+    "source_recovery_error_J": 1.1664815247058868e-07,
+    "source_recovery_bound_J": 134.13553450380087,
+    "friction_credit_J": 1836002044.782389,
+    "friction_credit_from_viscosity_excess_J": 124230846.26902139,
+    "mixing_work_J": 3098297402280.7715,
+    "physical_TKE_initial_J": 2672195351779.098,
+    "physical_TKE_final_J": 1384051042803.437,
+    "dissipation_J": 2051989621415.364,
+    "finite_EKE_debit_J": 3860306712675.692,
+    "nonlinear_pressure_conversion_J": -451677198667.09106,
+    "background_fraction": 0.1373165694989799,
+    "mean_viscosity_minimum": 0.0002,
+    "mean_viscosity_maximum": 0.009157434322557183
+  },
+  "interpretation": "The unchanged stable170E/54Sprofile with nonnegative actualTKE now passes the coupled EOS5source/viscosity/thermal law,finite EKE withdrawal,strict continuous energy,conservative transport/dissipation and all original root/moment/energy/work criteria. Friction production above the viscosityfloor contributes124.23millionJ,well above the original source-recovery uncertainty. This exercises genuine coefficient/source feedback missing in the first column.",
+  "repair": "The original adaptivefloor-crossing map failed mean-viscosity agreement. Explicit nativefloor events under certified free-length/Pr10/monotone branches agree with independent80digitpiecewise propagation at4.01e-17relative mappingerror. The corrected root converged in64completed maps;an unnecessary65thconfirmationrequest caused observerfailure before evaluation. Cachedroot physicalchecks reusedpassedmoment/CN/source evidence;missingbudget checks completed without any further root ormappingevaluation.",
+  "scope": "One actual14level reference column and this explicitly declared physical/source/history initialization. No time-refinement,continuum,nativecarry/portableJAX,AD/usefulchange,inference,global/sourceclimate/adoption or rootuniqueness claim. PriorDOP/RK/root/observer/recovery failures remain. No physicalenergy clipping,source/forcing scale,tolerance or evaluationcap change.",
+  "cost": {
+    "activation_start_utc": "2026-11-16T16:51:51+00:00",
+    "recorded_utc": "2026-11-16T17:30:24.074495+00:00",
+    "activation_minutes": 38.55124158333333,
+    "scientific_decisions": 6,
+    "total_guarded_seconds": 36.654056891973596,
+    "root_maps_before_repair": 64,
+    "root_maps_after_repair": 64,
+    "new_root_maps_during_verification": 0,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "reporting_recovery": "Observercounter,missingwrapperclock,scalarserialization andassignment errors retained. Passed independentphysicalwork was reused ratherthanrepeated;these repairs consumed avoidableagent effort.",
+    "earlier_aggregate_active_effort": "unmeasured"
+  },
+  "next_bounded_decision": {
+    "question": "Does the generated friction-source history keep the next native Prandtl calculation inside the validated Pr10 branch?",
+    "purpose": "Prepare a meaningful matched-duration temporal screen of the accepted actual-column physical law. One-step energy closure and root accuracy do not establish time accuracy.",
+    "evidence": "Accepted actual170E/54Sroot/carry and its original native constitutive settings. Use the actual generated M*meanphysicalviscosity as next prior-source history,with unchanged nonnegative TKE and finite EKE. No new source/forcing or reset to zero source history.",
+    "minimal_test": "Saved-state algebra only:reconstruct rawviscosity and native Ri/Pr at the endpoint with new source history,plus identify Pr1/intermediate/Pr10 thresholds over the captured positive-energy range. Verify whether thermalraw=rawnu/Pr remains in the validated Pr10 branch or needs additional event branches.",
+    "budget": "30s512MiB,zero ODE/root/native/AD and no newcolumn trajectory. Source/state hashes and original coefficient1e-12/1e-11checks unchanged.",
+    "if_Pr10_remains_eligible": "Specify a paired uniform-time-halving experiment at the same total1800s/86400sclocks,carrying T/S/U/V/TKE/EKE and updatedsourcehistory. Freeze the original1percentinitialphysicalTKEallocation budget before launch;pairedscreen only,not continuum/order claim.",
+    "if_other_Pr_branches_enter": "Extend the same native Ri/Pr law into its exact piecewise-affine thermal branches before temporal roots. No replacing the native laggedsource rule with fixedPr10 or frozenzerohistory to make a testpass.",
+    "exit": "Stop source/phase/constitutive mismatch. No extra horizon,forcing/tolerance/evaluation escalation or global preparation. Nativeportableimplementation and derivative/usefulchange gates remain later requirements."
+  },
+  "engineering": {
+    "new_increment": "Research event-resolved mapping and independent reference saved with provenance;not a production interface.",
+    "missing": "Native portablefloat64/JAX implementation and derivative verification. The general native laggedPrandtl branches and time accuracy must be resolved before expanding physical scope.",
+    "existing_PR": "https://github.com/team-ocean/veros/pull/887",
+    "head": "cc35f539a112a8ad6558aabbcf9e6a59c0232b06",
+    "last_verified": "16successfulCIchecks;no mergeperformed."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "implementation_plan_and_scientific_criteria": "unchanged"
+  }
+}

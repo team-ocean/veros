@@ -1,0 +1,164 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "original initial shear distribution",
+      "passed": true
+    },
+    {
+      "name": "independently admitted paired physical baselines",
+      "passed": true
+    },
+    {
+      "name": "archived signed physical roots and reusable nominal path",
+      "passed": true
+    },
+    {
+      "name": "first negative carry diagnostic",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "unchanged native complete wet faces",
+      "passed": true
+    },
+    {
+      "name": "original face topology",
+      "passed": true
+    },
+    {
+      "name": "reproduce independent tracer, pressure and turbulence moments",
+      "passed": true
+    },
+    {
+      "name": "reproduce the actual incoming ocean state and ordered friction sources",
+      "passed": true
+    },
+    {
+      "name": "reproduce the admitted physical crossing branches",
+      "passed": true
+    },
+    {
+      "name": "same iteration and independent mixing work limits",
+      "passed": true
+    },
+    {
+      "name": "reproduce independent tracer, pressure and turbulence moments",
+      "passed": true
+    },
+    {
+      "name": "reproduce the actual incoming ocean state and ordered friction sources",
+      "passed": true
+    },
+    {
+      "name": "reproduce the admitted physical crossing branches",
+      "passed": true
+    },
+    {
+      "name": "same iteration and independent mixing work limits",
+      "passed": true
+    },
+    {
+      "name": "archived friction restores the exact stored tracer and turbulence",
+      "passed": true
+    },
+    {
+      "name": "native friction alone recreates the mismatch in the retained compensation",
+      "passed": true
+    },
+    {
+      "name": "same resolved density, turbulence and original independent work precision",
+      "passed": true
+    },
+    {
+      "name": "unchanged work gate through every phase and combined friction",
+      "passed": true
+    }
+  ],
+  "physical_roots": 2,
+  "momentum_stages": 0,
+  "completed_column_solves": 2,
+  "seconds": 22.765643869002815,
+  "last_root_RSS_MiB": 682.55859375,
+  "intervention": {
+    "archived": {
+      "cn_high": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "cn_low": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "end": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "Nnew": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "work": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "residual": {
+        "exact": true,
+        "maximum": 0.0
+      }
+    },
+    "native": {
+      "cn_high": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "cn_low": {
+        "exact": false,
+        "maximum": 8.131516293641283e-20
+      },
+      "end": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "Nnew": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "work": {
+        "exact": true,
+        "maximum": 0.0
+      },
+      "residual": {
+        "exact": false,
+        "maximum": 4.440892098500626e-16
+      }
+    }
+  },
+  "absolute_phase_work_delta_J": 3.855601734276079e-08,
+  "combined_work_delta_J": 1.3315812605995544e-08,
+  "east_friction_representation_verified": true,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_prepared_pair_prospective_east_carry_v1.py",
+    "sha256": "158d6e4a079561a69e764c1fab7947ace53cd5cde1a3a660360fe81b2449da70"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-prepared-pair-prospective-east-carry-v1-specification.json",
+    "sha256": "68efa3089f94dda239fd3e5a32a2aab8c63d4eb949943f9dd7faad8ce172d746"
+  }
+}

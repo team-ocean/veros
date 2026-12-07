@@ -1,0 +1,203 @@
+{
+  "status": "verified",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_recovery_v3.py",
+    "sha256": "5ea74dfaeb56a3192288b3d0b5de9752a412008b330d58ac50ef70b50646b80d"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-recovery-v3-specification.json",
+    "sha256": "de78a5b4dc4d501b720a6b5a361ddb9bf6130e7f7b3fb1f44e6acd3a0c5328a8"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/result.json",
+    "sha256": "67c5ea133a8e5e47cb0158bf77ed19328e0976097d88702ed1e6f1037154425f"
+  },
+  "failed_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu-guard.json",
+    "sha256": "20dfc6221bfcb422ffe1273ba58377270481077520558297475d0e0d9c2c3140"
+  },
+  "failed_log": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu-guard.log",
+    "sha256": "5f80798868e99f6d3fb29365e94e22f4eb8eff076910e303d05bd7c8725dbc44"
+  },
+  "serialization_failure_preserved": true,
+  "schema": {
+    "variables": 98,
+    "diagnostic_arrays": 45,
+    "flags": 2,
+    "total_arrays": 145
+  },
+  "physical_pairs_checked": 1792,
+  "newly_executed_model_steps": 0,
+  "AD_calls": 0,
+  "levels": [
+    {
+      "steps": 256,
+      "allocation": {
+        "actual_mixing_work_J": 7210373859.575572,
+        "TKE_heat_J": 25557626140.408592,
+        "physical_shear_J": 0.0,
+        "initial_bank_J": 32768000000.0,
+        "remaining_TKE_J": 0.01583373342224095,
+        "PE_gain_J": 7210373833.905265,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 119008.77802812852,
+        "maximum_dimensionless_rate": 0.1402905493557046,
+        "limited_column_steps": 0
+      },
+      "all_payloads_and_physical_pairs_verified": true,
+      "maximum_energy_residual_to_bound": 0.16531585694903408,
+      "maximum_relative_W_bank_residual": 2.314682387878601e-16,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-256/steps.jsonl",
+        "sha256": "269b9d7fe5736bff41bd03613ea23095bcfbc6d7a037d7900ef2893cd2c825db"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-256/initial.npz",
+        "sha256": "015354563f09f5f5f24099ecf8ec160b18771fb1a0da7aaa15e81a29019abfc3"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-256/step-0256.npz",
+        "sha256": "8a3172ea465bf3832833aef94c7e9b229eb6cf8fb4bde7a27efa5b32e301949a"
+      }
+    },
+    {
+      "steps": 512,
+      "allocation": {
+        "actual_mixing_work_J": 6881986938.044265,
+        "TKE_heat_J": 25886013061.946884,
+        "physical_shear_J": 0.0,
+        "initial_bank_J": 32768000000.0,
+        "remaining_TKE_J": 0.00884824599798342,
+        "PE_gain_J": 6881986855.574412,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 238017.58597196717,
+        "maximum_dimensionless_rate": 0.0701452746778523,
+        "limited_column_steps": 0
+      },
+      "all_payloads_and_physical_pairs_verified": true,
+      "maximum_energy_residual_to_bound": 0.1742323599708367,
+      "maximum_relative_W_bank_residual": 2.603137968834284e-16,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-512/steps.jsonl",
+        "sha256": "00f2652c8354249a1b2840e7951aec9fa8dbc113de86d02d26a252ce28a3ed38"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-512/initial.npz",
+        "sha256": "015354563f09f5f5f24099ecf8ec160b18771fb1a0da7aaa15e81a29019abfc3"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-512/step-0512.npz",
+        "sha256": "4c78d79e2eb930241c32235afb53cec2afba3693d7359ab35f92895456e3d79c"
+      }
+    },
+    {
+      "steps": 1024,
+      "allocation": {
+        "actual_mixing_work_J": 6717793471.067897,
+        "TKE_heat_J": 26050206528.925556,
+        "physical_shear_J": 0.0,
+        "initial_bank_J": 32768000000.0,
+        "remaining_TKE_J": 0.006560045608088401,
+        "PE_gain_J": 6717793565.537066,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 476035.2018899096,
+        "maximum_dimensionless_rate": 0.03507263733892615,
+        "limited_column_steps": 0
+      },
+      "all_payloads_and_physical_pairs_verified": true,
+      "maximum_energy_residual_to_bound": 0.18186248452440923,
+      "maximum_relative_W_bank_residual": 2.9191500759003164e-16,
+      "journal": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-1024/steps.jsonl",
+        "sha256": "09a0b86c2175a3483d76a73d61949ba43bad9b14210a62106cd2c10d702fa68a"
+      },
+      "initial": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-1024/initial.npz",
+        "sha256": "015354563f09f5f5f24099ecf8ec160b18771fb1a0da7aaa15e81a29019abfc3"
+      },
+      "final": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-temporal-continuation-v2-cpu/steps-1024/step-1024.npz",
+        "sha256": "2fa74ee4e5ba4bb7cc58f6fcbe760a0c4d3fd3a3560689e8708dd4e026c34b67"
+      }
+    }
+  ],
+  "preserved_hourly_allocation": {
+    "actual_mixing_work_J": 27086024099.22205,
+    "TKE_heat_J": 5467696891.924346,
+    "physical_shear_J": 0.0,
+    "initial_bank_J": 32768000000.0,
+    "remaining_TKE_J": 214279008.8536044,
+    "PE_gain_J": 27086024104.396564,
+    "BE_heat_J": 0.0,
+    "independent_recovery_bound_J": 464.8836089478129,
+    "maximum_dimensionless_rate": 35.914380635060375,
+    "limited_column_steps": 4
+  },
+  "temporal_gates": {
+    "initial_bank_J": 32768000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 328386978.3308525,
+        "fine_difference_J": 164193290.0373459,
+        "fine_difference_initial_bank_fraction": 0.005010781556315487,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357026.3640000957,
+        "fine_recovery_floor_J": 714052.7878618768,
+        "order_resolved": true,
+        "observed_order": 1.0000017496507914,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 328386921.53829193,
+        "fine_difference_J": 164193466.97867203,
+        "fine_difference_initial_bank_fraction": 0.0050107869561362315,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357026.3640000957,
+        "fine_recovery_floor_J": 714052.7878618768,
+        "order_resolved": true,
+        "observed_order": 0.9999999454396524,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357026.3640000957,
+        "fine_recovery_floor_J": 714052.7878618768,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 0.0069854874242575304,
+        "fine_difference_J": 0.002288200389895018,
+        "fine_difference_initial_bank_fraction": 6.983033416427667e-14,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357026.3640000957,
+        "fine_recovery_floor_J": 714052.7878618768,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": 0.6215890667376556,
+      "TKE_heat_J": -0.6281283458557498,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": 0.006539276393037243
+    },
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "seconds": 67.61102353001479,
+  "decision": "Completed trajectories and full payload/physical equations are reconstructed from immutable journals. The original serialization failure and hourly control remain preserved. Read the unchanged temporal gate result and its scope; no global adoption, extra timestep, or boundary derivative follows."
+}

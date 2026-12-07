@@ -1,0 +1,309 @@
+{
+  "status": "error",
+  "revision": "8c0bdbb6162124a8649e7418fc9a4e2172c84e70",
+  "forcing_md5": "1fc86f88acd820da078c8da5873cfa01",
+  "forcing_sha256": "0ae0b34729c25c0c3f1c7039f18a3eeef30336b6a1edc142a81450892dbb1c56",
+  "producer_sha256": "af9942d0545a75a5a42bcf8f14c10b403aa98ee9512e239dd79074e8231bb9e3",
+  "record_source_sha256": "4fc150516b01f020e4428b0c72917d5029afa821a0506d7e8334b18576831935",
+  "original_kernel_sha256": {
+    "tke": "235b14725ca1d49a6a3ade8fd3c3f8f2093399e481035e919a7076c270dbe1b0",
+    "eke": "9285bd01a9b69ae91417c72ffe0de490d0eb13b172302fc88d7ef0c614a748e7"
+  },
+  "native_cpu_tdma_sha256": "7cda78920df72ba04c9471b5f4495a0fb1e49e8011d47273727d7df4911b8f95",
+  "time_averaging_disabled": true,
+  "shared_immutable_initial_fills": {
+    "requested": 144,
+    "unique": 21
+  },
+  "jax": "0.11.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "enable_take_P_diss_adv_from_tke": false,
+  "steps": [
+    {
+      "step": 1,
+      "seconds": 144.53595290700468,
+      "tke": {
+        "argmin": [
+          0,
+          17,
+          109
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.0011518978472138887,
+        "final_minimum": 0.0,
+        "interior_negative_rhs": 2,
+        "interior_negative_rhs_without_both_vertical_terms": 2,
+        "interior_negative_rhs_without_vertical_conversion": 2,
+        "interior_nonzero_advection_work": 3246705,
+        "negatives": [
+          0,
+          8398,
+          46336,
+          37940,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 3.3946153782712907e-11,
+          "P_diss_adv": -0.00034461332046979194,
+          "P_diss_nonlin": 0.0,
+          "P_diss_v": 0.0,
+          "eke_diss_iw": 0.0,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.0,
+          3.3946153782712907e-11,
+          -1.3086757053176726e-10,
+          -1.3086757053176726e-10,
+          0.0
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.0001953545267136228,
+        "final_minimum": 1.2924643347567588e-118,
+        "negatives": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          0.0,
+          0.0,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118,
+          1.2924643347567588e-118
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "wave_negative_cells": 0,
+      "wave_energy_min": 0.0,
+      "wave_dissipation_integral": 0.0,
+      "tke_floor_integral": 2122663.93643324,
+      "tke_floor_max": 9.831857045127327e-09,
+      "zonal_velocity_max": 0.20636872241020635,
+      "meridional_velocity_max": 0.39353645273667626
+    },
+    {
+      "step": 2,
+      "seconds": 101.59135311299906,
+      "tke": {
+        "argmin": [
+          0,
+          13,
+          108
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.0844596120750259,
+        "final_minimum": 0.0,
+        "interior_negative_rhs": 1763,
+        "interior_negative_rhs_without_both_vertical_terms": 0,
+        "interior_negative_rhs_without_vertical_conversion": 9508,
+        "interior_nonzero_advection_work": 3246910,
+        "negatives": [
+          0,
+          10146,
+          40354,
+          31980,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 3.0044897199454084e-11,
+          "P_diss_adv": -4.296953834560379e-07,
+          "P_diss_nonlin": -1.787603505336813e-12,
+          "P_diss_v": 1.23912751176397e-10,
+          "eke_diss_iw": 5.662091570286851e-13,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          7.532625491294427e-11,
+          -1.6740691855691816e-11,
+          -1.6055797737460713e-12,
+          -1.6055797737460713e-12,
+          0.0
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          293,
+          119,
+          85
+        ],
+        "final_crossings_by_stage": [
+          1,
+          0,
+          0
+        ],
+        "final_maximum": 0.0009457788428894634,
+        "final_minimum": -3.67055133664629e-29,
+        "negatives": [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 3.789057102775589e-29,
+          "P_diss_skew": -7.517032792823663e-44
+        },
+        "stage_values_at_final_minimum": [
+          3.1210809564902605e-34,
+          -3.789025891966017e-29,
+          -3.6709602001384874e-29,
+          -3.6709602001384874e-29,
+          -3.67055133664629e-29
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "wave_negative_cells": 0,
+      "wave_energy_min": 2.5586356971298083e-13,
+      "wave_dissipation_integral": 150562773.15148115,
+      "tke_floor_integral": 1980302.384305608,
+      "tke_floor_max": 9.876696697155244e-09,
+      "zonal_velocity_max": 0.2703449195258661,
+      "meridional_velocity_max": 0.4836368074391106
+    },
+    {
+      "step": 3,
+      "seconds": 115.94049348199769,
+      "tke": {
+        "argmin": [
+          0,
+          13,
+          109
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.07687601247782955,
+        "final_minimum": 0.0,
+        "interior_negative_rhs": 587,
+        "interior_negative_rhs_without_both_vertical_terms": 10,
+        "interior_negative_rhs_without_vertical_conversion": 18702,
+        "interior_nonzero_advection_work": 3246910,
+        "negatives": [
+          0,
+          8954,
+          34621,
+          26287,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_bot": 0.0,
+          "K_diss_v": 7.744321269151888e-11,
+          "P_diss_adv": -8.227877770298138e-07,
+          "P_diss_nonlin": -6.265146458401809e-12,
+          "P_diss_v": 1.9440266763618e-10,
+          "eke_diss_iw": 2.0932588877867494e-12,
+          "eke_diss_tke": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          6.356724208946947e-11,
+          -4.656422477958759e-11,
+          -3.004951002401404e-12,
+          -3.004951002401404e-12,
+          0.0
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "eke": {
+        "argmin": [
+          31,
+          79,
+          54
+        ],
+        "final_crossings_by_stage": [
+          0,
+          0,
+          0
+        ],
+        "final_maximum": 0.001957418101701584,
+        "final_minimum": 8.597205007672946e-116,
+        "negatives": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sources_at_final_minimum": {
+          "K_diss_gm": 0.0,
+          "K_diss_h": 0.0,
+          "P_diss_hmix": 0.0,
+          "P_diss_iso": 0.0,
+          "P_diss_skew": 0.0
+        },
+        "stage_values_at_final_minimum": [
+          4.6498414342995545e-117,
+          4.6498414342995545e-117,
+          8.597205007672946e-116,
+          8.597205007672946e-116,
+          8.597205007672946e-116
+        ],
+        "wet": 3283827,
+        "wet_nonfinite": 0
+      },
+      "wave_negative_cells": 0,
+      "wave_energy_min": 1.6448144697179218e-12,
+      "wave_dissipation_integral": 169434537.55744332,
+      "tke_floor_integral": 1801286.9633760608,
+      "tke_floor_max": 9.832731822796441e-09,
+      "zonal_velocity_max": 0.3336761997080647,
+      "meridional_velocity_max": 0.598522605696384
+    }
+  ],
+  "AD_calls": 0,
+  "matched_settings_sha256": "e326f116d3e3e3b59cf600c60bb1bc53aedc14d721768b2d062be931388116e7",
+  "wet_mask_sha256": "c6f7d3bc25e4c263400d97bdc79159fde7410560d82b826a94d9a9723db4fa83",
+  "stop_reason": null,
+  "returncode": -15,
+  "resource_budget": {
+    "timeout_seconds": 1100,
+    "process_memory_mib": 11000,
+    "available_reserve_mib": 1800,
+    "sampled_peak_process_tree_mib": 6422.87109375,
+    "seconds": 437.36109888800274
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "commitment": "M3 / G3",
+  "question": "Does the vertical transport associated with sharp-front entrance-to-midpoint exchange persist in the last hour of the saved smooth prescribed-density paths?",
+  "section_history": "passage-section-history-v2.json",
+  "section_history_sha256": "3da31d9779528ffc80a848efd4da4e8a6252d81ca0360740f34e3763325e29e3",
+  "section_spec": "passage-section-history-v2-specification.json",
+  "section_spec_sha256": "f5240fa84ea60a2120116bbfd621246873e3cc7da8eebc593caf7f03b3a69699",
+  "sharp_endpoint": "passage-ridge-volume-v1.json",
+  "sharp_endpoint_sha256": "58569a4302c57e579cf3fa529c999a4809627b236495894c2389cf79f6ede876",
+  "producer_sha256": "7cb14fb449e1c55c9e4abb4ff5842b5421d514f6742156ee8e72cad8e0da2c6f",
+  "transverse_bounds_m": [40000, 80000],
+  "aperture_depth_m": 175,
+  "window_steps": 48,
+  "validation": "Reconstruct local vertical transport from horizontal face-volume divergence and independently telescope the slab boundary transports. Verify zero sidewall and bed transport, bitwise terminal horizontal velocities, all four saved endpoint interior vertical profiles and surface storage, and the saved horizontal section and west storage series. Use the existing 1e-12 relative and absolute Sv oracle limits.",
+  "decision": "Report, for each grid and prescribed-density policy, the last-hour count with sustained vertical redistribution signatures on both half-ridges. At each step require positive entrance-to-midpoint paired contrast at both sides, at least 90% of that contrast retained by depth-layer aggregation, predominant west upward and east downward transport of at least half the respective contrast, and a surface flux magnitude below 10% of each interior extremum. A signature on all 48 steps of both resolutions would justify retaining the vertical diagnostic for that policy. Otherwise report its timing and separate the limiting conditions. These are exploratory interpretation thresholds for the saved paths, without changing the existing spatial criterion or assessing material transport.",
+  "minimum_layer_contrast_retained": 0.9,
+  "minimum_internal_fraction": 0.5,
+  "maximum_surface_fraction": 0.1,
+  "budget": {
+    "timeout_seconds": 25,
+    "process_memory_mib": 512,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "ad_calls": 0,
+    "gpu_calls": 0
+  }
+}

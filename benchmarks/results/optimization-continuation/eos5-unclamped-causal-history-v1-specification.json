@@ -1,0 +1,29 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_unclamped_causal_history_v1.py",
+    "sha256": "379b49db0e64aeaa91755036ee8f01a5009964a3b9ba7d712c1c3fe20955bcb9"
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_column_reference_v2.py",
+      "sha256": "1b4b676335e254a18a11107a3468249c4b5461ac32d753bbec236d03c1a07246"
+    }
+  ],
+  "physical_step": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-unclamped-first-step-v1-cpu/result.json",
+    "sha256": "d408985e26ca3e1fa972c4587406ade36cecd41a44c996db029fe671f35fed84"
+  },
+  "question": "Does the newly generated causal column history retain a distinction between exact preceding shear and the current-viscosity interpretation?",
+  "hypothesis": "TheactualunclippedprofilecontinueswithdifferentthermalratesunderthereconstructedpreviousCNshearandcurrent-viscosityhistory.",
+  "alternative": "Itsownnext-stepstartisclamped/thermallyidentical;thatcomparisonwouldbeuninformativeandtheinitialalignednative-historyintervalneedsexplicitrecorded-stressratherthankinematiclabel.",
+  "criteria": "Original500epssourceownershipandresolved1e-13raw-thermalnonidentitydiagnostic;no newphysicalacceptancethreshold.",
+  "budget": {
+    "timeout_seconds": 15,
+    "process_memory_MiB": 512,
+    "nodes": 4,
+    "new_roots": 0,
+    "new_trajectories": 0,
+    "new_AD": 0
+  },
+  "stop_rule": "Firstlineage/precision/resourcefailurestops. Changedratesadmitown-historyphysicalcomparison;identicalratesadmitonlyexplicitlylabelledinitialrecorded-stresscomparison.Nochangedstate/source/control/criterion/cap."
+}

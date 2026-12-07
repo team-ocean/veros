@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 8 items / 5 deselected / 3 selected
+
+test/scipy_jax_residual_test.py::test_geometry_coefficients_and_boundary_pullback[1.0] Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+PASSED
+test/scipy_jax_residual_test.py::test_geometry_coefficients_and_boundary_pullback[100000000.0] 

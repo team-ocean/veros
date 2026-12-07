@@ -1,0 +1,82 @@
+{
+  "assignment": "ENG-1",
+  "status": "passed",
+  "regression_invocations": 1,
+  "passed_tests": 84,
+  "pytest_seconds": 164.34,
+  "new_ocean_simulations": 0,
+  "source": {
+    "pr": "https://github.com/team-ocean/veros/pull/919",
+    "published_stack_base": "3a8a564fe110cdd345481398b5b09befebe19062",
+    "published_head": "846c25493301c53ddc7716f5c9d0793dff495655",
+    "local_commit": "cb015c08a6188d4b78b1de3ab3b617371bf2bb54",
+    "patch": {
+      "path": "benchmarks/results/optimization-continuation/eng-1-prepared-pair-tangent.patch",
+      "sha256": "84ca9ab50a3b04e036ef867e80a772f6f063774c3e6e7f3052306f9b4e3201ba"
+    },
+    "fixture": {
+      "path": "build/optimization-eng-1/source/test/reference_data/prepared_pair.json",
+      "sha256": "56e775acd93fbb475566299e6009dfd09f90d645914966f7fc68cd735d3a3ae2"
+    }
+  },
+  "runtime": {
+    "python": "3.14.4",
+    "jax": "0.11.2",
+    "jaxlib": "0.11.2",
+    "numpy": "2.5.3",
+    "pytest": "9.1.1",
+    "nanobind": "3.1.0",
+    "tdma_cpu": {
+      "path": "build/optimization-eng-1/source/veros/core/special/tdma_cpu_.abi3.so",
+      "sha256": "2ec9f7bde5b0ccfb60a84c10ea1294004481af433f9ad8afaef2289cc5d9c312"
+    },
+    "tdma_build_jaxlib_headers": "0.7.2",
+    "cpu_affinity_count": 4,
+    "environment": {
+      "JAX_PLATFORMS": "cpu",
+      "JAX_ENABLE_X64": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "UCX_TLS": "self",
+      "MPIR_CVAR_CH4_SHM_ENABLE": "0"
+    }
+  },
+  "command": [
+    "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-ra",
+    "--backend",
+    "jax",
+    "test/prepared_column_energy_test.py",
+    "test/prepared_column_events_test.py",
+    "test/prepared_column_floored_history_test.py",
+    "test/prepared_column_native_test.py",
+    "test/prepared_column_preceding_shear_test.py",
+    "test/prepared_column_response_test.py",
+    "test/prepared_column_startup_test.py",
+    "test/prepared_pair_test.py",
+    "test/tdma_ffi_test.py"
+  ],
+  "log": {
+    "path": "benchmarks/results/optimization-continuation/eng-1-prepared-pair-regression.log",
+    "sha256": "250679cc805b6bad83f28a55369bf0f2f8eac240e1ab7fdfda7d11e9ff7d3a32"
+  },
+  "reference": {
+    "path": "benchmarks/results/optimization-continuation/eos5-shared-pair-first-corrected-tangent-decision-v1.json",
+    "sha256": "8764e01e6e3a82c9e9f274e1d4284277aa2dca5217287b75076cb59d2741025e"
+  },
+  "first_interval_work_slope_J_per_unit_log_energy": {
+    "west": 96593374381.00005,
+    "east": 91520024.68173192
+  },
+  "absolute_work_tolerance_J": 0.01,
+  "resource_budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 3072,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1211.50390625,
+    "seconds": 165.76102715600007
+  }
+}

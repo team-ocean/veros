@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_coarse_solver_v1.py",
+    "sha256": "ef5a93e0fd383946a19fdc6c1701d70980aca27f30fa41479d2ad50808efcfd5"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-midpoint-production-hourly-v1-cpu/result.json",
+    "sha256": "4c5b3acf4bcf509fc3a7d61e35d42fef788b4a90dc3b4b3632e7f0c5af9e1a6a"
+  },
+  "independent_solver": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_derivatives_v1_saved_verification.py",
+    "sha256": "cddf71106fed2cdf54d14802c9067c71fdfea962d237da2d66f9a372bed03735"
+  },
+  "column": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1.json",
+    "sha256": "b3292bdcdc43b20bb0190ea16cd82a83ea54a084966593363805e55f24b3ff12"
+  },
+  "question": "Is the coarse native discrepancy explained by truncating the fixed-point root after32iterations?",
+  "independent_checks": "All four columns: independent CN equations, staggered midpoint source, matrix-exponential energy moments at actual coefficient, coupled coefficient and bank residual failures. Independent NumPy fixed-point map must reproduce native32iteration coefficient and converge to saved verified coarse column root. Diagnose local spectral radius by centered finite differences only.",
+  "controls": "Same coarse saved state and equations. Replay512iterations, select the smallest power of two at least twice the first index reaching1e-14absolute factor residual, bounded by512. No timestep, parameter, acceptance or physics change.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "maximum_column_map_calls": 524,
+    "new_native_steps": 0,
+    "AD_calls": 0
+  },
+  "stop_rule": "No iteration-budget repair if replay fails to reproduce native or converge to independent root. Preserve32iteration failure and all original coarse time failures."
+}

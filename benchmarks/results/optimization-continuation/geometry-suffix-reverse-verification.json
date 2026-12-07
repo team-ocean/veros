@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_suffix_reverse_verification.py",
+    "sha256": "a47fa50d0417832b0f609be118a0c16189c7ce8b5c1300d66c1136f47ef6c05c"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-salt-cell-verification.json",
+      "sha256": "4fd57242f8e5bdfef5a2b6f68aeac2205b16141d0fb943ce599b0cd1a4d42d49"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-thermo-suffix-salt-reverse-released-gpu/result.json",
+      "sha256": "77820f2e12fc3219c5962e1c8d2288c9a8add36431d282e23d00eabb7e3c3892"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-thermo-suffix-salt-reverse-released-gpu-guard.json",
+      "sha256": "f487d3c7d0dec864ead8952244098b1ea8fc799cd2fbe5a894416b11abf3d4ea"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-thermo-suffix-propagated-salt-gpu/result.json",
+      "sha256": "c8a6161ee46258c5ad1f1b5e188763f5bf231dfc83ca57df6fe74ae37f0fc986"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-localization-unique-gpu/result.json",
+      "sha256": "c40a817534d9b8f8e8748e2e5f5f84e42939ddde76fdedd24e71a866ee97b5dd"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-native-step-salt-cell-finite-difference-gpu/result.json",
+      "sha256": "11d77d9772cc9bf31bf311606a1c9d8a52fae71f4fda418a86ea7b7ead2edd0a"
+    }
+  ],
+  "selected_index": [
+    87,
+    29,
+    4,
+    1
+  ],
+  "staged_adjoint_contraction": -0.008040711191639016,
+  "native_jvp_contraction": -0.008040711191639016,
+  "original_checkpoint_contraction": -0.007911168135138893,
+  "staged_transpose_matches": true,
+  "original_checkpoint_transpose_matches": false,
+  "original_rtol": 1e-05,
+  "original_atol": 1e-09,
+  "fd_supports_staged_reverse": true,
+  "native_suffix_primal_and_tangent_bitwise_equal": true,
+  "prefix_nonzero_tangent_fields": [
+    "salt"
+  ],
+  "guarded_seconds": 100.71741428103996,
+  "peak_process_tree_mib": 1934.6484375,
+  "production_change_adopted": false,
+  "original_full_gate_cleared": false,
+  "completed_case": false,
+  "scope": "The forward-verified native suffix reverse matches the selected deep-salinity native JVP and its ordinary FD plateau. The original full-step checkpoint gradient still fails. Fresh-process execution, heap controls and improved shared memory permit completion; their individual effects are not separated. This supports an execution/factorization investigation, not a unique compiler cause, general suffix Jacobian, production remedy or complete trajectory acceptance."
+}

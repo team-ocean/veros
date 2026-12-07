@@ -1,0 +1,1311 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_verification.py",
+    "sha256": "c5f4bf47e9bb670b63bf80137923e4fa2e25d38678c2c628580cb87d9a140bd3"
+  },
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-study-v3-gpu/result.json",
+      "sha256": "02b7fa291492b107e38047c870836040362bfc7102070979cd66f161be6ead17"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-study-v3-gpu-guard.json",
+      "sha256": "372429dfdd32c5c198736ff4ce403814526fe9cf1a3c62614fa635f541bd9eb1"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-study-gpu/result.json",
+      "sha256": "0b5386e16f8f8030f96bb1d38427e48994e001ba946631e9cf4768d3b9933b5d"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-startup-tests.log",
+      "sha256": "aae0384eba31d5941f01f1958c62f4699199a4d1e7c5ec15b915654c28a0532f"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-response-verification.json",
+      "sha256": "a5e6d0a7083baf09a7696e2ae1687e06551f92bb0f3e1d9b69419cb6d1ff45f4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-stratified-rest-verification.json",
+      "sha256": "da2dd5f815b9c682a259f321a1eb06cd36fadfb8cb37aaecad63076c5d86c5ca"
+    }
+  ],
+  "worker_status": "measured",
+  "worker_stage": "complete",
+  "original_startup_diagnostic_failure_preserved": true,
+  "numerical_tolerances_changed": false,
+  "original_rest_and_refinement_failures_preserved": true,
+  "experimental_pressure": {
+    "original": {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    "override": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-pressure-study-v3-gpu/experimental_prepare_forcing.py",
+      "sha256": "50cd240171ccfc4b5feaaa45dde3350e8bc6d3cf8ea493b1536fe5b7813ec61f"
+    },
+    "installer": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_pressure_override.py",
+      "sha256": "556b60cfc3f665d33ee3e6301069709157ac20a15c19248ae3f6ac3710eaca6b"
+    },
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+      "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+    },
+    "scope": "Experimental linear-EOS, partial-cell, energy-disabled shared-face quadrature. Existing production sources and pressure/enthalpy path unchanged.",
+    "changed_expressions": "Hydrostatic construction and the two pressure jumps only; complete remaining AST restored identically."
+  },
+  "override_AST_matches_exact_declared_changes": true,
+  "physical_adoption": false,
+  "stratified_rest_endpoint_actual_kappaH_zero": true,
+  "strict_stored_fraction_failures": [
+    {
+      "label": "finite-155",
+      "stored_minimum_fraction": 0.09999999999999998,
+      "strict_fraction_ge_point_one": false,
+      "exact_depth_bound_m": 155.0,
+      "physical_depth_m": 155,
+      "native_depth_bound_passes": true
+    }
+  ],
+  "samples": [
+    {
+      "label": "stratified-zero-mixing-rest",
+      "depth_m": 175.0,
+      "refinement": 1,
+      "entrance_area_m2": 7000000.0,
+      "excavation_volume_m3": 70000000000.0,
+      "independently_integrated_pressure_maximum_error": 9.568084172184577e-17,
+      "flow_sv": [
+        1.164889056480555e-17,
+        1.1648842078694693e-17,
+        4.8486110856398476e-23,
+        1.1648842078694693e-17,
+        -4.8486110857771406e-23
+      ],
+      "relative_inventory_drift": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "label": "coarse-baseline",
+      "depth_m": 175.0,
+      "refinement": 1,
+      "entrance_area_m2": 7000000.0,
+      "excavation_volume_m3": 70000000000.0,
+      "independently_integrated_pressure_maximum_error": 3.735076484212563e-16,
+      "flow_sv": [
+        0.17866849063544596,
+        0.174984209046688,
+        0.0036842815887579644,
+        0.174984209046688,
+        -0.003684281588757694
+      ],
+      "relative_inventory_drift": [
+        1.9258471801745588e-15,
+        1.5118935626931865e-15
+      ]
+    },
+    {
+      "label": "FD-1-plus",
+      "depth_m": 176.0,
+      "refinement": 1,
+      "entrance_area_m2": 7040000.0,
+      "excavation_volume_m3": 70400000000.0,
+      "independently_integrated_pressure_maximum_error": 5.345116710353537e-16,
+      "flow_sv": [
+        0.1811234891769275,
+        0.17724724787510718,
+        0.003876241301820326,
+        0.17724724787510718,
+        -0.0038762413018200983
+      ],
+      "relative_inventory_drift": [
+        1.9257708374854664e-15,
+        1.5118366732605143e-15
+      ]
+    },
+    {
+      "label": "FD-1-minus",
+      "depth_m": 174.0,
+      "refinement": 1,
+      "entrance_area_m2": 6960000.0,
+      "excavation_volume_m3": 69600000000.0,
+      "independently_integrated_pressure_maximum_error": 4.1145472445824893e-16,
+      "flow_sv": [
+        0.1762132501889333,
+        0.17272460234421305,
+        0.00348864784472025,
+        0.17272460234421305,
+        -0.00348864784472
+      ],
+      "relative_inventory_drift": [
+        1.9259235447425873e-15,
+        1.6799449515638271e-15
+      ]
+    },
+    {
+      "label": "FD-0.3-plus",
+      "depth_m": 175.3,
+      "refinement": 1,
+      "entrance_area_m2": 7012000.0,
+      "excavation_volume_m3": 70120000000.0,
+      "independently_integrated_pressure_maximum_error": 4.684837587309865e-16,
+      "flow_sv": [
+        0.17940501959589578,
+        0.17566275905333847,
+        0.003742260542557312,
+        0.17566275905333847,
+        -0.0037422605425570504
+      ],
+      "relative_inventory_drift": [
+        1.925824275070747e-15,
+        1.5118764954138402e-15
+      ]
+    },
+    {
+      "label": "FD-0.3-minus",
+      "depth_m": 174.7,
+      "refinement": 1,
+      "entrance_area_m2": 6988000.0,
+      "excavation_volume_m3": 69880000000.0,
+      "independently_integrated_pressure_maximum_error": 4.75097391983148e-16,
+      "flow_sv": [
+        0.17793193988912565,
+        0.1743059679616132,
+        0.0036259719275124344,
+        0.1743059679616132,
+        -0.003625971927512174
+      ],
+      "relative_inventory_drift": [
+        1.7653809133101855e-15,
+        1.5119106303578753e-15
+      ]
+    },
+    {
+      "label": "FD-0.1-plus",
+      "depth_m": 175.1,
+      "refinement": 1,
+      "entrance_area_m2": 7004000.0,
+      "excavation_volume_m3": 70040000000.0,
+      "independently_integrated_pressure_maximum_error": 4.458239333260394e-16,
+      "flow_sv": [
+        0.17891400282692885,
+        0.1752103580202012,
+        0.00370364480672764,
+        0.1752103580202012,
+        -0.003703644806727359
+      ],
+      "relative_inventory_drift": [
+        1.9258395449211713e-15,
+        1.5118878735572558e-15
+      ]
+    },
+    {
+      "label": "FD-0.1-minus",
+      "depth_m": 174.9,
+      "refinement": 1,
+      "entrance_area_m2": 6996000.0,
+      "excavation_volume_m3": 69960000000.0,
+      "independently_integrated_pressure_maximum_error": 4.369334755116583e-16,
+      "flow_sv": [
+        0.17842297602330784,
+        0.1747580943982281,
+        0.003664881625079735,
+        0.1747580943982281,
+        -0.0036648816250794297
+      ],
+      "relative_inventory_drift": [
+        1.9258548156467356e-15,
+        1.511899251871933e-15
+      ]
+    },
+    {
+      "label": "finite-155",
+      "depth_m": 155,
+      "refinement": 1,
+      "entrance_area_m2": 6200000.0,
+      "excavation_volume_m3": 62000000000.0,
+      "independently_integrated_pressure_maximum_error": 4.479923376710104e-16,
+      "flow_sv": [
+        0.12964466370910313,
+        0.13037142554790349,
+        -0.000726761838800328,
+        0.12964466370910313,
+        0.0007267618388004897
+      ],
+      "relative_inventory_drift": [
+        1.927378634509288e-15,
+        1.5130322511230063e-15
+      ]
+    },
+    {
+      "label": "finite-195",
+      "depth_m": 195,
+      "refinement": 1,
+      "entrance_area_m2": 7800000.0,
+      "excavation_volume_m3": 78000000000.0,
+      "independently_integrated_pressure_maximum_error": 5.617251455647398e-16,
+      "flow_sv": [
+        0.227621457974185,
+        0.22090975351997388,
+        0.00671170445421111,
+        0.22090975351997388,
+        -0.006711704454210744
+      ],
+      "relative_inventory_drift": [
+        1.9243244774381423e-15,
+        1.6786184298874654e-15
+      ]
+    },
+    {
+      "label": "uniform-rest",
+      "depth_m": 175.0,
+      "refinement": 1,
+      "entrance_area_m2": 7000000.0,
+      "excavation_volume_m3": 70000000000.0,
+      "independently_integrated_pressure_maximum_error": 4.854515227303846e-17,
+      "flow_sv": [
+        2.8671177454934656e-15,
+        2.8762928689840717e-15,
+        -9.175123490605856e-18,
+        2.8671177454934656e-15,
+        9.175123490614398e-18
+      ],
+      "relative_inventory_drift": [
+        5.879586077140169e-16,
+        1.1759172154280339e-15
+      ]
+    },
+    {
+      "label": "coarse-half-dt",
+      "depth_m": 175.0,
+      "refinement": 1,
+      "entrance_area_m2": 7000000.0,
+      "excavation_volume_m3": 70000000000.0,
+      "independently_integrated_pressure_maximum_error": 5.295243410419204e-16,
+      "flow_sv": [
+        0.18049829535925227,
+        0.17004742451251675,
+        0.010450870846735518,
+        0.17004742451251675,
+        -0.010450870846735393
+      ],
+      "relative_inventory_drift": [
+        1.267849393614918e-14,
+        1.6798817363257626e-14
+      ]
+    },
+    {
+      "label": "refined-2",
+      "depth_m": 175.0,
+      "refinement": 2,
+      "entrance_area_m2": 7000000.0,
+      "excavation_volume_m3": 70000000000.0,
+      "independently_integrated_pressure_maximum_error": 5.815660453212246e-16,
+      "flow_sv": [
+        0.3516817847337992,
+        0.33603653253900373,
+        0.015645252194795456,
+        0.33603653253900373,
+        -0.015645252194796334
+      ],
+      "relative_inventory_drift": [
+        -2.246821710203652e-15,
+        -5.039645208977288e-16
+      ]
+    },
+    {
+      "label": "refined-4",
+      "depth_m": 175.0,
+      "refinement": 4,
+      "entrance_area_m2": 7000000.0,
+      "excavation_volume_m3": 70000000000.0,
+      "independently_integrated_pressure_maximum_error": 6.699285223787932e-16,
+      "flow_sv": [
+        0.6052263775105694,
+        0.5926055429216095,
+        0.012620834588959991,
+        0.5926055429216095,
+        -0.01262083458896093
+      ],
+      "relative_inventory_drift": [
+        8.987286840814608e-15,
+        6.71952694530305e-16
+      ]
+    }
+  ],
+  "all_native_fields_bitwise": 93,
+  "finite_full_gradient_fields": 83,
+  "checks": [
+    {
+      "name": "stratified four-hour rest with physical partial-cell averages",
+      "passed": true,
+      "detail": [
+        1.1648890564805548e-17,
+        1.1648842078694693e-17,
+        4.8486110854487857e-23,
+        1.1648842078694693e-17,
+        -4.84861108577714e-23
+      ],
+      "prerequisite": true
+    },
+    {
+      "name": "coarse full native transpose",
+      "passed": true,
+      "detail": 0.002261318062967773,
+      "prerequisite": true
+    },
+    {
+      "name": "coarse bitwise native replay",
+      "passed": true,
+      "detail": [
+        {
+          "field": "tau",
+          "bitwise": true
+        },
+        {
+          "field": "taup1",
+          "bitwise": true
+        },
+        {
+          "field": "taum1",
+          "bitwise": true
+        },
+        {
+          "field": "time",
+          "bitwise": true
+        },
+        {
+          "field": "itt",
+          "bitwise": true
+        },
+        {
+          "field": "dxt",
+          "bitwise": true
+        },
+        {
+          "field": "dxu",
+          "bitwise": true
+        },
+        {
+          "field": "dyt",
+          "bitwise": true
+        },
+        {
+          "field": "dyu",
+          "bitwise": true
+        },
+        {
+          "field": "zt",
+          "bitwise": true
+        },
+        {
+          "field": "zw",
+          "bitwise": true
+        },
+        {
+          "field": "dzt",
+          "bitwise": true
+        },
+        {
+          "field": "dzw",
+          "bitwise": true
+        },
+        {
+          "field": "cost",
+          "bitwise": true
+        },
+        {
+          "field": "cosu",
+          "bitwise": true
+        },
+        {
+          "field": "tantr",
+          "bitwise": true
+        },
+        {
+          "field": "coriolis_t",
+          "bitwise": true
+        },
+        {
+          "field": "kbot",
+          "bitwise": true
+        },
+        {
+          "field": "ht",
+          "bitwise": true
+        },
+        {
+          "field": "hfacT",
+          "bitwise": true
+        },
+        {
+          "field": "hfacU",
+          "bitwise": true
+        },
+        {
+          "field": "hfacV",
+          "bitwise": true
+        },
+        {
+          "field": "hu",
+          "bitwise": true
+        },
+        {
+          "field": "hv",
+          "bitwise": true
+        },
+        {
+          "field": "hur",
+          "bitwise": true
+        },
+        {
+          "field": "hvr",
+          "bitwise": true
+        },
+        {
+          "field": "beta",
+          "bitwise": true
+        },
+        {
+          "field": "area_t",
+          "bitwise": true
+        },
+        {
+          "field": "area_u",
+          "bitwise": true
+        },
+        {
+          "field": "area_v",
+          "bitwise": true
+        },
+        {
+          "field": "maskT",
+          "bitwise": true
+        },
+        {
+          "field": "maskU",
+          "bitwise": true
+        },
+        {
+          "field": "maskV",
+          "bitwise": true
+        },
+        {
+          "field": "maskW",
+          "bitwise": true
+        },
+        {
+          "field": "maskZ",
+          "bitwise": true
+        },
+        {
+          "field": "rho",
+          "bitwise": true
+        },
+        {
+          "field": "prho",
+          "bitwise": true
+        },
+        {
+          "field": "int_drhodT",
+          "bitwise": true
+        },
+        {
+          "field": "int_drhodS",
+          "bitwise": true
+        },
+        {
+          "field": "Nsqr",
+          "bitwise": true
+        },
+        {
+          "field": "Hd",
+          "bitwise": true
+        },
+        {
+          "field": "dHd",
+          "bitwise": true
+        },
+        {
+          "field": "temp",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp",
+          "bitwise": true
+        },
+        {
+          "field": "salt",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_vmix",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_vmix",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "dtemp_iso",
+          "bitwise": true
+        },
+        {
+          "field": "dsalt_iso",
+          "bitwise": true
+        },
+        {
+          "field": "forc_temp_surface",
+          "bitwise": true
+        },
+        {
+          "field": "forc_salt_surface",
+          "bitwise": true
+        },
+        {
+          "field": "u",
+          "bitwise": true
+        },
+        {
+          "field": "v",
+          "bitwise": true
+        },
+        {
+          "field": "w",
+          "bitwise": true
+        },
+        {
+          "field": "du",
+          "bitwise": true
+        },
+        {
+          "field": "dv",
+          "bitwise": true
+        },
+        {
+          "field": "du_cor",
+          "bitwise": true
+        },
+        {
+          "field": "dv_cor",
+          "bitwise": true
+        },
+        {
+          "field": "du_mix",
+          "bitwise": true
+        },
+        {
+          "field": "dv_mix",
+          "bitwise": true
+        },
+        {
+          "field": "du_adv",
+          "bitwise": true
+        },
+        {
+          "field": "dv_adv",
+          "bitwise": true
+        },
+        {
+          "field": "p_hydro",
+          "bitwise": true
+        },
+        {
+          "field": "kappaM",
+          "bitwise": true
+        },
+        {
+          "field": "kappaH",
+          "bitwise": true
+        },
+        {
+          "field": "surface_taux",
+          "bitwise": true
+        },
+        {
+          "field": "surface_tauy",
+          "bitwise": true
+        },
+        {
+          "field": "forc_rho_surface",
+          "bitwise": true
+        },
+        {
+          "field": "ssh",
+          "bitwise": true
+        },
+        {
+          "field": "psi",
+          "bitwise": true
+        },
+        {
+          "field": "K_gm",
+          "bitwise": true
+        },
+        {
+          "field": "K_iso",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_v",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_bot",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_h",
+          "bitwise": true
+        },
+        {
+          "field": "K_diss_gm",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_v",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_nonlin",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_iso",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_skew",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_hmix",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_adv",
+          "bitwise": true
+        },
+        {
+          "field": "P_diss_sources",
+          "bitwise": true
+        },
+        {
+          "field": "u_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "v_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "w_wgrid",
+          "bitwise": true
+        },
+        {
+          "field": "xt",
+          "bitwise": true
+        },
+        {
+          "field": "xu",
+          "bitwise": true
+        },
+        {
+          "field": "yt",
+          "bitwise": true
+        },
+        {
+          "field": "yu",
+          "bitwise": true
+        }
+      ],
+      "prerequisite": true
+    },
+    {
+      "name": "coarse finite full carry gradient",
+      "passed": true,
+      "detail": {
+        "time": true,
+        "dxt": true,
+        "dxu": true,
+        "dyt": true,
+        "dyu": true,
+        "zt": true,
+        "zw": true,
+        "dzt": true,
+        "dzw": true,
+        "cost": true,
+        "cosu": true,
+        "tantr": true,
+        "coriolis_t": true,
+        "ht": true,
+        "hfacT": true,
+        "hfacU": true,
+        "hfacV": true,
+        "hu": true,
+        "hv": true,
+        "hur": true,
+        "hvr": true,
+        "beta": true,
+        "area_t": true,
+        "area_u": true,
+        "area_v": true,
+        "rho": true,
+        "prho": true,
+        "int_drhodT": true,
+        "int_drhodS": true,
+        "Nsqr": true,
+        "Hd": true,
+        "dHd": true,
+        "temp": true,
+        "dtemp": true,
+        "salt": true,
+        "dsalt": true,
+        "dtemp_vmix": true,
+        "dtemp_hmix": true,
+        "dsalt_vmix": true,
+        "dsalt_hmix": true,
+        "dtemp_iso": true,
+        "dsalt_iso": true,
+        "forc_temp_surface": true,
+        "forc_salt_surface": true,
+        "u": true,
+        "v": true,
+        "w": true,
+        "du": true,
+        "dv": true,
+        "du_cor": true,
+        "dv_cor": true,
+        "du_mix": true,
+        "dv_mix": true,
+        "du_adv": true,
+        "dv_adv": true,
+        "p_hydro": true,
+        "kappaM": true,
+        "kappaH": true,
+        "surface_taux": true,
+        "surface_tauy": true,
+        "forc_rho_surface": true,
+        "ssh": true,
+        "psi": true,
+        "K_gm": true,
+        "K_iso": true,
+        "K_diss_v": true,
+        "K_diss_bot": true,
+        "K_diss_h": true,
+        "K_diss_gm": true,
+        "P_diss_v": true,
+        "P_diss_nonlin": true,
+        "P_diss_iso": true,
+        "P_diss_skew": true,
+        "P_diss_hmix": true,
+        "P_diss_adv": true,
+        "P_diss_sources": true,
+        "u_wgrid": true,
+        "v_wgrid": true,
+        "w_wgrid": true,
+        "xt": true,
+        "xu": true,
+        "yt": true,
+        "yu": true
+      },
+      "prerequisite": true
+    },
+    {
+      "name": "ordinary and differentiated observables",
+      "passed": true,
+      "detail": [
+        0.17866849063544593,
+        0.174984209046688,
+        0.0036842815887579636,
+        0.174984209046688,
+        -0.0036842815887576934
+      ],
+      "prerequisite": true
+    },
+    {
+      "name": "all five diagnostics at every finite-difference scale",
+      "passed": true,
+      "detail": [
+        {
+          "epsilon_m": 1,
+          "derivative_sv_per_m": [
+            0.002455119493997099,
+            0.002261322765447077,
+            0.00019379672855001978,
+            0.002261322765447077,
+            -0.00019379672855004927
+          ],
+          "passed": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "epsilon_m": 0.3,
+          "derivative_sv_per_m": [
+            0.0024551328446168847,
+            0.0022613184862087707,
+            0.00019381435840812615,
+            0.0022613184862087707,
+            -0.00019381435840812615
+          ],
+          "passed": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "epsilon_m": 0.1,
+          "derivative_sv_per_m": [
+            0.0024551340181051817,
+            0.002261318109865601,
+            0.0001938159082396306,
+            0.002261318109865601,
+            -0.0001938159082396436
+          ],
+          "passed": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "prerequisite": true
+    },
+    {
+      "name": "useful finite paired-exchange predictions",
+      "passed": true,
+      "detail": [
+        {
+          "depth_m": 155,
+          "paired_exchange_sv": 0.12964466370910313,
+          "predicted_sv": 0.12975784778733257,
+          "linear_error_sv": 0.0001131840782294391,
+          "twenty_percent_change_gate": true
+        },
+        {
+          "depth_m": 195,
+          "paired_exchange_sv": 0.22090975351997388,
+          "predicted_sv": 0.2202105703060434,
+          "linear_error_sv": 0.0006991832139304766,
+          "twenty_percent_change_gate": true
+        }
+      ],
+      "prerequisite": false
+    },
+    {
+      "name": "uniform four-hour rest",
+      "passed": true,
+      "detail": [
+        2.867117745493465e-15,
+        2.8762928689840713e-15,
+        -9.175123490606169e-18,
+        2.867117745493465e-15,
+        9.175123490614398e-18
+      ],
+      "prerequisite": true
+    },
+    {
+      "name": "time refinement",
+      "passed": true,
+      "detail": {
+        "name": "time refinement",
+        "relative_errors": [
+          0.010137518031205847,
+          0.02903181008664939,
+          0.02903181008664939
+        ],
+        "threshold": 0.05
+      },
+      "prerequisite": false
+    },
+    {
+      "name": "fine spatial refinement",
+      "passed": false,
+      "detail": {
+        "name": "fine spatial refinement",
+        "relative_errors": [
+          0.4189252190554806,
+          0.43295074345355067,
+          0.43295074345355067
+        ],
+        "threshold": 0.1
+      },
+      "prerequisite": false
+    },
+    {
+      "name": "coarse to fine realization",
+      "passed": false,
+      "detail": {
+        "name": "coarse to fine realization",
+        "relative_errors": [
+          0.7047906415276394,
+          0.7047206001752921,
+          0.7047206001752921
+        ],
+        "threshold": 0.1
+      },
+      "prerequisite": false
+    }
+  ],
+  "FD": [
+    {
+      "epsilon_m": 1,
+      "derivative_sv_per_m": [
+        0.002455119493997099,
+        0.002261322765447077,
+        0.00019379672855001978,
+        0.002261322765447077,
+        -0.00019379672855004927
+      ],
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "epsilon_m": 0.3,
+      "derivative_sv_per_m": [
+        0.0024551328446168847,
+        0.0022613184862087707,
+        0.00019381435840812615,
+        0.0022613184862087707,
+        -0.00019381435840812615
+      ],
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "epsilon_m": 0.1,
+      "derivative_sv_per_m": [
+        0.0024551340181051817,
+        0.002261318109865601,
+        0.0001938159082396306,
+        0.002261318109865601,
+        -0.0001938159082396436
+      ],
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "finite_changes": [
+    {
+      "depth_m": 155,
+      "paired_exchange_sv": 0.12964466370910313,
+      "predicted_sv": 0.12975784778733257,
+      "linear_error_sv": 0.0001131840782294391,
+      "twenty_percent_change_gate": true
+    },
+    {
+      "depth_m": 195,
+      "paired_exchange_sv": 0.22090975351997388,
+      "predicted_sv": 0.2202105703060434,
+      "linear_error_sv": 0.0006991832139304766,
+      "twenty_percent_change_gate": true
+    }
+  ],
+  "refinement_comparisons": [
+    {
+      "name": "time refinement",
+      "relative_errors": [
+        0.010137518031205847,
+        0.02903181008664939,
+        0.02903181008664939
+      ],
+      "threshold": 0.05
+    },
+    {
+      "name": "fine spatial refinement",
+      "relative_errors": [
+        0.4189252190554806,
+        0.43295074345355067,
+        0.43295074345355067
+      ],
+      "threshold": 0.1
+    },
+    {
+      "name": "coarse to fine realization",
+      "relative_errors": [
+        0.7047906415276394,
+        0.7047206001752921,
+        0.7047206001752921
+      ],
+      "threshold": 0.1
+    }
+  ],
+  "memory": [
+    {
+      "stage": "stratified-zero-mixing-rest",
+      "device": {
+        "num_allocs": 8260,
+        "bytes_in_use": 5510656,
+        "peak_bytes_in_use": 8332800,
+        "largest_alloc_size": 163840,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 6360576,
+        "pool_bytes": 14680064,
+        "peak_pool_bytes": 14680064
+      }
+    },
+    {
+      "stage": "checkpoint",
+      "device": {
+        "num_allocs": 56211,
+        "bytes_in_use": 18482688,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "coarse-baseline",
+      "device": {
+        "num_allocs": 63680,
+        "bytes_in_use": 12536320,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "FD-1-plus",
+      "device": {
+        "num_allocs": 71146,
+        "bytes_in_use": 15332864,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "FD-1-minus",
+      "device": {
+        "num_allocs": 78612,
+        "bytes_in_use": 17702912,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "FD-0.3-plus",
+      "device": {
+        "num_allocs": 86078,
+        "bytes_in_use": 18018560,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "FD-0.3-minus",
+      "device": {
+        "num_allocs": 93544,
+        "bytes_in_use": 18003456,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "FD-0.1-plus",
+      "device": {
+        "num_allocs": 101010,
+        "bytes_in_use": 18014464,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "FD-0.1-minus",
+      "device": {
+        "num_allocs": 108476,
+        "bytes_in_use": 18077184,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "finite-155",
+      "device": {
+        "num_allocs": 115942,
+        "bytes_in_use": 18116608,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "finite-195",
+      "device": {
+        "num_allocs": 123411,
+        "bytes_in_use": 18083072,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "uniform-rest",
+      "device": {
+        "num_allocs": 130878,
+        "bytes_in_use": 20817920,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "coarse-half-dt",
+      "device": {
+        "num_allocs": 146146,
+        "bytes_in_use": 8422400,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "refined-2",
+      "device": {
+        "num_allocs": 161417,
+        "bytes_in_use": 36503808,
+        "peak_bytes_in_use": 73870848,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 67108864,
+        "pool_bytes": 132120576,
+        "peak_pool_bytes": 132120576
+      }
+    },
+    {
+      "stage": "refined-4",
+      "device": {
+        "num_allocs": 190704,
+        "bytes_in_use": 248591872,
+        "peak_bytes_in_use": 367253760,
+        "largest_alloc_size": 13230336,
+        "bytes_limit": 8113881088,
+        "bytes_reserved": 0,
+        "peak_bytes_reserved": 0,
+        "largest_free_block_bytes": 168589824,
+        "pool_bytes": 534773760,
+        "peak_pool_bytes": 534773760
+      }
+    }
+  ],
+  "resource_budget": {
+    "timeout_seconds": 1200,
+    "process_memory_mib": 4000,
+    "available_reserve_mib": 1500,
+    "sampled_peak_process_tree_mib": 1779.78125,
+    "seconds": 492.84984197397716
+  },
+  "new_ocean_steps": 0,
+  "completed_matrix_case": false,
+  "scope": "Independent source-archive and exact process-local pressure AST audit, matched geometry, analytic inventories, saved transport/storage balances, strict native replay, full finite gradients and original derivative/refinement criteria. Stratified rest has nonnegative initial Nsqr and zero actual endpoint kappaH; no assertion of complete per-step coefficient archival is made. Original V2 and newly retained failures remain failed. Experimental linear-EOS energy-disabled scope only; no adopted energetic formulation, optimization, annual exchange or excavation-event redistribution.",
+  "seconds": 0.3470692120026797
+}

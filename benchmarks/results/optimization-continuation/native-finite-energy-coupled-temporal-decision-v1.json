@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_temporal_decision_v1.py",
+    "sha256": "cd572434b1889f161bd20d113a62152426895b6ad21120ded0223d625c909471"
+  },
+  "independent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-verification-v1.json",
+    "sha256": "c85cc26c6ce3a5b4e7f4b7907cdcf405dbe90f1991db7ed2fa97035e8bbda3db"
+  },
+  "pilot_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-saved-v1.json",
+    "sha256": "5c84d095206978612eecdb6ee0f3f2e99311e254f4aa4391951ab87a34164aae"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-temporal-v1-specification.json",
+    "sha256": "e35be6b9bb6f10267b377d42e13311cf9dd6056ac74f53790c64bb6f7f76818d"
+  },
+  "original_hourly_failure_preserved": {
+    "PE_gain_J": 0.6215890667376556,
+    "TKE_heat_J": -0.6281283458557498,
+    "BE_heat_J": 0.0,
+    "remaining_TKE_J": 0.006539276393037243
+  },
+  "temporal_gates": {
+    "initial_bank_J": 32768000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 587.5592880249023,
+        "fine_difference_J": 296.3060083389282,
+        "fine_difference_initial_bank_fraction": 9.042541758390143e-09,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 85.1130485534668,
+        "fine_difference_J": 42.64422607421875,
+        "fine_difference_initial_bank_fraction": 1.3013985008001329e-09,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 2.6539924771751267e-11,
+        "fine_difference_J": 1.3024620444668233e-11,
+        "fine_difference_initial_bank_fraction": 3.9747987196863506e-22,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 357030.6116719203,
+        "fine_recovery_floor_J": 714061.2233438406,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -6.615160481305793e-08,
+      "TKE_heat_J": 7.603281689807773e-08,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": -8.5346337972076725e-19
+    },
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "relative_buoyancy_changes": [
+    {
+      "steps": 256,
+      "maximum_relative_buoyancy_change": 1.1303701510898472e-06
+    },
+    {
+      "steps": 512,
+      "maximum_relative_buoyancy_change": 1.1303702384470511e-06
+    },
+    {
+      "steps": 1024,
+      "maximum_relative_buoyancy_change": 1.1303697980211472e-06
+    }
+  ],
+  "finding": "The separately specified native coupled-rate policy passes unchanged common-hour energy-allocation/recovery gates at all three original timestep levels. All1792saved pairs are independently reconstructed. The hourly coupled allocation agrees with refined values within recovery floors, whereas the original hourly finite-bank policy retains its62.16%over-allocation.",
+  "interpretation": "This clears scoped numerical temporal allocation, not physical adoption. All refinement differences are below independent recovery floors and no convergence order is resolved. Stratification evolves only about1.13e-6relative, so appreciable buoyancy feedback remains untested.",
+  "next_test": {
+    "question": "Does the coupled policy remain accurate when mixing changes stable stratification appreciably?",
+    "target_relative_buoyancy_change": 0.01,
+    "linearized_energy_multiplier": 8846.662408626136,
+    "proposed_positive_energy_multiplier": 10000.0,
+    "predicted_relative_buoyancy_change": 0.011303697980211472,
+    "initial_internal_mixing_length_cap_multiplier": 65530.80000000002,
+    "admission": "A separate specification and smallest first-step preflight are required. The linear amplitude projection is a prediction, not a guaranteed nonlinear response. Preserve same root/energy/inventory tolerances and original common-hour gates. No other physics or clipping regime should be silently introduced."
+  },
+  "deferred": "Shear, transported banks, nonlinear EOS, active boundaries, complete multi-step AD, global root uniqueness and production adoption remain unverified for this coupled policy. No decadal optimization.",
+  "serialization_failure_preserved": true,
+  "new_native_steps": 1761,
+  "reused_native_steps": 32,
+  "AD_calls": 0,
+  "costs": {
+    "integration": {
+      "status": "error",
+      "stop_reason": null,
+      "returncode": 1,
+      "resource_budget": {
+        "timeout_seconds": 360,
+        "process_memory_mib": 2500,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 1062.515625,
+        "seconds": 63.17377065400069
+      }
+    },
+    "independent_verification": {
+      "resource_budget": {
+        "timeout_seconds": 120,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 47.47265625,
+        "seconds": 18.30888464101008
+      }
+    },
+    "pilot_verification": {
+      "resource_budget": {
+        "timeout_seconds": 60,
+        "process_memory_mib": 800,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 38.9375,
+        "seconds": 0.4152494279987877
+      }
+    }
+  },
+  "decision": "Proceed to a quantitatively selected stratification-feedback test after a separate frozen specification. Keep grid optimization parked and original hourly/signed-energy failures unchanged."
+}

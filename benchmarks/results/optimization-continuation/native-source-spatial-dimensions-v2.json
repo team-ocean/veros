@@ -1,0 +1,141 @@
+{
+  "scope": "Only scope guards/imports extend64to128. All arithmetic remains unchanged from dimension-generalized source already replayed bitwise at64. Simulation already computes node extents from physical input. Trace length512 remains adaptive-trial count,not nodecount.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-spatial-dimensions-v1.json",
+    "sha256": "f0510e91094a322abd9526657750237abfe04493c7b7703ac5743f563ee83022"
+  },
+  "validated64replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v1-cpu/result.json",
+    "sha256": "6b4cc0e793dd272e8fae97c033719429b8b5c31342b0a3222b7f7c7c933e2b31"
+  },
+  "changes": [
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_background_policy_v1.py",
+        "sha256": "c6ba4d4f3aa33e989a1467b8b8a636a307d57e0607aaa056195b61fe6b0c3d7d"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_background_policy_v2.py",
+        "sha256": "507324d6de7d94ca106f00f8a8af2e1f8409809fe73b85318935a14bf0b663f4"
+      },
+      "replacements": [
+        {
+          "original": "s.nx in (32,64)",
+          "replacement": "s.nx in (64,128)"
+        },
+        {
+          "original": "Capped full64x2x4",
+          "replacement": "Capped full64/128x2x4"
+        },
+        {
+          "original": "Stable capped flat64x2x4 linear-EOS research finite-bank formulation,all512physicalenergy nodes.",
+          "replacement": "Stable capped flat64/128x2x4 linear-EOS research finite-bank formulation,512/1024physicalenergy nodes."
+        },
+        {
+          "original": "Joint512 absolute mean capped Wviscosities",
+          "replacement": "Joint512/1024 absolute mean capped Wviscosities"
+        }
+      ]
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_pressure_probe_v1.py",
+        "sha256": "c7ea9fdc775fd8284757248275528a44014f9df380d84d735dec3c5a2b2ea095"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_pressure_probe_v2.py",
+        "sha256": "605aaea8629a1539fa24df21b9585c4b344599cb9ff306b2841a3a96eb8e7b55"
+      },
+      "replacements": [
+        {
+          "original": "from native_spatial_background_policy_v1 import",
+          "replacement": "from native_spatial_background_policy_v2 import"
+        }
+      ]
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_continuity_probe_v1.py",
+        "sha256": "b0d58a5826ee22aefb699a419e381460dd157bcea7be2353a0c6af959587925a"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_continuity_probe_v2.py",
+        "sha256": "333e58bd8f01217aeebf7e98041cfce9a43fcb88eef0f9a2c8309cb9e1e7c8c7"
+      },
+      "replacements": [
+        {
+          "original": "from native_spatial_pressure_probe_v1 import",
+          "replacement": "from native_spatial_pressure_probe_v2 import"
+        },
+        {
+          "original": "s.nx in (32,64)",
+          "replacement": "s.nx in (64,128)"
+        },
+        {
+          "original": "Fully wet64x2x4research scope",
+          "replacement": "Fully wet64/128x2x4research scope"
+        }
+      ]
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/spatial_capped_saved_reference_v1.py",
+        "sha256": "3bb4f800c5c9f11a44165a0a06e45dbdb31e718db78818d33d31332099e89179"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/spatial_capped_saved_reference_v2.py",
+        "sha256": "8ece9ee763de1543bc3852d742fea49bf8c179ef122708c8e437ceb9c2fdd1df"
+      },
+      "replacements": [
+        {
+          "original": "nx in (32,64)",
+          "replacement": "nx in (64,128)"
+        }
+      ]
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/spatial_symmetric_saved_reference_v1.py",
+        "sha256": "80b429e93cf049050c4af5db7be24d38d1c29b842dc98c1ec5de59800b790031"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/spatial_symmetric_saved_reference_v2.py",
+        "sha256": "e399dd56dc42a80e2847cebda43c3bdb5b9a8145147535b2fd645ad8ac41bb36"
+      },
+      "replacements": [
+        {
+          "original": "from spatial_capped_saved_reference_v1 import",
+          "replacement": "from spatial_capped_saved_reference_v2 import"
+        }
+      ]
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_background_audit_v1.py",
+        "sha256": "0c3ea4e9c5c01b942ad2da30d9e42012de0ae4fa032dd74f208f32f7ad95f556"
+      },
+      "derived": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_spatial_background_audit_v2.py",
+        "sha256": "46619eb1a533b7fa3f12bc92311bf027214f8af9f9856f8b420f9e625ff546f6"
+      },
+      "replacements": [
+        {
+          "original": "from spatial_symmetric_saved_reference_v1 import",
+          "replacement": "from spatial_symmetric_saved_reference_v2 import"
+        },
+        {
+          "original": "nx in (32,64)",
+          "replacement": "nx in (64,128)"
+        },
+        {
+          "original": "complete64x2 capped native interval",
+          "replacement": "complete64/128x2 capped native interval"
+        },
+        {
+          "original": "full512node",
+          "replacement": "full-grid"
+        }
+      ]
+    }
+  ]
+}

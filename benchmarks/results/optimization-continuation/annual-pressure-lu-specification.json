@@ -1,0 +1,56 @@
+{
+  "question": "Does an independent sparse-LU pressure solve remove the original annual vertical-mixing tiny-scale Taylor floor?",
+  "hypothesis": "Iterative solve arithmetic/stopping could introduce an ordinary-response floor not represented by implicit differentiation. Exact LU of the unchanged operator supplies a discriminating numerical oracle.",
+  "competing_explanation": "The floor arises elsewhere in the timestep, nonlinear response, neutral conditioning or other floating-point arithmetic. Identical convective activity has already excluded that switch for +/-1e-6.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+    "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+  },
+  "source_compatibility": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-source-compatibility.json",
+    "sha256": "a903deee069fb68f0ffc6252e4095839595cec4490ca60dd6b96d37c50f5953a"
+  },
+  "prior_evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-activity-verification.json",
+      "sha256": "613727767dd95767084cb1ef868322d0a63a10053b813d7f87abd880a0ba84c3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-scale-verification.json",
+      "sha256": "3c4b7cbb124502ae344e89b00a435427575f3c52659d79e2d8887afbbe16fc74"
+    }
+  ],
+  "evidence_reuse": "Use original day360 preparation, covariance and Jacobian. The prior LU one-step geometry oracle does not determine annual vertical-mixing Taylor behavior. Do not repeat old scales without this changed solver hypothesis.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_pressure_lu_probe.py",
+    "sha256": "3b3df8529bb1043fefe7790b57e348442074074c97cad4fe6fc4d69924d8ad66"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual_pressure_lu_guard.py",
+    "sha256": "13634d0922ef90a46a5250b3b541819dfbf60a655b17da6c9975f5f08bed8300"
+  },
+  "oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure_sparse_lu_override.py",
+    "sha256": "3d51f4a8ccb5f8baf906f1b48bf89054cde4eafc4e97a7af4c721a74d77ce912"
+  },
+  "FD_scales": [
+    3e-06,
+    1e-06
+  ],
+  "criteria": "Original primal rtol1e-10 atol1e-9; product rtol1e-5 atol1e-9; all12 whitened profile groups error <=1e-8+2e-3 norm at both scales; Taylor order>=1.7 or both remainders<=1e-10. Original physical solver residual gate retained.",
+  "physical_model_changed": false,
+  "production_change_adopted": false,
+  "noise_and_prior_unchanged": true,
+  "budget": {
+    "timeout_seconds": 900,
+    "process_memory_mib": 4000,
+    "reserve_mib": 1500,
+    "maximum_forward_calls": 5,
+    "maximum_forward_steps": 2160,
+    "maximum_tangent_steps": 360,
+    "maximum_pressure_callbacks": 4000,
+    "AD_reverse_calls": 0
+  },
+  "stopping_rule": "Stop on compatibility, primal, product, native, nonfinite or resource admission failure. Preserve unsuccessful floor checks. No new fit, extra scales, default change or physical policy adoption.",
+  "cost_basis": "Three annual activity responses cost49s; small LU operator has fixed geometry and cached factorization. Tangent compilation/host callbacks are admitted under separate900s cap."
+}

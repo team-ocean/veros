@@ -1,0 +1,42 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_three_step_saved_v1.py",
+    "sha256": "3800027ad2969f98933c9e4cde21378e9d2b6b3429c64f01eda86e790be4c463"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-three-step-v1-cpu/result.json",
+    "sha256": "3da4cd70a10ff43573c26bffeaffe988c94d92f9a3da5c175f62f6f47d42882e"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-joint-transport-three-step-v1-guard.json",
+    "sha256": "c37363cb6403a6c82c7858673b8293db3030db50e7c7f2bf0162a3cbf50b50f8"
+  },
+  "reference_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_funded_reference_v1.py",
+    "sha256": "24b7fed148508af4f1825814de7b6410ad5deccf160ec48ae7d9629c3cf5e796"
+  },
+  "transport_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_screen_v1.py",
+    "sha256": "2f56185dd6b9b194a52c125e976474e4108b100af109c07841bc5dff1bede02c"
+  },
+  "independent_physical_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_continuation_saved_v1.py",
+    "sha256": "2deaec9241bfbcdb128e27245adbda9ba655ba30807ea5a10874aebc6194e868"
+  },
+  "independent_observer_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_joint_transport_products_saved_v2.py",
+    "sha256": "994d37a01c64df7bd2fcdb4f94662b5bd62a1182ae00aac30706c3d670ea5dd2"
+  },
+  "trajectory_oracle": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_transport_three_step_saved_v1.py",
+    "sha256": "8fe657a553d7dd4d3578696480cd49211b14faeb2a049956070cfcb5c1d7354a"
+  },
+  "adaptation": "Reuse original three-step sensitivity/allocation/control/checkpoint/Taylorcriteria with16new model requests instead of19because3verified baseline pairs are reused. Replace columnwise old physical oracle with independent joint16node/funded-CN/operator/ODEand scalar finite-fund oracle. All208observations and analytic import derivatives include resolved advection. Original thresholds and perturbations unchanged.",
+  "budget": {
+    "maximum_new_native_steps": 0,
+    "maximum_AD_calls": 0,
+    "maximum_seconds": 30,
+    "maximum_memory_mib": 500
+  },
+  "criteria": "Original physical, grouped FD, allocation, transpose, Taylor>=1.8and useful prediction<=10%. Exact150fieldfinal replay. No time/spatial/long-horizon support promotion."
+}

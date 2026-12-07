@@ -1,0 +1,72 @@
+{
+  "status": "verified",
+  "checks": 34,
+  "model_calls": 0,
+  "AD_calls": 0,
+  "GPU_calls": 0,
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-extended-wind-day240-pair-v1.json",
+    "sha256": "7c6b66527e607686687c76484715e0d16d853c5c1f5adbc97232c2e6d64b7053"
+  },
+  "groups": [
+    {
+      "group": 0,
+      "norm": 3.091525423775685e-05,
+      "error": 3.051445747320078e-10,
+      "tolerance": 7.18305084755137e-08,
+      "passed": true
+    },
+    {
+      "group": 1,
+      "norm": 1.2127650434582834e-05,
+      "error": 2.9543910796659435e-10,
+      "tolerance": 3.425530086916567e-08,
+      "passed": true
+    },
+    {
+      "group": 2,
+      "norm": 5.127997255008744,
+      "error": 5.04049310936379e-11,
+      "tolerance": 0.010256004510017487,
+      "passed": true
+    },
+    {
+      "group": 3,
+      "norm": 0.5232021790278909,
+      "error": 9.284397416784397e-10,
+      "tolerance": 0.0010464143580557817,
+      "passed": true
+    },
+    {
+      "group": 4,
+      "norm": 0.0013068014203339966,
+      "error": 4.0385911896292784e-10,
+      "tolerance": 2.623602840667993e-06,
+      "passed": true
+    },
+    {
+      "group": 5,
+      "norm": 0.0004341086729032143,
+      "error": 4.51430670088035e-10,
+      "tolerance": 8.782173458064287e-07,
+      "passed": true
+    },
+    {
+      "group": 6,
+      "norm": 1.4850804904500972,
+      "error": 5.699338853239102e-09,
+      "tolerance": 0.0029701709809001942,
+      "passed": true
+    },
+    {
+      "group": 7,
+      "norm": 0.2194933839381709,
+      "error": 4.289828436819513e-09,
+      "tolerance": 0.00043899676787634176,
+      "passed": true
+    }
+  ],
+  "all_eight_pass": true,
+  "decision": "Eight original profile groups through day240 at one original scale only. The second scale, remaining annual groups, Taylor test and fitting gates remain open.",
+  "seconds": 0.017033064970746636
+}

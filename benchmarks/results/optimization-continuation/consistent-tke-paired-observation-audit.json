@@ -1,0 +1,198 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_paired_observation_audit.py",
+    "sha256": "af863da624f8b0cebacc9b4ebc56713b47221d9c9b7b4855e7170b5b2527e2ef"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/result.json",
+    "sha256": "d045e125511c18eb65e93e73fc7c92824443e7861556bcb3e5703e84c8ebfd3b"
+  },
+  "snapshots": [
+    {
+      "step": 960,
+      "case": "base",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-base.npz",
+      "sha256": "a6efa25426f0132cbb05db84001b5a414c66f82fe0844b5fece86f11994db132"
+    },
+    {
+      "step": 960,
+      "case": "plus-0",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-plus-0.npz",
+      "sha256": "06b32898f2a3003ea4af9d86f5082cf35bdcd582d68ae38add387beb27b08926"
+    },
+    {
+      "step": 960,
+      "case": "minus-0",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-minus-0.npz",
+      "sha256": "d573f0dd1b25b1642d075762760fa4d37e36389682630f31886d97b3077b138b"
+    },
+    {
+      "step": 960,
+      "case": "plus-1",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-plus-1.npz",
+      "sha256": "5b9d896cefe487f5cdd3fdcf06f780e0672f6fe738e1396c02b968c7bca15ca1"
+    },
+    {
+      "step": 960,
+      "case": "minus-1",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-minus-1.npz",
+      "sha256": "221318ae172cc3d9d6db93f02fd570afc751aeffc8190cd2974da2f23c9495bd"
+    },
+    {
+      "step": 960,
+      "case": "plus-2",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-plus-2.npz",
+      "sha256": "bc78db7254a5f6d7d6153341cff6fea806b8e0e30ec2a75d0cdfbdab1a450757"
+    },
+    {
+      "step": 960,
+      "case": "minus-2",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-minus-2.npz",
+      "sha256": "fe76db39fa7da7f317847ec280c2f608d644a7f31ab95443b8203e0a72cd3b60"
+    },
+    {
+      "epsilon": 1e-07,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-07-plus.npz",
+      "sha256": "f34360cc85ba585a054cf7ecfc880f6f879289ad8f881791eefa6fb2947e7255"
+    },
+    {
+      "epsilon": 1e-07,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-07-minus.npz",
+      "sha256": "5205c398e50e722d39cab8820397eb5bd65e79f5ec68bb1b6ed880680b51028c"
+    },
+    {
+      "epsilon": 1e-08,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-08-plus.npz",
+      "sha256": "f4536eb4c4a22b981bed0022fbbd7230c41acea4161a2535b0a825aa7a3ab44f"
+    },
+    {
+      "epsilon": 1e-08,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-08-minus.npz",
+      "sha256": "58735f1e3a1b4a2f298dd9461db1bd5fb1d07935c641005e167b4978e15517e9"
+    },
+    {
+      "epsilon": 1e-09,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-09-plus.npz",
+      "sha256": "c673965f8199f295054550e0f97580e0f1cdd280352eec7dde55aa4f358d4648"
+    },
+    {
+      "epsilon": 1e-09,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-09-minus.npz",
+      "sha256": "a3e2ee473fcef13ccbfac095b545a5bce1f0adeba529ae399abe524cc3ac6e40"
+    },
+    {
+      "epsilon": 1e-10,
+      "case": "plus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-10-plus.npz",
+      "sha256": "f6f2a7cf883dc4fc70e806326c17e3753846fa88c6d26c056d4343bb94fe67dc"
+    },
+    {
+      "epsilon": 1e-10,
+      "case": "minus",
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-10-minus.npz",
+      "sha256": "e02b39e75acf5bdb053f4b45b9299413334b4e3f03cbd230d555961cc1fc38f5"
+    }
+  ],
+  "longdouble_epsilon": 1.0842021724855044e-19,
+  "reconstructed_value": {
+    "heat": 1239.6199803429854,
+    "amoc": 19.245135684816045,
+    "eulerian": 19.300346624126746,
+    "gm": -0.055210939310702756
+  },
+  "reconstructed_product": {
+    "heat": 4.876248296795837,
+    "amoc": -0.3208876725825162,
+    "eulerian": -0.3221036711518153,
+    "gm": 0.0012159985692991085
+  },
+  "measurements": [
+    {
+      "epsilon": 1e-05,
+      "heat": 4.8779119283195875,
+      "amoc": -0.3255740792467338,
+      "eulerian": -0.3268233447632177,
+      "gm": 0.001249265516483937,
+      "heat_ad": 4.876248296795837,
+      "heat_passed": true,
+      "amoc_ad": -0.3208876725825162,
+      "amoc_passed": false
+    },
+    {
+      "epsilon": 3e-06,
+      "heat": 4.876981338544335,
+      "amoc": -0.32563613397056246,
+      "eulerian": -0.3268849748221265,
+      "gm": 0.001248840851564021,
+      "heat_ad": 4.876248296795837,
+      "heat_passed": true,
+      "amoc_ad": -0.3208876725825162,
+      "amoc_passed": false
+    },
+    {
+      "epsilon": 1e-06,
+      "heat": 4.877183045266507,
+      "amoc": -0.32548263819728535,
+      "eulerian": -0.3267319760004741,
+      "gm": 0.0012493378031887264,
+      "heat_ad": 4.876248296795837,
+      "heat_passed": true,
+      "amoc_ad": -0.3208876725825162,
+      "amoc_passed": false
+    },
+    {
+      "epsilon": 1e-07,
+      "heat": 4.877199458601506,
+      "amoc": -0.32557929493538373,
+      "eulerian": -0.32682852238610305,
+      "gm": 0.00124922745071932,
+      "heat_ad": 4.876248296795837,
+      "heat_passed": true,
+      "amoc_ad": -0.3208876725825162,
+      "amoc_passed": false
+    },
+    {
+      "epsilon": 1e-08,
+      "heat": 4.877345263338563,
+      "amoc": -0.3240773523364433,
+      "eulerian": -0.3253344445765196,
+      "gm": 0.001257092240076318,
+      "heat_ad": 4.876248296795837,
+      "heat_passed": true,
+      "amoc_ad": -0.3208876725825162,
+      "amoc_passed": false
+    },
+    {
+      "epsilon": 1e-09,
+      "heat": 4.894944836480618,
+      "amoc": -0.43903591411707693,
+      "eulerian": -0.4407999829772487,
+      "gm": 0.0017640688601718156,
+      "heat_ad": 4.876248296795837,
+      "heat_passed": false,
+      "amoc_ad": -0.3208876725825162,
+      "amoc_passed": false
+    },
+    {
+      "epsilon": 1e-10,
+      "heat": 4.897606709929158,
+      "amoc": -0.33575901587403345,
+      "eulerian": -0.33870061026692777,
+      "gm": 0.0029415943928943473,
+      "heat_ad": 4.876248296795837,
+      "heat_passed": false,
+      "amoc_ad": -0.3208876725825162,
+      "amoc_passed": false
+    }
+  ],
+  "ocean_steps": 0,
+  "seconds": 0.47065263098920695,
+  "scope": "Independent fixed full-cell geometry reconstruction of heat and Eulerian-plus-GM overturning. Project saved paired field differences using extended-precision weights and summation rather than subtracting independently accumulated scalars. Check primal and tangent reconstruction against the native report. Does not change the scientific observable or validate new trajectories."
+}

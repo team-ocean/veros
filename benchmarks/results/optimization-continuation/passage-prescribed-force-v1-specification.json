@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_prescribed_force_v1.py",
+    "sha256": "99785794723380affcada2ba80b500bf63b95eef849e974f48378f6be90f72c3"
+  },
+  "method_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage_terminal_force_partition.py",
+    "sha256": "c670b1a8ca9b7e26389cf4a337939fea4b1754718ad75fdbb01fe88366692902"
+  },
+  "prior_method_evidence": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-terminal-force-partition-v2.json",
+    "sha256": "993fe6ac2568314a5b488680760c1a9e34c1ead83cee2deff6834b2a7055f63c"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-v1-gpu/result.json",
+    "sha256": "78dbdd6db58e12c3dd4c2a67d97790bab4938049a203cfc08827593ec647c070"
+  },
+  "parent_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-density-verification-v1.json",
+    "sha256": "3f943a2a773aeb00af5286d702f2c4e73c050327e6de9c3d220eb82af306a60e"
+  },
+  "decision_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/passage-prescribed-shear-decision-v1.json",
+    "sha256": "14c8a5778313df6e116d87077f07528084654498bcc7984a1dbac44afab3ba40"
+  },
+  "numerical_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/passage_pressure.py",
+      "sha256": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/momentum.py",
+      "sha256": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/geometry.py",
+      "sha256": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f"
+    }
+  ],
+  "runtime": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "numpy": "2.5.3",
+    "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "longdouble_bits": 128,
+    "longdouble_eps": "1.084202172485504434e-19"
+  },
+  "question": "At the saved prescribed-density endpoint, which momentum terms account for the remaining grid-dependent vertical-shear acceleration?",
+  "hypothesis": "Momentum advection or vertical mixing amplifies the small fixed-pressure spatial discrepancy into the observed shear mismatch.",
+  "alternative": "The fixed hydrostatic force still dominates the terminal shear-acceleration discrepancy; nonlinear momentum terms are compensating or too small.",
+  "physics": "Retained two192step trajectories only. Exact archived external density supplies pressure, rather than evolving native rho. Same two force input histories, AB_eps, occupied fluxes, implicitdu_mix and currentfree-surfacepressure. No new integration or changed physics.",
+  "response": "Complete terminal acceleration and matchedh4-to-h2full/shear signed force projections. Nonorthogonal contributions can exceedone or haveopposite signs. Save reconstructedfields for independentfollowup.",
+  "criteria": {
+    "raw_force_reconstruction_rtol": 1e-10,
+    "raw_force_reconstruction_atol_m_s2": 1e-12,
+    "complete_increment_rtol": 1e-10,
+    "complete_increment_atol_m_s2": 1e-12,
+    "original_E_W_paired_ten_percent_failure": "unchanged; no scientific promotion"
+  },
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_mib": 1000,
+    "reserve_mib": 1500,
+    "model_calls": 0,
+    "geometry_calls": 0,
+    "AD_calls": 0,
+    "GPU_calls": 0,
+    "maximum_archive_bytes": 2000000
+  },
+  "cost_basis": "Reuse NumPy-only long-double saved terminal method on two small endpoints; prior savedprojection0.828guardeds/249MiB. No JAXmodel compilation.",
+  "stop_rule": "Stop on source/runtime, rawforce or completeincrement reconstruction failure. Retain failed evidence. Use contribution size to select a quantitative advection/viscosity or pressure intervention; no terminalprojection causalclaim, automaticfinerladder or originalcriteriachange."
+}

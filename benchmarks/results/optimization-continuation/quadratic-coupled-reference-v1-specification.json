@@ -1,0 +1,136 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_coupled_reference_v1.py",
+    "sha256": "848f7b3afeff49582619fff3c46ff666b86d63e2f753aae004e00ba44bd45b86"
+  },
+  "reference_change": {
+    "parent": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    "derived": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_reference_v1.py",
+      "sha256": "e2b1e046a1734ce7ca750a2496176bbd598ee129b9d2ef4634b827fbf5694776"
+    },
+    "replacements": [
+      [
+        "from symmetric_saved_reference_v2 import from_snapshot",
+        "from quadratic_thermodynamics_v1 import from_snapshot,stratification"
+      ],
+      [
+        "n=s['grav']*(1.67e-4*np.diff(temp,axis=-1)-.78e-3*np.diff(salt,axis=-1))/d[:-1]",
+        "n=stratification(temp,salt,d,s)"
+      ],
+      [
+        "n = s['grav'] * (1.67e-4 * np.diff(temp, axis=-1) - .78e-3 * np.diff(salt, axis=-1)) / d[:-1]",
+        "n = stratification(temp,salt,d,s)"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_thermodynamics_v1.py",
+      "sha256": "12b45178abdb4840283bcd7899272b9a8ff3af1f045c689d5f308a3206c9f81c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_reference_v1.py",
+      "sha256": "e2b1e046a1734ce7ca750a2496176bbd598ee129b9d2ef4634b827fbf5694776"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_physical_v1.py",
+      "sha256": "e32d7ef63e0d7a27836077831c1620f44632a5983712223b9e4d7f887a913085"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_finite_background_reference_v4.py",
+      "sha256": "17b2bc2acb9a525725067438d4aaab5d2afaaeb5e397069f80ee61e26bcf5e5a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/symmetric_saved_reference_v2.py",
+      "sha256": "3974508053265ebc62375c64ec1e80913cd3d11fff350af9bb33a3f407b91ea4"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/capped_saved_state_reference_v1.py",
+      "sha256": "909a5e0fb9fc105b7ed4d82b80d6ed9527364c4c07f5a7a17b044d7466b8d15c"
+    }
+  ],
+  "accepted_native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/native-report.json",
+    "sha256": "d4670cb480ffafe853902edf64f5c99b05c8a3f6ac97d15abfa2469b207e8a23"
+  },
+  "accepted_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-meridional-energy-primal-v1-cpu/independent-audit/result.json",
+    "sha256": "6f7ca33e22d2873cbbea44f27ea908a6886a0777f50f8623a39de53f47048f52"
+  },
+  "reference_input_fields": [
+    "tau",
+    "taum1",
+    "taup1",
+    "dzt",
+    "dzw",
+    "zt",
+    "dxt",
+    "dyt",
+    "cost",
+    "cosu",
+    "maskT",
+    "maskW",
+    "maskU",
+    "maskV",
+    "u",
+    "v",
+    "w",
+    "temp",
+    "salt",
+    "tke",
+    "dtemp",
+    "dsalt",
+    "research_background_energy",
+    "forc_temp_surface",
+    "forc_salt_surface"
+  ],
+  "cn_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_tke_transport_reference_v1.py",
+    "sha256": "734f623a2c9cbe1606a75f3936b011c456dcd2376170a259bb0bd688da032c8f"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/quadratic_finite_background_physical_v1.py",
+    "sha256": "e32d7ef63e0d7a27836077831c1620f44632a5983712223b9e4d7f887a913085"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "EOS2_source": {
+    "path": "/home/dion/codes/veros/veros/core/density/nonlinear_eq1.py",
+    "sha256": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183"
+  },
+  "priority_decision": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/nonlinear-column-conversion-decision-v1.json",
+    "sha256": "d7f9c1d4184cb4fa259631b4159f57af3459b055aea5c2796f3857b5a7d78b18"
+  },
+  "question": "Does the nonlinear centered conversion remain consistent with the complete recoupled capped finite-bank reference root?",
+  "hypothesis": "Nonlinear stratification and separate conversion retain positive physical stores,finite enthalpy recovery and converged mean source/moments without adding TKE.",
+  "alternative": "Recoupling exposes a root,cap,funding,source or finite-energy failure not visible in the isolated fixed-coefficient identity.",
+  "physics": "Separate original64x2x4nonzero-Vinitial physical fields,oneH=.87890625s. Actual temperature-quadraticEOS2,zero surfaceT/Sforcing. Unchanged capped moments,CN/source transport and finite background selector;conversion recorded separately and subtracted once in the global accounting,never added to TKE.",
+  "response": "One512energy-nodecoupled mean-viscosity root,physical/moment/source/inventory/finite dynamic-enthalpy budgets and retained full reference solution.",
+  "independent_checks": "ActualEOSsource density/enthalpy parity,independent CN/RK45andDOP853moments,original bank/strictnonnegative/cap/inventory/root criteria. Separate stable finite-quadratic difference and centered enthalpy-flux identity under original464.8836089478129Jbound. Original500epsglobalrule applied to actual nonlinear physical components including explicit conversion.",
+  "budget": {
+    "timeout_seconds": 60,
+    "process_memory_MiB": 1024,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "local_roots": 1,
+    "conditional_integrations": 33,
+    "maximum_fixed_point_iterations": 32
+  },
+  "cost_basis": "Prior coupled512/1024nodeindependent roots converge in4DOP853iterations and~1-4s. One new root plus RK45bounded60s1024MiB.",
+  "stop_rule": "Stop first source,input,root,strictstore,cap,physical,moment,pointwork or resource miss. No changed state,EOScoefficient,threshold,externalbank or repeated root. Native prototype only after physical success; no derivative or longer rollout."
+}

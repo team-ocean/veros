@@ -1,0 +1,143 @@
+{
+  "status": "public_guarded_empty_column_physical_solve_saved_and_proposed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-fresh-circulation-prediction-decision-v1.json",
+    "sha256": "2eda8662c1893c5ad7e370617033387228004c2063c276beb778e1d60197bffe"
+  },
+  "completed_milestone": {
+    "text": "Provide a reusable, energy-checked solve for a freshly initialized column in the experimental Veros example.",
+    "checklist": [
+      {
+        "text": "Identify the physical acceptance failure in a signed circulation trial.",
+        "done": true
+      },
+      {
+        "text": "Add a guarded mean solve using the verified native calculation.",
+        "done": true
+      },
+      {
+        "text": "Reproduce independent physical trials on the supported JAX versions.",
+        "done": true
+      },
+      {
+        "text": "Save a focused commit and update the draft PR.",
+        "done": true
+      }
+    ]
+  },
+  "result": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-physical-solve-v3-cpu/result.json",
+    "sha256": "7e431c850b57302a0c565c6d8d536f57ef0920e765965ef754f539bbefd67844"
+  },
+  "preserved_packaging_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-physical-solve-v1-cpu/result.json",
+    "sha256": "6feece91772462c1f2820dd7be9c121ec149e25ddc147919166971ad11b92d66"
+  },
+  "earlier_validation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-startup-physical-solve-v2-cpu/result.json",
+    "sha256": "7d79d9112d8b57ea2b867268f34969e11f922909a51e673e415488dfdd4beb15"
+  },
+  "verified": {
+    "runtime_variants": [
+      "JAX0.6.2pure-JAXTDMA",
+      "JAX0.11.2pure-JAXTDMA",
+      "JAX0.11.2compiledTDMA"
+    ],
+    "physical_signed_trials": 4,
+    "energy_specific_near_root_rejection": true,
+    "original_moment_kernel_AST_unchanged": true,
+    "old_kernel_AST_sha256": "914854d3a1a28d9f39af864d93e16ee5f17c76dd74321c42432a99814afbcf30",
+    "new_kernel_AST_sha256": "914854d3a1a28d9f39af864d93e16ee5f17c76dd74321c42432a99814afbcf30",
+    "Black": "23.10.1,120columns,repositoryPython38-312targets",
+    "flake8": "passed,jobs1",
+    "whitespace": "passed"
+  },
+  "interpretation": "Thepublicexperimentalstartupmodulehasaboundedthermal-meansolvethatchecksactualCNinputworkandtheoriginalcombinedstartup/physicalenergybankbeforeacceptance. Independentactualcolumnmoments/CN/workfixturesandenergy-invalidnear-rootregressionpassonallsupportedJAX/TDMAvariants. Thisisanewreusableforwardphysicalsolve,notstartupreverse,laterhistoryorwholeVerosstep/defaultpolicyadoption.",
+  "corrections": "Thefirstpublicfloorviscosityguardincorrectlyrequiredexactequalityforsavedrounding-levelsolvedmeans;itnowusestheoriginal1e-13logmeancriterionwithoutchangingphysicalvalues. Reviewalsostrengthenedtheregressiontostartattheactualenergy-invalidnear-root,whichspecificallydistinguishestheenergyguardfrommean/workacceptance. Allresultsretained.",
+  "engineering": {
+    "PR": "https://github.com/team-ocean/veros/pull/910",
+    "commit": "856a3f6abc468d385619718fad0a41b2dee420d9",
+    "commit_url": "https://github.com/team-ocean/veros/commit/856a3f6abc468d385619718fad0a41b2dee420d9",
+    "files": 4,
+    "worktree_clean": true,
+    "description": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/outputs/pr-codex-prepared-column-events.md",
+      "sha256": "c9fd2f7fb38747247cb07501147e1b0fdf03cebd0c2aa8db936461742e0a75fb"
+    },
+    "CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-startup-solve-ci-v1.json",
+      "sha256": "efc30d2b71942477ddf62b5ae8f91f6a1228f49b2f7240c7ab2f0f30cb806b79"
+    },
+    "CI_status": "All16replacementchecksqueued/runningatthelastrecord;nofull-CIsuccessclaim. Supersededold-headlongtestworkflowcancellationrequestedafternewJAXjobsconfirmedrunning.",
+    "superseded_CI": {
+      "path": "/home/dion/Documents/Codex/2026-11-07/advance-the-differentiable-ocean-campaign-in/work/pr910-startup-solve-superseded-ci-v1.json",
+      "sha256": "b11053e7867f203cddbe65d7af2e2a287cfeda74de2b8a175c65a061aa76166b"
+    },
+    "merge": false,
+    "review": "Scopedfourfiles;existingprepare/integrate_emptyandmomentfielddefinitionsreused.No generic solver abstraction.Newnameschecked;wholebenchmark/teststale-prosesearchdone.Newprosehaszeroem-dashsplices/semicolons/processleaks.Longestmodule4linesextends3byoneusefulactual-inputenergyqualification;othernewdocstringsoneline.No nontrivialcleanupneeded."
+  },
+  "cost": {
+    "recorded_UTC": "2026-11-17T14:12:08.694178+00:00",
+    "guards": {
+      "v1": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 352.34765625,
+        "seconds": 3.753381736984011
+      },
+      "v2": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 828.1171875,
+        "seconds": 12.536334281030577
+      },
+      "v3": {
+        "timeout_seconds": 90,
+        "process_memory_mib": 1536,
+        "available_reserve_mib": 1500,
+        "sampled_peak_process_tree_mib": 838.84375,
+        "seconds": 13.157954804017209
+      }
+    },
+    "total_guarded_seconds": 29.447670822031796,
+    "effort": "Approximately12recordedactiveminutesforpublicpackaging/validation/review/PRpublication,withinabout50minutesofthecurrentactivation. Broaderaggregateeffortincomplete."
+  },
+  "milestone": "Establish an energy-consistent physical response under the candidate history convention in the previously verified active-mixing column.",
+  "checklist": [
+    {
+      "text": "Verify the fresh-column prediction and save its guarded startup solve.",
+      "done": true
+    },
+    {
+      "text": "Check whether the candidate changes the active column\u2019s constitutive branches.",
+      "done": false,
+      "here": true
+    },
+    {
+      "text": "Verify any changed native conditional and physical root.",
+      "done": false
+    },
+    {
+      "text": "Verify original finite prediction and matched-time response under this convention.",
+      "done": false
+    }
+  ],
+  "change_reason": "Thepreviousguarded-startupsolvemilestoneiscompleteandsaved.Thecandidatehistoryconventionhasfinitepredictionevidenceinthefloor-dominatedfreshcolumn;compatibilitywiththeearlieractive-mixingresponseisthenextphysical-policyquestion.",
+  "next_bounded_decision": {
+    "question": "Does the candidate history normalizer change any constitutive branch at the saved independently verified active-column states?",
+    "hypothesis": "The candidate may preserve the earlier active response because active viscosity already equals the raw coefficient;floor-nodePrandtlclampsmayalsoagree.",
+    "alternative": "Atleastonefloor-nodehistorynormalizationchangesPrandtl/diffusivity,soexistingnativephysicalrootscannotbeclaimedforthecandidate.",
+    "method": "Use thesavednativeconditionalinputs/preparedNandenergy-path/probestates.CompareRi=N/max(previous/max(mu_floor,raw),eps)withtheoriginalraw-normalizedlawin80digitarithmetic.Findacounterexampleorrecordwherenochangeisobserved;pointagreementaloneisnotainterval-prooforcapabilitypromotion.",
+    "budget": "15s512MiB,onearchived14-nodecase,nonewnativeroot/CN/EOS/trajectory/AD/pressureintegral. Checkarchivedhashes/corecompatibility;stopfirstmismatchwithaclearbranchdecision.",
+    "if_changed": "Admitonespecifiedchangedconditional/physicalrootonthissameactivecolumnbeforederivative/finitepredictionclaims.",
+    "if_unchanged": "Useavailablecertifiedbranchintervalstoproveidentitybeforeselectivelyreusingearlierphysical/responseevidence.No automaticbroaderpolicyclaim."
+  },
+  "preserved": {
+    "goal": "active",
+    "original_cases": 35,
+    "protected_source_hashes": 102,
+    "criteria_and_failures": "unchanged"
+  }
+}

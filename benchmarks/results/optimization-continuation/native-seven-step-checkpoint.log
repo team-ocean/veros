@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- /home/dion/codes/veros/env/veros-verification/bin/python
+cachedir: .pytest_cache
+rootdir: /home/dion/codes/veros
+configfile: pyproject.toml
+plugins: forked-1.7.5, platformdirs-4.12.4, cov-7.1.0
+collecting ... collected 12 items
+
+test/ocean_adjustment_test.py::test_native_cycle_checkpoint_budget_preserves_transpose[7] Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+Diffusion grid factor delta_iso1 = 11.574074074074073
+PASSED
+test/ad_triage_test.py::test_derivative_frontier_retains_recovery_and_distinguishes_outputs PASSED
+test/ad_triage_test.py::test_phase_drift_removes_fixed_seasonal_signal PASSED
+test/ad_triage_test.py::test_statistics_inventory_preserves_scope_and_incomplete_runs[passed-True-adjusted_basin-all_checks_passed] PASSED
+test/ad_triage_test.py::test_statistics_inventory_preserves_scope_and_incomplete_runs[failed-False-adjusted_basin-checks_failed] PASSED
+test/ad_triage_test.py::test_statistics_inventory_preserves_scope_and_incomplete_runs[resource_stop-True-adjusted_basin-incomplete] PASSED
+test/ad_triage_test.py::test_statistics_inventory_preserves_scope_and_incomplete_runs[passed-True-global_4deg-incomplete] PASSED
+test/ad_triage_test.py::test_continuation_requires_unchanged_parent_and_passing_checks[False-False-False] PASSED
+test/ad_triage_test.py::test_continuation_requires_unchanged_parent_and_passing_checks[True-False-False] PASSED
+test/ad_triage_test.py::test_continuation_requires_unchanged_parent_and_passing_checks[False-True-False] PASSED
+test/ad_triage_test.py::test_continuation_requires_unchanged_parent_and_passing_checks[False-False-True] PASSED
+test/ad_triage_test.py::test_closure_relaxations_distinguish_shared_and_positive_transport PASSED
+
+============================= 12 passed in 46.80s ==============================

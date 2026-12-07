@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic-full-response/result.json",
+    "sha256": "5ffbe0b999acf54a200b91e1b0263700eb23c53c1faac9a98454c56f74c7eba9"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic_full_response_verification.py",
+    "sha256": "bc49ef29f248cf0e17fa3fac1f6c3ffae2a6a4c2037ccf4c0b6254fa03cb50ae"
+  },
+  "guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic-full-response-guard.json",
+    "sha256": "bd21a046efd462a01b05b63973cb38d657a4a5bbefc4f96bf2529b778b7ef3e9"
+  },
+  "source_sha256": {
+    "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+    "benchmarks/ad_demos/feasibility.py": "6aaaeb5577d7019e116eab00640ed482ebdbed16404c3d5d4e15054850fe3b07",
+    "test/chaotic_response_test.py": "740921db238f92252c43e41937fc88f7d8f15e43da965a1c0bc0338e1d3d20f7"
+  },
+  "arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/chaotic-full-response/raw-evidence.npz",
+    "sha256": "3294989a0901592e732feac24fc878651a6c434ba01a1924018f705788f36baf"
+  },
+  "analytic_densities_verified": [
+    64,
+    128,
+    256
+  ],
+  "original_forward_checks_recomputed": 8,
+  "infinitesimal_response_checks": [
+    {
+      "harmonic": 2,
+      "budget": 0,
+      "maximum_full_response_standard_errors": 0.6468995120393151
+    },
+    {
+      "harmonic": 2,
+      "budget": 1,
+      "maximum_full_response_standard_errors": 0.6864059657936099
+    },
+    {
+      "harmonic": 4,
+      "budget": 0,
+      "maximum_full_response_standard_errors": 0.19207889259994199
+    },
+    {
+      "harmonic": 4,
+      "budget": 1,
+      "maximum_full_response_standard_errors": 1.3285609659002262
+    }
+  ],
+  "median_standard_error_ratio_larger_budget": 0.37123123801741614,
+  "seconds": 0.07113550798385404,
+  "ocean_steps": 0,
+  "scope": "Independent Fourier-density formulas and raw paired-ensemble uncertainty reconstruction. The finer finite-difference scale contains each exact infinitesimal response within three standard errors at both sampling budgets. Preserve measured finite-step bias; no ocean response estimator or matrix cell is certified."
+}

@@ -1,0 +1,23 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_horizon_spatial_saved_v2.py",
+    "sha256": "0126b0a96db9af5840bcbe35408ef0910c488098b84179a097dfa3a649ffd9fc"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-v3-cpu/result.json",
+    "sha256": "b971654f5696fcdefdf20d92c1638cb6f01a9ac4644e1309b08cd38241bed650"
+  },
+  "coarse_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-horizon-spatial-saved-v1-cpu/result.json",
+    "sha256": "390493937752622c8ac33f66ac55c8f414e3353def088ccb951f273dbad6f18f"
+  },
+  "question": "Do saved arrays independently reconstruct the finer useful response and original spatial-budget decision while retaining the coarse failure?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Saved arrays only. Original .01Jpoint-work and35.857603Jeffect budget unchanged. Stop first source/physical/input/history/work/decision mismatch. Observed three-grid order is descriptive,not a continuum bound or new gate."
+}

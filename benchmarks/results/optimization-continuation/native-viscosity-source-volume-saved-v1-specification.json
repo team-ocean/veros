@@ -1,0 +1,31 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_viscosity_source_volume_saved_v1.py",
+    "sha256": "1cea0ba68520585fd5ff9ea77e2f88aff253a3cb305e31398342bed1bd174862"
+  },
+  "native": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/baseline-fine0-report.json",
+    "sha256": "4da720ff7e77b56b07b1d654b2dfcb91495551c71c5ef0a8229226349e2c09a9"
+  },
+  "failed_audit": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/baseline-fine0-audit/result.json",
+    "sha256": "c3c00ea9ccfc910b93c5c6e310477664fc573b9dab8d64ff683166ac6a84bb54"
+  },
+  "failed_batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-viscosity-source-first-time-v1-cpu/result.json",
+    "sha256": "706f5ab07d9fba7b48083e90032ebb23dd8d6da410898a698b6aea73827481a8"
+  },
+  "question": "Is the failed native global surface volume a genuine stored-field cancellation error and can equivalent face-prefix continuity remove it?",
+  "hypothesis": "Summing rounded layer divergences loses surface cancellation; accurate face-prefix transports before horizontal differencing recover original volume precision.",
+  "alternative": "The represented velocity/pressure fields already violate closed-volume compatibility,so summation order alone cannot repair it.",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "ODE_integrations": 0,
+    "AD_calls": 0
+  },
+  "criteria": "Original500epsilonlocal continuity,global surface volume and free-surface bounds unchanged.",
+  "stop_rule": "Saved arrays and80digit arithmetic only. Stop first incompatibility or reference failure; do not rerun or relabel failed native batch.",
+  "scope": "High-precision equivalence/mechanism for one actual stored counterexample; native64bit implementation and broader topology regression remain open."
+}

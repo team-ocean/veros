@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "phase": "complete",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/gpu_callback_large_transfer_probe.py",
+    "sha256": "d9690633a7cbd04d56ac30f30fd0b84df160edfc2e3474e049d8c85163b02a4f"
+  },
+  "samples": [
+    {
+      "name": "gpu_arithmetic",
+      "value": [
+        0.0,
+        2.0,
+        4.0
+      ]
+    },
+    {
+      "name": "nested_cpu_callback",
+      "value": [
+        0.0,
+        2.0,
+        4.0
+      ]
+    }
+  ],
+  "seconds": 0.6080287949989724
+}

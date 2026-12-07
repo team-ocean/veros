@@ -1,0 +1,70 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "projection_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1.py",
+    "sha256": "cba64dae05f0baa8d42ce63dcd56d62a1d4a10af56ca6fb7f2f8bcb0fec47eca"
+  },
+  "one_step_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_native_diffusivity_v1.py",
+    "sha256": "eb0e8e71a0a2981dee2badd38a987655815744566c27f9958cb09f98ba07a903"
+  },
+  "inventory_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_inventory_v2.py",
+    "sha256": "e2a4f328ba2e4504f0a676a6f254ad2210d3b7c19917cf3e8c14fed866937eff"
+  },
+  "sign_margin_m2_s2": 1e-14,
+  "roundoff_ulps": 64,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_rollout_v1.py",
+    "sha256": "664119da317eac75af970caf581579131b440c0b605f64f3467d3dc431ebc3ba"
+  },
+  "transport_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_donor_transport_v1.py",
+    "sha256": "f52b2d1fb60c4703eb7f257ed2a988b636eedb8711956f82f52ae9bbf0e1cbe7"
+  },
+  "euler_producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_euler_rollout_v1.py",
+    "sha256": "9ae63a9cad99c373cf1007c9d9302bd03f1f7a58fd3885c0074576a3abbfb0f4"
+  },
+  "euler_rollout": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-rollout-v1-result.json",
+    "sha256": "69be57d5a17796476d9773b6fac72551a30b0898a5f4b9e5b6c5c5eb369cd20b"
+  },
+  "split_witness": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-euler-split-v1-decision.json",
+    "sha256": "15c87632f983518deda5b9399bf830bd262a568d67bb0e691f0ca6c76fb1e6e6"
+  },
+  "failure_owned_index": [
+    68,
+    22,
+    13
+  ],
+  "eke_precedent_patch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-one-degree-energy-repair.patch",
+    "sha256": "07268029c768a5ac4f498db4c4ac3dfcd0de68ccdd50ac4a75cda84775de800e"
+  },
+  "transport_substeps": 2,
+  "question": "Can the previously verified 1-degree donor-cell splitting order preserve positive TKE and its occupied-volume inventory at the exact 4-degree Euler failure and through the next coupled steps?",
+  "comparison": "Take the certified first Euler step to match the saved second-step state. Starting at the second step, use donor-cell advection on the solved TKE. Also calculate the Euler update on the same carry for comparison. Keep native momentum, vertical sources, tracer geometry, EKE, and the previous research changes to tracer diffusivity and surface work.",
+  "geometry": "Use occupied W volumes. The archived native velocities already represent occupied transport and use the nominal surface half-cell width in their normalization. Require equal cyclic seam transports, closed meridional faces and agreement with the archived unit-tracer transport to 5e-14 per tracer step.",
+  "gate": "Try two fixed equal substeps, each with outgoing fraction at most one. Reconstruct the extensive increment independently using each owned face once. Check first- and second-step matches, then stop at the first CFL, conservation, TKE or EKE positivity failure. The original global adjustment and partial-cell wave gates still apply.",
+  "budget": {
+    "timeout_seconds": 240,
+    "memory_mib": 4200,
+    "reserve_mib": 1500,
+    "ordinary_steps": 8,
+    "AD_calls": 0,
+    "step_payload_bytes": 10000000
+  }
+}

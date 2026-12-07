@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry_trajectory_grid_gate_audit.py",
+    "sha256": "bcd8912f96663629bb97f24ab3591c462fd6a9c90e663d10ca74cd54c12a37f2"
+  },
+  "evidence": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-validation-resume/result.json",
+      "sha256": "3feaa19ce90c39c71d234fcd8e194858d999eba681999fcf6df78958e91688cc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-validation-resume-guard.json",
+      "sha256": "1d72a5e9b13191c454adb7d9f894fe0c8b7021ce0d7e72c8712b9f859735de32"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-gradient-start-resume/result.json",
+      "sha256": "9ec3f56a717ecdb1e8a398d904ae897f0bc664e4f34284120685390d0bf02d90"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-initial-derivative-preflight/result.json",
+      "sha256": "3c9e6bbabcb3551eb6026999c013b634b5cc688f8a496618f95cf6d3e525c90b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-initial-derivative-preflight/sources/82f9046214eafe36015587e835e1e61005814a791da912b4b046900ff53d71e9.zip",
+      "sha256": "274bc5cedd4c75d7f6b6793c107ea65abcfb89f38fa5c228bb142b88f81ada3a"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-gradient-start-resume/sources/4eff6e0e94b92c9ce17c1041a6484a974546666b4306601dfef45c0cca4f27bb.zip",
+      "sha256": "baec4fede76dfe40f5559346c7ff6870dc5c4cfb59feef2c9163b2cf249fa72b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-trajectory-validation-resume/sources/740687904dac56d81027f43569a7423079a6cee09f3e9cedbdc25a08afda2c05.zip",
+      "sha256": "7cd1cee9986b9c2def0478f3f7a49029c0a8aebaaef00862c51bde47268b64f1"
+    }
+  ],
+  "derivative_gate_passed": false,
+  "completed_case": false,
+  "finite_difference_matches": 0,
+  "required_matches": 2,
+  "tangent": 102.08285671329641,
+  "finite_differences": [
+    43.09614923912193,
+    43.25192831862212,
+    44.34079314758588,
+    39.929145183169965,
+    65.7921016233054,
+    22.245358646507302,
+    246.232627220877,
+    -476.35838645243564,
+    25.364132128835593
+  ],
+  "epsilons": [
+    0.01,
+    0.003,
+    0.001,
+    0.0003,
+    0.0001,
+    3e-05,
+    1e-05,
+    3e-06,
+    1e-06
+  ],
+  "tolerance": {
+    "rtol": 0.002,
+    "atol": 1e-08
+  },
+  "preserved_checks": 26,
+  "passing_checks": 25,
+  "scope": "Verified numerical blocker at the fitted thirty-day refined-grid objective on its declared global/default-physics configuration. No grid or depth optimization is accepted. This does not establish a unique failure mechanism, universal infeasibility or ten-year derivative validity.",
+  "new_ocean_evaluations": 0,
+  "seconds": 0.041275214000052074
+}

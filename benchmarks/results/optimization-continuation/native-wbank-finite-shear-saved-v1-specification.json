@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_wbank_finite_shear_saved_v1.py",
+    "sha256": "baa9020d31fc8b8951341338c812869069d40678e91ca42b2b8d529bfd7d9403"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-shear-v1-cpu/result.json",
+    "sha256": "5d6329bbf8581b6ea6ff273430128594d4416c8516fac8ea3525a07de76f3c77"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-finite-shear-v1-guard.json",
+    "sha256": "4fb78b545fb793713773cf8345f5ae996fb79fc29d5adddda00d52ea9781f737"
+  },
+  "question": "Independently reconstruct all finite-shear physical transitions and judge the declared prediction/Taylor/refinement budgets without changing original criteria.",
+  "budget": {
+    "timeout_seconds": 180,
+    "process_memory_mib": 1000,
+    "available_reserve_mib": 1500,
+    "native_steps": 0,
+    "AD_calls": 0
+  },
+  "independent_checks": "2048full145field transition audits with calibrated spectral/native coupled-bank physics, exponential initial shear control, fixed geometry/history/runtime/source lineage, independent allocations and original temporal/source gates. Preserve each prediction-radius outcome; no native/AD work or transient import reclassification."
+}

@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "parents": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+      "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+      "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+    }
+  ],
+  "comparisons": [
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-preflight-gpu/result.json",
+        "sha256": "d2d35cbe130d6a4b72c5830f175906f2235a424828e4db39a92b403c8b8f1c3c"
+      },
+      "source": "benchmarks/ad_demos/triage.py",
+      "archived_sha256": "c78927caaeaee413b9063fbc77d9482848d20a40d9ced1eae5579a4b5e453daf",
+      "current_sha256": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa",
+      "only_change": "seven supplementary-evidence tuples",
+      "added_tuples": [
+        [
+          "annual_physics_screen",
+          "annual-physics-screen"
+        ],
+        [
+          "noisy_annual_preflight",
+          "noisy-annual-fixed-preflight-gpu/result"
+        ],
+        [
+          "noisy_annual_preflight_guard",
+          "noisy-annual-fixed-preflight-gpu-guard"
+        ],
+        [
+          "noisy_annual_preflight_verification",
+          "noisy-annual-preflight-verification"
+        ],
+        [
+          "noisy_annual_scale_probe",
+          "noisy-annual-fixed-scale-probe-gpu/result"
+        ],
+        [
+          "noisy_annual_scale_probe_guard",
+          "noisy-annual-fixed-scale-probe-gpu-guard"
+        ],
+        [
+          "noisy_annual_scale_verification",
+          "noisy-annual-scale-verification"
+        ]
+      ],
+      "restored_AST_identical": true,
+      "unchanged_preexisting_source_files": 137
+    },
+    {
+      "parent": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/noisy-annual-fixed-scale-probe-gpu/result.json",
+        "sha256": "ef340802df6219653f50239989069aa789128953e2daafb1a683ad934a95db69"
+      },
+      "source": "benchmarks/ad_demos/triage.py",
+      "archived_sha256": "c78927caaeaee413b9063fbc77d9482848d20a40d9ced1eae5579a4b5e453daf",
+      "current_sha256": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa",
+      "only_change": "seven supplementary-evidence tuples",
+      "added_tuples": [
+        [
+          "annual_physics_screen",
+          "annual-physics-screen"
+        ],
+        [
+          "noisy_annual_preflight",
+          "noisy-annual-fixed-preflight-gpu/result"
+        ],
+        [
+          "noisy_annual_preflight_guard",
+          "noisy-annual-fixed-preflight-gpu-guard"
+        ],
+        [
+          "noisy_annual_preflight_verification",
+          "noisy-annual-preflight-verification"
+        ],
+        [
+          "noisy_annual_scale_probe",
+          "noisy-annual-fixed-scale-probe-gpu/result"
+        ],
+        [
+          "noisy_annual_scale_probe_guard",
+          "noisy-annual-fixed-scale-probe-gpu-guard"
+        ],
+        [
+          "noisy_annual_scale_verification",
+          "noisy-annual-scale-verification"
+        ]
+      ],
+      "restored_AST_identical": true,
+      "unchanged_preexisting_source_files": 137
+    }
+  ],
+  "current_allowed_sources": {
+    "benchmarks/ad_demos/triage.py": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa"
+  },
+  "numerical_sources_unchanged": true,
+  "initial_failure": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/annual-convection-activity-initial-attempt-guard.json",
+    "sha256": "dc060e482d5286a1cb70caaa9f674dbd1ec3010ade11514ebc6afbf141b9a58a"
+  },
+  "scope": "Exact archived-source hash verification plus AST equality after removing only seven evidence-index entries. No numerical comparison bypass."
+}

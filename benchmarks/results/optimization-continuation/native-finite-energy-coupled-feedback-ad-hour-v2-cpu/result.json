@@ -1,0 +1,3158 @@
+{
+  "status": "measured",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "checkpoint firststep scalar replay and transpose admission",
+      "passed": true
+    },
+    {
+      "name": "checkpoint hour scalar replay and transpose",
+      "passed": true
+    },
+    {
+      "name": "original full-hour groups 0 0.001",
+      "passed": true
+    },
+    {
+      "name": "original full-hour groups 0 0.0003",
+      "passed": true
+    },
+    {
+      "name": "original full-hour groups 1 0.001",
+      "passed": true
+    },
+    {
+      "name": "original full-hour groups 1 0.0003",
+      "passed": true
+    },
+    {
+      "name": "exact stage counts",
+      "passed": true
+    }
+  ],
+  "canonical_steps": 256,
+  "timestep_JVP_products": 512,
+  "ordinary_FD_steps": 2048,
+  "ordinary_FD_responses": 8,
+  "checkpoint_sweeps": 2,
+  "control_JVP_products": 2,
+  "terminal_JVP_products": 2,
+  "control_VJP_products": 2,
+  "FD": [
+    {
+      "control": 0,
+      "epsilon": 0.001,
+      "errors": [
+        3.2278029643847874e-08,
+        3.397261056138977e-10,
+        6.085631343796587e-15,
+        1.3763429902023837e-10
+      ],
+      "norms": [
+        0.19429347474068157,
+        8.848017457236512e-16,
+        2.3210271432018455e-08,
+        0.000775306499178952
+      ],
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "responses": [
+        {
+          "sign": 1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.001-1/initial.npz",
+            "sha256": "e5acbcba39de193c08e30ad2d68fac5f34d7dc9e1d4229082f80583dc5d98464"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.001-1/step-0256.npz",
+            "sha256": "dd4800aeaaf457eed5e66cfa23b36714e9f3a1f5d62a0322975469b850b9808f"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.001-1/steps.jsonl",
+            "sha256": "e682b5f7f042d3bd4067c10fb4f71a9c004fb7c7a69c35153610cb03120620bb"
+          },
+          "features": [
+            0.06785596428324558,
+            4.022660179073014,
+            12.03390264882367,
+            23.943449489819965,
+            0.06785596428324558,
+            4.022660179073014,
+            12.03390264882367,
+            23.943449489819965,
+            0.06785596428324558,
+            4.022660179073014,
+            12.03390264882367,
+            23.943449489819965,
+            0.06785596428324558,
+            4.022660179073014,
+            12.03390264882367,
+            23.943449489819965,
+            -1.5631940186722204e-13,
+            -1.3500311979441904e-13,
+            6.394884621840902e-14,
+            4.263256414560601e-14,
+            -1.5631940186722204e-13,
+            -1.3500311979441904e-13,
+            6.394884621840902e-14,
+            4.263256414560601e-14,
+            -1.5631940186722204e-13,
+            -1.3500311979441904e-13,
+            6.394884621840902e-14,
+            4.263256414560601e-14,
+            -1.5631940186722204e-13,
+            -1.3500311979441904e-13,
+            6.394884621840902e-14,
+            4.263256414560601e-14,
+            4.323886921748123e-09,
+            5.410881466728354e-09,
+            1.443534110777498e-11,
+            8.197960240471834e-09,
+            4.323886921748123e-09,
+            5.410881466728354e-09,
+            1.443534110777498e-11,
+            8.197960240471834e-09,
+            4.323886921748123e-09,
+            5.410881466728354e-09,
+            1.443534110777498e-11,
+            8.197960240471834e-09,
+            4.323886921748123e-09,
+            5.410881466728354e-09,
+            1.443534110777498e-11,
+            8.197960240471834e-09,
+            0.9451530354105411,
+            0.9448149495687067,
+            0.9332644672524167,
+            0.9451530354105411,
+            0.9448149495687067,
+            0.9332644672524167,
+            0.9451530354105411,
+            0.9448149495687067,
+            0.9332644672524167,
+            0.9451530354105411,
+            0.9448149495687067,
+            0.9332644672524167
+          ]
+        },
+        {
+          "sign": -1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.001--1/initial.npz",
+            "sha256": "39436b4a2f8ee844cc9a4bc1b5327e595ce273e86ce380cbb8c5c42d2b1a5567"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.001--1/step-0256.npz",
+            "sha256": "64bedc77055f160f6d57c94c85219d1e3bbe961404742ff3c3f9bdbae8ab70d6"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.001--1/steps.jsonl",
+            "sha256": "0add3138da1edad3b3b0cd0c65ad8731190ca69575551e5e099d5e5f7d1b8664"
+          },
+          "features": [
+            0.06772045586368429,
+            4.022614844149049,
+            12.033834995654773,
+            23.943562428867708,
+            0.06772045586368429,
+            4.022614844149049,
+            12.033834995654773,
+            23.943562428867708,
+            0.06772045586368429,
+            4.022614844149049,
+            12.033834995654773,
+            23.943562428867708,
+            0.06772045586368429,
+            4.022614844149049,
+            12.033834995654773,
+            23.943562428867708,
+            1.7053025658242404e-13,
+            -9.947598300641403e-14,
+            7.105427357601002e-15,
+            -2.1316282072803006e-14,
+            1.7053025658242404e-13,
+            -9.947598300641403e-14,
+            7.105427357601002e-15,
+            -2.1316282072803006e-14,
+            1.7053025658242404e-13,
+            -9.947598300641403e-14,
+            7.105427357601002e-15,
+            -2.1316282072803006e-14,
+            1.7053025658242404e-13,
+            -9.947598300641403e-14,
+            7.105427357601002e-15,
+            -2.1316282072803006e-14,
+            4.3138638458370856e-09,
+            5.400293633064055e-09,
+            1.4402688879674586e-11,
+            8.179900571694514e-09,
+            4.3138638458370856e-09,
+            5.400293633064055e-09,
+            1.4402688879674586e-11,
+            8.179900571694514e-09,
+            4.3138638458370856e-09,
+            5.400293633064055e-09,
+            1.4402688879674586e-11,
+            8.179900571694514e-09,
+            4.3138638458370856e-09,
+            5.400293633064055e-09,
+            1.4402688879674586e-11,
+            8.179900571694514e-09,
+            0.9451524334236219,
+            0.9448150235564114,
+            0.9332639843052669,
+            0.9451524334236219,
+            0.9448150235564114,
+            0.9332639843052669,
+            0.9451524334236219,
+            0.9448150235564114,
+            0.9332639843052669,
+            0.9451524334236219,
+            0.9448150235564114,
+            0.9332639843052669
+          ]
+        }
+      ]
+    },
+    {
+      "control": 0,
+      "epsilon": 0.0003,
+      "errors": [
+        2.8285633674140997e-09,
+        6.043093603360598e-10,
+        5.530991971133418e-16,
+        1.2763834575028574e-11
+      ],
+      "norms": [
+        0.19429347474068157,
+        8.848017457236512e-16,
+        2.3210271432018455e-08,
+        0.000775306499178952
+      ],
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "responses": [
+        {
+          "sign": 1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.0003-1/initial.npz",
+            "sha256": "a979ae6316803c542d5553db695901db45d152a87cd0aef9d006c36518038ab3"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.0003-1/step-0256.npz",
+            "sha256": "1a3892447a97a7108c0f41291a35a7beef582eeb3aa749d4991a259a81d88303"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.0003-1/steps.jsonl",
+            "sha256": "8d2f101a1eb8917d5fdafff85f2cfb8763ed744f78bb496b3883ea09b5f68e52"
+          },
+          "features": [
+            0.06780850553602075,
+            4.022644301507754,
+            12.033878954860251,
+            23.943489044160643,
+            0.06780850553602075,
+            4.022644301507754,
+            12.033878954860251,
+            23.943489044160643,
+            0.06780850553602075,
+            4.022644301507754,
+            12.033878954860251,
+            23.943489044160643,
+            0.06780850553602075,
+            4.022644301507754,
+            12.033878954860251,
+            23.943489044160643,
+            1.4210854715202004e-14,
+            -9.237055564881302e-14,
+            -9.237055564881302e-14,
+            4.263256414560601e-14,
+            1.4210854715202004e-14,
+            -9.237055564881302e-14,
+            -9.237055564881302e-14,
+            4.263256414560601e-14,
+            1.4210854715202004e-14,
+            -9.237055564881302e-14,
+            -9.237055564881302e-14,
+            4.263256414560601e-14,
+            1.4210854715202004e-14,
+            -9.237055564881302e-14,
+            -9.237055564881302e-14,
+            4.263256414560601e-14,
+            4.320375882932382e-09,
+            5.407173415787583e-09,
+            1.4423903546220836e-11,
+            8.191634441865522e-09,
+            4.320375882932382e-09,
+            5.407173415787583e-09,
+            1.4423903546220836e-11,
+            8.191634441865522e-09,
+            4.320375882932382e-09,
+            5.407173415787583e-09,
+            1.4423903546220836e-11,
+            8.191634441865522e-09,
+            4.320375882932382e-09,
+            5.407173415787583e-09,
+            1.4423903546220836e-11,
+            8.191634441865522e-09,
+            0.9451528245777006,
+            0.9448149754810052,
+            0.9332642981107417,
+            0.9451528245777006,
+            0.9448149754810052,
+            0.9332642981107417,
+            0.9451528245777006,
+            0.9448149754810052,
+            0.9332642981107417,
+            0.9451528245777006,
+            0.9448149754810052,
+            0.9332642981107417
+          ]
+        },
+        {
+          "sign": -1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.0003--1/initial.npz",
+            "sha256": "8942f0573f629883fc0dcda94fe07659b2e7930bf23a86cadd38667295881917"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.0003--1/step-0256.npz",
+            "sha256": "d97741ec1b4c615bf377659d6c6204317a336894d19d5ed6fe489f76f0c503ba"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-0-0.0003--1/steps.jsonl",
+            "sha256": "83499b4f5f2470fb047f90631f8fb8282312003348edbfaac694699f17032a85"
+          },
+          "features": [
+            0.06776785301629802,
+            4.022630701032654,
+            12.033858658912647,
+            23.943522925869814,
+            0.06776785301629802,
+            4.022630701032654,
+            12.033858658912647,
+            23.943522925869814,
+            0.06776785301629802,
+            4.022630701032654,
+            12.033858658912647,
+            23.943522925869814,
+            0.06776785301629802,
+            4.022630701032654,
+            12.033858658912647,
+            23.943522925869814,
+            9.237055564881302e-14,
+            4.973799150320701e-14,
+            -1.4210854715202004e-14,
+            2.1316282072803006e-14,
+            9.237055564881302e-14,
+            4.973799150320701e-14,
+            -1.4210854715202004e-14,
+            2.1316282072803006e-14,
+            9.237055564881302e-14,
+            4.973799150320701e-14,
+            -1.4210854715202004e-14,
+            2.1316282072803006e-14,
+            9.237055564881302e-14,
+            4.973799150320701e-14,
+            -1.4210854715202004e-14,
+            2.1316282072803006e-14,
+            4.317368961061205e-09,
+            5.403997066110972e-09,
+            1.4414107880455551e-11,
+            8.186216542559858e-09,
+            4.317368961061205e-09,
+            5.403997066110972e-09,
+            1.4414107880455551e-11,
+            8.186216542559858e-09,
+            4.317368961061205e-09,
+            5.403997066110972e-09,
+            1.4414107880455551e-11,
+            8.186216542559858e-09,
+            4.317368961061205e-09,
+            5.403997066110972e-09,
+            1.4414107880455551e-11,
+            8.186216542559858e-09,
+            0.9451526439816572,
+            0.9448149976773125,
+            0.9332641532266176,
+            0.9451526439816572,
+            0.9448149976773125,
+            0.9332641532266176,
+            0.9451526439816572,
+            0.9448149976773125,
+            0.9332641532266176,
+            0.9451526439816572,
+            0.9448149976773125,
+            0.9332641532266176
+          ]
+        }
+      ]
+    },
+    {
+      "control": 1,
+      "epsilon": 0.001,
+      "errors": [
+        6.564565273951148e-06,
+        9.61198171623931e-11,
+        9.403955318804258e-12,
+        3.1356648036987056e-09
+      ],
+      "norms": [
+        39.38728226577059,
+        1.1989635270357571e-15,
+        3.0659560513818294e-07,
+        0.09891923240388156
+      ],
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "responses": [
+        {
+          "sign": 1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.001-1/initial.npz",
+            "sha256": "dff22d3673fc209b580e6e008b54a8bc69f0e83a4f6394dcf1ee86818716b63a"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.001-1/step-0256.npz",
+            "sha256": "5432a3aee7cab2f5fe8d9c143ef84a52604e62b94aa142e3c192716ef3b4a189"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.001-1/steps.jsonl",
+            "sha256": "9d5b45be82aeeb8c4dd35cd12fead84f6ef2f77fe0f20a7a40c41de60c5421e6"
+          },
+          "features": [
+            0.05418139098649455,
+            4.013032683655597,
+            12.032268026282146,
+            23.953911176988665,
+            0.05418139098649455,
+            4.013032683655597,
+            12.032268026282146,
+            23.953911176988665,
+            0.05418139098649455,
+            4.013032683655597,
+            12.032268026282146,
+            23.953911176988665,
+            0.05418139098649455,
+            4.013032683655597,
+            12.032268026282146,
+            23.953911176988665,
+            5.684341886080802e-14,
+            2.842170943040401e-14,
+            0.0,
+            9.237055564881302e-14,
+            5.684341886080802e-14,
+            2.842170943040401e-14,
+            0.0,
+            9.237055564881302e-14,
+            5.684341886080802e-14,
+            2.842170943040401e-14,
+            0.0,
+            9.237055564881302e-14,
+            5.684341886080802e-14,
+            2.842170943040401e-14,
+            0.0,
+            9.237055564881302e-14,
+            4.2556653496540625e-09,
+            5.326942672794644e-09,
+            1.4161412749535914e-11,
+            8.074914650849483e-09,
+            4.2556653496540625e-09,
+            5.326942672794644e-09,
+            1.4161412749535914e-11,
+            8.074914650849483e-09,
+            4.2556653496540625e-09,
+            5.326942672794644e-09,
+            1.4161412749535914e-11,
+            8.074914650849483e-09,
+            4.2556653496540625e-09,
+            5.326942672794644e-09,
+            1.4161412749535914e-11,
+            8.074914650849483e-09,
+            0.9451260248903728,
+            0.9447884593451545,
+            0.9332321276342078,
+            0.9451260248903728,
+            0.9447884593451545,
+            0.9332321276342078,
+            0.9451260248903728,
+            0.9447884593451545,
+            0.9332321276342078,
+            0.9451260248903728,
+            0.9447884593451545,
+            0.9332321276342078
+          ]
+        },
+        {
+          "sign": -1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.001--1/initial.npz",
+            "sha256": "2beabb8833f406a95089c7e764f1d57ab8f3f119f28cd8900ea0dfd2f016e800"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.001--1/step-0256.npz",
+            "sha256": "989d7168867e422595e227fc8aea56cb612a55636bea073887d3d61c965b2882"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.001--1/steps.jsonl",
+            "sha256": "56e0519c7a46c0da4e63a22e642a61e138c563aed728412fc99caa07ed434092"
+          },
+          "features": [
+            0.08138136146445132,
+            4.032232716845927,
+            12.035467984443363,
+            23.933111198126674,
+            0.08138136146445132,
+            4.032232716845927,
+            12.035467984443363,
+            23.933111198126674,
+            0.08138136146445132,
+            4.032232716845927,
+            12.035467984443363,
+            23.933111198126674,
+            0.08138136146445132,
+            4.032232716845927,
+            12.035467984443363,
+            23.933111198126674,
+            7.815970093361102e-14,
+            -2.1316282072803006e-14,
+            1.4210854715202004e-14,
+            1.4210854715202004e-14,
+            7.815970093361102e-14,
+            -2.1316282072803006e-14,
+            1.4210854715202004e-14,
+            1.4210854715202004e-14,
+            7.815970093361102e-14,
+            -2.1316282072803006e-14,
+            1.4210854715202004e-14,
+            1.4210854715202004e-14,
+            7.815970093361102e-14,
+            -2.1316282072803006e-14,
+            1.4210854715202004e-14,
+            1.4210854715202004e-14,
+            4.382985707395468e-09,
+            5.4853481175730676e-09,
+            1.4681151004332976e-11,
+            8.304487288760933e-09,
+            4.382985707395468e-09,
+            5.4853481175730676e-09,
+            1.4681151004332976e-11,
+            8.304487288760933e-09,
+            4.382985707395468e-09,
+            5.4853481175730676e-09,
+            1.4681151004332976e-11,
+            8.304487288760933e-09,
+            4.382985707395468e-09,
+            5.4853481175730676e-09,
+            1.4681151004332976e-11,
+            8.304487288760933e-09,
+            0.9451794314577479,
+            0.9448415015397386,
+            0.9332963092461724,
+            0.9451794314577479,
+            0.9448415015397386,
+            0.9332963092461724,
+            0.9451794314577479,
+            0.9448415015397386,
+            0.9332963092461724,
+            0.9451794314577479,
+            0.9448415015397386,
+            0.9332963092461724
+          ]
+        }
+      ]
+    },
+    {
+      "control": 1,
+      "epsilon": 0.0003,
+      "errors": [
+        5.909251224629274e-07,
+        4.4876221983129137e-10,
+        8.463545933787197e-13,
+        2.8260675993925057e-10
+      ],
+      "norms": [
+        39.38728226577059,
+        1.1989635270357571e-15,
+        3.0659560513818294e-07,
+        0.09891923240388156
+      ],
+      "groups_pass": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "responses": [
+        {
+          "sign": 1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.0003-1/initial.npz",
+            "sha256": "3529c6cc37025329f4a51f9c173d8073b5f82398121dd03d16ac2ae673a39e4e"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.0003-1/step-0256.npz",
+            "sha256": "387971891ef6ef423d94d0e091bdc9ce74ef56a88be5b5b6a98594fa44e0591f"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.0003-1/steps.jsonl",
+            "sha256": "311ed25c7000ce161637442b8da021bff978e884f5fb7980f954fb4061aa2e0e"
+          },
+          "features": [
+            0.06370756927699306,
+            4.019757063706063,
+            12.033388739716203,
+            23.946626451910525,
+            0.06370756927699306,
+            4.019757063706063,
+            12.033388739716203,
+            23.946626451910525,
+            0.06370756927699306,
+            4.019757063706063,
+            12.033388739716203,
+            23.946626451910525,
+            0.06370756927699306,
+            4.019757063706063,
+            12.033388739716203,
+            23.946626451910525,
+            7.105427357601002e-14,
+            -2.842170943040401e-14,
+            2.1316282072803006e-14,
+            -3.552713678800501e-14,
+            7.105427357601002e-14,
+            -2.842170943040401e-14,
+            2.1316282072803006e-14,
+            -3.552713678800501e-14,
+            7.105427357601002e-14,
+            -2.842170943040401e-14,
+            2.1316282072803006e-14,
+            -3.552713678800501e-14,
+            7.105427357601002e-14,
+            -2.842170943040401e-14,
+            2.1316282072803006e-14,
+            -3.552713678800501e-14,
+            4.299815447400481e-09,
+            5.381875324806408e-09,
+            1.4341252515941916e-11,
+            8.154559864771353e-09,
+            4.299815447400481e-09,
+            5.381875324806408e-09,
+            1.4341252515941916e-11,
+            8.154559864771353e-09,
+            4.299815447400481e-09,
+            5.381875324806408e-09,
+            1.4341252515941916e-11,
+            8.154559864771353e-09,
+            4.299815447400481e-09,
+            5.381875324806408e-09,
+            1.4341252515941916e-11,
+            8.154559864771353e-09,
+            0.9451447227329365,
+            0.944807029699398,
+            0.9332545977666722,
+            0.9451447227329365,
+            0.944807029699398,
+            0.9332545977666722,
+            0.9451447227329365,
+            0.944807029699398,
+            0.9332545977666722,
+            0.9451447227329365,
+            0.944807029699398,
+            0.9332545977666722
+          ]
+        },
+        {
+          "sign": -1,
+          "initial": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.0003--1/initial.npz",
+            "sha256": "6aa4a1da28b6fb0beb09818a781b5a98028b77e108164479bfd4b7726013351a"
+          },
+          "endpoint": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.0003--1/step-0256.npz",
+            "sha256": "3a32610bf3cc873d4ba9e7b1d62908b3f81f2b0dc8aa0921ffe8b97dce0decad"
+          },
+          "journal": {
+            "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/FD-1-0.0003--1/steps.jsonl",
+            "sha256": "eaa547ad445607a88e7fdff978a9aa328a08bf4a77a6983ee565f8951bbc8b4e"
+          },
+          "features": [
+            0.07186755918278014,
+            4.025517072789566,
+            12.03434872701898,
+            23.940386459198276,
+            0.07186755918278014,
+            4.025517072789566,
+            12.03434872701898,
+            23.940386459198276,
+            0.07186755918278014,
+            4.025517072789566,
+            12.03434872701898,
+            23.940386459198276,
+            0.07186755918278014,
+            4.025517072789566,
+            12.03434872701898,
+            23.940386459198276,
+            3.552713678800501e-14,
+            -7.105427357601002e-14,
+            -9.947598300641403e-14,
+            -5.684341886080802e-14,
+            3.552713678800501e-14,
+            -7.105427357601002e-14,
+            -9.947598300641403e-14,
+            -5.684341886080802e-14,
+            3.552713678800501e-14,
+            -7.105427357601002e-14,
+            -9.947598300641403e-14,
+            -5.684341886080802e-14,
+            3.552713678800501e-14,
+            -7.105427357601002e-14,
+            -9.947598300641403e-14,
+            -5.684341886080802e-14,
+            4.338010421518463e-09,
+            5.429395567881592e-09,
+            1.4497166940979254e-11,
+            8.223429819400557e-09,
+            4.338010421518463e-09,
+            5.429395567881592e-09,
+            1.4497166940979254e-11,
+            8.223429819400557e-09,
+            4.338010421518463e-09,
+            5.429395567881592e-09,
+            1.4497166940979254e-11,
+            8.223429819400557e-09,
+            4.338010421518463e-09,
+            5.429395567881592e-09,
+            1.4497166940979254e-11,
+            8.223429819400557e-09,
+            0.9451607447026749,
+            0.944822942357301,
+            0.9332738522497278,
+            0.9451607447026749,
+            0.944822942357301,
+            0.9332738522497278,
+            0.9451607447026749,
+            0.944822942357301,
+            0.9332738522497278,
+            0.9451607447026749,
+            0.944822942357301,
+            0.9332738522497278
+          ]
+        }
+      ]
+    }
+  ],
+  "baseline_tangents": [
+    {
+      "step": 1,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0001.npz",
+        "sha256": "d5c2d36db7ac982757b098caf2e1df9c2bbf9dfccbaed064b97b06159da14a2a"
+      }
+    },
+    {
+      "step": 2,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0002.npz",
+        "sha256": "d8de2c662de27eb09164fc3b2012687de2c4ea607b3d56a93c3024d2e41c1e33"
+      }
+    },
+    {
+      "step": 3,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0003.npz",
+        "sha256": "a8e23f99a2c1d3585b4168623d68a7261869994d7cea62023d56f782189dbd0e"
+      }
+    },
+    {
+      "step": 4,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0004.npz",
+        "sha256": "98abe0004e3ef0f5420e07d63c7dcd1fde1f0cfc1d333bd4b6dfc98d46792043"
+      }
+    },
+    {
+      "step": 5,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0005.npz",
+        "sha256": "ad15da3da52ec17b7da4fff57e0cc15ab316543023021a95383bddbe1aabb347"
+      }
+    },
+    {
+      "step": 6,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0006.npz",
+        "sha256": "fd0ca80907e094ea9f22d45bca6756784409e9f0cfe90500cbce4af299f0827d"
+      }
+    },
+    {
+      "step": 7,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0007.npz",
+        "sha256": "4ff346e955198a76ee028bbb9ac819298bc91f9ab09e4c3e4e458bf77e3bcf6c"
+      }
+    },
+    {
+      "step": 8,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0008.npz",
+        "sha256": "ec6acfc530f73d95318cdd8a136aa4b370b6398be461fffe2ddefb9ace11d03a"
+      }
+    },
+    {
+      "step": 9,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0009.npz",
+        "sha256": "ab79a01838ba024650a715b86ec560f84704502a1b3b14b4e5d8d691257d1108"
+      }
+    },
+    {
+      "step": 10,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0010.npz",
+        "sha256": "7f70042c5d73fecd008ff0d0db04efdd277aa3090b0e8c10a8520570f39541c4"
+      }
+    },
+    {
+      "step": 11,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0011.npz",
+        "sha256": "c2b9f4bea40b5a5a8e8d0db5fd512d76d4e6a48f90b3d2bf26f6451e559e6bec"
+      }
+    },
+    {
+      "step": 12,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0012.npz",
+        "sha256": "ad84dd9ec43cc468b7e2f3abaab201cf80ebe806972caa480c7aa19ce4f86f27"
+      }
+    },
+    {
+      "step": 13,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0013.npz",
+        "sha256": "451853b5891dc2ee8240d1851af7bea714619b0ebc4bd226ad34b3284f9bf5d4"
+      }
+    },
+    {
+      "step": 14,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0014.npz",
+        "sha256": "e2bb0efe75550607a656dfc5bf316c3a4faf5d5f70f21a5f2c85336279aa083e"
+      }
+    },
+    {
+      "step": 15,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0015.npz",
+        "sha256": "9828e12bbab51125a0f1e043f04d4b4a970b4b364311c9722ce04280ec07c5fe"
+      }
+    },
+    {
+      "step": 16,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0016.npz",
+        "sha256": "0ee522b5b65b68e08da886403962912b8666dbe4739a973a955bca78227d87e7"
+      }
+    },
+    {
+      "step": 17,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0017.npz",
+        "sha256": "763b896bc5203e390f8372340e88f86c6fcf2161f10c1778e1f8ac8129eb5df1"
+      }
+    },
+    {
+      "step": 18,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0018.npz",
+        "sha256": "d16f32f1cb68d7b2d4d5f44ac698a40489d3997333bdf818d0cc96978e4a6831"
+      }
+    },
+    {
+      "step": 19,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0019.npz",
+        "sha256": "ec1dd8e5fcda94dc32dc49731901e646ecd92b4e70cf69b4a9cbc282c7a0cb97"
+      }
+    },
+    {
+      "step": 20,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0020.npz",
+        "sha256": "c040ea0f60599b84cc1352c4f628910f461773a40582d63a205861cb35974773"
+      }
+    },
+    {
+      "step": 21,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0021.npz",
+        "sha256": "f30dc2f6132e8dc8bdbe18e89eae3d63a12869e558a87983e2dbe3920c301168"
+      }
+    },
+    {
+      "step": 22,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0022.npz",
+        "sha256": "c80716c2e50aecfbe9d69ec0138e403952fec4641f13212729eac5d5381927b0"
+      }
+    },
+    {
+      "step": 23,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0023.npz",
+        "sha256": "862cc1de52dca4f7db5b600de6a305d32ee4ac0415256b45d5d5b5d97c19d22a"
+      }
+    },
+    {
+      "step": 24,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0024.npz",
+        "sha256": "f355938e32ed24e77b97205afdbc52013ec36fb6ea10a9a22b2136c29e36f80a"
+      }
+    },
+    {
+      "step": 25,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0025.npz",
+        "sha256": "65677ef024b02701da85b879a956a96a16b9d0aa2d0e208af0d0082e91cb810f"
+      }
+    },
+    {
+      "step": 26,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0026.npz",
+        "sha256": "ccc073a8261217d1bf351ccc8c65e5d7d6bb4db16049b229aef31490f941bd3b"
+      }
+    },
+    {
+      "step": 27,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0027.npz",
+        "sha256": "6ac453cead3eb36fe539ba4050390f00339bc9baf6b1dd65fd3c7be5ea953511"
+      }
+    },
+    {
+      "step": 28,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0028.npz",
+        "sha256": "285cc406bd2f4e533adc58cbdf9627d31029a0083320b08adfb2efef34f016fa"
+      }
+    },
+    {
+      "step": 29,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0029.npz",
+        "sha256": "3a7336b89233a0e097829f8029ab4c8439c87acef7ab637b60bc8285e15d4a04"
+      }
+    },
+    {
+      "step": 30,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0030.npz",
+        "sha256": "35feb81aab92bd4141547d50737180ad0895e66a92dec118c3567b9c00936040"
+      }
+    },
+    {
+      "step": 31,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0031.npz",
+        "sha256": "fb0e05344a5ee99814eb62b0ef989477739fc9ce85351aa35f8b0b1f02845459"
+      }
+    },
+    {
+      "step": 32,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0032.npz",
+        "sha256": "b2c46087ac5a8988d461454412081c2ed3fc8da70dead107e29c5fd864f79c2c"
+      }
+    },
+    {
+      "step": 33,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0033.npz",
+        "sha256": "508b1fa5776f3eee5f644d3a6d20c866b910c62ecda2842012e70d3e9a27feda"
+      }
+    },
+    {
+      "step": 34,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0034.npz",
+        "sha256": "b6f0e611654ddc7d49907c533e77a30897a6fa672e1adc387152fda95fef081e"
+      }
+    },
+    {
+      "step": 35,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0035.npz",
+        "sha256": "1590e1baae31dae414dd01141e12e0a65b0e35f1f1cf634e392015d397b457eb"
+      }
+    },
+    {
+      "step": 36,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0036.npz",
+        "sha256": "7ea2ee63abea56367414f4bb36636c73fdc504c6bfc41fbc61ea953aa378af1e"
+      }
+    },
+    {
+      "step": 37,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0037.npz",
+        "sha256": "612cad895b85a9a09ce9371e9d0b91e021042fe257220bbe8870293495205e91"
+      }
+    },
+    {
+      "step": 38,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0038.npz",
+        "sha256": "62f26bc69f864bf47bbe0bfa7d2dd44b9c2371b90f3341ec9b81530c29440524"
+      }
+    },
+    {
+      "step": 39,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0039.npz",
+        "sha256": "a507fa7aa5c75c19548d5c7578c48d49dfd20686c3ea3127d44f7a8a3f488bcc"
+      }
+    },
+    {
+      "step": 40,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0040.npz",
+        "sha256": "245db4ef23f4a2466a4edffae6aac3892a6b8924aedad8b3a987bc42da2be5cf"
+      }
+    },
+    {
+      "step": 41,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0041.npz",
+        "sha256": "2e329a6a6a9981bf674d6c9baea1c0881482f2a1d4bca80998124d8e109c5bb2"
+      }
+    },
+    {
+      "step": 42,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0042.npz",
+        "sha256": "cf7b9e5e7a5c75569cb968cb8905ee55651eff5235bb299203205a8cb6c96c87"
+      }
+    },
+    {
+      "step": 43,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0043.npz",
+        "sha256": "b68006e2b45113ccab34679e4e0cd3cacf8a47e45b52bef18b955d803a363b41"
+      }
+    },
+    {
+      "step": 44,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0044.npz",
+        "sha256": "5c6298e8e047a012a706b10fcc63035ce163a969e7b69accf3fec94ed6cdc707"
+      }
+    },
+    {
+      "step": 45,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0045.npz",
+        "sha256": "5d97c36de823369a4369c96cf3c71d4e6edce94dce88862d1296f3bae109ef9a"
+      }
+    },
+    {
+      "step": 46,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0046.npz",
+        "sha256": "8a8874dbccd48d6b0cb868b27244c7ad4a5b71cea877fa767917d37ebcbcb6d5"
+      }
+    },
+    {
+      "step": 47,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0047.npz",
+        "sha256": "c45efd8dcb10ac6a382af0ff4e85d216d4ab26af3a25558951a4882ba23f386e"
+      }
+    },
+    {
+      "step": 48,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0048.npz",
+        "sha256": "e013158dc0d38df236385834c471f225936fc8728235267af8fe5b5bad0d3abd"
+      }
+    },
+    {
+      "step": 49,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0049.npz",
+        "sha256": "052ce5f22e1d8b56650d8c536be8f1817308fafb1d309d9cb9b111ed36f54d24"
+      }
+    },
+    {
+      "step": 50,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0050.npz",
+        "sha256": "33bc1fb92ddd34df2e6ff24928f4f01977e34c9ab3cba9c0a69d3e0a2634181c"
+      }
+    },
+    {
+      "step": 51,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0051.npz",
+        "sha256": "9adcfc7d5567e99b349cb2fbd150810bc7d8eafb99f8cb2633eacf449989fef7"
+      }
+    },
+    {
+      "step": 52,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0052.npz",
+        "sha256": "16780abe34b90a6844d9dd5dd834a121470d54037f4af319873baeeb68f51e57"
+      }
+    },
+    {
+      "step": 53,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0053.npz",
+        "sha256": "9339ee2a7b066733508094869d1a853ba73653f286a6e8e6987269b9c214d974"
+      }
+    },
+    {
+      "step": 54,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0054.npz",
+        "sha256": "95fb9ac47ba015ec6157374354a31be9edebf3f73caebf1ad456fa95bf8fc1da"
+      }
+    },
+    {
+      "step": 55,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0055.npz",
+        "sha256": "c8d208657b147ea4f3dd4049454efb385540d55dda92100f5136c948690872ef"
+      }
+    },
+    {
+      "step": 56,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0056.npz",
+        "sha256": "df3cb7bfc57241c993d29b3afd851e71d1f3569e29cbd431570a4738be3b0900"
+      }
+    },
+    {
+      "step": 57,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0057.npz",
+        "sha256": "2a4822b4b04b5b9334d44c4afb5fe524937aae8ac992bd84ca37123a9c0438f2"
+      }
+    },
+    {
+      "step": 58,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0058.npz",
+        "sha256": "1fe09867898e209f5813d21bae02df36a2343dfec4a607cafeca9f17049f7a40"
+      }
+    },
+    {
+      "step": 59,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0059.npz",
+        "sha256": "e5a1859d6c8d805994f3f3c91dbefdf9271d6937e1c701a768f21dba92b4b838"
+      }
+    },
+    {
+      "step": 60,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0060.npz",
+        "sha256": "a9ae95f8c978154ca1c81e1b378d74eb4f30cd2af344de145187d06ddaaec32b"
+      }
+    },
+    {
+      "step": 61,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0061.npz",
+        "sha256": "431d18c7601faedf801ececa1a58b401f9baa05f61a11a18a41c11a413c187fe"
+      }
+    },
+    {
+      "step": 62,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0062.npz",
+        "sha256": "5a759394fc307901c2af9a2b17f14e3a421cf5add908c1308201918b6b511159"
+      }
+    },
+    {
+      "step": 63,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0063.npz",
+        "sha256": "85caaeeff4c5902db09b18e6adcca5eef7c4921d064d9c706d8b15f7f38267a3"
+      }
+    },
+    {
+      "step": 64,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0064.npz",
+        "sha256": "47184f38a6408d121eea30bc5ae9b3829d9a0900c1be1e801e186d4b5faeb5dd"
+      }
+    },
+    {
+      "step": 65,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0065.npz",
+        "sha256": "29240b38f5eaf8a851e261873cc5fa09c2e0d0ed3323c2fea708ff5a2f6790c1"
+      }
+    },
+    {
+      "step": 66,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0066.npz",
+        "sha256": "528eeabe4727901abdbd75a54da9cd61c4fee28091efa8aa83bd90063d462fe6"
+      }
+    },
+    {
+      "step": 67,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0067.npz",
+        "sha256": "cc3c3dad29dd2c65958aa2935df33cd79b560f77e38f13bd801cd85ac2a35b24"
+      }
+    },
+    {
+      "step": 68,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0068.npz",
+        "sha256": "5d49be1f5a72c32a71d55e94c56f0538c104a9143c1ec42037952cdb88329dfc"
+      }
+    },
+    {
+      "step": 69,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0069.npz",
+        "sha256": "78a7e46aa312b5b49253bfa2552d08fa28bc5ed8685314c2a66ae7a6add2a327"
+      }
+    },
+    {
+      "step": 70,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0070.npz",
+        "sha256": "728a3d4a22140585a546a868d43666124b1d7985c8df845bb27a2c3434c01147"
+      }
+    },
+    {
+      "step": 71,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0071.npz",
+        "sha256": "4db42ece2dcd614748e03512f99f77f54e2cca343735adaaf6cedf945e1e6a6b"
+      }
+    },
+    {
+      "step": 72,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0072.npz",
+        "sha256": "5ac420242279934f8404c83341c220febb1dcb8ea16333cbeec850e2fe541986"
+      }
+    },
+    {
+      "step": 73,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0073.npz",
+        "sha256": "e9abc890c850aec012e4850322b28fd4adc98b9913b013785126b2ec0caa8ead"
+      }
+    },
+    {
+      "step": 74,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0074.npz",
+        "sha256": "25b537ff4375c2e362405afdb222a73050ccc84bcea795b7f9dac831fbeecd22"
+      }
+    },
+    {
+      "step": 75,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0075.npz",
+        "sha256": "0bef22c3136837a78ef78ea0870f9948419c0c9c6a5030b731b2d74578b3eb52"
+      }
+    },
+    {
+      "step": 76,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0076.npz",
+        "sha256": "9e7f05d93f7b4bed44c08a242691b3328dbac46a226f436c5d450fc9e8d87eda"
+      }
+    },
+    {
+      "step": 77,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0077.npz",
+        "sha256": "cd481dfc7200c61ebcd923dbe7c0479522f63ec44e1e3c9e6aaed27f35e917c9"
+      }
+    },
+    {
+      "step": 78,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0078.npz",
+        "sha256": "6890decf497a617b43dedff6611f1243dea0a0dde94aeab95e4458ca8cc42bbe"
+      }
+    },
+    {
+      "step": 79,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0079.npz",
+        "sha256": "735f9a3d9133a42d47abe41e7380f41f9ccbcdba8c04896c93eb1c2f7a1c3a57"
+      }
+    },
+    {
+      "step": 80,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0080.npz",
+        "sha256": "66ff6573046fc6c74b3ba04e77efba2be1f3c52890701cda49bff6b43bedd1e0"
+      }
+    },
+    {
+      "step": 81,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0081.npz",
+        "sha256": "b15f126d12604490a3db4e34a61f9ce1e35257fba8ccb91e2d9efcf76223e86a"
+      }
+    },
+    {
+      "step": 82,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0082.npz",
+        "sha256": "7af776e8d368f15356d147df0cc4469d5062f2234c4f8451b7efb5f1035dab8c"
+      }
+    },
+    {
+      "step": 83,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0083.npz",
+        "sha256": "0fb3472bfc770888a537f811a8fb8f05bf866848f2c75f9908e74eb1a3151999"
+      }
+    },
+    {
+      "step": 84,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0084.npz",
+        "sha256": "3530eaae86cc088b2331c184a162b25bc5978f29e809676f4534fc56fefaa492"
+      }
+    },
+    {
+      "step": 85,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0085.npz",
+        "sha256": "dcb40852eea548970805082b0d4e81eef572db767012a5dd9eeeff06a201df8d"
+      }
+    },
+    {
+      "step": 86,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0086.npz",
+        "sha256": "d49146bc76014992da88d35283406be139c5c55975bf87bdedd9a5dec7968928"
+      }
+    },
+    {
+      "step": 87,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0087.npz",
+        "sha256": "cb901b4231f990298707f1652716c20d0453fe626742892102f293d97d1c5e3d"
+      }
+    },
+    {
+      "step": 88,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0088.npz",
+        "sha256": "c0f885719f2a7e272f3ff7bc0010b6c70ef243a0303d9695d3d20de36f8c758f"
+      }
+    },
+    {
+      "step": 89,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0089.npz",
+        "sha256": "e06e47db8a1cc1fcff0d08465e4347e49c32be3b17d7abc19580427cb478b3e3"
+      }
+    },
+    {
+      "step": 90,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0090.npz",
+        "sha256": "ef8b56adde1cb27246f81fcdaad25b6f037addb6102fcab43bcd4aac043809ea"
+      }
+    },
+    {
+      "step": 91,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0091.npz",
+        "sha256": "261586412472d99a67debd749eb15372cbad132b2295e925239f696989f36d05"
+      }
+    },
+    {
+      "step": 92,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0092.npz",
+        "sha256": "7988666cdcc3b6fa1e89c7744b9fd7b1003d2ed34196696f5e6d470933d10668"
+      }
+    },
+    {
+      "step": 93,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0093.npz",
+        "sha256": "4379b21bcd0d93bfd51f58fd03fec5a76693f4b82be6479ff6683eb8924db29f"
+      }
+    },
+    {
+      "step": 94,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0094.npz",
+        "sha256": "d75e7c227f2469b5f471d9c6c8595f96d2ce00377cc3dd491fca99a4c3b62035"
+      }
+    },
+    {
+      "step": 95,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0095.npz",
+        "sha256": "57f50b71cbdc1526c9a17ef57aaaeb3654fcebacb5905442ab806929c1cd2689"
+      }
+    },
+    {
+      "step": 96,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0096.npz",
+        "sha256": "a4416507b7698a3a6f8b98d7b1024fd5436ad3e205892272f538c5597f3a404b"
+      }
+    },
+    {
+      "step": 97,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0097.npz",
+        "sha256": "16fe491f1c5a26f17d5c23bddf13b074bb2e984ddcb3a5b6bcfeec001af9a708"
+      }
+    },
+    {
+      "step": 98,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0098.npz",
+        "sha256": "c4a2e0597173a17acac8d189e52f7e11cd38e0045899fd126027d5ebafe41095"
+      }
+    },
+    {
+      "step": 99,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0099.npz",
+        "sha256": "2167333a1350adbef0f509234cfea67d1abc4c9c89af3cd10ebc089444af4572"
+      }
+    },
+    {
+      "step": 100,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0100.npz",
+        "sha256": "e22425410646f8a8ebd1e4ebe185e0624b895ddeb7ad205b34dbabe2e6f30b53"
+      }
+    },
+    {
+      "step": 101,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0101.npz",
+        "sha256": "614a5853432ac062d563fcb9cd16f57198d68b74e87aa2cc702870e5af37d72e"
+      }
+    },
+    {
+      "step": 102,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0102.npz",
+        "sha256": "3b38481f616b78861fd2ad0fd6070aa8e95a1c3c095612bfcaa4836acdab6d64"
+      }
+    },
+    {
+      "step": 103,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0103.npz",
+        "sha256": "0f4dc13762aaf4aa1b1d077dc01922049391b61260b1511b0b861eff6a4fa232"
+      }
+    },
+    {
+      "step": 104,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0104.npz",
+        "sha256": "55a2c0bc2142844bde630500ea3a852621c91877530923da348d64e27c962541"
+      }
+    },
+    {
+      "step": 105,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0105.npz",
+        "sha256": "69cf1118fe6daaa1f5a3e20e32c487fcf662020a7f988467e5c15eeccfde0251"
+      }
+    },
+    {
+      "step": 106,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0106.npz",
+        "sha256": "945b3ac476989b521869eecac0ababf1c80cbc3a277df7ad9ee54af730879b2f"
+      }
+    },
+    {
+      "step": 107,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0107.npz",
+        "sha256": "d978c4b48a0004224646c4005589b6a937e91376b91aeba1f42a3a9b8b302be4"
+      }
+    },
+    {
+      "step": 108,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0108.npz",
+        "sha256": "fa28a8367415cfc9d1130f68db6a17298df4b24f07e783cf741e7bad07761b24"
+      }
+    },
+    {
+      "step": 109,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0109.npz",
+        "sha256": "c440646094c7a4563db65eace4dfa8801f2f4c275edaf62884ab0949eadea52f"
+      }
+    },
+    {
+      "step": 110,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0110.npz",
+        "sha256": "ae441a2bf36f964b038da422454d24f0f04f17ec39dc371feafc55e10827f99e"
+      }
+    },
+    {
+      "step": 111,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0111.npz",
+        "sha256": "970259239f81f5b315bf518862f5f999626e910679aa8d132f91044bf804ad4d"
+      }
+    },
+    {
+      "step": 112,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0112.npz",
+        "sha256": "4a9943c97057afbab0ecf8aeeae6d42a9c98861a9f4aa65075b70223d2d7f84f"
+      }
+    },
+    {
+      "step": 113,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0113.npz",
+        "sha256": "88d3b06dcc3dcf0a0d06a45ee8485cd3df8bdfd0d2decb1c758782800d70f1dc"
+      }
+    },
+    {
+      "step": 114,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0114.npz",
+        "sha256": "856d3685bea54c36f3949912b2863832167c21edead19fd1e1c798f2dfa60a00"
+      }
+    },
+    {
+      "step": 115,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0115.npz",
+        "sha256": "433fcb13d3871408af59430c745dc7727d6f3221e622c8d96d2f781322a6be53"
+      }
+    },
+    {
+      "step": 116,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0116.npz",
+        "sha256": "870bcafd0c04f9b3e9e1a38337946e30f8987cbfaec8d5d20ed5ea995a79bcbf"
+      }
+    },
+    {
+      "step": 117,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0117.npz",
+        "sha256": "45936ffd463de53900e379a0c8d1603be02b0df002aa817677a3af2f88bbeb02"
+      }
+    },
+    {
+      "step": 118,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0118.npz",
+        "sha256": "85d0b2977cff3998074b0ce56df949c32f6d8a71a064857169a267cf29b2df06"
+      }
+    },
+    {
+      "step": 119,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0119.npz",
+        "sha256": "137ac6a28da3acf18bb59001a104d47b3df9bae1a5b514caf8bd166a2fdb313c"
+      }
+    },
+    {
+      "step": 120,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0120.npz",
+        "sha256": "754e5710c90a7aa1065aede0a080c1b307f6a84cbde3cfc9b9d86990c88b9045"
+      }
+    },
+    {
+      "step": 121,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0121.npz",
+        "sha256": "2a3b01bc81c2cbcaf75f8202f8e035aacadac71fd847c02741b21e69357cdea7"
+      }
+    },
+    {
+      "step": 122,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0122.npz",
+        "sha256": "f49f75021d7191fc8ba9022c3f6adfea979202ebbb3c43c5efa6b3997cb43679"
+      }
+    },
+    {
+      "step": 123,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0123.npz",
+        "sha256": "3a649e601bab57ca0d0df0b13fb8e4a72e706c16c543ab7f4d50d20209e708ae"
+      }
+    },
+    {
+      "step": 124,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0124.npz",
+        "sha256": "f436120da0413492ffc2da3febce897b3369dc4b28e390885869b4b424e7e6e6"
+      }
+    },
+    {
+      "step": 125,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0125.npz",
+        "sha256": "5d7b355c43c68138e2ece4716265f4c583a1146cb01f69b919cd40d27a26e46f"
+      }
+    },
+    {
+      "step": 126,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0126.npz",
+        "sha256": "8a4f346dc0f518211f62763ccf514791d76d34b50e13cf9c6df094d682c5e6bb"
+      }
+    },
+    {
+      "step": 127,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0127.npz",
+        "sha256": "b6a932ebca1473d44b52e1cbc9f382d77740ddcc5f81e44f47fc6f1cfd731573"
+      }
+    },
+    {
+      "step": 128,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0128.npz",
+        "sha256": "1a679a3f4c2fa642046a1975aa90534ef93126cfb690ecdffea70027da48f144"
+      }
+    },
+    {
+      "step": 129,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0129.npz",
+        "sha256": "422f0de503588c616bb43730b25cd8ab70c015f6f15158f70d56802158ee4930"
+      }
+    },
+    {
+      "step": 130,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0130.npz",
+        "sha256": "0abe800f21bfcd69e6ae4ac244b383b02adcb8cfa855ea5ba5a82cea68b16a24"
+      }
+    },
+    {
+      "step": 131,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0131.npz",
+        "sha256": "02af43fb3dab2481d36a031ac630dadd9fd0b18c6e6cef5403a730ee7839f3bb"
+      }
+    },
+    {
+      "step": 132,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0132.npz",
+        "sha256": "489fa8ac8575ff6c7b3c2b8e7e3eabd22eb7c2dae024040c0a44641113cb6da9"
+      }
+    },
+    {
+      "step": 133,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0133.npz",
+        "sha256": "6752d3ef97cba4cb5997dc8d8405d87800a2895507de46697c4d72d12a020994"
+      }
+    },
+    {
+      "step": 134,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0134.npz",
+        "sha256": "093e4471030a583fba6142d9d9b4325e29d00476b50ff00c19ea4f9b08ebc821"
+      }
+    },
+    {
+      "step": 135,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0135.npz",
+        "sha256": "11957eb1315d8217aa2e3c701e7311e334d4e49aeffb51de83cf88b6b01deff4"
+      }
+    },
+    {
+      "step": 136,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0136.npz",
+        "sha256": "4725a72ae9488414cea0f6d6582ac283ba90788aa5894c23f0326edb698c9588"
+      }
+    },
+    {
+      "step": 137,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0137.npz",
+        "sha256": "f3b926a1654f26fb9553acb6721c4d4aa48b69deb296d035b7fce1a7833c74fd"
+      }
+    },
+    {
+      "step": 138,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0138.npz",
+        "sha256": "e0dfd4d9f8e090faa0118cb6d58971aa1e58bfa109662a2a7dff953be9769cf1"
+      }
+    },
+    {
+      "step": 139,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0139.npz",
+        "sha256": "257f5d075d642af02ae28f3805c4022b7617d00e482a43f12da4cd7b522d9a02"
+      }
+    },
+    {
+      "step": 140,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0140.npz",
+        "sha256": "31b40a6fbf878e8bc0da0bbe0820d53a2f8b5fdd179415823b837d9cc02d13a8"
+      }
+    },
+    {
+      "step": 141,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0141.npz",
+        "sha256": "6017c8c421c854f6459e8e6055a247994582387236fdd783104b3ac3e0c76df2"
+      }
+    },
+    {
+      "step": 142,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0142.npz",
+        "sha256": "fcc8c87f6c5d73af4d2d6bc0b207900acce0a74f7c55503f0bfa1b4a7e42a1c9"
+      }
+    },
+    {
+      "step": 143,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0143.npz",
+        "sha256": "3c5c540c3515a9774e2286ad1bac8b13936bc735dba046df460dbf34c7a2451d"
+      }
+    },
+    {
+      "step": 144,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0144.npz",
+        "sha256": "e16ef9ec4f233c9e971448dbc56fb043205c76f420874c2cfd7586e72be4191e"
+      }
+    },
+    {
+      "step": 145,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0145.npz",
+        "sha256": "db626fc6ad10b6b1ae6e8c67fbfb3d41078e4c6599ac3a99b93a674d2cbc00dd"
+      }
+    },
+    {
+      "step": 146,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0146.npz",
+        "sha256": "1e469a80a44816ba65adf56633dfdb5c77310c1b82715b8d277a5b8d9c5aadeb"
+      }
+    },
+    {
+      "step": 147,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0147.npz",
+        "sha256": "b9afbbe189d8d9bfbf245126f34e4a50aa8246383ba51decf9497baef0f06cac"
+      }
+    },
+    {
+      "step": 148,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0148.npz",
+        "sha256": "1c7f7212664a89d6a1b923239f7ddda23fadaad1c47311a01181532b515d8764"
+      }
+    },
+    {
+      "step": 149,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0149.npz",
+        "sha256": "a2e41695e9c95959f6203cee044821f70d81a7890041cfca721831f0890cd0fc"
+      }
+    },
+    {
+      "step": 150,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0150.npz",
+        "sha256": "06b11811aa63da2bdd6466eead6c4e4aa4deb98a832d8b2f48dbc325ae5118b0"
+      }
+    },
+    {
+      "step": 151,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0151.npz",
+        "sha256": "310085cf2e2c884ed6f6c9fd26c1b47fe59bf92d065a05ffd96b0a86063de63d"
+      }
+    },
+    {
+      "step": 152,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0152.npz",
+        "sha256": "b91bfea9ecaa55e6c71fb7f644bbd8056b6e4d93bcdf7144f9b612ce522239e5"
+      }
+    },
+    {
+      "step": 153,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0153.npz",
+        "sha256": "168efcac0d925aa938b418bd277d1ad78b4fc2890359408c5bcb994804c01c15"
+      }
+    },
+    {
+      "step": 154,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0154.npz",
+        "sha256": "cd3e900f0288750eefde41bd05443144a6fafd4dd3c0378e39b09cb7c1158fd6"
+      }
+    },
+    {
+      "step": 155,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0155.npz",
+        "sha256": "de1e37e493f358e9cd8690c257956f79e86afa5fe0c45836d9e42570f9ec1fcb"
+      }
+    },
+    {
+      "step": 156,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0156.npz",
+        "sha256": "6f42613e4501074bcb8e90fa4581fabfc437ee7dc4fe0de657ad35f2efc048a0"
+      }
+    },
+    {
+      "step": 157,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0157.npz",
+        "sha256": "fbb69826670492829ba5f7136f1d57b32944aed7e3cb342cf3ac2ede327028f2"
+      }
+    },
+    {
+      "step": 158,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0158.npz",
+        "sha256": "b92ec9644e454fb63d28f30a23e715b165ebe7a15c5fa4216a0e4cc5ec593dde"
+      }
+    },
+    {
+      "step": 159,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0159.npz",
+        "sha256": "617770c0be21c15f216f1bfcbf30eb7ea814c9abd6ffeaf2e89ee4fdd771ea77"
+      }
+    },
+    {
+      "step": 160,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0160.npz",
+        "sha256": "6809fba9906285d4b46746648535ef17f7b68e43f688d0cf36df93456b721ccd"
+      }
+    },
+    {
+      "step": 161,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0161.npz",
+        "sha256": "29a427848b38dc5883d7c0ca3ebc669be9e970cf0e24f99e8318b750a5b81a6d"
+      }
+    },
+    {
+      "step": 162,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0162.npz",
+        "sha256": "06410aaadce47ac808efca1f1b2a2bd345ed0979fb97d5f5c89124fbf63b8c94"
+      }
+    },
+    {
+      "step": 163,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0163.npz",
+        "sha256": "fca28ca9f98833c60de44284dc9622d1550b50106380d994db3e2f124b155f86"
+      }
+    },
+    {
+      "step": 164,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0164.npz",
+        "sha256": "53385df11318cb1d47b2e863b740d224e8fa52fb4778e446d46cb1d334ac06a4"
+      }
+    },
+    {
+      "step": 165,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0165.npz",
+        "sha256": "7e61cc8de351ee98dec82137dfa86367da23316399f01dcb9ada54ce05c46e7a"
+      }
+    },
+    {
+      "step": 166,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0166.npz",
+        "sha256": "9b36c7a3a777eed69de5ecb324462f5c91c41335bb2ff7a7455fefc946cd22b6"
+      }
+    },
+    {
+      "step": 167,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0167.npz",
+        "sha256": "48ea94a6909bb593449d32fdf354cb6ff973368d195aeeb71c2e660861852c42"
+      }
+    },
+    {
+      "step": 168,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0168.npz",
+        "sha256": "09f914be939c1243f09b644f8c641d684039e1cb254b18ee3d5b85d78b34d6e4"
+      }
+    },
+    {
+      "step": 169,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0169.npz",
+        "sha256": "df001301198ac45da4233cad3ca0f94b635317758c15a89b6e3925dc067d9944"
+      }
+    },
+    {
+      "step": 170,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0170.npz",
+        "sha256": "64f79fef8c08e6d99055a53b4bc9a909fd8b11d1f88b7af606edcf3089895084"
+      }
+    },
+    {
+      "step": 171,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0171.npz",
+        "sha256": "ff26aed32378a5f600830fc07d44364517333e5e56c7c33d67b4fb601b4b6d6a"
+      }
+    },
+    {
+      "step": 172,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0172.npz",
+        "sha256": "bfc0ac281c7f0ad2d788baca58e588dac87bdf378ec4fba23475d6cf3c79c740"
+      }
+    },
+    {
+      "step": 173,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0173.npz",
+        "sha256": "0b3a325d2a92b1a40b5366baf49ec21819a44344c273eaecfcea34d3eb713947"
+      }
+    },
+    {
+      "step": 174,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0174.npz",
+        "sha256": "14a331765ad8b8ecb8158b7dbd32de7f77094a4dc44ef5ff435633838209bc2b"
+      }
+    },
+    {
+      "step": 175,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0175.npz",
+        "sha256": "056715a8e7cde524bf9ce6373ae15a2fb7c23406cf5612eb436b77f20158d117"
+      }
+    },
+    {
+      "step": 176,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0176.npz",
+        "sha256": "4b3159a15796f88ccb35f8053a9cb160d6a0041b7f7e813b89d74a157f22644b"
+      }
+    },
+    {
+      "step": 177,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0177.npz",
+        "sha256": "808e5506312d93679a6d5e1d7772b410c9ec879289899698f385a2a3664d3fd7"
+      }
+    },
+    {
+      "step": 178,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0178.npz",
+        "sha256": "a6d443ce5a87270a4864a048e6e0fb7ad09d81aea49ea3c0d5e900ce362429d0"
+      }
+    },
+    {
+      "step": 179,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0179.npz",
+        "sha256": "4c3ce431abc1548f27e9933013519983a87b2f20cc1f0e844b1bdb919815394b"
+      }
+    },
+    {
+      "step": 180,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0180.npz",
+        "sha256": "575e2b874fe3e7768cb4315c701764bfd60eb953fd9d1fafd01b7f47ec0975e2"
+      }
+    },
+    {
+      "step": 181,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0181.npz",
+        "sha256": "b416d28c47b711d5392eb3f592f0123ca1586fadf4608625fcaef822f6292e67"
+      }
+    },
+    {
+      "step": 182,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0182.npz",
+        "sha256": "3621d1788a05ad32294aee1edc628002ddc2d7d6b9d4abd0b3f79d5406221779"
+      }
+    },
+    {
+      "step": 183,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0183.npz",
+        "sha256": "1f8e3c57946f1d462a862fec98c7316a369531711448a8c0aff9ceb32a990b1e"
+      }
+    },
+    {
+      "step": 184,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0184.npz",
+        "sha256": "205eae7af4f893ac92374becbc7c0cb46e492cdc388e404d24586d7b5c47331e"
+      }
+    },
+    {
+      "step": 185,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0185.npz",
+        "sha256": "8a95325d4994e95f4b7d43783534c8cca6b60de517fff1dad97caa0f6fe2da47"
+      }
+    },
+    {
+      "step": 186,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0186.npz",
+        "sha256": "8424233416a685a50d6bd96cc1e51e771ea07b61c9325ab66d5d57d0cb7b81a4"
+      }
+    },
+    {
+      "step": 187,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0187.npz",
+        "sha256": "7df6758cc012be9e9d2379b80e5faf95ce0cf11580b11d3bbe46ee0f84717fa5"
+      }
+    },
+    {
+      "step": 188,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0188.npz",
+        "sha256": "a84ddecbe1ea88b9a3bf8981fe5cde96ae7e5f6fc4c1818aa5e4f7431037f876"
+      }
+    },
+    {
+      "step": 189,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0189.npz",
+        "sha256": "8fa7728e8aaea1c9a1621f251230bc0eb0bc574a44545c30c1a31a3169ed6bd0"
+      }
+    },
+    {
+      "step": 190,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0190.npz",
+        "sha256": "8d01221e64433154bdceddfc7170dad19373f67cf5faeded8afaecfcdd5a7596"
+      }
+    },
+    {
+      "step": 191,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0191.npz",
+        "sha256": "e8f71f52ef0094e33db8e50e3280e0ed67c809b55fde9d63fdfd5ea2bbdec2db"
+      }
+    },
+    {
+      "step": 192,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0192.npz",
+        "sha256": "b0b110db3bd7b38de32bbb65fdb0c35edeecce28d7bb626d6f7e4a0031e1376b"
+      }
+    },
+    {
+      "step": 193,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0193.npz",
+        "sha256": "7418e8ab7d95ae99f821c0dfa3ccc416ff6e20075ad06292a567c481d4e43a1e"
+      }
+    },
+    {
+      "step": 194,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0194.npz",
+        "sha256": "58b4b99022e24769faf1128c626077b89cab9f15549f277128bfa96f0945acf4"
+      }
+    },
+    {
+      "step": 195,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0195.npz",
+        "sha256": "fc552a41217fef759b4a4e57327e7f68c88e65f8f6dc0e9021402d70dd6e3cfd"
+      }
+    },
+    {
+      "step": 196,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0196.npz",
+        "sha256": "df4db0bbc553ab394c9c46dc229f627ae6edd4dfeb0dc436f2e2d93ce18a65c8"
+      }
+    },
+    {
+      "step": 197,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0197.npz",
+        "sha256": "37c258d23b1dd756fa2e0ea22bc727398fdb8e99eb972a5267bb0c4809923cef"
+      }
+    },
+    {
+      "step": 198,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0198.npz",
+        "sha256": "b44bde6145198c601ebe58749075f0bf4e1fa6c5756bce0818d14a7df3a6ede6"
+      }
+    },
+    {
+      "step": 199,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0199.npz",
+        "sha256": "030709fb504158d7f08c9b7f6f19141e56aa91927af16bb25bd8543262381a2c"
+      }
+    },
+    {
+      "step": 200,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0200.npz",
+        "sha256": "78b8ec34dfd674eab65b46c8b5a7c0dbc4b17d9551976317f8b9f41be25eeaea"
+      }
+    },
+    {
+      "step": 201,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0201.npz",
+        "sha256": "69776693fb16d20e5178e66d84987474ecf76fe40b2111e426d8ff64b474c1e4"
+      }
+    },
+    {
+      "step": 202,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0202.npz",
+        "sha256": "2b73fd3ed9c3dc60c5b27681b605dbf89b84f855475b4564943459b669a06856"
+      }
+    },
+    {
+      "step": 203,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0203.npz",
+        "sha256": "8e0c0a4d6fd9ba226d0937e861fe7a2223e24d59d61b64c0d1836f2c5be6c9fb"
+      }
+    },
+    {
+      "step": 204,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0204.npz",
+        "sha256": "0622b1a3732732f93e2214a3e7e660f20f9a5d8f1cfd903c2a81ba66d03c7601"
+      }
+    },
+    {
+      "step": 205,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0205.npz",
+        "sha256": "755665e5f2c3389bb9bc4f9c33d906d05facd1bd0cdf67ec62e313b853b76d51"
+      }
+    },
+    {
+      "step": 206,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0206.npz",
+        "sha256": "a78e6fa8234b601ce574cc778d62d5acdfc492a07f244cc6c1b033f3b79573c8"
+      }
+    },
+    {
+      "step": 207,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0207.npz",
+        "sha256": "3ea509e0c3f9c22ab3d662158a37e4c8b14e84d82587cda4f75da8d4aa1d3137"
+      }
+    },
+    {
+      "step": 208,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0208.npz",
+        "sha256": "07932e7ed62d23f7b11a186161a848ec0cc90f1727cfed8a6e45474bac1182bc"
+      }
+    },
+    {
+      "step": 209,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0209.npz",
+        "sha256": "f5a51d041a7c2f63dd0cd0c83d3c3f204d17ab78bd118745fb4c023e0fde8ebe"
+      }
+    },
+    {
+      "step": 210,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0210.npz",
+        "sha256": "f64d799c45ac897ee1bcbee715ef3ba4214bf901419b08157daf45247a04eb4b"
+      }
+    },
+    {
+      "step": 211,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0211.npz",
+        "sha256": "56e3f2095edf22124cbb076461aeb4a26f13edd56f2fc80a57cc3d75cdb9ba66"
+      }
+    },
+    {
+      "step": 212,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0212.npz",
+        "sha256": "5ff3def6807a127e5a49847c74a5f15b9c97d91b38b8c8b4731e68092f2bb475"
+      }
+    },
+    {
+      "step": 213,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0213.npz",
+        "sha256": "9d67dc91f5d408b2c746b7c0c4adce623610a3efdf9cf990629f45eff5c2eef2"
+      }
+    },
+    {
+      "step": 214,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0214.npz",
+        "sha256": "719fa89481c2e2acda2174b8b8238c89859f84e1846988a12a82d9e7af0f7632"
+      }
+    },
+    {
+      "step": 215,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0215.npz",
+        "sha256": "ed164dd2b2d879dd3be6c02d817eb019c9a2cb4160bd444bc565f8ce52de7173"
+      }
+    },
+    {
+      "step": 216,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0216.npz",
+        "sha256": "6d2c4c314ea691f71d3bd60dd202bf28d8f65127276b4e06d4300c62005375b8"
+      }
+    },
+    {
+      "step": 217,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0217.npz",
+        "sha256": "0903ac2aca7ae6a9e2c1c227dc6cf4498c2a09ad04dc5f3a3c4cadc1dea1e07b"
+      }
+    },
+    {
+      "step": 218,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0218.npz",
+        "sha256": "9faab30ffcfb4bb5db6f22bafa0de043647e7d6a10948a3ae1a14d6c523e8883"
+      }
+    },
+    {
+      "step": 219,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0219.npz",
+        "sha256": "bdd2d7163a8ce9e55f11c6c2987cf264d0a4c5ec4b694a78009a4233c07f80b7"
+      }
+    },
+    {
+      "step": 220,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0220.npz",
+        "sha256": "1033753211e0156ff17b51640574a6645eb9165a3bf1c2b20a509dd42e799093"
+      }
+    },
+    {
+      "step": 221,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0221.npz",
+        "sha256": "0646b6589fc45a51930007dbd98766e7a668bb062a8f0d2cb43858372b6c987b"
+      }
+    },
+    {
+      "step": 222,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0222.npz",
+        "sha256": "9beb5ed7d65459cfe9092cfd353d2ea68d7efcea631cd91ae8c38654d84cc88b"
+      }
+    },
+    {
+      "step": 223,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0223.npz",
+        "sha256": "e46c4ae11a0db7943bf6dd44417548ee4d9698a2987297b58d005cbe03c30fcf"
+      }
+    },
+    {
+      "step": 224,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0224.npz",
+        "sha256": "823488dac9c512b738f36adf6c47498f41a96db10c99477fde20f612640fa4b6"
+      }
+    },
+    {
+      "step": 225,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0225.npz",
+        "sha256": "8388e5e007719efa988df803a936a38787ecd8fff1fbe5848d97604e4bea40d6"
+      }
+    },
+    {
+      "step": 226,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0226.npz",
+        "sha256": "bbf2c9f097717216d5f920c61e4f6f7e0a9ae2ffffb89d910b3c4d1225bb4e94"
+      }
+    },
+    {
+      "step": 227,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0227.npz",
+        "sha256": "106dd0fd17b5ef3bf6920228b9418fd67093b4533a933fc6880cb900d86ccac3"
+      }
+    },
+    {
+      "step": 228,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0228.npz",
+        "sha256": "225bc5a74fc92a64a5439033d47d0a099efb26a69d5be5ea74b3fbde7a5cbdd1"
+      }
+    },
+    {
+      "step": 229,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0229.npz",
+        "sha256": "49a1b2d2d204c0d7fa46fb9403dcc63145794b3b74177afcf9b756ecba799434"
+      }
+    },
+    {
+      "step": 230,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0230.npz",
+        "sha256": "6975a1d002884c31bae0751fb40e2b189b8f47bab4da658c2375dd9086c8dda6"
+      }
+    },
+    {
+      "step": 231,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0231.npz",
+        "sha256": "f0ee1cdcad84d35e2378326e5afe28947a8ebafb9a11548822bf3c66507efb7a"
+      }
+    },
+    {
+      "step": 232,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0232.npz",
+        "sha256": "3d12acee59531550e66c150c87c6d08929ebf1afd1aaeb265f4ab086d17eb599"
+      }
+    },
+    {
+      "step": 233,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0233.npz",
+        "sha256": "41227bf25674c5d5bde67951439e86a504245d9c9275bd7edf0b43249d1d7756"
+      }
+    },
+    {
+      "step": 234,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0234.npz",
+        "sha256": "928a7e697ba9167b13833985090ace81dcd3286d2cc4d878d0a42d8d16281c1e"
+      }
+    },
+    {
+      "step": 235,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0235.npz",
+        "sha256": "b357da2d42669bc458adeb8ae4cca5ad0c9bf293e5e94f1100517e538f021189"
+      }
+    },
+    {
+      "step": 236,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0236.npz",
+        "sha256": "b36b7baae09ebc9c5a204936ba68b016250c9d911bc48633ec28b6982639d5c6"
+      }
+    },
+    {
+      "step": 237,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0237.npz",
+        "sha256": "e885c7174e14b1a2cc8648e645fa3156c9efc36933486717c799c20dca7ee942"
+      }
+    },
+    {
+      "step": 238,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0238.npz",
+        "sha256": "b2bd77c45a7f9ae795a56031cc4fd869df03e5711787a82ab9576921a94870d5"
+      }
+    },
+    {
+      "step": 239,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0239.npz",
+        "sha256": "9449e17286d3a047104c2d105ab64b991292fdacf62f8ca9b283867572e0646d"
+      }
+    },
+    {
+      "step": 240,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0240.npz",
+        "sha256": "e79a996c6732e6ab6e6a9389dd1582559c5110a25de1e17ea39cee8de71d3df3"
+      }
+    },
+    {
+      "step": 241,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0241.npz",
+        "sha256": "8a095bd2c24449e15a9a1b0e2e92c8f0620f397f07087405a524771110e07554"
+      }
+    },
+    {
+      "step": 242,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0242.npz",
+        "sha256": "4cc1871e932ff33c08f9402f3e7ed167cb5494e0ecb7c29db2d4b894623b1037"
+      }
+    },
+    {
+      "step": 243,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0243.npz",
+        "sha256": "3a615f5491f0fb3614eb780b22f9ddc7f44b35fcb0f568d1d34196c3df0f2e47"
+      }
+    },
+    {
+      "step": 244,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0244.npz",
+        "sha256": "603fe0ce6c98b6b0814ab665e335d612584c52e34cea75369c7aeb3b86577849"
+      }
+    },
+    {
+      "step": 245,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0245.npz",
+        "sha256": "e17783b3a3d09776cf11b6e098a57f8f5e28ff253bc317f64144b549a62e9378"
+      }
+    },
+    {
+      "step": 246,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0246.npz",
+        "sha256": "b8060828d7887817e0e13dd8d568355f4d42f1d46841d8dcc6e4d6352b995ee4"
+      }
+    },
+    {
+      "step": 247,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0247.npz",
+        "sha256": "6cd6a68c62bf9d1e56823ac6a1cbc8063c0dd440694bbb7b7832544e6d378a5a"
+      }
+    },
+    {
+      "step": 248,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0248.npz",
+        "sha256": "28278effe57546d6b60cf75d69e927c65a2885018454d783c3c29f5b70eaba28"
+      }
+    },
+    {
+      "step": 249,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0249.npz",
+        "sha256": "ec358c97034f480295aaf4e6c15128e4f5bb3e1e439797c46a8c60600ebe7504"
+      }
+    },
+    {
+      "step": 250,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0250.npz",
+        "sha256": "9f00c1e568802a6978f3f7793fe7543d837350ed85d0e322de512ed6ac4166f1"
+      }
+    },
+    {
+      "step": 251,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0251.npz",
+        "sha256": "80d720d49b3c426b57a38c430dea16e3ef638162f00d03583e56fe9edd619841"
+      }
+    },
+    {
+      "step": 252,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0252.npz",
+        "sha256": "21e6c8655c545bbf04114fd85a37de98210a94acc480809b7d5013a71f7ef836"
+      }
+    },
+    {
+      "step": 253,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0253.npz",
+        "sha256": "1879aeb28fe1c52440d48e7c07c45a4e9f4e0601d329a0b7b22a63b119652991"
+      }
+    },
+    {
+      "step": 254,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0254.npz",
+        "sha256": "8fa50021c990cfc1a2fd4ee1a4b255bde4b3055018ac7b802dc24c2f61097c92"
+      }
+    },
+    {
+      "step": 255,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0255.npz",
+        "sha256": "b433a3f248cd95a844eefb893e8714208970fc7e2f713e2a1f88fbb593a872bc"
+      }
+    },
+    {
+      "step": 256,
+      "arrays": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/tangent-0256.npz",
+        "sha256": "9eadaf09d6bc9a024d72bb7efeaf11c4fe6432f663b8b4002fe67b7327c2e8e9"
+      }
+    }
+  ],
+  "snapshot_bytes": 82864051,
+  "timing": {
+    "snapshot_seconds": 14.504805075819604
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_feedback_ad_hour_v2.py",
+    "sha256": "deedf636ea007a53e038c45dcef2d4dcc871763556f34897c594010a652635c2"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-specification.json",
+    "sha256": "7f2cce7c667b7f4fb6524bdd7277c90e89a8c5b1bfdd11e3886fd07897450844"
+  },
+  "seconds": 127.69966136600124,
+  "policy": {
+    "helper": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_policy_v3.py",
+      "sha256": "4b22799a499743b6fd2d9a6bdfe74cdaadca628d794036cac32bf6f416be334a"
+    },
+    "original_sources": [
+      {
+        "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+        "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+      },
+      {
+        "path": "/home/dion/codes/veros/veros/core/tke.py",
+        "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+      }
+    ],
+    "fixed_point_iterations": 32,
+    "production_sources_changed": false,
+    "scope": "Unsheared stable flat linear-EOS native research tile only; root residual and physical budgets must be verified independently."
+  },
+  "settings": {
+    "identifier": "native_finite_energy_v1",
+    "description": "",
+    "nx": 2,
+    "ny": 2,
+    "nz": 4,
+    "dt_mom": 14.0625,
+    "dt_tracer": 14.0625,
+    "runlen": 14.0625,
+    "AB_eps": 0.1,
+    "x_origin": 0.0,
+    "y_origin": 0.0,
+    "pi": 3.141592653589793,
+    "radius": 6370000.0,
+    "degtom": 111177.4733520388,
+    "omega": 7.292123516990375e-05,
+    "rho_0": 1024.0,
+    "grav": 9.81,
+    "coord_degree": false,
+    "enable_cyclic_x": true,
+    "enable_partial_cells": false,
+    "eq_of_state_type": 1,
+    "enable_implicit_vert_friction": true,
+    "enable_explicit_vert_friction": false,
+    "enable_hor_friction": false,
+    "enable_hor_diffusion": false,
+    "enable_biharmonic_friction": false,
+    "enable_biharmonic_mixing": false,
+    "enable_hor_friction_cos_scaling": false,
+    "enable_ray_friction": false,
+    "enable_bottom_friction": false,
+    "enable_bottom_friction_var": false,
+    "enable_quadratic_bottom_friction": false,
+    "enable_tempsalt_sources": false,
+    "enable_momentum_sources": false,
+    "enable_superbee_advection": false,
+    "enable_conserve_energy": true,
+    "enable_store_bottom_friction_tke": false,
+    "enable_store_cabbeling_heat": false,
+    "enable_noslip_lateral": false,
+    "enable_streamfunction": false,
+    "A_h": 0.0,
+    "K_h": 0.0,
+    "r_ray": 0.0,
+    "r_bot": 0.0,
+    "r_quad_bot": 0.0,
+    "hor_friction_cosPower": 3.0,
+    "A_hbi": 0.0,
+    "K_hbi": 0.0,
+    "biharmonic_friction_cosPower": 0.0,
+    "kappaH_0": 0.0,
+    "kappaM_0": 0.0,
+    "enable_neutral_diffusion": false,
+    "enable_neutral_nonstable_zero_slope": false,
+    "enable_skew_diffusion": false,
+    "enable_TEM_friction": false,
+    "K_iso_0": 0.0,
+    "K_iso_steep": 0.0,
+    "K_gm_0": 0.0,
+    "iso_dslope": 0.0008,
+    "iso_slopec": 0.001,
+    "enable_idemix": false,
+    "tau_v": 172800.0,
+    "tau_h": 1296000.0,
+    "gamma": 1.57,
+    "jstar": 5.0,
+    "mu0": 0.3333333333333333,
+    "enable_idemix_hor_diffusion": false,
+    "enable_eke_diss_bottom": false,
+    "enable_eke_diss_surfbot": false,
+    "eke_diss_surfbot_frac": 1.0,
+    "enable_idemix_superbee_advection": false,
+    "enable_idemix_upwind_advection": false,
+    "enable_tke": true,
+    "enable_tke_positive_diffusion": false,
+    "c_k": 0.1,
+    "c_eps": 0.7,
+    "alpha_tke": 0.0,
+    "mxl_min": 1e-12,
+    "kappaM_min": 0.0,
+    "kappaM_max": 100.0,
+    "tke_mxl_choice": 1,
+    "enable_tke_superbee_advection": false,
+    "enable_tke_upwind_advection": false,
+    "enable_tke_hor_diffusion": false,
+    "K_h_tke": 2000.0,
+    "enable_eke": false,
+    "eke_lmin": 100.0,
+    "eke_c_k": 1.0,
+    "eke_cross": 1.0,
+    "eke_crhin": 1.0,
+    "eke_c_eps": 1.0,
+    "eke_k_max": 10000.0,
+    "alpha_eke": 1.0,
+    "enable_eke_superbee_advection": false,
+    "enable_eke_upwind_advection": false,
+    "enable_eke_isopycnal_diffusion": false,
+    "restart_input_filename": null,
+    "restart_output_filename": "{identifier}_{itt:0>4d}.restart.h5",
+    "restart_frequency": 0.0,
+    "kappaH_min": 0.0,
+    "enable_kappaH_profile": false,
+    "enable_Prandtl_tke": false,
+    "Prandtl_tke0": 1.0
+  },
+  "provenance": {
+    "commit": "dabc396c8ccd060942d79c38d359d60ae76948bc",
+    "working_tree": "M benchmarks/ad_demos/MATRIX.md\n M benchmarks/ad_demos/README.md\n M benchmarks/ad_demos/__main__.py\n M benchmarks/ad_demos/baseline.py\n M benchmarks/ad_demos/finite_response.py\n M benchmarks/ad_demos/provenance.py\n M doc/design/optimization-capabilities.md\n M doc/design/optimization-implementation-plan.md\n M doc/design/shadowing-evaluation-plan.md\n M test/ad_baseline_test.py\n M test/ad_provenance_test.py\n M test/checkpointing_test.py\n M test/geometry_reference_scope_test.py\n M test/scipy_jax_residual_test.py\n M veros/checkpointing.py\n?? benchmarks/ad_demos/energy_limited_column.py\n?? benchmarks/ad_demos/fixed_grid.py\n?? benchmarks/ad_demos/geometry_evidence.py\n?? benchmarks/ad_demos/native_reverse_regression.py\n?? benchmarks/ad_demos/observation_evidence.py\n?? benchmarks/ad_demos/passage.py\n?? benchmarks/ad_demos/passage_forward.py\n?? benchmarks/ad_demos/passage_preflight.py\n?? benchmarks/ad_demos/passage_pressure.py\n?? benchmarks/ad_demos/passage_response.py\n?? benchmarks/ad_demos/passage_rest_diagnosis.py\n?? benchmarks/ad_demos/statistical_case_evidence.py\n?? benchmarks/ad_demos/statistical_evidence.py\n?? benchmarks/ad_demos/triage.py\n?? benchmarks/results/\n?? doc/design/chaotic-response-feasibility.md\n?? doc/design/geometry-study-specifications.md\n?? doc/design/global-response-feasibility-decision.md\n?? doc/design/neutral-tke-formulation-decision.md\n?? doc/design/optimization-agent-loop.md\n?? doc/design/optimization-assessment.md\n?? doc/design/optimization-baseline.md\n?? doc/design/optimization-completion-gates.md\n?? doc/design/optimization-continuation.md\n?? doc/design/optimization-goal-ledger.md\n?? doc/design/optimization-handoff.md\n?? doc/design/optimization-m1.md\n?? doc/design/optimization-m2.md\n?? doc/design/optimization-resume.md\n?? doc/paper/\n?? test/ad_triage_test.py\n?? test/energy_limited_column_test.py\n?? test/fixed_grid_test.py\n?? test/native_reverse_regression_test.py\n?? test/passage_forward_test.py\n?? test/passage_preflight_test.py\n?? test/passage_pressure_test.py\n?? test/passage_response_test.py\n?? test/reference_alignment_verifier_test.py",
+    "source_sha256": {
+      "veros/variables.py": "a98d8827e48da4e5e5c1396828fe4631a709f32e8032f0ca8cfd85732558b838",
+      "veros/backend.py": "71b11e095f800869340ffd5a8ea9de814898b7e1356d7ef6359209c100a6a9d3",
+      "veros/adjustment.py": "1d6853c2033a8f8803a35c4247fb751fa23c07d8a7e8fa02082995d4157ea350",
+      "veros/ocean_response.py": "fa66e12fb7f87ba9579d9419c804c6f6a95183a805029e6e70956392f1a3db13",
+      "veros/__init__.py": "686f1857f2d22574d0e402a2999d8d7877beb4d19b08619faad311ddd4b97f0c",
+      "veros/signals.py": "324342e18bac5493daa5d96fc84c22d349c0ac135ade3e7829334d6039cc8728",
+      "veros/settings.py": "1b64d1576586ae94dc7df9c3d73195529d1e36a11f4883e60d4b01030b64020a",
+      "veros/pyom_compat.py": "282e65bfdb80aca740c0d14845c6e22f27c926c0946ebf973d2e5c3c5b883c04",
+      "veros/plugins.py": "4b9ff52182fc666c145a3b5be9ca661c969eb6058df07852140740cd4880b2e4",
+      "veros/time.py": "9c6234317e5f1de68e0ccf0a0129318bc8818829974e05450e2b4dff0716161f",
+      "veros/state.py": "6d89108fd0c81e06f9bf1a0bf7e1792adb13f6c02341c61cc3be689770f8623e",
+      "veros/routines.py": "001519f7dc72c746454c513487fecb1653e9dcbf0baafba00d6275c7a5685f1f",
+      "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+      "veros/logs.py": "26a711bc66bb45c7a1915392a35ca5636361428e4efe16e5e5e9f3bd770dd00f",
+      "veros/restart.py": "a644595c88613b3d29250898ec155a15768370e498805c743bf7ea18444184e3",
+      "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+      "veros/wet_geometry.py": "fca5e2a0c42fd6a9d89566799386add3f85703ada4d979e49ae16fe2d3f17c4e",
+      "veros/_version.py": "c60449a45c9112da727ed0aac88acd6e99b94a74b689e085be47f0b91005331f",
+      "veros/runtime.py": "3684b6d797dc791dfea33ac62848cb3b4b7d43273bb959e6b012c1118671006f",
+      "veros/timer.py": "9d6fdbd04d245d6921171a41ebba0c92e1a38015df19ce10f4ed9728ea2cbae0",
+      "veros/statistics.py": "ade507b477e3cac804a4970a7bc6569b9a0e3ea37901db9b19d049b3c7878192",
+      "veros/checkpointing.py": "b3b791c6725465f8ee5d5a91124c57bedf07cb8daaefdbbbe8399c549e102198",
+      "veros/veros.py": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287",
+      "veros/progress.py": "52a623167658e56b2b9e600f9c9902b13397f5a2b7ba1cf03aafaae24f1ffc0a",
+      "veros/integration.py": "850e48a9cf5c40e886e78ccb8894f5a9be56927751638a3cb26a5a80a6fab394",
+      "veros/remapping.py": "46c5c4d20049fd4289abd9a6c5baf07c16aa8eff5f3a8c0bfbae90467158cb9b",
+      "veros/core/geometry.py": "02fd2b2f0245f4c6ddd998f0e237045c8efbbf651e77be97f7b0d9593e08177f",
+      "veros/core/advection.py": "ae270177f7a4e9c32678faf73800c41edf3aa9b5ac39baf4704c4d3b90de170d",
+      "veros/core/__init__.py": "692d3c75a08648bfb33c7da05ef20e7aef17c9a32756f0bc7e15a85eccb04e3b",
+      "veros/core/diffusion.py": "b58defb2acf799956ee238632710ff18d2eefc1fc343164429efa399be3e68ab",
+      "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+      "veros/core/tke.py": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e",
+      "veros/core/eke.py": "fda3fde92e676ea9e58f9b4cb66735963dbce38af69efa91c664549264b75698",
+      "veros/core/thermodynamics.py": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123",
+      "veros/core/numerics.py": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca",
+      "veros/core/idemix.py": "2d0ddffdc664539753cd76ff17a41bff3de071c9aaef1e37447869bb6a0ef2ae",
+      "veros/core/momentum.py": "99cdcc48ce5674656f142923f4211fa39a4c18663265386b392c3ee3a1289424",
+      "veros/core/friction.py": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef",
+      "veros/core/tke_energy.py": "78858955a270abfd636ca48c073621fb63fb99b45f143b5ac37530a528c109ac",
+      "veros/core/utilities.py": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc",
+      "veros/cli/__init__.py": "a9d73670e2d21c2d1561ba1940d16e148deae56f83ad2dc490299b9d35829658",
+      "veros/cli/veros_run.py": "d27cbd6200963bf58e09aa07928538e5a1fb83ce2d4620f271ed89baf32ba469",
+      "veros/cli/veros_create_mask.py": "7aef41ad85774e3c5b0470aedeaa48add13aadb4df164f38db1ff893c000b715",
+      "veros/cli/veros_copy_setup.py": "ea2578c9acb726796c468ee49ed84bf7a06a635f964e2770339c62fe35cde177",
+      "veros/cli/veros_resubmit.py": "353855332c54a83c5879d140ba7a61d6d30b28a73b9798ac9719e1634f9e0332",
+      "veros/cli/veros.py": "d688ec8e029098629482808ba441ed24c1206f6b8475a399db9c4b5c2e558cad",
+      "veros/setups/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/tools/setup.py": "32e1da7fe7508bd727b34844b1196850ccdd2f07b13b2f5e3463288f690357d2",
+      "veros/tools/__init__.py": "b1caeb313030168bf79eeadca0f92955661605722d078f912824018f2b7774b4",
+      "veros/tools/filelock.py": "be922e0486812589b227e70f40d94adb31313666635dc6759c79141aa1af2f77",
+      "veros/tools/assets.py": "0ea83f223c0efceef8005b7b1c2162b6216f482d4a73a4c337991e72a1eb7964",
+      "veros/io_tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/io_tools/netcdf.py": "4fc084c4c5e248504fbe685abd4a858266de751e5495d811c1ac7ce2aa8278d5",
+      "veros/io_tools/hdf5.py": "03613fcc03533f1fb7a1e1cce3fb73bb46379124bb85593ced2077e9af43caa1",
+      "veros/diagnostics/__init__.py": "999b4cb0306e97a8591b0f0506cc22360ba53cd56bdd38ed3e458c6ecb47140f",
+      "veros/diagnostics/snapshot.py": "6a3ccdbd9abca8cf78632c80c047153b2509b2647e69c9c0313ff1fef4568acd",
+      "veros/diagnostics/tracer_monitor.py": "f20d105d5a6549569d43ba4ac437628d78650a6886bab11a4911eeaaf9b58b3c",
+      "veros/diagnostics/energy.py": "6619d642be26ccc36be88fa41ec6a6fb9aec8685aad5c765b0ceb045f0c13ae6",
+      "veros/diagnostics/averages.py": "ec9b0d9f3cff627d0993d9f16410d5930248d22035efe49d336bbe446225471b",
+      "veros/diagnostics/api.py": "42fd905ce895799e074f83f6d34ac9d1d48624264072b8e22d78b0ffff5143ff",
+      "veros/diagnostics/overturning.py": "a9a57a73ef7e924bc39a6a605cf511ac7f172ac2e27c699c4b9fd78da5e680f9",
+      "veros/diagnostics/cfl_monitor.py": "a141fd9a527f39843bf1b5ddf5370dadfff8a5a1ef20a4fa4d797cce58d8f6cc",
+      "veros/diagnostics/base.py": "7eb9b753526a69e6cb113ead43ca1692c5c6f912f4c8766b64f39da0f18bbd09",
+      "veros/setups/global_flexible/__init__.py": "afbf0417b4c9530f9a1909baf627e631e91aa3bd26138c55d69b3761a90b27cf",
+      "veros/setups/global_flexible/global_flexible.py": "88f96bd54a28837abd9cbb4308cfeacdba75b70bdc53a1e4ef5ee871e82fc524",
+      "veros/setups/global_4deg/__init__.py": "d01ff19ca4a9f4248a692af029ed0791a2b4488288b5bed28d31b29c4592e076",
+      "veros/setups/global_4deg/global_4deg.py": "cd0980c6b2b4cde789ab568533ed48ff8f80d4fba747aa915d3593b52fa907d7",
+      "veros/setups/acc/__init__.py": "af9807d35dd24010cc73154cc260c4474005a36f0ed8c51660bddb16f2d526d4",
+      "veros/setups/acc/acc.py": "11d2b68be264d59ac4130889e4b6afb17b07d03ec4a1ae8e4d85805217d64649",
+      "veros/setups/north_atlantic/__init__.py": "e675b3b3ce441e6eb423118a3b7f4840821f24d99b82fa489d2d97e77aba24ec",
+      "veros/setups/north_atlantic/north_atlantic.py": "9281668398df81c393f909007a5691cc2ef974e6daa8aadd720da2e3b3b00fc5",
+      "veros/setups/global_1deg/__init__.py": "447683896bafb4a996968a260d9e1a18e57dfb366d05ff2fca9637f775baad2a",
+      "veros/setups/global_1deg/global_1deg.py": "27c182ce0f921d7c459e505f228e3c308f0d4e0288d460d78520d43cb657a838",
+      "veros/setups/acc_basic/__init__.py": "06f7c62aacbe61cdbef43f6769040dbf1ffa0f5d5b169002de1a0dc91caeb512",
+      "veros/setups/acc_basic/acc_basic.py": "23181a89011d825bc507905189d3948eba13b3e4c9a4a9ae643b9d8185b29733",
+      "veros/core/density/__init__.py": "7ec01a94f8cb04298530240b4f981e1310d1329c4cfc1548953578bf07455417",
+      "veros/core/density/get_rho.py": "6ab98494afc8d4cd693819bb105d902edd1f8d61ec458ad951e421d1f637005a",
+      "veros/core/density/gsw.py": "51d4c4b1220cdf25e54bf5c731debbff7516973e4fbe73c9fbaf962bb521a902",
+      "veros/core/density/linear_eq.py": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b",
+      "veros/core/density/nonlinear_eq3.py": "6a9f4a927a0945551eccc9196dca7e3b2a99cb0d0de2e31929cbe1496278e037",
+      "veros/core/density/nonlinear_eq1.py": "d8708ca3e92565309557472e9d9cfe4134a1985e21700bf6ec635184f81e6183",
+      "veros/core/density/nonlinear_eq2.py": "76e2c9f095f4b8d43bb8626e6c26eaeb47f02454c00366c3418f1e41cefa5070",
+      "veros/core/isoneutral/__init__.py": "3e4ed15825dd10f91c95f1dc546c140828132e3d6af66af35d013c00e7372b96",
+      "veros/core/isoneutral/diffusion.py": "fbfe5a38e91766837248efec18ee76328fea7fbce50c92ff1f1cdef52134bd8f",
+      "veros/core/isoneutral/isoneutral.py": "b526f4251d442f10a51b204ffe277088d08bbdd7614ed05f733a5a2fd8c51f4c",
+      "veros/core/isoneutral/friction.py": "bc43c2d2f9d37b440921083dc0a2544b72718a69bff8ff575d5a8c9b56b8df66",
+      "veros/core/external/line_integrals.py": "e3e8304882b8595a0864346074fd00c83ba4b8864d0e75231ba01adb28bcf362",
+      "veros/core/external/__init__.py": "dd672943c15c752a8f22cac1e611c57d4079d80c1219fcb8c61507f4bd6cfcea",
+      "veros/core/external/solve_stream.py": "1b0582605cc10124d9a6aaedacde24040c9966236c85ef09288fe59267c0f0d6",
+      "veros/core/external/island.py": "09879db90a67a66ccc3827c028364575d0e534110d9cba268b89a41602f83be8",
+      "veros/core/external/solve_pressure.py": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228",
+      "veros/core/external/streamfunction_init.py": "38760df496a93a55e99b1c5f353bb5d4ba09db6dde69b17e9027e7bb65d8b5ac",
+      "veros/core/external/poisson_matrix.py": "038d52d664abe5deda299ad3a3dd5b38e78d214ff352f20661b190c90db1e917",
+      "veros/core/special/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "veros/core/special/tdma_.py": "6a4723acc11f3ff5146276338923d823c0b84ab9ce8c67104b09f64c4f536530",
+      "veros/core/external/solvers/__init__.py": "844493fe2f5f68895d3047e1288c212e35e711ed3cd4d56ae36d9c118c2fc781",
+      "veros/core/external/solvers/petsc_jax.py": "5e90b8aab725250238863b7211a1332f06bf95c5967a3ca1afacbe5b12800c39",
+      "veros/core/external/solvers/scipy.py": "07f76a034027b5d42f7ee760d30171c62f28f08ed087771e35a8010da7a54868",
+      "veros/core/external/solvers/scipy_jax.py": "dff812b7a6ab7680ba3a3b7ffd7024d70a40dc1c9866b8b0353e0caed5384917",
+      "veros/core/external/solvers/petsc_.py": "08bf74c7f3b8df8d07d0ad38fba977480bc21e0501760d684f3491dd29a3a13f",
+      "veros/core/external/solvers/base.py": "6f3dd645dd5c77f1bf2aa32ad1cfd2c98144038bbf7e005c99b155aff03b03ab",
+      "benchmarks/ad_demos/energy_limited_column.py": "c8e77841800428d151650b7426dd5c4b5643773a10d08cff7871d9e9cf608ec5",
+      "benchmarks/ad_demos/fixed_grid.py": "dc1be92179e0aa4751cd549896d3b85e9b55fd6d325657f9166cbdd09dc113ec",
+      "benchmarks/ad_demos/geometry_evidence.py": "2e6c15904c5efd214331ff61b892b2f5c141e3b4f613573fcd639b81d0f36dc4",
+      "benchmarks/ad_demos/native_reverse_regression.py": "62f3bb80b2a4bbf786ddb843e9178beebe63a45da4246e92055807b2595caa9c",
+      "benchmarks/ad_demos/observation_evidence.py": "6517578c51771c49e8eaaeafbff4f163b0323195e6fbc9031fc6c475aa681ad2",
+      "benchmarks/ad_demos/passage.py": "ce1e90257ec6dc8f60181b8e02712fcceef48c8a33be94bb9a3b747c036a6aca",
+      "benchmarks/ad_demos/passage_forward.py": "fef9fc1fae1700772c9b74b4b5a5a119d13529dd2ab4ed036e949697bde90a8c",
+      "benchmarks/ad_demos/passage_preflight.py": "e21dbbfdbd4c5c13e901bf6165768511ee87310b4353938bdb4392f3e791ace1",
+      "benchmarks/ad_demos/passage_pressure.py": "5548b101ff0a506bfbedad9f4d51372f4cfa66626d9b9310ead66eb9e41ca4d0",
+      "benchmarks/ad_demos/passage_response.py": "09c695d90d1a875971487274e5c796aacb0ea669649758a8a284bc8b5d3ff7b6",
+      "benchmarks/ad_demos/passage_rest_diagnosis.py": "bd23d148a56e830df24479e31b7ab02a39cdc0a99593cb3828cdba5947311163",
+      "benchmarks/ad_demos/statistical_case_evidence.py": "ed52c09fc2326e37393aad757f600db341df381fc60478aac70de411a60572da",
+      "benchmarks/ad_demos/statistical_evidence.py": "bc80126d6274a9f044e075c8afc1bb64e5f08b9850a0c94d5d5e33cb42402fc9",
+      "benchmarks/ad_demos/triage.py": "5615099258e39fd20b9858fb10eac90b6eb0ef2b4b7f0367c8ad54ff331129aa",
+      "benchmarks/ad_demos/__init__.py": "1de56338e431b5cf8a46db09d961e09a66026f7c1bcd67447d6c7bd85f7ab613",
+      "benchmarks/ad_demos/__main__.py": "2e8a4c6ebac3bb4a8ec198be94aa80772ad44b38b5a63049db2644aa7bf20fcb",
+      "benchmarks/ad_demos/adjusted_basin.py": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68",
+      "benchmarks/ad_demos/adjusted_geometry_reference.py": "c5161d65bd54642824572455e22672d82e8352104defa17cf0f2678127dc165e",
+      "benchmarks/ad_demos/baseline.py": "0a6c53f68bd4d30d64401bcee2385b45a9ac5e9666f6a3175bf5d3025384a199",
+      "benchmarks/ad_demos/bathymetry.py": "ed04f1c0d5790dbd69e7a8c5a97967575e45a9d33b93c1cf3b93b45082ad220f",
+      "benchmarks/ad_demos/chaotic_response.py": "44599d67842ad8c35dd2a35b49a6c91661811540d1d7258937e793b25d1f4dbb",
+      "benchmarks/ad_demos/column.py": "c7e1411e8f867df3271664e13da3b7eb013e1261b206dc012c4184cce8d4692b",
+      "benchmarks/ad_demos/common.py": "ce2b1bef27474c7266667bbe23d67677bc5f71a7eaad931021c45592f2acc707",
+      "benchmarks/ad_demos/feasibility.py": "8b3373a4cfb8f2851c3817ecc2f2a8b1fa7e92fa791e3b6891249d2d5cadff7d",
+      "benchmarks/ad_demos/finite_response.py": "d0dbe8f524485cb5c7c1e3774496f5c7ccde0004e96aef6ed7d781d66c0aee9f",
+      "benchmarks/ad_demos/geometry_reference.py": "b7e0586ecc85c2678f9fa7ccd2ac1580c9a0f023da4727be2823c034fc7ce249",
+      "benchmarks/ad_demos/geometry_response.py": "9828b61fd89c645169668874e5e48284c34b262df384bd7fca4b9baf12ca52e2",
+      "benchmarks/ad_demos/geometry_setup.py": "039ea5a622d714489e87a03ee93635642714fabc352f9645822680fd766b7450",
+      "benchmarks/ad_demos/grid_reference.py": "9d465310e59f972412f389e5b2ed204fbbb72481c7ce90530f9ea22a861c25f7",
+      "benchmarks/ad_demos/inverse.py": "4b45053d06539ce7623e843ae0361d550f3fecd2349c906860dda3f98d7be6ba",
+      "benchmarks/ad_demos/m1.py": "117ca5a6d1a3cdcba2648bae3d92e1db9eaf0a716026249473f77dc3a3b229c8",
+      "benchmarks/ad_demos/m2.py": "1924127645c305481f838a3d4232a5e73a638db02276f51080d5a552e9b3725d",
+      "benchmarks/ad_demos/matrix.py": "0811eea77b410607265a3e37a75e1a741d96269e50b4d598a36433eb93eab0d7",
+      "benchmarks/ad_demos/nonintrusive_shadowing.py": "bd88ffb584fa11d03fb35a67e0e974f3ffc3bd0bf6c1446d92a79f86beec1488",
+      "benchmarks/ad_demos/ocean.py": "a38ee7b7cb96365434c4b694d6c64b7f0d5b17b7bd180bf7de085c7f53527426",
+      "benchmarks/ad_demos/provenance.py": "400e069d1f6d532bcd717bcec9cd2d03ae6ad580232ac17505e4263d6926aadb",
+      "benchmarks/ad_demos/research.py": "32482cb748163a09bb98b109f6857a621d23f3e1066bba3958043fe38d775e37",
+      "benchmarks/ad_demos/research_ocean.py": "20410433b2d95cfb78fccc1f2466f633bb03e136410a14c1af341227e013f141",
+      "benchmarks/ad_demos/responses.py": "ee9b0d0e2f5d2f5ca03b7a7ce912e68d959b38f4e318ad97b86cbc4e5a509f7a",
+      "benchmarks/ad_demos/statistical_reference.py": "c26721e9df480731ec278dae241ae95fb1550fee92de8663cbd2b0469427c8c4",
+      "benchmarks/ad_demos/tracer_reference.py": "e8063ecafa10af13f58113bcc28ac5965348d109702b2251121ca7d4c4ddb4e7"
+    },
+    "source_snapshot": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/sources/486a53e769ebe280991f77458d0355fa5add563842aab0a4e976299236047f3c.zip",
+    "versions": {
+      "veros": "1.6.2+62.g97f261a",
+      "jax": "0.11.2",
+      "jaxlib": "0.11.2",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "h5netcdf": "1.8.1",
+      "h5py": "3.16.0",
+      "mpi4py": "4.1.2",
+      "mpi4jax": "0.9.1.post2",
+      "psutil": "7.2.2",
+      "cython": "3.3.0"
+    },
+    "runtime": {
+      "backend": "jax",
+      "device": "cpu",
+      "float_type": "float64",
+      "use_special_tdma": true,
+      "linear_solver": "scipy_jax"
+    },
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "executable": "/home/dion/codes/veros/env/veros-verification/bin/python",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.43",
+    "cpu_model": "AMD Ryzen 5 5600 6-Core Processor",
+    "logical_cpus": 12,
+    "devices": [
+      "cpu:0"
+    ],
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "environment": {
+      "VEROS_BACKEND": null,
+      "VEROS_DEVICE": null,
+      "VEROS_USE_SPECIAL_TDMA": "1",
+      "VEROS_ASSET_DIR": null,
+      "JAX_PLATFORMS": "cpu",
+      "JAX_COMPILATION_CACHE_DIR": null,
+      "JAX_ENABLE_COMPILATION_CACHE": null,
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "XLA_PYTHON_CLIENT_PREALLOCATE": null
+    },
+    "assets": {},
+    "seeds": {
+      "observation_posterior": 27,
+      "observation_forward": 71,
+      "statistical_validation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "baseline_diagnosis": 42
+    },
+    "native_extensions": {
+      "veros/core/special/tdma_cuda_.cpython-314-x86_64-linux-gnu.so": "d0d94d581191aa35495f1b4eded1f6706acebfbc1442d61bdc75a97ed8323f1b",
+      "veros/core/special/tdma_cython_.cpython-314-x86_64-linux-gnu.so": "b5115476be1435797c2a7ba5ae22758641515dff3650162b20159d15c297d7ec"
+    }
+  },
+  "initial": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/initial.npz",
+    "sha256": "5e9f419c21e15d9513fc6b6fd006c38b61760372ed91c2456cb5167bdee9b87c"
+  },
+  "initial_directions": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/initial-direction-0.npz",
+      "sha256": "24c7fb302f3970a6b367a28fbdb177a3e6c1de89bc502ba4d38b850c340f3bbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/initial-direction-1.npz",
+      "sha256": "13b446474b6f1d5e766faab66c2fd414a3a9d8eedd80a64e5b43b0b418b1ff6e"
+    }
+  ],
+  "firststep_checkpoint_measurement": {
+    "value": -8272.183899693093,
+    "gradient": [
+      -8266.555165505828,
+      568.9146813891347
+    ],
+    "statistics": {
+      "ram_storage_device": "cpu:0",
+      "ram_storage_platform": "cpu",
+      "ram_saves": 1,
+      "disk_saves": 0,
+      "ram_restores": 1,
+      "disk_restores": 0,
+      "disk_bytes_written": 0,
+      "disk_bytes_read": 0,
+      "peak_ram_checkpoints": 1,
+      "peak_disk_checkpoints": 0,
+      "peak_ram_bytes": 109984,
+      "peak_disk_bytes": 0,
+      "forward_steps": 1,
+      "recomputed_steps": 1,
+      "reverse_steps": 1,
+      "state_bytes": 109984,
+      "adjoint_bytes": 109096,
+      "parameter_bytes": 0,
+      "forward_signatures": 1,
+      "reverse_signatures": 0,
+      "reverse_compiler_options": {
+        "xla_backend_optimization_level": 0
+      },
+      "ranks": 1,
+      "input_peak_ram_bytes": 0,
+      "input_peak_disk_bytes": 0,
+      "forward_memory": {
+        "argument_bytes": 109984,
+        "output_bytes": 111160,
+        "alias_bytes": 0,
+        "temporary_bytes": 93264,
+        "generated_code_bytes": 0
+      },
+      "reverse_memory": {
+        "argument_bytes": 181680,
+        "output_bytes": 111042,
+        "alias_bytes": 0,
+        "temporary_bytes": 368128,
+        "generated_code_bytes": 0
+      },
+      "memory_profile_signatures": 2
+    },
+    "carry_gradient": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/firststep-carry-gradient.npz",
+      "sha256": "f6bd00061b5e2df495c3d8cd7af3bed4a4bcf0f930e3d91e1798a49f1d1c4ed1"
+    },
+    "endpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/firststep-endpoint.npz",
+      "sha256": "6d3f2648772fe639e1d68f94ab2f61fdb01ec8e670b3ac920f9e82a843a27467"
+    }
+  },
+  "firststep_reverse": {
+    "value": -8272.183899693093,
+    "gradient": [
+      -8266.555165505828,
+      568.9146813891347
+    ],
+    "statistics": {
+      "ram_storage_device": "cpu:0",
+      "ram_storage_platform": "cpu",
+      "ram_saves": 1,
+      "disk_saves": 0,
+      "ram_restores": 1,
+      "disk_restores": 0,
+      "disk_bytes_written": 0,
+      "disk_bytes_read": 0,
+      "peak_ram_checkpoints": 1,
+      "peak_disk_checkpoints": 0,
+      "peak_ram_bytes": 109984,
+      "peak_disk_bytes": 0,
+      "forward_steps": 1,
+      "recomputed_steps": 1,
+      "reverse_steps": 1,
+      "state_bytes": 109984,
+      "adjoint_bytes": 109096,
+      "parameter_bytes": 0,
+      "forward_signatures": 1,
+      "reverse_signatures": 0,
+      "reverse_compiler_options": {
+        "xla_backend_optimization_level": 0
+      },
+      "ranks": 1,
+      "input_peak_ram_bytes": 0,
+      "input_peak_disk_bytes": 0,
+      "forward_memory": {
+        "argument_bytes": 109984,
+        "output_bytes": 111160,
+        "alias_bytes": 0,
+        "temporary_bytes": 93264,
+        "generated_code_bytes": 0
+      },
+      "reverse_memory": {
+        "argument_bytes": 181680,
+        "output_bytes": 111042,
+        "alias_bytes": 0,
+        "temporary_bytes": 368128,
+        "generated_code_bytes": 0
+      },
+      "memory_profile_signatures": 2
+    },
+    "carry_gradient": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/firststep-carry-gradient.npz",
+      "sha256": "f6bd00061b5e2df495c3d8cd7af3bed4a4bcf0f930e3d91e1798a49f1d1c4ed1"
+    },
+    "endpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/firststep-endpoint.npz",
+      "sha256": "6d3f2648772fe639e1d68f94ab2f61fdb01ec8e670b3ac920f9e82a843a27467"
+    }
+  },
+  "canonical_endpoint": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/canonical-endpoint.npz",
+    "sha256": "20ee40aa8ba191af6ffae7a3b50bb968400a6ca68c2bcedd61452d8335e9bc3d"
+  },
+  "native_products": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/native-products.npz",
+    "sha256": "79eb51996c9fcc44853fcbb2fa697a8a26dbe3bb2058b23d6eb052e00aa99590"
+  },
+  "hour_checkpoint_measurement": {
+    "value": -5.791855135183838,
+    "gradient": [
+      0.021795395883435653,
+      -5.155730137956688
+    ],
+    "statistics": {
+      "ram_storage_device": "cpu:0",
+      "ram_storage_platform": "cpu",
+      "ram_saves": 231,
+      "disk_saves": 0,
+      "ram_restores": 280,
+      "disk_restores": 0,
+      "disk_bytes_written": 0,
+      "disk_bytes_read": 0,
+      "peak_ram_checkpoints": 16,
+      "peak_disk_checkpoints": 0,
+      "peak_ram_bytes": 1759744,
+      "peak_disk_bytes": 0,
+      "forward_steps": 256,
+      "recomputed_steps": 636,
+      "reverse_steps": 256,
+      "state_bytes": 109984,
+      "adjoint_bytes": 109096,
+      "parameter_bytes": 0,
+      "forward_signatures": 2,
+      "reverse_signatures": 0,
+      "reverse_compiler_options": {
+        "xla_backend_optimization_level": 0
+      },
+      "ranks": 1,
+      "input_peak_ram_bytes": 0,
+      "input_peak_disk_bytes": 0,
+      "forward_memory": {
+        "argument_bytes": 109984,
+        "output_bytes": 111160,
+        "alias_bytes": 0,
+        "temporary_bytes": 93264,
+        "generated_code_bytes": 0
+      },
+      "reverse_memory": {
+        "argument_bytes": 181680,
+        "output_bytes": 111042,
+        "alias_bytes": 0,
+        "temporary_bytes": 368128,
+        "generated_code_bytes": 0
+      },
+      "memory_profile_signatures": 2
+    },
+    "carry_gradient": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/hour-carry-gradient.npz",
+      "sha256": "5cfb00d3fb437a563270110571aa7d62af1a23cab778aec80151fcea7d74d312"
+    },
+    "endpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/hour-endpoint.npz",
+      "sha256": "20ee40aa8ba191af6ffae7a3b50bb968400a6ca68c2bcedd61452d8335e9bc3d"
+    }
+  },
+  "hour_reverse": {
+    "value": -5.791855135183838,
+    "gradient": [
+      0.021795395883435653,
+      -5.155730137956688
+    ],
+    "statistics": {
+      "ram_storage_device": "cpu:0",
+      "ram_storage_platform": "cpu",
+      "ram_saves": 231,
+      "disk_saves": 0,
+      "ram_restores": 280,
+      "disk_restores": 0,
+      "disk_bytes_written": 0,
+      "disk_bytes_read": 0,
+      "peak_ram_checkpoints": 16,
+      "peak_disk_checkpoints": 0,
+      "peak_ram_bytes": 1759744,
+      "peak_disk_bytes": 0,
+      "forward_steps": 256,
+      "recomputed_steps": 636,
+      "reverse_steps": 256,
+      "state_bytes": 109984,
+      "adjoint_bytes": 109096,
+      "parameter_bytes": 0,
+      "forward_signatures": 2,
+      "reverse_signatures": 0,
+      "reverse_compiler_options": {
+        "xla_backend_optimization_level": 0
+      },
+      "ranks": 1,
+      "input_peak_ram_bytes": 0,
+      "input_peak_disk_bytes": 0,
+      "forward_memory": {
+        "argument_bytes": 109984,
+        "output_bytes": 111160,
+        "alias_bytes": 0,
+        "temporary_bytes": 93264,
+        "generated_code_bytes": 0
+      },
+      "reverse_memory": {
+        "argument_bytes": 181680,
+        "output_bytes": 111042,
+        "alias_bytes": 0,
+        "temporary_bytes": 368128,
+        "generated_code_bytes": 0
+      },
+      "memory_profile_signatures": 2
+    },
+    "carry_gradient": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/hour-carry-gradient.npz",
+      "sha256": "5cfb00d3fb437a563270110571aa7d62af1a23cab778aec80151fcea7d74d312"
+    },
+    "endpoint": {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-feedback-ad-hour-v2-cpu/hour-endpoint.npz",
+      "sha256": "20ee40aa8ba191af6ffae7a3b50bb968400a6ca68c2bcedd61452d8335e9bc3d"
+    }
+  },
+  "physical_checks": 43008,
+  "decision": "Full-hour native products and original finite differences pass. Independently reconstruct saved products, all physical trajectories and useful finite changes before further use. No broader physics or production claim."
+}

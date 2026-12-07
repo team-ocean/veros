@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_ad_hour_v1.py",
+    "sha256": "c1866984adf0fc0f295bd6f5e84bc7a8da88d4390f046472fe34402a85df089b"
+  },
+  "policy": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_midpoint_background_policy_v6.py",
+    "sha256": "7c4784d27555032c8539912a49d3f2f572b85d496f559944d5b480f559edc4dd"
+  },
+  "primitive": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/coupled_wbank_moments_v1.py",
+    "sha256": "2518ced5b8585266bc70a3f51fde51a43fef89f7d4628d1c6f1514efeb760da8"
+  },
+  "simulation_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_simulation_v1.py",
+    "sha256": "d7ffacad5cb47484103957347f8170ee1bc354f225095a99effbbb6ccdef2257"
+  },
+  "native_sources": [
+    {
+      "path": "/home/dion/codes/veros/veros/core/thermodynamics.py",
+      "sha256": "2192ae92451e17661935aa458cb21f6be1869217dde5922d5bf4bc158e659123"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/tke.py",
+      "sha256": "ce22616fc18a722485a130961b5c2f6b9b6739e91e92cb0456494b5dab116c1e"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/density/linear_eq.py",
+      "sha256": "1a8a20543eacb08398c26a130f205622482312d69fc88fc642009f4add43ec2b"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/numerics.py",
+      "sha256": "3c01bfeeb85f63b1076a476581084d3019093d0a0af78be42d0b1fb7787487ca"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/operators.py",
+      "sha256": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/utilities.py",
+      "sha256": "39c500453239fb2cc9b55adb241d3460c95e044afd506d7c7ab2a2557665bbbc"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/friction.py",
+      "sha256": "e98230b99cae805ea708c7f018912f8df72cbee44f235003740b2fa3459153ef"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/core/external/solve_pressure.py",
+      "sha256": "b437e13c6e1dad66a4135816d501d52cf9f1cca56713c40f60418deb10e7b228"
+    },
+    {
+      "path": "/home/dion/codes/veros/veros/veros.py",
+      "sha256": "4558a1ca97e642c369a0120a40e8643674192277b0ed6d8372c59948ba235287"
+    }
+  ],
+  "carry_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_temporal_continuation_v2.py",
+    "sha256": "e961c318f6adb2c90a1fd6b48f71958690fe64a85ab885b22064ffe8df462b8a"
+  },
+  "response_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_ad_preflight_v1.py",
+    "sha256": "8072ead27490f2c89725a4656d972c1a41a97b50155f5433fb74653efd71c0da"
+  },
+  "preflight_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-ad-preflight-saved-v2.json",
+    "sha256": "72faaef1bd18b61d96a7a274542de72222166e8357b204adba062bfdda84e5ef"
+  },
+  "physics_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-hour-saved-v1.json",
+    "sha256": "d540f7c8e0dc4cc5e98d3f55b555d34acf6891f1ad03440c586afe9db4061f5b"
+  },
+  "physical_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_pair_audit_v2.py",
+    "sha256": "9863a0a27b70445e0a7a45194a0dae5a7a3c40d0c2fd086b89da7c9a8122605d"
+  },
+  "physical_criteria": {
+    "root_absolute": 1e-10,
+    "bank_relative_eps": 500,
+    "native_equation_rtol": 1e-12,
+    "native_equation_atol": 1e-11,
+    "inventory_relative": 1e-12,
+    "PE_recovery_bound_J": 464.8836089478129,
+    "reservoir_minimum": 0.0,
+    "maximum_internal_cap_fraction": 1.0,
+    "V4_parity_rtol": 1e-11,
+    "V4_parity_atol": 1e-11
+  },
+  "oracle_verification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-wbank-spectral-saved-v1.json",
+    "sha256": "3a6be2044d5b4d0348a106dd8945749fbd63bfae92fc623e960d64a54ff005de"
+  },
+  "control_family_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_control_family_v1.py",
+    "sha256": "eef222f8dbd39ed4ed2ea6c5d934077ae9c69f2ca58c169ecdbd4e9311dd195e"
+  },
+  "observer_helper": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_ad_preflight_saved_v2.py",
+    "sha256": "6eb7775f7ac9e55461a52ff91dfb23e0340bfd992caf782c682676247ffe7308"
+  },
+  "dt_seconds": 14.0625,
+  "feature_groups": [
+    [
+      "temperature",
+      0,
+      16
+    ],
+    [
+      "salinity",
+      16,
+      32
+    ],
+    [
+      "physical_TKE",
+      32,
+      48
+    ],
+    [
+      "total_diffusivity",
+      48,
+      60
+    ],
+    [
+      "u",
+      60,
+      76
+    ],
+    [
+      "v",
+      76,
+      92
+    ],
+    [
+      "shear_source",
+      92,
+      108
+    ],
+    [
+      "total_work",
+      108,
+      124
+    ],
+    [
+      "heat",
+      124,
+      140
+    ],
+    [
+      "physical_import",
+      140,
+      156
+    ],
+    [
+      "background_remaining",
+      156,
+      172
+    ],
+    [
+      "background_diffusivity",
+      172,
+      184
+    ],
+    [
+      "background_work",
+      184,
+      200
+    ],
+    [
+      "background_factor",
+      200,
+      204
+    ],
+    [
+      "boundary_PE_flux",
+      204,
+      208
+    ]
+  ],
+  "FD_scales": [
+    0.001,
+    0.0003
+  ],
+  "PE_recovery_bound_J": 464.8836089478129,
+  "checkpoint_counts": {
+    "1": {
+      "forward_steps": 1,
+      "recomputed_steps": 1,
+      "reverse_steps": 1
+    },
+    "256": {
+      "forward_steps": 256,
+      "recomputed_steps": 636,
+      "reverse_steps": 256
+    }
+  },
+  "criteria": {
+    "FD_absolute": 1e-08,
+    "FD_relative": 0.002,
+    "transpose_rtol": 1e-05,
+    "transpose_atol": 1e-09
+  },
+  "question": "Do four initial fixed-pattern sensitivities of the exact native V6one-hour finite-bank response pass complete replay, checkpoint transpose and original-scale ordinary differences?",
+  "controls": [
+    "log_initial_physical_TKE",
+    "log_initial_stratification",
+    "log_initial_zonal_shear",
+    "log_initial_background_funds"
+  ],
+  "observations": "208terminal physical/background features and cumulative global PE/source/heat/remaining-physical/background-work/remaining-background allocations from exact endpoint budgets. No cumulative physical-interface import claim.",
+  "timing_admission": {
+    "primal_cycle_upper_seconds": 0.05246726970861608,
+    "measured_local_AD_seconds": 53.443106490999526,
+    "model": "FD4096+canonical256at measured cycle upper; JVP1024+checkpoint1151at2xcycle; local compilation/AD cost plus30sreserve.",
+    "forecast_seconds": 540.0132874953766,
+    "maximum_seconds": 600
+  },
+  "budget": {
+    "timeout_seconds": 600,
+    "process_memory_mib": 3000,
+    "available_reserve_mib": 1500,
+    "maximum_canonical_steps": 256,
+    "maximum_timestep_JVP_products": 1024,
+    "maximum_ordinary_FD_steps": 4096,
+    "maximum_ordinary_FD_responses": 16,
+    "maximum_checkpoint_sweeps": 2,
+    "maximum_control_JVP_products": 4,
+    "maximum_terminal_JVP_products": 4,
+    "maximum_control_VJP_products": 2,
+    "maximum_snapshot_bytes": 268435456,
+    "maximum_timestep_or_product_evaluations": 6527
+  },
+  "stop_rule": "Stop on provenance, nonfinite products/carry, canonical replay, checkpoint contraction, physical/native/source/energy mismatch or resource/storage cap. Retain all final and auxiliary intermediate numeric failures without relaxing gates. No global run.",
+  "scope": "Exact256step limited-heating hour, full150carry and four initial fixed-pattern logcontrols. Original final FD/transpose/physical gates; intermediate-time groups auxiliary and retained. No boundary/all-input/transition derivative, useful finite update, nonlinear/global or background supply claim."
+}

@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_reduced_gate.py",
+    "sha256": "fd59e9989b7ccc636bc5f71f9121a70571ba5249039917794ea75bcc1d79077b"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-projected-correction/products.json",
+    "sha256": "bb9683c9b545f59bedce4d89583dd84b6c51ddd23498a36ec35ed9e0adf9510d"
+  },
+  "snapshot": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-reduced-gate/products.npz",
+    "sha256": "4ee287058081ed98250e68fe6d59156e0da654b68131d67dac802439d5c79dd3"
+  },
+  "frozen_manifest": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/statistics-perturbation-resume/physics-manifest.json",
+    "sha256": "54489a292295a422a9344a779e3bc07f3cdaea45c95ccb28c50f32ec43d6130a"
+  },
+  "current_model_sources": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/research_ocean.py",
+      "sha256": "882a54811ce4d00012b32d12680e9b02e13a3bd17cfed40e7ef71e11b231b7d3"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/ad_demos/adjusted_basin.py",
+      "sha256": "a43aa8204c2d5af849f3105d97df7124fa0ebe28577e177d893cdfd3d9ee2e68"
+    }
+  ],
+  "new_reference_training_steps": 0,
+  "new_inverse_solves": 0,
+  "new_ocean_operator_calls": 10,
+  "seconds": 14.02719262400933,
+  "root_residual": 9.88948506419618e-13,
+  "saved_image_relative_difference": 8.377411299806561e-21,
+  "candidate": {
+    "real": 0.9979396441103449,
+    "imag": 0.0014928174246753333,
+    "modulus": 0.9979407606621473,
+    "original_residual": 0.00010273999349822494
+  },
+  "layout_parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine-mode-layout/products.json",
+    "sha256": "6b795cc81727df8eaaf4d9b9b9f90c3b50f1e99156a28562bbc0cb3d2b6bfb2c"
+  },
+  "reduction_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/fine_reduced_coordinates.py",
+    "sha256": "d411cfb0b3cd74e2ccf9090572911254d155a6480bd4465c7de2ce8326a8eacf"
+  },
+  "full_dimension": 76032,
+  "reduced_dimension": 20544,
+  "candidate_kinematic_error": 7.640497222370837e-09,
+  "discarded_coordinate_checks": [
+    {
+      "trial": 0,
+      "retained_output_maximum": 0.0
+    },
+    {
+      "trial": 1,
+      "retained_output_maximum": 0.0
+    }
+  ],
+  "image_kinematic_error": 1.8446059944408868e-18,
+  "lifted_saved_candidate": {
+    "original_residual": 5.879225418290441e-05,
+    "relative_vector_change": 0.00013515976442524957
+  },
+  "scope": "Native structural gate for a reduced fixed-mixing basin map. Retain current T/S/u/v, previous AB tendencies, and two pressure slots; reconstruct current w from continuity. Inactive histories have no retained feedback in two independent products, and native images satisfy the kinematic relation. A reduced eigenpair still requires independently verified full-state lifting and dominant-spectrum coverage."
+}

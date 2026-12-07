@@ -1,0 +1,1092 @@
+{
+  "status": "verified_saved_preparation_tke_support",
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-support-v1-specification.json",
+    "sha256": "4b0f3675e9cfd7bddc7c4c3caa0d06ab2a547532d747dd382af1485e2a399745"
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_support_v1.py",
+    "sha256": "859f9ffcabd8ac8192278e43e6b5d0c4fe5f3e9f9d604c41f972d6f0939f868b"
+  },
+  "records": [
+    {
+      "iteration": 0,
+      "root_residual_linf": 13.835043990978765,
+      "fields": {
+        "dHd": {
+          "linf": 0.3816508849917124,
+          "l2_squared": 88.86578308907808
+        },
+        "temp": {
+          "linf": 0.7691940623514277,
+          "l2_squared": 33.358623099543095
+        },
+        "dtemp": {
+          "linf": 0.03524357180515451,
+          "l2_squared": 0.4301064591270226
+        },
+        "salt": {
+          "linf": 1.9635488997486163,
+          "l2_squared": 203.4568690015853
+        },
+        "dsalt": {
+          "linf": 0.5934115862004098,
+          "l2_squared": 27.277618821400132
+        },
+        "u": {
+          "linf": 0.1389708468811519,
+          "l2_squared": 22.656108894019532
+        },
+        "v": {
+          "linf": 0.21216778832257527,
+          "l2_squared": 48.52310478482603
+        },
+        "w": {
+          "linf": 0.0034259227963496855,
+          "l2_squared": 0.0102774718188532
+        },
+        "du": {
+          "linf": 0.03270842023371591,
+          "l2_squared": 1.848704894606795
+        },
+        "dv": {
+          "linf": 0.028179261265283,
+          "l2_squared": 0.6371850091349209
+        },
+        "psi": {
+          "linf": 0.32748337935837024,
+          "l2_squared": 11.065375656139413
+        },
+        "K_diss_v": {
+          "linf": 13.835043990978765,
+          "l2_squared": 1369.3211437887194
+        },
+        "tke": {
+          "linf": 0.339498207954557,
+          "l2_squared": 4.635065079000341
+        },
+        "dtke": {
+          "linf": 0.03092214354595546,
+          "l2_squared": 0.008746475149248534
+        },
+        "eke": {
+          "linf": 5.237337279753163,
+          "l2_squared": 10935.023055698108
+        },
+        "deke": {
+          "linf": 0.446478463763607,
+          "l2_squared": 5.815540147748185
+        }
+      },
+      "current_tke": {
+        "negative_count": 14094,
+        "maximum_scaled_deficit": 0.7704370962508474,
+        "l1_scaled_deficit": 318.8346922481126,
+        "l2_scaled_deficit": 7.4291954092702195,
+        "nominal_weighted_mean_scaled_deficit": 0.003437334321348515
+      },
+      "minimum_L2_correction_all_three_tke_slots": 12.456208764664996,
+      "current_interfaces_outside_prior_direction_linf": 0,
+      "tke_history_coordinates_outside_prior_direction_linf": 0,
+      "maximum_current_tke_map_residual_on_negative": 0.10240150951304428,
+      "maximum_current_tke_map_residual_on_other_wet": 0.2925968140491557
+    },
+    {
+      "iteration": 1,
+      "root_residual_linf": 39.23327752935504,
+      "fields": {
+        "dHd": {
+          "linf": 0.3878110131144161,
+          "l2_squared": 89.0886135076264
+        },
+        "temp": {
+          "linf": 0.7691940623514277,
+          "l2_squared": 33.98133494641102
+        },
+        "dtemp": {
+          "linf": 0.03524357180515451,
+          "l2_squared": 0.4130341211752422
+        },
+        "salt": {
+          "linf": 1.9635488997486163,
+          "l2_squared": 262.0054403932544
+        },
+        "dsalt": {
+          "linf": 0.5934115862004098,
+          "l2_squared": 20.432285450838094
+        },
+        "u": {
+          "linf": 0.14891753438467958,
+          "l2_squared": 27.081881775201325
+        },
+        "v": {
+          "linf": 0.20155828442490664,
+          "l2_squared": 42.50874370344553
+        },
+        "w": {
+          "linf": 0.0034259227963496855,
+          "l2_squared": 0.009872504892743432
+        },
+        "du": {
+          "linf": 0.0307457525670048,
+          "l2_squared": 1.6319048309895658
+        },
+        "dv": {
+          "linf": 0.029775486908372062,
+          "l2_squared": 0.7687509829848047
+        },
+        "psi": {
+          "linf": 0.3941146233685351,
+          "l2_squared": 13.126695329422192
+        },
+        "K_diss_v": {
+          "linf": 39.23327752935504,
+          "l2_squared": 4133.24490410205
+        },
+        "tke": {
+          "linf": 0.36681418090735246,
+          "l2_squared": 5.658771279725411
+        },
+        "dtke": {
+          "linf": 0.03092214354595546,
+          "l2_squared": 0.00839454477188667
+        },
+        "eke": {
+          "linf": 4.860362474767868,
+          "l2_squared": 9254.571586133186
+        },
+        "deke": {
+          "linf": 0.428682702026399,
+          "l2_squared": 6.0963174801288895
+        }
+      },
+      "current_tke": {
+        "negative_count": 13719,
+        "maximum_scaled_deficit": 0.8036224987110862,
+        "l1_scaled_deficit": 322.35057759633366,
+        "l2_scaled_deficit": 7.654151370254153,
+        "nominal_weighted_mean_scaled_deficit": 0.0034823063819720236
+      },
+      "minimum_L2_correction_all_three_tke_slots": 12.865544197752522,
+      "current_interfaces_outside_prior_direction_linf": 0,
+      "tke_history_coordinates_outside_prior_direction_linf": 0,
+      "maximum_current_tke_map_residual_on_negative": 0.06517685582506257,
+      "maximum_current_tke_map_residual_on_other_wet": 0.36681418090735246
+    },
+    {
+      "iteration": 4,
+      "root_residual_linf": 34.03711547048338,
+      "fields": {
+        "dHd": {
+          "linf": 0.3830374233604571,
+          "l2_squared": 74.96280529628727
+        },
+        "temp": {
+          "linf": 1.261737805325951,
+          "l2_squared": 35.80563973910776
+        },
+        "dtemp": {
+          "linf": 0.028577927347174334,
+          "l2_squared": 0.3315009976687825
+        },
+        "salt": {
+          "linf": 2.5822980521427326,
+          "l2_squared": 340.1056167135441
+        },
+        "dsalt": {
+          "linf": 0.31821692140070434,
+          "l2_squared": 10.594662254539827
+        },
+        "u": {
+          "linf": 0.1675716268568921,
+          "l2_squared": 40.59331765779899
+        },
+        "v": {
+          "linf": 0.16719365364178285,
+          "l2_squared": 24.739774865684446
+        },
+        "w": {
+          "linf": 0.0035244943147014676,
+          "l2_squared": 0.007441059450819595
+        },
+        "du": {
+          "linf": 0.024868976245172796,
+          "l2_squared": 0.8439354278515923
+        },
+        "dv": {
+          "linf": 0.030039116089410955,
+          "l2_squared": 1.3702971731557212
+        },
+        "psi": {
+          "linf": 0.40072979552177196,
+          "l2_squared": 20.680075473859002
+        },
+        "K_diss_v": {
+          "linf": 34.03711547048338,
+          "l2_squared": 4944.487676912692
+        },
+        "tke": {
+          "linf": 0.4379062915457612,
+          "l2_squared": 6.516853126740514
+        },
+        "dtke": {
+          "linf": 0.028312764370828344,
+          "l2_squared": 0.009198364618656883
+        },
+        "eke": {
+          "linf": 5.2314140243467335,
+          "l2_squared": 5895.153619223868
+        },
+        "deke": {
+          "linf": 0.4628029858515399,
+          "l2_squared": 6.125752236263049
+        }
+      },
+      "current_tke": {
+        "negative_count": 12729,
+        "maximum_scaled_deficit": 0.8926466215390721,
+        "l1_scaled_deficit": 329.15158332065556,
+        "l2_scaled_deficit": 8.272551428443617,
+        "nominal_weighted_mean_scaled_deficit": 0.00357013004517828
+      },
+      "minimum_L2_correction_all_three_tke_slots": 13.984227174661024,
+      "current_interfaces_outside_prior_direction_linf": 0,
+      "tke_history_coordinates_outside_prior_direction_linf": 0,
+      "maximum_current_tke_map_residual_on_negative": 0.061285283678539616,
+      "maximum_current_tke_map_residual_on_other_wet": 0.3943996315721904
+    },
+    {
+      "iteration": 16,
+      "root_residual_linf": 3.603580059486422,
+      "fields": {
+        "dHd": {
+          "linf": 0.2709690337191955,
+          "l2_squared": 44.728643346484915
+        },
+        "temp": {
+          "linf": 0.413671117940682,
+          "l2_squared": 18.26087149463357
+        },
+        "dtemp": {
+          "linf": 0.015742803741014763,
+          "l2_squared": 0.20306072174258583
+        },
+        "salt": {
+          "linf": 0.39720583733873127,
+          "l2_squared": 40.717144285056214
+        },
+        "dsalt": {
+          "linf": 0.19796818157575166,
+          "l2_squared": 5.564991122139232
+        },
+        "u": {
+          "linf": 0.13150875159057862,
+          "l2_squared": 23.86444286680737
+        },
+        "v": {
+          "linf": 0.170687139556568,
+          "l2_squared": 30.957009073027663
+        },
+        "w": {
+          "linf": 0.0024225427532989638,
+          "l2_squared": 0.004786066666237504
+        },
+        "du": {
+          "linf": 0.027264130992647424,
+          "l2_squared": 1.1181174143676271
+        },
+        "dv": {
+          "linf": 0.02606261672571686,
+          "l2_squared": 0.7738831968642936
+        },
+        "psi": {
+          "linf": 0.12145485474888096,
+          "l2_squared": 3.0430394233685156
+        },
+        "K_diss_v": {
+          "linf": 3.1546076907271487,
+          "l2_squared": 75.00745387305142
+        },
+        "tke": {
+          "linf": 0.1617676364442831,
+          "l2_squared": 1.5521084899485973
+        },
+        "dtke": {
+          "linf": 0.005531281876881196,
+          "l2_squared": 0.0011820919837153298
+        },
+        "eke": {
+          "linf": 3.603580059486422,
+          "l2_squared": 3689.1556627084137
+        },
+        "deke": {
+          "linf": 0.27337915461891926,
+          "l2_squared": 1.992470002754534
+        }
+      },
+      "current_tke": {
+        "negative_count": 14969,
+        "maximum_scaled_deficit": 1.154209544605609,
+        "l1_scaled_deficit": 355.04795770860284,
+        "l2_scaled_deficit": 10.22454528081058,
+        "nominal_weighted_mean_scaled_deficit": 0.004177802859059551
+      },
+      "minimum_L2_correction_all_three_tke_slots": 17.462925582532062,
+      "current_interfaces_outside_prior_direction_linf": 0,
+      "tke_history_coordinates_outside_prior_direction_linf": 0,
+      "maximum_current_tke_map_residual_on_negative": 0.08884119163639569,
+      "maximum_current_tke_map_residual_on_other_wet": 0.1617676364442831
+    },
+    {
+      "iteration": 64,
+      "root_residual_linf": 21.817224490191947,
+      "fields": {
+        "dHd": {
+          "linf": 0.15875860062754965,
+          "l2_squared": 14.06889000597143
+        },
+        "temp": {
+          "linf": 0.3509732965951367,
+          "l2_squared": 8.234670989101463
+        },
+        "dtemp": {
+          "linf": 0.011680088032985972,
+          "l2_squared": 0.05953124394913828
+        },
+        "salt": {
+          "linf": 0.3634147173451652,
+          "l2_squared": 9.907359980138073
+        },
+        "dsalt": {
+          "linf": 0.04895081898261124,
+          "l2_squared": 0.47710336887958316
+        },
+        "u": {
+          "linf": 0.13575441695011192,
+          "l2_squared": 11.855291690758904
+        },
+        "v": {
+          "linf": 0.08466742084240352,
+          "l2_squared": 11.554418988675874
+        },
+        "w": {
+          "linf": 0.0013962886257565098,
+          "l2_squared": 0.0017935425880630101
+        },
+        "du": {
+          "linf": 0.018308188354532566,
+          "l2_squared": 0.3828408291093809
+        },
+        "dv": {
+          "linf": 0.015806559119735497,
+          "l2_squared": 0.45225003784718665
+        },
+        "psi": {
+          "linf": 0.05226858911952359,
+          "l2_squared": 0.23000182158829618
+        },
+        "K_diss_v": {
+          "linf": 21.817224490191947,
+          "l2_squared": 891.1961610279144
+        },
+        "tke": {
+          "linf": 0.33120650435830884,
+          "l2_squared": 0.8887063466154376
+        },
+        "dtke": {
+          "linf": 0.008965567802625323,
+          "l2_squared": 0.0005006672142729525
+        },
+        "eke": {
+          "linf": 1.4736021957997139,
+          "l2_squared": 1014.5558835168941
+        },
+        "deke": {
+          "linf": 0.07609946591012373,
+          "l2_squared": 0.4849603839814559
+        }
+      },
+      "current_tke": {
+        "negative_count": 4952,
+        "maximum_scaled_deficit": 2.0336369959966554,
+        "l1_scaled_deficit": 393.4132292092677,
+        "l2_scaled_deficit": 14.896492066029992,
+        "nominal_weighted_mean_scaled_deficit": 0.003801380736553236
+      },
+      "minimum_L2_correction_all_three_tke_slots": 25.675923247504937,
+      "current_interfaces_outside_prior_direction_linf": 0,
+      "tke_history_coordinates_outside_prior_direction_linf": 0,
+      "maximum_current_tke_map_residual_on_negative": 0.031603727265766435,
+      "maximum_current_tke_map_residual_on_other_wet": 0.11692216198673196
+    },
+    {
+      "iteration": 128,
+      "root_residual_linf": 1.1072696479489537,
+      "fields": {
+        "dHd": {
+          "linf": 0.10648252872889302,
+          "l2_squared": 5.336572995920112
+        },
+        "temp": {
+          "linf": 0.3398850965418383,
+          "l2_squared": 2.958939780573409
+        },
+        "dtemp": {
+          "linf": 0.007025908456575126,
+          "l2_squared": 0.017624914912193743
+        },
+        "salt": {
+          "linf": 1.1072696479489537,
+          "l2_squared": 6.61218069267043
+        },
+        "dsalt": {
+          "linf": 0.007778333094223405,
+          "l2_squared": 0.03763317896647573
+        },
+        "u": {
+          "linf": 0.0626897574170659,
+          "l2_squared": 2.805308424173711
+        },
+        "v": {
+          "linf": 0.06731830812554794,
+          "l2_squared": 3.8510894928590194
+        },
+        "w": {
+          "linf": 0.0013999927423611605,
+          "l2_squared": 0.0007559873607133875
+        },
+        "du": {
+          "linf": 0.014873135790866555,
+          "l2_squared": 0.13689368671377083
+        },
+        "dv": {
+          "linf": 0.013632819502248102,
+          "l2_squared": 0.11647910080872961
+        },
+        "psi": {
+          "linf": 0.015493086668986855,
+          "l2_squared": 0.040278437677328874
+        },
+        "K_diss_v": {
+          "linf": 0.6710237828327509,
+          "l2_squared": 1.8339925246059001
+        },
+        "tke": {
+          "linf": 0.08546225287436171,
+          "l2_squared": 0.15505379652964593
+        },
+        "dtke": {
+          "linf": 0.002068040833263432,
+          "l2_squared": 0.00010159551483116939
+        },
+        "eke": {
+          "linf": 0.6270015880143802,
+          "l2_squared": 206.8151549571287
+        },
+        "deke": {
+          "linf": 0.03490903250031163,
+          "l2_squared": 0.09878283123233919
+        }
+      },
+      "current_tke": {
+        "negative_count": 7573,
+        "maximum_scaled_deficit": 2.7752123700708027,
+        "l1_scaled_deficit": 564.8190759253735,
+        "l2_scaled_deficit": 20.530022191306973,
+        "nominal_weighted_mean_scaled_deficit": 0.005478015359943223
+      },
+      "minimum_L2_correction_all_three_tke_slots": 35.390713207497974,
+      "current_interfaces_outside_prior_direction_linf": 0,
+      "tke_history_coordinates_outside_prior_direction_linf": 0,
+      "maximum_current_tke_map_residual_on_negative": 0.026139701486147082,
+      "maximum_current_tke_map_residual_on_other_wet": 0.0569864491035777
+    },
+    {
+      "iteration": 360,
+      "root_residual_linf": 1.6674756220944857,
+      "fields": {
+        "dHd": {
+          "linf": 0.010355030500065737,
+          "l2_squared": 0.05499954426129684
+        },
+        "temp": {
+          "linf": 0.26073038179807817,
+          "l2_squared": 0.7051423139344827
+        },
+        "dtemp": {
+          "linf": 0.00113358007113811,
+          "l2_squared": 0.00022121317424252183
+        },
+        "salt": {
+          "linf": 0.7556744856919408,
+          "l2_squared": 2.023909445832859
+        },
+        "dsalt": {
+          "linf": 0.012634558520328423,
+          "l2_squared": 0.000813551472067814
+        },
+        "u": {
+          "linf": 0.011538163863141326,
+          "l2_squared": 0.06933628514168695
+        },
+        "v": {
+          "linf": 0.006331419033494962,
+          "l2_squared": 0.04473976321486457
+        },
+        "w": {
+          "linf": 0.00010476044596312225,
+          "l2_squared": 6.983283367041336e-06
+        },
+        "du": {
+          "linf": 0.0016947268589892449,
+          "l2_squared": 0.001900076830845516
+        },
+        "dv": {
+          "linf": 0.0020587645366995574,
+          "l2_squared": 0.0025393731083243965
+        },
+        "psi": {
+          "linf": 0.0039820301449589035,
+          "l2_squared": 0.002016861073569973
+        },
+        "K_diss_v": {
+          "linf": 0.05529102584256962,
+          "l2_squared": 0.026398329694248258
+        },
+        "tke": {
+          "linf": 0.08375245517583085,
+          "l2_squared": 0.0816119455896255
+        },
+        "dtke": {
+          "linf": 0.0007068570680355754,
+          "l2_squared": 2.712663876064885e-05
+        },
+        "eke": {
+          "linf": 1.6674756220944857,
+          "l2_squared": 13.226404386273842
+        },
+        "deke": {
+          "linf": 0.029053661171590195,
+          "l2_squared": 0.009112679966085488
+        }
+      },
+      "current_tke": {
+        "negative_count": 12701,
+        "maximum_scaled_deficit": 3.5435495043305534,
+        "l1_scaled_deficit": 1436.2439306788042,
+        "l2_scaled_deficit": 38.57990048772367,
+        "nominal_weighted_mean_scaled_deficit": 0.02042635100426092
+      },
+      "minimum_L2_correction_all_three_tke_slots": 66.7075648038902,
+      "current_interfaces_outside_prior_direction_linf": 0,
+      "tke_history_coordinates_outside_prior_direction_linf": 0,
+      "maximum_current_tke_map_residual_on_negative": 0.02291774931593038,
+      "maximum_current_tke_map_residual_on_other_wet": 0.08375245517583085
+    },
+    {
+      "iteration": 720,
+      "root_residual_linf": 0.5246554643212493,
+      "fields": {
+        "dHd": {
+          "linf": 0.0017466603688064408,
+          "l2_squared": 0.0007021640022293991
+        },
+        "temp": {
+          "linf": 0.061931668506058246,
+          "l2_squared": 0.13914162061481894
+        },
+        "dtemp": {
+          "linf": 0.0010467013193734276,
+          "l2_squared": 1.623022957600561e-05
+        },
+        "salt": {
+          "linf": 0.11712513206373387,
+          "l2_squared": 0.29588976444587967
+        },
+        "dsalt": {
+          "linf": 0.015648680699093434,
+          "l2_squared": 0.0006665966140576316
+        },
+        "u": {
+          "linf": 0.01110397897594545,
+          "l2_squared": 0.0021247492990764004
+        },
+        "v": {
+          "linf": 0.005918635168772612,
+          "l2_squared": 0.0014769287308310812
+        },
+        "w": {
+          "linf": 3.419868387925692e-05,
+          "l2_squared": 1.1271898251645254e-07
+        },
+        "du": {
+          "linf": 0.0008449821207685004,
+          "l2_squared": 6.99650064176772e-05
+        },
+        "dv": {
+          "linf": 0.0008179819441325523,
+          "l2_squared": 5.70110875725104e-05
+        },
+        "psi": {
+          "linf": 0.00437544376453225,
+          "l2_squared": 0.0004201472556239023
+        },
+        "K_diss_v": {
+          "linf": 0.5246554643212493,
+          "l2_squared": 0.7440947012817954
+        },
+        "tke": {
+          "linf": 0.03947298177661,
+          "l2_squared": 0.07044367918432957
+        },
+        "dtke": {
+          "linf": 0.0021932545344036398,
+          "l2_squared": 4.1933148718965785e-05
+        },
+        "eke": {
+          "linf": 0.12531957175794028,
+          "l2_squared": 0.7591434970313181
+        },
+        "deke": {
+          "linf": 0.0020369625992901624,
+          "l2_squared": 0.00022241152611216284
+        }
+      },
+      "current_tke": {
+        "negative_count": 10051,
+        "maximum_scaled_deficit": 6.134191585736148,
+        "l1_scaled_deficit": 2503.6426311720247,
+        "l2_scaled_deficit": 58.94155136637929,
+        "nominal_weighted_mean_scaled_deficit": 0.04968036324037488
+      },
+      "minimum_L2_correction_all_three_tke_slots": 102.00522969008654,
+      "current_interfaces_outside_prior_direction_linf": 8,
+      "tke_history_coordinates_outside_prior_direction_linf": 24,
+      "maximum_current_tke_map_residual_on_negative": 0.03487923960661079,
+      "maximum_current_tke_map_residual_on_other_wet": 0.03822836758435769
+    },
+    {
+      "iteration": 1440,
+      "root_residual_linf": 2.0268491892877147,
+      "fields": {
+        "dHd": {
+          "linf": 0.003019597341348379,
+          "l2_squared": 0.00043659357471592696
+        },
+        "temp": {
+          "linf": 0.047456278193665824,
+          "l2_squared": 0.05165432909508175
+        },
+        "dtemp": {
+          "linf": 0.0006206781530179563,
+          "l2_squared": 3.314373701412251e-06
+        },
+        "salt": {
+          "linf": 0.12468835179299731,
+          "l2_squared": 0.1269963458767267
+        },
+        "dsalt": {
+          "linf": 0.009876728684686996,
+          "l2_squared": 0.0006179137803526154
+        },
+        "u": {
+          "linf": 0.00634981932998796,
+          "l2_squared": 0.00044281840308712405
+        },
+        "v": {
+          "linf": 0.009878872612819112,
+          "l2_squared": 0.0005243892142617536
+        },
+        "w": {
+          "linf": 8.992180968719725e-05,
+          "l2_squared": 6.753532465958683e-08
+        },
+        "du": {
+          "linf": 0.0010001909157210179,
+          "l2_squared": 2.4699237051575636e-05
+        },
+        "dv": {
+          "linf": 0.0006730780677488531,
+          "l2_squared": 1.352907023680522e-05
+        },
+        "psi": {
+          "linf": 0.0015661512707452196,
+          "l2_squared": 0.00012620945949431492
+        },
+        "K_diss_v": {
+          "linf": 0.47943547102666084,
+          "l2_squared": 0.5317999291013522
+        },
+        "tke": {
+          "linf": 0.04427705407542417,
+          "l2_squared": 0.07134064438197651
+        },
+        "dtke": {
+          "linf": 0.001182617198070153,
+          "l2_squared": 4.4856164999913335e-05
+        },
+        "eke": {
+          "linf": 2.0268491892877147,
+          "l2_squared": 8.60434470591823
+        },
+        "deke": {
+          "linf": 0.02821651971411629,
+          "l2_squared": 0.002721021768743245
+        }
+      },
+      "current_tke": {
+        "negative_count": 9759,
+        "maximum_scaled_deficit": 10.317917358956581,
+        "l1_scaled_deficit": 3767.268890225685,
+        "l2_scaled_deficit": 83.06796737118438,
+        "nominal_weighted_mean_scaled_deficit": 0.09696234940711301
+      },
+      "minimum_L2_correction_all_three_tke_slots": 143.8397849614624,
+      "current_interfaces_outside_prior_direction_linf": 55,
+      "tke_history_coordinates_outside_prior_direction_linf": 165,
+      "maximum_current_tke_map_residual_on_negative": 0.03778651157561258,
+      "maximum_current_tke_map_residual_on_other_wet": 0.043405236057841676
+    },
+    {
+      "iteration": 2880,
+      "root_residual_linf": 0.6279814245560877,
+      "fields": {
+        "dHd": {
+          "linf": 0.002588457708054853,
+          "l2_squared": 0.0002877749872129405
+        },
+        "temp": {
+          "linf": 0.08382436354316325,
+          "l2_squared": 0.04327682509861326
+        },
+        "dtemp": {
+          "linf": 0.0009454730936420911,
+          "l2_squared": 9.217977131694929e-06
+        },
+        "salt": {
+          "linf": 0.20738063166447773,
+          "l2_squared": 0.12222755487677456
+        },
+        "dsalt": {
+          "linf": 0.009403585468170751,
+          "l2_squared": 0.0004509522946908655
+        },
+        "u": {
+          "linf": 0.0037857736355726423,
+          "l2_squared": 0.0003517130789152254
+        },
+        "v": {
+          "linf": 0.01350747941483113,
+          "l2_squared": 0.0010674086024284066
+        },
+        "w": {
+          "linf": 3.525489088360557e-05,
+          "l2_squared": 3.651672198026984e-08
+        },
+        "du": {
+          "linf": 0.0014169552949194059,
+          "l2_squared": 3.0183617526354683e-05
+        },
+        "dv": {
+          "linf": 0.0005307633419282531,
+          "l2_squared": 6.762065041550295e-06
+        },
+        "psi": {
+          "linf": 0.0012909571840498124,
+          "l2_squared": 4.048042865753045e-05
+        },
+        "K_diss_v": {
+          "linf": 0.6279814245560877,
+          "l2_squared": 0.8288108084513741
+        },
+        "tke": {
+          "linf": 0.15837041302213384,
+          "l2_squared": 0.16505514983000277
+        },
+        "dtke": {
+          "linf": 0.021227275745806018,
+          "l2_squared": 0.0015807048624317302
+        },
+        "eke": {
+          "linf": 0.3547097358088074,
+          "l2_squared": 0.8977638664532442
+        },
+        "deke": {
+          "linf": 0.02051445703028154,
+          "l2_squared": 0.0034401090935645383
+        }
+      },
+      "current_tke": {
+        "negative_count": 9431,
+        "maximum_scaled_deficit": 14.385286316334742,
+        "l1_scaled_deficit": 5244.416696374104,
+        "l2_scaled_deficit": 103.0409482672381,
+        "nominal_weighted_mean_scaled_deficit": 0.1739113205149529
+      },
+      "minimum_L2_correction_all_three_tke_slots": 178.4561811629706,
+      "current_interfaces_outside_prior_direction_linf": 120,
+      "tke_history_coordinates_outside_prior_direction_linf": 360,
+      "maximum_current_tke_map_residual_on_negative": 0.1287731044030203,
+      "maximum_current_tke_map_residual_on_other_wet": 0.15837041302213384
+    },
+    {
+      "iteration": 3600,
+      "root_residual_linf": 0.41863090159755245,
+      "fields": {
+        "dHd": {
+          "linf": 0.0032044034319317904,
+          "l2_squared": 0.00021600768746321628
+        },
+        "temp": {
+          "linf": 0.08445167606290127,
+          "l2_squared": 0.04091529766469236
+        },
+        "dtemp": {
+          "linf": 0.0010818400627928926,
+          "l2_squared": 6.653440477482058e-06
+        },
+        "salt": {
+          "linf": 0.2581236804574587,
+          "l2_squared": 0.2099642052112705
+        },
+        "dsalt": {
+          "linf": 0.011161327442455349,
+          "l2_squared": 0.0005754262065158037
+        },
+        "u": {
+          "linf": 0.011876465582768704,
+          "l2_squared": 0.0006672105338857961
+        },
+        "v": {
+          "linf": 0.0053824720503038576,
+          "l2_squared": 0.00024035114172891832
+        },
+        "w": {
+          "linf": 2.349096999739223e-05,
+          "l2_squared": 1.9814987780118898e-08
+        },
+        "du": {
+          "linf": 0.0019532856937415286,
+          "l2_squared": 2.9980519297529746e-05
+        },
+        "dv": {
+          "linf": 0.0004357074913039702,
+          "l2_squared": 5.705107891775008e-06
+        },
+        "psi": {
+          "linf": 0.003556735992571891,
+          "l2_squared": 5.9473199252761464e-05
+        },
+        "K_diss_v": {
+          "linf": 0.39215278391035036,
+          "l2_squared": 0.48300836855455204
+        },
+        "tke": {
+          "linf": 0.2023206227834118,
+          "l2_squared": 0.2778026292610745
+        },
+        "dtke": {
+          "linf": 0.029920054326393986,
+          "l2_squared": 0.0032838093746515107
+        },
+        "eke": {
+          "linf": 0.41863090159755245,
+          "l2_squared": 1.126407002239712
+        },
+        "deke": {
+          "linf": 0.036922463527609084,
+          "l2_squared": 0.006380687779374812
+        }
+      },
+      "current_tke": {
+        "negative_count": 9383,
+        "maximum_scaled_deficit": 15.415545203095922,
+        "l1_scaled_deficit": 5879.30705929131,
+        "l2_scaled_deficit": 108.94501243564275,
+        "nominal_weighted_mean_scaled_deficit": 0.2095458013639308
+      },
+      "minimum_L2_correction_all_three_tke_slots": 188.68529612508559,
+      "current_interfaces_outside_prior_direction_linf": 124,
+      "tke_history_coordinates_outside_prior_direction_linf": 372,
+      "maximum_current_tke_map_residual_on_negative": 0.17044907025256428,
+      "maximum_current_tke_map_residual_on_other_wet": 0.2023206227834118
+    }
+  ],
+  "cohorts": {
+    "always_negative": {
+      "interfaces": 3453,
+      "initial_scaled_deficit": 128.7880109041461,
+      "final_scaled_deficit": 2949.111556141396,
+      "final_unweighted_deficit_fraction": 0.5016086974877071,
+      "final_nominal_mass_fraction": 0.4362625558417069
+    },
+    "intermittently_negative_both_endpoints": {
+      "interfaces": 4838,
+      "initial_scaled_deficit": 60.598104720161366,
+      "final_scaled_deficit": 2403.65190982739,
+      "final_unweighted_deficit_fraction": 0.40883251811602533,
+      "final_nominal_mass_fraction": 0.49797603398442486
+    },
+    "newly_negative_at_final": {
+      "interfaces": 1092,
+      "initial_scaled_deficit": 0.0,
+      "final_scaled_deficit": 526.543593322524,
+      "final_unweighted_deficit_fraction": 0.08955878439626751,
+      "final_nominal_mass_fraction": 0.06576141017386829
+    },
+    "no_longer_negative": {
+      "interfaces": 5803,
+      "initial_scaled_deficit": 129.4485766238052,
+      "final_scaled_deficit": 0.0,
+      "final_unweighted_deficit_fraction": 0.0,
+      "final_nominal_mass_fraction": 0.0
+    }
+  },
+  "final_depth_distribution": [
+    {
+      "level": 0,
+      "tracer_coordinate_m": -4855.0,
+      "persistent_interfaces": 15,
+      "initial_negative": 324,
+      "final_negative": 156,
+      "final_deficit_fraction": 0.003945708394468772,
+      "final_nominal_mass_fraction": 0.010894038978615468
+    },
+    {
+      "level": 1,
+      "tracer_coordinate_m": -4165.0,
+      "persistent_interfaces": 129,
+      "initial_negative": 669,
+      "final_negative": 527,
+      "final_deficit_fraction": 0.021093867203837928,
+      "final_nominal_mass_fraction": 0.05039426650922265
+    },
+    {
+      "level": 2,
+      "tracer_coordinate_m": -3575.0,
+      "persistent_interfaces": 324,
+      "initial_negative": 968,
+      "final_negative": 841,
+      "final_deficit_fraction": 0.04659861738310348,
+      "final_nominal_mass_fraction": 0.11057079349479165
+    },
+    {
+      "level": 3,
+      "tracer_coordinate_m": -2985.0,
+      "persistent_interfaces": 436,
+      "initial_negative": 1129,
+      "final_negative": 945,
+      "final_deficit_fraction": 0.06204831406334011,
+      "final_nominal_mass_fraction": 0.12247315238149371
+    },
+    {
+      "level": 4,
+      "tracer_coordinate_m": -2495.0,
+      "persistent_interfaces": 369,
+      "initial_negative": 1145,
+      "final_negative": 895,
+      "final_deficit_fraction": 0.054196678178137815,
+      "final_nominal_mass_fraction": 0.10779580505884534
+    },
+    {
+      "level": 5,
+      "tracer_coordinate_m": -2005.0,
+      "persistent_interfaces": 346,
+      "initial_negative": 1207,
+      "final_negative": 878,
+      "final_deficit_fraction": 0.05634921937768874,
+      "final_nominal_mass_fraction": 0.09018905812471788
+    },
+    {
+      "level": 6,
+      "tracer_coordinate_m": -1615.0,
+      "persistent_interfaces": 342,
+      "initial_negative": 1253,
+      "final_negative": 786,
+      "final_deficit_fraction": 0.06493228965159632,
+      "final_nominal_mass_fraction": 0.10494454840361346
+    },
+    {
+      "level": 7,
+      "tracer_coordinate_m": -1225.0,
+      "persistent_interfaces": 343,
+      "initial_negative": 1177,
+      "final_negative": 729,
+      "final_deficit_fraction": 0.07523764554518887,
+      "final_nominal_mass_fraction": 0.09163556281839372
+    },
+    {
+      "level": 8,
+      "tracer_coordinate_m": -935.0,
+      "persistent_interfaces": 146,
+      "initial_negative": 993,
+      "final_negative": 503,
+      "final_deficit_fraction": 0.048496594098335025,
+      "final_nominal_mass_fraction": 0.06026815210093811
+    },
+    {
+      "level": 9,
+      "tracer_coordinate_m": -645.0,
+      "persistent_interfaces": 74,
+      "initial_negative": 710,
+      "final_negative": 374,
+      "final_deficit_fraction": 0.04413670868306991,
+      "final_nominal_mass_fraction": 0.036460585400651564
+    },
+    {
+      "level": 10,
+      "tracer_coordinate_m": -455.0,
+      "persistent_interfaces": 56,
+      "initial_negative": 742,
+      "final_negative": 377,
+      "final_deficit_fraction": 0.06884274527271245,
+      "final_nominal_mass_fraction": 0.05680955451275343
+    },
+    {
+      "level": 11,
+      "tracer_coordinate_m": -265.0,
+      "persistent_interfaces": 130,
+      "initial_negative": 819,
+      "final_negative": 556,
+      "final_deficit_fraction": 0.12679010547992559,
+      "final_nominal_mass_fraction": 0.04937341517073187
+    },
+    {
+      "level": 12,
+      "tracer_coordinate_m": -175.0,
+      "persistent_interfaces": 229,
+      "initial_negative": 984,
+      "final_negative": 636,
+      "final_deficit_fraction": 0.18884569816396857,
+      "final_nominal_mass_fraction": 0.0903419953370158
+    },
+    {
+      "level": 13,
+      "tracer_coordinate_m": -65.0,
+      "persistent_interfaces": 397,
+      "initial_negative": 1410,
+      "final_negative": 840,
+      "final_deficit_fraction": 0.13839321695902088,
+      "final_nominal_mass_fraction": 0.01783480474227853
+    },
+    {
+      "level": 14,
+      "tracer_coordinate_m": -35.0,
+      "persistent_interfaces": 117,
+      "initial_negative": 564,
+      "final_negative": 340,
+      "final_deficit_fraction": 9.259154560549196e-05,
+      "final_nominal_mass_fraction": 1.4266965936892625e-05
+    }
+  ],
+  "prior_maximum_direction_norm": 4.468236489604604,
+  "final_persistent_deficit_increase_fraction": 0.5072093446508695,
+  "final_to_initial_unweighted_l1_ratio": 18.439985366197593,
+  "final_to_initial_nominal_weighted_ratio": 60.961716776424296,
+  "original_root_accepted": false,
+  "original_physical_gate_passed": false,
+  "ordinary_steps": 0,
+  "AD_calls": 0,
+  "optimization_calls": 0,
+  "host_seconds": 3.385611871999572
+}

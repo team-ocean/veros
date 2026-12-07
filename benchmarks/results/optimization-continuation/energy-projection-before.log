@@ -1,0 +1,101 @@
+FFFFF                                                                    [100%]
+=================================== FAILURES ===================================
+__ test_w_projection_preserves_every_column_including_one_wet_layer[widths0] ___
+test/energy_projection_test.py:55: in test_w_projection_preserves_every_column_including_one_wet_layer
+    np.testing.assert_allclose(after, before, rtol=1e-13, atol=1e-13)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-13, atol=1e-13
+E   
+E   Mismatched elements: 16 / 168 (9.52%)
+E   First 5 mismatches are at indices:
+E    [2, 6]: 17.841470954984295 (ACTUAL), 35.68294190996859 (DESIRED)
+E    [2, 11]: -72.07694776494166 (ACTUAL), -144.15389552988333 (DESIRED)
+E    [3, 6]: -60.84655633494267 (ACTUAL), -121.69311266988534 (DESIRED)
+E    [3, 11]: 67.0544334379963 (ACTUAL), 134.1088668759926 (DESIRED)
+E    [4, 6]: 16.56752414647325 (ACTUAL), 33.1350482929465 (DESIRED)
+E   Max absolute difference among violations: 95.73574578
+E   Max relative difference among violations: 0.5
+E    ACTUAL: array([[   0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ],...
+E    DESIRED: array([[   0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ],...
+----------------------------- Captured stdout call -----------------------------
+Importing core modules
+ Using computational backend jax on cpu
+  Kernels are compiled during first iteration, be patient
+ Runtime settings are now locked
+
+Running model setup
+__ test_w_projection_preserves_every_column_including_one_wet_layer[widths1] ___
+test/energy_projection_test.py:55: in test_w_projection_preserves_every_column_including_one_wet_layer
+    np.testing.assert_allclose(after, before, rtol=1e-13, atol=1e-13)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-13, atol=1e-13
+E   
+E   Mismatched elements: 16 / 168 (9.52%)
+E   First 5 mismatches are at indices:
+E    [2, 6]: 35.68294190996859 (ACTUAL), 39.25123610096545 (DESIRED)
+E    [2, 11]: -144.15389552988333 (ACTUAL), -158.56928508287166 (DESIRED)
+E    [3, 6]: -121.69311266988534 (ACTUAL), -133.86242393687388 (DESIRED)
+E    [3, 11]: 134.1088668759926 (ACTUAL), 147.51975356359185 (DESIRED)
+E    [4, 6]: 33.1350482929465 (ACTUAL), 36.44855312224115 (DESIRED)
+E   Max absolute difference among violations: 19.14714916
+E   Max relative difference among violations: 0.09090909
+E    ACTUAL: array([[   0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ],...
+E    DESIRED: array([[   0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ,    0.      ,
+E              0.      ,    0.      ,    0.      ,    0.      ],...
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+____ test_w_projection_metric_derivatives_preserve_the_column_work_identity ____
+test/energy_projection_test.py:87: in test_w_projection_metric_derivatives_preserve_the_column_work_identity
+    np.testing.assert_allclose(tangent, expected, rtol=1e-12, atol=1e-12)
+E   AssertionError: 
+E   Not equal to tolerance rtol=1e-12, atol=1e-12
+E   
+E   Mismatched elements: 16 / 168 (9.52%)
+E   First 5 mismatches are at indices:
+E    [2, 6]: 0.0067644414190015136 (ACTUAL), 0.0027990792078626953 (DESIRED)
+E    [2, 11]: -0.04148675337616284 (ACTUAL), -0.017166932431515656 (DESIRED)
+E    [3, 6]: -1.0261421928535255 (ACTUAL), -0.42461056256007945 (DESIRED)
+E    [3, 11]: 0.671384028092385 (ACTUAL), 0.2778140805899524 (DESIRED)
+E    [4, 6]: 0.1655734816115015 (ACTUAL), 0.06851316480475923 (DESIRED)
+E   Max absolute difference among violations: 1.12663194
+E   Max relative difference among violations: 1.41666667
+E    ACTUAL: array([[ 0.      ,  0.      ,  0.      ,  0.      ,  0.      ,  0.      ,
+E            0.      ,  0.      ,  0.      ,  0.      ,  0.      ,  0.      ,
+E            0.      ,  0.      ],...
+E    DESIRED: array([[ 0.      ,  0.      ,  0.      ,  0.      ,  0.      ,  0.      ,
+E            0.      ,  0.      ,  0.      ,  0.      ,  0.      ,  0.      ,
+E            0.      ,  0.      ],...
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+___ test_tracer_source_work_matches_occupied_dynamic_enthalpy_change[False] ____
+test/energy_projection_test.py:111: in test_tracer_source_work_matches_occupied_dynamic_enthalpy_change
+    vs.temp_source = 1e-4 * pattern * vs.maskT
+    ^^^^^^^^^^^^^^
+veros/state.py:237: in __setattr__
+    raise RuntimeError(
+E   RuntimeError: Variable temp_source is not active in this configuration. Check your settings and try again.
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+____ test_tracer_source_work_matches_occupied_dynamic_enthalpy_change[True] ____
+test/energy_projection_test.py:111: in test_tracer_source_work_matches_occupied_dynamic_enthalpy_change
+    vs.temp_source = 1e-4 * pattern * vs.maskT
+    ^^^^^^^^^^^^^^
+veros/state.py:237: in __setattr__
+    raise RuntimeError(
+E   RuntimeError: Variable temp_source is not active in this configuration. Check your settings and try again.
+----------------------------- Captured stdout call -----------------------------
+Running model setup
+=========================== short test summary info ============================
+FAILED test/energy_projection_test.py::test_w_projection_preserves_every_column_including_one_wet_layer[widths0]
+FAILED test/energy_projection_test.py::test_w_projection_preserves_every_column_including_one_wet_layer[widths1]
+FAILED test/energy_projection_test.py::test_w_projection_metric_derivatives_preserve_the_column_work_identity
+FAILED test/energy_projection_test.py::test_tracer_source_work_matches_occupied_dynamic_enthalpy_change[False]
+FAILED test/energy_projection_test.py::test_tracer_source_work_matches_occupied_dynamic_enthalpy_change[True]
+5 failed in 10.09s

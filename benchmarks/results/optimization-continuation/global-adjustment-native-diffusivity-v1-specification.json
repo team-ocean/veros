@@ -1,0 +1,55 @@
+{
+  "preparation": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/result.json",
+    "sha256": "0a0af86930c77ec2b1093de20500976e5a0c2b4534847a43c944e43a9915fd42"
+  },
+  "archived_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-equilibrium-forward-preparation-deterministic-gpu/sources/481b1de60e75ea1668925f6aabf55457500bf568458a6a7ea5eca0fa72a9fb48.zip",
+    "sha256": "000b217666588b242b3b56b3ccc6624b2aa2b0e1d50b6fb19d608fb52a7f5e4d"
+  },
+  "phase_arrays": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-phase-zero-v2/phase-zero.npz",
+    "sha256": "51b01e119e796948ae1a5bd4578a2ed36c5346fdbab98db174348626c18510dd"
+  },
+  "projected_replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-tke-projection-v1-decision.json",
+    "sha256": "f7661318b450038b3fcb7c418db2ee3af3cc02767cfa55be71a4ff1bb589e008"
+  },
+  "commitments": [
+    "A2",
+    "D4"
+  ],
+  "hypothesis": "Removing prescribed vertical tracer diffusivity and treating prescribed surface tracer work as external removes the local raw TKE deficit in the seven archived zero-stock witnesses after recomputing the actual native tracer update.",
+  "competing_explanation": "The changed nonlinear tracer response or remaining source work leaves a raw deficit, or the prognostic transport still produces negative TKE. Scope the two mechanisms separately.",
+  "changed_configuration": "From the archived projected phase-zero carry, run one saved-source CPU map. Only remove the prescribed kappaH floor/profile and exclude the surface vertical tracer-work term from the TKE source. Retain the native momentum, EOS, W-grid, EKE shortcut, TKE advection, rotation, and convergence policy. Mark the result as a nonlinear surface-accounting research variant based on the separately verified linear-EOS boundary input experiment.",
+  "verification": "Use the captured pre-mixing fields to independently recover both the archived baseline and the candidate conservative implicit tracer solve. Independently validate the TKE source budget and column matrix. Recover finite tracer-step dynamic enthalpy by pressure quadrature and partition it into internal flux work and prescribed boundary input by the finite tracer path. Track raw and post-advection TKE over all wet cells, including the seven original witnesses.",
+  "decision": "Preserve the original global acceptance. If any final wet TKE remains negative, keep a combined preparation unadmitted and attribute its creation stage. Compare exact finite enthalpy with endpoint diagnostics and keep the original two clocks explicit.",
+  "budget": {
+    "timeout_seconds": 360,
+    "memory_mib": 4000,
+    "reserve_mib": 1500,
+    "ordinary_steps": 1,
+    "AD_calls": 0,
+    "payload_bytes": 28000000
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_native_diffusivity_v1.py",
+    "sha256": "eb0e8e71a0a2981dee2badd38a987655815744566c27f9958cb09f98ba07a903"
+  },
+  "projection_source": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global_adjustment_tke_projection_v1.py",
+    "sha256": "cba64dae05f0baa8d42ce63dcd56d62a1d4a10af56ca6fb7f2f8bcb0fec47eca"
+  },
+  "prescribed_work_witness": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-interior-source-balance-v1-decision.json",
+    "sha256": "145a4a82bea4fbdca0e671b4c845534b4ecb85003cf7a3e7b9fb849bc895cf26"
+  },
+  "cpu_source_replay": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/global-adjustment-interior-source-replay-v1-result.json",
+    "sha256": "c4f62b8400a262fd90c5a964da51ebe5c4c979a8c3ed2ef2b55439ab68018ccb"
+  },
+  "linear_eos_boundary_precedent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-surface-boundary-decision-v1.json",
+    "sha256": "5da209b95091f3cf29d81086646ed056701d750853af8a9dbe5cc1e96ed9a356"
+  }
+}

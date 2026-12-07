@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "question": "Independently reconstruct the complete shear-funded common-hour study and retain all failed time-accuracy gates.",
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-hour-v1-cpu/result.json",
+    "sha256": "169c719e277de2ffbc226bd2fcd447d56e5393fa2fdcb4cebae74e5ab999d4ac"
+  },
+  "parent_guard": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-finite-energy-coupled-shear-hour-v1-cpu-guard.json",
+    "sha256": "1016b91c568a1b9387e8d3f2a39050b40d4ca91c097dd5a201b007569f320821"
+  },
+  "budget": {
+    "timeout_seconds": 120,
+    "process_memory_mib": 800,
+    "reserve_mib": 1500,
+    "new_model_steps": 0,
+    "AD_calls": 0
+  },
+  "criteria": "All1792fine pairs plus1hourly pair, complete145field states/clocks/geometry, native source interpolation and dense momentum/tracer, coupled root/bank/dissipation, full KE/PE/TKE/BEheat/inventories and endpoint allocations. Reapply original4allocation gates and separately declared source/KEtransfer screens. A passing verifier of failed temporal gates confirms failure.",
+  "stopping": "Preserve first raw-data/physical/gate-parity failure; no rerun, newtimelevel, changed tolerance, derivative or physical adoption.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_finite_energy_coupled_shear_hour_saved_v1.py",
+    "sha256": "a8cb2482d313b340c9c3f7ddbe5f8a3c7b01c848e6e3bd47a38fe5da9c58bf1b"
+  }
+}

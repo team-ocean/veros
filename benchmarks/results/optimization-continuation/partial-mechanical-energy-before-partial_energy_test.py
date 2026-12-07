@@ -1,0 +1,109 @@
+"""Energy exchanges for a closed, locally divergence-free stepped basin."""
+
+from copy import copy
+
+import numpy as np
+import pytest
+
+
+def flow_state(partial):
+    import jax.numpy as jnp
+    from bathymetry_helpers import make_simulation
+    from veros import runtime_settings
+    from veros.core import momentum, numerics
+    from veros.routines import tracing_context
+
+    object.__setattr__(runtime_settings, "diskless_mode", True)
+    object.__setattr__(runtime_settings, "linear_solver", "scipy_jax")
+    bottom = 1 + (np.arange(8)[:, None] + np.arange(10)[None, :]) % 4
+    simulation = make_simulation(partial_cells=partial, bottom_indices=bottom, wind=0)
+    prepared = simulation.prepare_integrator(record_diagnostics=())
+    initial = prepared.pack(simulation.state)
+    if partial:
+        depths = initial.variables.ht[2:-2, 2:-2]
+        pattern = jnp.sin(jnp.arange(depths.size).reshape(depths.shape))
+        initial = prepared.with_bathymetry(initial, depths - 25 - 5 * pattern)
+        prepared.check_status(initial)
+    state = prepared._make_state(initial.variables)
+    state._settings = copy(state.settings)
+    with state.settings.unlock():
+        state.settings.enable_superbee_advection = False
+    vs = state.variables
+    fraction_u, fraction_v = (vs.hfacU, vs.hfacV) if partial else (vs.maskU, vs.maskV)
+    hu, hv = jnp.sum(vs.dzt * fraction_u, axis=2), jnp.sum(vs.dzt * fraction_v, axis=2)
+    psi = 1e5 * jnp.sin(jnp.pi * jnp.arange(9)[:, None] / 8) * jnp.sin(jnp.pi * jnp.arange(11)[None, :] / 10)
+    psi = psi.at[0].set(0).at[-1].set(0).at[:, 0].set(0).at[:, -1].set(0)
+    transport_u = psi[1:, 1:] - psi[1:, :-1]
+    transport_v = -psi[1:, 1:] + psi[:-1, 1:]
+    u = transport_u / (vs.dyt[None, 2:-2] * jnp.where(hu[2:-2, 2:-2] > 0, hu[2:-2, 2:-2], 1))
+    v = transport_v / (vs.dxt[2:-2, None] * jnp.where(hv[2:-2, 2:-2] > 0, hv[2:-2, 2:-2], 1))
+    rng = np.random.default_rng(52)
+    with vs.unlock():
+        vs.u = vs.u.at[2:-2, 2:-2].set(u[..., None, None] * vs.maskU[2:-2, 2:-2, :, None])
+        vs.v = vs.v.at[2:-2, 2:-2].set(v[..., None, None] * vs.maskV[2:-2, 2:-2, :, None])
+        vs.temp += 0.2 * jnp.asarray(rng.normal(size=vs.maskT.shape))[..., None] * vs.maskT[..., None]
+        vs.salt += 0.02 * jnp.asarray(rng.normal(size=vs.maskT.shape))[..., None] * vs.maskT[..., None]
+        with tracing_context():
+            vs.update(numerics.calc_initial_conditions_kernel(state))
+            vs.update(momentum.vertical_velocity_kernel(state))
+        vs.w = jnp.broadcast_to(vs.w[..., vs.taup1, None], vs.w.shape)
+    fe = vs.u[..., vs.tau] * vs.dyt[None, :, None] * vs.dzt * fraction_u
+    fn = vs.v[..., vs.tau] * vs.dxt[:, None, None] * vs.dzt * fraction_v
+    ft = vs.w[..., vs.tau] * vs.area_t[..., None]
+    residual = fe[2:-2, 2:-2] - fe[1:-3, 2:-2] + fn[2:-2, 2:-2] - fn[2:-2, 1:-3]
+    residual += ft[2:-2, 2:-2] - jnp.pad(ft[2:-2, 2:-2, :-1], ((0, 0), (0, 0), (1, 0)))
+    scale = max(float(jnp.max(jnp.abs(fe))), float(jnp.max(jnp.abs(fn))), 1)
+    np.testing.assert_allclose(residual, 0, atol=1e-13 * scale)
+    np.testing.assert_allclose(ft[:, :, -1], 0, atol=1e-13 * scale)
+    return state
+
+
+@pytest.mark.parametrize("partial", (False, True))
+def test_momentum_advection_preserves_closed_basin_kinetic_energy(partial):
+    import jax.numpy as jnp
+    from veros.core.momentum import momentum_advection
+    from veros.routines import tracing_context
+
+    state = flow_state(partial)
+    vs = state.variables
+    with tracing_context():
+        result = momentum_advection(state)
+    work, activity = jnp.asarray(0.0), jnp.asarray(0.0)
+    for name, grid, tendency in (("u", "U", result.du_adv), ("v", "V", result.dv_adv)):
+        fraction = getattr(vs, "hfac" + grid) if partial else getattr(vs, "mask" + grid)
+        volume = getattr(vs, "area_" + grid.lower())[..., None] * vs.dzt * fraction
+        local = (getattr(vs, name)[..., vs.tau] * tendency * volume)[2:-2, 2:-2]
+        work += jnp.sum(local)
+        activity += jnp.sum(jnp.abs(local))
+    assert float(activity) > 1e-6
+    np.testing.assert_allclose(work, 0, atol=1e-12 * float(activity))
+
+
+@pytest.mark.parametrize("partial", (False, True))
+def test_hydrostatic_work_balances_centered_enthalpy_advection(partial):
+    import jax.numpy as jnp
+    from veros.core.external.solve_pressure import prepare_forcing
+    from veros.core.thermodynamics import advect_tracer
+    from veros.routines import tracing_context
+
+    state = flow_state(partial)
+    vs = state.variables
+    with tracing_context():
+        dtemp = advect_tracer(state, vs.temp[..., vs.tau])
+        dsalt = advect_tracer(state, vs.salt[..., vs.tau])
+        result, _ = prepare_forcing(state)
+    occupied = vs.hfacT if partial else vs.maskT
+    volume = vs.area_t[..., None] * vs.dzt * occupied
+    enthalpy = (
+        -state.settings.grav
+        / state.settings.rho_0
+        * (vs.int_drhodT[..., vs.tau] * dtemp + vs.int_drhodS[..., vs.tau] * dsalt)
+    )
+    potential = jnp.sum((enthalpy * volume)[2:-2, 2:-2])
+    kinetic = jnp.asarray(0.0)
+    for name, grid, tendency in (("u", "U", result.du[..., vs.tau]), ("v", "V", result.dv[..., vs.tau])):
+        fraction = getattr(vs, "hfac" + grid) if partial else getattr(vs, "mask" + grid)
+        volume = getattr(vs, "area_" + grid.lower())[..., None] * vs.dzt * fraction
+        kinetic += jnp.sum((getattr(vs, name)[..., vs.tau] * tendency * volume)[2:-2, 2:-2])
+    assert abs(float(kinetic)) > 1e-6
+    np.testing.assert_allclose(kinetic + potential, 0, atol=1e-10 * abs(float(kinetic)))

@@ -1,0 +1,363 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/refined_initial_diagnostic_analysis.py",
+    "sha256": "34dd518b71919dbbc64888463f93fec4be69cd485cc4de6c93e864559e205b8d"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/geometry-refined-initial-product-resume-gpu/result.json",
+    "sha256": "84b7b61783f47efd5437beca07ed762999c82f6b688001a41b12bf81d925f7be"
+  },
+  "baseline_prandtl_reconstruction_errors": [
+    0.0,
+    0.0,
+    9.0
+  ],
+  "samples": [
+    {
+      "epsilon": 0.01,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 180,
+      "nsqr_sign_switch_columns": 180,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.95659175950419,
+      "worst_radius_error_column": [
+        132,
+        43
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 2.3020404950333438e-07,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.003,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 64,
+      "nsqr_sign_switch_columns": 68,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9933277816186119,
+      "worst_radius_error_column": [
+        132,
+        43
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 2.3020404950333438e-07,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.001,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 20,
+      "nsqr_sign_switch_columns": 24,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9990025416952831,
+      "worst_radius_error_column": [
+        132,
+        43
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 2.3020404950333438e-07,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.0003,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 4,
+      "nsqr_sign_switch_columns": 8,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9966681176602387,
+      "worst_radius_error_column": [
+        104,
+        7
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 1.0473938894956422e-08,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 0.0001,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 4,
+      "nsqr_sign_switch_columns": 8,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9999877966706938,
+      "worst_radius_error_column": [
+        104,
+        7
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 1.0473938894956422e-08,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 3e-05,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 4,
+      "nsqr_sign_switch_columns": 8,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9999999571054747,
+      "worst_radius_error_column": [
+        104,
+        7
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 1.0473938894956422e-08,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 1e-05,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 0,
+      "nsqr_sign_switch_columns": 4,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9994088436565952,
+      "worst_radius_error_column": [
+        140,
+        46
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 3.6466365641426743e-19,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 3e-06,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 0,
+      "nsqr_sign_switch_columns": 4,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9999999058237597,
+      "worst_radius_error_column": [
+        140,
+        46
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 3.6466365641426743e-19,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    },
+    {
+      "epsilon": 1e-06,
+      "positive_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "negative_prandtl_reconstruction_errors": [
+        0.0,
+        0.0,
+        9.0
+      ],
+      "changed_prandtl_coordinates": 0,
+      "nsqr_sign_switch_columns": 4,
+      "radius_error_squared_fraction_in_sign_switch_columns": 0.9999995489985267,
+      "worst_radius_error_column": [
+        140,
+        46
+      ],
+      "worst_column_minimum_positive_baseline_nsqr": 3.6466365641426743e-19,
+      "initial_coefficient_checks": [
+        {
+          "field": "kappaH",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "K_gm",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        },
+        {
+          "field": "eke_len",
+          "paired_values_bitwise_equal": true,
+          "tangent_identically_zero": true
+        }
+      ]
+    }
+  ],
+  "new_ocean_steps": 0,
+  "completed_case": false,
+  "scope": "Reconstruct the clipped Prandtl law from saved stratification, mixing length and TKE data for each history slot, and partition Rossby-radius secant error by wet-column stratification sign changes. Check paired initial mixing coefficients separately. These diagnostics do not establish causality for the thirty-day grid-objective failure or validate its derivative."
+}

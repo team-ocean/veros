@@ -1,0 +1,448 @@
+{
+  "status": "measured",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent_tke_saved_pressure_accuracy.py",
+    "sha256": "48d8807abe62bce536a584bae1722b63eb306da66d03049e6914ca90dbd70656"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/pressure-failure-matrix-audit/result.json",
+    "sha256": "724a56fad65358f6a2a7db32d5d0f32b0fb2801cec8d4f4b63b14498926737e3"
+  },
+  "reports": [
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/result.json",
+      "sha256": "d045e125511c18eb65e93e73fc7c92824443e7861556bcb3e5703e84c8ebfd3b"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/result.json",
+      "sha256": "c28e67e750e93150966fccb213350f6ba2a08fb77166526a795a61f374ad9daa"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/result.json",
+      "sha256": "6e503754768e5ca1d54ccf4d4c2ba739dccb40522b4c3f6da48c22caf9e000da"
+    },
+    {
+      "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/result.json",
+      "sha256": "d0bff963d34184f82dc95f68cff668323d3cc3ab412442d2df27b9c771f9685b"
+    }
+  ],
+  "measurements": [
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 960,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-base.npz",
+        "sha256": "a6efa25426f0132cbb05db84001b5a414c66f82fe0844b5fece86f11994db132"
+      },
+      "residual": 9.062491215952941e-12,
+      "rhs_norm": 97.5324383782847,
+      "direct_residual": 1.3798058731993147e-13,
+      "solution_error_norm": 2.2047073057944623e-11,
+      "solution_error_max": 2.488675931999751e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 960,
+        "case": "plus-0",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-plus-0.npz",
+        "sha256": "06b32898f2a3003ea4af9d86f5082cf35bdcd582d68ae38add387beb27b08926"
+      },
+      "residual": 8.823551077036219e-12,
+      "rhs_norm": 97.5324357695495,
+      "direct_residual": 1.4225770441258158e-13,
+      "solution_error_norm": 1.9735048197329656e-11,
+      "solution_error_max": 2.9700686354772188e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 960,
+        "case": "minus-0",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-minus-0.npz",
+        "sha256": "d573f0dd1b25b1642d075762760fa4d37e36389682630f31886d97b3077b138b"
+      },
+      "residual": 9.262101026912376e-12,
+      "rhs_norm": 97.53244892359491,
+      "direct_residual": 1.3802196977513467e-13,
+      "solution_error_norm": 1.4222849736815356e-11,
+      "solution_error_max": 1.758815315611173e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 960,
+        "case": "plus-1",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-plus-1.npz",
+        "sha256": "5b9d896cefe487f5cdd3fdcf06f780e0672f6fe738e1396c02b968c7bca15ca1"
+      },
+      "residual": 8.91021184242651e-12,
+      "rhs_norm": 97.53242862169375,
+      "direct_residual": 1.4439750626696245e-13,
+      "solution_error_norm": 2.3083873141025392e-11,
+      "solution_error_max": 2.5366375666635577e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 960,
+        "case": "minus-1",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-minus-1.npz",
+        "sha256": "221318ae172cc3d9d6db93f02fd570afc751aeffc8190cd2974da2f23c9495bd"
+      },
+      "residual": 1.0282007149770613e-11,
+      "rhs_norm": 97.53252667794872,
+      "direct_residual": 1.4980610091765373e-13,
+      "solution_error_norm": 2.8624963448228545e-11,
+      "solution_error_max": 2.9753977059954195e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 960,
+        "case": "plus-2",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-plus-2.npz",
+        "sha256": "bc78db7254a5f6d7d6153341cff6fea806b8e0e30ec2a75d0cdfbdab1a450757"
+      },
+      "residual": 8.573771291155557e-12,
+      "rhs_norm": 97.53243313741596,
+      "direct_residual": 1.3723516906408152e-13,
+      "solution_error_norm": 2.116886032853068e-11,
+      "solution_error_max": 2.1813661987835076e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 960,
+        "case": "minus-2",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/state-960-minus-2.npz",
+        "sha256": "fe76db39fa7da7f317847ec280c2f608d644a7f31ab95443b8203e0a72cd3b60"
+      },
+      "residual": 9.762176649763195e-12,
+      "rhs_norm": 97.53245195246726,
+      "direct_residual": 1.438821551164235e-13,
+      "solution_error_norm": 1.3123360039251631e-11,
+      "solution_error_max": 2.354560990625032e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 840,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-base.npz",
+        "sha256": "2feff98a082c797219b83e66568af9d37be1b35ba0999118cf35292850886639"
+      },
+      "residual": 9.226324107111313e-12,
+      "rhs_norm": 122.62034903953294,
+      "direct_residual": 1.9474160884610416e-13,
+      "solution_error_norm": 1.544306108214088e-11,
+      "solution_error_max": 1.7834622667578515e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 840,
+        "case": "plus-0",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-plus-0.npz",
+        "sha256": "543a7756251846ee3d630af766f3c1ebb1fbccb72b88a84713042078c340e9f7"
+      },
+      "residual": 9.575949354028176e-12,
+      "rhs_norm": 122.62035535423645,
+      "direct_residual": 2.0099932984978537e-13,
+      "solution_error_norm": 4.69919309733356e-11,
+      "solution_error_max": 3.417710559006082e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 840,
+        "case": "minus-0",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-minus-0.npz",
+        "sha256": "e94f670e96ea16832e89f3655cc4823af83acfad861e99a7880be08262d18bc4"
+      },
+      "residual": 9.25901099649568e-12,
+      "rhs_norm": 122.62034316910096,
+      "direct_residual": 1.9809183885202203e-13,
+      "solution_error_norm": 4.625323157655126e-11,
+      "solution_error_max": 3.538502824085299e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 840,
+        "case": "plus-1",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-plus-1.npz",
+        "sha256": "b4ff8e0886dbfb7b568b7976611916aae89f551b4ce82e62a91f4605e32fdf3d"
+      },
+      "residual": 1.0519074333960207e-11,
+      "rhs_norm": 122.62035090984709,
+      "direct_residual": 1.911807713758395e-13,
+      "solution_error_norm": 3.696106641799076e-11,
+      "solution_error_max": 3.4070524179696804e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 840,
+        "case": "minus-1",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-minus-1.npz",
+        "sha256": "4e561baa39a1e922138c713b8edfc98b5a699aada2e8be29896f31f6caee1fa4"
+      },
+      "residual": 9.205551088445029e-12,
+      "rhs_norm": 122.62034722842431,
+      "direct_residual": 1.9474760197102053e-13,
+      "solution_error_norm": 3.2993026833995834e-11,
+      "solution_error_max": 2.9984903449076228e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 840,
+        "case": "plus-2",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-plus-2.npz",
+        "sha256": "2a562d02458df074ccb08f01d406584b4df1ee886f7dbc76819aeac6c6038bed"
+      },
+      "residual": 8.697930920806487e-12,
+      "rhs_norm": 122.62034965506551,
+      "direct_residual": 2.0670365803206966e-13,
+      "solution_error_norm": 4.258581916096591e-11,
+      "solution_error_max": 3.0055957722652238e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-long-gpu",
+      "state": {
+        "step": 840,
+        "case": "minus-2",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-long-gpu/prior-pass-840-minus-2.npz",
+        "sha256": "8595dcf75b8b9bbf8d7756545b1241e731c1cdc1bec01dfdebc9e68bb2ae0746"
+      },
+      "residual": 8.991897345262494e-12,
+      "rhs_norm": 122.62034843002921,
+      "direct_residual": 1.9372334545637161e-13,
+      "solution_error_norm": 4.4650616687031384e-11,
+      "solution_error_max": 2.6858515411731787e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-column-growth",
+      "state": {
+        "day": 846,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-846-base.npz",
+        "sha256": "ad2304e714238afee83e0617565f744f42099990f82ce5ea2cf9aa0962de833a"
+      },
+      "residual": 8.649814316928978e-12,
+      "rhs_norm": 114.90430683519592,
+      "direct_residual": 1.8317814538015824e-13,
+      "solution_error_norm": 2.879456709662853e-11,
+      "solution_error_max": 2.1316282072803006e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-column-growth",
+      "state": {
+        "day": 847,
+        "case": "base",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-base.npz",
+        "sha256": "bc4ec0ab8f92e4828f226c32a8225ac80bbff9b6e3602b4e9f310dec21489f5a"
+      },
+      "residual": 9.458217547398455e-12,
+      "rhs_norm": 113.72443601294296,
+      "direct_residual": 1.8369975083134095e-13,
+      "solution_error_norm": 1.8889832844570442e-11,
+      "solution_error_max": 2.3447910280083306e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-column-growth",
+      "state": {
+        "day": 846,
+        "case": "plus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-846-plus.npz",
+        "sha256": "013b6ae549f3fa4bf5b1c67e41e0e791c29ac863d42e03462731f6647ae5ebdb"
+      },
+      "residual": 8.793676439004831e-12,
+      "rhs_norm": 114.90430696193611,
+      "direct_residual": 1.742324969136665e-13,
+      "solution_error_norm": 1.801698105844195e-11,
+      "solution_error_max": 1.566746732351021e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-column-growth",
+      "state": {
+        "day": 847,
+        "case": "plus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-plus.npz",
+        "sha256": "fffd6f58e9af8d9ff71db91de4bfcc860da00a88931c97bccf850260e597ba77"
+      },
+      "residual": 9.548739448732954e-12,
+      "rhs_norm": 113.72443602738979,
+      "direct_residual": 1.8161112042786573e-13,
+      "solution_error_norm": 2.47950509148394e-11,
+      "solution_error_max": 1.7408297026122455e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-column-growth",
+      "state": {
+        "day": 846,
+        "case": "minus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-846-minus.npz",
+        "sha256": "8b727d1d52b127c9fe6c5467dfc6096b7c967dd4eb541c473627d9268391cf2f"
+      },
+      "residual": 9.305711844484493e-12,
+      "rhs_norm": 114.90430670554217,
+      "direct_residual": 1.740466274826387e-13,
+      "solution_error_norm": 2.4148334414181656e-11,
+      "solution_error_max": 1.8758328224066645e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-column-growth",
+      "state": {
+        "day": 847,
+        "case": "minus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-column-growth/state-847-minus.npz",
+        "sha256": "72286073467b1e4e17fd803e08c581e465f30116aadccf50cdc3ca8d03614607"
+      },
+      "residual": 9.023548130722917e-12,
+      "rhs_norm": 113.72443599665554,
+      "direct_residual": 1.7320979804958613e-13,
+      "solution_error_norm": 2.56193859181961e-11,
+      "solution_error_max": 2.5153212845907547e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-gpu",
+      "state": {
+        "epsilon": 1e-07,
+        "case": "plus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-07-plus.npz",
+        "sha256": "f34360cc85ba585a054cf7ecfc880f6f879289ad8f881791eefa6fb2947e7255"
+      },
+      "residual": 9.442856831877127e-12,
+      "rhs_norm": 97.53245055806747,
+      "direct_residual": 1.3854521743200123e-13,
+      "solution_error_norm": 2.1434860386916796e-11,
+      "solution_error_max": 2.2311041902867146e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-gpu",
+      "state": {
+        "epsilon": 1e-07,
+        "case": "minus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-07-minus.npz",
+        "sha256": "5205c398e50e722d39cab8820397eb5bd65e79f5ec68bb1b6ed880680b51028c"
+      },
+      "residual": 9.149378357503142e-12,
+      "rhs_norm": 97.53247058818081,
+      "direct_residual": 1.547978114145903e-13,
+      "solution_error_norm": 2.084099100119368e-11,
+      "solution_error_max": 2.4513724383723456e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-gpu",
+      "state": {
+        "epsilon": 1e-08,
+        "case": "plus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-08-plus.npz",
+        "sha256": "f4536eb4c4a22b981bed0022fbbd7230c41acea4161a2535b0a825aa7a3ab44f"
+      },
+      "residual": 9.958412132574616e-12,
+      "rhs_norm": 97.53254775583618,
+      "direct_residual": 1.3581111487097107e-13,
+      "solution_error_norm": 1.9892494861421044e-11,
+      "solution_error_max": 2.9185542871346115e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-gpu",
+      "state": {
+        "epsilon": 1e-08,
+        "case": "minus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-gpu/state-960-1e-08-minus.npz",
+        "sha256": "58735f1e3a1b4a2f298dd9461db1bd5fb1d07935c641005e167b4978e15517e9"
+      },
+      "residual": 9.50962014698851e-12,
+      "rhs_norm": 97.53256624763637,
+      "direct_residual": 1.414203518426114e-13,
+      "solution_error_norm": 2.3352509954398732e-11,
+      "solution_error_max": 2.772893026303791e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-small-gpu",
+      "state": {
+        "epsilon": 1e-09,
+        "case": "plus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-09-plus.npz",
+        "sha256": "c673965f8199f295054550e0f97580e0f1cdd280352eec7dde55aa4f358d4648"
+      },
+      "residual": 8.513033810694193e-12,
+      "rhs_norm": 97.53255564411973,
+      "direct_residual": 1.30203354059093e-13,
+      "solution_error_norm": 2.1273678995292314e-11,
+      "solution_error_max": 2.5304203177256568e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-small-gpu",
+      "state": {
+        "epsilon": 1e-09,
+        "case": "minus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-09-minus.npz",
+        "sha256": "a3e2ee473fcef13ccbfac095b545a5bce1f0adeba529ae399abe524cc3ac6e40"
+      },
+      "residual": 8.34364223314937e-12,
+      "rhs_norm": 97.53243841489807,
+      "direct_residual": 1.498588158498053e-13,
+      "solution_error_norm": 2.369626955520234e-11,
+      "solution_error_max": 2.700950574308081e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-small-gpu",
+      "state": {
+        "epsilon": 1e-10,
+        "case": "plus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-10-plus.npz",
+        "sha256": "f6f2a7cf883dc4fc70e806326c17e3753846fa88c6d26c056d4343bb94fe67dc"
+      },
+      "residual": 9.876184292560176e-12,
+      "rhs_norm": 97.53249708995321,
+      "direct_residual": 1.4227225125571237e-13,
+      "solution_error_norm": 1.6329125498668904e-11,
+      "solution_error_max": 2.914113395036111e-12
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-small-gpu",
+      "state": {
+        "epsilon": 1e-10,
+        "case": "minus",
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/consistent-tke-pressure-fixed-finer-small-gpu/state-960-1e-10-minus.npz",
+        "sha256": "e02b39e75acf5bdb053f4b45b9299413334b4e3f03cbd230d555961cc1fc38f5"
+      },
+      "residual": 9.035112119569343e-12,
+      "rhs_norm": 97.53244505835715,
+      "direct_residual": 1.5093911794734474e-13,
+      "solution_error_norm": 2.925524919209259e-11,
+      "solution_error_max": 3.6424196991902136e-12
+    }
+  ],
+  "instantaneous_error_secants": [
+    {
+      "source": "consistent-tke-pressure-fixed-finer-gpu",
+      "epsilon": 1e-08,
+      "pressure_error_secant_norm": 0.0010320499472945923
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-gpu",
+      "epsilon": 1e-07,
+      "pressure_error_secant_norm": 9.708516612444192e-05
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-small-gpu",
+      "epsilon": 1e-10,
+      "pressure_error_secant_norm": 0.12942179802772188
+    },
+    {
+      "source": "consistent-tke-pressure-fixed-finer-small-gpu",
+      "epsilon": 1e-09,
+      "pressure_error_secant_norm": 0.009449348070681771
+    }
+  ],
+  "ocean_steps": 0,
+  "seconds": 0.8822429540014127,
+  "scope": "Independent reconstruction of post-step pressure problems with verified identical static geometry and saved coefficient matrix. Restore identity rows overwritten by cyclic ghosts. Sparse LU estimates each instantaneous solve defect and its paired secant; this does not attribute accumulated trajectory error or establish its effect on heat/overturning."
+}

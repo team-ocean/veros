@@ -1,0 +1,189 @@
+{
+  "status": "verified",
+  "stage": "complete",
+  "checks": [
+    {
+      "name": "verifiedenergy/implicit/timeparents",
+      "passed": true
+    },
+    {
+      "name": "completephysicalenergyadjoint finite_enthalpy",
+      "passed": true
+    },
+    {
+      "name": "completephysicalenergyadjoint flux_enthalpy",
+      "passed": true
+    },
+    {
+      "name": "completephysicalenergyadjoint conversion",
+      "passed": true
+    },
+    {
+      "name": "completephysicalenergyadjoint mixing_work",
+      "passed": true
+    },
+    {
+      "name": "savedmatchedtimeenergyresponse finite_enthalpy 0.001",
+      "passed": true
+    },
+    {
+      "name": "savedmatchedtimeenergyresponse finite_enthalpy -0.001",
+      "passed": true
+    },
+    {
+      "name": "savedmatchedtimeenergyresponse conversion 0.001",
+      "passed": true
+    },
+    {
+      "name": "savedmatchedtimeenergyresponse conversion -0.001",
+      "passed": true
+    },
+    {
+      "name": "savedmatchedtimeenergyresponse mixing_work 0.001",
+      "passed": true
+    },
+    {
+      "name": "savedmatchedtimeenergyresponse mixing_work -0.001",
+      "passed": true
+    },
+    {
+      "name": "boundedcompleteadjoints",
+      "passed": true
+    }
+  ],
+  "native_energy_VJP": 4,
+  "new_roots": 0,
+  "new_physical_maps": 0,
+  "new_MP_integrals": 0,
+  "seconds": 1.8596688940015156,
+  "adjoints": [
+    {
+      "observer": "finite_enthalpy",
+      "adjoint_backward_error": 5.779108558139554e-17,
+      "direct_J": 402463680100.25574,
+      "reverse_J": 402463680100.2557,
+      "reverse_vs_forward_J": -0.00016412138938903809,
+      "reverse_vs_independent_J": 0.038234829902648926,
+      "direct_reverse_error_J": 1.722574234008789e-05,
+      "bound_J": 464.8836089478129,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/finite_enthalpy-adjoint.npz",
+        "sha256": "8e8f188049e1bc8a3b7213b0c1e6685e5aab407b96cdcefc2697ac3e312909f5"
+      }
+    },
+    {
+      "observer": "flux_enthalpy",
+      "adjoint_backward_error": 5.779108558139558e-17,
+      "direct_J": 402463680100.2557,
+      "reverse_J": 402463680100.2556,
+      "reverse_vs_forward_J": -0.0001672506332397461,
+      "reverse_vs_independent_J": 0.03817066550254822,
+      "direct_reverse_error_J": 1.7195940017700195e-05,
+      "bound_J": 464.8836089478129,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/flux_enthalpy-adjoint.npz",
+        "sha256": "645cb0511a1447ae14491b88ea2854b328edcf7bc844f86189e45f12da65343e"
+      }
+    },
+    {
+      "observer": "conversion",
+      "adjoint_backward_error": 6.600197846192129e-17,
+      "direct_J": -59818434501.4236,
+      "reverse_J": -59818434501.423584,
+      "reverse_vs_forward_J": -0.0001866072416305542,
+      "reverse_vs_independent_J": 0.038700640201568604,
+      "direct_reverse_error_J": -9.715557098388672e-06,
+      "bound_J": 464.8836089478129,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/conversion-adjoint.npz",
+        "sha256": "7bf846e3a98eda93787d585cba2ab70ab73cae93b542e525aed2e6b04c43be44"
+      }
+    },
+    {
+      "observer": "mixing_work",
+      "adjoint_backward_error": 5.582438496001805e-17,
+      "direct_J": 462282114601.6792,
+      "reverse_J": 462282114601.6792,
+      "reverse_vs_forward_J": 2.86102294921875e-05,
+      "reverse_vs_independent_J": -0.0005207061767578125,
+      "direct_reverse_error_J": 9.834766387939453e-07,
+      "bound_J": 0.01,
+      "fields": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-cpu/mixing_work-adjoint.npz",
+        "sha256": "16b9e6d8240e367a291a412cf7e945e2d0b241085bd64464a95324979c51da08"
+      }
+    }
+  ],
+  "matched_time_energy_responses": [
+    {
+      "observer": "finite_enthalpy",
+      "beta": 0.001,
+      "fine_change_J": 402664278.0979004,
+      "coarse_change_J": 402664944.61865234,
+      "shift_J": -666.520751953125,
+      "conservative_allowance_J": 2789.301653686877,
+      "budget_J": 4024636.8010025583,
+      "passed": true
+    },
+    {
+      "observer": "finite_enthalpy",
+      "beta": -0.001,
+      "fine_change_J": -402261883.8444824,
+      "coarse_change_J": -402262549.6940918,
+      "shift_J": 665.849609375,
+      "conservative_allowance_J": 2789.301653686877,
+      "budget_J": 4024636.8010025583,
+      "passed": true
+    },
+    {
+      "observer": "conversion",
+      "beta": 0.001,
+      "fine_change_J": -59848544.652648926,
+      "coarse_change_J": -59848343.860839844,
+      "shift_J": -200.79180908203125,
+      "conservative_allowance_J": 2789.301653686877,
+      "budget_J": 598184.3450142341,
+      "passed": true
+    },
+    {
+      "observer": "conversion",
+      "beta": -0.001,
+      "fine_change_J": 59788746.88635254,
+      "coarse_change_J": 59788545.072052,
+      "shift_J": 201.81430053710938,
+      "conservative_allowance_J": 2789.301653686877,
+      "budget_J": 598184.3450142341,
+      "passed": true
+    },
+    {
+      "observer": "mixing_work",
+      "beta": 0.001,
+      "fine_change_J": 462512822.7504883,
+      "coarse_change_J": 462513288.4802246,
+      "shift_J": -465.729736328125,
+      "conservative_allowance_J": 2789.301653686877,
+      "budget_J": 4622821.146016792,
+      "passed": true
+    },
+    {
+      "observer": "mixing_work",
+      "beta": -0.001,
+      "fine_change_J": -462050630.73168945,
+      "coarse_change_J": -462051094.765625,
+      "shift_J": 464.033935546875,
+      "conservative_allowance_J": 2789.301653686877,
+      "budget_J": 4622821.146016792,
+      "passed": true
+    }
+  ],
+  "complete_native_energy_response_verified": true,
+  "scope": "Complete native energy-observation gradients through CN/EOS/mean inputs,implicitmean-equationadjointsandoriginalsignedphysicalprediction/reverseprecision,plusseparatelyfrozen1%responsematchedtimescreensusingalreadyverifiedphysicalhistories. Sameactualcolumnandoriginalhorizon. No newroots/oracleintegrals,wholeVerosstep/whole-state/fullclimate/globaladoptionclaim.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5_energy_adjoint_v1.py",
+    "sha256": "f8e5406bae25bb17a86142e4e519800b0417b49764dc93c828916df1bf468071"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/eos5-energy-adjoint-v1-specification.json",
+    "sha256": "ff95f7d515674c084bc673a34883faf30cfd60351679a8c69ee9443287a45c2b"
+  }
+}

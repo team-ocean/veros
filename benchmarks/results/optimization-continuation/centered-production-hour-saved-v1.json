@@ -1,0 +1,196 @@
+{
+  "status": "verified",
+  "checks": 37682,
+  "pairs_checked": 1793,
+  "levels": [
+    {
+      "steps": 256,
+      "allocation": {
+        "PE_gain_J": 839755031341064.2,
+        "TKE_heat_J": 2971910609689841.0,
+        "BE_heat_J": 0.0,
+        "physical_shear_J": 3506553137475542.5,
+        "KE_change_J": -3506553137475550.5,
+        "actual_mixing_work_J": 839755031339959.4,
+        "independent_recovery_bound_J": 1563347.7600248647,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 22567496445741.797
+      },
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-256.npz",
+        "sha256": "98a3dbd89bba23023878ffa1024c71bf4403f32a8b8c21884c22b5f8f526cc86"
+      },
+      "maximum_internal_cap_fraction": 0.4605691756799702,
+      "maximum_root_residual": 1.4913604825620998e-14,
+      "maximum_bank_relative_error": 2.1922428132866053e-16,
+      "maximum_PE_work_error_J": 177.35394501686096,
+      "maximum_relative_buoyancy_change": 0.2059275801929068
+    },
+    {
+      "steps": 512,
+      "allocation": {
+        "PE_gain_J": 839758797112819.4,
+        "TKE_heat_J": 2971923789904717.0,
+        "BE_heat_J": 0.0,
+        "physical_shear_J": 3506565689408556.5,
+        "KE_change_J": -3506565689408434.5,
+        "actual_mixing_work_J": 839758797115638.4,
+        "independent_recovery_bound_J": 3125879.4009154923,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 22563102388200.684
+      },
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-512.npz",
+        "sha256": "b8672b9046628807057bf5f5d60381231655bdf3f373e30252fff9c992fd6832"
+      },
+      "maximum_internal_cap_fraction": 0.46056965139744,
+      "maximum_root_residual": 1.5080254000021412e-14,
+      "maximum_bank_relative_error": 2.48538090401712e-16,
+      "maximum_PE_work_error_J": 189.50886297225952,
+      "maximum_relative_buoyancy_change": 0.20592859030976618
+    },
+    {
+      "steps": 1024,
+      "allocation": {
+        "PE_gain_J": 839759738615067.8,
+        "TKE_heat_J": 2971927085152922.5,
+        "BE_heat_J": 0.0,
+        "physical_shear_J": 3506568827472587.0,
+        "KE_change_J": -3506568827472445.0,
+        "actual_mixing_work_J": 839759738615125.4,
+        "independent_recovery_bound_J": 6250944.495156042,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 22562003704538.465
+      },
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-1024.npz",
+        "sha256": "16309ef9a065987d51dcd90443524d0a20849b65412c0b63b2fcc566335dcd1c"
+      },
+      "maximum_internal_cap_fraction": 0.4605695707078041,
+      "maximum_root_residual": 1.2965586915429774e-14,
+      "maximum_bank_relative_error": 2.116591791894984e-16,
+      "maximum_PE_work_error_J": 198.42334389686584,
+      "maximum_relative_buoyancy_change": 0.20592884293719016
+    },
+    {
+      "steps": 1,
+      "allocation": {
+        "PE_gain_J": 721039268488263.5,
+        "TKE_heat_J": 2556405439708921.0,
+        "BE_heat_J": 0.0,
+        "physical_shear_J": 3054465698188811.0,
+        "KE_change_J": -3054465698188810.0,
+        "actual_mixing_work_J": 721039268488270.2,
+        "independent_recovery_bound_J": 7062.087241197668,
+        "initial_bank_J": 327680000000000.0,
+        "remaining_TKE_J": 104700989991621.42
+      },
+      "trajectory": {
+        "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1-steps-1.npz",
+        "sha256": "0ce694fac2cde5ecdc5505679c1168b3c5eced1baeaf4d30ee0e450d40492d5c"
+      },
+      "maximum_internal_cap_fraction": 0.3906404981299302,
+      "maximum_root_residual": 1.1541603934040712e-14,
+      "maximum_bank_relative_error": 1.4240910229206722e-15,
+      "maximum_PE_work_error_J": 6.725830078125,
+      "maximum_relative_buoyancy_change": 0.18190917956834518
+    }
+  ],
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.0,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 3765771755.125,
+        "fine_difference_J": 941502248.375,
+        "fine_difference_initial_bank_fraction": 2.873236841964722e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": true,
+        "observed_order": 1.9999091150848232,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 13180214876.0,
+        "fine_difference_J": 3295248205.5,
+        "fine_difference_initial_bank_fraction": 1.005629945526123e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": true,
+        "observed_order": 1.9999148492095307,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 4394057541.113281,
+        "fine_difference_J": 1098683662.21875,
+        "fine_difference_initial_bank_fraction": 3.3529164496421814e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 4689227.160940357,
+        "fine_recovery_floor_J": 9376823.896071535,
+        "order_resolved": true,
+        "observed_order": 1.999777703240492,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "hourly_comparison": {
+      "PE_gain_J": -0.36230612221314773,
+      "TKE_heat_J": -1.2680714277465865,
+      "BE_heat_J": 0.0,
+      "remaining_TKE_J": 0.25066829311243577
+    },
+    "passed": true,
+    "scope": "Separate midpoint homogeneous column only. CN kinetic energy identity has zero backward-Euler heat; original BE policy and failures unchanged. Native carry and derivatives unverified."
+  },
+  "source_transfer_gates": {
+    "passed": true,
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_initial_bank_fraction": 9.576611421203614e-06,
+        "observed_order": 1.9999628630658595,
+        "passed": true
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_initial_bank_fraction": 9.576611360168458e-06,
+        "observed_order": 1.999962857318719,
+        "passed": true
+      }
+    ]
+  },
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered_production_hour_saved_v1.py",
+    "sha256": "a1a67642c9eb68c926afa72634409390d786cec76a71c0aeca3b9f6551bd188f"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-saved-v1-specification.json",
+    "sha256": "62c08528b864b3fedee9751d96ef480217bb31ed55c1e1137b5f1e708b001c2e"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/centered-production-hour-v1.json",
+    "sha256": "b3292bdcdc43b20bb0190ea16cd82a83ea54a084966593363805e55f24b3ff12"
+  },
+  "decision": "Independent midpoint column physics verified. Original hour allocation/source gates pass; admit only smallest native mechanism binding.",
+  "seconds": 1.4510310769983334
+}

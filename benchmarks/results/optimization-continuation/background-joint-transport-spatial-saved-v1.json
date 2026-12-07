@@ -1,0 +1,74 @@
+{
+  "status": "verified",
+  "checks": 52,
+  "native_steps": 0,
+  "AD_calls": 0,
+  "roots_solved": 0,
+  "cases": [
+    {
+      "nx": 2,
+      "control": 1.0,
+      "checks": 12,
+      "maximum_root_residual": 1.6269529522983064e-15,
+      "bank_relative_error": 1.760529518764029e-17,
+      "global_energy_residual_J": 1.3138997554779053,
+      "work_J": 1686471467481.705,
+      "work_difference_J": 0.00048828125,
+      "minimum_initial_energy": 0.0,
+      "initial_energy_J": 983040000000000.0
+    },
+    {
+      "nx": 2,
+      "control": 1.001,
+      "checks": 12,
+      "maximum_root_residual": 1.7268917075345634e-15,
+      "bank_relative_error": 5.87614926315941e-17,
+      "global_energy_residual_J": 6.141016721725464,
+      "work_J": 1686471476178.6333,
+      "work_difference_J": 0.0,
+      "minimum_initial_energy": 0.0,
+      "initial_energy_J": 983040000000000.0
+    },
+    {
+      "nx": 4,
+      "control": 1.0,
+      "checks": 12,
+      "maximum_root_residual": 1.3489886158404728e-15,
+      "bank_relative_error": 8.955636705346415e-17,
+      "global_energy_residual_J": 4.46330451965332,
+      "work_J": 1686468088511.5352,
+      "work_difference_J": 0.0,
+      "minimum_initial_energy": 0.0,
+      "initial_energy_J": 983040000000000.2
+    },
+    {
+      "nx": 4,
+      "control": 1.001,
+      "checks": 12,
+      "maximum_root_residual": 1.2893300255405795e-15,
+      "bank_relative_error": 2.2857990774761094e-16,
+      "global_energy_residual_J": -3.281100273132324,
+      "work_J": 1686468092495.8018,
+      "work_difference_J": 0.0,
+      "minimum_initial_energy": 0.0,
+      "initial_energy_J": 983040000000000.2
+    }
+  ],
+  "spatial_screen_passed": false,
+  "first_interval_responses_J": {
+    "2": 8696.92822265625,
+    "4": 3984.2666015625
+  },
+  "response_shift_J": -4712.66162109375,
+  "spatial_shift_fraction_of_frozen_prediction": 0.5421720077620762,
+  "scope": "Independent32nodeGaussquadrature of smooth initial energy, direct donor-selecting faceflux matrix and DOP853coupled root/physical verification at all4saved coefficients. Reuses archived denseCNoracle; no reference root or native rerun.",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background_joint_transport_spatial_saved_v1.py",
+    "sha256": "4deedac7ac5b03bf442664c084ae38ef4a34339dc4c703f60a1c89ff5f44a616"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/background-joint-transport-spatial-saved-v1-specification.json",
+    "sha256": "80fc0213f455f583a256892609bf282f136c55c0f7faf22e3fa1042480ef5874"
+  },
+  "seconds": 0.04584677499951795
+}

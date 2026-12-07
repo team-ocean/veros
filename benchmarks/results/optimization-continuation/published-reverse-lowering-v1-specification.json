@@ -1,0 +1,20 @@
+{
+  "commitment": "M1 / L5",
+  "input_specification": "published-reverse-v1-specification.json",
+  "input_specification_sha256": "f68166938545848d0cfbb84287c2ccdb16f454855f1eba661a38fd51b2c75001",
+  "parent_decision": "published-reverse-decision-v2.json",
+  "scope": "Same published source, typed CUDA extension, assets, global setup, controls, and reverse JIT signature as the staged comparison. No reverse compilation or execution. Model setup may initialize backend kernels.",
+  "question": "Can tracing or lowering explain a material share of the recorded stall before a native gradient?",
+  "method": "Measure terminal and reverse abstract evaluation, then lower the reverse function to StableHLO and verify the full carry cotangent tree against the terminal gradient abstract tree. Retain a hash and byte count of the lowered graph. Confirm the reverse JIT has zero compiled entries and never call the lowered executable.",
+  "decision": "If reverse abstract evaluation and lowering together take at most 20 seconds, prioritize post-lowering compiler and execution instrumentation, since the earlier native reverse phase used about 147 seconds without a result. If staging exceeds 20 seconds, use per-stage timings to identify the relevant host path. Preserve the unresolved derivative gate.",
+  "budget": {
+    "timeout_seconds": 125,
+    "process_memory_mib": 4096,
+    "reserve_mib": 1500,
+    "minimum_free_gpu_mib": 7000,
+    "jax_gpu_memory_fraction": 0.45,
+    "native_trajectory_steps": 0,
+    "reverse_compilations": 0,
+    "reverse_executions": 0
+  }
+}

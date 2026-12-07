@@ -1,0 +1,21 @@
+{
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_source_postlimit_time_saved_v1.py",
+    "sha256": "3a3c512571e74a1216f298d6bb8b012fa9fe9b8b0ac66c9f5010143f1d35f550"
+  },
+  "batch": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-source-postlimit-time-v2-cpu/result.json",
+    "sha256": "28a0e34d03fcea569f5183e842c5234923063b5a0607d082ed8750d65327d710"
+  },
+  "horizon_seconds": 3.515625,
+  "effect_shift_limit_J": 35.8576027387391,
+  "question": "Do saved arrays independently reconstruct the four-versus-eight-step post-limit physical response and unchanged time-screen decision?",
+  "budget": {
+    "timeout_seconds": 30,
+    "process_memory_MiB": 1500,
+    "native_evaluations": 0,
+    "AD_calls": 0,
+    "ODE_integrations": 0
+  },
+  "stop_rule": "Saved verification only. Original .01Jperpoint and35.857603Jeffect budget unchanged; conservative24pointsum. Stop first source/history/work/physical/decision mismatch. No model rerun or criterion change."
+}

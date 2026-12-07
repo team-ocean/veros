@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/public_tke_mpi_verification_single_wet_cell.py",
+    "sha256": "ce9ec12560727c1e01042b6b2f02446ab44ffd3a526b657cf5f09c03cf4ca7ff"
+  },
+  "source_sha256": {
+    "veros/core/operators.py": "b74b527311075a152858a6f547476a1362893b6eeb0d863a644c3b7269d2e122",
+    "veros/core/tke_energy.py": "4763828ff5a9374ca04f225bc51a6bdde29b2c4b1b098aafa5ac3c6c0febae9d",
+    "veros/distributed.py": "834e9ca97dd4738b679ca16644bb0de3bc0841d9b6a7f175588bdb8988d702a9",
+    "veros/_distributed_jax.py": "cab54009a1e9ae4fa34a20037276350ff4e29943152380fb9fe79868cc028408",
+    "test/distributed/tke_energy_mpi_test.py": "457ff66675cedfb8dfd33698612b2be29f392d59c7b9792a6fc7aeb3c9796759",
+    "test/distributed/tke_energy_kernel.py": "864d9e13d8a731797ab679188bc7c203e4b00c7c7b440b07263fb782bfafe590",
+    "test/tke_energy_test.py": "178ba8f7632bb7ef268f01d8a254da86b66224f8538cf10704b99dd74a24d1ba"
+  },
+  "scope": "Owned-cell positive diffusion and conservative global work allocation: NumPy/JAX primal partition independence on one, two and four ranks; JAX JIT/JVP/VJP/finite differences. This is kernel MPI coverage, not a complete distributed ocean case.",
+  "returncode": 0,
+  "seconds": 15.853002281000954
+}

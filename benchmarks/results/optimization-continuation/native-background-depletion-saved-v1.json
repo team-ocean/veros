@@ -1,0 +1,248 @@
+{
+  "status": "verified",
+  "checks": 4934,
+  "levels": [
+    {
+      "steps": 4,
+      "dt_seconds": 14.0625,
+      "allocation": {
+        "physical_work_J": 33510657570946.023,
+        "background_work_J": 65593228.0297194,
+        "PE_change_J": 33540919756819.375,
+        "boundary_PE_input_J": 30196592640.0,
+        "physical_shear_J": 113700387509576.22,
+        "KE_change_J": -113700387509564.2,
+        "heat_J": 128946227009176.67,
+        "recovery_bound_J": 27153.51824238854,
+        "net_transport_J": -2.9802322387695312e-08,
+        "initial_TKE_J": 327680000000000.06,
+        "remaining_TKE_J": 278923502929453.53,
+        "initial_background_J": 81920000.0,
+        "remaining_background_J": 16326771.970280603,
+        "energy_residual_J": 17.28278350830078,
+        "initial_bank_J": 327680000000000.06,
+        "PE_gain_J": 33510723164179.375,
+        "TKE_heat_J": 128946227009176.67,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 27153.51824238854
+      },
+      "background_recovery_bound_J": 2.906570893098466e-05,
+      "first_roundoff_depleted_step": 1,
+      "zero_flux_steps": [
+        2,
+        3,
+        4
+      ],
+      "post_depletion_physical_work_J": 24669456817852.043,
+      "maximum_internal_cap_fraction": 0.3984022957432945
+    },
+    {
+      "steps": 8,
+      "dt_seconds": 7.03125,
+      "allocation": {
+        "physical_work_J": 33517727097649.664,
+        "background_work_J": 65564973.393017545,
+        "PE_change_J": 33547989255203.598,
+        "boundary_PE_input_J": 30196592640.0,
+        "physical_shear_J": 113722744172879.19,
+        "KE_change_J": -113722744172891.19,
+        "heat_J": 128971103530632.53,
+        "recovery_bound_J": 54276.12227487475,
+        "net_transport_J": -3.725290298461914e-09,
+        "initial_TKE_J": 327680000000000.06,
+        "remaining_TKE_J": 278913913544597.1,
+        "initial_background_J": 81920000.0,
+        "remaining_background_J": 16355026.60698246,
+        "energy_residual_J": -71.42036437988281,
+        "initial_bank_J": 327680000000000.06,
+        "PE_gain_J": 33517792662563.598,
+        "TKE_heat_J": 128971103530632.53,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 54276.12227487475
+      },
+      "background_recovery_bound_J": 4.3610711985859136e-05,
+      "first_roundoff_depleted_step": 1,
+      "zero_flux_steps": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "post_depletion_physical_work_J": 29055704513340.96,
+      "maximum_internal_cap_fraction": 0.3989211610862698
+    },
+    {
+      "steps": 16,
+      "dt_seconds": 3.515625,
+      "allocation": {
+        "physical_work_J": 33519495551871.184,
+        "background_work_J": 65550576.19769745,
+        "PE_change_J": 33549757694935.97,
+        "boundary_PE_input_J": 30196592640.0,
+        "physical_shear_J": 113728336740319.31,
+        "KE_change_J": -113728336740334.61,
+        "heat_J": 128977326439601.86,
+        "recovery_bound_J": 108521.44833680084,
+        "net_transport_J": -1.6763806343078613e-08,
+        "initial_TKE_J": 327680000000000.06,
+        "remaining_TKE_J": 278911514748846.22,
+        "initial_background_J": 81920000.0,
+        "remaining_background_J": 16369423.802302549,
+        "energy_residual_J": -166.82270050048828,
+        "initial_bank_J": 327680000000000.06,
+        "PE_gain_J": 33519561102295.97,
+        "TKE_heat_J": 128977326439601.86,
+        "BE_heat_J": 0.0,
+        "independent_recovery_bound_J": 108521.44833680084
+      },
+      "background_recovery_bound_J": 7.271102765094866e-05,
+      "first_roundoff_depleted_step": 1,
+      "zero_flux_steps": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "post_depletion_physical_work_J": 31278152693403.89,
+      "maximum_internal_cap_fraction": 0.3991800016672847
+    }
+  ],
+  "pairs_checked": 28,
+  "new_native_steps": 0,
+  "AD_calls": 0,
+  "temporal_gates": {
+    "initial_bank_J": 327680000000000.06,
+    "comparisons": [
+      {
+        "quantity": "PE_gain_J",
+        "coarse_difference_J": 7069498384.222656,
+        "fine_difference_J": 1768439732.3710938,
+        "fine_difference_initial_bank_fraction": 5.396849769198894e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 81429.6405172633,
+        "fine_recovery_floor_J": 162797.5706116756,
+        "order_resolved": true,
+        "observed_order": 1.999130798857695,
+        "order_passed": true
+      },
+      {
+        "quantity": "TKE_heat_J",
+        "coarse_difference_J": 24876521455.859375,
+        "fine_difference_J": 6222908969.328125,
+        "fine_difference_initial_bank_fraction": 1.8990811063623424e-05,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 81429.6405172633,
+        "fine_recovery_floor_J": 162797.5706116756,
+        "order_resolved": true,
+        "observed_order": 1.999123716741179,
+        "order_passed": true
+      },
+      {
+        "quantity": "BE_heat_J",
+        "coarse_difference_J": 0.0,
+        "fine_difference_J": 0.0,
+        "fine_difference_initial_bank_fraction": 0.0,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 81429.6405172633,
+        "fine_recovery_floor_J": 162797.5706116756,
+        "order_resolved": false,
+        "observed_order": null,
+        "order_passed": true
+      },
+      {
+        "quantity": "remaining_TKE_J",
+        "coarse_difference_J": 9589384856.4375,
+        "fine_difference_J": 2398795750.875,
+        "fine_difference_initial_bank_fraction": 7.320543673324584e-06,
+        "fine_pair_passed": true,
+        "coarse_recovery_floor_J": 81429.6405172633,
+        "fine_recovery_floor_J": 162797.5706116756,
+        "order_resolved": true,
+        "observed_order": 1.9991279492632643,
+        "order_passed": true
+      }
+    ],
+    "independent_recovery_passed": true,
+    "fine_pair_passed": true,
+    "resolved_orders_passed": true,
+    "passed": true,
+    "scope": "Prescribed homogeneous linear-EOS native common-hour numerical allocation only. Below-floor orders are unresolved. Hourly discrepancy is reported separately."
+  },
+  "source_gates": {
+    "comparisons": [
+      {
+        "quantity": "physical_shear_J",
+        "fine_difference_J": 5592567440.125,
+        "fine_difference_initial_bank_fraction": 1.7067161377334592e-05,
+        "order_resolved": true,
+        "observed_order": 1.9991222304743277,
+        "passed": true
+      },
+      {
+        "quantity": "KE_change_J",
+        "fine_difference_J": 5592567443.421875,
+        "fine_difference_initial_bank_fraction": 1.7067161387395856e-05,
+        "order_resolved": true,
+        "observed_order": 1.9991222311735937,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "background_gates": {
+    "comparisons": [
+      {
+        "quantity": "background_work_J",
+        "coarse_difference_J": 28254.636701852083,
+        "fine_difference_J": 14397.195320092142,
+        "fine_difference_initial_background_fraction": 0.00017574701318471853,
+        "order_resolved": true,
+        "observed_order": 0.9726998477363764,
+        "passed": true
+      },
+      {
+        "quantity": "remaining_background_J",
+        "coarse_difference_J": 28254.63670185767,
+        "fine_difference_J": 14397.195320088416,
+        "fine_difference_initial_background_fraction": 0.00017574701318467305,
+        "order_resolved": true,
+        "observed_order": 0.9726998477370351,
+        "passed": true
+      }
+    ],
+    "independent_recovery_passes": true,
+    "passed": true,
+    "scope": "Additional explicitly scoped1%own-background-bank and resolved-order0.8screen. Original physical-bank temporal/source gates remain separate and unchanged."
+  },
+  "depletion_prefix_admitted": true,
+  "new_native_pairs": 27,
+  "reused_verified_pairs": 1,
+  "producer": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native_background_depletion_saved_v1.py",
+    "sha256": "1dacafbe67a561c0a8eb47428ebbed0a09e902925fcf2f15a8f324937a0c572b"
+  },
+  "specification": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-saved-v1-specification.json",
+    "sha256": "1165792ac955ae9167093d87c8604ac07df7e3227e3548b4a8a7d43bc3938166"
+  },
+  "parent": {
+    "path": "/home/dion/codes/veros/benchmarks/results/optimization-continuation/native-background-depletion-v2-cpu/result.json",
+    "sha256": "183cc3ea90d947729d719662e34ba013e0467c4663e05b303e8b4a93c3fb948b"
+  },
+  "seconds": 0.5439641890006897,
+  "scope": "56.25smatched native depletion prefix at original timesteps,4/8/16steps,150fields/pair. Original physical/source gates plus separate own-background-bank screen. No one-hour, transition derivative or global claim."
+}
